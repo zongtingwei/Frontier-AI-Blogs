@@ -11,7 +11,7 @@
   ],
   "title": "Prompting GPT-Live for languages and regional accents",
   "aliases": [],
-  "last_attempt_at": "2026-11-22T03:19:45+00:00",
+  "last_attempt_at": "2026-11-23T03:50:26+00:00",
   "published_at": "2026-11-19",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,10 +33,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
-  "last_checked_at": "2026-11-22T03:19:47+00:00",
+  "last_checked_at": "2026-11-23T03:50:27+00:00",
   "last_error": null,
-  "etag": "W/\"5c9f2356f05fbb2eeaef18be30125df4\"",
-  "http_last_modified": "Sun, 22 Nov 2026 00:45:11 GMT",
+  "etag": "W/\"eb43dcfcad816e76b203a87f2caf4f4c\"",
+  "http_last_modified": "Mon, 23 Nov 2026 01:33:42 GMT",
   "tags": [
     "llm"
   ],

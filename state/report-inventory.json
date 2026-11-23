@@ -4162,6 +4162,11 @@
         "article_id": "375636ca376ce3b4f4ff",
         "title": "An early warning system for novel AI risks",
         "label": "work"
+      },
+      {
+        "article_id": "3375c5d27d9b2838217a",
+        "title": "GPT‑4",
+        "label": "View system card ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -6283,7 +6288,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:09+00:00",
+    "last_checked_at": "2026-11-23T03:51:53+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -6319,7 +6324,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:09+00:00",
+    "last_checked_at": "2026-11-23T03:51:53+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8420,6 +8425,11 @@
         "article_id": "3375c5d27d9b2838217a",
         "title": "GPT‑4",
         "label": "technical report(opens in a new window)"
+      },
+      {
+        "article_id": "3375c5d27d9b2838217a",
+        "title": "GPT‑4",
+        "label": "Read paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -8949,7 +8959,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:09+00:00",
+    "last_checked_at": "2026-11-23T03:51:53+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9228,7 +9238,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:09+00:00",
+    "last_checked_at": "2026-11-23T03:51:53+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14043,7 +14053,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:09+00:00",
+    "last_checked_at": "2026-11-23T03:51:53+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14631,7 +14641,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:09+00:00",
+    "last_checked_at": "2026-11-23T03:51:53+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16015,7 +16025,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16161,7 +16171,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16667,7 +16677,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17448,7 +17458,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17605,7 +17615,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17640,7 +17650,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -17800,7 +17810,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17836,7 +17846,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20350,7 +20360,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21601,7 +21611,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23659,7 +23669,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23748,7 +23758,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24406,7 +24416,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25650,7 +25660,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:10+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -26934,7 +26944,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:11+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -32528,7 +32538,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:12+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33347,7 +33357,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:12+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -39403,7 +39413,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-23T01:04:13+00:00"
+    "last_checked_at": "2026-11-23T03:51:54+00:00"
   },
   "a068addc8f201576eb1f": {
     "id": "a068addc8f201576eb1f",
@@ -45479,7 +45489,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -45524,7 +45534,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-23T01:04:16+00:00"
+    "last_checked_at": "2026-11-23T03:51:54+00:00"
   },
   "a245276a46f4b45b7856": {
     "id": "a245276a46f4b45b7856",
@@ -49884,7 +49894,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -51012,7 +51022,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51097,7 +51107,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51669,7 +51679,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -53617,7 +53627,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55881,7 +55891,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-23T01:04:16+00:00"
+    "last_checked_at": "2026-11-23T03:51:54+00:00"
   },
   "89ce21cf5537153437ac": {
     "id": "89ce21cf5537153437ac",
@@ -55901,7 +55911,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -55937,7 +55947,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56524,7 +56534,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57325,7 +57335,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57741,7 +57751,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57777,7 +57787,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57813,7 +57823,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57855,7 +57865,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57896,7 +57906,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57938,7 +57948,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58436,7 +58446,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -58482,7 +58492,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-23T01:04:16+00:00"
+    "last_checked_at": "2026-11-23T03:51:54+00:00"
   },
   "ac8dce5bcc26079004f1": {
     "id": "ac8dce5bcc26079004f1",
@@ -59050,7 +59060,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -59239,7 +59249,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60447,7 +60457,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60935,7 +60945,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:54+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61182,7 +61192,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-23T01:04:16+00:00"
+    "last_checked_at": "2026-11-23T03:51:54+00:00"
   },
   "0edc52c3a21b12f48430": {
     "id": "0edc52c3a21b12f48430",
@@ -61612,7 +61622,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:55+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62041,7 +62051,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:55+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62126,7 +62136,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:55+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62211,7 +62221,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:55+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62538,7 +62548,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:55+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64870,7 +64880,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-23T01:04:16+00:00",
+    "last_checked_at": "2026-11-23T03:51:55+00:00",
     "last_error": null,
     "scope": {
       "include": false,

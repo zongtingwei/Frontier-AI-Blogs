@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:13:14.112Z",
+  "sitemap_lastmod": "2026-11-23T03:28:54.737Z",
   "title": "GPT‑4",
   "published_at": "2023-03-14",
-  "last_attempt_at": "2026-11-13T05:05:47+00:00",
+  "last_attempt_at": "2026-11-23T03:50:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-4-research",
@@ -35,7 +35,7 @@
   ],
   "language": "en-US",
   "content_hash": "c827ba80c3c72b2feece7285b751fdeb8d67bb7c3f72b1c8d07dd50322e85907",
-  "word_count": 2833,
+  "word_count": 3286,
   "tags": [
     "llm"
   ],
@@ -44,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4-research",
-  "last_checked_at": "2026-11-13T05:05:49+00:00",
+  "last_checked_at": "2026-11-23T03:50:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -53,5 +53,90 @@
   "path": "articles/openai/2023/3375c5d27d9b2838217a",
   "feed_published_at": "2023-03-14",
   "classification_input_hash": "463078a69df24694b97a3611e5527979c8bf9a95676150d2ddcddb24f7c4d203",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2303.08774",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "View system card (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals",
+      "label": "Contribute to OpenAI Evals (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals",
+      "label": "OpenAI Evals ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.08774",
+      "label": "technical report ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.11903",
+      "label": "chain-of-thought ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/human-eval",
+      "label": "HumanEval ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.02011",
+      "label": "result, ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals",
+      "label": "OpenAI Evals ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals/blob/main/docs/custom-eval.md",
+      "label": "custom evaluation logic ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals/blob/main/docs/eval-templates.md",
+      "label": "included the templates ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals/blob/main/docs/build-eval.md",
+      "label": "build a new eval ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals/blob/main/evals/registry/evals/logic.yaml",
+      "label": "logic puzzles ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals/tree/main/examples",
+      "label": "notebooks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals/blob/main/evals/registry/evals/coqa-ex.yaml",
+      "label": "CoQA ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals",
+      "label": "direct contributions, questions, and feedback ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.08774",
+      "label": "Read paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "View system card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals",
+      "label": "Contribute to OpenAI Evals ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-03-14",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }
