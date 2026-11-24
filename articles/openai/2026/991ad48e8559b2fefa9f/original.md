@@ -6,6 +6,10 @@ Source: https://openai.com/index/introducing-businesses-chatgpt
 
 Claim your business, keep your information current, and understand how people engage with you in ChatGPT
 
+*Update on November 19, 2026: Ecommerce and online service businesses based outside the U.S. are now eligible to claim their business and publish agents in ChatGPT.*
+
+**Originally published on November 10, 2026**
+
 We’re introducing Businesses in ChatGPT in beta, giving businesses a new way to connect with the 1.2 billion people who use ChatGPT each week. Through [<u>Business Hub</u>(opens in a new window)](https://chatgpt.com/business-hub?utm_source=openai&utm_medium=blog&utm_campaign=business_agents_launch&utm_content=smb_launch_primary_cta), businesses can claim their business, manage their information, and see insights on how people engage with them on ChatGPT. In addition, we are adding a powerful new way for businesses to interact with users via Business Agents, starting with eligible ecommerce and online service businesses in the U.S.
 
 Together, these products create more ways for businesses to connect with people as they explore options and make decisions. They strengthen how people discover and interact with businesses in ChatGPT through broader business coverage, up-to-date information, and the ability to connect with a business through its Business Agent. Throughout these experiences, protecting the trust people place in ChatGPT remains our North Star.

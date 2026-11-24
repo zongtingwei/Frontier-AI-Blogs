@@ -2055,7 +2055,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2021&#8209;01&#8209;25 | [Scaling Kubernetes to 7,500 nodes](../../../../articles/openai/2021/0b8a27d6cb1c43641cbd/README.en.md) | [↗](https://openai.com/index/scaling-kubernetes-to-7500-nodes) | [Chinese](../../../../articles/openai/2021/0b8a27d6cb1c43641cbd/README.md) |
+| 2021&#8209;01&#8209;25 | [Scaling Kubernetes to 7,500 Nodes: OpenAI&#x27;s Large-Scale Cluster Operations Experience](../../../../articles/openai/2021/0b8a27d6cb1c43641cbd/README.en.md) | [↗](https://openai.com/index/scaling-kubernetes-to-7500-nodes) | [Chinese](../../../../articles/openai/2021/0b8a27d6cb1c43641cbd/README.md) |
 | 2021&#8209;01&#8209;05 | [DALL·E: Creating images from text](../../../../articles/openai/2021/f14c51ae873c7721b098/README.en.md) | [↗](https://openai.com/index/dall-e) | [Chinese](../../../../articles/openai/2021/f14c51ae873c7721b098/README.md) |
 | 2021&#8209;01&#8209;05 | [CLIP: Connecting text and images](../../../../articles/openai/2021/bc37d5969edc18ccd84d/README.en.md) | [↗](https://openai.com/index/clip) | [Chinese](../../../../articles/openai/2021/bc37d5969edc18ccd84d/README.md) |
 

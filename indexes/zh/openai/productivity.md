@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/productivity.md)
 
-共 642 篇中文摘要。
+共 647 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 372 |
+| [2026](#2026) | 377 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
@@ -21,24 +21,28 @@
 ## 2026
 
 <details>
-<summary>查看 372 篇博客</summary>
+<summary>查看 377 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 48）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 53）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;23 | [用 Codex Security 将安全审查融入 SDLC](../../../articles/openai/2026/e8c73626679201e23c0e/README.md) | [↗](https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security) |
+| 2026&#8209;11&#8209;23 | [Richpanel 用 OpenAI 模型自动化电商客服支持](../../../articles/openai/2026/1259b534687dd8b31711/README.md) | [↗](https://openai.com/business/customer-stories/richpanel-ai-customer-support) |
+| 2026&#8209;11&#8209;23 | [OpenAI 面向企业内部法务的互联智能介绍页](../../../articles/openai/2026/10878202550bbbf922d1/README.md) | [↗](https://openai.com/business/learn/connected-intelligence-for-in-house-legal) |
 | 2026&#8209;11&#8209;20 | [Ultrafast 模式使用经验：在 Codex 中保持迭代心流](../../../articles/openai/2026/a7656926765155cf4a82/README.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) |
 | 2026&#8209;11&#8209;20 | [Hebbia 用 GPT-6 Astra 测试金融研究任务的效果](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) | [↗](https://openai.com/business/customer-stories/hebbia) |
 | 2026&#8209;11&#8209;20 | [OpenAI Agents API 的时间感知与异步输入功能](../../../articles/openai/2026/53667231565195567351/README.md) | [↗](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) |
 | 2026&#8209;11&#8209;19 | [Daybreak Blue 入门演示介绍页](../../../articles/openai/2026/da30645137037f0052cd/README.md) | [↗](https://openai.com/business/learn/daybreak-blue-onboarding-demo) |
+| 2026&#8209;11&#8209;19 | [Prompting GPT-Live 多语言与地区口音语音代理开发指南](../../../articles/openai/2026/ae9f706a66d5f1b1e44c/README.md) | [↗](https://developers.openai.com/blog/prompting-multilingual-voice-agents) |
 | 2026&#8209;11&#8209;19 | [Deploying Daybreak Red：受监督安全调查的参考架构](../../../articles/openai/2026/a890a236270cc5e31862/README.md) | [↗](https://openai.com/business/learn/deploying-daybreak-red) |
 | 2026&#8209;11&#8209;19 | [OpenAI 介绍用 Codex 驱动的 Performance Factory 自动排查 ChatGPT 性能回退](../../../articles/openai/2026/9342dbf934e428aa00c1/README.md) | [↗](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast) |
 | 2026&#8209;11&#8209;19 | [Codex Security Plugin 演示页](../../../articles/openai/2026/82fe289fe466dcc1d4f7/README.md) | [↗](https://openai.com/business/learn/codex-security-plugin-demo) |
 | 2026&#8209;11&#8209;19 | [PR scans 演示页](../../../articles/openai/2026/17b7a2b39f098895a220/README.md) | [↗](https://openai.com/business/learn/pr-scans-demo) |
 | 2026&#8209;11&#8209;18 | [OpenAI研究加速报告：参差不齐的前沿](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
 | 2026&#8209;11&#8209;18 | [住友生命管理层推动团队采用 ChatGPT Enterprise 的案例](../../../articles/openai/2026/53d809d7420a3923e8ba/README.md) | [↗](https://openai.com/business/customer-stories/sumitomo-life) |
-| 2026&#8209;11&#8209;17 | [OpenAI 发布更新版 Astra for Law：法律智能基准领先](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
+| 2026&#8209;11&#8209;17 | [OpenAI 发布法律版模型配置 Astra for Law（基于 GPT‑6.2 Astra）](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
 | 2026&#8209;11&#8209;17 | [GPT-6.2 Astra 与 GPT-6.2 Sol 发布：定位、基准成绩与定价](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
 | 2026&#8209;11&#8209;17 | [OpenAI 介绍 ChatGPT for Sales：Sales 插件与 30 多个合作伙伴插件](../../../articles/openai/2026/3047d7657748ea760feb/README.md) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) |
 | 2026&#8209;11&#8209;17 | [OpenAI 通过 Daybreak 与 NATO NCIA 加强联盟网络防御](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |
@@ -49,20 +53,21 @@
 | 2026&#8209;11&#8209;16 | [OpenAI 扩展 ChatGPT for Academic Researchers 计划至20万研究者](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) |
 | 2026&#8209;11&#8209;13 | [Shield 用 GPT-6 Astra 让 AI 代理接管老旧门户操作](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) | [↗](https://openai.com/business/customer-stories/shield) |
 | 2026&#8209;11&#8209;12 | [Gondola 借助 Codex 扩大开发产出，营收同比翻倍](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) | [↗](https://openai.com/business/customer-stories/gondola) |
-| 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 模型用 Wave 在 1–2 天内上线产品改进](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
-| 2026&#8209;11&#8209;12 | [Gilbert + Tobin 如何用 AI 重新思考律所业务](../../../articles/openai/2026/65b96c238445cdedc96b/README.md) | [↗](https://openai.com/index/gilbert-tobin-sam-nickless) |
-| 2026&#8209;11&#8209;12 | [Holiday Extras 借助 Codex 重新思考软件开发的可能性](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) |
-| 2026&#8209;11&#8209;11 | [为退伍军人与军人提供 ChatGPT Plus](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–48 / 48）</strong> · 23 篇</summary>
+<summary><strong>2026-11（26–50 / 53）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 模型用 Wave 在 1–2 天内上线产品改进](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
+| 2026&#8209;11&#8209;12 | [Gilbert + Tobin 如何用 AI 重新思考律所业务](../../../articles/openai/2026/65b96c238445cdedc96b/README.md) | [↗](https://openai.com/index/gilbert-tobin-sam-nickless) |
+| 2026&#8209;11&#8209;12 | [Holiday Extras 借助 Codex 重新思考软件开发的可能性](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) |
+| 2026&#8209;11&#8209;11 | [为退伍军人与军人提供 ChatGPT Plus](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) |
 | 2026&#8209;11&#8209;11 | [JioStar 首席架构师谈五亿用户规模下的 AI 内容发现](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) |
 | 2026&#8209;11&#8209;10 | [OpenAI与Upwork研究：AI对自由职业需求的影响](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) |
+| 2026&#8209;11&#8209;10 | [ChatGPT 企业功能介绍：Business Hub 与 Business Agents](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
 | 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
 | 2026&#8209;11&#8209;10 | [弥合教育中的 AI 使用指导缺口](../../../articles/openai/2026/69d4d9d74efa01629a6c/README.md) | [↗](https://openai.com/index/closing-ai-guidance-gap-education) |
 | 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 模型构建企业网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
@@ -81,6 +86,14 @@
 | 2026&#8209;11&#8209;04 | [OpenAI 拟收购 Pierre Computer Company](../../../articles/openai/2026/1be4fdd8e6ca80f0ec01/README.md) | [↗](https://openai.com/index/openai-to-acquire-pierre) |
 | 2026&#8209;11&#8209;03 | [Heimstaden 用 AI 改造住宅物业管理](../../../articles/openai/2026/fc87a45dcfbf03d41725/README.md) | [↗](https://openai.com/index/heimstaden) |
 | 2026&#8209;11&#8209;03 | [加速面向物理世界的工程研发](../../../articles/openai/2026/25493a43cba550c7fe81/README.md) | [↗](https://openai.com/index/accelerating-engineering-for-the-physical-world) |
+
+</details>
+
+<details>
+<summary><strong>2026-11（51–53 / 53）</strong> · 3 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;02 | [LifeVal：衡量 AI 在日常生活任务上的进展](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) | [↗](https://openai.com/index/lifeval) |
 | 2026&#8209;11&#8209;02 | [Qodo 通过 Codex 将组织上下文引入 AI 代码审查](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) | [↗](https://openai.com/index/qodo-codex-plugin) |
 | 2026&#8209;11&#8209;02 | [OpenAI 如何扩展 Git 以支持大规模并行开发](../../../articles/openai/2026/277870ffc8d71544c046/README.md) | [↗](https://openai.com/index/scaling-git-at-openai) |
@@ -278,7 +291,7 @@
 | 2026&#8209;07&#8209;31 | [Univé 通过治理与员工创新建设 AI 就绪团队](../../../articles/openai/2026/cd88270c00622dafecb0/README.md) | [↗](https://openai.com/index/unive) |
 | 2026&#8209;07&#8209;30 | [GPT‑5.6 通过降价与快速模式提升性价比](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.md) | [↗](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) |
 | 2026&#8209;07&#8209;30 | [avatarin 如何用 GPT‑Realtime 构建全天候零售购物智能体](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) | [↗](https://openai.com/index/avatarin) |
-| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers 学术研究者免费计划介绍](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
+| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers：面向10万名学术研究人员的免费前沿模型计划](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;27 | [OpenAI 报告：AI 如何扩大工作中的任务边界（任务跨界现象）](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |
 | 2026&#8209;07&#8209;22 | [新闻机构如何利用 AI 推进报道、读者服务与经营](../../../articles/openai/2026/932591afba7f1cf55372/README.md) | [↗](https://openai.com/index/how-news-organizations-are-using-ai) |

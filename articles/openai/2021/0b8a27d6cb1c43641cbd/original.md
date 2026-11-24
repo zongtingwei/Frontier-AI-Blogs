@@ -40,17 +40,29 @@ Once marked, iptables will start counters to track the number of bytes and packe
 
 We use an open-source Prometheus exporter called [iptables-exporter(opens in a new window)](https://github.com/madron/iptables-exporter/) to then get these tracked into our monitoring system. This a simple way to track packets matching a variety of different types of conditions.
 
+- Three busiest namespaces
+- Remaining namespaces
+
 One somewhat unique aspect of our network model is that we fully expose the node, pod, and service network CIDR ranges to our researchers. We have a hub and spoke network model, and use the native node and pod CIDR ranges to route that traffic. Researchers connect to the hub, and from there have access to any of the individual clusters (the spokes). But the clusters themselves cannot talk to one another. This ensures that clusters remain isolated with no cross-cluster dependencies that can break failure isolation.
 
 We use a “NAT” host to translate the service network CIDR range for traffic coming from outside of the cluster. This setup allows our researchers significant flexibility in choosing how and what kinds of network configurations they are able to choose from for their experiments.
 
 Kubernetes API Servers and etcd are critical components to a healthy working cluster, so we pay special attention to the stress on these systems. We use the Grafana dashboards provided by [kube-prometheus(opens in a new window)](https://github.com/coreos/kube-prometheus), as well as additional in-house dashboards. We’ve found it useful to alert on the rate of HTTP status 429 (Too Many Requests) and 5xx (Server Error) on the API Servers as a high-level signal of problems.
 
+- LIST pods
+- GET nodes
+- GET pods
+- Other operations
+
 While some folks run API Servers within kube, we’ve always run them outside the cluster itself. Both etcd and API servers run on their own dedicated nodes. Our largest clusters run 5 API servers and 5 etcd nodes to spread the load and minimize impact if one were to ever go down. We’ve had no notable trouble with etcd since splitting out Kubernetes Events into their own etcd cluster back in our [last blog post](https://openai.com/index/scaling-kubernetes-to-2500-nodes/). API Servers are stateless and generally easy to run in a self-healing instance group or scaleset. We haven’t yet tried to build any self-healing automation of etcd clusters because incidents have been extremely rare.
 
 API Servers can take up a fair bit of memory, and that tends to scale linearly with the number of nodes in the cluster. For our cluster with 7,500 nodes we observe up to 70GB of heap being used per API Server, so fortunately this should continue to be well-within hardware capabilities into the future.
 
 One big strain on API Servers was WATCHes on Endpoints. There are a few services, such as ‘kubelet’ and ‘node-exporter’ of which every node in the cluster is a member. When a node would be added or removed from the cluster, this WATCH would fire. And because typically each node itself was watching the `kubelet` service via kube-proxy, the # and bandwidth required in these responses would be $N^2$ and enormous, occasionally 1GB/s or more. [EndpointSlices(opens in a new window)](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/), launched in Kubernetes 1.17, were a huge benefit that brought this load down 1000x.
+
+- LIST pods
+- GET nodes
+- Other operations
 
 In general we are very mindful of any API Server requests that scale with the size of the cluster. We try to avoid having any DaemonSets interact with the API Server. In cases where you do need each node to watch for changes, introducing an intermediary caching service, such as the [Datadog Cluster Agent(opens in a new window)](https://docs.datadoghq.com/agent/cluster_agent/), seems to be a good pattern to avoid cluster-wide bottlenecks.
 

@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/all.md)
 
-共 1,241 篇中文摘要。
+共 1,248 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 485 |
+| [2026](#2026) | 492 |
 | [2025](#2025) | 225 |
 | [2024](#2024) | 69 |
 | [2023](#2023) | 46 |
@@ -19,16 +19,23 @@
 ## 2026
 
 <details>
-<summary>查看 485 篇博客</summary>
+<summary>查看 492 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 37）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 44）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;23 | [Enterprise Frontier Safeguards 零数据保留公测版发布](../../../articles/anthropic/2026/b53558d620676ec22ad8/README.md) | [↗](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards) |
+| 2026&#8209;11&#8209;23 | [Claude Ship 介绍：自动化 PR 审查、修复与批准](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) |
+| 2026&#8209;11&#8209;23 | [回归神经元基础的可解释性（一）：回应三个质疑](../../../articles/anthropic/2026/af840c1ba75ea70e4c43/README.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-theory) |
+| 2026&#8209;11&#8209;23 | [KPMG Todd Lohr 谈在客户敏感数据场景下采用前沿 AI 与企业级安全防护](../../../articles/anthropic/2026/a401628e25e3fc9d5990/README.md) | [↗](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data) |
+| 2026&#8209;11&#8209;23 | [Anthropic博客：用神经元基做可解释性的安全应用](../../../articles/anthropic/2026/3f54a3cc302b74ef7b10/README.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-applications) |
+| 2026&#8209;11&#8209;23 | [Working with AI：Anthropic 企业客户 AI 采用与组织重组访谈报告](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.md) | [↗](https://www.anthropic.com/research/working-with-ai) |
+| 2026&#8209;11&#8209;23 | [企业级 coding agent 安全指南：部署 Claude Code 时理解并约束风险](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.md) | [↗](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) |
 | 2026&#8209;11&#8209;20 | [Anthropic 宣布首次公开发行交割完成及同步私募配售](../../../articles/anthropic/2026/fd109fdc361c3cd3d582/README.md) | [↗](https://www.anthropic.com/news/ipo-close) |
 | 2026&#8209;11&#8209;18 | [Anthropic 宣布 IPO 定价每股 83 美元，共 9.8 亿股 A 类普通股](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.md) | [↗](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) |
-| 2026&#8209;11&#8209;17 | [用 chaos loop 在发布前加固 Claude Docs 服务](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
+| 2026&#8209;11&#8209;17 | [用&quot;混沌循环&quot;加固 Claude Docs 发布：20亿请求仅60次服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
 | 2026&#8209;11&#8209;17 | [Claude Platform 推出关联计费（Linked Billing）beta 功能](../../../articles/anthropic/2026/9434292048106a1c3b9a/README.md) | [↗](https://claude.com/resources/articles/linked-billing-on-claude-platform) |
 | 2026&#8209;11&#8209;17 | [Anthropic 报告 Claude 求解两个黑洞理论物理开放问题](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) |
 | 2026&#8209;11&#8209;16 | [Claude Code 团队的代码验证方法解析](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) |
@@ -44,6 +51,14 @@
 | 2026&#8209;11&#8209;11 | [一起反而更差：多用户、多智能体团队的性能如何失效](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.md) | [↗](https://alignment.anthropic.com/2026/worse-together) |
 | 2026&#8209;11&#8209;10 | [用干净数据稀释投毒微调数据，可能反而增强其效果](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.md) | [↗](https://alignment.anthropic.com/2026/homeopathic-learning) |
 | 2026&#8209;11&#8209;10 | [Anthropic 启动拟议首次公开募股路演](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md) | [↗](https://www.anthropic.com/news/roadshow-launch) |
+
+</details>
+
+<details>
+<summary><strong>2026-11（26–44 / 44）</strong> · 19 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;10 | [Curative 如何利用 Claude 智能体建设全国医疗服务机构网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |
 | 2026&#8209;11&#8209;10 | [Claude 扩展协作方式：表格、白板与交互式连接器](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) |
 | 2026&#8209;11&#8209;10 | [应用可在 Claude 内打开，Claude 也能直接参与操作](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) |
@@ -51,14 +66,6 @@
 | 2026&#8209;11&#8209;09 | [摩根大通将 Claude Code 推广至公司内更多员工](../../../articles/anthropic/2026/efcd29611b5022c67331/README.md) | [↗](https://claude.com/resources/articles/jpmorganchase-expands-claude-code) |
 | 2026&#8209;11&#8209;09 | [Claude 模型选型：如何搭配 Fable、Opus、Sonnet 与 Haiku](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.md) | [↗](https://claude.dev/blog/which-claude-model-should-you-build-with) |
 | 2026&#8209;11&#8209;09 | [Claude Fable 5.2 千智能体团队的形式化证明与安全控制实验](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.md) | [↗](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2) |
-
-</details>
-
-<details>
-<summary><strong>2026-11（26–37 / 37）</strong> · 12 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;09 | [在真实电子设计任务中测试 Claude](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md) | [↗](https://www.anthropic.com/research/claude-electronics-design) |
 | 2026&#8209;11&#8209;06 | [智能体记忆的组成部分](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.md) | [↗](https://www.anthropic.com/research/components-of-agent-memory) |
 | 2026&#8209;11&#8209;06 | [Project EVE：Claude 玩大型多人在线角色扮演游戏](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.md) | [↗](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) |

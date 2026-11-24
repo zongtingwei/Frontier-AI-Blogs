@@ -1,20 +1,159 @@
 {
-  "generated_at": "2026-11-23T05:56:21+00:00",
+  "generated_at": "2026-11-24T06:11:49+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-23T03:49:01+00:00",
-    "finished_at": "2026-11-23T03:50:59+00:00",
+    "started_at": "2026-11-24T05:57:44+00:00",
+    "finished_at": "2026-11-24T06:02:25+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10450,
-    "archived": 10450,
+    "discovered": 10467,
+    "archived": 10467,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 17,
+    "updated": 8,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "991ad48e8559b2fefa9f",
+      "source": "openai",
+      "title": "Introducing Businesses in ChatGPT",
+      "description": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
+      "published_at": "2026-11-10",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-11-24T06:01:38+00:00",
+      "canonical_url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "content_hash": "30ec23a9cd6be80fde492a4ff327b38a35c48c66f1e5524cc62f8d486ebb30c2",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/991ad48e8559b2fefa9f",
+      "word_count": 956,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
+      "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
+    },
+    {
+      "id": "e8c73626679201e23c0e",
+      "source": "openai-developers",
+      "title": "Building security review into your SDLC with Codex Security",
+      "description": "Four principles for integrating security reviews into development with Codex Security and the CLI.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:58:50+00:00",
+      "content_updated_at": "2026-11-24T06:01:17+00:00",
+      "canonical_url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+      "content_hash": "d046e72a4a31b8f7695807571e898533a33566ce80cc7c5fe5c3a7029926e763",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/e8c73626679201e23c0e",
+      "word_count": 4725,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/e8c73626679201e23c0e/README.md",
+      "summary_en_path": "articles/openai/2026/e8c73626679201e23c0e/README.en.md"
+    },
+    {
+      "id": "b0689cf87ab570a441c8",
+      "source": "openai",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:58:46+00:00",
+      "content_updated_at": "2026-11-24T06:01:18+00:00",
+      "canonical_url": "https://openai.com/index/introducing-shirudo",
+      "content_hash": "54eb3789af64bc45df644ca51ee21473b8a7f0fce0e31896156f1e3df5dd7261",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/b0689cf87ab570a441c8",
+      "word_count": 1026,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/b0689cf87ab570a441c8/README.md",
+      "summary_en_path": "articles/openai/2026/b0689cf87ab570a441c8/README.en.md"
+    },
+    {
+      "id": "1259b534687dd8b31711",
+      "source": "openai",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:58:46+00:00",
+      "content_updated_at": "2026-11-24T06:01:18+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "content_hash": "8ac40a2b6c45a4cd1de14e5018f38c57e9eac7b5a0de17b18b9daccfe6e0ac9c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/1259b534687dd8b31711",
+      "word_count": 480,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/startup/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/1259b534687dd8b31711/README.md",
+      "summary_en_path": "articles/openai/2026/1259b534687dd8b31711/README.en.md"
+    },
+    {
+      "id": "10878202550bbbf922d1",
+      "source": "openai",
+      "title": "Connected intelligence for in-house legal",
+      "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:58:46+00:00",
+      "content_updated_at": "2026-11-24T06:01:18+00:00",
+      "canonical_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "content_hash": "afb5d99fb08d1cf3ab4bd0db623c2e4d239a012e01d83b892605e935ee33825d",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/10878202550bbbf922d1",
+      "word_count": 45,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/learn-webinars/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/10878202550bbbf922d1/README.md",
+      "summary_en_path": "articles/openai/2026/10878202550bbbf922d1/README.en.md"
+    },
     {
       "id": "1a10f1676d46fc01a909",
       "source": "openai",
@@ -248,14 +387,15 @@
       "description": "Design a regional voice, test pronunciation and local conventions, and customize prompts for multilingual voice agents.",
       "published_at": "2026-11-19",
       "first_seen_at": "2026-11-20T00:32:30+00:00",
-      "content_updated_at": "2026-11-20T00:34:41+00:00",
+      "content_updated_at": "2026-11-24T06:01:22+00:00",
       "canonical_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
-      "content_hash": "2efe521964cddc64655509a72907524737d379cf3b3d1b2bca26143764d93eb6",
+      "content_hash": "ebd0425a66d86a40341ba9e6c42409033b713d201ca38dec216824740af7f3b6",
       "tags": [
-        "llm"
+        "llm",
+        "productivity"
       ],
       "path": "articles/openai/2026/ae9f706a66d5f1b1e44c",
-      "word_count": 1882,
+      "word_count": 1909,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -522,21 +662,121 @@
       "summary_en_path": "articles/openai/2026/53d809d7420a3923e8ba/README.en.md"
     },
     {
+      "id": "a8014e408667ce2605c3",
+      "source": "openai",
+      "title": "WeightWatchers grows membership signups with ChatGPT Ads",
+      "description": "WeightWatchers turned to ChatGPT Ads to explore a new path to membership growth. As the team refined its campaigns and evaluated performance through DV Rockerbox, early improvements in signup efficiency gave it confidence to keep investing in the channel.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:42+00:00",
+      "canonical_url": "https://openai.com/ads/customers/weightwatchers",
+      "content_hash": "e0112bde6a07b770dfedd997da973478e87f189d09603ce83b089b856b510762",
+      "tags": [],
+      "path": "articles/openai/2026/a8014e408667ce2605c3",
+      "word_count": 686,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a8014e408667ce2605c3/README.md",
+      "summary_en_path": "articles/openai/2026/a8014e408667ce2605c3/README.en.md"
+    },
+    {
+      "id": "27ae1332ad7c6e4f55bd",
+      "source": "openai",
+      "title": "Portland Leather reaches new website visitors with ChatGPT Ads",
+      "description": "Portland Leather tested ChatGPT Ads to reach people researching their next bag and found that many who clicked through were visiting its website for the first time.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:41+00:00",
+      "canonical_url": "https://openai.com/ads/customers/portland-leather",
+      "content_hash": "66fed9fa684ea809baadbfc6c999007e79887f2e85d8cde15fa1505e86824b84",
+      "tags": [],
+      "path": "articles/openai/2026/27ae1332ad7c6e4f55bd",
+      "word_count": 609,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.md",
+      "summary_en_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.en.md"
+    },
+    {
+      "id": "a1de396d3910fa2e0f79",
+      "source": "openai",
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+      "published_at": "2026-11-18",
+      "first_seen_at": "2026-11-19T03:39:53+00:00",
+      "content_updated_at": "2026-11-19T03:42:05+00:00",
+      "canonical_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "content_hash": "b469cd39b2cc4f307144db61d9480c308e536ba50cb482c143b03d5ab40ad125",
+      "tags": [],
+      "path": "articles/openai/2026/a1de396d3910fa2e0f79",
+      "word_count": 317,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a1de396d3910fa2e0f79/README.md",
+      "summary_en_path": "articles/openai/2026/a1de396d3910fa2e0f79/README.en.md"
+    },
+    {
+      "id": "184d931227f2504de1a3",
+      "source": "openai",
+      "title": "The Silent Consensus",
+      "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
+      "published_at": "2026-11-18",
+      "first_seen_at": "2026-11-19T03:39:53+00:00",
+      "content_updated_at": "2026-11-19T03:42:08+00:00",
+      "canonical_url": "https://openai.com/index/the-silent-consensus",
+      "content_hash": "8abc1c567c2b794566a5530d968d51662f8a4b28f1fc786db31deba071c02afd",
+      "tags": [],
+      "path": "articles/openai/2026/184d931227f2504de1a3",
+      "word_count": 2650,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/intelligence-age/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/184d931227f2504de1a3/README.md",
+      "summary_en_path": "articles/openai/2026/184d931227f2504de1a3/README.en.md"
+    },
+    {
       "id": "b43ef08ac3ed4f7af6f4",
       "source": "openai",
       "title": "Astra for Law leads in legal intelligence",
       "description": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
       "published_at": "2026-11-17",
       "first_seen_at": "2026-11-18T03:02:04+00:00",
-      "content_updated_at": "2026-11-18T04:34:08+00:00",
+      "content_updated_at": "2026-11-24T06:01:28+00:00",
       "canonical_url": "https://openai.com/index/astra-law-6-2",
-      "content_hash": "b246e794be80fd3f42526c948a7a98012f892cc003818ec7df28a81176ee1305",
+      "content_hash": "0b86a1bb84fa9fc529566555ed67febc3773d928ebafc15325fbe7d0bcdd5a3e",
       "tags": [
         "llm",
         "productivity"
       ],
       "path": "articles/openai/2026/b43ef08ac3ed4f7af6f4",
-      "word_count": 2094,
+      "word_count": 2001,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -662,131 +902,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0e7f690aa4ff229bd2e8/README.md",
       "summary_en_path": "articles/openai/2026/0e7f690aa4ff229bd2e8/README.en.md"
-    },
-    {
-      "id": "a8014e408667ce2605c3",
-      "source": "openai",
-      "title": "WeightWatchers grows membership signups with ChatGPT Ads",
-      "description": "WeightWatchers turned to ChatGPT Ads to explore a new path to membership growth. As the team refined its campaigns and evaluated performance through DV Rockerbox, early improvements in signup efficiency gave it confidence to keep investing in the channel.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:42+00:00",
-      "canonical_url": "https://openai.com/ads/customers/weightwatchers",
-      "content_hash": "e0112bde6a07b770dfedd997da973478e87f189d09603ce83b089b856b510762",
-      "tags": [],
-      "path": "articles/openai/2026/a8014e408667ce2605c3",
-      "word_count": 686,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a8014e408667ce2605c3/README.md",
-      "summary_en_path": "articles/openai/2026/a8014e408667ce2605c3/README.en.md"
-    },
-    {
-      "id": "27ae1332ad7c6e4f55bd",
-      "source": "openai",
-      "title": "Portland Leather reaches new website visitors with ChatGPT Ads",
-      "description": "Portland Leather tested ChatGPT Ads to reach people researching their next bag and found that many who clicked through were visiting its website for the first time.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:41+00:00",
-      "canonical_url": "https://openai.com/ads/customers/portland-leather",
-      "content_hash": "66fed9fa684ea809baadbfc6c999007e79887f2e85d8cde15fa1505e86824b84",
-      "tags": [],
-      "path": "articles/openai/2026/27ae1332ad7c6e4f55bd",
-      "word_count": 609,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.md",
-      "summary_en_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.en.md"
-    },
-    {
-      "id": "a1de396d3910fa2e0f79",
-      "source": "openai",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "published_at": "2026-11-18",
-      "first_seen_at": "2026-11-19T03:39:53+00:00",
-      "content_updated_at": "2026-11-19T03:42:05+00:00",
-      "canonical_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "content_hash": "b469cd39b2cc4f307144db61d9480c308e536ba50cb482c143b03d5ab40ad125",
-      "tags": [],
-      "path": "articles/openai/2026/a1de396d3910fa2e0f79",
-      "word_count": 317,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a1de396d3910fa2e0f79/README.md",
-      "summary_en_path": "articles/openai/2026/a1de396d3910fa2e0f79/README.en.md"
-    },
-    {
-      "id": "184d931227f2504de1a3",
-      "source": "openai",
-      "title": "The Silent Consensus",
-      "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-      "published_at": "2026-11-18",
-      "first_seen_at": "2026-11-19T03:39:53+00:00",
-      "content_updated_at": "2026-11-19T03:42:08+00:00",
-      "canonical_url": "https://openai.com/index/the-silent-consensus",
-      "content_hash": "8abc1c567c2b794566a5530d968d51662f8a4b28f1fc786db31deba071c02afd",
-      "tags": [],
-      "path": "articles/openai/2026/184d931227f2504de1a3",
-      "word_count": 2650,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/intelligence-age/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/184d931227f2504de1a3/README.md",
-      "summary_en_path": "articles/openai/2026/184d931227f2504de1a3/README.en.md"
-    },
-    {
-      "id": "3b3be741a87f5e2153e6",
-      "source": "openai",
-      "title": "Introducing OpenAI for Chile",
-      "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "published_at": "2026-11-17",
-      "first_seen_at": "2026-11-18T03:02:04+00:00",
-      "content_updated_at": "2026-11-18T04:34:08+00:00",
-      "canonical_url": "https://openai.com/index/introducing-openai-for-chile",
-      "content_hash": "c8b76b9325ffc385f5188f38732635df58ff794bb2d44afece38b579e139b4d5",
-      "tags": [],
-      "path": "articles/openai/2026/3b3be741a87f5e2153e6",
-      "word_count": 524,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/3b3be741a87f5e2153e6/README.md",
-      "summary_en_path": "articles/openai/2026/3b3be741a87f5e2153e6/README.en.md"
     },
     {
       "id": "ff7833693fa2a06713dc",
@@ -1012,117 +1127,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/21e886491b30cfff0403/README.md",
       "summary_en_path": "articles/openai/2026/21e886491b30cfff0403/README.en.md"
-    },
-    {
-      "id": "21b4758ab52123ac78ff",
-      "source": "openai",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "description": null,
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-17T05:10:57+00:00",
-      "canonical_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "content_hash": "cbcb918d448e5a7147b143f1a9844d402f89bd6f25f32c35550a30dfa2d1f42a",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/21b4758ab52123ac78ff",
-      "word_count": 1379,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/21b4758ab52123ac78ff/README.md",
-      "summary_en_path": "articles/openai/2026/21b4758ab52123ac78ff/README.en.md"
-    },
-    {
-      "id": "0998a08dbbc122aacc34",
-      "source": "model-reports",
-      "title": "OpenAI CSAM Image Classifier Model Card",
-      "description": null,
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:12:52+00:00",
-      "content_updated_at": "2026-11-17T05:13:25+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/csam-image-classifier/csam-image-classifier.pdf",
-      "content_hash": "5026ed802937909bc3728b69fa87cd89a3835e05a73d1ef8a70eef1231efac35",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/0998a08dbbc122aacc34",
-      "word_count": 4664,
-      "kind": "model_report",
-      "report_kind": "model_card",
-      "file_path": "files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/0998a08dbbc122aacc34/README.md",
-      "summary_en_path": "articles/openai/2026/0998a08dbbc122aacc34/README.en.md"
-    },
-    {
-      "id": "2e8f421d2ee2a3dfd36b",
-      "source": "openai",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "published_at": "2026-11-15",
-      "first_seen_at": "2026-11-16T00:05:59+00:00",
-      "content_updated_at": "2026-11-16T06:28:48+00:00",
-      "canonical_url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "content_hash": "d9520ddd485bd69b9f5e51860535c1412dacecd138b3faa72cc686e3e7c671e1",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b",
-      "word_count": 2874,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/science/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md",
-      "summary_en_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md"
-    },
-    {
-      "id": "a99dfdd20d85acbbb850",
-      "source": "openai",
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-      "published_at": "2026-11-13",
-      "first_seen_at": "2026-11-14T03:25:09+00:00",
-      "content_updated_at": "2026-11-16T06:28:47+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/shield",
-      "content_hash": "f9f712e5e271d3d66f381379d5620b1e999c4460dae460a6f1e8cee040135630",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/a99dfdd20d85acbbb850",
-      "word_count": 646,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.md",
-      "summary_en_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.en.md"
     }
   ],
   "report_candidates": [

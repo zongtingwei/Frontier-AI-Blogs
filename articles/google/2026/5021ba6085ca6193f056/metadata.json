@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-19",
+  "sitemap_lastmod": "2026-11-23",
   "aliases": [],
-  "last_attempt_at": "2026-11-23T03:50:28+00:00",
+  "last_attempt_at": "2026-11-24T06:01:22+00:00",
   "title": "See some of the work from Google Flow and Flow Music Sessions artists",
   "published_at": "2026-11-19",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-19",
+  "modified_at": "2026-11-23",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists",
   "description": "Explore creative projects from Google Flow and Flow Music Sessions artists. See visual works and custom audio tools built with our AI. Get the details.",
   "author": {
@@ -24,24 +24,24 @@
   "resources": [],
   "resource_links": [],
   "language": "en-us",
-  "content_hash": "aa17a06442be12173457e5a20e506116a4c69b5fefa4951b5d7ed686983ab1fd",
-  "word_count": 590,
+  "content_hash": "9a73f49fd4359f883cff47642a83bdd2ee12498bd4387203824e5fab3c033cd5",
+  "word_count": 586,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists",
-  "last_checked_at": "2026-11-23T03:50:29+00:00",
+  "last_checked_at": "2026-11-24T06:01:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "productivity": "artists explored our AI creative studio, Google Flow. They developed visual projects, ranging from a pitch for a television series, animated shorts, and personal narratives"
+    "llm": "while experimenting with new workflows to see how our latest models can support their unique styles"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-20T00:34:42+00:00",
-  "content_updated_at": "2026-11-20T00:34:42+00:00",
+  "content_updated_at": "2026-11-24T06:01:24+00:00",
   "path": "articles/google/2026/5021ba6085ca6193f056",
-  "classification_input_hash": "c3f4e8d27205327a64ac503ec90d692e8c8a66b73cda9e4c6ff20a48b1aa68ca"
+  "classification_input_hash": "76cc944232b8fd4e33c64d5c623b6595ece71bceaa2b5c7ce510c743b4948a5a"
 }

@@ -4,14 +4,14 @@
 
 Published: 2026-11-10
 
-The article introduces Businesses in ChatGPT, launched at the time in beta: businesses can claim and verify their organization through the Business Hub, update information, submit product data including prices and inventory, and view aggregate insights such as mentions and website clicks. Eligible US e-commerce and online service businesses can also create Business Agents that users can deliberately enter for product questions in separately labeled conversations. OpenAI emphasizes that user conversations are not shared with businesses and that insights are only available above aggregation thresholds.
+OpenAI announced the beta of Businesses in ChatGPT in November 2026. Through the Business Hub, businesses can claim their organization, update information, upload product feeds with pricing and inventory, and view aggregated insights such as mention counts, website clicks, and discovered topics. Verified eligible e-commerce and online service businesses can build Business Agents that let users click a business profile and chat with it in model responses, and can sponsor the agent as a ChatGPT Ads destination.
 
 ## Practical use
 
-It helps businesses understand the division between profile maintenance, aggregate analytics, and product-consultation agents, and how brand conversations are distinguished from the platform's independent answers.
+Helps merchants understand how to claim business profiles, manage information, and reach roughly 1.2 billion weekly ChatGPT users; explains how agent conversations are displayed, the privacy design (insights are aggregate only and user conversations are not shared), and how Business Agents relate to advertising.
 
 ## Evidence and limitations
 
-The article describes a beta and its regional and category eligibility at the time, and does not demonstrate exposure or sales benefits. The coverage of claimed businesses differs from Business Agent eligibility, and insights are not per-user data.
+At launch, Business Agents were limited to eligible e-commerce and online service businesses in the US, though a November 19, 2026 update expanded availability beyond the US. Insights only appear once aggregation thresholds are met; this is an official product announcement with no third-party performance data.
 
 [Source](https://openai.com/index/introducing-businesses-chatgpt)

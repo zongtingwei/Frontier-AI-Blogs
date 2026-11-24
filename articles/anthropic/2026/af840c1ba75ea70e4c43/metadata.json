@@ -1,0 +1,125 @@
+{
+  "id": "af840c1ba75ea70e4c43",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:06+00:00",
+  "url": "https://alignment.anthropic.com/2026/neuron-basis-theory",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "published_at": "2026-11-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/neuron-basis-theory",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2002.05202",
+    "https://arxiv.org/abs/2101.00027",
+    "https://arxiv.org/abs/2104.07143",
+    "https://arxiv.org/abs/2303.08112",
+    "https://arxiv.org/abs/2312.15166",
+    "https://arxiv.org/abs/2401.12181",
+    "https://arxiv.org/abs/2402.03804",
+    "https://arxiv.org/abs/2402.07321",
+    "https://arxiv.org/abs/2403.03218",
+    "https://arxiv.org/abs/2403.17887",
+    "https://arxiv.org/abs/2405.15319",
+    "https://arxiv.org/abs/2406.19384",
+    "https://arxiv.org/abs/2407.09298",
+    "https://arxiv.org/abs/2606.03990",
+    "https://arxiv.org/abs/2607.15495",
+    "https://arxiv.org/abs/2608.25347"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2303.08112",
+      "label": "arXiv:2303.08112"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.07143",
+      "label": "arXiv:2104.07143"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.07321",
+      "label": "arXiv:2402.07321"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.03990",
+      "label": "arXiv:2606.03990"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.15319",
+      "label": "arXiv:2405.15319"
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.00027",
+      "label": "arXiv:2101.00027"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.17887",
+      "label": "arXiv:2403.17887"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.12181",
+      "label": "arXiv:2401.12181"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.15495",
+      "label": "arXiv:2607.15495"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.15166",
+      "label": "arXiv:2312.15166"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.19384",
+      "label": "arXiv:2406.19384"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.03218",
+      "label": "arXiv:2403.03218"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.05202",
+      "label": "arXiv:2002.05202"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.09298",
+      "label": "arXiv:2407.09298"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.25347",
+      "label": "arXiv:2608.25347"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.03804",
+      "label": "arXiv:2402.03804"
+    }
+  ],
+  "language": "en",
+  "content_hash": "f969c8089c1ba9ed4fc9261fa3c6e24220829410209dc072ec2cb38b80f15651",
+  "word_count": 10901,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2026/neuron-basis-theory",
+  "last_checked_at": "2026-11-24T06:01:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We revisit these objections by looking at what each neuron contributes to a model’s output, not just what causes it to fire"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:17+00:00",
+  "content_updated_at": "2026-11-24T06:01:17+00:00",
+  "path": "articles/anthropic/2026/af840c1ba75ea70e4c43",
+  "classification_input_hash": "ef4b6e4d8caac45e796f0645c08fcd3c91216cf2b443fce9cb28ce39733d5e24"
+}

@@ -1,0 +1,285 @@
+{
+  "id": "3f54a3cc302b74ef7b10",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:06+00:00",
+  "url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:17+00:00",
+  "published_at": "2026-11-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/1609.07843",
+    "https://arxiv.org/abs/1610.01644",
+    "https://arxiv.org/abs/1912.03817",
+    "https://arxiv.org/abs/2009.03300",
+    "https://arxiv.org/abs/2101.00027",
+    "https://arxiv.org/abs/2104.08696",
+    "https://arxiv.org/abs/2209.02535",
+    "https://arxiv.org/abs/2210.12353",
+    "https://arxiv.org/abs/2309.17410",
+    "https://arxiv.org/abs/2310.17389",
+    "https://arxiv.org/abs/2311.12786",
+    "https://arxiv.org/abs/2401.01967",
+    "https://arxiv.org/abs/2402.14811",
+    "https://arxiv.org/abs/2403.01267",
+    "https://arxiv.org/abs/2403.03218",
+    "https://arxiv.org/abs/2404.14461",
+    "https://arxiv.org/abs/2406.04313",
+    "https://arxiv.org/abs/2406.08446",
+    "https://arxiv.org/abs/2408.00761",
+    "https://arxiv.org/abs/2409.18025",
+    "https://arxiv.org/abs/2410.02760",
+    "https://arxiv.org/abs/2410.04332",
+    "https://arxiv.org/abs/2410.08827",
+    "https://arxiv.org/abs/2410.20526",
+    "https://arxiv.org/abs/2411.07494",
+    "https://arxiv.org/abs/2412.06410",
+    "https://arxiv.org/abs/2501.17148",
+    "https://arxiv.org/abs/2502.17424",
+    "https://arxiv.org/abs/2506.10805",
+    "https://arxiv.org/abs/2506.11613",
+    "https://arxiv.org/abs/2506.19823",
+    "https://arxiv.org/abs/2507.14805",
+    "https://arxiv.org/abs/2510.01070",
+    "https://arxiv.org/abs/2510.07192",
+    "https://arxiv.org/abs/2510.13900",
+    "https://arxiv.org/abs/2510.17941",
+    "https://arxiv.org/abs/2511.01689",
+    "https://arxiv.org/abs/2512.05648",
+    "https://arxiv.org/abs/2512.09742",
+    "https://arxiv.org/abs/2512.15674",
+    "https://arxiv.org/abs/2601.04603",
+    "https://arxiv.org/abs/2602.22755",
+    "https://arxiv.org/abs/2605.00994",
+    "https://arxiv.org/abs/2605.18646",
+    "https://arxiv.org/abs/2606.00831",
+    "https://arxiv.org/abs/2607.01208",
+    "https://arxiv.org/abs/2607.15495",
+    "https://huggingface.co/datasets/Transluce/WeirdChat"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2605.00994",
+      "label": "arXiv:2605.00994"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.01644",
+      "label": "arXiv:1610.01644"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "arXiv:2502.17424"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.09742",
+      "label": "arXiv:2512.09742"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.03817",
+      "label": "arXiv:1912.03817"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.06410",
+      "label": "arXiv:2412.06410"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.04332",
+      "label": "arXiv:2410.04332"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "arXiv:2507.14805"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.04603",
+      "label": "arXiv:2601.04603"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.01070",
+      "label": "arXiv:2510.01070"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.08696",
+      "label": "arXiv:2104.08696"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.02535",
+      "label": "arXiv:2209.02535"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.08827",
+      "label": "arXiv:2410.08827"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.02760",
+      "label": "arXiv:2410.02760"
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.00027",
+      "label": "arXiv:2101.00027"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.08446",
+      "label": "arXiv:2406.08446"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.15495",
+      "label": "arXiv:2607.15495"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.20526",
+      "label": "arXiv:2410.20526"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "arXiv:2009.03300"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12786",
+      "label": "arXiv:2311.12786"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15674",
+      "label": "arXiv:2512.15674"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.18646",
+      "label": "arXiv:2605.18646"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.01967",
+      "label": "arXiv:2401.01967"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.03218",
+      "label": "arXiv:2403.03218"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.17389",
+      "label": "arXiv:2310.17389"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.18025",
+      "label": "arXiv:2409.18025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.01689",
+      "label": "arXiv:2511.01689"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.10805",
+      "label": "arXiv:2506.10805"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.07843",
+      "label": "arXiv:1609.07843"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.13900",
+      "label": "arXiv:2510.13900"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.00831",
+      "label": "arXiv:2606.00831"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.17410",
+      "label": "arXiv:2309.17410"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.07494",
+      "label": "arXiv:2411.07494"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.01267",
+      "label": "arXiv:2403.01267"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.14811",
+      "label": "arXiv:2402.14811"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.14461",
+      "label": "arXiv:2404.14461"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.12353",
+      "label": "arXiv:2210.12353"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22755",
+      "label": "arXiv:2602.22755"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.05648",
+      "label": "arXiv:2512.05648"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.17941",
+      "label": "arXiv:2510.17941"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "arXiv:2510.07192"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.01208",
+      "label": "arXiv:2607.01208"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.00761",
+      "label": "arXiv:2408.00761"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Transluce/WeirdChat",
+      "label": "huggingface.co/datasets/Transluce/WeirdChat"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.11613",
+      "label": "arXiv:2506.11613"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.19823",
+      "label": "arXiv:2506.19823"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.17148",
+      "label": "arXiv:2501.17148"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.04313",
+      "label": "arXiv:2406.04313"
+    }
+  ],
+  "language": "en",
+  "content_hash": "86eeac532a38931c7eec125dfe274f9182a06f363a3038d3097f33d77e5670b5",
+  "word_count": 13728,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
+  "last_checked_at": "2026-11-24T06:01:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "individual neurons in language models are easier to interpret than earlier work has assumed. Here we see whether they could be useful for safety work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:20+00:00",
+  "content_updated_at": "2026-11-24T06:01:20+00:00",
+  "path": "articles/anthropic/2026/3f54a3cc302b74ef7b10",
+  "classification_input_hash": "3e6154ad08118ef94deac20155e919957a71d7b54bf8b1589adf43ec818c7766"
+}

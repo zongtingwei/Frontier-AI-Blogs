@@ -14,13 +14,15 @@ First, check GPT-Live’s [built-in voices](https://developers.openai.com/api/do
 |---|---|---|
 | Language / regional influence | Feminine | Masculine | 
 |---|---|---|
-| English Australian | Quartz (generated source) | Ripple (natural source) | 
-| English British | — | Vesper (natural source) | 
+| English Australian | Pearl (natural source) Quartz (generated source) | Ripple (natural source) | 
+| English British | Halo (natural source) | Vesper (natural source) | 
 | English Irish | Willow (natural source) | Stone (natural source) | 
 | English North American | Gleam (natural source) | Meridian (natural source) | 
 | English Filipino | — | Beacon (generated source) | 
 | English Southern U.S. | Delta (generated source) | Cinder (generated source) | 
 | Portuguese Brazilian | Bossa (natural source) | Tempo (natural source) | 
+| Spanish Argentine | Calandria (natural source) | Compás (natural source) Hornero (natural source) | 
+| Spanish Mexican | Luciérnaga (natural source) | Destello (natural source) | 
 | German | Nuri (natural source) Juni (natural source) | Flitz (natural source) | 
 | French | Brise (natural source) | Sillage (natural source) | 
 | Hindi | Nira (natural source) | — | 

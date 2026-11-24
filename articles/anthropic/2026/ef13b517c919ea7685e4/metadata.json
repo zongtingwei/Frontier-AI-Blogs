@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17",
   "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
   "aliases": [],
-  "last_attempt_at": "2026-11-23T03:50:30+00:00",
+  "last_attempt_at": "2026-11-24T06:01:25+00:00",
   "published_at": "2026-11-17",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -25,26 +25,26 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "0b6a31ccbe2a028b6149ee05c69a1668bb388d92f193bcad71c1515fd5ce534d",
-  "word_count": 2268,
+  "content_hash": "50e412f96bf1d69334736e5aabf5cf30facc9da9dfb230be58a71c326af1d7ee",
+  "word_count": 2283,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
-  "last_checked_at": "2026-11-23T03:50:31+00:00",
+  "last_checked_at": "2026-11-24T06:01:26+00:00",
   "last_error": null,
-  "etag": "W/\"e45ae13d666d18a7ee0e6be2bbc0ceec\"",
+  "etag": "W/\"1a5b461355c15ead39e967c250964793\"",
   "http_last_modified": null,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Our newer frontier models are built for long-running work. Claude held all of our invariants across many compactions, and I never had to repeat them.",
+    "llm": "Our newer frontier models are built for long-running work. Claude held all of our invariants across many compactions",
     "productivity": "The loop was a session in Claude Code that I left running: pick a scenario, run the harness, read the telemetry, propose a fix, ship it to staging, repeat."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T03:04:25+00:00",
-  "content_updated_at": "2026-11-18T03:04:25+00:00",
+  "content_updated_at": "2026-11-24T06:01:26+00:00",
   "path": "articles/anthropic/2026/ef13b517c919ea7685e4",
-  "classification_input_hash": "0759634dcd520cc3fd3c38a5a437adcdb90ee1dfb2c7913e91bcfd2e5418cb52"
+  "classification_input_hash": "25c44085f88fa1dcdbc7ab703c8db5115c791a746ea5ee8670de5bcf8c99c952"
 }

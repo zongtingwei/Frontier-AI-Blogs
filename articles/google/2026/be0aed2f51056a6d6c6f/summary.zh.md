@@ -1,28 +1,28 @@
 ---
 article_id: be0aed2f51056a6d6c6f
-source_content_hash: c7588ba5f4b786f98e790347c422facbadeb2f3990785d6b832104f7a03b739f
-generated_at: '2026-11-20T00:36:59+00:00'
+source_content_hash: 93ad207fc61699405741566d7e42126cbbc7e17a271fee798c11755c0ed1b36f
+generated_at: '2026-11-24T06:03:59+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: c7588ba5f4b786f98e79
-source_anchor: bringing frontier-level intelligence with fast end-to-end task completion
-  across complex software engineering
+batch_id: 93ad207fc61699405741
+source_anchor: Today, we’re introducing Gemini 4 Neon — bringing frontier-level intelligence
+  with fast end-to-end task completion
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-20T00:36:59+00:00'
-  source_content_hash: c7588ba5f4b786f98e790347c422facbadeb2f3990785d6b832104f7a03b739f
+  checked_at: '2026-11-24T06:03:59+00:00'
+  source_content_hash: 93ad207fc61699405741566d7e42126cbbc7e17a271fee798c11755c0ed1b36f
   reading_scope: full_text
 ---
 
-# Gemini 4 Neon 发布：官方介绍博客
+# Gemini 4 Neon 发布：兼顾前沿智能与低成本的均衡模型
 
-博客介绍 Gemini 4 Neon，定位为兼顾智能与速度的前沿模型，覆盖软件工程、知识工作与科学工作流。官方报告其在 Artificial Analysis Intelligence Index 得分 61（排名第 3）、Vals Index 排名第 2，定价为每百万输入 token 3 美元、输出 15 美元，含 1 百万 token 上下文窗口。模型提供四档 thinking level，在网络安全基准（如 SEC-bench Pro 90.5%）、编程任务及安全评测（如 Gray Swan IPI 基准 0% 攻击成功率）上均有成绩。
+博客介绍 Google 发布 Gemini 4 Neon，定位介于 Carbon（最难长期任务）与 Hydrogen（快速日常执行）之间，主打复杂软件工程、知识工作与科学流程中的端到端快速完成任务。官方报告其在 Artificial Analysis Intelligence Index 得 61 分（xhigh 层级排名第三）、Vals Index 排名第二、Agent Arena Index 排名第二，并在 Terminal-Bench 4.1、SWE-sweep、多个网络安全基准（如 SEC-bench Pro 90.5%）等评测中取得领先成绩。模型定价为每百万输入 token 3 美元、输出 15 美元，带 100 万 token 上下文窗口，提供四档思考层级，官方称默认设置下每任务成本比 Carbon 低 32%。
 
-**阅读价值：**了解该模型当时的基准成绩、定价、上下文窗口与可用渠道（Gemini API、Google AI Studio、Gemini for business、Antigravity、Gemini app），可用于选型对比或评估其适用于长时程编程、企业分析与安全防御任务。
+**阅读价值：**帮助开发者和企业了解 Neon 的基准表现、定价、可用渠道（Gemini API、AI Studio、Google Antigravity、Gemini app、Fairwind Program）及其在 Gemini 4 家族中的定位，便于选型对比和评估网络安全、编码代理场景的使用。
 
-**证据与限制：**所有基准成绩与成本对比均为官方报告或第三方评测，实际表现随任务与配置变化；cyber 功能通过 Fairwind Program 分批开放；示范案例（如 WebGL 滑雪模拟器）为官方展示，不保证普遍复现。
+**证据与限制：**所有排名与百分比均为博客发布时的第三方或内部基准结果，实际表现随版本和使用场景可能变化；成本对比为官方自报数据；网络安全相关能力通过 Fairwind Program 定向发放，并非所有用户可用；文中案例（如 3D 场景生成）为官方演示，不代表一般使用效果。
 
 [原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon)

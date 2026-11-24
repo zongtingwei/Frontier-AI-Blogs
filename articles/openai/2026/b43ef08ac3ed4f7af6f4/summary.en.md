@@ -1,30 +1,29 @@
 ---
 article_id: b43ef08ac3ed4f7af6f4
-source_content_hash: b246e794be80fd3f42526c948a7a98012f892cc003818ec7df28a81176ee1305
-source_summary_hash: 40aca5ec914588577ffa5404f864f7545b6aa0d3f522bd855ab504f437be08cc
-generated_at: '2026-11-19T03:46:08+00:00'
+source_content_hash: 0b86a1bb84fa9fc529566555ed67febc3773d928ebafc15325fbe7d0bcdd5a3e
+source_summary_hash: 1d084bb0e58309a2b6620bb7605f9b183fe555cfa172432a962e4980ffbe09b9
+generated_at: '2026-11-24T06:04:48+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: earning full credit on 20.8% of assignments, ahead of GPT‑6.2 Astra
-  at 15.0% and Muse Wonder Full at 13.1%
+source_anchor: Our latest model configuration earned leading marks on multiple benchmarks.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:47:02+00:00'
-  input_hash: 23f73eeac49efb0978bb3127c91146f175424666febf033b64586c13cba0b600
+  checked_at: '2026-11-24T06:05:37+00:00'
+  input_hash: 244a383fc8f7b6179cbaa095f62f1ea390ac88201bde43284db5ca555b836bcb
 ---
 
-# OpenAI releases updated Astra for Law, leading on legal intelligence benchmarks
+# Astra for Law leads in legal intelligence
 
-OpenAI released Astra for Law, a legal model configuration based on GPT-6.2 Astra, with an expanded legal search index and research instructions. On Artificial Analysis's LAB-AA benchmark, it earned full credit on 20.8% of 120 tasks, ahead of GPT-6.2 Astra at 15.0% and Muse Wonder Full at 13.1%, averaging about 64,000 output tokens per task (vs. 139,000 for Muse Wonder Full) and 0.03 major hallucinations per task, tied with GPT-6 for lowest. On the Vals AI legal research benchmark, full-credit pass rates rose from roughly 46% in September to 53.8% in the November 16 evaluation; the legal search index grew 34% since September, adding over 80 million URLs for a total of more than 310 million. ChatGPT Enterprise customers can apply for access via the Trusted Access Program.
+OpenAI released Astra for Law, a model configuration of GPT-6.2 Astra with an expanded legal search index and legal research instructions. At the time it ranked first on Harvey LAB-AA (full marks on 20.8% of tasks) versus 15.0% for GPT-6.2 Astra and 13.1% for Muse Wonder Full, and lifted the full-pass rate on the Vals AI legal research benchmark from about 46% to 53.8%. The configuration averages roughly 64,000 output tokens per task with a material hallucination rate of 0.03 per task, tied with GPT-6 for lowest; all ChatGPT Enterprise customers can request access through the Trusted Access Program.
 
 ## Practical use
 
-Legal teams can compare model performance on legal tasks (drafting, review, research) alongside hallucination rates and output costs, and learn the scoring criteria for LAB-AA and Vals AI evaluations plus how to apply for access.
+Useful for the configuration's benchmark scores, hallucination rates and token usage at the time, plus enterprise access details; the listed use cases (opposing-party arguments, interpreting policy provisions, building compliance workflows) serve as references for legal applications.
 
 ## Evidence and limitations
 
-Data comes from OpenAI's own reporting and third-party benchmarks; these are model evaluation results, not evidence of real-world legal work quality. LAB-AA differs from Harvey's original LAB test, and coverage centers on U.S. case law, with coverage of other jurisdictions not detailed in the post.
+Scores and hallucination rates come from Artificial Analysis, Vals AI and Harvey evaluations and vendor-reported data, reflecting only the time of publication; the benchmarks covered 120 LAB-AA tasks and 208 US legal research questions, so results may not generalize to all legal tasks or jurisdictions, and lawyer review of outputs remains necessary.
 
 [Source](https://openai.com/index/astra-law-6-2)

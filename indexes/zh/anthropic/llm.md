@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/llm.md)
 
-共 818 篇中文摘要。
+共 824 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 307 |
+| [2026](#2026) | 313 |
 | [2025](#2025) | 141 |
 | [2024](#2024) | 52 |
 | [2023](#2023) | 38 |
@@ -19,14 +19,20 @@
 ## 2026
 
 <details>
-<summary>查看 307 篇博客</summary>
+<summary>查看 313 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 24 篇</summary>
+<summary><strong>2026-11（1–25 / 30）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;17 | [用 chaos loop 在发布前加固 Claude Docs 服务](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
+| 2026&#8209;11&#8209;23 | [Enterprise Frontier Safeguards 零数据保留公测版发布](../../../articles/anthropic/2026/b53558d620676ec22ad8/README.md) | [↗](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards) |
+| 2026&#8209;11&#8209;23 | [Claude Ship 介绍：自动化 PR 审查、修复与批准](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) |
+| 2026&#8209;11&#8209;23 | [回归神经元基础的可解释性（一）：回应三个质疑](../../../articles/anthropic/2026/af840c1ba75ea70e4c43/README.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-theory) |
+| 2026&#8209;11&#8209;23 | [Anthropic博客：用神经元基做可解释性的安全应用](../../../articles/anthropic/2026/3f54a3cc302b74ef7b10/README.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-applications) |
+| 2026&#8209;11&#8209;23 | [Working with AI：Anthropic 企业客户 AI 采用与组织重组访谈报告](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.md) | [↗](https://www.anthropic.com/research/working-with-ai) |
+| 2026&#8209;11&#8209;23 | [企业级 coding agent 安全指南：部署 Claude Code 时理解并约束风险](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.md) | [↗](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) |
+| 2026&#8209;11&#8209;17 | [用&quot;混沌循环&quot;加固 Claude Docs 发布：20亿请求仅60次服务器错误](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
 | 2026&#8209;11&#8209;17 | [Anthropic 报告 Claude 求解两个黑洞理论物理开放问题](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) |
 | 2026&#8209;11&#8209;16 | [Claude Code 团队的代码验证方法解析](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) |
 | 2026&#8209;11&#8209;16 | [Anthropic 缩短协同漏洞披露（CVD）政策时限](../../../articles/anthropic/2026/4e6009943a7de781fd19/README.md) | [↗](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) |
@@ -45,6 +51,14 @@
 | 2026&#8209;11&#8209;06 | [智能体记忆的组成部分](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.md) | [↗](https://www.anthropic.com/research/components-of-agent-memory) |
 | 2026&#8209;11&#8209;06 | [Project EVE：Claude 玩大型多人在线角色扮演游戏](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.md) | [↗](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) |
 | 2026&#8209;11&#8209;06 | [教 AI 构建科学模型](../../../articles/anthropic/2026/8a424d75a52656da5062/README.md) | [↗](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models) |
+
+</details>
+
+<details>
+<summary><strong>2026-11（26–30 / 30）</strong> · 5 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;05 | [多智能体系统中的福利关切](../../../articles/anthropic/2026/a58c1d2e0d942cdb1165/README.md) | [↗](https://alignment.anthropic.com/2026/welfare-regard) |
 | 2026&#8209;11&#8209;05 | [研究者如何使用 Claude：科研任务分布与加速情景分析](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) |
 | 2026&#8209;11&#8209;04 | [借助 Claude 研究穹窿颗粒](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) |

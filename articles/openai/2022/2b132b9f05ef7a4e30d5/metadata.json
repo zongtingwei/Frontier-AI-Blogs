@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:47.615Z",
+  "sitemap_lastmod": "2026-11-24T05:42:39.702Z",
   "title": "Introducing Whisper",
   "published_at": "2022-09-21",
-  "last_attempt_at": "2026-11-13T05:05:23+00:00",
+  "last_attempt_at": "2026-11-24T06:02:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/whisper",
@@ -31,7 +31,7 @@
   ],
   "language": "en-US",
   "content_hash": "7e2043f4b321d3eebecdc4a89f3a7805f3b1954a5bb2a7be1b1451c493c51043",
-  "word_count": 379,
+  "word_count": 425,
   "tags": [
     "llm"
   ],
@@ -40,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/whisper",
-  "last_checked_at": "2026-11-13T05:05:25+00:00",
+  "last_checked_at": "2026-11-24T06:02:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,5 +49,58 @@
   "path": "articles/openai/2022/2b132b9f05ef7a4e30d5",
   "feed_published_at": "2022-09-21",
   "classification_input_hash": "fd666d211322727c051a7f5abc07e1cd2f3c55e53f290aeab3ecf12ab5c18b27",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/whisper.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/whisper",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/whisper/blob/main/model-card.md",
+      "label": "View model card (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/whisper.pdf",
+      "label": "paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/whisper/blob/main/model-card.md",
+      "label": "model card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/whisper",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.02133",
+      "label": "arXiv preprint arXiv:2104.02133, 2021 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2111.09344",
+      "label": "arXiv preprint arXiv:2111.09344, 2021 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.06909",
+      "label": "arXiv preprint arXiv:2106.06909, 2021 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.11477",
+      "label": "arXiv preprint arXiv:2006.11477, 2020 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.13226",
+      "label": "arXiv preprint arXiv:2109.13226, 2021 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-09-21",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -1,0 +1,54 @@
+{
+  "id": "10878202550bbbf922d1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:58:46+00:00",
+  "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-webinars/"
+  ],
+  "sitemap_lastmod": "2026-11-24T04:32:21.336Z",
+  "title": "Connected intelligence for in-house legal",
+  "published_at": "2026-11-23",
+  "aliases": [],
+  "feed_published_at": "2026-11-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+  "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-23",
+  "content_hash": "afb5d99fb08d1cf3ab4bd0db623c2e4d239a012e01d83b892605e935ee33825d",
+  "word_count": 45,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+  "last_checked_at": "2026-11-24T06:01:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "build reusable workflows and get more from outside counsel"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:18+00:00",
+  "content_updated_at": "2026-11-24T06:01:18+00:00",
+  "path": "articles/openai/2026/10878202550bbbf922d1",
+  "classification_input_hash": "af84e86f257596c09a308462a4e734674f14beb76a8a197699a7d07d95bc183f"
+}

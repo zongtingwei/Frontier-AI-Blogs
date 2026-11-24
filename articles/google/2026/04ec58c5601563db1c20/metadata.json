@@ -1,0 +1,49 @@
+{
+  "id": "04ec58c5601563db1c20",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:17+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "title": "Introducing file slicing controls in the Gemini API",
+  "published_at": "2026-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls",
+  "description": "New file slicing controls and native Office file support in the Gemini API let agents inspect targeted slices across Google AI Studio and Vertex AI while paying only for the tokens inspected.",
+  "author": {
+    "@type": "Person",
+    "name": "Rohan Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "91f34eee1ab1629c2b023e185ac06a20598980dd3689169b3d4159bf59dac213",
+  "word_count": 957,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls",
+  "last_checked_at": "2026-11-24T06:01:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the API natively slices, renders, and tokenizes each file server-side the way the model was trained to see it",
+    "productivity": "Real-world knowledge work lives in dense PDFs, slide decks, multi-tab workbooks, and long recordings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:18+00:00",
+  "content_updated_at": "2026-11-24T06:01:18+00:00",
+  "path": "articles/google/2026/04ec58c5601563db1c20",
+  "classification_input_hash": "867cc2663b1dfbefa4bfb43fe2878daded3f5148acd0109623ffb893cee4454c"
+}

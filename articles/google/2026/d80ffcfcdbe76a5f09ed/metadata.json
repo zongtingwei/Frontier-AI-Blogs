@@ -1,0 +1,47 @@
+{
+  "id": "d80ffcfcdbe76a5f09ed",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T06:00:08+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Make messages in Google Chat from apps and agents easier to read with tables and headings",
+  "published_at": "2026-11-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6008148740021984387",
+  "aliases": [],
+  "feed_published_at": "2026-11-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-23",
+  "content_hash": "05ee616253f272c2523ae007a74acd33d2cce32ebf4a7359712978c0e8d897aa",
+  "word_count": 255,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html",
+  "last_checked_at": "2026-11-24T06:01:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Tables make it easy to compare options, share status trackers, and present data in rows and columns."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:16+00:00",
+  "content_updated_at": "2026-11-24T06:01:16+00:00",
+  "path": "articles/google/2026/d80ffcfcdbe76a5f09ed",
+  "classification_input_hash": "d9bb6145f1d07f9ff8d293c9dbe8acd290bd1045f08512a18fbad918c7efde3a"
+}

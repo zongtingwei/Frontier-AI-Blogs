@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/llm.md)
 
-**818 blog posts** · English summaries and archived originals
+**824 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 307 |
+| [2026](#2026) | 313 |
 | [2025](#2025) | 141 |
 | [2024](#2024) | 52 |
 | [2023](#2023) | 38 |
@@ -19,13 +19,19 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 307 blog posts</summary>
+<summary>View 313 blog posts</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 24 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 30)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;23 | [Zero data retention with Enterprise Frontier Safeguards is now in beta](../../../articles/anthropic/2026/b53558d620676ec22ad8/README.en.md) | [↗](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards) | [Chinese](../../../articles/anthropic/2026/b53558d620676ec22ad8/README.md) |
+| 2026&#8209;11&#8209;23 | [Introducing Claude Ship](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.en.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) | [Chinese](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.md) |
+| 2026&#8209;11&#8209;23 | [Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections](../../../articles/anthropic/2026/af840c1ba75ea70e4c43/README.en.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-theory) | [Chinese](../../../articles/anthropic/2026/af840c1ba75ea70e4c43/README.md) |
+| 2026&#8209;11&#8209;23 | [Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons for Safety Applications](../../../articles/anthropic/2026/3f54a3cc302b74ef7b10/README.en.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-applications) | [Chinese](../../../articles/anthropic/2026/3f54a3cc302b74ef7b10/README.md) |
+| 2026&#8209;11&#8209;23 | [Working with AI](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.en.md) | [↗](https://www.anthropic.com/research/working-with-ai) | [Chinese](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.md) |
+| 2026&#8209;11&#8209;23 | [The enterprise guide to securing coding agents](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.en.md) | [↗](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) | [Chinese](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.md) |
 | 2026&#8209;11&#8209;17 | [Using a &quot;chaos loop&quot; to harden the Claude Docs launch: 60 server errors across billions of requests](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.en.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) | [Chinese](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) |
 | 2026&#8209;11&#8209;17 | [Claude solves two open problems in the physics of black holes](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) | [Chinese](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) |
 | 2026&#8209;11&#8209;16 | [How the Claude Code team thinks about verification](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.en.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) | [Chinese](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) |
@@ -45,6 +51,14 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;06 | [The components of agent memory](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.en.md) | [↗](https://www.anthropic.com/research/components-of-agent-memory) | [Chinese](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.md) |
 | 2026&#8209;11&#8209;06 | [Project EVE: Claude plays MMORPGs](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.en.md) | [↗](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) | [Chinese](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.md) |
 | 2026&#8209;11&#8209;06 | [Teaching AI to build scientific models](../../../articles/anthropic/2026/8a424d75a52656da5062/README.en.md) | [↗](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models) | [Chinese](../../../articles/anthropic/2026/8a424d75a52656da5062/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-11 (26–30 / 30)</strong> · 5 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;05 | [Welfare Regard in Multi-Agent Systems](../../../articles/anthropic/2026/a58c1d2e0d942cdb1165/README.en.md) | [↗](https://alignment.anthropic.com/2026/welfare-regard) | [Chinese](../../../articles/anthropic/2026/a58c1d2e0d942cdb1165/README.md) |
 | 2026&#8209;11&#8209;05 | [How researchers use Claude: Research task patterns and acceleration scenarios](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) | [Chinese](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) |
 | 2026&#8209;11&#8209;04 | [Investigating vault particles with Claude](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.en.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) | [Chinese](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) |

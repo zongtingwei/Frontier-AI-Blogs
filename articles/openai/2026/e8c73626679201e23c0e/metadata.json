@@ -1,0 +1,88 @@
+{
+  "id": "e8c73626679201e23c0e",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:58:50+00:00",
+  "url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Building security review into your SDLC with Codex Security",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "published_at": "2026-11-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+  "description": "Four principles for integrating security reviews into development with Codex Security and the CLI.",
+  "author": null,
+  "resources": [
+    "https://github.com/apache/superset",
+    "https://github.com/apache/superset/blob/2c275ed0a5b5878a1473408e5479b96adcccb6a8/docs/yarn.lock#L15019-L15021",
+    "https://github.com/apache/superset/blob/master/SECURITY.md#async-execution-and-realtime-notifications",
+    "https://github.com/apache/superset/blob/master/superset-embedded-sdk/package.json",
+    "https://github.com/backstage/backstage/blob/943687f3db8caebe2a2ec062f0a06b2e5ec531d8/docs/overview/threat-model.md",
+    "https://github.com/backstage/backstage/blob/943687f3db8caebe2a2ec062f0a06b2e5ec531d8/docs/overview/threat-model.md#common-backend-configuration",
+    "https://github.com/openai/openai-cookbook",
+    "https://github.com/webpack/webpack-dev-server/security/advisories/GHSA-f5vj-f2hx-8m93"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/backstage/backstage/blob/943687f3db8caebe2a2ec062f0a06b2e5ec531d8/docs/overview/threat-model.md",
+      "label": "trust model"
+    },
+    {
+      "url": "https://github.com/backstage/backstage/blob/943687f3db8caebe2a2ec062f0a06b2e5ec531d8/docs/overview/threat-model.md#common-backend-configuration",
+      "label": "Backstage’s threat model"
+    },
+    {
+      "url": "https://github.com/apache/superset/blob/master/SECURITY.md#async-execution-and-realtime-notifications",
+      "label": "Apache Superset, an open-source business intelligence web application,"
+    },
+    {
+      "url": "https://github.com/apache/superset",
+      "label": "Apache Superset"
+    },
+    {
+      "url": "https://github.com/apache/superset/blob/master/superset-embedded-sdk/package.json",
+      "label": "documentation toolchain"
+    },
+    {
+      "url": "https://github.com/webpack/webpack-dev-server/security/advisories/GHSA-f5vj-f2hx-8m93",
+      "label": "webpack-dev-server advisory"
+    },
+    {
+      "url": "https://github.com/apache/superset/blob/2c275ed0a5b5878a1473408e5479b96adcccb6a8/docs/yarn.lock#L15019-L15021",
+      "label": "reviewed lockfile"
+    }
+  ],
+  "language": "en",
+  "content_hash": "d046e72a4a31b8f7695807571e898533a33566ce80cc7c5fe5c3a7029926e763",
+  "word_count": 4725,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+  "last_checked_at": "2026-11-24T06:01:17+00:00",
+  "last_error": null,
+  "etag": "W/\"a238b445059c3735806531c9c6690fce\"",
+  "http_last_modified": "Tue, 24 Nov 2026 02:54:03 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we must now deploy agentic security workflows that match the speed of agentic SDLC",
+    "productivity": "Connect reviews to local work, pull requests, and CI workflows"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:17+00:00",
+  "content_updated_at": "2026-11-24T06:01:17+00:00",
+  "path": "articles/openai/2026/e8c73626679201e23c0e",
+  "classification_input_hash": "d6c9bbf3518c13e04e8dbedfb9ed29b27024b2db7de733c6639ce94e74d33474"
+}

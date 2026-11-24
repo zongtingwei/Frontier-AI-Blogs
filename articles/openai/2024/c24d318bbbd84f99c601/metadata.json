@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-05T11:25:16.335Z",
+  "sitemap_lastmod": "2026-11-24T05:42:55.765Z",
   "title": "Consistency models",
   "published_at": "2024-06-20",
-  "last_attempt_at": "2026-11-13T05:11:26+00:00",
+  "last_attempt_at": "2026-11-24T06:02:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/consistency-models",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "08dd5503ea2db005fbfd1c053179d5034cd3cbfb712b63e8374fcb7d9a9d365d",
-  "word_count": 181,
+  "word_count": 196,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/consistency-models",
-  "last_checked_at": "2026-11-13T05:11:29+00:00",
+  "last_checked_at": "2026-11-24T06:02:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2024/c24d318bbbd84f99c601",
   "feed_published_at": "2024-06-20",
   "classification_input_hash": "a8209a1acafc5353f5e9ba453b7ae0d081bae8b6ba251cd34d6d28dc4e873743",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2303.01469",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-06-20",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

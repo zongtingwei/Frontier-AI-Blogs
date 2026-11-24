@@ -1,0 +1,108 @@
+{
+  "id": "36fb5b1c7a9ff4c850f9",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:58:57+00:00",
+  "url": "https://www.anthropic.com/research/working-with-ai",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-23T22:13:27.525Z",
+  "title": "Working with AI",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "published_at": "2026-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-23",
+  "canonical_url": "https://www.anthropic.com/research/working-with-ai",
+  "description": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/0cb09418f04d09baf72922e53a3f17383ef838c9.pdf",
+    "https://doi.org/10.1086/209962",
+    "https://doi.org/10.1093/qje/qjae008",
+    "https://doi.org/10.1257/jep.14.4.23",
+    "https://doi.org/10.1257/mac.20180386",
+    "https://doi.org/10.1287/mnsc.2014.2013",
+    "https://doi.org/10.2307/2392767",
+    "https://fion.ac/jellyfish.pdf",
+    "https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf",
+    "https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/0cb09418f04d09baf72922e53a3f17383ef838c9.pdf",
+      "label": "Read as PDF"
+    },
+    {
+      "url": "https://doi.org/10.1257/jep.14.4.23",
+      "label": "derive value"
+    },
+    {
+      "url": "https://doi.org/10.1257/mac.20180386",
+      "label": "transformative technologies"
+    },
+    {
+      "url": "https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf",
+      "label": "take more breaks or have more leisure time"
+    },
+    {
+      "url": "https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf",
+      "label": "AI-native startups employ fewer workers"
+    },
+    {
+      "url": "https://doi.org/10.1086/209962",
+      "label": "coordination costs"
+    },
+    {
+      "url": "https://fion.ac/jellyfish.pdf",
+      "label": "code review became a critical bottleneck"
+    },
+    {
+      "url": "https://doi.org/10.1093/qje/qjae008",
+      "label": "new tasks emerge"
+    },
+    {
+      "url": "https://doi.org/10.1287/mnsc.2014.2013",
+      "label": "Prior research has found"
+    },
+    {
+      "url": "https://doi.org/10.2307/2392767",
+      "label": "a given technology"
+    },
+    {
+      "url": "https://assets.claude.com/0cb09418f04d09baf72922e53a3f17383ef838c9.pdf",
+      "label": "report PDF"
+    }
+  ],
+  "language": "en",
+  "content_hash": "2ceb9a3dfc552e4ed3b88bcfc80b9dd42abfeb62243145933d768601cf04d37e",
+  "word_count": 8319,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/working-with-ai",
+  "last_checked_at": "2026-11-24T06:01:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Mostly, agents are writing code. Interviewees described 100 pieces of software that they wrote with AI in enough detail that we could categorize them.",
+    "productivity": "Companies are deploying AI across a dizzying range of knowledge work tasks. In particular, they are increasingly using coding agents to bring software capabilities to nontechnical roles."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:17+00:00",
+  "content_updated_at": "2026-11-24T06:01:17+00:00",
+  "path": "articles/anthropic/2026/36fb5b1c7a9ff4c850f9",
+  "classification_input_hash": "bf3bfe43b8db2c67da7c9aec3bc4dab8c88bbf7a71a05c5c6150f85df8436c97"
+}

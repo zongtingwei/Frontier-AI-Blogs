@@ -1,0 +1,47 @@
+{
+  "id": "930259be17ccb09d7c21",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:17+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "sitemap_lastmod": "2026-11-23",
+  "title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
+  "published_at": "2026-11-23",
+  "aliases": [],
+  "feed_published_at": "2026-11-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "modified_at": "2026-11-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks",
+  "description": "Boost productivity with Google Gemini Canvas. Build web apps, create custom study tools, and refine writing side-by-side. Try it in your next chat.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-11-23",
+  "content_hash": "01fce9d4dbf4825fe53d726d066a866c590f20382169eedb20c4fb98ee766e80",
+  "word_count": 305,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks",
+  "last_checked_at": "2026-11-24T06:01:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Design office productivity boosters: Convert spreadsheets into sales trackers, pricing calculators, and task lists."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:17+00:00",
+  "content_updated_at": "2026-11-24T06:01:17+00:00",
+  "path": "articles/google/2026/930259be17ccb09d7c21",
+  "classification_input_hash": "bd0141b6af47866f091800955c668d6ff44563fcbff430880a15ddbc43e92373"
+}

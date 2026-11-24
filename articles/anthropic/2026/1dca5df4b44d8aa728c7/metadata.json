@@ -1,0 +1,62 @@
+{
+  "id": "1dca5df4b44d8aa728c7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:01+00:00",
+  "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "The enterprise guide to securing coding agents",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:17+00:00",
+  "published_at": "2026-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+  "description": "How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.",
+  "author": null,
+  "resources": [
+    "https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6aba736348bdf4f08183f463_AI%20Native%20SDLC%20Playbook_designv2%20%281%29.pdf",
+    "https://github.com/anthropics/sandbox-runtime"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6aba736348bdf4f08183f463_AI%20Native%20SDLC%20Playbook_designv2%20%281%29.pdf",
+      "label": "AI-Native SDLC Playbook"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6aba736348bdf4f08183f463_AI%20Native%20SDLC%20Playbook_designv2%20%281%29.pdf",
+      "label": "Read the AI-Native SDLC Playbook"
+    },
+    {
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "label": "alpha Windows support"
+    }
+  ],
+  "language": "en",
+  "content_hash": "12efc7fbe7e8615597735de26512bdc01c5ef75e12ff22e01eadc7986ec9e173",
+  "word_count": 4053,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+  "last_checked_at": "2026-11-24T06:01:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Alignment training teaches Claude to refuse malicious requests and favor cautious actions.",
+    "productivity": "Coding agents likely write code and open pull requests at your organization already."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:21+00:00",
+  "content_updated_at": "2026-11-24T06:01:21+00:00",
+  "path": "articles/anthropic/2026/1dca5df4b44d8aa728c7",
+  "classification_input_hash": "9310e68f2f2f7139344bb12edc383349a6409aab0e17ff455167a555ee0a94af"
+}

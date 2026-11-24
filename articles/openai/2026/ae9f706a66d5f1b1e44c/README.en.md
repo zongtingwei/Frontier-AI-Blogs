@@ -4,14 +4,14 @@
 
 Published: 2026-11-19
 
-The blog explains how to build GPT-Live voice agents across languages and regional accents: choose a voice from the built-in library (e.g., Brazilian Portuguese Bossa/Tempo, Hindi Nira), generate a synthetic voice from a text description via prompt-to-voice, or create a custom voice from consented recordings for eligible customers. It gives three examples with accompanying session instructions—Hindi-influenced English, central/northern Castilian Spanish, and urban Dubai Arabic—and recommends testing what the app actually says, including proper noun pronunciation, Indian lakh/crore number reading, numbered-item corrections, and mixed-language conversation.
+The post explains how to select voices and conversation instructions for GPT-Live voice applications covering languages and regional accents such as Indian English, Central/Northern Peninsular Castilian Spanish, and Dubai Arabic. It covers the built-in voice list (including Bossa, Nira, and others), how to write descriptions and script_hint examples for prompt-to-voice speech generation, and consent requirements for creating custom voices from recordings. Testing recommendations include pronunciation of place names and proper nouns, Indian lakh/crore number conventions, booking code corrections, and edge cases like mid-conversation language switching.
 
 ## Practical use
 
-Gives engineers building multilingual or regional-accent voice agents actionable configuration steps: voice selection and generation parameters, script_hint usage, monolingual and multilingual session prompt templates, and a concrete test checklist covering pronunciation, number conventions, correction flows, and language switching.
+Provides directly reusable conversation instruction templates (a Spanish shopping assistant, an Arabic-English bilingual strategy, a Hindi honorifics example) plus a reusable voice QA checklist covering pronunciation, number conventions, identifier read-back, and language switching.
 
 ## Evidence and limitations
 
-The voice descriptions and session prompts only steer the accent and do not guarantee every reply keeps it, so testing must be two-way, including after session reconnection. Regional voice descriptions target specific variants (e.g., Peninsular Spanish s/z distinction) and are not universally applicable; voice creation is not available with Zero Data Retention, recorded voices require explicit speaker consent and usage rights, and listeners must be told the voice is AI-generated.
+Accents are guided by voice descriptions and session prompts, so there is no guarantee every reply retains the target accent; bidirectional switching should be tested, including after session reconnects. Voice descriptions target specific regional variants (e.g., Peninsular Castilian's s/z distinction) and do not apply to all Spanish-speaking regions; recorded custom voices require explicit consent, and voice creation is not available on Zero Data Retention.
 
 [Source](https://developers.openai.com/blog/prompting-multilingual-voice-agents)

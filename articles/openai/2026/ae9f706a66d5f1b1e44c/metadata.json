@@ -11,7 +11,7 @@
   ],
   "title": "Prompting GPT-Live for languages and regional accents",
   "aliases": [],
-  "last_attempt_at": "2026-11-23T03:50:26+00:00",
+  "last_attempt_at": "2026-11-24T06:01:20+00:00",
   "published_at": "2026-11-19",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -28,24 +28,26 @@
     }
   ],
   "language": "en",
-  "content_hash": "2efe521964cddc64655509a72907524737d379cf3b3d1b2bca26143764d93eb6",
-  "word_count": 1882,
+  "content_hash": "ebd0425a66d86a40341ba9e6c42409033b713d201ca38dec216824740af7f3b6",
+  "word_count": 1909,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
-  "last_checked_at": "2026-11-23T03:50:27+00:00",
+  "last_checked_at": "2026-11-24T06:01:22+00:00",
   "last_error": null,
-  "etag": "W/\"eb43dcfcad816e76b203a87f2caf4f4c\"",
-  "http_last_modified": "Mon, 23 Nov 2026 01:33:42 GMT",
+  "etag": "W/\"c08f3d87a3f0a37dcc4e25ebb3ba2282\"",
+  "http_last_modified": "Tue, 24 Nov 2026 02:55:47 GMT",
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "Once you have a voice, you can build a small listening set with fresh sentences, realistic conversations, and the words or values your application handles most often to stress-test your voice"
+    "llm": "additional considerations when building voice applications for audiences across languages and regions. Let’s look at voice selection and session instructions",
+    "productivity": "Once you’ve chosen a voice, select it when creating the GPT-Live session. For a saved generated voice, set `session.audio.output.voice.id` to the returned voice ID."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-20T00:34:41+00:00",
-  "content_updated_at": "2026-11-20T00:34:41+00:00",
+  "content_updated_at": "2026-11-24T06:01:22+00:00",
   "path": "articles/openai/2026/ae9f706a66d5f1b1e44c",
-  "classification_input_hash": "729236aa544254321fd10eac852994ef2ecd7650a6b779801ffe8197c07dde4e"
+  "classification_input_hash": "e99ec6628763f2c860bfa3316a00fcfb10144584f68b116cb1299faa0e41f17e"
 }

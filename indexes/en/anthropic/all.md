@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/all.md)
 
-**1,241 blog posts** · English summaries and archived originals
+**1,248 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 485 |
+| [2026](#2026) | 492 |
 | [2025](#2025) | 225 |
 | [2024](#2024) | 69 |
 | [2023](#2023) | 46 |
@@ -19,13 +19,20 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 485 blog posts</summary>
+<summary>View 492 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 37)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 44)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;23 | [Zero data retention with Enterprise Frontier Safeguards is now in beta](../../../articles/anthropic/2026/b53558d620676ec22ad8/README.en.md) | [↗](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards) | [Chinese](../../../articles/anthropic/2026/b53558d620676ec22ad8/README.md) |
+| 2026&#8209;11&#8209;23 | [Introducing Claude Ship](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.en.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) | [Chinese](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.md) |
+| 2026&#8209;11&#8209;23 | [Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections](../../../articles/anthropic/2026/af840c1ba75ea70e4c43/README.en.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-theory) | [Chinese](../../../articles/anthropic/2026/af840c1ba75ea70e4c43/README.md) |
+| 2026&#8209;11&#8209;23 | [KPMG&#x27;s Todd Lohr on AI when your data is also your clients&#x27; data](../../../articles/anthropic/2026/a401628e25e3fc9d5990/README.en.md) | [↗](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data) | [Chinese](../../../articles/anthropic/2026/a401628e25e3fc9d5990/README.md) |
+| 2026&#8209;11&#8209;23 | [Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons for Safety Applications](../../../articles/anthropic/2026/3f54a3cc302b74ef7b10/README.en.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-applications) | [Chinese](../../../articles/anthropic/2026/3f54a3cc302b74ef7b10/README.md) |
+| 2026&#8209;11&#8209;23 | [Working with AI](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.en.md) | [↗](https://www.anthropic.com/research/working-with-ai) | [Chinese](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.md) |
+| 2026&#8209;11&#8209;23 | [The enterprise guide to securing coding agents](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.en.md) | [↗](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) | [Chinese](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.md) |
 | 2026&#8209;11&#8209;20 | [Anthropic Announces Closing of IPO, Including Full Exercise of Underwriters&#x27; Option, and Concurrent Private Placement](../../../articles/anthropic/2026/fd109fdc361c3cd3d582/README.en.md) | [↗](https://www.anthropic.com/news/ipo-close) | [Chinese](../../../articles/anthropic/2026/fd109fdc361c3cd3d582/README.md) |
 | 2026&#8209;11&#8209;18 | [Anthropic Prices Initial Public Offering](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) | [Chinese](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.md) |
 | 2026&#8209;11&#8209;17 | [Using a &quot;chaos loop&quot; to harden the Claude Docs launch: 60 server errors across billions of requests](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.en.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) | [Chinese](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) |
@@ -44,6 +51,14 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;11 | [Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.en.md) | [↗](https://alignment.anthropic.com/2026/worse-together) | [Chinese](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.md) |
 | 2026&#8209;11&#8209;10 | [Diluting poisoned fine-tuning data can strengthen its effect](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.en.md) | [↗](https://alignment.anthropic.com/2026/homeopathic-learning) | [Chinese](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.md) |
 | 2026&#8209;11&#8209;10 | [Anthropic launches roadshow for proposed initial public offering](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md) | [↗](https://www.anthropic.com/news/roadshow-launch) | [Chinese](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-11 (26–44 / 44)</strong> · 19 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;10 | [How Curative is building a national provider network with agents on Claude](../../../articles/anthropic/2026/6f42239c080ae4968575/README.en.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) | [Chinese](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) |
 | 2026&#8209;11&#8209;10 | [More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.en.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) | [Chinese](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) |
 | 2026&#8209;11&#8209;10 | [Your apps can now open in Claude, and Claude can work in them](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.en.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) | [Chinese](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) |
@@ -51,14 +66,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;09 | [JPMorganChase expands Claude Code to more employees across the firm](../../../articles/anthropic/2026/efcd29611b5022c67331/README.en.md) | [↗](https://claude.com/resources/articles/jpmorganchase-expands-claude-code) | [Chinese](../../../articles/anthropic/2026/efcd29611b5022c67331/README.md) |
 | 2026&#8209;11&#8209;09 | [Choosing Claude models: Combining Fable, Opus, Sonnet, and Haiku](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.en.md) | [↗](https://claude.dev/blog/which-claude-model-should-you-build-with) | [Chinese](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.md) |
 | 2026&#8209;11&#8209;09 | [Formal proof and safety-control experiment with a 1,000-agent Claude Fable 5.2 team](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.en.md) | [↗](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2) | [Chinese](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-11 (26–37 / 37)</strong> · 12 blog posts</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;09 | [Testing Claude on real-world electronics design](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.en.md) | [↗](https://www.anthropic.com/research/claude-electronics-design) | [Chinese](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md) |
 | 2026&#8209;11&#8209;06 | [The components of agent memory](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.en.md) | [↗](https://www.anthropic.com/research/components-of-agent-memory) | [Chinese](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.md) |
 | 2026&#8209;11&#8209;06 | [Project EVE: Claude plays MMORPGs](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.en.md) | [↗](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) | [Chinese](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.md) |

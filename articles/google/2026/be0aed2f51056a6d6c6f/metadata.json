@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-19",
+  "sitemap_lastmod": "2026-11-23",
   "aliases": [],
-  "last_attempt_at": "2026-11-23T03:50:29+00:00",
+  "last_attempt_at": "2026-11-24T06:01:23+00:00",
   "title": "Introducing Gemini 4 Neon",
   "published_at": "2026-11-18",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-19",
+  "modified_at": "2026-11-23",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
   "description": "Google introduces Gemini 4 Neon, delivering frontier-level intelligence for complex coding and analysis at a lower cost. See what's new.",
   "author": {
@@ -36,24 +36,26 @@
     }
   ],
   "language": "en-us",
-  "content_hash": "c7588ba5f4b786f98e790347c422facbadeb2f3990785d6b832104f7a03b739f",
-  "word_count": 2358,
+  "content_hash": "93ad207fc61699405741566d7e42126cbbc7e17a271fee798c11755c0ed1b36f",
+  "word_count": 2363,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-  "last_checked_at": "2026-11-23T03:50:30+00:00",
+  "last_checked_at": "2026-11-24T06:01:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "Neon ranks ahead of comparable models and #3 overall with a score of 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level"
+    "llm": "Neon ranks ahead of comparable models and #3 overall with a score of 61 on the Artificial Analysis Intelligence Index",
+    "productivity": "For production-ready code, Neon handles multi-file debugging and refactoring across repositories with targeted, surgical edits."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-19T03:42:05+00:00",
-  "content_updated_at": "2026-11-20T00:34:43+00:00",
+  "content_updated_at": "2026-11-24T06:01:25+00:00",
   "path": "articles/google/2026/be0aed2f51056a6d6c6f",
-  "classification_input_hash": "45414cd1f81faabf021a391789464e9a5e91cc7f22ac5c848dd3cb452326953c"
+  "classification_input_hash": "62039891316615284c44a8ddf2b52c9b3d3486042c628a28b6bd3de2521fa4dd"
 }

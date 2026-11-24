@@ -4,14 +4,14 @@
 
 Published: 2026-11-17
 
-Before launching Claude Docs on September 16, 2026, Anthropic had Claude run a chaos-testing loop for roughly two weeks on a production-mirror staging cluster: load-testing, reading telemetry via Datadog MCP, and proposing and deploying fixes. To keep Claude's signal clean, the service was written in Rust with minimal dependencies; a 3 GB-memory document service was reduced over three days of iteration to about 180 MB, cutting required pods from 500+ to about 50. Post-launch, over 4.6 million documents were created in 6 days with only 60 server errors across 2 billion requests, and 629 September deployments went through without rollbacks.
+Anthropic describes how, in the three weeks before the Claude Docs launch, Claude Code sessions acted as coordinators (with up to 30 subagents) continuously running load-testing and fault-injection loops in a production-mirror staging environment: picking scenarios, running tests, reading Datadog telemetry, proposing fixes, deploying, and rerunning. Services were written in Rust with minimal dependencies to reduce signal noise from garbage collection so Claude could attribute failures accurately. After the September 16 launch, over 4.6 million documents were created in the first week, with only 60 server errors across 2 billion requests and no rollbacks; memory optimizations cut large-document usage from about 3GB to about 180MB and required pods from over 500 to about 50, at roughly $125,000 in inference costs, with the author estimating $3,000–$10,000 for a small team over a similar two-week iteration (not actually verified).
 
 ## Practical use
 
-It offers a replicable agentic chaos-testing workflow: hook up telemetry MCP, write overload scripts and deliberately break components, declare technical invariants up front, and require human approval for irreversible changes. It also gives a rough cost estimate of $3,000–$10,000 for a two-week run by a small team.
+Shows how to build a Claude-driven long-running autonomous hardening loop: give Claude telemetry access, have it generate and execute load and chaos scripts in staging, gate irreversible changes like database schemas behind human approval, and state technical invariants. It also provides a five-step checklist and cost estimates for small teams to replicate the process, plus the prompting strategy of asking Claude for outcomes rather than individual tasks.
 
 ## Evidence and limitations
 
-The figures are Anthropic self-reported, and the model used was an internal research model described as roughly equivalent to Claude Fable 5.2. The $3,000–$10,000 cost estimate was not validated by an actual run, the author did not compare Rust against Go, and the agent loop's effectiveness depends on large-launch scale and human oversight.
+The data is Anthropic self-reported, based on a single internal project and an internal research model (the author says roughly equivalent to Claude Fable 5.2), with no controlled experiments. Cost figures are based on public list prices and the small-team estimate is speculative and untested; the choice of Rust over other languages was not compared, and the massive launch scale means infrastructure costs and practices may not generalize to ordinary projects.
 
 [Source](https://claude.dev/blog/chaos-loop-claude-docs-launch)

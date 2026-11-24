@@ -1,20 +1,184 @@
 {
-  "generated_at": "2026-11-23T05:56:21+00:00",
+  "generated_at": "2026-11-24T06:11:49+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-23T03:49:01+00:00",
-    "finished_at": "2026-11-23T03:50:59+00:00",
+    "started_at": "2026-11-24T05:57:44+00:00",
+    "finished_at": "2026-11-24T06:02:25+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10450,
-    "archived": 10450,
+    "discovered": 10467,
+    "archived": 10467,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 17,
+    "updated": 8,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "b53558d620676ec22ad8",
+      "source": "claude",
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "description": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:01+00:00",
+      "content_updated_at": "2026-11-24T06:01:18+00:00",
+      "canonical_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "content_hash": "ef40376e08259a9cb13348beac518c8b257238c2c353e3343a546dbe4e287388",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/b53558d620676ec22ad8",
+      "word_count": 1174,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b53558d620676ec22ad8/README.md",
+      "summary_en_path": "articles/anthropic/2026/b53558d620676ec22ad8/README.en.md"
+    },
+    {
+      "id": "b5129d6fc89af52dbb22",
+      "source": "claude",
+      "title": "Introducing Claude Ship",
+      "description": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:01+00:00",
+      "content_updated_at": "2026-11-24T06:01:18+00:00",
+      "canonical_url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "content_hash": "c5a58d856cb45eb352f1a85059ae73f701f0999b842c09f666e7ac1cd528cdae",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
+      "word_count": 1446,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b5129d6fc89af52dbb22/README.md",
+      "summary_en_path": "articles/anthropic/2026/b5129d6fc89af52dbb22/README.en.md"
+    },
+    {
+      "id": "af840c1ba75ea70e4c43",
+      "source": "alignment",
+      "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
+      "description": null,
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:06+00:00",
+      "content_updated_at": "2026-11-24T06:01:17+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/neuron-basis-theory",
+      "content_hash": "f969c8089c1ba9ed4fc9261fa3c6e24220829410209dc072ec2cb38b80f15651",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/af840c1ba75ea70e4c43",
+      "word_count": 10901,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/af840c1ba75ea70e4c43/README.md",
+      "summary_en_path": "articles/anthropic/2026/af840c1ba75ea70e4c43/README.en.md"
+    },
+    {
+      "id": "3f54a3cc302b74ef7b10",
+      "source": "alignment",
+      "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+      "description": null,
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:06+00:00",
+      "content_updated_at": "2026-11-24T06:01:20+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
+      "content_hash": "86eeac532a38931c7eec125dfe274f9182a06f363a3038d3097f33d77e5670b5",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/3f54a3cc302b74ef7b10",
+      "word_count": 13728,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/3f54a3cc302b74ef7b10/README.md",
+      "summary_en_path": "articles/anthropic/2026/3f54a3cc302b74ef7b10/README.en.md"
+    },
+    {
+      "id": "36fb5b1c7a9ff4c850f9",
+      "source": "anthropic",
+      "title": "Working with AI",
+      "description": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:58:57+00:00",
+      "content_updated_at": "2026-11-24T06:01:17+00:00",
+      "canonical_url": "https://www.anthropic.com/research/working-with-ai",
+      "content_hash": "2ceb9a3dfc552e4ed3b88bcfc80b9dd42abfeb62243145933d768601cf04d37e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/36fb5b1c7a9ff4c850f9",
+      "word_count": 8319,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.md",
+      "summary_en_path": "articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.en.md"
+    },
+    {
+      "id": "1dca5df4b44d8aa728c7",
+      "source": "claude",
+      "title": "The enterprise guide to securing coding agents",
+      "description": "How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:01+00:00",
+      "content_updated_at": "2026-11-24T06:01:21+00:00",
+      "canonical_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+      "content_hash": "12efc7fbe7e8615597735de26512bdc01c5ef75e12ff22e01eadc7986ec9e173",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/1dca5df4b44d8aa728c7",
+      "word_count": 4053,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/1dca5df4b44d8aa728c7/README.md",
+      "summary_en_path": "articles/anthropic/2026/1dca5df4b44d8aa728c7/README.en.md"
+    },
     {
       "id": "21c1ce1eda763bf0a9ff",
       "source": "claude",
@@ -99,59 +263,29 @@
       "summary_en_path": "articles/anthropic/2026/c3d1bbdfab443c537394/README.en.md"
     },
     {
-      "id": "ef13b517c919ea7685e4",
-      "source": "claude-developers",
-      "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
-      "description": "Claude Docs is a doc editor that you, your teammates, and Claude all work in together. The interesting part is that a Claude session anywhere, from chat to Claude Code, can open the same doc and read, write, and comment in it live, right next to you. We released Docs on September 16, 2026. This post is about the service that runs underneath it.",
-      "published_at": "2026-11-17",
-      "first_seen_at": "2026-11-18T03:02:29+00:00",
-      "content_updated_at": "2026-11-18T03:04:25+00:00",
-      "canonical_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
-      "content_hash": "0b6a31ccbe2a028b6149ee05c69a1668bb388d92f193bcad71c1515fd5ce534d",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/ef13b517c919ea7685e4",
-      "word_count": 2268,
+      "id": "a401628e25e3fc9d5990",
+      "source": "claude",
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "description": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:01+00:00",
+      "content_updated_at": "2026-11-24T06:01:21+00:00",
+      "canonical_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+      "content_hash": "728b034eee76829bdaf9e12ba1d3ae433aad8b420232c3bd2dba80759670b479",
+      "tags": [],
+      "path": "articles/anthropic/2026/a401628e25e3fc9d5990",
+      "word_count": 1475,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ef13b517c919ea7685e4/README.md",
-      "summary_en_path": "articles/anthropic/2026/ef13b517c919ea7685e4/README.en.md"
-    },
-    {
-      "id": "5fe21d2b4ecab0b0d155",
-      "source": "anthropic",
-      "title": "Claude solves two open problems in the physics of black holes",
-      "description": "Claude Fable 5.2 has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
-      "published_at": "2026-11-17",
-      "first_seen_at": "2026-11-19T03:40:02+00:00",
-      "content_updated_at": "2026-11-19T03:42:05+00:00",
-      "canonical_url": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "content_hash": "df9ada9614566186bfd3c0cb508f5e46fedb7fbbda6e301a4bd9c3c1aeeda9bd",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155",
-      "word_count": 5088,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md",
-      "summary_en_path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.md",
+      "summary_en_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.en.md"
     },
     {
       "id": "fd109fdc361c3cd3d582",
@@ -204,29 +338,59 @@
       "summary_en_path": "articles/anthropic/2026/e308a84a77ae00d83193/README.en.md"
     },
     {
-      "id": "9434292048106a1c3b9a",
-      "source": "claude",
-      "title": "Linked billing on the Claude Platform",
-      "description": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
+      "id": "ef13b517c919ea7685e4",
+      "source": "claude-developers",
+      "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
+      "description": "Claude Docs is a doc editor that you, your teammates, and Claude all work in together. The interesting part is that a Claude session anywhere, from chat to Claude Code, can open the same doc and read, write, and comment in it live, right next to you. We released Docs on September 16, 2026. This post is about the service that runs underneath it.",
       "published_at": "2026-11-17",
-      "first_seen_at": "2026-11-18T03:02:26+00:00",
-      "content_updated_at": "2026-11-19T03:42:09+00:00",
-      "canonical_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-      "content_hash": "c54d9cb45c72802eca4ec9159c0c97e427da6ab23e4a1b8e698f6f9c8623b325",
-      "tags": [],
-      "path": "articles/anthropic/2026/9434292048106a1c3b9a",
-      "word_count": 1310,
+      "first_seen_at": "2026-11-18T03:02:29+00:00",
+      "content_updated_at": "2026-11-24T06:01:26+00:00",
+      "canonical_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+      "content_hash": "50e412f96bf1d69334736e5aabf5cf30facc9da9dfb230be58a71c326af1d7ee",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ef13b517c919ea7685e4",
+      "word_count": 2283,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.md",
-      "summary_en_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/ef13b517c919ea7685e4/README.md",
+      "summary_en_path": "articles/anthropic/2026/ef13b517c919ea7685e4/README.en.md"
+    },
+    {
+      "id": "5fe21d2b4ecab0b0d155",
+      "source": "anthropic",
+      "title": "Claude solves two open problems in the physics of black holes",
+      "description": "Claude Fable 5.2 has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-11-19T03:40:02+00:00",
+      "content_updated_at": "2026-11-19T03:42:05+00:00",
+      "canonical_url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "content_hash": "df9ada9614566186bfd3c0cb508f5e46fedb7fbbda6e301a4bd9c3c1aeeda9bd",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155",
+      "word_count": 5088,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md",
+      "summary_en_path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md"
     },
     {
       "id": "9a0aa0e71b450c03e243",
@@ -932,168 +1096,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.md",
       "summary_en_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.en.md"
-    },
-    {
-      "id": "723372c8dc681795e858",
-      "source": "anthropic",
-      "title": "How AI agents shape experts’ judgment calls",
-      "description": "In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.",
-      "published_at": "2026-10-27",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-14T03:26:13+00:00",
-      "canonical_url": "https://www.anthropic.com/research/agents-judgment-calls",
-      "content_hash": "3d4bb713344f6b3e4f5dba14e65293968d1676c4b2d68ac5fc33f539cc5d3bce",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/723372c8dc681795e858",
-      "word_count": 3431,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/723372c8dc681795e858/README.md",
-      "summary_en_path": "articles/anthropic/2026/723372c8dc681795e858/README.en.md"
-    },
-    {
-      "id": "65ec4e9c8cacc3f6910f",
-      "source": "claude",
-      "title": "Claude for Financial Advisors",
-      "description": "Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.",
-      "published_at": "2026-10-27",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:07:55+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-for-financial-advisors",
-      "content_hash": "7862e5b21748d8004a769b9923f0a434d22dda23a04e279126123cbd7f7eceec",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f",
-      "word_count": 2804,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f/README.md",
-      "summary_en_path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f/README.en.md"
-    },
-    {
-      "id": "550f4d88633d42452645",
-      "source": "anthropic",
-      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-      "published_at": "2026-10-27",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:07:09+00:00",
-      "canonical_url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "content_hash": "5d1c1359d457368ca91210271306abd6f5f55dadab0b9a25c88503fadf3fc328",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/550f4d88633d42452645",
-      "word_count": 641,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/550f4d88633d42452645/README.md",
-      "summary_en_path": "articles/anthropic/2026/550f4d88633d42452645/README.en.md"
-    },
-    {
-      "id": "3043e32bee1c77986969",
-      "source": "claude",
-      "title": "Manage costs and demonstrate ROI for Claude Code on Google Cloud",
-      "description": "Best practices for managing costs and measuring return on investment for Anthropic's Claude Code on Google Cloud. ",
-      "published_at": "2026-10-27",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:05:40+00:00",
-      "canonical_url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
-      "content_hash": "fe5d2fdff4c97a3d663989ae167a3c47a5aaac2c9f5e64417ab9d55eadcf3dc5",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/3043e32bee1c77986969",
-      "word_count": 2632,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/3043e32bee1c77986969/README.md",
-      "summary_en_path": "articles/anthropic/2026/3043e32bee1c77986969/README.en.md"
-    },
-    {
-      "id": "2ef1fbc3458e029d755f",
-      "source": "anthropic",
-      "title": "Discovering and exploiting vulnerabilities in critical, real-world software with Claude",
-      "description": "Over the past few months, we’ve used an unreleased, internal research model to find critical vulnerabilities in some of the world’s most widely used software, such as browsers and operating systems. In this post, we share details of five attack chains, which led to remote code execution and other critical impacts with little to no user interaction.",
-      "published_at": "2026-10-27",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:05:35+00:00",
-      "canonical_url": "https://www.anthropic.com/research/discovering-vulnerabilities-with-claude",
-      "content_hash": "190972dfa3a80cc8b30257f66e57f5d556dd6f4059224c1d440d8625e488fe56",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/2ef1fbc3458e029d755f",
-      "word_count": 1849,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/2ef1fbc3458e029d755f/README.md",
-      "summary_en_path": "articles/anthropic/2026/2ef1fbc3458e029d755f/README.en.md"
-    },
-    {
-      "id": "bb53142f1c3f54e0bea9",
-      "source": "model-reports",
-      "title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy",
-      "description": null,
-      "published_at": "2026-10-26",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:59:57+00:00",
-      "canonical_url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
-      "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
-      "tags": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ],
-      "path": "articles/anthropic/2026/bb53142f1c3f54e0bea9",
-      "word_count": 33413,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research/early-progress-drug-development"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/bb53142f1c3f54e0bea9/README.md",
-      "summary_en_path": "articles/anthropic/2026/bb53142f1c3f54e0bea9/README.en.md"
     }
   ],
   "report_candidates": [

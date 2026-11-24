@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-18T13:50:58.582Z",
+  "sitemap_lastmod": "2026-11-24T05:43:23.372Z",
   "title": "Introducing Businesses in ChatGPT",
   "published_at": "2026-11-10",
-  "last_attempt_at": "2026-11-19T03:42:19+00:00",
+  "last_attempt_at": "2026-11-24T06:01:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-businesses-chatgpt",
@@ -23,21 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "3f218e15e44be182e43c0a15019ca6b5b9ff473afe814d5910db48b5f8f6cb65",
-  "word_count": 923,
-  "tags": [],
-  "tag_evidence": {},
+  "content_hash": "30ec23a9cd6be80fde492a4ff327b38a35c48c66f1e5524cc62f8d486ebb30c2",
+  "word_count": 956,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "businesses can claim their business, manage their information, and see insights on how people engage with them on ChatGPT"
+  },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-businesses-chatgpt",
-  "last_checked_at": "2026-11-19T03:42:23+00:00",
+  "last_checked_at": "2026-11-24T06:01:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:55+00:00",
-  "content_updated_at": "2026-11-13T05:09:55+00:00",
+  "content_updated_at": "2026-11-24T06:01:38+00:00",
   "path": "articles/openai/2026/991ad48e8559b2fefa9f",
   "feed_published_at": "2026-11-10",
-  "classification_input_hash": "95c69abc82a2fbdff287610c7bb1f69baa97656850bc5580416d5f33b558bf28",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -47,5 +50,6 @@
   "page_published_at": "2026-11-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b7cdcaeea7f312b97c6d36f9551a43512a28d866015b667190ed8e0edb5a3a79"
 }

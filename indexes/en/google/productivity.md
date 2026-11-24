@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/productivity.md)
 
-**4,659 blog posts** · English summaries and archived originals
+**4,662 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 663 |
+| [2026](#2026) | 666 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,13 +33,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 663 blog posts</summary>
+<summary>View 666 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 55)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 58)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;23 | [Make messages in Google Chat from apps and agents easier to read with tables and headings](../../../articles/google/2026/d80ffcfcdbe76a5f09ed/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html) | [Chinese](../../../articles/google/2026/d80ffcfcdbe76a5f09ed/README.md) |
+| 2026&#8209;11&#8209;23 | [Four things you can do with Gemini Canvas](../../../articles/google/2026/930259be17ccb09d7c21/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks) | [Chinese](../../../articles/google/2026/930259be17ccb09d7c21/README.md) |
+| 2026&#8209;11&#8209;23 | [Introducing file slicing controls in the Gemini API](../../../articles/google/2026/04ec58c5601563db1c20/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls) | [Chinese](../../../articles/google/2026/04ec58c5601563db1c20/README.md) |
 | 2026&#8209;11&#8209;20 | [Google Vids now lets you reuse your media in video generation](../../../articles/google/2026/f181c6548f4fe6207634/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html) | [Chinese](../../../articles/google/2026/f181c6548f4fe6207634/README.md) |
 | 2026&#8209;11&#8209;20 | [Now available in beta: Collaborate in real-time on client-side encrypted (CSE) Google Docs](../../../articles/google/2026/e05ae4267631ddabb3ce/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html) | [Chinese](../../../articles/google/2026/e05ae4267631ddabb3ce/README.md) |
 | 2026&#8209;11&#8209;20 | [Google Workspace Studio support for Data Regions is now generally available](../../../articles/google/2026/c98d8b161490da4c324a/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html) | [Chinese](../../../articles/google/2026/c98d8b161490da4c324a/README.md) |
@@ -51,8 +54,8 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;19 | [Small businesses, big results: How teams scale with AI](../../../articles/google/2026/9d9675420d9516dbe7fe/README.en.md) | [↗](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories) | [Chinese](../../../articles/google/2026/9d9675420d9516dbe7fe/README.md) |
 | 2026&#8209;11&#8209;19 | [Improved syncing of guest additions across calendar services](../../../articles/google/2026/906671e11908f59891dc/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/improved-syncing-of-guest-additions-across-calendar-services.html) | [Chinese](../../../articles/google/2026/906671e11908f59891dc/README.md) |
 | 2026&#8209;11&#8209;19 | [Email meeting guests from Google Calendar with the full capabilities of Gmail](../../../articles/google/2026/57620a6fd9354007040a/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html) | [Chinese](../../../articles/google/2026/57620a6fd9354007040a/README.md) |
-| 2026&#8209;11&#8209;19 | [See some of the work from Google Flow and Flow Music Sessions artists](../../../articles/google/2026/5021ba6085ca6193f056/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists) | [Chinese](../../../articles/google/2026/5021ba6085ca6193f056/README.md) |
 | 2026&#8209;11&#8209;19 | [New admin setting to control collaboration steps in Workspace Studio flows](../../../articles/google/2026/07567b301e5cfaa39a5e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html) | [Chinese](../../../articles/google/2026/07567b301e5cfaa39a5e/README.md) |
+| 2026&#8209;11&#8209;18 | [Introducing Gemini 4 Neon](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) | [Chinese](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) |
 | 2026&#8209;11&#8209;18 | [Google Labs Introduces Stitch Loop: A Long-Running Agent for Continuous Product Improvement](../../../articles/google/2026/93cf5219423968c027a9/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop) | [Chinese](../../../articles/google/2026/93cf5219423968c027a9/README.md) |
 | 2026&#8209;11&#8209;18 | [Transform your notes and research into dynamic tools with Gemini Notebook](../../../articles/google/2026/5856d12f6a1875808933/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html) | [Chinese](../../../articles/google/2026/5856d12f6a1875808933/README.md) |
 | 2026&#8209;11&#8209;18 | [Add inline captions, cross-references, and tables of captions in Google Docs](../../../articles/google/2026/3691cfcea0d135948c2d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/add-inline-captions-cross-references-and-tables-of-captions-in-Google-Docs.html) | [Chinese](../../../articles/google/2026/3691cfcea0d135948c2d/README.md) |
@@ -62,17 +65,17 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;17 | [Five Developer Projects Demonstrating Uses of Gemini 4 Carbon](../../../articles/google/2026/73687e4d2d12cc3c627a/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) | [Chinese](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) |
 | 2026&#8209;11&#8209;17 | [Gemini-Powered Data Classification Becomes Generally Available in Google Drive](../../../articles/google/2026/4cd3ebbc71211260b70b/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html) | [Chinese](../../../articles/google/2026/4cd3ebbc71211260b70b/README.md) |
 | 2026&#8209;11&#8209;16 | [Google Docs Supports Direct Comparison of Word .docx Files](../../../articles/google/2026/f25395729d436f845a0e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) | [Chinese](../../../articles/google/2026/f25395729d436f845a0e/README.md) |
-| 2026&#8209;11&#8209;16 | [Google Calendar Adds Default Five-Minute Meeting Buffers per Calendar](../../../articles/google/2026/d98b84b5cf400fde2448/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) | [Chinese](../../../articles/google/2026/d98b84b5cf400fde2448/README.md) |
-| 2026&#8209;11&#8209;16 | [Gemini Side Panel in Apps Script Becomes Generally Available](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) | [Chinese](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.md) |
-| 2026&#8209;11&#8209;16 | [Gemini Notebook Adds Feature to Turn Notes and Sources into Interactive Sites](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) | [Chinese](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–50 / 55)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (26–50 / 58)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;16 | [Google Calendar Adds Default Five-Minute Meeting Buffers per Calendar](../../../articles/google/2026/d98b84b5cf400fde2448/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) | [Chinese](../../../articles/google/2026/d98b84b5cf400fde2448/README.md) |
+| 2026&#8209;11&#8209;16 | [Gemini Side Panel in Apps Script Becomes Generally Available](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) | [Chinese](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.md) |
+| 2026&#8209;11&#8209;16 | [Gemini Notebook Adds Feature to Turn Notes and Sources into Interactive Sites](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) | [Chinese](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.md) |
 | 2026&#8209;11&#8209;16 | [Gemini Skills Add Sharing and Files from Multiple Google Apps](../../../articles/google/2026/085949c6450273701021/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) | [Chinese](../../../articles/google/2026/085949c6450273701021/README.md) |
 | 2026&#8209;11&#8209;13 | [Google Workspace Weekly Recap for November 13, 2026](../../../articles/google/2026/da149e77e347d1d932a2/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html) | [Chinese](../../../articles/google/2026/da149e77e347d1d932a2/README.md) |
 | 2026&#8209;11&#8209;13 | [Connect Google Wallet to the Gemini app for personal finance insights](../../../articles/google/2026/d2a87e2f3ff3ae0e50e6/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app) | [Chinese](../../../articles/google/2026/d2a87e2f3ff3ae0e50e6/README.md) |
@@ -95,17 +98,17 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;09 | [Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides](../../../articles/google/2026/5ed1623ec80a43c5308d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html) | [Chinese](../../../articles/google/2026/5ed1623ec80a43c5308d/README.md) |
 | 2026&#8209;11&#8209;06 | [Google Workspace Weekly Recap - November 6, 2026](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) | [Chinese](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.md) |
 | 2026&#8209;11&#8209;05 | [Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files](../../../articles/google/2026/c56fa4766921b68d7290/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) | [Chinese](../../../articles/google/2026/c56fa4766921b68d7290/README.md) |
-| 2026&#8209;11&#8209;05 | [Get actionable insights with Gemini in Google Forms](../../../articles/google/2026/9e323c37109d16218f2c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) | [Chinese](../../../articles/google/2026/9e323c37109d16218f2c/README.md) |
-| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality](../../../articles/google/2026/6aa8935159471a507c5c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) | [Chinese](../../../articles/google/2026/6aa8935159471a507c5c/README.md) |
-| 2026&#8209;11&#8209;05 | [Transform a quick drawing into a live app with Gemini](../../../articles/google/2026/502c395cb72e52281f58/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini) | [Chinese](../../../articles/google/2026/502c395cb72e52281f58/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (51–55 / 55)</strong> · 5 blog posts</summary>
+<summary><strong>2026-11 (51–58 / 58)</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;05 | [Get actionable insights with Gemini in Google Forms](../../../articles/google/2026/9e323c37109d16218f2c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) | [Chinese](../../../articles/google/2026/9e323c37109d16218f2c/README.md) |
+| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality](../../../articles/google/2026/6aa8935159471a507c5c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) | [Chinese](../../../articles/google/2026/6aa8935159471a507c5c/README.md) |
+| 2026&#8209;11&#8209;05 | [Transform a quick drawing into a live app with Gemini](../../../articles/google/2026/502c395cb72e52281f58/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini) | [Chinese](../../../articles/google/2026/502c395cb72e52281f58/README.md) |
 | 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash: 15-Second Video Generation and Conversational Editing](../../../articles/google/2026/485654c1f98a7cdcb606/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) | [Chinese](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) |
 | 2026&#8209;11&#8209;04 | [Educators can now add Guided Learning to assignments in Google Classroom to help students get extra support](../../../articles/google/2026/9390d5604c0a9593dc36/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html) | [Chinese](../../../articles/google/2026/9390d5604c0a9593dc36/README.md) |
 | 2026&#8209;11&#8209;03 | [Display Custom Policy in the Green Room before Google Meet Calls](../../../articles/google/2026/14e418fb528dc0154373/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/display-custom-policy-in-green-room-before-Google-Meet-Calls.html) | [Chinese](../../../articles/google/2026/14e418fb528dc0154373/README.md) |

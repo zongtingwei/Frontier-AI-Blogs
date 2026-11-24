@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/conclusion/"
   ],
-  "sitemap_lastmod": "2026-10-21T06:08:48.602Z",
+  "sitemap_lastmod": "2026-11-23T08:02:05.872Z",
   "title": "Scaling Kubernetes to 7,500 nodes",
   "published_at": "2021-01-25",
-  "last_attempt_at": "2026-11-13T05:04:08+00:00",
+  "last_attempt_at": "2026-11-24T06:02:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
@@ -30,20 +30,65 @@
     "https://github.com/prometheus/prometheus/issues/5547#issuecomment-592797528"
   ],
   "language": "en-US",
-  "content_hash": "31c7f15dc0c3b9a92635b9a122763db4970dbc7f6aba71dacc65e72c5e911aa0",
-  "word_count": 3261,
+  "content_hash": "40916ab087e9cba4be2cfe3fb4c63337323b3839ddbe5a01a89288d94a0313f8",
+  "word_count": 3601,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
-  "last_checked_at": "2026-11-13T05:04:09+00:00",
+  "last_checked_at": "2026-11-24T06:02:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:09+00:00",
-  "content_updated_at": "2026-11-13T05:04:09+00:00",
+  "content_updated_at": "2026-11-24T06:02:14+00:00",
   "path": "articles/openai/2021/0b8a27d6cb1c43641cbd",
   "feed_published_at": "2021-01-25",
-  "classification_input_hash": "30d855c5fabc15e4d2e7e76d0e0a0762f1d1ae80422e410c9027c78998b74036",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "GPT‑3 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.08361",
+      "label": "Scaling Laws for Neural Language Models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/madron/iptables-exporter/",
+      "label": "iptables-exporter ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/coreos/kube-prometheus",
+      "label": "kube-prometheus ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/coreos/kube-prometheus",
+      "label": "kube-prometheus ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/prometheus/prometheus/issues/5547#issuecomment-592797528",
+      "label": "tracked down the source of these OOMs ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/prometheus/pull/1",
+      "label": "patched ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/NVIDIA/gpu-monitoring-tools#dcgm-exporter",
+      "label": "dcgm-exporter ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/kubernetes/enhancements/pull/1463",
+      "label": "Coscheduling plugin ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2021-01-25",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "50f487b4e82858e4ce347a38bdb83e6ad337979db506e16987794f59ff5f9576"
 }

@@ -1,0 +1,44 @@
+{
+  "id": "b53558d620676ec22ad8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:01+00:00",
+  "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "published_at": "2026-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+  "description": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ef40376e08259a9cb13348beac518c8b257238c2c353e3343a546dbe4e287388",
+  "word_count": 1174,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+  "last_checked_at": "2026-11-24T06:01:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "automated safety monitoring can help your team detect intentional misuse that could lead to serious harm (like offensive cyber operations)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:18+00:00",
+  "content_updated_at": "2026-11-24T06:01:18+00:00",
+  "path": "articles/anthropic/2026/b53558d620676ec22ad8",
+  "classification_input_hash": "aec46e1561cbe709a01d102f1f0e6add0cc7e4d33693b0d59bdbb2cbdff8997a"
+}

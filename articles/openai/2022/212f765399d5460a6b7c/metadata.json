@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-05T11:24:13.889Z",
+  "sitemap_lastmod": "2026-11-24T05:44:07.439Z",
   "title": "A research agenda for assessing the economic impacts of code generation models",
   "published_at": "2022-03-03",
-  "last_attempt_at": "2026-11-13T05:17:38+00:00",
+  "last_attempt_at": "2026-11-24T06:02:10+00:00",
   "last_error": null,
   "path": "articles/openai/2022/212f765399d5460a6b7c",
   "feed_published_at": "2022-03-03",
@@ -28,7 +28,7 @@
   "language": "en-US",
   "page_published_at": "2022-03-03",
   "content_hash": "e9b17bec35d68b944356a21a0741c609ffb566a85fca85d4b35cae4e3e14468f",
-  "word_count": 420,
+  "word_count": 452,
   "tags": [
     "llm",
     "productivity"
@@ -41,11 +41,21 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/economic-impacts-research",
-  "last_checked_at": "2026-11-13T05:17:40+00:00",
+  "last_checked_at": "2026-11-24T06:02:13+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:40+00:00",
   "content_updated_at": "2026-11-13T05:17:40+00:00",
   "classification_input_hash": "0763614c2ffb1c2dbbaecd9962cf396d5562d136316c51bc81b5b7b9986acfd9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/Economic_Impacts_Research_Agenda.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

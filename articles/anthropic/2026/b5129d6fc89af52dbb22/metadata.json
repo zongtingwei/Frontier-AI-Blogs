@@ -1,0 +1,46 @@
+{
+  "id": "b5129d6fc89af52dbb22",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:01+00:00",
+  "url": "https://claude.com/resources/articles/introducing-claude-ship",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Introducing Claude Ship",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "published_at": "2026-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/introducing-claude-ship",
+  "description": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c5a58d856cb45eb352f1a85059ae73f701f0999b842c09f666e7ac1cd528cdae",
+  "word_count": 1446,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/introducing-claude-ship",
+  "last_checked_at": "2026-11-24T06:01:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them",
+    "productivity": "They start on the next thing, and then the review comes back. So they stop, dig back into the old code, push a fix, and wait for the review to run again."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:18+00:00",
+  "content_updated_at": "2026-11-24T06:01:18+00:00",
+  "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
+  "classification_input_hash": "659da5b8d53322c7d79c127f2e63d98af0529b8dc509faf6dfe8702103a5e7b1"
+}

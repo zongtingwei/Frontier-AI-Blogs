@@ -1,0 +1,92 @@
+{
+  "id": "895b540db6a8889e694c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:13+00:00",
+  "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+  "discovered_via": [
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-23",
+  "title": "Finding faster quantum algorithms with agents and formal verification",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "published_at": "2026-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-23",
+  "canonical_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+  "description": "How using agent teams and formal verification can improve quantum algorithms for modelling fusion energy, chemistry and enzymes.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sergey Shirobokov"
+    },
+    {
+      "@type": "Person",
+      "name": "Ben Jaderberg"
+    },
+    {
+      "@type": "Person",
+      "name": "Ryan Babbush"
+    }
+  ],
+  "resources": [
+    "http://github.com/google-deepmind/formal-quantum-computation",
+    "https://arxiv.org/abs/2611.09822",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/formal-quantum-computation"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2611.09822",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.09822",
+      "label": "new paper"
+    },
+    {
+      "url": "http://github.com/google-deepmind/formal-quantum-computation",
+      "label": "our Lean library"
+    },
+    {
+      "url": "http://github.com/google-deepmind/formal-quantum-computation",
+      "label": "open-source library"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.09822",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind/formal-quantum-computation",
+      "label": "Access the Lean framework"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5a191b46a48c49488bd32a4cff0ca68517e6c2a21e06986f5cc52c648b5b200d",
+  "word_count": 832,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+  "last_checked_at": "2026-11-24T06:01:17+00:00",
+  "last_error": null,
+  "etag": "\"5yr2eQ\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we used teams of Gemini 4 agents to improve well-known quantum algorithms, creating highly efficient quantum circuits"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:17+00:00",
+  "content_updated_at": "2026-11-24T06:01:17+00:00",
+  "path": "articles/google/2026/895b540db6a8889e694c",
+  "classification_input_hash": "527a79d48ab35bee3a7d560a33df22b348119413efb2c677dbe6103a17f474e1"
+}

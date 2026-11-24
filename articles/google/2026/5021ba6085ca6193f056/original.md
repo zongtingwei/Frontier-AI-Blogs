@@ -20,8 +20,6 @@ Today we’re sharing a look at the visual projects from this group of artists:
 
 “UNFIXED” by Jeehyun Kim
 
-“MIA” by Daniel Castro
-
 “Reality Drop” by Johana Kroft
 
 “How to Crack an Egg” by Luke Roberts

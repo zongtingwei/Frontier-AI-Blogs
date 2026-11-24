@@ -1,0 +1,64 @@
+{
+  "id": "b0689cf87ab570a441c8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:58:46+00:00",
+  "url": "https://openai.com/index/introducing-shirudo",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-11-24T05:42:47.452Z",
+  "title": "OpenAI and Cisco introduce Shirudo",
+  "published_at": "2026-11-23",
+  "aliases": [],
+  "feed_published_at": "2026-11-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-shirudo",
+  "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/shirudo-dev/shirudo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/shirudo-dev/shirudo",
+      "label": "Shirudo ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/shirudo-dev/shirudo",
+      "label": "code on GitHub ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-23",
+  "content_hash": "54eb3789af64bc45df644ca51ee21473b8a7f0fce0e31896156f1e3df5dd7261",
+  "word_count": 1026,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/introducing-shirudo",
+  "last_checked_at": "2026-11-24T06:01:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a Codex-generated shield blocked a Java4Shell exploit attempt against a running Elasticsearch service"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:18+00:00",
+  "content_updated_at": "2026-11-24T06:01:18+00:00",
+  "path": "articles/openai/2026/b0689cf87ab570a441c8",
+  "classification_input_hash": "f35c84f0eca4fa6d08132a6031fae4cc32d976cc28df7f9bfdac1b1ed9c348f7"
+}

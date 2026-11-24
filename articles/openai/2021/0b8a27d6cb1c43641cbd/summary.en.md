@@ -1,29 +1,30 @@
 ---
 article_id: 0b8a27d6cb1c43641cbd
-source_content_hash: 31c7f15dc0c3b9a92635b9a122763db4970dbc7f6aba71dacc65e72c5e911aa0
-source_summary_hash: 3ada838ed6b49a003d973cc8d5b1493c8e7457cf9f8dfb1a689cf09baac9df22
-generated_at: '2026-11-13T10:50:34+00:00'
+source_content_hash: 40916ab087e9cba4be2cfe3fb4c63337323b3839ddbe5a01a89288d94a0313f8
+source_summary_hash: bdb1454eca9dc68667641f020541cfead3f52ed2736c5098b509bf754708f00a
+generated_at: '2026-11-24T06:04:50+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: A large machine learning job spans many nodes and runs most efficiently
+source_anchor: We’ve scaled Kubernetes clusters to 7,500 nodes, producing a scalable
+  infrastructure
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:54+00:00'
-  input_hash: 8561e213736d619745f06905eafc3fe328d5af911f9e9ea94d4d58694f6ac647
+  checked_at: '2026-11-24T06:05:36+00:00'
+  input_hash: 82a3ba15dc81464c78be217f0170773026d6970693a12f832821fae510439d42
 ---
 
-# Scaling Kubernetes to 7,500 nodes
+# Scaling Kubernetes to 7,500 Nodes: OpenAI's Large-Scale Cluster Operations Experience
 
-The article summarizes OpenAI's engineering experience scaling a single Kubernetes cluster to 7,500 nodes for large model training and rapid research iteration. Key measures include native pod networking, control plane isolation, EndpointSlices to reduce load, monitoring query fixes, GPU health checks, and team resource allocation. Because MPI tasks require all members ready, the team adopted co-scheduling, and notes remaining challenges in monitoring storage and external network traffic.
+This post describes how OpenAI scaled a single Kubernetes cluster to 7,500 nodes for training models such as GPT-3, CLIP, and DALL-E. It covers switching to Azure's native pod networking with alias IP addressing, using iptables marks to track per-Namespace network usage, running API servers and etcd separately (up to 5 API servers and 5 etcd nodes in the largest cluster, with a single API server heap reaching 70GB), EndpointSlices reducing WATCH load by roughly 1000x, a Prometheus OOM fix and GOMAXPROCS=24 tuning, DCGM-based passive GPU health checks plus preflight tests, and scheduling approaches including a team-resource-manager, balloon deployments, and the Coscheduling plugin.
 
 ## Practical use
 
-Offers a concrete case for troubleshooting control plane, monitoring, and scheduling bottlenecks in large GPU training clusters, especially for whole-node allocation and MPI workloads.
+Provides concrete, reusable solutions for teams running very large Kubernetes clusters: network choices, control-plane scaling, monitoring tuning, GPU fault detection, and fair scheduling, all with implementation details and pitfalls.
 
 ## Evidence and limitations
 
-The experience comes from specific hardware, networking, and research workloads—typically one pod per node, little service traffic, and no topology-aware scheduling—so it does not directly generalize to ordinary production clusters.
+The workload was machine learning training where each pod fills an entire node and relies on MPI, which differs greatly from typical company use cases. The solutions were based on the Azure environment and Kubernetes 1.17/1.18 era, and some issues (such as the Prometheus TSDB migration) remained unsolved at publication time.
 
 [Source](https://openai.com/index/scaling-kubernetes-to-7500-nodes)

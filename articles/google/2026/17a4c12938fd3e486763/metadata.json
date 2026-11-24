@@ -1,0 +1,47 @@
+{
+  "id": "17a4c12938fd3e486763",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-24T05:59:17+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "title": "See what 6 builders are making with Gemini 4 Hydrogen",
+  "published_at": "2026-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders",
+  "description": "See six creative projects built with Google Gemini 4 Hydrogen, from interactive moths to voxel koi ponds. Explore these developer demos and get started.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2aba09854df4b83bdd207e2e463aea0798f89036b0496aa9ead4ccba1ee6bb99",
+  "word_count": 474,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders",
+  "last_checked_at": "2026-11-24T06:01:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built for rapid execution across diverse agentic workflows, Hydrogen can stand on its own as a model for everyday work — or pair with Carbon as the high-efficiency execution engine in multi-model workflows."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-24T06:01:18+00:00",
+  "content_updated_at": "2026-11-24T06:01:18+00:00",
+  "path": "articles/google/2026/17a4c12938fd3e486763",
+  "classification_input_hash": "63e1ee28e87c83b780af4e2b64ab4c828b9feb0bf2df7e0e80ed4eb68587fc6c"
+}

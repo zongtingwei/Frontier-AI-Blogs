@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-20T01:34:05.136Z",
+  "sitemap_lastmod": "2026-11-24T05:43:18.655Z",
   "title": "Astra for Law leads in legal intelligence",
   "published_at": "2026-11-17",
   "aliases": [],
   "feed_published_at": "2026-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-23T03:50:31+00:00",
+  "last_attempt_at": "2026-11-24T06:01:26+00:00",
   "last_error": null,
   "path": "articles/openai/2026/b43ef08ac3ed4f7af6f4",
   "modified_at": null,
@@ -34,12 +34,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-17",
-  "content_hash": "b246e794be80fd3f42526c948a7a98012f892cc003818ec7df28a81176ee1305",
-  "word_count": 2094,
+  "content_hash": "0b86a1bb84fa9fc529566555ed67febc3773d928ebafc15325fbe7d0bcdd5a3e",
+  "word_count": 2001,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/astra-law-6-2",
-  "last_checked_at": "2026-11-23T03:50:32+00:00",
+  "last_checked_at": "2026-11-24T06:01:28+00:00",
   "etag": null,
   "http_last_modified": null,
   "tags": [
@@ -47,11 +47,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Today’s configuration earned full credit on the LAB-AA tests nearly 40% more often than did the runner-up, GPT‑6.2 Astra.",
-    "productivity": "A legal program manager used Astra for Law to turn regulatory procedures and company policy into a workflow"
+    "llm": "Astra for Law is a model configuration of GPT‑6.2 Astra, our latest, most powerful frontier model.",
+    "productivity": "A legal program manager used Astra for Law to turn regulatory procedures and company policy into a workflow for colleagues handling incoming cases"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:08+00:00",
-  "content_updated_at": "2026-11-18T04:34:08+00:00",
-  "classification_input_hash": "11991eff3dd48afd802fffbc750530f92f7f58f82161b15d163dcb1178c65adb"
+  "content_updated_at": "2026-11-24T06:01:28+00:00",
+  "classification_input_hash": "2d15e7685997c4bcb6860eaeaa1a6d4d134d0f6813a5cfd6066451bba69f8feb"
 }
