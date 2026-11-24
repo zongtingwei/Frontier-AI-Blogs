@@ -2,7 +2,7 @@
 
 [Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：Updated 27 August 2026
+报告日期：2026-11-05
 
 报告介绍 Gemini Omni Flash 及其 Gemini Omni 1.1 Flash 版本，该模型是基于 transformer 的原生多模态模型，接受文本、图像、音频和视频输入，输出带音频的高分辨率视频，支持通过对话编辑视频。训练数据包括音频、视频、图像和文本，视频数据配有不同详细程度的文字说明，并经过合规、安全和质量过滤及语义去重；训练使用 Google TPU，软件为 JAX 和 ML Pathways。报告称模型能遵循简单和复杂指令、模拟真实世界物理，并通过 Gemini App、YouTube、Google Flow 等渠道分发。安全方面采用训练中评估、人工与自动化红队测试及发布前伦理安全审查，后训练阶段部署生产过滤器并用 SynthID 数字水印标记生成内容。报告指出已知局限：编辑过程中难以保持完全一致、复杂运动场景生成和精确文本渲染仍是挑战。
 

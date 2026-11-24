@@ -849,5 +849,101 @@
       "https://arxiv.org/abs/2603.25326",
       "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
     ]
+  },
+  "https://www.biorxiv.org/content/10.1101/846279v1.full.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Improved protein structure prediction using predicted inter-residue orientations",
+    "reason": "The trRosetta paper was published by its university-affiliated authors. DeepMind cites it as external work in its AlphaFold announcement.",
+    "evidence": [
+      {
+        "source": "https://doi.org/10.1073/pnas.1914677117"
+      },
+      {
+        "article_id": "d4da0693e047d5a93716",
+        "title": "AlphaFold: Using AI for scientific discovery",
+        "label": "this paper"
+      }
+    ]
+  },
+  "https://arxiv.org/pdf/2510.13900": {
+    "include": false,
+    "kind": null,
+    "title": "Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences",
+    "reason": "Independent ICLR paper by academic authors with Anthropic Fellows Program participation. The Anthropic article cites it as prior work and does not present it as an Anthropic publication.",
+    "evidence": [
+      {
+        "source": "https://arxiv.org/abs/2510.13900"
+      },
+      {
+        "article_id": "3f54a3cc302b74ef7b10",
+        "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+        "label": "arXiv:2510.13900"
+      }
+    ]
+  },
+  "https://arxiv.org/pdf/2506.11613": {
+    "include": false,
+    "kind": null,
+    "title": "Model Organisms for Emergent Misalignment",
+    "reason": "The authors published this study at an ICML workshop. The source Anthropic article cites it as prior work and does not identify it as the company’s report.",
+    "evidence": [
+      {
+        "source": "https://openreview.net/pdf/cfe0807b7888201a1fc06f004c657d7e1d8039e3.pdf"
+      },
+      {
+        "article_id": "3f54a3cc302b74ef7b10",
+        "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+        "label": "arXiv:2506.11613"
+      }
+    ]
+  },
+  "https://arxiv.org/pdf/2303.08112": {
+    "include": false,
+    "kind": null,
+    "title": "Eliciting Latent Predictions from Transformers with the Tuned Lens",
+    "reason": "Paper by researchers affiliated with EleutherAI, FAR AI and universities. The source Anthropic article cites it as an independent method.",
+    "evidence": [
+      {
+        "source": "https://arxiv.org/abs/2303.08112"
+      },
+      {
+        "article_id": "af840c1ba75ea70e4c43",
+        "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
+        "label": "arXiv:2303.08112"
+      }
+    ]
+  },
+  "https://arxiv.org/pdf/2401.12181": {
+    "include": false,
+    "kind": null,
+    "title": "Universal Neurons in GPT2 Language Models",
+    "reason": "The manuscript lists MIT and the University of Cambridge as the sole affiliations. The source Anthropic article cites this as external research.",
+    "evidence": [
+      {
+        "source": "https://arxiv.org/abs/2401.12181"
+      },
+      {
+        "article_id": "af840c1ba75ea70e4c43",
+        "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
+        "label": "arXiv:2401.12181"
+      }
+    ]
+  },
+  "https://arxiv.org/pdf/2402.03804": {
+    "include": false,
+    "kind": null,
+    "title": "ReLU2 Wins: Discovering Efficient Activation Functions for Sparse LLMs",
+    "reason": "The manuscript identifies the authors’ research institutions and university affiliations, without an Anthropic affiliation. The source Anthropic article cites the study as prior work.",
+    "evidence": [
+      {
+        "source": "https://arxiv.org/abs/2402.03804"
+      },
+      {
+        "article_id": "af840c1ba75ea70e4c43",
+        "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
+        "label": "arXiv:2402.03804"
+      }
+    ]
   }
 }

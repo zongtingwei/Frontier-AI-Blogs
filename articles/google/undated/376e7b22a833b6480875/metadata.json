@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/gemini-3-1-flash-audio",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Flash-Audio-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-03-26",
   "publication_label": "Updated 15 April 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/376e7b22a833b6480875",
   "content_hash": "ff2da728211c7e695e98da44851802e4ff21dd6d5a38bc854ee5775f67447226",
   "file_hash": "1235c0888b07e6b01467346079f8dbd39ec52d7026f4bf63b22ed8c0601b347d",
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:39+00:00",
-  "last_checked_at": "2026-11-16T15:20:39+00:00",
+  "last_checked_at": "2026-11-24T06:16:22+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"

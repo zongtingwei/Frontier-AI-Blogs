@@ -1,0 +1,58 @@
+{
+  "id": "73d7bc20f58de9192301",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2607.15495",
+  "canonical_url": "https://arxiv.org/pdf/2607.15495",
+  "final_url": "https://arxiv.org/pdf/2607.15495",
+  "aliases": [
+    "https://arxiv.org/pdf/2607.15495"
+  ],
+  "published_at": "2026-07-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/73d7bc20f58de9192301",
+  "content_hash": "3a0fb37637481181dbadd403408e93d080c5ce8a5787dc7d29e26c175424f30a",
+  "file_hash": "c906bd5972ed69e583354377968a50d93006bcf818c199f52c181a40c75ecde8",
+  "file_path": "files/c906bd5972ed69e583354377968a50d93006bcf818c199f52c181a40c75ecde8.pdf",
+  "pages": 117,
+  "extraction_quality": {
+    "pages": 117,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c906bd5972ed69e583354377968a50d93006bcf818c199f52c181a40c75ecde8",
+      "content_hash": "3a0fb37637481181dbadd403408e93d080c5ce8a5787dc7d29e26c175424f30a",
+      "path": "files/c906bd5972ed69e583354377968a50d93006bcf818c199f52c181a40c75ecde8.pdf",
+      "archived_at": "2026-11-24T06:22:24+00:00"
+    }
+  ],
+  "word_count": 56753,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:15:03+00:00",
+  "first_archived_at": "2026-11-24T06:22:24+00:00",
+  "last_checked_at": "2026-11-24T06:22:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/neuron-basis-applications",
+    "https://alignment.anthropic.com/2026/neuron-basis-theory"
+  ],
+  "content_updated_at": "2026-11-24T06:22:24+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:22:24+00:00",
+  "tag_evidence": {
+    "llm": "Using a new interpretability technique, the Jacobian lens, we identify the representations a model is poised to verbalize at any point in its processing."
+  },
+  "classification_input_hash": "784393141e39b2e2b17d8cbe85fb4de7e1e2bb5ff710acd1fd179a90247e46b0"
+}

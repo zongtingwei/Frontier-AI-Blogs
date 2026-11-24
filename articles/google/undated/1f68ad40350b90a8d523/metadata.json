@@ -10,17 +10,18 @@
   "description": null,
   "url": "https://ai.google.dev/gemma/docs/embeddinggemma/model_card",
   "canonical_url": "https://ai.google.dev/gemma/docs/embeddinggemma/model_card",
-  "final_url": "https://ai.google.dev/gemma/docs/embeddinggemma/model_card",
+  "final_url": "https://gemma.ai/models/embeddinggemma/model-card-v1",
   "aliases": [
-    "https://ai.google.dev/gemma/docs/embeddinggemma/model_card"
+    "https://ai.google.dev/gemma/docs/embeddinggemma/model_card",
+    "https://gemma.ai/models/embeddinggemma/model-card-v1"
   ],
   "published_at": null,
   "publication_label": "Updated 25 September 2025",
   "date_source": null,
   "path": "articles/google/undated/1f68ad40350b90a8d523",
-  "content_hash": "0518f5bbd4e5a331baa0a61514453d9413114646fce1011cb14a3712d32eb0ea",
-  "file_hash": "4b85eab83a895633b7a9a2c19ccd1ebafa57a7ac88183d8897df79c1c2e4fe00",
-  "file_path": "files/4b85eab83a895633b7a9a2c19ccd1ebafa57a7ac88183d8897df79c1c2e4fe00.html",
+  "content_hash": "85fb4258ab5ffe839670492e9e2570dadecf3de2589ac50440e334d27945f848",
+  "file_hash": "73108ff850bc8c003c6774718d76360e73e3e25f205e4b0e30ae6cab4e69a5e5",
+  "file_path": "files/73108ff850bc8c003c6774718d76360e73e3e25f205e4b0e30ae6cab4e69a5e5.html",
   "pages": null,
   "extraction_quality": {
     "pages": null
@@ -31,26 +32,32 @@
       "content_hash": "0518f5bbd4e5a331baa0a61514453d9413114646fce1011cb14a3712d32eb0ea",
       "path": "files/4b85eab83a895633b7a9a2c19ccd1ebafa57a7ac88183d8897df79c1c2e4fe00.html",
       "archived_at": "2026-11-16T15:20:49+00:00"
+    },
+    {
+      "file_hash": "73108ff850bc8c003c6774718d76360e73e3e25f205e4b0e30ae6cab4e69a5e5",
+      "content_hash": "85fb4258ab5ffe839670492e9e2570dadecf3de2589ac50440e334d27945f848",
+      "path": "files/73108ff850bc8c003c6774718d76360e73e3e25f205e4b0e30ae6cab4e69a5e5.html",
+      "archived_at": "2026-11-24T06:16:28+00:00"
     }
   ],
-  "word_count": 1670,
+  "word_count": 1697,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:49+00:00",
-  "last_checked_at": "2026-11-16T15:20:49+00:00",
+  "last_checked_at": "2026-11-24T06:16:28+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
-  "content_updated_at": "2026-11-16T15:20:49+00:00",
+  "content_updated_at": "2026-11-24T06:16:28+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:20:49+00:00",
+  "file_updated_at": "2026-11-24T06:16:28+00:00",
   "tag_evidence": {
     "llm": "EmbeddingGemma is a 300M parameter, state-of-the-art for its size, open embedding model from Google, built from Gemma 3"
   },
-  "classification_input_hash": "885a81394888b07e55574a193039501463e3bdc321ca831e6efc07049f9f3be7"
+  "classification_input_hash": "ffbafbc844d1feac0132d237eda3cd494205159e0637d7580ddb9f6e49cb60c8"
 }

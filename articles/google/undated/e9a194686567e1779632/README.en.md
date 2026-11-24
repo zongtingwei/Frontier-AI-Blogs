@@ -2,7 +2,7 @@
 
 [Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  Updated 10 November 2026
+Report date:  2026-11-10
 
 This is Google DeepMind's November 2026 model card for Gemini 4 Carbon, a model built on Gemini 4 Argon and aimed at long-horizon agentic tasks in complex knowledge work, engineering, cybersecurity, and scientific reasoning. It supports text, image, audio, and video input with a combined input-plus-output context window of up to 1M tokens, text output, and configurable thinking levels to balance quality, latency, and cost. The card covers distribution channels (including Gemini App, Gemini API, Google AI Studio, Gemini for business, Google Antigravity, Google AI Mode, and the Fairwind Program for vetted cybersecurity defenders), evaluations through October 2026 across agentic coding, computer use, knowledge work, science and math, multimodal, long-context, and cybersecurity tasks, and safety results: internal automated safety evaluations versus Gemini 4 Argon showed +3.50 points text safety, +3.55 points multilingual safety, -1.00 points image-to-text safety, and 0.10-point changes each in tone and over-refusal; human red-teaming by experts independent of the development team found no severe issues with child safety meeting launch thresholds. Risk mitigation includes pretraining data filtering, post-training alignment, system-level filtering, and usage monitoring, plus strengthened Frontier Safety protections against CBRN and cybersecurity misuse.
 

@@ -1,8 +1,8 @@
 ---
 article_id: fc87bfb1eae70784e558
-source_content_hash: 8c4ff003c9f1136ca5e66eee79638b1f72cc12f3273917eb9c48213b5c16cce1
-source_summary_hash: bee1dbb1ed2b5aefd301e571f40c2b8d91cc113e9b322f0c15104938b1d0a383
-generated_at: '2026-11-16T15:51:18+00:00'
+source_content_hash: 5ca31cfd2b30c74142590ec519fdeb54d302ec67f1c40a1a558c347c4ab82077
+source_summary_hash: 74c010ab89e1d32a537e84067310990588e7ee2fdc55af306a44720ea3d41624
+generated_at: '2026-11-24T06:26:57+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: Gemma 4 models are multimodal, handling text and image input (wit
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:56:43+00:00'
-  input_hash: b7748362491fcd4b74f06503336da1fa436c6d9e52c881741bda795098b27d92
+  checked_at: '2026-11-24T06:28:06+00:00'
+  input_hash: 204d88996b95f2a1699e1a9fdcccc2ba782ad8227ed117e9a6db32c986d701c6
 ---
 
 # Gemma 4 Model Card
 
-Google DeepMind's Gemma 4 open model card covers five variants—E2B, E4B, 12B Unified, 26B A4B (MoE), and 31B—spanning Dense and Mixture-of-Experts architectures. Models accept text and image input (E2B, E4B, and 12B natively support audio) and generate text, with context windows of 128K (small) to 256K (medium/large), pretraining data in 140+ languages, and a January 2025 knowledge cutoff. Architecture details include mixed local sliding-window and global attention with unified Keys/Values and p-RoPE on global layers, Per-Layer Embeddings (PLE) in E2B/E4B to reduce effective parameters, and an encoder-free unified 12B design projecting raw image patches and audio waveforms directly into the LLM embedding space. Reported instruction-tuned results include 31B at 85.2% MMLU Pro, 89.2% AIME 2026 without tools, 80.0% LiveCodeBench v6, and Codeforces ELO 2150; the 26B A4B has 25.2B total parameters with only 3.8B active, giving inference speed near a 4B model. The card also gives sampling parameters (temperature=1.0, top_p=0.95, top_k=64), thinking-mode control token (<|think|>), image token budgets (70–1120), 30-second audio and 60-second video limits, and states notable safety improvements over Gemma 3 (tested without safety filters).
+Google DeepMind's Gemma 4 is an open-source multimodal model family under Apache 2.0, with pretrained and instruction-tuned variants in five sizes: E2B (2.3B effective), E4B (4.5B), 12B Unified, 26B A4B MoE (25.2B total, 3.8B active), and 31B Dense. Models accept text and image input (audio on E2B, E4B, and 12B) and generate text, with 128K context on small models, 256K on mid-size, a 262K vocabulary, and pretraining data in 140+ languages with a January 2025 cutoff. The architecture alternates local sliding-window and global attention (with unified KV and Proportional RoPE on global layers), uses Per-Layer Embeddings for on-device efficiency in small models, and an encoder-free unified 12B that projects image patches and audio waveforms directly into embedding space; all models support configurable thinking mode, a system role, and function calling. Benchmarks for instruction-tuned models show 31B at MMLU Pro 85.2%, AIME 2026 no-tools 89.2%, LiveCodeBench v6 80.0%, GPQA Diamond 84.3%, and MMMU Pro 76.9%, with MoE inference speed near 4B-parameter scale; best practices cover sampling (temperature 1.0, top_p 0.95, top_k 64), visual token budgets (70–1120), 30-second audio, and video at 1 fps up to 60 seconds. Safety evaluations across categories including CSAM and dangerous content reportedly show significant improvement over Gemma 3 with low over-refusal rates.
 
 ## Practical use
 
-Developers can use it to pick a Gemma 4 variant by deployment environment (phone/laptop/server) and to understand what PLE, MoE active parameters, and the encoder-free unified architecture mean in practice; sampling parameters, thinking-mode tokens, modality ordering, image token budgets, and audio/video limits can be applied directly to inference tuning.
+Developers can use the card to choose a deployment size (phone to server), configure thinking mode and sampling parameters, tune visual token budgets per task, and compare sizes across reasoning, coding, vision, and long-context benchmarks.
 
 ## Evidence and limitations
 
-Evaluation figures are Google-reported with no independent third-party replication; some audio benchmarks (CoVoST, FLEURS) exclude Chinese. HLE scores are low (19.5% for 31B without tools), long-context MRCR v2 128k tops out at 66.4%, safety gains are vendor self-assessed, and the January 2025 cutoff means outputs may be wrong or outdated.
+Capability varies widely by size, with small models scoring much lower on hard benchmarks like HLE and AIME; audio is limited to E2B, E4B, and 12B and capped at 30 seconds. Benchmark results are for instruction-tuned models on specific datasets, the safety and performance numbers are Google's own reported evaluations, and the scale and composition of the training data are not disclosed.
 
 [Source](https://ai.google.dev/gemma/docs/core/model_card_4)

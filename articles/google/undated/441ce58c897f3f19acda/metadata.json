@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/gemini-4-hydrogen",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-11-12",
   "publication_label": "Updated 12 November 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/441ce58c897f3f19acda",
   "content_hash": "3fd79264b0bf1bf0293b6b6037a27712d989ba5856c9574f2adffed037cba715",
   "file_hash": "08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03",
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:26+00:00",
-  "last_checked_at": "2026-11-16T15:36:30+00:00",
+  "last_checked_at": "2026-11-24T06:20:18+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",

@@ -10,17 +10,18 @@
   "description": null,
   "url": "https://ai.google.dev/gemma/docs/recurrentgemma/model_card",
   "canonical_url": "https://ai.google.dev/gemma/docs/recurrentgemma/model_card",
-  "final_url": "https://ai.google.dev/gemma/docs/recurrentgemma/model_card",
+  "final_url": "https://gemma.ai/models/recurrentgemma/model-card",
   "aliases": [
-    "https://ai.google.dev/gemma/docs/recurrentgemma/model_card"
+    "https://ai.google.dev/gemma/docs/recurrentgemma/model_card",
+    "https://gemma.ai/models/recurrentgemma/model-card"
   ],
   "published_at": null,
   "publication_label": "Updated 25 February 2025",
   "date_source": null,
   "path": "articles/google/undated/576ad4293d5b39a5008a",
-  "content_hash": "22f4ebf437feeca349454360f35c1b8d8ac380fc014fd5bb7b40a4037339d849",
-  "file_hash": "6c44648742173373e6578f23d8095df01f151e9f55d708eb2fe1150a4289ac13",
-  "file_path": "files/6c44648742173373e6578f23d8095df01f151e9f55d708eb2fe1150a4289ac13.html",
+  "content_hash": "e24220a551a791152ba238eebd9c22fd799f58e775ae3ee73ae9602f6f5fde17",
+  "file_hash": "0123dcc485a8272f7d6e5a955688fbe55d93d046ea9400e7de614ff4d5113bd5",
+  "file_path": "files/0123dcc485a8272f7d6e5a955688fbe55d93d046ea9400e7de614ff4d5113bd5.html",
   "pages": null,
   "extraction_quality": {
     "pages": null
@@ -31,26 +32,32 @@
       "content_hash": "22f4ebf437feeca349454360f35c1b8d8ac380fc014fd5bb7b40a4037339d849",
       "path": "files/6c44648742173373e6578f23d8095df01f151e9f55d708eb2fe1150a4289ac13.html",
       "archived_at": "2026-11-16T15:20:51+00:00"
+    },
+    {
+      "file_hash": "0123dcc485a8272f7d6e5a955688fbe55d93d046ea9400e7de614ff4d5113bd5",
+      "content_hash": "e24220a551a791152ba238eebd9c22fd799f58e775ae3ee73ae9602f6f5fde17",
+      "path": "files/0123dcc485a8272f7d6e5a955688fbe55d93d046ea9400e7de614ff4d5113bd5.html",
+      "archived_at": "2026-11-24T06:16:30+00:00"
     }
   ],
-  "word_count": 1516,
+  "word_count": 1490,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:51+00:00",
-  "last_checked_at": "2026-11-16T15:20:51+00:00",
+  "last_checked_at": "2026-11-24T06:16:30+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
-  "content_updated_at": "2026-11-16T15:20:51+00:00",
+  "content_updated_at": "2026-11-24T06:16:30+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:20:51+00:00",
+  "file_updated_at": "2026-11-24T06:16:30+00:00",
   "tag_evidence": {
     "llm": "RecurrentGemma is a family of open language models built on a novel recurrent architecture developed at Google."
   },
-  "classification_input_hash": "d963e164b7692f222032879f2808ecb0e6636d53cb1ebcc2a23a29f201cc2d76"
+  "classification_input_hash": "b354f3009e87cc80551198b4455fcd23899b876b2e9772cdbd346cda9fa839c4"
 }

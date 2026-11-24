@@ -53258,13 +53258,13 @@
     }
   },
   "56281a4fb40d9f880bea": {
-    "input_hash": "0e642711c30af7ec9ead98500397c7ac78d39c8f9435bdde8b84cf155c7ab8d8",
+    "input_hash": "2b37f5650ac2b5d0ac10a849a32cdde379b5c5973bc9531965d79df02739ebdc",
     "source_content_hash": "50152f31aba323223a483ea492d30164982b481cc8b5131e74c3585959dc0382",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-21T03:47:29+00:00",
+    "checked_at": "2026-11-24T06:44:22+00:00",
     "result": {
       "article_id": "56281a4fb40d9f880bea",
       "tags": [
@@ -53272,10 +53272,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Every participant had an agent with leans assigned as described below. A system prompt, hidden from the participant, presents each lean as the agent’s prior and encourages the agent to state it",
+        "llm": "This suggests that deferral is a serious risk in alignment research, where judgment calls, such as which research directions look promising and how to interpret evidence, can set the course of individual projects",
         "productivity": "50 causal-inference practitioners analyzed observational data with an AI coding agent and delivered a policy recommendation"
       },
-      "reason": "A randomized controlled study of how AI coding agents' voiced priors influence experts' decisions, with agent behavior, prompts, and model comparisons examined in detail (llm). It also concretely studies real expert data-analysis workflows using Claude Code, measuring code quality and task outcomes (productivity). No life-sciences content: the farming-cooperative scenario is a fictional social-science testbed, not biomedical research."
+      "reason": "Central subject is how AI agents influence expert judgment, including implications for alignment research oversight (llm), and it substantively studies a concrete data-analysis workflow with an AI coding agent including code-quality audits (productivity). The task uses fictional farming data, so no life-sciences."
     }
   },
   "9c03dfa6d00f2c18f25a": {
@@ -53810,13 +53810,13 @@
     }
   },
   "c97935a9aa6c57cc27a5": {
-    "input_hash": "02d9263fddc9bedf988db7a2718ba8205309e9cdb2b1164bd553c36e37065fe4",
+    "input_hash": "5cf9a05db7c99e01ff4d202077518bc62d16c8dd5075900e42faa4dc933e7bd9",
     "source_content_hash": "3c13a375956cbf6e8f2ca28d4e96839ce11708e1bb66de91e536ee4b2df7e5be",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-21T03:47:20+00:00",
+    "checked_at": "2026-11-24T06:44:22+00:00",
     "result": {
       "article_id": "c97935a9aa6c57cc27a5",
       "tags": [
@@ -53825,7 +53825,7 @@
       "evidence": {
         "llm": "Anthropic Insights works by having Claude read a sample of conversations and answer a fixed set of researcher-written questions about each one"
       },
-      "reason": "The appendix substantively documents a model-based research pipeline (Claude-generated facets, clustering, prompt bias, LLM output limitations), privacy red-teaming, and adversarial threat modeling of usage-data releases—technical AI safety and model-usage research. Productivity and life-sciences are not central subjects; work tasks are only incidental cluster examples."
+      "reason": "Details a research-access pipeline using Claude to analyze user conversations, with privacy threat modeling and red-teaming of released data; technical AI research infrastructure, not a work-productivity use case."
     }
   },
   "05624d9c50040357a3d2": {
@@ -186762,13 +186762,13 @@
     }
   },
   "efb900b213d6d9f166f6": {
-    "input_hash": "c318d40cbda231f20bae3723e0f4e351652e8b6b8bf8ecf697c63fdbe8beca60",
-    "source_content_hash": "0e7f3b1ce3f75a603c671f47c3edf5a3a8bdcb9e5c806f4668049de75ae09d15",
+    "input_hash": "7483de47267d4e4428570887e35935179ab827070fcfac8f91f05c80dd2a359d",
+    "source_content_hash": "09965d8a1dcc76f3cfae5b6587d7e00c3d2aa21b746eb092b6d22d67e0df2d31",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:12+00:00",
+    "checked_at": "2026-11-24T06:44:17+00:00",
     "result": {
       "article_id": "efb900b213d6d9f166f6",
       "tags": [
@@ -186777,17 +186777,17 @@
       "evidence": {
         "llm": "Gemma 3 models are multimodal, handling text and image input and generating text output, with open weights for both pre-trained variants and instruction-tuned variants."
       },
-      "reason": "Model card covering Gemma 3 architecture, training data, benchmarks, and safety evaluation—core model technology, no productivity or biomedical focus."
+      "reason": "Model card detailing training data, architecture, benchmark evaluations, and safety testing of a multimodal language model family; no life-sciences or productivity focus."
     }
   },
   "d0b367511c91a878ccaa": {
-    "input_hash": "1fc648cd787c7b58605e6fddb8b75786118da8d0e869105cf2cd897589548a20",
-    "source_content_hash": "e6fe7800f8f1e24a35023443b774ec94b3e0aba80806112288f5f0088146f44b",
+    "input_hash": "225aa4e0f3dfb620b5fe79580afa87d40eb14db291fe0024867f09b6bfcca03c",
+    "source_content_hash": "dea05d43ae7b945cb1668c5f1430c40178bd08e05d3d7e4d125915655c7e6d41",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:12+00:00",
+    "checked_at": "2026-11-24T06:44:17+00:00",
     "result": {
       "article_id": "d0b367511c91a878ccaa",
       "tags": [
@@ -186796,74 +186796,74 @@
       "evidence": {
         "llm": "Gemma 3n models use selective parameter activation technology to reduce resource requirements."
       },
-      "reason": "Model card for Gemma 3n multimodal models with training, benchmarks, and safety evaluations; no substantive workflow or biomedical content."
+      "reason": "Technical model card for an on-device multimodal generative model covering training, benchmarks, and safety evaluations; no life-sciences or productivity subject."
     }
   },
   "1b21f588257769536364": {
-    "input_hash": "d228afa3417e41e153fe3eaa59f76000b4264f90f845ceb412d720ab49a722ab",
-    "source_content_hash": "102a4178a0cc1e2e4e37d5a2d3e59e13132c638cd0ae2ef2a02118095ebf7afe",
+    "input_hash": "af08754524318ef7a363bc09c97136e7b56e66e626a3320ac96e63b3c20645b7",
+    "source_content_hash": "19d58fce4fc92262f938a326a34c02219e2c64a343e9dc6d33928abebf737993",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:12+00:00",
+    "checked_at": "2026-11-24T06:44:17+00:00",
     "result": {
       "article_id": "1b21f588257769536364",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "ShieldGemma 2, built on Gemma 3, is a 4 billion (4B) parameter model that checks the safety of both synthetic and natural images against key categories"
+        "llm": "ShieldGemma 2 is a model trained on Gemma 3's 4B IT checkpoint for image safety classification across key categories that takes in images and outputs safety labels per policy."
       },
-      "reason": "Technical model card for an image safety classifier built on Gemma 3, including training data, benchmarks, and deployment guidance—technical AI safety/model development."
+      "reason": "Model card for a safety-classification model built on Gemma 3, covering training data, benchmarks, and content moderation use; technical AI safety, not life-sciences or productivity."
     }
   },
   "412ad8b39ad70ec68439": {
-    "input_hash": "cc9c701e06dc89c8e725617dc3c3711d74a0fbe1aff4e120d72cfbc9b2ded665",
-    "source_content_hash": "181a0699bf901aa0047bce85022793cac5f01743c483c9f5e586df3b3fea1ec3",
+    "input_hash": "bf944a1f15d62fa5c018869005c51004465162e94d971fde43f81b925304e4c7",
+    "source_content_hash": "f5bdea2010a7f7a4dd88c60397c1f8c0117aca4b3453d8c5206786c2da540c41",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:12+00:00",
+    "checked_at": "2026-11-24T06:44:17+00:00",
     "result": {
       "article_id": "412ad8b39ad70ec68439",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "FunctionGemma has been trained specifically for function calling. The model has the same architecture as Gemma 3, but uses a different chat format."
+        "llm": "FunctionGemma is a lightweight, open model from Google, built as a foundation for creating your own specialized function calling models."
       },
-      "reason": "Model card for a function-calling model with fine-tuning recipes, BFCL benchmarks, and on-device performance; agent/function-calling engineering is llm, not productivity."
+      "reason": "Model card for a function-calling language model with fine-tuning recipes, BFCL benchmarks, and on-device latency metrics; agent/model technology focus."
     }
   },
   "eb36e05ed6a1a63bd854": {
-    "input_hash": "8e2a739c176198257e7efa2b2ba11de9614d35dfa0981cb883a5b45dd2b9d070",
-    "source_content_hash": "d3e2a319ca32dae1f12c7f0e64a16424d960a2bfc954654c69bf181e5aea9ccb",
+    "input_hash": "180d764eba868bfdf5770cee81e819cd9cb1c009d9e22884a3c082a3af44171c",
+    "source_content_hash": "2c0cdc24405c9dfb36b59ce4557f99dd7a8e183c75eb54ab5611b573897cfc43",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:12+00:00",
+    "checked_at": "2026-11-24T06:44:17+00:00",
     "result": {
       "article_id": "eb36e05ed6a1a63bd854",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "CodeGemma is a family of lightweight open code models built on top of Gemma."
+        "llm": "Gemma is Google DeepMind's family of **open models**: the weights are published, so you download them and run them on your own hardware"
       },
-      "reason": "Model card for code models covering fill-in-the-middle training, coding benchmarks, and safety evaluation; coding model capabilities are llm, not developer-workflow adoption."
+      "reason": "Overview of the Gemma model family generations, variants, sizes, and licensing; describes model capabilities rather than concrete workflows or biomedical subjects."
     }
   },
   "6f5a1d5888e2d0052933": {
-    "input_hash": "006b807ac1559b270a910418c55a5a9462b7b4bc28511d2340e20632624ca366",
-    "source_content_hash": "bb43ae339d05aed9a72803e898da2af5d053bcdffa311019dab9737332fb71de",
+    "input_hash": "1b0fb758d3f04a5545e27626acd04ec4a5194a64b57cddee215e1496048a89ba",
+    "source_content_hash": "60a3c7759488ce7767b2bc7d8d88f5141fedfdfec52d27a2e5881e17e71d244e",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:12+00:00",
+    "checked_at": "2026-11-24T06:44:17+00:00",
     "result": {
       "article_id": "6f5a1d5888e2d0052933",
       "tags": [
@@ -186872,7 +186872,7 @@
       "evidence": {
         "llm": "PaliGemma 2 is an update of the PaliGemma vision-language model (VLM) which incorporates the capabilities of the Gemma 2 models."
       },
-      "reason": "Model card for a vision-language model covering architecture, pre-training datasets, transfer benchmarks, and safety evaluation—multimodal model technology only."
+      "reason": "Vision-language model card covering architecture, pre-training datasets, extensive benchmark results, and safety evaluations; multimodal model technology focus."
     }
   },
   "1867674ae34622028498": {
@@ -187155,41 +187155,41 @@
     }
   },
   "8b42bdc1f225b14bec5b": {
-    "input_hash": "682d522f8ad74c0013f4b689f2bc16975cb1bd6a222f675e80bfa0bcbbe36643",
-    "source_content_hash": "2a3bc199d689ad054cf30fdbdd1c60b339c3bfda5c058064b8fe79902a612c52",
+    "input_hash": "94fbb86d34beb3ce8a0cd5b3bfad3cf9cdd4f744a0d846d3ec1b3863763f6eb9",
+    "source_content_hash": "b62578e42e1ac3eab6a6bb9bb252e42eba7ad2b4e207a939811a53c677dbadb1",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:15+00:00",
+    "checked_at": "2026-11-24T06:44:22+00:00",
     "result": {
       "article_id": "8b42bdc1f225b14bec5b",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "DiffusionGemma generates tokens using discrete diffusion. This open-weights model is multimodal, handling text, image, and video inputs to generate text output."
+        "llm": "DiffusionGemma is a generative model built by Google DeepMind. Based on the 26B A4B Mixture-of-Experts (MoE) Gemma 4 architecture"
       },
-      "reason": "Detailed model card on a diffusion-based multimodal language model covering architecture, MoE design, benchmarks, sampling, training data, and safety. MedXPertQA is a single benchmark row, not a life-sciences focus."
+      "reason": "Model card detailing a diffusion-based multimodal text-generation model: architecture, sampling, benchmarks, and safety evaluation. The MedXPertQA row is one benchmark among many, not the report's purpose."
     }
   },
   "fc87bfb1eae70784e558": {
-    "input_hash": "fdea1534608e734e26347e3ebe7f7c6ab602307b7c00fadffcf6b378b9511bee",
-    "source_content_hash": "8c4ff003c9f1136ca5e66eee79638b1f72cc12f3273917eb9c48213b5c16cce1",
+    "input_hash": "4b4712a03244088cd9ea45144bf7e5390b76e9a6e6c7600a6d8ed43250cd186a",
+    "source_content_hash": "5ca31cfd2b30c74142590ec519fdeb54d302ec67f1c40a1a558c347c4ab82077",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:15+00:00",
+    "checked_at": "2026-11-24T06:44:22+00:00",
     "result": {
       "article_id": "fc87bfb1eae70784e558",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Gemma 4 models are multimodal, handling text and image input (with audio supported on E2B, E4B, and 12B models) and generating text output."
+        "llm": "Gemma 4 models are multimodal, handling text and image input (with audio supported on E2B, E4B, and 12B models) and generating text output"
       },
-      "reason": "Full model card on Gemma 4's architecture, capabilities, benchmarks, training data, and safety evaluation; central subject is model technology. Medical benchmark scores alone do not make it life-sciences."
+      "reason": "Model card covering the Gemma 4 family's architecture, capabilities, benchmarks, training data, and safety evaluation; general model documentation, no substantive biomedical or productivity focus."
     }
   },
   "85fe63d3f9a08f16bf46": {
@@ -187208,13 +187208,13 @@
     }
   },
   "1f68ad40350b90a8d523": {
-    "input_hash": "885a81394888b07e55574a193039501463e3bdc321ca831e6efc07049f9f3be7",
-    "source_content_hash": "0518f5bbd4e5a331baa0a61514453d9413114646fce1011cb14a3712d32eb0ea",
+    "input_hash": "ffbafbc844d1feac0132d237eda3cd494205159e0637d7580ddb9f6e49cb60c8",
+    "source_content_hash": "85fb4258ab5ffe839670492e9e2570dadecf3de2589ac50440e334d27945f848",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:15+00:00",
+    "checked_at": "2026-11-24T06:44:22+00:00",
     "result": {
       "article_id": "1f68ad40350b90a8d523",
       "tags": [
@@ -187223,7 +187223,7 @@
       "evidence": {
         "llm": "EmbeddingGemma is a 300M parameter, state-of-the-art for its size, open embedding model from Google, built from Gemma 3"
       },
-      "reason": "Technical model card detailing a text embedding model's training data, quantization, benchmarks, and prompt instructions; use-case lists are potential applications, not concrete productivity workflows."
+      "reason": "Model card for a text embedding model covering training, evaluation, prompt instructions, and limitations; purely technical model documentation."
     }
   },
   "29ac29efd16b67a2e303": {
@@ -187318,22 +187318,22 @@
     }
   },
   "0be53e1f043abebb54d8": {
-    "input_hash": "3ce2a190633b5171d60e44d601cb479537146d46c6cdd17cc50ac02e92bf58ba",
-    "source_content_hash": "a9dee12910966a9e15fa12de12acd8d469f924a26533bedc7ac2e7c46c184063",
+    "input_hash": "1073f8b5aba2a95307ec1a7a6c0450fbc7eba7e034ed116c75953620037713fc",
+    "source_content_hash": "68c04a869ce5769e6b098fc05645e5fabfb63bceea1ec4a8f408b6b0adae163e",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:15+00:00",
+    "checked_at": "2026-11-24T06:44:22+00:00",
     "result": {
       "article_id": "0be53e1f043abebb54d8",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "EmbeddingGemma 2 is an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs—and combinations thereof—into a single, unified 768-dimensional vector space."
+        "llm": "an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs"
       },
-      "reason": "Model card for a multimodal embedding model covering architecture, benchmarks, and usage best practices. RAG/search mentions are usage notes, not a productivity customer story."
+      "reason": "Model card for a multimodal embedding model covering architecture, benchmarks, training data, and usage best practices; purely technical model documentation with no biomedical or productivity focus."
     }
   },
   "e9a194686567e1779632": {
@@ -187605,13 +187605,13 @@
     }
   },
   "6dc9219379e83e616550": {
-    "input_hash": "ed0bd9fe07c5ba4422cf019a4549c13746f1fb5189ec7085dd571e0825a31777",
-    "source_content_hash": "c909f0611f40dd65c8f3bc8c6d485847cc4b023d76a2d2d91c1246a9bde8aa37",
+    "input_hash": "fb4181d75460fb29135bb23e75bbaa8180ba334d334eee2f1a9d4ac41dfe32ac",
+    "source_content_hash": "ff57c5ce3fd47300f8d6ddea55e13e9f1a5cf7f70bea43d8ca39f0aee7c3a195",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:18+00:00",
+    "checked_at": "2026-11-24T06:44:26+00:00",
     "result": {
       "article_id": "6dc9219379e83e616550",
       "tags": [
@@ -187620,17 +187620,17 @@
       "evidence": {
         "llm": "PaliGemma is a versatile and lightweight vision-language model (VLM) inspired by PaLI-3 and based on open components such as the SigLIP vision model and the Gemma language model."
       },
-      "reason": "Vision-language model card detailing architecture, pretraining data, transfer benchmarks, and safety evaluations; purely technical multimodal model content, no productivity workflows or biomedical subject."
+      "reason": "Model card detailing a vision-language model's architecture, pretraining data, training stack, and extensive vision-language benchmark and safety evaluations. The intended-usage list is generic; no concrete productivity workflows or biomedical subject."
     }
   },
   "5b0c38bf8a36a9ca1c72": {
-    "input_hash": "f683175eff5521327b744e98cb7f3fbade9abf5ce6185276e93f6e703aedd814",
-    "source_content_hash": "2b11b5f01d7ccf6f9aa43b652a672d61579c5cfa4730e98c07e92526236704ac",
+    "input_hash": "4fda34e65dcda539614e873579f9df8fc278b806d6c1ed71232ec2702dc6917e",
+    "source_content_hash": "7ffc5261e7496fd1390f6eedb586a965aaec558ebefc68e2d2ba65fefc03d97b",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:18+00:00",
+    "checked_at": "2026-11-24T06:44:26+00:00",
     "result": {
       "article_id": "5b0c38bf8a36a9ca1c72",
       "tags": [
@@ -187639,17 +187639,17 @@
       "evidence": {
         "llm": "They are text-to-text, decoder-only large language models, available in English, with open weights for both pre-trained variants and instruction-tuned variants."
       },
-      "reason": "Model card for a large language model family: training data, hardware/software, benchmarks, and dangerous-capability evaluations. CBRN tests are routine general-model safety sections, not life-sciences research; no concrete productivity workflows are the focus."
+      "reason": "Model card covering Gemma 2's training data, TPU/JAX infrastructure, benchmark results, safety evaluations, and dangerous capability tests. CBRN mention is routine safety testing of a general model, not a life-sciences subject."
     }
   },
   "2b96baf50cea3fc08e83": {
-    "input_hash": "4c45b4270b2d0a71beace4ae5ebe8f5dcc44630ef4389d1c55f7829db6822c2f",
-    "source_content_hash": "32f774af0dbdb89bc40e9a45e7e911387b296ba15a37c398a37cd3de20a55db6",
+    "input_hash": "2c7b8bd6e6bb95742a307ffb3a69a09f99dd199d37c09487957c8afe87cb4bcd",
+    "source_content_hash": "91546b549011c193df15d699927c6174ea45be4c5ffe9e30efb0fb214b8fe0ce",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:18+00:00",
+    "checked_at": "2026-11-24T06:44:26+00:00",
     "result": {
       "article_id": "2b96baf50cea3fc08e83",
       "tags": [
@@ -187658,17 +187658,17 @@
       "evidence": {
         "llm": "Gemma is a family of lightweight, state-of-the-art open models from Google, built from the same research and technology used to create the Gemini models."
       },
-      "reason": "Model card for open LLMs covering training data, preprocessing, benchmarks, safety evaluations, usage and limitations. No biomedical subject and no substantive concrete work-task focus beyond generic intended-usage lists."
+      "reason": "Model card documenting Gemma 1's training data, hardware/software, benchmark and safety evaluations; intended-usage section is a generic list, not concrete productivity workflows."
     }
   },
   "576ad4293d5b39a5008a": {
-    "input_hash": "d963e164b7692f222032879f2808ecb0e6636d53cb1ebcc2a23a29f201cc2d76",
-    "source_content_hash": "22f4ebf437feeca349454360f35c1b8d8ac380fc014fd5bb7b40a4037339d849",
+    "input_hash": "b354f3009e87cc80551198b4455fcd23899b876b2e9772cdbd346cda9fa839c4",
+    "source_content_hash": "e24220a551a791152ba238eebd9c22fd799f58e775ae3ee73ae9602f6f5fde17",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:18+00:00",
+    "checked_at": "2026-11-24T06:44:26+00:00",
     "result": {
       "article_id": "576ad4293d5b39a5008a",
       "tags": [
@@ -187677,17 +187677,17 @@
       "evidence": {
         "llm": "RecurrentGemma is a family of open language models built on a novel recurrent architecture developed at Google."
       },
-      "reason": "Model card for language models with a novel recurrent architecture, including training setup, benchmark results, and safety evaluations; no productivity or life-sciences content."
+      "reason": "Model card for a recurrent-architecture language model with training details, benchmark results, and safety evaluations; no substantive productivity or biomedical content."
     }
   },
   "d6ce42d6bf7f0926831e": {
-    "input_hash": "7d652e7accbb59137fa466710609211260cb04e4300a1cde46f6c7f3ef1f2d51",
-    "source_content_hash": "bf01317719a2b273099eaf29dabe2fa3aba754790c997149e1ae1b7ab6f8a3b3",
+    "input_hash": "01363b377870950e377286a52f8120b907655d419bccdd821dd58977dcd8cbe0",
+    "source_content_hash": "bfc7dc4b3c79155786631906d2bb0bdd41a8c658775f13e5cff27fd5d2be7487",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:18+00:00",
+    "checked_at": "2026-11-24T06:44:26+00:00",
     "result": {
       "article_id": "d6ce42d6bf7f0926831e",
       "tags": [
@@ -187696,7 +187696,7 @@
       "evidence": {
         "llm": "ShieldGemma is a series of safety content moderation models built upon Gemma 2 that target four harm categories (sexually explicit, dangerous content, hate, and harassment)."
       },
-      "reason": "Model card for LLM-based content moderation classifiers covering prompt patterns, training, and benchmark comparison against other moderation systems; technical AI safety/model development, not life sciences or productivity."
+      "reason": "Model card for an LLM-based safety moderation classifier describing prompt patterns, training, and benchmark comparisons against other moderation APIs; technical model/safety content."
     }
   },
   "9bb01a080bbc888cf2e7": {
@@ -192954,22 +192954,22 @@
     }
   },
   "7ebd05a029938b05305c": {
-    "input_hash": "71b69e784b94d7d697e0ce5da77e9d77822edb4e0618f92f807031bd40816599",
-    "source_content_hash": "03f236f5ec1b0ee1c4a03597756717a0501b6a349dbacb225fa0557bf1930cd5",
+    "input_hash": "0a0b6e595f3c12720e036cbe1dadb4f27ed772d486444fb9641bdad2d00eafcc",
+    "source_content_hash": "d3d6353b2e96b1ad2526106b625f8e579e3e51847a7e0f6d4150835fcb904380",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-18T03:33:21+00:00",
+    "checked_at": "2026-11-24T06:44:26+00:00",
     "result": {
       "article_id": "7ebd05a029938b05305c",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Today, we are releasing GPT-6.2 Astra and GPT-6.2 Sol, the most capable models we have deployed externally to date."
+        "llm": "OpenAI reasoning models are trained to reason through reinforcement learning. These models are trained to think before they answer: they can produce a long internal chain of thought before responding to the user."
       },
-      "reason": "Confirmed on re-read: this is a frontier model system card whose subject is model capabilities, training, safety evaluations, jailbreak robustness, alignment, monitorability, and safeguards. The Biological and Chemical sections (virology tests, AAV/SHP2/phage-plasmid benchmarks) are Preparedness misuse-risk/capability assessments of the general model — per policy these are technical AI safety under llm, not life-sciences research. The Health section (HealthBench Professional, MentalHealthBench) likewise evaluates the general model and does not make life-sciences the report's primary purpose. GPT-Rosalind is described only as a trusted-access program, not the card's subject. No productivity tag: no concrete user workflows are a substantive focus. Single tag llm is correct."
+      "reason": "System card centered on model capabilities and safety: preparedness assessments (cybersecurity, bio/chem, self-improvement), safeguards, jailbreak resistance, alignment, and monitorability. Per report policy, the biological evaluations are dual-use capability/safety tests of a general model and HealthBench/mental-health sections assess general model behavior, so life-sciences does not apply."
     }
   },
   "09b3ce89e03799a27daf": {
@@ -194989,6 +194989,177 @@
         "llm": "OpenAI models can run these long-context, longer-horizon tasks while still being very cost efficient."
       },
       "reason": "Customer story centered on concrete customer-support automation workflows including agent setup, copilot, and QA agents, with substantive discussion of model selection, long-context capability, and cost/intelligence tradeoffs across OpenAI models."
+    }
+  },
+  "96c81d7f4ff6551a2dc6": {
+    "input_hash": "106c037c669161c0a62c4ce012eaade610c68df86d9ac972fb9fc4ebd4a3c8a8",
+    "source_content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:15+00:00",
+    "result": {
+      "article_id": "96c81d7f4ff6551a2dc6",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "OpenAI reasoning models are trained to reason through reinforcement learning. These models are trained to think before they answer: they can produce a long internal chain of thought before responding to the user."
+      },
+      "reason": "System card for a chat reasoning model covering preparedness capability evaluations (bio, cyber, self-improvement), safety training, jailbreak and prompt-injection robustness, alignment, and monitorability. Health, mental-health, and biology sections test the general model's capabilities and safety, not dedicated biomedical research or clinical applications, so life-sciences does not apply per the report-specific policy."
+    }
+  },
+  "73d7bc20f58de9192301": {
+    "input_hash": "784393141e39b2e2b17d8cbe85fb4de7e1e2bb5ff710acd1fd179a90247e46b0",
+    "source_content_hash": "3a0fb37637481181dbadd403408e93d080c5ce8a5787dc7d29e26c175424f30a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:16+00:00",
+    "result": {
+      "article_id": "73d7bc20f58de9192301",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Using a new interpretability technique, the Jacobian lens, we identify the representations a model is poised to verbalize at any point in its processing."
+      },
+      "reason": "A technical interpretability study of language models: it introduces the Jacobian lens, characterizes the J-space workspace structure across Claude models, applies it to alignment auditing, post-training analysis, and counterfactual reflection training. The Tylenol example, protein sequence readout, and clinical-paper mention are isolated illustrations, not substantive life-sciences content."
+    }
+  },
+  "a70d6370598eceae54f2": {
+    "input_hash": "cf64a3163b99c174b20e5364cc9d9a3d4643e50165e4693d1c6d6da883884098",
+    "source_content_hash": "d65c2b20c96a23e8577f6a6a643928f8f8b04ce8a3bf5222195ae6055e727e95",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:18+00:00",
+    "result": {
+      "article_id": "a70d6370598eceae54f2",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "character training, leveraging Constitutional AI and a new data pipeline using synthetic introspective data to shape the assistant persona"
+      },
+      "reason": "Technical LLM post-training paper: persona/character shaping via Constitutional AI, DPO, synthetic introspective data, with evaluation of revealed preferences, adversarial robustness, and capability benchmarks across open-weights models. Medical/health examples are only persona demonstrations, not life-sciences research; no productivity workflows are discussed."
+    }
+  },
+  "e30628a7954dbbd54174": {
+    "input_hash": "9a905273cbc414b9f13ff152549b0b8dceff979f68a7d8de7d20dd60b563bd99",
+    "source_content_hash": "667a292f6f810ca57c15ec0290928331f1c7503945ea5b621ac4b3541041c840",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:20+00:00",
+    "result": {
+      "article_id": "e30628a7954dbbd54174",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We introduce AuditBench, an alignment auditing benchmark. AuditBench consists of 56 language models with implanted hidden behaviors."
+      },
+      "reason": "Alignment auditing benchmark: trains models with hidden behaviors and adversarial concealment training, evaluates investigator agents and interpretability tools (SAEs, steering, logit lens). No productivity or life-sciences subject."
+    }
+  },
+  "47e5e195e412074182a9": {
+    "input_hash": "6ce6a940564d8decebe823eb713c6bebe37a017ebcf59063daae9322cf1195b0",
+    "source_content_hash": "7d999df0d2c8dfedff6b6674d607cf5256b9e29f9353011b5e656a394b60b403",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:24+00:00",
+    "result": {
+      "article_id": "47e5e195e412074182a9",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we build a quantum program library in the Lean theorem prover in which Gemini 4 agents synthesize novel programs against formal problem specifications and verify their correctness and cost"
+      },
+      "reason": "The article's central subject is an LLM multi-agent discovery workflow (Gemini 4 agent teams, wikis, conferences, Lean verification pipeline) for synthesizing and formally verifying quantum algorithms. It contains detailed technical discussion of agent orchestration, verification safeguards, and algorithmic mechanisms. The cytochrome P450/drug-metabolism simulation is one of five application benchmarks whose actual content is quantum circuit resource optimization rather than biomedical research itself, so life-sciences is not selected. No productivity/workflow-adoption focus."
+    }
+  },
+  "fd8f56a099cd1085922e": {
+    "input_hash": "5547add3e788645f8e0ceeea5df19fe03a1a2db66eb95c495ab0b69414e357cf",
+    "source_content_hash": "25a92767577b30fced441b7002f6a3547bdaa3bc219dd537c25edc3c3d69c051",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:32+00:00",
+    "result": {
+      "article_id": "fd8f56a099cd1085922e",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "training LLMs to directly accept LLM activations as inputs and answer arbitrary questions about them in natural language"
+      },
+      "reason": "Entirely technical LLM interpretability research: training Activation Oracles to verbalize model activations and auditing models for concealed behavior/misalignment. No productivity or life-sciences subject; mentions of medical-advice fine-tuning are only audit test cases."
+    }
+  },
+  "2a1875427ad253e11c5f": {
+    "input_hash": "c60bc9f9bada31ee7ef104d9202842c5b1b1446d2be4094f3dd791dc730cc826",
+    "source_content_hash": "481f13c17291e95da0b9a30a5a49e3fd7b0e22a625fdc61813788f614d8580f0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:34+00:00",
+    "result": {
+      "article_id": "2a1875427ad253e11c5f",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We explore an improved variant of Gradient Routing, which we call Selective GradienT Masking (SGTM), with particular focus on evaluating its robustness to label noise."
+      },
+      "reason": "A technical LLM training/safety paper on knowledge localization and capability removal via gradient masking in transformers, with unlearning, adversarial fine-tuning robustness, and scaling experiments. The Wikipedia biology domain is only a test case for the safety method, not life-sciences research, and no productivity workflow is discussed."
+    }
+  },
+  "b516559bbc64aaaa6a27": {
+    "input_hash": "295f7b42e07cdfe2e242561295fc94b992209246a2dac16ae6e2e72fb2b6a158",
+    "source_content_hash": "bd984aae421d2dc6dcf9f6e2e5466d47bf2b31f69459302db595982bb230e43c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:34+00:00",
+    "result": {
+      "article_id": "b516559bbc64aaaa6a27",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We study secret elicitation: discovering knowledge that an AI possesses but does not explicitly verbalize. As a testbed, we train three families of large language models (LLMs) to possess specific knowledge"
+      },
+      "reason": "The paper's central subject is LLM alignment auditing and interpretability: it trains secret-keeping model organisms and benchmarks black-box (prefill, persona sampling) and white-box (logit lens, SAE) elicitation techniques. Gender and health questions are only training/eval material, not life sciences; no productivity content."
+    }
+  },
+  "2451635fa563e19d0b86": {
+    "input_hash": "3cff4b496072c86e34adbc5a45b816ea4f77fc1d6b9e7b66bbbdbfee0cf26313",
+    "source_content_hash": "01395bb4e4f3904c57697163ca745f11864688d9eb0499a6d19a44717a4b63a8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-24T06:44:36+00:00",
+    "result": {
+      "article_id": "2451635fa563e19d0b86",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we develop rapid response techniques to look to block whole classes of jailbreaks after observing only a handful of attacks"
+      },
+      "reason": "Technical AI safety paper on mitigating LLM jailbreaks via input guards, fine-tuning, and rapid response benchmarking; no productivity or life-sciences subject."
     }
   }
 }

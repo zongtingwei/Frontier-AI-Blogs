@@ -1,28 +1,28 @@
 ---
 article_id: 1b21f588257769536364
-source_content_hash: 102a4178a0cc1e2e4e37d5a2d3e59e13132c638cd0ae2ef2a02118095ebf7afe
-generated_at: '2026-11-16T15:49:57+00:00'
+source_content_hash: 19d58fce4fc92262f938a326a34c02219e2c64a343e9dc6d33928abebf737993
+generated_at: '2026-11-24T06:26:28+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 102a4178a0cc1e2e4e37
-source_anchor: is a 4 billion (4B) parameter model that checks the safety of both
-  synthetic and natural images against key categories
+batch_id: 19d58fce4fc92262f938
+source_anchor: checks the safety of both synthetic and natural images against key
+  categories to
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:49:57+00:00'
-  source_content_hash: 102a4178a0cc1e2e4e37d5a2d3e59e13132c638cd0ae2ef2a02118095ebf7afe
+  checked_at: '2026-11-24T06:26:28+00:00'
+  source_content_hash: 19d58fce4fc92262f938a326a34c02219e2c64a343e9dc6d33928abebf737993
   reading_scope: full_text
 ---
 
 # ShieldGemma 2 模型卡：基于 Gemma 3 4B 的图像安全分类模型
 
-报告介绍 ShieldGemma 2，一个在 Gemma 3 4B IT 检查点上指令微调的 40 亿参数图像安全分类模型，用于判断合成或自然图像是否违反给定安全政策。输入为图像和含政策定义的提示指令，输出为 'Yes'/'No' token 的概率，'Yes' 得分高表示内容违规，两个分数均可用于分类指标与校准。用途建议为视觉语言模型的输入过滤器或图像生成系统的输出过滤器。覆盖三类危害：性相关内容、危险内容、暴力内容，仅限英语。训练数据来自 WebLI 的自然图像子集和内部管道生成的合成图像，并经过 CSAM 过滤；训练使用 TPUv5e、JAX 和 ML Pathways。内部基准约每类 500 个示例（性/危险/暴力的正例比例分别为 39%、67%、32%），报告给出的数值显示 ShieldGemma 2 为 87.6/89.7/88.6（性）、95.6/91.9/93.7（危险）、80.3/90.4/85.0（暴力），对照对象包括 LlavaGuard 7B、GPT-4o mini 和 Gemma-3-4B-IT，但报告未说明这些数值对应的指标名称。
+报告介绍 ShieldGemma 2，一个基于 Gemma 3 4B IT 检查点训练的 40 亿参数图像安全分类模型，用于检查合成或自然图像是否违反安全政策。模型以图像和带政策定义的提示指令为输入，以评分模式输出 Yes/No 令牌的概率，Yes 分数越高表示内容越可能违反政策。覆盖三类危害：色情内容、危险内容、暴力/血腥内容，仅限英语。训练数据包括 WebLI 数据集中与安全任务相关的自然图像子集，以及通过内部数据生成管线可控生成的合成图像，数据准备中应用了 CSAM 过滤；训练使用 TPUv5e 硬件及 JAX 和 ML Pathways。内部基准（每类约 500 例，阳性比例分别为色情 39%、危险内容 67%、暴力 32%）上，ShieldGemma-2-Image-4B 在色情/危险/暴力三类上报告数值为 87.6/89.7/88.6、95.6/91.9/93.7、80.3/90.4/85.0，高于表中对比的 LlavaGuard 7B、GPT-4o mini 和 Gemma-3-4B-IT。报告建议将其用作视觉语言模型的输入过滤器或图像生成系统的输出过滤器。
 
-**阅读价值：**可作为构建图像安全过滤器的参考：了解模型输入输出格式（Yes/No token 概率）、官方提示模板写法、三类默认危害政策文本，以及与同规模开源替代模型的内部基准对比数值，用于选型或复现评测设置。
+**阅读价值：**帮助开发者在构建图像生成或多模态应用时，按色情、危险、暴力三类政策对输入或输出图像进行安全过滤，并可通过 Yes/No 概率进行分类指标计算与校准；模型卡还提供了可用于自定义提示的安全政策指引文本。
 
-**证据与限制：**内部基准由自家数据管道合成，报告亦指出内容审核可用基准有限，训练与评测数据可能不代表真实场景；模型对用户自定义安全政策描述高度敏感，在需要理解语言歧义与细微差别时可能表现不可预测。表格数值未标注指标名称；外部数据集评测结果仅见于后续技术报告，本页未包含。模型遵循 Google 禁止使用政策。
+**证据与限制：**报告指出可用于内容审核评测的基准有限，训练和评测数据可能不代表真实场景；模型对用户提供的具体安全原则描述高度敏感，在需要理解语言歧义和细微差别的条件下可能表现不可预测。内部基准为自建合成数据，外部基准评测结果在另一份技术报告中发布；内部基准表格未说明所用指标类型。模型受 Google 禁止使用政策约束。
 
 [原文](https://ai.google.dev/gemma/docs/shieldgemma/model_card_2)

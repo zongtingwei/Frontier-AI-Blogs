@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/gemini-3-1-pro",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Pro-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-02-19",
   "publication_label": "Updated 19 February 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/225ab70506e7a4df5bae",
   "content_hash": "ab6395c038f99dee3e41be9fd34990a5e23a2c31151cbe110758fea74bd93a7d",
   "file_hash": "70bcda79a248255d2c858600cb1fecae9ea30278c942684754df0bca71ca8315",
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:41+00:00",
-  "last_checked_at": "2026-11-16T15:20:41+00:00",
+  "last_checked_at": "2026-11-24T06:16:23+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"

@@ -17,6 +17,7 @@ from archive.cli_json import post as model_post
 import yaml
 
 from archive.pipeline import ROOT, now, read_json, write_json, summary_current
+from archive.reader import split_frontmatter
 
 FIELDS = ('article_id', 'title_en', 'summary', 'value', 'limitations')
 FOCUS = ('life-sciences', 'llm', 'productivity')
@@ -36,7 +37,7 @@ def content_hash(text):
 
 def chinese_content(rec, root=ROOT):
     text = (root / rec['path'] / 'summary.zh.md').read_text()
-    _, header, body = text.split('---', 2)
+    header, body = split_frontmatter(text)
     return yaml.safe_load(header), body.strip()
 
 
@@ -55,7 +56,7 @@ def current(rec, root=ROOT):
 
 
 def read_english(path):
-    _, raw_header, body = path.read_text().split('---', 2)
+    raw_header, body = split_frontmatter(path.read_text())
     header = yaml.safe_load(raw_header)
     title, body = body.strip().split('\n\n', 1)
     summary, body = body.split('\n\n## Practical use\n\n', 1)

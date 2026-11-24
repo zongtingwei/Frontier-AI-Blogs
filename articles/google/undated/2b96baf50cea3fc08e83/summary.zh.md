@@ -1,28 +1,27 @@
 ---
 article_id: 2b96baf50cea3fc08e83
-source_content_hash: 32f774af0dbdb89bc40e9a45e7e911387b296ba15a37c398a37cd3de20a55db6
-generated_at: '2026-11-16T15:49:26+00:00'
+source_content_hash: 91546b549011c193df15d699927c6174ea45be4c5ffe9e30efb0fb214b8fe0ce
+generated_at: '2026-11-24T06:26:00+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 32f774af0dbdb89bc40e
-source_anchor: Gemma is a family of lightweight, state-of-the-art open models from
-  Google, built from the same
+batch_id: 91546b549011c193df15
+source_anchor: totaling 6 trillion tokens. Here are the key components
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:49:26+00:00'
-  source_content_hash: 32f774af0dbdb89bc40e9a45e7e911387b296ba15a37c398a37cd3de20a55db6
+  checked_at: '2026-11-24T06:26:00+00:00'
+  source_content_hash: 91546b549011c193df15d699927c6174ea45be4c5ffe9e30efb0fb214b8fe0ce
   reading_scope: full_text
 ---
 
-# Gemma 1 模型卡：轻量开放文本生成模型的技术报告与评测
+# Gemma 1 模型卡：2B 与 7B 开放权重文本模型技术报告
 
-报告介绍 Google 发布的 Gemma 1 模型家族：基于与 Gemini 相同研究技术的 decoder-only 文本到文本大语言模型，提供开放权重的预训练（PT）与指令微调（IT）变体，含 2B 和 7B 两个规模，输出英文文本。训练数据约 6 万亿 token，包括网页文档、代码和数学文本，并经 CSAM 过滤、敏感数据过滤等处理；训练使用 TPUv5e 硬件及 JAX 与 ML Pathways 软件栈。基准评测方面，预训练 7B 版在 MMLU（5-shot）得 64.3、GSM8K 得 46.4、HumanEval pass@1 得 32.3，平均分 56.4；2B 版平均 44.9。安全评测涵盖内容安全、代表性伤害、记忆化及 CBRN 等大规模风险，并报告 BBQ、BOLD、RealToxicity、TruthfulQA 等基准结果，报告称各安全类别结果符合内部政策阈值；指令微调版本分 1.0 与 1.1 两轮更新。报告同时说明模型在事实准确性、常识推理、语言歧义等方面的局限，并给出预期用途与禁止使用政策。
+该报告介绍 Google 当时发布的 Gemma 1 系列模型：基于 Gemini 同源技术构建的轻量级文本到文本、decoder-only 大语言模型，提供开放权重的预训练（PT）与指令调优（IT）两类变体，支持问答、摘要、推理等文本生成任务。训练数据共约 6 万亿 token，主要来自英文网页文本、代码和数学文本，并经过 CSAM 过滤、敏感个人信息过滤及质量与安全过滤。训练硬件为 TPUv5e，软件使用 JAX 与 ML Pathways，采用单一控制器编排训练流程。基准评测显示预训练 2B 与 7B 在 MMLU（5-shot）分别为 42.3 和 64.3，GSM8K（maj@1）为 17.7 和 46.4，HumanEval pass@1 为 22.0 和 32.3，平均分 44.9 与 56.4。安全评测涵盖内容安全、代表性伤害（BBQ、Winogender、Winobias 等）、记忆化及 CBRN 等大规模风险，报告称结果符合当时内部政策阈值，并列出 Gemma 1.0 与 1.1 IT 版本在 RealToxicity、TruthfulQA、BBQ 等基准的数值。
 
-**阅读价值：**为使用或部署 Gemma 开放权重模型提供官方技术依据：可查阅训练数据构成、清洗方法、各基准的量化得分与安全评测结果，以判断模型规模选型和适用场景；局限与伦理风险章节也可作为负责任部署和内容安全机制设计的参考。
+**阅读价值：**可用于查阅 Gemma 1 各规格模型的训练数据构成、数据清洗方法、硬件与软件栈，以及能力基准和安全基准的具体数值，作为当时模型选型或复现对比的参考依据。
 
-**证据与限制：**报告为官方自报数据，基准分数基于特定评测设置（如 5-shot、0-shot），不同设置下结果可能不同；模型输出仅限英文，且可能生成错误或过时事实信息；安全评测结果符合内部政策阈值不代表实际使用中无风险；数据集具体来源未公开；报告反映发布当时状态，不必然代表后续版本行为。
+**证据与限制：**报告为发布时的官方自报结果，数据截至撰写时，不代表模型当前状态；基准评测数值依赖特定 shot 设置与数据集，不等于真实任务表现；安全评测含人工评估与内部红队测试，结果称符合内部政策阈值但未提供完整细节；训练数据以英文为主，多语言能力未详述；报告承认模型可能生成错误或过时的事实性内容，且在开放性复杂任务和常识推理上存在局限。
 
 [原文](https://ai.google.dev/gemma/docs/core/model_card)

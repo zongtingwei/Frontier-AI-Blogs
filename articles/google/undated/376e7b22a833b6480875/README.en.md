@@ -2,7 +2,7 @@
 
 [Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/1235c0888b07e6b01467346079f8dbd39ec52d7026f4bf63b22ed8c0601b347d.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  Updated 15 April 2026
+Report date:  2026-03-26
 
 The report introduces Gemini 3.1 Flash Audio, the native audio output capability of Gemini 3.1 Flash, offered in two forms: Flash Live and Flash TTS, based on Gemini 3 Pro. Flash Live accepts audio, images, video, and text with up to 128K token context and outputs audio and text capped at 64K tokens, for low-latency real-time speech and video interaction; Flash TTS accepts up to 16K tokens of text and outputs up to 32K tokens of audio, with official claims of improved controllability, expressiveness, and audio quality. Distribution channels include the Gemini App, Google AI Studio, Gemini API, NotebookLM, and Vertex AI. On safety, the report describes ongoing training and development evaluations, expert human red-team reviews, and pre-launch ethics and safety reviews aligned with Google's safety policies to prevent harmful content; frontier safety assessment cites the conclusion that Gemini 3.1 Pro with Deep Think did not reach the Frontier Safety Framework's Critical Capability Levels (CCLs), from which the company infers the less capable Flash Audio is also unlikely to reach CCLs. Known limitations, acceptable use, and risk mitigations all point to the Gemini 3 Pro model card.
 

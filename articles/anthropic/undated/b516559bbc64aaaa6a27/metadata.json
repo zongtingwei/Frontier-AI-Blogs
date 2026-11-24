@@ -1,0 +1,57 @@
+{
+  "id": "b516559bbc64aaaa6a27",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Eliciting Secret Knowledge from Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2510.01070",
+  "canonical_url": "https://arxiv.org/pdf/2510.01070",
+  "final_url": "https://arxiv.org/pdf/2510.01070",
+  "aliases": [
+    "https://arxiv.org/pdf/2510.01070"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/b516559bbc64aaaa6a27",
+  "content_hash": "bd984aae421d2dc6dcf9f6e2e5466d47bf2b31f69459302db595982bb230e43c",
+  "file_hash": "ed857d0212c74c35b32cbe0d8822fb73e4e5060fc0250a2ea9d0c22723e16aaa",
+  "file_path": "files/ed857d0212c74c35b32cbe0d8822fb73e4e5060fc0250a2ea9d0c22723e16aaa.pdf",
+  "pages": 55,
+  "extraction_quality": {
+    "pages": 55,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ed857d0212c74c35b32cbe0d8822fb73e4e5060fc0250a2ea9d0c22723e16aaa",
+      "content_hash": "bd984aae421d2dc6dcf9f6e2e5466d47bf2b31f69459302db595982bb230e43c",
+      "path": "files/ed857d0212c74c35b32cbe0d8822fb73e4e5060fc0250a2ea9d0c22723e16aaa.pdf",
+      "archived_at": "2026-11-24T06:21:44+00:00"
+    }
+  ],
+  "word_count": 26754,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:15:03+00:00",
+  "first_archived_at": "2026-11-24T06:21:44+00:00",
+  "last_checked_at": "2026-11-24T06:21:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/neuron-basis-applications"
+  ],
+  "content_updated_at": "2026-11-24T06:21:44+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:21:44+00:00",
+  "tag_evidence": {
+    "llm": "We study secret elicitation: discovering knowledge that an AI possesses but does not explicitly verbalize. As a testbed, we train three families of large language models (LLMs) to possess specific knowledge"
+  },
+  "classification_input_hash": "295f7b42e07cdfe2e242561295fc94b992209246a2dac16ae6e2e72fb2b6a158"
+}

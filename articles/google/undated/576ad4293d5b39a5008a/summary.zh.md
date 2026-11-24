@@ -1,28 +1,28 @@
 ---
 article_id: 576ad4293d5b39a5008a
-source_content_hash: 22f4ebf437feeca349454360f35c1b8d8ac380fc014fd5bb7b40a4037339d849
-generated_at: '2026-11-16T15:48:55+00:00'
+source_content_hash: e24220a551a791152ba238eebd9c22fd799f58e775ae3ee73ae9602f6f5fde17
+generated_at: '2026-11-24T06:26:01+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 22f4ebf437feeca34945
-source_anchor: RecurrentGemma requires less memory than Gemma and achieves faster
-  inference when generating long sequences.
+batch_id: e24220a551a791152ba2
+source_anchor: requires less memory than Gemma and achieves faster inference when
+  generating long sequences
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:48:55+00:00'
-  source_content_hash: 22f4ebf437feeca349454360f35c1b8d8ac380fc014fd5bb7b40a4037339d849
+  checked_at: '2026-11-24T06:26:01+00:00'
+  source_content_hash: e24220a551a791152ba238eebd9c22fd799f58e775ae3ee73ae9602f6f5fde17
   reading_scope: full_text
 ---
 
-# RecurrentGemma 模型卡：基于循环架构的开源语言模型
+# RecurrentGemma 模型卡：基于循环架构的开源语言模型技术报告
 
-该报告介绍 RecurrentGemma，Google 基于 Griffin 循环架构（arXiv:2402.19427）开发的开源语言模型家族，提供预训练与指令微调版本（2B 与 9B），仅支持英文文本输入输出。模型采用与 Gemma 家族相同的训练数据和处理流程，在 TPUv5e 上用 JAX 和 ML Pathways 训练。官方评测显示 2B 版平均 44.6、9B 版平均 56.1（涵盖 MMLU、HellaSwag、HumanEval、GSM8K 等 18 项基准，如 MMLU 5-shot 2B 为 38.4、9B 为 60.5）。报告称该架构使模型内存占用低于 Gemma，长序列生成时推理更快，性能与同规模 Gemma 相当。安全方面进行了内部红队测试及 RealToxicity、BBQ、TruthfulQA 等基准评估，结果处于内部政策可接受范围内。
+报告介绍 Google 开发的 RecurrentGemma，一个基于新型循环架构（griffin 类，论文 arXiv:2402.19427）的开源语言模型家族，提供预训练与指令微调版本，输入输出均为英文文本，适用于问答、摘要、推理等文本生成任务。由于采用循环架构，报告称相比 Gemma 所需内存更少，长序列生成时推理更快。训练数据与处理流程沿用 Gemma 模型家族，训练硬件为 TPUv5e，使用 JAX 和 ML Pathways。能力评测覆盖 MMLU、HellaSwag、HumanEval、GSM8K 等基准：2B 版 MMLU 5-shot 为 38.4、GSM8K maj@1 为 13.4，9B 版 MMLU 为 60.5、GSM8K 为 42.6，两个规模平均分分别为 44.6 和 56.1。安全方面进行了内容安全、代表性伤害（WinoBias、BBQ 等）、记忆化及 CBRN 等大规模伤害风险的结构化评测与内部红队测试，结果报告为符合内部政策阈值；安全基准如 RealToxicity 平均分 2B 为 9.8、9B 为 10.3。报告还列出训练数据偏差、事实准确性、常识推理等已知局限，并说明模型训练数据经过 PII 过滤。
 
-**阅读价值：**可了解 RecurrentGemma 的架构来源、训练设置和各基准具体得分，便于与 Gemma 及同规模开源模型做选型对比；对需要低内存、长序列推理的场景可参考其架构优势说明，研究者可据此在 NLP 实验中复现或评估该模型。
+**阅读价值：**用于了解 RecurrentGemma 的架构特点、各规模模型在学术基准上的具体得分、训练设置及安全评测方法；在选择开源模型做文本生成或研究复现时，可据此对比 2B 与 9B 版本的能力差异和内存/推理速度优势。
 
-**证据与限制：**基准结果为 Google 自报的官方评测，具体推理速度和内存优势未在报告中给出数值对比；训练数据细节需另见 Gemma 模型卡；安全评估结果仅说明符合内部政策阈值，非独立第三方验证。模型为 2024 年发布的当时版本，能力描述不代表后续更新。
+**证据与限制：**评测为模型发布时官方自报的基准结果，覆盖英文文本任务，未含中文能力数据；训练数据细节需参考 Gemma 模型卡而非本报告；能力分数不保证在实际应用场景中复现，安全评测结果仅代表内部阈值达标。
 
 [原文](https://ai.google.dev/gemma/docs/recurrentgemma/model_card)

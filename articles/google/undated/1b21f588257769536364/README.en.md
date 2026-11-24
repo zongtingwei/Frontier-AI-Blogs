@@ -1,17 +1,17 @@
 # ShieldGemma 2 Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/632eae318c49b02f63a9cb466f067816440691e843540813a9f421bde57bdf35.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/79fee7ae879fdc5bb660955bbdf089369e3bf33a9caa3da37e2bc8306accd00f.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 17 June 2025
 
-ShieldGemma 2 is a 4-billion-parameter image safety classifier instruction-tuned on the Gemma 3 4B IT checkpoint, judging whether synthetic or natural images violate a given safety policy. It takes an image plus policy-defining prompt instructions and outputs probabilities for 'Yes'/'No' tokens, with high 'Yes' scores indicating violations; both scores can be used for classification metrics and calibration. Suggested uses are as an input filter for vision-language models or an output filter for image generation systems, covering sexually explicit, dangerous, and violent content in English only; training data comes from a WebLI natural-image subset and internally generated synthetic images, filtered for CSAM, using TPUv5e, JAX, and ML Pathways. Internal benchmarks of roughly 500 examples per category (positive rates 39%/67%/32% for sexual/dangerous/violent) report ShieldGemma 2 at 87.6/89.7/88.6 (sexual), 95.6/91.9/93.7 (dangerous), and 80.3/90.4/85.0 (violent), compared against LlavaGuard 7B, GPT-4o mini, and Gemma-3-4B-IT, though the report does not name the metric these figures correspond to.
+ShieldGemma 2 is a 4-billion-parameter image safety classifier built on the Gemma 3 4B IT checkpoint, checking synthetic or natural images against safety policies. It takes an image plus a policy-defined prompt instruction and outputs Yes/No token probabilities in scoring mode, with a higher Yes score indicating more likely policy violation. It covers three harm categories—sexually explicit content, dangerous content, and violence/gore—English only, trained on a safety-relevant subset of WebLI natural images plus synthetically generated images (with CSAM filtering), using TPUv5e, JAX, and ML Pathways. On internal benchmarks (~500 examples per category, positive rates 39% explicit, 67% dangerous, 32% violence), ShieldGemma-2-Image-4B reported scores of 87.6/89.7/88.6, 95.6/91.9/93.7, and 80.3/90.4/85.0 across the three categories, above LlavaGuard 7B, GPT-4o mini, and Gemma-3-4B-IT in the comparison table.
 
 ## Practical use
 
-Serves as a reference for building image safety filters: it documents the input/output format (Yes/No token probabilities), the official prompt templates, default policy text for the three harm categories, and internal benchmark comparisons with similar-size open alternatives for model selection or reproducing evaluation setups.
+Developers building image generation or multimodal applications can use it to filter input or output images across the three policy categories, with Yes/No probabilities enabling classification metrics and calibration; the model card also provides safety policy guideline text for custom prompts.
 
 ## Evidence and limitations
 
-Internal benchmarks were synthesized by Google's own data pipelines, and the report notes that content moderation benchmarks are limited, so training and evaluation data may not represent real-world scenarios; the model is highly sensitive to user-defined safety policy wording and may behave unpredictably on linguistic ambiguity and nuance. Table figures lack named metrics; external dataset evaluations appear only in later technical reports and are not included on this page, and the model is subject to Google's prohibited-use policy.
+The report notes limited benchmarks for content moderation evaluation and that training/evaluation data may not represent real scenarios; the model is highly sensitive to user-provided safety principle wording and may behave unpredictably where linguistic ambiguity and nuance matter. Internal benchmarks are self-built synthetic data (external benchmark results appear in a separate technical report), and the internal benchmark table does not specify the metric type; the model is subject to Google's Prohibited Use Policy.
 
 [Source](https://ai.google.dev/gemma/docs/shieldgemma/model_card_2)

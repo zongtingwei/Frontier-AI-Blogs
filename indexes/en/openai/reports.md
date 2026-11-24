@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**216 reports** · PDFs, original text and bilingual summaries
+**217 reports** · PDFs, original text and bilingual summaries
 
 [Official system cards](https://deploymentsafety.openai.com/)
 
@@ -13,11 +13,12 @@
 ## System Card
 
 <details open>
-<summary><strong>2026</strong> · 22 reports</summary>
+<summary><strong>2026</strong> · 23 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-11-17 | [GPT-6.2 System Card](../../../articles/openai/2026/7ebd05a029938b05305c/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf?raw=1) |
+| 2026-11-23 | [GPT-6.2 in ChatGPT System Card: Preparedness Assessments, Safeguards, and Behavior Evaluations](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf?raw=1) |
+| 2026-11-17 | [GPT-6.2 System Card](../../../articles/openai/2026/7ebd05a029938b05305c/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card: Safety Evaluation Report for a Cybersecurity-Specialized Model](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
 | 2026-11-04 | [ChatGPT Images 2.6 System Card: Safety Evaluations of Sunburst and Flare](../../../articles/openai/2026/908cdd2f363a7c16989b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) |
 | 2026-10-30 | [GPT-Rosalind-6 System Card Addendum: Biological Capability Evaluations and Deployment Safeguards for a Frontier Life Sciences Reasoning Model](../../../articles/openai/2026/5192656040346573963c/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/5192656040346573963c/files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) |

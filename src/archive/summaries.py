@@ -20,7 +20,7 @@ import unicodedata
 import yaml
 
 from archive.pipeline import ROOT, read_json, write_json, now, summary_current
-from archive.reader import table, folded_months
+from archive.reader import table, folded_months, split_frontmatter
 
 CACHE = ROOT / '.cache/summary-backfill'
 FIELDS = ('article_id', 'title_zh', 'summary', 'value', 'limitations', 'source_anchor')
@@ -339,7 +339,8 @@ def report():
             continue
         if summary_current(r):
             p = ROOT / r['path'] / 'summary.zh.md'
-            text = p.read_text(); content = text.split('---', 2)[-1].strip()
+            _, content = split_frontmatter(p.read_text())
+            content = content.strip()
             title = next((line[2:] for line in content.splitlines() if line.startswith('# ')), r['title'])
             reader_path = ROOT / r['path'] / 'README.md'
             year = (r.get('published_at') or '')[:4] or 'undated'
@@ -448,10 +449,7 @@ def write_downloads(records, rows):
 
 
 def read_summary(path):
-    text = path.read_text()
-    if not text.startswith('---\n'):
-        raise ValueError('missing summary metadata')
-    _, frontmatter, content = text.split('---', 2)
+    frontmatter, content = split_frontmatter(path.read_text())
     header = yaml.safe_load(frontmatter)
     title, rest = content.strip().split('\n\n', 1)
     summary, rest = rest.split('\n\n**阅读价值：**', 1)
@@ -472,12 +470,12 @@ def verify(require_complete=False, include_reports=True):
             pending += 1
             continue
         path = ROOT / rec['path'] / 'summary.zh.md'
-        text = path.read_text()
         try:
-            header = yaml.safe_load(text.split('---', 2)[1])
+            raw_header, content = split_frontmatter(path.read_text())
+            header = yaml.safe_load(raw_header)
             if 'source_anchor' not in header:
                 legacy += 1
-                if han_count(text.split('---', 2)[2]) < 25:
+                if han_count(content) < 25:
                     errors[rec['id']] = ['legacy summary has no substantive Chinese text']
                 continue
             header, item = read_summary(path)

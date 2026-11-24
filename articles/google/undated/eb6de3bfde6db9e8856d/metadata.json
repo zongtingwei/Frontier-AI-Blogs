@@ -10,7 +10,7 @@
   "description": null,
   "url": "https://arxiv.org/pdf/2601.11516",
   "canonical_url": "https://arxiv.org/pdf/2601.11516",
-  "final_url": "https://arxiv.org/pdf/2601.11516v4",
+  "final_url": "https://arxiv.org/pdf/2601.11516",
   "aliases": [
     "https://arxiv.org/pdf/2601.11516",
     "https://arxiv.org/pdf/2601.11516v4"
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:50+00:00",
   "first_archived_at": "2026-11-16T15:36:26+00:00",
-  "last_checked_at": "2026-11-16T15:36:45+00:00",
+  "last_checked_at": "2026-11-24T06:20:20+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5",

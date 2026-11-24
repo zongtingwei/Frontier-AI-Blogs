@@ -11,8 +11,8 @@ source_anchor: the red-teamers were unable to reidentify any users or find any v
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-21T03:37:49+00:00'
-  input_hash: 96df3b0778506ed800af651d1fe8c01c5777a173251289221e02afb902be8074
+  checked_at: '2026-11-24T06:28:04+00:00'
+  input_hash: 92533e6a86d02376f70c4925541df2a100686a874aabc8954a320efc70e16c5d
 ---
 
 # Appendix on Anthropic Insights Research Partnerships: Procedures, Privacy Audits, and the Threat Model

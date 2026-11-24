@@ -2,7 +2,7 @@
 
 [Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  Updated 24 September 2026
+Report date:  2026-09-15
 
 The report introduces the Gemini 3.8 Audio family, released September 2026 and built on Gemini 3 Pro, comprising Live, Live Extended Thinking, Flash TTS, and Flash-Lite TTS. Live and Live Extended Thinking accept audio, image, video, and text input with a context window up to 128K tokens and output audio and text (64K tokens); with Live Avatar enabled they output audio, video, and text (24K tokens), generating natural head movements and voice-synchronized expressive video from configured image and audio inputs. Flash TTS and Flash-Lite TTS accept text input up to 8K tokens and output audio (64K tokens). Models are distributed via the Gemini API, Gemini App, Google AI Studio, and Gemini Enterprise Agent Platform; the report states frontier safety assessments based on Gemini 3.7 Flash found the models did not reach any Tracked or Critical Capability Levels (T/CCL). Knowledge cutoff is January 2025.
 

@@ -2,7 +2,7 @@
 
 [Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/1235c0888b07e6b01467346079f8dbd39ec52d7026f4bf63b22ed8c0601b347d.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：Updated 15 April 2026
+报告日期：2026-03-26
 
 报告介绍 Gemini 3.1 Flash Audio，作为 Gemini 3.1 Flash 的原生音频输出能力，分为 Flash Live 与 Flash TTS 两个形态，模型基于 Gemini 3 Pro。Flash Live 接收音频、图像、视频和文本，上下文窗口最高 128K token，输出音频和文本，输出上限 64K token，用于低延迟实时语音和视频交互；Flash TTS 接收文本最高 16K token，输出音频上限 32K token，官方称其在控制力、表现力和音质方面有提升。发行渠道包括 Gemini App、Google AI Studio、Gemini API、NotebookLM、Vertex AI 等。安全性方面，报告称开展了持续的训练与开发评测、专家团队人工评测和发布前伦理安全审查，并依据 Google 安全政策防止生成有害内容；前沿安全评估引用 Gemini 3.1 Pro with Deep Think 未达到 Frontier Safety Framework 中关键能力水平（CCLs）的结论，据此推断能力更弱的 Flash Audio 也不太可能达到 CCLs。已知限制、可接受使用和风险缓解均指向 Gemini 3 Pro 模型卡。
 

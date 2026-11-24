@@ -2,7 +2,7 @@
 
 [Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/5e53491613a6f3b78d1f308b02b63526ccea79fc74bc5334eb1fbd34dd348085.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  Updated 26 August 2026
+Report date:  2026-08-26
 
 This model card covers the Gemini 3.5 Audio family—Live Translate, Transcribe, and Transcribe Live—three models built on Gemini 3 Pro and optimized for high-volume, latency-sensitive tasks. Live Translate takes audio and text with a 128K-token context window and outputs audio and text (64K tokens) for real-time low-latency interpretation; Transcribe and Transcribe Live have a 96K-token context window and output text (32K tokens) for real-time context-aware transcription, voice agent features, and low-latency conversational agents. Distribution channels include the Gemini API, Google AI Studio, Google Translate, Vertex AI, Google Search Live, and Google Workspace. Known limitations: Live Translate voices may be inconsistent, change after long pauses, or fixate on one voice in multi-speaker settings; language detection may err on non-native accents, similar languages, or rapid language switching; background noise can introduce artifacts in translated audio; Transcribe models may inherit base-model hallucinations and occasional timeouts. Knowledge cutoff is January 2025. Google states that after internal evaluations and red-teaming, citing frontier safety assessments of Gemini 3.1 Pro and 3.7 Flash, the models do not reach any T/CCL capability level in the Frontier Safety Framework.
 

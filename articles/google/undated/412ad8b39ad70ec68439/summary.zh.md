@@ -1,27 +1,28 @@
 ---
 article_id: 412ad8b39ad70ec68439
-source_content_hash: 181a0699bf901aa0047bce85022793cac5f01743c483c9f5e586df3b3fea1ec3
-generated_at: '2026-11-16T15:49:05+00:00'
+source_content_hash: f5bdea2010a7f7a4dd88c60397c1f8c0117aca4b3453d8c5206786c2da540c41
+generated_at: '2026-11-24T06:26:02+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 181a0699bf901aa0047b
-source_anchor: Built on the Gemma 3 270M model and with the same research
+batch_id: f5bdea2010a7f7a4dd88
+source_anchor: FunctionGemma is a lightweight, open model from Google, built as a
+  foundation
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:49:05+00:00'
-  source_content_hash: 181a0699bf901aa0047bce85022793cac5f01743c483c9f5e586df3b3fea1ec3
+  checked_at: '2026-11-24T06:26:02+00:00'
+  source_content_hash: f5bdea2010a7f7a4dd88c60397c1f8c0117aca4b3453d8c5206786c2da540c41
   reading_scope: full_text
 ---
 
-# FunctionGemma 模型卡：基于 Gemma 3 270M 的函数调用专用小模型
+# FunctionGemma 模型卡：面向函数调用微调的 270M 轻量开源模型
 
-报告介绍 FunctionGemma，一个基于 Gemma 3 270M 架构、专为函数调用训练的轻量开放模型。模型不支持直接对话用途，官方定位为微调基础，需在单轮或多轮任务数据上微调后在特定领域达到最佳精度；输入输出上下文均为 32K token。训练使用 6T token，含公开工具定义与工具使用交互数据，知识截止日期为 2024 年 8 月，训练硬件为 TPU，软件为 JAX 与 ML Pathways。基准方面，0-shot BFCL 测试中 Simple 61.6、Parallel 39、Irrelevance 73.7 等；在 Mobile Actions 数据集微调后，移动系统调用正确率从基座 58% 提升至 85%。端侧评测使用 Samsung S25 Ultra CPU（LiteRT XNNPACK、4 线程、dynamic_int8 量化），Mobile Actions 与 Tiny Garden 两用例模型大小约 288 MB、峰值内存约 550 MB、decode 速度约 126 token/秒。安全评估覆盖儿童安全、内容安全与代表性伤害，相较此前 Gemma 模型有改进。
+报告介绍 FunctionGemma，一款基于 Gemma 3 270M 架构、专为函数调用（function calling）微调设计的轻量开源模型，由 Google DeepMind 发布。模型架构与 Gemma 3 相同但采用不同聊天格式，输入输出上下文均为 32K token，训练使用约 6T token，数据包括公开工具定义与工具使用交互（提示、函数调用、函数响应及澄清请求），知识截止日期为 2024 年 8 月。官方定位其非直接对话模型，需在单轮或多轮任务数据上微调后才能在特定领域获得最佳精度。基准方面，0-shot BFCL 系列成绩从 Simple 的 61.6 到 Live Parallel Multiple 的 20.8 不等。用 Mobile Actions 配方微调后，移动系统调用评估成绩从基座的 58% 提升至 85%。在 Samsung S25 Ultra CPU（dynamic_int8 量化、4 线程 LiteRT XNNPACK）上，两个示例用例的 1024 token 上下文达到约 1718–1743 tokens/s 的 prefill、约 125.9 tokens/s 的 decode、0.3 秒首 token 延迟，模型体积约 288 MB，峰值内存约 550 MB。报告还给出 Tiny Garden（语音控制游戏）与 Mobile Actions（Android 系统操作离线代理）两个示例，并附微调数据集与训练配方。安全评估覆盖儿童安全、内容安全与代表性伤害等类别，报告称相对此前 Gemma 模型有明显改进。
 
-**阅读价值：**适合需要在笔记本、桌面或自有云端等资源受限环境中部署小型函数调用模型的开发者；报告提供的 Mobile Actions 微调配方与端侧延迟、内存数据可用于评估离线设备代理方案的可行性。
+**阅读价值：**可用于了解小型模型在函数调用场景的微调与端侧部署路径：包括官方提供的 Mobile Actions 微调数据集与训练笔记本、端侧延迟和内存参考数据，以及在资源受限设备上构建离线函数调用代理的两种示范方案。
 
-**证据与限制：**基座模型函数调用能力有限（部分 BFCL Live 项目低于 37），需针对具体领域微调；安全评估仅使用英文提示且未开启安全过滤器；端侧性能数据仅基于 Samsung S25 Ultra 单一设备与特定量化方案；模型非知识库，可能生成错误或过时信息。
+**证据与限制：**评测为厂商自报结果；BFCL 基线成绩显示并行与 Live 类任务准确率较低（20.8–39）；Mobile Actions 提升数据仅基于该特定数据集微调对比；安全测试仅使用英文提示；模型未针对直接对话用途设计，特定领域表现依赖任务数据微调。
 
 [原文](https://ai.google.dev/gemma/docs/functiongemma/model_card)

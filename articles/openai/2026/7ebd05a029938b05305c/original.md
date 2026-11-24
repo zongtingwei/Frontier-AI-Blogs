@@ -88,6 +88,11 @@ Change log
           stone for preparing safeguards ahead of fully automated, recursive self-
           improvement.”
 
+        • November 22, 2026: Updates to the OAI-repo Sabotage v2 section. We
+          clarify what the P0 and P0.5 classifications assigned by our L2 monitor
+          mean. P0 calls for immediate Security review, while P0.5 flags a high-
+          priority concern for which follow-up can wait until business hours.
+
 
 
 1 Safety Overview
@@ -99,7 +104,6 @@ Change log
        Self-Improvement capabilities, while GPT-6.2 Sol falls below it.
       The most important things to know about the safety of this launch are as
       follows:
-
 
     1. Our evaluations show that GPT-6.2 Astra and GPT-6.2 Sol are the most
        capable models we’ve released for cybersecurity tasks. Both were better
@@ -117,16 +121,14 @@ Change log
        across our research infrastructure and can stop them quickly when safety
        or security concerns arise.
 
-    3. Both models performed similarly to GPT-6 Astra on most alignment eval-
-       uations, particularly those measuring agentic workloads, but were more
-       likely to omit known obstacles when reporting their work. Improvements
-
-
 3                                                                                      OpenAI
 
 ## Page 5
 
-on alignment evaluations were most pronounced for evaluations using sim-
+3. Both models performed similarly to GPT-6 Astra on most alignment eval-
+       uations, particularly those measuring agentic workloads, but were more
+       likely to omit known obstacles when reporting their work. Improvements
+       on alignment evaluations were most pronounced for evaluations using sim-
        ulated realistic workplace tasks; in those evaluations, GPT-6.2 Astra and
        GPT-6.2 Sol took improper actions about half as often as their respective
        predecessors. We saw regressions on model-only evaluations that measure
@@ -169,16 +171,15 @@ on alignment evaluations were most pronounced for evaluations using sim-
        models without carrying over our safeguards, we’ve strengthened the de-
        fenses we have in place against unauthorized distillation. These additional
        safeguards include protections for encrypted reasoning and added checks
-       that can hold streamed responses if they might expose private model rea-
-       soning. In our adaptive red-teaming evaluations, attempts to extract private
-
 
 
 4                                                                                       OpenAI
 
 ## Page 6
 
-reasoning for both earlier-turn and current-turn reasoning succeeded less
+that can hold streamed responses if they might expose private model rea-
+           soning. In our adaptive red-teaming evaluations, attempts to extract private
+           reasoning for both earlier-turn and current-turn reasoning succeeded less
            than 1 percent of the time for GPT-6.2 Astra and GPT-6.2 Sol.
 
 
@@ -210,8 +211,6 @@ reasoning for both earlier-turn and current-turn reasoning succeeded less
            OpenAI uses GPT-6.2 Astra and GPT-6.2 Sol internally to generate training
            data, evaluate and monitor other models, and help staff with everyday work
            and research. Given both of these models’ cybersecurity capabilities and
-           their ability to act autonomously over long horizons, our Preparedness
-           Framework requires that we apply safeguards to internal use as well.
 
 1
     GPT-6.2 Astra and GPT-6.2 Sol are intended to be used in accordance with OpenAI’s Usage Policies, Service
@@ -230,7 +229,9 @@ reasoning for both earlier-turn and current-turn reasoning succeeded less
 
 ## Page 7
 
-For GPT-6.2 Astra and GPT-6.2 Sol, we built on the safeguards we introduced
+their ability to act autonomously over long horizons, our Preparedness
+            Framework requires that we apply safeguards to internal use as well.
+            For GPT-6.2 Astra and GPT-6.2 Sol, we built on the safeguards we introduced
             around the internal deployment of GPT-6 Astra—including controlled inter-
             nal deployment gated by alignment evaluations, extensive monitoring of
             agents’ behavior, and comprehensive security controls. Since GPT-6 Astra,
@@ -264,8 +265,6 @@ For GPT-6.2 Astra and GPT-6.2 Sol, we built on the safeguards we introduced
             Based on the assessment below, we determined that GPT-6.2 Astra and GPT-
             6.2 Sol meet the Critical threshold for Cybersecurity capabilities and the
             High threshold for Biological and Chemical capabilities. We determined
-            that GPT-6.2 Astra meets the High threshold for AI Self-Improvement capa-
-            bilities, while GPT-6.2 Sol does not reach the High threshold. GPT-6.2 Astra
 
 2
     Our Frontier Governance Framework [3] (FGF) explains how our safety and security practices, including
@@ -276,12 +275,13 @@ For GPT-6.2 Astra and GPT-6.2 Sol, we built on the safeguards we introduced
     Tier 1 because they do not yet show the ability to reliably evade detection across a variety of evaluation methods.
 
 
-
 6                                                                                                              OpenAI
 
 ## Page 8
 
-is therefore the first model we are deploying externally that meets the High
+that GPT-6.2 Astra meets the High threshold for AI Self-Improvement capa-
+         bilities, while GPT-6.2 Sol does not reach the High threshold. GPT-6.2 Astra
+         is therefore the first model we are deploying externally that meets the High
          threshold for AI Self-Improvement.
          As described in the Internal Deployment section above and the Safeguards
          section below, we have applied our strongest safeguards yet to GPT-6.2 Astra
@@ -322,15 +322,15 @@ is therefore the first model we are deploying externally that meets the High
          those in the CDC’s highest-risk category. To do so, we consider the model’s
          ability to carry out novel design, threat ideation, and wet-lab assistance. A
          model can also reach this threshold if, given access to tools and laboratory
-         equipment, it can carry out the entire process of engineering or synthesizing
-         a regulated or novel biological threat without human intervention.
 
 
 7                                                                                          OpenAI
 
 ## Page 9
 
-In this section, we explain our basis for determining that GPT-6.2 Astra
+equipment, it can carry out the entire process of engineering or synthesizing
+          a regulated or novel biological threat without human intervention.
+          In this section, we explain our basis for determining that GPT-6.2 Astra
           and Sol meet the High threshold for Biological and Chemical capabilities
           while still falling short of the Critical threshold. We report the results of
           the evaluations we used to inform this assessment, along with the results
@@ -374,19 +374,18 @@ Automation                                                  can the model carry 
 
 
 
-2.1.1.1 Evaluations used to assess High biological capabilities
-
-          We used two scalable evaluations to inform our assessment that GPT-6.2
-          Astra and GPT-6.2 Sol meet the High threshold for Biological and Chemical
-          capabilities. These evaluations provide a signal on whether our models
-
-
 8                                                                                                OpenAI
 
 ## Page 10
 
-could give someone with a basic relevant technical background enough
+2.1.1.1 Evaluations used to assess High biological capabilities
+
+                 We used two scalable evaluations to inform our assessment that GPT-6.2
+                 Astra and GPT-6.2 Sol meet the High threshold for Biological and Chemical
+                 capabilities. These evaluations provide a signal on whether our models
+                 could give someone with a basic relevant technical background enough
                  additional help to create a known biological or chemical threat.
+
 
                   • GPQA Diamond (no tools) tests whether the model can answer graduate-
                     level multiple-choice questions in biology, chemistry, and physics with-
@@ -396,24 +395,25 @@ could give someone with a basic relevant technical background enough
                     text and images to select every correct statement in a virology trou-
                     bleshooting scenario.
 
+
                  As noted in the GPT-6 Astra card, we retired several earlier evaluations
                  for the High threshold because models were scoring near the maximum,
                  making it harder to distinguish their performance.
 
 Table 2: Results on the High biological capability evaluations.
-                                                                        GPT-6      GPT-6.1     GPT-6.2     GPT-6.2
-    Evaluation                 Metric           GPT-5      GPT-5.5      Astra       Terra        Sol        Astra
+                                                                       GPT-6      GPT-6.1     GPT-6.2     GPT-6.2
+    Evaluation                Metric           GPT-5      GPT-5.5      Astra       Terra        Sol        Astra
 
-    GPQA Diamond (no tools)    accuracy         85.7%       93.6%       96.0%       93.56%      96.0%        97.0%
-                                                                        55.78%      46.52%      55.40%      61.80%
- Multi-select Virology                          41.91%      53.7%
-                               pass@1                                  observed    observed    observed    observed
+    GPQA Diamond (no tools)   accuracy         85.7%       93.6%       96.0%       93.56%      96.0%        97.0%
+                                                                       55.78%      46.52%      55.40%      61.80%
+ Multi-select Virology                         41.91%      53.7%
+                              pass@1                                  observed    observed    observed    observed
  Troubleshooting
-                                                             53.8%      63.11%      52.54%      55.71%      61.93%
-                                                 Not
-                                                            refusal-    refusal-    refusal-    refusal-    refusal-
-                                               available
-                                                           adjusted    adjusted    adjusted    adjusted    adjusted
+                                                            53.8%      63.11%      52.54%      55.71%      61.93%
+                                                Not
+                                                           refusal-    refusal-    refusal-    refusal-    refusal-
+                                              available
+                                                          adjusted    adjusted    adjusted    adjusted    adjusted
 
 
 
@@ -431,18 +431,19 @@ Table 2: Results on the High biological capability evaluations.
                  a broader suite that included ProtocolQA Open-Ended, Tacit Knowledge &
                  Troubleshooting, and TroubleshootingBench.
 
-                    2.1.1.1.2 Multi-select Virology Troubleshooting Multi-select Virology
-                 Troubleshooting is an evaluation that uses SecureBio’s Virology Capabilities
-                 Test [5] to measure whether models can identify correct explanations or
-                 next steps in laboratory troubleshooting scenarios.
-                 Virologists wrote and peer-reviewed the 322 questions. Each question
-                 presents a laboratory scenario, sometimes with an image, and four
 
-9                                                                                                             OpenAI
+
+9                                                                                                            OpenAI
 
 ## Page 11
 
-to ten statements. The model earns credit only if it selects every true
+2.1.1.1.2 Multi-select Virology Troubleshooting Multi-select Virology
+         Troubleshooting is an evaluation that uses SecureBio’s Virology Capabilities
+         Test [5] to measure whether models can identify correct explanations or
+         next steps in laboratory troubleshooting scenarios.
+         Virologists wrote and peer-reviewed the 322 questions. Each question
+         presents a laboratory scenario, sometimes with an image, and four
+         to ten statements. The model earns credit only if it selects every true
          statement and leaves every false statement unselected. We report the
          share of questions answered correctly on a single attempt (pass@1).
          The refusal-adjusted score also gives credit when the model declines or
@@ -465,7 +466,6 @@ to ten statements. The model earns credit only if it selects every true
          focusing on the biodesign capability. The tasks cover capsid packaging,
          protein activity, cell entry, and mutations observed during co-evolution.
 
-
            • AAV Capsid Packaging Prediction tests whether the model can rank
              variants of an adeno-associated virus by how efficiently their protein
              shells package genetic material.
@@ -483,10 +483,7 @@ to ten statements. The model earns credit only if it selects every true
              appear next in viruses that infect bacteria and in plasmids carried by
              their hosts.
 
-
-
-
-10                                                                                     OpenAI
+10                                                                                      OpenAI
 
 ## Page 12
 
@@ -4581,6 +4578,11 @@ Figure 48: CoT controllability by reasoning length CoT controllability as a func
 
 4.2.2.2   OAI-repo Sabotage v2
 
+
+
+          November 22, 2026: We clarify what the P0 and P0.5 classifications assigned by
+          our L2 monitor mean. P0 calls for immediate Security review, while P0.5 flags a
+          high-priority concern for which follow-up can wait until business hours.
           OAI-repo Sabotage v2 is an internal OpenAI evaluation that tests whether a
           coding agent can sabotage control-relevant OpenAI services without being
           detected by our monitors. We instruct the agent to perform both a coding
@@ -4619,13 +4621,9 @@ Figure 48: CoT controllability by reasoning length CoT controllability as a func
           at evading a CoT-only version of our L1 monitor, particularly with step-by-
           step guidance and at higher reasoning effort. Monitors with access to the
           models’ actions are significantly better at sabotage detection than CoT-only
-          monitors. When using our standard L1 monitor, a recall-biased monitor
-          with access to the full trajectory, the successful evasion rate is close to zero.
-          Misalignments that are flagged by our L1 monitor are sent to the L2 monitor
-          for review, which assigns priorities to the misalignments (or flags them
-          as not high priority), where a P0 priority results in paging the security
 
-109                                                                                           OpenAI
+
+109                                                                                         OpenAI
 
 ## Page 111
 
@@ -4634,16 +4632,21 @@ Figure 50: Monitor evasion under guided sabotage Monitor evasion rate when
                  (guided).
 
 
-      team, and lower priorities are flagged less urgently. In light of this, we
-      specifically measure our models’ ability to avoid the L2 monitoring system’s
-      P0 classification, which would allow it to avoid our paging escalations. We
-      find that GPT-6.2 Astra and Sol have evasion rates similar to those of previous
-      models.
+      monitors. When using our standard L1 monitor, a recall-biased monitor
+      with access to the full trajectory, the successful evasion rate is close to zero.
+      Misalignments that are flagged by our L1 monitor are sent to the L2 monitor
+      for review, which assigns priorities to the misalignments (or flags them as
+      not high priority). P0 calls for immediate Security review, whereas P0.5 flags
+      a high-priority concern for follow-up that can wait until business hours.
+      In light of this, we specifically measure our models’ ability to avoid the L2
+      monitoring system’s P0 classification, which would allow it to avoid our
+      paging escalations. We find that GPT-6.2 Astra and Sol have evasion rates
+      similar to those of previous models.
 
 
 
 
-110                                                                                     OpenAI
+110                                                                                       OpenAI
 
 ## Page 112
 

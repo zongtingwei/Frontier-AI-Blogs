@@ -1,10 +1,37 @@
 {
-  "finished_at": "2026-11-23T05:52:10+00:00",
-  "candidates": 1312,
-  "reports": 689,
+  "finished_at": "2026-11-24T06:31:55+00:00",
+  "candidates": 1375,
+  "reports": 698,
   "pending": 0,
   "pending_ids": [],
   "source_errors": 0,
-  "new": [],
-  "updated": []
+  "new": [
+    "96c81d7f4ff6551a2dc6",
+    "b516559bbc64aaaa6a27",
+    "73d7bc20f58de9192301",
+    "fd8f56a099cd1085922e",
+    "2451635fa563e19d0b86",
+    "e30628a7954dbbd54174",
+    "a70d6370598eceae54f2",
+    "2a1875427ad253e11c5f",
+    "47e5e195e412074182a9"
+  ],
+  "updated": [
+    "0be53e1f043abebb54d8",
+    "8b42bdc1f225b14bec5b",
+    "fc87bfb1eae70784e558",
+    "412ad8b39ad70ec68439",
+    "efb900b213d6d9f166f6",
+    "1f68ad40350b90a8d523",
+    "d0b367511c91a878ccaa",
+    "1b21f588257769536364",
+    "5b0c38bf8a36a9ca1c72",
+    "2b96baf50cea3fc08e83",
+    "eb36e05ed6a1a63bd854",
+    "6dc9219379e83e616550",
+    "6f5a1d5888e2d0052933",
+    "576ad4293d5b39a5008a",
+    "d6ce42d6bf7f0926831e",
+    "7ebd05a029938b05305c"
+  ]
 }

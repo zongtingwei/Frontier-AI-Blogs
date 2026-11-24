@@ -1,0 +1,59 @@
+{
+  "id": "96c81d7f4ff6551a2dc6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "GPT-6.2 in ChatGPT System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-2-chatgpt",
+    "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf"
+  ],
+  "published_at": "2026-11-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/96c81d7f4ff6551a2dc6",
+  "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
+  "file_hash": "c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c",
+  "file_path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
+  "pages": 30,
+  "extraction_quality": {
+    "pages": 30,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c",
+      "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
+      "path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
+      "archived_at": "2026-11-24T06:21:03+00:00"
+    }
+  ],
+  "word_count": 8497,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:14:57+00:00",
+  "first_archived_at": "2026-11-24T06:21:03+00:00",
+  "last_checked_at": "2026-11-24T06:21:03+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-24T06:21:03+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:21:03+00:00",
+  "tag_evidence": {
+    "llm": "OpenAI reasoning models are trained to reason through reinforcement learning. These models are trained to think before they answer: they can produce a long internal chain of thought before responding to the user."
+  },
+  "classification_input_hash": "106c037c669161c0a62c4ce012eaade610c68df86d9ac972fb9fc4ebd4a3c8a8"
+}

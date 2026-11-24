@@ -1,29 +1,33 @@
 ---
 article_id: d6ce42d6bf7f0926831e
-source_content_hash: bf01317719a2b273099eaf29dabe2fa3aba754790c997149e1ae1b7ab6f8a3b3
-source_summary_hash: 8cdc32ed5fad31ca7acc0e6a3c435cf01a4bd931770414c6cca6684a39b86187
-generated_at: '2026-11-16T15:51:26+00:00'
+source_content_hash: bfc7dc4b3c79155786631906d2bb0bdd41a8c658775f13e5cff27fd5d2be7487
+source_summary_hash: 769a4ea37ed11a1fc869dea5c10c622f2d38e8c281aeb0a0261cb22b0680c4e0
+generated_at: '2026-11-24T06:27:08+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: ShieldGemma is a series of safety content moderation models built upon
+source_anchor: 'target four harm categories (sexually explicit, dangerous
+
+  content, hate, and harassment). They are text-to-text, decoder-only large
+
+  language models'
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:56:37+00:00'
-  input_hash: 8ecd54aff9181f3538728bad38c2bd8266e37c3fcac266648ffc9fc832fa96cb
+  checked_at: '2026-11-24T06:28:07+00:00'
+  input_hash: 3d4bcdc6e5bb460f0e7e0a36c1ce5662a435f5667092c25d847f7bed172bef15
 ---
 
-# ShieldGemma 1 Model Card: Gemma 2-Based Safety Content Moderation Models
+# ShieldGemma 1 Model Card
 
-ShieldGemma 1 is a series of safety content moderation models built on Gemma 2, covering four harm categories: sexually explicit content, dangerous content, hate speech, and harassment. These decoder-only text-to-text LLMs come in 2B, 9B, and 27B sizes with English-only open weights; inputs concatenate a preamble (using LLM-as-a-judge to frame the model as a policy expert), the user prompt and optional model response wrapped in <start_of_turn>/<end_of_turn>, a safety policy description, and a closing instruction, with outputs starting with "Yes" or "No" indicating whether content violates the given policy. Trained on TPUv5e with JAX and ML Pathways, the base model inherits Gemma 2 training data and is fine-tuned on synthetic internal data and public datasets; evaluation on internal SG data and external benchmarks like OpenAI Mod and ToxicChat using Optimal F1 and AU-PRC shows the 27B model achieving F1 of 0.830 on SG Prompt and 0.758 on SG Response, and 9B reaching 0.821 F1 on OpenAI Mod, with compared baselines (OpenAI Mod API, LlamaGuard1/2, WildGuard, GPT-4) scoring lower on most benchmarks.
+ShieldGemma is a family of open-weight English text-to-text content moderation models built on Gemma 2, in 2B, 9B, and 27B sizes, covering four harm categories: sexually explicit content, dangerous content, hate speech, and harassment. Models take inputs assembled from a fixed pattern (preamble, text to classify, safety policy description, and epilogue), run in scoring mode, and output strings starting with 'Yes' or 'No' to decide whether user input or model output violates a given policy, with policy wording distinguishing Prompt-only (input filtering) and Prompt-Response (output filtering) use cases. Fine-tuned on synthetic internal data and public datasets using TPUv5e, JAX, and ML Pathways, the models are evaluated with Optimal F1 and AU-PRC against OpenAI Mod API, LlamaGuard1/2, WildGuard, and GPT-4 on internal SG datasets and external sets like OpenAI Mod and ToxicChat; the 27B model scores 0.830/0.883 on SG Prompt, and Google reports better performance than same-size open models.
 
 ## Practical use
 
-Useful for understanding ShieldGemma 1's prompt format, policy statement templates for the four harm categories, and benchmark figures across model sizes, providing a reference for building or comparing LLM content moderation solutions; the tables allow direct comparison with OpenAI Mod API, LlamaGuard, WildGuard, and GPT-4.
+Gives developers a basis for selecting a moderation model: pick among three sizes by scale and latency needs, reuse the report's prompt templates and safety policy wording to build input/output filtering, and compare alternatives (e.g., OpenAI Mod API, LlamaGuard) via the benchmark tables.
 
 ## Evidence and limitations
 
-The report contains Google's self-reported results, covers English only, and the synthetic internal training data is not detailed; it acknowledges limited benchmarks for moderation evaluation and that training/evaluation data may not represent real-world scenarios. The model is highly sensitive to user-defined policy phrasing and may behave unpredictably on tasks requiring understanding of linguistic ambiguity and nuance; some competing baselines lack AU-PRC scores, and fairness assessment details are not expanded on this page.
+Evaluation results are self-reported by Google using a specific prompt pattern; moderation benchmarks are limited and training/evaluation data may not represent real-world scenarios. The models are highly sensitive to user-defined safety policy descriptions and may behave unpredictably when language ambiguity and nuance must be understood; they support English only and are subject to Google's prohibited use policy.
 
 [Source](https://ai.google.dev/gemma/docs/shieldgemma/model_card)

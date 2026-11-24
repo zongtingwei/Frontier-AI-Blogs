@@ -1,202 +1,214 @@
 {
-  "checked_at": "2026-11-24T06:10:04+00:00",
-  "scope": "blogs",
-  "total": 9778,
-  "reviewed": 9778,
+  "checked_at": "2026-11-24T06:44:55+00:00",
+  "scope": "all",
+  "total": 10476,
+  "reviewed": 10476,
   "pending": 0,
-  "changed": 22,
+  "changed": 25,
   "topics": {
-    "llm": 2738,
-    "productivity": 6071,
-    "life-sciences": 463
+    "llm": 3249,
+    "productivity": 6170,
+    "life-sciences": 519
   },
   "changes": [
     {
-      "article_id": "47da73cdc4f72b4cf63e",
-      "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "991ad48e8559b2fefa9f",
-      "title": "Introducing Businesses in ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b43ef08ac3ed4f7af6f4",
-      "title": "Astra for Law leads in legal intelligence",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ef13b517c919ea7685e4",
-      "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "be0aed2f51056a6d6c6f",
-      "title": "Introducing Gemini 4 Neon",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ae9f706a66d5f1b1e44c",
-      "title": "Prompting GPT-Live for languages and regional accents",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5021ba6085ca6193f056",
-      "title": "See some of the work from Google Flow and Flow Music Sessions artists",
+      "article_id": "0be53e1f043abebb54d8",
+      "title": "EmbeddingGemma 2 Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "10878202550bbbf922d1",
-      "title": "Connected intelligence for in-house legal",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b0689cf87ab570a441c8",
-      "title": "OpenAI and Cisco introduce Shirudo",
+      "article_id": "8b42bdc1f225b14bec5b",
+      "title": "DiffusionGemma Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "1259b534687dd8b31711",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e8c73626679201e23c0e",
-      "title": "Building security review into your SDLC with Codex Security",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "36fb5b1c7a9ff4c850f9",
-      "title": "Working with AI",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "1dca5df4b44d8aa728c7",
-      "title": "The enterprise guide to securing coding agents",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b5129d6fc89af52dbb22",
-      "title": "Introducing Claude Ship",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b53558d620676ec22ad8",
-      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "article_id": "fc87bfb1eae70784e558",
+      "title": "Gemma 4 Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "3f54a3cc302b74ef7b10",
-      "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+      "article_id": "1f68ad40350b90a8d523",
+      "title": "EmbeddingGemma Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "af840c1ba75ea70e4c43",
-      "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
+      "article_id": "efb900b213d6d9f166f6",
+      "title": "Gemma 3 Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "895b540db6a8889e694c",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "article_id": "d0b367511c91a878ccaa",
+      "title": "Gemma 3n Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "930259be17ccb09d7c21",
-      "title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "17a4c12938fd3e486763",
-      "title": "See what 6 builders are making with Gemini 4 Hydrogen",
+      "article_id": "1b21f588257769536364",
+      "title": "ShieldGemma 2 Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "04ec58c5601563db1c20",
-      "title": "Introducing file slicing controls in the Gemini API",
+      "article_id": "412ad8b39ad70ec68439",
+      "title": "FunctionGemma Model Card",
       "before": [],
       "after": [
-        "llm",
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "d80ffcfcdbe76a5f09ed",
-      "title": "Make messages in Google Chat from apps and agents easier to read with tables and headings",
+      "article_id": "eb36e05ed6a1a63bd854",
+      "title": "CodeGemma Model Card",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6f5a1d5888e2d0052933",
+      "title": "PaliGemma 2 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6dc9219379e83e616550",
+      "title": "PaliGemma 1 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5b0c38bf8a36a9ca1c72",
+      "title": "Gemma 2 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "2b96baf50cea3fc08e83",
+      "title": "Gemma 1 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "576ad4293d5b39a5008a",
+      "title": "RecurrentGemma Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d6ce42d6bf7f0926831e",
+      "title": "ShieldGemma 1 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7ebd05a029938b05305c",
+      "title": "GPT-6.2 System Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "96c81d7f4ff6551a2dc6",
+      "title": "GPT-6.2 in ChatGPT System Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b516559bbc64aaaa6a27",
+      "title": "Eliciting Secret Knowledge from Language Models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "73d7bc20f58de9192301",
+      "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fd8f56a099cd1085922e",
+      "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "2451635fa563e19d0b86",
+      "title": "Rapid Response: Mitigating LLM Jailbreaks with a Few Examples",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e30628a7954dbbd54174",
+      "title": "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a70d6370598eceae54f2",
+      "title": "Open Character Training: Shaping the Persona of AI Assistants through Constitutional AI",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "2a1875427ad253e11c5f",
+      "title": "Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "47e5e195e412074182a9",
+      "title": "Discovering formally verified quantum programs with AI",
+      "before": [],
+      "after": [
+        "llm"
       ]
     }
   ]

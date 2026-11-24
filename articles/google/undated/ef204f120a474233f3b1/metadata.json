@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/gemini-4-argon",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-10-13",
   "publication_label": "Updated 13 October 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/ef204f120a474233f3b1",
   "content_hash": "453706ecd5dd9b244206fcc3d28c810b71f54488bef34bc74d3c7bf2366f411d",
   "file_hash": "562cd3c5deddf75dd2aff7a59dcf6dcc273277eae7d82fe957b6a607d84f7763",
@@ -42,7 +42,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:32+00:00",
-  "last_checked_at": "2026-11-16T15:35:01+00:00",
+  "last_checked_at": "2026-11-24T06:19:59+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",

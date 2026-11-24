@@ -2,7 +2,7 @@
 
 [Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：Updated 10 November 2026
+报告日期：2026-11-10
 
 该报告是 Google DeepMind 于2026年11月发布的 Gemini 4 Carbon 模型卡。报告介绍该模型基于 Gemini 4 Argon，定位于复杂知识工作、工程、网络安全与科学推理等长程智能体任务，支持文本、图像、音频和视频输入，输入加输出上下文窗口合计最高1M token，输出为文本，并具有可配置的思考等级以平衡质量、延迟和成本。模型通过 Gemini App、Gemini API、Google AI Studio、Gemini for business、Google Antigravity、Google AI Mode 及面向经认证网络安全防御者的 Fairwind Program 等渠道分发。评测覆盖智能体编码、计算机使用、知识工作、科学与数学、多模态、长上下文和网络安全，结果截至2026年10月。内部自动化安全评测显示，相较 Gemini 4 Argon，文本安全提升3.50个百分点，多语言安全提升3.55个百分点，图像到文本安全下降1.00个百分点，语气和过度拒绝各变化0.10个百分点；报告指出这些结果采用改进后的评测方法，与此前模型卡不直接可比。人工红队由独立于模型开发团队的专家执行，儿童安全达到发布阈值，未发现严重问题。报告还说明通过预训练数据过滤、后训练对齐、系统级过滤与使用监控等措施降低风险，并强化了 CBRN 和网络安全滥用的 Frontier Safety 防护。
 

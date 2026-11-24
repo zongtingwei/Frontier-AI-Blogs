@@ -2,7 +2,7 @@
 
 [Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/a8e5bd114c0fee3cd25d518a3168579c9e649a39b4f8fe348fb01e82abc29b43.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：Updated 20 April 2026
+报告日期：2026-04-20
 
 报告介绍 Gemini Robotics-ER（Embodied Reasoning）1.6，一个基于 Gemini 3.0 Flash 的视觉-语言模型，用于增强空间与物理推理能力，发布于2026年4月。输入支持文本、图像、音频和视频，上下文窗口达128k token，输出文本最多64K token；模型在 Gemini 3.0 训练数据集及额外的具身推理任务数据集上训练，使用 Google TPU 训练，软件栈为 JAX 和 ML Pathways。报告称该模型专注于机器人关键推理任务，包括视觉与空间理解、任务规划及成功检测。评测方法和结果未在模型卡中直接列出，需参见发布文章中的 Figure 1、Figure 2 与 Figure 3。安全方面，报告称模型在对抗性空间推理任务上符合 Gemini 安全政策，相比前代在遵守物理安全约束方面有显著改进，并测试了模型在以人为中心的场景中识别安全隐患的能力。
 

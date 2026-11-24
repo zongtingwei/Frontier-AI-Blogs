@@ -2,7 +2,7 @@
 
 [Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：Updated 6 October 2026
+报告日期：2026-10-06
 
 该报告介绍 Nano Banana 2.1，一个属于 Gemini 3 系列的图像生成与编辑模型，基于 Gemini 3.6 Flash 构建，支持文本与图像输入（上下文窗口最高 1M token），输出图像（4K token）与文本（64K token），通过 Gemini App、Google AI Studio、Gemini API、Google Search AI Mode、Google Ads、Google Flow、Google Stitch 等渠道分发。评测覆盖文生图（T2I）、编辑（含角色/产品一致性、涂墨编辑、多图编辑）和多轮对话，采用 SxS 人工对比得出 Elo 分数，事实性用单侧 AutoRater 评估。2026 年 10 月结果显示，Thinking 版本总体偏好 Elo 为 1050±14，编辑类基准普遍高于对比模型；信息图事实性得分 0.521。报告同时列出已知限制，并说明人工红队与前沿安全评估结果：模型未达到任何 Tracked or Critical Capability Levels（T/CCL）。
 

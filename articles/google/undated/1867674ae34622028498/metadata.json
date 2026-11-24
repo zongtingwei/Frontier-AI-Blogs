@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/gemini-3-8-flash",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Flash-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-09-02",
   "publication_label": "Updated 2 September 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/1867674ae34622028498",
   "content_hash": "a18f897af430ecf6e3e3c6dd6442c12ca0f80430861aafb34dc072551ab7ae3e",
   "file_hash": "fd9b9494c8cb0da6dc16777c3df70d9f9226708e08ba7c9337222207c5d482af",
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:35+00:00",
-  "last_checked_at": "2026-11-16T15:20:35+00:00",
+  "last_checked_at": "2026-11-24T06:16:19+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"

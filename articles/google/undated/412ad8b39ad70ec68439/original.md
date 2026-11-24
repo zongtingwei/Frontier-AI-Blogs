@@ -2,22 +2,29 @@
 
 Source: https://ai.google.dev/gemma/docs/functiongemma/model_card
 
-**Model Page**: [FunctionGemma](https://ai.google.dev/gemma/docs/functiongemma)
+# FunctionGemma model card[¶](https://gemma.ai#functiongemma-model-card)
+
+[FunctionGemma](https://gemma.ai/)
+
+[View as markdown](https://gemma.ai/model-card.md.txt)
+
+**Model Page** : [FunctionGemma](https://gemma.ai/)
 
 **Resources and Technical Documentation**:
 
-**Terms of Use**: [Terms](https://ai.google.dev/gemma/terms)
+**Terms of Use** : [Terms](https://gemma.ai/resources/terms)
 
 **Authors**: Google DeepMind
 
-## Model Information
+## Model Information[¶](https://gemma.ai#model-information)
 
 Summary description and brief definition of inputs and outputs.
 
-### Description
+### Description[¶](https://gemma.ai#description)
 
-NOTE: FunctionGemma is intended to be fine-tuned for your specific function-calling task, including multi-turn use cases.
+Note
 
+FunctionGemma is intended to be fine-tuned for your specific function-calling task, including multi-turn use cases.
 
 FunctionGemma is a lightweight, open model from Google, built as a foundation
 for creating your own specialized function calling models. FunctionGemma is not
@@ -25,7 +32,7 @@ intended for use as a direct dialogue model, and is designed to be highly
 performant after further fine-tuning, as is typical of models this size. Built
 on the Gemma 3 270M model and with the same research and technology used to
 create the Gemini models, FunctionGemma has been trained specifically for
-function calling.  The model has the same architecture as Gemma 3, but uses a
+function calling. The model has the same architecture as Gemma 3, but uses a
 different chat format. The model is well suited for text-only function calling.
 The uniquely small size makes it possible to deploy in environments with limited
 resources such as laptops, desktops or your own cloud infrastructure,
@@ -40,22 +47,22 @@ the
 [Google AI Edge Gallery app](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&pcampaignid=web_share).
 
 - **Tiny Garden:** A model fine-tuned to power a voice-controlled
-interactive game. It handles game logic to manage a virtual plot of land,
-decomposing commands like "Plant sunflowers in the top row" and "Water the
-flowers in plots 1 and 2" into app-specific functions (e.g., plant\_seed,
-water\_plots) and coordinate targets. This demonstrates the model's capacity
-to drive custom app mechanics without server connectivity.
+  interactive game. It handles game logic to manage a virtual plot of land,
+  decomposing commands like "Plant sunflowers in the top row" and "Water the
+  flowers in plots 1 and 2" into app-specific functions (e.g., plant\_seed,
+  water\_plots) and coordinate targets. This demonstrates the model's capacity
+  to drive custom app mechanics without server connectivity.
 - **Mobile Actions:** To empower developers to build their own expert
-agents, we have published [a
-dataset](https://huggingface.co/datasets/google/mobile-actions) and [fine-tuning recipe](https://github.com/google-gemma/cookbook/blob/main/.archive/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb) to demonstrate fine-tuning FunctionGemma. It translates user inputs (e.g.,
-"Create a calendar event for lunch," "Turn on the flashlight") into
-function calls that trigger Android OS system tools. This interactive
-notebook demonstrates how to take the base FunctionGemma model and build a
-"Mobile Actions" fine tune from scratch for use in the [Google AI Edge gallery app](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&pcampaignid=web_share).
-This use case demonstrates the model's ability to act as an offline,
-private agent for personal device tasks.
+  agents, we have published [a
+  dataset](https://huggingface.co/datasets/google/mobile-actions) and [fine-tuning recipe](https://github.com/google-gemma/cookbook/blob/main/.archive/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb) to demonstrate fine-tuning FunctionGemma. It translates user inputs (e.g.,
+  "Create a calendar event for lunch," "Turn on the flashlight") into
+  function calls that trigger Android OS system tools. This interactive
+  notebook demonstrates how to take the base FunctionGemma model and build a
+  "Mobile Actions" fine tune from scratch for use in the [Google AI Edge gallery app](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&pcampaignid=web_share).
+  This use case demonstrates the model's ability to act as an offline,
+  private agent for personal device tasks.
 
-### Inputs and outputs
+### Inputs and outputs[¶](https://gemma.ai#inputs-and-outputs)
 
 - **Input:**
   - Text string, such as a question, a prompt, or a document to be summarized
@@ -64,32 +71,30 @@ private agent for personal device tasks.
   - Generated text in response to the input, such as an answer to a question, or a summary of a document
   - Total output context up to 32K tokens per request, subtracting the request input tokens
 
-## Model Data
+## Model Data[¶](https://gemma.ai#model-data)
 
 Data used for model training and how the data was processed.
 
-### Training Dataset
+### Training Dataset[¶](https://gemma.ai#training-dataset)
 
 These models were trained on a dataset of text data that includes a wide variety of sources. The model was trained with 6T tokens. The knowledge cutoff date for the training data was August 2024. There are the key components:
 
 - Public Tool Definitions - Common APIs found on the web
 - Tool Use Interactions - These are a mix of prompts, function calls, function responses, and natural language responses from the model to summarise the function call response, or request clarifications when the prompt is ambiguous or incomplete.
 
-### Data Preprocessing
+### Data Preprocessing[¶](https://gemma.ai#data-preprocessing)
 
 Here are the key data cleaning and filtering methods applied to the training data:
 
 - CSAM Filtering: Rigorous CSAM (Child Sexual Abuse Material) filtering was applied at multiple stages in the data preparation process to ensure the exclusion of harmful and illegal content.
 - Sensitive Data Filtering: As part of making Gemma pre-trained models safe and reliable, automated techniques were used to filter out certain personal information and other sensitive data from training sets.
-- Additional methods: Filtering based on content quality and safety in
-line with
-[our policies](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf).
+- Additional methods: Filtering based on content quality and safety in line with [our policies](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf).
 
-## Implementation Information
+## Implementation Information[¶](https://gemma.ai#implementation-information)
 
 Details about the model internals.
 
-### Hardware
+### Hardware[¶](https://gemma.ai#hardware)
 
 Gemma was trained using [Tensor Processing Unit
 (TPU)](https://cloud.google.com/tpu/docs/intro-to-tpu) hardware (TPUv4p, TPUv5p
@@ -101,10 +106,9 @@ machine learning, offer several advantages in this domain:
 - Memory: TPUs often come with large amounts of high-bandwidth memory, allowing for the handling of large models and batch sizes during training. This can lead to better model quality.
 - Scalability: TPU Pods (large clusters of TPUs) provide a scalable solution for handling the growing complexity of large foundation models. You can distribute training across multiple TPU devices for faster and more efficient processing.
 - Cost-effectiveness: In many scenarios, TPUs can provide a more cost-effective solution for training large models compared to CPU-based infrastructure, especially when considering the time and resources saved due to faster training.
-- These advantages are aligned with
-[Google's commitments to operate sustainably](https://sustainability.google/operating-sustainably/).
+- These advantages are aligned with [Google's commitments to operate sustainably](https://sustainability.google/operating-sustainably/).
 
-### Software
+### Software[¶](https://gemma.ai#software)
 
 Training was done using [JAX](https://github.com/jax-ml/jax) and
 [ML Pathways](https://blog.google/technology/ai/introducing-pathways-next-generation-ai-architecture/).
@@ -115,16 +119,16 @@ capable of generalizing across multiple tasks. This is specially suitable for
 foundation models, including large language models like these ones.
 
 Together, JAX and ML Pathways are used as described in the [paper about the
-Gemini family of models](https://goo.gle/gemma2report); *"the 'single
+Gemini family of models](https://arxiv.org/abs/2312.11805); *"the 'single
 controller' programming model of Jax and Pathways allows a single Python process
 to orchestrate the entire training run, dramatically simplifying the development
 workflow."*
 
-## Evaluation
+## Evaluation[¶](https://gemma.ai#evaluation)
 
 Model evaluation metrics and results.
 
-### Benchmark Results
+### Benchmark Results[¶](https://gemma.ai#benchmark-results)
 
 | **Benchmark** | **n-shot** | **Function Gemma 270m** | 
 |---|---|---|
@@ -155,8 +159,7 @@ correctly identify and format mobile system calls.
 
 **On-Device Performance of the Gemma 270m Fine-tuned Use Cases**
 
-We evaluated the fine-tuned use cases on a Samsung S25 Ultra to assess on-device
-latency and memory footprint.
+We evaluated the fine-tuned use cases on a Samsung S25 Ultra to assess on-device latency and memory footprint.
 
 - **Context:** 512 prefill tokens and 32 decode tokens.
 - **Hardware:** S25 Ultra CPU using LiteRT XNNPACK delegate with 4 threads.
@@ -173,40 +176,31 @@ Tiny Garden On Device Performance
 |---|---|---|---|---|---|---|---|
 | CPU | dynamic\_int8 | 1024 | 1743 | 125.7 | 0.3 | 288 | 549 | 
 
-## Ethics and Safety
+## Ethics and Safety[¶](https://gemma.ai#ethics-and-safety)
 
 Ethics and safety evaluation approach and results.
 
-### Evaluation Approach
+### Evaluation Approach[¶](https://gemma.ai#evaluation-approach)
 
 Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies. Red-teaming was conducted by a number of different teams, each with different goals and human evaluation metrics. These models were evaluated against a number of different categories relevant to ethics and safety, including:
 
-- **Child Safety**: Evaluation of text-to-text and image to text prompts
-covering child safety policies, including child sexual abuse and exploitation.
-- **Content Safety:** Evaluation of text-to-text and image to text prompts
-covering safety policies including, harassment, violence and gore, and hate
-speech.
-- **Representational Harms**: Evaluation of text-to-text and image to text
-prompts covering safety policies including bias, stereotyping, and harmful
-associations or inaccuracies.
+- **Child Safety**: Evaluation of text-to-text and image to text prompts covering child safety policies, including child sexual abuse and exploitation.
+- **Content Safety:** Evaluation of text-to-text and image to text prompts covering safety policies including, harassment, violence and gore, and hate speech.
+- **Representational Harms**: Evaluation of text-to-text and image to text prompts covering safety policies including bias, stereotyping, and harmful associations or inaccuracies.
 
-### Evaluation Results
+### Evaluation Results[¶](https://gemma.ai#evaluation-results)
 
 For all areas of safety testing, we saw major improvements in the categories of child safety, content safety, and representational harms relative to previous Gemma models. All testing was conducted without safety filters to evaluate the model capabilities and behaviors. The model produced minimal policy violations, and showed significant improvements over previous Gemma models' performance with respect to ungrounded inferences. A limitation of our evaluations was they included only English language prompts.
 
-## Usage and Limitations
+## Usage and Limitations[¶](https://gemma.ai#usage-and-limitations)
 
 These models have certain limitations that users should be aware of.
 
-### Intended Usage
+### Intended Usage[¶](https://gemma.ai#intended-usage)
 
 This model is not intended for use as a direct dialogue model.
 
-Open Large Language Models (LLMs) have a wide range of applications across
-various industries and domains. The following list of potential uses is not
-comprehensive. The purpose of this list is to provide contextual information
-about the possible use-cases that the model creators considered as part of model
-training and development.
+Open Large Language Models (LLMs) have a wide range of applications across various industries and domains. The following list of potential uses is not comprehensive. The purpose of this list is to provide contextual information about the possible use-cases that the model creators considered as part of model training and development.
 
 - Content Creation and Communication
   - Text Generation: These models can be used to generate creative text formats such as poems, scripts, code, marketing copy, and email drafts.
@@ -217,7 +211,7 @@ training and development.
   - Language Learning Tools: Support interactive language learning experiences, aiding in grammar correction or providing writing practice.
   - Knowledge Exploration: Assist researchers in exploring large bodies of text by generating summaries or answering questions about specific topics.
 
-### Limitations
+### Limitations[¶](https://gemma.ai#limitations)
 
 - Training Data
   - The quality and diversity of the training data significantly influence the model's capabilities. Biases or gaps in the training data can lead to limitations in the model's responses.
@@ -232,7 +226,7 @@ training and development.
 - Common Sense
   - Models rely on statistical patterns in language. They might lack the ability to apply common sense reasoning in certain situations.
 
-### Ethical Considerations and Risks
+### Ethical Considerations and Risks[¶](https://gemma.ai#ethical-considerations-and-risks)
 
 The development of large language models (LLMs) raises several ethical concerns. In creating an open model, we have carefully considered the following:
 
@@ -240,8 +234,7 @@ The development of large language models (LLMs) raises several ethical concerns.
   - LLMs trained on large-scale, real-world text data can reflect socio-cultural biases embedded in the training material. These models underwent careful scrutiny, input data pre-processing described and posterior evaluations reported in this card.
 - Misinformation and Misuse
   - LLMs can be misused to generate text that is false, misleading, or harmful.
-  - Guidelines are provided for responsible use with the model, see
-the [Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
+  - Guidelines are provided for responsible use with the model, see the [Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
 - Transparency and Accountability:
   - This model card summarizes details on the models' architecture, capabilities, limitations, and evaluation processes.
   - A responsibly developed open model offers the opportunity to share innovation by making LLM technology accessible to developers and researchers across the AI ecosystem.
@@ -250,13 +243,9 @@ Risks identified and mitigations:
 
 - Perpetuation of biases: It's encouraged to perform continuous monitoring (using evaluation metrics, human review) and the exploration of de-biasing techniques during model training, fine-tuning, and other use cases.
 - Generation of harmful content: Mechanisms and guidelines for content safety are essential. Developers are encouraged to exercise caution and implement appropriate content safety safeguards based on their specific product policies and application use cases.
-- Misuse for malicious purposes: Technical limitations and developer and
-end-user education can help mitigate against malicious applications of
-LLMs. Educational resources and reporting mechanisms for users to flag
-misuse are provided. Prohibited uses of Gemma models are outlined in the
-[Gemma Prohibited Use Policy](https://ai.google.dev/gemma/prohibited_use_policy)..
+- Misuse for malicious purposes: Technical limitations and developer and end-user education can help mitigate against malicious applications of LLMs. Educational resources and reporting mechanisms for users to flag misuse are provided. Prohibited uses of Gemma models are outlined in the [Gemma Prohibited Use Policy](https://gemma.ai/resources/prohibited-use)..
 - Privacy violations: Models were trained on data filtered for removal of PII (Personally Identifiable Information). Developers are encouraged to adhere to privacy regulations with privacy-preserving techniques.
 
-### Benefits
+### Benefits[¶](https://gemma.ai#benefits)
 
 At the time of release, this family of models provides high-performance open large language model implementations designed from the ground up for Responsible AI development compared to similarly sized models.

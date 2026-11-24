@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/nano-banana-2-1",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-2-1-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-10-06",
   "publication_label": "Updated 6 October 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/2783cdecc00d8c4482eb",
   "content_hash": "0bface9f189a470128ad3dcc04038b8017618d702b813a5657ff462b2808f3ca",
   "file_hash": "397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566",
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:33+00:00",
-  "last_checked_at": "2026-11-16T15:20:33+00:00",
+  "last_checked_at": "2026-11-24T06:16:18+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"

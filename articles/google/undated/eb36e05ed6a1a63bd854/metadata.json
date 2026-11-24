@@ -10,17 +10,18 @@
   "description": null,
   "url": "https://ai.google.dev/gemma/docs/codegemma/model_card",
   "canonical_url": "https://ai.google.dev/gemma/docs/codegemma/model_card",
-  "final_url": "https://ai.google.dev/gemma/docs/codegemma/model_card",
+  "final_url": "https://gemma.ai/models",
   "aliases": [
-    "https://ai.google.dev/gemma/docs/codegemma/model_card"
+    "https://ai.google.dev/gemma/docs/codegemma/model_card",
+    "https://gemma.ai/models"
   ],
   "published_at": null,
   "publication_label": "Updated 25 February 2025",
   "date_source": null,
   "path": "articles/google/undated/eb36e05ed6a1a63bd854",
-  "content_hash": "d3e2a319ca32dae1f12c7f0e64a16424d960a2bfc954654c69bf181e5aea9ccb",
-  "file_hash": "9c08278b6d57ebd22c870e06c23293f803b7953557a5e9bf66cdf3e0df3fb2f4",
-  "file_path": "files/9c08278b6d57ebd22c870e06c23293f803b7953557a5e9bf66cdf3e0df3fb2f4.html",
+  "content_hash": "2c0cdc24405c9dfb36b59ce4557f99dd7a8e183c75eb54ab5611b573897cfc43",
+  "file_hash": "6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e",
+  "file_path": "files/6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e.html",
   "pages": null,
   "extraction_quality": {
     "pages": null
@@ -31,26 +32,32 @@
       "content_hash": "d3e2a319ca32dae1f12c7f0e64a16424d960a2bfc954654c69bf181e5aea9ccb",
       "path": "files/9c08278b6d57ebd22c870e06c23293f803b7953557a5e9bf66cdf3e0df3fb2f4.html",
       "archived_at": "2026-11-16T15:20:50+00:00"
+    },
+    {
+      "file_hash": "6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e",
+      "content_hash": "2c0cdc24405c9dfb36b59ce4557f99dd7a8e183c75eb54ab5611b573897cfc43",
+      "path": "files/6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e.html",
+      "archived_at": "2026-11-24T06:16:29+00:00"
     }
   ],
-  "word_count": 1258,
+  "word_count": 649,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:50+00:00",
-  "last_checked_at": "2026-11-16T15:20:50+00:00",
+  "last_checked_at": "2026-11-24T06:16:29+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
-  "content_updated_at": "2026-11-16T15:20:50+00:00",
+  "content_updated_at": "2026-11-24T06:16:29+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:20:50+00:00",
+  "file_updated_at": "2026-11-24T06:16:29+00:00",
   "tag_evidence": {
-    "llm": "CodeGemma is a family of lightweight open code models built on top of Gemma."
+    "llm": "Gemma is Google DeepMind's family of **open models**: the weights are published, so you download them and run them on your own hardware"
   },
-  "classification_input_hash": "8e2a739c176198257e7efa2b2ba11de9614d35dfa0981cb883a5b45dd2b9d070"
+  "classification_input_hash": "180d764eba868bfdf5770cee81e819cd9cb1c009d9e22884a3c082a3af44171c"
 }

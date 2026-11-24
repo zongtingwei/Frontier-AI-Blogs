@@ -1,0 +1,57 @@
+{
+  "id": "47e5e195e412074182a9",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Discovering formally verified quantum programs with AI",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2611.09822",
+  "canonical_url": "https://arxiv.org/pdf/2611.09822",
+  "final_url": "https://arxiv.org/pdf/2611.09822",
+  "aliases": [
+    "https://arxiv.org/pdf/2611.09822"
+  ],
+  "published_at": "2026-11-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/47e5e195e412074182a9",
+  "content_hash": "7d999df0d2c8dfedff6b6674d607cf5256b9e29f9353011b5e656a394b60b403",
+  "file_hash": "2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8",
+  "file_path": "files/2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8.pdf",
+  "pages": 45,
+  "extraction_quality": {
+    "pages": 45,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8",
+      "content_hash": "7d999df0d2c8dfedff6b6674d607cf5256b9e29f9353011b5e656a394b60b403",
+      "path": "files/2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8.pdf",
+      "archived_at": "2026-11-24T06:24:35+00:00"
+    }
+  ],
+  "word_count": 27278,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:15:03+00:00",
+  "first_archived_at": "2026-11-24T06:24:35+00:00",
+  "last_checked_at": "2026-11-24T06:24:35+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
+  ],
+  "content_updated_at": "2026-11-24T06:24:35+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:24:35+00:00",
+  "tag_evidence": {
+    "llm": "we build a quantum program library in the Lean theorem prover in which Gemini 4 agents synthesize novel programs against formal problem specifications and verify their correctness and cost"
+  },
+  "classification_input_hash": "6ce6a940564d8decebe823eb713c6bebe37a017ebcf59063daae9322cf1195b0"
+}

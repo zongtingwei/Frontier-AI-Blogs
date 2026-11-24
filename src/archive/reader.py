@@ -4,6 +4,15 @@ import posixpath
 import re
 
 
+def split_frontmatter(text):
+    if not text.startswith('---\n'):
+        raise ValueError('missing summary metadata')
+    header, delimiter, body = text[4:].partition('\n---\n')
+    if not delimiter:
+        raise ValueError('missing closing summary metadata delimiter')
+    return header, body
+
+
 def link_text(value):
     value = escape(value).replace('|', '&#124;').replace('\n', ' ')
     return re.sub(r'([\\\[\]*_`])', r'\\\1', value)

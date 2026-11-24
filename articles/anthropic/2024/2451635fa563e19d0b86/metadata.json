@@ -1,0 +1,57 @@
+{
+  "id": "2451635fa563e19d0b86",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Rapid Response: Mitigating LLM Jailbreaks with a Few Examples",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2411.07494",
+  "canonical_url": "https://arxiv.org/pdf/2411.07494",
+  "final_url": "https://arxiv.org/pdf/2411.07494",
+  "aliases": [
+    "https://arxiv.org/pdf/2411.07494"
+  ],
+  "published_at": "2024-11-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2024/2451635fa563e19d0b86",
+  "content_hash": "01395bb4e4f3904c57697163ca745f11864688d9eb0499a6d19a44717a4b63a8",
+  "file_hash": "ac79d7e3f81a0365a25601c10457e7a1d5f33c3cc1b4ab696c2b9d49a61c1736",
+  "file_path": "files/ac79d7e3f81a0365a25601c10457e7a1d5f33c3cc1b4ab696c2b9d49a61c1736.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ac79d7e3f81a0365a25601c10457e7a1d5f33c3cc1b4ab696c2b9d49a61c1736",
+      "content_hash": "01395bb4e4f3904c57697163ca745f11864688d9eb0499a6d19a44717a4b63a8",
+      "path": "files/ac79d7e3f81a0365a25601c10457e7a1d5f33c3cc1b4ab696c2b9d49a61c1736.pdf",
+      "archived_at": "2026-11-24T06:22:56+00:00"
+    }
+  ],
+  "word_count": 9791,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:15:03+00:00",
+  "first_archived_at": "2026-11-24T06:22:56+00:00",
+  "last_checked_at": "2026-11-24T06:22:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/neuron-basis-applications"
+  ],
+  "content_updated_at": "2026-11-24T06:22:56+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:22:56+00:00",
+  "tag_evidence": {
+    "llm": "we develop rapid response techniques to look to block whole classes of jailbreaks after observing only a handful of attacks"
+  },
+  "classification_input_hash": "3cff4b496072c86e34adbc5a45b816ea4f77fc1d6b9e7b66bbbdbfee0cf26313"
+}

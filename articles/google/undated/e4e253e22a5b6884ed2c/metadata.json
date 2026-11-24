@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/gemini-3-8-audio",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Audio-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-09-15",
   "publication_label": "Updated 24 September 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/e4e253e22a5b6884ed2c",
   "content_hash": "86bc96cdf66e32278c2f036d43ebee194c7130d608037b471193b066403104cd",
   "file_hash": "03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5",
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:33+00:00",
-  "last_checked_at": "2026-11-16T15:20:33+00:00",
+  "last_checked_at": "2026-11-24T06:16:19+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"

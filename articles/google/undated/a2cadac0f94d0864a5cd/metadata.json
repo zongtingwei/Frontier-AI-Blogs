@@ -16,9 +16,9 @@
     "https://deepmind.google/models/model-cards/gemini-omni-flash",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-11-05",
   "publication_label": "Updated 27 August 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/a2cadac0f94d0864a5cd",
   "content_hash": "73c42499f9b7fd359cd67d15b5bf680180e135f9425ca1fffa5793d26f16dc03",
   "file_hash": "6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef",
@@ -41,7 +41,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:30+00:00",
-  "last_checked_at": "2026-11-16T15:20:36+00:00",
+  "last_checked_at": "2026-11-24T06:16:20+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"

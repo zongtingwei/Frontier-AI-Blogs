@@ -1,3 +1,5 @@
+import pytest
+
 from archive.summaries import validate_summary, pack, eligible
 
 
@@ -53,16 +55,28 @@ def test_rejected_cache_is_not_reused(tmp_path, monkeypatch):
     assert not s.cached_result_valid(path, [rec])
 
 
-def test_saved_summary_fields_round_trip(tmp_path):
+@pytest.mark.parametrize('anchor', [
+    'We evaluate the model using a collection of carefully reviewed tasks',
+    'Several modalities---and combinations thereof---share a unified vector space',
+])
+def test_saved_summary_fields_round_trip(tmp_path, anchor):
     import yaml
+    from archive.english_summaries import chinese_content
+    from archive.site_export import chinese_item
     from archive.summaries import read_summary
     rec, item = sample()
+    rec['path'] = '.'
+    item['source_anchor'] = anchor
     path = tmp_path / 'summary.zh.md'
     header = dict(article_id=rec['id'], source_anchor=item['source_anchor'])
     path.write_text('---\n' + yaml.safe_dump(header) + '---\n\n# ' + item['title_zh'] + '\n\n' +
                     item['summary'] + '\n\n**阅读价值：**' + item['value'] +
                     '\n\n**证据与限制：**' + item['limitations'] + '\n\n[原文](https://example.com)\n')
     assert read_summary(path) == (header, item)
+    parsed_header, body = chinese_content(rec, tmp_path)
+    assert parsed_header == header
+    assert body.startswith(f"# {item['title_zh']}\n")
+    assert chinese_item(path)['title_zh'] == item['title_zh']
 
 
 def test_429_stops_queue_without_requiring_quota_wording():

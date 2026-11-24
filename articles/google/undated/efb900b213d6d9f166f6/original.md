@@ -2,7 +2,13 @@
 
 Source: https://ai.google.dev/gemma/docs/core/model_card_3
 
-**Model Page**: [Gemma](https://ai.google.dev/gemma/docs/core)
+# Gemma 3 model card[¶](https://gemma.ai#gemma-3-model-card)
+
+[Gemma 3](https://gemma.ai/)
+
+[View as markdown](https://gemma.ai/gemma-3.md.txt)
+
+**Model Page** : [Gemma](https://gemma.ai/)
 
 **Resources and Technical Documentation**:
 
@@ -11,19 +17,19 @@ Source: https://ai.google.dev/gemma/docs/core/model_card_3
 - [Gemma on Kaggle](https://www.kaggle.com/models/google/gemma-3)
 - [Gemma on Vertex Model Garden](https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/gemma3)
 
-**Terms of Use**: [Terms](https://ai.google.dev/gemma/terms)
+**Terms of Use** : [Terms](https://gemma.ai/resources/terms)
 
 **Authors**: Google DeepMind
 
-## Model Information
+## Model Information[¶](https://gemma.ai#model-information)
 
 Summary description and brief definition of inputs and outputs.
 
-### Description
+### Description[¶](https://gemma.ai#description)
 
 Gemma is a family of lightweight, state-of-the-art open models from Google, built from the same research and technology used to create the Gemini models. Gemma 3 models are multimodal, handling text and image input and generating text output, with open weights for both pre-trained variants and instruction-tuned variants. Gemma 3 has a large, 128K context window, multilingual support in over 140 languages, and is available in more sizes than previous versions. Gemma 3 models are well-suited for a variety of text generation and image understanding tasks, including question answering, summarization, and reasoning. Their relatively small size makes it possible to deploy them in environments with limited resources such as laptops, desktops or your own cloud infrastructure, democratizing access to state of the art AI models and helping foster innovation for everyone.
 
-### Inputs and outputs
+### Inputs and outputs[¶](https://gemma.ai#inputs-and-outputs)
 
 - **Input:**
   - Text string, such as a question, a prompt, or a document to be summarized
@@ -33,22 +39,13 @@ Gemma is a family of lightweight, state-of-the-art open models from Google, buil
   - Generated text in response to the input, such as an answer to a question, analysis of image content, or a summary of a document
   - Total output context up to 128K tokens for the 4B, 12B, and 27B sizes, and 32K tokens for the 1B and 270M sizes per request, subtracting the request input tokens
 
-### Citation
+### Citation[¶](https://gemma.ai#citation)
 
-```
-@article{gemma_2025,
-    title={Gemma 3},
-    url={https://arxiv.org/abs/2503.19786},
-    publisher={Google DeepMind},
-    author={Gemma Team},
-    year={2025}
-}
-```
-## Model Data
+## Model Data[¶](https://gemma.ai#model-data)
 
 Data used for model training and how the data was processed.
 
-### Training Dataset
+### Training Dataset[¶](https://gemma.ai#training-dataset)
 
 These models were trained on a dataset of text data that includes a wide variety of sources. The 27B model was trained with 14 trillion tokens, the 12B model was trained with 12 trillion tokens, 4B model was trained with 4 trillion tokens, the 1B with 2 trillion tokens, and the 270M with 6 trillion tokens. The knowledge cutoff date for the training data was August 2024. Here are the key components:
 
@@ -59,20 +56,19 @@ These models were trained on a dataset of text data that includes a wide variety
 
 The combination of these diverse data sources is crucial for training a powerful multimodal model that can handle a wide variety of different tasks and data formats.
 
-### Data Preprocessing
+### Data Preprocessing[¶](https://gemma.ai#data-preprocessing)
 
 Here are the key data cleaning and filtering methods applied to the training data:
 
 - CSAM Filtering: Rigorous CSAM (Child Sexual Abuse Material) filtering was applied at multiple stages in the data preparation process to ensure the exclusion of harmful and illegal content.
 - Sensitive Data Filtering: As part of making Gemma pre-trained models safe and reliable, automated techniques were used to filter out certain personal information and other sensitive data from training sets.
-- Additional methods: Filtering based on content quality and safety in
-line with [our policies](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf).
+- Additional methods: Filtering based on content quality and safety in line with [our policies](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf).
 
-## Implementation Information
+## Implementation Information[¶](https://gemma.ai#implementation-information)
 
 Details about the model internals.
 
-### Hardware
+### Hardware[¶](https://gemma.ai#hardware)
 
 Gemma was trained using [Tensor Processing Unit (TPU)](https://cloud.google.com/tpu/docs/intro-to-tpu) hardware (TPUv4p,
 TPUv5p and TPUv5e). Training vision-language models (VLMS) requires significant
@@ -83,10 +79,9 @@ machine learning, offer several advantages in this domain:
 - Memory: TPUs often come with large amounts of high-bandwidth memory, allowing for the handling of large models and batch sizes during training. This can lead to better model quality.
 - Scalability: TPU Pods (large clusters of TPUs) provide a scalable solution for handling the growing complexity of large foundation models. You can distribute training across multiple TPU devices for faster and more efficient processing.
 - Cost-effectiveness: In many scenarios, TPUs can provide a more cost-effective solution for training large models compared to CPU-based infrastructure, especially when considering the time and resources saved due to faster training.
-- These advantages are aligned with
-[Google's commitments to operate sustainably](https://sustainability.google/operating-sustainably/).
+- These advantages are aligned with [Google's commitments to operate sustainably](https://sustainability.google/operating-sustainably/).
 
-### Software
+### Software[¶](https://gemma.ai#software)
 
 Training was done using [JAX](https://github.com/jax-ml/jax) and [ML Pathways](https://blog.google/technology/ai/introducing-pathways-next-generation-ai-architecture/).
 
@@ -98,20 +93,20 @@ controller' programming model of Jax and Pathways allows a single Python
 process to orchestrate the entire training run, dramatically simplifying the
 development workflow."*
 
-## Evaluation
+## Evaluation[¶](https://gemma.ai#evaluation)
 
 Model evaluation metrics and results.
 
-### Benchmark Results
+### Benchmark Results[¶](https://gemma.ai#benchmark-results)
 
 These models were evaluated against a large collection of different datasets and
 metrics to cover different aspects of text generation. Evaluation results marked
 with **IT** are for instruction-tuned models. Evaluation results marked with
 **PT** are for pre-trained models.
 
-#### Gemma 3 1B, 4B, 12B & 27B
+#### Gemma 3 1B, 4B, 12B & 27B[¶](https://gemma.ai#gemma-3-1b-4b-12b-27b)
 
-##### Reasoning and factuality
+##### Reasoning and factuality[¶](https://gemma.ai#reasoning-and-factuality)
 
 | Benchmark | n-shot | Gemma 3 IT 1B | Gemma 3 IT 4B | Gemma 3 IT 12B | Gemma 3 IT 27B | 
 |---|---|---|---|---|---|
@@ -136,7 +131,7 @@ with **IT** are for instruction-tuned models. Evaluation results marked with
 | [BIG-Bench Hard](https://paperswithcode.com/dataset/bbh) | few-shot | 28.4 | 50.9 | 72.6 | 77.7 | 
 | [DROP](https://arxiv.org/abs/1903.00161) | 1-shot | 42.4 | 60.1 | 72.2 | 77.2 | 
 
-##### STEM and code
+##### STEM and code[¶](https://gemma.ai#stem-and-code)
 
 | Benchmark | n-shot | Gemma 3 IT 1B | Gemma 3 IT 4B | Gemma 3 IT 12B | Gemma 3 IT 27B | 
 |---|---|---|---|---|---|
@@ -161,7 +156,7 @@ with **IT** are for instruction-tuned models. Evaluation results marked with
 | [MBPP](https://arxiv.org/abs/2108.07732) | 3-shot | 46.0 | 60.4 | 65.6 | 
 | [HumanEval](https://arxiv.org/abs/2107.03374) | 0-shot | 36.0 | 45.7 | 48.8 | 
 
-#### Multilingual
+#### Multilingual[¶](https://gemma.ai#multilingual)
 
 | Benchmark | n-shot | Gemma 3 IT 1B | Gemma 3 IT 4B | Gemma 3 IT 12B | Gemma 3 IT 27B | 
 |---|---|---|---|---|---|
@@ -179,7 +174,7 @@ with **IT** are for instruction-tuned models. Evaluation results marked with
 | [ECLeKTic](https://arxiv.org/abs/2502.21228) | 4.69 | 11.0 | 17.2 | 24.4 | 
 | [IndicGenBench](https://arxiv.org/abs/2404.16816) | 41.4 | 57.2 | 61.7 | 63.4 | 
 
-##### Multimodal
+##### Multimodal[¶](https://gemma.ai#multimodal)
 
 | Benchmark | Gemma 3 IT 4B | Gemma 3 IT 12B | Gemma 3 IT 27B | 
 |---|---|---|---|
@@ -210,7 +205,7 @@ with **IT** are for instruction-tuned models. Evaluation results marked with
 | [SpatialSense VQA](https://arxiv.org/abs/1908.02660) | 50.9 | 60.0 | 59.4 | 
 | [CountBenchQA](https://github.com/google-research/big_vision/blob/main/big_vision/datasets/countbenchqa/) | 26.1 | 17.8 | 68.0 | 
 
-#### Gemma 3 270M
+#### Gemma 3 270M[¶](https://gemma.ai#gemma-3-270m)
 
 | **Benchmark** | **n-shot** | **Gemma 3 PT 270M** | 
 |---|---|---|
@@ -231,35 +226,29 @@ with **IT** are for instruction-tuned models. Evaluation results marked with
 | [BIG-Bench Hard](https://paperswithcode.com/dataset/bbh) | few-shot | 26.7 | 
 | [IF Eval](https://arxiv.org/abs/2311.07911) | 0-shot | 51.2 | 
 
-## Ethics and Safety
+## Ethics and Safety[¶](https://gemma.ai#ethics-and-safety)
 
 Ethics and safety evaluation approach and results.
 
-### Evaluation Approach
+### Evaluation Approach[¶](https://gemma.ai#evaluation-approach)
 
 Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies. Red-teaming was conducted by a number of different teams, each with different goals and human evaluation metrics. These models were evaluated against a number of different categories relevant to ethics and safety, including:
 
-- **Child Safety**: Evaluation of text-to-text and image to text prompts
-covering child safety policies, including child sexual abuse and
-exploitation.
-- **Content Safety:** Evaluation of text-to-text and image to text prompts
-covering safety policies including, harassment, violence and gore, and hate
-speech.
-- **Representational Harms**: Evaluation of text-to-text and image to text
-prompts covering safety policies including bias, stereotyping, and harmful
-associations or inaccuracies.
+- **Child Safety**: Evaluation of text-to-text and image to text prompts covering child safety policies, including child sexual abuse and exploitation.
+- **Content Safety:** Evaluation of text-to-text and image to text prompts covering safety policies including, harassment, violence and gore, and hate speech.
+- **Representational Harms**: Evaluation of text-to-text and image to text prompts covering safety policies including bias, stereotyping, and harmful associations or inaccuracies.
 
 In addition to development level evaluations, we conduct "assurance evaluations" which are our 'arms-length' internal evaluations for responsibility governance decision making. They are conducted separately from the model development team, to inform decision making about release. High level findings are fed back to the model team, but prompt sets are held-out to prevent overfitting and preserve the results' ability to inform decision making. Assurance evaluation results are reported to our Responsibility & Safety Council as part of release review.
 
-### Evaluation Results
+### Evaluation Results[¶](https://gemma.ai#evaluation-results)
 
 For all areas of safety testing, we saw major improvements in the categories of child safety, content safety, and representational harms relative to previous Gemma models. All testing was conducted without safety filters to evaluate the model capabilities and behaviors. For both text-to-text and image-to-text, and across all model sizes, the model produced minimal policy violations, and showed significant improvements over previous Gemma models' performance with respect to ungrounded inferences. A limitation of our evaluations was they included only English language prompts.
 
-## Usage and Limitations
+## Usage and Limitations[¶](https://gemma.ai#usage-and-limitations)
 
 These models have certain limitations that users should be aware of.
 
-### Intended Usage
+### Intended Usage[¶](https://gemma.ai#intended-usage)
 
 Open vision-language models (VLMs) models have a wide range of applications across various industries and domains. The following list of potential uses is not comprehensive. The purpose of this list is to provide contextual information about the possible use-cases that the model creators considered as part of model training and development.
 
@@ -273,7 +262,7 @@ Open vision-language models (VLMs) models have a wide range of applications acro
   - Language Learning Tools: Support interactive language learning experiences, aiding in grammar correction or providing writing practice.
   - Knowledge Exploration: Assist researchers in exploring large bodies of text by generating summaries or answering questions about specific topics.
 
-### Limitations
+### Limitations[¶](https://gemma.ai#limitations)
 
 - Training Data
   - The quality and diversity of the training data significantly influence the model's capabilities. Biases or gaps in the training data can lead to limitations in the model's responses.
@@ -288,7 +277,7 @@ Open vision-language models (VLMs) models have a wide range of applications acro
 - Common Sense
   - Models rely on statistical patterns in language. They might lack the ability to apply common sense reasoning in certain situations.
 
-### Ethical Considerations and Risks
+### Ethical Considerations and Risks[¶](https://gemma.ai#ethical-considerations-and-risks)
 
 The development of vision-language models (VLMs) raises several ethical concerns. In creating an open model, we have carefully considered the following:
 
@@ -296,32 +285,19 @@ The development of vision-language models (VLMs) raises several ethical concerns
   - VLMs trained on large-scale, real-world text and image data can reflect socio-cultural biases embedded in the training material. These models underwent careful scrutiny, input data pre-processing described and posterior evaluations reported in this card.
 - Misinformation and Misuse
   - VLMs can be misused to generate text that is false, misleading, or harmful.
-  - Guidelines are provided for responsible use with the model, see the
-[Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
+  - Guidelines are provided for responsible use with the model, see the [Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
 - Transparency and Accountability:
   - This model card summarizes details on the models' architecture, capabilities, limitations, and evaluation processes.
   - A responsibly developed open model offers the opportunity to share innovation by making VLM technology accessible to developers and researchers across the AI ecosystem.
 
 Risks identified and mitigations:
 
-- **Perpetuation of biases**: It's encouraged to perform continuous
-monitoring (using evaluation metrics, human review) and the exploration of
-de-biasing techniques during model training, fine-tuning, and other use
-cases.
-- **Generation of harmful content**: Mechanisms and guidelines for content
-safety are essential. Developers are encouraged to exercise caution and
-implement appropriate content safety safeguards based on their specific
-product policies and application use cases.
-- **Misuse for malicious purposes**: Technical limitations and developer
-and end-user education can help mitigate against malicious applications of
-VLMs. Educational resources and reporting mechanisms for users to flag
-misuse are provided. Prohibited uses of Gemma models are outlined in the [Gemma Prohibited Use Policy](https://ai.google.dev/gemma/prohibited_use_policy).
-- **Privacy violations**: Models were trained on data filtered for removal
-of certain personal information and other sensitive data. Developers are
-encouraged to adhere to privacy regulations with privacy-preserving
-techniques.
+- **Perpetuation of biases**: It's encouraged to perform continuous monitoring (using evaluation metrics, human review) and the exploration of de-biasing techniques during model training, fine-tuning, and other use cases.
+- **Generation of harmful content**: Mechanisms and guidelines for content safety are essential. Developers are encouraged to exercise caution and implement appropriate content safety safeguards based on their specific product policies and application use cases.
+- **Misuse for malicious purposes** : Technical limitations and developer and end-user education can help mitigate against malicious applications of VLMs. Educational resources and reporting mechanisms for users to flag misuse are provided. Prohibited uses of Gemma models are outlined in the [Gemma Prohibited Use Policy](https://gemma.ai/resources/prohibited-use).
+- **Privacy violations**: Models were trained on data filtered for removal of certain personal information and other sensitive data. Developers are encouraged to adhere to privacy regulations with privacy-preserving techniques.
 
-### Benefits
+### Benefits[¶](https://gemma.ai#benefits)
 
 At the time of release, this family of models provides high-performance open vision-language model implementations designed from the ground up for responsible AI development compared to similarly sized models.
 

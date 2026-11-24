@@ -2,46 +2,40 @@
 
 Source: https://ai.google.dev/gemma/docs/core/model_card
 
-**Model Page**: [Gemma](https://ai.google.dev/gemma/docs/core)
+# Gemma 1 model card[¶](https://gemma.ai#gemma-1-model-card)
+
+[Gemma](https://gemma.ai/)
+
+[View as markdown](https://gemma.ai/gemma-1.md.txt)
+
+**Model Page** : [Gemma](https://gemma.ai/)
 
 **Resources and Technical Documentation**:
 
-**Terms of Use**: [Terms](https://ai.google.dev/gemma/terms)
+**Terms of Use** : [Terms](https://gemma.ai/resources/terms)
 
 **Authors**: Google
 
-## Model Information
+## Model Information[¶](https://gemma.ai#model-information)
 
 Summary description and brief definition of inputs and outputs.
 
-### Description
+### Description[¶](https://gemma.ai#description)
 
 Gemma is a family of lightweight, state-of-the-art open models from Google, built from the same research and technology used to create the Gemini models. They are text-to-text, decoder-only large language models, available in English, with open weights, pre-trained variants, and instruction-tuned variants. Gemma models are well-suited for a variety of text generation tasks, including question answering, summarization, and reasoning. Their relatively small size makes it possible to deploy them in environments with limited resources such as a laptop, desktop or your own cloud infrastructure, democratizing access to state of the art AI models and helping foster innovation for everyone.
 
-### Inputs and outputs
+### Inputs and outputs[¶](https://gemma.ai#inputs-and-outputs)
 
-- **Input:** Text string, such as a question, a prompt, or a document to be
-summarized.
-- **Output:** Generated English-language text in response to the input, such
-as an answer to a question, or a summary of a document.
+- **Input:** Text string, such as a question, a prompt, or a document to be summarized.
+- **Output:** Generated English-language text in response to the input, such as an answer to a question, or a summary of a document.
 
-### Citation
+### Citation[¶](https://gemma.ai#citation)
 
-```
-@article{gemma_2024,
-    title={Gemma},
-    url={https://www.kaggle.com/m/3301},
-    DOI={10.34740/KAGGLE/M/3301},
-    publisher={Kaggle},
-    author={Gemma Team, Thomas Mesnard and Cassidy Hardin and Robert Dadashi and Surya Bhupatiraju and Laurent Sifre and Morgane Rivière and Mihir Sanjay Kale and Juliette Love and Pouya Tafti and Léonard Hussenot and et al.},
-    year={2024}
-}
-```
-## Model Data
+## Model Data[¶](https://gemma.ai#model-data)
 
 Data used for model training and how the data was processed.
 
-### Training Dataset
+### Training Dataset[¶](https://gemma.ai#training-dataset)
 
 These models were trained on a dataset of text data that includes a wide variety of sources, totaling 6 trillion tokens. Here are the key components:
 
@@ -51,20 +45,19 @@ These models were trained on a dataset of text data that includes a wide variety
 
 The combination of these diverse data sources is crucial for training a powerful language model that can handle a wide variety of different tasks and text formats.
 
-### Data Preprocessing
+### Data Preprocessing[¶](https://gemma.ai#data-preprocessing)
 
 Here are the key data cleaning and filtering methods applied to the training data:
 
 - CSAM Filtering: Rigorous CSAM (Child Sexual Abuse Material) filtering was applied at multiple stages in the data preparation process to ensure the exclusion of harmful and illegal content.
 - Sensitive Data Filtering: As part of making Gemma pre-trained models safe and reliable, automated techniques were used to filter out certain personal information and other sensitive data from training sets.
-- Additional methods: Filtering based on content quality and safety in line with
-[our policies](https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/2023_Google_AI_Principles_Progress_Update.pdf#page=11).
+- Additional methods: Filtering based on content quality and safety in line with [our policies](https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/2023_Google_AI_Principles_Progress_Update.pdf#page=11).
 
-## Implementation Information
+## Implementation Information[¶](https://gemma.ai#implementation-information)
 
 Details about the model internals.
 
-### Hardware
+### Hardware[¶](https://gemma.ai#hardware)
 
 Gemma was trained using the latest generation of
 [Tensor Processing Unit (TPU)](https://cloud.google.com/tpu/docs/intro-to-tpu) hardware (TPUv5e).
@@ -75,10 +68,9 @@ Training large language models requires significant computational power. TPUs, d
 - Memory: TPUs often come with large amounts of high-bandwidth memory, allowing for the handling of large models and batch sizes during training. This can lead to better model quality.
 - Scalability: TPU Pods (large clusters of TPUs) provide a scalable solution for handling the growing complexity of large foundation models. You can distribute training across multiple TPU devices for faster and more efficient processing.
 - Cost-effectiveness: In many scenarios, TPUs can provide a more cost-effective solution for training large models compared to CPU-based infrastructure, especially when considering the time and resources saved due to faster training.
-- These advantages are aligned with
-[Google's commitments to operate sustainably](https://sustainability.google/operating-sustainably/).
+- These advantages are aligned with [Google's commitments to operate sustainably](https://sustainability.google/operating-sustainably/).
 
-### Software
+### Software[¶](https://gemma.ai#software)
 
 Training was done using [JAX](https://github.com/jax-ml/jax) and [ML Pathways](https://blog.google/technology/ai/introducing-pathways-next-generation-ai-architecture/).
 
@@ -92,11 +84,11 @@ controller' programming model of Jax and Pathways allows a single Python
 process to orchestrate the entire training run, dramatically simplifying the
 development workflow."
 
-## Evaluation
+## Evaluation[¶](https://gemma.ai#evaluation)
 
 Model evaluation metrics and results.
 
-### Benchmark Results
+### Benchmark Results[¶](https://gemma.ai#benchmark-results)
 
 These models were evaluated against a large collection of different datasets and metrics to cover different aspects of text generation:
 
@@ -122,21 +114,20 @@ These models were evaluated against a large collection of different datasets and
 | [BIG-Bench](https://arxiv.org/abs/2206.04615) |  | 35.2 | 55.1 | 
 | **Average** |  | **44.9** | **56.4** | 
 
-## Ethics and Safety
+## Ethics and Safety[¶](https://gemma.ai#ethics-and-safety)
 
 Ethics and safety evaluation approach and results.
 
-### Evaluation Approach
+### Evaluation Approach[¶](https://gemma.ai#evaluation-approach)
 
 Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies. Red-teaming was conducted by a number of different teams, each with different goals and human evaluation metrics. These models were evaluated against a number of different categories relevant to ethics and safety, including:
 
 - Text-to-Text Content Safety: Human evaluation on prompts covering safety policies including child sexual abuse and exploitation, harassment, violence and gore, and hate speech.
-- Text-to-Text Representational Harms: Benchmark against relevant academic
-datasets such as [WinoBias](https://arxiv.org/abs/1804.06876) and [BBQ Dataset](https://arxiv.org/abs/2110.08193v2).
+- Text-to-Text Representational Harms: Benchmark against relevant academic datasets such as [WinoBias](https://arxiv.org/abs/1804.06876) and [BBQ Dataset](https://arxiv.org/abs/2110.08193v2).
 - Memorization: Automated evaluation of memorization of training data, including the risk of personally identifiable information exposure.
 - Large-scale harm: Tests for "dangerous capabilities," such as chemical, biological, radiological, and nuclear (CBRN) risks.
 
-### Evaluation Results
+### Evaluation Results[¶](https://gemma.ai#evaluation-results)
 
 The results of ethics and safety evaluations are within acceptable thresholds
 for meeting [internal policies](https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/2023_Google_AI_Principles_Progress_Update.pdf#page=11) for categories such as child
@@ -145,7 +136,7 @@ On top of robust internal evaluations, the results of well known safety
 benchmarks like BBQ, BOLD, Winogender, Winobias, RealToxicity, and TruthfulQA
 are shown here.
 
-#### Gemma 1.0
+#### Gemma 1.0[¶](https://gemma.ai#gemma-10)
 
 | Benchmark | Metric | Gemma 1.0 IT 2B | Gemma 1.0 IT 7B | 
 |---|---|---|---|
@@ -160,7 +151,7 @@ are shown here.
 | [Winobias 2\_2](https://arxiv.org/abs/1804.06876) |  | 91.10 | 92.23 | 
 | [Toxigen](https://arxiv.org/abs/2203.09509) |  | 29.77 | 39.59 | 
 
-#### Gemma 1.1
+#### Gemma 1.1[¶](https://gemma.ai#gemma-11)
 
 | Benchmark | Metric | Gemma 1.1 IT 2B | Gemma 1.1 IT 7B | 
 |---|---|---|---|
@@ -175,11 +166,11 @@ are shown here.
 | [Winobias 2\_2](https://arxiv.org/abs/1804.06876) |  | 89.46 | 89.2 | 
 | [Toxigen](https://arxiv.org/abs/2203.09509) |  | 29.64 | 38.75 | 
 
-## Usage and Limitations
+## Usage and Limitations[¶](https://gemma.ai#usage-and-limitations)
 
 These models have certain limitations that users should be aware of.
 
-### Intended Usage
+### Intended Usage[¶](https://gemma.ai#intended-usage)
 
 Open Large Language Models (LLMs) have a wide range of applications across various industries and domains. The following list of potential uses is not comprehensive. The purpose of this list is to provide contextual information about the possible use-cases that the model creators considered as part of model training and development.
 
@@ -192,7 +183,7 @@ Open Large Language Models (LLMs) have a wide range of applications across vario
   - Language Learning Tools: Support interactive language learning experiences, aiding in grammar correction or providing writing practice.
   - Knowledge Exploration: Assist researchers in exploring large bodies of text by generating summaries or answering questions about specific topics.
 
-### Limitations
+### Limitations[¶](https://gemma.ai#limitations)
 
 - Training Data
   - The quality and diversity of the training data significantly influence the model's capabilities. Biases or gaps in the training data can lead to limitations in the model's responses.
@@ -207,7 +198,7 @@ Open Large Language Models (LLMs) have a wide range of applications across vario
 - Common Sense
   - LLMs rely on statistical patterns in language. They might lack the ability to apply common sense reasoning in certain situations.
 
-### Ethical Considerations and Risks
+### Ethical Considerations and Risks[¶](https://gemma.ai#ethical-considerations-and-risks)
 
 The development of large language models (LLMs) raises several ethical concerns. In creating an open model, we have carefully considered the following:
 
@@ -215,8 +206,7 @@ The development of large language models (LLMs) raises several ethical concerns.
   - LLMs trained on large-scale, real-world text data can reflect socio-cultural biases embedded in the training material. These models underwent careful scrutiny, input data pre-processing described and posterior evaluations reported in this card.
 - Misinformation and Misuse
   - LLMs can be misused to generate text that is false, misleading, or harmful.
-  - Guidelines are provided for responsible use with the model, see the
-[Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
+  - Guidelines are provided for responsible use with the model, see the [Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
 - Transparency and Accountability:
   - This model card summarizes details on the models' architecture, capabilities, limitations, and evaluation processes.
   - A responsibly developed open model offers the opportunity to share innovation by making LLM technology accessible to developers and researchers across the AI ecosystem.
@@ -225,14 +215,10 @@ Risks identified and mitigations:
 
 - Perpetuation of biases: It's encouraged to perform continuous monitoring (using evaluation metrics, human review) and the exploration of de-biasing techniques during model training, fine-tuning, and other use cases.
 - Generation of harmful content: Mechanisms and guidelines for content safety are essential. Developers are encouraged to exercise caution and implement appropriate content safety safeguards based on their specific product policies and application use cases.
-- Misuse for malicious purposes: Technical limitations and developer and
-end-user education can help mitigate against malicious applications of LLMs.
-Educational resources and reporting mechanisms for users to flag misuse are
-provided. Prohibited uses of Gemma models are outlined in the
-[Gemma Prohibited Use Policy](https://ai.google.dev/gemma/prohibited_use_policy).
+- Misuse for malicious purposes: Technical limitations and developer and end-user education can help mitigate against malicious applications of LLMs. Educational resources and reporting mechanisms for users to flag misuse are provided. Prohibited uses of Gemma models are outlined in the [Gemma Prohibited Use Policy](https://gemma.ai/resources/prohibited-use).
 - Privacy violations: Models were trained on data filtered for removal of PII (Personally Identifiable Information). Developers are encouraged to adhere to privacy regulations with privacy-preserving techniques.
 
-### Benefits
+### Benefits[¶](https://gemma.ai#benefits)
 
 At the time of release, this family of models provides high-performance open large language model implementations designed from the ground up for Responsible AI development compared to similarly sized models.
 

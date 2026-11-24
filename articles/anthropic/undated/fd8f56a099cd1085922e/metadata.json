@@ -1,0 +1,57 @@
+{
+  "id": "fd8f56a099cd1085922e",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2512.15674",
+  "canonical_url": "https://arxiv.org/pdf/2512.15674",
+  "final_url": "https://arxiv.org/pdf/2512.15674",
+  "aliases": [
+    "https://arxiv.org/pdf/2512.15674"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/fd8f56a099cd1085922e",
+  "content_hash": "25a92767577b30fced441b7002f6a3547bdaa3bc219dd537c25edc3c3d69c051",
+  "file_hash": "735c75c9361da456e1c16ef2be69d596392e5d898a003ee4cef7c9ed99252bca",
+  "file_path": "files/735c75c9361da456e1c16ef2be69d596392e5d898a003ee4cef7c9ed99252bca.pdf",
+  "pages": 38,
+  "extraction_quality": {
+    "pages": 38,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "735c75c9361da456e1c16ef2be69d596392e5d898a003ee4cef7c9ed99252bca",
+      "content_hash": "25a92767577b30fced441b7002f6a3547bdaa3bc219dd537c25edc3c3d69c051",
+      "path": "files/735c75c9361da456e1c16ef2be69d596392e5d898a003ee4cef7c9ed99252bca.pdf",
+      "archived_at": "2026-11-24T06:22:39+00:00"
+    }
+  ],
+  "word_count": 15817,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:15:03+00:00",
+  "first_archived_at": "2026-11-24T06:22:39+00:00",
+  "last_checked_at": "2026-11-24T06:22:39+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/neuron-basis-applications"
+  ],
+  "content_updated_at": "2026-11-24T06:22:39+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:22:39+00:00",
+  "tag_evidence": {
+    "llm": "training LLMs to directly accept LLM activations as inputs and answer arbitrary questions about them in natural language"
+  },
+  "classification_input_hash": "5547add3e788645f8e0ceeea5df19fe03a1a2db66eb95c495ab0b69414e357cf"
+}

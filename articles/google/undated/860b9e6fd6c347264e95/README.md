@@ -2,7 +2,7 @@
 
 [Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/72730fbcf1b1864afa8245f53644173da025a6f192a77cd6f9fcb33353982d56.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：Updated 3 March 2026
+报告日期：2026-03-03
 
 报告介绍 Gemini 3.1 Flash-Lite，为 Gemini 3 系列中基于 Gemini 3 Pro 的低成本、快速、原生多模态推理模型，面向高吞吐、低延迟任务（如翻译与分类）。输入支持文本、图像、音频、视频，上下文窗口最高 1M token，输出为文本、64K token；训练使用 Google TPU、JAX 和 ML Pathways，训练数据与架构细节参见 Gemini 3 Pro 模型卡。模型通过 Google Cloud/Vertex AI、AI Studio、Gemini API、Gemini App 及 Google Search AI Overviews 分发。评测覆盖速度、推理、多模态、事实性、工具使用、多语言、编码与长上下文（结果截至 2026 年 3 月，具体数值见官方评测方法页面）。内部自动化安全评测（相对 Gemini 2.5 Flash-Lite 的绝对百分比变化）显示：Text to Text Safety -1.18%、Multilingual Safety -1.84%、Image to Text Safety -21.7%、Tone +14.59%、Unjustified-refusals -14.41%；人工复核认为多数下降为误报或不严重。人工红队方面，儿童安全达到发布阈值，未发现严重问题。前沿安全评估依赖 Gemini 3.1 Pro（Deep Think 模式）的结论，认为本模型不太可能达到任何 Critical Capability Levels（CCL）。
 

@@ -2,7 +2,7 @@
 
 [Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/d7fe703c0fba456137c7e9cd7c22c997c78e67a24be6a44ed1078b25a492a568.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：Updated 30 July 2026
+报告日期：2026-07-30
 
 报告介绍 Gemini Robotics On-Device 2，一个基于 Gemma 端侧模型和 Gemini Robotics 1.5 技术的视觉-语言-动作（VLA）模型，用于通用机器人操作，可在本地设备上高效推理。输入为文本、图像和机器人本体感知数值，输出为机器人动作数值。训练数据包含图像、文本和机器人传感器与动作数据，经去重、安全过滤和质量过滤处理，使用 TPU、JAX 和 ML Pathways 训练，仅向 Trusted Testers 分发。评测覆盖仿真和真机基准，考察场景、指令和动作泛化及分布外指令遵循。报告称在多种机器人本体上相比 On-Device 1 有显著性能提升，对仅在后期训练中引入的新平台学习更快且最终成功率明显更高。模型在域内任务上可与更大模型（如 Gemini Robotics VLA）取得接近结果，适合双臂机器人。已知限制包括对分布外任务泛化能力不足，以及难以控制高自由度机器人。
 

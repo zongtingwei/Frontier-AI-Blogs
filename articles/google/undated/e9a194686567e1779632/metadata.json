@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/gemini-4-carbon",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-11-10",
   "publication_label": "Updated 10 November 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/e9a194686567e1779632",
   "content_hash": "8a31007f43d044b39e927832af4743747a5f2f98719496f3f76ca4d19495776d",
   "file_hash": "256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67",
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:30+00:00",
-  "last_checked_at": "2026-11-16T15:36:29+00:00",
+  "last_checked_at": "2026-11-24T06:20:18+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",

@@ -1,0 +1,57 @@
+{
+  "id": "a70d6370598eceae54f2",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Open Character Training: Shaping the Persona of AI Assistants through Constitutional AI",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2511.01689",
+  "canonical_url": "https://arxiv.org/pdf/2511.01689",
+  "final_url": "https://arxiv.org/pdf/2511.01689",
+  "aliases": [
+    "https://arxiv.org/pdf/2511.01689"
+  ],
+  "published_at": "2025-11-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/a70d6370598eceae54f2",
+  "content_hash": "d65c2b20c96a23e8577f6a6a643928f8f8b04ce8a3bf5222195ae6055e727e95",
+  "file_hash": "856dd735ca1ac2dce7b03f143cd1817839c931ba0eb8f104beaf577a3170ed33",
+  "file_path": "files/856dd735ca1ac2dce7b03f143cd1817839c931ba0eb8f104beaf577a3170ed33.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "856dd735ca1ac2dce7b03f143cd1817839c931ba0eb8f104beaf577a3170ed33",
+      "content_hash": "d65c2b20c96a23e8577f6a6a643928f8f8b04ce8a3bf5222195ae6055e727e95",
+      "path": "files/856dd735ca1ac2dce7b03f143cd1817839c931ba0eb8f104beaf577a3170ed33.pdf",
+      "archived_at": "2026-11-24T06:23:28+00:00"
+    }
+  ],
+  "word_count": 22790,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:15:03+00:00",
+  "first_archived_at": "2026-11-24T06:23:28+00:00",
+  "last_checked_at": "2026-11-24T06:23:28+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/neuron-basis-applications"
+  ],
+  "content_updated_at": "2026-11-24T06:23:28+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:23:28+00:00",
+  "tag_evidence": {
+    "llm": "character training, leveraging Constitutional AI and a new data pipeline using synthetic introspective data to shape the assistant persona"
+  },
+  "classification_input_hash": "cf64a3163b99c174b20e5364cc9d9a3d4643e50165e4693d1c6d6da883884098"
+}

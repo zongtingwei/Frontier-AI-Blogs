@@ -10,17 +10,18 @@
   "description": null,
   "url": "https://ai.google.dev/gemma/docs/functiongemma/model_card",
   "canonical_url": "https://ai.google.dev/gemma/docs/functiongemma/model_card",
-  "final_url": "https://ai.google.dev/gemma/docs/functiongemma/model_card",
+  "final_url": "https://gemma.ai/models/functiongemma/model-card",
   "aliases": [
-    "https://ai.google.dev/gemma/docs/functiongemma/model_card"
+    "https://ai.google.dev/gemma/docs/functiongemma/model_card",
+    "https://gemma.ai/models/functiongemma/model-card"
   ],
   "published_at": null,
   "publication_label": "Updated 14 January 2026",
   "date_source": null,
   "path": "articles/google/undated/412ad8b39ad70ec68439",
-  "content_hash": "181a0699bf901aa0047bce85022793cac5f01743c483c9f5e586df3b3fea1ec3",
-  "file_hash": "dc4cb159a0f4ee30446de1bc47f36bf98af1b4b2733361e5782742721ac191a0",
-  "file_path": "files/dc4cb159a0f4ee30446de1bc47f36bf98af1b4b2733361e5782742721ac191a0.html",
+  "content_hash": "f5bdea2010a7f7a4dd88c60397c1f8c0117aca4b3453d8c5206786c2da540c41",
+  "file_hash": "6ecb2b87f8443d546aa430ab0cd135814559ca04850ff123abdd0438266e1179",
+  "file_path": "files/6ecb2b87f8443d546aa430ab0cd135814559ca04850ff123abdd0438266e1179.html",
   "pages": null,
   "extraction_quality": {
     "pages": null
@@ -31,26 +32,32 @@
       "content_hash": "181a0699bf901aa0047bce85022793cac5f01743c483c9f5e586df3b3fea1ec3",
       "path": "files/dc4cb159a0f4ee30446de1bc47f36bf98af1b4b2733361e5782742721ac191a0.html",
       "archived_at": "2026-11-16T15:20:50+00:00"
+    },
+    {
+      "file_hash": "6ecb2b87f8443d546aa430ab0cd135814559ca04850ff123abdd0438266e1179",
+      "content_hash": "f5bdea2010a7f7a4dd88c60397c1f8c0117aca4b3453d8c5206786c2da540c41",
+      "path": "files/6ecb2b87f8443d546aa430ab0cd135814559ca04850ff123abdd0438266e1179.html",
+      "archived_at": "2026-11-24T06:16:28+00:00"
     }
   ],
-  "word_count": 2204,
+  "word_count": 2214,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:50+00:00",
-  "last_checked_at": "2026-11-16T15:20:50+00:00",
+  "last_checked_at": "2026-11-24T06:16:28+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
-  "content_updated_at": "2026-11-16T15:20:50+00:00",
+  "content_updated_at": "2026-11-24T06:16:28+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:20:50+00:00",
+  "file_updated_at": "2026-11-24T06:16:28+00:00",
   "tag_evidence": {
-    "llm": "FunctionGemma has been trained specifically for function calling. The model has the same architecture as Gemma 3, but uses a different chat format."
+    "llm": "FunctionGemma is a lightweight, open model from Google, built as a foundation for creating your own specialized function calling models."
   },
-  "classification_input_hash": "cc9c701e06dc89c8e725617dc3c3711d74a0fbe1aff4e120d72cfbc9b2ded665"
+  "classification_input_hash": "bf944a1f15d62fa5c018869005c51004465162e94d971fde43f81b925304e4c7"
 }

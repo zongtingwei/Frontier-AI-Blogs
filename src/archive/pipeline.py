@@ -24,7 +24,7 @@ from curl_cffi import requests as browser_requests
 from bs4 import BeautifulSoup
 import trafilatura
 import yaml
-from archive.reader import folded_months, reading_row
+from archive.reader import folded_months, reading_row, split_frontmatter
 from archive.publishers import LABELS, OFFICIAL_HOSTS
 
 ROOT = Path(os.environ.get('BLOG_ARCHIVE_ROOT', Path(__file__).resolve().parents[2])).resolve()
@@ -66,9 +66,10 @@ def summary_current(rec):
     if not path.exists():
         return False
     try:
-        header = yaml.safe_load(path.read_text().split('---', 2)[1])
+        raw_header, _ = split_frontmatter(path.read_text())
+        header = yaml.safe_load(raw_header)
         return header.get('source_content_hash') == rec.get('content_hash')
-    except (IndexError, AttributeError, yaml.YAMLError):
+    except (ValueError, AttributeError, yaml.YAMLError):
         return False
 
 

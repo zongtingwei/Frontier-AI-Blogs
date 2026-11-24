@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T06:11:49+00:00",
+  "generated_at": "2026-11-24T06:46:37+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-11-24T05:57:44+00:00",
@@ -98,6 +98,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/b0689cf87ab570a441c8/README.md",
       "summary_en_path": "articles/openai/2026/b0689cf87ab570a441c8/README.en.md"
+    },
+    {
+      "id": "96c81d7f4ff6551a2dc6",
+      "source": "model-reports",
+      "title": "GPT-6.2 in ChatGPT System Card",
+      "description": null,
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T06:14:57+00:00",
+      "content_updated_at": "2026-11-24T06:21:03+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf",
+      "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/96c81d7f4ff6551a2dc6",
+      "word_count": 8497,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/96c81d7f4ff6551a2dc6/README.md",
+      "summary_en_path": "articles/openai/2026/96c81d7f4ff6551a2dc6/README.en.md"
     },
     {
       "id": "1259b534687dd8b31711",
@@ -827,17 +854,17 @@
       "description": null,
       "published_at": "2026-11-17",
       "first_seen_at": "2026-11-18T04:37:12+00:00",
-      "content_updated_at": "2026-11-18T04:37:54+00:00",
+      "content_updated_at": "2026-11-24T06:21:04+00:00",
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
-      "content_hash": "03f236f5ec1b0ee1c4a03597756717a0501b6a349dbacb225fa0557bf1930cd5",
+      "content_hash": "d3d6353b2e96b1ad2526106b625f8e579e3e51847a7e0f6d4150835fcb904380",
       "tags": [
         "llm"
       ],
       "path": "articles/openai/2026/7ebd05a029938b05305c",
-      "word_count": 35426,
+      "word_count": 35512,
       "kind": "model_report",
       "report_kind": "system_card",
-      "file_path": "files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf",
+      "file_path": "files/6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50.pdf",
       "publication_label": null,
       "related_blogs": [
         "https://deploymentsafety.openai.com/",
@@ -1099,37 +1126,36 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/2d7a5d6b20fff3cd431e/README.md",
       "summary_en_path": "articles/openai/2026/2d7a5d6b20fff3cd431e/README.en.md"
-    },
-    {
-      "id": "21e886491b30cfff0403",
-      "source": "openai",
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-17T05:10:57+00:00",
-      "canonical_url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "content_hash": "04420eed0d8a0dcbb84dbf0734e5a89822119f6601778e60549b2d7c945675bb",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/21e886491b30cfff0403",
-      "word_count": 1750,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/21e886491b30cfff0403/README.md",
-      "summary_en_path": "articles/openai/2026/21e886491b30cfff0403/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "96c81d7f4ff6551a2dc6",
+      "source": "model-reports",
+      "title": "GPT-6.2 in ChatGPT System Card",
+      "description": null,
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T06:14:57+00:00",
+      "content_updated_at": "2026-11-24T06:21:03+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf",
+      "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/96c81d7f4ff6551a2dc6",
+      "word_count": 8497,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/96c81d7f4ff6551a2dc6/README.md",
+      "summary_en_path": "articles/openai/2026/96c81d7f4ff6551a2dc6/README.en.md"
+    },
     {
       "id": "7ebd05a029938b05305c",
       "source": "model-reports",
@@ -1137,17 +1163,17 @@
       "description": null,
       "published_at": "2026-11-17",
       "first_seen_at": "2026-11-18T04:37:12+00:00",
-      "content_updated_at": "2026-11-18T04:37:54+00:00",
+      "content_updated_at": "2026-11-24T06:21:04+00:00",
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
-      "content_hash": "03f236f5ec1b0ee1c4a03597756717a0501b6a349dbacb225fa0557bf1930cd5",
+      "content_hash": "d3d6353b2e96b1ad2526106b625f8e579e3e51847a7e0f6d4150835fcb904380",
       "tags": [
         "llm"
       ],
       "path": "articles/openai/2026/7ebd05a029938b05305c",
-      "word_count": 35426,
+      "word_count": 35512,
       "kind": "model_report",
       "report_kind": "system_card",
-      "file_path": "files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf",
+      "file_path": "files/6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50.pdf",
       "publication_label": null,
       "related_blogs": [
         "https://deploymentsafety.openai.com/",
@@ -2180,33 +2206,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/950c18796bb736c13418/README.md",
       "summary_en_path": "articles/openai/2026/950c18796bb736c13418/README.en.md"
-    },
-    {
-      "id": "9132f50381d1e71efd5a",
-      "source": "model-reports",
-      "title": "GPT-5.4 Thinking System Card",
-      "description": null,
-      "published_at": "2026-03-05",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:52:00+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-5-4-thinking/gpt-5-4-thinking.pdf",
-      "content_hash": "7dfeae7a0886e6568ce3beb08c33d42684a883c8db1fdcbbbad1ab7e7b2f5eea",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/9132f50381d1e71efd5a",
-      "word_count": 11995,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/e1d430988982bb6617c19db37bec03cbefba1771657d5ab57743dbfc53e7aa50.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9132f50381d1e71efd5a/README.md",
-      "summary_en_path": "articles/openai/2026/9132f50381d1e71efd5a/README.en.md"
     }
   ]
 }

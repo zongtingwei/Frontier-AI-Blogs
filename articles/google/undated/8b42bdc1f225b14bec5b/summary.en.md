@@ -1,30 +1,29 @@
 ---
 article_id: 8b42bdc1f225b14bec5b
-source_content_hash: 2a3bc199d689ad054cf30fdbdd1c60b339c3bfda5c058064b8fe79902a612c52
-source_summary_hash: 9e409f909a9de3d4791cecd2d82d94138bffb6a48e9a0f09c994c76ab5e56c0e
-generated_at: '2026-11-16T15:51:44+00:00'
+source_content_hash: b62578e42e1ac3eab6a6bb9bb252e42eba7ad2b4e207a939811a53c677dbadb1
+source_summary_hash: d3820581432e6f89aeef0d4cba548127d908b3f82ca097880ddcfedf2c7d46fc
+generated_at: '2026-11-24T06:27:06+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: generates tokens using discrete diffusion. This open-weights model
-  is multimodal
+source_anchor: Based on the 26B A4B Mixture-of-Experts (MoE) Gemma 4 architecture
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:56:43+00:00'
-  input_hash: 512516372172816cbec544d5398353837a8d557256b94577dc28ffb3feed778c
+  checked_at: '2026-11-24T06:28:04+00:00'
+  input_hash: 0b0877593f0ed77e91b8351198053c7c2d3e88f587ddaf1616681e8318de1c0c
 ---
 
-# DiffusionGemma 26B A4B Model Card: Technical Report on a Discrete-Diffusion Multimodal Language Model
+# DiffusionGemma Model Card
 
-The report introduces DiffusionGemma, an open-weights model from Google DeepMind built on a 26B A4B MoE Gemma 4 architecture that replaces per-token autoregression with discrete diffusion: the encoder prefills the prompt and generates a KV cache, and the decoder denoises a 256-token 'canvas' in parallel with bidirectional attention, appending completed canvases to the cache before generating the next block. The model has 25.2B total parameters and 3.8B activated (8 of 128 experts plus 1 shared), 30 layers, up to 256K context, a 262K vocabulary, and accepts text, image (variable aspect ratio and resolution), and video frame inputs. Benchmarks show a clear speed advantage: 15-20 tokens per forward pass on a low-batch H100 FP8 and over 1100 tokens/sec user-side, but most evaluations trail the corresponding autoregressive Gemma 4 26B A4B (e.g., MMLU Pro 77.6% vs 82.6%, AIME 2026 without tools 69.1% vs 88.3%), with HLE without tools the exception (11.0% vs 8.7%). The report also gives best practices: sampling configuration (max 48 denoising steps, entropy bound 0.1, adaptive stopping), thinking-mode control tokens, no retention of past thinking content in multi-turn chat, images placed before text, visual token budgets (70 to 1120), and video up to 60 seconds at 1 frame/sec. Training data covers web, code, math, and images in 140+ languages with a January 2025 cutoff, filtered for CSAM and sensitive data; safety evaluations report notably improved content safety over the previous Gemma generation.
+DiffusionGemma is a Google DeepMind open generative model built on the 26B A4B MoE Gemma 4 architecture, with 25.2B total parameters and 3.8B active. It uses an encoder-decoder design: the encoder pre-fills and caches prompt context, while the decoder denoises a 256-token canvas in parallel with bidirectional attention, enabling block-wise autoregressive sampling. It supports text, image, and video inputs (January 2025 data cutoff, pretrained on 140+ languages, 35+ usable out of the box), a 256K context window, and 128 experts with 8 active plus 1 shared expert per token. Benchmarks mostly trail the same-size Gemma 4 26B A4B (e.g., MMLU Pro 77.6% vs 82.6%, AIME 2026 69.1% vs 88.3%), though HLE no tools is slightly higher (11.0% vs 8.7%). The report states 15-20 tokens per forward pass with the recommended Entropy Bound sampler on H100 FP8 at low batch, with user-level speed exceeding 1100 tokens/second, and gives best practices such as up to 48 denoising steps, entropy bound 0.1, adaptive stopping, thinking-mode control tokens, multimodal input ordering, and image token budgets of 70-1120.
 
 ## Practical use
 
-Helps developers decide whether to adopt the model: those needing low-latency, high-throughput local inference can reference its diffusion decoding mechanism and sampling parameters. The document provides directly actionable deployment details (thinking control tokens, multi-turn rules, visual token budgets, modality ordering), and the benchmark tables support speed-vs-capability tradeoff comparisons against the same-size Gemma 4.
+Helps developers understand how diffusion language models differ architecturally (block-wise denoising vs token-by-token autoregression), with concrete inference configurations and performance trade-offs for assessing low-batch, high-throughput local or single-accelerator deployment, plus guidance on sampling parameters, thinking modes, and multimodal input ordering.
 
 ## Evidence and limitations
 
-Results are Google's self-reported evaluations based on the instruction-tuned version and the recommended Entropy Bound sampler, with speed data limited to low-batch H100 FP8 settings. Most benchmarks fall below the Gemma 4 26B A4B, no third-party replication is provided, and the model may produce incorrect or outdated information, struggle with nuanced semantics and commonsense reasoning, and reflect training-data biases.
+All figures are official self-reported model card data; benchmark comparisons target instruction-tuned versions and depend on specific sampling configurations, with most benchmarks below Gemma 4 of the same size, and speed figures rely on specific H100 FP8 low-batch conditions. The report notes biased training data and a January 2025 knowledge cutoff, possible factual errors, and that safety evaluations are self-reported.
 
 [Source](https://ai.google.dev/gemma/docs/diffusiongemma/model_card)

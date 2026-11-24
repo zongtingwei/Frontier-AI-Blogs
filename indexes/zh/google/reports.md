@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**304 份报告** · PDF、原文与中英文摘要
+**305 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deepmind.google/models/model-cards/)
 
@@ -30,12 +30,31 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 4 份报告</summary>
+<summary><strong>2026</strong> · 23 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-11-18 | [Gemini 4 Neon 模型卡：面向复杂编码与企业工作流的中端模型](../../../articles/google/undated/93dc5dee213209423c58/README.md) | 大模型 | [PDF](../../../articles/google/undated/93dc5dee213209423c58/files/f5e183ac3a940deb5f9443ee3bee1cb3e80dbe953cfd53e3c501c76a4cdac97b.pdf?raw=1) |
+| 2026-11-12 | [Gemini 4 Hydrogen 模型卡：轻量级智能体与编码模型报告](../../../articles/google/undated/441ce58c897f3f19acda/README.md) | 大模型 | [PDF](../../../articles/google/undated/441ce58c897f3f19acda/files/08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03.pdf?raw=1) |
+| 2026-11-10 | [Gemini 4 Carbon 模型卡：面向长程智能体工作流的模型信息与安全评估](../../../articles/google/undated/e9a194686567e1779632/README.md) | 大模型 | [PDF](../../../articles/google/undated/e9a194686567e1779632/files/256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67.pdf?raw=1) |
+| 2026-11-05 | [Gemini Omni Flash 模型卡：对话式视频生成与编辑模型技术报告](../../../articles/google/undated/a2cadac0f94d0864a5cd/README.md) | 大模型 | [PDF](../../../articles/google/undated/a2cadac0f94d0864a5cd/files/6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef.pdf?raw=1) |
+| 2026-10-13 | [Gemini 4 Argon 模型卡：架构、评测与前沿安全评估](../../../articles/google/undated/ef204f120a474233f3b1/README.md) | 大模型 | [PDF](../../../articles/google/undated/ef204f120a474233f3b1/files/562cd3c5deddf75dd2aff7a59dcf6dcc273277eae7d82fe957b6a607d84f7763.pdf?raw=1) |
+| 2026-10-06 | [Nano Banana 2.1 模型卡：Gemini 3 系列图像生成与编辑模型](../../../articles/google/undated/2783cdecc00d8c4482eb/README.md) | 大模型 | [PDF](../../../articles/google/undated/2783cdecc00d8c4482eb/files/397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566.pdf?raw=1) |
+| 2026-09-15 | [Gemini 3.8 Audio（Live、Live Extended Thinking、Flash TTS、Flash-Lite TTS）模型卡报告](../../../articles/google/undated/e4e253e22a5b6884ed2c/README.md) | 大模型 | [PDF](../../../articles/google/undated/e4e253e22a5b6884ed2c/files/03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5.pdf?raw=1) |
+| 2026-09-02 | [Gemini 3.8 Flash 模型卡](../../../articles/google/undated/1867674ae34622028498/README.md) | 大模型 | [PDF](../../../articles/google/undated/1867674ae34622028498/files/fd9b9494c8cb0da6dc16777c3df70d9f9226708e08ba7c9337222207c5d482af.pdf?raw=1) |
+| 2026-08-26 | [Gemini 3.5 Audio（Live Translate、Transcribe、Transcribe Live）模型卡](../../../articles/google/undated/68bc7af3f1687a6639f1/README.md) | 大模型 | [PDF](../../../articles/google/undated/68bc7af3f1687a6639f1/files/5e53491613a6f3b78d1f308b02b63526ccea79fc74bc5334eb1fbd34dd348085.pdf?raw=1) |
+| 2026-08-13 | [Gemini 3.7 Flash 模型卡：多模态与安全评测报告](../../../articles/google/undated/2d3d2405d7d96c55481f/README.md) | 大模型 | [PDF](../../../articles/google/undated/2d3d2405d7d96c55481f/files/6d7f1347e7f55d44a634bef40bd96fd3e70d331826382c75733b633af3be9aef.pdf?raw=1) |
 | 2026-08-12 | [SL2T 1.0 手语转文本模型联合影响报告（Google DeepMind 与 AISLAC）](../../../articles/google/2026/2477e8745159e811a35b/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/2477e8745159e811a35b/files/9a7a76fec30ac38d1ff62292af69fa65e4e855ea61534a4a80cea5409986c2f0.pdf?raw=1) |
+| 2026-07-30 | [Gemini Robotics On-Device 2 模型报告：端侧 VLA 机器人操作模型](../../../articles/google/undated/c9dead4ebe7a6767956e/README.md) | 其他 | [PDF](../../../articles/google/undated/c9dead4ebe7a6767956e/files/d7fe703c0fba456137c7e9cd7c22c997c78e67a24be6a44ed1078b25a492a568.pdf?raw=1) |
+| 2026-07-30 | [Gemini Robotics-ER 2 模型卡（技术报告）](../../../articles/google/undated/9cd355fb6d311b7ebb7d/README.md) | 其他 | [PDF](../../../articles/google/undated/9cd355fb6d311b7ebb7d/files/ee70c1f2fed8ff9f57327eff04a6c252adee215e564524de5fd7dd018751c63b.pdf?raw=1) |
+| 2026-06-30 | [Gemini 3.1 Flash-Lite Image 模型卡：图像生成与编辑能力报告](../../../articles/google/undated/24f20619219b831dda2f/README.md) | 大模型 | [PDF](../../../articles/google/undated/24f20619219b831dda2f/files/f03d4a695a24c480f5ace904589072919f65f4d23cca91c666811c1dcc984f80.pdf?raw=1) |
+| 2026-05-19 | [Gemini 3.5 Flash 模型卡报告](../../../articles/google/undated/de99f7704bbf5e48b93f/README.md) | 大模型 | [PDF](../../../articles/google/undated/de99f7704bbf5e48b93f/files/eed86d38a5f69732eea4ef3dd5662e526496a77d1cdf61679319d45461a2c195.pdf?raw=1) |
+| 2026-04-20 | [Gemini Robotics-ER 1.6 模型卡：具身推理机器人模型说明](../../../articles/google/undated/85fe63d3f9a08f16bf46/README.md) | 其他 | [PDF](../../../articles/google/undated/85fe63d3f9a08f16bf46/files/a8e5bd114c0fee3cd25d518a3168579c9e649a39b4f8fe348fb01e82abc29b43.pdf?raw=1) |
+| 2026-04-08 | [Veo 3.1 Lite 模型卡：视频生成系统技术报告](../../../articles/google/undated/5c23ded82a4a97b2b1a4/README.md) | 大模型 | [PDF](../../../articles/google/undated/5c23ded82a4a97b2b1a4/files/f30b285064f2a5f1fd7c4e6cb063d87e6a265c35f5b05712dd3df6eb739866f3.pdf?raw=1) |
+| 2026-03-26 | [Gemini 3.1 Flash Audio（Flash Live 与 TTS）模型卡要点](../../../articles/google/undated/376e7b22a833b6480875/README.md) | 大模型 | [PDF](../../../articles/google/undated/376e7b22a833b6480875/files/1235c0888b07e6b01467346079f8dbd39ec52d7026f4bf63b22ed8c0601b347d.pdf?raw=1) |
+| 2026-03-03 | [Gemini 3.1 Flash-Lite 模型卡：轻量多模态推理模型的技术报告](../../../articles/google/undated/860b9e6fd6c347264e95/README.md) | 大模型 | [PDF](../../../articles/google/undated/860b9e6fd6c347264e95/files/72730fbcf1b1864afa8245f53644173da025a6f192a77cd6f9fcb33353982d56.pdf?raw=1) |
+| 2026-02-26 | [Gemini 3.1 Flash Image 模型卡：多模态图像生成与编辑技术报告](../../../articles/google/undated/3f879c37e56a4ee18e67/README.md) | 大模型 | [PDF](../../../articles/google/undated/3f879c37e56a4ee18e67/files/b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0.pdf?raw=1) |
+| 2026-02-19 | [Gemini 3.1 Pro 模型卡：模型信息、评测与前沿安全评估](../../../articles/google/undated/225ab70506e7a4df5bae/README.md) | 大模型 | [PDF](../../../articles/google/undated/225ab70506e7a4df5bae/files/70bcda79a248255d2c858600cb1fecae9ea30278c942684754df0bca71ca8315.pdf?raw=1) |
 | 2026-02-18 | [Lyria 3 模型卡：文本生成音乐系统技术报告](../../../articles/google/2026/5e9b350b2711ddcb612c/README.md) | 大模型 | [PDF](../../../articles/google/2026/5e9b350b2711ddcb612c/files/aaee77c7f6f1a01a49c272d3372ead8b4dba2009e472296863716be7044760d8.pdf?raw=1) |
 | 2026-02-18 | [Lyria 3.5 音乐生成模型技术报告](../../../articles/google/2026/29ac29efd16b67a2e303/README.md) | 大模型 | [PDF](../../../articles/google/2026/29ac29efd16b67a2e303/files/f384089931616399b100493943d436413af7d24013ec1ac40ecccec7d2d8565a.pdf?raw=1) |
 
@@ -60,63 +79,44 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 54 份报告</summary>
+<summary><strong>未标注日期</strong> · 35 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 未标注日期 | [Gemma 4 模型卡：多模态开源模型系列技术规格与评测](../../../articles/google/undated/fc87bfb1eae70784e558/README.md) | 大模型 | [HTML](../../../articles/google/undated/fc87bfb1eae70784e558/files/f4b5fc41a67aca50d64475d554dd3df2143ecc3e37188e31ed113329a4e556f5.html?raw=1) |
+| 未标注日期 | [Gemma 4 模型卡：开源多模态模型家族的架构、基准与安全说明](../../../articles/google/undated/fc87bfb1eae70784e558/README.md) | 大模型 | [HTML](../../../articles/google/undated/fc87bfb1eae70784e558/files/6da7464cb040401ccf80e24412f9ceaf038075f23abfee235f30bf7fd5e7af11.html?raw=1) |
 | 未标注日期 | [Veo 3 模型卡：文生视频与音频生成系统技术报告](../../../articles/google/undated/f2d40a76ac91a36d362f/README.md) | 大模型 | [PDF](../../../articles/google/undated/f2d40a76ac91a36d362f/files/805ca645079c287664890bdea737e22ebc8a66aca6e8f0a03d0ffeca86c4d17f.pdf?raw=1) |
-| 未标注日期 | [Gemma 3 模型卡：多模态开源模型系列规格与评测](../../../articles/google/undated/efb900b213d6d9f166f6/README.md) | 大模型 | [HTML](../../../articles/google/undated/efb900b213d6d9f166f6/files/8ad58fa911c652575b5a5eae0ee1409d321ab707efb8f83b728d214dcddc5b0f.html?raw=1) |
-| 未标注日期 | [Gemini 4 Argon 模型卡：架构、评测与前沿安全评估](../../../articles/google/undated/ef204f120a474233f3b1/README.md) | 大模型 | [PDF](../../../articles/google/undated/ef204f120a474233f3b1/files/562cd3c5deddf75dd2aff7a59dcf6dcc273277eae7d82fe957b6a607d84f7763.pdf?raw=1) |
+| 未标注日期 | [Gemma 3 模型卡：多模态开源模型系列规格与评测报告](../../../articles/google/undated/efb900b213d6d9f166f6/README.md) | 大模型 | [HTML](../../../articles/google/undated/efb900b213d6d9f166f6/files/646323e6be1d7c389a37f930bfd6ef09e1ed782ed74d28500032409999faa1bf.html?raw=1) |
 | 未标注日期 | [Open Images Extended - MIAP 人员检测公平性数据集报告](../../../articles/google/undated/ec25522ebf63a0d8140a/README.md) | 其他 | [PDF](../../../articles/google/undated/ec25522ebf63a0d8140a/files/e06afa7a3dd652e293046a664c8c79a30e23b49fe7c989a13adf8ae3c48d5ad0.pdf?raw=1) |
-| 未标注日期 | [CodeGemma 模型卡：基于 Gemma 的开放代码模型](../../../articles/google/undated/eb36e05ed6a1a63bd854/README.md) | 大模型 | [HTML](../../../articles/google/undated/eb36e05ed6a1a63bd854/files/9c08278b6d57ebd22c870e06c23293f803b7953557a5e9bf66cdf3e0df3fb2f4.html?raw=1) |
-| 未标注日期 | [Gemini 4 Carbon 模型卡：面向长程智能体工作流的模型信息与安全评估](../../../articles/google/undated/e9a194686567e1779632/README.md) | 大模型 | [PDF](../../../articles/google/undated/e9a194686567e1779632/files/256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67.pdf?raw=1) |
-| 未标注日期 | [Gemini 3.8 Audio（Live、Live Extended Thinking、Flash TTS、Flash-Lite TTS）模型卡报告](../../../articles/google/undated/e4e253e22a5b6884ed2c/README.md) | 大模型 | [PDF](../../../articles/google/undated/e4e253e22a5b6884ed2c/files/03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5.pdf?raw=1) |
+| 未标注日期 | [CodeGemma Model Card：Gemma 开放模型家族官方概览](../../../articles/google/undated/eb36e05ed6a1a63bd854/README.md) | 大模型 | [HTML](../../../articles/google/undated/eb36e05ed6a1a63bd854/files/6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e.html?raw=1) |
 | 未标注日期 | [Genie 4 模型卡：实时交互式世界生成系统技术报告](../../../articles/google/undated/e07c09c3302d28e71abc/README.md) | 大模型 | [PDF](../../../articles/google/undated/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
-| 未标注日期 | [Gemini 3.5 Flash 模型卡报告](../../../articles/google/undated/de99f7704bbf5e48b93f/README.md) | 大模型 | [PDF](../../../articles/google/undated/de99f7704bbf5e48b93f/files/eed86d38a5f69732eea4ef3dd5662e526496a77d1cdf61679319d45461a2c195.pdf?raw=1) |
-| 未标注日期 | [ShieldGemma 1 模型卡：基于 Gemma 2 的安全内容审核模型](../../../articles/google/undated/d6ce42d6bf7f0926831e/README.md) | 大模型 | [HTML](../../../articles/google/undated/d6ce42d6bf7f0926831e/files/7bb33027e2fd0de2fcad66adf86c18b61e3aca83ca119c346e889af68acea84d.html?raw=1) |
-| 未标注日期 | [Gemma 3n 模型卡：面向低资源设备的多模态开源模型技术报告](../../../articles/google/undated/d0b367511c91a878ccaa/README.md) | 大模型 | [HTML](../../../articles/google/undated/d0b367511c91a878ccaa/files/8b764d18695e57b040f70538215d3d4d2ea45dfc76fceadfc623954d365f48a1.html?raw=1) |
-| 未标注日期 | [Gemini Robotics On-Device 2 模型报告：端侧 VLA 机器人操作模型](../../../articles/google/undated/c9dead4ebe7a6767956e/README.md) | 其他 | [PDF](../../../articles/google/undated/c9dead4ebe7a6767956e/files/d7fe703c0fba456137c7e9cd7c22c997c78e67a24be6a44ed1078b25a492a568.pdf?raw=1) |
+| 未标注日期 | [ShieldGemma 1 模型卡：基于 Gemma 2 的安全内容审核模型系列](../../../articles/google/undated/d6ce42d6bf7f0926831e/README.md) | 大模型 | [HTML](../../../articles/google/undated/d6ce42d6bf7f0926831e/files/4370f6be34bbde8f95543db1838b398b13069d6050134e49185c50935b5c2f81.html?raw=1) |
+| 未标注日期 | [Gemma 3n 模型卡：面向低资源设备的多模态开源模型技术报告](../../../articles/google/undated/d0b367511c91a878ccaa/README.md) | 大模型 | [HTML](../../../articles/google/undated/d0b367511c91a878ccaa/files/e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa.html?raw=1) |
 | 未标注日期 | [Gemini 1.0 技术报告：多模态模型家族 Ultra、Pro 与 Nano](../../../articles/google/undated/c07d5ff743c29c4747b5/README.md) | 大模型 | [PDF](../../../articles/google/undated/c07d5ff743c29c4747b5/files/e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765.pdf?raw=1) |
 | 未标注日期 | [Gemini 2.5 Flash-Lite 模型卡](../../../articles/google/undated/ab76950ff0fbdac64bb2/README.md) | 大模型 | [PDF](../../../articles/google/undated/ab76950ff0fbdac64bb2/files/3fd8835ea1b38974d88fab496b89f1d0587e4955ab030b0c844f17652c893a7b.pdf?raw=1) |
-| 未标注日期 | [Gemini Omni Flash 模型卡：对话式视频生成与编辑模型技术报告](../../../articles/google/undated/a2cadac0f94d0864a5cd/README.md) | 大模型 | [PDF](../../../articles/google/undated/a2cadac0f94d0864a5cd/files/6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef.pdf?raw=1) |
-| 未标注日期 | [Gemini Robotics-ER 2 模型卡（技术报告）](../../../articles/google/undated/9cd355fb6d311b7ebb7d/README.md) | 其他 | [PDF](../../../articles/google/undated/9cd355fb6d311b7ebb7d/files/ee70c1f2fed8ff9f57327eff04a6c252adee215e564524de5fd7dd018751c63b.pdf?raw=1) |
 | 未标注日期 | [Gemini Robotics 1.5 技术报告：多本体 VLA 模型与具身推理模型](../../../articles/google/undated/9bb01a080bbc888cf2e7/README.md) | 其他 | [PDF](../../../articles/google/undated/9bb01a080bbc888cf2e7/files/b41a2f732f4755c7564b973bcc6ff8aebf3bb9a9f163328437e89533d372b2f4.pdf?raw=1) |
 | 未标注日期 | [Gemini 2.5 Computer Use 模型卡：浏览器与移动端 UI 操作能力报告](../../../articles/google/undated/998b1f1de55c2b30aff6/README.md) | 大模型 | [PDF](../../../articles/google/undated/998b1f1de55c2b30aff6/files/b3f56bc303fcffdc7eb76903843f273565a8eb3a686686cd55195fa2816cc39d.pdf?raw=1) |
-| 未标注日期 | [DiffusionGemma 26B A4B 模型卡：离散扩散多模态语言模型技术报告](../../../articles/google/undated/8b42bdc1f225b14bec5b/README.md) | 大模型 | [HTML](../../../articles/google/undated/8b42bdc1f225b14bec5b/files/0e542d77292d2c7c59bb45c63c86435ea4d1fe910af72f0075584d867a64c59b.html?raw=1) |
-| 未标注日期 | [Gemini 3.1 Flash-Lite 模型卡：轻量多模态推理模型的技术报告](../../../articles/google/undated/860b9e6fd6c347264e95/README.md) | 大模型 | [PDF](../../../articles/google/undated/860b9e6fd6c347264e95/files/72730fbcf1b1864afa8245f53644173da025a6f192a77cd6f9fcb33353982d56.pdf?raw=1) |
-| 未标注日期 | [Gemini Robotics-ER 1.6 模型卡：具身推理机器人模型说明](../../../articles/google/undated/85fe63d3f9a08f16bf46/README.md) | 其他 | [PDF](../../../articles/google/undated/85fe63d3f9a08f16bf46/files/a8e5bd114c0fee3cd25d518a3168579c9e649a39b4f8fe348fb01e82abc29b43.pdf?raw=1) |
+| 未标注日期 | [DiffusionGemma 模型卡：基于离散扩散的多模态开源模型](../../../articles/google/undated/8b42bdc1f225b14bec5b/README.md) | 大模型 | [HTML](../../../articles/google/undated/8b42bdc1f225b14bec5b/files/e44c10988d7064b366524e43d4f2bead60fdf3789c815552d53e4f04eb27f451.html?raw=1) |
 | 未标注日期 | [Gemini 2.5 Flash 与 Gemini 2.5 Flash Image 模型卡](../../../articles/google/undated/8348a6550231ffdbd1c3/README.md) | 大模型 | [PDF](../../../articles/google/undated/8348a6550231ffdbd1c3/files/f3221d9458b2fed961c4eb8bef0b33a8164550a7e87b3805278209d12e9f34af.pdf?raw=1) |
 | 未标注日期 | [Gemini 3 Pro Image 模型卡：图像生成与编辑能力报告](../../../articles/google/undated/76462d17ad9454ee7c16/README.md) | 大模型 | [PDF](../../../articles/google/undated/76462d17ad9454ee7c16/files/41109d8b6467be8aeb42df84132894a321d64145a4152ac2153211e2d018dea1.pdf?raw=1) |
 | 未标注日期 | [Gemini 2.5 Deep Think 模型卡：并行思考推理模型的能力、评测与前沿安全评估](../../../articles/google/undated/75efa801443d3d49d69b/README.md) | 大模型 | [PDF](../../../articles/google/undated/75efa801443d3d49d69b/files/4f38096e3dffa489aeb429f85a17e07e0870ad1e8ebd480cb55bf0819515c267.pdf?raw=1) |
-| 未标注日期 | [PaliGemma 2 模型卡：融合 Gemma 2 的开放视觉语言模型技术报告](../../../articles/google/undated/6f5a1d5888e2d0052933/README.md) | 大模型 | [HTML](../../../articles/google/undated/6f5a1d5888e2d0052933/files/61e5f86945938f719d1e66e7c24f978376dbfc14d6e213c565e8774a26a06396.html?raw=1) |
-| 未标注日期 | [PaliGemma 1 模型卡：3B 视觉语言模型说明](../../../articles/google/undated/6dc9219379e83e616550/README.md) | 大模型 | [HTML](../../../articles/google/undated/6dc9219379e83e616550/files/dece8a3374eb4403ea766427ea410429354bbad40baab6ba2259e5c0a18b74cc.html?raw=1) |
-| 未标注日期 | [Gemini 3.5 Audio（Live Translate、Transcribe、Transcribe Live）模型卡](../../../articles/google/undated/68bc7af3f1687a6639f1/README.md) | 大模型 | [PDF](../../../articles/google/undated/68bc7af3f1687a6639f1/files/5e53491613a6f3b78d1f308b02b63526ccea79fc74bc5334eb1fbd34dd348085.pdf?raw=1) |
-| 未标注日期 | [Veo 3.1 Lite 模型卡：视频生成系统技术报告](../../../articles/google/undated/5c23ded82a4a97b2b1a4/README.md) | 大模型 | [PDF](../../../articles/google/undated/5c23ded82a4a97b2b1a4/files/f30b285064f2a5f1fd7c4e6cb063d87e6a265c35f5b05712dd3df6eb739866f3.pdf?raw=1) |
-| 未标注日期 | [Gemma 2 模型卡：2B/9B/27B 开源文本模型报告](../../../articles/google/undated/5b0c38bf8a36a9ca1c72/README.md) | 大模型 | [HTML](../../../articles/google/undated/5b0c38bf8a36a9ca1c72/files/8915760bac45644d005f0773b7ef48ebcbe39642ecdc27c3aa87e19bbac7306a.html?raw=1) |
+| 未标注日期 | [PaliGemma 2 模型卡：基于 Gemma 2 的视觉语言模型报告](../../../articles/google/undated/6f5a1d5888e2d0052933/README.md) | 大模型 | [HTML](../../../articles/google/undated/6f5a1d5888e2d0052933/files/d6e5ab3f9ffb397897050326967382b2cbe10ae36f04efeb40129824ff6276c0.html?raw=1) |
+| 未标注日期 | [PaliGemma 1 模型报告：30亿参数视觉语言模型](../../../articles/google/undated/6dc9219379e83e616550/README.md) | 大模型 | [HTML](../../../articles/google/undated/6dc9219379e83e616550/files/24c0c494a28d770806addc8b392691ee05dd0cb1cc652993a4af4f196b62b6d3.html?raw=1) |
+| 未标注日期 | [Gemma 2 模型卡：2B/9B/27B 开放权重语言模型技术报告](../../../articles/google/undated/5b0c38bf8a36a9ca1c72/README.md) | 大模型 | [HTML](../../../articles/google/undated/5b0c38bf8a36a9ca1c72/files/b39559fd41a80b32b5daa090445b9cef8706d449fc05b1447282c3f047e1eb04.html?raw=1) |
 | 未标注日期 | [Gemini 3 Flash 模型卡：基于 Gemini 3 Pro 的多模态推理模型](../../../articles/google/undated/5812cbfe05b992a4ee0f/README.md) | 大模型 | [PDF](../../../articles/google/undated/5812cbfe05b992a4ee0f/files/b2800104a47322d76d80a72bfb128ba7f0bacffc419ae9bb630eae289c761ba0.pdf?raw=1) |
-| 未标注日期 | [RecurrentGemma 模型卡：基于循环架构的开源语言模型](../../../articles/google/undated/576ad4293d5b39a5008a/README.md) | 大模型 | [HTML](../../../articles/google/undated/576ad4293d5b39a5008a/files/6c44648742173373e6578f23d8095df01f151e9f55d708eb2fe1150a4289ac13.html?raw=1) |
+| 未标注日期 | [RecurrentGemma 模型卡：基于循环架构的开源语言模型技术报告](../../../articles/google/undated/576ad4293d5b39a5008a/README.md) | 大模型 | [HTML](../../../articles/google/undated/576ad4293d5b39a5008a/files/0123dcc485a8272f7d6e5a955688fbe55d93d046ea9400e7de614ff4d5113bd5.html?raw=1) |
 | 未标注日期 | [Gemini 3.6 Flash 模型卡：多模态推理模型的技术报告](../../../articles/google/undated/573bb749aa5bbf551798/README.md) | 大模型 | [PDF](../../../articles/google/undated/573bb749aa5bbf551798/files/2c54f031b6fdee883e562eaa1a9f5e3d43bee4e81f5dd55edc6b965fba03b4a2.pdf?raw=1) |
 | 未标注日期 | [Gemini 1.5 技术报告：Pro 与 Flash 多模态模型及百万级 token 长上下文评测](../../../articles/google/undated/5523100c95d772d628ca/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/undated/5523100c95d772d628ca/files/e9cabd1672ad0d32c2aa9c4e42d04dd55b519ea1945fbc2237bcbcb24b16add0.pdf?raw=1) |
 | 未标注日期 | [Gemini 2.0 Flash 模型卡：多模态能力、基准成绩与安全评估报告](../../../articles/google/undated/54cd42c4a8c70c050704/README.md) | 大模型 | [PDF](../../../articles/google/undated/54cd42c4a8c70c050704/files/b1575ae4e9dcbc6aef722adab208b9798d26dc39eb2fb63fc7d04bd47b9bd597.pdf?raw=1) |
-| 未标注日期 | [Gemini 4 Hydrogen 模型卡：轻量级智能体与编码模型报告](../../../articles/google/undated/441ce58c897f3f19acda/README.md) | 大模型 | [PDF](../../../articles/google/undated/441ce58c897f3f19acda/files/08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03.pdf?raw=1) |
-| 未标注日期 | [FunctionGemma 模型卡：基于 Gemma 3 270M 的函数调用专用小模型](../../../articles/google/undated/412ad8b39ad70ec68439/README.md) | 大模型 | [HTML](../../../articles/google/undated/412ad8b39ad70ec68439/files/dc4cb159a0f4ee30446de1bc47f36bf98af1b4b2733361e5782742721ac191a0.html?raw=1) |
+| 未标注日期 | [FunctionGemma 模型卡：面向函数调用微调的 270M 轻量开源模型](../../../articles/google/undated/412ad8b39ad70ec68439/README.md) | 大模型 | [HTML](../../../articles/google/undated/412ad8b39ad70ec68439/files/6ecb2b87f8443d546aa430ab0cd135814559ca04850ff123abdd0438266e1179.html?raw=1) |
 | 未标注日期 | [Gemini Robotics On-Device 模型卡：端侧机器人 VLA 模型](../../../articles/google/undated/3fcda7b32d020af07756/README.md) | 其他 | [PDF](../../../articles/google/undated/3fcda7b32d020af07756/files/c7289fa5d75d7665c2a7c981ca38393a7350390db65fa572157f0f65247e6207.pdf?raw=1) |
-| 未标注日期 | [Gemini 3.1 Flash Image 模型卡：多模态图像生成与编辑技术报告](../../../articles/google/undated/3f879c37e56a4ee18e67/README.md) | 大模型 | [PDF](../../../articles/google/undated/3f879c37e56a4ee18e67/files/b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0.pdf?raw=1) |
 | 未标注日期 | [Imagen 4 模型卡：潜在扩散文生图模型的报告](../../../articles/google/undated/3979fe1dfdcf115314fb/README.md) | 大模型 | [PDF](../../../articles/google/undated/3979fe1dfdcf115314fb/files/23632fbcba0a1bb785eff161571238310410485255b435f9849326cc7b29360e.pdf?raw=1) |
-| 未标注日期 | [Gemini 3.1 Flash Audio（Flash Live 与 TTS）模型卡要点](../../../articles/google/undated/376e7b22a833b6480875/README.md) | 大模型 | [PDF](../../../articles/google/undated/376e7b22a833b6480875/files/1235c0888b07e6b01467346079f8dbd39ec52d7026f4bf63b22ed8c0601b347d.pdf?raw=1) |
 | 未标注日期 | [Gemini 2.0 Flash-Lite 模型卡：低成本多模态模型的技术报告](../../../articles/google/undated/3527ea37c977778380de/README.md) | 大模型 | [PDF](../../../articles/google/undated/3527ea37c977778380de/files/fafcad388912b4108943b9332399c34e55001e102cb67432a78e32d05db62757.pdf?raw=1) |
-| 未标注日期 | [Gemini 3.7 Flash 模型卡：多模态与安全评测报告](../../../articles/google/undated/2d3d2405d7d96c55481f/README.md) | 大模型 | [PDF](../../../articles/google/undated/2d3d2405d7d96c55481f/files/6d7f1347e7f55d44a634bef40bd96fd3e70d331826382c75733b633af3be9aef.pdf?raw=1) |
-| 未标注日期 | [Gemma 1 模型卡：轻量开放文本生成模型的技术报告与评测](../../../articles/google/undated/2b96baf50cea3fc08e83/README.md) | 大模型 | [HTML](../../../articles/google/undated/2b96baf50cea3fc08e83/files/dd6d81c7bdef95e0568ef121260b7a509ad6854857d3fe9f0e00eaa34ba5ff0b.html?raw=1) |
-| 未标注日期 | [Nano Banana 2.1 模型卡：Gemini 3 系列图像生成与编辑模型](../../../articles/google/undated/2783cdecc00d8c4482eb/README.md) | 大模型 | [PDF](../../../articles/google/undated/2783cdecc00d8c4482eb/files/397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566.pdf?raw=1) |
-| 未标注日期 | [Gemini 3.1 Flash-Lite Image 模型卡：图像生成与编辑能力报告](../../../articles/google/undated/24f20619219b831dda2f/README.md) | 大模型 | [PDF](../../../articles/google/undated/24f20619219b831dda2f/files/f03d4a695a24c480f5ace904589072919f65f4d23cca91c666811c1dcc984f80.pdf?raw=1) |
-| 未标注日期 | [Gemini 3.1 Pro 模型卡：模型信息、评测与前沿安全评估](../../../articles/google/undated/225ab70506e7a4df5bae/README.md) | 大模型 | [PDF](../../../articles/google/undated/225ab70506e7a4df5bae/files/70bcda79a248255d2c858600cb1fecae9ea30278c942684754df0bca71ca8315.pdf?raw=1) |
+| 未标注日期 | [Gemma 1 模型卡：2B 与 7B 开放权重文本模型技术报告](../../../articles/google/undated/2b96baf50cea3fc08e83/README.md) | 大模型 | [HTML](../../../articles/google/undated/2b96baf50cea3fc08e83/files/af68537900482e545e3bc98397c8b1d6e5123b577728bc9024f2c220ec63f661.html?raw=1) |
 | 未标注日期 | [Gemini 3 Pro 技术报告：稀疏MoE多模态模型架构、训练数据与安全评测](../../../articles/google/undated/2149ea33ed8059b8ae81/README.md) | 大模型 | [PDF](../../../articles/google/undated/2149ea33ed8059b8ae81/files/9a1734bc3aa310691772d1756990b01383dc7732d4f9cb0a2888e2e06a7f84d8.pdf?raw=1) |
-| 未标注日期 | [EmbeddingGemma 模型卡：300M 参数轻量文本嵌入模型](../../../articles/google/undated/1f68ad40350b90a8d523/README.md) | 大模型 | [HTML](../../../articles/google/undated/1f68ad40350b90a8d523/files/4b85eab83a895633b7a9a2c19ccd1ebafa57a7ac88183d8897df79c1c2e4fe00.html?raw=1) |
-| 未标注日期 | [ShieldGemma 2 模型卡：基于 Gemma 3 4B 的图像安全分类模型](../../../articles/google/undated/1b21f588257769536364/README.md) | 大模型 | [HTML](../../../articles/google/undated/1b21f588257769536364/files/632eae318c49b02f63a9cb466f067816440691e843540813a9f421bde57bdf35.html?raw=1) |
-| 未标注日期 | [Gemini 3.8 Flash 模型卡](../../../articles/google/undated/1867674ae34622028498/README.md) | 大模型 | [PDF](../../../articles/google/undated/1867674ae34622028498/files/fd9b9494c8cb0da6dc16777c3df70d9f9226708e08ba7c9337222207c5d482af.pdf?raw=1) |
+| 未标注日期 | [EmbeddingGemma 模型卡：300M 参数多语言文本嵌入模型报告](../../../articles/google/undated/1f68ad40350b90a8d523/README.md) | 大模型 | [HTML](../../../articles/google/undated/1f68ad40350b90a8d523/files/73108ff850bc8c003c6774718d76360e73e3e25f205e4b0e30ae6cab4e69a5e5.html?raw=1) |
+| 未标注日期 | [ShieldGemma 2 模型卡：基于 Gemma 3 4B 的图像安全分类模型](../../../articles/google/undated/1b21f588257769536364/README.md) | 大模型 | [HTML](../../../articles/google/undated/1b21f588257769536364/files/79fee7ae879fdc5bb660955bbdf089369e3bf33a9caa3da37e2bc8306accd00f.html?raw=1) |
 | 未标注日期 | [Gemini 3.5 Flash-Lite 模型报告](../../../articles/google/undated/0e2cd12268f543cc8b58/README.md) | 大模型 | [PDF](../../../articles/google/undated/0e2cd12268f543cc8b58/files/d4d8e79d69377a5d1add81b7833197f3e84dd6ebe983b5d5a39f1530e2052571.pdf?raw=1) |
-| 未标注日期 | [EmbeddingGemma 2 模型卡：740M 多模态嵌入模型](../../../articles/google/undated/0be53e1f043abebb54d8/README.md) | 大模型 | [HTML](../../../articles/google/undated/0be53e1f043abebb54d8/files/f747a96a583b0ce2776edf421718d07b38fc73cfdd234639de5bb3682c22a808.html?raw=1) |
+| 未标注日期 | [EmbeddingGemma 2 模型卡：740M 参数多模态嵌入模型](../../../articles/google/undated/0be53e1f043abebb54d8/README.md) | 大模型 | [HTML](../../../articles/google/undated/0be53e1f043abebb54d8/files/69f4554b87df2ae7a7a7b6e0ff036e85efb24b409a63daca260d3baa7dd71dd6.html?raw=1) |
 | 未标注日期 | [Gemini 2.5 Pro 模型卡：架构、基准与前沿安全评估](../../../articles/google/undated/06723a0966ce8a8174b2/README.md) | 大模型 | [PDF](../../../articles/google/undated/06723a0966ce8a8174b2/files/247f1ba6fc665333ade40fa8871b668e6f652e285c9561de2c57194183e6cf53.pdf?raw=1) |
 
 </details>
@@ -127,10 +127,11 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 22 份报告</summary>
+<summary><strong>2026</strong> · 23 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-11-17 | [用AI自动发现经形式化验证的量子程序（技术报告）](../../../articles/google/2026/47e5e195e412074182a9/README.md) | 大模型 | [PDF](../../../articles/google/2026/47e5e195e412074182a9/files/2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8.pdf?raw=1) |
 | 2026-11-11 | [PARDIG技术报告：基于稀疏星载雷达观测的全球降水估计](../../../articles/google/2026/04c9079e2b5a2592bddb/README.md) | 大模型 | [PDF](../../../articles/google/2026/04c9079e2b5a2592bddb/files/414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc.pdf?raw=1) |
 | 2026-11-10 | [AlphaProof Code 技术报告：在机器码层面形式化验证 Signal 协议 libsignal 实现](../../../articles/google/2026/42f70febe1cfe6f7f45f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/42f70febe1cfe6f7f45f/files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf?raw=1) |
 | 2026-11-10 | [MKA 基准：评测多模态知识代理在端到端专业任务上的表现（Google DeepMind 技术报告）](../../../articles/google/2026/0defc3437ed86f220fab/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/0defc3437ed86f220fab/files/f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e.pdf?raw=1) |

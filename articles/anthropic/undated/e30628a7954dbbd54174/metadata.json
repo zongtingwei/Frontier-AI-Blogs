@@ -1,0 +1,57 @@
+{
+  "id": "e30628a7954dbbd54174",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2602.22755",
+  "canonical_url": "https://arxiv.org/pdf/2602.22755",
+  "final_url": "https://arxiv.org/pdf/2602.22755",
+  "aliases": [
+    "https://arxiv.org/pdf/2602.22755"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/anthropic/undated/e30628a7954dbbd54174",
+  "content_hash": "667a292f6f810ca57c15ec0290928331f1c7503945ea5b621ac4b3541041c840",
+  "file_hash": "1d123f568cb93028d9af6d3829ba8403836c678d07aa0d2e80dfdc8e3b28a80d",
+  "file_path": "files/1d123f568cb93028d9af6d3829ba8403836c678d07aa0d2e80dfdc8e3b28a80d.pdf",
+  "pages": 58,
+  "extraction_quality": {
+    "pages": 58,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1d123f568cb93028d9af6d3829ba8403836c678d07aa0d2e80dfdc8e3b28a80d",
+      "content_hash": "667a292f6f810ca57c15ec0290928331f1c7503945ea5b621ac4b3541041c840",
+      "path": "files/1d123f568cb93028d9af6d3829ba8403836c678d07aa0d2e80dfdc8e3b28a80d.pdf",
+      "archived_at": "2026-11-24T06:22:59+00:00"
+    }
+  ],
+  "word_count": 21797,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:15:03+00:00",
+  "first_archived_at": "2026-11-24T06:22:59+00:00",
+  "last_checked_at": "2026-11-24T06:22:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/neuron-basis-applications"
+  ],
+  "content_updated_at": "2026-11-24T06:22:59+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:22:59+00:00",
+  "tag_evidence": {
+    "llm": "We introduce AuditBench, an alignment auditing benchmark. AuditBench consists of 56 language models with implanted hidden behaviors."
+  },
+  "classification_input_hash": "9a905273cbc414b9f13ff152549b0b8dceff979f68a7d8de7d20dd60b563bd99"
+}

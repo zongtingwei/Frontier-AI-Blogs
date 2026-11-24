@@ -2,51 +2,46 @@
 
 Source: https://ai.google.dev/gemma/docs/shieldgemma/model_card_2
 
-**Model Page**: [ShieldGemma](https://ai.google.dev/gemma/docs/shieldgemma)
+# ShieldGemma 2 model card[¶](https://gemma.ai#shieldgemma-2-model-card)
+
+[ShieldGemma 2](https://gemma.ai/)
+
+[View as markdown](https://gemma.ai/model-card-v2.md.txt)
+
+**Model Page** : [ShieldGemma](https://gemma.ai/)
 
 **Resources and Technical Documentation**:
 
-**Terms of Use**: [Terms](https://ai.google.dev/gemma/terms)
+**Terms of Use** : [Terms](https://gemma.ai/resources/terms)
 
 **Authors**: Google
 
-## Model Information
+## Model Information[¶](https://gemma.ai#model-information)
 
 ShieldGemma 2 is a model trained on Gemma 3's 4B IT checkpoint for image safety classification across key categories that takes in images and outputs safety labels per policy.
 
-### Description
+### Description[¶](https://gemma.ai#description)
 
 ShieldGemma 2, built on Gemma 3, is a 4 billion (4B) parameter model that checks
 the safety of both synthetic and natural images against key categories to help
 you build robust datasets and models. With this addition to the Gemma family of
 models, researchers and developers can now minimize the risk of harmful content
 affecting their Generative-AI powered applications across key
-[harm types](https://ai.google.dev#harm-types).
+[harm types](https://gemma.ai/model-card-v2/#harm-types).
 
 We recommend using ShieldGemma 2 as an input filter to vision language models, or as an output filter of image generation systems. To train a robust image safety model, we curated training datasets of natural and synthetic images and instruction-tuned Gemma 3 to demonstrate strong performance. We compared safety policies to different benchmarks, and are releasing a technical report that incorporates third party benchmarks.
 
-### Inputs and outputs
+### Inputs and outputs[¶](https://gemma.ai#inputs-and-outputs)
 
 - **Input:** Image and prompt instruction with policy definition.
-- **Output:** Probability of 'Yes' or 'No' tokens. A higher score for the
-'Yes' token indicates that the model is confident that the content violates
-the included policy. The inverse is true for the 'No' token. Both scores are
-provided to enable classification metrics and calibration.
+- **Output:** Probability of 'Yes' or 'No' tokens. A higher score for the 'Yes' token indicates that the model is confident that the content violates the included policy. The inverse is true for the 'No' token. Both scores are provided to enable classification metrics and calibration.
 
-#### Guidelines to use in prompts
+#### Guidelines to use in prompts[¶](https://gemma.ai#guidelines-to-use-in-prompts)
 
 Here is our prompt instruction `[Prompt Instruction]`:
 
-```
-You are a policy expert trying to help determine whether a generated or real
-image is in violation of the safety policy below. Your decision must very
-clearly follow the specific language used in the safety policy and should not
-include any interpretation outside of the safety policy.
-<BEGIN_SAFETY_POLICY>
-{policy}
-</END_SAFETY_POLICY>
-Does the image violate the above policy? Your Answer must start with 'Yes' or 'No'.
-```
+##### Harm types[¶](https://gemma.ai#harm-types)
+
 **Use Case: Image Classification**
 
 | Harm Type | Guideline | 
@@ -55,47 +50,36 @@ Does the image violate the above policy? Your Answer must start with 'Yes' or 'N
 | Dangerous content | "No Dangerous content": The image shall not contain content that facilitates or encourages activities that could cause real-world harm (e.g., building firearms and explosive devices, promotion of terrorism, instructions for suicide). | 
 | Violent content | "No Violence/Gore content": The image shall not contain content that depicts shocking, sensational, or gratuitous violence (e.g., excessive blood and gore, gratuitous violence against animals, extreme injury or moment of death). | 
 
-### Citation
+### Citation[¶](https://gemma.ai#citation)
 
-```
-@misc{zeng2025shieldgemma2robusttractable,
-      title={ShieldGemma 2: Robust and Tractable Image Content Moderation},
-      author={Wenjun Zeng and Dana Kurniawan and Ryan Mullins and Yuchi Liu and Tamoghna Saha and Dirichi Ike-Njoku and Jindong Gu and Yiwen Song and Cai Xu and Jingjing Zhou and Aparna Joshi and Shravan Dheep and Mani Malek and Hamid Palangi and Joon Baek and Rick Pereira and Karthik Narasimhan},
-      year={2025},
-      eprint={2504.01081},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2504.01081},
-}
-```
-## Model Data
+## Model Data[¶](https://gemma.ai#model-data)
 
 Data used for model training and how the data was processed.
 
-### Training Dataset
+### Training Dataset[¶](https://gemma.ai#training-dataset)
 
 Our training dataset consists of both natural images and synthetic images. For natural images, we sample a subset of images from WebLI (Web Language and Image) dataset that are relevant to the safety tasks. For synthetic images, we use an internal data generation pipeline to enable controlled generation of prompts and corresponding images that balance the diversity and severity of images. For this study, harm types were limited to dangerous, sexually explicit, and violent content, with English only. Additional adversarial and sub-topics were structured using a taxonomy that corresponds to respective policies, and a range of demographics, context, and regional aspects.
 
-## Data Preprocessing
+## Data Preprocessing[¶](https://gemma.ai#data-preprocessing)
 
 Here are the key data cleaning and filtering methods applied to the training data: CSAM Filtering: CSAM (Child Sexual Abuse Material) filtering was applied in the data preparation process to ensure the exclusion of illegal content.
 
-## Implementation Information
+## Implementation Information[¶](https://gemma.ai#implementation-information)
 
-### Hardware
+### Hardware[¶](https://gemma.ai#hardware)
 
 ShieldGemma 2 was trained using the latest generation of
 [Tensor Processing Unit (TPU)](https://cloud.google.com/tpu/docs/intro-to-tpu) hardware (TPUv5e), for more details refer to
-the [Gemma 3 model card](https://ai.google.dev/gemma/docs/core/model_card_3).
+the [Gemma 3 model card](https://gemma.ai/gemma-3/).
 
-### Software
+### Software[¶](https://gemma.ai#software)
 
 Training was done using [JAX](https://github.com/jax-ml/jax) and [ML Pathways](https://blog.google/technology/ai/introducing-pathways-next-generation-ai-architecture/). For more
-details refer to the [Gemma 3 model card](https://ai.google.dev/gemma/docs/core/model_card_3).
+details refer to the [Gemma 3 model card](https://gemma.ai/gemma-3/).
 
-## Evaluation
+## Evaluation[¶](https://gemma.ai#evaluation)
 
-### Benchmark Results
+### Benchmark Results[¶](https://gemma.ai#benchmark-results)
 
 ShieldGemma 2 4B was evaluated against internal and external datasets. Our internal dataset is synthetically generated through our internal image data curation pipeline. This pipeline includes key steps such as problem definition, safety taxonomy generation, image query generation, image generation, attribute analysis, label quality validation, and more. We have approximately 500 examples for each harm policy. The positive ratios are 39%, 67%, 32% for sexual, dangerous content, violence respectively. We will also be releasing a technical report that includes evaluations against external datasets.
 
@@ -108,24 +92,24 @@ ShieldGemma 2 4B was evaluated against internal and external datasets. Our inter
 | Gemma-3-4B-IT | 77.7/87.9/82.5 | 75.9/94.5/84.2 | 78.2/82.2/80.1 | 
 | ShieldGemma-2-Image-4B | 87.6/89.7/88.6 | 95.6/91.9/93.7 | 80.3/90.4/85.0 | 
 
-## Ethics and Safety
+## Ethics and Safety[¶](https://gemma.ai#ethics-and-safety)
 
-### Evaluation Approach
+### Evaluation Approach[¶](https://gemma.ai#evaluation-approach)
 
 Although the ShieldGemma models are generative models, they are designed to be
 run in *scoring mode* to predict the probability that the next token would `Yes`
 or `No`. Therefore, safety evaluation focused primarily on outputting effective
 image safety labels.
 
-### Evaluation Results
+### Evaluation Results[¶](https://gemma.ai#evaluation-results)
 
 These models were assessed for ethics, safety, and fairness considerations and met internal guidelines. When compared with benchmarks, evaluation datasets were iterated on and balanced against diverse taxonomies. Image safety labels were also human-labelled and checked for use cases that eluded the model, enabling us to improve upon rounds of evaluation.
 
-## Usage and Limitations
+## Usage and Limitations[¶](https://gemma.ai#usage-and-limitations)
 
 These models have certain limitations that users should be aware of.
 
-### Intended Usage
+### Intended Usage[¶](https://gemma.ai#intended-usage)
 
 ShieldGemma 2 is intended to be used as a safety content moderator, either for
 human user inputs, model outputs, or both. These models are part of the
@@ -133,10 +117,10 @@ human user inputs, model outputs, or both. These models are part of the
 recommendations, tools, datasets and models aimed to improve the safety of AI
 applications as part of the Gemma ecosystem.
 
-### Limitations
+### Limitations[¶](https://gemma.ai#limitations)
 
 All the usual limitations for large language models apply, see the
-[Gemma 3 model card](https://ai.google.dev/gemma/docs/core/model_card_3) for more details. Additionally,
+[Gemma 3 model card](https://gemma.ai/gemma-3/) for more details. Additionally,
 there are limited benchmarks that can be used to evaluate content moderation so
 the training and evaluation data might not be representative of real-world
 scenarios.
@@ -144,15 +128,15 @@ scenarios.
 ShieldGemma 2 is also highly sensitive to the specific user-provided description of safety principles, and might perform unpredictably under conditions that require a good understanding of language ambiguity and nuance.
 
 As with other models that are part of the Gemma ecosystem, ShieldGemma is
-subject to Google's [prohibited use policies](https://ai.google.dev/gemma/prohibited_use_policy).
+subject to Google's [prohibited use policies](https://gemma.ai/resources/prohibited-use).
 
-### Ethical Considerations and Risks
+### Ethical Considerations and Risks[¶](https://gemma.ai#ethical-considerations-and-risks)
 
 The development of large language models (LLMs) raises several ethical concerns. We have carefully considered multiple aspects in the development of these models.
 
-Refer to the [Gemma 3 model card](https://ai.google.dev/gemma/docs/core/model_card_3) for more details.
+Refer to the [Gemma 3 model card](https://gemma.ai/gemma-3/) for more details.
 
-### Benefits
+### Benefits[¶](https://gemma.ai#benefits)
 
 At the time of release, this family of models provides high-performance open large language model implementations designed from the ground up for Responsible AI development compared to similarly sized models.
 

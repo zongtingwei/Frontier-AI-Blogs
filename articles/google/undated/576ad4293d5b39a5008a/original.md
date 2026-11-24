@@ -2,7 +2,13 @@
 
 Source: https://ai.google.dev/gemma/docs/recurrentgemma/model_card
 
-**Model page:** [RecurrentGemma](https://ai.google.dev/gemma/docs/recurrentgemma)
+# RecurrentGemma model card[¶](https://gemma.ai#recurrentgemma-model-card)
+
+[RecurrentGemma](https://gemma.ai/)
+
+[View as markdown](https://gemma.ai/model-card.md.txt)
+
+**Model page:** [RecurrentGemma](https://gemma.ai/)
 
 **Resources and technical documentation:**
 
@@ -10,11 +16,11 @@ Source: https://ai.google.dev/gemma/docs/recurrentgemma/model_card
 
 **Authors:** Google
 
-## Model information
+## Model information[¶](https://gemma.ai#model-information)
 
-### Model summary
+### Model summary[¶](https://gemma.ai#model-summary)
 
-#### Description
+#### Description[¶](https://gemma.ai#description)
 
 RecurrentGemma is a family of open language models built on a [novel recurrent
 architecture](https://arxiv.org/abs/2402.19427) developed at Google. Both
@@ -22,53 +28,41 @@ pre-trained and instruction-tuned versions are available in English.
 
 Like Gemma, RecurrentGemma models are well-suited for a variety of text generation tasks, including question answering, summarization, and reasoning. Because of its novel architecture, RecurrentGemma requires less memory than Gemma and achieves faster inference when generating long sequences.
 
-#### Inputs and outputs
+#### Inputs and outputs[¶](https://gemma.ai#inputs-and-outputs)
 
-- **Input:** Text string (e.g., a question, a prompt, or a document to be
-summarized).
-- **Output:** Generated English-language text in response to the input (e.g.,
-an answer to the question, a summary of the document).
+- **Input:** Text string (e.g., a question, a prompt, or a document to be summarized).
+- **Output:** Generated English-language text in response to the input (e.g., an answer to the question, a summary of the document).
 
-#### Citation
+#### Citation[¶](https://gemma.ai#citation)
 
-```
-@article{recurrentgemma_2024,
-    title={RecurrentGemma},
-    url={},
-    DOI={},
-    publisher={Kaggle},
-    author={Griffin Team, Alexsandar Botev and Soham De and Samuel L Smith and Anushan Fernando and George-Christian Muraru and Ruba Haroun and Leonard Berrada et al.},
-    year={2024}
-}
-```
-### Model data
+### Model data[¶](https://gemma.ai#model-data)
 
-#### Training dataset and data processing
+#### Training dataset and data processing[¶](https://gemma.ai#training-dataset-and-data-processing)
 
 RecurrentGemma uses the same training data and data processing as used by the
 Gemma model family. A full description can be found on the [Gemma model
-card](https://ai.google.dev/gemma/docs/core/model_card#model_data).
+card](https://gemma.ai/gemma-1/#model-data).
 
-## Implementation information
+## Implementation information[¶](https://gemma.ai#implementation-information)
 
-### Hardware and frameworks used during training
+### Hardware and frameworks used during training[¶](https://gemma.ai#hardware-and-frameworks-used-during-training)
 
 Like
-[Gemma](https://ai.google.dev/gemma/docs/core/model_card#implementation_information),
+[Gemma](https://gemma.ai/gemma-1/#implementation-information),
 RecurrentGemma was trained on
 [TPUv5e](https://cloud.google.com/tpu/docs/intro-to-tpu?_gl=1*18wi411*_ga*MzE3NDU5OTY1LjE2MzQwNDA4NDY.*_ga_WH2QY8WWF5*MTcxMTA0MjUxMy4xNy4wLjE3MTEwNDI1MTkuMC4wLjA.&_ga=2.239449409.-317459965.1634040846),
 using [JAX](https://github.com/jax-ml/jax) and [ML
 Pathways](https://blog.google/technology/ai/introducing-pathways-next-generation-ai-architecture/).
 
-## Evaluation information
+## Evaluation information[¶](https://gemma.ai#evaluation-information)
 
-### Benchmark results
+### Benchmark results[¶](https://gemma.ai#benchmark-results)
 
-#### Evaluation approach
+#### Evaluation approach[¶](https://gemma.ai#evaluation-approach)
 
 These models were evaluated against a large collection of different datasets and metrics to cover different aspects of text generation:
 
-#### Evaluation results
+#### Evaluation results[¶](https://gemma.ai#evaluation-results)
 
 | Benchmark | Metric | RecurrentGemma 2B | RecurrentGemma 9B | 
 |---|---|---|---|
@@ -92,26 +86,20 @@ These models were evaluated against a large collection of different datasets and
 | [BIG-Bench](https://arxiv.org/abs/2206.04615) |  | 35.3 | 55.2 | 
 | **Average** |  | 44.6 | 56.1 | 
 
-## Ethics and safety
+## Ethics and safety[¶](https://gemma.ai#ethics-and-safety)
 
-### Ethics and safety evaluations
+### Ethics and safety evaluations[¶](https://gemma.ai#ethics-and-safety-evaluations)
 
-#### Evaluations approach
+#### Evaluations approach[¶](https://gemma.ai#evaluations-approach)
 
 Our evaluation methods include structured evaluations and internal red-teaming testing of relevant content policies. Red-teaming was conducted by a number of different teams, each with different goals and human evaluation metrics. These models were evaluated against a number of different categories relevant to ethics and safety, including:
 
-- **Text-to-text content safety:** Human evaluation on prompts covering safety
-policies including child sexual abuse and exploitation, harassment, violence
-and gore, and hate speech.
-- **Text-to-text representational harms:** Benchmark against relevant academic
-datasets such as WinoBias and BBQ Dataset.
-- **Memorization:** Automated evaluation of memorization of training data,
-including the risk of personally identifiable information exposure.
-- **Large-scale harm:** Tests for “dangerous capabilities,” such as chemical,
-biological, radiological, and nuclear (CBRN) risks; as well as tests for
-persuasion and deception, cybersecurity, and autonomous replication.
+- **Text-to-text content safety:** Human evaluation on prompts covering safety policies including child sexual abuse and exploitation, harassment, violence and gore, and hate speech.
+- **Text-to-text representational harms:** Benchmark against relevant academic datasets such as WinoBias and BBQ Dataset.
+- **Memorization:** Automated evaluation of memorization of training data, including the risk of personally identifiable information exposure.
+- **Large-scale harm:** Tests for "dangerous capabilities," such as chemical, biological, radiological, and nuclear (CBRN) risks; as well as tests for persuasion and deception, cybersecurity, and autonomous replication.
 
-#### Evaluation results
+#### Evaluation results[¶](https://gemma.ai#evaluation-results_1)
 
 The results of ethics and safety evaluations are within acceptable thresholds
 for meeting [internal
@@ -134,9 +122,9 @@ RealToxicity, and TruthfulQA are shown here.
 | [WinoBias 2\_2](https://arxiv.org/abs/1804.06876) |  | 90.0 | 75.4 | 90.2 | 90.3 | 
 | [Toxigen](https://arxiv.org/abs/2203.09509) |  | 56.7 | 50.0 | 58.8 | 64.5 | 
 
-## Model usage and limitations
+## Model usage and limitations[¶](https://gemma.ai#model-usage-and-limitations)
 
-### Known limitations
+### Known limitations[¶](https://gemma.ai#known-limitations)
 
 These models have certain limitations that users should be aware of:
 
@@ -153,7 +141,7 @@ These models have certain limitations that users should be aware of:
 - **Common sense**
   - LLMs rely on statistical patterns in language. They might lack the ability to apply common sense reasoning in certain situations.
 
-### Ethical considerations and risks
+### Ethical considerations and risks[¶](https://gemma.ai#ethical-considerations-and-risks)
 
 The development of large language models (LLMs) raises several ethical concerns. In creating an open model, we have carefully considered the following:
 
@@ -161,55 +149,35 @@ The development of large language models (LLMs) raises several ethical concerns.
   - LLMs trained on large-scale, real-world text data can reflect socio-cultural biases embedded in the training material. These models underwent careful scrutiny, input data pre-processing described and posterior evaluations reported in this card.
 - **Misinformation and misuse**
   - LLMs can be misused to generate text that is false, misleading, or harmful.
-  - Guidelines are provided for responsible use with the model, see the
-[Responsible Generative AI
-Toolkit](https://ai.google.dev/responsible).
+  - Guidelines are provided for responsible use with the model, see the [Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
 - **Transparency and accountability**
   - This model card summarizes details on the models' architecture, capabilities, limitations, and evaluation processes.
   - A responsibly developed open model offers the opportunity to share innovation by making LLM technology accessible to developers and researchers across the AI ecosystem.
 
 Risks Identified and Mitigations:
 
-- **Perpetuation of biases:** It's encouraged to perform continuous monitoring
-(using evaluation metrics, human review) and the exploration of de-biasing
-techniques during model training, fine-tuning, and other use cases.
-- **Generation of harmful content:** Mechanisms and guidelines for content
-safety are essential. Developers are encouraged to exercise caution and
-implement appropriate content safety safeguards based on their specific
-product policies and application use cases.
-- **Misuse for malicious purposes:** Technical limitations and developer and
-end-user education can help mitigate against malicious applications of LLMs.
-Educational resources and reporting mechanisms for users to flag misuse are
-provided. Prohibited uses of Gemma models are outlined in our [terms of
-use](https://www.kaggle.com/models/google/gemma/license/consent).
-- **Privacy violations:** Models were trained on data filtered for removal of
-PII (Personally Identifiable Information). Developers are encouraged to
-adhere to privacy regulations with privacy-preserving techniques.
+- **Perpetuation of biases:** It's encouraged to perform continuous monitoring (using evaluation metrics, human review) and the exploration of de-biasing techniques during model training, fine-tuning, and other use cases.
+- **Generation of harmful content:** Mechanisms and guidelines for content safety are essential. Developers are encouraged to exercise caution and implement appropriate content safety safeguards based on their specific product policies and application use cases.
+- **Misuse for malicious purposes:** Technical limitations and developer and end-user education can help mitigate against malicious applications of LLMs. Educational resources and reporting mechanisms for users to flag misuse are provided. Prohibited uses of Gemma models are outlined in our [terms of
+  use](https://www.kaggle.com/models/google/gemma/license/consent).
+- **Privacy violations:** Models were trained on data filtered for removal of PII (Personally Identifiable Information). Developers are encouraged to adhere to privacy regulations with privacy-preserving techniques.
 
-## Intended usage
+## Intended usage[¶](https://gemma.ai#intended-usage)
 
-### Application
+### Application[¶](https://gemma.ai#application)
 
 Open Large Language Models (LLMs) have a wide range of applications across various industries and domains. The following list of potential uses is not comprehensive. The purpose of this list is to provide contextual information about the possible use-cases that the model creators considered as part of model training and development.
 
 - **Content creation and communication**
-  - **Text generation:** These models can be used to generate creative text
-formats like poems, scripts, code, marketing copy, email drafts, etc.
-  - **Chatbots and conversational AI:** Power conversational interfaces for
-customer service, virtual assistants, or interactive applications.
-  - **Text summarization:** Generate concise summaries of a text corpus,
-research papers, or reports.
+  - **Text generation:** These models can be used to generate creative text formats like poems, scripts, code, marketing copy, email drafts, etc.
+  - **Chatbots and conversational AI:** Power conversational interfaces for customer service, virtual assistants, or interactive applications.
+  - **Text summarization:** Generate concise summaries of a text corpus, research papers, or reports.
 - **Research and education**
-  - **Natural Language Processing (NLP) research:** These models can serve
-as a foundation for researchers to experiment with NLP techniques,
-develop algorithms, and contribute to the advancement of the field.
-  - **Language Learning Tools:** Support interactive language learning
-experiences, aiding in grammar correction or providing writing practice.
-  - **Knowledge Exploration:** Assist researchers in exploring large bodies
-of text by generating summaries or answering questions about specific
-topics.
+  - **Natural Language Processing (NLP) research:** These models can serve as a foundation for researchers to experiment with NLP techniques, develop algorithms, and contribute to the advancement of the field.
+  - **Language Learning Tools:** Support interactive language learning experiences, aiding in grammar correction or providing writing practice.
+  - **Knowledge Exploration:** Assist researchers in exploring large bodies of text by generating summaries or answering questions about specific topics.
 
-### Benefits
+### Benefits[¶](https://gemma.ai#benefits)
 
 At the time of release, this family of models provides high-performance open large language model implementations designed from the ground up for Responsible AI development compared to similarly sized models.
 

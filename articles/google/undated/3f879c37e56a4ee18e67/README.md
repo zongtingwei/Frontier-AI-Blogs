@@ -2,7 +2,7 @@
 
 [Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：Updated 26 February 2026
+报告日期：2026-02-26
 
 报告介绍 Gemini 3.1 Flash Image，一款基于 Gemini 3 Flash 的原生多模态模型，支持文本、图像、音频和视频输入，输出图像与文本，上下文窗口最高 1M token，输出为 4K token。模型于 2026 年 2 月发布，使用 Google TPU 训练，软件为 JAX 和 ML Pathways，分发渠道包括 Gemini App、Gemini API、Google AI Studio 等。评测采用人类 SxS 对比获取 Elo 分数、专家单侧评分和 AutoRater，基准涵盖 GenAI-Bench 文生图总体偏好与视觉质量、信息图事实性、通用编辑、角色编辑、风格化、多输入编辑及 GenExam 子集。结果显示其文生图总体偏好 Elo 为 1079.0±7.0（Thinking + Text Search + Image Search 配置），高于 Gemini 2.5 Flash Image（942.0±6.0）、Gemini 3 Pro Image（1021.0±5.0）、GPT-Image 1.5（1047.0±5.0）等对比模型；编辑类基准也普遍领先。已知限制包括小字号文本渲染模糊、长段落与页长度文本渲染不佳、角色一致性不完美、涂鸦编辑指令遵循部分失效、偶发空间方位混淆，以及世界知识、3D 推理和事实性仍有限，知识截止日期为 2025 年 1 月。安全方面进行了红队测试、独立信任保证评估和发布前伦理安全审查，前沿安全评估基于 Gemini 3.1 Pro 推断其不太可能达到 Frontier Safety Framework 中的关键能力水平（CCL）。
 

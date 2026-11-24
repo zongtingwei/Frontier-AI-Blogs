@@ -1,0 +1,57 @@
+{
+  "id": "2a1875427ad253e11c5f",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2512.05648",
+  "canonical_url": "https://arxiv.org/pdf/2512.05648",
+  "final_url": "https://arxiv.org/pdf/2512.05648",
+  "aliases": [
+    "https://arxiv.org/pdf/2512.05648"
+  ],
+  "published_at": "2025-12-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/2a1875427ad253e11c5f",
+  "content_hash": "481f13c17291e95da0b9a30a5a49e3fd7b0e22a625fdc61813788f614d8580f0",
+  "file_hash": "38ae0efe4ea46cf1dfe066ba401ff6b51aaeec1735f58bb78b0cf050b0dbfba4",
+  "file_path": "files/38ae0efe4ea46cf1dfe066ba401ff6b51aaeec1735f58bb78b0cf050b0dbfba4.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "38ae0efe4ea46cf1dfe066ba401ff6b51aaeec1735f58bb78b0cf050b0dbfba4",
+      "content_hash": "481f13c17291e95da0b9a30a5a49e3fd7b0e22a625fdc61813788f614d8580f0",
+      "path": "files/38ae0efe4ea46cf1dfe066ba401ff6b51aaeec1735f58bb78b0cf050b0dbfba4.pdf",
+      "archived_at": "2026-11-24T06:23:34+00:00"
+    }
+  ],
+  "word_count": 14315,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-24T06:15:03+00:00",
+  "first_archived_at": "2026-11-24T06:23:34+00:00",
+  "last_checked_at": "2026-11-24T06:23:34+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/neuron-basis-applications"
+  ],
+  "content_updated_at": "2026-11-24T06:23:34+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-24T06:23:34+00:00",
+  "tag_evidence": {
+    "llm": "We explore an improved variant of Gradient Routing, which we call Selective GradienT Masking (SGTM), with particular focus on evaluating its robustness to label noise."
+  },
+  "classification_input_hash": "c60bc9f9bada31ee7ef104d9202842c5b1b1446d2be4094f3dd791dc730cc826"
+}

@@ -10,18 +10,19 @@
   "description": null,
   "url": "https://ai.google.dev/gemma/docs/model_card",
   "canonical_url": "https://ai.google.dev/gemma/docs/core/model_card",
-  "final_url": "https://ai.google.dev/gemma/docs/core/model_card",
+  "final_url": "https://gemma.ai/models/gemma-1",
   "aliases": [
     "https://ai.google.dev/gemma/docs/core/model_card",
-    "https://ai.google.dev/gemma/docs/model_card"
+    "https://ai.google.dev/gemma/docs/model_card",
+    "https://gemma.ai/models/gemma-1"
   ],
   "published_at": null,
   "publication_label": "Updated 25 February 2025",
   "date_source": null,
   "path": "articles/google/undated/2b96baf50cea3fc08e83",
-  "content_hash": "32f774af0dbdb89bc40e9a45e7e911387b296ba15a37c398a37cd3de20a55db6",
-  "file_hash": "dd6d81c7bdef95e0568ef121260b7a509ad6854857d3fe9f0e00eaa34ba5ff0b",
-  "file_path": "files/dd6d81c7bdef95e0568ef121260b7a509ad6854857d3fe9f0e00eaa34ba5ff0b.html",
+  "content_hash": "91546b549011c193df15d699927c6174ea45be4c5ffe9e30efb0fb214b8fe0ce",
+  "file_hash": "af68537900482e545e3bc98397c8b1d6e5123b577728bc9024f2c220ec63f661",
+  "file_path": "files/af68537900482e545e3bc98397c8b1d6e5123b577728bc9024f2c220ec63f661.html",
   "pages": null,
   "extraction_quality": {
     "pages": null
@@ -32,26 +33,32 @@
       "content_hash": "32f774af0dbdb89bc40e9a45e7e911387b296ba15a37c398a37cd3de20a55db6",
       "path": "files/dd6d81c7bdef95e0568ef121260b7a509ad6854857d3fe9f0e00eaa34ba5ff0b.html",
       "archived_at": "2026-11-16T15:20:50+00:00"
+    },
+    {
+      "file_hash": "af68537900482e545e3bc98397c8b1d6e5123b577728bc9024f2c220ec63f661",
+      "content_hash": "91546b549011c193df15d699927c6174ea45be4c5ffe9e30efb0fb214b8fe0ce",
+      "path": "files/af68537900482e545e3bc98397c8b1d6e5123b577728bc9024f2c220ec63f661.html",
+      "archived_at": "2026-11-24T06:16:29+00:00"
     }
   ],
-  "word_count": 2070,
+  "word_count": 2037,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:50+00:00",
-  "last_checked_at": "2026-11-16T15:20:50+00:00",
+  "last_checked_at": "2026-11-24T06:16:29+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
-  "content_updated_at": "2026-11-16T15:20:50+00:00",
+  "content_updated_at": "2026-11-24T06:16:29+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:20:50+00:00",
+  "file_updated_at": "2026-11-24T06:16:29+00:00",
   "tag_evidence": {
     "llm": "Gemma is a family of lightweight, state-of-the-art open models from Google, built from the same research and technology used to create the Gemini models."
   },
-  "classification_input_hash": "4c45b4270b2d0a71beace4ae5ebe8f5dcc44630ef4389d1c55f7829db6822c2f"
+  "classification_input_hash": "2c7b8bd6e6bb95742a307ffb3a69a09f99dd199d37c09487957c8afe87cb4bcd"
 }

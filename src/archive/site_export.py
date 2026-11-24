@@ -7,6 +7,7 @@ from archive.publishers import PUBLISHERS
 from archive.summaries import read_summary
 from archive.english_summaries import read_english,current as english_current
 from archive.classification import current as classified
+from archive.reader import split_frontmatter
 
 KEYWORDS = {
  'agents': ('智能体','Agents',r'\bagent(?:ic|s)?\b|智能体'),
@@ -27,7 +28,8 @@ def chinese_item(path):
         return read_summary(path)[1]
     except (ValueError,KeyError):
         # Earlier human-reviewed summaries use plain labels, without frontmatter anchors.
-        body=path.read_text().split('---',2)[2].strip()
+        _,body=split_frontmatter(path.read_text())
+        body=body.strip()
         title,body=body.split('\n\n',1)
         summary,body=re.split(r'\n\n(?:\*\*)?(?:阅读价值|研究价值|应用价值)：(?:\*\*)?',body,maxsplit=1)
         value,body=re.split(r'\n\n(?:\*\*)?(?:证据与限制|证据限制)：(?:\*\*)?',body,maxsplit=1)

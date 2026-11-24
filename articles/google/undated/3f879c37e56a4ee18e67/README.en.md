@@ -2,7 +2,7 @@
 
 [Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  Updated 26 February 2026
+Report date:  2026-02-26
 
 The model card describes Gemini 3.1 Flash Image, a natively multimodal model built on Gemini 3 Flash that accepts text, image, audio, and video input and outputs images and text, with a context window up to 1M tokens and 4K token output. Released in February 2026 and trained on Google TPUs with JAX and ML Pathways, it is distributed via the Gemini App, Gemini API, and Google AI Studio. Evaluation (human side-by-side Elo, expert one-sided rating, and AutoRater) shows text-to-image overall preference Elo of 1079.0±7.0 (Thinking + Text Search + Image Search), beating Gemini 2.5 Flash Image (942.0±6.0), Gemini 3 Pro Image (1021.0±5.0), and GPT-Image 1.5 (1047.0±5.0), with broad leads on editing benchmarks; known limitations include blurry small-font text, poor long-paragraph rendering, imperfect character consistency, partially failed doodle-edit instruction following, occasional spatial confusion, and limited world knowledge, 3D reasoning, and factuality (knowledge cutoff January 2025).
 

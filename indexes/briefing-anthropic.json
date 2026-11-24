@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T06:11:49+00:00",
+  "generated_at": "2026-11-24T06:46:37+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-11-24T05:57:44+00:00",
@@ -1665,6 +1665,33 @@
       "summary_en_path": "articles/anthropic/2026/ca5873aabf29c655e07b/README.en.md"
     },
     {
+      "id": "73d7bc20f58de9192301",
+      "source": "model-reports",
+      "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+      "description": null,
+      "published_at": "2026-07-16",
+      "first_seen_at": "2026-11-24T06:15:03+00:00",
+      "content_updated_at": "2026-11-24T06:22:24+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2607.15495",
+      "content_hash": "3a0fb37637481181dbadd403408e93d080c5ce8a5787dc7d29e26c175424f30a",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/73d7bc20f58de9192301",
+      "word_count": 56753,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/c906bd5972ed69e583354377968a50d93006bcf818c199f52c181a40c75ecde8.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/neuron-basis-applications",
+        "https://alignment.anthropic.com/2026/neuron-basis-theory"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/73d7bc20f58de9192301/README.md",
+      "summary_en_path": "articles/anthropic/2026/73d7bc20f58de9192301/README.en.md"
+    },
+    {
       "id": "839d8c96d55237e5dd56",
       "source": "model-reports",
       "title": "Modular Pretraining Enables Access Control",
@@ -2163,32 +2190,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/0cef584c43485ab1d1f2/README.md",
       "summary_en_path": "articles/anthropic/2026/0cef584c43485ab1d1f2/README.en.md"
-    },
-    {
-      "id": "fef570e62db1d41ed710",
-      "source": "model-reports",
-      "title": "Large-scale online deanonymization with LLMs",
-      "description": null,
-      "published_at": "2026-02-25",
-      "first_seen_at": "2026-11-13T15:05:15+00:00",
-      "content_updated_at": "2026-11-13T15:18:24+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2602.16800",
-      "content_hash": "56b99c36d09181188be7b482a254dcbef0e73b6052ed38a9f8e96dfdcc1b35b3",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/fef570e62db1d41ed710",
-      "word_count": 15765,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/52a00ebac5b577fb7faa70e9ac458c2b5e3de3fd53b8aa58a811cd3ae1374b18.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research/your-thoughts-on-ai"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/fef570e62db1d41ed710/README.md",
-      "summary_en_path": "articles/anthropic/2026/fef570e62db1d41ed710/README.en.md"
     }
   ]
 }

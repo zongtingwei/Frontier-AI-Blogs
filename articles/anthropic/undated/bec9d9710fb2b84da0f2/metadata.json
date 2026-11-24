@@ -3,7 +3,7 @@
   "publisher": "anthropic",
   "source": "model-reports",
   "kind": "model_report",
-  "report_kind": "system_card",
+  "report_kind": "technical_report",
   "format": "pdf",
   "title": "AI Safety Level 3 Deployment Safeguards Report",
   "description": null,
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:56+00:00",
-  "last_checked_at": "2026-11-21T03:32:10+00:00",
+  "last_checked_at": "2026-11-24T06:15:23+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/responsible-scaling-policy-v3"

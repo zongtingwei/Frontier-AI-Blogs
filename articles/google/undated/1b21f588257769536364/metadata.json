@@ -10,17 +10,18 @@
   "description": null,
   "url": "https://ai.google.dev/gemma/docs/shieldgemma/model_card_2",
   "canonical_url": "https://ai.google.dev/gemma/docs/shieldgemma/model_card_2",
-  "final_url": "https://ai.google.dev/gemma/docs/shieldgemma/model_card_2",
+  "final_url": "https://gemma.ai/models/shieldgemma/model-card-v2",
   "aliases": [
-    "https://ai.google.dev/gemma/docs/shieldgemma/model_card_2"
+    "https://ai.google.dev/gemma/docs/shieldgemma/model_card_2",
+    "https://gemma.ai/models/shieldgemma/model-card-v2"
   ],
   "published_at": null,
   "publication_label": "Updated 17 June 2025",
   "date_source": null,
   "path": "articles/google/undated/1b21f588257769536364",
-  "content_hash": "102a4178a0cc1e2e4e37d5a2d3e59e13132c638cd0ae2ef2a02118095ebf7afe",
-  "file_hash": "632eae318c49b02f63a9cb466f067816440691e843540813a9f421bde57bdf35",
-  "file_path": "files/632eae318c49b02f63a9cb466f067816440691e843540813a9f421bde57bdf35.html",
+  "content_hash": "19d58fce4fc92262f938a326a34c02219e2c64a343e9dc6d33928abebf737993",
+  "file_hash": "79fee7ae879fdc5bb660955bbdf089369e3bf33a9caa3da37e2bc8306accd00f",
+  "file_path": "files/79fee7ae879fdc5bb660955bbdf089369e3bf33a9caa3da37e2bc8306accd00f.html",
   "pages": null,
   "extraction_quality": {
     "pages": null
@@ -31,26 +32,32 @@
       "content_hash": "102a4178a0cc1e2e4e37d5a2d3e59e13132c638cd0ae2ef2a02118095ebf7afe",
       "path": "files/632eae318c49b02f63a9cb466f067816440691e843540813a9f421bde57bdf35.html",
       "archived_at": "2026-11-16T15:20:49+00:00"
+    },
+    {
+      "file_hash": "79fee7ae879fdc5bb660955bbdf089369e3bf33a9caa3da37e2bc8306accd00f",
+      "content_hash": "19d58fce4fc92262f938a326a34c02219e2c64a343e9dc6d33928abebf737993",
+      "path": "files/79fee7ae879fdc5bb660955bbdf089369e3bf33a9caa3da37e2bc8306accd00f.html",
+      "archived_at": "2026-11-24T06:16:29+00:00"
     }
   ],
-  "word_count": 1212,
+  "word_count": 1092,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:49+00:00",
-  "last_checked_at": "2026-11-16T15:20:49+00:00",
+  "last_checked_at": "2026-11-24T06:16:29+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
-  "content_updated_at": "2026-11-16T15:20:49+00:00",
+  "content_updated_at": "2026-11-24T06:16:29+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:20:49+00:00",
+  "file_updated_at": "2026-11-24T06:16:29+00:00",
   "tag_evidence": {
-    "llm": "ShieldGemma 2, built on Gemma 3, is a 4 billion (4B) parameter model that checks the safety of both synthetic and natural images against key categories"
+    "llm": "ShieldGemma 2 is a model trained on Gemma 3's 4B IT checkpoint for image safety classification across key categories that takes in images and outputs safety labels per policy."
   },
-  "classification_input_hash": "d228afa3417e41e153fe3eaa59f76000b4264f90f845ceb412d720ab49a722ab"
+  "classification_input_hash": "af08754524318ef7a363bc09c97136e7b56e66e626a3320ac96e63b3c20645b7"
 }

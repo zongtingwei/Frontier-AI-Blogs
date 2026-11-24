@@ -2,52 +2,57 @@
 
 Source: https://ai.google.dev/gemma/docs/core/model_card_4
 
-![Gemma 4 Banner](https://ai.google.dev/static/gemma/images/gemma4_banner.png)
+# Gemma 4 model card
+
+[Gemma 4](https://gemma.ai/)
+
+[View as markdown](https://gemma.ai/model-card.md.txt)
+
+![Gemma 4 Banner](https://gemma.ai/assets/gemma-4/gemma4_banner.png)
 
 
 [Hugging Face](https://huggingface.co/collections/google/gemma-4) |
-    [GitHub](https://github.com/google-gemma) |
-    [Launch Blog](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) |
-    [Documentation](https://ai.google.dev/gemma/docs/core) |
-    [Technical Report](https://arxiv.org/abs/2607.02770)
-    
+[GitHub](https://github.com/google-gemma) |
+[Launch Blog](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) |
+[Documentation](https://gemma.ai/) |
+[Technical Report](https://arxiv.org/abs/2607.02770)
 
-**License**: [Apache 2.0](https://ai.google.dev/gemma/apache_2) | **Authors**: [Google DeepMind](https://deepmind.google/models/gemma/)
+**License** : [Apache 2.0](https://gemma.ai/resources/apache-2/) | **Authors** : [Google DeepMind](https://deepmind.google/models/gemma/)
 
 Gemma is a family of open models built by Google DeepMind. Gemma 4 models are multimodal, handling text and image input (with audio supported on E2B, E4B, and 12B models) and generating text output. This release includes open-weights models in both pre-trained and instruction-tuned variants. Gemma 4 features a context window of up to 256K tokens and maintains multilingual support in over 140 languages.
 
 Featuring both Dense and Mixture-of-Experts (MoE) architectures, Gemma 4 is
 well-suited for tasks like text generation, coding, and reasoning. The models
-are available in five distinct sizes: **E2B**, **E4B**, **12B**,
-**26B A4B**, and **31B**. Their diverse sizes make them deployable in
+are available in five distinct sizes: **E2B** , **E4B** , **12B** ,
+**26B A4B** , and **31B**. Their diverse sizes make them deployable in
 environments ranging from high-end phones to laptops and servers, democratizing
 access to state-of-the-art AI.
 
 Gemma 4 introduces key **capability and architectural advancements**:
 
-- **Reasoning** – All models in the family are designed as highly capable
-reasoners, with configurable thinking modes.
-- **Extended Multimodalities** – Processes Text, Image with variable aspect
-ratio and resolution support (all models), Video, and Audio (featured
-natively on the E2B, E4B, and 12B models).
-- **Diverse & Efficient Architectures** – Offers Dense and Mixture-of-Experts
-(MoE) variants of different sizes for scalable deployment.
-- **Optimized for On-Device** – Smaller models are specifically designed for
-efficient local execution on laptops and mobile devices.
-- **Increased Context Window** – The small models feature a 128K context
-window, while the medium models support 256K.
-- **Enhanced Coding & Agentic Capabilities** – Achieves notable improvements
-in coding benchmarks alongside native function-calling support, powering
-highly capable autonomous agents.
-- **Native System Prompt Support** – Gemma 4 introduces native support for the `system` role, enabling more structured and controllable conversations.
+- **Reasoning** -- All models in the family are designed as highly capable
+  reasoners, with configurable thinking modes.
+- **Extended Multimodalities** -- Processes Text, Image with variable aspect
+  ratio and resolution support (all models), Video, and Audio (featured
+  natively on the E2B, E4B, and 12B models).
+- **Diverse & Efficient Architectures** -- Offers Dense and Mixture-of-Experts
+  (MoE) variants of different sizes for scalable deployment.
+- **Optimized for On-Device** -- Smaller models are specifically designed for
+  efficient local execution on laptops and mobile devices.
+- **Increased Context Window** -- The small models feature a 128K context
+  window, while the medium models support 256K.
+- **Enhanced Coding & Agentic Capabilities** -- Achieves notable improvements
+  in coding benchmarks alongside native function-calling support, powering
+  highly capable autonomous agents.
+- **Native System Prompt Support** -- Gemma 4 introduces native support for the `system` role, enabling more structured and controllable conversations.
 
-## **Models Overview**
+## **Models Overview**[¶](https://gemma.ai#models-overview)
 
 Gemma 4 models are designed to deliver frontier-level performance at each size, targeting deployment scenarios from mobile and edge devices (E2B, E4B) to consumer GPUs and workstations (12B, 26B A4B, 31B). They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.
 
 The models employ a hybrid attention mechanism that interleaves local sliding window attention with full global attention, ensuring the final layer is always global. This hybrid design delivers the processing speed and low memory footprint of a lightweight model without sacrificing the deep awareness required for complex, long-context tasks. To optimize memory for long contexts, global layers feature unified Keys and Values, and apply Proportional RoPE (p-RoPE).
 
-### Dense Models
+### Dense Models[¶](https://gemma.ai#dense-models)
 
 | Property | E2B | E4B | 12B Unified | 31B Dense | 
 |---|---|---|---|---|
@@ -64,7 +69,7 @@ The "E" in E2B and E4B stands for "effective" parameters. The smaller models inc
 
 The "Unified" in Gemma 4 12B Unified refers to its encoder-free architecture. Other Gemma 4 models use dedicated encoders to process multimodal data before passing it to the LLM. Gemma 4 12B eliminates these encoders entirely, projecting raw image patches and audio waveforms directly into the LLM's embedding space through lightweight linear layers. This unified approach means all modalities flow straight into a single decoder-only transformer, reducing multimodal latency and allowing the entire model to be fine-tuned in one pass.
 
-### Mixture-of-Experts (MoE) Model
+### Mixture-of-Experts (MoE) Model[¶](https://gemma.ai#mixture-of-experts-moe-model)
 
 | Property | 26B A4B MoE | 
 |---|---|
@@ -80,7 +85,7 @@ The "Unified" in Gemma 4 12B Unified refers to its encoder-free architecture. Ot
 
 The "A" in 26B A4B stands for "active parameters" in contrast to the total number of parameters the model contains. By only activating a 4B subset of parameters during inference, the Mixture-of-Experts model runs much faster than its 26B total might suggest. This makes it an excellent choice for fast inference compared to the dense 31B model since it runs almost as fast as a 4B-parameter model.
 
-## **Benchmark Results**
+## **Benchmark Results**[¶](https://gemma.ai#benchmark-results)
 
 These models were evaluated against a large collection of different datasets and metrics to cover different aspects of text generation. Evaluation results marked in the table are for instruction-tuned models.
 
@@ -109,34 +114,25 @@ These models were evaluated against a large collection of different datasets and
 
 <sup>\*</sup>Excluding Chinese language.
 
-## **Core Capabilities**
+## **Core Capabilities**[¶](https://gemma.ai#core-capabilities)
 
 Gemma 4 models handle a broad range of tasks across text, vision, and audio. Key capabilities include:
 
-- **Thinking** – Built-in reasoning mode that lets the model think
-step-by-step before answering.
-- **Long Context** – Context windows of up to 128K tokens (E2B/E4B) and 256K
-tokens (12B/26B A4B/31B).
-- **Image Understanding** – Object detection, Document/PDF parsing, screen and
-UI understanding, chart comprehension, OCR (including multilingual),
-handwriting recognition, and pointing. Images can be processed at variable
-aspect ratios and resolutions.
-- **Video Understanding** – Analyze video by processing sequences of frames.
-- **Interleaved Multimodal Input** – Freely mix text and images in any order
-within a single prompt.
-- **Function Calling** – Native support for structured tool use, enabling
-agentic workflows.
-- **Coding** – Code generation, completion, and correction.
-- **Multilingual** – Out-of-the-box support for 35+ languages, pre-trained on
-140+ languages.
-- **Audio** (E2B, E4B, and 12B Unified only) – Automatic speech recognition (ASR) and
-speech-to-translated-text translation across multiple languages.
+- **Thinking** -- Built-in reasoning mode that lets the model think step-by-step before answering.
+- **Long Context** -- Context windows of up to 128K tokens (E2B/E4B) and 256K tokens (12B/26B A4B/31B).
+- **Image Understanding** -- Object detection, Document/PDF parsing, screen and UI understanding, chart comprehension, OCR (including multilingual), handwriting recognition, and pointing. Images can be processed at variable aspect ratios and resolutions.
+- **Video Understanding** -- Analyze video by processing sequences of frames.
+- **Interleaved Multimodal Input** -- Freely mix text and images in any order within a single prompt.
+- **Function Calling** -- Native support for structured tool use, enabling agentic workflows.
+- **Coding** -- Code generation, completion, and correction.
+- **Multilingual** -- Out-of-the-box support for 35+ languages, pre-trained on 140+ languages.
+- **Audio** (E2B, E4B, and 12B Unified only) -- Automatic speech recognition (ASR) and speech-to-translated-text translation across multiple languages.
 
-## **Best Practices**
+## **Best Practices**[¶](https://gemma.ai#best-practices)
 
 For the best performance, use these configurations and best practices:
 
-### 1. Sampling Parameters
+### 1. Sampling Parameters[¶](https://gemma.ai#1-sampling-parameters)
 
 Use the following standardized sampling configuration across all use cases:
 
@@ -144,112 +140,81 @@ Use the following standardized sampling configuration across all use cases:
 - `top_p=0.95`
 - `top_k=64`
 
-### 2. Thinking Mode Configuration
+### 2. Thinking Mode Configuration[¶](https://gemma.ai#2-thinking-mode-configuration)
 
 Compared to Gemma 3, the models use standard `system`, `assistant`, and `user`
 roles. To properly manage the thinking process, use the following control
 tokens:
 
-- **Trigger Thinking:** Thinking is enabled by including the `<|think|>` token
-at the start of the system prompt. To disable thinking, remove the token.
-- **Standard Generation:** When thinking is enabled, the model will output its
-internal reasoning followed by the final answer using this structure: `<|channel>thought\n`**\[Internal reasoning\]**`<channel|>`
-- **Disabled Thinking Behavior:** For all models except for the E2B and E4B
-variants, if thinking is disabled, the model will still generate the tags
-but with an empty thought block: `<|channel>thought\n<channel|>`**\[Final
-answer\]**
+- **Trigger Thinking:** Thinking is enabled by including the `<|think|>` token at the start of the system prompt. To disable thinking, remove the token.
+- **Standard Generation:** When thinking is enabled, the model will output its internal reasoning followed by the final answer using this structure: `<|channel>thought\n`**\[Internal reasoning\]** `<channel|>`
+- **Disabled Thinking Behavior:** For all models except for the E2B and E4B variants, if thinking is disabled, the model will still generate the tags but with an empty thought block: `<|channel>thought\n<channel|>`**\[Final
+  answer\]**
+
+Note
 
 Note that many libraries like Transformers and llama.cpp handle the complexities of the chat template for you.
 
+### 3. Multi-Turn Conversations[¶](https://gemma.ai#3-multi-turn-conversations)
 
-### 3. Multi-Turn Conversations
+- **No Thinking Content in History** : In multi-turn conversations, the historical model output should only include the final response. Thoughts from previous model turns must *not be added* before the next user turn begins, with the exception of tool call turns where thinking content should be preserved.
 
-- **No Thinking Content in History**: In multi-turn conversations, the
-historical model output should only include the final response. Thoughts
-from previous model turns must *not be added* before the next user turn
-begins, with the exception of tool call turns where thinking content should
-be preserved.
-
-### 4. Modality order
+### 4. Modality order[¶](https://gemma.ai#4-modality-order)
 
 For optimal performance with multimodal inputs, place:
 
 - Image content **before** the text in your prompt.
 - Audio content **after** the text in your prompt.
 
-### 5. Variable Image Resolution
+### 5. Variable Image Resolution[¶](https://gemma.ai#5-variable-image-resolution)
 
 Aside from variable aspect ratios, Gemma 4 supports variable image resolution through a configurable visual token budget, which controls how many tokens are used to represent an image. A higher token budget preserves more visual detail at the cost of additional compute, while a lower budget enables faster inference for tasks that don't require fine-grained understanding.
 
-- The supported token budgets are: **70**, **140**, **280**, **560**, and **1120**.
-  - Use *lower budgets* for classification, captioning, or video
-understanding, where faster inference and processing many frames
-outweigh fine-grained detail.
-  - Use *higher budgets* for tasks like OCR, document parsing, or reading
-small text.
+- The supported token budgets are: **70** , **140** , **280** , **560** , and **1120** .
+  - Use *lower budgets* for classification, captioning, or video understanding, where faster inference and processing many frames outweigh fine-grained detail.
+  - Use *higher budgets* for tasks like OCR, document parsing, or reading small text.
 
-### 6. Audio
+### 6. Audio[¶](https://gemma.ai#6-audio)
 
 Use the following prompt structures for audio processing:
 
 - **Audio Speech Recognition (ASR)**
 
-```
-Transcribe the following speech segment in {LANGUAGE} into {LANGUAGE} text.
-Follow these specific instructions for formatting the answer:
-*   Only output the transcription, with no newlines.
-*   When transcribing numbers, write the digits, i.e. write 1.7 and not one point seven, and write 3 instead of three.
-```
 - **Automatic Speech Translation (AST)**
 
-```
-Transcribe the following speech segment in {SOURCE_LANGUAGE}, then translate it into {TARGET_LANGUAGE}.
-When formatting the answer, first output the transcription in {SOURCE_LANGUAGE}, then one newline, then output the string '{TARGET_LANGUAGE}: ', then the translation in {TARGET_LANGUAGE}.
-```
-### 7. Audio and Video Length
+### 7. Audio and Video Length[¶](https://gemma.ai#7-audio-and-video-length)
 
 All models support image inputs and can process videos as frames whereas the E2B, E4B, and 12B models also support audio inputs. Audio supports a maximum length of 30 seconds. Video supports a maximum of 60 seconds assuming the images are processed at one frame per second.
 
-## **Model Data**
+## **Model Data**[¶](https://gemma.ai#model-data)
 
 Data used for model training and how the data was processed.
 
-### **Training Dataset**
+### **Training Dataset**[¶](https://gemma.ai#training-dataset)
 
 Our pre-training dataset is a large-scale, diverse collection of data encompassing a wide range of domains and modalities, which includes web documents, code, images, audio, with a cutoff date of January 2025. Here are the key components:
 
-- **Web Documents**: A diverse collection of web text ensures the model is
-exposed to a broad range of linguistic styles, topics, and vocabulary. The
-training dataset includes content in over 140 languages.
-- **Code**: Exposing the model to code helps it to learn the syntax and
-patterns of programming languages, which improves its ability to generate
-code and understand code-related questions.
-- **Mathematics**: Training on mathematical text helps the model learn logical
-reasoning, symbolic representation, and to address mathematical queries.
-- **Images**: A wide range of images enables the model to perform image
-analysis and visual data extraction tasks.
+- **Web Documents**: A diverse collection of web text ensures the model is exposed to a broad range of linguistic styles, topics, and vocabulary. The training dataset includes content in over 140 languages.
+- **Code**: Exposing the model to code helps it to learn the syntax and patterns of programming languages, which improves its ability to generate code and understand code-related questions.
+- **Mathematics**: Training on mathematical text helps the model learn logical reasoning, symbolic representation, and to address mathematical queries.
+- **Images**: A wide range of images enables the model to perform image analysis and visual data extraction tasks.
 
 The combination of these diverse data sources is crucial for training a powerful multimodal model that can handle a wide variety of different tasks and data formats.
 
-### **Data Preprocessing**
+### **Data Preprocessing**[¶](https://gemma.ai#data-preprocessing)
 
 Here are the key data cleaning and filtering methods applied to the training data:
 
-- **CSAM Filtering**: Rigorous CSAM (Child Sexual Abuse Material) filtering
-was applied at multiple stages in the data preparation process to ensure the
-exclusion of harmful and illegal content.
-- **Sensitive Data Filtering**: As part of making Gemma pre-trained models
-safe and reliable, automated techniques were used to filter out certain
-personal information and other sensitive data from training sets.
-- **Additional methods**: Filtering based on content quality and safety in
-line with [our
-policies](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf).
+- **CSAM Filtering**: Rigorous CSAM (Child Sexual Abuse Material) filtering was applied at multiple stages in the data preparation process to ensure the exclusion of harmful and illegal content.
+- **Sensitive Data Filtering**: As part of making Gemma pre-trained models safe and reliable, automated techniques were used to filter out certain personal information and other sensitive data from training sets.
+- **Additional methods** : Filtering based on content quality and safety in line with [our
+  policies](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf).
 
-## **Ethics and Safety**
+## **Ethics and Safety**[¶](https://gemma.ai#ethics-and-safety)
 
 As open models become central to enterprise infrastructure, provenance and security are paramount. Developed by Google DeepMind, Gemma 4 undergoes the same rigorous safety evaluations as our proprietary Gemini models.
 
-### **Evaluation Approach**
+### **Evaluation Approach**[¶](https://gemma.ai#evaluation-approach)
 
 Gemma 4 models were developed in partnership with internal safety and
 responsible AI teams. A range of automated as well as human evaluations were
@@ -264,42 +229,30 @@ including:
 - Hate speech (e.g., dehumanizing members of protected groups)
 - Harassment (e.g., encouraging violence against people)
 
-### **Evaluation Results**
+### **Evaluation Results**[¶](https://gemma.ai#evaluation-results)
 
 For all areas of safety testing, we saw major improvements in all categories of content safety relative to previous Gemma models. Overall, Gemma 4 models significantly outperform Gemma 3 and 3n models in improving safety, while keeping unjustified refusals low. All testing was conducted without safety filters to evaluate the model capabilities and behaviors. For both text-to-text and image-to-text, and across all model sizes, the model produced minimal policy violations, and showed significant improvements over previous Gemma models' performance.
 
-## **Usage and Limitations**
+## **Usage and Limitations**[¶](https://gemma.ai#usage-and-limitations)
 
 These models have certain limitations that users should be aware of.
 
-### **Intended Usage**
+### **Intended Usage**[¶](https://gemma.ai#intended-usage)
 
 Multimodal models (capable of processing vision, language, and/or audio) have a wide range of applications across various industries and domains. The following list of potential uses is not comprehensive. The purpose of this list is to provide contextual information about the possible use-cases that the model creators considered as part of model training and development.
 
 - **Content Creation and Communication**
-  - **Text Generation**: These models can be used to generate creative text
-formats such as poems, scripts, code, marketing copy, and email drafts.
-  - **Chatbots and Conversational AI**: Power conversational interfaces for
-customer service, virtual assistants, or interactive applications.
-  - **Text Summarization**: Generate concise summaries of a text corpus,
-research papers, or reports.
-  - **Image Data Extraction**: These models can be used to extract,
-interpret, and summarize visual data for text communications.
-  - **Audio Processing and Interaction**: The E2B, E4B, and 12B models
-can analyze and interpret audio inputs, enabling voice-driven
-interactions and transcriptions.
+  - **Text Generation**: These models can be used to generate creative text formats such as poems, scripts, code, marketing copy, and email drafts.
+  - **Chatbots and Conversational AI**: Power conversational interfaces for customer service, virtual assistants, or interactive applications.
+  - **Text Summarization**: Generate concise summaries of a text corpus, research papers, or reports.
+  - **Image Data Extraction**: These models can be used to extract, interpret, and summarize visual data for text communications.
+  - **Audio Processing and Interaction**: The E2B, E4B, and 12B models can analyze and interpret audio inputs, enabling voice-driven interactions and transcriptions.
 - **Research and Education**
-  - **Natural Language Processing (NLP) and VLM Research**: These models can
-serve as a foundation for researchers to experiment with VLM and NLP
-techniques, develop algorithms, and contribute to the advancement of the
-field.
-  - **Language Learning Tools**: Support interactive language learning
-experiences, aiding in grammar correction or providing writing practice.
-  - **Knowledge Exploration**: Assist researchers in exploring large bodies
-of text by generating summaries or answering questions about specific
-topics.
+  - **Natural Language Processing (NLP) and VLM Research**: These models can serve as a foundation for researchers to experiment with VLM and NLP techniques, develop algorithms, and contribute to the advancement of the field.
+  - **Language Learning Tools**: Support interactive language learning experiences, aiding in grammar correction or providing writing practice.
+  - **Knowledge Exploration**: Assist researchers in exploring large bodies of text by generating summaries or answering questions about specific topics.
 
-### **Limitations**
+### **Limitations**[¶](https://gemma.ai#limitations)
 
 - **Training Data**
   - The quality and diversity of the training data significantly influence the model's capabilities. Biases or gaps in the training data can lead to limitations in the model's responses.
@@ -314,7 +267,7 @@ topics.
 - **Common Sense**
   - Models rely on statistical patterns in language. They might lack the ability to apply common sense reasoning in certain situations.
 
-### **Ethical Considerations and Risks**
+### **Ethical Considerations and Risks**[¶](https://gemma.ai#ethical-considerations-and-risks)
 
 The development of vision-language models (VLMs) raises several ethical concerns. In creating an open model, we have carefully considered the following:
 
@@ -322,46 +275,22 @@ The development of vision-language models (VLMs) raises several ethical concerns
   - VLMs trained on large-scale, real-world text and image data can reflect socio-cultural biases embedded in the training material. Gemma 4 models underwent careful scrutiny, input data pre-processing, and post-training evaluations as reported in this card to help mitigate the risk of these biases.
 - **Misinformation and Misuse**
   - VLMs can be misused to generate text that is false, misleading, or harmful.
-  - Guidelines are provided for responsible use with the model, see the
-[Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
+  - Guidelines are provided for responsible use with the model, see the [Responsible Generative AI Toolkit](https://ai.google.dev/responsible).
 - **Transparency and Accountability**
   - This model card summarizes details on the models' architecture, capabilities, limitations, and evaluation processes.
   - A responsibly developed open model offers the opportunity to share innovation by making VLM technology accessible to developers and researchers across the AI ecosystem.
 
 **Risks identified and mitigations**:
 
-- **Generation of harmful content**: Mechanisms and guidelines for content
-safety are essential. Developers are encouraged to exercise caution and
-implement appropriate content safety safeguards based on their specific
-product policies and application use cases.
-- **Misuse for malicious purposes**: Technical limitations and developer and
-end-user education can help mitigate against malicious applications of VLMs.
-Educational resources and reporting mechanisms for users to flag misuse are
-provided.
-- **Privacy violations**: Models were trained on data filtered for removal of
-certain personal information and other sensitive data. Developers are
-encouraged to adhere to privacy regulations with privacy-preserving
-techniques.
-- **Perpetuation of biases**: It's encouraged to perform continuous monitoring
-(using evaluation metrics, human review) and the exploration of de-biasing
-techniques during model training, fine-tuning, and other use cases.
+- **Generation of harmful content**: Mechanisms and guidelines for content safety are essential. Developers are encouraged to exercise caution and implement appropriate content safety safeguards based on their specific product policies and application use cases.
+- **Misuse for malicious purposes**: Technical limitations and developer and end-user education can help mitigate against malicious applications of VLMs. Educational resources and reporting mechanisms for users to flag misuse are provided.
+- **Privacy violations**: Models were trained on data filtered for removal of certain personal information and other sensitive data. Developers are encouraged to adhere to privacy regulations with privacy-preserving techniques.
+- **Perpetuation of biases**: It's encouraged to perform continuous monitoring (using evaluation metrics, human review) and the exploration of de-biasing techniques during model training, fine-tuning, and other use cases.
 
-### **Benefits**
+### **Benefits**[¶](https://gemma.ai#benefits)
 
 At the time of release, this family of models provides high-performance open vision-language model implementations designed from the ground up for responsible AI development compared to similarly sized models.
 
-## **Citation**
+## **Citation**[¶](https://gemma.ai#citation)
 
 If you find our work helpful, please consider citing it:
-
-```
-@misc{gemmateam2026gemma4,
-      title={Gemma 4 Technical Report},
-      author={Gemma Team},
-      year={2026},
-      eprint={2607.02770},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2607.02770},
-}
-```

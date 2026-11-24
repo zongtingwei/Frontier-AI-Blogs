@@ -2,7 +2,7 @@
 
 [Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/6d7f1347e7f55d44a634bef40bd96fd3e70d331826382c75733b633af3be9aef.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  Updated 13 August 2026
+Report date:  2026-08-13
 
 This is the official model card for Gemini 3.7 Flash, released in August 2026. The model is an iteration of the Gemini 3 family built on Gemini 3.6 Flash, with core improvements in reasoning algorithms and support for agentic video understanding, plus customizable thinking configurations to trade off quality, cost, and latency. It accepts text, image, audio, and video input with a 1M token context window and 64K text output, is distributed via the Gemini App, Gemini API, and Google AI Studio, and was evaluated on reasoning, coding, agentic tool use, multimodal, multilingual, and long-context benchmarks. Automated safety evaluations relative to Gemini 3.6 Flash showed text-to-text safety +1.17pp (lower is better), multilingual safety -0.48pp, tone -0.47pp (higher is better), and unwarranted refusals +0.84pp (lower is better); human red-teaming confirmed child safety met release thresholds, with safety similar to or better than Gemini 3.6 Flash. Under the April 2026 Frontier Safety Framework, the model reached no tracked or critical capability levels, though the CBRN Uplift Level 1 CCL and cybersecurity CCL hit alert thresholds. Known limitations include hallucinations, a knowledge cutoff of March 2026 (January 2025 for some domains), and occasional slow responses or timeouts.
 
