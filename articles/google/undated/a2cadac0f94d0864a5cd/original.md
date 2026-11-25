@@ -4,162 +4,193 @@ Source: https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Fl
 
 ## Page 1
 
-Gemini Omni Flash
-Model Card
+Gemini Omni 1.2
+Flash
+Model card
 
- ​
- ​
+
+
+
+                  1
 
 ## Page 2
 
-Model Cards are intended to provide developers with essential, summarized information on
-models, including overviews of known limitations and mitigation approaches. Model cards may be
-updated from time to time; for example, to include updated evaluations as the model is improved
-or revised. See the Google DeepMind site for a comprehensive list of model cards.
+Gemini Omni 1.2 Flash — Model Card
 
-Initially Published: May 2026,
-Last Updated: August 2026
+Model Cards are intended to provide essential information on Gemini models, including
+known limitations, mitigation approaches, and safety performance. Model cards may be
+updated from time to time; for example, to include updated evaluations as the model is
+improved or revised. See the Google DeepMind site for a comprehensive list of model cards.
 
-
-
-                                         Model Information
-
-Description: Gemini Omni Flash is our next step towards models that can create and edit anything from
-any input—starting with video. It combines Gemini’s intelligence with our generative media models,
-representing a leap forward in world understanding, multimodality, and editing. Gemini Omni Flash
-enables high-quality video creation and a more natural way to edit videos through conversation. This
-model card describes Gemini Omni Flash and Gemini Omni 1.1 Flash.
-
-Inputs: Text strings (e.g., a question, a prompt), images, audio, and video files.
-
-Outputs: High-quality, high-resolution video with audio.
-
-Architecture: Gemini Omni Flash is a transformer-based model (Vaswani et al., 2017) with native
-multimodal support for text, vision, video and audio inputs.
-
-
-
-                                              Model Data
-
-Training Dataset: Gemini Omni Flash was trained on audio, video, image, and text data. Audio and video
-datasets were annotated with text captions at different levels of detail.
-
-Training Data Processing: Training videos were also filtered for various compliance, safety, and quality
-metrics and deduplicated semantically.
+Published: November, 2026
 
 
 
 
-                             Implementation and Sustainability
+Model Information
 
-Hardware: Gemini Omni Flash was trained using Google’s Tensor Processing Units (TPUs). TPUs are
-specifically designed to handle the massive computations involved in training LLMs and can speed up
-training considerably compared to CPUs. TPUs often come with large amounts of high-bandwidth
-memory, allowing for the handling of large models and batch sizes during training, which can lead to
+Description
+Gemini Omni 1.2 Flash is our next step towards models that can create and edit anything from
+any input—starting with video. It combines Gemini’s intelligence with our generative media
+models, representing a leap forward in world understanding, multimodality, and editing.
+Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit
+videos through conversation.
 
 
 
-                                                                                                           1
+Model dependencies
+Gemini Omni 1.2 Flash is based on Gemini Omni Flash.
+
+
+
+Inputs
+Text strings (e.g., a question, a prompt), images, audio, and video files.
+
+
+
+Outputs
+High-quality, high-resolution video with audio.
+
+
+
+Architecture
+Gemini Omni 1.2 Flash is based on Gemini Omni Flash. For more information about the model
+architecture for Gemini Omni 1.2 Flash, see the Gemini Omni Flash model card.
+
+
+
+
+                                                                                             2
 
 ## Page 3
 
-better model quality. TPU Pods (large clusters of TPUs) also provide a scalable solution for handling the
-growing complexity of large foundation models. Training can be distributed across multiple TPU devices
-for faster and more efficient processing.
+Model Data
 
-The efficiencies gained through the use of TPUs are aligned with Google's commitment to operate
-sustainably.
-
-Software: Training was done using JAX and ML Pathways.
+Training Dataset
+Gemini Omni 1.2 Flash is based on Gemini Omni Flash. For more information about the
+training dataset for Gemini Omni 1.2 Flash, see the Gemini Omni Flash model card.
 
 
 
-
-                                              Distribution
-Gemini Omni Flash is distributed in the following channels; respective documentation shared in line:
-
-    ●​   Gemini App
-    ●​   YouTube
-    ●​   Google Flow
-    ●​   Google Flow Music
+Training Data Processing
+Gemini Omni 1.2 Flash is based on Gemini Omni Flash. For more information about the
+training data processing for Gemini Omni 1.2 Flash, see the Gemini Omni Flash model card.
 
 
 
 
-                               Intended Usage and Limitations
+Implementation and Sustainability
+
+Hardware
+Gemini Omni 1.2 Flash is based on Gemini Omni Flash. For more information about the
+hardware for Gemini Omni 1.2 Flash and our continued commitment to operate sustainably,
+see the Gemini Omni Flash model card.
 
 
-Benefit and Intended Usage: Gemini Omni Flash can be used to generate high-quality, high-resolution
-videos from any input in a wide range of visual styles. The model is able to faithfully follow simple and
-complex instructions, simulate real-world physics, and edit videos through conversation.
 
-Known Limitations: While Gemini Omni Flash demonstrates strong progress, maintaining complete
-consistency throughout edits, generating scenes with complex motion, or rendering perfectly accurate
-text remains a challenge.
-
-Acceptable Usage: Google’s Generative AI Prohibited Use Policy applies to uses of the model in
-accordance with the applicable terms of service. Additionally, the model should not be integrated into
-certain systems (also found in Google’s Generative AI Prohibited Use Policy), including those that: (1)
-engage in dangerous or illicit activities, or otherwise violate applicable laws or regulations, (2)
-compromise the security of others’ or Google’s services, (3) engage in sexually explicit, violent, hateful,
-or harmful activities, (4) engage in misinformation, misrepresentation, or misleading activities.
+Software
+Gemini Omni 1.2 Flash is based on Gemini Omni Flash. For more information about the
+software for Gemini Omni 1.2 Flash, see the Gemini Omni Flash model card.
 
 
 
 
-                                                                                                              2
+                                                                                            3
 
 ## Page 4
 
+Distribution
+Gemini Omni 1.2 Flash is distributed in the following channels; respective documentation
+shared in line:
+
+   ●​   Gemini App
+   ●​   Gemini Enterprise App
+   ●​   Google AI Studio
+   ●​   YouTube
+   ●​   Google Flow
+   ●​   Google Cloud / Vertex AI
+   ●​   Gemini API
+   ●​   Google Workspace
+
+Our models are available to downstream providers via an application program interface (API)
+and subject to relevant terms of use. There is no required hardware or software to use the
+model. For AI Studio and Gemini API, see the Gemini API Additional Terms of Service. For
+more information, see Gemini Model API instructions and Gemini API quickstart.
+
+
+
+
+Intended Usage and Limitations
+
+Benefit and Intended Usage
+Gemini Omni 1.2 Flash can be used to generate high-quality, high-resolution videos from any
+input in a wide range of visual styles. The model is able to faithfully follow simple and complex
+instructions, simulate real-world physics, and edit videos through conversation.
+
+
+
+Known Limitations
+For more information about the known limitations for Gemini Omni 1.2, see the Gemini Omni
+Flash model card
+
+
+
+Acceptable Usage
+For more information about the acceptable usage for Gemini Omni 1.2, see the Gemini Omni
+Flash model card
+
+
+
+
+                                                                                                4
+
+## Page 5
+
 Ethics and Content Safety
 
-Evaluation Approach: Gemini Omni Flash was developed in partnership with internal safety, security,
-and responsibility teams. A range of evaluations and red teaming activities were conducted to help
-improve the model safety and inform decision-making. These evaluations and activities align with
-Google's AI Principles and responsible AI approach, as well as Google's Generative AI policies (e.g. Gen
-AI Prohibited Use Policy and the Gemini API Additional Terms of Service). Evaluation types included but
-were not limited to:
-
-    ●​ Training/Development Evaluations including automated and human evaluations carried out
-       continuously throughout and after the model’s training, to monitor its progress and
-       performance;
-    ●​ Human Red Teaming conducted by specialist teams who sit outside of the model development
-       team, across the policies and desiderata, deliberately trying to spot weaknesses and ensure the
-       model adheres to safety policies and desired outcomes;
-    ●​ Automated Red Teaming to dynamically evaluate Gemini Omni Flash for safety and security
-       considerations at scale, complementing human red teaming and static evaluations;
-    ●​ Ethics & Safety Reviews conducted ahead of the model’s release.
-
-Responsible Innovation: AI multimodal generation and editing tools can help lower barriers to
-entry and transform education through personalized audio-visual content. Beyond direct
-applications, its impact extends to advanced research.
+Evaluation Approach
+For more information about the evaluation approach for Gemini Omni 1.2, see the Gemini
+Omni Flash model card
 
 
-By producing high-quality synthetic data, video generation can help accelerate innovation in
-robotics, computer vision, and generative 3D technologies.
+
+Safety Policies
+For more information about the safety policies for Gemini Omni 1.2, see the Gemini Omni
+Flash model card
 
 
-Such advanced multimodal creation capabilities require a proactive approach to safety.
+
+Frontier Safety Assessment
+Gemini Omni 1.2 Flash is part of the Gemini 3 series of models. To assess Gemini Omni 1.2
+Flash for frontier safety, we rely on our evaluations of Gemini 3.1 Pro and Gemini 3.7 Flash as
+outlined in our Frontier Safety Framework. We found that Gemini 3.1 Pro and Gemini 3.7 Flash
+did not reach any Tracked or Critical Capability Levels (T/CCLs). Our assessments have shown
+that Gemini Omni 1.2 Flash does not have meaningful new capabilities or material increases in
+performance compared to Gemini 3.1 Pro or Gemini 3.7 Flash, therefore based on these
+results, we are confident that Gemini Omni 1.2 Flash is also unlikely to reach any T/CCLs.
+
+For more information on our Frontier Safety Assessment, read the Gemini 3.1 Pro Model Card
+and Gemini 3.7 Flash Model Card.
 
 
-We focused on two main content safety areas:​
-​       (i) Intentional adversarial misuse of the model; and,
-        (ii) Unintentional model failure modes through benign use.
 
+Risks and Mitigations
 
-Similar to our safety approach to our other Gemini models, we built safety at the core of Gemini Flash
-Omni:
-    ●​ Pre-training mitigations: We used diverse synthetic captioning to improve the model’s ability to
-       accurately represent a wide variety of concepts
-    ●​ Post-training mitigations: To maintain high information integrity and prevent unwanted
-       outputs, we deployed advanced production filters and used SynthID, our digital watermarking
-       tool to clearly verify AI-generated content
+Similar to our safety approach to our other Gemini models, we built safety at
+the core of Gemini Omni 1.2 Flash:
 
-As part of editing videos, Gemini Omni Flash is capable of changing people's speech. For
-now, we are restricting this capability and working to better understand how to safely and
-responsibly bring it to our users
+   ●​ Pre-training mitigations: We used diverse synthetic captioning to improve
+       the model’s ability to accurately represent a wide variety of concepts.
+   ●​ Post-training mitigations: To maintain high information integrity and
+       prevent unwanted outputs, we deployed advanced production filters.
+
+Additionally, SynthID watermarks enable users to verify AI-generated content.
+
+As part of editing videos, Gemini Omni 1.2 Flash is capable of changing people's
+speech. For now, we are restricting this capability and working to better understand
+how to safely and responsibly bring it to our users.
 
 
 
 
-                                                                                                           3
+                                                                                              5

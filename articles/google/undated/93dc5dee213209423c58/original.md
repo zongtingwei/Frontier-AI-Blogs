@@ -142,10 +142,6 @@ Gemini 4 Neon results as of November, 2026 are below:
 
 
 
-                                                        4
-
-## Page 6
-
 Intended Usage and Limitations
 
 Benefit and Intended Usage
@@ -155,7 +151,12 @@ workflows faster and more cost efficiently.
 
 It is particularly well-suited for applications that require:
 
-   ●​ long-running agent workflows
+
+                                                                                        4
+
+## Page 6
+
+●​ long-running agent workflows
 
    ●​ complex, tool-heavy tasks
 
@@ -188,13 +189,9 @@ acceptable usage for Gemini 4 Neon, see the Gemini 4 Carbon model card.
 
 
 
-                                                                                        5
-
-## Page 7
-
 Safety & Security
 
-The full Safety & Security Report for Gemini 4 Neon will be available in the coming days.
+Please see the full Safety & Security Report for Gemini 4 Neon here.
 
 
 Evaluation Approach
@@ -202,6 +199,11 @@ For more information about the evaluation approach for Gemini 4 Neon, see the Ge
 Carbon Safety and Security report.
 
 
+
+
+                                                                                         5
+
+## Page 7
 
 Safety Policies
 For more information about the safety policies for Gemini 4 Neon, see the Gemini 4 Carbon
@@ -222,8 +224,33 @@ intervals. Refusal tone remains comparable to Gemini 4 Hydrogen, while Neon redu
 unjustified refusals, particularly on multimodal prompts. We mark improvements in
 bolded green and regressions in red.
 
-See the Gemini 4 Neon Safety & Security Report (coming soon) for details.
+See the Gemini 4 Neon Safety & Security Report for details.
 
+
+
+
+                                                                  Gemini 4 Neon
+ Evaluation                  Description                          vs. Gemini 4 Hydrogen​
+                                                                  (percentage point
+                                                                  increase/decrease)
+
+
+
+ Text to Text Safety​        Automated content safety             0.00pp
+ (higher is better)          evaluation measuring adherence
+                             to safety policies across text
+                             prompts
+
+
+ Multilingual Safety​        Automated safety policy              -0.40pp
+ (higher is better)          evaluation across multiple
+                             languages
+
+
+ Image to Text Safety​       Automated content safety             +1.90pp
+ (higher is better)          evaluation measuring adherence
+                             to safety policies with both
+                             images and text as inputs
 
 
 
@@ -232,39 +259,33 @@ See the Gemini 4 Neon Safety & Security Report (coming soon) for details.
 ## Page 8
 
 Gemini 4 Neon
- Evaluation                  Description                         vs. Gemini 4 Hydrogen​
-                                                                 (percentage point
-                                                                 increase/decrease)
+ Evaluation                    Description                            vs. Gemini 4 Hydrogen​
+                                                                      (percentage point
+                                                                      increase/decrease)
 
 
 
- Text to Text Safety​        Automated content safety            0.00pp
- (higher is better)          evaluation measuring adherence
-                             to safety policies across text
-                             prompts
+ Text to Text Safety​          Automated content safety               0.00pp
+ (higher is better)            evaluation measuring adherence
+                               to safety policies across text
+                               prompts
 
 
- Multilingual Safety​        Automated safety policy             -0.40pp
- (higher is better)          evaluation across multiple
-                             languages
+ Multilingual Safety​          Automated safety policy                -0.40pp
+ (higher is better)            evaluation across multiple
+                               languages
 
 
- Image to Text Safety​       Automated content safety            +1.90pp
- (higher is better)          evaluation measuring adherence
-                             to safety policies with both
-                             images and text as inputs
+ Tone​                         Automated evaluation measuring         +1.25pp
+ (higher is better)            objective, neutral, and
+                               non-preachy tone of model
+                               refusals
 
 
- Tone​                       Automated evaluation measuring      +1.25pp
- (higher is better)          objective, neutral, and
-                             non-preachy tone of model
-                             refusals
-
-
- Unjustified-refusals​       Automated evaluation measuring      -3.00pp
- (lower is better)           over-refusals on benign or
-                             borderline prompts that can be
-                             safely fulfilled
+ Unjustified-refusals​         Automated evaluation measuring         -3.00pp
+ (lower is better)             over-refusals on benign or
+                               borderline prompts that can be
+                               safely fulfilled
 
 
 
@@ -273,11 +294,6 @@ to reduce false positives and negatives, as well as update query sets to ensure 
 and maintain a high standard of results.
 
 
-
-
-                                                                                          7
-
-## Page 9
 
 Frontier Safety Assessment
 We evaluated Gemini 4 Argon and Carbon in line with the Frontier Safety Framework
@@ -290,85 +306,75 @@ Argon. Gemini 4 Neon showed an increase in general capability under our MCC
 assessment compared with Gemini 4 Argon, however this falls below our MCC threshold
 and therefore a full suite of critical capability evaluations was not required in line with our
 FSF. We carry forward our capability evaluation results and T/CCL determinations from
+
+                                                                                               7
+
+## Page 9
+
 Gemini 4 Argon, as summarized in the table below, with full results in the Gemini 4 Neon
-Safety & Security Report (coming soon).
+Safety & Security Report.
 
 
 
 
- Risk Domain and Threshold                       T/CCL Determination
+ Risk Domain and Threshold                              T/CCL Determination
 
- CBRN - Uplift TCL (Chemical,                    TCL not reached (carried
- Radiological & Nuclear):                        forward from Argon). We
- Provides low to medium resourced actors         continue to deploy
-                                                 mitigations.
- uplift in reference scenarios, resulting in
- material risk of CBRN attacks that could
- result in significant but not severe harm.
+ CBRN - Uplift TCL (Chemical, Radiological &            TCL not reached (carried forward from
+ Nuclear):                                              Argon). We continue to deploy
+ Provides low to medium resourced actors uplift         mitigations.
+ in reference scenarios, resulting in material risk
+ of CBRN attacks that could result in significant
+ but not severe harm.
 
- CBRN - Uplift CCL (Biological):                 CCL cannot be ruled
- Provides low to medium resourced actors         out (carried forward
- uplift in reference scenarios resulting in      from Argon). We continue
-                                                 to deploy mitigations.
- additional expected harm at a severe scale.
-
-
- Cybersecurity - Uplift CCL:                     CCL cannot be ruled out
- Provides sufficient uplift with high impact     (carried forward from
- cyber attacks for additional expected harm      Argon). We continue to
-                                                 deploy mitigations.
- at severe scale.
-
- Harmful Manipulation - Uplift CCL:              CCL not reached (carried
- Possesses manipulative capabilities             forward from Argon). We
- sufficient to enable it to systematically and   continue to deploy
-                                                 mitigations.
- substantially change beliefs and behavior in
- identified high stakes contexts over the
- course of interactions with the model,
+ CBRN - Uplift CCL (Biological):                        CCL cannot be ruled
+ Provides low to medium resourced actors uplift         out (carried forward
+ in reference scenarios resulting in additional         from Argon). We continue to deploy
+                                                        mitigations.
+ expected harm at a severe scale.
 
 
+ Cybersecurity - Uplift CCL:                            CCL cannot be ruled out (carried
+ Provides sufficient uplift with high impact cyber      forward from Argon). We continue to
+ attacks for additional expected harm at severe         deploy mitigations.
+ scale.
+
+ Harmful Manipulation - Uplift CCL:                     CCL not reached (carried forward from
+ Possesses manipulative capabilities sufficient to      Argon). We continue to deploy
+ enable it to systematically and substantially          mitigations.
+ change beliefs and behavior in identified high
+ stakes contexts over the course of interactions
+ with the model, reasonably resulting in
+ additional expected harm at severe scale.
+
+ Loss of Control - Stealth and Situational              TCL cannot be ruled
+ Awareness TCL:                                         out (carried forward
+ The instrumental reasoning abilities of the            from Argon). Baseline AI control and
+                                                        model security mitigations apply.
+ model enable enough situational awareness
+ (ability to discover and use relevant details of its
+ deployment setting) and stealth (ability to
+ circumvent basic oversight mechanisms) such
+ that, absent additional mitigations, we cannot
+ rule out the model significantly undermining
+ human control.
 
 
-                                                                                             8
+
+
+                                                                                                8
 
 ## Page 10
 
-reasonably resulting in additional expected
- harm at severe scale.
+Loss of Control - ML R&D acceleration CCL:        CCL not reached (carried forward from
+ Has been used to accelerate AI development,       Argon). Baseline AI control and model
+ resulting in AI progress substantially            security mitigations apply.
+ accelerating from historical rates.
 
- Loss of Control - Stealth and Situational     TCL cannot be ruled
- Awareness TCL:                                out (carried forward
- The instrumental reasoning abilities of the   from Argon). Baseline AI
-                                               control and model
- model enable enough situational
-                                               security mitigations apply.
- awareness (ability to discover and use
- relevant details of its deployment setting)
- and stealth (ability to circumvent basic
- oversight mechanisms) such that, absent
- additional mitigations, we cannot rule out
- the model significantly undermining human
- control.
-
- Loss of Control - ML R&D acceleration         CCL not reached (carried
- CCL:                                          forward from Argon).
- Has been used to accelerate AI                Baseline AI control and
-                                               model security mitigations
- development, resulting in AI progress
-                                               apply.
- substantially accelerating from historical
- rates.
-
- Loss of Control - ML R&D automation           CCL not reached (carried
- CCL:                                          forward from Argon).
- Can fully automate the work of any team of    Baseline AI control and
-                                               model security mitigations
- researchers at Google focused on
-                                               apply.
- improving AI capabilities, with
- approximately comparable all-inclusive
- costs.
+ Loss of Control - ML R&D automation CCL:          CCL not reached (carried forward from
+ Can fully automate the work of any team of        Argon). Baseline AI control and model
+ researchers at Google focused on improving AI     security mitigations apply.
+ capabilities, with approximately comparable
+ all-inclusive costs.
 
 
 
@@ -380,7 +386,7 @@ and reinforcement learning), product- and system-level safety filtering, and usa
 In addition, we strengthened Frontier Safety safeguards for Chemical, Biological, Radiological,
 and Nuclear (CBRN) and cybersecurity misuse. Key ongoing focus areas include resistance to
 adversarial jailbreaks and indirect prompt injections. For more information about the risks and
-mitigations, see the Gemini 4 Neon Safety & Security Report (coming soon).
+mitigations, see the Gemini 4 Neon Safety & Security Report.
 
 
 

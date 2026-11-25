@@ -10,22 +10,23 @@
   "description": null,
   "url": "https://deepmind.google/models/model-cards/gemini-omni-1-2-flash",
   "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
-  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-1-2-Flash-Model-Card.pdf",
   "aliases": [
     "https://deepmind.google/models/model-cards/gemini-omni-1-2-flash",
     "https://deepmind.google/models/model-cards/gemini-omni-flash",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-1-2-Flash-Model-Card.pdf",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf"
   ],
   "published_at": "2026-11-05",
   "publication_label": "Updated 27 August 2026",
   "date_source": "official_report",
   "path": "articles/google/undated/a2cadac0f94d0864a5cd",
-  "content_hash": "73c42499f9b7fd359cd67d15b5bf680180e135f9425ca1fffa5793d26f16dc03",
-  "file_hash": "6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef",
-  "file_path": "files/6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef.pdf",
-  "pages": 4,
+  "content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
+  "file_hash": "a9e0417b3f941e529f86d2a91d0ee07e6482b3871579e350b1f54cb205a6d1e7",
+  "file_path": "files/a9e0417b3f941e529f86d2a91d0ee07e6482b3871579e350b1f54cb205a6d1e7.pdf",
+  "pages": 5,
   "extraction_quality": {
-    "pages": 4,
+    "pages": 5,
     "low_text_pages": []
   },
   "revisions": [
@@ -34,26 +35,29 @@
       "content_hash": "73c42499f9b7fd359cd67d15b5bf680180e135f9425ca1fffa5793d26f16dc03",
       "path": "files/6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef.pdf",
       "archived_at": "2026-11-16T15:20:30+00:00"
+    },
+    {
+      "file_hash": "a9e0417b3f941e529f86d2a91d0ee07e6482b3871579e350b1f54cb205a6d1e7",
+      "content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
+      "path": "files/a9e0417b3f941e529f86d2a91d0ee07e6482b3871579e350b1f54cb205a6d1e7.pdf",
+      "archived_at": "2026-11-25T05:34:40+00:00"
     }
   ],
-  "word_count": 924,
+  "word_count": 822,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:30+00:00",
-  "last_checked_at": "2026-11-24T06:16:20+00:00",
+  "last_checked_at": "2026-11-25T05:34:40+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
-  "content_updated_at": "2026-11-16T15:20:30+00:00",
-  "tags": [
-    "llm"
-  ],
-  "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-16T15:20:30+00:00",
+  "content_updated_at": "2026-11-25T05:34:40+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-25T05:34:40+00:00",
   "tag_evidence": {
     "llm": "Gemini Omni Flash is a transformer-based model (Vaswani et al., 2017) with native multimodal support for text, vision, video and audio inputs."
-  },
-  "classification_input_hash": "1c0a8aca5b148d6100e5b675e3245aac767fdb7ad3cc4aa23ee371ad5cbe0361"
+  }
 }

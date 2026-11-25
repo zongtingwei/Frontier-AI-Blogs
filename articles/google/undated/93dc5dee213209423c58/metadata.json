@@ -19,9 +19,9 @@
   "publication_label": "Updated 18 November 2026",
   "date_source": "official_report",
   "path": "articles/google/undated/93dc5dee213209423c58",
-  "content_hash": "383119d315e16417464bc6e0cc74bf9617ac39c9a484c6566fbc65277c6f4306",
-  "file_hash": "f5e183ac3a940deb5f9443ee3bee1cb3e80dbe953cfd53e3c501c76a4cdac97b",
-  "file_path": "files/f5e183ac3a940deb5f9443ee3bee1cb3e80dbe953cfd53e3c501c76a4cdac97b.pdf",
+  "content_hash": "235d1178525213ead5eb00eec8d6198aedfa44deab5ca5802a160c574ad015f8",
+  "file_hash": "7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5",
+  "file_path": "files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf",
   "pages": 10,
   "extraction_quality": {
     "pages": 10,
@@ -33,27 +33,30 @@
       "content_hash": "383119d315e16417464bc6e0cc74bf9617ac39c9a484c6566fbc65277c6f4306",
       "path": "files/f5e183ac3a940deb5f9443ee3bee1cb3e80dbe953cfd53e3c501c76a4cdac97b.pdf",
       "archived_at": "2026-11-19T04:20:15+00:00"
+    },
+    {
+      "file_hash": "7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5",
+      "content_hash": "235d1178525213ead5eb00eec8d6198aedfa44deab5ca5802a160c574ad015f8",
+      "path": "files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf",
+      "archived_at": "2026-11-25T05:34:42+00:00"
     }
   ],
-  "word_count": 1631,
+  "word_count": 1666,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-19T04:19:34+00:00",
   "first_archived_at": "2026-11-19T04:20:15+00:00",
-  "last_checked_at": "2026-11-24T06:20:58+00:00",
+  "last_checked_at": "2026-11-25T05:34:42+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
     "https://deepmind.google/models/model-cards/"
   ],
-  "content_updated_at": "2026-11-19T04:20:15+00:00",
-  "tags": [
-    "llm"
-  ],
-  "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-19T04:20:15+00:00",
+  "content_updated_at": "2026-11-25T05:34:42+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-25T05:34:42+00:00",
   "tag_evidence": {
     "llm": "We evaluated Gemini 4 Neon across a range of benchmarks, including agentic coding, knowledge work, computer use, multimodal understanding, science and math, and reasoning."
-  },
-  "classification_input_hash": "c9467486f8cbf1a604ad5c2455e185a3481507094e8b0d791e2ab82ab9b89c77"
+  }
 }
