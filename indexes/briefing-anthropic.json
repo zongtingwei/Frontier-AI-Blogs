@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T07:04:49+00:00",
+  "generated_at": "2026-11-25T00:30:42+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-11-24T07:00:54+00:00",
@@ -311,31 +311,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.md",
       "summary_en_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.en.md"
-    },
-    {
-      "id": "e308a84a77ae00d83193",
-      "source": "anthropic",
-      "title": "Anthropic prices initial public offering ",
-      "description": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
-      "published_at": "2026-11-18",
-      "first_seen_at": "2026-11-19T03:40:02+00:00",
-      "content_updated_at": "2026-11-19T03:42:05+00:00",
-      "canonical_url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "content_hash": "846ba22f561d4eda632896f2a3c940aed11f48f2886c4e4d7bd91720397a2a6b",
-      "tags": [],
-      "path": "articles/anthropic/2026/e308a84a77ae00d83193",
-      "word_count": 291,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e308a84a77ae00d83193/README.md",
-      "summary_en_path": "articles/anthropic/2026/e308a84a77ae00d83193/README.en.md"
     },
     {
       "id": "ef13b517c919ea7685e4",
@@ -1096,6 +1071,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.md",
       "summary_en_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.en.md"
+    },
+    {
+      "id": "723372c8dc681795e858",
+      "source": "anthropic",
+      "title": "How AI agents shape experts’ judgment calls",
+      "description": "In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.",
+      "published_at": "2026-10-27",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-14T03:26:13+00:00",
+      "canonical_url": "https://www.anthropic.com/research/agents-judgment-calls",
+      "content_hash": "3d4bb713344f6b3e4f5dba14e65293968d1676c4b2d68ac5fc33f539cc5d3bce",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/723372c8dc681795e858",
+      "word_count": 3431,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/723372c8dc681795e858/README.md",
+      "summary_en_path": "articles/anthropic/2026/723372c8dc681795e858/README.en.md"
     }
   ],
   "report_candidates": [

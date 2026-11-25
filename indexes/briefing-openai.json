@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T07:04:49+00:00",
+  "generated_at": "2026-11-25T00:30:42+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-11-24T07:00:54+00:00",
@@ -546,6 +546,54 @@
       "summary_en_path": "articles/openai/2026/17b7a2b39f098895a220/README.en.md"
     },
     {
+      "id": "a8014e408667ce2605c3",
+      "source": "openai",
+      "title": "WeightWatchers grows membership signups with ChatGPT Ads",
+      "description": "WeightWatchers turned to ChatGPT Ads to explore a new path to membership growth. As the team refined its campaigns and evaluated performance through DV Rockerbox, early improvements in signup efficiency gave it confidence to keep investing in the channel.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:42+00:00",
+      "canonical_url": "https://openai.com/ads/customers/weightwatchers",
+      "content_hash": "e0112bde6a07b770dfedd997da973478e87f189d09603ce83b089b856b510762",
+      "tags": [],
+      "path": "articles/openai/2026/a8014e408667ce2605c3",
+      "word_count": 686,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a8014e408667ce2605c3/README.md",
+      "summary_en_path": "articles/openai/2026/a8014e408667ce2605c3/README.en.md"
+    },
+    {
+      "id": "27ae1332ad7c6e4f55bd",
+      "source": "openai",
+      "title": "Portland Leather reaches new website visitors with ChatGPT Ads",
+      "description": "Portland Leather tested ChatGPT Ads to reach people researching their next bag and found that many who clicked through were visiting its website for the first time.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:41+00:00",
+      "canonical_url": "https://openai.com/ads/customers/portland-leather",
+      "content_hash": "66fed9fa684ea809baadbfc6c999007e79887f2e85d8cde15fa1505e86824b84",
+      "tags": [],
+      "path": "articles/openai/2026/27ae1332ad7c6e4f55bd",
+      "word_count": 609,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.md",
+      "summary_en_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.en.md"
+    },
+    {
       "id": "99be0c0a7e074380d1a5",
       "source": "openai",
       "title": "Managing frontier AI risk: From training to deployment",
@@ -687,106 +735,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/53d809d7420a3923e8ba/README.md",
       "summary_en_path": "articles/openai/2026/53d809d7420a3923e8ba/README.en.md"
-    },
-    {
-      "id": "a8014e408667ce2605c3",
-      "source": "openai",
-      "title": "WeightWatchers grows membership signups with ChatGPT Ads",
-      "description": "WeightWatchers turned to ChatGPT Ads to explore a new path to membership growth. As the team refined its campaigns and evaluated performance through DV Rockerbox, early improvements in signup efficiency gave it confidence to keep investing in the channel.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:42+00:00",
-      "canonical_url": "https://openai.com/ads/customers/weightwatchers",
-      "content_hash": "e0112bde6a07b770dfedd997da973478e87f189d09603ce83b089b856b510762",
-      "tags": [],
-      "path": "articles/openai/2026/a8014e408667ce2605c3",
-      "word_count": 686,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a8014e408667ce2605c3/README.md",
-      "summary_en_path": "articles/openai/2026/a8014e408667ce2605c3/README.en.md"
-    },
-    {
-      "id": "27ae1332ad7c6e4f55bd",
-      "source": "openai",
-      "title": "Portland Leather reaches new website visitors with ChatGPT Ads",
-      "description": "Portland Leather tested ChatGPT Ads to reach people researching their next bag and found that many who clicked through were visiting its website for the first time.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:41+00:00",
-      "canonical_url": "https://openai.com/ads/customers/portland-leather",
-      "content_hash": "66fed9fa684ea809baadbfc6c999007e79887f2e85d8cde15fa1505e86824b84",
-      "tags": [],
-      "path": "articles/openai/2026/27ae1332ad7c6e4f55bd",
-      "word_count": 609,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.md",
-      "summary_en_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.en.md"
-    },
-    {
-      "id": "a1de396d3910fa2e0f79",
-      "source": "openai",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "published_at": "2026-11-18",
-      "first_seen_at": "2026-11-19T03:39:53+00:00",
-      "content_updated_at": "2026-11-19T03:42:05+00:00",
-      "canonical_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "content_hash": "b469cd39b2cc4f307144db61d9480c308e536ba50cb482c143b03d5ab40ad125",
-      "tags": [],
-      "path": "articles/openai/2026/a1de396d3910fa2e0f79",
-      "word_count": 317,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a1de396d3910fa2e0f79/README.md",
-      "summary_en_path": "articles/openai/2026/a1de396d3910fa2e0f79/README.en.md"
-    },
-    {
-      "id": "184d931227f2504de1a3",
-      "source": "openai",
-      "title": "The Silent Consensus",
-      "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-      "published_at": "2026-11-18",
-      "first_seen_at": "2026-11-19T03:39:53+00:00",
-      "content_updated_at": "2026-11-19T03:42:08+00:00",
-      "canonical_url": "https://openai.com/index/the-silent-consensus",
-      "content_hash": "8abc1c567c2b794566a5530d968d51662f8a4b28f1fc786db31deba071c02afd",
-      "tags": [],
-      "path": "articles/openai/2026/184d931227f2504de1a3",
-      "word_count": 2650,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/intelligence-age/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/184d931227f2504de1a3/README.md",
-      "summary_en_path": "articles/openai/2026/184d931227f2504de1a3/README.en.md"
     },
     {
       "id": "b43ef08ac3ed4f7af6f4",
@@ -1126,6 +1074,62 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/2d7a5d6b20fff3cd431e/README.md",
       "summary_en_path": "articles/openai/2026/2d7a5d6b20fff3cd431e/README.en.md"
+    },
+    {
+      "id": "21e886491b30cfff0403",
+      "source": "openai",
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:49+00:00",
+      "content_updated_at": "2026-11-17T05:10:57+00:00",
+      "canonical_url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "content_hash": "04420eed0d8a0dcbb84dbf0734e5a89822119f6601778e60549b2d7c945675bb",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/21e886491b30cfff0403",
+      "word_count": 1750,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/21e886491b30cfff0403/README.md",
+      "summary_en_path": "articles/openai/2026/21e886491b30cfff0403/README.en.md"
+    },
+    {
+      "id": "21b4758ab52123ac78ff",
+      "source": "openai",
+      "title": "Advancing computer-use agents for healthcare teams",
+      "description": null,
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:49+00:00",
+      "content_updated_at": "2026-11-17T05:10:57+00:00",
+      "canonical_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "content_hash": "cbcb918d448e5a7147b143f1a9844d402f89bd6f25f32c35550a30dfa2d1f42a",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/21b4758ab52123ac78ff",
+      "word_count": 1379,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/21b4758ab52123ac78ff/README.md",
+      "summary_en_path": "articles/openai/2026/21b4758ab52123ac78ff/README.en.md"
     }
   ],
   "report_candidates": [
