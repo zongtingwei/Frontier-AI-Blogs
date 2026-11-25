@@ -1,30 +1,30 @@
 ---
 article_id: 21e886491b30cfff0403
-source_content_hash: 04420eed0d8a0dcbb84dbf0734e5a89822119f6601778e60549b2d7c945675bb
-source_summary_hash: 902f4146a70ed4ac43491cbbcadbd21fc8874b50df730d1e20c0b05f9d0fdaa3
-generated_at: '2026-11-18T03:11:13+00:00'
+source_content_hash: eca897a390ff532a2557d11f4d98ddaadff04094e0202b6ea70d6e97fa75610c
+source_summary_hash: 8d52abf4211fa25298f9fba3f673a6ef21b2222524fffec2345bd8104e1fccb1
+generated_at: '2026-11-25T00:48:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: In over 1300 reviews, physicians rated the updated experience more
-  highly across all eight dimensions evaluated
+source_anchor: It earned a length-adjusted score of 74.4%, 6.3 percentage points ahead
+  of the highest-scoring non-OpenAI system
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-18T03:12:07+00:00'
-  input_hash: 54aeff1953bf69af0cb4067aef1d4a493b197b697b226ca733481d946f424120
+  checked_at: '2026-11-25T00:48:29+00:00'
+  input_hash: 2db61f7eb538f9c9b69a0f258a0da1da35d26e8c500aee92021cc853d767a58a
 ---
 
-# More Ways to Move Care Forward with ChatGPT for Healthcare
+# More ways to move care forward with ChatGPT for Healthcare
 
-OpenAI announced three updates to ChatGPT for Healthcare: computer-use agents that can perform multi-step tasks across existing medical software, improved trusted clinical search that finds, evaluates, and cites medical evidence, and over 20 new healthcare plugins including ChartGPT, which connects ChatGPT to EHR workflows. The company reports that in over 1300 blind evaluations, physicians rated the updated clinical question-answering higher on all eight dimensions, including factual accuracy, safety, and actionability; organizations including Abridge, Cigna Healthcare, and CVS Health are deploying agents for referrals and document routing. The product supports a BAA for HIPAA compliance, and shared content is not used for model training.
+The blog announces three updates to ChatGPT for Healthcare. A computer-use agent can perform multi-step workflows across existing medical software (e.g., processing referrals and moving documents between systems), with access controls and audit logs. Trusted clinical search improves finding, evaluating, and citing medical evidence, and in over 1,300 blinded physician reviews the updated version scored higher on all eight dimensions including factual correctness and safety. The Responses API adds medical model configurations including GPT-6.2 Astra and GPT-6.2 Sol; Astra ranked first on HealthBench Professional (525 physician-written tasks) with a length-adjusted score of 74.4%, averaging 23-second responses at $1.37 per API response. More than 20 healthcare plugins were also added, with examples covering appointment confirmation, insurance eligibility checks, and post-discharge follow-up.
 
 ## Practical use
 
-Helps healthcare teams understand how to use agents for administrative tasks across EHR, scheduling, and payment systems, plus practical plugin use cases such as appointment confirmation, insurance eligibility checks, and discharge follow-up; setup instructions for both enterprises and individual clinicians are included.
+Helps healthcare teams understand how to integrate EHR, hospital policy, and payer system information on one platform; developers can use the medical model configurations' benchmark scores, response speed, and cost data for selection; sample prompts show concrete multi-plugin combinations for care coordination and referral management.
 
 ## Evidence and limitations
 
-The evaluation is OpenAI-reported blind review data without third-party verification. Agent capability depends on workspace settings and BAA/security configuration when handling protected health information; no evaluation details or per-plugin performance data are disclosed.
+Evaluation results come from OpenAI-reported benchmarks and blinded reviews; HealthBench Professional measures question answering and document drafting, which does not equate to improved clinical outcomes. Benchmarks were run at maximum reasoning settings, so real-world deployment results may differ; HIPAA-compliant workflows require a BAA and corresponding security settings, content is not used for model training, and plugin availability is as described in the blog at that time.
 
 [Source](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)

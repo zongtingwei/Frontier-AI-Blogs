@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 925 篇中文摘要。
+共 928 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 320 |
+| [2026](#2026) | 323 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,16 @@
 ## 2026
 
 <details>
-<summary>查看 320 篇博客</summary>
+<summary>查看 323 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 43）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 46）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;24 | [Humanity&#x27;s First Exam：测试 LLM 可靠性的新基准与 Kaggle 竞赛](../../../articles/google/2026/adfa512c9bee7d822d71/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam) |
+| 2026&#8209;11&#8209;24 | [印度独立电影人用 Google Flow 创作短片](../../../articles/google/2026/3cf0a5f34d4c9c13da84/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow) |
+| 2026&#8209;11&#8209;24 | [Gemini 4 Neon：五个开发者构建项目展示](../../../articles/google/2026/141c148d6874e34e1405/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders) |
 | 2026&#8209;11&#8209;23 | [Gemini 4 智能体团队结合 Lean 形式化验证改进量子算法](../../../articles/google/2026/895b540db6a8889e694c/README.md) | [↗](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification) |
 | 2026&#8209;11&#8209;23 | [六个用 Gemini 4 Hydrogen 构建的项目展示](../../../articles/google/2026/17a4c12938fd3e486763/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders) |
 | 2026&#8209;11&#8209;23 | [Gemini API 推出文件切片控制功能](../../../articles/google/2026/04ec58c5601563db1c20/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls) |
@@ -43,7 +46,7 @@
 | 2026&#8209;11&#8209;19 | [Gemini：从其他 AI 应用导入聊天历史的使用说明](../../../articles/google/2026/a89c20fefc5a11322a22/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history) |
 | 2026&#8209;11&#8209;19 | [Google Flow 与 Flow Music Sessions 艺术家作品展示](../../../articles/google/2026/5021ba6085ca6193f056/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists) |
 | 2026&#8209;11&#8209;19 | [Gemini API 推出 Tool Retrieval：按需加载工具参数 schema](../../../articles/google/2026/056cf0b58a3dbace6833/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) |
-| 2026&#8209;11&#8209;18 | [Gemini 4 Neon 发布：兼顾前沿智能与低成本的均衡模型](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) |
+| 2026&#8209;11&#8209;18 | [Gemini 4 Neon 发布博客介绍](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) |
 | 2026&#8209;11&#8209;18 | [Genie 4 上线：Project Genie 交互式世界生成体验更新](../../../articles/google/2026/a261d2eee241a886eda0/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie) |
 | 2026&#8209;11&#8209;18 | [Google Chat 应用新增启动提示和应用描述功能](../../../articles/google/2026/85b6d1eb20f40205feb6/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/starter-prompts-and-descriptions-for-Google-Chat-apps-and-agents.html) |
 | 2026&#8209;11&#8209;17 | [Gemini代理的五层纵深防御机制](../../../articles/google/2026/d5573ba16dbcad801d8c/README.md) | [↗](https://blog.google/security/how-geminis-defense-in-depth-approach-works) |
@@ -57,17 +60,17 @@
 | 2026&#8209;11&#8209;16 | [Gemini 应用更新聊天历史与模型训练控制](../../../articles/google/2026/6443b46ad984265b6caf/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls) |
 | 2026&#8209;11&#8209;16 | [Gemini 技能支持分享及引用多款 Google 应用文件](../../../articles/google/2026/085949c6450273701021/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) |
 | 2026&#8209;11&#8209;16 | [Gemini 移动应用推出 66 个地区语音](../../../articles/google/2026/025d8baefe51f5051ea2/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices) |
-| 2026&#8209;11&#8209;12 | [视觉艺术家为 Google Flow 设计的5个新工具](../../../articles/google/2026/f79c2c87924aeba19dcd/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools) |
-| 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen 发布：面向日常编程与代理工作流的高效模型](../../../articles/google/2026/d7c21c501eb23f12ba47/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) |
-| 2026&#8209;11&#8209;12 | [Google Search 的 Gemini 4 Hydrogen 升级](../../../articles/google/2026/d6d23163b98ddfa1ea7a/README.md) | [↗](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–43 / 43）</strong> · 18 篇</summary>
+<summary><strong>2026-11（26–46 / 46）</strong> · 21 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;12 | [视觉艺术家为 Google Flow 设计的5个新工具](../../../articles/google/2026/f79c2c87924aeba19dcd/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools) |
+| 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen 发布：面向日常编程与代理工作流的高效模型](../../../articles/google/2026/d7c21c501eb23f12ba47/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) |
+| 2026&#8209;11&#8209;12 | [Google Search 的 Gemini 4 Hydrogen 升级](../../../articles/google/2026/d6d23163b98ddfa1ea7a/README.md) | [↗](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade) |
 | 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen面向日常编程与智能体工作流](../../../articles/google/2026/7ed04b33e97e89aa07c0/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen) |
 | 2026&#8209;11&#8209;12 | [搭载 Gemini 的智能眼镜隐私设计说明](../../../articles/google/2026/5ed48d94baf2eb29cec8/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections) |
 | 2026&#8209;11&#8209;12 | [Google 智能眼镜系列开启预购，含 Gentle Monster、Warby Parker 与 Samsung 合作款](../../../articles/google/2026/0f04357d1e0890d108fa/README.md) | [↗](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order) |

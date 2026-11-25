@@ -1,0 +1,44 @@
+{
+  "id": "b3db646d86cce70fafc8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:38:02+00:00",
+  "url": "https://claude.com/resources/articles/install-as-app",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Turn artifacts into Mac and Windows apps",
+  "aliases": [],
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "published_at": "2026-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/install-as-app",
+  "description": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5cdad2209830056c5ff8fa02ed319ac0770e06a610d8b60208f981bda7bf9bd6",
+  "word_count": 711,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/install-as-app",
+  "last_checked_at": "2026-11-25T00:42:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "People now use them as tools for everyday work, like a meeting prep page that regularly pulls from their calendar and email"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:42:47+00:00",
+  "content_updated_at": "2026-11-25T00:42:47+00:00",
+  "path": "articles/anthropic/2026/b3db646d86cce70fafc8",
+  "classification_input_hash": "1a650fcf8579fb25d3340cdbdde67241529e4437505a12f838359ab8d4d33e97"
+}

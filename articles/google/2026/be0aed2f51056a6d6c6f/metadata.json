@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-23",
+  "sitemap_lastmod": "2026-11-24",
   "aliases": [],
-  "last_attempt_at": "2026-11-24T06:01:23+00:00",
+  "last_attempt_at": "2026-11-25T00:43:05+00:00",
   "title": "Introducing Gemini 4 Neon",
   "published_at": "2026-11-18",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-23",
+  "modified_at": "2026-11-24",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
   "description": "Google introduces Gemini 4 Neon, delivering frontier-level intelligence for complex coding and analysis at a lower cost. See what's new.",
   "author": {
@@ -23,7 +23,8 @@
   },
   "resources": [
     "https://arxiv.org/abs/2604.06802",
-    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf"
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
   ],
   "resource_links": [
     {
@@ -33,29 +34,31 @@
     {
       "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf",
       "label": "Gemini 4 Neon model card"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf",
+      "label": "Safety and Security Report"
     }
   ],
   "language": "en-us",
-  "content_hash": "93ad207fc61699405741566d7e42126cbbc7e17a271fee798c11755c0ed1b36f",
-  "word_count": 2363,
+  "content_hash": "8072390649d1bcb3f58bf87a8fb5e1f8a052e4cfd579f5419f0fe35bfb5b93d9",
+  "word_count": 2382,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-  "last_checked_at": "2026-11-24T06:01:25+00:00",
+  "last_checked_at": "2026-11-25T00:43:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "tag_evidence": {
-    "llm": "Neon ranks ahead of comparable models and #3 overall with a score of 61 on the Artificial Analysis Intelligence Index",
-    "productivity": "For production-ready code, Neon handles multi-file debugging and refactoring across repositories with targeted, surgical edits."
+    "llm": "Neon ranks ahead of comparable models and #3 overall with a score of 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-19T03:42:05+00:00",
-  "content_updated_at": "2026-11-24T06:01:25+00:00",
+  "content_updated_at": "2026-11-25T00:43:53+00:00",
   "path": "articles/google/2026/be0aed2f51056a6d6c6f",
-  "classification_input_hash": "62039891316615284c44a8ddf2b52c9b3d3486042c628a28b6bd3de2521fa4dd"
+  "classification_input_hash": "61d58aad16b20dcde7f6ea1c368f181b4b9957c0c25e60ef9e38d7d8a9f4f218"
 }

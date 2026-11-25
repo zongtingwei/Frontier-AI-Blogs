@@ -32,7 +32,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;19 | [Google Flow 与 Flow Music Sessions 艺术家作品展示](../../../articles/google/2026/5021ba6085ca6193f056/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists) |
-| 2026&#8209;11&#8209;18 | [Gemini 4 Neon 发布：兼顾前沿智能与低成本的均衡模型](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) |
+| 2026&#8209;11&#8209;18 | [Gemini 4 Neon 发布博客介绍](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) |
 
 </details>
 

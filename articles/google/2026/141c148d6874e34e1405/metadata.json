@@ -1,0 +1,47 @@
+{
+  "id": "141c148d6874e34e1405",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:39:49+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "title": "See what 5 builders are making with Gemini 4 Neon",
+  "published_at": "2026-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders",
+  "description": "See five innovative projects built with Google Gemini 4 Neon, including 3D Earth and black hole shaders. Explore these developer creations now.",
+  "author": {
+    "@type": "Person",
+    "name": "Zahra Thompson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f554a671f503083a9f1d695c89aa37062c928ac71e44e38794ea118aa9f24339",
+  "word_count": 373,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders",
+  "last_checked_at": "2026-11-25T00:43:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "builders have been experimenting with its balance of depth and efficiency, dialing up its thinking levels for complex coding and interactive 3D builds."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:43:19+00:00",
+  "content_updated_at": "2026-11-25T00:43:19+00:00",
+  "path": "articles/google/2026/141c148d6874e34e1405",
+  "classification_input_hash": "fa1cc9701f49dc39260c5fea25d60cfc98d2322f6cf177eecfb0494e2ebc13bd"
+}

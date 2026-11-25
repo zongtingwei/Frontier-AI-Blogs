@@ -1,0 +1,54 @@
+{
+  "id": "a3c9028eefd69cfd15ff",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:37:51+00:00",
+  "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-25T00:35:34.633Z",
+  "title": "Clay helps sales teams win with Codex and ChatGPT",
+  "published_at": "2026-11-24",
+  "aliases": [],
+  "feed_published_at": "2026-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+  "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-24",
+  "content_hash": "ff069d2936b8175201c53d36ea7334e0c655a426025f82f485354a5ca3b19b5a",
+  "word_count": 642,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+  "last_checked_at": "2026-11-25T00:42:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Clay's Codex integration lets builders create and run go-to-market plays in Codex, while giving sales reps access to data they can use to research an account or understand a deal"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:42:48+00:00",
+  "content_updated_at": "2026-11-25T00:42:48+00:00",
+  "path": "articles/openai/2026/a3c9028eefd69cfd15ff",
+  "classification_input_hash": "25b6920d05e5e638b0a86a1ad605a621303ce2074c8ad61e7ffc55800d491560"
+}

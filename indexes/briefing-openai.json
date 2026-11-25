@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-25T00:30:42+00:00",
+  "generated_at": "2026-11-25T00:53:41+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-24T07:00:54+00:00",
-    "finished_at": "2026-11-24T07:02:38+00:00",
+    "started_at": "2026-11-25T00:37:17+00:00",
+    "finished_at": "2026-11-25T00:45:55+00:00",
     "mode": "daily",
-    "status": "success",
-    "discovered": 10476,
-    "archived": 10476,
+    "status": "partial",
+    "discovered": 10489,
+    "archived": 10489,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 13,
+    "updated": 4,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -42,6 +42,174 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
       "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
+    },
+    {
+      "id": "ac2f786b30f6d45772c4",
+      "source": "openai",
+      "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
+      "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-11-25T00:42:47+00:00",
+      "canonical_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "content_hash": "df4d8500e735e94d86400c3f96db80ac2cd95ba2f4890601d9374eb6b00a4644",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/ac2f786b30f6d45772c4",
+      "word_count": 4557,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/publication/",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/ac2f786b30f6d45772c4/README.md",
+      "summary_en_path": "articles/openai/2026/ac2f786b30f6d45772c4/README.en.md"
+    },
+    {
+      "id": "a3c9028eefd69cfd15ff",
+      "source": "openai",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-11-25T00:42:48+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "content_hash": "ff069d2936b8175201c53d36ea7334e0c655a426025f82f485354a5ca3b19b5a",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a3c9028eefd69cfd15ff",
+      "word_count": 642,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a3c9028eefd69cfd15ff/README.md",
+      "summary_en_path": "articles/openai/2026/a3c9028eefd69cfd15ff/README.en.md"
+    },
+    {
+      "id": "a285414248d17b0c6822",
+      "source": "openai-developers",
+      "title": "Production monitoring with Codex",
+      "description": "Investigate production failures with Codex using telemetry, deployment history, and code.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:54+00:00",
+      "content_updated_at": "2026-11-25T00:42:47+00:00",
+      "canonical_url": "https://developers.openai.com/blog/production-monitoring-with-codex",
+      "content_hash": "1980883e929ec5f915148fe6539b2e8be8369f2562dbdd735f704671e194e89c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a285414248d17b0c6822",
+      "word_count": 954,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a285414248d17b0c6822/README.md",
+      "summary_en_path": "articles/openai/2026/a285414248d17b0c6822/README.en.md"
+    },
+    {
+      "id": "89a905d5eae9fa3ef5a8",
+      "source": "openai",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "description": null,
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-11-25T00:42:48+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/ifood",
+      "content_hash": "dd561ce83f002b678dd035d7a032604f3ac77a93e29efd6a81a5249c8e6ebaed",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/89a905d5eae9fa3ef5a8",
+      "word_count": 1345,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/89a905d5eae9fa3ef5a8/README.md",
+      "summary_en_path": "articles/openai/2026/89a905d5eae9fa3ef5a8/README.en.md"
+    },
+    {
+      "id": "7e14b56be67443085907",
+      "source": "openai",
+      "title": "How Intentful uses dots to make more time for growth",
+      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-11-25T00:42:48+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/intentful-dots",
+      "content_hash": "414bccf18f0a410fe5d121a657fd73383abe62f4369be107421fd3b638959d24",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/7e14b56be67443085907",
+      "word_count": 961,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7e14b56be67443085907/README.md",
+      "summary_en_path": "articles/openai/2026/7e14b56be67443085907/README.en.md"
+    },
+    {
+      "id": "7758c04a629331bf9638",
+      "source": "openai",
+      "title": "Searching for distant planets with Astra",
+      "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:37:51+00:00",
+      "content_updated_at": "2026-11-25T00:42:49+00:00",
+      "canonical_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "content_hash": "383cd6ef0dfb6d322677a365c946e1ea99f4d3fe759ce659e5595357982d2f2e",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/7758c04a629331bf9638",
+      "word_count": 1870,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7758c04a629331bf9638/README.md",
+      "summary_en_path": "articles/openai/2026/7758c04a629331bf9638/README.en.md"
     },
     {
       "id": "e8c73626679201e23c0e",
@@ -962,174 +1130,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/d91fd06de7b8771ee8ad/README.md",
       "summary_en_path": "articles/openai/2026/d91fd06de7b8771ee8ad/README.en.md"
-    },
-    {
-      "id": "b82b64ef90f76e66fb00",
-      "source": "openai",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "description": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-18T03:02:04+00:00",
-      "content_updated_at": "2026-11-18T04:34:11+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/revolut",
-      "content_hash": "dd4a3b1e08308b3a5fe6cb35d748d0052184fa7727c0f3d490b5d99070365041",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/b82b64ef90f76e66fb00",
-      "word_count": 1734,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/b82b64ef90f76e66fb00/README.md",
-      "summary_en_path": "articles/openai/2026/b82b64ef90f76e66fb00/README.en.md"
-    },
-    {
-      "id": "9fe6d2ae73e55f52b807",
-      "source": "openai",
-      "title": "Our first phase of embedded assessments",
-      "description": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-17T05:10:54+00:00",
-      "canonical_url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "content_hash": "3cf638c9f37a787f77aee2cbebc1f8d11062631d6a1929012f49180ed847aef1",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/9fe6d2ae73e55f52b807",
-      "word_count": 1729,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9fe6d2ae73e55f52b807/README.md",
-      "summary_en_path": "articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md"
-    },
-    {
-      "id": "3d4aeac88b69acfaa9cd",
-      "source": "openai",
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-18T04:34:11+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "content_hash": "f3489b2cfb56d05b0781fef14ca96f00426c0f74480932075e805b6ae7661b23",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/3d4aeac88b69acfaa9cd",
-      "word_count": 766,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/3d4aeac88b69acfaa9cd/README.md",
-      "summary_en_path": "articles/openai/2026/3d4aeac88b69acfaa9cd/README.en.md"
-    },
-    {
-      "id": "2d7a5d6b20fff3cd431e",
-      "source": "openai",
-      "title": "Broadening access to AI for scientists",
-      "description": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-18T04:34:12+00:00",
-      "canonical_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "content_hash": "2793c20642361101e1624eb1f6f80742a38fb447bcf5e12fa665c015cbc53915",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/2d7a5d6b20fff3cd431e",
-      "word_count": 939,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/release/",
-        "https://openai.com/sitemap.xml/research/",
-        "https://openai.com/sitemap.xml/science/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/2d7a5d6b20fff3cd431e/README.md",
-      "summary_en_path": "articles/openai/2026/2d7a5d6b20fff3cd431e/README.en.md"
-    },
-    {
-      "id": "21e886491b30cfff0403",
-      "source": "openai",
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-17T05:10:57+00:00",
-      "canonical_url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "content_hash": "04420eed0d8a0dcbb84dbf0734e5a89822119f6601778e60549b2d7c945675bb",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/21e886491b30cfff0403",
-      "word_count": 1750,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/21e886491b30cfff0403/README.md",
-      "summary_en_path": "articles/openai/2026/21e886491b30cfff0403/README.en.md"
-    },
-    {
-      "id": "21b4758ab52123ac78ff",
-      "source": "openai",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "description": null,
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-17T05:10:57+00:00",
-      "canonical_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "content_hash": "cbcb918d448e5a7147b143f1a9844d402f89bd6f25f32c35550a30dfa2d1f42a",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/21b4758ab52123ac78ff",
-      "word_count": 1379,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/21b4758ab52123ac78ff/README.md",
-      "summary_en_path": "articles/openai/2026/21b4758ab52123ac78ff/README.en.md"
     }
   ],
   "report_candidates": [

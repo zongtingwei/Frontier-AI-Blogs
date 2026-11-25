@@ -1,17 +1,17 @@
-# ChatGPT for Healthcare 新增计算机使用代理、临床搜索改进与 20 多个医疗插件
+# ChatGPT for Healthcare 更新：计算机使用代理、临床搜索与插件生态
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-16
 
-博客介绍 ChatGPT for Healthcare 的三项更新：可在既有医疗软件间执行多步骤操作的 computer-use agents、改进的可信临床搜索（查找、评估并引用医学证据），以及新增超过 20 个医疗插件（含 ChartGPT 将 ChatGPT 接入 EHR 工作流）。官方称在超过 1300 次盲评中，医生对更新后的临床问答在事实正确性、安全性、可操作性等全部八个维度上评分更高；Abridge、Cigna Healthcare、CVS Health 等机构正部署代理处理转诊和文档流转。产品支持 BAA 以符合 HIPAA 要求，共享内容不用于模型训练。
+博客介绍 ChatGPT for Healthcare 的三项更新：计算机使用代理可在现有医疗软件间执行多步骤工作（如处理转诊、跨系统移动文档），并提供访问控制与审计日志；可信临床搜索改进了医学证据的查找、评估与引用，在超过1300次医生盲评中，更新版在事实正确性、安全性等全部八个维度评分更高；Responses API 推出医疗模型配置（含 GPT‑6.2 Astra 和 GPT‑6.2 Sol），Astra 在 HealthBench Professional（525项医生编写任务）上以74.4%的长度调整得分排名第一，平均23秒给出回复，每响应 API 成本1.37美元。另新增20多个医疗插件，并通过示例展示预约确认、保险资格核查、出院随访等用法。
 
 ### 用途
 
-帮助医疗团队了解如何用代理跨 EHR、排班和支付系统执行管理任务，以及插件组合的实际用例（预约确认、保险资格核查、出院随访等）；企业和个人临床医生的开通方式文中均有说明。
+帮助医疗团队了解如何在统一平台上整合 EHR、医院政策与支付方系统信息；开发者可参考医疗模型配置的基准成绩、响应速度与成本数据选型；示例提示词展示了多插件组合在护理协调、转诊管理等场景的具体用法。
 
 ### 证据与限制
 
-评测为 OpenAI 自报的盲评结果，缺乏第三方验证；代理能力依赖工作区设置，且涉及受保护健康信息时需满足 BAA 与安全配置要求；文中未公布评测细节与各插件实际效果数据。
+评测成绩来自 OpenAI 自报的基准测试与盲评，HealthBench Professional 评估的是问答与文档起草能力，不等同于临床结果改善；基准在最高推理设置下进行，实际部署效果可能不同；HIPAA 合规工作流需通过 BAA 及相应安全设置，内容不用于模型训练；插件可用性以当时博客描述为准。
 
 [原文](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)

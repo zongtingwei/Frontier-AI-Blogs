@@ -14,7 +14,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;16 | [OpenAI介绍首批嵌入式独立安全评估安排](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) |
 | 2026&#8209;11&#8209;16 | [King&#x27;s Trust 与 OpenAI 达成100万英镑合作，帮助英国NEET青年学习AI技能](../../../articles/openai/2026/60f3c7381bc61eae5e3d/README.md) | [↗](https://openai.com/index/the-kings-trust-and-openai) |
-| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新增计算机使用代理、临床搜索改进与 20 多个医疗插件](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
+| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 更新：计算机使用代理、临床搜索与插件生态](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
 | 2026&#8209;11&#8209;16 | [OpenAI 介绍面向医疗团队的计算机使用智能体及评测结果](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) |
 
 </details>

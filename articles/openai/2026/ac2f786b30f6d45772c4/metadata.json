@@ -1,0 +1,88 @@
+{
+  "id": "ac2f786b30f6d45772c4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:37:51+00:00",
+  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/science/"
+  ],
+  "sitemap_lastmod": "2026-11-25T00:27:26.877Z",
+  "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
+  "published_at": "2026-11-24",
+  "aliases": [],
+  "feed_published_at": "2026-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/html/2502.12479v2",
+    "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+    "https://doi.org/10.1021/acs.jcim.8b00228",
+    "https://github.com/gcorso/DiffDock/blob/main/inference.py",
+    "https://github.com/openai",
+    "https://github.com/openai/protein_paper/blob/4f5fbba67d507f01c5b8f1ea2ba9f5bc8c23494b/figures/section_4/small_molecule_docking/data/success/counts_and_rates.csv",
+    "https://huggingface.co/biohub/esmfold_v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/html/2502.12479v2",
+      "label": "MotifBench ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://huggingface.co/biohub/esmfold_v1",
+      "label": "ESMFold ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://doi.org/10.1021/acs.jcim.8b00228",
+      "label": "Scarpino dataset ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/protein_paper/blob/4f5fbba67d507f01c5b8f1ea2ba9f5bc8c23494b/figures/section_4/small_molecule_docking/data/success/counts_and_rates.csv",
+      "label": "92% of scored predictions ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/gcorso/DiffDock/blob/main/inference.py",
+      "label": "DiffDock ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-24",
+  "content_hash": "df4d8500e735e94d86400c3f96db80ac2cd95ba2f4890601d9374eb6b00a4644",
+  "word_count": 4557,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+  "last_checked_at": "2026-11-25T00:42:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools",
+    "life-sciences": "at least one protein showed evidence of binding in the lab"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:42:47+00:00",
+  "content_updated_at": "2026-11-25T00:42:47+00:00",
+  "path": "articles/openai/2026/ac2f786b30f6d45772c4",
+  "classification_input_hash": "54a8eb3710732f47a2e713de8389caad855b74bc5baeb45d42e1ce3edaa98d6f"
+}

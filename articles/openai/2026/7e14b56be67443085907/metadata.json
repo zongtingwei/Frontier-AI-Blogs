@@ -1,0 +1,54 @@
+{
+  "id": "7e14b56be67443085907",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:37:51+00:00",
+  "url": "https://openai.com/business/customer-stories/intentful-dots",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-25T00:32:00.047Z",
+  "title": "How Intentful uses dots to make more time for growth",
+  "published_at": "2026-11-24",
+  "aliases": [],
+  "feed_published_at": "2026-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/intentful-dots",
+  "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-24",
+  "content_hash": "414bccf18f0a410fe5d121a657fd73383abe62f4369be107421fd3b638959d24",
+  "word_count": 961,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/intentful-dots",
+  "last_checked_at": "2026-11-25T00:42:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "My dot looked through about 300 website sitemaps, helped me figure out which sites to include in a new offer for local businesses, and pulled pricing from past agreements."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:42:48+00:00",
+  "content_updated_at": "2026-11-25T00:42:48+00:00",
+  "path": "articles/openai/2026/7e14b56be67443085907",
+  "classification_input_hash": "427e632a8de3a407f7901d09346a9f9a19adec3fe80d35af650d21777dd8872a"
+}

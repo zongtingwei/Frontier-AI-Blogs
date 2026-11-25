@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**647 blog posts** · English summaries and archived originals
+**653 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 377 |
+| [2026](#2026) | 383 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
@@ -21,13 +21,18 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 377 blog posts</summary>
+<summary>View 383 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 53)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 59)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;24 | [Clay helps sales teams win with Codex and ChatGPT](../../../articles/openai/2026/a3c9028eefd69cfd15ff/README.en.md) | [↗](https://openai.com/business/customer-stories/clay-plugins-openai) | [Chinese](../../../articles/openai/2026/a3c9028eefd69cfd15ff/README.md) |
+| 2026&#8209;11&#8209;24 | [Production monitoring with Codex](../../../articles/openai/2026/a285414248d17b0c6822/README.en.md) | [↗](https://developers.openai.com/blog/production-monitoring-with-codex) | [Chinese](../../../articles/openai/2026/a285414248d17b0c6822/README.md) |
+| 2026&#8209;11&#8209;24 | [How iFood scales coding agents across 15,000 repositories](../../../articles/openai/2026/89a905d5eae9fa3ef5a8/README.en.md) | [↗](https://openai.com/business/customer-stories/ifood) | [Chinese](../../../articles/openai/2026/89a905d5eae9fa3ef5a8/README.md) |
+| 2026&#8209;11&#8209;24 | [How Intentful uses dots to make more time for growth](../../../articles/openai/2026/7e14b56be67443085907/README.en.md) | [↗](https://openai.com/business/customer-stories/intentful-dots) | [Chinese](../../../articles/openai/2026/7e14b56be67443085907/README.md) |
+| 2026&#8209;11&#8209;24 | [Searching for distant planets with Astra](../../../articles/openai/2026/7758c04a629331bf9638/README.en.md) | [↗](https://openai.com/index/searching-for-distant-planets-with-astra) | [Chinese](../../../articles/openai/2026/7758c04a629331bf9638/README.md) |
 | 2026&#8209;11&#8209;23 | [Building security review into your SDLC with Codex Security](../../../articles/openai/2026/e8c73626679201e23c0e/README.en.md) | [↗](https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security) | [Chinese](../../../articles/openai/2026/e8c73626679201e23c0e/README.md) |
 | 2026&#8209;11&#8209;23 | [Richpanel helps companies automate 50% of support in 30 days](../../../articles/openai/2026/1259b534687dd8b31711/README.en.md) | [↗](https://openai.com/business/customer-stories/richpanel-ai-customer-support) | [Chinese](../../../articles/openai/2026/1259b534687dd8b31711/README.md) |
 | 2026&#8209;11&#8209;23 | [Connected intelligence for in-house legal](../../../articles/openai/2026/10878202550bbbf922d1/README.en.md) | [↗](https://openai.com/business/learn/connected-intelligence-for-in-house-legal) | [Chinese](../../../articles/openai/2026/10878202550bbbf922d1/README.md) |
@@ -48,19 +53,20 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;17 | [Strengthening NATO and allied cyber defenses with AI](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.en.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) | [Chinese](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) |
 | 2026&#8209;11&#8209;16 | [LVMH&#x27;s Media Division Announces Strategic Partnership with OpenAI](../../../articles/openai/2026/ff7833693fa2a06713dc/README.en.md) | [↗](https://openai.com/index/lvmh-media-division-partnership) | [Chinese](../../../articles/openai/2026/ff7833693fa2a06713dc/README.md) |
 | 2026&#8209;11&#8209;16 | [Science at the Frontier](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.en.md) | [↗](https://openai.com/index/science-at-the-frontier) | [Chinese](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) |
-| 2026&#8209;11&#8209;16 | [How Revolut raises ambition without lowering the bar](../../../articles/openai/2026/b82b64ef90f76e66fb00/README.en.md) | [↗](https://openai.com/business/customer-stories/revolut) | [Chinese](../../../articles/openai/2026/b82b64ef90f76e66fb00/README.md) |
-| 2026&#8209;11&#8209;16 | [Customer story: Holiday Extras employees use OpenAI dots as proactive assistants](../../../articles/openai/2026/3d4aeac88b69acfaa9cd/README.en.md) | [↗](https://openai.com/business/customer-stories/holiday-extras-dots) | [Chinese](../../../articles/openai/2026/3d4aeac88b69acfaa9cd/README.md) |
-| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.en.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) |
-| 2026&#8209;11&#8209;13 | [Shield helps technicians hand off legacy portal work with OpenAI](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.en.md) | [↗](https://openai.com/business/customer-stories/shield) | [Chinese](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) |
-| 2026&#8209;11&#8209;12 | [Gondola doubles revenue as its team builds more with Codex](../../../articles/openai/2026/b9840fd67063a36a400d/README.en.md) | [↗](https://openai.com/business/customer-stories/gondola) | [Chinese](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–50 / 53)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (26–50 / 59)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;16 | [How Revolut raises ambition without lowering the bar](../../../articles/openai/2026/b82b64ef90f76e66fb00/README.en.md) | [↗](https://openai.com/business/customer-stories/revolut) | [Chinese](../../../articles/openai/2026/b82b64ef90f76e66fb00/README.md) |
+| 2026&#8209;11&#8209;16 | [Customer story: Holiday Extras employees use OpenAI dots as proactive assistants](../../../articles/openai/2026/3d4aeac88b69acfaa9cd/README.en.md) | [↗](https://openai.com/business/customer-stories/holiday-extras-dots) | [Chinese](../../../articles/openai/2026/3d4aeac88b69acfaa9cd/README.md) |
+| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.en.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) |
+| 2026&#8209;11&#8209;16 | [More ways to move care forward with ChatGPT for Healthcare](../../../articles/openai/2026/21e886491b30cfff0403/README.en.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | [Chinese](../../../articles/openai/2026/21e886491b30cfff0403/README.md) |
+| 2026&#8209;11&#8209;13 | [Shield helps technicians hand off legacy portal work with OpenAI](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.en.md) | [↗](https://openai.com/business/customer-stories/shield) | [Chinese](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) |
+| 2026&#8209;11&#8209;12 | [Gondola doubles revenue as its team builds more with Codex](../../../articles/openai/2026/b9840fd67063a36a400d/README.en.md) | [↗](https://openai.com/business/customer-stories/gondola) | [Chinese](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) |
 | 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../articles/openai/2026/67672a694e389b29af55/README.md) |
 | 2026&#8209;11&#8209;12 | [Gilbert + Tobin rethinks the business of law with AI](../../../articles/openai/2026/65b96c238445cdedc96b/README.en.md) | [↗](https://openai.com/index/gilbert-tobin-sam-nickless) | [Chinese](../../../articles/openai/2026/65b96c238445cdedc96b/README.md) |
 | 2026&#8209;11&#8209;12 | [Holiday Extras is rethinking what it can build with Codex](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.en.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) | [Chinese](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) |
@@ -80,20 +86,20 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;05 | [Merge builds product and business tools with OpenAI technology](../../../articles/openai/2026/db9792e954d447010915/README.en.md) | [↗](https://openai.com/index/merge-builds-with-openai) | [Chinese](../../../articles/openai/2026/db9792e954d447010915/README.md) |
 | 2026&#8209;11&#8209;05 | [Cult.fit builds operational muscle with Codex](../../../articles/openai/2026/bbd492caba72ca544b8b/README.en.md) | [↗](https://openai.com/index/cultfit-builds-with-codex) | [Chinese](../../../articles/openai/2026/bbd492caba72ca544b8b/README.md) |
 | 2026&#8209;11&#8209;05 | [Franklin Templeton uses OpenAI to support investment research](../../../articles/openai/2026/a8e215d1c3fca63aee0f/README.en.md) | [↗](https://openai.com/index/franklin-templeton) | [Chinese](../../../articles/openai/2026/a8e215d1c3fca63aee0f/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-11 (51–59 / 59)</strong> · 9 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;05 | [Australian universities are creating AI-native graduates](../../../articles/openai/2026/616c68177b707eae60eb/README.en.md) | [↗](https://openai.com/index/australian-universities-ai-native-graduates) | [Chinese](../../../articles/openai/2026/616c68177b707eae60eb/README.md) |
 | 2026&#8209;11&#8209;05 | [Flipsnack grows product signups with conversion optimization](../../../articles/openai/2026/2d1d326185a62641bed0/README.en.md) | [↗](https://openai.com/ads/customers/flipsnack) | [Chinese](../../../articles/openai/2026/2d1d326185a62641bed0/README.md) |
 | 2026&#8209;11&#8209;04 | [DevRev delivers autonomous self-service with GPT-6.1 Sol](../../../articles/openai/2026/981785a01550309d0739/README.en.md) | [↗](https://openai.com/index/devrev-enterprise-self-service) | [Chinese](../../../articles/openai/2026/981785a01550309d0739/README.md) |
 | 2026&#8209;11&#8209;04 | [OpenAI to acquire Pierre Computer Company, Inc.](../../../articles/openai/2026/1be4fdd8e6ca80f0ec01/README.en.md) | [↗](https://openai.com/index/openai-to-acquire-pierre) | [Chinese](../../../articles/openai/2026/1be4fdd8e6ca80f0ec01/README.md) |
 | 2026&#8209;11&#8209;03 | [Heimstaden is changing residential real estate management with AI](../../../articles/openai/2026/fc87a45dcfbf03d41725/README.en.md) | [↗](https://openai.com/index/heimstaden) | [Chinese](../../../articles/openai/2026/fc87a45dcfbf03d41725/README.md) |
 | 2026&#8209;11&#8209;03 | [Accelerating engineering for the physical world](../../../articles/openai/2026/25493a43cba550c7fe81/README.en.md) | [↗](https://openai.com/index/accelerating-engineering-for-the-physical-world) | [Chinese](../../../articles/openai/2026/25493a43cba550c7fe81/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-11 (51–53 / 53)</strong> · 3 blog posts</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;02 | [LifeVal: Measuring AI Progress on Everyday Life Tasks](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.en.md) | [↗](https://openai.com/index/lifeval) | [Chinese](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) |
 | 2026&#8209;11&#8209;02 | [Qodo Builds Organizational Context into AI Code Review with Codex](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.en.md) | [↗](https://openai.com/index/qodo-codex-plugin) | [Chinese](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) |
 | 2026&#8209;11&#8209;02 | [Scaling Git at OpenAI](../../../articles/openai/2026/277870ffc8d71544c046/README.en.md) | [↗](https://openai.com/index/scaling-git-at-openai) | [Chinese](../../../articles/openai/2026/277870ffc8d71544c046/README.md) |

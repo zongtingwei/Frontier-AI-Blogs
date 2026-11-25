@@ -11,7 +11,7 @@
   ],
   "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
   "aliases": [],
-  "last_attempt_at": "2026-11-24T06:01:17+00:00",
+  "last_attempt_at": "2026-11-25T00:42:48+00:00",
   "published_at": "2026-11-23",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -21,20 +21,24 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "728b034eee76829bdaf9e12ba1d3ae433aad8b420232c3bd2dba80759670b479",
+  "content_hash": "e9b511a75bc5fc8d125fae356a315e936cfc22dc0b34dc3739fe4e9fbd49c2e8",
   "word_count": 1475,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-  "last_checked_at": "2026-11-24T06:01:21+00:00",
+  "last_checked_at": "2026-11-25T00:42:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We've already started to put Claude to work to build AI-native ways of working in our business, specifically in tax and private equity."
+  },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-24T06:01:21+00:00",
-  "content_updated_at": "2026-11-24T06:01:21+00:00",
+  "content_updated_at": "2026-11-25T00:42:50+00:00",
   "path": "articles/anthropic/2026/a401628e25e3fc9d5990",
-  "classification_input_hash": "e0874bcfe125fb4fe8743626f944b358e2259dbc854e3072b7f3827521944ad7"
+  "classification_input_hash": "9a43d04a721fec523b0de10e824786ddc12c57bdef349d5f44f1e744c0491088"
 }

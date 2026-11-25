@@ -1,0 +1,60 @@
+{
+  "id": "7758c04a629331bf9638",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:37:51+00:00",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/science/"
+  ],
+  "sitemap_lastmod": "2026-11-25T00:26:55.293Z",
+  "title": "Searching for distant planets with Astra",
+  "published_at": "2026-11-24",
+  "aliases": [],
+  "feed_published_at": "2026-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+  "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+  "author": null,
+  "resources": [
+    "https://doi.org/10.26133/NEA13",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://doi.org/10.26133/NEA13",
+      "label": "NASA Exoplanet Archive ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-24",
+  "content_hash": "383cd6ef0dfb6d322677a365c946e1ea99f4d3fe759ce659e5595357982d2f2e",
+  "word_count": 1870,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+  "last_checked_at": "2026-11-25T00:42:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Bond used Codex to compare those methods, combine them in a search program, and test whether changes to the code improved the search"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:42:49+00:00",
+  "content_updated_at": "2026-11-25T00:42:49+00:00",
+  "path": "articles/openai/2026/7758c04a629331bf9638",
+  "classification_input_hash": "ee781fb4ef20dca843325ada7ab20d56a831d7acd13fc838987bf25a9b398326"
+}

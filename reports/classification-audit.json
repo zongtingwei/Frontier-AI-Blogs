@@ -1,14 +1,151 @@
 {
-  "checked_at": "2026-11-25T00:29:07+00:00",
+  "checked_at": "2026-11-25T00:52:06+00:00",
   "scope": "blogs",
-  "total": 9778,
-  "reviewed": 9778,
+  "total": 9791,
+  "reviewed": 9791,
   "pending": 0,
-  "changed": 0,
+  "changed": 16,
   "topics": {
-    "llm": 2738,
-    "productivity": 6071,
-    "life-sciences": 463
+    "llm": 2746,
+    "productivity": 6080,
+    "life-sciences": 464
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "21e886491b30cfff0403",
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "be0aed2f51056a6d6c6f",
+      "title": "Introducing Gemini 4 Neon",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b5129d6fc89af52dbb22",
+      "title": "Introducing Claude Ship",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a401628e25e3fc9d5990",
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a3c9028eefd69cfd15ff",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7e14b56be67443085907",
+      "title": "How Intentful uses dots to make more time for growth",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "89a905d5eae9fa3ef5a8",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ac2f786b30f6d45772c4",
+      "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "7758c04a629331bf9638",
+      "title": "Searching for distant planets with Astra",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a285414248d17b0c6822",
+      "title": "Production monitoring with Codex",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b3db646d86cce70fafc8",
+      "title": "Turn artifacts into Mac and Windows apps",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8befc30ac765ba8adae6",
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "44c8626624ee5ac8a8fe",
+      "title": "A practical guide to shipping with Claude Code",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "141c148d6874e34e1405",
+      "title": "See what 5 builders are making with Gemini 4 Neon",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3cf0a5f34d4c9c13da84",
+      "title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "adfa512c9bee7d822d71",
+      "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    }
+  ]
 }

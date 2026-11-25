@@ -1,20 +1,103 @@
 {
-  "generated_at": "2026-11-25T00:30:42+00:00",
+  "generated_at": "2026-11-25T00:53:41+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-24T07:00:54+00:00",
-    "finished_at": "2026-11-24T07:02:38+00:00",
+    "started_at": "2026-11-25T00:37:17+00:00",
+    "finished_at": "2026-11-25T00:45:55+00:00",
     "mode": "daily",
-    "status": "success",
-    "discovered": 10476,
-    "archived": 10476,
+    "status": "partial",
+    "discovered": 10489,
+    "archived": 10489,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 13,
+    "updated": 4,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "b3db646d86cce70fafc8",
+      "source": "claude",
+      "title": "Turn artifacts into Mac and Windows apps",
+      "description": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:38:02+00:00",
+      "content_updated_at": "2026-11-25T00:42:47+00:00",
+      "canonical_url": "https://claude.com/resources/articles/install-as-app",
+      "content_hash": "5cdad2209830056c5ff8fa02ed319ac0770e06a610d8b60208f981bda7bf9bd6",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/b3db646d86cce70fafc8",
+      "word_count": 711,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b3db646d86cce70fafc8/README.md",
+      "summary_en_path": "articles/anthropic/2026/b3db646d86cce70fafc8/README.en.md"
+    },
+    {
+      "id": "8befc30ac765ba8adae6",
+      "source": "claude",
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "description": "Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:38:02+00:00",
+      "content_updated_at": "2026-11-25T00:42:48+00:00",
+      "canonical_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "content_hash": "7a22a03e54e0217bcbebce9f74ad656577d4ea62f8fbaeb8d68c33cbf1128da2",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/8befc30ac765ba8adae6",
+      "word_count": 1147,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/8befc30ac765ba8adae6/README.md",
+      "summary_en_path": "articles/anthropic/2026/8befc30ac765ba8adae6/README.en.md"
+    },
+    {
+      "id": "44c8626624ee5ac8a8fe",
+      "source": "claude-developers",
+      "title": "A practical guide to shipping with Claude Code",
+      "description": "After you open a pull request, hand the follow up to Claude Code using /ship. Here's how to dial in your preferences to stay in flow.",
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T00:38:04+00:00",
+      "content_updated_at": "2026-11-25T00:42:47+00:00",
+      "canonical_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
+      "content_hash": "01824c4e8b58215ec2d987503e1f8f6be656441ae0b042406649674ad8bc6152",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/44c8626624ee5ac8a8fe",
+      "word_count": 4118,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md",
+      "summary_en_path": "articles/anthropic/2026/44c8626624ee5ac8a8fe/README.en.md"
+    },
     {
       "id": "b53558d620676ec22ad8",
       "source": "claude",
@@ -49,15 +132,15 @@
       "description": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
       "published_at": "2026-11-23",
       "first_seen_at": "2026-11-24T05:59:01+00:00",
-      "content_updated_at": "2026-11-24T06:01:18+00:00",
+      "content_updated_at": "2026-11-25T00:42:49+00:00",
       "canonical_url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "content_hash": "c5a58d856cb45eb352f1a85059ae73f701f0999b842c09f666e7ac1cd528cdae",
+      "content_hash": "a03364ea6aba77c1653e3b812476bd2f8cb5ec2697c3aeb846b821ce9810d7e6",
       "tags": [
         "llm",
         "productivity"
       ],
       "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
-      "word_count": 1446,
+      "word_count": 1451,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -95,6 +178,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/af840c1ba75ea70e4c43/README.md",
       "summary_en_path": "articles/anthropic/2026/af840c1ba75ea70e4c43/README.en.md"
+    },
+    {
+      "id": "a401628e25e3fc9d5990",
+      "source": "claude",
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "description": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:01+00:00",
+      "content_updated_at": "2026-11-25T00:42:50+00:00",
+      "canonical_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+      "content_hash": "e9b511a75bc5fc8d125fae356a315e936cfc22dc0b34dc3739fe4e9fbd49c2e8",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/a401628e25e3fc9d5990",
+      "word_count": 1475,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.md",
+      "summary_en_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.en.md"
     },
     {
       "id": "3f54a3cc302b74ef7b10",
@@ -261,31 +371,6 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/2026/c3d1bbdfab443c537394/README.md",
       "summary_en_path": "articles/anthropic/2026/c3d1bbdfab443c537394/README.en.md"
-    },
-    {
-      "id": "a401628e25e3fc9d5990",
-      "source": "claude",
-      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-      "description": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:59:01+00:00",
-      "content_updated_at": "2026-11-24T06:01:21+00:00",
-      "canonical_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-      "content_hash": "728b034eee76829bdaf9e12ba1d3ae433aad8b420232c3bd2dba80759670b479",
-      "tags": [],
-      "path": "articles/anthropic/2026/a401628e25e3fc9d5990",
-      "word_count": 1475,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.md",
-      "summary_en_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.en.md"
     },
     {
       "id": "fd109fdc361c3cd3d582",
@@ -1019,86 +1104,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/84b4c4707efe8f21fc46/README.md",
       "summary_en_path": "articles/anthropic/2026/84b4c4707efe8f21fc46/README.en.md"
-    },
-    {
-      "id": "7270457062ab576b0613",
-      "source": "claude",
-      "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
-      "description": "Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.",
-      "published_at": "2026-10-28",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:08:24+00:00",
-      "canonical_url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
-      "content_hash": "373e3704b8aaa152653177646f37bf836116ad62671445ca2de15daf894b5d7e",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/7270457062ab576b0613",
-      "word_count": 933,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/7270457062ab576b0613/README.md",
-      "summary_en_path": "articles/anthropic/2026/7270457062ab576b0613/README.en.md"
-    },
-    {
-      "id": "047d81f60ca5ab879683",
-      "source": "claude",
-      "title": "Introducing artifacts for legal work",
-      "description": "Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.",
-      "published_at": "2026-10-28",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:03:50+00:00",
-      "canonical_url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
-      "content_hash": "75ab6eca03c59d734848d252a18f098c5422d0b408791115af5c83aec69d7f9b",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/047d81f60ca5ab879683",
-      "word_count": 1913,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.md",
-      "summary_en_path": "articles/anthropic/2026/047d81f60ca5ab879683/README.en.md"
-    },
-    {
-      "id": "723372c8dc681795e858",
-      "source": "anthropic",
-      "title": "How AI agents shape experts’ judgment calls",
-      "description": "In a randomized trial, professional analysts working with an AI coding agent went with the option the agent was randomly assigned to favor 86% of the time. We look at what this means for human oversight of AI-assisted work.",
-      "published_at": "2026-10-27",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-14T03:26:13+00:00",
-      "canonical_url": "https://www.anthropic.com/research/agents-judgment-calls",
-      "content_hash": "3d4bb713344f6b3e4f5dba14e65293968d1676c4b2d68ac5fc33f539cc5d3bce",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/723372c8dc681795e858",
-      "word_count": 3431,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/723372c8dc681795e858/README.md",
-      "summary_en_path": "articles/anthropic/2026/723372c8dc681795e858/README.en.md"
     }
   ],
   "report_candidates": [

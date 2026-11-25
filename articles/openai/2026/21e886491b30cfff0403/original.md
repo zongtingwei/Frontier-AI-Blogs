@@ -4,11 +4,11 @@ Source: https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for
 
 # More ways to move care forward with ChatGPT for Healthcare
 
-Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.
+Introducing computer-use agents, a new healthcare model configuration, and new healthcare plugins that work across healthcare software to get real work done.
 
 Healthcare teams need to piece together information from the EHR, hospital policies, scheduling systems, and payer portals to deliver care and manage operations. With ChatGPT for Healthcare, we’re bringing the tools teams already use and the medical evidence they need into one platform to help them spend less time navigating systems and more time caring for patients.
 
-Today, we’re sharing [<u>advances in computer-use agents</u>](https://openai.com/index/advancing-computer-use-for-healthcare-teams/), which lets AI agents carry out multi-step work across existing healthcare software. We’re also improving trusted clinical search, which finds, evaluates, and cites medical evidence, and introducing more than 20 new plugins to the healthcare plugin ecosystem.
+Today, we’re sharing advances in computer use that help AI agents carry out multi-step work across existing healthcare software. We’re also improving how trusted clinical search finds, evaluates, and cites medical evidence. A new healthcare model configuration in the Responses API lets developers build trusted clinical search into their own applications. And we’re expanding our healthcare plugin ecosystem with more than 20 new plugins.
 
 Together, these capabilities help healthcare teams find the information they need, make decisions grounded in medical evidence, and carry out next steps across the systems they already use.
 
@@ -24,27 +24,42 @@ We’re improving trusted clinical search in ChatGPT for Healthcare and ChatGPT 
 
 To measure the impact of these updates, in a blind evaluation, physicians reviewed responses to real-world clinical questions across multiple specialties, including multi-turn conversations. In over 1300 reviews, physicians rated the updated experience more highly across all eight dimensions evaluated, including factual correctness, safety, actionability, and source authoritativeness.
 
+Developers can now bring cited medical evidence into their applications with a healthcare configuration of select OpenAI models, including GPT‑6.2 Astra and GPT‑6.2 Sol. Available through the Responses API today, the configuration pairs the models with a harness tailored to clinical questions and trusted clinical search.
+
+GPT‑6.2 Astra with the healthcare configuration ranked first among the systems we evaluated on HealthBench Professional, a benchmark of 525 challenging tasks written by physicians to test how well AI can answer questions about patient care, draft clinical documentation, and synthesize medical evidence. It earned a length-adjusted score of 74.4%, 6.3 percentage points ahead of the highest-scoring non-OpenAI system, Claude Fable 5.2 with web search.
+
+*All model configurations have web search enabled and are evaluated at their highest reasoning effort.*
+
+During a visit, clinicians rely on rapid point-of-care responses. On HealthBench Professional, GPT‑6.2 Astra configured for healthcare delivered higher-quality responses in an average of 23 seconds, compared with nearly three minutes for the same model using general-purpose web search even when using its highest reasoning setting.
+
+For developers deploying these tools at scale, cost per response matters too. In a separate comparison on the same benchmark, Astra with the healthcare configuration scored higher than Claude Fable 5.2 with web search at less than half the API cost per scored response ($1.37 vs. $2.90), with both systems at their highest reasoning settings.
+
+Customers are already seeing the value of building with the new model configuration.
+
+The healthcare configuration builds on the API’s existing privacy and data controls. Organizations can support HIPAA-compliant workflows with an applicable Business Associate Agreement with OpenAI.
+
 We’re expanding our healthcare plugin ecosystem with more than 20 new healthcare plugins from leading companies across clinical care, care coordination, and business operations. All of these are available today in ChatGPT for Healthcare, including through [<u>ChartGPT, which brings ChatGPT into the EHR workflow</u>](https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources/).
 
 - [Aiva](https://openai.com/business/plugins/aiva/)
-- [Amion](https://openai.com/business/plugins/amion/)![](https://images.ctfassets.net/kftzwdyauwt9/5PNEG3XBhICudyrpVwNNsh/95b2bb200e6777faa903904fb8573563/amion.png) ![](https://images.ctfassets.net/kftzwdyauwt9/5PNEG3XBhICudyrpVwNNsh/95b2bb200e6777faa903904fb8573563/amion.png)
+- [Amion(opens in a new window)](https://chatgpt.com/plugins/plugin_asdk_app_6af39f72cef08191855e214a5b4d1594)
 - [Assort Health](https://openai.com/business/plugins/assort-health/)
 - [Availity Extend](https://openai.com/business/plugins/availity-extend/)![](https://images.ctfassets.net/kftzwdyauwt9/5llPzdEuwhYcAuayOlB7It/ee612f7b357a18926097e7d3eda2c01d/availity-extend-logo.png) ![](https://images.ctfassets.net/kftzwdyauwt9/5llPzdEuwhYcAuayOlB7It/ee612f7b357a18926097e7d3eda2c01d/availity-extend-logo.png)
 - [Elation Health](https://openai.com/business/plugins/elation-health/)
+- [EliseAI Healthcare(opens in a new window)](https://chatgpt.com/plugins/plugin_asdk_app_6b00a78c109c81918c55f4777879336d)![EliseAI Healthcare logo](https://images.ctfassets.net/kftzwdyauwt9/3p5yNjtbIvko9nIEPErOAI/f22f28f17413f23b7830c3c84db73eb3/eliseai-healthcare-app-logo.png?w=3840&q=90&fm=webp)
 - [Ferry](https://openai.com/business/plugins/ferry-health/)
 - [IMO Health MCP Server](https://openai.com/business/plugins/imo-health/)
-- [Infinitus Relay](https://openai.com/business/plugins/infinitus-relay/)![](https://images.ctfassets.net/kftzwdyauwt9/3DozDOAYNUEtEWVhc72Fp1/2317e788646b34de91f31cc041fa18a4/infinitus-relay.png) ![](https://images.ctfassets.net/kftzwdyauwt9/3DozDOAYNUEtEWVhc72Fp1/2317e788646b34de91f31cc041fa18a4/infinitus-relay.png)
+- [Infinitus Relay(opens in a new window)](https://chatgpt.com/plugins/plugin_asdk_app_6aefb615613c819198786b8c6f4c6903)
 - [K Health](https://openai.com/business/plugins/kmed/)
 - [Luma Health](https://openai.com/business/plugins/luma-health/)
-- [Metriport](https://openai.com/business/plugins/metriport/)![](https://images.ctfassets.net/kftzwdyauwt9/1gXvWVoOD6mI3Ysq0rV2jP/253c9d0a8ea589f99abe7368134f30b4/metriport.png) ![](https://images.ctfassets.net/kftzwdyauwt9/1gXvWVoOD6mI3Ysq0rV2jP/253c9d0a8ea589f99abe7368134f30b4/metriport.png)
+- [Metriport(opens in a new window)](https://chatgpt.com/plugins/plugin_asdk_app_6aebce060d00819184990d15dacdbad9)![Metriport logo](https://images.ctfassets.net/kftzwdyauwt9/health-logo-3JV7VVkTzeXfdaZ3MQ4TFG-light-ad24af94c955/9d2ad9d561fd055c5b5305ae1dcd7411/metriport-brand-logo.png?w=3840&q=90&fm=webp)
 - [Notable Integration Specs](https://openai.com/business/plugins/notable-integration-specs/)
 - [Oracle HDI Overview](https://openai.com/business/plugins/oracle-hdi-overview/)
 - [PenguinAI Medical Coding](https://openai.com/business/plugins/penguinai/)
 - [Photon](https://openai.com/business/plugins/photon/)
-- [Redox](https://openai.com/business/plugins/redox/)![](https://images.ctfassets.net/kftzwdyauwt9/2cjSTasFjRAxKmnqbVF4MY/f15e0422d4fb2a9ca0f8e55669c06a51/redox.png) ![](https://images.ctfassets.net/kftzwdyauwt9/2cjSTasFjRAxKmnqbVF4MY/f15e0422d4fb2a9ca0f8e55669c06a51/redox.png)
+- [Redox(opens in a new window)](https://chatgpt.com/plugins/plugin_asdk_app_6ad104f323cc8191a9f922cebe9fa55b)
 - [Stedi](https://openai.com/business/plugins/stedi/)
 - [Subsalt](https://openai.com/business/plugins/subsalt/)
-- [Trizetto](https://openai.com/business/plugins/trizetto-provider-solutions/)![](https://images.ctfassets.net/kftzwdyauwt9/3aacGc2k40FVeNRPSC625Q/e02de2b7a65fcce109fa39c7835a9459/trizetto-provider-solutions.png) ![](https://images.ctfassets.net/kftzwdyauwt9/3aacGc2k40FVeNRPSC625Q/e02de2b7a65fcce109fa39c7835a9459/trizetto-provider-solutions.png)
+- [Trizetto(opens in a new window)](https://chatgpt.com/plugins/plugin_asdk_app_6ac97509b3ac819181d44d72c9dfa299)![Trizetto logo](https://images.ctfassets.net/kftzwdyauwt9/health-logo-1j4afzxZdaMVNvn8iuX8LC-light-646b2bf6bfbd/823d2a537867971a74e85d3fdae8e446/trizetto-brand-logo.png?w=3840&q=90&fm=webp)
 - [Turquoise](https://openai.com/business/plugins/turquoise-health/)
 - [UpToDate Expert AI](https://openai.com/business/plugins/uptodate-expert-ai/)
 
@@ -101,7 +116,8 @@ ChatGPT for Healthcare supports clinical, research, and administrative teams in 
 
 - **ChatGPT for Healthcare customers**: Computer-use agents in ChatGPT Work and Codex and improved trusted clinical search are available today, subject to workspace settings. Ask your workspace administrator to enable new healthcare plugins.
 - **Individual clinicians**: Computer-use agents in ChatGPT Work and Codex and improved trusted clinical search are available today. Select plugins are also available. [<u>To get started, sign up for a free ChatGPT for Clinicians account</u>(opens in a new window)](https://chatgpt.com/plans/clinicians/).
-- **Developers exploring computer use**: Computer-use agent capability is available in the OpenAI API, ChatGPT Work, and Codex. [<u>Contact our sales team</u>](https://openai.com/contact-sales/) to discuss using these capabilities in your clinical and administrative workflows.
+- **Developers**: Computer-use agent capability is available in the OpenAI API for Healthcare, ChatGPT Work, and Codex. [Contact our sales team](https://openai.com/contact-sales/) to discuss using these capabilities in your clinical and administrative workflows. The healthcare model configuration is available today as part of the OpenAI API for Healthcare.
+- **Plugin ecosystem partners:** If you are interested in joining our plugin ecosystem, [register here](https://openai.com/form/healthcare-plugin-interest/).
 
 To purchase ChatGPT for Healthcare directly or through an AWS Marketplace private offer, [<u>contact our sales team</u>](https://openai.com/contact-sales/).
 

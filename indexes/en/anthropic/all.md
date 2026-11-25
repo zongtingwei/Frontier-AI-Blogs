@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/all.md)
 
-**1,248 blog posts** · English summaries and archived originals
+**1,251 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 492 |
+| [2026](#2026) | 495 |
 | [2025](#2025) | 225 |
 | [2024](#2024) | 69 |
 | [2023](#2023) | 46 |
@@ -19,13 +19,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 492 blog posts</summary>
+<summary>View 495 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 44)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 47)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;24 | [Turn artifacts into Mac and Windows apps](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.en.md) | [↗](https://claude.com/resources/articles/install-as-app) | [Chinese](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.md) |
+| 2026&#8209;11&#8209;24 | [MCP servers can now ship skills, run tasks, and more with Claude](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.en.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) | [Chinese](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) |
+| 2026&#8209;11&#8209;24 | [A practical guide to shipping with Claude Code](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.en.md) | [↗](https://claude.dev/blog/the-work-after-you-open-a-pr) | [Chinese](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md) |
 | 2026&#8209;11&#8209;23 | [Zero data retention with Enterprise Frontier Safeguards is now in beta](../../../articles/anthropic/2026/b53558d620676ec22ad8/README.en.md) | [↗](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards) | [Chinese](../../../articles/anthropic/2026/b53558d620676ec22ad8/README.md) |
 | 2026&#8209;11&#8209;23 | [Introducing Claude Ship](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.en.md) | [↗](https://claude.com/resources/articles/introducing-claude-ship) | [Chinese](../../../articles/anthropic/2026/b5129d6fc89af52dbb22/README.md) |
 | 2026&#8209;11&#8209;23 | [Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections](../../../articles/anthropic/2026/af840c1ba75ea70e4c43/README.en.md) | [↗](https://alignment.anthropic.com/2026/neuron-basis-theory) | [Chinese](../../../articles/anthropic/2026/af840c1ba75ea70e4c43/README.md) |
@@ -48,17 +51,17 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;12 | [Introducing Claude for Manufacturing](../../../articles/anthropic/2026/bc121fc85136463b8bfd/README.en.md) | [↗](https://claude.com/resources/articles/claude-for-manufacturing) | [Chinese](../../../articles/anthropic/2026/bc121fc85136463b8bfd/README.md) |
 | 2026&#8209;11&#8209;12 | [Introducing Claude Meetings](../../../articles/anthropic/2026/779abe288b1c01daf6b7/README.en.md) | [↗](https://claude.com/resources/articles/claude-meetings) | [Chinese](../../../articles/anthropic/2026/779abe288b1c01daf6b7/README.md) |
 | 2026&#8209;11&#8209;12 | [Using Claude Opus 5.5 as your daily driver for knowledge work](../../../articles/anthropic/2026/21c1ce1eda763bf0a9ff/README.en.md) | [↗](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work) | [Chinese](../../../articles/anthropic/2026/21c1ce1eda763bf0a9ff/README.md) |
-| 2026&#8209;11&#8209;11 | [Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.en.md) | [↗](https://alignment.anthropic.com/2026/worse-together) | [Chinese](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.md) |
-| 2026&#8209;11&#8209;10 | [Diluting poisoned fine-tuning data can strengthen its effect](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.en.md) | [↗](https://alignment.anthropic.com/2026/homeopathic-learning) | [Chinese](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.md) |
-| 2026&#8209;11&#8209;10 | [Anthropic launches roadshow for proposed initial public offering](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md) | [↗](https://www.anthropic.com/news/roadshow-launch) | [Chinese](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–44 / 44)</strong> · 19 blog posts</summary>
+<summary><strong>2026-11 (26–47 / 47)</strong> · 22 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;11 | [Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.en.md) | [↗](https://alignment.anthropic.com/2026/worse-together) | [Chinese](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.md) |
+| 2026&#8209;11&#8209;10 | [Diluting poisoned fine-tuning data can strengthen its effect](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.en.md) | [↗](https://alignment.anthropic.com/2026/homeopathic-learning) | [Chinese](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.md) |
+| 2026&#8209;11&#8209;10 | [Anthropic launches roadshow for proposed initial public offering](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md) | [↗](https://www.anthropic.com/news/roadshow-launch) | [Chinese](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md) |
 | 2026&#8209;11&#8209;10 | [How Curative is building a national provider network with agents on Claude](../../../articles/anthropic/2026/6f42239c080ae4968575/README.en.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) | [Chinese](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) |
 | 2026&#8209;11&#8209;10 | [More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.en.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) | [Chinese](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) |
 | 2026&#8209;11&#8209;10 | [Your apps can now open in Claude, and Claude can work in them](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.en.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) | [Chinese](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) |

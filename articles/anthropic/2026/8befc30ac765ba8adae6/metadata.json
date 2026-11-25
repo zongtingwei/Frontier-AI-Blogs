@@ -1,0 +1,53 @@
+{
+  "id": "8befc30ac765ba8adae6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:38:02+00:00",
+  "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+  "aliases": [],
+  "last_attempt_at": "2026-11-25T00:42:47+00:00",
+  "published_at": "2026-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+  "description": "Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.",
+  "author": null,
+  "resources": [
+    "https://github.com/modelcontextprotocol/experimental-ext-file-uploads"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/modelcontextprotocol/experimental-ext-file-uploads",
+      "label": "File Uploads"
+    }
+  ],
+  "language": "en",
+  "content_hash": "7a22a03e54e0217bcbebce9f74ad656577d4ea62f8fbaeb8d68c33cbf1128da2",
+  "word_count": 1147,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+  "last_checked_at": "2026-11-25T00:42:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a new standard for connecting AI agents to the systems where data lives",
+    "productivity": "servers can publish skills alongside their tools to help Claude take on longer, multi-step work"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:42:48+00:00",
+  "content_updated_at": "2026-11-25T00:42:48+00:00",
+  "path": "articles/anthropic/2026/8befc30ac765ba8adae6",
+  "classification_input_hash": "ce4c95a6583a5226c32f5d0045fdcae052d08f0b1d355819ab11a332f9ac6a12"
+}

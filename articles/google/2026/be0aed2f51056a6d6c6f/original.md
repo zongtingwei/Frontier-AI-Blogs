@@ -83,7 +83,7 @@ On our agentic behavior evaluation, Neon builds on Carbon’s strong baseline by
 
 ![grey swan chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon_grey_swan.width-1200.format-webp.webp) 
 
-For more details, see the [Gemini 4 Neon model card](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf).
+For more details, see the [Gemini 4 Neon model card](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf) and the [Safety and Security Report](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf).
 
 ## Built for deeper analysis
 

@@ -1,0 +1,53 @@
+{
+  "id": "a285414248d17b0c6822",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:37:54+00:00",
+  "url": "https://developers.openai.com/blog/production-monitoring-with-codex",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Production monitoring with Codex",
+  "aliases": [],
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "published_at": "2026-11-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/production-monitoring-with-codex",
+  "description": "Investigate production failures with Codex using telemetry, deployment history, and code.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1980883e929ec5f915148fe6539b2e8be8369f2562dbdd735f704671e194e89c",
+  "word_count": 954,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://developers.openai.com/blog/production-monitoring-with-codex",
+  "last_checked_at": "2026-11-25T00:42:47+00:00",
+  "last_error": null,
+  "etag": "W/\"120c83444453edb5502846bf772893e4\"",
+  "http_last_modified": "Wed, 25 Nov 2026 00:41:33 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "an executor agent responsible for root cause analysis (RCA) and a reviewer agent for challenging the executor’s hypotheses",
+    "productivity": "Once the incident is resolved, Codex can also assist with the postmortem and documenting the outcome"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:42:47+00:00",
+  "content_updated_at": "2026-11-25T00:42:47+00:00",
+  "path": "articles/openai/2026/a285414248d17b0c6822",
+  "classification_input_hash": "26ec8823fcaa8201d577ddf4f75987cb96a61c1d8ee77de0465a05495449c175"
+}

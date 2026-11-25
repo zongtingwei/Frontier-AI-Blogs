@@ -1,0 +1,54 @@
+{
+  "id": "adfa512c9bee7d822d71",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:39:49+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
+  "published_at": "2026-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam",
+  "description": "Google launches Humanity’s First Exam to test LLM reliability across 544 prompts.",
+  "author": {
+    "@type": "Person",
+    "name": "Oran Kelly"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+      "label": "technical report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "8b68ea4e75bcac9981735e0dcad1fea22a3acabc82677f906499503a2f0b1dcf",
+  "word_count": 255,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam",
+  "last_checked_at": "2026-11-25T00:43:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "HFE measures whether models can consistently solve tasks (and slight variations) every single time. The dataset consists of 544 elementary text and image prompts across 20 foundational capabilities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:43:03+00:00",
+  "content_updated_at": "2026-11-25T00:43:03+00:00",
+  "path": "articles/google/2026/adfa512c9bee7d822d71",
+  "classification_input_hash": "81bfb40f15539d253319d86ae838cfb9878f293289a5a9352a4140e8c28ee7bd"
+}

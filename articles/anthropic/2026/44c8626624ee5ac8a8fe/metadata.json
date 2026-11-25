@@ -1,0 +1,50 @@
+{
+  "id": "44c8626624ee5ac8a8fe",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:38:04+00:00",
+  "url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-24",
+  "title": "A practical guide to shipping with Claude Code",
+  "aliases": [],
+  "last_attempt_at": "2026-11-25T00:42:46+00:00",
+  "published_at": "2026-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
+  "description": "After you open a pull request, hand the follow up to Claude Code using /ship. Here's how to dial in your preferences to stay in flow.",
+  "author": {
+    "@type": "Person",
+    "name": "Addy Osmani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "01824c4e8b58215ec2d987503e1f8f6be656441ae0b042406649674ad8bc6152",
+  "word_count": 4118,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
+  "last_checked_at": "2026-11-25T00:42:47+00:00",
+  "last_error": null,
+  "etag": "W/\"b3cc0f2c57a5ede02d0f7b6906c57234\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "an agent commonly does this follow-up work. For example, it can pick up an issue a reviewer found, so when the author gets back, the PR has already been updated once.",
+    "productivity": "After you open a pull request, hand the follow up to Claude Code using /ship. Here's how to dial in your preferences to stay in flow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:42:47+00:00",
+  "content_updated_at": "2026-11-25T00:42:47+00:00",
+  "path": "articles/anthropic/2026/44c8626624ee5ac8a8fe",
+  "classification_input_hash": "73fca0cde1eaa2034e716d2f48d8977b252fa4b8ccb9ea0e13ff060465a69ca2"
+}

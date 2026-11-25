@@ -11,7 +11,7 @@
   ],
   "title": "Introducing Claude Ship",
   "aliases": [],
-  "last_attempt_at": "2026-11-24T06:01:16+00:00",
+  "last_attempt_at": "2026-11-25T00:42:47+00:00",
   "published_at": "2026-11-23",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -21,12 +21,12 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "c5a58d856cb45eb352f1a85059ae73f701f0999b842c09f666e7ac1cd528cdae",
-  "word_count": 1446,
+  "content_hash": "a03364ea6aba77c1653e3b812476bd2f8cb5ec2697c3aeb846b821ce9810d7e6",
+  "word_count": 1451,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/introducing-claude-ship",
-  "last_checked_at": "2026-11-24T06:01:18+00:00",
+  "last_checked_at": "2026-11-25T00:42:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -35,12 +35,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them",
-    "productivity": "They start on the next thing, and then the review comes back. So they stop, dig back into the old code, push a fix, and wait for the review to run again."
+    "llm": "Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them, and posts them to a PR.",
+    "productivity": "They can start with one repository, choose a review level and when reviews run, set a monthly spend limit, and run their approval policy in observe mode until they trust it."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-24T06:01:18+00:00",
-  "content_updated_at": "2026-11-24T06:01:18+00:00",
+  "content_updated_at": "2026-11-25T00:42:49+00:00",
   "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
-  "classification_input_hash": "659da5b8d53322c7d79c127f2e63d98af0529b8dc509faf6dfe8702103a5e7b1"
+  "classification_input_hash": "75b26810f34b08afbaa342e31be20359293337900523dd95445901ad295d0646"
 }
