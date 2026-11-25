@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**928 blog posts** · English summaries and archived originals
+**929 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 323 |
+| [2026](#2026) | 324 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 323 blog posts</summary>
+<summary>View 324 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 46)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 47)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;24 | [Google Workspace ships MCP servers, CLI, standardized usage tiers, and admin policies](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) | [Chinese](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) |
 | 2026&#8209;11&#8209;24 | [Humanity&#x27;s First Exam: A New Benchmark and Kaggle Hackathon for Testing LLM Reliability](../../../articles/google/2026/adfa512c9bee7d822d71/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam) | [Chinese](../../../articles/google/2026/adfa512c9bee7d822d71/README.md) |
 | 2026&#8209;11&#8209;24 | [Indian Independent Filmmakers Create Short Films with Google Flow](../../../articles/google/2026/3cf0a5f34d4c9c13da84/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow) | [Chinese](../../../articles/google/2026/3cf0a5f34d4c9c13da84/README.md) |
 | 2026&#8209;11&#8209;24 | [See what 5 builders are making with Gemini 4 Neon](../../../articles/google/2026/141c148d6874e34e1405/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders) | [Chinese](../../../articles/google/2026/141c148d6874e34e1405/README.md) |
@@ -59,15 +60,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;16 | [Gemini Notebook Adds Feature to Turn Notes and Sources into Interactive Sites](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) | [Chinese](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.md) |
 | 2026&#8209;11&#8209;16 | [Gemini App Updates Chat History and Model Training Controls](../../../articles/google/2026/6443b46ad984265b6caf/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls) | [Chinese](../../../articles/google/2026/6443b46ad984265b6caf/README.md) |
 | 2026&#8209;11&#8209;16 | [Gemini Skills Add Sharing and Files from Multiple Google Apps](../../../articles/google/2026/085949c6450273701021/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) | [Chinese](../../../articles/google/2026/085949c6450273701021/README.md) |
-| 2026&#8209;11&#8209;16 | [Gemini Mobile App Rolls Out 66 Regional Voices](../../../articles/google/2026/025d8baefe51f5051ea2/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices) | [Chinese](../../../articles/google/2026/025d8baefe51f5051ea2/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–46 / 46)</strong> · 21 blog posts</summary>
+<summary><strong>2026-11 (26–47 / 47)</strong> · 22 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;16 | [Gemini Mobile App Rolls Out 66 Regional Voices](../../../articles/google/2026/025d8baefe51f5051ea2/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices) | [Chinese](../../../articles/google/2026/025d8baefe51f5051ea2/README.md) |
 | 2026&#8209;11&#8209;12 | [Five New Google Flow Tools Designed by Visual Artists](../../../articles/google/2026/f79c2c87924aeba19dcd/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools) | [Chinese](../../../articles/google/2026/f79c2c87924aeba19dcd/README.md) |
 | 2026&#8209;11&#8209;12 | [Introducing Gemini 4 Hydrogen](../../../articles/google/2026/d7c21c501eb23f12ba47/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) | [Chinese](../../../articles/google/2026/d7c21c501eb23f12ba47/README.md) |
 | 2026&#8209;11&#8209;12 | [Google Search Upgrade with Gemini 4 Hydrogen](../../../articles/google/2026/d6d23163b98ddfa1ea7a/README.en.md) | [↗](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade) | [Chinese](../../../articles/google/2026/d6d23163b98ddfa1ea7a/README.md) |

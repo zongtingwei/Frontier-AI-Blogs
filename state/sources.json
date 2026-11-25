@@ -81,18 +81,13 @@
     "last_usable_discovery_at": "2026-11-25T00:39:49+00:00"
   },
   "google-workspace": {
-    "last_attempt_at": "2026-11-25T00:42:10+00:00",
-    "last_success_at": "2026-11-24T07:01:49+00:00",
-    "discovered_this_run": 0,
-    "errors": [
-      {
-        "url": "workspaceupdates.googleblog.com",
-        "error": "HTTPSConnectionPool(host='workspaceupdates.googleblog.com', port=443): Max retries exceeded with url: /feeds/posts/default?alt=json&max-results=150&start-index=451 (Caused by ConnectTimeoutError(<HTTPSConnection(host='workspaceupdates.googleblog.com', port=443) at 0x10ceeac10>, 'Connection to worksp"
-      }
-    ],
-    "discovery_health": "failed",
-    "last_healthy_discovered_count": 4471,
-    "last_usable_discovery_at": "2026-11-24T07:01:49+00:00"
+    "last_attempt_at": "2026-11-25T00:56:38+00:00",
+    "last_success_at": "2026-11-25T00:56:38+00:00",
+    "discovered_this_run": 4473,
+    "errors": [],
+    "discovery_health": "healthy",
+    "last_healthy_discovered_count": 4473,
+    "last_usable_discovery_at": "2026-11-25T00:56:38+00:00"
   },
   "qwen": {
     "last_attempt_at": "2026-11-25T00:42:14+00:00",

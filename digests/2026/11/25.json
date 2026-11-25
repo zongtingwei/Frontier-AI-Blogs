@@ -13,7 +13,9 @@
     "7758c04a629331bf9638",
     "adfa512c9bee7d822d71",
     "a7a0adf7d6c734e350c9",
-    "141c148d6874e34e1405"
+    "141c148d6874e34e1405",
+    "0a64d511d3359bcd5521",
+    "d6dec39eb04e2cc1a06e"
   ],
   "updated": [
     "b5129d6fc89af52dbb22",
@@ -33,6 +35,19 @@
       "new": 13,
       "updated": 4,
       "failures": 0
+    },
+    {
+      "started_at": "2026-11-25T00:56:34+00:00",
+      "finished_at": "2026-11-25T00:56:49+00:00",
+      "mode": "daily",
+      "status": "success",
+      "discovered": 10491,
+      "archived": 10491,
+      "pending": 0,
+      "new": 2,
+      "updated": 0,
+      "failures": 0,
+      "full_scan": false
     }
   ]
 }

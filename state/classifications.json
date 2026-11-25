@@ -195418,5 +195418,45 @@
       },
       "reason": "Small-business founder using an AI assistant for research, pricing, proposals, message triage, and task management — concrete work productivity throughout, with no technical model research or biomedical focus."
     }
+  },
+  "d6dec39eb04e2cc1a06e": {
+    "input_hash": "2242b47d946cf6072ffdd1730b73066cdd82e646904b8bf3d474bf04cbd13041",
+    "source_content_hash": "f15d0e6be33b94a1dec8f9cceccead244e9269c4177966f12661d290d8b97848",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-25T01:02:04+00:00",
+    "result": {
+      "article_id": "d6dec39eb04e2cc1a06e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "both tools are purpose-built for dynamic agent workflows",
+        "productivity": "Developers now have two Google-managed ways to connect AI agents to Workspace without custom integration code"
+      },
+      "reason": "The article's central subject is technical agent infrastructure: MCP servers, CLI, token efficiency, OAuth, and admin controls for AI agents, which is substantive agent-technology discussion. It also covers concrete developer workflows and enterprise deployment/governance of AI tools, supporting productivity. No life-sciences content."
+    }
+  },
+  "0a64d511d3359bcd5521": {
+    "input_hash": "c4df4e50e141eaf056d4729dfb91a635236c14247e52e59d8e56eea498f6b017",
+    "source_content_hash": "8b9c0e588bbbafeded29ce8c7403505fee7180993fb4e17288c6adc0e97e72e9",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-25T01:02:04+00:00",
+    "result": {
+      "article_id": "0a64d511d3359bcd5521",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "help users better retain information, measure recall speed, and maintain consistent review routines"
+      },
+      "reason": "A feature announcement for flashcard study tools supporting learning, exam prep, and workplace training. The article discusses the feature's use rather than model technology, so llm does not apply; no life-sciences content."
+    }
   }
 }

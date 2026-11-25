@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/productivity.md)
 
-共 4,661 篇中文摘要。
+共 4,663 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 665 |
+| [2026](#2026) | 667 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,13 +33,15 @@
 ## 2026
 
 <details>
-<summary>查看 665 篇博客</summary>
+<summary>查看 667 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 57）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 59）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;24 | [Google Workspace 发布 MCP 服务器、CLI、标准化用量层级与管理员策略](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) |
+| 2026&#8209;11&#8209;24 | [Gemini Notebook 抽认卡新增图片、秒表与移动端学习提醒功能](../../../articles/google/2026/0a64d511d3359bcd5521/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html) |
 | 2026&#8209;11&#8209;23 | [Google Chat 应用和智能体消息新增表格与标题格式支持](../../../articles/google/2026/d80ffcfcdbe76a5f09ed/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html) |
 | 2026&#8209;11&#8209;23 | [Gemini Canvas 四种使用方法介绍](../../../articles/google/2026/930259be17ccb09d7c21/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks) |
 | 2026&#8209;11&#8209;23 | [Gemini API 推出文件切片控制功能](../../../articles/google/2026/04ec58c5601563db1c20/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls) |
@@ -63,16 +65,16 @@
 | 2026&#8209;11&#8209;17 | [Gemini任务功能扩展至预约、购物与日程处理](../../../articles/google/2026/830da74434e8505c737e/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features) |
 | 2026&#8209;11&#8209;17 | [五个开发者项目展示Gemini 4 Carbon用途](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) |
 | 2026&#8209;11&#8209;17 | [Google Drive的Gemini数据分类正式可用](../../../articles/google/2026/4cd3ebbc71211260b70b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html) |
-| 2026&#8209;11&#8209;16 | [Google Docs支持直接比较Word .docx文件](../../../articles/google/2026/f25395729d436f845a0e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) |
-| 2026&#8209;11&#8209;16 | [Google Calendar支持按日历设置默认5分钟会议缓冲](../../../articles/google/2026/d98b84b5cf400fde2448/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 57）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 59）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;16 | [Google Docs支持直接比较Word .docx文件](../../../articles/google/2026/f25395729d436f845a0e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) |
+| 2026&#8209;11&#8209;16 | [Google Calendar支持按日历设置默认5分钟会议缓冲](../../../articles/google/2026/d98b84b5cf400fde2448/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) |
 | 2026&#8209;11&#8209;16 | [Apps Script中的Gemini侧边栏正式可用](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) |
 | 2026&#8209;11&#8209;16 | [Gemini Notebook 新增将笔记与资料转为交互式网站功能](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) |
 | 2026&#8209;11&#8209;16 | [Gemini 技能支持分享及引用多款 Google 应用文件](../../../articles/google/2026/085949c6450273701021/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) |
@@ -96,16 +98,16 @@
 | 2026&#8209;11&#8209;09 | [Workspace Studio 新增 “Wait until” 步骤：暂停并定时恢复自动化流程](../../../articles/google/2026/5fa4783d27351b91a513/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html) |
 | 2026&#8209;11&#8209;09 | [Google Drive、Docs、Sheets 和 Slides 快速确认系统自动应用的分类标签](../../../articles/google/2026/5ed1623ec80a43c5308d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html) |
 | 2026&#8209;11&#8209;06 | [Google Workspace 每周更新汇总（2026年11月6日）](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) |
-| 2026&#8209;11&#8209;05 | [Google Workspace 推出 Policy-Based Enforcement 测试版：自动对机密文件应用客户端加密（CSE）](../../../articles/google/2026/c56fa4766921b68d7290/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) |
-| 2026&#8209;11&#8209;05 | [Google Forms 推出 Gemini 可操作洞察功能](../../../articles/google/2026/9e323c37109d16218f2c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（51–57 / 57）</strong> · 7 篇</summary>
+<summary><strong>2026-11（51–59 / 59）</strong> · 9 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;05 | [Google Workspace 推出 Policy-Based Enforcement 测试版：自动对机密文件应用客户端加密（CSE）](../../../articles/google/2026/c56fa4766921b68d7290/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) |
+| 2026&#8209;11&#8209;05 | [Google Forms 推出 Gemini 可操作洞察功能](../../../articles/google/2026/9e323c37109d16218f2c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) |
 | 2026&#8209;11&#8209;05 | [Google Vids 接入 Gemini Omni 1.2 Flash：支持15秒生成](../../../articles/google/2026/6aa8935159471a507c5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) |
 | 2026&#8209;11&#8209;05 | [用 Gemini 将手绘草图转换为应用](../../../articles/google/2026/502c395cb72e52281f58/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini) |
 | 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash：15秒视频生成与对话式编辑](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) |

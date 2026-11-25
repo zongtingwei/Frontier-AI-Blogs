@@ -252505,7 +252505,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2026/08/allowlisted-domains-api-now-generally-available.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
     ],
     "title": "Allowlisted Domains API now generally available",
     "published_at": "2026-08-20",
@@ -252552,7 +252553,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2026/08/granular-space-creation-restrictions-now-available-in-Google-Chat.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
     ],
     "title": "Granular space creation restrictions now available in Google Chat",
     "published_at": "2026-08-20",
@@ -259593,7 +259595,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2026/04/ai-overviews-in-drive-now-generally-available.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
     ],
     "title": "AI Overviews in Drive now generally available",
     "published_at": "2026-04-22",
@@ -259640,7 +259643,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2026/04/ask-gemini-in-drive-now-generally-available.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
     ],
     "title": "Ask Gemini in Drive now generally available",
     "published_at": "2026-04-22",
@@ -266667,7 +266671,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/12/protect-vault-actions-multi-party-approvals.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
     ],
     "title": "Protect sensitive Google Vault actions with multi-party approvals",
     "published_at": "2025-12-10",
@@ -266714,7 +266719,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/12/automated-compliance-recording-google-meet.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
     ],
     "title": "Implement automated compliance recording and transcripts for selected Google Meet users",
     "published_at": "2025-12-09",
@@ -273754,7 +273760,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/08/create-manage-student-groups-classroom-api.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
     ],
     "title": "Create and manage student groups using the Google Classroom API",
     "published_at": "2025-08-19",
@@ -273801,7 +273808,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/08/listen-to-documents-using-gemini-google-docs.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
     ],
     "title": "Listen to your documents using Gemini in Google Docs ",
     "published_at": "2025-08-18",
@@ -280867,7 +280875,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/04/help-me-write-gmail-language-expansion.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
     ],
     "title": "Help me write in Gmail now available in Japanese and Korean",
     "published_at": "2025-04-07",
@@ -280914,7 +280923,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/04/help-me-write-language-expansion-google-docs.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
     ],
     "title": "Help me write in Google Docs now available in four additional languages",
     "published_at": "2025-04-07",
@@ -287947,7 +287957,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2024/11/request-access-to-third-party-apps-on-behalf-of-students.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
     ],
     "title": "Educators can now request access to third-party apps for their students",
     "published_at": "2024-11-19",
@@ -287994,7 +288005,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2024/11/table-reference-improvements-in-google-sheets.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
     ],
     "title": "Table reference improvements in Google Sheets",
     "published_at": "2024-11-19",
@@ -295033,6 +295045,7 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2024/06/grading-periods-api-for-google-classroom.html",
     "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051",
       "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
     ],
     "title": "Grading periods API for Google Classroom is now available in Developer Preview",
@@ -295080,6 +295093,7 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2024/06/google-workspace-colab-pro-and-colab-pro-plus.html",
     "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051",
       "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
     ],
     "title": "Introducing Colab Pro and Colab Pro+ for Google Workspace",
@@ -302082,7 +302096,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2024/01/managed-ios-devices-chrome-120.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
     ],
     "title": "Updates for managed iOS devices with the release of Chrome 121",
     "published_at": "2024-01-03",
@@ -302129,7 +302144,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2023/12/certain-google-meet-hardware-information-no-longer-accessible-on-admin-console.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
     ],
     "title": "Certain Google Meet hardware information will no longer be accessible on the Admin console",
     "published_at": "2023-12-19",
@@ -309128,7 +309144,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2023/08/release-notes-08-04-2023.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
     ],
     "title": "Google Workspace Updates Weekly Recap - August 4, 2023",
     "published_at": "2023-08-04",
@@ -309175,7 +309192,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2023/08/more-granular-control-for-google-forms.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
     ],
     "title": "More granular control for Google Forms",
     "published_at": "2023-08-01",
@@ -316164,7 +316182,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2023/02/allow-disallow-content-managers-share-folders-default-setting.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
     ],
     "title": "New setting for content managers to modify shared drives now on by default ",
     "published_at": "2023-02-13",
@@ -316218,7 +316237,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2023/02/release-notes-02-10-20.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
     ],
     "title": "Google Workspace Updates Weekly Recap - February 10, 2023",
     "published_at": "2023-02-10",
@@ -323183,7 +323203,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2022/07/invitations-from-known-senders-only-google-calendar.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
     ],
     "title": "Prevent spam by adding invitations from known senders only to your calendar",
     "published_at": "2022-07-20",
@@ -323230,7 +323251,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2022/07/delete-chat-spaces-and-their-content.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
     ],
     "title": "Delete Chat spaces and their content, now generally available ",
     "published_at": "2022-07-20",
@@ -330179,7 +330201,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2022/01/live-translated-captions-in-google-meet-generally-available.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
     ],
     "title": "Live translated captions in Google Meet are now generally available",
     "published_at": "2022-01-12",
@@ -330226,7 +330249,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2022/01/google-meet-hardware-issue-troubleshooting-improvements.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
     ],
     "title": "Improvements to Google Meet hardware issue troubleshooting",
     "published_at": "2022-01-12",
@@ -337155,7 +337179,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2021/07/select-multiple-tabs-in-google-sheets.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
     ],
     "title": "Select multiple tabs in Google Sheets and perform basic actions on the selection",
     "published_at": "2021-07-22",
@@ -337202,7 +337227,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2021/07/block-shares-from-user-google-drive.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
     ],
     "title": "Block shares from another user in Google Drive",
     "published_at": "2021-07-22",
@@ -344156,7 +344182,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2021/02/google-drive-for-desktop-sync-solutions-update.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
     ],
     "title": "Updates on how to sync Google Drive content to your computer",
     "published_at": "2021-02-04",
@@ -344203,7 +344230,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2021/02/check-video-and-peripheral-device-quality-with-google-meet-self-check.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
     ],
     "title": "Check your video and peripheral device quality before joining a Google Meet call",
     "published_at": "2021-02-02",
@@ -351171,7 +351199,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2020/07/new-device-management-api-available-in.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
     ],
     "title": "New device management API available in beta",
     "published_at": "2020-07-23",
@@ -351218,7 +351247,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2020/07/hey-google-voice-actions.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
     ],
     "title": "Say “Hey Google” to do more with your voice on Google Meet hardware kits",
     "published_at": "2020-07-23",
@@ -358072,7 +358102,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2019/11/set-group-membership-deletion-limits-in-gcds.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
     ],
     "title": "Set group membership deletion limits in Google Cloud Directory Sync",
     "published_at": "2019-11-04",
@@ -358119,7 +358150,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2019/11/what-new-in-g-suite-october-2019.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
     ],
     "title": "What&#39;s new in G Suite - October 2019",
     "published_at": "2019-11-01",
@@ -364976,7 +365008,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2019/04/live-captions-in-meet.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
     ],
     "title": "Live captions in Hangouts Meet",
     "published_at": "2019-04-10",
@@ -365023,7 +365056,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2019/04/google-voice-for-business-cloud-telephony.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
     ],
     "title": "Google Voice for G Suite: Cloud telephony with the intelligence and security of Google Cloud",
     "published_at": "2019-04-10",
@@ -371917,7 +371951,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2018/10/automatic-real-time-captions-google-slides.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
     ],
     "title": "Add automatic real-time captions when you present in Google Slides",
     "published_at": "2018-10-08",
@@ -371964,7 +371999,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2018/10/alerts-for-government-backed-attacks.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
     ],
     "title": "Alerts for government-backed attacks to be sent by default starting October 10th",
     "published_at": "2018-10-03",
@@ -378817,7 +378853,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2018/04/improved-user-management-in-admin.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
     ],
     "title": "Improved user management in the Admin console",
     "published_at": "2018-04-10",
@@ -378864,7 +378901,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2018/04/group-users-into-multiple-directories.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
     ],
     "title": "Group users into multiple directories in G Suite",
     "published_at": "2018-04-10",
@@ -385621,7 +385659,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2017/08/better-manage-large-events-in-google.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
     ],
     "title": "Better manage large events in Google Calendar",
     "published_at": "2017-08-08",
@@ -385668,7 +385707,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2017/08/data-loss-prevention-now-available-in.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
     ],
     "title": "Data Loss Prevention now available in Team Drives",
     "published_at": "2017-08-08",
@@ -392541,7 +392581,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2016/09/use-regular-expressions-to-search-in.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
     ],
     "title": "Use regular expressions to search in Google Docs",
     "published_at": "2016-09-27",
@@ -392588,7 +392629,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2016/09/trial-and-purchase-chrome-device.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
     ],
     "title": "Trial and purchase Chrome device management software directly",
     "published_at": "2016-09-22",
@@ -399461,7 +399503,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2015/12/use-templates-to-create-files-in-google.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
     ],
     "title": "Use templates to create files in the Google Docs, Sheets, and Slides mobile apps",
     "published_at": "2015-12-15",
@@ -399508,7 +399551,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2015/12/simplified-email-routing-settings-in.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
     ],
     "title": "Simplified email routing settings in the Google Apps Admin console",
     "published_at": "2015-12-15",
@@ -406350,7 +406394,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2015/03/greater-visibility-and-control-of.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
     ],
     "title": "Greater visibility and control of Chrome apps in Admin console",
     "published_at": "2015-03-11",
@@ -406397,7 +406442,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2015/03/unified-network-management-across_11.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
     ],
     "title": "Unified Network management across devices",
     "published_at": "2015-03-11",
@@ -413248,7 +413294,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2014/08/video-call-links-in-calendar-events-for.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
     ],
     "title": "Video call links in Calendar events for all Apps customers",
     "published_at": "2014-08-06",
@@ -413295,7 +413342,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2014/08/table-cell-border-styling-in-google-docs.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
     ],
     "title": "Table cell border styling in Google Docs",
     "published_at": "2014-08-06",
@@ -420166,7 +420214,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2013/01/view-and-edit-slides-offline.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
     ],
     "title": "View and edit Slides offline",
     "published_at": "2013-01-23",
@@ -420213,7 +420262,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2013/01/new-ways-to-find-coworkers-on-google.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
     ],
     "title": "New ways to find coworkers on Google+",
     "published_at": "2013-01-23",
@@ -427121,7 +427171,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2012/01/reporting-functionality-in-control.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
     ],
     "title": "Reporting functionality in the Control Panel now available to Google Apps (free) domains",
     "published_at": "2012-01-13",
@@ -427170,7 +427221,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2012/01/new-delete-option-when-using-google.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
     ],
     "title": "New delete option when using Google Sync on iOS devices",
     "published_at": "2012-01-12",
@@ -434029,7 +434081,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2011/04/recipient-suggestions-graduating-from.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
     ],
     "title": "Recipient suggestions graduating from Gmail Labs",
     "published_at": "2011-04-14",
@@ -434076,7 +434129,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
     ],
     "title": "More control for Administrators for Google Cloud Connect for Microsoft Office",
     "published_at": "2011-04-14",
@@ -441004,7 +441058,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2010/06/drawing-templates-added-to-google-docs.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
     ],
     "title": "Drawing templates added to Google Docs template gallery",
     "published_at": "2010-06-14",
@@ -441051,7 +441106,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2010/06/more-ways-to-search-in-google-docs-with.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
     ],
     "title": "More ways to search in Google Docs with new search operators",
     "published_at": "2010-06-12",
@@ -448044,7 +448100,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2009/02/new-google-apps-status-dashboard.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
     ],
     "title": "New Google Apps status dashboard",
     "published_at": "2009-02-25",
@@ -448087,7 +448144,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2009/02/three-new-features-added-to-google-docs.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
     ],
     "title": "Three new features added to Google Docs",
     "published_at": "2009-02-13",
@@ -520317,5 +520375,101 @@
     "content_updated_at": "2026-11-25T00:43:06+00:00",
     "path": "articles/google/2026/a7a0adf7d6c734e350c9",
     "classification_input_hash": "c75018d011d12c6b0f67c22e1c6fb72ebf4baea1d23da6507f0ffb9f16a53a59"
+  },
+  "d6dec39eb04e2cc1a06e": {
+    "id": "d6dec39eb04e2cc1a06e",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-25T00:56:38+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+    ],
+    "title": "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies",
+    "published_at": "2026-11-24",
+    "source_language": "en",
+    "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7446543372583377058",
+    "aliases": [],
+    "feed_published_at": "2026-11-24",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-25T00:56:39+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-11-24",
+    "content_hash": "f15d0e6be33b94a1dec8f9cceccead244e9269c4177966f12661d290d8b97848",
+    "word_count": 1586,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "last_checked_at": "2026-11-25T00:56:39+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "both tools are purpose-built for dynamic agent workflows",
+      "productivity": "Developers now have two Google-managed ways to connect AI agents to Workspace without custom integration code"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-25T00:56:39+00:00",
+    "content_updated_at": "2026-11-25T00:56:39+00:00",
+    "path": "articles/google/2026/d6dec39eb04e2cc1a06e",
+    "classification_input_hash": "2242b47d946cf6072ffdd1730b73066cdd82e646904b8bf3d474bf04cbd13041"
+  },
+  "0a64d511d3359bcd5521": {
+    "id": "0a64d511d3359bcd5521",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-25T00:56:38+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+    ],
+    "title": "New study enhancements for Flashcards in Gemini Notebook",
+    "published_at": "2026-11-24",
+    "source_language": "en",
+    "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8125557174934708792",
+    "aliases": [],
+    "feed_published_at": "2026-11-24",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-25T00:56:39+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-11-24",
+    "content_hash": "8b9c0e588bbbafeded29ce8c7403505fee7180993fb4e17288c6adc0e97e72e9",
+    "word_count": 286,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+    "last_checked_at": "2026-11-25T00:56:39+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "help users better retain information, measure recall speed, and maintain consistent review routines"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-25T00:56:39+00:00",
+    "content_updated_at": "2026-11-25T00:56:39+00:00",
+    "path": "articles/google/2026/0a64d511d3359bcd5521",
+    "classification_input_hash": "c4df4e50e141eaf056d4729dfb91a635236c14247e52e59d8e56eea498f6b017"
   }
 }

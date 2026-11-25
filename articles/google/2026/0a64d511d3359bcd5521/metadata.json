@@ -1,0 +1,47 @@
+{
+  "id": "0a64d511d3359bcd5521",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-25T00:56:38+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "New study enhancements for Flashcards in Gemini Notebook",
+  "published_at": "2026-11-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8125557174934708792",
+  "aliases": [],
+  "feed_published_at": "2026-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-25T00:56:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-24",
+  "content_hash": "8b9c0e588bbbafeded29ce8c7403505fee7180993fb4e17288c6adc0e97e72e9",
+  "word_count": 286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+  "last_checked_at": "2026-11-25T00:56:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help users better retain information, measure recall speed, and maintain consistent review routines"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-25T00:56:39+00:00",
+  "content_updated_at": "2026-11-25T00:56:39+00:00",
+  "path": "articles/google/2026/0a64d511d3359bcd5521",
+  "classification_input_hash": "c4df4e50e141eaf056d4729dfb91a635236c14247e52e59d8e56eea498f6b017"
+}

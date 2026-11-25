@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-25T00:52:28+00:00",
-  "catalog_total": 9791,
-  "originals_available": 9791,
-  "current_summaries": 9791,
+  "updated_at": "2026-11-25T01:02:35+00:00",
+  "catalog_total": 9793,
+  "originals_available": 9793,
+  "current_summaries": 9793,
   "pending_summaries": 0,
   "missing_originals": 0,
   "priority_pending": 0,
@@ -16,8 +16,8 @@
       "summarized": 1251
     },
     "google": {
-      "total": 6824,
-      "summarized": 6824
+      "total": 6826,
+      "summarized": 6826
     },
     "qwen": {
       "total": 85,
@@ -38,12 +38,12 @@
       "summarized": 464
     },
     "llm": {
-      "total": 2746,
-      "summarized": 2746
+      "total": 2747,
+      "summarized": 2747
     },
     "productivity": {
-      "total": 6080,
-      "summarized": 6080
+      "total": 6082,
+      "summarized": 6082
     }
   }
 }
