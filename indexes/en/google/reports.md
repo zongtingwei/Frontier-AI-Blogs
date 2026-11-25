@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/google/reports.md)
 
-**305 reports** · PDFs, original text and bilingual summaries
+**307 reports** · PDFs, original text and bilingual summaries
 
 [Official system cards](https://deepmind.google/models/model-cards/)
 
@@ -13,12 +13,13 @@
 ## System Card
 
 <details open>
-<summary><strong>Undated</strong> · 4 reports</summary>
+<summary><strong>Undated</strong> · 5 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | Undated | [Gemini 4 Hydrogen Safety & Security Report](../../../articles/google/undated/d522c7a52cee1fb6e86d/README.en.md) | LLMs | [PDF](../../../articles/google/undated/d522c7a52cee1fb6e86d/files/531e8ff0603a0013117e17887df14a08ea1994bf81b70c3c3e8a46654881ab7b.pdf?raw=1) |
 | Undated | [Gemini 4 Argon Safety & Security Report](../../../articles/google/undated/b78dc1338f077a832447/README.en.md) | LLMs | [PDF](../../../articles/google/undated/b78dc1338f077a832447/files/8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb.pdf?raw=1) |
+| Undated | [Gemini 4 Neon Safety & Security Report](../../../articles/google/undated/87e8bdf4558e6be69fc1/README.en.md) | LLMs | [PDF](../../../articles/google/undated/87e8bdf4558e6be69fc1/files/f5e879d5883f44857c32b151fc7dda7c2577f5b33b71eb66adf0a043013b115b.pdf?raw=1) |
 | Undated | [Gemini 3 Pro Frontier Safety Framework Report](../../../articles/google/undated/6da7086f305ec48b2967/README.en.md) | LLMs | [PDF](../../../articles/google/undated/6da7086f305ec48b2967/files/0b093ee5fc80e30fa5b46e6aa9a853c6dd3f308656e9c9a346724e108e620e46.pdf?raw=1) |
 | Undated | [Gemini 4 Carbon Safety & Security Report](../../../articles/google/undated/1b798d37e9bb542ed1f2/README.en.md) | LLMs | [PDF](../../../articles/google/undated/1b798d37e9bb542ed1f2/files/78179c76c34e3f6f57cbc36fc672c8fb5d15afb0209bd98a46adacebb43774eb.pdf?raw=1) |
 
@@ -127,10 +128,11 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 23 reports</summary>
+<summary><strong>2026</strong> · 24 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-11-24 | [Humanity's First Exam: Measuring the Reliability Floor of LLMs](../../../articles/google/2026/7128c20c4d4366153056/README.en.md) | LLMs | [PDF](../../../articles/google/2026/7128c20c4d4366153056/files/85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5.pdf?raw=1) |
 | 2026-11-17 | [Discovering Formally Verified Quantum Programs with AI](../../../articles/google/2026/47e5e195e412074182a9/README.en.md) | LLMs | [PDF](../../../articles/google/2026/47e5e195e412074182a9/files/2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8.pdf?raw=1) |
 | 2026-11-11 | [PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations](../../../articles/google/2026/04c9079e2b5a2592bddb/README.en.md) | LLMs | [PDF](../../../articles/google/2026/04c9079e2b5a2592bddb/files/414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc.pdf?raw=1) |
 | 2026-11-10 | [AlphaProof Code: Verifying Signal's Security at the Machine-Code Level](../../../articles/google/2026/42f70febe1cfe6f7f45f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/google/2026/42f70febe1cfe6f7f45f/files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf?raw=1) |

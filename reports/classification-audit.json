@@ -1,31 +1,30 @@
 {
-  "checked_at": "2026-11-25T01:02:14+00:00",
-  "scope": "blogs",
-  "total": 9793,
-  "reviewed": 9793,
+  "checked_at": "2026-11-25T01:28:31+00:00",
+  "scope": "all",
+  "total": 10493,
+  "reviewed": 10493,
   "pending": 0,
   "changed": 2,
   "topics": {
-    "llm": 2747,
-    "productivity": 6082,
-    "life-sciences": 464
+    "llm": 3260,
+    "productivity": 6181,
+    "life-sciences": 520
   },
   "changes": [
     {
-      "article_id": "d6dec39eb04e2cc1a06e",
-      "title": "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies",
+      "article_id": "87e8bdf4558e6be69fc1",
+      "title": "Gemini 4 Neon Safety & Security Report",
       "before": [],
       "after": [
-        "llm",
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "0a64d511d3359bcd5521",
-      "title": "New study enhancements for Flashcards in Gemini Notebook",
+      "article_id": "7128c20c4d4366153056",
+      "title": "Humanity’s First Exam: Measuring the Reliability Floor of LLMs",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
       ]
     }
   ]

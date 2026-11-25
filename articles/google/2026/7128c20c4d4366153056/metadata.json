@@ -1,0 +1,57 @@
+{
+  "id": "7128c20c4d4366153056",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Humanity’s First Exam: Measuring the Reliability Floor of LLMs",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf"
+  ],
+  "published_at": "2026-11-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/7128c20c4d4366153056",
+  "content_hash": "c2151962f92c1604460e37c3f8ea3af31718e5d82f871a5873600f792efe8da0",
+  "file_hash": "85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5",
+  "file_path": "files/85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5",
+      "content_hash": "c2151962f92c1604460e37c3f8ea3af31718e5d82f871a5873600f792efe8da0",
+      "path": "files/85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5.pdf",
+      "archived_at": "2026-11-25T01:22:37+00:00"
+    }
+  ],
+  "word_count": 13265,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-25T01:20:41+00:00",
+  "first_archived_at": "2026-11-25T01:22:37+00:00",
+  "last_checked_at": "2026-11-25T01:22:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
+  ],
+  "content_updated_at": "2026-11-25T01:22:37+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-25T01:22:37+00:00",
+  "tag_evidence": {
+    "llm": "we introduce Humanity’s First Exam (HFE), a benchmark consisting of 544 text and multimodal prompts across 20 foundational subcategories"
+  },
+  "classification_input_hash": "917ae87ac29ca7ca8f14399a644fa43aa5df94841283cb1cf71beb92f9538758"
+}

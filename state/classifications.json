@@ -195458,5 +195458,43 @@
       },
       "reason": "A feature announcement for flashcard study tools supporting learning, exam prep, and workplace training. The article discusses the feature's use rather than model technology, so llm does not apply; no life-sciences content."
     }
+  },
+  "87e8bdf4558e6be69fc1": {
+    "input_hash": "e568dfa1dccf876130f9ef9cf44ed2399f4fe214649cbffb77754dea53dab1aa",
+    "source_content_hash": "3a05c563b489316f621882d7f884c23f453fed796b4b7b2944047521f2483cce",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-25T01:28:09+00:00",
+    "result": {
+      "article_id": "87e8bdf4558e6be69fc1",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "This report describes the results of safety, security, and alignment testing conducted on Gemini 4 Neon"
+      },
+      "reason": "A comprehensive model safety/security report: safety training (SFT/RL), inference-time safeguards, frontier capability assessments, CBRN and cyber misuse-safeguard testing, prompt injection robustness, alignment/agentic-misalignment evaluations, and cyber defense benchmarks. Health, HealthBench, and mental health sections evaluate a general-purpose model's responses, so per the report policy they remain llm rather than life-sciences. No productivity workflows are a substantive subject."
+    }
+  },
+  "7128c20c4d4366153056": {
+    "input_hash": "917ae87ac29ca7ca8f14399a644fa43aa5df94841283cb1cf71beb92f9538758",
+    "source_content_hash": "c2151962f92c1604460e37c3f8ea3af31718e5d82f871a5873600f792efe8da0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-25T01:28:15+00:00",
+    "result": {
+      "article_id": "7128c20c4d4366153056",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we introduce Humanity’s First Exam (HFE), a benchmark consisting of 544 text and multimodal prompts across 20 foundational subcategories"
+      },
+      "reason": "A technical benchmark paper measuring the reliability floor of frontier LLMs across text and multimodal tasks, including evaluation methodology, grading, and failure analysis. It is purely about model capabilities and evaluation; no biomedical or productivity subject is central."
+    }
   }
 }
