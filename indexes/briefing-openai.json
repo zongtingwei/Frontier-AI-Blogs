@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-26T01:53:38+00:00",
+  "generated_at": "2026-11-26T05:17:09+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-26T01:26:14+00:00",
-    "finished_at": "2026-11-26T01:29:33+00:00",
+    "started_at": "2026-11-26T05:13:28+00:00",
+    "finished_at": "2026-11-26T05:15:15+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 10496,
     "archived": 10496,
     "pending": 0,
-    "new": 3,
+    "new": 0,
     "updated": 0,
     "failures": 0
   },

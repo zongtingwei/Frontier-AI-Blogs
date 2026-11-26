@@ -31,10 +31,11 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 23 份报告</summary>
+<summary><strong>2026</strong> · 24 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-11-18 | [Genie 4 模型卡：实时交互式世界生成系统技术报告](../../../articles/google/undated/e07c09c3302d28e71abc/README.md) | 大模型 | [PDF](../../../articles/google/undated/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | 2026-11-18 | [Gemini 4 Neon 模型卡：复杂编码与企业级工作流模型的技术报告](../../../articles/google/undated/93dc5dee213209423c58/README.md) | 大模型 | [PDF](../../../articles/google/undated/93dc5dee213209423c58/files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf?raw=1) |
 | 2026-11-12 | [Gemini 4 Hydrogen 模型卡：轻量级智能体与编码模型报告](../../../articles/google/undated/441ce58c897f3f19acda/README.md) | 大模型 | [PDF](../../../articles/google/undated/441ce58c897f3f19acda/files/08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03.pdf?raw=1) |
 | 2026-11-10 | [Gemini 4 Carbon 模型卡：面向长程智能体工作流的模型信息与安全评估](../../../articles/google/undated/e9a194686567e1779632/README.md) | 大模型 | [PDF](../../../articles/google/undated/e9a194686567e1779632/files/256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67.pdf?raw=1) |
@@ -80,7 +81,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 35 份报告</summary>
+<summary><strong>未标注日期</strong> · 34 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -89,7 +90,6 @@
 | 未标注日期 | [Gemma 3 模型卡：多模态开源模型系列规格与评测报告](../../../articles/google/undated/efb900b213d6d9f166f6/README.md) | 大模型 | [HTML](../../../articles/google/undated/efb900b213d6d9f166f6/files/646323e6be1d7c389a37f930bfd6ef09e1ed782ed74d28500032409999faa1bf.html?raw=1) |
 | 未标注日期 | [Open Images Extended - MIAP 人员检测公平性数据集报告](../../../articles/google/undated/ec25522ebf63a0d8140a/README.md) | 其他 | [PDF](../../../articles/google/undated/ec25522ebf63a0d8140a/files/e06afa7a3dd652e293046a664c8c79a30e23b49fe7c989a13adf8ae3c48d5ad0.pdf?raw=1) |
 | 未标注日期 | [CodeGemma Model Card：Gemma 开放模型家族官方概览](../../../articles/google/undated/eb36e05ed6a1a63bd854/README.md) | 大模型 | [HTML](../../../articles/google/undated/eb36e05ed6a1a63bd854/files/6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e.html?raw=1) |
-| 未标注日期 | [Genie 4 模型卡：实时交互式世界生成系统技术报告](../../../articles/google/undated/e07c09c3302d28e71abc/README.md) | 大模型 | [PDF](../../../articles/google/undated/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | 未标注日期 | [ShieldGemma 1 模型卡：基于 Gemma 2 的安全内容审核模型系列](../../../articles/google/undated/d6ce42d6bf7f0926831e/README.md) | 大模型 | [HTML](../../../articles/google/undated/d6ce42d6bf7f0926831e/files/4370f6be34bbde8f95543db1838b398b13069d6050134e49185c50935b5c2f81.html?raw=1) |
 | 未标注日期 | [Gemma 3n 模型卡：面向低资源设备的多模态开源模型技术报告](../../../articles/google/undated/d0b367511c91a878ccaa/README.md) | 大模型 | [HTML](../../../articles/google/undated/d0b367511c91a878ccaa/files/e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa.html?raw=1) |
 | 未标注日期 | [Gemini 1.0 技术报告：多模态模型家族 Ultra、Pro 与 Nano](../../../articles/google/undated/c07d5ff743c29c4747b5/README.md) | 大模型 | [PDF](../../../articles/google/undated/c07d5ff743c29c4747b5/files/e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765.pdf?raw=1) |

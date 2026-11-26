@@ -15,9 +15,9 @@
     "https://deepmind.google/models/model-cards/genie-4",
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Genie-4-Model-Card.pdf"
   ],
-  "published_at": null,
+  "published_at": "2026-11-18",
   "publication_label": "Updated 18 November 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/google/undated/e07c09c3302d28e71abc",
   "content_hash": "56523dfb9a6fc0cefc6ba342b6853c7538c4621815ef48a7fd1c04e454bc3047",
   "file_hash": "d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc",
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-19T04:19:34+00:00",
   "first_archived_at": "2026-11-19T04:20:16+00:00",
-  "last_checked_at": "2026-11-19T04:20:16+00:00",
+  "last_checked_at": "2026-11-26T05:16:12+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"

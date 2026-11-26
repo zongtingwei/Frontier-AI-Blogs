@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-26T01:53:38+00:00",
+  "generated_at": "2026-11-26T05:17:09+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-26T01:26:14+00:00",
-    "finished_at": "2026-11-26T01:29:33+00:00",
+    "started_at": "2026-11-26T05:13:28+00:00",
+    "finished_at": "2026-11-26T05:15:15+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 10496,
     "archived": 10496,
     "pending": 0,
-    "new": 3,
+    "new": 0,
     "updated": 0,
     "failures": 0
   },
@@ -319,6 +319,31 @@
       "summary_en_path": "articles/anthropic/2026/1dca5df4b44d8aa728c7/README.en.md"
     },
     {
+      "id": "fd109fdc361c3cd3d582",
+      "source": "anthropic",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement ",
+      "description": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+      "published_at": "2026-11-20",
+      "first_seen_at": "2026-11-21T03:12:42+00:00",
+      "content_updated_at": "2026-11-21T03:14:15+00:00",
+      "canonical_url": "https://www.anthropic.com/news/ipo-close",
+      "content_hash": "b9dbe4891a92fb4d471e739152237bc40cdb150b9ef0ba8fcaf8c3b7a9af025c",
+      "tags": [],
+      "path": "articles/anthropic/2026/fd109fdc361c3cd3d582",
+      "word_count": 555,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.md",
+      "summary_en_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.en.md"
+    },
+    {
       "id": "21c1ce1eda763bf0a9ff",
       "source": "claude",
       "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
@@ -400,31 +425,6 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/2026/c3d1bbdfab443c537394/README.md",
       "summary_en_path": "articles/anthropic/2026/c3d1bbdfab443c537394/README.en.md"
-    },
-    {
-      "id": "fd109fdc361c3cd3d582",
-      "source": "anthropic",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement ",
-      "description": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:42+00:00",
-      "content_updated_at": "2026-11-21T03:14:15+00:00",
-      "canonical_url": "https://www.anthropic.com/news/ipo-close",
-      "content_hash": "b9dbe4891a92fb4d471e739152237bc40cdb150b9ef0ba8fcaf8c3b7a9af025c",
-      "tags": [],
-      "path": "articles/anthropic/2026/fd109fdc361c3cd3d582",
-      "word_count": 555,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.md",
-      "summary_en_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.en.md"
     },
     {
       "id": "ef13b517c919ea7685e4",

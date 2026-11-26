@@ -31,10 +31,11 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 23 reports</summary>
+<summary><strong>2026</strong> · 24 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-11-18 | [Genie 4 Model Card](../../../articles/google/undated/e07c09c3302d28e71abc/README.en.md) | LLMs | [PDF](../../../articles/google/undated/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | 2026-11-18 | [Gemini 4 Neon Model Card](../../../articles/google/undated/93dc5dee213209423c58/README.en.md) | LLMs | [PDF](../../../articles/google/undated/93dc5dee213209423c58/files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf?raw=1) |
 | 2026-11-12 | [Gemini 4 Hydrogen Model Card](../../../articles/google/undated/441ce58c897f3f19acda/README.en.md) | LLMs | [PDF](../../../articles/google/undated/441ce58c897f3f19acda/files/08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03.pdf?raw=1) |
 | 2026-11-10 | [Gemini 4 Carbon Model Card](../../../articles/google/undated/e9a194686567e1779632/README.en.md) | LLMs | [PDF](../../../articles/google/undated/e9a194686567e1779632/files/256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67.pdf?raw=1) |
@@ -80,7 +81,7 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 35 reports</summary>
+<summary><strong>Undated</strong> · 34 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -89,7 +90,6 @@
 | Undated | [Gemma 3 Model Card](../../../articles/google/undated/efb900b213d6d9f166f6/README.en.md) | LLMs | [HTML](../../../articles/google/undated/efb900b213d6d9f166f6/files/646323e6be1d7c389a37f930bfd6ef09e1ed782ed74d28500032409999faa1bf.html?raw=1) |
 | Undated | [Open Images Extended - MIAP Data Card](../../../articles/google/undated/ec25522ebf63a0d8140a/README.en.md) | Other | [PDF](../../../articles/google/undated/ec25522ebf63a0d8140a/files/e06afa7a3dd652e293046a664c8c79a30e23b49fe7c989a13adf8ae3c48d5ad0.pdf?raw=1) |
 | Undated | [CodeGemma Model Card](../../../articles/google/undated/eb36e05ed6a1a63bd854/README.en.md) | LLMs | [HTML](../../../articles/google/undated/eb36e05ed6a1a63bd854/files/6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e.html?raw=1) |
-| Undated | [Genie 4 Model Card](../../../articles/google/undated/e07c09c3302d28e71abc/README.en.md) | LLMs | [PDF](../../../articles/google/undated/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | Undated | [ShieldGemma 1 Model Card](../../../articles/google/undated/d6ce42d6bf7f0926831e/README.en.md) | LLMs | [HTML](../../../articles/google/undated/d6ce42d6bf7f0926831e/files/4370f6be34bbde8f95543db1838b398b13069d6050134e49185c50935b5c2f81.html?raw=1) |
 | Undated | [Gemma 3n Model Card](../../../articles/google/undated/d0b367511c91a878ccaa/README.en.md) | LLMs | [HTML](../../../articles/google/undated/d0b367511c91a878ccaa/files/e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa.html?raw=1) |
 | Undated | [Gemini 1.0 Technical Report: Multimodal Model Family Ultra, Pro, and Nano](../../../articles/google/undated/c07d5ff743c29c4747b5/README.en.md) | LLMs | [PDF](../../../articles/google/undated/c07d5ff743c29c4747b5/files/e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765.pdf?raw=1) |

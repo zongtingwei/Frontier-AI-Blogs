@@ -2,7 +2,7 @@
 
 [Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  Updated 18 November 2026
+Report date:  2026-11-18
 
 The report describes Genie 4, a transformer-based multimodal world generation system built on Gemini Omni Flash, with Gemini handling reasoning and real-time steering. It takes text, images, and live user actions (e.g., keyboard and mouse) as input and outputs real-time 720p video at up to 24 frames per second with synchronized audio, including music, ambient sound, and interactively adjustable dialogue. Trained on video, audio, image, and text data with deduplication, safety, and quality filtering, it was evaluated with human and automated benchmarks against earlier world models such as Genie 3, with reported significant improvements in photorealism, motion smoothness, and real-time steering, and it is planned for distribution via Project Genie.
 
