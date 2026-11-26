@@ -1,28 +1,28 @@
 ---
 article_id: a2cadac0f94d0864a5cd
-source_content_hash: 73c42499f9b7fd359cd67d15b5bf680180e135f9425ca1fffa5793d26f16dc03
-generated_at: '2026-11-16T15:47:51+00:00'
+source_content_hash: 55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f
+generated_at: '2026-11-26T01:46:52+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 73c42499f9b7fd359cd6
-source_anchor: For now, we are restricting this capability and working to better understand
-  how to safely
+batch_id: 55908021e696d74ae26f
+source_anchor: Gemini Omni 1.2 Flash does not have meaningful new capabilities or
+  material increases in
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:47:51+00:00'
-  source_content_hash: 73c42499f9b7fd359cd67d15b5bf680180e135f9425ca1fffa5793d26f16dc03
+  checked_at: '2026-11-26T01:46:52+00:00'
+  source_content_hash: 55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f
   reading_scope: full_text
 ---
 
-# Gemini Omni Flash 模型卡：对话式视频生成与编辑模型技术报告
+# Gemini Omni 1.2 Flash 模型卡：对话式视频生成与编辑
 
-报告介绍 Gemini Omni Flash 及其 Gemini Omni 1.1 Flash 版本，该模型是基于 transformer 的原生多模态模型，接受文本、图像、音频和视频输入，输出带音频的高分辨率视频，支持通过对话编辑视频。训练数据包括音频、视频、图像和文本，视频数据配有不同详细程度的文字说明，并经过合规、安全和质量过滤及语义去重；训练使用 Google TPU，软件为 JAX 和 ML Pathways。报告称模型能遵循简单和复杂指令、模拟真实世界物理，并通过 Gemini App、YouTube、Google Flow 等渠道分发。安全方面采用训练中评估、人工与自动化红队测试及发布前伦理安全审查，后训练阶段部署生产过滤器并用 SynthID 数字水印标记生成内容。报告指出已知局限：编辑过程中难以保持完全一致、复杂运动场景生成和精确文本渲染仍是挑战。
+报告介绍 Gemini Omni 1.2 Flash，一款基于 Gemini Omni Flash 的多模态视频生成与编辑模型。输入支持文本、图像、音频和视频文件，输出为带音频的高质量、高分辨率视频，可通过对话方式编辑视频，并声称能遵循简单和复杂指令、模拟真实世界物理。模型通过 Gemini App、Google AI Studio、YouTube、Google Flow、Vertex AI、Gemini API 等渠道分发。模型架构、训练数据、硬件、软件、已知局限、安全政策等信息均引用 Gemini Omni Flash 模型卡。安全方面采用预训练阶段的多样化合成字幕和后训练阶段的生产过滤器，输出带 SynthID 水印。其修改人物语音的能力目前被限制开放。前沿安全评估依托 Frontier Safety Framework 下对 Gemini 3.1 Pro 与 Gemini 3.7 Flash 的评测，二者未达到任何 Tracked 或 Critical Capability Levels（T/CCL），报告据此推断 Gemini Omni 1.2 Flash 也 unlikely 达到任何 T/CCL。
 
-**阅读价值：**帮助开发者了解该模型的输入输出规格、训练与安全评估流程、分发渠道和使用限制，用于评估其适用于视频生成与对话式编辑的场景，以及遵守 Google 生成式 AI 禁止使用政策的边界。
+**阅读价值：**可了解该报告时点模型卡的输入输出规格、分发渠道、视频编辑语音改动的限制状态，以及前沿安全评估的间接推断逻辑和 SynthID 水印等缓解措施。
 
-**证据与限制：**报告为官方自述，未提供量化评测结果或对比数据；修改人物语音的能力目前被限制开放；已知局限包括编辑一致性、复杂运动和文本渲染问题；模型卡可能随版本更新而修订。
+**证据与限制：**模型架构、训练数据、硬件、已知局限、可接受用途、安全评估方法均转引 Gemini Omni Flash 模型卡，本报告未给出独立细节。前沿安全结论基于对 Gemini 3.1 Pro 和 Gemini 3.7 Flash 的评估外推，属推断而非对该模型本身能力的直接评测。报告未提供具体评测数值。
 
 [原文](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf)

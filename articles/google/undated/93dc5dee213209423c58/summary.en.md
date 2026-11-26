@@ -1,30 +1,29 @@
 ---
 article_id: 93dc5dee213209423c58
-source_content_hash: 383119d315e16417464bc6e0cc74bf9617ac39c9a484c6566fbc65277c6f4306
-source_summary_hash: 904e47ba338ce843c10edd31d4f59e5dea2bfbbf23d57a1b297200ca15a8689b
-generated_at: '2026-11-19T05:34:31+00:00'
+source_content_hash: 235d1178525213ead5eb00eec8d6198aedfa44deab5ca5802a160c574ad015f8
+source_summary_hash: 0cb5131dc9c8ab73a36a3b02973bfedbc6c85dc5ccbea357c453fa5bf48ec0e8
+generated_at: '2026-11-26T01:47:23+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: "long-running agent workflows\n\n   ●​\n   complex, tool-heavy tasks\n\
-  \n   ●​\n   fast, disciplined execution on its own"
+source_anchor: Gemini 4 Neon showed an increase in general capability under our MCC
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T05:34:33+00:00'
-  input_hash: 2756d8ec8dfd0dbd736648d51f4f433a367b3df2dd7d303f545aef1c7a881fbb
+  checked_at: '2026-11-26T01:48:14+00:00'
+  input_hash: 7dd28fc573f19c3ead67a0eb0be83a82af67e1e84b8724dd3e9edf1cf5136309
 ---
 
-# Gemini 4 Neon Model Card: A Mid-Tier Model for Complex Coding and Enterprise Workflows
+# Gemini 4 Neon Model Card
 
-The report introduces Gemini 4 Neon, a model adapted from Gemini 4 Carbon that sits between Carbon (long-running complex projects) and Hydrogen (fast everyday execution), targeting complex coding, analytical reasoning, and production-grade enterprise workflows with an emphasis on balancing depth and efficiency. It supports text, image, audio, and video inputs with a unified context window of up to 1M tokens, 64K tokens of synchronous output by default, extendable to 1M via background long decoding; training data, architecture, and hardware details follow the Gemini 4 Carbon model card. Released in November 2026 and distributed via the Gemini app, Gemini API, and Google AI Studio, it was evaluated on agentic coding, knowledge work, computer use, multimodal understanding, science and math, and reasoning, with specific scores on the official evaluation page. On safety, internal automated evaluations showed performance comparable to Gemini 4 Hydrogen on text, multilingual, and image content safety (differences of 0.00pp, -0.40pp, and +1.90pp respectively), with refusal tone improved by 1.25pp and unnecessary refusals reduced by 3.00pp. MCC assessment showed general capability improvements over Gemini 4 Argon but below the MCC threshold, so Argon's T/CCL determinations carry over: biology and cyber CCL cannot be ruled out, CBRN-uplift TCL, harmful manipulation, and ML R&D-related CCL are not met, and Loss-of-Control covertness and situational awareness TCL cannot be ruled out. The knowledge cutoff is March 2026.
+The report describes Gemini 4 Neon, a model adapted from Gemini 4 Carbon for complex coding, analytical reasoning, and production-grade enterprise workflows, positioned between Carbon (long-cycle complex projects) and Hydrogen (fast everyday execution), aimed at faster, cheaper frontier-level reasoning in high-frequency complex workflows. It supports text, image, audio, and video input with up to 1M total input/output token context, 64K default synchronous output extendable to 1M via background long decoding, and is distributed through the Gemini app, Gemini API, Google AI Studio, Gemini for business, and Google Antigravity with access varying by channel and subscription tier. Automated safety evaluations versus Hydrogen show 0.00pp text safety difference, -0.40pp multilingual safety, +1.90pp image-to-text safety, +1.25pp refusal tone, and -3.00pp unnecessary refusals (lower is better); under the Frontier Safety Framework (April 2026), MCC evaluations show a general capability increase over Gemini 4 Argon but below the MCC threshold, so T/CCL determinations for CBRN, cyber, harmful manipulation, and loss-of-control risk domains carry over from Argon. Knowledge cutoff is March 2026.
 
 ## Practical use
 
-Helps users understand the model's capability positioning, context and output limits, suitable use cases (long-horizon agentic workflows, tool-heavy tasks, cyber defense, iterative codebase debugging, multimodal knowledge work), and its safety evaluation results and frontier safety risk determinations, aiding model selection and risk assessment.
+Useful for understanding the model's adaptation source, context and output specifications, distribution channels, automated safety evaluation comparisons, and the post-MCC risk determinations and mitigations (pre-training data filtering, post-training alignment, system-level safety filtering, CBRN and cyber enhanced protections). Suitable for enterprise selection or compliance review of official boundary information.
 
 ## Evidence and limitations
 
-The report presents automated evaluation results, not human evaluations or red-teaming; specific benchmark scores are not listed in the card itself. Architecture, training data, and hardware details are referenced from the Gemini 4 Carbon model card without elaboration, the full safety and security report was marked 'coming soon' at the time, and the product and evaluation data reflect the state at the November 2026 release.
+The report provides no concrete benchmark score tables, only noting results as of November 2026 and pointing to external evaluation methodology pages; all safety evaluations are automated rather than human assessment or red-teaming; training data, architecture, hardware, and software details defer to the Carbon model card. MCC evaluation used Argon as reference without a full critical capability evaluation suite, and the model may hallucinate and have outdated knowledge in some domains.
 
 [Source](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf)

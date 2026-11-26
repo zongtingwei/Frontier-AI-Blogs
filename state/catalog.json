@@ -133033,7 +133033,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:52+00:00",
-    "last_checked_at": "2026-11-25T05:34:35+00:00",
+    "last_checked_at": "2026-11-26T01:45:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -133279,7 +133279,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:55+00:00",
-    "last_checked_at": "2026-11-25T05:34:35+00:00",
+    "last_checked_at": "2026-11-26T01:45:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -133458,7 +133458,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:56+00:00",
-    "last_checked_at": "2026-11-25T05:34:36+00:00",
+    "last_checked_at": "2026-11-26T01:45:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -134174,7 +134174,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:06+00:00",
-    "last_checked_at": "2026-11-25T05:34:36+00:00",
+    "last_checked_at": "2026-11-26T01:45:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -134419,7 +134419,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:24+00:00",
-    "last_checked_at": "2026-11-25T05:34:37+00:00",
+    "last_checked_at": "2026-11-26T01:45:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -136259,7 +136259,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:08+00:00",
-    "last_checked_at": "2026-11-25T05:34:37+00:00",
+    "last_checked_at": "2026-11-26T01:45:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -145699,7 +145699,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:45+00:00",
-    "last_checked_at": "2026-11-25T05:34:38+00:00",
+    "last_checked_at": "2026-11-26T01:45:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/diffuse-ai-control"
@@ -150187,7 +150187,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-25T05:34:36+00:00",
+    "last_checked_at": "2026-11-26T01:45:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/lifeval"
@@ -153100,7 +153100,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-25T05:34:38+00:00",
+    "last_checked_at": "2026-11-26T01:45:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/ai-organizations"
@@ -493571,7 +493571,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:26+00:00",
-    "last_checked_at": "2026-11-25T05:34:40+00:00",
+    "last_checked_at": "2026-11-26T01:45:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
@@ -493687,7 +493687,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-11-25T05:34:40+00:00",
+    "last_checked_at": "2026-11-26T01:45:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
@@ -493754,18 +493754,21 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-11-25T05:34:40+00:00",
+    "last_checked_at": "2026-11-26T01:45:48+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
     ],
     "content_updated_at": "2026-11-25T05:34:40+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-25T05:34:40+00:00",
     "tag_evidence": {
-      "llm": "Gemini Omni Flash is a transformer-based model (Vaswani et al., 2017) with native multimodal support for text, vision, video and audio inputs."
-    }
+      "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
+    },
+    "classification_input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec"
   },
   "ef204f120a474233f3b1": {
     "id": "ef204f120a474233f3b1",
@@ -493986,7 +493989,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-14T03:27:49+00:00",
     "first_archived_at": "2026-11-16T15:20:34+00:00",
-    "last_checked_at": "2026-11-25T05:34:38+00:00",
+    "last_checked_at": "2026-11-26T01:45:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/homeopathic-learning"
@@ -497178,7 +497181,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:17+00:00",
-    "last_checked_at": "2026-11-25T05:34:41+00:00",
+    "last_checked_at": "2026-11-26T01:45:48+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/introducing-alphaproof-code"
@@ -497237,7 +497240,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:18+00:00",
-    "last_checked_at": "2026-11-25T05:34:41+00:00",
+    "last_checked_at": "2026-11-26T01:45:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
@@ -509419,7 +509422,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-16T15:36:55+00:00",
-    "last_checked_at": "2026-11-25T05:34:41+00:00",
+    "last_checked_at": "2026-11-26T01:45:49+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
@@ -511243,7 +511246,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:52+00:00",
     "first_archived_at": "2026-11-17T05:13:25+00:00",
-    "last_checked_at": "2026-11-25T05:34:42+00:00",
+    "last_checked_at": "2026-11-26T01:45:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -512077,7 +512080,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:12+00:00",
     "first_archived_at": "2026-11-18T04:37:54+00:00",
-    "last_checked_at": "2026-11-25T05:34:43+00:00",
+    "last_checked_at": "2026-11-26T01:45:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -513143,19 +513146,22 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:15+00:00",
-    "last_checked_at": "2026-11-25T05:34:42+00:00",
+    "last_checked_at": "2026-11-26T01:45:53+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
       "https://deepmind.google/models/model-cards/"
     ],
     "content_updated_at": "2026-11-25T05:34:42+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-25T05:34:42+00:00",
     "tag_evidence": {
-      "llm": "We evaluated Gemini 4 Neon across a range of benchmarks, including agentic coding, knowledge work, computer use, multimodal understanding, science and math, and reasoning."
-    }
+      "llm": "Gemini 4 Neon is built for complex coding, analytical reasoning, and production-grade enterprise workflows."
+    },
+    "classification_input_hash": "5946d13b664f5fb81c78328d6afcffb90660696bbd2960c80d6e3fd608a03649"
   },
   "e07c09c3302d28e71abc": {
     "id": "e07c09c3302d28e71abc",
@@ -514645,7 +514651,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:15+00:00",
     "first_archived_at": "2026-11-19T05:28:12+00:00",
-    "last_checked_at": "2026-11-25T05:34:41+00:00",
+    "last_checked_at": "2026-11-26T01:45:49+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report"
@@ -517899,7 +517905,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-21T03:27:56+00:00",
     "first_archived_at": "2026-11-21T03:35:43+00:00",
-    "last_checked_at": "2026-11-25T05:34:42+00:00",
+    "last_checked_at": "2026-11-26T01:45:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-medchembench"
@@ -519307,7 +519313,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-11-25T05:34:43+00:00",
+    "last_checked_at": "2026-11-26T01:45:53+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -519765,7 +519771,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:15:03+00:00",
     "first_archived_at": "2026-11-24T06:24:35+00:00",
-    "last_checked_at": "2026-11-25T05:34:42+00:00",
+    "last_checked_at": "2026-11-26T01:45:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
@@ -520678,7 +520684,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:22:37+00:00",
-    "last_checked_at": "2026-11-25T01:22:37+00:00",
+    "last_checked_at": "2026-11-26T01:45:56+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"

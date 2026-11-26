@@ -46,17 +46,20 @@
   "last_error": null,
   "first_seen_at": "2026-11-19T04:19:34+00:00",
   "first_archived_at": "2026-11-19T04:20:15+00:00",
-  "last_checked_at": "2026-11-25T05:34:42+00:00",
+  "last_checked_at": "2026-11-26T01:45:53+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-25T05:34:42+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-25T05:34:42+00:00",
   "tag_evidence": {
-    "llm": "We evaluated Gemini 4 Neon across a range of benchmarks, including agentic coding, knowledge work, computer use, multimodal understanding, science and math, and reasoning."
-  }
+    "llm": "Gemini 4 Neon is built for complex coding, analytical reasoning, and production-grade enterprise workflows."
+  },
+  "classification_input_hash": "5946d13b664f5fb81c78328d6afcffb90660696bbd2960c80d6e3fd608a03649"
 }

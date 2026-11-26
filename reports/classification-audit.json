@@ -1,33 +1,30 @@
 {
-  "checked_at": "2026-11-26T01:40:59+00:00",
-  "scope": "blogs",
-  "total": 9796,
-  "reviewed": 9796,
+  "checked_at": "2026-11-26T01:51:56+00:00",
+  "scope": "all",
+  "total": 10496,
+  "reviewed": 10496,
   "pending": 0,
   "changed": 2,
   "topics": {
-    "llm": 2749,
-    "productivity": 6084,
-    "life-sciences": 465
+    "llm": 3262,
+    "productivity": 6183,
+    "life-sciences": 521
   },
   "changes": [
     {
-      "article_id": "69fbec9981f84b435a9d",
-      "title": "Migrating our Messages API to Rust",
+      "article_id": "a2cadac0f94d0864a5cd",
+      "title": "Gemini Omni Flash Model Card",
       "before": [],
       "after": [
-        "llm",
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "616293296550946fa78f",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "article_id": "93dc5dee213209423c58",
+      "title": "Gemini 4 Neon Model Card",
       "before": [],
       "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
+        "llm"
       ]
     }
   ]

@@ -187356,22 +187356,22 @@
     }
   },
   "a2cadac0f94d0864a5cd": {
-    "input_hash": "1c0a8aca5b148d6100e5b675e3245aac767fdb7ad3cc4aa23ee371ad5cbe0361",
-    "source_content_hash": "73c42499f9b7fd359cd67d15b5bf680180e135f9425ca1fffa5793d26f16dc03",
+    "input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec",
+    "source_content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T16:05:17+00:00",
+    "checked_at": "2026-11-26T01:51:38+00:00",
     "result": {
       "article_id": "a2cadac0f94d0864a5cd",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Gemini Omni Flash is a transformer-based model (Vaswani et al., 2017) with native multimodal support for text, vision, video and audio inputs."
+        "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
       },
-      "reason": "Model card for a multimodal video generation/editing model covering architecture, training data, intended usage, and content-safety evaluations. No productivity or life-sciences subject."
+      "reason": "Multimodal generative model card covering inputs/outputs, intended usage, frontier safety assessment, and risk mitigations. No productivity workflows or life-sciences content."
     }
   },
   "2783cdecc00d8c4482eb": {
@@ -193298,22 +193298,22 @@
     }
   },
   "93dc5dee213209423c58": {
-    "input_hash": "c9467486f8cbf1a604ad5c2455e185a3481507094e8b0d791e2ab82ab9b89c77",
-    "source_content_hash": "383119d315e16417464bc6e0cc74bf9617ac39c9a484c6566fbc65277c6f4306",
+    "input_hash": "5946d13b664f5fb81c78328d6afcffb90660696bbd2960c80d6e3fd608a03649",
+    "source_content_hash": "235d1178525213ead5eb00eec8d6198aedfa44deab5ca5802a160c574ad015f8",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T05:40:05+00:00",
+    "checked_at": "2026-11-26T01:51:38+00:00",
     "result": {
       "article_id": "93dc5dee213209423c58",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "We evaluated Gemini 4 Neon across a range of benchmarks, including agentic coding, knowledge work, computer use, multimodal understanding, science and math, and reasoning."
+        "llm": "Gemini 4 Neon is built for complex coding, analytical reasoning, and production-grade enterprise workflows."
       },
-      "reason": "Model card for a Gemini language model covering architecture, evaluations, safety evaluations, and frontier capability assessments. CBRN/bio mentions are general-model safety testing, not a life-sciences subject; no substantive productivity workflows."
+      "reason": "Model card for a coding/reasoning LLM detailing benchmarks, safety evaluations, and frontier safety results. CBRN sections are general safety tests, not life sciences; enterprise workflow mentions are product descriptions, not concrete use cases."
     }
   },
   "e07c09c3302d28e71abc": {
