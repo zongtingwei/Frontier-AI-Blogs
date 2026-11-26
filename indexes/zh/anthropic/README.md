@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/anthropic/README.md)
 
-共 **1,251 篇中文摘要**。
+共 **1,252 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,19 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 826 |
-| [办公与生产力](productivity.md) | 719 |
+| [大模型技术与能力](llm.md) | 827 |
+| [办公与生产力](productivity.md) | 720 |
 | [生物医药与生命科学](life-sciences.md) | 71 |
 
 ## 按年份浏览
 
-[2026（495）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（401）](by-year/undated.md)
+[2026（496）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（401）](by-year/undated.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;25 | [Anthropic 将 Messages API 从 Python 迁移到 Rust：以生产系统作验证器](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) |
 | 2026&#8209;11&#8209;24 | [Claude artifacts 可安装为 Mac 和 Windows 桌面应用](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.md) | [↗](https://claude.com/resources/articles/install-as-app) |
 | 2026&#8209;11&#8209;24 | [MCP 服务器新增 Skills、Tasks 与 File Uploads 支持](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
 | 2026&#8209;11&#8209;24 | [Claude Code PR 后续工作实操指南：/code-review、/ship 与 /steward 用法](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md) | [↗](https://claude.dev/blog/the-work-after-you-open-a-pr) |
@@ -35,4 +36,3 @@
 | 2026&#8209;11&#8209;23 | [Working with AI：Anthropic 企业客户 AI 采用与组织重组访谈报告](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.md) | [↗](https://www.anthropic.com/research/working-with-ai) |
 | 2026&#8209;11&#8209;23 | [企业级 coding agent 安全指南：部署 Claude Code 时理解并约束风险](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.md) | [↗](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) |
 | 2026&#8209;11&#8209;20 | [Anthropic 宣布首次公开发行交割完成及同步私募配售](../../../articles/anthropic/2026/fd109fdc361c3cd3d582/README.md) | [↗](https://www.anthropic.com/news/ipo-close) |
-| 2026&#8209;11&#8209;18 | [Anthropic 宣布 IPO 定价每股 83 美元，共 9.8 亿股 A 类普通股](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.md) | [↗](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) |

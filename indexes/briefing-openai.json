@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-25T05:35:19+00:00",
+  "generated_at": "2026-11-26T01:42:45+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-25T05:31:38+00:00",
-    "finished_at": "2026-11-25T05:33:58+00:00",
+    "started_at": "2026-11-26T01:26:14+00:00",
+    "finished_at": "2026-11-26T01:29:33+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10493,
-    "archived": 10493,
+    "discovered": 10496,
+    "archived": 10496,
     "pending": 0,
-    "new": 0,
+    "new": 3,
     "updated": 0,
     "failures": 0
   },
@@ -714,54 +714,6 @@
       "summary_en_path": "articles/openai/2026/17b7a2b39f098895a220/README.en.md"
     },
     {
-      "id": "a8014e408667ce2605c3",
-      "source": "openai",
-      "title": "WeightWatchers grows membership signups with ChatGPT Ads",
-      "description": "WeightWatchers turned to ChatGPT Ads to explore a new path to membership growth. As the team refined its campaigns and evaluated performance through DV Rockerbox, early improvements in signup efficiency gave it confidence to keep investing in the channel.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:42+00:00",
-      "canonical_url": "https://openai.com/ads/customers/weightwatchers",
-      "content_hash": "e0112bde6a07b770dfedd997da973478e87f189d09603ce83b089b856b510762",
-      "tags": [],
-      "path": "articles/openai/2026/a8014e408667ce2605c3",
-      "word_count": 686,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a8014e408667ce2605c3/README.md",
-      "summary_en_path": "articles/openai/2026/a8014e408667ce2605c3/README.en.md"
-    },
-    {
-      "id": "27ae1332ad7c6e4f55bd",
-      "source": "openai",
-      "title": "Portland Leather reaches new website visitors with ChatGPT Ads",
-      "description": "Portland Leather tested ChatGPT Ads to reach people researching their next bag and found that many who clicked through were visiting its website for the first time.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:41+00:00",
-      "canonical_url": "https://openai.com/ads/customers/portland-leather",
-      "content_hash": "66fed9fa684ea809baadbfc6c999007e79887f2e85d8cde15fa1505e86824b84",
-      "tags": [],
-      "path": "articles/openai/2026/27ae1332ad7c6e4f55bd",
-      "word_count": 609,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.md",
-      "summary_en_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.en.md"
-    },
-    {
       "id": "99be0c0a7e074380d1a5",
       "source": "openai",
       "title": "Managing frontier AI risk: From training to deployment",
@@ -1130,6 +1082,61 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/d91fd06de7b8771ee8ad/README.md",
       "summary_en_path": "articles/openai/2026/d91fd06de7b8771ee8ad/README.en.md"
+    },
+    {
+      "id": "b82b64ef90f76e66fb00",
+      "source": "openai",
+      "title": "How Revolut raises ambition without lowering the bar",
+      "description": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-18T03:02:04+00:00",
+      "content_updated_at": "2026-11-18T04:34:11+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/revolut",
+      "content_hash": "dd4a3b1e08308b3a5fe6cb35d748d0052184fa7727c0f3d490b5d99070365041",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/b82b64ef90f76e66fb00",
+      "word_count": 1734,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/b82b64ef90f76e66fb00/README.md",
+      "summary_en_path": "articles/openai/2026/b82b64ef90f76e66fb00/README.en.md"
+    },
+    {
+      "id": "9fe6d2ae73e55f52b807",
+      "source": "openai",
+      "title": "Our first phase of embedded assessments",
+      "description": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:49+00:00",
+      "content_updated_at": "2026-11-17T05:10:54+00:00",
+      "canonical_url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+      "content_hash": "3cf638c9f37a787f77aee2cbebc1f8d11062631d6a1929012f49180ed847aef1",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9fe6d2ae73e55f52b807",
+      "word_count": 1729,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9fe6d2ae73e55f52b807/README.md",
+      "summary_en_path": "articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md"
     }
   ],
   "report_candidates": [

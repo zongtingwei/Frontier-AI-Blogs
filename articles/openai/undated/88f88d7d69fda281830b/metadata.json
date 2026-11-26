@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-13T00:33:21.339Z",
-  "last_attempt_at": "2026-11-13T05:15:36+00:00",
+  "sitemap_lastmod": "2026-11-26T00:09:04.967Z",
+  "last_attempt_at": "2026-11-26T01:29:01+00:00",
   "title": "ChatGPT for education",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "b0db990ba4864a02b59b745818be3b7ce17a6ba2735f4f91f6ae2b26b151bd9f",
-  "word_count": 154,
+  "word_count": 202,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/chatgpt-for-education",
-  "last_checked_at": "2026-11-13T05:15:39+00:00",
+  "last_checked_at": "2026-11-26T01:29:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "content_updated_at": "2026-11-13T05:15:39+00:00",
   "path": "articles/openai/undated/88f88d7d69fda281830b",
   "classification_input_hash": "852e33cea5fe939f77227260fa3d17fec40548bf54560dcf9b5c78f8277f9725",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

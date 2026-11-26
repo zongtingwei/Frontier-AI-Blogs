@@ -15391,10 +15391,10 @@
       "https://openai.com/sitemap.xml/release/",
       "https://openai.com/sitemap.xml/research/"
     ],
-    "sitemap_lastmod": "2026-11-25T03:23:23.580Z",
+    "sitemap_lastmod": "2026-11-25T21:29:55.284Z",
     "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
     "published_at": "2026-07-29",
-    "last_attempt_at": "2026-11-25T05:33:35+00:00",
+    "last_attempt_at": "2026-11-26T01:29:13+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/chatgpt-for-academic-researchers",
@@ -15419,7 +15419,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/chatgpt-for-academic-researchers",
-    "last_checked_at": "2026-11-25T05:33:37+00:00",
+    "last_checked_at": "2026-11-26T01:29:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -40263,10 +40263,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-11-25T00:01:55.258Z",
+    "sitemap_lastmod": "2026-11-25T23:25:20.169Z",
     "title": "ChatGPT is now a partner for your most ambitious work",
     "published_at": "2026-07-09",
-    "last_attempt_at": "2026-11-25T00:43:28+00:00",
+    "last_attempt_at": "2026-11-26T01:29:14+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
@@ -40286,7 +40286,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
-    "last_checked_at": "2026-11-25T00:43:31+00:00",
+    "last_checked_at": "2026-11-26T01:29:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -60057,10 +60057,10 @@
       "https://openai.com/sitemap.xml/release/",
       "https://openai.com/sitemap.xml/research/"
     ],
-    "sitemap_lastmod": "2026-11-23T10:18:32.266Z",
+    "sitemap_lastmod": "2026-11-25T17:44:57.826Z",
     "title": "Introducing IndQA",
     "published_at": "2025-11-03",
-    "last_attempt_at": "2026-11-24T06:02:06+00:00",
+    "last_attempt_at": "2026-11-26T01:29:15+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/introducing-indqa",
@@ -60081,7 +60081,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/introducing-indqa",
-    "last_checked_at": "2026-11-24T06:02:10+00:00",
+    "last_checked_at": "2026-11-26T01:29:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -128095,8 +128095,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-13T00:33:36.023Z",
-    "last_attempt_at": "2026-11-13T05:15:37+00:00",
+    "sitemap_lastmod": "2026-11-26T00:09:05.363Z",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "title": "AI fundamentals",
     "published_at": null,
     "date_source": null,
@@ -128109,18 +128109,18 @@
     ],
     "language": "en-US",
     "content_hash": "02732e21d65aefd8090632a38620e6bdd723fd865f07cebd66050430fdfe0a0a",
-    "word_count": 111,
+    "word_count": 158,
     "tags": [
       "productivity"
     ],
     "extractor_version": 2,
-    "content_quality": "short_page",
+    "content_quality": "extracted",
     "tag_evidence": {
       "productivity": "Practical skills for prompting, tools, and everyday use."
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/ai-fundamentals",
-    "last_checked_at": "2026-11-13T05:15:40+00:00",
+    "last_checked_at": "2026-11-26T01:29:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -128128,7 +128128,13 @@
     "content_updated_at": "2026-11-13T05:15:40+00:00",
     "path": "articles/openai/undated/921456099702a7322cb0",
     "classification_input_hash": "bd3590c1135712caae8422e8297909d52ccb9bf27bc68e54c219d757e1e8f3c9",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "97d98abde24ba742b168": {
     "id": "97d98abde24ba742b168",
@@ -128140,8 +128146,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-13T00:33:22.024Z",
-    "last_attempt_at": "2026-11-13T05:15:40+00:00",
+    "sitemap_lastmod": "2026-11-26T00:09:05.819Z",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "title": "Using ChatGPT",
     "published_at": null,
     "date_source": null,
@@ -128154,7 +128160,7 @@
     ],
     "language": "en-US",
     "content_hash": "afc30a196d73859dce240ccc30427c8675cfa98fcefbf18fc60f2f2abd63f7a6",
-    "word_count": 163,
+    "word_count": 208,
     "tags": [
       "productivity"
     ],
@@ -128165,7 +128171,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/using-chatgpt",
-    "last_checked_at": "2026-11-13T05:15:43+00:00",
+    "last_checked_at": "2026-11-26T01:29:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -128173,7 +128179,13 @@
     "content_updated_at": "2026-11-13T05:15:43+00:00",
     "path": "articles/openai/undated/97d98abde24ba742b168",
     "classification_input_hash": "ea41c42b1d8fa81b69b3a480b99a5515c9730c1d1cd4ac4198e1eb21ede58c20",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "cdd8a058842867703cad": {
     "id": "cdd8a058842867703cad",
@@ -128185,8 +128197,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-13T00:33:21.564Z",
-    "last_attempt_at": "2026-11-13T05:15:59+00:00",
+    "sitemap_lastmod": "2026-11-25T22:45:38.609Z",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "title": "ChatGPT for work",
     "published_at": null,
     "date_source": null,
@@ -128199,7 +128211,7 @@
     ],
     "language": "en-US",
     "content_hash": "36b0d4a3967c5bbc1e706100c3f88360b74e42dfaf928ff0d8e1a24c47997e6f",
-    "word_count": 173,
+    "word_count": 219,
     "tags": [
       "productivity"
     ],
@@ -128210,7 +128222,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/chatgpt-for-work",
-    "last_checked_at": "2026-11-13T05:16:03+00:00",
+    "last_checked_at": "2026-11-26T01:29:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -128218,7 +128230,13 @@
     "content_updated_at": "2026-11-13T05:16:03+00:00",
     "path": "articles/openai/undated/cdd8a058842867703cad",
     "classification_input_hash": "4fa99d7c154a8c3fd0d9a50900c2d833d38e58c9bd434e46553aa46f9ac2c901",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "4660833db3faf95d225b": {
     "id": "4660833db3faf95d225b",
@@ -128230,8 +128248,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-13T00:33:21.344Z",
-    "last_attempt_at": "2026-11-13T05:15:18+00:00",
+    "sitemap_lastmod": "2026-11-26T00:09:05.173Z",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "title": "Codex",
     "published_at": null,
     "date_source": null,
@@ -128244,7 +128262,7 @@
     ],
     "language": "en-US",
     "content_hash": "6901ffcf6fc3084ce6d50bc4c941cae2ec604a69f0af1e9f79c3d535b21b8b33",
-    "word_count": 156,
+    "word_count": 201,
     "tags": [
       "productivity"
     ],
@@ -128255,7 +128273,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/codex",
-    "last_checked_at": "2026-11-13T05:15:22+00:00",
+    "last_checked_at": "2026-11-26T01:29:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -128263,7 +128281,13 @@
     "content_updated_at": "2026-11-13T05:15:22+00:00",
     "path": "articles/openai/undated/4660833db3faf95d225b",
     "classification_input_hash": "528d2104b0b089d988afb3ee1f5fbdf571c95e1b5fcb0f3a740befaca623d7f7",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "88f88d7d69fda281830b": {
     "id": "88f88d7d69fda281830b",
@@ -128275,8 +128299,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-13T00:33:21.339Z",
-    "last_attempt_at": "2026-11-13T05:15:36+00:00",
+    "sitemap_lastmod": "2026-11-26T00:09:04.967Z",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "title": "ChatGPT for education",
     "published_at": null,
     "date_source": null,
@@ -128289,7 +128313,7 @@
     ],
     "language": "en-US",
     "content_hash": "b0db990ba4864a02b59b745818be3b7ce17a6ba2735f4f91f6ae2b26b151bd9f",
-    "word_count": 154,
+    "word_count": 202,
     "tags": [
       "productivity"
     ],
@@ -128300,7 +128324,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/chatgpt-for-education",
-    "last_checked_at": "2026-11-13T05:15:39+00:00",
+    "last_checked_at": "2026-11-26T01:29:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -128308,7 +128332,13 @@
     "content_updated_at": "2026-11-13T05:15:39+00:00",
     "path": "articles/openai/undated/88f88d7d69fda281830b",
     "classification_input_hash": "852e33cea5fe939f77227260fa3d17fec40548bf54560dcf9b5c78f8277f9725",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "2a7ced57531a3157bfac": {
     "id": "2a7ced57531a3157bfac",
@@ -128320,8 +128350,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-13T00:33:19.528Z",
-    "last_attempt_at": "2026-11-13T05:15:11+00:00",
+    "sitemap_lastmod": "2026-11-26T00:09:05.126Z",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "title": "Building with AI",
     "published_at": null,
     "date_source": null,
@@ -128334,18 +128364,18 @@
     ],
     "language": "en-US",
     "content_hash": "4b51bde3128e682db2fc3104d4676300d10d621e3bdddd2f50d4159ae0db6967",
-    "word_count": 105,
+    "word_count": 152,
     "tags": [
       "productivity"
     ],
     "extractor_version": 2,
-    "content_quality": "short_page",
+    "content_quality": "extracted",
     "tag_evidence": {
       "productivity": "Build AI systems using tools, techniques, and real-world patterns."
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/building-with-ai",
-    "last_checked_at": "2026-11-13T05:15:15+00:00",
+    "last_checked_at": "2026-11-26T01:29:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -128353,7 +128383,13 @@
     "content_updated_at": "2026-11-13T05:15:15+00:00",
     "path": "articles/openai/undated/2a7ced57531a3157bfac",
     "classification_input_hash": "9de95699dfda63319f9e653d2e5242fe4a79b0ab94de9d6e36be8a76efd1b1d0",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "80c168f090a1b911256d": {
     "id": "80c168f090a1b911256d",
@@ -128365,8 +128401,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-13T00:33:18.093Z",
-    "last_attempt_at": "2026-11-13T05:15:32+00:00",
+    "sitemap_lastmod": "2026-11-25T22:45:37.368Z",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "title": "ChatGPT Work",
     "published_at": null,
     "date_source": null,
@@ -128379,7 +128415,7 @@
     ],
     "language": "en-US",
     "content_hash": "1a0a12b4b64789b85c2068323764da5a10f8bbf2911da1bb05ad23b06f294d73",
-    "word_count": 190,
+    "word_count": 235,
     "tags": [
       "productivity"
     ],
@@ -128390,7 +128426,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/chatgpt-work",
-    "last_checked_at": "2026-11-13T05:15:36+00:00",
+    "last_checked_at": "2026-11-26T01:29:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -128398,7 +128434,13 @@
     "content_updated_at": "2026-11-13T05:15:36+00:00",
     "path": "articles/openai/undated/80c168f090a1b911256d",
     "classification_input_hash": "a72b0d959a68368605be6163ce83930b6bf7876e1026ef959f4ca4fd1219c865",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "4922ca6fb0dd92994c34": {
     "id": "4922ca6fb0dd92994c34",
@@ -131649,12 +131691,12 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/openai-academy/"
     ],
-    "sitemap_lastmod": "2026-11-05T08:52:07.733Z",
+    "sitemap_lastmod": "2026-11-25T22:46:08.268Z",
     "title": "Data science workflows with ChatGPT Work",
     "published_at": "2026-07-14",
     "feed_published_at": "2026-07-14",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-13T05:15:48+00:00",
+    "last_attempt_at": "2026-11-26T01:29:13+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
     "description": "Learn practical ChatGPT Work workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.",
@@ -131665,7 +131707,7 @@
     "language": "en-US",
     "page_published_at": "2026-07-14",
     "content_hash": "b4b0ae96e3ae261315da4085d784dc62c48dc243fc33d39cf702a94d6e557e65",
-    "word_count": 169,
+    "word_count": 218,
     "tags": [
       "productivity"
     ],
@@ -131676,7 +131718,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
-    "last_checked_at": "2026-11-13T05:15:52+00:00",
+    "last_checked_at": "2026-11-26T01:29:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -131684,7 +131726,13 @@
     "content_updated_at": "2026-11-13T05:15:52+00:00",
     "path": "articles/openai/2026/a8fe7ab45085b1b3f26a",
     "classification_input_hash": "ebd24e43495270c7a567127d483b97947e3fef873e2b7dea503bd954bc963d4f",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "083efae304f8dcca292d": {
     "id": "083efae304f8dcca292d",
@@ -131697,12 +131745,12 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/openai-academy/"
     ],
-    "sitemap_lastmod": "2026-11-05T08:52:06.717Z",
+    "sitemap_lastmod": "2026-11-25T22:45:53.251Z",
     "title": "Operations workflows with ChatGPT Work",
     "published_at": "2026-05-15",
     "feed_published_at": "2026-05-15",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-13T05:14:55+00:00",
+    "last_attempt_at": "2026-11-26T01:29:14+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex",
     "description": "Learn practical ChatGPT Work workflows for initiative briefs, strategy updates, decision packets, and progress reporting.",
@@ -131713,7 +131761,7 @@
     "language": "en-US",
     "page_published_at": "2026-05-15",
     "content_hash": "83d6ed5afca643466389c0fc4063cb0a91f22394ca7981669a6605d3ae2c602f",
-    "word_count": 193,
+    "word_count": 240,
     "tags": [
       "productivity"
     ],
@@ -131724,7 +131772,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex",
-    "last_checked_at": "2026-11-13T05:14:57+00:00",
+    "last_checked_at": "2026-11-26T01:29:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -131732,7 +131780,13 @@
     "content_updated_at": "2026-11-13T05:14:57+00:00",
     "path": "articles/openai/2026/083efae304f8dcca292d",
     "classification_input_hash": "5bd75d1b3d1927e426c95811981026093f441dcb67c0c1d698f066893621c2ee",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "1018915a22e8f7b1692c": {
     "id": "1018915a22e8f7b1692c",
@@ -131745,12 +131799,12 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/openai-academy/"
     ],
-    "sitemap_lastmod": "2026-11-05T08:52:05.728Z",
+    "sitemap_lastmod": "2026-11-25T22:45:54.706Z",
     "title": "Sales workflows with ChatGPT Work",
     "published_at": "2026-07-14",
     "feed_published_at": "2026-07-14",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-13T05:17:37+00:00",
+    "last_attempt_at": "2026-11-26T01:29:13+00:00",
     "last_error": null,
     "path": "articles/openai/2026/1018915a22e8f7b1692c",
     "modified_at": null,
@@ -131763,7 +131817,7 @@
     "language": "en-US",
     "page_published_at": "2026-07-14",
     "content_hash": "030ac9d7e4490f491ecef8ca2dab118ae231be1c2a66179d6cae0f95bc3bbadf",
-    "word_count": 276,
+    "word_count": 349,
     "tags": [
       "productivity"
     ],
@@ -131774,13 +131828,19 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
-    "last_checked_at": "2026-11-13T05:17:39+00:00",
+    "last_checked_at": "2026-11-26T01:29:17+00:00",
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:17:39+00:00",
     "content_updated_at": "2026-11-13T05:17:39+00:00",
     "classification_input_hash": "8b101341a6240971349268de0dd6612c98cab4856d98927ee3f4064b658d725a",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "ac90ade86eae5c0db28c": {
     "id": "ac90ade86eae5c0db28c",
@@ -131793,12 +131853,12 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/openai-academy/"
     ],
-    "sitemap_lastmod": "2026-11-05T08:52:05.713Z",
+    "sitemap_lastmod": "2026-11-25T22:45:59.298Z",
     "title": "Everyday work with ChatGPT Work",
     "published_at": "2026-04-23",
     "feed_published_at": "2026-04-23",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-13T05:15:50+00:00",
+    "last_attempt_at": "2026-11-26T01:29:15+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
     "description": "Learn practical ChatGPT Work workflows for recurring tasks, updates, research, planning, and team operations.",
@@ -131809,7 +131869,7 @@
     "language": "en-US",
     "page_published_at": "2026-04-23",
     "content_hash": "98a4b66d8ada69783d7d44525cc74f96a03f062fb9f47929e9dfa60c822ff9d6",
-    "word_count": 268,
+    "word_count": 339,
     "tags": [
       "productivity"
     ],
@@ -131820,7 +131880,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
-    "last_checked_at": "2026-11-13T05:15:53+00:00",
+    "last_checked_at": "2026-11-26T01:29:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -131828,7 +131888,13 @@
     "content_updated_at": "2026-11-13T05:15:53+00:00",
     "path": "articles/openai/2026/ac90ade86eae5c0db28c",
     "classification_input_hash": "b8ed94b3cd9c68fa8aa19642c1b5c6b5f0e550d1ebf3a0e922ac5d3e0295075a",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "66439e0ac0aedcb0a787": {
     "id": "66439e0ac0aedcb0a787",
@@ -132040,12 +132106,12 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/openai-academy/"
     ],
-    "sitemap_lastmod": "2026-11-05T07:38:46.437Z",
+    "sitemap_lastmod": "2026-11-25T22:45:50.078Z",
     "title": "Finance workflows with ChatGPT Work",
     "published_at": "2026-05-12",
     "feed_published_at": "2026-05-12",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-13T05:16:00+00:00",
+    "last_attempt_at": "2026-11-26T01:29:15+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/academy/how-finance-teams-use-codex",
     "description": "Learn practical ChatGPT Work workflows for reporting, variance analysis, forecasts, monthly reviews, and decision-ready finance deliverables.",
@@ -132056,7 +132122,7 @@
     "language": "en-US",
     "page_published_at": "2026-05-12",
     "content_hash": "b8a12e5066b824eba7ebe86ecc5b0facf56357d4bb02f759ab854d8dffadb584",
-    "word_count": 219,
+    "word_count": 303,
     "tags": [
       "productivity"
     ],
@@ -132067,7 +132133,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/academy/how-finance-teams-use-codex",
-    "last_checked_at": "2026-11-13T05:16:03+00:00",
+    "last_checked_at": "2026-11-26T01:29:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -132075,7 +132141,13 @@
     "content_updated_at": "2026-11-13T05:16:03+00:00",
     "path": "articles/openai/2026/ce943383d65893dfe9ef",
     "classification_input_hash": "25e30f886940b8098f8f85cb43dcecbd228741b73f278ab93b90d1b14ed3691d",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "2ffc54a54257793e4aba": {
     "id": "2ffc54a54257793e4aba",
@@ -153342,12 +153414,12 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-11-25T01:34:13.713Z",
+    "sitemap_lastmod": "2026-11-25T17:44:47.441Z",
     "title": "Introducing ChatGPT Wallet",
     "published_at": "2026-11-13",
     "feed_published_at": "2026-11-13",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:11+00:00",
+    "last_attempt_at": "2026-11-26T01:29:12+00:00",
     "last_error": null,
     "path": "articles/openai/2026/7d4d71d056da02862d0b",
     "modified_at": null,
@@ -153370,7 +153442,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/introducing-chatgpt-wallet",
-    "last_checked_at": "2026-11-25T05:33:13+00:00",
+    "last_checked_at": "2026-11-26T01:29:15+00:00",
     "etag": null,
     "http_last_modified": null,
     "tags": [
@@ -196146,7 +196218,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-11-25T05:33:44+00:00",
+    "last_attempt_at": "2026-11-26T01:29:17+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -196165,7 +196237,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-11-25T05:33:47+00:00",
+    "last_checked_at": "2026-11-26T01:29:21+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -196682,7 +196754,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-11-25T05:33:44+00:00",
+    "last_attempt_at": "2026-11-26T01:29:17+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -196708,7 +196780,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-11-25T05:33:47+00:00",
+    "last_checked_at": "2026-11-26T01:29:20+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -213960,7 +214032,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-11-25T05:33:42+00:00",
+    "last_attempt_at": "2026-11-26T01:29:15+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -213979,7 +214051,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-11-25T05:33:43+00:00",
+    "last_checked_at": "2026-11-26T01:29:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -242662,7 +242734,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-11-25T05:33:44+00:00",
+    "last_attempt_at": "2026-11-26T01:29:17+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -242688,7 +242760,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-11-25T05:33:46+00:00",
+    "last_checked_at": "2026-11-26T01:29:20+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -242727,7 +242799,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-11-25T05:33:44+00:00",
+    "last_attempt_at": "2026-11-26T01:29:17+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -242753,7 +242825,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-11-25T05:33:46+00:00",
+    "last_checked_at": "2026-11-26T01:29:20+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -243729,7 +243801,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-11-25T05:33:43+00:00",
+    "last_attempt_at": "2026-11-26T01:29:16+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -243748,7 +243820,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-11-25T05:33:45+00:00",
+    "last_checked_at": "2026-11-26T01:29:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -243977,7 +244049,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-11-25T05:33:43+00:00",
+    "last_attempt_at": "2026-11-26T01:29:16+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -243996,7 +244068,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-11-25T05:33:44+00:00",
+    "last_checked_at": "2026-11-26T01:29:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -244320,7 +244392,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-11-25T05:33:43+00:00",
+    "last_attempt_at": "2026-11-26T01:29:16+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -244339,7 +244411,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-11-25T05:33:44+00:00",
+    "last_checked_at": "2026-11-26T01:29:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -252458,7 +252530,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2026/08/view-google-chat-usage-metrics-in-Gemini-reports-dashboard.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
     ],
     "title": "View Google Chat usage metrics in Gemini reports dashboard",
     "published_at": "2026-08-20",
@@ -259548,7 +259621,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2026/04/create-custom-branded-avatars-in-google-vids-with-Nano-Banana-2.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
     ],
     "title": "Create custom branded avatars in Google Vids with Nano Banana 2",
     "published_at": "2026-04-22",
@@ -266624,7 +266698,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/12/gmail-data-classification-header-footer-messages.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
     ],
     "title": "Gmail data classification update: include header or footer message",
     "published_at": "2025-12-11",
@@ -273713,7 +273788,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/08/move-object-one-pixel-google-slides.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
     ],
     "title": "Arrow keys now move an object by a pixel distance in Google Slides",
     "published_at": "2025-08-19",
@@ -280828,7 +280904,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2025/04/upload-content-to-read-along-google-classroom.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
     ],
     "title": "Educators can now upload content to Read Along in Google Classroom",
     "published_at": "2025-04-09",
@@ -287910,7 +287987,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2024/11/google-meet-automatic-framing-virtual-background-improvements.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
     ],
     "title": "Automatic framing is now available to everyone in Google Meet video calls, plus an improved experience when using virtual backgrounds",
     "published_at": "2024-11-19",
@@ -294998,6 +295076,7 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2024/06/additional-admin-space-management-capabilities-google-chat-api.html",
     "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051",
       "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
     ],
     "title": "Additional admin space management capabilities in Google Chat API are now available in Developer Preview Program",
@@ -302049,7 +302128,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2024/01/google-meet-ultra-low-latency-live-streaming-improvements.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
     ],
     "title": "Improvements to Google Meet ultra-low latency live streaming",
     "published_at": "2024-01-03",
@@ -309097,7 +309177,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2023/08/shareable-class-templates-classwork-google-classroom-beta.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
     ],
     "title": "Simplify lesson planning with shareable class templates and classwork with new Google Classroom beta",
     "published_at": "2023-08-07",
@@ -316139,7 +316220,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2023/02/client-side-encryption-google-calendar.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
     ],
     "title": "Client-side encryption for Google Calendar is now generally available",
     "published_at": "2023-02-14",
@@ -323156,7 +323238,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2022/07/live-stream-google-meet-events-via-youtube.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
     ],
     "title": "Live stream Google Meet events via YouTube",
     "published_at": "2022-07-21",
@@ -330154,7 +330237,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2022/01/companion-mode-for-google-meet.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
     ],
     "title": "Use Companion mode with Google Meet hardware and Nest Hub Max to maximize collaboration during hybrid meetings",
     "published_at": "2022-01-13",
@@ -337132,7 +337216,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2021/07/image-placeholders-make-it-easy-to-work.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
     ],
     "title": "Image placeholders make it easy to work as a team with images in Slides themes and layouts",
     "published_at": "2021-07-23",
@@ -344135,7 +344220,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2021/02/postmaster-tools-api-now-available.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
     ],
     "title": "Postmaster Tools API now available",
     "published_at": "2021-02-04",
@@ -351152,7 +351238,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2020/07/set-default-meeting-length-for-google-calendar.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
     ],
     "title": "Set the default meeting length for Google Calendar events in your domain",
     "published_at": "2020-07-28",
@@ -358055,7 +358142,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2019/11/getting-started-sheets-coursera.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
     ],
     "title": "Learn how to organize and analyze data with Google Sheets on Coursera",
     "published_at": "2019-11-04",
@@ -364965,7 +365053,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2019/04/access-transparency-cloud-data-security-trust.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
     ],
     "title": "Increase trust in cloud data security with Access Transparency",
     "published_at": "2019-04-10",
@@ -371908,7 +371997,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2018/10/manage-your-jamboard-fleet-directly.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
     ],
     "title": "Manage your Jamboard fleet directly from the Admin console",
     "published_at": "2018-10-08",
@@ -378806,7 +378896,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2018/04/think-macro-google-sheets.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
     ],
     "title": "Think macro: record actions in Google Sheets to skip repetitive work ",
     "published_at": "2018-04-11",
@@ -385612,7 +385703,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2017/08/recognized-handwriting-editing-gif.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
     ],
     "title": "Recognized handwriting editing, GIF support, and more with the latest Jamboard release",
     "published_at": "2017-08-09",
@@ -392534,7 +392626,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2016/09/historical-googlefinance-data-no-longer.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
     ],
     "title": "Historical GOOGLEFINANCE data no longer accessible outside of Google Sheets",
     "published_at": "2016-09-27",
@@ -399460,7 +399553,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2015/12/introducing-new-calendar-resource-api.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
     ],
     "title": "Introducing the new Calendar Resource API",
     "published_at": "2015-12-15",
@@ -406347,7 +406441,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2015/03/simpler-deployment-of-2-step.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
     ],
     "title": "Simpler deployment of 2-Step Verification",
     "published_at": "2015-03-11",
@@ -413247,7 +413342,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2014/08/support-for-third-party.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
     ],
     "title": "Support for third-party internationalized email addresses in Gmail",
     "published_at": "2014-08-06",
@@ -420167,7 +420263,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2013/01/scheduled-release-track-features-update_30.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
     ],
     "title": "Scheduled Release track features update 1/31/13",
     "published_at": "2013-01-30",
@@ -427124,7 +427221,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2012/01/improvements-to-gmail-offline-chrome.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
     ],
     "title": "Improvements to the Gmail offline Chrome app",
     "published_at": "2012-01-13",
@@ -434034,7 +434132,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2011/04/customize-your-own-inbox-background.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
     ],
     "title": "Customize your own inbox! Background images in Gmail Themes now available",
     "published_at": "2011-04-14",
@@ -441011,7 +441110,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2010/06/app-tuesday-16-new-apps-available-for.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
     ],
     "title": "App Tuesday: 16 new apps available for your users in the Apps Marketplace",
     "published_at": "2010-06-15",
@@ -448053,7 +448153,8 @@
     "first_seen_at": "2026-11-16T11:01:44+00:00",
     "url": "https://workspaceupdates.googleblog.com/2009/02/updates-to-attachments-in-gmail.html",
     "discovered_via": [
-      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201",
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
     ],
     "title": "Updates to attachments in Gmail",
     "published_at": "2009-02-26",
@@ -473346,7 +473447,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-11-25T05:33:39+00:00",
+    "last_attempt_at": "2026-11-26T01:29:14+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -473365,7 +473466,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-11-25T05:33:39+00:00",
+    "last_checked_at": "2026-11-26T01:29:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -474291,7 +474392,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-11-25T05:33:28+00:00",
+    "last_attempt_at": "2026-11-26T01:29:12+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -474317,7 +474418,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-11-25T05:33:29+00:00",
+    "last_checked_at": "2026-11-26T01:29:15+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -474358,7 +474459,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-11-25T05:33:27+00:00",
+    "last_attempt_at": "2026-11-26T01:29:12+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -474424,7 +474525,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-11-25T05:33:28+00:00",
+    "last_checked_at": "2026-11-26T01:29:15+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -478623,7 +478724,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-11-25T05:33:44+00:00",
+    "last_attempt_at": "2026-11-26T01:29:16+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -478649,7 +478750,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-11-25T05:33:45+00:00",
+    "last_checked_at": "2026-11-26T01:29:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -478948,7 +479049,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-11-25T05:33:43+00:00",
+    "last_attempt_at": "2026-11-26T01:29:15+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -478967,7 +479068,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-11-25T05:33:44+00:00",
+    "last_checked_at": "2026-11-26T01:29:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -489280,7 +489381,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-11-25T05:33:42+00:00",
+    "last_attempt_at": "2026-11-26T01:29:15+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -489306,7 +489407,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-11-25T05:33:43+00:00",
+    "last_checked_at": "2026-11-26T01:29:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -510137,13 +510238,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-11-25T01:57:46.076Z",
+    "sitemap_lastmod": "2026-11-26T00:23:02.666Z",
     "title": "More ways to move care forward with ChatGPT for Healthcare",
     "published_at": "2026-11-16",
     "aliases": [],
     "feed_published_at": "2026-11-16",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:09+00:00",
+    "last_attempt_at": "2026-11-26T01:29:12+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
@@ -510164,7 +510265,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-    "last_checked_at": "2026-11-25T05:33:12+00:00",
+    "last_checked_at": "2026-11-26T01:29:15+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -510198,13 +510299,13 @@
       "https://openai.com/sitemap.xml/research/",
       "https://openai.com/sitemap.xml/science/"
     ],
-    "sitemap_lastmod": "2026-11-25T03:47:22.581Z",
+    "sitemap_lastmod": "2026-11-25T19:41:20.223Z",
     "title": "Broadening access to AI for scientists",
     "published_at": "2026-11-16",
     "aliases": [],
     "feed_published_at": "2026-11-16",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:09+00:00",
+    "last_attempt_at": "2026-11-26T01:29:12+00:00",
     "last_error": null,
     "path": "articles/openai/2026/2d7a5d6b20fff3cd431e",
     "modified_at": null,
@@ -510227,7 +510328,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-    "last_checked_at": "2026-11-25T05:33:11+00:00",
+    "last_checked_at": "2026-11-26T01:29:15+00:00",
     "etag": null,
     "http_last_modified": null,
     "tags": [
@@ -512309,13 +512410,13 @@
       "https://openai.com/sitemap.xml/publication/",
       "https://openai.com/sitemap.xml/research/"
     ],
-    "sitemap_lastmod": "2026-11-25T01:34:06.427Z",
+    "sitemap_lastmod": "2026-11-26T00:26:15.929Z",
     "title": "Advancing chip design with OpenAI models",
     "published_at": "2026-11-18",
     "aliases": [],
     "feed_published_at": "2026-11-18",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:03+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
@@ -512336,7 +512437,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "last_checked_at": "2026-11-25T05:33:06+00:00",
+    "last_checked_at": "2026-11-26T01:29:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -515947,7 +516048,7 @@
       "https://openai.com/sitemap.xml/page/"
     ],
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:43:03+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "title": "Portland Leather reaches new website visitors with ChatGPT Ads",
     "published_at": "2026-11-19",
     "date_source": "visible_article_header",
@@ -515970,7 +516071,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/ads/customers/portland-leather",
-    "last_checked_at": "2026-11-25T00:43:04+00:00",
+    "last_checked_at": "2026-11-26T01:29:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -515993,7 +516094,7 @@
       "https://openai.com/sitemap.xml/page/"
     ],
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:54+00:00",
+    "last_attempt_at": "2026-11-26T01:29:10+00:00",
     "title": "WeightWatchers grows membership signups with ChatGPT Ads",
     "published_at": "2026-11-19",
     "date_source": "visible_article_header",
@@ -516016,7 +516117,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/ads/customers/weightwatchers",
-    "last_checked_at": "2026-11-25T00:42:55+00:00",
+    "last_checked_at": "2026-11-26T01:29:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516046,7 +516147,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:02+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
     "description": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
@@ -516067,7 +516168,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-    "last_checked_at": "2026-11-25T05:33:05+00:00",
+    "last_checked_at": "2026-11-26T01:29:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516102,7 +516203,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:56+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
@@ -516123,7 +516224,7 @@
     "extractor_version": 2,
     "content_quality": "short_page",
     "final_url": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "last_checked_at": "2026-11-25T00:42:57+00:00",
+    "last_checked_at": "2026-11-26T01:29:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516156,7 +516257,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:43:04+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/learn/pr-scans-demo",
     "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
@@ -516177,7 +516278,7 @@
     "extractor_version": 2,
     "content_quality": "reference_page",
     "final_url": "https://openai.com/business/learn/pr-scans-demo",
-    "last_checked_at": "2026-11-25T00:43:05+00:00",
+    "last_checked_at": "2026-11-26T01:29:13+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516210,7 +516311,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:52+00:00",
+    "last_attempt_at": "2026-11-26T01:29:08+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
@@ -516231,7 +516332,7 @@
     "extractor_version": 2,
     "content_quality": "reference_page",
     "final_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "last_checked_at": "2026-11-25T00:42:54+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516264,7 +516365,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:54+00:00",
+    "last_attempt_at": "2026-11-26T01:29:09+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/learn/deploying-daybreak-red",
     "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
@@ -516294,7 +516395,7 @@
     "extractor_version": 2,
     "content_quality": "short_page",
     "final_url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "last_checked_at": "2026-11-25T00:42:55+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516323,7 +516424,7 @@
     ],
     "title": "Prompting GPT-Live for languages and regional accents",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:53+00:00",
+    "last_attempt_at": "2026-11-26T01:29:08+00:00",
     "published_at": "2026-11-19",
     "date_source": "visible_article_header",
     "modified_at": null,
@@ -516345,10 +516446,10 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
-    "last_checked_at": "2026-11-25T00:42:54+00:00",
+    "last_checked_at": "2026-11-26T01:29:10+00:00",
     "last_error": null,
-    "etag": "W/\"35cbc445456388db050a2b05263c4ca4\"",
-    "http_last_modified": "Wed, 25 Nov 2026 00:42:53 GMT",
+    "etag": "W/\"6cb87f0779de483b484bbd980fd5f127\"",
+    "http_last_modified": "Thu, 26 Nov 2026 01:29:09 GMT",
     "tags": [
       "llm",
       "productivity"
@@ -516380,7 +516481,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:51+00:00",
+    "last_attempt_at": "2026-11-26T01:29:08+00:00",
     "modified_at": "2026-11-19",
     "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac",
     "description": "Gemini for Mac now automates repetitive tasks by navigating apps and websites for you. Streamline your workflow and get the app to start saving time.",
@@ -516397,7 +516498,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac",
-    "last_checked_at": "2026-11-25T00:44:56+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516432,7 +516533,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:53+00:00",
+    "last_attempt_at": "2026-11-26T01:29:08+00:00",
     "modified_at": "2026-11-19",
     "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history",
     "description": "Transfer your chat history into Gemini. Import your ZIP files and AI summaries to continue conversations seamlessly. Get the details.",
@@ -516446,7 +516547,7 @@
     "extractor_version": 2,
     "content_quality": "short_page",
     "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history",
-    "last_checked_at": "2026-11-25T00:43:31+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516476,7 +516577,7 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:54+00:00",
+    "last_attempt_at": "2026-11-26T01:29:10+00:00",
     "title": "Building the right way: Lessons from 20 years in The Dalles",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
@@ -516495,7 +516596,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/the-dalles-data-center-20-years",
-    "last_checked_at": "2026-11-25T00:43:06+00:00",
+    "last_checked_at": "2026-11-26T01:29:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516519,7 +516620,7 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:52+00:00",
+    "last_attempt_at": "2026-11-26T01:29:08+00:00",
     "title": "We’re partnering with Blue Origin on our first heavy-lift Project Suncatcher launch.",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
@@ -516538,7 +516639,7 @@
     "extractor_version": 2,
     "content_quality": "short_page",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership",
-    "last_checked_at": "2026-11-25T00:43:24+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516562,7 +516663,7 @@
     ],
     "sitemap_lastmod": "2026-11-23",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:43:00+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "title": "See some of the work from Google Flow and Flow Music Sessions artists",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
@@ -516581,7 +516682,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists",
-    "last_checked_at": "2026-11-25T00:43:04+00:00",
+    "last_checked_at": "2026-11-26T01:29:13+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516609,7 +516710,7 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:43:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "title": "How we’re putting one of quantum mechanics’ deepest features to the test at scale.",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
@@ -516625,7 +516726,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale",
-    "last_checked_at": "2026-11-25T00:43:22+00:00",
+    "last_checked_at": "2026-11-26T01:29:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516649,7 +516750,7 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:57+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "title": "Walter Isaacson on curiosity and creativity in the AI age.",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
@@ -516665,7 +516766,7 @@
     "extractor_version": 2,
     "content_quality": "short_page",
     "final_url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
-    "last_checked_at": "2026-11-25T00:43:01+00:00",
+    "last_checked_at": "2026-11-26T01:29:13+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516689,7 +516790,7 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:52+00:00",
+    "last_attempt_at": "2026-11-26T01:29:08+00:00",
     "title": "Genie 4 is now available on the Gemini API.",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
@@ -516705,7 +516806,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api",
-    "last_checked_at": "2026-11-25T00:43:11+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516733,7 +516834,7 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:43:04+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "title": "Introducing Tool Retrieval in the Gemini API",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
@@ -516752,7 +516853,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-    "last_checked_at": "2026-11-25T00:43:10+00:00",
+    "last_checked_at": "2026-11-26T01:29:15+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516780,7 +516881,7 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:55+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "title": "Small businesses, big results: How teams scale with AI",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
@@ -516799,7 +516900,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories",
-    "last_checked_at": "2026-11-25T00:43:06+00:00",
+    "last_checked_at": "2026-11-26T01:29:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516832,7 +516933,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:43:04+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html",
     "description": null,
@@ -516846,7 +516947,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html",
-    "last_checked_at": "2026-11-25T00:43:04+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516879,7 +516980,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:43:00+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html",
     "description": null,
@@ -516893,7 +516994,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html",
-    "last_checked_at": "2026-11-25T00:43:00+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516926,7 +517027,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:56+00:00",
+    "last_attempt_at": "2026-11-26T01:29:11+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/improved-syncing-of-guest-additions-across-calendar-services.html",
     "description": null,
@@ -516940,7 +517041,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/improved-syncing-of-guest-additions-across-calendar-services.html",
-    "last_checked_at": "2026-11-25T00:42:56+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -516973,7 +517074,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:54+00:00",
+    "last_attempt_at": "2026-11-26T01:29:10+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html",
     "description": null,
@@ -516987,7 +517088,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html",
-    "last_checked_at": "2026-11-25T00:42:54+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517014,13 +517115,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-24T03:20:50.691Z",
+    "sitemap_lastmod": "2026-11-25T05:59:12.850Z",
     "title": "Combatting adversarial distillation",
     "published_at": "2026-11-20",
     "aliases": [],
     "feed_published_at": "2026-11-20",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:51+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/combatting-adversarial-distillation",
     "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
@@ -517041,7 +517142,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/combatting-adversarial-distillation",
-    "last_checked_at": "2026-11-25T00:42:53+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517074,7 +517175,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-20",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:50+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/hebbia",
     "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
@@ -517095,7 +517196,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/hebbia",
-    "last_checked_at": "2026-11-25T00:42:52+00:00",
+    "last_checked_at": "2026-11-26T01:29:11+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517127,13 +517228,13 @@
       "https://openai.com/sitemap.xml/research/",
       "https://openai.com/sitemap.xml/science/"
     ],
-    "sitemap_lastmod": "2026-11-25T01:34:59.050Z",
+    "sitemap_lastmod": "2026-11-25T21:21:17.769Z",
     "title": "Can AI help scientists identify promising drug candidates?",
     "published_at": "2026-11-20",
     "aliases": [],
     "feed_published_at": "2026-11-20",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/introducing-medchembench",
     "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
@@ -517159,7 +517260,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/introducing-medchembench",
-    "last_checked_at": "2026-11-25T05:33:04+00:00",
+    "last_checked_at": "2026-11-26T01:29:10+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517190,7 +517291,7 @@
     ],
     "title": "How I stay in the flow with Ultrafast",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:50+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "published_at": "2026-11-20",
     "date_source": "visible_article_header",
     "modified_at": null,
@@ -517212,10 +517313,10 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast",
-    "last_checked_at": "2026-11-25T00:42:51+00:00",
+    "last_checked_at": "2026-11-26T01:29:08+00:00",
     "last_error": null,
-    "etag": "W/\"877f41ac4ab3fc68a7249718174baffc\"",
-    "http_last_modified": "Wed, 25 Nov 2026 00:42:51 GMT",
+    "etag": "W/\"88acf70796f8236452616445e40b3bfc\"",
+    "http_last_modified": "Thu, 26 Nov 2026 01:29:08 GMT",
     "tags": [
       "llm",
       "productivity"
@@ -517243,7 +517344,7 @@
     ],
     "title": "Time awareness and async input for personal agents",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:51+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "published_at": "2026-11-20",
     "date_source": "visible_article_header",
     "modified_at": null,
@@ -517265,10 +517366,10 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents",
-    "last_checked_at": "2026-11-25T00:42:53+00:00",
+    "last_checked_at": "2026-11-26T01:29:10+00:00",
     "last_error": null,
-    "etag": "W/\"f7a0701c9547ca64b71d4c2419e65fb9\"",
-    "http_last_modified": "Wed, 25 Nov 2026 00:42:51 GMT",
+    "etag": "W/\"5614d5c6dcaa6a96352d7ff924fbcdc1\"",
+    "http_last_modified": "Thu, 26 Nov 2026 01:29:08 GMT",
     "tags": [
       "llm",
       "productivity"
@@ -517297,7 +517398,7 @@
     "sitemap_lastmod": "2026-11-20T12:41:01.161Z",
     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement ",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:50+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "published_at": "2026-11-20",
     "date_source": "structured_metadata",
     "modified_at": "2026-11-20",
@@ -517316,7 +517417,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://www.anthropic.com/news/ipo-close",
-    "last_checked_at": "2026-11-25T00:42:51+00:00",
+    "last_checked_at": "2026-11-26T01:29:08+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517432,7 +517533,7 @@
     ],
     "sitemap_lastmod": "2026-11-20",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:51+00:00",
+    "last_attempt_at": "2026-11-26T01:29:08+00:00",
     "title": "How Watch Duty is using Gemini to get wildfire alerts out faster",
     "published_at": "2026-11-20",
     "date_source": "structured_metadata",
@@ -517451,7 +517552,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool",
-    "last_checked_at": "2026-11-25T00:43:10+00:00",
+    "last_checked_at": "2026-11-26T01:29:10+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517484,7 +517585,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-20",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:51+00:00",
+    "last_attempt_at": "2026-11-26T01:29:08+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-20-2026.html",
     "description": null,
@@ -517498,7 +517599,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-20-2026.html",
-    "last_checked_at": "2026-11-25T00:42:51+00:00",
+    "last_checked_at": "2026-11-26T01:29:08+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517531,7 +517632,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-20",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:51+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/expanded-google-vault-support-for-external-spaces-and-group-conversations-in-Google-Chat.html",
     "description": null,
@@ -517545,7 +517646,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/expanded-google-vault-support-for-external-spaces-and-group-conversations-in-Google-Chat.html",
-    "last_checked_at": "2026-11-25T00:42:51+00:00",
+    "last_checked_at": "2026-11-26T01:29:08+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517574,7 +517675,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-20",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:50+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html",
     "description": null,
@@ -517588,7 +517689,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517621,7 +517722,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-20",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:50+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html",
     "description": null,
@@ -517635,7 +517736,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517668,7 +517769,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-20",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:50+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
     "description": null,
@@ -517682,7 +517783,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517829,13 +517930,13 @@
       "https://openai.com/sitemap.xml/research/",
       "https://openai.com/sitemap.xml/safety/"
     ],
-    "sitemap_lastmod": "2026-11-25T01:34:05.998Z",
+    "sitemap_lastmod": "2026-11-25T08:21:31.947Z",
     "title": "Perplexity and Intelligence",
     "published_at": "2026-11-22",
     "aliases": [],
     "feed_published_at": "2026-11-22",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/perplexity-and-intelligence",
     "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
@@ -517856,7 +517957,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/perplexity-and-intelligence",
-    "last_checked_at": "2026-11-25T05:33:04+00:00",
+    "last_checked_at": "2026-11-26T01:29:09+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517883,13 +517984,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/learn-webinars/"
     ],
-    "sitemap_lastmod": "2026-11-24T20:56:56.022Z",
+    "sitemap_lastmod": "2026-11-25T21:27:02.589Z",
     "title": "Connected intelligence for in-house legal",
     "published_at": "2026-11-23",
     "aliases": [],
     "feed_published_at": "2026-11-23",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:49+00:00",
+    "last_attempt_at": "2026-11-26T01:29:06+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
     "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
@@ -517910,7 +518011,7 @@
     "extractor_version": 2,
     "content_quality": "short_page",
     "final_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "last_checked_at": "2026-11-25T00:42:51+00:00",
+    "last_checked_at": "2026-11-26T01:29:08+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -517944,7 +518045,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-23",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:05+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/introducing-shirudo",
     "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
@@ -517974,7 +518075,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/introducing-shirudo",
-    "last_checked_at": "2026-11-25T05:33:03+00:00",
+    "last_checked_at": "2026-11-26T01:29:08+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518001,13 +518102,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/startup/"
     ],
-    "sitemap_lastmod": "2026-11-24T21:12:50.229Z",
+    "sitemap_lastmod": "2026-11-25T17:08:46.945Z",
     "title": "Richpanel helps companies automate 50% of support in 30 days",
     "published_at": "2026-11-23",
     "aliases": [],
     "feed_published_at": "2026-11-23",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:49+00:00",
+    "last_attempt_at": "2026-11-26T01:29:06+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
     "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
@@ -518028,7 +518129,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:08+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518059,7 +518160,7 @@
     ],
     "title": "Building security review into your SDLC with Codex Security",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:47+00:00",
+    "last_attempt_at": "2026-11-26T01:29:04+00:00",
     "published_at": "2026-11-23",
     "date_source": "visible_article_header",
     "modified_at": null,
@@ -518116,10 +518217,10 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
-    "last_checked_at": "2026-11-25T00:42:48+00:00",
+    "last_checked_at": "2026-11-26T01:29:05+00:00",
     "last_error": null,
-    "etag": "W/\"cef84263f96dc3a6cf6eeb20bbaccaca\"",
-    "http_last_modified": "Wed, 25 Nov 2026 00:42:48 GMT",
+    "etag": "W/\"8eb277542fe77ec74fd46b1505608583\"",
+    "http_last_modified": "Thu, 26 Nov 2026 01:29:05 GMT",
     "tags": [
       "llm",
       "productivity"
@@ -518149,7 +518250,7 @@
     "sitemap_lastmod": "2026-11-23T22:13:27.525Z",
     "title": "Working with AI",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:49+00:00",
+    "last_attempt_at": "2026-11-26T01:29:06+00:00",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
     "modified_at": "2026-11-23",
@@ -518224,7 +518325,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://www.anthropic.com/research/working-with-ai",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518255,7 +518356,7 @@
     ],
     "title": "The enterprise guide to securing coding agents",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:49+00:00",
+    "last_attempt_at": "2026-11-26T01:29:06+00:00",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -518277,7 +518378,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518308,7 +518409,7 @@
     ],
     "title": "Introducing Claude Ship",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:47+00:00",
+    "last_attempt_at": "2026-11-26T01:29:04+00:00",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -518323,7 +518424,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/introducing-claude-ship",
-    "last_checked_at": "2026-11-25T00:42:49+00:00",
+    "last_checked_at": "2026-11-26T01:29:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518354,7 +518455,7 @@
     ],
     "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:48+00:00",
+    "last_attempt_at": "2026-11-26T01:29:05+00:00",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -518369,7 +518470,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518398,7 +518499,7 @@
     ],
     "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:47+00:00",
+    "last_attempt_at": "2026-11-26T01:29:04+00:00",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -518413,7 +518514,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-    "last_checked_at": "2026-11-25T00:42:49+00:00",
+    "last_checked_at": "2026-11-26T01:29:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518441,7 +518542,7 @@
     ],
     "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:49+00:00",
+    "last_attempt_at": "2026-11-26T01:29:06+00:00",
     "published_at": "2026-11-23",
     "date_source": "visible_article_header",
     "modified_at": null,
@@ -518698,7 +518799,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518726,7 +518827,7 @@
     ],
     "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:48+00:00",
+    "last_attempt_at": "2026-11-26T01:29:05+00:00",
     "published_at": "2026-11-23",
     "date_source": "visible_article_header",
     "modified_at": null,
@@ -518823,7 +518924,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://alignment.anthropic.com/2026/neuron-basis-theory",
-    "last_checked_at": "2026-11-25T00:42:49+00:00",
+    "last_checked_at": "2026-11-26T01:29:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518853,7 +518954,7 @@
     "sitemap_lastmod": "2026-11-23",
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:48+00:00",
+    "last_attempt_at": "2026-11-26T01:29:05+00:00",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
     "modified_at": "2026-11-23",
@@ -518915,9 +519016,9 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-    "last_checked_at": "2026-11-25T00:42:50+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
-    "etag": "\"oDHYTA\"",
+    "etag": "\"k_X4ig\"",
     "http_last_modified": null,
     "tags": [
       "llm"
@@ -518948,7 +519049,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-23",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:48+00:00",
+    "last_attempt_at": "2026-11-26T01:29:05+00:00",
     "modified_at": "2026-11-23",
     "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks",
     "description": "Boost productivity with Google Gemini Canvas. Build web apps, create custom study tools, and refine writing side-by-side. Try it in your next chat.",
@@ -518962,7 +519063,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks",
-    "last_checked_at": "2026-11-25T00:43:00+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -518990,7 +519091,7 @@
     ],
     "sitemap_lastmod": "2026-11-23",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:49+00:00",
+    "last_attempt_at": "2026-11-26T01:29:06+00:00",
     "title": "See what 6 builders are making with Gemini 4 Hydrogen",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
@@ -519009,7 +519110,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders",
-    "last_checked_at": "2026-11-25T00:42:52+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519037,7 +519138,7 @@
     ],
     "sitemap_lastmod": "2026-11-23",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:50+00:00",
+    "last_attempt_at": "2026-11-26T01:29:07+00:00",
     "title": "Introducing file slicing controls in the Gemini API",
     "published_at": "2026-11-23",
     "date_source": "structured_metadata",
@@ -519056,7 +519157,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls",
-    "last_checked_at": "2026-11-25T00:42:54+00:00",
+    "last_checked_at": "2026-11-26T01:29:08+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519091,7 +519192,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-23",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:49+00:00",
+    "last_attempt_at": "2026-11-26T01:29:05+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html",
     "description": null,
@@ -519105,7 +519206,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html",
-    "last_checked_at": "2026-11-25T00:42:49+00:00",
+    "last_checked_at": "2026-11-26T01:29:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519134,7 +519235,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-23",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:47+00:00",
+    "last_attempt_at": "2026-11-26T01:29:04+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html",
     "description": null,
@@ -519148,7 +519249,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html",
-    "last_checked_at": "2026-11-25T00:42:47+00:00",
+    "last_checked_at": "2026-11-26T01:29:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519691,13 +519792,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-25T03:03:30.510Z",
+    "sitemap_lastmod": "2026-11-25T23:19:45.472Z",
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "published_at": "2026-11-24",
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:02+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
@@ -519718,7 +519819,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "last_checked_at": "2026-11-25T05:33:01+00:00",
+    "last_checked_at": "2026-11-26T01:29:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519745,13 +519846,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-25T04:38:20.930Z",
+    "sitemap_lastmod": "2026-11-25T20:22:48.304Z",
     "title": "How Intentful uses dots to make more time for growth",
     "published_at": "2026-11-24",
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:03+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/intentful-dots",
     "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
@@ -519772,7 +519873,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/intentful-dots",
-    "last_checked_at": "2026-11-25T05:33:02+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519799,13 +519900,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-25T04:27:59.832Z",
+    "sitemap_lastmod": "2026-11-25T19:16:49.899Z",
     "title": "How iFood scales coding agents across 15,000 repositories",
     "published_at": "2026-11-24",
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:02+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/ifood",
     "description": null,
@@ -519826,7 +519927,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/ifood",
-    "last_checked_at": "2026-11-25T05:33:02+00:00",
+    "last_checked_at": "2026-11-26T01:29:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519857,13 +519958,13 @@
       "https://openai.com/sitemap.xml/publication/",
       "https://openai.com/sitemap.xml/science/"
     ],
-    "sitemap_lastmod": "2026-11-25T05:30:28.997Z",
+    "sitemap_lastmod": "2026-11-25T22:00:59.977Z",
     "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
     "published_at": "2026-11-24",
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
@@ -519914,7 +520015,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "last_checked_at": "2026-11-25T05:33:01+00:00",
+    "last_checked_at": "2026-11-26T01:29:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519944,13 +520045,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/science/"
     ],
-    "sitemap_lastmod": "2026-11-25T03:01:45.082Z",
+    "sitemap_lastmod": "2026-11-26T00:20:01.787Z",
     "title": "Searching for distant planets with Astra",
     "published_at": "2026-11-24",
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T05:33:01+00:00",
+    "last_attempt_at": "2026-11-26T01:29:03+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
     "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
@@ -519976,7 +520077,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "last_checked_at": "2026-11-25T05:33:03+00:00",
+    "last_checked_at": "2026-11-26T01:29:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520005,7 +520106,7 @@
     ],
     "title": "Production monitoring with Codex",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:46+00:00",
+    "last_attempt_at": "2026-11-26T01:29:02+00:00",
     "published_at": "2026-11-24",
     "date_source": "visible_article_header",
     "modified_at": null,
@@ -520027,10 +520128,10 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://developers.openai.com/blog/production-monitoring-with-codex",
-    "last_checked_at": "2026-11-25T00:42:47+00:00",
+    "last_checked_at": "2026-11-26T01:29:04+00:00",
     "last_error": null,
-    "etag": "W/\"120c83444453edb5502846bf772893e4\"",
-    "http_last_modified": "Wed, 25 Nov 2026 00:41:33 GMT",
+    "etag": "W/\"96870229e64010561f2a92e495c8f399\"",
+    "http_last_modified": "Thu, 26 Nov 2026 01:29:03 GMT",
     "tags": [
       "llm",
       "productivity"
@@ -520058,7 +520159,7 @@
     ],
     "title": "Turn artifacts into Mac and Windows apps",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:46+00:00",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -520073,7 +520174,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/install-as-app",
-    "last_checked_at": "2026-11-25T00:42:47+00:00",
+    "last_checked_at": "2026-11-26T01:29:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520102,7 +520203,7 @@
     ],
     "title": "MCP servers can now ship skills, run tasks, and more with Claude",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:47+00:00",
+    "last_attempt_at": "2026-11-26T01:29:02+00:00",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -520124,7 +520225,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-    "last_checked_at": "2026-11-25T00:42:48+00:00",
+    "last_checked_at": "2026-11-26T01:29:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520156,7 +520257,7 @@
     "sitemap_lastmod": "2026-11-24",
     "title": "A practical guide to shipping with Claude Code",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:46+00:00",
+    "last_attempt_at": "2026-11-26T01:29:03+00:00",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -520174,9 +520275,9 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
-    "last_checked_at": "2026-11-25T00:42:47+00:00",
+    "last_checked_at": "2026-11-26T01:29:05+00:00",
     "last_error": null,
-    "etag": "W/\"b3cc0f2c57a5ede02d0f7b6906c57234\"",
+    "etag": "W/\"c34eae6059fe482b233f51e06e911d53\"",
     "http_last_modified": null,
     "tags": [
       "llm",
@@ -520204,7 +520305,7 @@
     ],
     "sitemap_lastmod": "2026-11-24",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:46+00:00",
+    "last_attempt_at": "2026-11-26T01:29:04+00:00",
     "title": "See what 5 builders are making with Gemini 4 Neon",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
@@ -520223,7 +520324,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders",
-    "last_checked_at": "2026-11-25T00:43:19+00:00",
+    "last_checked_at": "2026-11-26T01:29:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520251,7 +520352,7 @@
     ],
     "sitemap_lastmod": "2026-11-24",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:46+00:00",
+    "last_attempt_at": "2026-11-26T01:29:04+00:00",
     "title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
@@ -520270,7 +520371,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow",
-    "last_checked_at": "2026-11-25T00:42:49+00:00",
+    "last_checked_at": "2026-11-26T01:29:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520298,7 +520399,7 @@
     ],
     "sitemap_lastmod": "2026-11-24",
     "aliases": [],
-    "last_attempt_at": "2026-11-25T00:42:46+00:00",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
     "published_at": "2026-11-24",
     "date_source": "structured_metadata",
@@ -520324,7 +520425,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam",
-    "last_checked_at": "2026-11-25T00:43:03+00:00",
+    "last_checked_at": "2026-11-26T01:29:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520357,7 +520458,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:42:46+00:00",
+    "last_attempt_at": "2026-11-26T01:29:02+00:00",
     "modified_at": "2026-11-24",
     "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
     "description": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
@@ -520371,7 +520472,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
-    "last_checked_at": "2026-11-25T00:43:06+00:00",
+    "last_checked_at": "2026-11-26T01:29:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520400,7 +520501,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:56:39+00:00",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
     "description": null,
@@ -520414,7 +520515,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-    "last_checked_at": "2026-11-25T00:56:39+00:00",
+    "last_checked_at": "2026-11-26T01:29:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520449,7 +520550,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-25T00:56:39+00:00",
+    "last_attempt_at": "2026-11-26T01:29:04+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
     "description": null,
@@ -520463,7 +520564,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
-    "last_checked_at": "2026-11-25T00:56:39+00:00",
+    "last_checked_at": "2026-11-26T01:29:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520592,5 +520693,214 @@
       "llm": "we introduce Humanity’s First Exam (HFE), a benchmark consisting of 544 text and multimodal prompts across 20 foundational subcategories"
     },
     "classification_input_hash": "917ae87ac29ca7ca8f14399a644fa43aa5df94841283cb1cf71beb92f9538758"
+  },
+  "69fbec9981f84b435a9d": {
+    "id": "69fbec9981f84b435a9d",
+    "source": "anthropic",
+    "publisher": "anthropic",
+    "status": "archived",
+    "first_seen_at": "2026-11-26T01:27:10+00:00",
+    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "discovered_via": [
+      "https://www.anthropic.com/engineering",
+      "https://www.anthropic.com/research",
+      "https://www.anthropic.com/sitemap.xml"
+    ],
+    "sitemap_lastmod": "2026-11-25T16:27:43.869Z",
+    "title": "Migrating our Messages API to Rust",
+    "aliases": [],
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
+    "published_at": "2026-11-25",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-25",
+    "canonical_url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "description": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
+    "author": {
+      "@type": "Organization",
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com"
+    },
+    "resources": [
+      "https://alpo.ge/remark.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://alpo.ge/remark.pdf",
+        "label": "proofs"
+      }
+    ],
+    "language": "en",
+    "content_hash": "59d4f0944e7e0038381e40cef9c434a562057146abc0bff5665f18f214dedcbd",
+    "word_count": 5252,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "last_checked_at": "2026-11-26T01:29:02+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "A verifier can tell an agent whether the outputs matched, but not whether the fix is good enough to ship. That’s why human review was an important gate.",
+      "productivity": "This allowed us to ship an API on Rust that uses about 70% less CPU per request and cuts median time to first token by about 20% without ever taking the service offline"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-26T01:29:02+00:00",
+    "content_updated_at": "2026-11-26T01:29:02+00:00",
+    "path": "articles/anthropic/2026/69fbec9981f84b435a9d",
+    "classification_input_hash": "8f936894ea98e8c0c0c6ac1a295a9836777704179e3b32d1fa6a228521494d77"
+  },
+  "616293296550946fa78f": {
+    "id": "616293296550946fa78f",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-26T01:27:28+00:00",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+    "discovered_via": [
+      "https://deepmind.google/blog/",
+      "https://deepmind.google/sitemap.xml"
+    ],
+    "sitemap_lastmod": "2026-11-25",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "aliases": [],
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
+    "published_at": "2026-11-25",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-25",
+    "canonical_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+    "description": "Mass Spec Skills for Google Antigravity pairs Gemini’s chemical reasoning with established mass spectrometry tools to interpret tandem mass spectra at scale.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Robert Brunck"
+      },
+      {
+        "@type": "Person",
+        "name": "Stefan Ganscha"
+      },
+      {
+        "@type": "Person",
+        "name": "Swaroop Guntupalli"
+      },
+      {
+        "@type": "Person",
+        "name": "Dariusz Lasecki"
+      },
+      {
+        "@type": "Person",
+        "name": "Gabriella Marfani"
+      },
+      {
+        "@type": "Person",
+        "name": "Jack Mason"
+      },
+      {
+        "@type": "Person",
+        "name": "Hussain Masoom"
+      },
+      {
+        "@type": "Person",
+        "name": "Rose Mirshafian"
+      },
+      {
+        "@type": "Person",
+        "name": "Eliseo Papa"
+      },
+      {
+        "@type": "Person",
+        "name": "Zoi Tsangalidou"
+      }
+    ],
+    "resources": [
+      "https://github.com/NLeSC/MAGMa",
+      "https://github.com/google-deepmind",
+      "https://github.com/matchms/matchms"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/matchms/matchms",
+        "label": "matchms"
+      },
+      {
+        "url": "https://github.com/NLeSC/MAGMa",
+        "label": "MAGMa"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "ea1f4c037f51e588aa0ebdd6babc338b3f62c5ecc1ab5545ab46d74326d8268f",
+    "word_count": 2508,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+    "last_checked_at": "2026-11-26T01:29:02+00:00",
+    "last_error": null,
+    "etag": "\"k_X4ig\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "With the Mass Spec Skills added, all three models identified and verified the exact molecule in around 97% of attempts, with the lightweight model matching the frontier models' accuracy",
+      "productivity": "Researchers can describe their task and any instrument-specific tolerances in plain language without having to configure each underlying tool. The agent selects and chains the relevant skills",
+      "life-sciences": "transform our natural product-based drug discovery workflows by substantially accelerating the identification of bioactive compounds from complex plant extracts"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-26T01:29:02+00:00",
+    "content_updated_at": "2026-11-26T01:29:02+00:00",
+    "path": "articles/google/2026/616293296550946fa78f",
+    "classification_input_hash": "b19dcab45d68712792b3ee3f4815f3de1f3efa1f06a26dc8b417a3acf9202b16"
+  },
+  "35117ea2a06e63a75687": {
+    "id": "35117ea2a06e63a75687",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-26T01:28:23+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+    ],
+    "title": "Rooms \"More actions\" Panel Reordering",
+    "published_at": "2026-11-25",
+    "source_language": "en",
+    "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3493382611903282466",
+    "aliases": [],
+    "feed_published_at": "2026-11-25",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-26T01:29:01+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-11-25",
+    "content_hash": "8a82358ee6f4e6e7db40e9e7fe75456ad9e858ce395a31e88ed19489c87dff01",
+    "word_count": 308,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html",
+    "last_checked_at": "2026-11-26T01:29:01+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-26T01:29:01+00:00",
+    "content_updated_at": "2026-11-26T01:29:01+00:00",
+    "path": "articles/google/2026/35117ea2a06e63a75687",
+    "classification_input_hash": "ee3529ef85e48559d6070286d0d4405716408c84a34cf2e47b3837ba4fbd401d"
   }
 }

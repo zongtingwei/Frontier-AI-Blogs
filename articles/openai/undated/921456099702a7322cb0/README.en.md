@@ -1,17 +1,17 @@
-# AI fundamentals
+# AI Fundamentals
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-This page introduces OpenAI Academy's AI fundamentals learning topics, covering what AI is, use cases, and responsible use. It also lists entry points for extended learning on ChatGPT basics, workplace applications, and building with AI.
+This is the OpenAI Academy AI fundamentals introduction page, covering understanding what AI is, where it's used, and how to use it responsibly. The page also lists three extended tracks: getting started with ChatGPT, workplace applications, and building with AI, plus an entry point to join the Academy community.
 
 ## Practical use
 
-Helps beginners choose a learning direction based on foundational understanding, daily use, or development needs.
+Useful for quickly locating learning entry points on AI basics, everyday and workplace ChatGPT use, and AI development; works as a navigation reference when browsing OpenAI Academy content.
 
 ## Evidence and limitations
 
-This is a learning navigation page that provides no course content, technical explanation, or evidence of learning outcomes.
+The page is only a brief overview and does not provide a course syllabus, teaching methods, duration, cost, or learning outcomes.
 
 [Source](https://openai.com/academy/ai-fundamentals)

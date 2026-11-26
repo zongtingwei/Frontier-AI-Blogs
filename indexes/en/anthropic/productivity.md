@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/productivity.md)
 
-**719 blog posts** · English summaries and archived originals
+**720 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 290 |
+| [2026](#2026) | 291 |
 | [2025](#2025) | 98 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,13 +17,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 290 blog posts</summary>
+<summary>View 291 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 28)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 29)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;25 | [Migrating our Messages API to Rust](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.en.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) | [Chinese](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) |
 | 2026&#8209;11&#8209;24 | [Turn artifacts into Mac and Windows apps](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.en.md) | [↗](https://claude.com/resources/articles/install-as-app) | [Chinese](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.md) |
 | 2026&#8209;11&#8209;24 | [MCP servers can now ship skills, run tasks, and more with Claude](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.en.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) | [Chinese](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) |
 | 2026&#8209;11&#8209;24 | [A practical guide to shipping with Claude Code](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.en.md) | [↗](https://claude.dev/blog/the-work-after-you-open-a-pr) | [Chinese](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md) |
@@ -48,15 +49,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;09 | [Formal proof and safety-control experiment with a 1,000-agent Claude Fable 5.2 team](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.en.md) | [↗](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2) | [Chinese](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.md) |
 | 2026&#8209;11&#8209;09 | [Testing Claude on real-world electronics design](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.en.md) | [↗](https://www.anthropic.com/research/claude-electronics-design) | [Chinese](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md) |
 | 2026&#8209;11&#8209;05 | [How researchers use Claude: Research task patterns and acceleration scenarios](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) | [Chinese](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) |
-| 2026&#8209;11&#8209;05 | [More visibility and control over Claude Enterprise for security teams](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.en.md) | [↗](https://claude.com/resources/articles/claude-enterprise-security-updates) | [Chinese](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–28 / 28)</strong> · 3 blog posts</summary>
+<summary><strong>2026-11 (26–29 / 29)</strong> · 4 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;05 | [More visibility and control over Claude Enterprise for security teams](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.en.md) | [↗](https://claude.com/resources/articles/claude-enterprise-security-updates) | [Chinese](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.md) |
 | 2026&#8209;11&#8209;05 | [Introducing Personal Finance in Claude](../../../articles/anthropic/2026/259ab2eb05b0186eda5b/README.en.md) | [↗](https://claude.com/resources/articles/introducing-personal-finance-in-claude) | [Chinese](../../../articles/anthropic/2026/259ab2eb05b0186eda5b/README.md) |
 | 2026&#8209;11&#8209;04 | [New agents and products for security, productivity, and creative work on Claude Marketplace](../../../articles/anthropic/2026/eeb92871f1c91dcf31d3/README.en.md) | [↗](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace) | [Chinese](../../../articles/anthropic/2026/eeb92871f1c91dcf31d3/README.md) |
 | 2026&#8209;11&#8209;04 | [Investigating vault particles with Claude](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.en.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) | [Chinese](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) |

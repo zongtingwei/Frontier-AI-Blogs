@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,251 blog posts** · **1,251 English summaries**
+**1,252 blog posts** · **1,252 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,18 +12,19 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 826 |
-| [💼 Work & productivity](productivity.md) | 719 |
+| [🧠 LLM research & capabilities](llm.md) | 827 |
+| [💼 Work & productivity](productivity.md) | 720 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 71 |
 
 ## Browse by year
 
-[2026 (495)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (401)](by-year/undated.md)
+[2026 (496)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (401)](by-year/undated.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;25 | [Migrating our Messages API to Rust](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.en.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) | [Chinese](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) |
 | 2026&#8209;11&#8209;24 | [Turn artifacts into Mac and Windows apps](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.en.md) | [↗](https://claude.com/resources/articles/install-as-app) | [Chinese](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.md) |
 | 2026&#8209;11&#8209;24 | [MCP servers can now ship skills, run tasks, and more with Claude](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.en.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) | [Chinese](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) |
 | 2026&#8209;11&#8209;24 | [A practical guide to shipping with Claude Code](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.en.md) | [↗](https://claude.dev/blog/the-work-after-you-open-a-pr) | [Chinese](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md) |
@@ -35,4 +36,3 @@
 | 2026&#8209;11&#8209;23 | [Working with AI](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.en.md) | [↗](https://www.anthropic.com/research/working-with-ai) | [Chinese](../../../articles/anthropic/2026/36fb5b1c7a9ff4c850f9/README.md) |
 | 2026&#8209;11&#8209;23 | [The enterprise guide to securing coding agents](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.en.md) | [↗](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents) | [Chinese](../../../articles/anthropic/2026/1dca5df4b44d8aa728c7/README.md) |
 | 2026&#8209;11&#8209;20 | [Anthropic Announces Closing of IPO, Including Full Exercise of Underwriters&#x27; Option, and Concurrent Private Placement](../../../articles/anthropic/2026/fd109fdc361c3cd3d582/README.en.md) | [↗](https://www.anthropic.com/news/ipo-close) | [Chinese](../../../articles/anthropic/2026/fd109fdc361c3cd3d582/README.md) |
-| 2026&#8209;11&#8209;18 | [Anthropic Prices Initial Public Offering](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) | [Chinese](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.md) |

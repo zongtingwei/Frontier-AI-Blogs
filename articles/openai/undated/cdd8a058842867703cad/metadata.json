@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-13T00:33:21.564Z",
-  "last_attempt_at": "2026-11-13T05:15:59+00:00",
+  "sitemap_lastmod": "2026-11-25T22:45:38.609Z",
+  "last_attempt_at": "2026-11-26T01:29:01+00:00",
   "title": "ChatGPT for work",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "36b0d4a3967c5bbc1e706100c3f88360b74e42dfaf928ff0d8e1a24c47997e6f",
-  "word_count": 173,
+  "word_count": 219,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/chatgpt-for-work",
-  "last_checked_at": "2026-11-13T05:16:03+00:00",
+  "last_checked_at": "2026-11-26T01:29:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "content_updated_at": "2026-11-13T05:16:03+00:00",
   "path": "articles/openai/undated/cdd8a058842867703cad",
   "classification_input_hash": "4fa99d7c154a8c3fd0d9a50900c2d833d38e58c9bd434e46553aa46f9ac2c901",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

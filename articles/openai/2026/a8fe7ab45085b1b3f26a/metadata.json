@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-05T08:52:07.733Z",
+  "sitemap_lastmod": "2026-11-25T22:46:08.268Z",
   "title": "Data science workflows with ChatGPT Work",
   "published_at": "2026-07-14",
   "feed_published_at": "2026-07-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:15:48+00:00",
+  "last_attempt_at": "2026-11-26T01:29:13+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
   "description": "Learn practical ChatGPT Work workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.",
@@ -25,7 +25,7 @@
   "language": "en-US",
   "page_published_at": "2026-07-14",
   "content_hash": "b4b0ae96e3ae261315da4085d784dc62c48dc243fc33d39cf702a94d6e557e65",
-  "word_count": 169,
+  "word_count": 218,
   "tags": [
     "productivity"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
-  "last_checked_at": "2026-11-13T05:15:52+00:00",
+  "last_checked_at": "2026-11-26T01:29:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,11 @@
   "content_updated_at": "2026-11-13T05:15:52+00:00",
   "path": "articles/openai/2026/a8fe7ab45085b1b3f26a",
   "classification_input_hash": "ebd24e43495270c7a567127d483b97947e3fef873e2b7dea503bd954bc963d4f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -195496,5 +195496,64 @@
       },
       "reason": "A technical benchmark paper measuring the reliability floor of frontier LLMs across text and multimodal tasks, including evaluation methodology, grading, and failure analysis. It is purely about model capabilities and evaluation; no biomedical or productivity subject is central."
     }
+  },
+  "69fbec9981f84b435a9d": {
+    "input_hash": "8f936894ea98e8c0c0c6ac1a295a9836777704179e3b32d1fa6a228521494d77",
+    "source_content_hash": "59d4f0944e7e0038381e40cef9c434a562057146abc0bff5665f18f214dedcbd",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-26T01:40:49+00:00",
+    "result": {
+      "article_id": "69fbec9981f84b435a9d",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "A verifier can tell an agent whether the outputs matched, but not whether the fix is good enough to ship. That’s why human review was an important gate.",
+        "productivity": "This allowed us to ship an API on Rust that uses about 70% less CPU per request and cuts median time to first token by about 20% without ever taking the service offline"
+      },
+      "reason": "Deep technical account of using Claude agents with verifier loops (shadowing, fingerprinting, inner/outer/memory loops) to migrate an inference API from Python to Rust, and a concrete agentic software-engineering workflow with human review gates. No biomedical content."
+    }
+  },
+  "616293296550946fa78f": {
+    "input_hash": "b19dcab45d68712792b3ee3f4815f3de1f3efa1f06a26dc8b417a3acf9202b16",
+    "source_content_hash": "ea1f4c037f51e588aa0ebdd6babc338b3f62c5ecc1ab5545ab46d74326d8268f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-26T01:40:49+00:00",
+    "result": {
+      "article_id": "616293296550946fa78f",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "With the Mass Spec Skills added, all three models identified and verified the exact molecule in around 97% of attempts, with the lightweight model matching the frontier models' accuracy",
+        "productivity": "Researchers can describe their task and any instrument-specific tolerances in plain language without having to configure each underlying tool. The agent selects and chains the relevant skills",
+        "life-sciences": "transform our natural product-based drug discovery workflows by substantially accelerating the identification of bioactive compounds from complex plant extracts"
+      },
+      "reason": "Substantive agent/model evaluation across Gemini variants, a concrete scientist-facing analytical workflow, and mass spectrometry-based molecular identification with drug-discovery and metabolomics applications as a central standalone subject. All three tags are well supported."
+    }
+  },
+  "35117ea2a06e63a75687": {
+    "input_hash": "ee3529ef85e48559d6070286d0d4405716408c84a34cf2e47b3837ba4fbd401d",
+    "source_content_hash": "8a82358ee6f4e6e7db40e9e7fe75456ad9e858ce395a31e88ed19489c87dff01",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-26T01:40:49+00:00",
+    "result": {
+      "article_id": "35117ea2a06e63a75687",
+      "tags": [],
+      "evidence": {},
+      "reason": "A Google Meet hardware UI menu reordering release note; no AI model technology, AI productivity workflow, or life-sciences subject."
+    }
   }
 }

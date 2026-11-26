@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/life-sciences.md)
 
-**313 blog posts** · English summaries and archived originals
+**314 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 54 |
+| [2026](#2026) | 55 |
 | [2025](#2025) | 38 |
 | [2024](#2024) | 26 |
 | [2023](#2023) | 24 |
@@ -23,13 +23,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 54 blog posts</summary>
+<summary>View 55 blog posts</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 7 blog posts</summary>
+<summary><strong>2026-11</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;25 | [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](../../../articles/google/2026/616293296550946fa78f/README.en.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) | [Chinese](../../../articles/google/2026/616293296550946fa78f/README.md) |
 | 2026&#8209;11&#8209;17 | [How AlphaGenome Uses Genomic Predictions to Support Disease Research](../../../articles/google/2026/fc8988f3e7d340bc0f40/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research) | [Chinese](../../../articles/google/2026/fc8988f3e7d340bc0f40/README.md) |
 | 2026&#8209;11&#8209;11 | [AlphaGenome 2: Deciphering how cells read DNA to better understand disease](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.en.md) | [↗](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) | [Chinese](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.md) |
 | 2026&#8209;11&#8209;10 | [Google Cloud Launches Gemini for Healthcare](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare) | [Chinese](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.md) |

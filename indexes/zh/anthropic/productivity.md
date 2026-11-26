@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 719 篇中文摘要。
+共 720 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 290 |
+| [2026](#2026) | 291 |
 | [2025](#2025) | 98 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,13 +17,14 @@
 ## 2026
 
 <details>
-<summary>查看 290 篇博客</summary>
+<summary>查看 291 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 28）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 29）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;25 | [Anthropic 将 Messages API 从 Python 迁移到 Rust：以生产系统作验证器](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) |
 | 2026&#8209;11&#8209;24 | [Claude artifacts 可安装为 Mac 和 Windows 桌面应用](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.md) | [↗](https://claude.com/resources/articles/install-as-app) |
 | 2026&#8209;11&#8209;24 | [MCP 服务器新增 Skills、Tasks 与 File Uploads 支持](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
 | 2026&#8209;11&#8209;24 | [Claude Code PR 后续工作实操指南：/code-review、/ship 与 /steward 用法](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md) | [↗](https://claude.dev/blog/the-work-after-you-open-a-pr) |
@@ -48,15 +49,15 @@
 | 2026&#8209;11&#8209;09 | [Claude Fable 5.2 千智能体团队的形式化证明与安全控制实验](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.md) | [↗](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2) |
 | 2026&#8209;11&#8209;09 | [在真实电子设计任务中测试 Claude](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md) | [↗](https://www.anthropic.com/research/claude-electronics-design) |
 | 2026&#8209;11&#8209;05 | [研究者如何使用 Claude：科研任务分布与加速情景分析](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) |
-| 2026&#8209;11&#8209;05 | [为安全团队增强 Claude Enterprise 的可见性与控制能力](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.md) | [↗](https://claude.com/resources/articles/claude-enterprise-security-updates) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–28 / 28）</strong> · 3 篇</summary>
+<summary><strong>2026-11（26–29 / 29）</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;05 | [为安全团队增强 Claude Enterprise 的可见性与控制能力](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.md) | [↗](https://claude.com/resources/articles/claude-enterprise-security-updates) |
 | 2026&#8209;11&#8209;05 | [Claude 推出个人财务功能](../../../articles/anthropic/2026/259ab2eb05b0186eda5b/README.md) | [↗](https://claude.com/resources/articles/introducing-personal-finance-in-claude) |
 | 2026&#8209;11&#8209;04 | [Claude Marketplace新增安全、生产力与创意工具及智能体](../../../articles/anthropic/2026/eeb92871f1c91dcf31d3/README.md) | [↗](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace) |
 | 2026&#8209;11&#8209;04 | [借助 Claude 研究穹窿颗粒](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) |

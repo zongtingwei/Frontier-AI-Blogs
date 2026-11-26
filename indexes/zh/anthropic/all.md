@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/all.md)
 
-共 1,251 篇中文摘要。
+共 1,252 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 495 |
+| [2026](#2026) | 496 |
 | [2025](#2025) | 225 |
 | [2024](#2024) | 69 |
 | [2023](#2023) | 46 |
@@ -19,13 +19,14 @@
 ## 2026
 
 <details>
-<summary>查看 495 篇博客</summary>
+<summary>查看 496 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 47）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 48）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;25 | [Anthropic 将 Messages API 从 Python 迁移到 Rust：以生产系统作验证器](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) |
 | 2026&#8209;11&#8209;24 | [Claude artifacts 可安装为 Mac 和 Windows 桌面应用](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.md) | [↗](https://claude.com/resources/articles/install-as-app) |
 | 2026&#8209;11&#8209;24 | [MCP 服务器新增 Skills、Tasks 与 File Uploads 支持](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
 | 2026&#8209;11&#8209;24 | [Claude Code PR 后续工作实操指南：/code-review、/ship 与 /steward 用法](../../../articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md) | [↗](https://claude.dev/blog/the-work-after-you-open-a-pr) |
@@ -50,15 +51,15 @@
 | 2026&#8209;11&#8209;12 | [自托管 Claude Managed Agents：在自己的安全边界内运行智能体](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.md) | [↗](https://claude.com/resources/articles/self-hosted-claude-managed-agents) |
 | 2026&#8209;11&#8209;12 | [Claude for Manufacturing 发布：含17项技能与四个系统连接器](../../../articles/anthropic/2026/bc121fc85136463b8bfd/README.md) | [↗](https://claude.com/resources/articles/claude-for-manufacturing) |
 | 2026&#8209;11&#8209;12 | [推出 Claude Meetings](../../../articles/anthropic/2026/779abe288b1c01daf6b7/README.md) | [↗](https://claude.com/resources/articles/claude-meetings) |
-| 2026&#8209;11&#8209;12 | [Claude Opus 5.5 日常工作使用指南](../../../articles/anthropic/2026/21c1ce1eda763bf0a9ff/README.md) | [↗](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–47 / 47）</strong> · 22 篇</summary>
+<summary><strong>2026-11（26–48 / 48）</strong> · 23 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;12 | [Claude Opus 5.5 日常工作使用指南](../../../articles/anthropic/2026/21c1ce1eda763bf0a9ff/README.md) | [↗](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work) |
 | 2026&#8209;11&#8209;11 | [一起反而更差：多用户、多智能体团队的性能如何失效](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.md) | [↗](https://alignment.anthropic.com/2026/worse-together) |
 | 2026&#8209;11&#8209;10 | [用干净数据稀释投毒微调数据，可能反而增强其效果](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.md) | [↗](https://alignment.anthropic.com/2026/homeopathic-learning) |
 | 2026&#8209;11&#8209;10 | [Anthropic 启动拟议首次公开募股路演](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md) | [↗](https://www.anthropic.com/news/roadshow-launch) |

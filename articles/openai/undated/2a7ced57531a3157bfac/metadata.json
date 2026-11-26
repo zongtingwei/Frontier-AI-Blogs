@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-13T00:33:19.528Z",
-  "last_attempt_at": "2026-11-13T05:15:11+00:00",
+  "sitemap_lastmod": "2026-11-26T00:09:05.126Z",
+  "last_attempt_at": "2026-11-26T01:29:01+00:00",
   "title": "Building with AI",
   "published_at": null,
   "date_source": null,
@@ -22,18 +22,18 @@
   ],
   "language": "en-US",
   "content_hash": "4b51bde3128e682db2fc3104d4676300d10d621e3bdddd2f50d4159ae0db6967",
-  "word_count": 105,
+  "word_count": 152,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
-  "content_quality": "short_page",
+  "content_quality": "extracted",
   "tag_evidence": {
     "productivity": "Build AI systems using tools, techniques, and real-world patterns."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/building-with-ai",
-  "last_checked_at": "2026-11-13T05:15:15+00:00",
+  "last_checked_at": "2026-11-26T01:29:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "content_updated_at": "2026-11-13T05:15:15+00:00",
   "path": "articles/openai/undated/2a7ced57531a3157bfac",
   "classification_input_hash": "9de95699dfda63319f9e653d2e5242fe4a79b0ab94de9d6e36be8a76efd1b1d0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

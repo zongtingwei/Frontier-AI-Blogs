@@ -1,20 +1,49 @@
 {
-  "generated_at": "2026-11-25T05:35:19+00:00",
+  "generated_at": "2026-11-26T01:42:45+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-25T05:31:38+00:00",
-    "finished_at": "2026-11-25T05:33:58+00:00",
+    "started_at": "2026-11-26T01:26:14+00:00",
+    "finished_at": "2026-11-26T01:29:33+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10493,
-    "archived": 10493,
+    "discovered": 10496,
+    "archived": 10496,
     "pending": 0,
-    "new": 0,
+    "new": 3,
     "updated": 0,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "69fbec9981f84b435a9d",
+      "source": "anthropic",
+      "title": "Migrating our Messages API to Rust",
+      "description": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
+      "published_at": "2026-11-25",
+      "first_seen_at": "2026-11-26T01:27:10+00:00",
+      "content_updated_at": "2026-11-26T01:29:02+00:00",
+      "canonical_url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "content_hash": "59d4f0944e7e0038381e40cef9c434a562057146abc0bff5665f18f214dedcbd",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/69fbec9981f84b435a9d",
+      "word_count": 5252,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/engineering",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/69fbec9981f84b435a9d/README.md",
+      "summary_en_path": "articles/anthropic/2026/69fbec9981f84b435a9d/README.en.md"
+    },
     {
       "id": "b3db646d86cce70fafc8",
       "source": "claude",
@@ -1078,32 +1107,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/72b3c12326564b30750b/README.md",
       "summary_en_path": "articles/anthropic/2026/72b3c12326564b30750b/README.en.md"
-    },
-    {
-      "id": "84b4c4707efe8f21fc46",
-      "source": "claude",
-      "title": "IDC brings Quanta into Claude and adopts Claude across the company",
-      "description": "IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business",
-      "published_at": "2026-10-28",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:09:05+00:00",
-      "canonical_url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
-      "content_hash": "423500177ed3a9a83f827ebc4b472797e7dfd3080cc4fb57af3d973c9ecb4144",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/84b4c4707efe8f21fc46",
-      "word_count": 916,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/84b4c4707efe8f21fc46/README.md",
-      "summary_en_path": "articles/anthropic/2026/84b4c4707efe8f21fc46/README.en.md"
     }
   ],
   "report_candidates": [

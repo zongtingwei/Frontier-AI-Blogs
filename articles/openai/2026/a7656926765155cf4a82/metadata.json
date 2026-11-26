@@ -11,7 +11,7 @@
   ],
   "title": "How I stay in the flow with Ultrafast",
   "aliases": [],
-  "last_attempt_at": "2026-11-25T00:42:50+00:00",
+  "last_attempt_at": "2026-11-26T01:29:07+00:00",
   "published_at": "2026-11-20",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,10 +33,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast",
-  "last_checked_at": "2026-11-25T00:42:51+00:00",
+  "last_checked_at": "2026-11-26T01:29:08+00:00",
   "last_error": null,
-  "etag": "W/\"877f41ac4ab3fc68a7249718174baffc\"",
-  "http_last_modified": "Wed, 25 Nov 2026 00:42:51 GMT",
+  "etag": "W/\"88acf70796f8236452616445e40b3bfc\"",
+  "http_last_modified": "Thu, 26 Nov 2026 01:29:08 GMT",
   "tags": [
     "llm",
     "productivity"

@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-05T08:52:05.713Z",
+  "sitemap_lastmod": "2026-11-25T22:45:59.298Z",
   "title": "Everyday work with ChatGPT Work",
   "published_at": "2026-04-23",
   "feed_published_at": "2026-04-23",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:15:50+00:00",
+  "last_attempt_at": "2026-11-26T01:29:15+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
   "description": "Learn practical ChatGPT Work workflows for recurring tasks, updates, research, planning, and team operations.",
@@ -25,7 +25,7 @@
   "language": "en-US",
   "page_published_at": "2026-04-23",
   "content_hash": "98a4b66d8ada69783d7d44525cc74f96a03f062fb9f47929e9dfa60c822ff9d6",
-  "word_count": 268,
+  "word_count": 339,
   "tags": [
     "productivity"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks",
-  "last_checked_at": "2026-11-13T05:15:53+00:00",
+  "last_checked_at": "2026-11-26T01:29:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,11 @@
   "content_updated_at": "2026-11-13T05:15:53+00:00",
   "path": "articles/openai/2026/ac90ade86eae5c0db28c",
   "classification_input_hash": "b8ed94b3cd9c68fa8aa19642c1b5c6b5f0e550d1ebf3a0e922ac5d3e0295075a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-This page introduces the OpenAI Academy's learning track on building AI systems, focused on tools, techniques, and real-world application patterns. It provides entry points to sections on Codex, ChatGPT basics, and workplace applications, and invites readers to join its learning community.
+The page is an introduction to OpenAI Academy's "Building with AI" track, described as covering how to build AI systems using tools, techniques, and real-world patterns. It lists guidance for coding, tasks, and workflows with Codex; getting started with prompting, tools, and daily use of ChatGPT; and content on teams using ChatGPT across roles and industries, along with an invitation to join the learner community.
 
 ## Practical use
 
-Useful as a navigation page for finding learning resources on building with AI and related tools.
+Readers can find practical guidance organized along three directions: Codex, ChatGPT basics, and workplace applications, and use the page as a navigation entry point to the Academy community at the time.
 
 ## Evidence and limitations
 
-The page contains only a brief positioning statement and section introductions, with no system architecture, implementation tutorials, case results, or course details.
+This is a navigational introduction page with no tutorial content, case details, effectiveness data, or update dates; it only reflects the page's description at the time and cannot be used to judge the depth of specific courses or current availability.
 
 [Source](https://openai.com/academy/building-with-ai)

@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-13T00:33:22.024Z",
-  "last_attempt_at": "2026-11-13T05:15:40+00:00",
+  "sitemap_lastmod": "2026-11-26T00:09:05.819Z",
+  "last_attempt_at": "2026-11-26T01:29:01+00:00",
   "title": "Using ChatGPT",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "afc30a196d73859dce240ccc30427c8675cfa98fcefbf18fc60f2f2abd63f7a6",
-  "word_count": 163,
+  "word_count": 208,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/using-chatgpt",
-  "last_checked_at": "2026-11-13T05:15:43+00:00",
+  "last_checked_at": "2026-11-26T01:29:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "content_updated_at": "2026-11-13T05:15:43+00:00",
   "path": "articles/openai/undated/97d98abde24ba742b168",
   "classification_input_hash": "ea41c42b1d8fa81b69b3a480b99a5515c9730c1d1cd4ac4198e1eb21ede58c20",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

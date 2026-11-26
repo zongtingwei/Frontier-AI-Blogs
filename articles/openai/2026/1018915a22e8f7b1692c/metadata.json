@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-05T08:52:05.728Z",
+  "sitemap_lastmod": "2026-11-25T22:45:54.706Z",
   "title": "Sales workflows with ChatGPT Work",
   "published_at": "2026-07-14",
   "feed_published_at": "2026-07-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:17:37+00:00",
+  "last_attempt_at": "2026-11-26T01:29:13+00:00",
   "last_error": null,
   "path": "articles/openai/2026/1018915a22e8f7b1692c",
   "modified_at": null,
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2026-07-14",
   "content_hash": "030ac9d7e4490f491ecef8ca2dab118ae231be1c2a66179d6cae0f95bc3bbadf",
-  "word_count": 276,
+  "word_count": 349,
   "tags": [
     "productivity"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
-  "last_checked_at": "2026-11-13T05:17:39+00:00",
+  "last_checked_at": "2026-11-26T01:29:17+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:39+00:00",
   "content_updated_at": "2026-11-13T05:17:39+00:00",
   "classification_input_hash": "8b101341a6240971349268de0dd6612c98cab4856d98927ee3f4064b658d725a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

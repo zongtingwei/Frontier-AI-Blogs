@@ -6,7 +6,7 @@
 |---|---:|
 | [OpenAI](openai/life-sciences.md) | 73 篇 |
 | [Anthropic](anthropic/life-sciences.md) | 71 篇 |
-| [Google](google/life-sciences.md) | 313 篇 |
+| [Google](google/life-sciences.md) | 314 篇 |
 | [阿里 Qwen](qwen/life-sciences.md) | 1 篇 |
 | [腾讯混元](tencent/life-sciences.md) | 2 篇 |
 | [字节豆包](bytedance/life-sciences.md) | 4 篇 |
