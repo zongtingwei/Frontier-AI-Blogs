@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2026-11-24",
   "aliases": [],
-  "last_attempt_at": "2026-11-26T01:29:04+00:00",
+  "last_attempt_at": "2026-11-27T02:30:14+00:00",
   "title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
   "published_at": "2026-11-24",
   "date_source": "structured_metadata",
@@ -30,7 +30,7 @@
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow",
   "last_checked_at": "2026-11-26T01:29:05+00:00",
-  "last_error": null,
+  "last_error": "HTTPSConnectionPool(host='blog.google', port=443): Max retries exceeded with url: /innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))",
   "etag": null,
   "http_last_modified": null,
   "tags": [

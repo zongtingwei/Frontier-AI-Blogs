@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-10T19:40:19.457Z",
+  "sitemap_lastmod": "2026-11-27T01:34:56.808Z",
   "title": "Operation “Date Bait”: AI-enabled scam targeting loveseekers",
   "published_at": "2026-02-01",
-  "last_attempt_at": "2026-11-13T05:12:56+00:00",
+  "last_attempt_at": "2026-11-27T02:31:08+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "fe770422ddf7f955d98bf862317a2f8f868fe68f938e19f4d53bd1829837034c",
-  "word_count": 933,
+  "word_count": 1031,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
-  "last_checked_at": "2026-11-13T05:12:59+00:00",
+  "last_checked_at": "2026-11-27T02:31:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,22 @@
   "path": "articles/openai/2026/e89556d6b86ea98f6841",
   "feed_published_at": "2026-02-01",
   "classification_input_hash": "37b1445a2c5b83fcd0f88aacd805fd6cc87e195e445abf82a70de573d90c95e9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+      "label": "February 2026 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.amnesty.org/en/wp-content/uploads/2025/06/ASA2394472025ENGLISH.pdf",
+      "label": "reporting ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-02-01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

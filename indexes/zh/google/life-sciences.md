@@ -30,7 +30,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;25 | [Mass Spec Skills for Google Antigravity：用串联质谱鉴定分子结构](../../../articles/google/2026/616293296550946fa78f/README.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) |
+| 2026&#8209;11&#8209;25 | [Mass Spec Skills for Google Antigravity：从串联质谱图推断分子结构](../../../articles/google/2026/616293296550946fa78f/README.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) |
 | 2026&#8209;11&#8209;17 | [AlphaGenome以基因组预测辅助疾病研究](../../../articles/google/2026/fc8988f3e7d340bc0f40/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research) |
 | 2026&#8209;11&#8209;11 | [AlphaGenome 2：预测 DNA 变异如何影响特定人类细胞类型](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.md) | [↗](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) |
 | 2026&#8209;11&#8209;10 | [谷歌云发布Gemini for healthcare](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare) |

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:26.227Z",
+  "sitemap_lastmod": "2026-11-27T01:35:45.525Z",
   "title": "Disrupting a Cambodia-based criminal scam operation",
   "published_at": "2026-07-31",
-  "last_attempt_at": "2026-11-16T08:40:21+00:00",
+  "last_attempt_at": "2026-11-27T02:30:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
@@ -28,7 +28,7 @@
   ],
   "language": "en-US",
   "content_hash": "a12c8e4c93fa38a7bd911c008a8bdbff713e0141a2d7a6001ccefb436f352a22",
-  "word_count": 1033,
+  "word_count": 1287,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
-  "last_checked_at": "2026-11-16T08:40:24+00:00",
+  "last_checked_at": "2026-11-27T02:30:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

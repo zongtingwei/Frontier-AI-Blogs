@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-24",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-26T01:29:01+00:00",
+  "last_attempt_at": "2026-11-27T02:30:13+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
   "description": null,
@@ -24,12 +24,12 @@
   "resource_links": [],
   "language": "en",
   "page_published_at": "2026-11-24",
-  "content_hash": "f15d0e6be33b94a1dec8f9cceccead244e9269c4177966f12661d290d8b97848",
-  "word_count": 1586,
+  "content_hash": "de882834b6619660f9d814d2f87395e6be114c635ff7c941c1a9ce34a6cae441",
+  "word_count": 1608,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-  "last_checked_at": "2026-11-26T01:29:01+00:00",
+  "last_checked_at": "2026-11-27T02:30:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,12 +38,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "both tools are purpose-built for dynamic agent workflows",
-    "productivity": "Developers now have two Google-managed ways to connect AI agents to Workspace without custom integration code"
+    "llm": "AI agents or similar access tools must use Workspace MCP servers or the Workspace CLI to access Workspace data",
+    "productivity": "Gmail, Google Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-25T00:56:39+00:00",
-  "content_updated_at": "2026-11-25T00:56:39+00:00",
+  "content_updated_at": "2026-11-27T02:30:13+00:00",
   "path": "articles/google/2026/d6dec39eb04e2cc1a06e",
-  "classification_input_hash": "2242b47d946cf6072ffdd1730b73066cdd82e646904b8bf3d474bf04cbd13041"
+  "classification_input_hash": "1e4f78905a338ab1f525a04784b965a03be0557ff1ab79af6572d2b2baeafa10"
 }

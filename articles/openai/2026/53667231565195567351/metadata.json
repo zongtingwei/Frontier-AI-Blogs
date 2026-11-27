@@ -11,7 +11,7 @@
   ],
   "title": "Time awareness and async input for personal agents",
   "aliases": [],
-  "last_attempt_at": "2026-11-26T01:29:07+00:00",
+  "last_attempt_at": "2026-11-27T02:30:19+00:00",
   "published_at": "2026-11-20",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,10 +33,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents",
-  "last_checked_at": "2026-11-26T01:29:10+00:00",
+  "last_checked_at": "2026-11-27T02:30:21+00:00",
   "last_error": null,
-  "etag": "W/\"5614d5c6dcaa6a96352d7ff924fbcdc1\"",
-  "http_last_modified": "Thu, 26 Nov 2026 01:29:08 GMT",
+  "etag": "W/\"6ad741ea4571ea136967fbb581716433\"",
+  "http_last_modified": "Thu, 26 Nov 2026 17:40:13 GMT",
   "tags": [
     "llm",
     "productivity"

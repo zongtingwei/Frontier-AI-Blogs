@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-25",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-26T01:29:01+00:00",
+  "last_attempt_at": "2026-11-27T02:30:13+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html",
   "description": null,
@@ -24,12 +24,12 @@
   "resource_links": [],
   "language": "en",
   "page_published_at": "2026-11-25",
-  "content_hash": "8a82358ee6f4e6e7db40e9e7fe75456ad9e858ce395a31e88ed19489c87dff01",
+  "content_hash": "eed26174ef8ee2cd89f6c45f6628f050d19095a185043581532d3c219b575b5e",
   "word_count": 308,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html",
-  "last_checked_at": "2026-11-26T01:29:01+00:00",
+  "last_checked_at": "2026-11-27T02:30:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,7 +37,7 @@
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-26T01:29:01+00:00",
-  "content_updated_at": "2026-11-26T01:29:01+00:00",
+  "content_updated_at": "2026-11-27T02:30:13+00:00",
   "path": "articles/google/2026/35117ea2a06e63a75687",
-  "classification_input_hash": "ee3529ef85e48559d6070286d0d4405716408c84a34cf2e47b3837ba4fbd401d"
+  "classification_input_hash": "17d66d1ce5547e4c8f79412f0a33698c338892e756b826472a3d8f1a52f406a4"
 }

@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
   ],
-  "last_attempt_at": "2026-11-26T05:14:51+00:00",
+  "last_attempt_at": "2026-11-27T02:31:20+00:00",
   "title": "Start building with Gemini 3",
   "published_at": "2025-11-18",
   "date_source": "structured_metadata",
@@ -33,7 +33,7 @@
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
   "last_checked_at": "2026-11-26T05:14:53+00:00",
-  "last_error": null,
+  "last_error": "HTTPSConnectionPool(host='blog.google', port=443): Max retries exceeded with url: /innovation-and-ai/technology/developers-tools/gemini-3-developers (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))",
   "etag": null,
   "http_last_modified": null,
   "tags": [
@@ -56,5 +56,6 @@
       "content_hash": "3a0524c4c5b9c863bf14ca3307410fd1f8094f2f6047b068de861f77513d02e2",
       "file": "original.zh-8b06a6f7c9a66b2c5f9d.md"
     }
-  ]
+  ],
+  "needs_recheck": true
 }

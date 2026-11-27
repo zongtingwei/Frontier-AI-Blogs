@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-27",
+  "new": [],
+  "updated": [
+    "35117ea2a06e63a75687",
+    "d6dec39eb04e2cc1a06e",
+    "616293296550946fa78f"
+  ],
+  "runs": [
+    {
+      "started_at": "2026-11-27T02:25:46+00:00",
+      "finished_at": "2026-11-27T02:34:34+00:00",
+      "mode": "daily",
+      "status": "partial",
+      "discovered": 10496,
+      "archived": 10496,
+      "pending": 15,
+      "new": 0,
+      "updated": 3,
+      "failures": 15
+    }
+  ]
+}

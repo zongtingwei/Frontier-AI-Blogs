@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2026-11-20",
   "aliases": [],
-  "last_attempt_at": "2026-11-26T01:29:08+00:00",
+  "last_attempt_at": "2026-11-27T02:30:19+00:00",
   "title": "How Watch Duty is using Gemini to get wildfire alerts out faster",
   "published_at": "2026-11-20",
   "date_source": "structured_metadata",
@@ -30,7 +30,7 @@
   "content_quality": "extracted",
   "final_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool",
   "last_checked_at": "2026-11-26T01:29:10+00:00",
-  "last_error": null,
+  "last_error": "HTTPSConnectionPool(host='blog.google', port=443): Max retries exceeded with url: /company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))",
   "etag": null,
   "http_last_modified": null,
   "tags": [

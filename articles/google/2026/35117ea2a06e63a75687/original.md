@@ -7,7 +7,7 @@ Starting on December 02, 2026, we are updating the order of options within the "
 Key adjustments in the panel include:
 
 - Moving frequently used controls such as **Present, Adjust view**, and **People** higher in the menu for direct access from the side panel on most touch controllers.
-- Retaining primary in-room actions, including **Chat** at the top and **Control camera** near the front of the list, while demoting lower-frequency tools like Recording or Streaming to streamline the menu.
+- Retaining primary in-room actions, including **Chat** at the top and **Control camera** near the front of the list, while demoting lower-frequency tools like **Recording** or **Streaming** to streamline the menu.
 - When relevant, elevating custom room controls in spaces configured for presentations or specialized events to make meeting room management more efficient.
 
 This change requires no additional configuration or action. End users will automatically see the refreshed menu order across supported Google Meet hardware touch devices, creating a more intuitive and consistent in-room meeting experience.

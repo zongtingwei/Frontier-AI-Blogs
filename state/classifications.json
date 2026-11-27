@@ -195420,13 +195420,13 @@
     }
   },
   "d6dec39eb04e2cc1a06e": {
-    "input_hash": "2242b47d946cf6072ffdd1730b73066cdd82e646904b8bf3d474bf04cbd13041",
-    "source_content_hash": "f15d0e6be33b94a1dec8f9cceccead244e9269c4177966f12661d290d8b97848",
+    "input_hash": "1e4f78905a338ab1f525a04784b965a03be0557ff1ab79af6572d2b2baeafa10",
+    "source_content_hash": "de882834b6619660f9d814d2f87395e6be114c635ff7c941c1a9ce34a6cae441",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-25T01:02:04+00:00",
+    "checked_at": "2026-11-27T02:40:49+00:00",
     "result": {
       "article_id": "d6dec39eb04e2cc1a06e",
       "tags": [
@@ -195434,10 +195434,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "both tools are purpose-built for dynamic agent workflows",
-        "productivity": "Developers now have two Google-managed ways to connect AI agents to Workspace without custom integration code"
+        "llm": "AI agents or similar access tools must use Workspace MCP servers or the Workspace CLI to access Workspace data",
+        "productivity": "Gmail, Google Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks"
       },
-      "reason": "The article's central subject is technical agent infrastructure: MCP servers, CLI, token efficiency, OAuth, and admin controls for AI agents, which is substantive agent-technology discussion. It also covers concrete developer workflows and enterprise deployment/governance of AI tools, supporting productivity. No life-sciences content."
+      "reason": "Centrally about technical agent-access infrastructure (MCP servers, CLI, OAuth, admin governance, usage tiers) for building agentic workflows, plus concrete Workspace tool integrations for work tasks. No life-sciences content."
     }
   },
   "0a64d511d3359bcd5521": {
@@ -195519,13 +195519,13 @@
     }
   },
   "616293296550946fa78f": {
-    "input_hash": "b19dcab45d68712792b3ee3f4815f3de1f3efa1f06a26dc8b417a3acf9202b16",
-    "source_content_hash": "ea1f4c037f51e588aa0ebdd6babc338b3f62c5ecc1ab5545ab46d74326d8268f",
+    "input_hash": "e37bef0684aeb8763fa56bd8a1c3daf4fbbeb7a979bdea2029aee5368d6ee1a5",
+    "source_content_hash": "afce103eb4e0e3103c4ba1fe2f92ad2af5c5e6c889ff52f0697b760881c60466",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-26T01:40:49+00:00",
+    "checked_at": "2026-11-27T02:40:49+00:00",
     "result": {
       "article_id": "616293296550946fa78f",
       "tags": [
@@ -195534,26 +195534,26 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "With the Mass Spec Skills added, all three models identified and verified the exact molecule in around 97% of attempts, with the lightweight model matching the frontier models' accuracy",
-        "productivity": "Researchers can describe their task and any instrument-specific tolerances in plain language without having to configure each underlying tool. The agent selects and chains the relevant skills",
-        "life-sciences": "transform our natural product-based drug discovery workflows by substantially accelerating the identification of bioactive compounds from complex plant extracts"
+        "llm": "the agent used SIRIUS to pin down the molecular formula",
+        "productivity": "the agent in Antigravity calls validated, ready-made skills instead, cutting generated tokens per attempt",
+        "life-sciences": "natural product-based drug discovery workflows by substantially accelerating the identification of bioactive compounds"
       },
-      "reason": "Substantive agent/model evaluation across Gemini variants, a concrete scientist-facing analytical workflow, and mass spectrometry-based molecular identification with drug-discovery and metabolomics applications as a central standalone subject. All three tags are well supported."
+      "reason": "Substantive agentic LLM/agent engineering with model evaluations across Gemini variants; concrete scientific workflow assistance for chemists; and substantial molecular chemistry and drug-discovery content as a central subject."
     }
   },
   "35117ea2a06e63a75687": {
-    "input_hash": "ee3529ef85e48559d6070286d0d4405716408c84a34cf2e47b3837ba4fbd401d",
-    "source_content_hash": "8a82358ee6f4e6e7db40e9e7fe75456ad9e858ce395a31e88ed19489c87dff01",
+    "input_hash": "17d66d1ce5547e4c8f79412f0a33698c338892e756b826472a3d8f1a52f406a4",
+    "source_content_hash": "eed26174ef8ee2cd89f6c45f6628f050d19095a185043581532d3c219b575b5e",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-26T01:40:49+00:00",
+    "checked_at": "2026-11-27T02:40:49+00:00",
     "result": {
       "article_id": "35117ea2a06e63a75687",
       "tags": [],
       "evidence": {},
-      "reason": "A Google Meet hardware UI menu reordering release note; no AI model technology, AI productivity workflow, or life-sciences subject."
+      "reason": "Pure UI menu reordering for Google Meet hardware touch controllers; no substantive model technology, productivity workflow method, or life-sciences subject."
     }
   }
 }

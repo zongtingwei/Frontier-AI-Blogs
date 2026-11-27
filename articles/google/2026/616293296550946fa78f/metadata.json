@@ -9,13 +9,13 @@
     "https://deepmind.google/blog/",
     "https://deepmind.google/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-25",
+  "sitemap_lastmod": "2026-11-26",
   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
   "aliases": [],
-  "last_attempt_at": "2026-11-26T01:29:01+00:00",
+  "last_attempt_at": "2026-11-27T02:30:13+00:00",
   "published_at": "2026-11-25",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-25",
+  "modified_at": "2026-11-26",
   "canonical_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
   "description": "Mass Spec Skills for Google Antigravity pairs Gemini’s chemical reasoning with established mass spectrometry tools to interpret tandem mass spectra at scale.",
   "author": [
@@ -80,14 +80,14 @@
     }
   ],
   "language": "en",
-  "content_hash": "ea1f4c037f51e588aa0ebdd6babc338b3f62c5ecc1ab5545ab46d74326d8268f",
-  "word_count": 2508,
+  "content_hash": "afce103eb4e0e3103c4ba1fe2f92ad2af5c5e6c889ff52f0697b760881c60466",
+  "word_count": 2499,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-  "last_checked_at": "2026-11-26T01:29:02+00:00",
+  "last_checked_at": "2026-11-27T02:30:30+00:00",
   "last_error": null,
-  "etag": "\"k_X4ig\"",
+  "etag": "\"39jy6w\"",
   "http_last_modified": null,
   "tags": [
     "llm",
@@ -95,13 +95,13 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "With the Mass Spec Skills added, all three models identified and verified the exact molecule in around 97% of attempts, with the lightweight model matching the frontier models' accuracy",
-    "productivity": "Researchers can describe their task and any instrument-specific tolerances in plain language without having to configure each underlying tool. The agent selects and chains the relevant skills",
-    "life-sciences": "transform our natural product-based drug discovery workflows by substantially accelerating the identification of bioactive compounds from complex plant extracts"
+    "llm": "the agent used SIRIUS to pin down the molecular formula",
+    "productivity": "the agent in Antigravity calls validated, ready-made skills instead, cutting generated tokens per attempt",
+    "life-sciences": "natural product-based drug discovery workflows by substantially accelerating the identification of bioactive compounds"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-26T01:29:02+00:00",
-  "content_updated_at": "2026-11-26T01:29:02+00:00",
+  "content_updated_at": "2026-11-27T02:30:30+00:00",
   "path": "articles/google/2026/616293296550946fa78f",
-  "classification_input_hash": "b19dcab45d68712792b3ee3f4815f3de1f3efa1f06a26dc8b417a3acf9202b16"
+  "classification_input_hash": "e37bef0684aeb8763fa56bd8a1c3daf4fbbeb7a979bdea2029aee5368d6ee1a5"
 }

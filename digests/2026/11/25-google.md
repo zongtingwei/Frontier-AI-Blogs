@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;24 | [Google Workspace 发布 MCP 服务器、CLI、标准化用量层级与管理员策略](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) |
+| 2026&#8209;11&#8209;24 | [Google Workspace MCP 服务器、CLI 正式发布与标准化 API 使用层级](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) |
 | 2026&#8209;11&#8209;24 | [Humanity&#x27;s First Exam：测试 LLM 可靠性的新基准与 Kaggle 竞赛](../../../articles/google/2026/adfa512c9bee7d822d71/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam) |
 | 2026&#8209;11&#8209;24 | [Gemini 成为金州勇士、Valkyries 与大通中心官方 AI 合作伙伴](../../../articles/google/2026/a7a0adf7d6c734e350c9/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-golden-state) |
 | 2026&#8209;11&#8209;24 | [印度独立电影人用 Google Flow 创作短片](../../../articles/google/2026/3cf0a5f34d4c9c13da84/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow) |

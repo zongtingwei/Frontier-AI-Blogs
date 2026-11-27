@@ -12,8 +12,8 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;25 | [Mass Spec Skills for Google Antigravity：用串联质谱鉴定分子结构](../../../articles/google/2026/616293296550946fa78f/README.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) |
-| 2026&#8209;11&#8209;25 | [Google Meet 硬件触控控制器“更多操作”面板菜单顺序调整](../../../articles/google/2026/35117ea2a06e63a75687/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html) |
+| 2026&#8209;11&#8209;25 | [Mass Spec Skills for Google Antigravity：从串联质谱图推断分子结构](../../../articles/google/2026/616293296550946fa78f/README.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) |
+| 2026&#8209;11&#8209;25 | [Google Meet 硬件触摸控制器&quot;更多操作&quot;面板选项重新排序](../../../articles/google/2026/35117ea2a06e63a75687/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html) |
 
 </details>
 

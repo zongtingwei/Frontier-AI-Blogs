@@ -26,7 +26,7 @@ Starting **today**, the Workspace APIs, including MCP servers and CLI, will have
 - **Standard tier:** No cost, with published usage quotas (rate limits).
 - **Scaled tier:** Designed for projects that need higher usage quota (rate limits).
 - Starting **April 1, 2027**, if you select the Scaled tier, you will be charged only for API or MCP usage above any daily free allowances. If no action is taken, your projects may be throttled to the published usage quotas.
-- **MCP requirement:** AI agents or similar access tools must use MCP to access Workspace data, rather than calling Workspace REST APIs directly. Technical enforcement begins on **February 1, 2027**. Follow [these steps](https://developers.google.com/workspace/guides/configure-mcp-servers) to use MCP, and select the Scaled tier if you need higher quotas for agentic use.
+- **MCP or CLI requirement:** AI agents or similar access tools must use Workspace MCP servers or the Workspace CLI to access Workspace data, rather than calling Workspace REST APIs directly. Technical enforcement begins on **February 1, 2027**. Follow [these steps](https://developers.google.com/workspace/guides/configure-mcp-servers) to use MCP, and select the Scaled tier if you need higher quotas for agentic use.
 
 **Over 99% of active developers** currently operate within the Standard tier and will continue to access these APIs at no additional cost. The same privacy, DLP, and data-protection standards apply across every tier.
 
@@ -37,7 +37,7 @@ If you are a Google Cloud Support customer, Workspace APIs will be excluded from
 Making it easier for developers to connect agents to Workspace goes hand in hand with giving organizations clear oversight and control of their data. We are extending the same governance principles customers rely on across Workspace to AI agents, so admins and users can get practical control over agents that access their data:
 
 - **Data-retention limits:** Our new [Workspace AI Tools Addendum](https://workspace.google.com/terms/ai-tools) prohibits using AI agents and other access tools for certain activities that could raise security risks, including storing certain data derived from use of Workspace APIs for extended periods of time, or using AI agents to scrape Workspace APIs.
-- **Centralized access management:** Requiring external AI agents to identify themselves in OAuth and connect through Workspace MCP servers allows admins to manage agent access in the admin console just like traditional apps.
+- **Centralized access management:** Requiring external AI agents to identify themselves in OAuth and connect through Workspace MCP servers or the Workspace CLI allows admins to manage agent access in the admin console just like traditional apps.
 - **Human-in-the-loop confirmations:** Routine actions like creating a draft stay seamless, while admins can set rules that prompt users to confirm sensitive actions in third-party AI tools, such as reading external files or sharing data.
 - **Automatic DLP and audit logging:** Existing user-level Data Loss Prevention (DLP) rules apply automatically when someone uses an AI agent, and admin audit logs record agent actions and user confirmations for clear visibility.
 
@@ -50,20 +50,20 @@ Over the coming months, we will roll out more granular agent policies and contro
 - **Internal-use projects:** If a project is used only within your Workspace organization, administrators can mark the project as internal so higher limits remain included with your Workspace subscription. [Learn more about internal-use projects](https://developers.google.com/workspace/guides/quota-dashboard#turn-on-internal).
 - **Developers**
 - **Workspace MCP servers and CLI:** Visit our configuration guides to start building with the [Workspace MCP servers](https://developers.google.com/workspace/guides/configure-mcp-servers) and [Workspace CLI](https://developers.google.com/workspace/guides/workspace-cli).
-- **If you are building AI agents:** Plan to switch from REST APIs to Workspace MCP servers for agentic access before **February 1, 2027**, when technical enforcement begins. Review our [OAuth client documentation](https://support.google.com/cloud/answer/15549257#agentic-client) to select **Use this client for an AI-powered agent** (is\_agentic) on OAuth 2.0 clients used by AI agents in the Google Cloud console (traditional non-agent features should use a separate OAuth client). Review the new [Workspace AI Tools Addendum](https://workspace.google.com/terms/ai-tools).
+- **If you are building AI agents:** Plan to switch from REST APIs to Workspace MCP servers or the Workspace CLI for agentic access before February 1, 2027, when technical enforcement begins. Review our [OAuth client documentation](https://support.google.com/cloud/answer/15549257#agentic-client) to select **Use this client for an AI-powered agent** (is\_agentic) on OAuth 2.0 clients used by AI agents in the Google Cloud console (traditional non-agent features should use a separate OAuth client). Review the new [Workspace AI Tools Addendum](https://workspace.google.com/terms/ai-tools).
 - **Check your API usage:** Use the new Workspace API usage developer dashboard to view each project’s usage against the Standard rate limits along with estimated costs. If every project is under the limits, you do not need to take any action.
 - **If a project exceeds the Standard tier limits,** complete one of the following steps:
 - **Projects used only within your Workspace organization:** Ask your Workspace administrator to mark the project as internal.
 - **All other projects:** Ask your Cloud Billing Admin to link a billing account and switch the project to the Scaled tier.
 - Projects that already have higher usage limits need to take the same steps as above to maintain them.
 - If no action is taken before **April 1, 2027**, your project limits will automatically change to Standard tier rate limits, at no additional cost.
-- For AI agents, the MCP requirement above applies first, from **February 1, 2027**.
+- For AI agents, the MCP or CLI requirement above applies first, from **February 1, 2027.**
 
 ### Rollout pace
 
 - **Rapid Release and Scheduled Release domains:** Rolling out to all in 2 weeks for the Workspace MCP servers (GA); the Google Workspace CLI (GA); Admin console agent access, human-in-the-loop (HITL), and audit log controls; the Workspace API usage developer dashboard; and Scaled tier selection.
-- **MCP requirement for AI agents:** Technical enforcement begins on **February 1, 2027**.
-- **Usage limits and billing:** Starting **April 1, 2027**, Scaled tier billing begins for the Gmail, Google Calendar, and Google Drive APIs and the Workspace MCP servers. Projects that still have higher usage limits and have not switched to the Scaled tier or been marked as internal move to Standard tier limits. Google Cloud Billing Admins and Project Owners with affected projects will receive an email with project-specific details and next steps.
+- **MCP or CLI requirement for AI agents:** Technical enforcement begins on **February 1, 2027**.
+- **Usage limits and billing:** Starting **April 1, 2027**, Scaled tier billing begins for the Gmail, Google Calendar, and Google Drive APIs, and the Workspace CLI and MCP servers. Projects that still have higher usage limits and have not switched to the Scaled tier or been marked as internal move to Standard tier limits. Google Cloud Billing Admins and Project Owners with affected projects will receive an email with project-specific details and next steps.
 
 ### Availability
 

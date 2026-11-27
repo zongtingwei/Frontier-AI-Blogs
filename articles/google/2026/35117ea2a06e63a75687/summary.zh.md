@@ -1,28 +1,28 @@
 ---
 article_id: 35117ea2a06e63a75687
-source_content_hash: 8a82358ee6f4e6e7db40e9e7fe75456ad9e858ce395a31e88ed19489c87dff01
-generated_at: '2026-11-26T01:31:26+00:00'
+source_content_hash: eed26174ef8ee2cd89f6c45f6628f050d19095a185043581532d3c219b575b5e
+generated_at: '2026-11-27T02:36:23+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 8a82358ee6f4e6e7db40
-source_anchor: prioritizing high-frequency actions so room participants can access
-  essential controls faster
+batch_id: eed26174ef8ee2cd89f6
+source_anchor: updating the order of options within the "More actions" panel on Google
+  Meet hardware
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-26T01:31:26+00:00'
-  source_content_hash: 8a82358ee6f4e6e7db40e9e7fe75456ad9e858ce395a31e88ed19489c87dff01
+  checked_at: '2026-11-27T02:36:23+00:00'
+  source_content_hash: eed26174ef8ee2cd89f6c45f6628f050d19095a185043581532d3c219b575b5e
   reading_scope: full_text
 ---
 
-# Google Meet 硬件触控控制器“更多操作”面板菜单顺序调整
+# Google Meet 硬件触摸控制器"更多操作"面板选项重新排序
 
-博客介绍自2026年12月2日起，Google 将调整 Google Meet 硬件触控控制器上“更多操作”面板的选项顺序，基于使用模式和用户反馈将高频操作（如 Present、Adjust view、People）上移，并将 Recording、Streaming 等低频工具下移。该功能默认开启且无法由管理员禁用，用户无需任何配置即可在受支持设备上自动看到新菜单顺序。
+博客介绍自2026年12月2日起，Google Meet 硬件触摸控制器的"More actions"面板将按使用频率和用户反馈调整选项顺序：Present、Adjust view、People 等高频控件上移，Recording、Streaming 等低频工具下移，Chat 和 Control camera 位置基本保留。该功能默认开启且无法禁用，管理员和用户无需任何操作。
 
-**阅读价值：**管理员可了解菜单顺序变更的时间表（Early Preview 设备12月2日起，Rapid Release 与 Scheduled Release 域12月11日起逐步推出）以及无需操作的事实，用于提前告知用户界面变化，避免使用困惑。
+**阅读价值：**使用 Google Meet 硬件设备的 Workspace 管理员可了解菜单变化时间线（Early Preview 设备自12月2日起最多7天可见，Rapid Release 和 Scheduled Release 域自12月11日起最多15天可见），提前向会议室用户说明界面变化。
 
-**证据与限制：**信息仅适用于配有 Google Meet 硬件设备的 Google Workspace 客户；菜单顺序为自动变更，用户或管理员均无法自定义或关闭；具体顺序细节以实际推送为准。
+**证据与限制：**该更新仅适用于配有 Google Meet 硬件设备的 Workspace 客户，属官方产品公告；功能可见时间按渐进推出可能存在延迟，且不涉及面板以外的新功能。
 
 [原文](https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html)

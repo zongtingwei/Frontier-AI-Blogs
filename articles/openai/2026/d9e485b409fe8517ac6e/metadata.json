@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:47.566Z",
+  "sitemap_lastmod": "2026-11-27T01:35:29.569Z",
   "title": "Disrupting AI-enabled “false front” operations",
   "published_at": "2026-10-08",
-  "last_attempt_at": "2026-11-16T08:39:51+00:00",
+  "last_attempt_at": "2026-11-27T02:30:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "3c33ae9c45bad722d787160685a35dcffb9bbe3c88db3cf6600d984972b7d2ea",
-  "word_count": 5419,
+  "word_count": 6340,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
-  "last_checked_at": "2026-11-16T08:39:54+00:00",
+  "last_checked_at": "2026-11-27T02:30:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
