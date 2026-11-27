@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
   ],
-  "last_attempt_at": "2026-11-27T02:31:52+00:00",
+  "last_attempt_at": "2026-11-27T02:45:42+00:00",
   "title": "Gemini gets more personal, proactive and powerful",
   "published_at": "2025-05-20",
   "date_source": "structured_metadata",
@@ -32,8 +32,8 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-  "last_checked_at": "2026-11-26T05:14:54+00:00",
-  "last_error": "HTTPSConnectionPool(host='blog.google', port=443): Max retries exceeded with url: /products-and-platforms/products/gemini/gemini-app-updates-io-2025 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))",
+  "last_checked_at": "2026-11-27T02:45:44+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
@@ -56,6 +56,5 @@
       "content_hash": "0dd2101ecb7264a538e9f7512b7b98425c68120d7b370d7c8baadf362a6ed1e6",
       "file": "original.zh-4a7176bfde2ca5ee47b0.md"
     }
-  ],
-  "needs_recheck": true
+  ]
 }

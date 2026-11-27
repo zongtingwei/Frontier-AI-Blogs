@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
   ],
-  "last_attempt_at": "2026-11-27T02:31:38+00:00",
+  "last_attempt_at": "2026-11-27T02:45:41+00:00",
   "title": "Google Search with Gemini 3: Our most intelligent search yet",
   "published_at": "2025-11-18",
   "date_source": "structured_metadata",
@@ -39,8 +39,8 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-  "last_checked_at": "2026-11-26T05:14:53+00:00",
-  "last_error": "HTTPSConnectionPool(host='blog.google', port=443): Max retries exceeded with url: /products-and-platforms/products/search/gemini-3-search-ai-mode (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))",
+  "last_checked_at": "2026-11-27T02:45:42+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
@@ -61,6 +61,5 @@
       "content_hash": "b3ddc0777ebeb7660750060328e9ebb1d2c2d44d331c12ecc63f6d555435061b",
       "file": "original.zh-42f03d08eea6c0f99eb6.md"
     }
-  ],
-  "needs_recheck": true
+  ]
 }

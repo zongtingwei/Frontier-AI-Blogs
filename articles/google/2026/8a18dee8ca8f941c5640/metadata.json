@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
   ],
-  "last_attempt_at": "2026-11-27T02:30:40+00:00",
+  "last_attempt_at": "2026-11-27T02:45:37+00:00",
   "title": "Gemini 4 Argon: our next era of frontier intelligence",
   "published_at": "2026-09-30",
   "date_source": "structured_metadata",
@@ -39,8 +39,8 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-  "last_checked_at": "2026-11-26T05:14:52+00:00",
-  "last_error": "HTTPSConnectionPool(host='blog.google', port=443): Read timed out. (read timeout=55)",
+  "last_checked_at": "2026-11-27T02:45:38+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
@@ -63,6 +63,5 @@
       "content_hash": "ab0c0319310162e953790e0c9aea473364973e16ab6a007959d6ce8d76d224ae",
       "file": "original.zh-956bd884bdf8eec7e404.md"
     }
-  ],
-  "needs_recheck": true
+  ]
 }

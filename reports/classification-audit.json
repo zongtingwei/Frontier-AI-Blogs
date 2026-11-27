@@ -1,34 +1,14 @@
 {
-  "checked_at": "2026-11-27T02:40:59+00:00",
+  "checked_at": "2026-11-27T02:48:49+00:00",
   "scope": "blogs",
   "total": 9796,
   "reviewed": 9796,
   "pending": 0,
-  "changed": 2,
+  "changed": 0,
   "topics": {
     "llm": 2749,
     "productivity": 6084,
     "life-sciences": 465
   },
-  "changes": [
-    {
-      "article_id": "d6dec39eb04e2cc1a06e",
-      "title": "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "616293296550946fa78f",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    }
-  ]
+  "changes": []
 }
