@@ -94,6 +94,28 @@ def test_mirrors_deduplicate_and_revised_url_preserves_original_pdf(tmp_path):
     assert records['first']['classification_method']=='pending_semantic_review'
 
 
+def test_mirror_title_preserves_review_until_authoritative_title_changes(tmp_path):
+    entry = dict(id='first', url='https://cdn.openai.com/report.pdf', publisher='openai',
+                 first_seen_at='2026-11-12', discovered_via=[])
+    decision = dict(title='Who’s Aligned?', kind='technical_report')
+    records = {}
+    source = seed_cache(tmp_path, entry, b'same PDF', 'Same full text')
+    m.persist(entry, source, decision, records, tmp_path)
+    records['first'].update(tags=['llm'], classification_input_hash='reviewed',
+                            tag_evidence={'llm': 'source quotation'})
+    mirror = dict(entry, id='alias', url='https://openai.com/copy.pdf')
+    copy = seed_cache(tmp_path, mirror, b'same PDF', 'Same full text')
+    m.persist(mirror, copy, dict(decision, title="Who's Aligned?"), records, tmp_path)
+    assert records['first']['title'] == 'Who’s Aligned?'
+    assert records['first']['classification_input_hash'] == 'reviewed'
+    m.persist(dict(mirror, trusted_report=True), copy, dict(decision, title='Official title'),
+              records, tmp_path)
+    assert records['first']['title'] == 'Official title'
+    assert records['first']['classification_method'] == 'pending_semantic_review'
+    assert records['first']['tags'] == [] and records['first']['tag_evidence'] == {}
+    assert 'classification_input_hash' not in records['first']
+
+
 def test_report_file_hash_is_verified_before_publication(tmp_path,monkeypatch):
     from archive import validate
     e=dict(id='a',url='https://cdn.openai.com/a.pdf',publisher='openai',first_seen_at='2026-11-12',discovered_via=[])

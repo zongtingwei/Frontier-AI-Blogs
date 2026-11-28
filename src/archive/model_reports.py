@@ -389,7 +389,11 @@ def persist(entry, fetched, decision, records, root=ROOT):
         fetched = dict(fetched, content_hash=existing['content_hash'])
     published = fetched.get('published_at') or decision.get('published_at') or rec.get('published_at')
     authoritative = entry.get('trusted_report') or rec.get('report_authority') == 'official_hub'
-    title = (rec.get('title') if rec.get('report_authority') == 'official_hub' and not entry.get('trusted_report') else None) or decision['title'] or fetched.get('title')
+    title = decision['title'] or fetched.get('title')
+    # Equivalent mirrors can supply different punctuation for the same PDF.
+    if (existing and not entry.get('trusted_report') and
+            (previous_file_hash == fetched['file_hash'] or rec.get('report_authority') == 'official_hub')):
+        title = rec.get('title') or title
     report_kind = rec.get('report_kind') if rec.get('report_authority') == 'official_hub' and not entry.get('trusted_report') else decision['kind']
     publisher = report_publisher(entry, fetched, existing)
     year = (published or '')[:4] or 'undated'
@@ -420,7 +424,10 @@ def persist(entry, fetched, decision, records, root=ROOT):
         first_seen_at=rec.get('first_seen_at') or entry['first_seen_at'],first_archived_at=rec.get('first_archived_at') or now(),
         last_checked_at=now(),resources=[],discovered_via=sorted(set(rec.get('discovered_via',[])+entry['discovered_via'])))
     if previous_hash != rec['content_hash']:
-        rec.update(content_updated_at=now(),tags=[],classification_method='pending_semantic_review')
+        rec['content_updated_at'] = now()
+    if (not existing or previous_hash != rec['content_hash'] or existing.get('title') != title
+            or existing.get('description') != rec['description']):
+        rec.update(tags=[], tag_evidence={}, classification_method='pending_semantic_review')
         rec.pop('classification_input_hash',None)
     if previous_file_hash != rec['file_hash']:
         rec['file_updated_at']=now()
