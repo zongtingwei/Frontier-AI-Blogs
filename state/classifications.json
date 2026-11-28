@@ -195555,5 +195555,43 @@
       "evidence": {},
       "reason": "Pure UI menu reordering for Google Meet hardware touch controllers; no substantive model technology, productivity workflow method, or life-sciences subject."
     }
+  },
+  "b26237d30396e2f097f0": {
+    "input_hash": "5365600356b4849b37bde034a693b614b65ee861e78fad997131c2e048211ce3",
+    "source_content_hash": "532a0a62110131037c228d8626ef0ced94b78069ec9c28f0a8f154018eadecd2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-28T15:07:08+00:00",
+    "result": {
+      "article_id": "b26237d30396e2f097f0",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "We introduced three updates to flashcards in Gemini Notebook to help users better retain information, measure recall speed, and maintain consistent review routines."
+      },
+      "reason": "Weekly Workspace roundup of feature announcements serving work and study workflows: Chat formatting for agents, Meet video quality and controls, Notebook flashcards, and agent access tooling. The MCP/CLI item is a brief availability note, not substantive model technology discussion, so llm is excluded."
+    }
+  },
+  "9c17a43a4e75d5ec98c9": {
+    "input_hash": "f6f66b8e9cf9c5a6a87d7445a5c733e9c20f02e5a3cad790e617185579b1dd08",
+    "source_content_hash": "6334eb9babcdec9510ed9c5181142855ca784507f3f193e065e1fea6feaa3cd8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-28T15:07:08+00:00",
+    "result": {
+      "article_id": "9c17a43a4e75d5ec98c9",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "MLA has significantly higher compute intensity than GQA, which made spec decoding on inference GPUs compute-bound."
+      },
+      "reason": "AMA centered on technical details of building Hy4: architecture choices (MLA vs GQA, DSA), RL training, reward hacking, overthinking/reasoning length, safety tuning and red-teaming, and internal evaluations. No substantive productivity workflow or life-sciences content."
+    }
   }
 }

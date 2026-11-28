@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/all.md)
 
-共 6,828 篇中文摘要。
+共 6,829 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 952 |
+| [2026](#2026) | 953 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,13 +33,14 @@
 ## 2026
 
 <details>
-<summary>查看 952 篇博客</summary>
+<summary>查看 953 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 108）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 109）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;27 | [Google Workspace 每周更新汇总（2026年11月27日）：Chat 表格格式、Meet 1080p、Gemini Notebook 抽认卡等](../../../articles/google/2026/b26237d30396e2f097f0/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html) |
 | 2026&#8209;11&#8209;25 | [Mass Spec Skills for Google Antigravity：从串联质谱图推断分子结构](../../../articles/google/2026/616293296550946fa78f/README.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) |
 | 2026&#8209;11&#8209;25 | [Google Meet 硬件触摸控制器&quot;更多操作&quot;面板选项重新排序](../../../articles/google/2026/35117ea2a06e63a75687/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html) |
 | 2026&#8209;11&#8209;24 | [Google Workspace MCP 服务器、CLI 正式发布与标准化 API 使用层级](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) |
@@ -64,15 +65,15 @@
 | 2026&#8209;11&#8209;19 | [谷歌与 Blue Origin 合作 Project Suncatcher 首次重型发射](../../../articles/google/2026/e5ce7f7c8c7deb12d1d5/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership) |
 | 2026&#8209;11&#8209;19 | [Genie 4 上线 Gemini API：开发者可实时生成可交互世界](../../../articles/google/2026/dc88cc571d8c777142e5/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api) |
 | 2026&#8209;11&#8209;19 | [Gemini：从其他 AI 应用导入聊天历史的使用说明](../../../articles/google/2026/a89c20fefc5a11322a22/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history) |
-| 2026&#8209;11&#8209;19 | [Google Meet 新增演示文件链接分享控制](../../../articles/google/2026/a2da8d25362e3937e6e0/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 108）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 109）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;19 | [Google Meet 新增演示文件链接分享控制](../../../articles/google/2026/a2da8d25362e3937e6e0/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html) |
 | 2026&#8209;11&#8209;19 | [Google回顾俄勒冈The Dalles数据中心二十年历程](../../../articles/google/2026/a2352d09abdc412c3d01/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/the-dalles-data-center-20-years) |
 | 2026&#8209;11&#8209;19 | [Google Workspace 介绍四家美国小企业用 Gemini 提效的案例](../../../articles/google/2026/9d9675420d9516dbe7fe/README.md) | [↗](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories) |
 | 2026&#8209;11&#8209;19 | [Google Calendar 改进跨日历服务的受邀人同步](../../../articles/google/2026/906671e11908f59891dc/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/improved-syncing-of-guest-additions-across-calendar-services.html) |
@@ -97,15 +98,15 @@
 | 2026&#8209;11&#8209;17 | [五个开发者项目展示Gemini 4 Carbon用途](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) |
 | 2026&#8209;11&#8209;17 | [Google Drive的Gemini数据分类正式可用](../../../articles/google/2026/4cd3ebbc71211260b70b/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html) |
 | 2026&#8209;11&#8209;16 | [Google Docs支持直接比较Word .docx文件](../../../articles/google/2026/f25395729d436f845a0e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) |
-| 2026&#8209;11&#8209;16 | [Google Cloud 发布 TPU 与 GPU 的 MLPerf Training v6.1 训练性能基准结果](../../../articles/google/2026/e8b857e8ee7e26563438/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（51–75 / 108）</strong> · 25 篇</summary>
+<summary><strong>2026-11（51–75 / 109）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;16 | [Google Cloud 发布 TPU 与 GPU 的 MLPerf Training v6.1 训练性能基准结果](../../../articles/google/2026/e8b857e8ee7e26563438/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) |
 | 2026&#8209;11&#8209;16 | [以Google AI Threat Defense应对自动化网络威胁](../../../articles/google/2026/e064cdc0ef6bfc1ede43/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026) |
 | 2026&#8209;11&#8209;16 | [Google Calendar支持按日历设置默认5分钟会议缓冲](../../../articles/google/2026/d98b84b5cf400fde2448/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) |
 | 2026&#8209;11&#8209;16 | [Google Classroom管理日志新增应用与设备字段](../../../articles/google/2026/d42b19798345669fda70/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/more-detail-google-classroom-log-events-admin.html) |
@@ -130,15 +131,15 @@
 | 2026&#8209;11&#8209;11 | [Sheets canvas 可发布为独立只读链接](../../../articles/google/2026/d58ce595eaae05b58831/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html) |
 | 2026&#8209;11&#8209;11 | [AlphaGenome 2：预测 DNA 变异如何影响特定人类细胞类型](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.md) | [↗](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) |
 | 2026&#8209;11&#8209;11 | [Gemini 接入 Apple CarPlay，支持车载语音对话与记录同步](../../../articles/google/2026/b675b12cfc53ea49f00e/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay) |
-| 2026&#8209;11&#8209;11 | [Google Cloud Professional Agentic Architect 认证](../../../articles/google/2026/72b4397871537d44e938/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（76–100 / 108）</strong> · 25 篇</summary>
+<summary><strong>2026-11（76–100 / 109）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;11 | [Google Cloud Professional Agentic Architect 认证](../../../articles/google/2026/72b4397871537d44e938/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect) |
 | 2026&#8209;11&#8209;11 | [Google Labs 推出协作实验产品 Tabletop](../../../articles/google/2026/3d65ccc2f5cdce6978b3/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop) |
 | 2026&#8209;11&#8209;11 | [Google Cloud 对2027年网络安全的预测](../../../articles/google/2026/3b68526628cdc83a5fc6/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cybersecurity-2027) |
 | 2026&#8209;11&#8209;11 | [Google Chat 新增编号和五层嵌套列表](../../../articles/google/2026/306142d7c7a272a23dae/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html) |
@@ -163,15 +164,15 @@
 | 2026&#8209;11&#8209;05 | [Google Forms 推出 Gemini 可操作洞察功能](../../../articles/google/2026/9e323c37109d16218f2c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) |
 | 2026&#8209;11&#8209;05 | [Google Vids 接入 Gemini Omni 1.2 Flash：支持15秒生成](../../../articles/google/2026/6aa8935159471a507c5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) |
 | 2026&#8209;11&#8209;05 | [用 Gemini 将手绘草图转换为应用](../../../articles/google/2026/502c395cb72e52281f58/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini) |
-| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash：15秒视频生成与对话式编辑](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（101–108 / 108）</strong> · 8 篇</summary>
+<summary><strong>2026-11（101–109 / 109）</strong> · 9 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash：15秒视频生成与对话式编辑](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) |
 | 2026&#8209;11&#8209;05 | [Google宣布170亿美元投资怀俄明州首个数据中心](../../../articles/google/2026/0a5cae75efd808fbf19d/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center) |
 | 2026&#8209;11&#8209;04 | [Google Classroom 可在作业中添加 Guided Learning 辅导模式](../../../articles/google/2026/9390d5604c0a9593dc36/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html) |
 | 2026&#8209;11&#8209;04 | [Google介绍健康AI的准确性、安全性与实用性评估框架](../../../articles/google/2026/6ca7ade89b448d15482d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale) |

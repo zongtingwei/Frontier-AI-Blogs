@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/google/README.md)
 
-**6,829 blog posts** · **6,828 English summaries**
+**6,829 blog posts** · **6,829 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -13,7 +13,7 @@
 | Topic | Blog posts |
 | :--- | ---: |
 | [🧠 LLM research & capabilities](llm.md) | 930 |
-| [💼 Work & productivity](productivity.md) | 4,664 |
+| [💼 Work & productivity](productivity.md) | 4,665 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 314 |
 
 ## Browse by year
@@ -24,7 +24,7 @@
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;27 | [Google Workspace Weekly Recap - November 27, 2026](../../../articles/google/2026/b26237d30396e2f097f0/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html) | — |
+| 2026&#8209;11&#8209;27 | [Google Workspace Weekly Recap - November 27, 2026](../../../articles/google/2026/b26237d30396e2f097f0/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html) | [Chinese](../../../articles/google/2026/b26237d30396e2f097f0/README.md) |
 | 2026&#8209;11&#8209;25 | [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](../../../articles/google/2026/616293296550946fa78f/README.en.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) | [Chinese](../../../articles/google/2026/616293296550946fa78f/README.md) |
 | 2026&#8209;11&#8209;25 | [Rooms &quot;More actions&quot; Panel Reordering](../../../articles/google/2026/35117ea2a06e63a75687/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html) | [Chinese](../../../articles/google/2026/35117ea2a06e63a75687/README.md) |
 | 2026&#8209;11&#8209;24 | [Google Workspace MCP servers, CLI generally available, with standardized API usage tiers](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) | [Chinese](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) |

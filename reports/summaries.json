@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T15:08:14+00:00",
+  "updated_at": "2026-11-28T15:24:13+00:00",
   "catalog_total": 9798,
   "originals_available": 9798,
-  "current_summaries": 9796,
-  "pending_summaries": 2,
+  "current_summaries": 9798,
+  "pending_summaries": 0,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
@@ -17,7 +17,7 @@
     },
     "google": {
       "total": 6829,
-      "summarized": 6828
+      "summarized": 6829
     },
     "qwen": {
       "total": 85,
@@ -25,7 +25,7 @@
     },
     "tencent": {
       "total": 27,
-      "summarized": 26
+      "summarized": 27
     },
     "bytedance": {
       "total": 68,
@@ -38,12 +38,12 @@
       "summarized": 465
     },
     "llm": {
-      "total": 2749,
-      "summarized": 2749
+      "total": 2750,
+      "summarized": 2750
     },
     "productivity": {
-      "total": 6084,
-      "summarized": 6084
+      "total": 6085,
+      "summarized": 6085
     }
   }
 }

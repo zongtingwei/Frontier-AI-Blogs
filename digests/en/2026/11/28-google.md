@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;27 | [Google Workspace Weekly Recap - November 27, 2026](../../../../articles/google/2026/b26237d30396e2f097f0/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html) | — |
+| 2026&#8209;11&#8209;27 | [Google Workspace Weekly Recap - November 27, 2026](../../../../articles/google/2026/b26237d30396e2f097f0/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html) | [Chinese](../../../../articles/google/2026/b26237d30396e2f097f0/README.md) |
 
 </details>
 
