@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/google/README.md)
 
-**6,828 blog posts** · **6,828 English summaries**
+**6,829 blog posts** · **6,828 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -18,12 +18,13 @@
 
 ## Browse by year
 
-[2026 (952)](by-year/2026.md) · [2025 (870)](by-year/2025.md) · [2024 (543)](by-year/2024.md) · [2023 (470)](by-year/2023.md) · [2022 (458)](by-year/2022.md) · [2021 (438)](by-year/2021.md) · [2020 (368)](by-year/2020.md) · [2019 (417)](by-year/2019.md) · [2018 (436)](by-year/2018.md) · [2017 (362)](by-year/2017.md) · [2016 (240)](by-year/2016.md) · [2015 (215)](by-year/2015.md) · [2014 (206)](by-year/2014.md) · [2013 (83)](by-year/2013.md) · [2012 (164)](by-year/2012.md) · [2011 (211)](by-year/2011.md) · [2010 (133)](by-year/2010.md) · [2009 (117)](by-year/2009.md) · [2008 (68)](by-year/2008.md) · [2007 (41)](by-year/2007.md) · [Undated (36)](by-year/undated.md)
+[2026 (953)](by-year/2026.md) · [2025 (870)](by-year/2025.md) · [2024 (543)](by-year/2024.md) · [2023 (470)](by-year/2023.md) · [2022 (458)](by-year/2022.md) · [2021 (438)](by-year/2021.md) · [2020 (368)](by-year/2020.md) · [2019 (417)](by-year/2019.md) · [2018 (436)](by-year/2018.md) · [2017 (362)](by-year/2017.md) · [2016 (240)](by-year/2016.md) · [2015 (215)](by-year/2015.md) · [2014 (206)](by-year/2014.md) · [2013 (83)](by-year/2013.md) · [2012 (164)](by-year/2012.md) · [2011 (211)](by-year/2011.md) · [2010 (133)](by-year/2010.md) · [2009 (117)](by-year/2009.md) · [2008 (68)](by-year/2008.md) · [2007 (41)](by-year/2007.md) · [Undated (36)](by-year/undated.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;27 | [Google Workspace Weekly Recap - November 27, 2026](../../../articles/google/2026/b26237d30396e2f097f0/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html) | — |
 | 2026&#8209;11&#8209;25 | [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](../../../articles/google/2026/616293296550946fa78f/README.en.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) | [Chinese](../../../articles/google/2026/616293296550946fa78f/README.md) |
 | 2026&#8209;11&#8209;25 | [Rooms &quot;More actions&quot; Panel Reordering](../../../articles/google/2026/35117ea2a06e63a75687/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html) | [Chinese](../../../articles/google/2026/35117ea2a06e63a75687/README.md) |
 | 2026&#8209;11&#8209;24 | [Google Workspace MCP servers, CLI generally available, with standardized API usage tiers](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) | [Chinese](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) |
@@ -35,4 +36,3 @@
 | 2026&#8209;11&#8209;23 | [Make messages in Google Chat from apps and agents easier to read with tables and headings](../../../articles/google/2026/d80ffcfcdbe76a5f09ed/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html) | [Chinese](../../../articles/google/2026/d80ffcfcdbe76a5f09ed/README.md) |
 | 2026&#8209;11&#8209;23 | [Four things you can do with Gemini Canvas](../../../articles/google/2026/930259be17ccb09d7c21/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks) | [Chinese](../../../articles/google/2026/930259be17ccb09d7c21/README.md) |
 | 2026&#8209;11&#8209;23 | [Finding faster quantum algorithms with agents and formal verification](../../../articles/google/2026/895b540db6a8889e694c/README.en.md) | [↗](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification) | [Chinese](../../../articles/google/2026/895b540db6a8889e694c/README.md) |
-| 2026&#8209;11&#8209;23 | [Google Meet on the web now supports sending 1080p video for all users, enabled by default](../../../articles/google/2026/64cfe43d629f2fb3fb1f/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html) | [Chinese](../../../articles/google/2026/64cfe43d629f2fb3fb1f/README.md) |

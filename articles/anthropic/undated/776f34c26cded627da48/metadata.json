@@ -38,7 +38,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:24+00:00",
-  "last_checked_at": "2026-11-21T03:32:42+00:00",
+  "last_checked_at": "2026-11-28T15:05:17+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input"

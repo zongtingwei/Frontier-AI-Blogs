@@ -11,7 +11,7 @@
   ],
   "title": "Building security review into your SDLC with Codex Security",
   "aliases": [],
-  "last_attempt_at": "2026-11-27T02:30:14+00:00",
+  "last_attempt_at": "2026-11-28T15:01:53+00:00",
   "published_at": "2026-11-23",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -68,10 +68,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
-  "last_checked_at": "2026-11-27T02:30:15+00:00",
+  "last_checked_at": "2026-11-28T15:01:54+00:00",
   "last_error": null,
-  "etag": "W/\"98b899fc4830ce8c552af0c6d5c52fb0\"",
-  "http_last_modified": "Thu, 26 Nov 2026 17:40:10 GMT",
+  "etag": "W/\"acb56fd5ea8c66b24f5c5ab27fdb8d16\"",
+  "http_last_modified": "Fri, 27 Nov 2026 18:12:47 GMT",
   "tags": [
     "llm",
     "productivity"

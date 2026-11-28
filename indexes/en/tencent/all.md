@@ -2,13 +2,13 @@
 
 [Tencent Hunyuan blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/tencent/all.md)
 
-**26 blog posts** · English summaries and archived originals
+**27 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 21 |
+| [2026](#2026) | 22 |
 | [2025](#2025) | 2 |
 | [2024](#2024) | 1 |
 | [2023](#2023) | 2 |
@@ -16,13 +16,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 21 blog posts</summary>
+<summary>View 22 blog posts</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 5 blog posts</summary>
+<summary><strong>2026-11</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;27 | [Inside Hy4: Tencent’s AI Team Answers Reddit’s Questions](../../../articles/tencent/2026/9c17a43a4e75d5ec98c9/original.md) | [↗](https://www.tencent.com/inside-hy4-tencents-ai-team-answers-reddits-questions) | — |
 | 2026&#8209;11&#8209;16 | [Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.en.md) | [↗](https://hunyuan.tencent.com/hy4-flash) | [Chinese](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) |
 | 2026&#8209;11&#8209;16 | [Tencent Launches Hy4 flash to Power High-Speed, Cost-Efficient AI Deployment for Everyday Workflows](../../../articles/tencent/2026/19db43d163782f109961/README.en.md) | [↗](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows) | [Chinese](../../../articles/tencent/2026/19db43d163782f109961/README.md) |
 | 2026&#8209;11&#8209;04 | [Tencent Launches Hy4, Joining the Ranks of the World&#x27;s Leading Open-Source AI Models](../../../articles/tencent/2026/b537afdfa7640c368142/README.en.md) | [↗](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models) | [Chinese](../../../articles/tencent/2026/b537afdfa7640c368142/README.md) |

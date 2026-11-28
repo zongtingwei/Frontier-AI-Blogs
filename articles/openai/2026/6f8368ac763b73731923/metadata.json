@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/applied-ai/",
     "https://openai.com/sitemap.xml/learn-guides/"
   ],
-  "sitemap_lastmod": "2026-11-06T16:31:23.042Z",
+  "sitemap_lastmod": "2026-11-27T09:27:22.888Z",
   "title": "The builder’s guide to GPT‑5.6",
   "published_at": "2026-08-13",
-  "last_attempt_at": "2026-11-13T05:08:18+00:00",
+  "last_attempt_at": "2026-11-28T15:02:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/builders-guide-to-gpt-5-6",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "e763dbbecae6247630469933de60f4de550cad3e6f5c9ced6424e2a164dfcc14",
-  "word_count": 1078,
+  "word_count": 1297,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/builders-guide-to-gpt-5-6",
-  "last_checked_at": "2026-11-13T05:08:20+00:00",
+  "last_checked_at": "2026-11-28T15:02:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,14 @@
   "path": "articles/openai/2026/6f8368ac763b73731923",
   "feed_published_at": "2026-08-13",
   "classification_input_hash": "387542862798f8a82b8e89990751869ceb895d19e731682f883835bb2e2cff4d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-08-13",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

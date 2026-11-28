@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-27T05:14:24+00:00",
-  "catalog_total": 9796,
-  "originals_available": 9796,
+  "updated_at": "2026-11-28T15:08:14+00:00",
+  "catalog_total": 9798,
+  "originals_available": 9798,
   "current_summaries": 9796,
-  "pending_summaries": 0,
+  "pending_summaries": 2,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
@@ -16,7 +16,7 @@
       "summarized": 1252
     },
     "google": {
-      "total": 6828,
+      "total": 6829,
       "summarized": 6828
     },
     "qwen": {
@@ -24,7 +24,7 @@
       "summarized": 85
     },
     "tencent": {
-      "total": 26,
+      "total": 27,
       "summarized": 26
     },
     "bytedance": {

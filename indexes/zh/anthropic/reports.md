@@ -69,11 +69,14 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 1 份报告</summary>
+<summary><strong>未标注日期</strong> · 4 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 未标注日期 | [Claude Opus 4 与 Claude Sonnet 4 系统卡：安全评测与对齐评估报告](../../../articles/anthropic/undated/bfec26dcab80fd29a9d0/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/bfec26dcab80fd29a9d0/files/2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799.pdf?raw=1) |
+| 未标注日期 | [AI Safety Level 3 部署防护报告：CBRN 滥用风险防护措施与效果评估](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/files/de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523.pdf?raw=1) |
+| 未标注日期 | [Claude 3 Opus 负责任扩展政策风险评估报告](../../../articles/anthropic/undated/18f9163fe847539b3220/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/18f9163fe847539b3220/files/d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a.pdf?raw=1) |
+| 未标注日期 | [2026年8月风险报告：模型失配、研发自动化与生化风险](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
 
@@ -88,7 +91,7 @@
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2023-11-21 | [Anthropic Claude 模型卡与评测技术报告（Claude 2 及 Claude 2.1 附录）](../../../articles/anthropic/2023/6e8121f89f06759279f7/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2023/6e8121f89f06759279f7/files/e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56.pdf?raw=1) |
-| 2023-07 | [Claude 2 模型卡：安全性、对齐与能力评测报告](../../../articles/anthropic/undated/48080cce0db50aec8d61/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/48080cce0db50aec8d61/files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf?raw=1) |
+| 2023-07 | [Claude 2 模型卡：安全性、对齐与能力评测报告](../../../articles/anthropic/undated/48080cce0db50aec8d61/README.md) | 其他 | [PDF](../../../articles/anthropic/undated/48080cce0db50aec8d61/files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf?raw=1) |
 
 </details>
 
@@ -223,7 +226,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 37 份报告</summary>
+<summary><strong>未标注日期</strong> · 34 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -236,7 +239,6 @@
 | 未标注日期 | [Agentic Misalignment 附录：LLM 潜在内部威胁实验的技术细节与扩展结果](../../../articles/anthropic/undated/c9499b7ca1f4ae79d271/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/c9499b7ca1f4ae79d271/files/2bb49882a748bf1a3def39d19159b3792adae589aeb393e880a7680c8f92c75d.pdf?raw=1) |
 | 未标注日期 | [Anthropic报告：测量语言模型的说服力](../../../articles/anthropic/undated/c7c9bf6bb5f5628d5e85/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/c7c9bf6bb5f5628d5e85/files/3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc.pdf?raw=1) |
 | 未标注日期 | [Anthropic 2026年2月风险报告：自主破坏、研发自动化与化学生物风险](../../../articles/anthropic/undated/c4380b1a2f074053809a/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/c4380b1a2f074053809a/files/08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156.pdf?raw=1) |
-| 未标注日期 | [AI Safety Level 3 部署防护报告：CBRN 滥用风险防护措施与效果评估](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/files/de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523.pdf?raw=1) |
 | 未标注日期 | [从语言模型中引出隐秘知识的技术报告](../../../articles/anthropic/undated/b516559bbc64aaaa6a27/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/b516559bbc64aaaa6a27/files/ed857d0212c74c35b32cbe0d8822fb73e4e5060fc0250a2ea9d0c22723e16aaa.pdf?raw=1) |
 | 未标注日期 | [Anthropic 报告：生产级 RL 中的奖励作弊引发自然涌现的失对齐](../../../articles/anthropic/undated/b31b409bce6c24cb1c8d/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/b31b409bce6c24cb1c8d/files/60f452dcd1101447a306b2e31e181633e16a546c247cdbd5673aa2579f97b425.pdf?raw=1) |
 | 未标注日期 | [TASTE：评测AI模型判断AI安全研究提案能力的技术报告](../../../articles/anthropic/undated/b121cb5ff5d2cdc6d9dd/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/b121cb5ff5d2cdc6d9dd/files/7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be.pdf?raw=1) |
@@ -260,10 +262,8 @@
 | 未标注日期 | [Anthropic 技术报告：大语言模型中的对齐伪装（Alignment Faking）实证研究](../../../articles/anthropic/undated/1fb3c217c5e296b6b845/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/1fb3c217c5e296b6b845/files/5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c.pdf?raw=1) |
 | 未标注日期 | [SHADE-Arena：评测 LLM 智能体的破坏能力与监控能力的技术报告](../../../articles/anthropic/undated/1c0a6059f2811b79cd76/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/1c0a6059f2811b79cd76/files/910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018.pdf?raw=1) |
 | 未标注日期 | [以通用语言助手研究对齐：提示、偏好建模与预训练迁移](../../../articles/anthropic/undated/198d6974de0bd55c65c4/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/198d6974de0bd55c65c4/files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf?raw=1) |
-| 未标注日期 | [Claude 3 Opus 负责任扩展政策风险评估报告](../../../articles/anthropic/undated/18f9163fe847539b3220/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/18f9163fe847539b3220/files/d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a.pdf?raw=1) |
 | 未标注日期 | [大型生成模型的可预测性、突现能力与部署风险](../../../articles/anthropic/undated/15a56b3241ffc1b83538/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/15a56b3241ffc1b83538/files/defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36.pdf?raw=1) |
 | 未标注日期 | [Claude Opus 4.6 破坏（Sabotage）风险报告](../../../articles/anthropic/undated/14eb1514853430b851e0/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/14eb1514853430b851e0/files/d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670.pdf?raw=1) |
-| 未标注日期 | [2026年8月风险报告：模型失配、研发自动化与生化风险](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
 

@@ -6,7 +6,7 @@
   "report_kind": "model_card",
   "report_authority": "official_hub",
   "format": "pdf",
-  "title": "Gemini Omni Flash Model Card",
+  "title": "Gemini Omni 1.2 Flash Model Card",
   "description": null,
   "url": "https://deepmind.google/models/model-cards/gemini-omni-1-2-flash",
   "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
@@ -18,7 +18,7 @@
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf"
   ],
   "published_at": "2026-11-05",
-  "publication_label": "Updated 27 August 2026",
+  "publication_label": "Updated 5 November 2026",
   "date_source": "official_report",
   "path": "articles/google/undated/a2cadac0f94d0864a5cd",
   "content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
@@ -48,19 +48,14 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:30+00:00",
-  "last_checked_at": "2026-11-27T02:53:38+00:00",
+  "last_checked_at": "2026-11-28T15:06:26+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-25T05:34:40+00:00",
-  "tags": [
-    "llm"
-  ],
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
   "file_updated_at": "2026-11-25T05:34:40+00:00",
-  "tag_evidence": {
-    "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
-  },
-  "classification_input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec"
+  "tag_evidence": {}
 }

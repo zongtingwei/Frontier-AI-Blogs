@@ -2,7 +2,7 @@
 
 [OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：2025-08-07
+报告日期：2025-08-13
 
 该报告（2025年8月13日发布）介绍 GPT-5 统一系统：由快速模型（gpt-5-main、gpt-5-main-mini）、推理模型（gpt-5-thinking 及 mini、nano、pro 版本）和实时路由器组成。训练方面采用强化学习训练推理模型，并引入 safe-completions 安全训练方法，以输出安全性取代二元拒绝。关键评测结果包括：gpt-5-thinking 幻觉率比 OpenAI o3 低 65%，gpt-5-main 比 GPT-4o 低 26%；谄媚行为离线评分从 GPT-4o 的 0.145 降至 0.052，早期 A/B 测试显示免费用户谄媚发生率下降 69%；欺骗率（CoT 监控）从 o3 的约 4.8% 降至约 2.1%；HealthBench Hard 从 o3 的 31.6% 升至 46.2%。报告将 gpt-5-thinking 在生物与化学领域按 Preparedness Framework 定为 High 能力（采取预防性态度），并部署模型训练、双层系统级监控、账户执法与 API safety_identifier 等多层防护；网络安全与 AI 自我改进能力均未达到 High 阈值。外部机构（SecureBio、Pattern Labs、METR、Apollo Research、微软红队、英国 AISI 等）参与评测，发现少量越狱但整体风险被认为已被充分缓解。
 

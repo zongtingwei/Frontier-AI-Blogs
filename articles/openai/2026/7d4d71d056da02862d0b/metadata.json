@@ -10,12 +10,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-25T17:44:47.441Z",
+  "sitemap_lastmod": "2026-11-27T06:33:52.439Z",
   "title": "Introducing ChatGPT Wallet",
   "published_at": "2026-11-13",
   "feed_published_at": "2026-11-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-26T01:29:12+00:00",
+  "last_attempt_at": "2026-11-28T15:01:57+00:00",
   "last_error": null,
   "path": "articles/openai/2026/7d4d71d056da02862d0b",
   "modified_at": null,
@@ -38,7 +38,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/introducing-chatgpt-wallet",
-  "last_checked_at": "2026-11-26T01:29:15+00:00",
+  "last_checked_at": "2026-11-28T15:01:59+00:00",
   "etag": null,
   "http_last_modified": null,
   "tags": [
