@@ -1,31 +1,14 @@
 {
-  "checked_at": "2026-11-28T15:23:51+00:00",
+  "checked_at": "2026-11-29T10:50:29+00:00",
   "scope": "blogs",
   "total": 9798,
   "reviewed": 9798,
   "pending": 0,
-  "changed": 2,
+  "changed": 0,
   "topics": {
     "llm": 2750,
     "productivity": 6085,
     "life-sciences": 465
   },
-  "changes": [
-    {
-      "article_id": "b26237d30396e2f097f0",
-      "title": "Google Workspace Weekly Recap - November 27, 2026",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9c17a43a4e75d5ec98c9",
-      "title": "Inside Hy4: Tencent’s AI Team Answers Reddit’s Questions",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    }
-  ]
+  "changes": []
 }
