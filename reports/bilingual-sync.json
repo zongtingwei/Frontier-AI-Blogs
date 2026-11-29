@@ -1,11 +1,11 @@
 {
-  "finished_at": "2026-11-29T10:52:31+00:00",
-  "scope": "blogs",
-  "articles": 9798,
+  "finished_at": "2026-11-29T11:02:59+00:00",
+  "scope": "all",
+  "articles": 10498,
   "chinese_pending": 0,
   "english_pending": 0,
   "review_pending": 0,
   "classification_pending": 0,
-  "report_pending": 2,
+  "report_pending": 1,
   "report_source_errors": 0
 }

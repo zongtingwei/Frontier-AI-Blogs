@@ -135200,11 +135200,16 @@
       "https://www.anthropic.com/system-cards"
     ],
     "content_updated_at": "2026-11-13T14:58:30+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-13T14:53:08+00:00",
     "report_authority": "official_hub",
-    "tag_evidence": {}
+    "tag_evidence": {
+      "llm": "This report includes the model card [1] for Claude models, focusing on Claude 2, along with the results of a range of safety, alignment, and capabilities evaluations."
+    },
+    "classification_input_hash": "9f6ae77344f630b99c24446f568777a94e245e1b835634acd8974d9621f0ce63"
   },
   "cbe31d3a0cee38f570a8": {
     "id": "cbe31d3a0cee38f570a8",
@@ -493824,10 +493829,15 @@
       "https://deepmind.google/models/model-cards/"
     ],
     "content_updated_at": "2026-11-25T05:34:40+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-25T05:34:40+00:00",
-    "tag_evidence": {}
+    "tag_evidence": {
+      "llm": "It combines Gemini’s intelligence with our generative media models, representing a leap forward in world understanding, multimodality, and editing."
+    },
+    "classification_input_hash": "22e723f3a4fb08ef7317196ac2df336d608cd85af4d76244ad299b6caa468ac5"
   },
   "ef204f120a474233f3b1": {
     "id": "ef204f120a474233f3b1",

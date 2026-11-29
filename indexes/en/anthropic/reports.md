@@ -91,7 +91,7 @@
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2023-11-21 | [Anthropic Claude Model Card and Evaluations: Claude 2 and the Claude 2.1 Appendix](../../../articles/anthropic/2023/6e8121f89f06759279f7/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2023/6e8121f89f06759279f7/files/e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56.pdf?raw=1) |
-| 2023-07 | [Claude 2 System Card: Safety, Alignment, and Capability Evaluations](../../../articles/anthropic/undated/48080cce0db50aec8d61/README.en.md) | Other | [PDF](../../../articles/anthropic/undated/48080cce0db50aec8d61/files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf?raw=1) |
+| 2023-07 | [Claude 2 System Card: Safety, Alignment, and Capability Evaluations](../../../articles/anthropic/undated/48080cce0db50aec8d61/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/48080cce0db50aec8d61/files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf?raw=1) |
 
 </details>
 

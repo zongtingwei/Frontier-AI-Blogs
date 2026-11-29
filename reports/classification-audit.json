@@ -1,14 +1,31 @@
 {
-  "checked_at": "2026-11-29T10:50:29+00:00",
-  "scope": "blogs",
-  "total": 9798,
-  "reviewed": 9798,
+  "checked_at": "2026-11-29T11:00:59+00:00",
+  "scope": "all",
+  "total": 10498,
+  "reviewed": 10498,
   "pending": 0,
-  "changed": 0,
+  "changed": 2,
   "topics": {
-    "llm": 2750,
-    "productivity": 6085,
-    "life-sciences": 465
+    "llm": 3263,
+    "productivity": 6184,
+    "life-sciences": 521
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "48080cce0db50aec8d61",
+      "title": "Model Card and Evaluations for Claude Models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a2cadac0f94d0864a5cd",
+      "title": "Gemini Omni 1.2 Flash Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    }
+  ]
 }

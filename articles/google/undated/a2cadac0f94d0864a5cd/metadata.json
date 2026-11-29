@@ -54,8 +54,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-25T05:34:40+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-25T05:34:40+00:00",
-  "tag_evidence": {}
+  "tag_evidence": {
+    "llm": "It combines Gemini’s intelligence with our generative media models, representing a leap forward in world understanding, multimodality, and editing."
+  },
+  "classification_input_hash": "22e723f3a4fb08ef7317196ac2df336d608cd85af4d76244ad299b6caa468ac5"
 }

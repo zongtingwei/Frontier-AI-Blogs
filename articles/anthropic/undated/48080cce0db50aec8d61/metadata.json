@@ -47,9 +47,14 @@
     "https://www.anthropic.com/system-cards"
   ],
   "content_updated_at": "2026-11-13T14:58:30+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:53:08+00:00",
   "report_authority": "official_hub",
-  "tag_evidence": {}
+  "tag_evidence": {
+    "llm": "This report includes the model card [1] for Claude models, focusing on Claude 2, along with the results of a range of safety, alignment, and capabilities evaluations."
+  },
+  "classification_input_hash": "9f6ae77344f630b99c24446f568777a94e245e1b835634acd8974d9621f0ce63"
 }

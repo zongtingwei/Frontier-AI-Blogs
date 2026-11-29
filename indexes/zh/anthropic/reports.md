@@ -91,7 +91,7 @@
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2023-11-21 | [Anthropic Claude 模型卡与评测技术报告（Claude 2 及 Claude 2.1 附录）](../../../articles/anthropic/2023/6e8121f89f06759279f7/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2023/6e8121f89f06759279f7/files/e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56.pdf?raw=1) |
-| 2023-07 | [Claude 2 模型卡：安全性、对齐与能力评测报告](../../../articles/anthropic/undated/48080cce0db50aec8d61/README.md) | 其他 | [PDF](../../../articles/anthropic/undated/48080cce0db50aec8d61/files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf?raw=1) |
+| 2023-07 | [Claude 2 模型卡：安全性、对齐与能力评测报告](../../../articles/anthropic/undated/48080cce0db50aec8d61/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/48080cce0db50aec8d61/files/48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b.pdf?raw=1) |
 
 </details>
 
