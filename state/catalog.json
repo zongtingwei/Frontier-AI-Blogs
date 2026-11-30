@@ -493835,10 +493835,15 @@
       "https://deepmind.google/models/model-cards/"
     ],
     "content_updated_at": "2026-11-25T05:34:40+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-25T05:34:40+00:00",
-    "tag_evidence": {}
+    "tag_evidence": {
+      "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
+    },
+    "classification_input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec"
   },
   "ef204f120a474233f3b1": {
     "id": "ef204f120a474233f3b1",

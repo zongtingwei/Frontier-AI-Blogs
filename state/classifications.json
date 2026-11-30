@@ -187356,22 +187356,22 @@
     }
   },
   "a2cadac0f94d0864a5cd": {
-    "input_hash": "22e723f3a4fb08ef7317196ac2df336d608cd85af4d76244ad299b6caa468ac5",
+    "input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec",
     "source_content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-29T11:00:41+00:00",
+    "checked_at": "2026-11-26T01:51:38+00:00",
     "result": {
       "article_id": "a2cadac0f94d0864a5cd",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "It combines Gemini’s intelligence with our generative media models, representing a leap forward in world understanding, multimodality, and editing."
+        "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
       },
-      "reason": "Model card for a multimodal generative model covering inputs/outputs, architecture, intended usage, frontier safety assessment, and mitigations. This is substantive model technology discussion; no productivity workflows or life-sciences content is present, so those tags are excluded."
+      "reason": "Multimodal generative model card covering inputs/outputs, intended usage, frontier safety assessment, and risk mitigations. No productivity workflows or life-sciences content."
     }
   },
   "2783cdecc00d8c4482eb": {
