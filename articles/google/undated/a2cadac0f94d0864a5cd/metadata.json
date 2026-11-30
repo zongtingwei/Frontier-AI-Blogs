@@ -6,7 +6,7 @@
   "report_kind": "model_card",
   "report_authority": "official_hub",
   "format": "pdf",
-  "title": "Gemini Omni 1.2 Flash Model Card",
+  "title": "Gemini Omni Flash Model Card",
   "description": null,
   "url": "https://deepmind.google/models/model-cards/gemini-omni-1-2-flash",
   "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
@@ -18,7 +18,7 @@
     "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf"
   ],
   "published_at": "2026-11-05",
-  "publication_label": "Updated 5 November 2026",
+  "publication_label": "Updated 27 August 2026",
   "date_source": "official_report",
   "path": "articles/google/undated/a2cadac0f94d0864a5cd",
   "content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
@@ -48,19 +48,14 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:30+00:00",
-  "last_checked_at": "2026-11-28T15:06:26+00:00",
+  "last_checked_at": "2026-11-30T02:09:21+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-25T05:34:40+00:00",
-  "tags": [
-    "llm"
-  ],
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
   "file_updated_at": "2026-11-25T05:34:40+00:00",
-  "tag_evidence": {
-    "llm": "It combines Gemini’s intelligence with our generative media models, representing a leap forward in world understanding, multimodality, and editing."
-  },
-  "classification_input_hash": "22e723f3a4fb08ef7317196ac2df336d608cd85af4d76244ad299b6caa468ac5"
+  "tag_evidence": {}
 }

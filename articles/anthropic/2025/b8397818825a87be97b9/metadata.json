@@ -9,12 +9,12 @@
     "https://www.anthropic.com/engineering",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-13T18:18:21.000Z",
+  "sitemap_lastmod": "2026-11-29T20:26:12.428Z",
   "title": "Writing effective tools for agents — with agents",
-  "last_attempt_at": "2026-11-13T05:11:03+00:00",
+  "last_attempt_at": "2026-11-30T02:07:44+00:00",
   "published_at": "2025-09-11",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-13",
+  "modified_at": "2026-11-29",
   "canonical_url": "https://www.anthropic.com/research/writing-tools-for-agents",
   "description": "Our most effective techniques for writing, evaluating, and refining tools for AI agents, including how to use Claude Code to improve them.",
   "author": {
@@ -25,7 +25,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ddd30c76e18ae5ab7a52a3e99096a4c2399674f4d1480568d1f2e85b54c61840",
-  "word_count": 3193,
+  "word_count": 3579,
   "tags": [
     "llm",
     "productivity"
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/writing-tools-for-agents",
-  "last_checked_at": "2026-11-13T05:11:03+00:00",
+  "last_checked_at": "2026-11-30T02:07:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,8 @@
   "content_updated_at": "2026-11-13T05:11:03+00:00",
   "path": "articles/anthropic/2025/b8397818825a87be97b9",
   "classification_input_hash": "a5796d948482f33fdd91ecd2520958a9f1a14b3dd608632d20d7e8f0fffb4938",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

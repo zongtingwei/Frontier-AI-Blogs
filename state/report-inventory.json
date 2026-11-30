@@ -26,7 +26,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6 Cyber System Card"
     },
-    "last_checked_at": "2026-11-28T15:03:57+00:00",
+    "last_checked_at": "2026-11-30T02:09:16+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68,7 +68,7 @@
       "low_text_pages": [],
       "pdf_title": "ChatGPT Images 2.6 System Card"
     },
-    "last_checked_at": "2026-11-28T15:03:57+00:00",
+    "last_checked_at": "2026-11-30T02:09:15+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1456,7 +1456,7 @@
       ],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-11-28T15:04:13+00:00",
+    "last_checked_at": "2026-11-30T02:09:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1499,7 +1499,7 @@
       ],
       "pdf_title": "Claude Haiku 5.5 System Card"
     },
-    "last_checked_at": "2026-11-28T15:04:11+00:00",
+    "last_checked_at": "2026-11-30T02:09:17+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -6303,7 +6303,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -6344,7 +6344,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8984,7 +8984,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9263,7 +9263,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14088,7 +14088,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14676,7 +14676,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16060,7 +16060,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16206,7 +16206,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16712,7 +16712,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17493,7 +17493,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17650,7 +17650,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17685,7 +17685,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -17845,7 +17845,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17881,7 +17881,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20395,7 +20395,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21646,7 +21646,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23716,7 +23716,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23805,7 +23805,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24463,7 +24463,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25707,7 +25707,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25803,7 +25803,7 @@
       "low_text_pages": [],
       "pdf_title": "Diffuse AI Control on Fuzzy Tasks"
     },
-    "last_checked_at": "2026-11-28T15:05:47+00:00",
+    "last_checked_at": "2026-11-30T02:09:17+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -27003,7 +27003,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -28562,7 +28562,7 @@
       "low_text_pages": [],
       "pdf_title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks"
     },
-    "last_checked_at": "2026-11-28T15:05:56+00:00",
+    "last_checked_at": "2026-11-30T02:09:15+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -32624,7 +32624,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33443,7 +33443,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:15+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -34741,7 +34741,7 @@
       "low_text_pages": [],
       "pdf_title": "AI Organizations are More Effective but Less Aligned than Individual Agents"
     },
-    "last_checked_at": "2026-11-28T15:06:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:17+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -39499,7 +39499,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-29T10:55:16+00:00"
+    "last_checked_at": "2026-11-30T02:09:15+00:00"
   },
   "a068addc8f201576eb1f": {
     "id": "a068addc8f201576eb1f",
@@ -40375,7 +40375,7 @@
       "low_text_pages": [],
       "pdf_title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect"
     },
-    "last_checked_at": "2026-11-28T15:06:23+00:00",
+    "last_checked_at": "2026-11-30T02:09:17+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40474,7 +40474,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:24+00:00",
+    "last_checked_at": "2026-11-30T02:09:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40514,7 +40514,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:24+00:00",
+    "last_checked_at": "2026-11-30T02:09:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40554,7 +40554,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini Omni 1.2 Flash Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:26+00:00",
+    "last_checked_at": "2026-11-30T02:09:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40756,7 +40756,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini Omni 1.2 Flash Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:26+00:00",
+    "last_checked_at": "2026-11-30T02:09:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43202,7 +43202,7 @@
       "low_text_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-11-28T15:06:28+00:00",
+    "last_checked_at": "2026-11-30T02:09:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43382,7 +43382,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-28T15:06:26+00:00",
+    "last_checked_at": "2026-11-30T02:09:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -45575,7 +45575,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -45620,7 +45620,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-29T10:55:16+00:00"
+    "last_checked_at": "2026-11-30T02:09:19+00:00"
   },
   "a245276a46f4b45b7856": {
     "id": "a245276a46f4b45b7856",
@@ -49980,7 +49980,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -51108,7 +51108,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51193,7 +51193,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51385,7 +51385,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51755,7 +51755,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -53703,7 +53703,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:16+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55966,7 +55966,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-29T10:55:17+00:00"
+    "last_checked_at": "2026-11-30T02:09:20+00:00"
   },
   "89ce21cf5537153437ac": {
     "id": "89ce21cf5537153437ac",
@@ -55986,7 +55986,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56022,7 +56022,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56609,7 +56609,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57410,7 +57410,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57826,7 +57826,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57862,7 +57862,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57898,7 +57898,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57940,7 +57940,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57981,7 +57981,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58023,7 +58023,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58521,7 +58521,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -58567,7 +58567,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-29T10:55:17+00:00"
+    "last_checked_at": "2026-11-30T02:09:20+00:00"
   },
   "ac8dce5bcc26079004f1": {
     "id": "ac8dce5bcc26079004f1",
@@ -59135,7 +59135,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -59324,7 +59324,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60532,7 +60532,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61020,7 +61020,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61267,7 +61267,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-29T10:55:17+00:00"
+    "last_checked_at": "2026-11-30T02:09:20+00:00"
   },
   "0edc52c3a21b12f48430": {
     "id": "0edc52c3a21b12f48430",
@@ -61697,7 +61697,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62126,7 +62126,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62211,7 +62211,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:20+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62296,7 +62296,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62623,7 +62623,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62887,7 +62887,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:26+00:00",
+    "last_checked_at": "2026-11-30T02:09:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -62937,7 +62937,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-28T15:06:26+00:00",
+    "last_checked_at": "2026-11-30T02:09:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -62987,7 +62987,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:26+00:00",
+    "last_checked_at": "2026-11-30T02:09:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64829,7 +64829,7 @@
       "low_text_pages": [],
       "pdf_title": "OpenAI CSAM Image Classifier Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:27+00:00",
+    "last_checked_at": "2026-11-30T02:09:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64923,7 +64923,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 Astra and Sol system card"
     },
-    "last_checked_at": "2026-11-28T15:06:30+00:00",
+    "last_checked_at": "2026-11-30T02:09:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64955,7 +64955,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65096,7 +65096,7 @@
       "low_text_pages": [],
       "pdf_title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations"
     },
-    "last_checked_at": "2026-11-28T15:06:27+00:00",
+    "last_checked_at": "2026-11-30T02:09:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65143,7 +65143,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:28+00:00",
+    "last_checked_at": "2026-11-30T02:09:25+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65184,7 +65184,7 @@
       "low_text_pages": [],
       "pdf_title": "Genie 4 Model Card "
     },
-    "last_checked_at": "2026-11-28T15:06:29+00:00",
+    "last_checked_at": "2026-11-30T02:09:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65326,7 +65326,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-11-28T15:06:27+00:00",
+    "last_checked_at": "2026-11-30T02:09:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65476,7 +65476,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-28T15:06:29+00:00",
+    "last_checked_at": "2026-11-30T02:09:25+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65525,7 +65525,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 in ChatGPT System Card"
     },
-    "last_checked_at": "2026-11-28T15:06:30+00:00",
+    "last_checked_at": "2026-11-30T02:09:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -67198,7 +67198,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:23+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67779,7 +67779,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:23+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67916,7 +67916,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:23+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68200,7 +68200,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:23+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68484,7 +68484,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
+    "last_checked_at": "2026-11-30T02:09:23+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68534,7 +68534,7 @@
       "low_text_pages": [],
       "pdf_title": "Discovering formally verified quantum programs with AI"
     },
-    "last_checked_at": "2026-11-28T15:06:29+00:00",
+    "last_checked_at": "2026-11-30T02:09:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68671,7 +68671,7 @@
         "label": "Read the paper (opens in a new window)"
       }
     ],
-    "last_error": "ValueError: Prior PDF extraction incomplete; source review pending"
+    "last_error": "ValueError: PDF text extraction incomplete; OCR or source review required"
   },
   "7128c20c4d4366153056": {
     "id": "7128c20c4d4366153056",
@@ -68701,7 +68701,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-28T15:06:30+00:00",
+    "last_checked_at": "2026-11-30T02:09:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
