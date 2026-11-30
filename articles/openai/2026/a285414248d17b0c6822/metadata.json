@@ -11,7 +11,7 @@
   ],
   "title": "Production monitoring with Codex",
   "aliases": [],
-  "last_attempt_at": "2026-11-29T03:51:10+00:00",
+  "last_attempt_at": "2026-11-30T04:22:26+00:00",
   "published_at": "2026-11-24",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,10 +33,10 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://developers.openai.com/blog/production-monitoring-with-codex",
-  "last_checked_at": "2026-11-29T03:51:10+00:00",
+  "last_checked_at": "2026-11-30T04:22:27+00:00",
   "last_error": null,
-  "etag": "W/\"c3fbe091bd0fcf42da99d81fe1f65b17\"",
-  "http_last_modified": "Fri, 27 Nov 2026 18:16:30 GMT",
+  "etag": "W/\"f0b1631952643be9e8654ac0505f291f\"",
+  "http_last_modified": "Mon, 30 Nov 2026 04:12:12 GMT",
   "tags": [
     "llm",
     "productivity"

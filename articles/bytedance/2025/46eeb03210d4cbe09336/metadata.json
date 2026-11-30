@@ -7,6 +7,7 @@
   "url": "https://seed.bytedance.com/zh/blog/字节跳动-seed-edge-研究计划启动招聘",
   "discovered_via": [
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true"
   ],
   "title": "字节跳动 Seed Edge 研究计划启动招聘",
