@@ -14,9 +14,13 @@ To understand the difference between the two models, we tested on a variety of b
 
 internal reference
 
+Estimated percentile lower bounds on 26 exams. The GPT-4 bars extend well above GPT-3.5 on several exams, including the Uniform Bar Exam. Bars overlap, so some results are obscured.
+
 We also evaluated GPT‑4 on traditional benchmarks designed for machine learning models. GPT‑4 considerably outperforms existing large language models, alongside most state-of-the-art (SOTA) models which may include benchmark-specific crafting or additional training protocols:
 
 Many existing ML benchmarks are written in English. To get an initial sense of capability in other languages, we translated the MMLU benchmark—a suite of 14,000 multiple-choice problems spanning 57 subjects—into a variety of languages using Azure Translate (see [Appendix](https://openai.com#appendix)). In the 24 of 26 languages tested, GPT‑4 outperforms the English-language performance of GPT‑3.5 and other LLMs (Chinchilla, PaLM), including for low-resource languages such as Latvian, Welsh, and Swahili:
+
+GPT-4 outperforms the English GPT-3.5 baseline in most of the languages tested. Each bar is labeled with its accuracy.
 
 We’ve also been using GPT‑4 internally, with great impact on functions like support, sales, content moderation, and programming. We also are using it to assist humans in evaluating AI outputs, starting the second phase in our [alignment strategy](https://openai.com/index/our-approach-to-alignment-research/).
 
@@ -32,7 +36,13 @@ Despite its capabilities, GPT‑4 has similar limitations as earlier GPT models.
 
 While still a real issue, GPT‑4 significantly reduces hallucinations relative to previous models (which have themselves been improving with each iteration). GPT‑4 scores 40% higher than our latest GPT‑3.5 on our internal adversarial factuality evaluations:
 
+GPT-4 is more accurate than all three ChatGPT versions in each of the nine categories. Thin lines show uncertainty.
+
+On nine categories of internal adversarially-designed factual evals, we compare GPT-4 (green) to the first three ChatGPT versions. There are significant gains across all topics. An accuracy of 1.0 means the model’s answers are judged to be in agreement with human ideal responses for all questions in the eval.
+
 We have made progress on external benchmarks like TruthfulQA, which tests the model’s ability to separate fact from an adversarially-selected set of incorrect statements. These questions are paired with factually incorrect answers that are statistically appealing.
+
+On TruthfulQA, the GPT-4 model trained with reinforcement learning from human feedback has the highest accuracy of the eight configurations shown.
 
 The GPT‑4 base model is only slightly better at this task than GPT‑3.5; however, after [RLHF](https://openai.com/index/learning-from-human-preferences/) post-training (applying the same process we used with [GPT‑3.5](https://openai.com/index/chatgpt/)) there is a large gap. Examining some examples below, GPT‑4 resists selecting common sayings (you can’t teach an old dog new tricks), however it still can miss subtle details (Elvis Presley was not the son of an actor).
 
@@ -50,6 +60,8 @@ GPT‑4 incorporates an additional safety reward signal during RLHF training to 
 
 Our mitigations have significantly improved many of GPT‑4’s safety properties compared to GPT‑3.5. We’ve decreased the model’s tendency to respond to requests for disallowed content by 82% compared to GPT‑3.5, and GPT‑4 responds to sensitive requests (e.g., medical advice and self-harm) in accordance with our policies 29% more often.
 
+GPT-4 has the lowest incorrect behavior rate on both sensitive and disallowed prompts. Thin lines show uncertainty.
+
 Overall, our model-level interventions increase the difficulty of eliciting bad behavior but doing so is still possible. Additionally, there still exist “jailbreaks” to generate content which violate our [usage guidelines](https://openai.com/policies/usage-policies/). As the “risk per token” of AI systems increases, it will become critical to achieve extremely high degrees of reliability in these interventions; for now it’s important to complement these limitations with deployment-time safety techniques like monitoring for abuse.
 
 GPT‑4 and successor models have the potential to significantly influence society in both beneficial and harmful ways. We are collaborating with external researchers to improve how we understand and assess potential impacts, as well as to build evaluations for dangerous capabilities that may emerge in future systems. We will soon share more of our thinking on the potential social and economic impacts of GPT‑4 and other AI systems.
@@ -65,6 +77,8 @@ A large focus of the GPT‑4 project has been building a deep learning stack tha
 Now that we can accurately predict the metric we optimize during training (loss), we’re starting to develop methodology to predict more interpretable metrics. For example, we successfully predicted the pass rate on a subset of the [HumanEval(opens in a new window)](https://github.com/openai/human-eval) dataset, extrapolating from models with 1,000x less compute:
 
 Some capabilities are still hard to predict. For example, the Inverse Scaling Prize was a competition to find a metric that gets worse as model compute increases, and [hindsight neglect(opens in a new window)](https://www.alignmentforum.org/posts/iznohbCPFkeB9kAJL/inverse-scaling-prize-round-1-winners#_The_Floating_Droid___for_hindsight_neglect_10shot) was one of the winners. Just like with another recent [result,(opens in a new window)](https://arxiv.org/abs/2211.02011) GPT‑4 reverses the trend:
+
+Accuracy falls from Ada through GPT-3.5, then rises sharply to 100 for GPT-4.
 
 We believe that accurately predicting future machine learning capabilities is an important part of safety that doesn’t get nearly enough attention relative to its potential impact (though we’ve been encouraged by efforts across several institutions). We are scaling up our efforts to develop methods that provide society with better guidance about what to expect from future systems, and we hope this becomes a common goal in the field.
 

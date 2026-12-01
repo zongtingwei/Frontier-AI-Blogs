@@ -9,13 +9,13 @@
     "https://deepmind.google/blog/",
     "https://deepmind.google/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-26",
+  "sitemap_lastmod": "2026-11-30",
   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
   "aliases": [],
-  "last_attempt_at": "2026-11-30T04:22:26+00:00",
+  "last_attempt_at": "2026-12-01T04:34:29+00:00",
   "published_at": "2026-11-25",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-26",
+  "modified_at": "2026-11-30",
   "canonical_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
   "description": "Mass Spec Skills for Google Antigravity pairs Gemini’s chemical reasoning with established mass spectrometry tools to interpret tandem mass spectra at scale.",
   "author": [
@@ -75,33 +75,39 @@
       "label": "MAGMa"
     },
     {
+      "url": "https://github.com/matchms/matchms",
+      "label": "matchms"
+    },
+    {
+      "url": "https://github.com/NLeSC/MAGMa",
+      "label": "MAGMa"
+    },
+    {
       "url": "https://github.com/google-deepmind",
       "label": ""
     }
   ],
   "language": "en",
-  "content_hash": "afce103eb4e0e3103c4ba1fe2f92ad2af5c5e6c889ff52f0697b760881c60466",
-  "word_count": 2499,
+  "content_hash": "d651d5ed524c17ef7bae0bbddb02049046a8082315b96c8886708e8da2932113",
+  "word_count": 2635,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-  "last_checked_at": "2026-11-30T04:22:27+00:00",
+  "last_checked_at": "2026-12-01T04:34:31+00:00",
   "last_error": null,
-  "etag": "\"AHA6Vw\"",
+  "etag": "\"9NYnyA\"",
   "http_last_modified": null,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "the agent used SIRIUS to pin down the molecular formula",
-    "productivity": "the agent in Antigravity calls validated, ready-made skills instead, cutting generated tokens per attempt",
-    "life-sciences": "natural product-based drug discovery workflows by substantially accelerating the identification of bioactive compounds"
+    "llm": "With the Mass Spec Skills added, all three models identified and verified the exact molecule in around 97% of attempts, with the lightweight model matching the frontier models' accuracy",
+    "life-sciences": "transform our natural product-based drug discovery workflows by substantially accelerating the identification of bioactive compounds from complex plant extracts"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-26T01:29:02+00:00",
-  "content_updated_at": "2026-11-27T02:30:30+00:00",
+  "content_updated_at": "2026-12-01T04:34:31+00:00",
   "path": "articles/google/2026/616293296550946fa78f",
-  "classification_input_hash": "e37bef0684aeb8763fa56bd8a1c3daf4fbbeb7a979bdea2029aee5368d6ee1a5"
+  "classification_input_hash": "ba2d0d8d6644f691781a43150b62632a54c720c877bb128b38a844eb97c3d2b4"
 }

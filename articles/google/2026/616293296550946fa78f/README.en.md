@@ -1,17 +1,17 @@
-# From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity
+# From Spectrum to Structure: Identifying Molecules with Mass Spec Skills for Google Antigravity
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-25
 
-The blog introduces Mass Spec Skills for Google Antigravity, which combines Gemini's chemical reasoning with public mass spectrometry tools like SIRIUS and MAGMa and database queries such as PubChem to automate tandem MS/MS library searching, molecular formula inference, candidate structure ranking, and fragment validation. On 100 MoNA Enamine benchmark spectra, the skills brought exact identification rates of about 97% for three models (including the lightweight Gemini 3.8 Flash), while generated tokens per round dropped by roughly a fifth to nearly fourfold.
+The blog describes Google Antigravity's Mass Spec Skills, which combine Gemini's chemical reasoning with public mass spectrometry tools (matchms, SIRIUS, MAGMa, MetFrag, RDKit) and databases (PubChem, MoNA, GNPS) to automate spectral library searching, molecular formula inference, candidate structure ranking, and fragment verification. On a benchmark of 100 spectra from the Enamine REAL MS/MS collection in MoNA, all three models (including lightweight Gemini 3.8 Flash) achieved roughly 97% exact-match accuracy with the Skills enabled, while without network access or Skills each model scored below 4%. A negative-ion-mode MS/MS example illustrates scoring all 845 isomers in PubChem and verifying fragmentation pathways.
 
 ## Practical use
 
-Readers learn a full agent-driven workflow, via natural language, for spectrum preprocessing, formula inference, isomer ranking, and fragment evidence reporting, suited to batch annotation of unknown spectra in metabolomics, natural products, and drug discovery; an example shows validation via a diagnostic urea-bond neutral loss that ruled out a high-scoring wrong candidate.
+Helps mass spectrometry and metabolomics researchers drive end-to-end spectral interpretation via natural language, producing auditable candidate structure reports without requiring computational tool or programming expertise. Since even lightweight models match frontier-model accuracy, readers can adopt the staged workflow for routine spectral preprocessing, peak annotation, and isomer comparison.
 
 ## Evidence and limitations
 
-The accuracy figures come from the company's own evaluation on 100 compounds with reference spectra, so results are self-reported; the lightweight model matching that accuracy is limited to this benchmark. Mirror molecules, some isomers, and novel molecules absent from databases cannot be confirmed from LC-MS/MS spectra alone and require other measurements such as retention time, ion mobility, or NMR.
+Accuracy figures come from the vendor's own evaluation on 100 spectra with three attempts each, covering compounds retrievable from spectral libraries. Completely novel molecules without reference spectra cannot be retrieved or structurally confirmed—only molecular formulas and peak annotations are provided as a starting point; mirror-image molecules and some near-isomers require retention time, ion mobility, or NMR data to distinguish, and the >90% structure prediction accuracy is a partner's self-reported result on partial evaluations, not independently verified.
 
 [Source](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity)

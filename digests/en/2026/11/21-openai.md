@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;20 | [MedChemBench: A Benchmark for Evaluating AI Medicinal Chemistry Reasoning](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.en.md) | [↗](https://openai.com/index/introducing-medchembench) | [Chinese](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) |
+| 2026&#8209;11&#8209;20 | [Can AI help scientists identify promising drug candidates?](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.en.md) | [↗](https://openai.com/index/introducing-medchembench) | [Chinese](../../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) |
 | 2026&#8209;11&#8209;20 | [How I stay in the flow with Ultrafast](../../../../articles/openai/2026/a7656926765155cf4a82/README.en.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) | [Chinese](../../../../articles/openai/2026/a7656926765155cf4a82/README.md) |
 | 2026&#8209;11&#8209;20 | [Hebbia sees improvements in financial research with GPT-6 Astra](../../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.en.md) | [↗](https://openai.com/business/customer-stories/hebbia) | [Chinese](../../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) |
 | 2026&#8209;11&#8209;20 | [Combatting Adversarial Distillation](../../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.en.md) | [↗](https://openai.com/index/combatting-adversarial-distillation) | [Chinese](../../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.md) |
@@ -27,7 +27,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;18 | [Research acceleration: The jagged frontier](../../../../articles/openai/2026/58da586369f33999eb92/README.en.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) | [Chinese](../../../../articles/openai/2026/58da586369f33999eb92/README.md) |
-| 2026&#8209;11&#8209;16 | [Science at the Frontier](../../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.en.md) | [↗](https://openai.com/index/science-at-the-frontier) | [Chinese](../../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) |
+| 2026&#8209;11&#8209;16 | [Science at the frontier](../../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.en.md) | [↗](https://openai.com/index/science-at-the-frontier) | [Chinese](../../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) |
 | 2026&#8209;11&#8209;10 | [OpenAI and Upwork Research: AI&#x27;s Effect on Freelance Demand](../../../../articles/openai/2026/f3fc54cd1d78c100d666/README.en.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) | [Chinese](../../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) |
 
 </details>

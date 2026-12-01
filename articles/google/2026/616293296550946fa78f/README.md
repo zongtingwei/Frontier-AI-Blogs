@@ -1,17 +1,17 @@
-# Mass Spec Skills for Google Antigravity：从串联质谱图推断分子结构
+# Mass Spec Skills for Google Antigravity：从质谱图到分子结构的自动鉴定
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-25
 
-博客介绍 Google Antigravity 的 Mass Spec Skills，将 Gemini 的化学推理与 SIRIUS、MAGMa 等公开质谱工具及 PubChem 等化学数据库查询结合，自动化串联质谱（MS/MS）的谱库检索、分子式推断、候选结构排序与碎片验证。在 100 个 MoNA Enamine REAL 基准谱上，使用技能后三款模型（含轻量 Gemini 3.8 Flash）的精确识别率约达 97%，且每轮生成 token 数下降约五分之一至近四倍。
+博客介绍 Google Antigravity 的 Mass Spec Skills，将 Gemini 的化学推理与 matchms、SIRIUS、MAGMa、MetFrag、RDKit 等公开质谱工具及 PubChem、MoNA、GNPS 等数据库结合，自动完成谱库检索、分子式推断、候选结构排序与碎片验证。在 100 个来自 Enamine REAL MS/MS collection in MoNA 的基准谱上，加入 Skills 后三种模型（含轻量的 Gemini 3.8 Flash）的精确匹配率约达 97%，且无网络无 Skills 时各模型准确率低于 4%。博客还以一个负离子模式 MS/MS 谱为例，展示了对 PubChem 845 个同分异构体的评分与碎片路径验证流程。
 
 ### 用途
 
-了解用自然语言驱动 agent 完成谱图预处理、公式推断、同分异构体排序与碎片证据报告的完整工作流，适合代谢组学、天然产物与药物发现中批量注释未知谱图；示例展示了通过尿素键诊断性中性丢失排除高评分错误候选的验证过程。
+帮助质谱与代谢组学研究者以自然语言驱动端到端谱图解析，获得可审计的候选结构报告，降低对计算工具和编程经验的要求；轻量模型即可达到与前沿模型相当的准确率，可参考其分阶段工作流处理日常谱图预处理、峰注释和异构体比较。
 
 ### 证据与限制
 
-准确率来自官方在 100 个有参考谱图的化合物上的评测，属自报结果；轻量模型达到同等准确率仅限该基准。镜像分子、部分同分异构体及不在数据库中的新分子无法仅凭 LC-MS/MS 谱图确认，需保留时间、离子迁移率或 NMR 等其他测量。
+准确率数字来自官方在 100 个谱图（每谱三次尝试）上的自报评测，谱库可检索的化合物；无参考谱的全新分子无法由该系统检索或确认结构，只能提供分子式与峰注释作为起点；镜像分子及部分近缘异构体需色谱保留时间、离子迁移或 NMR 等其他测量才能区分；>90% 结构预测准确率为合作方在部分评测中的自报结果，非独立验证。
 
 [原文](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity)

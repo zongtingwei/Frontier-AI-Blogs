@@ -4,14 +4,14 @@
 
 Published: 2026-11-23
 
-Anthropic researchers Nathan Wilmers, Maxim Massenkoff, and Peter McCrory conducted 66 interviews with 58 of Anthropic's enterprise customers to examine how companies adopt AI. Most AI applications create value by increasing output rather than cutting costs; direct layoffs are rare, but roughly two-thirds of companies reduced hiring due to AI, and nine companies cut outsourced and offshore contractors. Top-down automation tends to trigger employee resistance and monitoring concerns, while bottom-up experiments are limited by uneven adoption and maintenance burdens. The report proposes three forms of organizational restructuring: broadening employee responsibilities, redeploying people to bottleneck tasks AI cannot do, and building shared data infrastructure that lets non-technical staff develop applications.
+Anthropic's research team reports findings from 66 interviews with 58 of its US enterprise customers. Companies widely deploy AI in knowledge work, with value coming mainly from increased output rather than cost cuts; direct layoffs from AI automation are rare, but most companies reduce hiring and shrink outsourcing and offshore contractors because of AI. Top-down automation tends to trigger employee resistance and brittle systems, bottom-up experimentation is limited by individual permissions and maintenance burden, while the most valuable uses involve broadening roles, redeploying staff to bottleneck tasks, and organizational restructuring such as shared data and infrastructure.
 
 ## Practical use
 
-Business managers and policy researchers can learn empirical patterns of enterprise AI adoption: how value sources are distributed, changes in hiring and outsourcing, common bottlenecks (such as code review falling behind accelerated coding and backlogs of AI-output review), and the trade-offs of top-down, bottom-up, and organizational restructuring strategies—useful for planning AI deployment and workforce reallocation.
+Helps enterprises understand common AI adoption bottlenecks (review capacity, uneven adoption, lack of context) and the trade-offs of three deployment strategies; offers managers concrete cases and ideas for role broadening, internal talent redeployment, and data openness.
 
 ## Evidence and limitations
 
-The sample consists of Anthropic customers—a non-random, non-systematically representative sample limited to US companies. Value assessments are mostly qualitative respondent descriptions, usually not verified through quantitative methods like A/B testing; findings are presented as interview stories and frameworks, and the authors explicitly state that follow-up quantitative research is needed, so no causal claims about employment effects are made.
+The sample consists of Anthropic's enterprise customers and is not random or representative; value assessments rely mainly on qualitative self-reports from interviewees, usually without quantitative validation such as A/B tests, and the authors recommend follow-up quantitative research. Employment data is self-reported by interviewed companies and cannot be generalized to economy-wide effects.
 
 [Source](https://www.anthropic.com/research/working-with-ai)

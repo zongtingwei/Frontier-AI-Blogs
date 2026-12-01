@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;25 | [Anthropic 将 Messages API 从 Python 迁移到 Rust：以生产系统作验证器](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) |
+| 2026&#8209;11&#8209;25 | [Anthropic 将 Messages API 从 Python 迁移到 Rust 的验证方法](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) |
 
 </details>
 

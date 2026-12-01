@@ -242,7 +242,7 @@
 | 2026&#8209;08&#8209;17 | [ABC Legal 如何借助 Claude Managed Agents 让员工构建智能体](../../../articles/anthropic/2026/aeeaa986e159187e406c/README.md) | [↗](https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents) |
 | 2026&#8209;08&#8209;14 | [Claude 文本水印工作原理说明](../../../articles/anthropic/2026/e68246067eeddf6e1d69/README.md) | [↗](https://www.anthropic.com/news/claude-text-watermark) |
 | 2026&#8209;08&#8209;14 | [提高 Claude Code 会话的 Token 使用效率](../../../articles/anthropic/2026/19a2c41ea49bcbe95d11/README.md) | [↗](https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions) |
-| 2026&#8209;08&#8209;13 | [新兴多智能体系统的协作模式与失效问题](../../../articles/anthropic/2026/f87e14ef06b6e708ed2e/README.md) | [↗](https://www.anthropic.com/research/multiagent-systems) |
+| 2026&#8209;08&#8209;13 | [Anthropic 研究博客：新兴多智能体系统中的模式与问题](../../../articles/anthropic/2026/f87e14ef06b6e708ed2e/README.md) | [↗](https://www.anthropic.com/research/multiagent-systems) |
 | 2026&#8209;08&#8209;13 | [Claude Tag 借助更多频道上下文判断何时参与](../../../articles/anthropic/2026/b1e3bd713400bfa884b5/README.md) | [↗](https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room) |
 | 2026&#8209;08&#8209;13 | [JetBrains 如何评估与部署 Claude Fable 5](../../../articles/anthropic/2026/66c1793d494899ed43e9/README.md) | [↗](https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5) |
 | 2026&#8209;08&#8209;13 | [Slack 自助数据分析：Anthropic 部署 Claude Tag 的实践](../../../articles/anthropic/2026/0884ea8c1012f53ac711/README.md) | [↗](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions) |

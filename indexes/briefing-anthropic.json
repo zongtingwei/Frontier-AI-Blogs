@@ -1,20 +1,102 @@
 {
-  "generated_at": "2026-11-30T05:48:39+00:00",
+  "generated_at": "2026-12-01T04:45:38+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-30T04:20:58+00:00",
-    "finished_at": "2026-11-30T04:22:52+00:00",
+    "started_at": "2026-12-01T04:31:41+00:00",
+    "finished_at": "2026-12-01T04:34:51+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10498,
-    "archived": 10498,
+    "discovered": 10507,
+    "archived": 10507,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 9,
+    "updated": 8,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "88026d3ebe922f0116c9",
+      "source": "claude",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "description": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:39+00:00",
+      "content_updated_at": "2026-12-01T04:34:31+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "content_hash": "0795fd5ba9cf637e7b2d4aa56395d8e0dfab923c1184729e976f7a021c47a2fd",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/88026d3ebe922f0116c9",
+      "word_count": 771,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/88026d3ebe922f0116c9/README.md",
+      "summary_en_path": "articles/anthropic/2026/88026d3ebe922f0116c9/README.en.md"
+    },
+    {
+      "id": "6e076465e98516ffa08a",
+      "source": "claude",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "description": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:39+00:00",
+      "content_updated_at": "2026-12-01T04:34:31+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "content_hash": "49d002848a0d411b9765fe26bc1f0f9284cf876b7036262dd79122f3cfa73bd2",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/6e076465e98516ffa08a",
+      "word_count": 709,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6e076465e98516ffa08a/README.md",
+      "summary_en_path": "articles/anthropic/2026/6e076465e98516ffa08a/README.en.md"
+    },
+    {
+      "id": "21894885e9a508e5d498",
+      "source": "anthropic",
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "description": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:35+00:00",
+      "content_updated_at": "2026-12-01T04:37:06+00:00",
+      "canonical_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "content_hash": "51b7f9f3b2a34efca3ab2d881133306bc36702799cad7cafd1ec33de5015d3bf",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/21894885e9a508e5d498",
+      "word_count": 123,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/21894885e9a508e5d498/README.md",
+      "summary_en_path": "articles/anthropic/2026/21894885e9a508e5d498/README.en.md"
+    },
     {
       "id": "69fbec9981f84b435a9d",
       "source": "anthropic",
@@ -22,9 +104,9 @@
       "description": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
       "published_at": "2026-11-25",
       "first_seen_at": "2026-11-26T01:27:10+00:00",
-      "content_updated_at": "2026-11-26T01:29:02+00:00",
+      "content_updated_at": "2026-12-01T04:34:31+00:00",
       "canonical_url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "content_hash": "59d4f0944e7e0038381e40cef9c434a562057146abc0bff5665f18f214dedcbd",
+      "content_hash": "f6994cd450f0543a329a8c9cc43ea53fb496709acec3065999767b68b70d5e5f",
       "tags": [
         "llm",
         "productivity"
@@ -268,9 +350,9 @@
       "description": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
       "published_at": "2026-11-23",
       "first_seen_at": "2026-11-24T05:58:57+00:00",
-      "content_updated_at": "2026-11-24T06:01:17+00:00",
+      "content_updated_at": "2026-12-01T04:34:33+00:00",
       "canonical_url": "https://www.anthropic.com/research/working-with-ai",
-      "content_hash": "2ceb9a3dfc552e4ed3b88bcfc80b9dd42abfeb62243145933d768601cf04d37e",
+      "content_hash": "46969878e88fb84faba0b1e122b7b31999359c1027036d8a787c7504152d9904",
       "tags": [
         "llm",
         "productivity"
@@ -1030,83 +1112,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/259ab2eb05b0186eda5b/README.md",
       "summary_en_path": "articles/anthropic/2026/259ab2eb05b0186eda5b/README.en.md"
-    },
-    {
-      "id": "eeb92871f1c91dcf31d3",
-      "source": "claude",
-      "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
-      "description": "Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.",
-      "published_at": "2026-11-04",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:13:16+00:00",
-      "canonical_url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
-      "content_hash": "1ce203fa26da44b7feb93f3a12f20ee7d0d5df74936248ec8e98b54bdf04f1e7",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/eeb92871f1c91dcf31d3",
-      "word_count": 613,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/eeb92871f1c91dcf31d3/README.md",
-      "summary_en_path": "articles/anthropic/2026/eeb92871f1c91dcf31d3/README.en.md"
-    },
-    {
-      "id": "72b3c12326564b30750b",
-      "source": "model-reports",
-      "title": "Diffuse AI Control on Fuzzy Tasks",
-      "description": null,
-      "published_at": "2026-11-04",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T15:01:45+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2606.08892",
-      "content_hash": "875c4dbdb9c8873598f0ee8ea1b1ff6b864f310f3215ca320fa1333d5f314b6d",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/72b3c12326564b30750b",
-      "word_count": 44212,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/2026/diffuse-ai-control"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/72b3c12326564b30750b/README.md",
-      "summary_en_path": "articles/anthropic/2026/72b3c12326564b30750b/README.en.md"
-    },
-    {
-      "id": "fd109fdc361c3cd3d582",
-      "source": "anthropic",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement ",
-      "description": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:42+00:00",
-      "content_updated_at": "2026-11-21T03:14:15+00:00",
-      "canonical_url": "https://www.anthropic.com/news/ipo-close",
-      "content_hash": "b9dbe4891a92fb4d471e739152237bc40cdb150b9ef0ba8fcaf8c3b7a9af025c",
-      "tags": [],
-      "path": "articles/anthropic/2026/fd109fdc361c3cd3d582",
-      "word_count": 555,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.md",
-      "summary_en_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.en.md"
     }
   ],
   "report_candidates": [

@@ -12,13 +12,13 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/science/"
   ],
-  "sitemap_lastmod": "2026-11-27T06:29:48.290Z",
+  "sitemap_lastmod": "2026-11-30T15:28:38.603Z",
   "title": "Can AI help scientists identify promising drug candidates?",
   "published_at": "2026-11-20",
   "aliases": [],
   "feed_published_at": "2026-11-20",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-28T15:01:56+00:00",
+  "last_attempt_at": "2026-12-01T04:34:32+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-medchembench",
   "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
@@ -39,12 +39,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-20",
-  "content_hash": "8a2f027e1247fa541a63f5691fcd679ce5ec637a5c0d4ab9b22d7d543119bd06",
+  "content_hash": "ac72f2a0d3c88f3558c68fc2427d91f05e4e9f9ffe32a4036a2dc9b5c4f73344",
   "word_count": 1209,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/introducing-medchembench",
-  "last_checked_at": "2026-11-28T15:01:57+00:00",
+  "last_checked_at": "2026-12-01T04:34:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -53,12 +53,12 @@
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "At the xhigh reasoning setting, GPT‑6.2 Astra earned 84.5% of the available credit, compared with 83.3% for GPT‑6 Astra",
+    "llm": "We evaluated eleven GPT models at different reasoning-effort settings",
     "life-sciences": "a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-21T03:14:15+00:00",
-  "content_updated_at": "2026-11-21T03:14:15+00:00",
+  "content_updated_at": "2026-12-01T04:34:34+00:00",
   "path": "articles/openai/2026/c1a2af93db54bfcf7c21",
-  "classification_input_hash": "d71393f996d441f5adf5ca4e7344d8187f6626016f4cc1c335a704cbc191d684"
+  "classification_input_hash": "9afe24cbea567b4aed2b2fc28689d99dfe0cb635d04157a9f16a6a607ef14089"
 }

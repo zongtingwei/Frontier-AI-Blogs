@@ -1,0 +1,50 @@
+{
+  "id": "cf1ea652350e2e12771a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-01T04:32:39+00:00",
+  "url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-01T04:34:29+00:00",
+  "title": "How Anthropic's marketing operations team uses Claude to automate reporting and campaign builds",
+  "published_at": "2026-07-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
+  "description": "How the marketing operations team at Anthropic uses Claude to automate marketing reporting and marketing campaign builds.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Aleksandra Todorova"
+    }
+  ],
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5931e4865b3653d36e80d9e6fdec56e87b400cbf0128f59f248d6178d5851994",
+  "word_count": 1527,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
+  "last_checked_at": "2026-12-01T04:34:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "dispatcher skill reads the channel, picks the most urgent request, stamps the ticket so the work doesn't get duplicated, and hands it off to one of five specialist skills",
+    "productivity": "the entire process, which used to take up to two days of work, takes up to two hours"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-01T04:34:30+00:00",
+  "content_updated_at": "2026-12-01T04:34:30+00:00",
+  "path": "articles/anthropic/2026/cf1ea652350e2e12771a",
+  "classification_input_hash": "28bb7db1f126c2124ac9a69bdc9789c33ee54121cd28ac430ddf619aeddc626f"
+}

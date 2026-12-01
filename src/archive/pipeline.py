@@ -335,6 +335,25 @@ def classify(title, description, body, topics):
     return [key for key, terms in matches.items() if terms], {k: v for k, v in matches.items() if v}
 
 
+def archive_excerpt(data, body):
+    """Select verified source quotations for disclosures archived as excerpts."""
+    if urlsplit(data.get('canonical_url') or '').path.rstrip('/') != '/research/server-firmware-vulnerability' or urlsplit(data.get('canonical_url') or '').hostname not in ('anthropic.com', 'www.anthropic.com'):
+        return body
+    passages = (
+        'Alongside these findings, Claude developed a patch, which our team verified and shared with EDK II’s maintainers during the disclosure process.',
+        'They merged a refined version into the EDK II reference code on October 15.',
+        'Getting the fix onto deployed machines is much harder because of the way UEFI firmware is built and shipped.',
+        'UEFI firmware is not a single product but a stack of layers, each built by a different party.',
+        'The vulnerability is now fixed in the EDK II reference code on GitHub, and we have been coordinating with TianoCore and vendors including AMI, Insyde, AMD, Intel, Dell, and Supermicro.',
+        'The fix still has to move downstream into vendors’ firmware and across product lines.',
+    )
+    if not all(passage in body for passage in passages):
+        raise ValueError('Source disclosure changed; review archived excerpts')
+    data['archive_scope'] = 'disclosure_and_remediation_excerpts'
+    data['source_page_hash'] = hashlib.sha256(body.encode()).hexdigest()
+    return 'Selected excerpts on disclosure and remediation\n\n' + '\n\n'.join(passages)
+
+
 def fetch_article(record, client, topics):
     rec = dict(record)
     headers = {}
@@ -373,7 +392,7 @@ def fetch_article(record, client, topics):
             data = extract(r.text, r.url)
             if rec.get('source') == 'tencent-news' and data['title']:
                 data['title'] = unescape(data['title'])
-        body = data.pop('body')
+        body = archive_excerpt(data, data.pop('body'))
         reading_words = len(re.findall(r'[A-Za-z0-9]+', body)) + len(re.findall(r'[\u3400-\u9fff]', body)) // 2
         reference_page = 10 <= reading_words < 30 and (bool(data['resources']) or
                          (rec.get('source') == 'google-workspace' and bool(data.get('published_at'))))

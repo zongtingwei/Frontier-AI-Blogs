@@ -40,8 +40,8 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;30 | [Varun Mohan 访谈：Google Antigravity 中的智能体如何重塑软件工程](../../../articles/google/2026/af6f245f558be2b21504/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan) |
 | 2026&#8209;11&#8209;27 | [Google Workspace 每周更新汇总（2026年11月27日）：Chat 表格格式、Meet 1080p、Gemini Notebook 抽认卡等](../../../articles/google/2026/b26237d30396e2f097f0/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html) |
-| 2026&#8209;11&#8209;25 | [Mass Spec Skills for Google Antigravity：从串联质谱图推断分子结构](../../../articles/google/2026/616293296550946fa78f/README.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) |
 | 2026&#8209;11&#8209;24 | [Google Workspace MCP 服务器、CLI 正式发布与标准化 API 使用层级](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) |
 | 2026&#8209;11&#8209;24 | [Gemini Notebook 抽认卡新增图片、秒表与移动端学习提醒功能](../../../articles/google/2026/0a64d511d3359bcd5521/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html) |
 | 2026&#8209;11&#8209;23 | [Google Chat 应用和智能体消息新增表格与标题格式支持](../../../articles/google/2026/d80ffcfcdbe76a5f09ed/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html) |

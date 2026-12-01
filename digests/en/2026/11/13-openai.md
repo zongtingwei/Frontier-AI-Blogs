@@ -1792,7 +1792,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2023&#8209;03&#8209;14 | [GPT-4 is OpenAI&#x27;s most advanced system, producing safer and more useful responses](../../../../articles/openai/2023/97ef93e629bf70ac4912/README.en.md) | [↗](https://openai.com/index/gpt-4) | [Chinese](../../../../articles/openai/2023/97ef93e629bf70ac4912/README.md) |
 | 2023&#8209;03&#8209;14 | [Stripe Explores GPT-4 for Developer Support and Fraud Detection](../../../../articles/openai/2023/739c4a7efedd82fb23a5/README.en.md) | [↗](https://openai.com/index/stripe) | [Chinese](../../../../articles/openai/2023/739c4a7efedd82fb23a5/README.md) |
 | 2023&#8209;03&#8209;14 | [Be My Eyes](../../../../articles/openai/2023/5f3b89c1a732e92cfe18/README.en.md) | [↗](https://openai.com/index/be-my-eyes) | [Chinese](../../../../articles/openai/2023/5f3b89c1a732e92cfe18/README.md) |
-| 2023&#8209;03&#8209;14 | [GPT-4: Multimodal Capabilities, Evaluations, and Safety Research](../../../../articles/openai/2023/3375c5d27d9b2838217a/README.en.md) | [↗](https://openai.com/index/gpt-4-research) | [Chinese](../../../../articles/openai/2023/3375c5d27d9b2838217a/README.md) |
+| 2023&#8209;03&#8209;14 | [GPT-4 Release: Multimodal Large Model and Evaluation Results](../../../../articles/openai/2023/3375c5d27d9b2838217a/README.en.md) | [↗](https://openai.com/index/gpt-4-research) | [Chinese](../../../../articles/openai/2023/3375c5d27d9b2838217a/README.md) |
 
 </details>
 

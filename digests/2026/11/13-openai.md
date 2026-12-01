@@ -838,7 +838,7 @@
 | 2026&#8209;01&#8209;16 | [OpenAI 回应：埃隆遗漏的事实](../../../articles/openai/2026/53d5bda879291f41a1ec/README.md) | [↗](https://openai.com/index/the-truth-elon-left-out) |
 | 2026&#8209;01&#8209;15 | [使用 GPT‑5 构建应用的实用指南](../../../articles/openai/2026/feff5c589b8ce53b1458/README.md) | [↗](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai) |
 | 2026&#8209;01&#8209;15 | [通过本土制造强化美国 AI 供应链](../../../articles/openai/2026/fb38965b12e07c81862a/README.md) | [↗](https://openai.com/index/strengthening-the-us-ai-supply-chain) |
-| 2026&#8209;01&#8209;15 | [构建 AI 智能体的实用指南](../../../articles/openai/2026/81cd30ad3d84d73eb384/README.md) | [↗](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents) |
+| 2026&#8209;01&#8209;15 | [构建 AI Agent 实用指南：OpenAI 官方入门手册](../../../articles/openai/2026/81cd30ad3d84d73eb384/README.md) | [↗](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents) |
 | 2026&#8209;01&#8209;15 | [投资 Merge Labs，探索脑机接口](../../../articles/openai/2026/64f6f2a31dfccc61fc43/README.md) | [↗](https://openai.com/index/investing-in-merge-labs) |
 | 2026&#8209;01&#8209;14 | [OpenAI 与 Cerebras 建立算力合作](../../../articles/openai/2026/dab2a335b9a73af05c46/README.md) | [↗](https://openai.com/index/cerebras-partnership) |
 | 2026&#8209;01&#8209;14 | [OpenAI 内部如何使用 Codex](../../../articles/openai/2026/b291f7d18d82aa558aa5/README.md) | [↗](https://openai.com/business/learn/how-openai-uses-codex) |
@@ -1793,7 +1793,7 @@
 | 2023&#8209;03&#8209;14 | [GPT‑4 发布介绍：更安全、更有用的回答](../../../articles/openai/2023/97ef93e629bf70ac4912/README.md) | [↗](https://openai.com/index/gpt-4) |
 | 2023&#8209;03&#8209;14 | [Stripe 探索 GPT‑4 在开发者支持与反欺诈中的应用](../../../articles/openai/2023/739c4a7efedd82fb23a5/README.md) | [↗](https://openai.com/index/stripe) |
 | 2023&#8209;03&#8209;14 | [Be My Eyes：探索 GPT‑4 视觉无障碍助手](../../../articles/openai/2023/5f3b89c1a732e92cfe18/README.md) | [↗](https://openai.com/index/be-my-eyes) |
-| 2023&#8209;03&#8209;14 | [GPT‑4：多模态能力、评测与安全研究](../../../articles/openai/2023/3375c5d27d9b2838217a/README.md) | [↗](https://openai.com/index/gpt-4-research) |
+| 2023&#8209;03&#8209;14 | [GPT-4 发布：多模态大模型与评测结果介绍](../../../articles/openai/2023/3375c5d27d9b2838217a/README.md) | [↗](https://openai.com/index/gpt-4-research) |
 
 </details>
 

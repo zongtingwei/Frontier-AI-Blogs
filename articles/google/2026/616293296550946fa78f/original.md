@@ -81,10 +81,14 @@ Scaling automated spectral interpretation from single spectra to full metabolomi
 
 ## Acknowledgements
 
+Mass Spec Skills empowers scientists to run end-to-end spectral interpretation through agentic workflows, letting researchers call software and public scientific infrastructure developed by the analytical chemistry and cheminformatics communities. We are grateful to the creators and maintainers of [matchms](https://github.com/matchms/matchms), [SIRIUS](https://bio.informatik.uni-jena.de/software/sirius/), [MAGMa](https://github.com/NLeSC/MAGMa), [MetFrag](https://ipb-halle.github.io/MetFrag/), and [RDKit](https://www.rdkit.org/), as well as the teams behind the public spectral libraries and chemical databases [GNPS / GNPS2](https://gnps2.org/), [MoNA](https://mona.fiehnlab.ucdavis.edu/), and [PubChem](https://pubchem.ncbi.nlm.nih.gov/). Their work enables these skills to encode domain best practices directly into the agent's workflow.
+
+We would like to acknowledge the contributions of the following team members: Joao Madeira Araujo, Andrew Campbell, Valentin De Bortoli, Antoine Dedieu, Arnaud Doucet, Julian Eisenschlos, Romu Elie, Doug Fritz, Gena Hong, Dan Horgan, Victoria Johnston, Anna Koivuniemi, Ira Korshunova, Agata Laydon, Vlad Mnih, Filip Radlinski, Sukhdeep Singh, Artem Sobolev, Lexi Walker and the Biocompatibility team.
+
+## Get Started
+
 The Mass Spec Skills are available on Google Antigravity today. Download the Antigravity App and install the Mass Spec plugin to start using these skills.
 
 You can also get started with Mass Spec Skills on Antigravity today as an Enterprise user, by choosing “Use Business Account” and logging into the app with your Google Cloud credentials.
 
 To further advance the pace of research, we’re offering 10,000 scientists the highest usage tier in Google Antigravity free of charge for 6 months (onboarded on a rolling basis), subject to eligibility, capacity, and selection. Applications are [now open](http://forms.gle/WvmBbPvRbpKG1BPn9).
-
-Joao Madeira Araujo, Andrew Campbell, **Valentin De Bortoli,** Antoine Dedieu, Arnaud Doucet, Julian Eisenschlos, Romu Elie, Doug Fritz, Gena Hong, Dan Horgan, Victoria Johnston, Anna Koivuniemi, Ira Korshunova, Agata Laydon, Vlad Mnih, Filip Radlinski, Sukhdeep Singh, Artem Sobolev, Lexi Walker and the Biocompatibility team.

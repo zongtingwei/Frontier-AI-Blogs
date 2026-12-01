@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-25T16:27:43.869Z",
   "title": "Migrating our Messages API to Rust",
   "aliases": [],
-  "last_attempt_at": "2026-11-30T04:22:26+00:00",
+  "last_attempt_at": "2026-12-01T04:34:29+00:00",
   "published_at": "2026-11-25",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-25",
@@ -34,12 +34,12 @@
     }
   ],
   "language": "en",
-  "content_hash": "59d4f0944e7e0038381e40cef9c434a562057146abc0bff5665f18f214dedcbd",
+  "content_hash": "f6994cd450f0543a329a8c9cc43ea53fb496709acec3065999767b68b70d5e5f",
   "word_count": 5252,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/migrating-api-to-rust",
-  "last_checked_at": "2026-11-30T04:22:26+00:00",
+  "last_checked_at": "2026-12-01T04:34:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,12 +48,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "A verifier can tell an agent whether the outputs matched, but not whether the fix is good enough to ship. That’s why human review was an important gate.",
-    "productivity": "This allowed us to ship an API on Rust that uses about 70% less CPU per request and cuts median time to first token by about 20% without ever taking the service offline"
+    "llm": "Claude can reply nondeterministically to the same request, so a difference between two outputs didn’t necessarily mean a bug",
+    "productivity": "A single bug could produce hundreds of thousands of nearly identical diff records. Rather than send each to an agent, we ran a script every 10 to 30 minutes"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-26T01:29:02+00:00",
-  "content_updated_at": "2026-11-26T01:29:02+00:00",
+  "content_updated_at": "2026-12-01T04:34:31+00:00",
   "path": "articles/anthropic/2026/69fbec9981f84b435a9d",
-  "classification_input_hash": "8f936894ea98e8c0c0c6ac1a295a9836777704179e3b32d1fa6a228521494d77"
+  "classification_input_hash": "2b4c35f909ab91db6aca20319d375c58d655dcb7abb0f70a52a974a9d9c4f8ce"
 }

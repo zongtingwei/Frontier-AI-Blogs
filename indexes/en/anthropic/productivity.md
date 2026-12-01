@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/productivity.md)
 
-**720 blog posts** · English summaries and archived originals
+**722 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 291 |
+| [2026](#2026) | 293 |
 | [2025](#2025) | 98 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,13 +17,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 291 blog posts</summary>
+<summary>View 293 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 29)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 30)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;30 | [Claude projects now in beta on Team and Enterprise plans](../../../articles/anthropic/2026/88026d3ebe922f0116c9/README.en.md) | [↗](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise) | [Chinese](../../../articles/anthropic/2026/88026d3ebe922f0116c9/README.md) |
 | 2026&#8209;11&#8209;25 | [Migrating our Messages API to Rust](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.en.md) | [↗](https://www.anthropic.com/research/migrating-api-to-rust) | [Chinese](../../../articles/anthropic/2026/69fbec9981f84b435a9d/README.md) |
 | 2026&#8209;11&#8209;24 | [Turn artifacts into Mac and Windows apps](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.en.md) | [↗](https://claude.com/resources/articles/install-as-app) | [Chinese](../../../articles/anthropic/2026/b3db646d86cce70fafc8/README.md) |
 | 2026&#8209;11&#8209;24 | [MCP servers can now ship skills, run tasks, and more with Claude](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.en.md) | [↗](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) | [Chinese](../../../articles/anthropic/2026/8befc30ac765ba8adae6/README.md) |
@@ -48,15 +49,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;09 | [Choosing Claude models: Combining Fable, Opus, Sonnet, and Haiku](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.en.md) | [↗](https://claude.dev/blog/which-claude-model-should-you-build-with) | [Chinese](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.md) |
 | 2026&#8209;11&#8209;09 | [Formal proof and safety-control experiment with a 1,000-agent Claude Fable 5.2 team](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.en.md) | [↗](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2) | [Chinese](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.md) |
 | 2026&#8209;11&#8209;09 | [Testing Claude on real-world electronics design](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.en.md) | [↗](https://www.anthropic.com/research/claude-electronics-design) | [Chinese](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md) |
-| 2026&#8209;11&#8209;05 | [How researchers use Claude: Research task patterns and acceleration scenarios](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) | [Chinese](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–29 / 29)</strong> · 4 blog posts</summary>
+<summary><strong>2026-11 (26–30 / 30)</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;05 | [How researchers use Claude: Research task patterns and acceleration scenarios](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) | [Chinese](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) |
 | 2026&#8209;11&#8209;05 | [More visibility and control over Claude Enterprise for security teams](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.en.md) | [↗](https://claude.com/resources/articles/claude-enterprise-security-updates) | [Chinese](../../../articles/anthropic/2026/480dd369b21eec5546d2/README.md) |
 | 2026&#8209;11&#8209;05 | [Introducing Personal Finance in Claude](../../../articles/anthropic/2026/259ab2eb05b0186eda5b/README.en.md) | [↗](https://claude.com/resources/articles/introducing-personal-finance-in-claude) | [Chinese](../../../articles/anthropic/2026/259ab2eb05b0186eda5b/README.md) |
 | 2026&#8209;11&#8209;04 | [New agents and products for security, productivity, and creative work on Claude Marketplace](../../../articles/anthropic/2026/eeb92871f1c91dcf31d3/README.en.md) | [↗](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace) | [Chinese](../../../articles/anthropic/2026/eeb92871f1c91dcf31d3/README.md) |
@@ -206,7 +207,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-07 (1–25 / 30)</strong> · 25 blog posts</summary>
+<summary><strong>2026-07 (1–25 / 31)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -233,16 +234,17 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;07&#8209;09 | [Introducing a way to reflect on how you use Claude](../../../articles/anthropic/2026/96abb90589873af87cb1/README.en.md) | [↗](https://www.anthropic.com/news/reflect-with-claude) | [Chinese](../../../articles/anthropic/2026/96abb90589873af87cb1/README.md) |
 | 2026&#8209;07&#8209;09 | [UST is bringing Claude to physical AI](../../../articles/anthropic/2026/2421a78a2bf886f857d4/README.en.md) | [↗](https://www.anthropic.com/news/ust-claude) | [Chinese](../../../articles/anthropic/2026/2421a78a2bf886f857d4/README.md) |
 | 2026&#8209;07&#8209;08 | [How Anthropic&#x27;s marketing operations team uses Claude Cowork to automate reporting and campaign builds](../../../articles/anthropic/2026/fb1881e6560d4dbf0b47/README.en.md) | [↗](https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds) | [Chinese](../../../articles/anthropic/2026/fb1881e6560d4dbf0b47/README.md) |
+| 2026&#8209;07&#8209;08 | [How Anthropic&#x27;s marketing operations team uses Claude to automate reporting and campaign builds](../../../articles/anthropic/2026/cf1ea652350e2e12771a/README.en.md) | [↗](https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds) | [Chinese](../../../articles/anthropic/2026/cf1ea652350e2e12771a/README.md) |
 | 2026&#8209;07&#8209;08 | [Working at the frontier: How Thomson Reuters builds AI for high-stakes professional work](../../../articles/anthropic/2026/a7fd5d27ba6df472e95e/README.en.md) | [↗](https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work) | [Chinese](../../../articles/anthropic/2026/a7fd5d27ba6df472e95e/README.md) |
-| 2026&#8209;07&#8209;07 | [Claude Cowork is coming to mobile and web](../../../articles/anthropic/2026/ec0b72f2bf5c372c9b63/README.en.md) | [↗](https://claude.com/resources/articles/cowork-web-mobile) | [Chinese](../../../articles/anthropic/2026/ec0b72f2bf5c372c9b63/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-07 (26–30 / 30)</strong> · 5 blog posts</summary>
+<summary><strong>2026-07 (26–31 / 31)</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;07&#8209;07 | [Claude Cowork is coming to mobile and web](../../../articles/anthropic/2026/ec0b72f2bf5c372c9b63/README.en.md) | [↗](https://claude.com/resources/articles/cowork-web-mobile) | [Chinese](../../../articles/anthropic/2026/ec0b72f2bf5c372c9b63/README.md) |
 | 2026&#8209;07&#8209;07 | [How people are using Claude Cowork](../../../articles/anthropic/2026/67f824835272c7c9cf05/README.en.md) | [↗](https://claude.com/resources/articles/how-people-are-using-claude-cowork) | [Chinese](../../../articles/anthropic/2026/67f824835272c7c9cf05/README.md) |
 | 2026&#8209;07&#8209;07 | [Choosing a Claude model and effort level in Claude Code](../../../articles/anthropic/2026/54922ab5d21b9a6b43c1/README.en.md) | [↗](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code) | [Chinese](../../../articles/anthropic/2026/54922ab5d21b9a6b43c1/README.md) |
 | 2026&#8209;07&#8209;06 | [A field guide to Claude Fable 5: Finding your unknowns](../../../articles/anthropic/2026/a16f6ef18df5f7712119/README.en.md) | [↗](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns) | [Chinese](../../../articles/anthropic/2026/a16f6ef18df5f7712119/README.md) |

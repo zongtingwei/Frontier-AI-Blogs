@@ -1,30 +1,30 @@
 ---
 article_id: 81cd30ad3d84d73eb384
-source_content_hash: 53ba42fe10f122559044e70437b1a94a04c69d7d5aa0bb61c91ea8de6fc0cc92
-source_summary_hash: c3b29f74a0e08f4dd5201440779643575fe300eff6a3708600ff3e133abc4c69
-generated_at: '2026-11-13T10:49:05+00:00'
+source_content_hash: 24e2082c555e3285913928c6c0b12b121fc1be0fa857ec8b24e314aebceebdd2
+source_summary_hash: 987e0ebf56aa08eb861612c9514dcaf6d00d8885ea134e294a87fb94f689a946
+generated_at: '2026-12-01T04:38:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our general recommendation is to maximize a single agent’s capabilities
-  first.
+source_anchor: distilling insights from numerous customer deployments into practical
+  and actionable best practices
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:14+00:00'
-  input_hash: 4a67465f5d8057ea337b205fa1cf9fcbf4ab78d2404c4dc09d544d96e9c6a4dd
+  checked_at: '2026-12-01T04:39:43+00:00'
+  input_hash: 9743fffd2d9f0dd1ce15f4c77c23a4cec11daf0ece0c39187f07aca88b34ca76
 ---
 
 # A practical guide to building agents
 
-The guide defines agents as systems that use models to make decisions, call tools, and advance workflows autonomously, recommending them for complex judgment, hard-to-maintain rules, or large volumes of unstructured data. It centers on three foundations—models, tools, and instructions—and advises building evals first, maximizing a single agent's capabilities, then adopting orchestrator-worker or handoff multi-agent architectures as needed, combined with layered guardrails, permission controls, and human intervention on failure or high-risk operations.
+OpenAI published a guide for product and engineering teams on building agents, defining an agent as a system that independently completes workflows on a user's behalf, with core components of model, tools, and instructions. The guide presents two orchestration approaches—single agent and multi-agent (manager mode and decentralized handoff mode)—and recommends first establishing a performance baseline with the strongest model before switching to smaller models to cut costs. It also covers layered guardrails and conditions for human intervention.
 
 ## Practical use
 
-Helps decide whether a business needs an agent and guides prototype selection, tool design, orchestration, and human-oversight planning.
+Offers an actionable framework for teams building their first agent, including selection order, orchestration patterns, tool taxonomy (data/action/orchestration), and guardrail design.
 
 ## Evidence and limitations
 
-The content reflects customer deployment experience and design advice, with no quantitative comparison of architectures; several referenced code examples are missing from the text, and guardrails do not substitute for a full software security program.
+Based on OpenAI's customer deployment experience at the time, with examples using the OpenAI Agents SDK and its models. It is methodological guidance rather than experimentally validated results, and outcomes vary by use case.
 
 [Source](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents)

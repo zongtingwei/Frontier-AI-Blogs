@@ -1,30 +1,30 @@
 ---
 article_id: 616293296550946fa78f
-source_content_hash: afce103eb4e0e3103c4ba1fe2f92ad2af5c5e6c889ff52f0697b760881c60466
-source_summary_hash: 84175771d2cf87e37ef1488eab21f9eecc426b342ec81f1f99fabfdee1bfaf7f
-generated_at: '2026-11-27T02:36:52+00:00'
+source_content_hash: d651d5ed524c17ef7bae0bbddb02049046a8082315b96c8886708e8da2932113
+source_summary_hash: 663f64a4d2093cc104d21e7b5e0234ad50177e1b351729098e2d1106d1a8730c
+generated_at: '2026-12-01T04:38:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: With the Mass Spec Skills added, all three models identified and verified
-  the exact molecule in around 97% of attempts
+source_anchor: all three models identified and verified the exact molecule in around
+  97% of attempts
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-27T02:37:38+00:00'
-  input_hash: 51f68ed8f0e57a7993cc76f6aeb2106ff3e5f6f66670dc1a56f100dee02f088b
+  checked_at: '2026-12-01T04:39:32+00:00'
+  input_hash: a85bf6d4b4959824e38037c23da2dee2c9412f3fcf9503e09a0c4a6a0dfa049e
 ---
 
-# From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity
+# From Spectrum to Structure: Identifying Molecules with Mass Spec Skills for Google Antigravity
 
-The blog introduces Mass Spec Skills for Google Antigravity, which combines Gemini's chemical reasoning with public mass spectrometry tools like SIRIUS and MAGMa and database queries such as PubChem to automate tandem MS/MS library searching, molecular formula inference, candidate structure ranking, and fragment validation. On 100 MoNA Enamine benchmark spectra, the skills brought exact identification rates of about 97% for three models (including the lightweight Gemini 3.8 Flash), while generated tokens per round dropped by roughly a fifth to nearly fourfold.
+The blog describes Google Antigravity's Mass Spec Skills, which combine Gemini's chemical reasoning with public mass spectrometry tools (matchms, SIRIUS, MAGMa, MetFrag, RDKit) and databases (PubChem, MoNA, GNPS) to automate spectral library searching, molecular formula inference, candidate structure ranking, and fragment verification. On a benchmark of 100 spectra from the Enamine REAL MS/MS collection in MoNA, all three models (including lightweight Gemini 3.8 Flash) achieved roughly 97% exact-match accuracy with the Skills enabled, while without network access or Skills each model scored below 4%. A negative-ion-mode MS/MS example illustrates scoring all 845 isomers in PubChem and verifying fragmentation pathways.
 
 ## Practical use
 
-Readers learn a full agent-driven workflow, via natural language, for spectrum preprocessing, formula inference, isomer ranking, and fragment evidence reporting, suited to batch annotation of unknown spectra in metabolomics, natural products, and drug discovery; an example shows validation via a diagnostic urea-bond neutral loss that ruled out a high-scoring wrong candidate.
+Helps mass spectrometry and metabolomics researchers drive end-to-end spectral interpretation via natural language, producing auditable candidate structure reports without requiring computational tool or programming expertise. Since even lightweight models match frontier-model accuracy, readers can adopt the staged workflow for routine spectral preprocessing, peak annotation, and isomer comparison.
 
 ## Evidence and limitations
 
-The accuracy figures come from the company's own evaluation on 100 compounds with reference spectra, so results are self-reported; the lightweight model matching that accuracy is limited to this benchmark. Mirror molecules, some isomers, and novel molecules absent from databases cannot be confirmed from LC-MS/MS spectra alone and require other measurements such as retention time, ion mobility, or NMR.
+Accuracy figures come from the vendor's own evaluation on 100 spectra with three attempts each, covering compounds retrievable from spectral libraries. Completely novel molecules without reference spectra cannot be retrieved or structurally confirmed—only molecular formulas and peak annotations are provided as a starting point; mirror-image molecules and some near-isomers require retention time, ion mobility, or NMR data to distinguish, and the >90% structure prediction accuracy is a partner's self-reported result on partial evaluations, not independently verified.
 
 [Source](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity)

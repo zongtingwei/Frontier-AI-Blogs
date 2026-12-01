@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**930 blog posts** · English summaries and archived originals
+**931 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 325 |
+| [2026](#2026) | 326 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,14 +28,15 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 325 blog posts</summary>
+<summary>View 326 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 48)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 49)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;25 | [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](../../../articles/google/2026/616293296550946fa78f/README.en.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) | [Chinese](../../../articles/google/2026/616293296550946fa78f/README.md) |
+| 2026&#8209;11&#8209;30 | [Varun Mohan interview: How agents in Google Antigravity are reshaping software engineering](../../../articles/google/2026/af6f245f558be2b21504/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan) | [Chinese](../../../articles/google/2026/af6f245f558be2b21504/README.md) |
+| 2026&#8209;11&#8209;25 | [From Spectrum to Structure: Identifying Molecules with Mass Spec Skills for Google Antigravity](../../../articles/google/2026/616293296550946fa78f/README.en.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) | [Chinese](../../../articles/google/2026/616293296550946fa78f/README.md) |
 | 2026&#8209;11&#8209;24 | [Google Workspace MCP servers, CLI generally available, with standardized API usage tiers](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) | [Chinese](../../../articles/google/2026/d6dec39eb04e2cc1a06e/README.md) |
 | 2026&#8209;11&#8209;24 | [Humanity&#x27;s First Exam: A New Benchmark and Kaggle Hackathon for Testing LLM Reliability](../../../articles/google/2026/adfa512c9bee7d822d71/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam) | [Chinese](../../../articles/google/2026/adfa512c9bee7d822d71/README.md) |
 | 2026&#8209;11&#8209;24 | [Indian Independent Filmmakers Create Short Films with Google Flow](../../../articles/google/2026/3cf0a5f34d4c9c13da84/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow) | [Chinese](../../../articles/google/2026/3cf0a5f34d4c9c13da84/README.md) |
@@ -59,15 +60,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;16 | [Google Pics Upgrades to Nano Banana 2.1 for Image Generation and Editing](../../../articles/google/2026/c03bafb6e6b2e05d28f1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/google-pics-upgrades-to-nano-banana-21-for-higher-quality-image-generation-and-editing.html) | [Chinese](../../../articles/google/2026/c03bafb6e6b2e05d28f1/README.md) |
 | 2026&#8209;11&#8209;16 | [Gemini Side Panel in Apps Script Becomes Generally Available](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) | [Chinese](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.md) |
 | 2026&#8209;11&#8209;16 | [Gemini Notebook Adds Feature to Turn Notes and Sources into Interactive Sites](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) | [Chinese](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.md) |
-| 2026&#8209;11&#8209;16 | [Gemini App Updates Chat History and Model Training Controls](../../../articles/google/2026/6443b46ad984265b6caf/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls) | [Chinese](../../../articles/google/2026/6443b46ad984265b6caf/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–48 / 48)</strong> · 23 blog posts</summary>
+<summary><strong>2026-11 (26–49 / 49)</strong> · 24 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;16 | [Gemini App Updates Chat History and Model Training Controls](../../../articles/google/2026/6443b46ad984265b6caf/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls) | [Chinese](../../../articles/google/2026/6443b46ad984265b6caf/README.md) |
 | 2026&#8209;11&#8209;16 | [Gemini Skills Add Sharing and Files from Multiple Google Apps](../../../articles/google/2026/085949c6450273701021/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) | [Chinese](../../../articles/google/2026/085949c6450273701021/README.md) |
 | 2026&#8209;11&#8209;16 | [Gemini Mobile App Rolls Out 66 Regional Voices](../../../articles/google/2026/025d8baefe51f5051ea2/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices) | [Chinese](../../../articles/google/2026/025d8baefe51f5051ea2/README.md) |
 | 2026&#8209;11&#8209;12 | [Five New Google Flow Tools Designed by Visual Artists](../../../articles/google/2026/f79c2c87924aeba19dcd/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools) | [Chinese](../../../articles/google/2026/f79c2c87924aeba19dcd/README.md) |

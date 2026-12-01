@@ -1,20 +1,103 @@
 {
-  "generated_at": "2026-11-30T05:48:39+00:00",
+  "generated_at": "2026-12-01T04:45:38+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-30T04:20:58+00:00",
-    "finished_at": "2026-11-30T04:22:52+00:00",
+    "started_at": "2026-12-01T04:31:41+00:00",
+    "finished_at": "2026-12-01T04:34:51+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10498,
-    "archived": 10498,
+    "discovered": 10507,
+    "archived": 10507,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 9,
+    "updated": 8,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "ed36a6f663ddfbb00cf6",
+      "source": "openai",
+      "title": "People must remain in control of the future",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:24+00:00",
+      "content_updated_at": "2026-12-01T04:34:30+00:00",
+      "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "content_hash": "5b4383e238e6c4b6934d5212ab393a50c9d07b5b2194a936acc426967fb7d1ab",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/ed36a6f663ddfbb00cf6",
+      "word_count": 579,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/ed36a6f663ddfbb00cf6/README.md",
+      "summary_en_path": "articles/openai/2026/ed36a6f663ddfbb00cf6/README.en.md"
+    },
+    {
+      "id": "c342853d324ffd162b14",
+      "source": "openai",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:24+00:00",
+      "content_updated_at": "2026-12-01T04:34:31+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "content_hash": "5254e160abcf354583281a3921cdcc443e5a7830f93a52ab7d1ab00a91b8edfa",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/c342853d324ffd162b14",
+      "word_count": 1269,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/startup/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/c342853d324ffd162b14/README.md",
+      "summary_en_path": "articles/openai/2026/c342853d324ffd162b14/README.en.md"
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55",
+      "source": "openai",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "published_at": "2026-11-30",
+      "first_seen_at": "2026-12-01T04:32:24+00:00",
+      "content_updated_at": "2026-12-01T04:34:31+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "content_hash": "d02a75507d61bd7518282a7c7744b0b11feb9ca1423cd8ba791a864398a68297",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a435f3dde9cf1dba2e55",
+      "word_count": 805,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a435f3dde9cf1dba2e55/README.md",
+      "summary_en_path": "articles/openai/2026/a435f3dde9cf1dba2e55/README.en.md"
+    },
     {
       "id": "991ad48e8559b2fefa9f",
       "source": "openai",
@@ -413,9 +496,9 @@
       "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
       "published_at": "2026-11-20",
       "first_seen_at": "2026-11-21T03:12:31+00:00",
-      "content_updated_at": "2026-11-21T03:14:15+00:00",
+      "content_updated_at": "2026-12-01T04:34:34+00:00",
       "canonical_url": "https://openai.com/index/introducing-medchembench",
-      "content_hash": "8a2f027e1247fa541a63f5691fcd679ce5ec637a5c0d4ab9b22d7d543119bd06",
+      "content_hash": "ac72f2a0d3c88f3558c68fc2427d91f05e4e9f9ffe32a4036a2dc9b5c4f73344",
       "tags": [
         "llm",
         "life-sciences"
@@ -1053,90 +1136,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/dd659f011024f04f24b0/README.md",
       "summary_en_path": "articles/openai/2026/dd659f011024f04f24b0/README.en.md"
-    },
-    {
-      "id": "d91fd06de7b8771ee8ad",
-      "source": "openai",
-      "title": "Science at the frontier",
-      "description": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-21T03:14:26+00:00",
-      "canonical_url": "https://openai.com/index/science-at-the-frontier",
-      "content_hash": "db174a2311910fc4f1a5aed314e51f1b5e889ca89061faf02d60165e4f97ef71",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/d91fd06de7b8771ee8ad",
-      "word_count": 700,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/research/",
-        "https://openai.com/sitemap.xml/science/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d91fd06de7b8771ee8ad/README.md",
-      "summary_en_path": "articles/openai/2026/d91fd06de7b8771ee8ad/README.en.md"
-    },
-    {
-      "id": "b82b64ef90f76e66fb00",
-      "source": "openai",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "description": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-18T03:02:04+00:00",
-      "content_updated_at": "2026-11-18T04:34:11+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/revolut",
-      "content_hash": "dd4a3b1e08308b3a5fe6cb35d748d0052184fa7727c0f3d490b5d99070365041",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/b82b64ef90f76e66fb00",
-      "word_count": 1734,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/b82b64ef90f76e66fb00/README.md",
-      "summary_en_path": "articles/openai/2026/b82b64ef90f76e66fb00/README.en.md"
-    },
-    {
-      "id": "9fe6d2ae73e55f52b807",
-      "source": "openai",
-      "title": "Our first phase of embedded assessments",
-      "description": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:49+00:00",
-      "content_updated_at": "2026-11-17T05:10:54+00:00",
-      "canonical_url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "content_hash": "3cf638c9f37a787f77aee2cbebc1f8d11062631d6a1929012f49180ed847aef1",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/9fe6d2ae73e55f52b807",
-      "word_count": 1729,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9fe6d2ae73e55f52b807/README.md",
-      "summary_en_path": "articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md"
     }
   ],
   "report_candidates": [

@@ -1,0 +1,58 @@
+{
+  "id": "21894885e9a508e5d498",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-01T04:32:35+00:00",
+  "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-30T16:23:25.152Z",
+  "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+  "aliases": [],
+  "last_attempt_at": "2026-12-01T04:34:29+00:00",
+  "published_at": "2026-11-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-30",
+  "canonical_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+  "description": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m",
+      "label": "CVE-2026-97631"
+    }
+  ],
+  "language": "en",
+  "content_hash": "51b7f9f3b2a34efca3ab2d881133306bc36702799cad7cafd1ec33de5015d3bf",
+  "word_count": 123,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+  "last_checked_at": "2026-12-01T04:34:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Alongside these findings, Claude developed a patch, which our team verified and shared with EDK II’s maintainers during the disclosure process."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-01T04:34:30+00:00",
+  "content_updated_at": "2026-12-01T04:37:06+00:00",
+  "path": "articles/anthropic/2026/21894885e9a508e5d498",
+  "archive_scope": "disclosure_and_remediation_excerpts",
+  "source_page_hash": "270a0e56af2967dd1521289d9524cff4af7d74fba3c6b57e1c25b81af95cb321",
+  "classification_input_hash": "ec7fb427f1da559ae82b169566a89275e74df1cf6c5a9415f1f0e42a088cdb5d"
+}

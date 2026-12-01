@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/bytedance/README.md)
 
-共 **68 篇中文摘要**。
+共 **69 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,19 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 59 |
+| [大模型技术与能力](llm.md) | 60 |
 | [办公与生产力](productivity.md) | 8 |
 | [生物医药与生命科学](life-sciences.md) | 4 |
 
 ## 按年份浏览
 
-[2026（18）](by-year/2026.md) · [2025（46）](by-year/2025.md) · [2024（4）](by-year/2024.md)
+[2026（19）](by-year/2026.md) · [2025（46）](by-year/2025.md) · [2024（4）](by-year/2024.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;30 | [字节Seed Audio 1.5发布：面向专业制作的音频生成模型](../../../articles/bytedance/2026/10c49621256034fe046c/README.md) | [↗](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) |
 | 2026&#8209;11&#8209;16 | [ByteDance 博客：Seed STEM 计划｜分子逆合成挑战赛启动](../../../articles/bytedance/2026/7aff43f6462563ef8693/README.md) | [↗](https://seed.bytedance.com/zh/blog/seed-stem-%E8%AE%A1%E5%88%92-%E5%88%86%E5%AD%90%E9%80%86%E5%90%88%E6%88%90%E6%8C%91%E6%88%98%E8%B5%9B%E5%90%AF%E5%8A%A8) |
 | 2026&#8209;11&#8209;09 | [Seedream 5.5 图像模型发布：多轮编辑稳定性与原生 RGBA 输出](../../../articles/bytedance/2026/dee9439f64a024c1940b/README.md) | [↗](https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83) |
 | 2026&#8209;11&#8209;09 | [Seedream 5.5 图像模型介绍：多轮编辑、RGBA 透明资源与写实文本渲染](../../../articles/bytedance/2026/3d7aaab50d1518401308/README.md) | [↗](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) |
@@ -35,4 +36,3 @@
 | 2026&#8209;07&#8209;07 | [EdgeBench：测量真实环境学习的超长时程基准与扩展规律](../../../articles/bytedance/2026/b5a78c513b9beb66239a/README.md) | [↗](https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law) |
 | 2026&#8209;06&#8209;23 | [Seed2.1 发布：增强智能体执行、编程交付与多模态理解](../../../articles/bytedance/2026/3dca707bb39947f4b312/README.md) | [↗](https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity) |
 | 2026&#8209;06&#8209;19 | [Seed-2.1-Pro-Preview 上线 Arena Code arena 公告](../../../articles/bytedance/2026/5ffe0a09cf13ea1a6bf7/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena) |
-| 2026&#8209;04&#8209;23 | [Seed3D 2.0 发布：几何精度、PBR 材质与部件级生成升级](../../../articles/bytedance/2026/7bd604e7656cd533709f/README.md) | [↗](https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability) |

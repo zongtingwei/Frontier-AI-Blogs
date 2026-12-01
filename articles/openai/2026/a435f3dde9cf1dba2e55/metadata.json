@@ -1,0 +1,54 @@
+{
+  "id": "a435f3dde9cf1dba2e55",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-01T04:32:24+00:00",
+  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-12-01T03:58:08.140Z",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "published_at": "2026-11-30",
+  "aliases": [],
+  "feed_published_at": "2026-11-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-01T04:34:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-30",
+  "content_hash": "d02a75507d61bd7518282a7c7744b0b11feb9ca1423cd8ba791a864398a68297",
+  "word_count": 805,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "last_checked_at": "2026-12-01T04:34:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now Shawn uses his dot to sort incoming requests, organize his schedule, keep track of follow-ups, and coordinate SecuriNav product development"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-01T04:34:31+00:00",
+  "content_updated_at": "2026-12-01T04:34:31+00:00",
+  "path": "articles/openai/2026/a435f3dde9cf1dba2e55",
+  "classification_input_hash": "46f4db57244c5c5968afad0eb21c9d11f7f23863ea0eac2d292d0f927b9b1b61"
+}

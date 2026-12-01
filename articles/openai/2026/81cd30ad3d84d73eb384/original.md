@@ -192,7 +192,7 @@ For example, here’s how you could implement this pattern in the Agents SDK:
 
 The Agents SDK treats **guardrails** as first-class concepts, relying on optimistic execution by default. Under this approach, the primary agent proactively generates outputs while guardrails run concurrently, triggering exceptions if constraints are breached.
 
-Guardrails can be implemented as functions or agents that enforce policies such as jailbreak prevention, relevance validation, keyword filtering, blocklist enforcement, or safety classification. For example, the agent above processes a math question input optimistically until the math\_homework\_tripwire guardrail identifies a violation and raises an exception.
+Guardrails can be implemented as functions or agents that enforce policies such as jailbreak prevention, relevance validation, keyword filtering, blocklist enforcement, or safety classification. The agent starts processing the request while churn\_detection\_tripwire checks for churn risk. If the guardrail flags that risk, the SDK raises an exception.
 
 ##### Plan for human intervention
 

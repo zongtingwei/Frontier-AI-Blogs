@@ -1,19 +1,156 @@
 {
-  "checked_at": "2026-11-30T05:46:52+00:00",
-  "scope": "all",
-  "total": 10498,
-  "reviewed": 10498,
+  "checked_at": "2026-12-01T04:44:00+00:00",
+  "scope": "blogs",
+  "total": 9807,
+  "reviewed": 9807,
   "pending": 0,
-  "changed": 1,
+  "changed": 17,
   "topics": {
-    "llm": 3263,
-    "productivity": 6184,
-    "life-sciences": 521
+    "llm": 2758,
+    "productivity": 6089,
+    "life-sciences": 465
   },
   "changes": [
     {
-      "article_id": "a2cadac0f94d0864a5cd",
-      "title": "Gemini Omni Flash Model Card",
+      "article_id": "3375c5d27d9b2838217a",
+      "title": "GPT‑4",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f87e14ef06b6e708ed2e",
+      "title": "Patterns and problems in emerging multiagent systems",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "81cd30ad3d84d73eb384",
+      "title": "A practical guide to building agents",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d91fd06de7b8771ee8ad",
+      "title": "Science at the frontier",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c1a2af93db54bfcf7c21",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "36fb5b1c7a9ff4c850f9",
+      "title": "Working with AI",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "69fbec9981f84b435a9d",
+      "title": "Migrating our Messages API to Rust",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "616293296550946fa78f",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "a435f3dde9cf1dba2e55",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ed36a6f663ddfbb00cf6",
+      "title": "People must remain in control of the future",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "c342853d324ffd162b14",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "21894885e9a508e5d498",
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6e076465e98516ffa08a",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "88026d3ebe922f0116c9",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "cf1ea652350e2e12771a",
+      "title": "How Anthropic's marketing operations team uses Claude to automate reporting and campaign builds",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "af6f245f558be2b21504",
+      "title": "How agents are reshaping software engineering",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "10c49621256034fe046c",
+      "title": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
       "before": [],
       "after": [
         "llm"

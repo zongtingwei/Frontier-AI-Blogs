@@ -10,13 +10,13 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-23T22:13:27.525Z",
+  "sitemap_lastmod": "2026-11-30T10:08:01.993Z",
   "title": "Working with AI",
   "aliases": [],
-  "last_attempt_at": "2026-11-30T04:22:29+00:00",
+  "last_attempt_at": "2026-12-01T04:34:32+00:00",
   "published_at": "2026-11-23",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-23",
+  "modified_at": "2026-11-30",
   "canonical_url": "https://www.anthropic.com/research/working-with-ai",
   "description": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
   "author": {
@@ -83,12 +83,12 @@
     }
   ],
   "language": "en",
-  "content_hash": "2ceb9a3dfc552e4ed3b88bcfc80b9dd42abfeb62243145933d768601cf04d37e",
+  "content_hash": "46969878e88fb84faba0b1e122b7b31999359c1027036d8a787c7504152d9904",
   "word_count": 8319,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/working-with-ai",
-  "last_checked_at": "2026-11-30T04:22:30+00:00",
+  "last_checked_at": "2026-12-01T04:34:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -97,12 +97,12 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Mostly, agents are writing code. Interviewees described 100 pieces of software that they wrote with AI in enough detail that we could categorize them.",
-    "productivity": "Companies are deploying AI across a dizzying range of knowledge work tasks. In particular, they are increasingly using coding agents to bring software capabilities to nontechnical roles."
+    "llm": "they are increasingly using coding agents to bring software capabilities to nontechnical roles",
+    "productivity": "Companies are deploying AI across a dizzying range of knowledge work tasks"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-24T06:01:17+00:00",
-  "content_updated_at": "2026-11-24T06:01:17+00:00",
+  "content_updated_at": "2026-12-01T04:34:33+00:00",
   "path": "articles/anthropic/2026/36fb5b1c7a9ff4c850f9",
-  "classification_input_hash": "bf3bfe43b8db2c67da7c9aec3bc4dab8c88bbf7a71a05c5c6150f85df8436c97"
+  "classification_input_hash": "d3081d9ed5cddb8efae6ab158285e72abff23d1031f2be6be4cd460042c5f032"
 }

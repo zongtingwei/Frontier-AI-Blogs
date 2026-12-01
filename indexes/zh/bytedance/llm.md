@@ -2,26 +2,27 @@
 
 [字节豆包 博客索引](README.md) · [全部博客](all.md) · [English](../../en/bytedance/llm.md)
 
-共 59 篇中文摘要。
+共 60 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 15 |
+| [2026](#2026) | 16 |
 | [2025](#2025) | 40 |
 | [2024](#2024) | 4 |
 
 ## 2026
 
 <details>
-<summary>查看 15 篇博客</summary>
+<summary>查看 16 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 2 篇</summary>
+<summary><strong>2026-11</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;30 | [字节Seed Audio 1.5发布：面向专业制作的音频生成模型](../../../articles/bytedance/2026/10c49621256034fe046c/README.md) | [↗](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) |
 | 2026&#8209;11&#8209;09 | [Seedream 5.5 图像模型发布：多轮编辑稳定性与原生 RGBA 输出](../../../articles/bytedance/2026/dee9439f64a024c1940b/README.md) | [↗](https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83) |
 | 2026&#8209;11&#8209;09 | [Seedream 5.5 图像模型介绍：多轮编辑、RGBA 透明资源与写实文本渲染](../../../articles/bytedance/2026/3d7aaab50d1518401308/README.md) | [↗](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) |
 

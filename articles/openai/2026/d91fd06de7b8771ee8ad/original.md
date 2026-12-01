@@ -86,6 +86,17 @@ César de la Fuente
 
 ## Author
 
+## Citation
+
+```
+@article{OpenAIScience2026,
+  title = {Science at the Frontier: How Scientists Use ChatGPT},
+  author = {Liao, Christopher and Shan, Carl and Chatterji, Aaron},
+  year = {2026},
+  month = nov,
+  url = {https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

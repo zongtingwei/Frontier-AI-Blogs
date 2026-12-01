@@ -1,0 +1,46 @@
+{
+  "id": "88026d3ebe922f0116c9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-01T04:32:39+00:00",
+  "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Claude projects are now in beta on Team and Enterprise plans",
+  "aliases": [],
+  "last_attempt_at": "2026-12-01T04:34:29+00:00",
+  "published_at": "2026-11-30",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+  "description": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "0795fd5ba9cf637e7b2d4aa56395d8e0dfab923c1184729e976f7a021c47a2fd",
+  "word_count": 771,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+  "last_checked_at": "2026-12-01T04:34:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude helps manage and guide it to completion by creating threads",
+    "productivity": "ask Claude to bring every service up to a new lint config, and it runs a thread for each repository, each with its own pull request."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-01T04:34:31+00:00",
+  "content_updated_at": "2026-12-01T04:34:31+00:00",
+  "path": "articles/anthropic/2026/88026d3ebe922f0116c9",
+  "classification_input_hash": "a1b05b6d831e4a1697d3afe7907f36a171bc874ff8788fec33feca3366be32a5"
+}

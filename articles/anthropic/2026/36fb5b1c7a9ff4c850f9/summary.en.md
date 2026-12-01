@@ -1,8 +1,8 @@
 ---
 article_id: 36fb5b1c7a9ff4c850f9
-source_content_hash: 2ceb9a3dfc552e4ed3b88bcfc80b9dd42abfeb62243145933d768601cf04d37e
-source_summary_hash: 28469d514d76cd70064aee93cc64e8bed86c3df6974fad1a486bf8b9661df5b3
-generated_at: '2026-11-24T06:04:41+00:00'
+source_content_hash: 46969878e88fb84faba0b1e122b7b31999359c1027036d8a787c7504152d9904
+source_summary_hash: 9f39d77f0553ff999d5193404903d4eef7163b959309a7f72ac6d65fb87a3b9c
+generated_at: '2026-12-01T04:38:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -10,20 +10,20 @@ source_anchor: we conducted 66 interviews with 58 of Anthropic’s enterprise cu
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-24T06:05:38+00:00'
-  input_hash: b20d7992bf4c06214128742fff97829500389f82d8efbda8dc29f34f5e8b1343
+  checked_at: '2026-12-01T04:39:32+00:00'
+  input_hash: 8105bb9950b7b52ab22d6c0cafde22e0782b51fdb567691c1fecc3ed730c4fcf
 ---
 
 # Working with AI
 
-Anthropic researchers Nathan Wilmers, Maxim Massenkoff, and Peter McCrory conducted 66 interviews with 58 of Anthropic's enterprise customers to examine how companies adopt AI. Most AI applications create value by increasing output rather than cutting costs; direct layoffs are rare, but roughly two-thirds of companies reduced hiring due to AI, and nine companies cut outsourced and offshore contractors. Top-down automation tends to trigger employee resistance and monitoring concerns, while bottom-up experiments are limited by uneven adoption and maintenance burdens. The report proposes three forms of organizational restructuring: broadening employee responsibilities, redeploying people to bottleneck tasks AI cannot do, and building shared data infrastructure that lets non-technical staff develop applications.
+Anthropic's research team reports findings from 66 interviews with 58 of its US enterprise customers. Companies widely deploy AI in knowledge work, with value coming mainly from increased output rather than cost cuts; direct layoffs from AI automation are rare, but most companies reduce hiring and shrink outsourcing and offshore contractors because of AI. Top-down automation tends to trigger employee resistance and brittle systems, bottom-up experimentation is limited by individual permissions and maintenance burden, while the most valuable uses involve broadening roles, redeploying staff to bottleneck tasks, and organizational restructuring such as shared data and infrastructure.
 
 ## Practical use
 
-Business managers and policy researchers can learn empirical patterns of enterprise AI adoption: how value sources are distributed, changes in hiring and outsourcing, common bottlenecks (such as code review falling behind accelerated coding and backlogs of AI-output review), and the trade-offs of top-down, bottom-up, and organizational restructuring strategies—useful for planning AI deployment and workforce reallocation.
+Helps enterprises understand common AI adoption bottlenecks (review capacity, uneven adoption, lack of context) and the trade-offs of three deployment strategies; offers managers concrete cases and ideas for role broadening, internal talent redeployment, and data openness.
 
 ## Evidence and limitations
 
-The sample consists of Anthropic customers—a non-random, non-systematically representative sample limited to US companies. Value assessments are mostly qualitative respondent descriptions, usually not verified through quantitative methods like A/B testing; findings are presented as interview stories and frameworks, and the authors explicitly state that follow-up quantitative research is needed, so no causal claims about employment effects are made.
+The sample consists of Anthropic's enterprise customers and is not random or representative; value assessments rely mainly on qualitative self-reports from interviewees, usually without quantitative validation such as A/B tests, and the authors recommend follow-up quantitative research. Employment data is self-reported by interviewed companies and cannot be generalized to economy-wide effects.
 
 [Source](https://www.anthropic.com/research/working-with-ai)
