@@ -44,7 +44,9 @@
   "path": "articles/bytedance/2026/3d7aaab50d1518401308",
   "classification_input_hash": "281103462f244f17ad0038aa1900c326cf2ee6f62c61f191b83a848b6512c21e",
   "feed_published_at": "2026-11-09",
-  "aliases": [],
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/生成更真实-百轮编辑更稳定-seedream-5-5-发布"
+  ],
   "source_identity": "seed:1794186749126",
   "source_language": "en"
 }

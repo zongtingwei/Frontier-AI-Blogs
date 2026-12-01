@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T04:51:44+00:00",
-  "catalog_total": 9807,
-  "originals_available": 9807,
+  "updated_at": "2026-12-01T12:04:15+00:00",
+  "catalog_total": 9808,
+  "originals_available": 9808,
   "current_summaries": 9807,
-  "pending_summaries": 0,
+  "pending_summaries": 1,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
@@ -24,7 +24,7 @@
       "summarized": 85
     },
     "tencent": {
-      "total": 27,
+      "total": 28,
       "summarized": 27
     },
     "bytedance": {

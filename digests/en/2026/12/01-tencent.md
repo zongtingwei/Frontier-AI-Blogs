@@ -4,9 +4,16 @@
 
 English summaries and archived originals. Chinese summaries are linked separately.
 
-## Newly archived · 0
+## Newly archived · 1
 
-No blog posts.
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;01 | [HyBioBench: Evaluating AI Agents on Real-World Life Science Research](../../../../articles/tencent/2026/8b34079a68046c04309b/original.md) | [↗](https://hunyuan.tencent.com/hybiobench) | — |
+
+</details>
 
 ## Revised blog posts · 0
 

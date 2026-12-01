@@ -69,14 +69,11 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 4 reports</summary>
+<summary><strong>Undated</strong> · 1 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | Undated | [Claude Opus 4 and Claude Sonnet 4 System Card: Safety and Alignment Evaluations](../../../articles/anthropic/undated/bfec26dcab80fd29a9d0/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/bfec26dcab80fd29a9d0/files/2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799.pdf?raw=1) |
-| Undated | [AI Safety Level 3 Deployment Safeguards Report: Measures and Evidence on CBRN Misuse Prevention](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/files/de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523.pdf?raw=1) |
-| Undated | [Responsible Scaling Policy Risk Evaluation Report for Claude 3 Opus](../../../articles/anthropic/undated/18f9163fe847539b3220/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/18f9163fe847539b3220/files/d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a.pdf?raw=1) |
-| Undated | [August 2026 Risk Report: Model Misalignment, R&D Automation, and Biological and Chemical Risks](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
 
@@ -226,7 +223,7 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 34 reports</summary>
+<summary><strong>Undated</strong> · 37 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -239,6 +236,7 @@
 | Undated | [Agentic Misalignment Appendix: Technical Details and Extended Results on LLMs as Potential Insider Threats](../../../articles/anthropic/undated/c9499b7ca1f4ae79d271/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/c9499b7ca1f4ae79d271/files/2bb49882a748bf1a3def39d19159b3792adae589aeb393e880a7680c8f92c75d.pdf?raw=1) |
 | Undated | [Anthropic Report: Measuring the Persuasiveness of Language Models](../../../articles/anthropic/undated/c7c9bf6bb5f5628d5e85/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/c7c9bf6bb5f5628d5e85/files/3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc.pdf?raw=1) |
 | Undated | [Anthropic's February 2026 Risk Report: Autonomous Sabotage, R&D Automation, and Chemical and Biological Risks](../../../articles/anthropic/undated/c4380b1a2f074053809a/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/c4380b1a2f074053809a/files/08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156.pdf?raw=1) |
+| Undated | [AI Safety Level 3 Deployment Safeguards Report: Measures and Evidence on CBRN Misuse Prevention](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/files/de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523.pdf?raw=1) |
 | Undated | [Eliciting Secret Knowledge from Language Models](../../../articles/anthropic/undated/b516559bbc64aaaa6a27/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/b516559bbc64aaaa6a27/files/ed857d0212c74c35b32cbe0d8822fb73e4e5060fc0250a2ea9d0c22723e16aaa.pdf?raw=1) |
 | Undated | [Anthropic Report: Natural Emergent Misalignment from Reward Hacking in Production RL](../../../articles/anthropic/undated/b31b409bce6c24cb1c8d/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/b31b409bce6c24cb1c8d/files/60f452dcd1101447a306b2e31e181633e16a546c247cdbd5673aa2579f97b425.pdf?raw=1) |
 | Undated | [TASTE: A Technical Report on Evaluating AI Models' Ability to Judge AI Safety Research Proposals](../../../articles/anthropic/undated/b121cb5ff5d2cdc6d9dd/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/b121cb5ff5d2cdc6d9dd/files/7f0924379ad2d4bcaddf98843f6e0cfc9e6c79f1820c282038c19d73576a15be.pdf?raw=1) |
@@ -262,8 +260,10 @@
 | Undated | [Anthropic Technical Report: An Empirical Study of Alignment Faking in Large Language Models](../../../articles/anthropic/undated/1fb3c217c5e296b6b845/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/1fb3c217c5e296b6b845/files/5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c.pdf?raw=1) |
 | Undated | [SHADE-Arena: A Technical Report on Evaluating Sabotage and Monitoring in LLM Agents](../../../articles/anthropic/undated/1c0a6059f2811b79cd76/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/1c0a6059f2811b79cd76/files/910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018.pdf?raw=1) |
 | Undated | [Studying Alignment with a General Language Assistant: Prompting, Preference Modeling, and Pretraining Transfer](../../../articles/anthropic/undated/198d6974de0bd55c65c4/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/198d6974de0bd55c65c4/files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf?raw=1) |
+| Undated | [Responsible Scaling Policy Risk Evaluation Report for Claude 3 Opus](../../../articles/anthropic/undated/18f9163fe847539b3220/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/18f9163fe847539b3220/files/d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a.pdf?raw=1) |
 | Undated | [Predictability, Emergent Capabilities, and Deployment Risks in Large Generative Models](../../../articles/anthropic/undated/15a56b3241ffc1b83538/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/15a56b3241ffc1b83538/files/defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36.pdf?raw=1) |
 | Undated | [Sabotage Risk Report: Claude Opus 4.6](../../../articles/anthropic/undated/14eb1514853430b851e0/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/14eb1514853430b851e0/files/d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670.pdf?raw=1) |
+| Undated | [August 2026 Risk Report: Model Misalignment, R&D Automation, and Biological and Chemical Risks](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
 
