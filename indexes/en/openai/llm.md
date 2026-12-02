@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**831 blog posts** · English summaries and archived originals
+**830 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 359 |
+| [2026](#2026) | 358 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,16 +24,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 359 blog posts</summary>
-
-<details>
-<summary><strong>2026-12</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;01 | [OpenAI and AWS expand partnership at re:Invent](../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../articles/openai/2026/0578a492dd719d534746/README.md) |
-
-</details>
+<summary>View 358 blog posts</summary>
 
 <details>
 <summary><strong>2026-11 (1–25 / 51)</strong> · 25 blog posts</summary>

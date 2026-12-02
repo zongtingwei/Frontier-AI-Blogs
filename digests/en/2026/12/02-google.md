@@ -24,6 +24,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;19 | [Introducing Tool Retrieval in the Gemini API](../../../../articles/google/2026/056cf0b58a3dbace6833/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) | [Chinese](../../../../articles/google/2026/056cf0b58a3dbace6833/README.md) |
+| 2026&#8209;11&#8209;19 | [Introducing Tool Retrieval in the Gemini API](../../../../articles/google/2026/056cf0b58a3dbace6833/original.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) | — |
 
 </details>

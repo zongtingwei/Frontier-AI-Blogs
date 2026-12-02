@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 831 篇中文摘要。
+共 830 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 359 |
+| [2026](#2026) | 358 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,16 +24,7 @@
 ## 2026
 
 <details>
-<summary>查看 359 篇博客</summary>
-
-<details>
-<summary><strong>2026-12</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2026&#8209;12&#8209;01 | [OpenAI 与 AWS 扩大合作：Cyber 模型上线 Bedrock 并提供联合工程支持](../../../articles/openai/2026/0578a492dd719d534746/README.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) |
-
-</details>
+<summary>查看 358 篇博客</summary>
 
 <details>
 <summary><strong>2026-11（1–25 / 51）</strong> · 25 篇</summary>

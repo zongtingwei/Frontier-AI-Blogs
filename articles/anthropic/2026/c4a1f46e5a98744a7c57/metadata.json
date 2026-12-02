@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-13T01:47:02.000Z",
+  "sitemap_lastmod": "2026-12-02T03:00:59.134Z",
   "title": "Introducing the Anthropic Cyber Mission",
-  "last_attempt_at": "2026-11-13T05:11:34+00:00",
+  "last_attempt_at": "2026-12-02T18:23:27+00:00",
   "published_at": "2026-10-08",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-13",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/anthropic-cyber-mission",
   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
   "author": {
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "01aced99ab2d5019579ddf3a8fa64838a5ee18f98da7c084b0d201d364966ccd",
-  "word_count": 1535,
+  "word_count": 1726,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-  "last_checked_at": "2026-11-13T05:11:34+00:00",
+  "last_checked_at": "2026-12-02T18:23:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,13 @@
   "content_updated_at": "2026-11-13T05:11:34+00:00",
   "path": "articles/anthropic/2026/c4a1f46e5a98744a7c57",
   "classification_input_hash": "44dd67bfaa91c0d3becf5c37f583d85ac273f54bc8832d6643734a972cdde497",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/oss-fuzz",
+      "label": "Google’s OSS-Fuzz"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

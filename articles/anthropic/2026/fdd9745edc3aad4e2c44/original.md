@@ -51,7 +51,7 @@ We therefore deliberately set the safety classifiers to trigger on a set of requ
 
 For Fable 5, we made this safety margin much larger than in any prior launch (row B), meaning that many more benign requests would be blocked. We understood that these kinds of false positives would be frustrating for users, but made this tradeoff in the interest of making the model’s other capabilities widely available.
 
-![](https://assets.claude.com/0cf1fc27ba70725d56c623b27dc1f05228a303c2.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/0cf1fc27ba70725d56c623b27dc1f05228a303c2.png?w=2560&q=70&fm=webp&fit=max)
 
 **An illustration of our cybersecurity safety classifiers.**
 
@@ -61,7 +61,7 @@ The safety margin also helps mitigate jailbreaks. Many jailbreaks are narrow: th
 
 More serious jailbreaks unblock more harmful behaviors. Narrow harmful jailbreaks (row D) can elicit some specific harmful behaviors. These jailbreaks are typically of low to moderate severity, because the narrowness limits the attacker. The most concerning category is a *universal* jailbreak (row E), which unblocks a wide range of harmful behaviors.
 
-![](https://assets.claude.com/5dfd2fdf07c6e6f7d490fe3b85b3bf1a330c4951.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/5dfd2fdf07c6e6f7d490fe3b85b3bf1a330c4951.png?w=2560&q=70&fm=webp&fit=max)
 
 **How jailbreaks interact with our safety classifiers.**
 
@@ -90,7 +90,7 @@ We propose to use this severity framework to calibrate our response to newly dis
 
 Any method of scoring jailbreaks will be imperfect. Still, there is value in being able to communicate the approximate severity of a given finding through a common framework. This is a work in progress; as we receive feedback from more partners, we expect the framework to evolve over time.
 
-We expect to share more details on the proposed framework soon. In the meantime, we’re also launching a new [HackerOne program](https://hackerone.com/anthropic-cyber-jailbreak/) where security researchers can submit potential cyber jailbreaks they’ve discovered in Fable 5 (once available) for our review.
+We expect to share more details on the proposed framework soon. In the meantime, we’re also launching a new [HackerOne program](https://hackerone.com/anthropic-model-safety) where security researchers can submit potential cyber jailbreaks they’ve discovered in Fable 5 (once available) for our review.
 
 ### Partnering with the US government on frontier AI security
 

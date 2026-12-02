@@ -1,0 +1,64 @@
+{
+  "id": "8914fd3ef0b5b92c8744",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-02T18:22:12+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-02",
+  "aliases": [],
+  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+  "published_at": "2026-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+  "description": "Gemini 4 Live and Gemini 4 Live Translate offer faster, natural audio",
+  "author": {
+    "@type": "Person",
+    "name": "Bo Li"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2507.09313",
+    "https://arxiv.org/abs/2507.19634",
+    "https://arxiv.org/abs/2605.26485",
+    "https://doi.org/10.1109/SLT61566.2024.10832167"
+  ],
+  "resource_links": [
+    {
+      "url": "https://doi.org/10.1109/SLT61566.2024.10832167",
+      "label": "FLORAS"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.19634",
+      "label": "MCIF"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.26485",
+      "label": "OmniInteract"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.09313",
+      "label": "ProactiveVideoQA"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6f35cc10dad61ebcc4c640e288c530da30c4973dec4e36adabbefc305beb1515",
+  "word_count": 2536,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+  "last_checked_at": "2026-12-02T18:23:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-02T18:23:00+00:00",
+  "content_updated_at": "2026-12-02T18:23:00+00:00",
+  "path": "articles/google/2026/8914fd3ef0b5b92c8744"
+}

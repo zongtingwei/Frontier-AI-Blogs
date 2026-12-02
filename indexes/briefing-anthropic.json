@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T01:55:51+00:00",
+  "generated_at": "2026-12-02T18:26:26+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-02T01:30:13+00:00",
-    "finished_at": "2026-12-02T01:33:35+00:00",
+    "started_at": "2026-12-02T18:21:36+00:00",
+    "finished_at": "2026-12-02T18:24:33+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10512,
-    "archived": 10512,
+    "discovered": 10525,
+    "archived": 10525,
     "pending": 0,
-    "new": 4,
-    "updated": 11,
+    "new": 9,
+    "updated": 22,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",

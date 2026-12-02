@@ -1,0 +1,55 @@
+{
+  "id": "7ea5836a532571bd4db4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-02T18:21:59+00:00",
+  "url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-12-02T18:06:29.512Z",
+  "aliases": [],
+  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "title": "Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte",
+  "published_at": "2026-12-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte",
+  "description": "Explore ChatGPT and Internet Sans Crainte’s guide to helping teenagers use artificial intelligence responsibly, with practical advice for families.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/0ce86c0f-ba49-43c1-86b7-ddaeb6ef9b3c/Guide%20Parents%20et%20IA.pdf",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/0ce86c0f-ba49-43c1-86b7-ddaeb6ef9b3c/Guide%20Parents%20et%20IA.pdf",
+      "label": "Download the guide (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/0ce86c0f-ba49-43c1-86b7-ddaeb6ef9b3c/Guide%20Parents%20et%20IA.pdf",
+      "label": "Download the guide ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "151c9a80e49cb1b88b35c0d5ba05bfccb8cddc009721442e1c68b0993752ee93",
+  "word_count": 516,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte",
+  "last_checked_at": "2026-12-02T18:22:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-02T18:22:59+00:00",
+  "content_updated_at": "2026-12-02T18:22:59+00:00",
+  "path": "articles/openai/2026/7ea5836a532571bd4db4"
+}

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T06:09:51.154Z",
+  "sitemap_lastmod": "2026-12-02T07:45:26.731Z",
   "title": "Introducing GPTs",
   "published_at": "2023-11-06",
-  "last_attempt_at": "2026-11-13T05:06:53+00:00",
+  "last_attempt_at": "2026-12-02T18:24:14+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpts",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "98f360bed075aa96c17295389533b248f4ac2fdaee88b6dbac4595ea03d54913",
-  "word_count": 1148,
+  "word_count": 1260,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpts",
-  "last_checked_at": "2026-11-13T05:06:56+00:00",
+  "last_checked_at": "2026-12-02T18:24:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2023/4de1cea0a8965778fe62",
   "feed_published_at": "2023-11-06",
   "classification_input_hash": "29d9e1f4005d9ead372d9f13dd6c45263da18207fcacfec766991c809eb64b40",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-11-06",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

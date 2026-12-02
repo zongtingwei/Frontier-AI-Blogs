@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T04:55:11.000Z",
-  "last_attempt_at": "2026-11-13T05:11:29+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.136Z",
+  "last_attempt_at": "2026-12-02T18:23:43+00:00",
   "title": "Introducing Claude Opus 5",
   "published_at": "2026-07-24",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-opus-5",
   "description": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
   "author": {
@@ -23,25 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "874d12e8fe0e76d48b96c099045fce7627049b6b7ab5f122b9ff4b85d98f3401",
-  "word_count": 1433,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "our automated behavioral audit found Opus 5 to be our most aligned model to date",
-    "life-sciences": "our life sciences evaluations, which cover topics including structural biology, organic chemistry, and bioinformatics"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5f9673c6cfde065feff47a2d4b0c12cfa9a015447e3c3a8c7cce56c38eb9733d",
+  "word_count": 1685,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-opus-5",
-  "last_checked_at": "2026-11-13T05:11:30+00:00",
+  "last_checked_at": "2026-12-02T18:23:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:30+00:00",
-  "content_updated_at": "2026-11-13T05:11:30+00:00",
+  "content_updated_at": "2026-12-02T18:23:43+00:00",
   "path": "articles/anthropic/2026/c34a327604b5be4a7c98",
-  "classification_input_hash": "1c36fe91f890d408fa11a1328bf3c49ee6a064ad79da841d0b9a9be5e61b08cb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

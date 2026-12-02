@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-15T06:09:08.000Z",
-  "last_attempt_at": "2026-11-13T05:04:37+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.132Z",
+  "last_attempt_at": "2026-12-02T18:24:03+00:00",
   "title": "Introducing Claude Sonnet 4.5",
   "published_at": "2025-09-29",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-15",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
   "description": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers. ",
   "author": {
@@ -26,23 +26,30 @@
     "https://cdn.openai.com/gpt-5-system-card.pdf"
   ],
   "language": "en",
-  "content_hash": "06437e1cee7913a412f89f955ee4d5ef0c11e1fd9073a9c655ac956e355091e7",
-  "word_count": 1481,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "state-of-the-art on the SWE-bench Verified evaluation"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7812c7d3d92f03a2f39d086bac011ed8e941945779388b3319bff9ca5c9686c4",
+  "word_count": 1966,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
-  "last_checked_at": "2026-11-13T05:04:38+00:00",
+  "last_checked_at": "2026-12-02T18:24:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:38+00:00",
-  "content_updated_at": "2026-11-13T05:04:38+00:00",
+  "content_updated_at": "2026-12-02T18:24:04+00:00",
   "path": "articles/anthropic/2025/18816edf464a073a0120",
-  "classification_input_hash": "f5686a4c6caa958c5068a5f5b529f3b0dde4217b2bc83ba75a86c915d9847f92",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2407.01489",
+      "label": "Agentless"
+    },
+    {
+      "url": "https://cdn.openai.com/gpt-5-system-card.pdf",
+      "label": "GPT-5 system card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

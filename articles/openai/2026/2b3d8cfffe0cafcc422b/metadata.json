@@ -1,0 +1,54 @@
+{
+  "id": "2b3d8cfffe0cafcc422b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Expanding Dots to ChatGPT Plus System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+  "canonical_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+  "final_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+    "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf"
+  ],
+  "published_at": "2026-12-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/2b3d8cfffe0cafcc422b",
+  "content_hash": "495a80f4ed9a98751e516e563eebaf782f5fd3f85fdcf3429970492fc3dafc2c",
+  "file_hash": "cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a",
+  "file_path": "files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a",
+      "content_hash": "495a80f4ed9a98751e516e563eebaf782f5fd3f85fdcf3429970492fc3dafc2c",
+      "path": "files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf",
+      "archived_at": "2026-12-02T18:25:36+00:00"
+    }
+  ],
+  "word_count": 1798,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-02T18:25:29+00:00",
+  "first_archived_at": "2026-12-02T18:25:36+00:00",
+  "last_checked_at": "2026-12-02T18:25:36+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-12-02T18:25:36+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-02T18:25:36+00:00"
+}

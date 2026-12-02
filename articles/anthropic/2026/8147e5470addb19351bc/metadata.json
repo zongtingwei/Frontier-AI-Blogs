@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-15T00:01:51.000Z",
-  "last_attempt_at": "2026-11-13T05:08:57+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.130Z",
+  "last_attempt_at": "2026-12-02T18:23:51+00:00",
   "title": "Agents for financial services",
   "published_at": "2026-05-05",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-15",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/finance-agents",
   "description": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an MCP app for financial services and insurance.",
   "author": {
@@ -25,25 +25,30 @@
     "https://github.com/anthropics/financial-services"
   ],
   "language": "en",
-  "content_hash": "48ef1ff5cb48fedd9516f1ac1b2817ae4ad2c10b3916f1d19f648425632541dc",
-  "word_count": 1225,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "subagents (additional Claude models that are called upon by the main agent, for specific sub-tasks such as comparables selection or methodology checks)",
-    "productivity": "building pitchbooks, screening KYC files, and closing the books at month-end"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5ee9e14ff479be479473628089dee57711ef2a2d0aa37cbeec9e02898359b420",
+  "word_count": 1397,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/finance-agents",
-  "last_checked_at": "2026-11-13T05:08:58+00:00",
+  "last_checked_at": "2026-12-02T18:23:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:58+00:00",
-  "content_updated_at": "2026-11-13T05:08:58+00:00",
+  "content_updated_at": "2026-12-02T18:23:51+00:00",
   "path": "articles/anthropic/2026/8147e5470addb19351bc",
-  "classification_input_hash": "f464bf95d61d5852a1ecaac5c5fd4f99c91b1087b45d572a59bcb0f5c33d3f4f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/financial-services",
+      "label": "financial services marketplace"
+    },
+    {
+      "url": "https://github.com/anthropics/financial-services",
+      "label": "financial services marketplace"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

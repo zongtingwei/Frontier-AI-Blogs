@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T23:55:44.000Z",
-  "last_attempt_at": "2026-11-13T05:08:09+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.137Z",
+  "last_attempt_at": "2026-12-02T18:23:56+00:00",
   "title": "Introducing Claude Opus 4.6",
   "published_at": "2026-02-05",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-opus-4-6",
   "description": "We're upgrading our smartest model. Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model.",
   "author": {
@@ -26,25 +26,30 @@
     "https://huggingface.co/datasets/openai/mrcr"
   ],
   "language": "en",
-  "content_hash": "aabf64392890a58ff5019cb509c303b04fed80536a5655732fefdfbf580ad6b3",
-  "word_count": 1628,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "it achieves the highest score on the agentic coding evaluation Terminal-Bench 2.0",
-    "productivity": "Claude in Excel handles long-running and harder tasks with improved performance, and can plan before acting, ingest unstructured data"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "eedf63fbab2fa13f1f20a619f9300c568298a1abdfc91e77bfe450d2d4b528b0",
+  "word_count": 2099,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-6",
-  "last_checked_at": "2026-11-13T05:08:10+00:00",
+  "last_checked_at": "2026-12-02T18:23:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:10+00:00",
-  "content_updated_at": "2026-11-13T05:08:10+00:00",
+  "content_updated_at": "2026-12-02T18:23:56+00:00",
   "path": "articles/anthropic/2026/6c20810f6d90adf92db3",
-  "classification_input_hash": "0f9d899d6d2b3fa23aac838f153c9acaa7e2e0bf24a1f738e78254baffcee471",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/datasets/openai/mrcr",
+      "label": "MRCR v2"
+    },
+    {
+      "url": "https://github.com/tmux/tmux/wiki",
+      "label": "tmux"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

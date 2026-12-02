@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/all.md)
 
-**1,541 blog posts** · English summaries and archived originals
+**1,543 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 663 |
+| [2026](#2026) | 665 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,14 +25,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 663 blog posts</summary>
+<summary>View 665 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 1 blog post</summary>
+<summary><strong>2026-12</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;01 | [OpenAI and AWS expand partnership at re:Invent](../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../articles/openai/2026/0578a492dd719d534746/README.md) |
+| 2026&#8209;12&#8209;02 | [Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte](../../../articles/openai/2026/7ea5836a532571bd4db4/original.md) | [↗](https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte) | — |
+| 2026&#8209;12&#8209;02 | [Bringing dots to more people in ChatGPT](../../../articles/openai/2026/02aec8b53abe4b2322f6/original.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | — |
+| 2026&#8209;12&#8209;01 | [OpenAI and AWS expand partnership at re:Invent](../../../articles/openai/2026/0578a492dd719d534746/original.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | — |
 
 </details>
 

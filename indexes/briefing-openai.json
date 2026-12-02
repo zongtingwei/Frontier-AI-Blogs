@@ -1,50 +1,20 @@
 {
-  "generated_at": "2026-12-02T01:55:51+00:00",
+  "generated_at": "2026-12-02T18:26:26+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-02T01:30:13+00:00",
-    "finished_at": "2026-12-02T01:33:35+00:00",
+    "started_at": "2026-12-02T18:21:36+00:00",
+    "finished_at": "2026-12-02T18:24:33+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10512,
-    "archived": 10512,
+    "discovered": 10525,
+    "archived": 10525,
     "pending": 0,
-    "new": 4,
-    "updated": 11,
+    "new": 9,
+    "updated": 22,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
-    {
-      "id": "0578a492dd719d534746",
-      "source": "openai",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "published_at": "2026-12-01",
-      "first_seen_at": "2026-12-02T01:30:59+00:00",
-      "content_updated_at": "2026-12-02T01:33:15+00:00",
-      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "content_hash": "aacd840c03e7b74cd05964233824cce6fc74c35dbe6b6a402ee0dcea7e56fa1a",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/0578a492dd719d534746",
-      "word_count": 719,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/0578a492dd719d534746/README.md",
-      "summary_en_path": "articles/openai/2026/0578a492dd719d534746/README.en.md"
-    },
     {
       "id": "ed36a6f663ddfbb00cf6",
       "source": "openai",
@@ -1138,6 +1108,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/ff7833693fa2a06713dc/README.md",
       "summary_en_path": "articles/openai/2026/ff7833693fa2a06713dc/README.en.md"
+    },
+    {
+      "id": "dd659f011024f04f24b0",
+      "source": "openai",
+      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+      "description": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:49+00:00",
+      "content_updated_at": "2026-11-18T04:34:10+00:00",
+      "canonical_url": "https://openai.com/index/strengthening-online-child-safety",
+      "content_hash": "a79b4ff99fd12ec9e4aa32d34225aed57934ab6e3fabe6839ba5cbd518550553",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/dd659f011024f04f24b0",
+      "word_count": 1695,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/dd659f011024f04f24b0/README.md",
+      "summary_en_path": "articles/openai/2026/dd659f011024f04f24b0/README.en.md"
     }
   ],
   "report_candidates": [

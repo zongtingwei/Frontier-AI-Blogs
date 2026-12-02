@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T22:28:28.000Z",
-  "last_attempt_at": "2026-11-13T05:10:32+00:00",
+  "sitemap_lastmod": "2026-12-02T13:54:20.757Z",
+  "last_attempt_at": "2026-12-02T18:23:45+00:00",
   "title": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
   "published_at": "2026-07-02",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
   "description": "What is and isn't blocked by our cyber classifiers, and a first draft of our jailbreak severity framework",
   "author": {
@@ -25,23 +25,26 @@
     "https://arxiv.org/abs/2602.15001"
   ],
   "language": "en",
-  "content_hash": "6c9ea7d6006d5f757427f2126b477974ab3ad84d6912bdf8e450455cbb93b0f5",
-  "word_count": 3128,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we train our safety classifiers to discern between four categories of cybersecurity use, from the most clearly potentially dangerous to the most clearly potentially benign."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "87399196a6adbaa9160fceec5ba2450faef07782d550e00e3770ef8e6879bea1",
+  "word_count": 3279,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
-  "last_checked_at": "2026-11-13T05:10:33+00:00",
+  "last_checked_at": "2026-12-02T18:23:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:33+00:00",
-  "content_updated_at": "2026-11-13T05:10:33+00:00",
+  "content_updated_at": "2026-12-02T18:23:45+00:00",
   "path": "articles/anthropic/2026/aaef033dfabe2831ee14",
-  "classification_input_hash": "ae087108db214fc26b5121db2a730ec634b0655b07b8fdbadb15b95fa22fb353",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2602.15001",
+      "label": "Boundary point jailbreaking"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

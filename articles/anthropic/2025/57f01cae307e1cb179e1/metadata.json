@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T23:48:16.000Z",
-  "last_attempt_at": "2026-11-13T05:07:19+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.133Z",
+  "last_attempt_at": "2026-12-02T18:24:01+00:00",
   "title": "Introducing Claude Opus 4.5",
   "published_at": "2025-11-24",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-opus-4-5",
   "description": "Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic performance at lower pricing.",
   "author": {
@@ -26,25 +26,30 @@
     "https://github.com/sierra-research/tau2-bench"
   ],
   "language": "en",
-  "content_hash": "bd9f7908cc93f92d7ce334ea9dcf9af3ec71f2b655c480537035ca17efe7daa6",
-  "word_count": 1274,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Opus 4.5 is state-of-the-art on tests of real-world software engineering",
-    "productivity": "Plan Mode now builds more precise plans and executes more thoroughly—Claude asks clarifying questions upfront, then builds a user-editable plan.md file"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8771103f3a3beabc941cd96307a9beb27de46e24b83ffff1b1604f591aba78ca",
+  "word_count": 1691,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-5",
-  "last_checked_at": "2026-11-13T05:07:20+00:00",
+  "last_checked_at": "2026-12-02T18:24:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:20+00:00",
-  "content_updated_at": "2026-11-13T05:07:20+00:00",
+  "content_updated_at": "2026-12-02T18:24:01+00:00",
   "path": "articles/anthropic/2025/57f01cae307e1cb179e1",
-  "classification_input_hash": "52d3df739d3b62ca1e3e50e3982c5e880e92f1f0aa23f3dd12f16fbf3991cb47",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/sierra-research/tau2-bench",
+      "label": "τ2-bench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.06600",
+      "label": "BrowseComp-Plus"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

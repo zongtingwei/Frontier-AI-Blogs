@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T05:13:15.000Z",
-  "last_attempt_at": "2026-11-13T05:08:23+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.135Z",
+  "last_attempt_at": "2026-12-02T18:23:47+00:00",
   "title": "Introducing Claude Corps",
   "published_at": "2026-06-11",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-corps",
   "description": "Claude Corps is a national fellowship for early-career people passionate about extending the benefits of AI to communities across America.",
   "author": {
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a861923ce27eedea851e2c3d7b1469ec8b253621005831584c0109bd1f480f59",
-  "word_count": 817,
+  "word_count": 880,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-corps",
-  "last_checked_at": "2026-11-13T05:08:25+00:00",
+  "last_checked_at": "2026-12-02T18:23:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:08:25+00:00",
   "path": "articles/anthropic/2026/72c805579f21b6e81058",
   "classification_input_hash": "28679873b5b20a09cb947009a822c5fbd7bd8979fdf1ca67f5b1af972a8f4ed1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

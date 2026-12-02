@@ -194,7 +194,7 @@
       "low_text_pages": [],
       "pdf_title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra"
     },
-    "last_checked_at": "2026-11-25T05:34:36+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -6308,7 +6308,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -6349,7 +6349,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8994,7 +8994,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9273,7 +9273,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -10173,6 +10173,11 @@
         "article_id": "365d33ac3468160af121",
         "title": "Strengthening cyber resilience as AI capabilities advance",
         "label": "GPT‑5 ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "e99bd76836c10fea04c1",
+        "title": "Introducing Claude Haiku 4.5",
+        "label": "GPT-5 system card"
       }
     ],
     "fetched": {
@@ -10371,6 +10376,11 @@
         "article_id": "6ba9a13e71507b168b98",
         "title": "A holistic approach to undesired content detection in the real world",
         "label": ""
+      },
+      {
+        "article_id": "4f916dd940512f5ba390",
+        "title": "New and improved content moderation tooling",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14098,7 +14108,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14686,7 +14696,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16070,7 +16080,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16216,7 +16226,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16575,6 +16585,11 @@
         "article_id": "d875cbfb1b50d2a2016e",
         "title": "Evaluating honesty and lie detection techniques on a diverse suite of dishonest models",
         "label": "alignment audits of frontier models"
+      },
+      {
+        "article_id": "f1584024fd99c557cc16",
+        "title": "Claude for Life Sciences",
+        "label": "Sonnet 4.5 System Card"
       }
     ],
     "fetched": {
@@ -16667,6 +16682,11 @@
         "article_id": "2dc4c52f48c69c82b11a",
         "title": "Protecting the wellbeing of our users",
         "label": "Claude Opus 4.5 system card"
+      },
+      {
+        "article_id": "87ff46e228edd2eed4dd",
+        "title": "Advancing Claude in healthcare and the life sciences",
+        "label": "Claude Opus 4.5 system card"
       }
     ],
     "fetched": {
@@ -16722,7 +16742,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17503,7 +17523,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17660,7 +17680,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17695,7 +17715,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -17855,7 +17875,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17891,7 +17911,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20410,7 +20430,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -20457,7 +20477,7 @@
       "low_text_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-11-25T05:34:38+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -21661,7 +21681,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23736,7 +23756,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23825,7 +23845,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24483,7 +24503,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25727,7 +25747,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -27023,7 +27043,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -28219,6 +28239,11 @@
         "article_id": "d3cbea351a466319618c",
         "title": "Text and code embeddings by contrastive pre-training",
         "label": ""
+      },
+      {
+        "article_id": "aa0466963d7a78244dec",
+        "title": "New and improved embedding model",
+        "label": "old embeddings ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -32599,6 +32624,11 @@
         "article_id": "57f01cae307e1cb179e1",
         "title": "Introducing Claude Opus 4.5",
         "label": ""
+      },
+      {
+        "article_id": "57f01cae307e1cb179e1",
+        "title": "Introducing Claude Opus 4.5",
+        "label": "BrowseComp-Plus"
       }
     ],
     "fetched": {
@@ -32641,10 +32671,15 @@
         "article_id": "aaef033dfabe2831ee14",
         "title": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
         "label": ""
+      },
+      {
+        "article_id": "aaef033dfabe2831ee14",
+        "title": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
+        "label": "Boundary point jailbreaking"
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33463,7 +33498,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:16+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -38622,7 +38657,7 @@
       "low_text_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-11-25T05:34:39+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -39519,7 +39554,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T01:46:16+00:00"
+    "last_checked_at": "2026-12-02T18:25:33+00:00"
   },
   "a068addc8f201576eb1f": {
     "id": "a068addc8f201576eb1f",
@@ -45595,7 +45630,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -45640,7 +45675,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T01:46:19+00:00"
+    "last_checked_at": "2026-12-02T18:25:33+00:00"
   },
   "a245276a46f4b45b7856": {
     "id": "a245276a46f4b45b7856",
@@ -50000,7 +50035,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -51128,7 +51163,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51213,7 +51248,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51405,7 +51440,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51775,7 +51810,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:34+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -53723,7 +53758,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:34+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55986,7 +56021,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T01:46:19+00:00"
+    "last_checked_at": "2026-12-02T18:25:34+00:00"
   },
   "89ce21cf5537153437ac": {
     "id": "89ce21cf5537153437ac",
@@ -56006,7 +56041,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:34+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56042,7 +56077,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:34+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56629,7 +56664,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:34+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57430,7 +57465,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:34+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57846,7 +57881,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:34+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57882,7 +57917,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:34+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57918,7 +57953,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57960,7 +57995,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58001,7 +58036,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58043,7 +58078,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58541,7 +58576,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -58587,7 +58622,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T01:46:19+00:00"
+    "last_checked_at": "2026-12-02T18:25:35+00:00"
   },
   "ac8dce5bcc26079004f1": {
     "id": "ac8dce5bcc26079004f1",
@@ -59155,7 +59190,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -59344,7 +59379,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60552,7 +60587,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61040,7 +61075,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61287,7 +61322,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T01:46:19+00:00"
+    "last_checked_at": "2026-12-02T18:25:35+00:00"
   },
   "0edc52c3a21b12f48430": {
     "id": "0edc52c3a21b12f48430",
@@ -61717,7 +61752,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62146,7 +62181,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62231,7 +62266,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62316,7 +62351,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62643,7 +62678,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -64975,7 +65010,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67218,7 +67253,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67799,7 +67834,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67936,7 +67971,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68220,7 +68255,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68504,7 +68539,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68691,7 +68726,7 @@
         "label": "Read the paper (opens in a new window)"
       }
     ],
-    "last_error": "ValueError: Prior PDF extraction incomplete; source review pending"
+    "last_error": "ValueError: PDF text extraction incomplete; OCR or source review required"
   },
   "7128c20c4d4366153056": {
     "id": "7128c20c4d4366153056",
@@ -68942,5 +68977,209 @@
       }
     },
     "record_id": "62505e48c8fee93544ca"
+  },
+  "2b3d8cfffe0cafcc422b": {
+    "id": "2b3d8cfffe0cafcc422b",
+    "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-02T18:25:29+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deploymentsafety.openai.com/",
+      "https://deploymentsafety.openai.com/sitemap.xml"
+    ],
+    "title": "Expanding Dots to ChatGPT Plus System Card",
+    "published_at": "2026-12-02",
+    "date_source": "official_report_hub",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "fetched": {
+      "title": "Expanding Dots to ChatGPT Plus System Card",
+      "published_at": "2026-12-02",
+      "format": "pdf",
+      "final_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+      "landing_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus",
+      "file_hash": "cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a",
+      "content_hash": "495a80f4ed9a98751e516e563eebaf782f5fd3f85fdcf3429970492fc3dafc2c",
+      "pages": 9,
+      "low_text_pages": [],
+      "pdf_title": "Expanding Dots to ChatGPT Plus System Card"
+    },
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "Expanding Dots to ChatGPT Plus System Card",
+      "published_at": "2026-12-02",
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://deploymentsafety.openai.com/",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "2b3d8cfffe0cafcc422b"
+  },
+  "b8d0060e95154b54be1a": {
+    "id": "b8d0060e95154b54be1a",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-audio",
+    "publisher": "google",
+    "first_seen_at": "2026-12-02T18:25:29+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deepmind.google/models/model-cards/"
+    ],
+    "title": "Gemini 4 Audio (Live, Live Translate) Model Card",
+    "publication_label": "Updated 2 December 2026",
+    "report_kind": "model_card",
+    "trusted_report": true,
+    "fetched": {
+      "title": "Gemini 4 Audio (Live, Live Translate) Model Card",
+      "published_at": "2026-12-02",
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Audio-Model-Card.pdf",
+      "landing_url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+      "file_hash": "62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5",
+      "content_hash": "9923df8de27776140d9980288cf9b972c6debb30c0e080b17679fea944e5fcdb",
+      "pages": 6,
+      "low_text_pages": [],
+      "pdf_title": "Gemini 4 Audio Model Card"
+    },
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "model_card",
+      "title": "Gemini 4 Audio (Live, Live Translate) Model Card",
+      "published_at": "2026-12-02",
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://deepmind.google/models/model-cards/",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "b8d0060e95154b54be1a"
+  },
+  "c72b7f2cd9d7aa01500f": {
+    "id": "c72b7f2cd9d7aa01500f",
+    "url": "https://cdn.openai.com/pdf/0ce86c0f-ba49-43c1-86b7-ddaeb6ef9b3c/Guide%20Parents%20et%20IA.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-02T18:25:32+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte"
+    ],
+    "contexts": [
+      {
+        "article_id": "7ea5836a532571bd4db4",
+        "title": "Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte",
+        "label": "Download the guide ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/0ce86c0f-ba49-43c1-86b7-ddaeb6ef9b3c/Guide%20Parents%20et%20IA.pdf",
+      "landing_url": null,
+      "file_hash": "0fcb0a05f171740da05cd6b596d0155771fbe56fb7c52bb1fa228b5fb8512dab",
+      "content_hash": "5bf69cad9adbbd8557fb71cb993424eb02381d25df5769abc936e4414e1b5f21",
+      "pages": 40,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_error": null
+  },
+  "c2b1e339dfe6baba2144": {
+    "id": "c2b1e339dfe6baba2144",
+    "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-02T18:25:32+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://www.anthropic.com/research/wellbeing-ai-use"
+    ],
+    "contexts": [
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A1"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A2"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A4"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A10"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A4.2b"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A5.1"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "Appendix A7"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A8"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A12"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A9"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A11"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "A5.3"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "label": "Full post and appendices"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf",
+      "landing_url": null,
+      "file_hash": "d00c69e69d44892fa52f211c059999d0adbbd463904c62aa2aae88c49f0366a5",
+      "content_hash": "c0129b62329128c45ae00b5500614dbfb84205247fba0a77abe541bcf7559998",
+      "pages": 47,
+      "low_text_pages": [],
+      "pdf_title": "Wellbeing and AI use: a study of 2,000 Claude users"
+    },
+    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_error": null
   }
 }

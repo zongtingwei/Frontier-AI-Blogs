@@ -1,0 +1,199 @@
+{
+  "id": "8010028bca7526e409d8",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-02T18:22:04+00:00",
+  "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-02T18:17:10.110Z",
+  "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+  "aliases": [],
+  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "published_at": "2026-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-02",
+  "canonical_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+  "description": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=21",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=23",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=27",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=28",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=30",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=31",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=36",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=37",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=39",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41",
+    "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=43",
+    "https://doi.org/10.1007/s10802-020-00715-7",
+    "https://doi.org/10.1016/j.chb.2014.12.039",
+    "https://doi.org/10.1016/j.chb.2021.106848",
+    "https://doi.org/10.1038/s41562-018-0506-1",
+    "https://doi.org/10.1098/rsos.220411",
+    "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+    "https://www.nber.org/system/files/working_papers/w33490/w33490.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf",
+      "label": "Full post and appendices"
+    },
+    {
+      "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+      "label": "self-determination theory"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=21",
+      "label": "A1"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=23",
+      "label": "A2"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25",
+      "label": "A4"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25",
+      "label": "A4"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25",
+      "label": "A4"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=39",
+      "label": "A10"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25",
+      "label": "A4"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=27",
+      "label": "A4.2a"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=27",
+      "label": "A4.2b"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=39",
+      "label": "A10"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=28",
+      "label": "A5"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=28",
+      "label": "A5.1"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.chb.2014.12.039",
+      "label": "habitual"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.chb.2021.106848",
+      "label": "problematic"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w33490/w33490.pdf",
+      "label": "higher wellbeing"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=31",
+      "label": "A6"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=31",
+      "label": "Appendix A7"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=36",
+      "label": "A8"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=43",
+      "label": "A12"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41562-018-0506-1",
+      "label": "digital technology broadly"
+    },
+    {
+      "url": "https://doi.org/10.1007/s10802-020-00715-7",
+      "label": "social media"
+    },
+    {
+      "url": "https://doi.org/10.1098/rsos.220411",
+      "label": "video games"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=37",
+      "label": "A9"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41",
+      "label": "A11"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=37",
+      "label": "A9"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=39",
+      "label": "A10"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=37",
+      "label": "A9"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41",
+      "label": "A11"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41",
+      "label": "A11"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41",
+      "label": "A11"
+    },
+    {
+      "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=30",
+      "label": "A5.3"
+    }
+  ],
+  "language": "en",
+  "content_hash": "b0dc82d0b06fd679f509a10140206cf87d1974747d781bd0801cdad91aca0967",
+  "word_count": 5892,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+  "last_checked_at": "2026-12-02T18:22:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-02T18:22:59+00:00",
+  "content_updated_at": "2026-12-02T18:22:59+00:00",
+  "path": "articles/anthropic/2026/8010028bca7526e409d8"
+}

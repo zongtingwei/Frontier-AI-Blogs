@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-19T23:05:45.000Z",
-  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "sitemap_lastmod": "2026-12-02T02:29:52.888Z",
+  "last_attempt_at": "2026-12-02T18:24:00+00:00",
   "title": "Claude for Nonprofits",
   "published_at": "2025-12-02",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-19",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-for-nonprofits",
   "description": "Anthropic launches Claude for Nonprofits to help organizations maximize their impact, featuring free AI training and discounted rates for nonprofits.",
   "author": {
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "a1bd850323e9b265ca2c1f5a849ab9e43dbfc754fb376edfda0ddcc4c3531f8c",
-  "word_count": 636,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "The curriculum focuses on how staff can use AI more effectively for grant writing, program evaluation, donor engagement, organizational efficiency"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "11b7f1e5d15204fb9a5c02504eaa17b54cf21f0a2f081c091b11043ed48239f0",
+  "word_count": 800,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-for-nonprofits",
-  "last_checked_at": "2026-11-13T05:09:28+00:00",
+  "last_checked_at": "2026-12-02T18:24:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:28+00:00",
-  "content_updated_at": "2026-11-13T05:09:28+00:00",
+  "content_updated_at": "2026-12-02T18:24:01+00:00",
   "path": "articles/anthropic/2025/8de7aa6843a713359cdd",
-  "classification_input_hash": "bdeb01238b32c03987b5bfabea6992ca58851264a40531587adc644e5ae0875b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

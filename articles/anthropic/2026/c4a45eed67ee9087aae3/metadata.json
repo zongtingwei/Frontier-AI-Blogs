@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T23:56:52.000Z",
-  "last_attempt_at": "2026-11-13T05:11:34+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.128Z",
+  "last_attempt_at": "2026-12-02T18:23:55+00:00",
   "title": "Introducing Claude Sonnet 4.6",
   "published_at": "2026-02-17",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
   "description": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design. ",
   "author": {
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "c71d93a741d866b1bcb96a603c442738efc02e24deba7ca256ab15fd594ccff7",
-  "word_count": 1235,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e94837e32ef61eb96f7f8eb9e8baf8fa548166fb440bbe54146beb0a28e88825",
+  "word_count": 1634,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
-  "last_checked_at": "2026-11-13T05:11:35+00:00",
+  "last_checked_at": "2026-12-02T18:23:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:35+00:00",
-  "content_updated_at": "2026-11-13T05:11:35+00:00",
+  "content_updated_at": "2026-12-02T18:23:55+00:00",
   "path": "articles/anthropic/2026/c4a45eed67ee9087aae3",
-  "classification_input_hash": "32cc6135e3732080659e55c686c4a2b2e7c5d0d08ac1b56b655f29380296a892",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -1,0 +1,61 @@
+{
+  "id": "dea91792320c30c971b1",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-02T18:22:04+00:00",
+  "url": "https://www.anthropic.com/research/finding-logic-bugs",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-02T17:04:45.768Z",
+  "title": "Finding logic bugs without general-purpose bug oracles",
+  "aliases": [],
+  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "published_at": "2026-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-02",
+  "canonical_url": "https://www.anthropic.com/research/finding-logic-bugs",
+  "description": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/chipsalliance/caliptra",
+    "https://github.com/chipsalliance/caliptra-sw/commit/0d04a926d90334d57a1c61975fd57caaac35719c",
+    "https://github.com/rust-lang/rust/issues/160525"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/chipsalliance/caliptra",
+      "label": "Caliptra"
+    },
+    {
+      "url": "https://github.com/chipsalliance/caliptra-sw/commit/0d04a926d90334d57a1c61975fd57caaac35719c",
+      "label": "patch"
+    },
+    {
+      "url": "https://github.com/rust-lang/rust/issues/160525",
+      "label": "reported"
+    }
+  ],
+  "language": "en",
+  "content_hash": "4f36bb001deed21cdb5e281ff607b5ca210dd0a8427f696f99c056f7fc50c82e",
+  "word_count": 4680,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/finding-logic-bugs",
+  "last_checked_at": "2026-12-02T18:23:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-02T18:23:00+00:00",
+  "content_updated_at": "2026-12-02T18:23:00+00:00",
+  "path": "articles/anthropic/2026/dea91792320c30c971b1"
+}

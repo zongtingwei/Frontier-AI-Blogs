@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T06:09:19.314Z",
+  "sitemap_lastmod": "2026-12-02T07:45:49.472Z",
   "title": "Introducing more enterprise-grade features for API customers",
   "published_at": "2024-04-23",
-  "last_attempt_at": "2026-11-13T05:05:02+00:00",
+  "last_attempt_at": "2026-12-02T18:24:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/more-enterprise-grade-features-for-api-customers",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "5811bc72ce0b48f32081318e26d632efa932de1081aae23b3a402311cd0fa490",
-  "word_count": 633,
+  "word_count": 815,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/more-enterprise-grade-features-for-api-customers",
-  "last_checked_at": "2026-11-13T05:05:04+00:00",
+  "last_checked_at": "2026-12-02T18:24:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2024/22404f1913aefe6fa3e6",
   "feed_published_at": "2024-04-23",
   "classification_input_hash": "4985d1135f87a1af8fd1f7152d406a53e3116ac693a01b3201d1944248e3849e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-04-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

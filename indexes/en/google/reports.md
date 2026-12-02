@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/google/reports.md)
 
-**311 reports** · PDFs, original text and bilingual summaries
+**312 reports** · PDFs, original text and bilingual summaries
 
 [Official system cards](https://deepmind.google/models/model-cards/)
 
@@ -31,10 +31,11 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 24 reports</summary>
+<summary><strong>2026</strong> · 25 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-02 | [Gemini 4 Audio (Live, Live Translate) Model Card](../../../articles/google/2026/b8d0060e95154b54be1a/original.md) | Other | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
 | 2026-11-18 | [Genie 4 Model Card](../../../articles/google/undated/e07c09c3302d28e71abc/README.en.md) | LLMs | [PDF](../../../articles/google/undated/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | 2026-11-18 | [Gemini 4 Neon Model Card](../../../articles/google/undated/93dc5dee213209423c58/README.en.md) | LLMs | [PDF](../../../articles/google/undated/93dc5dee213209423c58/files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf?raw=1) |
 | 2026-11-12 | [Gemini 4 Hydrogen Model Card](../../../articles/google/undated/441ce58c897f3f19acda/README.en.md) | LLMs | [PDF](../../../articles/google/undated/441ce58c897f3f19acda/files/08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03.pdf?raw=1) |

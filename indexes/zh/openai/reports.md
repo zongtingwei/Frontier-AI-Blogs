@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**217 份报告** · PDF、原文与中英文摘要
+**218 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deploymentsafety.openai.com/)
 
@@ -13,10 +13,11 @@
 ## System Card
 
 <details open>
-<summary><strong>2026</strong> · 23 份报告</summary>
+<summary><strong>2026</strong> · 24 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-02 | [Expanding Dots to ChatGPT Plus System Card](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/original.md) | 其他 | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
 | 2026-11-23 | [GPT-6.2 ChatGPT 版系统卡：Preparedness 评估、安全防护与行为评测](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf?raw=1) |
 | 2026-11-17 | [GPT-6.2 Astra 与 Sol 系统卡：Preparedness 评估与安全防护报告](../../../articles/openai/2026/7ebd05a029938b05305c/README.md) | 大模型 | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card：网络安全特化模型的安全评测报告](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |

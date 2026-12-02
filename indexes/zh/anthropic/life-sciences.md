@@ -2,21 +2,21 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/life-sciences.md)
 
-共 70 篇中文摘要。
+共 66 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 34 |
-| [2025](#2025) | 9 |
+| [2026](#2026) | 31 |
+| [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 26 |
 
 ## 2026
 
 <details>
-<summary>查看 34 篇博客</summary>
+<summary>查看 31 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 篇</summary>
@@ -67,23 +67,21 @@
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 2 篇</summary>
+<summary><strong>2026-07</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;24 | [推出 Claude Opus 5](../../../articles/anthropic/2026/c34a327604b5be4a7c98/README.md) | [↗](https://www.anthropic.com/news/claude-opus-5) |
 | 2026&#8209;07&#8209;20 | [Anthropic AI for Science 罕见病研究资助征集](../../../articles/anthropic/2026/413ef8ab41769726c3ea/README.md) | [↗](https://www.anthropic.com/news/rare-disease-research-grants) |
 
 </details>
 
 <details>
-<summary><strong>2026-06</strong> · 5 篇</summary>
+<summary><strong>2026-06</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;06&#8209;30 | [Claude Science 发布：面向科学家的 AI 工作台](../../../articles/anthropic/2026/a577f205a73beafce77a/README.md) | [↗](https://www.anthropic.com/news/claude-science-ai-workbench) |
 | 2026&#8209;06&#8209;15 | [认识 Built with Opus 4.7 Claude Code 黑客松获奖项目](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) |
-| 2026&#8209;06&#8209;09 | [Claude Fable 5 与 Claude Mythos 5 发布：能力、安全分类器与可信访问计划](../../../articles/anthropic/2026/e11fcea9cd94bb207930/README.md) | [↗](https://www.anthropic.com/news/claude-fable-5-mythos-5) |
 | 2026&#8209;06&#8209;08 | [为生物学智能体铺平道路](../../../articles/anthropic/2026/c9f129f3c5302e32cbc0/README.md) | [↗](https://www.anthropic.com/research/agents-in-biology) |
 | 2026&#8209;06&#8209;05 | [评估 Claude 的核磁共振预测与分子结构解析能力](../../../articles/anthropic/2026/a6e9531697eed5e301ab/README.md) | [↗](https://www.anthropic.com/research/making-claude-a-chemist) |
 
@@ -130,13 +128,12 @@
 </details>
 
 <details>
-<summary><strong>2026-01</strong> · 3 篇</summary>
+<summary><strong>2026-01</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;01&#8209;28 | [ServiceNow 选择 Claude 支持客户应用并提升内部效率](../../../articles/anthropic/2026/94f6451e3643ff77788b/README.md) | [↗](https://www.anthropic.com/news/servicenow-anthropic-claude) |
 | 2026&#8209;01&#8209;15 | [科学家如何利用 Claude 加速研究与发现](../../../articles/anthropic/2026/9d5efcaf74ad029361db/README.md) | [↗](https://www.anthropic.com/research/accelerating-scientific-research) |
-| 2026&#8209;01&#8209;11 | [扩展 Claude 在医疗与生命科学领域的能力](../../../articles/anthropic/2026/87ff46e228edd2eed4dd/README.md) | [↗](https://www.anthropic.com/news/healthcare-life-sciences) |
 
 </details>
 
@@ -145,7 +142,7 @@
 ## 2025
 
 <details>
-<summary>查看 9 篇博客</summary>
+<summary>查看 8 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 1 篇</summary>
@@ -157,12 +154,11 @@
 </details>
 
 <details>
-<summary><strong>2025-10</strong> · 3 篇</summary>
+<summary><strong>2025-10</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;10&#8209;30 | [构建面向医疗与生命科学的 AI 智能体](../../../articles/anthropic/2025/1788dc6f8f5e431e6cf8/README.md) | [↗](https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences) |
-| 2025&#8209;10&#8209;20 | [面向生命科学的 Claude](../../../articles/anthropic/2025/f1584024fd99c557cc16/README.md) | [↗](https://www.anthropic.com/news/claude-for-life-sciences) |
 | 2025&#8209;10&#8209;01 | [企业如何借助 Claude 推动 AI 转型](../../../articles/anthropic/2025/ea55d9ee56c1efa774b7/README.md) | [↗](https://claude.com/resources/articles/driving-ai-transformation-with-claude) |
 
 </details>

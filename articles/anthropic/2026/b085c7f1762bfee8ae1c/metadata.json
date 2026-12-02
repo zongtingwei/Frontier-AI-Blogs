@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-21T19:53:59.000Z",
-  "last_attempt_at": "2026-11-13T05:10:44+00:00",
+  "sitemap_lastmod": "2026-12-02T02:29:52.893Z",
+  "last_attempt_at": "2026-12-02T18:23:36+00:00",
   "title": "Developing Enterprise Frontier Safeguards with our customers",
   "published_at": "2026-09-01",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-21",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
   "author": {
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "af8acac351e705f4b6db7dacc7a9eae54bb9c3b1429173a4bd5f029319dbf157",
-  "word_count": 1072,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "automated systems analyze a rolling window of traffic for signals of serious misuse, including attempts to develop offensive cyber or biological capabilities and signs of stolen or leaked credentials"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "bb4f90c8c877afdf43cb8cea8142d9e51e242f7cfbba4cc12ae92806c9862a45",
+  "word_count": 1147,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
-  "last_checked_at": "2026-11-13T05:10:45+00:00",
+  "last_checked_at": "2026-12-02T18:23:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:45+00:00",
-  "content_updated_at": "2026-11-13T05:10:45+00:00",
+  "content_updated_at": "2026-12-02T18:23:36+00:00",
   "path": "articles/anthropic/2026/b085c7f1762bfee8ae1c",
-  "classification_input_hash": "0981e882bfdca7a37735983b0d0a59a363324fa40d11d2165e6281fef5ba2e39",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T06:09:43.623Z",
+  "sitemap_lastmod": "2026-12-02T07:45:43.447Z",
   "title": "SearchGPT Prototype",
   "published_at": "2024-07-25",
-  "last_attempt_at": "2026-11-13T05:08:11+00:00",
+  "last_attempt_at": "2026-12-02T18:24:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/searchgpt-prototype",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "57cd30c0b270773cd41e31551e4c71addea29e7da6ded41697f63192c34556ea",
-  "word_count": 637,
+  "word_count": 682,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/searchgpt-prototype",
-  "last_checked_at": "2026-11-13T05:08:13+00:00",
+  "last_checked_at": "2026-12-02T18:24:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2024/6cafd8cf566841b60dd7",
   "feed_published_at": "2024-07-25",
   "classification_input_hash": "6b8c8730a9a99720bfb755106d15cf5c5626c860216166bd46c7f84bd5764db9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-07-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

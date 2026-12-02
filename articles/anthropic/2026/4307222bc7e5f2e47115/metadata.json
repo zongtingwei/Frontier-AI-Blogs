@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-13T22:37:05.598Z",
-  "last_attempt_at": "2026-11-14T03:25:55+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.129Z",
+  "last_attempt_at": "2026-12-02T18:23:45+00:00",
   "title": "Introducing Claude Sonnet 5",
   "published_at": "2026-06-30",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-13",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-sonnet-5",
   "description": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work.",
   "author": {
@@ -26,22 +26,18 @@
     "https://assets.claude.com/9e6a1044980d8c4ed85669faf9c2a8342e2e9f1e.pdf"
   ],
   "language": "en",
-  "content_hash": "011bbfff95c2d3f74f5e629979fc91c2cabd4b237a807d175f56c2e511bc18f5",
-  "word_count": 1092,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "On agentic safety, the model is better at refusing malicious requests and resisting hijack attempts in prompt injection attacks."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d7cf03fd06364bb1ffa2a0ced4e8ad710266afb5ee4be5d2668b6f7e172c2705",
+  "word_count": 1323,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-5",
-  "last_checked_at": "2026-11-14T03:25:55+00:00",
+  "last_checked_at": "2026-12-02T18:23:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:30+00:00",
-  "content_updated_at": "2026-11-14T03:25:55+00:00",
+  "content_updated_at": "2026-12-02T18:23:46+00:00",
   "path": "articles/anthropic/2026/4307222bc7e5f2e47115",
   "resource_links": [
     {
@@ -55,6 +51,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "d1b4ce1c22ca664421c2e3eb7ce1437eb0acb2d64bc8c2cbd9102d4faaa104f0",
   "aliases": []
 }

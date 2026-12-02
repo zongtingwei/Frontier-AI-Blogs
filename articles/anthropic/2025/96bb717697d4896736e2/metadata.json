@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-17T17:10:23.887Z",
-  "last_attempt_at": "2026-11-18T03:06:28+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.128Z",
+  "last_attempt_at": "2026-12-02T18:24:02+00:00",
   "title": "Advancing Claude for Financial Services",
   "published_at": "2025-10-27",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-17",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
   "description": "Claude for Financial Services adds a native Excel plugin, real-time market connectors, and skills for modeling, comp analysis, and earnings reports.",
   "author": {
@@ -23,24 +23,19 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "c41ba7ee69b3e82e5f0bbe5648292ca7c7bede65403f589e5ba1f304c8d40320",
+  "content_hash": "34ca40d2ba2976e26a6341984f688844a81f5ea5abc7d9b2ee1e96e67d175dfe",
   "word_count": 1029,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Claude can discuss how a spreadsheet works, modify it while preserving its structure and formula dependencies, debug and fix cell formulas, populate templates with new data"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
-  "last_checked_at": "2026-11-18T03:06:30+00:00",
+  "last_checked_at": "2026-12-02T18:24:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:48+00:00",
-  "content_updated_at": "2026-11-13T05:09:48+00:00",
+  "content_updated_at": "2026-12-02T18:24:02+00:00",
   "path": "articles/anthropic/2025/96bb717697d4896736e2",
-  "classification_input_hash": "9ac05e5e7cddb527c8c999ebc1aa3ad535f39fbec1839e0248d10a1935fff12b",
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,

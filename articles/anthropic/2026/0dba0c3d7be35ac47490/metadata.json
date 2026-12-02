@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-15T00:00:22.000Z",
-  "last_attempt_at": "2026-11-13T05:04:13+00:00",
+  "sitemap_lastmod": "2026-12-02T02:29:52.899Z",
+  "last_attempt_at": "2026-12-02T18:23:52+00:00",
   "title": "Introducing Claude Design by Anthropic Labs",
   "published_at": "2026-04-17",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-15",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
   "description": "Claude Design lets you collaborate with Claude to create polished visual work like designs, prototypes, slides, and one-pagers.",
   "author": {
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "12f9a872fd8c803698a579f37c645c58730209599e9f915cb251ca97f1f2ec9b",
-  "word_count": 645,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Designers can turn static mockups into easily-shareable interactive prototypes to gather feedback and user-test, without code review or PRs."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d760a902d08d7a0ba9aa23f8a77abdedc9ddc0106711618a3e6aa9a3d2ec26f2",
+  "word_count": 748,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
-  "last_checked_at": "2026-11-13T05:04:14+00:00",
+  "last_checked_at": "2026-12-02T18:23:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:14+00:00",
-  "content_updated_at": "2026-11-13T05:04:14+00:00",
+  "content_updated_at": "2026-12-02T18:23:53+00:00",
   "path": "articles/anthropic/2026/0dba0c3d7be35ac47490",
-  "classification_input_hash": "c2021e9e1bed89993cdad0a20e0c1415079f9f994d195337f7116f70b9ce3d29",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-13T17:02:43.424Z",
-  "last_attempt_at": "2026-11-14T03:27:07+00:00",
+  "sitemap_lastmod": "2026-12-02T02:29:52.889Z",
+  "last_attempt_at": "2026-12-02T18:23:47+00:00",
   "title": "Claude Fable 5 and Claude Mythos 5",
   "published_at": "2026-06-09",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-13",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
   "description": "Today we’re launching Claude Fable 5: a Mythos-class model that we’ve made safe for general use.",
   "author": {
@@ -26,26 +26,18 @@
     "https://www.biorxiv.org/content/10.64898/2026.03.12.711259v1"
   ],
   "language": "en",
-  "content_hash": "68d1a976d72ea64189fe048f63d8a01fb88084c5e7eb45052848a99a3460c2b3",
-  "word_count": 2894,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "Fable 5 comes with a new set of *classifiers*: separate AI systems that detect potential misuse, including jailbreak attempts, and prevent the main model (in this case, Fable 5) from responding.",
-    "productivity": "In a 50-million-line Ruby codebase, the model performed a codebase-wide migration in a day that would otherwise have taken a whole team over two months by hand.",
-    "life-sciences": "In doing so, the model executes all of the tasks that are normally completed by a scientist: choosing binding sites, selecting and running protein design tools, and recovering from failures along the way."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "aefdf26a70952c2d833bc7bc09e528d5ee84140fa6d1d306c4a09af00b03faa2",
+  "word_count": 3401,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
-  "last_checked_at": "2026-11-14T03:27:08+00:00",
+  "last_checked_at": "2026-12-02T18:23:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:41+00:00",
-  "content_updated_at": "2026-11-14T03:27:08+00:00",
+  "content_updated_at": "2026-12-02T18:23:47+00:00",
   "path": "articles/anthropic/2026/e11fcea9cd94bb207930",
   "resource_links": [
     {
@@ -59,6 +51,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "60f8e890d2eda5b3907a658a06392a7760eecac98d1bd0b548b489ceb82297a0",
   "aliases": []
 }

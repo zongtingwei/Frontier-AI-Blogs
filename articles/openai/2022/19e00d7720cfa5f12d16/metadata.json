@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-05T06:09:27.936Z",
+  "sitemap_lastmod": "2026-12-02T07:45:48.362Z",
   "title": "Reducing bias and improving safety in DALL·E 2",
   "published_at": "2022-07-18",
-  "last_attempt_at": "2026-11-13T05:04:42+00:00",
+  "last_attempt_at": "2026-12-02T18:24:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/reducing-bias-and-improving-safety-in-dall-e-2",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "fcefa8cbdf7cac18c42e43c8e8d9fa2f988b7ad4f649ed5cffc815bb7a11329f",
-  "word_count": 357,
+  "word_count": 406,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/reducing-bias-and-improving-safety-in-dall-e-2",
-  "last_checked_at": "2026-11-13T05:04:43+00:00",
+  "last_checked_at": "2026-12-02T18:24:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2022/19e00d7720cfa5f12d16",
   "feed_published_at": "2022-07-18",
   "classification_input_hash": "73d2a1885b27dc03ad92216f3d6b4ddb49e74d7afb38213e913a235cdfa03e94",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-07-18",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-09-28T21:52:59.000Z",
-  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "sitemap_lastmod": "2026-12-02T02:29:52.895Z",
+  "last_attempt_at": "2026-12-02T18:23:49+00:00",
   "title": "Introducing Claude Opus 4.8",
   "published_at": "2026-05-28",
   "date_source": "structured_metadata",
-  "modified_at": "2026-09-28",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/claude-opus-4-8",
   "description": "Claude Opus 4.8 brings stronger performance across coding, agentic tasks, and professional work, and the consistency to handle long-running work.",
   "author": {
@@ -23,25 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "e10a3ceeaf2470d12b9d9fac90884f278deab856efc2a790324fecf103abf56e",
-  "word_count": 929,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The assessment also showed Opus 4.8 to have rates of misaligned behavior (such as deception or cooperation with misuse) that are substantially lower than Opus 4.7",
-    "productivity": "carry out codebase-scale migrations across hundreds of thousands of lines of code from kickoff to merge, with the existing test suite as its bar"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f40ad0ceb07f15c2ba2886c067e49971dc1585e5feb1d2d4005e86ddb19a92f4",
+  "word_count": 1076,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-8",
-  "last_checked_at": "2026-11-13T05:07:05+00:00",
+  "last_checked_at": "2026-12-02T18:23:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:05+00:00",
-  "content_updated_at": "2026-11-13T05:07:05+00:00",
+  "content_updated_at": "2026-12-02T18:23:49+00:00",
   "path": "articles/anthropic/2026/5348a7d239028e9b1bf7",
-  "classification_input_hash": "b8217da0f7a33bff6c2daa5a07eea0b9ab62f8e2e19b2ded0aca2c4190a7a24e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

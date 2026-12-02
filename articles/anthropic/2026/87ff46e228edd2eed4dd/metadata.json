@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T23:54:41.000Z",
-  "last_attempt_at": "2026-11-13T05:09:11+00:00",
+  "sitemap_lastmod": "2026-12-02T03:00:59.131Z",
+  "last_attempt_at": "2026-12-02T18:23:59+00:00",
   "title": "Advancing Claude in healthcare and the life sciences",
   "published_at": "2026-01-11",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/news/healthcare-life-sciences",
   "description": "Claude for Healthcare brings HIPAA-ready infrastructure, plus new life sciences tools and connectors to CMS, Medidata, and ClinicalTrials.gov.",
   "author": {
@@ -25,27 +25,26 @@
     "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf"
   ],
   "language": "en",
-  "content_hash": "45844b768bb3f02ea45ba7f063fba5ad58ce04bf06868ed99dd6eb4bc59ea140",
-  "word_count": 1670,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "evaluations of Claude’s agentic performance on detailed simulations of medical and scientific tasks",
-    "productivity": "Speed up reviews of prior authorization requests",
-    "life-sciences": "Drafting clinical trial protocols. Claude can create a draft of a clinical trial protocol that takes FDA and NIH requirements into account"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "56f982e34f7d067b9a46d2366f5e712326fbb43a99e8333dbfd6d61556c40630",
+  "word_count": 1847,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/healthcare-life-sciences",
-  "last_checked_at": "2026-11-13T05:09:12+00:00",
+  "last_checked_at": "2026-12-02T18:23:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:12+00:00",
-  "content_updated_at": "2026-11-13T05:09:12+00:00",
+  "content_updated_at": "2026-12-02T18:23:59+00:00",
   "path": "articles/anthropic/2026/87ff46e228edd2eed4dd",
-  "classification_input_hash": "b847d493bb2e88c5c223778c252829536e2835dd14c33f952be2344ca4380fdc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+      "label": "Claude Opus 4.5 system card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }
