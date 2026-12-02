@@ -1,0 +1,59 @@
+{
+  "id": "1b65fa1cddb4024b0069",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Checking Scientific Citations with Antigravity",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf"
+  ],
+  "published_at": "2026-11-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/1b65fa1cddb4024b0069",
+  "content_hash": "cb0707c17e749875286b38705e001667918a2a426b4a8fd584d6c11d5b121136",
+  "file_hash": "77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2",
+  "file_path": "files/77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2",
+      "content_hash": "cb0707c17e749875286b38705e001667918a2a426b4a8fd584d6c11d5b121136",
+      "path": "files/77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2.pdf",
+      "archived_at": "2026-12-02T01:46:54+00:00"
+    }
+  ],
+  "word_count": 6806,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-02T01:46:16+00:00",
+  "first_archived_at": "2026-12-02T01:46:54+00:00",
+  "last_checked_at": "2026-12-02T01:46:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+  ],
+  "content_updated_at": "2026-12-02T01:46:54+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "targeted LLM calls and agentic web tools are reserved for tasks requiring semantic judgement",
+    "productivity": "we describe a scientific citation checking skill, citation-checker, for Antigravity"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-02T01:46:54+00:00",
+  "classification_input_hash": "b8ac83638e7c1c4ca0d6a78124a8110513d7b02de968ef38b8181bf5e5d771d2"
+}

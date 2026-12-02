@@ -26,7 +26,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6 Cyber System Card"
     },
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68,7 +68,7 @@
       "low_text_pages": [],
       "pdf_title": "ChatGPT Images 2.6 System Card"
     },
-    "last_checked_at": "2026-12-01T04:48:29+00:00",
+    "last_checked_at": "2026-12-02T01:46:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1456,7 +1456,7 @@
       ],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-12-01T04:48:40+00:00",
+    "last_checked_at": "2026-12-02T01:46:31+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -6308,7 +6308,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:56+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -6349,7 +6349,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:56+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8994,7 +8994,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:56+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9273,7 +9273,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:56+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14098,7 +14098,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:56+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14686,7 +14686,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:56+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16070,7 +16070,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16216,7 +16216,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16722,7 +16722,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17503,7 +17503,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17660,7 +17660,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17695,7 +17695,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -17855,7 +17855,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17891,7 +17891,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19762,6 +19762,11 @@
         "article_id": "490c7dfff243fe8cbfca",
         "title": "Anthropic Economic Index report: Learning curves",
         "label": "privacy-preserving system"
+      },
+      {
+        "article_id": "bfcd15c9f4f391713b23",
+        "title": "Anthropic Education Report: How university students use Claude",
+        "label": "previous paper on Clio"
       }
     ],
     "fetched": {
@@ -20405,7 +20410,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21656,7 +21661,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23101,6 +23106,11 @@
         "article_id": "e35f1b9db0c287fd5268",
         "title": "Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI ",
         "label": "previous analysis"
+      },
+      {
+        "article_id": "20098dd31ad4a35ca716",
+        "title": "Anthropic Education Report: How educators use Claude",
+        "label": "research"
       }
     ],
     "fetched": {
@@ -23726,7 +23736,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23815,7 +23825,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24473,7 +24483,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25717,7 +25727,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25813,7 +25823,7 @@
       "low_text_pages": [],
       "pdf_title": "Diffuse AI Control on Fuzzy Tasks"
     },
-    "last_checked_at": "2026-12-01T04:48:29+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -27013,7 +27023,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -28572,7 +28582,7 @@
       "low_text_pages": [],
       "pdf_title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks"
     },
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -32634,7 +32644,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33453,7 +33463,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:00:57+00:00",
+    "last_checked_at": "2026-12-02T01:46:16+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -34751,7 +34761,7 @@
       "low_text_pages": [],
       "pdf_title": "AI Organizations are More Effective but Less Aligned than Individual Agents"
     },
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -39509,7 +39519,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-01T12:01:14+00:00"
+    "last_checked_at": "2026-12-02T01:46:16+00:00"
   },
   "a068addc8f201576eb1f": {
     "id": "a068addc8f201576eb1f",
@@ -40385,7 +40395,7 @@
       "low_text_pages": [],
       "pdf_title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect"
     },
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40484,7 +40494,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:32+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40524,7 +40534,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:32+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40564,7 +40574,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini Omni 1.2 Flash Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40766,7 +40776,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini Omni 1.2 Flash Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43212,7 +43222,7 @@
       "low_text_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-12-01T04:48:42+00:00",
+    "last_checked_at": "2026-12-02T01:46:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43392,7 +43402,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-01T04:48:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -45585,7 +45595,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:01:45+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -45630,7 +45640,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-01T12:01:45+00:00"
+    "last_checked_at": "2026-12-02T01:46:19+00:00"
   },
   "a245276a46f4b45b7856": {
     "id": "a245276a46f4b45b7856",
@@ -49990,7 +50000,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:00+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -51118,7 +51128,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:01+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51203,7 +51213,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:01+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51395,7 +51405,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:02+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51765,7 +51775,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:03+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -53713,7 +53723,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:09+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55976,7 +55986,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-01T12:02:18+00:00"
+    "last_checked_at": "2026-12-02T01:46:19+00:00"
   },
   "89ce21cf5537153437ac": {
     "id": "89ce21cf5537153437ac",
@@ -55996,7 +56006,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:18+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56032,7 +56042,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:18+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56619,7 +56629,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:19+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57420,7 +57430,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:20+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57836,7 +57846,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:22+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57872,7 +57882,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:22+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57908,7 +57918,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:22+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57950,7 +57960,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:22+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57991,7 +58001,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:22+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58033,7 +58043,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:22+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58531,7 +58541,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:23+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -58577,7 +58587,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-01T12:02:23+00:00"
+    "last_checked_at": "2026-12-02T01:46:19+00:00"
   },
   "ac8dce5bcc26079004f1": {
     "id": "ac8dce5bcc26079004f1",
@@ -59145,7 +59155,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:25+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -59334,7 +59344,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:26+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60542,7 +60552,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:29+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61030,7 +61040,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61277,7 +61287,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-01T12:02:31+00:00"
+    "last_checked_at": "2026-12-02T01:46:19+00:00"
   },
   "0edc52c3a21b12f48430": {
     "id": "0edc52c3a21b12f48430",
@@ -61707,7 +61717,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:31+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62136,7 +62146,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62221,7 +62231,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62306,7 +62316,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62633,7 +62643,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:34+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62897,7 +62907,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:31+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -62947,7 +62957,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-01T04:48:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -62997,7 +63007,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:32+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64839,7 +64849,7 @@
       "low_text_pages": [],
       "pdf_title": "OpenAI CSAM Image Classifier Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:34+00:00",
+    "last_checked_at": "2026-12-02T01:46:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64933,7 +64943,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 Astra and Sol system card"
     },
-    "last_checked_at": "2026-12-01T04:48:42+00:00",
+    "last_checked_at": "2026-12-02T01:46:30+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64965,7 +64975,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:45+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65106,7 +65116,7 @@
       "low_text_pages": [],
       "pdf_title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations"
     },
-    "last_checked_at": "2026-12-01T04:48:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65153,7 +65163,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:35+00:00",
+    "last_checked_at": "2026-12-02T01:46:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65194,7 +65204,7 @@
       "low_text_pages": [],
       "pdf_title": "Genie 4 Model Card "
     },
-    "last_checked_at": "2026-12-01T04:48:34+00:00",
+    "last_checked_at": "2026-12-02T01:46:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65336,7 +65346,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-01T04:48:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65486,7 +65496,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-01T04:48:35+00:00",
+    "last_checked_at": "2026-12-02T01:46:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65535,7 +65545,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 in ChatGPT System Card"
     },
-    "last_checked_at": "2026-12-01T04:48:37+00:00",
+    "last_checked_at": "2026-12-02T01:46:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -66944,7 +66954,7 @@
     "url": "https://arxiv.org/pdf/2403.03218",
     "publisher": "anthropic",
     "first_seen_at": "2026-11-24T06:15:03+00:00",
-    "status": "scope_pending",
+    "status": "excluded",
     "discovered_via": [
       "https://alignment.anthropic.com/2026/neuron-basis-applications",
       "https://alignment.anthropic.com/2026/neuron-basis-theory"
@@ -66967,13 +66977,13 @@
       "format": "pdf",
       "final_url": "https://arxiv.org/pdf/2403.03218",
       "landing_url": null,
-      "file_hash": "0f512d1733d3db2aaa65aa17678d20103b99ef3c7ac28ccff5c60e1d845377bc",
-      "content_hash": "141278ce92a286f242f090f25e640fc31fd5f7da0b002c9c9c8423b979413d3d",
-      "pages": 30,
+      "file_hash": "7eaf67dee3b58b308b6fa65d512e59e1b3d6fba9194c483a92267cd9abeef323",
+      "content_hash": "551c221c93dcf1db6c982acbcec6a4a98e348acfc613e2c2d009d5ae3d114d36",
+      "pages": 31,
       "low_text_pages": [],
-      "pdf_title": "The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning"
+      "pdf_title": "The WMDP Benchmark: Measuring and Reducing Malicious Use with Unlearning"
     },
-    "last_checked_at": "2026-12-01T12:02:49+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67208,7 +67218,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:50+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67789,7 +67799,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:51+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67926,7 +67936,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:51+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68210,7 +68220,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:52+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68494,7 +68504,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-01T12:02:52+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68544,7 +68554,7 @@
       "low_text_pages": [],
       "pdf_title": "Discovering formally verified quantum programs with AI"
     },
-    "last_checked_at": "2026-12-01T04:48:35+00:00",
+    "last_checked_at": "2026-12-02T01:46:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68594,7 +68604,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Safety & Security Report"
     },
-    "last_checked_at": "2026-11-25T01:21:15+00:00",
+    "last_checked_at": "2026-12-02T01:46:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68644,7 +68654,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-25T01:21:22+00:00",
+    "last_checked_at": "2026-12-02T01:46:26+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68681,7 +68691,7 @@
         "label": "Read the paper (opens in a new window)"
       }
     ],
-    "last_error": "ValueError: PDF text extraction incomplete; OCR or source review required"
+    "last_error": "ValueError: Prior PDF extraction incomplete; source review pending"
   },
   "7128c20c4d4366153056": {
     "id": "7128c20c4d4366153056",
@@ -68711,7 +68721,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-01T04:48:40+00:00",
+    "last_checked_at": "2026-12-02T01:46:30+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68732,5 +68742,205 @@
       }
     },
     "record_id": "7128c20c4d4366153056"
+  },
+  "e9a4516e037d30eae17e": {
+    "id": "e9a4516e037d30eae17e",
+    "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "publisher": "google",
+    "first_seen_at": "2026-12-02T01:46:16+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    ],
+    "contexts": [
+      {
+        "article_id": "8a3a6b050a30c2ccbf1c",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "label": "whitepaper"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+      "landing_url": null,
+      "file_hash": "6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee",
+      "content_hash": "e12acbaafa3b6e3821c2bd3c85f9b6e05c710225c6e54afebf50894774dadcbf",
+      "pages": 23,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-02T01:46:54+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Accurate Scientific Dataset Curation with Gemini",
+      "published_at": "2026-12-01",
+      "reason": "Official Google DeepMind-led technical research report presenting the dataset-curator method, reproducible benchmark evaluations of Gemini and comparison models, cost analysis, and an AI-assisted scientific discovery case study.",
+      "evidence": "Here, we introduce dataset-curator, a skill bundle and interactive table viewer within Google’s Antigravity agentic platform",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Accurate Scientific Dataset Curation with Gemini",
+        "reason": "An official Google DeepMind-led technical research report presenting the dataset-curator system, its methods, benchmark evaluations across Gemini models, cost analysis, and an end-to-end scientific discovery case study."
+      }
+    },
+    "record_id": "e9a4516e037d30eae17e"
+  },
+  "1b65fa1cddb4024b0069": {
+    "id": "1b65fa1cddb4024b0069",
+    "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+    "publisher": "google",
+    "first_seen_at": "2026-12-02T01:46:16+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    ],
+    "contexts": [
+      {
+        "article_id": "8a3a6b050a30c2ccbf1c",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "label": "whitepaper"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+      "landing_url": null,
+      "file_hash": "77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2",
+      "content_hash": "cb0707c17e749875286b38705e001667918a2a426b4a8fd584d6c11d5b121136",
+      "pages": 14,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-02T01:46:54+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Checking Scientific Citations with Antigravity",
+      "published_at": "2026-11-30",
+      "reason": "This is an official Google DeepMind technical report by Google DeepMind researchers. It presents the citation-checker skill for Antigravity, details its modular architecture and verification methods, and evaluates its components on annotated datasets.",
+      "evidence": "In this work, we describe a scientific citation checking skill, citation-checker, for Antigravity.",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Checking Scientific Citations with Antigravity",
+        "reason": "An official Google DeepMind technical report presenting its citation-checker skill, system architecture, and experimental evaluations on Antigravity."
+      }
+    },
+    "record_id": "1b65fa1cddb4024b0069"
+  },
+  "360c3847de1c9687b53d": {
+    "id": "360c3847de1c9687b53d",
+    "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf",
+    "publisher": "google",
+    "first_seen_at": "2026-12-02T01:46:16+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    ],
+    "contexts": [
+      {
+        "article_id": "8a3a6b050a30c2ccbf1c",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "label": "Google DeepMind Science Skills for Antigravity: Towards efficient and reliable scientific workflows."
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf",
+      "landing_url": null,
+      "file_hash": "0059653264b6f4e44d54718d3609a40cc0e9a9cb230abb94664276e3b3925309",
+      "content_hash": "ad62439d25a64b92ded35135961d53f640954c2184742ea88a009e7a86e805b8",
+      "pages": 25,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-02T01:46:36+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Google DeepMind Science Skills for Antigravity: Towards Efficient and Reliable Scientific Workflows",
+      "published_at": "2026-05-19",
+      "reason": "Official Google DeepMind report authored by the DeepMind Science team presenting its own Science Skills bundle with evaluation methodology, benchmarks (internal capability tests and BioReason), and quantitative reliability/efficiency results for AI-assisted scientific workflows — in scope for scientific AI research.",
+      "evidence": "Built by the Google DeepMind Science team, we release this initial bundle of capabilities with a focus on biology and life sciences. Our evaluations show that our bundle improves the reliability and efficiency of scientific workflow tasks",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Google DeepMind Science Skills for Antigravity: Towards Efficient and Reliable Scientific Workflows",
+        "reason": "Official Google DeepMind technical report presenting the Science Skills bundle, evaluation methodology, and quantitative results from the DeepMind Science team"
+      }
+    },
+    "record_id": "360c3847de1c9687b53d"
+  },
+  "62505e48c8fee93544ca": {
+    "id": "62505e48c8fee93544ca",
+    "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "publisher": "google",
+    "first_seen_at": "2026-12-02T01:46:16+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+    ],
+    "contexts": [
+      {
+        "article_id": "aefb1c9234289f7ff7c5",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "label": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+      "landing_url": null,
+      "file_hash": "2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8",
+      "content_hash": "a357e5b6608e67014a6b102f84ba3443acc76059301a622ff6419c540504ffa0",
+      "pages": 92,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-02T01:46:39+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+      "published_at": "2026-12-01",
+      "reason": "Official Google DeepMind technical report introducing CellGemma, an AI biology foundation model, with architecture, training, benchmark evaluations, and prospective wet-lab validation; Google DeepMind authors including Demis Hassabis and Pushmeet Kohli, hosted on deepmind-media.",
+      "evidence": "Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+        "reason": "Official Google DeepMind technical report introducing CellGemma, its model architecture, training, evaluations, and experimental validation, with Google DeepMind authors and affiliation."
+      }
+    },
+    "record_id": "62505e48c8fee93544ca"
   }
 }

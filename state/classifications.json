@@ -195879,5 +195879,93 @@
       },
       "reason": "Central subject is a foundation model predicting cellular responses to drugs, cytokines, and CRISPR perturbations, with lab validation of CAR T sensitization in cancer cells — substantive life-sciences content. Model design details (Gemma 4 E4B architecture, gene-level tokenization, benchmark evaluations, training on 564 million cell states) also make it substantive model technology, so llm qualifies. No productivity content."
     }
+  },
+  "62505e48c8fee93544ca": {
+    "input_hash": "b2c505e8b6a196a42cd24213859c5f5c37a86a06e394aeae164585f2d0e5b25b",
+    "source_content_hash": "a357e5b6608e67014a6b102f84ba3443acc76059301a622ff6419c540504ffa0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:53:30+00:00",
+    "result": {
+      "article_id": "62505e48c8fee93544ca",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations.",
+        "life-sciences": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development."
+      },
+      "reason": "The report's core is a dedicated biomedical foundation model: an autoregressive Gemma-based LLM predicting single-cell transcriptional responses to perturbations, with detailed model architecture, training, benchmarking, and ablations. Its primary application purpose is life-sciences—cellular biology, virtual perturbation screens, and prospective CAR T therapy validation with wet-lab experiments. Not productivity: no workplace workflow content."
+    }
+  },
+  "1b65fa1cddb4024b0069": {
+    "input_hash": "b8ac83638e7c1c4ca0d6a78124a8110513d7b02de968ef38b8181bf5e5d771d2",
+    "source_content_hash": "cb0707c17e749875286b38705e001667918a2a426b4a8fd584d6c11d5b121136",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:53:34+00:00",
+    "result": {
+      "article_id": "1b65fa1cddb4024b0069",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "targeted LLM calls and agentic web tools are reserved for tasks requiring semantic judgement",
+        "productivity": "we describe a scientific citation checking skill, citation-checker, for Antigravity"
+      },
+      "reason": "Central subject is an LLM-based agentic citation-verification skill with NLI entailment checking, component evaluations against human ground truth (Gemini models), plus a concrete workflow for researchers checking references. The protein/AlphaFold excerpt is only an illustrative example of citation failure modes, not a biomedical subject."
+    }
+  },
+  "e9a4516e037d30eae17e": {
+    "input_hash": "bd04ef042d6291108a1b2983883a473e90b239e2a42f348b9b078e5591f99506",
+    "source_content_hash": "e12acbaafa3b6e3821c2bd3c85f9b6e05c710225c6e54afebf50894774dadcbf",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:53:34+00:00",
+    "result": {
+      "article_id": "e9a4516e037d30eae17e",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "multi-paper batch curation accuracy increases nearly five-fold\nfrom Gemini 3.5 Flash to Gemini 4 Carbon",
+        "productivity": "a skill bundle and interactive table viewer within Google’s Antigravity\nagentic platform that guides researchers through literature discovery, schema specification, document\nand supplement parsing, and provenance verification",
+        "life-sciences": "combining cross-species literature curation\nwith comparative genomics to prioritize candidate genes for reducing cooking time in the underutilized\ncrop Bambara groundnut (Vigna subterranea)"
+      },
+      "reason": "The report evaluates frontier LLM/agent systems on structured scientific data extraction, with detailed model benchmarking, cost, and harness analysis. The core task is a scientific data-curation productivity workflow. A substantial standalone case study (roughly a third of the paper) applies it to legume genetics—QTL/GWAS curation, ontology standardization, synteny mapping, and candidate gene prioritization—qualifying for life-sciences, though purely computational with no wet-lab validation."
+    }
+  },
+  "360c3847de1c9687b53d": {
+    "input_hash": "57465a1a837d522dedf4c2f03306c3d700257e9db9ac401b38e42020595e5af2",
+    "source_content_hash": "ad62439d25a64b92ded35135961d53f640954c2184742ea88a009e7a86e805b8",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:54:05+00:00",
+    "result": {
+      "article_id": "360c3847de1c9687b53d",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "With skills, smaller models of the Flash\ncategory attain Pro level reliability.",
+        "productivity": "A user can “handhold” an agent through their intended workflow and then use that\ninteraction as a template to create their own reusable skill tailored to their needs.",
+        "life-sciences": "The\ninitial focus is on biology and life sciences that we have found useful in our own agentic work in our\nteams working on genomics, proteomics and health."
+      },
+      "reason": "The report develops and evaluates LLM-agent skills, measuring reliability and token efficiency, and supports concrete reusable scientific research workflows. Its central application is biological research, with detailed coverage of genomics, proteomics, cheminformatics, drug discovery, and clinical translation."
+    }
   }
 }

@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**307 份报告** · PDF、原文与中英文摘要
+**311 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deepmind.google/models/model-cards/)
 
@@ -128,10 +128,13 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 24 份报告</summary>
+<summary><strong>2026</strong> · 28 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-01 | [Gemini科学数据集自动整理技术报告：dataset-curator技能与跨学科基准评测](../../../articles/google/2026/e9a4516e037d30eae17e/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/google/2026/e9a4516e037d30eae17e/files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf?raw=1) |
+| 2026-12-01 | [CellGemma：用残差扰动建模预测跨小分子、基因、细胞因子与临床扰动的转录响应](../../../articles/google/2026/62505e48c8fee93544ca/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/62505e48c8fee93544ca/files/2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8.pdf?raw=1) |
+| 2026-11-30 | [Antigravity 科学引用核查技能技术报告](../../../articles/google/2026/1b65fa1cddb4024b0069/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/1b65fa1cddb4024b0069/files/77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2.pdf?raw=1) |
 | 2026-11-24 | [Humanity's First Exam（HFE）：衡量 LLM 可靠性下限的技术报告](../../../articles/google/2026/7128c20c4d4366153056/README.md) | 大模型 | [PDF](../../../articles/google/2026/7128c20c4d4366153056/files/85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5.pdf?raw=1) |
 | 2026-11-17 | [用AI自动发现经形式化验证的量子程序（技术报告）](../../../articles/google/2026/47e5e195e412074182a9/README.md) | 大模型 | [PDF](../../../articles/google/2026/47e5e195e412074182a9/files/2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8.pdf?raw=1) |
 | 2026-11-11 | [PARDIG技术报告：基于稀疏星载雷达观测的全球降水估计](../../../articles/google/2026/04c9079e2b5a2592bddb/README.md) | 大模型 | [PDF](../../../articles/google/2026/04c9079e2b5a2592bddb/files/414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc.pdf?raw=1) |
@@ -147,6 +150,7 @@
 | 2026-06-09 | [AI教育快速证据：塞拉利昂随机对照试验（RCT）方法手册](../../../articles/google/2026/26d2f823b30d53d08ebe/README.md) | 生产力 | [PDF](../../../articles/google/2026/26d2f823b30d53d08ebe/files/4439a8393bc56de17995ecce4a3098423f2efbdf1d2488e69002884b3a926e18.pdf?raw=1) |
 | 2026-05-29 | [Gram：通过自动化对齐审计评估 AI agent 破坏倾向的技术报告](../../../articles/google/2026/625615e2d52048ff0eea/README.md) | 大模型 | [PDF](../../../articles/google/2026/625615e2d52048ff0eea/files/f2cc1131ca0ad4e087a7622bb8a5424b137be73a060508d38588463ebde6b35e.pdf?raw=1) |
 | 2026-05-20 | [Google DeepMind 报告：分布式 AGI 安全与虚拟智能体沙盒经济框架](../../../articles/google/2026/c1a8c60a7996961176f4/README.md) | 大模型 | [PDF](../../../articles/google/2026/c1a8c60a7996961176f4/files/0d57f8961ff51520c905d0dcd7b822222c3c36852a544d1cba2ead045dbc0384.pdf?raw=1) |
+| 2026-05-19 | [Google DeepMind Science Skills for Antigravity技术报告：面向生物学工作流的Agent技能包与评测](../../../articles/google/2026/360c3847de1c9687b53d/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/google/2026/360c3847de1c9687b53d/files/0059653264b6f4e44d54718d3609a40cc0e9a9cb230abb94664276e3b3925309.pdf?raw=1) |
 | 2026-03-26 | [评估语言模型的有害操纵行为](../../../articles/google/2026/32c91fc906feac783fdd/README.md) | 大模型 | [PDF](../../../articles/google/2026/32c91fc906feac783fdd/files/652bc508f3020a93ba50a9d9eb6afde18462cea2dc5d358afbfe1072fe088c2c.pdf?raw=1) |
 | 2026-03-16 | [Google DeepMind报告：基于认知框架衡量AGI进展](../../../articles/google/2026/57595aafb5d74a97f997/README.md) | 大模型 | [PDF](../../../articles/google/2026/57595aafb5d74a97f997/files/323c3ea760e0a61f59de4ab7454612fc9f56d40dd1f076f9c22d2114b7b103fc.pdf?raw=1) |
 | 2026-03-09 | [Aletheia 数学研究发现智能体技术报告](../../../articles/google/2026/477df3235a434371e927/README.md) | 大模型 | [PDF](../../../articles/google/2026/477df3235a434371e927/files/760f19e2700097765b4c9736bc469f3800ea49b81d12b3de926b13dadeaef0fb.pdf?raw=1) |

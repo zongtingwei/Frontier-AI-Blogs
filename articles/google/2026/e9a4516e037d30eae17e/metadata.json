@@ -1,0 +1,61 @@
+{
+  "id": "e9a4516e037d30eae17e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Accurate Scientific Dataset Curation with Gemini",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf"
+  ],
+  "published_at": "2026-12-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/e9a4516e037d30eae17e",
+  "content_hash": "e12acbaafa3b6e3821c2bd3c85f9b6e05c710225c6e54afebf50894774dadcbf",
+  "file_hash": "6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee",
+  "file_path": "files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee",
+      "content_hash": "e12acbaafa3b6e3821c2bd3c85f9b6e05c710225c6e54afebf50894774dadcbf",
+      "path": "files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf",
+      "archived_at": "2026-12-02T01:46:54+00:00"
+    }
+  ],
+  "word_count": 10175,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-02T01:46:16+00:00",
+  "first_archived_at": "2026-12-02T01:46:54+00:00",
+  "last_checked_at": "2026-12-02T01:46:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+  ],
+  "content_updated_at": "2026-12-02T01:46:54+00:00",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "multi-paper batch curation accuracy increases nearly five-fold\nfrom Gemini 3.5 Flash to Gemini 4 Carbon",
+    "productivity": "a skill bundle and interactive table viewer within Google’s Antigravity\nagentic platform that guides researchers through literature discovery, schema specification, document\nand supplement parsing, and provenance verification",
+    "life-sciences": "combining cross-species literature curation\nwith comparative genomics to prioritize candidate genes for reducing cooking time in the underutilized\ncrop Bambara groundnut (Vigna subterranea)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-02T01:46:54+00:00",
+  "classification_input_hash": "bd04ef042d6291108a1b2983883a473e90b239e2a42f348b9b078e5591f99506"
+}

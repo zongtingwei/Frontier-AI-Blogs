@@ -1,95 +1,37 @@
 {
-  "checked_at": "2026-12-02T01:41:43+00:00",
-  "scope": "blogs",
-  "total": 9812,
-  "reviewed": 9812,
+  "checked_at": "2026-12-02T01:54:15+00:00",
+  "scope": "all",
+  "total": 10516,
+  "reviewed": 10516,
   "pending": 0,
-  "changed": 13,
+  "changed": 5,
   "topics": {
-    "llm": 2763,
-    "productivity": 6091,
-    "life-sciences": 466
+    "llm": 3280,
+    "productivity": 6193,
+    "life-sciences": 525
   },
   "changes": [
     {
-      "article_id": "661f64ddb5f472a2675e",
-      "title": "Helping teens learn, plan, and shape the future of AI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "07aa5a8a45a2217e5772",
-      "title": "OpenAI Bio Bug Bounty",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "2bd8707fdab8226a9f67",
-      "title": "Expanding the Cyber Verification Program",
+      "article_id": "a2cadac0f94d0864a5cd",
+      "title": "Gemini Omni Flash Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "bd647c68a11953f3de3e",
-      "title": "Anthropic Economic Index: Insights from Claude 3.7 Sonnet",
+      "article_id": "360c3847de1c9687b53d",
+      "title": "Google DeepMind Science Skills for Antigravity: Towards Efficient and Reliable Scientific Workflows",
       "before": [],
       "after": [
         "llm",
-        "productivity"
+        "productivity",
+        "life-sciences"
       ]
     },
     {
-      "article_id": "20098dd31ad4a35ca716",
-      "title": "Anthropic Education Report: How educators use Claude",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "bfcd15c9f4f391713b23",
-      "title": "Anthropic Education Report: How university students use Claude",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5cdc927c522072475234",
-      "title": "Anthropic Economic Index: AI’s impact on software development",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9bab7650498e41740749",
-      "title": "The Anthropic Economic Index",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "056cf0b58a3dbace6833",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8b34079a68046c04309b",
-      "title": "HyBioBench: Evaluating AI Agents on Real-World Life Science Research",
+      "article_id": "62505e48c8fee93544ca",
+      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
       "before": [],
       "after": [
         "llm",
@@ -97,8 +39,8 @@
       ]
     },
     {
-      "article_id": "0578a492dd719d534746",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "article_id": "1b65fa1cddb4024b0069",
+      "title": "Checking Scientific Citations with Antigravity",
       "before": [],
       "after": [
         "llm",
@@ -106,20 +48,12 @@
       ]
     },
     {
-      "article_id": "8a3a6b050a30c2ccbf1c",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "article_id": "e9a4516e037d30eae17e",
+      "title": "Accurate Scientific Dataset Curation with Gemini",
       "before": [],
       "after": [
         "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "aefb1c9234289f7ff7c5",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "before": [],
-      "after": [
-        "llm",
+        "productivity",
         "life-sciences"
       ]
     }

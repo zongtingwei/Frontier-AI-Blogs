@@ -133166,7 +133166,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:52+00:00",
-    "last_checked_at": "2026-12-01T04:48:29+00:00",
+    "last_checked_at": "2026-12-02T01:46:18+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -134307,7 +134307,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:06+00:00",
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136392,7 +136392,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:08+00:00",
-    "last_checked_at": "2026-12-01T04:48:40+00:00",
+    "last_checked_at": "2026-12-02T01:46:31+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -145836,7 +145836,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:45+00:00",
-    "last_checked_at": "2026-12-01T04:48:29+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/diffuse-ai-control"
@@ -150324,7 +150324,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/lifeval"
@@ -153238,7 +153238,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/ai-organizations"
@@ -493745,7 +493745,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:26+00:00",
-    "last_checked_at": "2026-12-01T04:48:32+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
@@ -493861,7 +493861,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-12-01T04:48:32+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
@@ -493928,7 +493928,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -494163,7 +494163,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-14T03:27:49+00:00",
     "first_archived_at": "2026-11-16T15:20:34+00:00",
-    "last_checked_at": "2026-12-01T04:48:30+00:00",
+    "last_checked_at": "2026-12-02T01:46:19+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/homeopathic-learning"
@@ -497355,7 +497355,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:17+00:00",
-    "last_checked_at": "2026-12-01T04:48:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/introducing-alphaproof-code"
@@ -497414,7 +497414,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:18+00:00",
-    "last_checked_at": "2026-12-01T04:48:42+00:00",
+    "last_checked_at": "2026-12-02T01:46:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
@@ -509596,7 +509596,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-16T15:36:55+00:00",
-    "last_checked_at": "2026-12-01T04:48:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
@@ -511420,7 +511420,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:52+00:00",
     "first_archived_at": "2026-11-17T05:13:25+00:00",
-    "last_checked_at": "2026-12-01T04:48:34+00:00",
+    "last_checked_at": "2026-12-02T01:46:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -512254,7 +512254,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:12+00:00",
     "first_archived_at": "2026-11-18T04:37:54+00:00",
-    "last_checked_at": "2026-12-01T04:48:42+00:00",
+    "last_checked_at": "2026-12-02T01:46:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -513320,7 +513320,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:15+00:00",
-    "last_checked_at": "2026-12-01T04:48:35+00:00",
+    "last_checked_at": "2026-12-02T01:46:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -513379,7 +513379,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:16+00:00",
-    "last_checked_at": "2026-12-01T04:48:34+00:00",
+    "last_checked_at": "2026-12-02T01:46:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -514825,7 +514825,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:15+00:00",
     "first_archived_at": "2026-11-19T05:28:12+00:00",
-    "last_checked_at": "2026-12-01T04:48:33+00:00",
+    "last_checked_at": "2026-12-02T01:46:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report"
@@ -518081,7 +518081,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-21T03:27:56+00:00",
     "first_archived_at": "2026-11-21T03:35:43+00:00",
-    "last_checked_at": "2026-12-01T04:48:35+00:00",
+    "last_checked_at": "2026-12-02T01:46:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-medchembench"
@@ -519489,7 +519489,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-12-01T04:48:37+00:00",
+    "last_checked_at": "2026-12-02T01:46:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -519947,7 +519947,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:15:03+00:00",
     "first_archived_at": "2026-11-24T06:24:35+00:00",
-    "last_checked_at": "2026-12-01T04:48:35+00:00",
+    "last_checked_at": "2026-12-02T01:46:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
@@ -520803,7 +520803,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:21:15+00:00",
-    "last_checked_at": "2026-11-25T01:21:15+00:00",
+    "last_checked_at": "2026-12-02T01:46:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon"
@@ -520860,7 +520860,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:22:37+00:00",
-    "last_checked_at": "2026-12-01T04:48:40+00:00",
+    "last_checked_at": "2026-12-02T01:46:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
@@ -521944,5 +521944,245 @@
     "content_updated_at": "2026-12-02T01:33:12+00:00",
     "path": "articles/google/2026/78c71abb22e8c65f823c",
     "classification_input_hash": "745b8a09b5dfb3685db8548201540639b6975f31a55448f6fba2cae1f8123ba9"
+  },
+  "360c3847de1c9687b53d": {
+    "id": "360c3847de1c9687b53d",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Google DeepMind Science Skills for Antigravity: Towards Efficient and Reliable Scientific Workflows",
+    "description": null,
+    "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf",
+    "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf",
+    "final_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf",
+    "aliases": [
+      "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf"
+    ],
+    "published_at": "2026-05-19",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/google/2026/360c3847de1c9687b53d",
+    "content_hash": "ad62439d25a64b92ded35135961d53f640954c2184742ea88a009e7a86e805b8",
+    "file_hash": "0059653264b6f4e44d54718d3609a40cc0e9a9cb230abb94664276e3b3925309",
+    "file_path": "files/0059653264b6f4e44d54718d3609a40cc0e9a9cb230abb94664276e3b3925309.pdf",
+    "pages": 25,
+    "extraction_quality": {
+      "pages": 25,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "0059653264b6f4e44d54718d3609a40cc0e9a9cb230abb94664276e3b3925309",
+        "content_hash": "ad62439d25a64b92ded35135961d53f640954c2184742ea88a009e7a86e805b8",
+        "path": "files/0059653264b6f4e44d54718d3609a40cc0e9a9cb230abb94664276e3b3925309.pdf",
+        "archived_at": "2026-12-02T01:46:36+00:00"
+      }
+    ],
+    "word_count": 11436,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-02T01:46:16+00:00",
+    "first_archived_at": "2026-12-02T01:46:36+00:00",
+    "last_checked_at": "2026-12-02T01:46:36+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    ],
+    "content_updated_at": "2026-12-02T01:46:36+00:00",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "With skills, smaller models of the Flash\ncategory attain Pro level reliability.",
+      "productivity": "A user can “handhold” an agent through their intended workflow and then use that\ninteraction as a template to create their own reusable skill tailored to their needs.",
+      "life-sciences": "The\ninitial focus is on biology and life sciences that we have found useful in our own agentic work in our\nteams working on genomics, proteomics and health."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-02T01:46:36+00:00",
+    "classification_input_hash": "57465a1a837d522dedf4c2f03306c3d700257e9db9ac401b38e42020595e5af2"
+  },
+  "62505e48c8fee93544ca": {
+    "id": "62505e48c8fee93544ca",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+    "description": null,
+    "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "canonical_url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "final_url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "aliases": [
+      "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+    ],
+    "published_at": "2026-12-01",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/google/2026/62505e48c8fee93544ca",
+    "content_hash": "a357e5b6608e67014a6b102f84ba3443acc76059301a622ff6419c540504ffa0",
+    "file_hash": "2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8",
+    "file_path": "files/2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8.pdf",
+    "pages": 92,
+    "extraction_quality": {
+      "pages": 92,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8",
+        "content_hash": "a357e5b6608e67014a6b102f84ba3443acc76059301a622ff6419c540504ffa0",
+        "path": "files/2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8.pdf",
+        "archived_at": "2026-12-02T01:46:39+00:00"
+      }
+    ],
+    "word_count": 52175,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-02T01:46:16+00:00",
+    "first_archived_at": "2026-12-02T01:46:39+00:00",
+    "last_checked_at": "2026-12-02T01:46:39+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+    ],
+    "content_updated_at": "2026-12-02T01:46:39+00:00",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations.",
+      "life-sciences": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-02T01:46:39+00:00",
+    "classification_input_hash": "b2c505e8b6a196a42cd24213859c5f5c37a86a06e394aeae164585f2d0e5b25b"
+  },
+  "1b65fa1cddb4024b0069": {
+    "id": "1b65fa1cddb4024b0069",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Checking Scientific Citations with Antigravity",
+    "description": null,
+    "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+    "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+    "final_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+    "aliases": [
+      "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf"
+    ],
+    "published_at": "2026-11-30",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/google/2026/1b65fa1cddb4024b0069",
+    "content_hash": "cb0707c17e749875286b38705e001667918a2a426b4a8fd584d6c11d5b121136",
+    "file_hash": "77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2",
+    "file_path": "files/77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2.pdf",
+    "pages": 14,
+    "extraction_quality": {
+      "pages": 14,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2",
+        "content_hash": "cb0707c17e749875286b38705e001667918a2a426b4a8fd584d6c11d5b121136",
+        "path": "files/77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2.pdf",
+        "archived_at": "2026-12-02T01:46:54+00:00"
+      }
+    ],
+    "word_count": 6806,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-02T01:46:16+00:00",
+    "first_archived_at": "2026-12-02T01:46:54+00:00",
+    "last_checked_at": "2026-12-02T01:46:54+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    ],
+    "content_updated_at": "2026-12-02T01:46:54+00:00",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "targeted LLM calls and agentic web tools are reserved for tasks requiring semantic judgement",
+      "productivity": "we describe a scientific citation checking skill, citation-checker, for Antigravity"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-02T01:46:54+00:00",
+    "classification_input_hash": "b8ac83638e7c1c4ca0d6a78124a8110513d7b02de968ef38b8181bf5e5d771d2"
+  },
+  "e9a4516e037d30eae17e": {
+    "id": "e9a4516e037d30eae17e",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Accurate Scientific Dataset Curation with Gemini",
+    "description": null,
+    "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "final_url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "aliases": [
+      "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf"
+    ],
+    "published_at": "2026-12-01",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/google/2026/e9a4516e037d30eae17e",
+    "content_hash": "e12acbaafa3b6e3821c2bd3c85f9b6e05c710225c6e54afebf50894774dadcbf",
+    "file_hash": "6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee",
+    "file_path": "files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf",
+    "pages": 23,
+    "extraction_quality": {
+      "pages": 23,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee",
+        "content_hash": "e12acbaafa3b6e3821c2bd3c85f9b6e05c710225c6e54afebf50894774dadcbf",
+        "path": "files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf",
+        "archived_at": "2026-12-02T01:46:54+00:00"
+      }
+    ],
+    "word_count": 10175,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-02T01:46:16+00:00",
+    "first_archived_at": "2026-12-02T01:46:54+00:00",
+    "last_checked_at": "2026-12-02T01:46:54+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    ],
+    "content_updated_at": "2026-12-02T01:46:54+00:00",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "multi-paper batch curation accuracy increases nearly five-fold\nfrom Gemini 3.5 Flash to Gemini 4 Carbon",
+      "productivity": "a skill bundle and interactive table viewer within Google’s Antigravity\nagentic platform that guides researchers through literature discovery, schema specification, document\nand supplement parsing, and provenance verification",
+      "life-sciences": "combining cross-species literature curation\nwith comparative genomics to prioritize candidate genes for reducing cooking time in the underutilized\ncrop Bambara groundnut (Vigna subterranea)"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-02T01:46:54+00:00",
+    "classification_input_hash": "bd04ef042d6291108a1b2983883a473e90b239e2a42f348b9b078e5591f99506"
   }
 }
