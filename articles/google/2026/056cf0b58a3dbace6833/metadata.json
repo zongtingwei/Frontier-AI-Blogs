@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-19",
+  "sitemap_lastmod": "2026-12-01",
   "aliases": [],
-  "last_attempt_at": "2026-11-26T01:29:11+00:00",
+  "last_attempt_at": "2026-12-02T01:33:12+00:00",
   "title": "Introducing Tool Retrieval in the Gemini API",
   "published_at": "2026-11-19",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-19",
+  "modified_at": "2026-12-01",
   "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
   "description": "Tool Retrieval in the Gemini API lets agents access hundreds of tools while reducing input tokens. Load schemas on demand. Get the details.",
   "author": {
@@ -24,24 +24,26 @@
   "resources": [],
   "resource_links": [],
   "language": "en-us",
-  "content_hash": "b4ee2a941b7cfd26272ba784a1b03097c28201c6c207f15572dec06bcdb251d5",
-  "word_count": 845,
+  "content_hash": "4b3b7266496008415e8828c79913d0f0b20a2ed9fab054677af9fe7c014be93d",
+  "word_count": 850,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-  "last_checked_at": "2026-11-26T01:29:15+00:00",
+  "last_checked_at": "2026-12-02T01:33:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "Tool Retrieval lets your agent keep its full tool library on standby and load parameter schemas only when the current task needs them."
+    "llm": "When the model needs a tool, it asks for it by name, the API loads the full schema, and the model calls the function",
+    "productivity": "add a `tool_search` tool to your request and set `defer_loading: true` on the tools you want to hold back"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-20T00:34:43+00:00",
-  "content_updated_at": "2026-11-20T00:34:43+00:00",
+  "content_updated_at": "2026-12-02T01:33:21+00:00",
   "path": "articles/google/2026/056cf0b58a3dbace6833",
-  "classification_input_hash": "b03157960f321c43a094f5d7b0e6e5d00f0e49db4b837633c5cbbc17f1fd3849"
+  "classification_input_hash": "307e324c4114d66eba8448f8521f9addba01e530c10c7c8cef4cd96a5a1d8024"
 }

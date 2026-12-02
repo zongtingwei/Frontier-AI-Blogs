@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/all.md)
 
-共 6,830 篇中文摘要。
+共 6,833 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 954 |
+| [2026](#2026) | 957 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,7 +33,18 @@
 ## 2026
 
 <details>
-<summary>查看 954 篇博客</summary>
+<summary>查看 957 篇博客</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 3 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;12&#8209;01 | [CellGemma：预测细胞对候选治疗的反应以加速癌症研究](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) |
+| 2026&#8209;12&#8209;01 | [Google Antigravity 新增 Scientific Literature 定制化功能：Dataset Curator 与 Citation Checker](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) |
+| 2026&#8209;12&#8209;01 | [Ask Family Link：Family Link 中的对话式家长控制助手](../../../articles/google/2026/78c71abb22e8c65f823c/README.md) | [↗](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls) |
+
+</details>
 
 <details>
 <summary><strong>2026-11（1–25 / 110）</strong> · 25 篇</summary>
@@ -83,7 +94,7 @@
 | 2026&#8209;11&#8209;19 | [Google Flow 与 Flow Music Sessions 艺术家作品展示](../../../articles/google/2026/5021ba6085ca6193f056/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists) |
 | 2026&#8209;11&#8209;19 | [Google Quantum AI 在规模化量子处理器上验证量子上下文性](../../../articles/google/2026/2f5da7a01f727a3319a2/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale) |
 | 2026&#8209;11&#8209;19 | [Workspace Studio 流程新增管理员设置控制协作步骤](../../../articles/google/2026/07567b301e5cfaa39a5e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html) |
-| 2026&#8209;11&#8209;19 | [Gemini API 推出 Tool Retrieval：按需加载工具参数 schema](../../../articles/google/2026/056cf0b58a3dbace6833/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) |
+| 2026&#8209;11&#8209;19 | [Gemini API 推出 Tool Retrieval 预览：按需加载工具参数模式](../../../articles/google/2026/056cf0b58a3dbace6833/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) |
 | 2026&#8209;11&#8209;18 | [Gemini 4 Neon 发布博客介绍](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) |
 | 2026&#8209;11&#8209;18 | [Genie 4 上线：Project Genie 交互式世界生成体验更新](../../../articles/google/2026/a261d2eee241a886eda0/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie) |
 | 2026&#8209;11&#8209;18 | [Google Labs 发布 Stitch Loop：面向产品持续优化的长期运行代理](../../../articles/google/2026/93cf5219423968c027a9/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop) |

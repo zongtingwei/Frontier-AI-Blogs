@@ -2,14 +2,14 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/llm.md)
 
-**831 blog posts** · English summaries and archived originals
+**832 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
 | [2026](#2026) | 320 |
-| [2025](#2025) | 141 |
+| [2025](#2025) | 142 |
 | [2024](#2024) | 52 |
 | [2023](#2023) | 38 |
 | [2022](#2022) | 12 |
@@ -499,7 +499,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 141 blog posts</summary>
+<summary>View 142 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 20 blog posts</summary>
@@ -700,11 +700,12 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-03</strong> · 7 blog posts</summary>
+<summary><strong>2025-03</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;03&#8209;27 | [Tracing the thoughts of a large language model](../../../articles/anthropic/2025/fdc10e3226e65f8bbe12/README.en.md) | [↗](https://www.anthropic.com/research/tracing-thoughts-language-model) | [Chinese](../../../articles/anthropic/2025/fdc10e3226e65f8bbe12/README.md) |
+| 2025&#8209;03&#8209;27 | [Anthropic Economic Index: Insights from Claude 3.7 Sonnet](../../../articles/anthropic/2025/bd647c68a11953f3de3e/README.en.md) | [↗](https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7) | [Chinese](../../../articles/anthropic/2025/bd647c68a11953f3de3e/README.md) |
 | 2025&#8209;03&#8209;20 | [The &quot;think&quot; tool: Enabling Claude to stop and think in complex tool use situations](../../../articles/anthropic/2025/d2127010b061d1aabf0b/README.en.md) | [↗](https://www.anthropic.com/research/claude-think-tool) | [Chinese](../../../articles/anthropic/2025/d2127010b061d1aabf0b/README.md) |
 | 2025&#8209;03&#8209;20 | [Claude can now search the web](../../../articles/anthropic/2025/5bef253f76ece8d3653d/README.en.md) | [↗](https://claude.com/resources/articles/web-search) | [Chinese](../../../articles/anthropic/2025/5bef253f76ece8d3653d/README.md) |
 | 2025&#8209;03&#8209;19 | [Progress from our Frontier Red Team](../../../articles/anthropic/2025/6ee48cf53e3e3c9e322b/README.en.md) | [↗](https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team) | [Chinese](../../../articles/anthropic/2025/6ee48cf53e3e3c9e322b/README.md) |

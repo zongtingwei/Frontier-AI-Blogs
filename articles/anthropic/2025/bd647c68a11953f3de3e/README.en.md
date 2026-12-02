@@ -4,14 +4,14 @@
 
 Published: 2025-03-27
 
-The official report analyzed 1 million anonymized conversations in the 11 days after Claude 3.7 Sonnet's release, finding modest increases in the share of programming, education, and science tasks, with extended thinking mode used mainly for technical tasks. Human-collaboration-augmented use remained at 57%, learning-oriented interactions rose from about 23% to about 28%, and collaboration patterns vary by occupational task. The article also releases task- and occupation-level analysis data plus a bottom-up usage taxonomy with 630 fine-grained categories.
+Anthropic's second Economic Index report analyzes roughly 1 million anonymized Claude.ai conversations from the first 11 days after Claude 3.7 Sonnet's release. It found rising shares of coding, education, and science usage; extended thinking was used mainly for technical and creative tasks; the augmentation-to-automation ratio stayed around 57%/43%; and learning-oriented interactions rose from about 23% to about 28%. The report also releases, for the first time, a bottom-up usage taxonomy covering 630 fine-grained categories.
 
 ## Practical use
 
-Useful for studying human-AI division of labor across tasks and for comparing what O*NET occupational classifications versus actual usage scenario clusters each capture.
+Researchers can freely download the dataset to analyze AI's labor-market impact, view augmentation/automation distributions by occupation and task, and compare top-down versus bottom-up usage classification approaches.
 
 ## Evidence and limitations
 
-The sample covers only short-term Claude.ai Free and Pro conversations; share changes do not indicate absolute usage, productivity, or employment shifts. Occupation labels describe associated tasks, not users' confirmed occupations, and filtering and classification models were adjusted between analyses.
+The data covers only about 11 days of conversations from Claude.ai Free and Pro users and reflects Claude 3.7 Sonnet, excluding API or enterprise usage; O*NET task descriptions may not accurately match actual usage. Figures are usage shares rather than absolute volumes, representing observations at that time rather than future trends.
 
 [Source](https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7)

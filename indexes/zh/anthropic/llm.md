@@ -2,14 +2,14 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/llm.md)
 
-共 831 篇中文摘要。
+共 832 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 320 |
-| [2025](#2025) | 141 |
+| [2025](#2025) | 142 |
 | [2024](#2024) | 52 |
 | [2023](#2023) | 38 |
 | [2022](#2022) | 12 |
@@ -121,7 +121,7 @@
 | 2026&#8209;10&#8209;08 | [补齐天空缺失的地图](../../../articles/anthropic/2026/4d1871c0e2f96e266ba7/README.md) | [↗](https://www.anthropic.com/research/the-missing-map-of-the-sky) |
 | 2026&#8209;10&#8209;08 | [构建有效的智能体自动化流程](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.md) | [↗](https://claude.dev/blog/building-effective-agent-automations) |
 | 2026&#8209;10&#8209;06 | [Comcast 与 Booz Allen 如何使用 Claude Mythos 发现利用链并保护代码库](../../../articles/anthropic/2026/65a0c87cd66880d992e5/README.md) | [↗](https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases) |
-| 2026&#8209;10&#8209;06 | [Cyber Verification Program 扩展：面向安全从业者的三档访问计划](../../../articles/anthropic/2026/2bd8707fdab8226a9f67/README.md) | [↗](https://www.anthropic.com/news/cyber-verification-program) |
+| 2026&#8209;10&#8209;06 | [Anthropic 扩展 Cyber Verification Program：三档网络安全访问分级](../../../articles/anthropic/2026/2bd8707fdab8226a9f67/README.md) | [↗](https://www.anthropic.com/news/cyber-verification-program) |
 | 2026&#8209;10&#8209;06 | [云端 Claude Code：云会话实用指南](../../../articles/anthropic/2026/0ed96e1536caec1ae1c1/README.md) | [↗](https://claude.dev/blog/claude-code-in-the-cloud) |
 | 2026&#8209;10&#8209;05 | [Cresta 如何基于 Claude Agent SDK 将客户体验专长转化为智能体构建器](../../../articles/anthropic/2026/1c3eebc30a31c62872e9/README.md) | [↗](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk) |
 | 2026&#8209;10&#8209;01 | [使用 mods 定制 Claude Code](../../../articles/anthropic/2026/bded8ab9ae7c95b440d5/README.md) | [↗](https://claude.com/resources/articles/claude-code-mods) |
@@ -498,7 +498,7 @@
 ## 2025
 
 <details>
-<summary>查看 141 篇博客</summary>
+<summary>查看 142 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 20 篇</summary>
@@ -687,7 +687,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;04&#8209;28 | [Anthropic 经济指数：AI 对软件开发的影响](../../../articles/anthropic/2025/5cdc927c522072475234/README.md) | [↗](https://www.anthropic.com/research/impact-software-development) |
+| 2025&#8209;04&#8209;28 | [Anthropic 经济指数：分析 50 万次交互看 AI 对软件开发的影响](../../../articles/anthropic/2025/5cdc927c522072475234/README.md) | [↗](https://www.anthropic.com/research/impact-software-development) |
 | 2025&#8209;04&#8209;24 | [通过合成文档微调修改大语言模型的信念](../../../articles/anthropic/2025/c45dc34214aef677936b/README.md) | [↗](https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf) |
 | 2025&#8209;04&#8209;23 | [Detecting and countering malicious uses of Claude：2025年3月滥用案例报告](../../../articles/anthropic/2025/f42b1051076dff0e62ba/README.md) | [↗](https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025) |
 | 2025&#8209;04&#8209;21 | [真实场景中的价值观：分析语言模型交互中的价值表达](../../../articles/anthropic/2025/8e608aa721564d769b17/README.md) | [↗](https://www.anthropic.com/research/values-wild) |
@@ -699,11 +699,12 @@
 </details>
 
 <details>
-<summary><strong>2025-03</strong> · 7 篇</summary>
+<summary><strong>2025-03</strong> · 8 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;03&#8209;27 | [追踪大语言模型的内部思考过程](../../../articles/anthropic/2025/fdc10e3226e65f8bbe12/README.md) | [↗](https://www.anthropic.com/research/tracing-thoughts-language-model) |
+| 2025&#8209;03&#8209;27 | [Anthropic 经济指数第二期报告：Claude 3.7 Sonnet 使用数据分析](../../../articles/anthropic/2025/bd647c68a11953f3de3e/README.md) | [↗](https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7) |
 | 2025&#8209;03&#8209;20 | [“think”工具：让Claude在复杂工具调用中暂停思考](../../../articles/anthropic/2025/d2127010b061d1aabf0b/README.md) | [↗](https://www.anthropic.com/research/claude-think-tool) |
 | 2025&#8209;03&#8209;20 | [Claude推出网页搜索功能](../../../articles/anthropic/2025/5bef253f76ece8d3653d/README.md) | [↗](https://claude.com/resources/articles/web-search) |
 | 2025&#8209;03&#8209;19 | [前沿红队的研究进展与风险预警](../../../articles/anthropic/2025/6ee48cf53e3e3c9e322b/README.md) | [↗](https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team) |

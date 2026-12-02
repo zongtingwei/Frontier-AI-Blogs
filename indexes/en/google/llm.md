@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**931 blog posts** · English summaries and archived originals
+**933 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 326 |
+| [2026](#2026) | 328 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,7 +28,17 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 326 blog posts</summary>
+<summary>View 328 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 2 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
+| 2026&#8209;12&#8209;01 | [Accurate scientific data curation and citation verification with Google Antigravity](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.en.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) | [Chinese](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-11 (1–25 / 49)</strong> · 25 blog posts</summary>

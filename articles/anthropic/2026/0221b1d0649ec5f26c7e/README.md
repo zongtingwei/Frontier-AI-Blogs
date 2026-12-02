@@ -1,17 +1,17 @@
-# Anthropic 承诺投入一千万加元支持加拿大 AI 研究
+# Anthropic承诺向加拿大AI研究投入1000万加元并发布加拿大使用报告
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-14
 
-Anthropic 宣布承诺投入一千万加元支持加拿大研究，并公布与 Amii、Mila、Vector 等八家机构的合作，涉及 AI 安全、健康、科学和语言研究，多项合作采用 Claude 使用额度。文章同时发布加拿大使用简报：基于2026年2月抽样对话，加拿大占全球 Claude.ai 消费端使用量的2.6%，总量排名第八。另有计划向相关机构所属初创企业提供 API 额度。
+Anthropic宣布投入1000万加元资助加拿大研究机构，与Amii、Mila、Vector Institute及CHEO、CAMH、拉瓦尔大学、多伦多大学、萨斯喀彻温大学等八家机构建立合作，为各机构提供Claude额度用于强化学习、可信安全、儿童健康、心理健康研究、低资源语言等方向。同时基于Anthropic Economic Index发布首个加拿大简报：加拿大占全球Claude.ai消费使用2.6%，排第八，人均使用量是人口规模预期的四倍以上，仅次于美国。博客还提及 Alberta政府曾用Claude Code在约20小时内审查4.66亿行省级系统代码。
 
 ### 用途
 
-可用于了解加拿大研究合作的机构分布与资助方向，并参考如何将模型使用数据与地区职业结构联系分析。
+了解Anthropic在加拿大八个合作机构的具体资助方向和应用领域；查阅加拿大各省Claude使用分布与本地经济（如双语政府翻译需求）的关联数据，可作为分析AI区域采用模式的企业自报参考。
 
 ### 证据与限制
 
-资金承诺及项目计划不等于已完成拨付或取得研究成果；使用统计基于 Claude.ai 样本，不能代表加拿大整体 AI 使用情况，地区职业结构关联也不证明因果。
+资助与使用数据来自Anthropic官方报告，属企业自报；使用统计基于2026年2月从Claude.ai抽样的100万次对话，仅反映Claude用户而非整体AI采用；CAMH等心理健康项目为计划中的研究方向，尚无疗效验证结果；Alberta代码审查数据来自官方案例，未经独立审计。
 
 [原文](https://www.anthropic.com/news/canadian-ai-research)

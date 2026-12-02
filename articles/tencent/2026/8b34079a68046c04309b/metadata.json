@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-12-01",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-01T11:59:33+00:00",
+  "last_attempt_at": "2026-12-02T01:33:10+00:00",
   "description": null,
   "author": null,
   "resources": [],
@@ -29,14 +29,21 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://hunyuan.tencent.com/hybiobench",
-  "last_checked_at": "2026-12-01T11:59:33+00:00",
+  "last_checked_at": "2026-12-02T01:33:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "All seven models ran at their highest supported reasoning effort (`high` for Hy4, `xhigh` for Qwen4-Max, and `max` for the rest)",
+    "life-sciences": "Spanning five domains—microbiology and genomics, single-cell and spatial omics, protein structure and interactions, genetic variants and clinical medicine"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-01T11:59:33+00:00",
   "content_updated_at": "2026-12-01T11:59:33+00:00",
-  "path": "articles/tencent/2026/8b34079a68046c04309b"
+  "path": "articles/tencent/2026/8b34079a68046c04309b",
+  "classification_input_hash": "2a974ae75fdefd1cfca60076dce62e1600b4a7d753fc97a6b366a32cb52d14db"
 }

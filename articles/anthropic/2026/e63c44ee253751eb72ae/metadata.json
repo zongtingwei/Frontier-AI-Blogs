@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-29T04:43:29.000Z",
+  "sitemap_lastmod": "2026-12-01T19:43:34.236Z",
   "title": "AI for Science expands to foundations and research institutions",
-  "last_attempt_at": "2026-11-13T05:12:52+00:00",
+  "last_attempt_at": "2026-12-02T01:33:14+00:00",
   "published_at": "2026-10-28",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-29",
+  "modified_at": "2026-12-01",
   "canonical_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
   "description": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
   "author": {
@@ -25,7 +25,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "96613e6284ae94ab32f23eb2cbb16189dd199aa5a599dbb1d48a26ede8faa3c6",
-  "word_count": 1199,
+  "word_count": 1238,
   "tags": [
     "productivity",
     "life-sciences"
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-  "last_checked_at": "2026-11-13T05:12:53+00:00",
+  "last_checked_at": "2026-12-02T01:33:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,8 @@
   "content_updated_at": "2026-11-13T05:12:53+00:00",
   "path": "articles/anthropic/2026/e63c44ee253751eb72ae",
   "classification_input_hash": "324860955778fb190f6b9114dbb36daa03c5bef9cb66b3d2779fb450096b1056",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -16,7 +16,7 @@ To turn on Tool Retrieval, add a `tool_search` tool to your request and set `def
 
 ```
 from google import genai
-client = genai.Client()
+ client = genai.Client(http_options={"api_version": "v1beta"})
 tools = [
    {"type": "tool_search"},
    {

@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:27:19.000Z",
-  "last_attempt_at": "2026-11-13T05:16:32+00:00",
+  "sitemap_lastmod": "2026-12-01T21:14:34.022Z",
+  "last_attempt_at": "2026-12-02T01:33:17+00:00",
   "title": "Small businesses are getting more done with ChatGPT",
   "published_at": "2026-02-04",
   "date_source": "visible_article_header",
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "ecdf9b883a7b0f72edef215bdf49eae03f0eb0a7ad2687cab7d8481da2f5cedb",
-  "word_count": 1709,
+  "word_count": 1971,
   "tags": [
     "productivity"
   ],
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/small-business-stories",
-  "last_checked_at": "2026-11-13T05:16:34+00:00",
+  "last_checked_at": "2026-12-02T01:33:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "6e1da9b331a1c2faec3d37c735eb45f683c3ad34f9b7186fd4ee381d2aa3a493",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

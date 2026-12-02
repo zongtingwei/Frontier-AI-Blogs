@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/brand-stories-api/"
   ],
-  "sitemap_lastmod": "2026-09-08T19:05:16.571Z",
-  "last_attempt_at": "2026-11-13T05:19:17+00:00",
+  "sitemap_lastmod": "2026-12-01T21:15:42.327Z",
+  "last_attempt_at": "2026-12-02T01:33:10+00:00",
   "title": "Frontier Builders",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "34b60d2d3cd588e28a512245f6ed5314b45bf721f3043485bfae51578d362275",
-  "word_count": 960,
+  "word_count": 1234,
   "tags": [
     "productivity",
     "life-sciences"
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/frontier-builders",
-  "last_checked_at": "2026-11-13T05:19:21+00:00",
+  "last_checked_at": "2026-12-02T01:33:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,11 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "3f62c77808dffab2368ad5bb8927a2cf568f9374374e1c04bf02be990bb2bbd0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

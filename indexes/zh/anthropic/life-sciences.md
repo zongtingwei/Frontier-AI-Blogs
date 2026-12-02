@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/life-sciences.md)
 
-共 71 篇中文摘要。
+共 70 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 35 |
+| [2026](#2026) | 34 |
 | [2025](#2025) | 9 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 26 |
@@ -16,7 +16,7 @@
 ## 2026
 
 <details>
-<summary>查看 35 篇博客</summary>
+<summary>查看 34 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 篇</summary>
@@ -67,13 +67,12 @@
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 3 篇</summary>
+<summary><strong>2026-07</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;24 | [推出 Claude Opus 5](../../../articles/anthropic/2026/c34a327604b5be4a7c98/README.md) | [↗](https://www.anthropic.com/news/claude-opus-5) |
 | 2026&#8209;07&#8209;20 | [Anthropic AI for Science 罕见病研究资助征集](../../../articles/anthropic/2026/413ef8ab41769726c3ea/README.md) | [↗](https://www.anthropic.com/news/rare-disease-research-grants) |
-| 2026&#8209;07&#8209;14 | [Anthropic 承诺投入一千万加元支持加拿大 AI 研究](../../../articles/anthropic/2026/0221b1d0649ec5f26c7e/README.md) | [↗](https://www.anthropic.com/news/canadian-ai-research) |
 
 </details>
 

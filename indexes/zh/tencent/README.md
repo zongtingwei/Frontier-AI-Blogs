@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/tencent/README.md)
 
-共 **27 篇中文摘要**。
+共 **28 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,19 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 27 |
+| [大模型技术与能力](llm.md) | 28 |
 | [办公与生产力](productivity.md) | 18 |
-| [生物医药与生命科学](life-sciences.md) | 2 |
+| [生物医药与生命科学](life-sciences.md) | 3 |
 
 ## 按年份浏览
 
-[2026（22）](by-year/2026.md) · [2025（2）](by-year/2025.md) · [2024（1）](by-year/2024.md) · [2023（2）](by-year/2023.md)
+[2026（23）](by-year/2026.md) · [2025（2）](by-year/2025.md) · [2024（1）](by-year/2024.md) · [2023（2）](by-year/2023.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;01 | [HyBioBench：基于真实生命科研任务的 AI Agent 基准](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) | [↗](https://hunyuan.tencent.com/hybiobench) |
 | 2026&#8209;11&#8209;27 | [腾讯 Hy 团队 Reddit AMA：Hy4 与 Hy4 flash 开发问答](../../../articles/tencent/2026/9c17a43a4e75d5ec98c9/README.md) | [↗](https://www.tencent.com/inside-hy4-tencents-ai-team-answers-reddits-questions) |
 | 2026&#8209;11&#8209;16 | [腾讯 Hy4 flash 发布：主打性价比的日常生产力多模态模型](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
 | 2026&#8209;11&#8209;16 | [腾讯发布 Hy4 flash：面向日常办公的高速低成本模型](../../../articles/tencent/2026/19db43d163782f109961/README.md) | [↗](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows) |
@@ -35,4 +36,3 @@
 | 2026&#8209;09&#8209;22 | [更大 batch 何时能加速 LLM 强化学习训练：腾讯混元的双效率分析](../../../articles/tencent/2026/31d2c54679ae2a416cc7/README.md) | [↗](https://hunyuan.tencent.com/blog/100116) |
 | 2026&#8209;08&#8209;28 | [腾讯开源 Tencent Hy4 preview：770B 总参数、49B 激活参数的大语言模型](../../../articles/tencent/2026/f55004a573850a672386/README.md) | [↗](https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview) |
 | 2026&#8209;08&#8209;28 | [Hy4 preview：面向软件工程、办公与科研的模型预览版](../../../articles/tencent/2026/3dc327a2f01772d1795c/README.md) | [↗](https://hunyuan.tencent.com/hy4-preview) |
-| 2026&#8209;08&#8209;06 | [从LR到ELR：用有效学习率控制预训练方向性更新](../../../articles/tencent/2026/bc4b4daa002645135c3a/README.md) | [↗](https://hunyuan.tencent.com/elr) |

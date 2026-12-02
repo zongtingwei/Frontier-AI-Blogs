@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 722 篇中文摘要。
+共 721 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 293 |
+| [2026](#2026) | 292 |
 | [2025](#2025) | 98 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,7 +17,7 @@
 ## 2026
 
 <details>
-<summary>查看 293 篇博客</summary>
+<summary>查看 292 篇博客</summary>
 
 <details>
 <summary><strong>2026-11（1–25 / 30）</strong> · 25 篇</summary>
@@ -207,7 +207,7 @@
 </details>
 
 <details>
-<summary><strong>2026-07（1–25 / 31）</strong> · 25 篇</summary>
+<summary><strong>2026-07（1–25 / 30）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -228,7 +228,6 @@
 | 2026&#8209;07&#8209;15 | [Base44 为何将复杂工程任务交给 Claude Fable 5](../../../articles/anthropic/2026/7177f689644f0047dd84/README.md) | [↗](https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work) |
 | 2026&#8209;07&#8209;14 | [Claude for Teachers：面向美国中小学教师的备课与教学支持工具](../../../articles/anthropic/2026/ad504bbdb221cc4452d2/README.md) | [↗](https://www.anthropic.com/news/claude-for-teachers) |
 | 2026&#8209;07&#8209;14 | [加拿大如何使用 Claude：Anthropic 经济指数的发现](../../../articles/anthropic/2026/0e537c3c4d4b3d5bdc35/README.md) | [↗](https://www.anthropic.com/research/how-canada-uses-claude) |
-| 2026&#8209;07&#8209;14 | [Anthropic 承诺投入一千万加元支持加拿大 AI 研究](../../../articles/anthropic/2026/0221b1d0649ec5f26c7e/README.md) | [↗](https://www.anthropic.com/news/canadian-ai-research) |
 | 2026&#8209;07&#8209;13 | [前沿实践：Hebbia 如何构建注重细节的金融尽调 AI](../../../articles/anthropic/2026/588f05fe7372e30a7964/README.md) | [↗](https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail) |
 | 2026&#8209;07&#8209;10 | [前沿实践：Cognition 为何信任 Claude Fable 5 通宵执行任务](../../../articles/anthropic/2026/9d9eb0009e1efdb9e4fe/README.md) | [↗](https://claude.com/resources/articles/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night) |
 | 2026&#8209;07&#8209;09 | [Claude 推出使用反思功能测试版](../../../articles/anthropic/2026/96abb90589873af87cb1/README.md) | [↗](https://www.anthropic.com/news/reflect-with-claude) |
@@ -236,15 +235,15 @@
 | 2026&#8209;07&#8209;08 | [Anthropic 营销运营团队如何用 Claude Cowork 自动生成报告与搭建活动](../../../articles/anthropic/2026/fb1881e6560d4dbf0b47/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds) |
 | 2026&#8209;07&#8209;08 | [Anthropic营销运营团队用Claude自动化的周报与活动搭建流程](../../../articles/anthropic/2026/cf1ea652350e2e12771a/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds) |
 | 2026&#8209;07&#8209;08 | [走在前沿：汤森路透如何为高风险专业工作构建 AI](../../../articles/anthropic/2026/a7fd5d27ba6df472e95e/README.md) | [↗](https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work) |
+| 2026&#8209;07&#8209;07 | [Claude Cowork 将扩展至移动端和网页端](../../../articles/anthropic/2026/ec0b72f2bf5c372c9b63/README.md) | [↗](https://claude.com/resources/articles/cowork-web-mobile) |
 
 </details>
 
 <details>
-<summary><strong>2026-07（26–31 / 31）</strong> · 6 篇</summary>
+<summary><strong>2026-07（26–30 / 30）</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;07 | [Claude Cowork 将扩展至移动端和网页端](../../../articles/anthropic/2026/ec0b72f2bf5c372c9b63/README.md) | [↗](https://claude.com/resources/articles/cowork-web-mobile) |
 | 2026&#8209;07&#8209;07 | [人们如何使用 Claude Cowork](../../../articles/anthropic/2026/67f824835272c7c9cf05/README.md) | [↗](https://claude.com/resources/articles/how-people-are-using-claude-cowork) |
 | 2026&#8209;07&#8209;07 | [如何选择 Claude Code 的模型与 effort 等级](../../../articles/anthropic/2026/54922ab5d21b9a6b43c1/README.md) | [↗](https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code) |
 | 2026&#8209;07&#8209;06 | [Claude Fable 5 实践指南：发现需求与实现中的未知](../../../articles/anthropic/2026/a16f6ef18df5f7712119/README.md) | [↗](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns) |
@@ -571,7 +570,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;08&#8209;27 | [Anthropic 教育报告：教育工作者如何使用 Claude](../../../articles/anthropic/2025/20098dd31ad4a35ca716/README.md) | [↗](https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude) |
+| 2025&#8209;08&#8209;27 | [Anthropic 教育报告：高校教师如何使用 Claude](../../../articles/anthropic/2025/20098dd31ad4a35ca716/README.md) | [↗](https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude) |
 | 2025&#8209;08&#8209;21 | [Anthropic 成立高等教育顾问委员会并推出 AI 素养课程](../../../articles/anthropic/2025/3ac21b56f945c96438ff/README.md) | [↗](https://www.anthropic.com/news/anthropic-higher-education-initiatives) |
 | 2025&#8209;08&#8209;20 | [商业套餐引入 Claude Code 与新管理控制](../../../articles/anthropic/2025/f5b07b38319ac9ea7794/README.md) | [↗](https://www.anthropic.com/news/claude-code-on-team-and-enterprise) |
 | 2025&#8209;08&#8209;20 | [商业套餐整合 Claude Code，并新增管理控制功能](../../../articles/anthropic/2025/88eb2f883af4913e0ca0/README.md) | [↗](https://claude.com/resources/articles/claude-code-and-new-admin-controls-for-business-plans) |
@@ -624,7 +623,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;04&#8209;28 | [Anthropic 经济指数：AI 对软件开发的影响](../../../articles/anthropic/2025/5cdc927c522072475234/README.md) | [↗](https://www.anthropic.com/research/impact-software-development) |
+| 2025&#8209;04&#8209;28 | [Anthropic 经济指数：分析 50 万次交互看 AI 对软件开发的影响](../../../articles/anthropic/2025/5cdc927c522072475234/README.md) | [↗](https://www.anthropic.com/research/impact-software-development) |
 | 2025&#8209;04&#8209;18 | [Claude Code：智能体编程的最佳实践](../../../articles/anthropic/2025/a9914f0c8b63a36e5e70/README.md) | [↗](https://www.anthropic.com/research/claude-code-best-practices) |
 | 2025&#8209;04&#8209;15 | [Claude 拓展研究能力：结合网页与 Google Workspace](../../../articles/anthropic/2025/8efbeb265a015eab771e/README.md) | [↗](https://claude.com/resources/articles/research) |
 | 2025&#8209;04&#8209;08 | [Anthropic教育报告：大学生如何使用Claude](../../../articles/anthropic/2025/bfcd15c9f4f391713b23/README.md) | [↗](https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude) |
@@ -638,7 +637,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;03&#8209;27 | [Anthropic 经济指数：Claude 3.7 Sonnet 使用洞察](../../../articles/anthropic/2025/bd647c68a11953f3de3e/README.md) | [↗](https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7) |
+| 2025&#8209;03&#8209;27 | [Anthropic 经济指数第二期报告：Claude 3.7 Sonnet 使用数据分析](../../../articles/anthropic/2025/bd647c68a11953f3de3e/README.md) | [↗](https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7) |
 | 2025&#8209;03&#8209;20 | [Claude推出网页搜索功能](../../../articles/anthropic/2025/5bef253f76ece8d3653d/README.md) | [↗](https://claude.com/resources/articles/web-search) |
 | 2025&#8209;03&#8209;13 | [Anthropic API降低token消耗的更新](../../../articles/anthropic/2025/03121c8057d1d79f1af1/README.md) | [↗](https://claude.com/resources/articles/token-saving-updates) |
 | 2025&#8209;03&#8209;06 | [升级版 Anthropic Console：协作开发提示词并控制思考预算](../../../articles/anthropic/2025/316dee6fea1fc3d9085e/README.md) | [↗](https://claude.com/resources/articles/upgraded-anthropic-console) |
@@ -651,7 +650,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;02&#8209;24 | [Claude 3.7 Sonnet 与 Claude Code：混合推理和终端编程代理](../../../articles/anthropic/2025/a6c92f94a0af49f7360a/README.md) | [↗](https://www.anthropic.com/news/claude-3-7-sonnet) |
-| 2025&#8209;02&#8209;10 | [Anthropic 经济指数：追踪 AI 在职业任务中的使用](../../../articles/anthropic/2025/9bab7650498e41740749/README.md) | [↗](https://www.anthropic.com/research/the-anthropic-economic-index) |
+| 2025&#8209;02&#8209;10 | [Anthropic Economic Index：基于 Claude.ai 对话的 AI 劳动市场使用分析](../../../articles/anthropic/2025/9bab7650498e41740749/README.md) | [↗](https://www.anthropic.com/research/the-anthropic-economic-index) |
 | 2025&#8209;02&#8209;06 | [Lyft 宣布将 Claude 引入面向逾4000万乘客和100万司机的服务](../../../articles/anthropic/2025/1c4bd0f093577da43ced/README.md) | [↗](https://www.anthropic.com/news/lyft-announcement) |
 
 </details>

@@ -41,7 +41,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;22 | [LLM 使大规模形式化软件验证可行：Claude 对 123 个开源库完成汇编级安全证明](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) | [↗](https://www.anthropic.com/research/formal-verification) |
-| 2026&#8209;10&#8209;06 | [Cyber Verification Program 扩展：面向安全从业者的三档访问计划](../../../articles/anthropic/2026/2bd8707fdab8226a9f67/README.md) | [↗](https://www.anthropic.com/news/cyber-verification-program) |
+| 2026&#8209;10&#8209;06 | [Anthropic 扩展 Cyber Verification Program：三档网络安全访问分级](../../../articles/anthropic/2026/2bd8707fdab8226a9f67/README.md) | [↗](https://www.anthropic.com/news/cyber-verification-program) |
 
 </details>
 

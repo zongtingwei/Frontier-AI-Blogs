@@ -11886,12 +11886,13 @@
     }
   },
   "661f64ddb5f472a2675e": {
-    "input_hash": "f3dc48a551bfa8201f097d7b6953946a09d8eff80b06522d1ab47ed65125b5e1",
-    "source_content_hash": "3883d99e7ede2f48d223f806fa3efc01b99e93aea6ebbd474a42826fbbed7528",
+    "input_hash": "1c5685fbb3ea182b00f79553530d7e0d0a2e214ac0bfe02ae86727d153fa0a3e",
+    "source_content_hash": "b3148ac09f71fe682ad31ca13791d953aab65bb883465d5c21772c742ece20a1",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:55+00:00",
+    "checked_at": "2026-12-02T01:41:17+00:00",
     "result": {
       "article_id": "661f64ddb5f472a2675e",
       "tags": [
@@ -11900,7 +11901,7 @@
       "evidence": {
         "productivity": "College Planner brings together application requirements, deadlines, tasks, and financial-aid steps for schools on a student’s list in one plan."
       },
-      "reason": "Focus is study and college-planning tools for teens (flashcards, quizzes, note capture, planning), a practical learning/productivity use; no substantive model research or biomedical content (biology appears only as a flashcard example)."
+      "reason": "Central subjects are study and planning workflows for teens: flashcards, quizzes, note capture, and college application planning. No technical model discussion."
     }
   },
   "2015b07b78a1afecfd58": {
@@ -19049,12 +19050,13 @@
     }
   },
   "07aa5a8a45a2217e5772": {
-    "input_hash": "50221e683807a8f5885b61c519d30c16bde9b86029b8bb4d871dba7df35a2c4a",
-    "source_content_hash": "9f8a03d14668bd12d836080328b3407db2dea3bba097958315efa7b8a5e867cc",
+    "input_hash": "bae0333eeef6b8333f3adef754863eb2a75ae466ab36f1cf04c4576a1eb737d8",
+    "source_content_hash": "fb493fe83b41311650af432a2409e5c86c6ae2e3844c45fba5a2dd0ff7d11e20",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:13+00:00",
+    "checked_at": "2026-12-02T01:41:17+00:00",
     "result": {
       "article_id": "07aa5a8a45a2217e5772",
       "tags": [
@@ -19065,7 +19067,7 @@
         "llm": "universal jailbreaks that can defeat our predefined biosafety challenge against OpenAI’s frontier models",
         "life-sciences": "strengthen our safeguards for advanced AI capabilities in biology"
       },
-      "reason": "Announces a bug bounty for universal jailbreaks eliciting biorisk capabilities from frontier models; it is both technical model safety work and a substantive biological-risk evaluation program, though the latter is stated at program level rather than with concrete bio detail."
+      "reason": "Announces a bounty program for universal jailbreaks against biosafety safeguards on frontier models; technical AI safety plus a substantive biological-risk evaluation program."
     }
   },
   "85771c0fe867964da36e": {
@@ -23211,21 +23213,22 @@
     }
   },
   "20098dd31ad4a35ca716": {
-    "input_hash": "feeaa61490a21fdca152046c769bbd542dad0be486f2101962b51fa7fc150d22",
-    "source_content_hash": "e36f9cdcbfadf745a8e6ecf58fa5f5370dd19fbe9acca45664f1124be934f475",
-    "model": "glm-5.3-flash",
+    "input_hash": "2ff1e68265d6a5ea7f5f16fac0656052749c32a283396ad8a21377307776c92c",
+    "source_content_hash": "577b93f1bdb5ea40c1507ea25c752cec1164e45da98d44e2c57364683aa6cc33",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:23+00:00",
+    "checked_at": "2026-12-02T01:41:35+00:00",
     "result": {
       "article_id": "20098dd31ad4a35ca716",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "teachers reported that AI tools saved them an average of 5.9 hours per week"
+        "productivity": "automatically filtered conversations for educator-specific tasks—such as creating syllabi, grading assignments, or developing course materials"
       },
-      "reason": "Concrete analysis of educator workflows: curriculum development, grading, academic research, advising, administrative tasks, and building interactive teaching tools with Claude Artifacts, plus augmentation/automation patterns. Focus is practical workplace/education use, not model technology; the single legal-simulation and no substantive biomedical content mean no other tags apply."
+      "reason": "The report substantively examines educators’ concrete uses of Claude for curriculum development, research, assessment, administration, and interactive teaching resources. Its conversation-analysis methodology and brief comments about LLM interactions do not make model technology itself a substantive subject, and there is no substantial life-sciences coverage."
     }
   },
   "428f6ba6fc7bede22e8e": {
@@ -24302,21 +24305,24 @@
     }
   },
   "bd647c68a11953f3de3e": {
-    "input_hash": "f97f154137fadad874332cb8640f80144f464992f543d1efce87c6bc1091d732",
-    "source_content_hash": "03ea3005fe60bdfa750e448e42df913d48b2828dcf0c94cd11af1881878b55c5",
+    "input_hash": "18d7dc0d412f949fc01eefe8731f65808d7e24b3bfc4b3d63a1a8b4289ab3647",
+    "source_content_hash": "131c407d9edf7cfba2fa90442cd7763e1dd7c0feb3781ccce9009463314c7228",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:26+00:00",
+    "checked_at": "2026-12-02T01:41:17+00:00",
     "result": {
       "article_id": "bd647c68a11953f3de3e",
       "tags": [
+        "llm",
         "productivity"
       ],
       "evidence": {
-        "productivity": "the proportion of usage in several occupational categories has increased modestly, including coding, education and the sciences"
+        "llm": "Claude 3.7 Sonnet's extended thinking mode is predominantly used in technical and creative problem-solving contexts",
+        "productivity": "a rise in the share of usage for coding, as well as educational, science, and healthcare applications"
       },
-      "reason": "Usage-data report on how people use Claude across occupations and tasks (coding, writing, translation, education), analyzing augmentation vs automation. Describes concrete work uses; the article is not about model technology itself, and healthcare appears only as a usage-category mention, not a life-sciences subject."
+      "reason": "Reports real-world Claude usage across occupations and work tasks with augmentation/automation analysis; also discusses a model capability (extended thinking) and its usage patterns."
     }
   },
   "5f83f5347c32a35f18a9": {
@@ -24733,21 +24739,22 @@
     }
   },
   "9bab7650498e41740749": {
-    "input_hash": "2d9ebb9b452db5ec30b7a513505279df78b99d0c8a05ed90481c4f9b0c3faa80",
-    "source_content_hash": "afc8dd805e6f5290a11f1709afdc2fc4fb457ed54dfa16f5a209bd2b70784369",
+    "input_hash": "09748d2b0ae5551c1510f6acf58007cdfc6c1433ce2ad8806b9a752f07c15f3a",
+    "source_content_hash": "0f87e1239f2814248e14a2f4bbff016e676cf04724e32157f43b71b4431aefb5",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:28+00:00",
+    "checked_at": "2026-12-02T01:41:14+00:00",
     "result": {
       "article_id": "9bab7650498e41740749",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Today, usage is concentrated in software development and technical writing tasks. Over one-third of occupations (roughly 36%) see AI use in at least a quarter of their associated tasks"
+        "productivity": "usage is concentrated in software development and technical writing tasks"
       },
-      "reason": "Empirical study of how AI is used in occupational tasks (coding, writing, office work), centered on workplace adoption and augmentation vs automation. Life sciences appears only as a category label in a chart, not a subject, so excluded."
+      "reason": "Economic analysis of how AI is used across occupational work tasks (coding, writing, office work) with augmentation/automation breakdown. Life sciences appears only as an occupation category name; no technical model discussion."
     }
   },
   "8243dc3d3ead4c1cf3e3": {
@@ -25071,12 +25078,13 @@
     }
   },
   "bfcd15c9f4f391713b23": {
-    "input_hash": "f4fc724fd2618c627cfafebd2d27d48f8292a8fd921b734e3e49f5025005b95b",
-    "source_content_hash": "2d8a833bd898c50421c72c133f4a3b3a8e14399ff3f6bd39dc04bd49534ab7e5",
+    "input_hash": "c315282df56ee71f28b7af8f2b311a198ac6e5d7f5b8b4d56a0038a88ee160d8",
+    "source_content_hash": "042b7affd4f1c1f783b01aaaf8744b960419d8e3a42406d76e811538e7e13335",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:30+00:00",
+    "checked_at": "2026-12-02T01:41:17+00:00",
     "result": {
       "article_id": "bfcd15c9f4f391713b23",
       "tags": [
@@ -25085,7 +25093,7 @@
       "evidence": {
         "productivity": "Students primarily use AI systems for creating (using information to learn something new) and analyzing (taking apart the known and identifying relationships), such as creating coding projects or analyzing law concepts."
       },
-      "reason": "Data-driven study of real student usage of Claude for coursework, coding assignments, essays, and study support—concrete academic work patterns and adoption, not model research. Health appears only as a discipline with low adoption, not substantive biomedical content."
+      "reason": "Study of how university students use Claude for concrete academic work: coding assignments, essays, data analysis, study materials. It is usage research, not model development, so llm is excluded; no biomedical subject."
     }
   },
   "e35f1b9db0c287fd5268": {
@@ -25107,17 +25115,18 @@
     }
   },
   "feefa717668615c86e26": {
-    "input_hash": "2e8f17c2c4ea541ec2294ea763576e3cc7dd833c02f114a7e9cb64029a910810",
-    "source_content_hash": "2970cf36274a598f2708963b571ea9905ae22ac1239f79d2579fa0d0efed27ec",
+    "input_hash": "22b8f9ad99482b258ef03a19e18300b328d0536e67eb1207a64a44997a107961",
+    "source_content_hash": "6137c6c6e5fb75a2e76a572e31c73f3e924769a059d5560ec15613d27bd110cf",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:30+00:00",
+    "checked_at": "2026-12-02T01:41:14+00:00",
     "result": {
       "article_id": "feefa717668615c86e26",
       "tags": [],
       "evidence": {},
-      "reason": "National survey of public attitudes toward AI: hopes, fears, regulation preferences. Curing disease is only a ranked survey option, workplace questions are about attitudes not concrete workflows, and there is no technical model content—none of the three tags apply."
+      "reason": "Survey of public attitudes toward AI (hopes, fears, governance). Mentions curing disease only as a survey option; no substantive model technology, productivity workflows, or life-sciences content."
     }
   },
   "0817f4ca347754c5703b": {
@@ -45096,22 +45105,22 @@
     }
   },
   "2bd8707fdab8226a9f67": {
-    "input_hash": "2f5db5d5207326fa19e508ce2dbfcdf3c764fcaf1bf9e286bb76bde61d207540",
-    "source_content_hash": "678ecedf94d8210876e2b998a893cc4e3b627f966028cd89e06f7bf074ac21b3",
+    "input_hash": "b2da41df2cc57c0986f0723206e697ea69384240854c69e3b40285e6e7db9174",
+    "source_content_hash": "9d2965d9bce54d355574bb2fe756f3940b345f784d893c67c2fbc14d5e8a530d",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:50:57+00:00",
+    "checked_at": "2026-12-02T01:41:17+00:00",
     "result": {
       "article_id": "2bd8707fdab8226a9f67",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals"
+        "llm": "an evaluation that measures whether models can plan and execute multi-stage cyber operations under realistic constraints"
       },
-      "reason": "Technical AI safety/security program: tiered safeguards, classifier tuning, and cyber capability evaluations (CyScenarioBench) of frontier models."
+      "reason": "Details tiered model access for cyber work, safeguard classifiers, and evaluation results on Claude models—technical AI safety and security."
     }
   },
   "2421a78a2bf886f857d4": {
@@ -45744,12 +45753,13 @@
     }
   },
   "5cdc927c522072475234": {
-    "input_hash": "526d321b9b4b890755819b4df739498362bc61b7a6566094dfd77dc4b27ce7e0",
-    "source_content_hash": "a41e03a8b04182b460165f24dddf252f63d800978957749ef77aa3917a20d02d",
+    "input_hash": "da2ec03711dacb15c21cbe9500cb592ecea680aaaee2379fa059a518cb73a0fe",
+    "source_content_hash": "8c003cd919a1f31aa92ad1ca885f9e47010dfb9b82adcb09d1d327c8dab535c7",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:44:01+00:00",
+    "checked_at": "2026-12-02T01:41:14+00:00",
     "result": {
       "article_id": "5cdc927c522072475234",
       "tags": [
@@ -45757,10 +45767,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "our new specialist coding “agent” that can independently accomplish chains of complex tasks using a variety of digital tools",
-        "productivity": "We analyzed the 500,000 total Claude interactions (split between Claude Code and Claude.ai"
+        "llm": "Claude Code (our new specialist coding “agent” that can independently accomplish chains of complex tasks using a variety of digital tools)",
+        "productivity": "we conducted an analysis of 500,000 coding-related interactions across Claude.ai"
       },
-      "reason": "Substantive analysis of Claude/Claude Code usage: agentic automation vs augmentation patterns, conversation categorization via Clio (llm), plus concrete developer workflows, coding tasks, and adoption by startups/enterprises (productivity). No life-sciences content."
+      "reason": "Centrally analyzes automation vs augmentation patterns of Claude and the Claude Code agent, plus concrete developer adoption and coding workflow findings; no biomedical subject."
     }
   },
   "c96a93ddc54203eb45f9": {
@@ -45902,23 +45912,18 @@
     }
   },
   "0221b1d0649ec5f26c7e": {
-    "input_hash": "bac7c8bdd9fe8cb419b093d72eebeb6bfe48520dfabd7a8ff45b597eb397693e",
-    "source_content_hash": "9d9af7231a138e21e7f5642c4f14a42f26ce7a1afa518899b0d91bc14eba56ed",
+    "input_hash": "a1bda28d44dfe026e1d4996f0b09f67e83d5ed1f718d76093c9996dece3d3b3c",
+    "source_content_hash": "7259efaa8a666cc4c97bfde901ae201a5ef662a25bcaa5e92b042991b0e54ca4",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:44:02+00:00",
+    "checked_at": "2026-12-02T01:41:17+00:00",
     "result": {
       "article_id": "0221b1d0649ec5f26c7e",
-      "tags": [
-        "productivity",
-        "life-sciences"
-      ],
-      "evidence": {
-        "productivity": "used Claude Code to review 466 million lines of code across provincial systems in roughly 20 hours",
-        "life-sciences": "developing and evaluating predictive models of treatment for people with mental health conditions, and running large-scale evaluations of fairness in psychiatric AI systems"
-      },
-      "reason": "Primarily a funding announcement, but two subjects get substantive standalone coverage. The Economic Index section and Alberta case study describe concrete work usage patterns and a code-review workflow. The CAMH description is detailed clinical research (predictive treatment models, psychiatric AI fairness evaluation) and CHEO covers pediatric care AI, not just an institution name. Biomedical mentions elsewhere (Saskatchewan, health as a topic) are incidental and not relied on."
+      "tags": [],
+      "evidence": {},
+      "reason": "Research funding and partnership announcement plus usage statistics. Health institution grants are brief bullets in a broad list, not a substantive standalone biomedical subject; no model research or concrete workflows detailed."
     }
   },
   "5aa3eb7302c51700db00": {
@@ -194005,22 +194010,24 @@
     }
   },
   "056cf0b58a3dbace6833": {
-    "input_hash": "b03157960f321c43a094f5d7b0e6e5d00f0e49db4b837633c5cbbc17f1fd3849",
-    "source_content_hash": "b4ee2a941b7cfd26272ba784a1b03097c28201c6c207f15572dec06bcdb251d5",
+    "input_hash": "307e324c4114d66eba8448f8521f9addba01e530c10c7c8cef4cd96a5a1d8024",
+    "source_content_hash": "4b3b7266496008415e8828c79913d0f0b20a2ed9fab054677af9fe7c014be93d",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-20T00:41:59+00:00",
+    "checked_at": "2026-12-02T01:41:14+00:00",
     "result": {
       "article_id": "056cf0b58a3dbace6833",
       "tags": [
-        "llm"
+        "llm",
+        "productivity"
       ],
       "evidence": {
-        "llm": "Tool Retrieval lets your agent keep its full tool library on standby and load parameter schemas only when the current task needs them."
+        "llm": "When the model needs a tool, it asks for it by name, the API loads the full schema, and the model calls the function",
+        "productivity": "add a `tool_search` tool to your request and set `defer_loading: true` on the tools you want to hold back"
       },
-      "reason": "Detailed technical feature for the Gemini API covering agent tool-calling mechanics, token/latency tradeoffs, client-side retrieval, and pricing; primarily model/agent API engineering rather than end-user work productivity."
+      "reason": "Technical agent/API engineering feature (tool calling, schema loading, token management) with concrete developer integration guidance; no other subjects."
     }
   },
   "9d9675420d9516dbe7fe": {
@@ -195772,6 +195779,105 @@
         "productivity": "ask Claude to bring every service up to a new lint config, and it runs a thread for each repository, each with its own pull request."
       },
       "reason": "Article details how the coordinator/thread agent architecture works (parallel threads, project memory, instructions) and gives concrete work workflows: code migrations across repos, support-ticket analysis, launch materials. Both subjects are substantively covered."
+    }
+  },
+  "8a3a6b050a30c2ccbf1c": {
+    "input_hash": "85e5f746bc926e32961a7f6157b503ce5559ceeadf37b9e82796086371366236",
+    "source_content_hash": "80e2ef5a7448eac17db664d5a5f0df7b1194c3b44017dab65aec8f2b747663ea",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:41:10+00:00",
+    "result": {
+      "article_id": "8a3a6b050a30c2ccbf1c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "we benchmarked models and agent harnesses across **12 manually curated benchmarks (1,036 papers)** from the natural, physical, and social sciences. Each benchmark programmatically scores precision, recall, and F1",
+        "productivity": "Dataset Curator:** Extracts and combines both quantitative and qualitative data across PDFs, figures, and supplementary materials. It condenses weeks of manual spreadsheet curation into hours"
+      },
+      "reason": "Confirmed on re-read. The central subject is agentic tooling for scientific literature work, with substantive model/agent capability discussion (benchmarks, F1/precision/recall evaluations of Gemini models, retrieval pipelines), supporting llm. The concrete research-assistance workflows (dataset curation, citation auditing, document review) support productivity. Life-sciences stays excluded: biological datasets (plant immune receptors, FoodSeq, shark traits) appear as user examples among natural, physical, and social science use cases; the article is about the AI workflow tooling, not biomedical science itself."
+    }
+  },
+  "8b34079a68046c04309b": {
+    "input_hash": "2a974ae75fdefd1cfca60076dce62e1600b4a7d753fc97a6b366a32cb52d14db",
+    "source_content_hash": "5e953781711a84eaf38a2c872fa6804c30d2602d086ebaaed897112d4180bfa4",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:41:14+00:00",
+    "result": {
+      "article_id": "8b34079a68046c04309b",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "All seven models ran at their highest supported reasoning effort (`high` for Hy4, `xhigh` for Qwen4-Max, and `max` for the rest)",
+        "life-sciences": "Spanning five domains—microbiology and genomics, single-cell and spatial omics, protein structure and interactions, genetic variants and clinical medicine"
+      },
+      "reason": "Benchmark evaluating frontier AI agents in detail on real biological research tasks (protein docking, spatial transcriptomics, BGC identification, ADMET) with model comparison and case analyses; both subjects are central."
+    }
+  },
+  "0578a492dd719d534746": {
+    "input_hash": "8d0469ee25134ca79b1c5b6c50391d315566de918e8f65bf7a4781460e2fbe15",
+    "source_content_hash": "aacd840c03e7b74cd05964233824cce6fc74c35dbe6b6a402ee0dcea7e56fa1a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:41:14+00:00",
+    "result": {
+      "article_id": "0578a492dd719d534746",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Eligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT‑6 Luna through Daybreak Blue to find exploitable flaws in their applications",
+        "productivity": "AWS engineering teams are using Codex to build internal tools and keep code changes moving through review"
+      },
+      "reason": "Partnership announcement but with substantive focus on cyber model capabilities on Bedrock and concrete security workflows (red teaming, vulnerability triage, Codex patch testing); no life-sciences content."
+    }
+  },
+  "78c71abb22e8c65f823c": {
+    "input_hash": "745b8a09b5dfb3685db8548201540639b6975f31a55448f6fba2cae1f8123ba9",
+    "source_content_hash": "e99ee994ff0d196785fc8a93d8989646168110217a281c6829c43d22d339ab23",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:41:21+00:00",
+    "result": {
+      "article_id": "78c71abb22e8c65f823c",
+      "tags": [],
+      "evidence": {},
+      "reason": "Product announcement for a Gemini-powered parental-control assistant. Describes the feature at consumer level with no substantive model/agent technical discussion (llm excluded), focuses on family screen-time management rather than work/office workflows (productivity excluded), and has no biomedical content."
+    }
+  },
+  "aefb1c9234289f7ff7c5": {
+    "input_hash": "b9bf39c8aa003cd81992b4cd4569a91c12144cfce16c42e40bbdd85c84728f53",
+    "source_content_hash": "5d3481a21ad9a13266bc98fd6bf3bc7167245e711bc7200441a4c66397791b1e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-02T01:41:22+00:00",
+    "result": {
+      "article_id": "aefb1c9234289f7ff7c5",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "life-sciences": "CellGemma predicts how cells react across four major types of biological interventions",
+        "llm": "Built on the Gemma 4 E4B architecture, it doesn't require expensive cloud computing clusters for heavy workloads."
+      },
+      "reason": "Central subject is a foundation model predicting cellular responses to drugs, cytokines, and CRISPR perturbations, with lab validation of CAR T sensitization in cancer cells — substantive life-sciences content. Model design details (Gemma 4 E4B architecture, gene-level tokenization, benchmark evaluations, training on 564 million cell states) also make it substantive model technology, so llm qualifies. No productivity content."
     }
   }
 }

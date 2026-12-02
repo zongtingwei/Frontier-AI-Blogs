@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;01 | [HyBioBench: Evaluating AI Agents on Real-World Life Science Research](../../../../articles/tencent/2026/8b34079a68046c04309b/original.md) | [↗](https://hunyuan.tencent.com/hybiobench) | — |
+| 2026&#8209;12&#8209;01 | [HyBioBench: Evaluating AI Agents on Real-World Life Science Research](../../../../articles/tencent/2026/8b34079a68046c04309b/README.en.md) | [↗](https://hunyuan.tencent.com/hybiobench) | [Chinese](../../../../articles/tencent/2026/8b34079a68046c04309b/README.md) |
 
 </details>
 

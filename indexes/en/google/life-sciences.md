@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/life-sciences.md)
 
-**314 blog posts** · English summaries and archived originals
+**315 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 55 |
+| [2026](#2026) | 56 |
 | [2025](#2025) | 38 |
 | [2024](#2024) | 26 |
 | [2023](#2023) | 24 |
@@ -23,7 +23,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 55 blog posts</summary>
+<summary>View 56 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 8 blog posts</summary>

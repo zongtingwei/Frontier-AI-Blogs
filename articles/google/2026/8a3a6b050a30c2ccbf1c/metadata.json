@@ -1,0 +1,77 @@
+{
+  "id": "8a3a6b050a30c2ccbf1c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-02T01:31:24+00:00",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+  "discovered_via": [
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-01",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "aliases": [],
+  "last_attempt_at": "2026-12-02T01:33:10+00:00",
+  "published_at": "2026-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-01",
+  "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+  "description": "Learn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
+  "author": {
+    "@type": "Person",
+    "name": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl"
+  },
+  "resources": [
+    "https://doi.org/10.1038/s41598-018-21510-x",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+    "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+      "label": "whitepaper"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+      "label": "whitepaper"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41598-018-21510-x",
+      "label": "Thinning Effects on Biomass and Carbon Stock for Young Taiwania Plantations"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf",
+      "label": "Google DeepMind Science Skills for Antigravity: Towards efficient and reliable scientific workflows."
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "80e2ef5a7448eac17db664d5a5f0df7b1194c3b44017dab65aec8f2b747663ea",
+  "word_count": 2931,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+  "last_checked_at": "2026-12-02T01:33:12+00:00",
+  "last_error": null,
+  "etag": "\"SGK4kg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we benchmarked models and agent harnesses across **12 manually curated benchmarks (1,036 papers)** from the natural, physical, and social sciences. Each benchmark programmatically scores precision, recall, and F1",
+    "productivity": "Dataset Curator:** Extracts and combines both quantitative and qualitative data across PDFs, figures, and supplementary materials. It condenses weeks of manual spreadsheet curation into hours"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-02T01:33:12+00:00",
+  "content_updated_at": "2026-12-02T01:33:12+00:00",
+  "path": "articles/google/2026/8a3a6b050a30c2ccbf1c",
+  "classification_input_hash": "85e5f746bc926e32961a7f6157b503ce5559ceeadf37b9e82796086371366236"
+}

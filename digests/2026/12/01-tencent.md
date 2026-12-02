@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;01 | [HyBioBench: Evaluating AI Agents on Real-World Life Science Research](https://hunyuan.tencent.com/hybiobench) | [↗](https://hunyuan.tencent.com/hybiobench) |
+| 2026&#8209;12&#8209;01 | [HyBioBench：基于真实生命科研任务的 AI Agent 基准](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) | [↗](https://hunyuan.tencent.com/hybiobench) |
 
 </details>
 

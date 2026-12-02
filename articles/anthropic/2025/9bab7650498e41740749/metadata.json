@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-18T17:12:33.280Z",
-  "last_attempt_at": "2026-11-19T03:43:13+00:00",
+  "sitemap_lastmod": "2026-12-01T13:28:07.892Z",
+  "last_attempt_at": "2026-12-02T01:33:19+00:00",
   "title": "The Anthropic Economic Index",
   "published_at": "2025-02-10",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-18",
+  "modified_at": "2026-12-01",
   "canonical_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
   "description": "Announcement of the new Anthropic Economic Index and description of the new data on AI use in occupations",
   "author": {
@@ -27,24 +27,23 @@
     "https://huggingface.co/datasets/Anthropic/EconomicIndex/"
   ],
   "language": "en",
-  "content_hash": "afc8dd805e6f5290a11f1709afdc2fc4fb457ed54dfa16f5a209bd2b70784369",
+  "content_hash": "0f87e1239f2814248e14a2f4bbff016e676cf04724e32157f43b71b4431aefb5",
   "word_count": 2332,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Today, usage is concentrated in software development and technical writing tasks. Over one-third of occupations (roughly 36%) see AI use in at least a quarter of their associated tasks"
+    "productivity": "usage is concentrated in software development and technical writing tasks"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
-  "last_checked_at": "2026-11-19T03:43:14+00:00",
+  "last_checked_at": "2026-12-02T01:33:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:59+00:00",
-  "content_updated_at": "2026-11-13T05:09:59+00:00",
+  "content_updated_at": "2026-12-02T01:33:21+00:00",
   "path": "articles/anthropic/2025/9bab7650498e41740749",
-  "classification_input_hash": "2d9ebb9b452db5ec30b7a513505279df78b99d0c8a05ed90481c4f9b0c3faa80",
   "aliases": [],
   "resource_links": [
     {
@@ -73,5 +72,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "09748d2b0ae5551c1510f6acf58007cdfc6c1433ce2ad8806b9a752f07c15f3a"
 }

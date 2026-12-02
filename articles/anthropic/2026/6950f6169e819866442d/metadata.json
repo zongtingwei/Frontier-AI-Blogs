@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-06T10:22:49.000Z",
+  "sitemap_lastmod": "2026-12-01T19:43:31.818Z",
   "title": "Open call for guest investigators in the life sciences",
-  "last_attempt_at": "2026-11-13T05:08:01+00:00",
+  "last_attempt_at": "2026-12-02T01:33:15+00:00",
   "published_at": "2026-10-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-06",
+  "modified_at": "2026-12-01",
   "canonical_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
   "description": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
   "author": {
@@ -25,7 +25,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a2e1d7c2eb88f348f4b2e19046712b107fc60ecd2117bd8a699024f14f542a4c",
-  "word_count": 416,
+  "word_count": 457,
   "tags": [
     "life-sciences"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-  "last_checked_at": "2026-11-13T05:08:03+00:00",
+  "last_checked_at": "2026-12-02T01:33:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,8 @@
   "content_updated_at": "2026-11-13T05:08:03+00:00",
   "path": "articles/anthropic/2026/6950f6169e819866442d",
   "classification_input_hash": "2d8af8e6ecf6e22bba808b6583074128d55b9950b7ef6a53b727c82934db51d7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -1,29 +1,29 @@
 ---
 article_id: 9bab7650498e41740749
-source_content_hash: afc8dd805e6f5290a11f1709afdc2fc4fb457ed54dfa16f5a209bd2b70784369
-source_summary_hash: c352615877f2fe252daf663fb60929f83861f8930dbeee8f096603ce5113d50c
-generated_at: '2026-11-13T10:46:25+00:00'
+source_content_hash: 0f87e1239f2814248e14a2f4bbff016e676cf04724e32157f43b71b4431aefb5
+source_summary_hash: 37625c973d52ccd0c687f275c8a9f4d3318e4ecf4aac0cf0b4d2367e970700dc
+generated_at: '2026-12-02T01:36:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We focus on the ongoing impact of AI. We don’t survey people
+source_anchor: we have direct data on how AI is actually being used
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:22+00:00'
-  input_hash: a775273c9e600df51fbda2981800b82b5ce501f42a2580e811d2e44041224b82
+  checked_at: '2026-12-02T01:36:56+00:00'
+  input_hash: e0c8eb58e26d615f06482b93a5e69774ccd7dd8424f755d7b8eb6b6e10379a24
 ---
 
-# The Anthropic Economic Index
+# The Anthropic Economic Index: Analyzing AI Labor Market Use from Claude.ai Conversations
 
-Anthropic launched the Economic Index, using Clio to map roughly one million Claude.ai Free and Pro conversations to O*NET occupational tasks, studying actual AI usage distribution and releasing the analysis data. Initial analysis showed usage concentrated in software development and technical writing, with about 36% of occupations showing AI use in at least a quarter of relevant tasks and about 4% covering at least three-quarters. Per the article's classification, about 57% of usage augments human capabilities and about 43% directly automates tasks.
+Anthropic launched the Anthropic Economic Index, analyzing roughly one million anonymized Claude.ai Free and Pro conversations by matching them to about 20,000 work tasks from the US Department of Labor's O*NET database using the Clio tool. The first report found that Computer and Mathematical occupations account for 37.2% of queries and Arts and Media for 10.3%; about 36% of occupations use AI for at least 25% of their tasks, while only about 4% use it for over 75% of tasks; 57% of task usage reflects augmentation and 43% automation; and usage concentrates in mid-to-high-wage occupations, with both the lowest and highest wage occupations showing low usage. The dataset has been open-sourced on Hugging Face.
 
 ## Practical use
 
-Offers a task-level analytical method and open data for studying AI and labor markets, useful for comparing occupational task coverage, collaboration patterns, and their changes over time.
+It provides real-world usage data plus an open-source dataset and reusable analysis methodology for studying AI's labor market impact, enabling tracking of AI adoption depth by occupational task, automation versus augmentation ratios, wage correlations, and future longitudinal comparisons.
 
 ## Evidence and limitations
 
-The sample excludes API, Team, and Enterprise usage and may skew toward coding, so it does not represent overall AI use. Conversations cannot confirm users' actual occupations, work purposes, or follow-up human handling; classifications may err, and task coverage percentages are not employment displacement rates or productivity gains.
+The data only covers Claude.ai Free and Pro users, so it is not representative of API, Team, or Enterprise users or overall AI usage. It cannot confirm whether conversations were work-related or how replies were used (some apparent automation may actually be augmentation), Clio's classification may err, Claude's inability to generate images means some creative uses are missing, and the report offers no policy recommendations.
 
 [Source](https://www.anthropic.com/research/the-anthropic-economic-index)

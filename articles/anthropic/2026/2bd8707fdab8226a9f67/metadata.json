@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-18T21:55:37.420Z",
+  "sitemap_lastmod": "2026-12-01T19:43:29.119Z",
   "title": "Expanding the Cyber Verification Program",
-  "last_attempt_at": "2026-11-19T03:42:38+00:00",
+  "last_attempt_at": "2026-12-02T01:33:15+00:00",
   "published_at": "2026-10-06",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-18",
+  "modified_at": "2026-12-01",
   "canonical_url": "https://www.anthropic.com/news/cyber-verification-program",
   "description": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
   "author": {
@@ -24,26 +24,26 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "678ecedf94d8210876e2b998a893cc4e3b627f966028cd89e06f7bf074ac21b3",
+  "content_hash": "9d2965d9bce54d355574bb2fe756f3940b345f784d893c67c2fbc14d5e8a530d",
   "word_count": 1695,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals"
+    "llm": "an evaluation that measures whether models can plan and execute multi-stage cyber operations under realistic constraints"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/cyber-verification-program",
-  "last_checked_at": "2026-11-19T03:42:39+00:00",
+  "last_checked_at": "2026-12-02T01:33:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:27+00:00",
-  "content_updated_at": "2026-11-19T03:42:39+00:00",
+  "content_updated_at": "2026-12-02T01:33:17+00:00",
   "path": "articles/anthropic/2026/2bd8707fdab8226a9f67",
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "2f5db5d5207326fa19e508ce2dbfcdf3c764fcaf1bf9e286bb76bde61d207540"
+  "classification_input_hash": "b2da41df2cc57c0986f0723206e697ea69384240854c69e3b40285e6e7db9174"
 }

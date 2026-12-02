@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-24T23:08:19.448Z",
+  "sitemap_lastmod": "2026-12-01T19:02:16.040Z",
   "title": "OpenAI Bio Bug Bounty",
   "published_at": "2026-07-09",
-  "last_attempt_at": "2026-11-25T00:43:28+00:00",
+  "last_attempt_at": "2026-12-02T01:33:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/bio-bug-bounty",
@@ -22,8 +22,8 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "9f8a03d14668bd12d836080328b3407db2dea3bba097958315efa7b8a5e867cc",
-  "word_count": 351,
+  "content_hash": "fb493fe83b41311650af432a2409e5c86c6ae2e3844c45fba5a2dd0ff7d11e20",
+  "word_count": 331,
   "tags": [
     "llm",
     "life-sciences"
@@ -34,15 +34,14 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/bio-bug-bounty",
-  "last_checked_at": "2026-11-25T00:43:32+00:00",
+  "last_checked_at": "2026-12-02T01:33:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:01+00:00",
-  "content_updated_at": "2026-11-13T05:04:01+00:00",
+  "content_updated_at": "2026-12-02T01:33:18+00:00",
   "path": "articles/openai/2026/07aa5a8a45a2217e5772",
   "feed_published_at": "2026-07-09",
-  "classification_input_hash": "50221e683807a8f5885b61c519d30c16bde9b86029b8bb4d871dba7df35a2c4a",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -52,5 +51,6 @@
   "page_published_at": "2026-07-09",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "bae0333eeef6b8333f3adef754863eb2a75ae466ab36f1cf04c4576a1eb737d8"
 }

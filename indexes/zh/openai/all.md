@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,540 篇中文摘要。
+共 1,541 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 662 |
+| [2026](#2026) | 663 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,7 +25,16 @@
 ## 2026
 
 <details>
-<summary>查看 662 篇博客</summary>
+<summary>查看 663 篇博客</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;12&#8209;01 | [OpenAI 与 AWS 扩大合作：Cyber 模型上线 Bedrock 并提供联合工程支持](../../../articles/openai/2026/0578a492dd719d534746/README.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) |
+
+</details>
 
 <details>
 <summary><strong>2026-11（1–25 / 99）</strong> · 25 篇</summary>
@@ -242,7 +251,7 @@
 | 2026&#8209;10&#8209;08 | [Pollo AI 借助 OpenAI 将创意转化为营销素材](../../../articles/openai/2026/855092fba1df7e8a668b/README.md) | [↗](https://openai.com/index/pollo-ai) |
 | 2026&#8209;10&#8209;08 | [LegalOn 在保持开发速度的同时将 Codex 成本减半](../../../articles/openai/2026/45d6a2b79938283a07ca/README.md) | [↗](https://openai.com/index/legalon-halves-codex-costs) |
 | 2026&#8209;10&#8209;07 | [面向更多用户的 GPT‑6 与 Intelligent UI](../../../articles/openai/2026/a097ef0d441a7216b7cd/README.md) | [↗](https://openai.com/index/gpt-6-for-everyone) |
-| 2026&#8209;10&#8209;07 | [帮助青少年学习、规划升学并参与 AI 设计](../../../articles/openai/2026/661f64ddb5f472a2675e/README.md) | [↗](https://openai.com/index/teens-learn-and-plan) |
+| 2026&#8209;10&#8209;07 | [OpenAI介绍ChatGPT for Teens使用情况并推出College Planner与学习工具](../../../articles/openai/2026/661f64ddb5f472a2675e/README.md) | [↗](https://openai.com/index/teens-learn-and-plan) |
 | 2026&#8209;10&#8209;07 | [丽笙酒店集团将酒店发现体验引入 ChatGPT](../../../articles/openai/2026/4e324623ab7ca6fee0e1/README.md) | [↗](https://openai.com/index/radisson) |
 | 2026&#8209;10&#8209;06 | [与 Ironclad 合作推进 AI 的计算机操作能力](../../../articles/openai/2026/f57eff9c23a4454b476b/README.md) | [↗](https://openai.com/index/advancing-computer-use-with-ironclad) |
 | 2026&#8209;10&#8209;06 | [Jump Trading 如何用 ChatGPT 扩大量化研究](../../../articles/openai/2026/ebb413cc5359756bf923/README.md) | [↗](https://openai.com/index/jump-trading) |
@@ -509,7 +518,7 @@
 | 2026&#8209;07&#8209;09 | [GPT‑5.6：随任务需求扩展的前沿智能](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.md) | [↗](https://openai.com/index/gpt-5-6) |
 | 2026&#8209;07&#8209;09 | [GPT‑5.6 将成为 Microsoft 365 Copilot 的首选模型](../../../articles/openai/2026/b98a594ec40e8f26c796/README.md) | [↗](https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot) |
 | 2026&#8209;07&#8209;09 | [ChatGPT Work：协助完成更复杂工作的智能体](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) |
-| 2026&#8209;07&#8209;09 | [OpenAI 生物安全漏洞赏金计划](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |
+| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty：生物风险通用越狱悬赏计划](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |
 | 2026&#8209;07&#8209;08 | [区分编程评测中的能力信号与数据噪声](../../../articles/openai/2026/e9167e656930e3f1b732/README.md) | [↗](https://openai.com/index/separating-signal-from-noise-coding-evaluations) |
 | 2026&#8209;07&#8209;08 | [OpenAI 的政府与国家安全合作原则](../../../articles/openai/2026/e00d55023af7c16fccc8/README.md) | [↗](https://openai.com/index/government-national-security-partnerships) |
 | 2026&#8209;07&#8209;08 | [GPT‑Live 发布：全双工对话与后台任务委派](../../../articles/openai/2026/3fb14968493dc68260e4/README.md) | [↗](https://openai.com/index/introducing-gpt-live) |

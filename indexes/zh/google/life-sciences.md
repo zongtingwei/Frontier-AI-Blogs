@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/life-sciences.md)
 
-共 314 篇中文摘要。
+共 315 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 55 |
+| [2026](#2026) | 56 |
 | [2025](#2025) | 38 |
 | [2024](#2024) | 26 |
 | [2023](#2023) | 24 |
@@ -23,7 +23,16 @@
 ## 2026
 
 <details>
-<summary>查看 55 篇博客</summary>
+<summary>查看 56 篇博客</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;12&#8209;01 | [CellGemma：预测细胞对候选治疗的反应以加速癌症研究](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 8 篇</summary>

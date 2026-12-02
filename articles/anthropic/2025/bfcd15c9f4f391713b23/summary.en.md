@@ -1,29 +1,29 @@
 ---
 article_id: bfcd15c9f4f391713b23
-source_content_hash: 2d8a833bd898c50421c72c133f4a3b3a8e14399ff3f6bd39dc04bd49534ab7e5
-source_summary_hash: c86f78848d04c1e58c503e06e54837c233388b8b7c5647d13f089d9c50f37c1f
-generated_at: '2026-11-13T10:49:59+00:00'
+source_content_hash: 042b7affd4f1c1f783b01aaaf8744b960419d8e3a42406d76e811538e7e13335
+source_summary_hash: 1f185a7ae19acf1b769e9c531a108db89e436a4b6ba2583c9ed4ac551b08150d
+generated_at: '2026-12-02T01:36:09+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We then filtered these conversations for student and academic relevance
+source_anchor: analyzing one million anonymized student conversations on Claude.ai
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: 9429309428238f0be018e9bec3dea2c9fc5d5e4ce54066289fb27d245ccedd62
+  checked_at: '2026-12-02T01:36:56+00:00'
+  input_hash: 4a2c174c41249c46a09d3398c8394eefa8fa631a93325f496108a2ad9da6f0dc
 ---
 
 # Anthropic Education Report: How university students use Claude
 
-Anthropic used Clio to analyze roughly a million anonymous conversations, filtering out 574,740 related to student academic activity, examining subject distribution, interaction styles, and cognitive tasks delegated to AI. It found computer science conversations overrepresented, with four interaction types (direct or collaborative problem solving, plus content creation) each at 23–29%. Claude outputs mainly involve creating and analyzing, but these records cannot prove student learning outcomes or directly determine cheating.
+Anthropic used its Clio tool to analyze roughly 1 million anonymized Claude.ai conversations linked to higher-education email addresses, of which 574,740 were confirmed as academic. Computer science students were heavily overrepresented (38.6% of conversations versus 5.4% of US bachelor's degrees), while Business, Health, and Humanities usage was lower; student-AI interactions fell into four modes, each accounting for 23–29%. Mapped to Bloom's taxonomy, AI mainly performed higher-order tasks such as creation (39.8%) and analysis (30.2%).
 
 ## Practical use
 
-Provides observational reference for universities designing AI teaching support, assignment, and assessment policies by discipline, and highlights distinguishing student thinking participation from model-performed cognitive tasks.
+Gives educators and administrators concrete data on how students actually use AI, useful for discussing discipline-specific integration, academic integrity policies, and changes to assignments and assessment.
 
 ## Evidence and limitations
 
-The sample covers only Claude accounts linked to university emails over 18 days, with early-adopter bias and errors in identity and task classification. The original also inconsistently reports the computer science share as 36.8% and 38.6%.
+The sample covers only Claude.ai accounts with higher-education emails over an 18-day window, may skew toward early adopters, and conversation classification can be erroneous. The study examines only tasks students delegate to AI, not how AI output is actually used or whether it supports learning outcomes, and applying Bloom's taxonomy to AI rather than students' own cognition is imprecise; data reflects only the situation at publication.
 
 [Source](https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude)

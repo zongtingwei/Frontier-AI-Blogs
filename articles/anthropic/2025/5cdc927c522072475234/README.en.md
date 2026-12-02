@@ -4,14 +4,14 @@
 
 Published: 2025-04-28
 
-Anthropic analyzed 500,000 coding-related conversations across Claude.ai and Claude Code, finding that 79% of Claude Code conversations were classified as automation versus 49% on Claude.ai, though automation often still involved human feedback. Web languages, UI, and app development were prominent uses, with preliminary inference that startups adopted Claude Code earlier; the report discusses potential impacts on developer division of labor.
+Anthropic analyzed 500,000 coding-related conversations on Claude.ai and Claude Code using its privacy-preserving analysis tool Clio. It found that 79% of Claude Code conversations fell into an automation mode versus 49% on Claude.ai; user-facing frontend languages like JavaScript, TypeScript, and HTML were the most represented; and startup teams accounted for about 32.9% of Claude Code conversations, above the 23.8% tied to enterprises.
 
 ## Practical use
 
-Its taxonomy of automation, augmentation, and feedback loops can guide analysis of coding assistant usage patterns and help distinguish degree of task delegation from actual productivity gains.
+The data shows how a dedicated coding agent differs from a chat interface in automation level, and which scenarios—frontend development, startups—adopt AI coding tools earliest, offering a reference for assessing AI's effect on software development workflows.
 
 ## Evidence and limitations
 
-The sample excludes Team, Enterprise, and API usage; project identities rely on inference, and code quality or productivity was not measured. An unexplained inconsistency exists between the enterprise share of 13% at the top and 23.8% in the body.
+Only Claude.ai and Claude Code data were analyzed, excluding Team, Enterprise, and API usage; startup/enterprise classifications are inferences from incomplete information and may be partly wrong; the sample skews toward early adopters; only tasks delegated to AI were studied, with no assessment of code quality or actual productivity gains; results reflect Claude usage only, not AI coding tools overall.
 
 [Source](https://www.anthropic.com/research/impact-software-development)

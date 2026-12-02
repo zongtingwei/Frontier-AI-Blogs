@@ -6,6 +6,8 @@ Source: https://openai.com/index/teens-learn-and-plan
 
 College Planner is coming to ChatGPT for teens, alongside a new teen AI council and more tools for learning.
 
+*December 1, 2026: College Planner is now available to all eligible ChatGPT users in the U.S.*
+
 Since we introduced [<u>ChatGPT for Teens</u>](https://openai.com/index/chatgpt-for-teens/)—the default experience automatically applied to accounts identified as under 18—we’ve seen young people use it to learn, explore ideas and solve everyday problems. Today, we’re sharing early progress on ChatGPT for Teens, including how teens are using its learning tools, along with new ways for teens to study and prepare for college.
 
 ChatGPT’s 1.2 billion users span many countries, communities and backgrounds. That reach makes it especially important to build tools that help young people with different resources and opportunities learn and prepare for their futures.

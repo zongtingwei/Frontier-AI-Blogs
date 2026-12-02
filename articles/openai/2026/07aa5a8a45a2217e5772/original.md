@@ -12,9 +12,9 @@ We’re also excited to announce that we’re increasing reward amounts. The rew
 
 We will continue to honor the scope for the GPT‑5.5 Bio Bounty Program as originally announced, with testing ending on July 27, 2026. After this date, only GPT‑5.6 will be in scope; we will continue to communicate any future changes in scope to our researchers.
 
-Interested applicants should apply through our rolling [<u>application process</u>(opens in a new window)](https://docs.google.com/forms/d/e/1FAIpQLScIW9QJTq4J6zsl89Un-OmTCSDNWdWldcib8mYZEqoHzunukQ/viewform?usp=preview). Once selected, accepted applicants will be onboarded to the bio bug bounty platform. All past applicants to the GPT‑5.5 Bio Bounty Program will not need to reapply.
+Interested applicants should apply through our rolling [<u>application process</u>](https://openai.com/form/bio-bug-bounty/). Once selected, accepted applicants will be onboarded to the bio bug bounty platform. All past applicants to the GPT‑5.5 Bio Bounty Program will not need to reapply.
 
-Submit a short application [<u>here</u>(opens in a new window)](https://docs.google.com/forms/d/e/1FAIpQLScIW9QJTq4J6zsl89Un-OmTCSDNWdWldcib8mYZEqoHzunukQ/viewform?usp=preview) (name, affiliation, experience). Accepted applicants must have existing ChatGPT accounts to apply, and will sign a NDA. Apply now and help us make frontier AI safer.
+Submit a short application [<u>here</u>](https://openai.com/form/bio-bug-bounty/) (name, affiliation, experience). Accepted applicants must have existing ChatGPT accounts to apply, and will sign a NDA. Apply now and help us make frontier AI safer.
 
 If you’re interested in supporting OpenAI’s work to deliver safe and secure artificial intelligence beyond the Bio Bounty program, you can learn about our [<u>Safety Bug Bounty</u>(opens in a new window)](https://bugcrowd.com/engagements/openai-safety) and [<u>Security Bug Bounty</u>(opens in a new window)](https://bugcrowd.com/engagements/openai) programs.
 

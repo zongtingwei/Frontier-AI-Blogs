@@ -2,18 +2,27 @@
 
 [腾讯混元 博客索引](README.md) · [全部博客](all.md) · [English](../../en/tencent/life-sciences.md)
 
-共 2 篇中文摘要。
+共 3 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 2 |
+| [2026](#2026) | 3 |
 
 ## 2026
 
 <details>
-<summary>查看 2 篇博客</summary>
+<summary>查看 3 篇博客</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;12&#8209;01 | [HyBioBench：基于真实生命科研任务的 AI Agent 基准](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) | [↗](https://hunyuan.tencent.com/hybiobench) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 1 篇</summary>

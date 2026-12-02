@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**655 blog posts** · English summaries and archived originals
+**656 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 385 |
+| [2026](#2026) | 386 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
@@ -21,7 +21,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 385 blog posts</summary>
+<summary>View 386 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;01 | [OpenAI and AWS expand partnership at re:Invent](../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../articles/openai/2026/0578a492dd719d534746/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-11 (1–25 / 61)</strong> · 25 blog posts</summary>
@@ -162,7 +171,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;08 | [How Oracle turns days of work into minutes with ChatGPT and Codex](../../../articles/openai/2026/db7b9e6fe248e3146f87/README.en.md) | [↗](https://openai.com/index/oracle) | [Chinese](../../../articles/openai/2026/db7b9e6fe248e3146f87/README.md) |
 | 2026&#8209;10&#8209;08 | [Pollo AI turns creative ideas into campaigns with OpenAI](../../../articles/openai/2026/855092fba1df7e8a668b/README.en.md) | [↗](https://openai.com/index/pollo-ai) | [Chinese](../../../articles/openai/2026/855092fba1df7e8a668b/README.md) |
 | 2026&#8209;10&#8209;08 | [LegalOn halves Codex costs while maintaining development speed](../../../articles/openai/2026/45d6a2b79938283a07ca/README.en.md) | [↗](https://openai.com/index/legalon-halves-codex-costs) | [Chinese](../../../articles/openai/2026/45d6a2b79938283a07ca/README.md) |
-| 2026&#8209;10&#8209;07 | [Helping teens learn, plan, and shape the future of AI](../../../articles/openai/2026/661f64ddb5f472a2675e/README.en.md) | [↗](https://openai.com/index/teens-learn-and-plan) | [Chinese](../../../articles/openai/2026/661f64ddb5f472a2675e/README.md) |
+| 2026&#8209;10&#8209;07 | [Helping Teens Learn, Plan, and Shape the Future of AI](../../../articles/openai/2026/661f64ddb5f472a2675e/README.en.md) | [↗](https://openai.com/index/teens-learn-and-plan) | [Chinese](../../../articles/openai/2026/661f64ddb5f472a2675e/README.md) |
 | 2026&#8209;10&#8209;07 | [Radisson Hotel Group brings hotel discovery into ChatGPT](../../../articles/openai/2026/4e324623ab7ca6fee0e1/README.en.md) | [↗](https://openai.com/index/radisson) | [Chinese](../../../articles/openai/2026/4e324623ab7ca6fee0e1/README.md) |
 | 2026&#8209;10&#8209;06 | [Advancing computer use with Ironclad](../../../articles/openai/2026/f57eff9c23a4454b476b/README.en.md) | [↗](https://openai.com/index/advancing-computer-use-with-ironclad) | [Chinese](../../../articles/openai/2026/f57eff9c23a4454b476b/README.md) |
 | 2026&#8209;10&#8209;06 | [How Jump Trading is scaling quant research with ChatGPT](../../../articles/openai/2026/ebb413cc5359756bf923/README.en.md) | [↗](https://openai.com/index/jump-trading) | [Chinese](../../../articles/openai/2026/ebb413cc5359756bf923/README.md) |

@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/life-sciences.md)
 
-**71 blog posts** · English summaries and archived originals
+**70 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 35 |
+| [2026](#2026) | 34 |
 | [2025](#2025) | 9 |
 | [2023](#2023) | 1 |
 | [Undated](#undated) | 26 |
@@ -16,7 +16,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 35 blog posts</summary>
+<summary>View 34 blog posts</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 blog posts</summary>
@@ -67,13 +67,12 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 3 blog posts</summary>
+<summary><strong>2026-07</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;07&#8209;24 | [Introducing Claude Opus 5](../../../articles/anthropic/2026/c34a327604b5be4a7c98/README.en.md) | [↗](https://www.anthropic.com/news/claude-opus-5) | [Chinese](../../../articles/anthropic/2026/c34a327604b5be4a7c98/README.md) |
 | 2026&#8209;07&#8209;20 | [Apply for Anthropic&#x27;s AI for Science rare disease research grants](../../../articles/anthropic/2026/413ef8ab41769726c3ea/README.en.md) | [↗](https://www.anthropic.com/news/rare-disease-research-grants) | [Chinese](../../../articles/anthropic/2026/413ef8ab41769726c3ea/README.md) |
-| 2026&#8209;07&#8209;14 | [Anthropic commits $10 million to Canadian AI research](../../../articles/anthropic/2026/0221b1d0649ec5f26c7e/README.en.md) | [↗](https://www.anthropic.com/news/canadian-ai-research) | [Chinese](../../../articles/anthropic/2026/0221b1d0649ec5f26c7e/README.md) |
 
 </details>
 

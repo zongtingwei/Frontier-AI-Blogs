@@ -1,21 +1,27 @@
 ---
 article_id: bd647c68a11953f3de3e
-source_content_hash: 03ea3005fe60bdfa750e448e42df913d48b2828dcf0c94cd11af1881878b55c5
-generated_at: '2026-11-13T06:37:00+00:00'
+source_content_hash: 131c407d9edf7cfba2fa90442cd7763e1dd7c0feb3781ccce9009463314c7228
+generated_at: '2026-12-02T01:35:29+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 51cbf62310fa91
-source_anchor: covering 1 million anonymized Claude.ai Free and Pro conversations.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 131c407d9edf7cfba2fa
+source_anchor: we’ve observed a rise in the share of usage for coding
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-02T01:35:29+00:00'
+  source_content_hash: 131c407d9edf7cfba2fa90442cd7763e1dd7c0feb3781ccce9009463314c7228
+  reading_scope: full_text
 ---
 
-# Anthropic 经济指数：Claude 3.7 Sonnet 使用洞察
+# Anthropic 经济指数第二期报告：Claude 3.7 Sonnet 使用数据分析
 
-官方报告分析了 Claude 3.7 Sonnet 发布后11天内的100万段匿名对话，发现编程、教育和科学相关任务的使用占比小幅上升，延长思考模式主要用于技术任务。人机协作增强型使用仍占57%，学习类互动占比由约23%升至约28%，不同职业任务的协作方式各有侧重。文章同时发布任务与职业层面的分析数据，以及包含630个细分类别的自下而上使用分类。
+博客介绍 Anthropic 经济指数第二份报告，分析 Claude 3.7 Sonnet 发布后 11 天内约 100 万条匿名 Claude.ai 对话。结果显示编程、教育与科学类使用占比上升，扩展思考模式主要用于技术和创意任务，增强与自动化比例保持约 57%/43%，学习类互动从约 23% 升至约 28%。报告还首次发布 630 个细分类别的自下而上使用分类数据集。
 
-**阅读价值：**可用于研究不同任务中的人机分工，并比较 O*NET 职业分类与实际使用场景聚类各自能捕捉到的需求。
+**阅读价值：**研究者可免费下载相关数据集，用于分析 AI 对劳动市场的影响、按职业和任务查看增强/自动化分布，以及对比自上而下与自下而上的使用分类方法。
 
-**证据与限制：**样本仅覆盖短期内 Claude.ai Free 和 Pro 对话；使用占比变化不代表绝对使用量、生产率或就业变化。职业标签描述的是关联任务，不能直接认定用户职业，前后分析的筛选与分类模型也有调整。
+**证据与限制：**数据仅来自 Claude.ai Free 和 Pro 用户约 11 天的对话，主要反映 Claude 3.7 Sonnet，不覆盖 API 或企业使用；O*NET 任务描述未必准确对应实际用途；使用占比而非绝对量，结果为当时观察，不代表后续趋势。
 
 [原文](https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7)

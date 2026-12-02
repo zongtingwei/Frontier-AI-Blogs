@@ -2,18 +2,27 @@
 
 [Tencent Hunyuan blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/tencent/life-sciences.md)
 
-**2 blog posts** · English summaries and archived originals
+**3 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 2 |
+| [2026](#2026) | 3 |
 
 ## 2026
 
 <details>
-<summary>View 2 blog posts</summary>
+<summary>View 3 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;01 | [HyBioBench: Evaluating AI Agents on Real-World Life Science Research](../../../articles/tencent/2026/8b34079a68046c04309b/README.en.md) | [↗](https://hunyuan.tencent.com/hybiobench) | [Chinese](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 1 blog post</summary>

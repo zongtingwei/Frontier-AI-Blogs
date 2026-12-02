@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:28.000Z",
-  "last_attempt_at": "2026-11-13T05:07:31+00:00",
+  "sitemap_lastmod": "2026-12-01T13:29:02.900Z",
+  "last_attempt_at": "2026-12-02T01:33:18+00:00",
   "title": "Anthropic Economic Index: AI’s impact on software development",
   "published_at": "2025-04-28",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-12-01",
   "canonical_url": "https://www.anthropic.com/research/impact-software-development",
   "description": "Data from the Anthropic Economic Index on how software developers are using Claude.",
   "author": {
@@ -23,25 +23,28 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "a41e03a8b04182b460165f24dddf252f63d800978957749ef77aa3917a20d02d",
-  "word_count": 1999,
+  "content_hash": "8c003cd919a1f31aa92ad1ca885f9e47010dfb9b82adcb09d1d327c8dab535c7",
+  "word_count": 2245,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "our new specialist coding “agent” that can independently accomplish chains of complex tasks using a variety of digital tools",
-    "productivity": "We analyzed the 500,000 total Claude interactions (split between Claude Code and Claude.ai"
+    "llm": "Claude Code (our new specialist coding “agent” that can independently accomplish chains of complex tasks using a variety of digital tools)",
+    "productivity": "we conducted an analysis of 500,000 coding-related interactions across Claude.ai"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/impact-software-development",
-  "last_checked_at": "2026-11-13T05:07:32+00:00",
+  "last_checked_at": "2026-12-02T01:33:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:32+00:00",
-  "content_updated_at": "2026-11-13T05:07:32+00:00",
+  "content_updated_at": "2026-12-02T01:33:20+00:00",
   "path": "articles/anthropic/2025/5cdc927c522072475234",
-  "classification_input_hash": "526d321b9b4b890755819b4df739498362bc61b7a6566094dfd77dc4b27ce7e0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "da2ec03711dacb15c21cbe9500cb592ecea680aaaee2379fa059a518cb73a0fe"
 }

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-16T20:50:34.490Z",
-  "last_attempt_at": "2026-11-17T05:11:27+00:00",
+  "sitemap_lastmod": "2026-12-01T19:44:04.863Z",
+  "last_attempt_at": "2026-12-02T01:33:16+00:00",
   "title": "Anthropic commits $10 million to Canadian AI research",
   "published_at": "2026-07-14",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-16",
+  "modified_at": "2026-12-01",
   "canonical_url": "https://www.anthropic.com/news/canadian-ai-research",
   "description": "Anthropic is committing $10M to Canadian research institutions to fund the next generation of AI research.",
   "author": {
@@ -23,28 +23,22 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "9d9af7231a138e21e7f5642c4f14a42f26ce7a1afa518899b0d91bc14eba56ed",
+  "content_hash": "7259efaa8a666cc4c97bfde901ae201a5ef662a25bcaa5e92b042991b0e54ca4",
   "word_count": 3162,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": "used Claude Code to review 466 million lines of code across provincial systems in roughly 20 hours",
-    "life-sciences": "developing and evaluating predictive models of treatment for people with mental health conditions, and running large-scale evaluations of fairness in psychiatric AI systems"
-  },
+  "tags": [],
+  "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/canadian-ai-research",
-  "last_checked_at": "2026-11-17T05:11:27+00:00",
+  "last_checked_at": "2026-12-02T01:33:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:42+00:00",
-  "content_updated_at": "2026-11-13T05:03:42+00:00",
+  "content_updated_at": "2026-12-02T01:33:18+00:00",
   "path": "articles/anthropic/2026/0221b1d0649ec5f26c7e",
-  "classification_input_hash": "bac7c8bdd9fe8cb419b093d72eebeb6bfe48520dfabd7a8ff45b597eb397693e",
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a1bda28d44dfe026e1d4996f0b09f67e83d5ed1f718d76093c9996dece3d3b3c"
 }

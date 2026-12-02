@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-27T06:35:06.846Z",
+  "sitemap_lastmod": "2026-12-02T01:08:55.114Z",
   "title": "Helping teens learn, plan, and shape the future of AI",
   "published_at": "2026-10-07",
-  "last_attempt_at": "2026-11-28T15:02:05+00:00",
+  "last_attempt_at": "2026-12-02T01:33:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/teens-learn-and-plan",
@@ -22,8 +22,8 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "3883d99e7ede2f48d223f806fa3efc01b99e93aea6ebbd474a42826fbbed7528",
-  "word_count": 1406,
+  "content_hash": "b3148ac09f71fe682ad31ca13791d953aab65bb883465d5c21772c742ece20a1",
+  "word_count": 1423,
   "tags": [
     "productivity"
   ],
@@ -32,15 +32,14 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/teens-learn-and-plan",
-  "last_checked_at": "2026-11-28T15:02:08+00:00",
+  "last_checked_at": "2026-12-02T01:33:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:57+00:00",
-  "content_updated_at": "2026-11-13T05:07:57+00:00",
+  "content_updated_at": "2026-12-02T01:33:17+00:00",
   "path": "articles/openai/2026/661f64ddb5f472a2675e",
   "feed_published_at": "2026-10-07",
-  "classification_input_hash": "f3dc48a551bfa8201f097d7b6953946a09d8eff80b06522d1ab47ed65125b5e1",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -50,5 +49,6 @@
   "page_published_at": "2026-10-07",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "1c5685fbb3ea182b00f79553530d7e0d0a2e214ac0bfe02ae86727d153fa0a3e"
 }

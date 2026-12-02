@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**830 blog posts** · English summaries and archived originals
+**831 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 358 |
+| [2026](#2026) | 359 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,7 +24,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 358 blog posts</summary>
+<summary>View 359 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;01 | [OpenAI and AWS expand partnership at re:Invent](../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../articles/openai/2026/0578a492dd719d534746/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-11 (1–25 / 51)</strong> · 25 blog posts</summary>
@@ -289,7 +298,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;07&#8209;15 | [GPT-Red: Unlocking Self-Improvement for Robustness](../../../articles/openai/2026/f8df3e0d3cc81402169f/README.en.md) | [↗](https://openai.com/index/unlocking-self-improvement-gpt-red) | [Chinese](../../../articles/openai/2026/f8df3e0d3cc81402169f/README.md) |
 | 2026&#8209;07&#8209;14 | [How to manage AI investments in the agentic era](../../../articles/openai/2026/0a5ca4c5b5238e08c45b/README.en.md) | [↗](https://openai.com/index/managing-ai-investments-in-agentic-era) | [Chinese](../../../articles/openai/2026/0a5ca4c5b5238e08c45b/README.md) |
 | 2026&#8209;07&#8209;09 | [GPT-5.6: Frontier intelligence that scales with your ambition](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.en.md) | [↗](https://openai.com/index/gpt-5-6) | [Chinese](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.md) |
-| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.en.md) | [↗](https://openai.com/index/bio-bug-bounty) | [Chinese](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) |
+| 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty: Reward Program for Universal Biological-Risk Jailbreaks](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.en.md) | [↗](https://openai.com/index/bio-bug-bounty) | [Chinese](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) |
 | 2026&#8209;07&#8209;08 | [Separating signal from noise in coding evaluations](../../../articles/openai/2026/e9167e656930e3f1b732/README.en.md) | [↗](https://openai.com/index/separating-signal-from-noise-coding-evaluations) | [Chinese](../../../articles/openai/2026/e9167e656930e3f1b732/README.md) |
 | 2026&#8209;07&#8209;08 | [Introducing GPT-Live](../../../articles/openai/2026/3fb14968493dc68260e4/README.en.md) | [↗](https://openai.com/index/introducing-gpt-live) | [Chinese](../../../articles/openai/2026/3fb14968493dc68260e4/README.md) |
 

@@ -12699,8 +12699,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/brand-stories-api/"
     ],
-    "sitemap_lastmod": "2026-09-08T19:05:16.571Z",
-    "last_attempt_at": "2026-11-13T05:19:17+00:00",
+    "sitemap_lastmod": "2026-12-01T21:15:42.327Z",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "title": "Frontier Builders",
     "published_at": null,
     "date_source": null,
@@ -12713,7 +12713,7 @@
     ],
     "language": "en-US",
     "content_hash": "34b60d2d3cd588e28a512245f6ed5314b45bf721f3043485bfae51578d362275",
-    "word_count": 960,
+    "word_count": 1234,
     "tags": [
       "productivity",
       "life-sciences"
@@ -12724,7 +12724,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/frontier-builders",
-    "last_checked_at": "2026-11-13T05:19:21+00:00",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -12734,7 +12734,13 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "classification_input_hash": "3f62c77808dffab2368ad5bb8927a2cf568f9374374e1c04bf02be990bb2bbd0",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "a315f70061d32781b3fc": {
     "id": "a315f70061d32781b3fc",
@@ -12935,8 +12941,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
     ],
-    "sitemap_lastmod": "2026-11-03T21:27:19.000Z",
-    "last_attempt_at": "2026-11-13T05:16:32+00:00",
+    "sitemap_lastmod": "2026-12-01T21:14:34.022Z",
+    "last_attempt_at": "2026-12-02T01:33:17+00:00",
     "title": "Small businesses are getting more done with ChatGPT",
     "published_at": "2026-02-04",
     "date_source": "visible_article_header",
@@ -12949,7 +12955,7 @@
     ],
     "language": "en-US",
     "content_hash": "ecdf9b883a7b0f72edef215bdf49eae03f0eb0a7ad2687cab7d8481da2f5cedb",
-    "word_count": 1709,
+    "word_count": 1971,
     "tags": [
       "productivity"
     ],
@@ -12958,7 +12964,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/small-business-stories",
-    "last_checked_at": "2026-11-13T05:16:34+00:00",
+    "last_checked_at": "2026-12-02T01:33:20+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -12968,7 +12974,13 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "classification_input_hash": "6e1da9b331a1c2faec3d37c735eb45f683c3ad34f9b7186fd4ee381d2aa3a493",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "0cf8bfbcd3dc0c58983b": {
     "id": "0cf8bfbcd3dc0c58983b",
@@ -13028,8 +13040,8 @@
     "discovered_via": [
       "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
     ],
-    "sitemap_lastmod": "2026-11-03T21:26:40.071Z",
-    "last_attempt_at": "2026-11-13T05:15:37+00:00",
+    "sitemap_lastmod": "2026-12-01T21:13:39.788Z",
+    "last_attempt_at": "2026-12-02T01:33:17+00:00",
     "last_error": null,
     "path": "articles/openai/2026/8e669409a9d9861d70f8",
     "title": "Navigating health questions with ChatGPT",
@@ -13044,20 +13056,26 @@
     ],
     "language": "en-US",
     "content_hash": "339aad36e5fd81fd6c96473cc16f3ea1f9e70a53480f5491a07cd5a372ddbf61",
-    "word_count": 42,
+    "word_count": 47,
     "tags": [],
     "extractor_version": 2,
     "content_quality": "short_page",
     "tag_evidence": {},
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/navigating-health-questions",
-    "last_checked_at": "2026-11-13T05:15:40+00:00",
+    "last_checked_at": "2026-12-02T01:33:19+00:00",
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:15:40+00:00",
     "content_updated_at": "2026-11-13T05:15:40+00:00",
     "classification_input_hash": "21719063aab2e651a2f3079f1c397712fab2d34375ad60836e67892454801fbc",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ]
   },
   "c0ea38c978e3cd13352c": {
     "id": "c0ea38c978e3cd13352c",
@@ -16745,10 +16763,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/company/"
     ],
-    "sitemap_lastmod": "2026-11-10T09:52:37.389Z",
+    "sitemap_lastmod": "2026-12-01T21:19:40.646Z",
     "title": "Confidential submission of draft S-1 to the SEC",
     "published_at": "2026-06-08",
-    "last_attempt_at": "2026-11-13T05:09:51+00:00",
+    "last_attempt_at": "2026-12-02T01:33:17+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/openai-submits-confidential-s-1",
@@ -16759,12 +16777,12 @@
     ],
     "language": "en-US",
     "content_hash": "1216fdd7d88c9738dc7b73753f7f8f45d291a38476699f51bc817fc161721838",
-    "word_count": 144,
+    "word_count": 149,
     "tags": [],
     "tag_evidence": {},
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/openai-submits-confidential-s-1",
-    "last_checked_at": "2026-11-13T05:09:53+00:00",
+    "last_checked_at": "2026-12-02T01:33:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -16773,7 +16791,16 @@
     "path": "articles/openai/2026/98916af90b99edbd7eea",
     "feed_published_at": "2026-06-08",
     "classification_input_hash": "c9f91df7ed7139361ab7e3aec7c4e11dd9286d3b4ab3a98d95316d3042ece9af",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "page_published_at": "2026-06-08",
+    "extractor_version": 2,
+    "content_quality": "short_page"
   },
   "6accc8619e9dd4083495": {
     "id": "6accc8619e9dd4083495",
@@ -33736,10 +33763,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/global-affairs/"
     ],
-    "sitemap_lastmod": "2026-11-10T08:37:51.600Z",
+    "sitemap_lastmod": "2026-12-01T21:16:20.107Z",
     "title": "Bringing ChatGPT to GenAI.mil",
     "published_at": "2026-02-09",
-    "last_attempt_at": "2026-11-13T05:12:20+00:00",
+    "last_attempt_at": "2026-12-02T01:33:17+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/bringing-chatgpt-to-genaimil",
@@ -33750,7 +33777,7 @@
     ],
     "language": "en-US",
     "content_hash": "554f530aadecc319428dcb88b3f700dcd5826079427bd76e8c2130b164f405a7",
-    "word_count": 410,
+    "word_count": 470,
     "tags": [
       "productivity"
     ],
@@ -33759,7 +33786,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/bringing-chatgpt-to-genaimil",
-    "last_checked_at": "2026-11-13T05:12:24+00:00",
+    "last_checked_at": "2026-12-02T01:33:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -33768,7 +33795,16 @@
     "path": "articles/openai/2026/dbc4cdcd6b0aad550af9",
     "feed_published_at": "2026-02-09",
     "classification_input_hash": "95014a9a12da5a28d9f5f29ca8f9c84b695be6a4029aa6f3781f432b650bb06e",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "page_published_at": "2026-02-09",
+    "extractor_version": 2,
+    "content_quality": "extracted"
   },
   "200a5d3dd39c6bfb7a20": {
     "id": "200a5d3dd39c6bfb7a20",
@@ -40257,10 +40293,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-11-27T06:35:06.846Z",
+    "sitemap_lastmod": "2026-12-02T01:08:55.114Z",
     "title": "Helping teens learn, plan, and shape the future of AI",
     "published_at": "2026-10-07",
-    "last_attempt_at": "2026-11-28T15:02:05+00:00",
+    "last_attempt_at": "2026-12-02T01:33:15+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/teens-learn-and-plan",
@@ -40270,8 +40306,8 @@
       "https://github.com/openai"
     ],
     "language": "en-US",
-    "content_hash": "3883d99e7ede2f48d223f806fa3efc01b99e93aea6ebbd474a42826fbbed7528",
-    "word_count": 1406,
+    "content_hash": "b3148ac09f71fe682ad31ca13791d953aab65bb883465d5c21772c742ece20a1",
+    "word_count": 1423,
     "tags": [
       "productivity"
     ],
@@ -40280,15 +40316,14 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/teens-learn-and-plan",
-    "last_checked_at": "2026-11-28T15:02:08+00:00",
+    "last_checked_at": "2026-12-02T01:33:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:07:57+00:00",
-    "content_updated_at": "2026-11-13T05:07:57+00:00",
+    "content_updated_at": "2026-12-02T01:33:17+00:00",
     "path": "articles/openai/2026/661f64ddb5f472a2675e",
     "feed_published_at": "2026-10-07",
-    "classification_input_hash": "f3dc48a551bfa8201f097d7b6953946a09d8eff80b06522d1ab47ed65125b5e1",
     "resource_links": [
       {
         "url": "https://github.com/openai",
@@ -40298,7 +40333,8 @@
     "page_published_at": "2026-10-07",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "1c5685fbb3ea182b00f79553530d7e0d0a2e214ac0bfe02ae86727d153fa0a3e"
   },
   "2015b07b78a1afecfd58": {
     "id": "2015b07b78a1afecfd58",
@@ -40670,10 +40706,10 @@
       "https://openai.com/sitemap.xml/release/",
       "https://openai.com/sitemap.xml/research/"
     ],
-    "sitemap_lastmod": "2026-11-27T10:04:45.014Z",
+    "sitemap_lastmod": "2026-12-02T01:17:48.694Z",
     "title": "GPT-6 Astra: A new generation of intelligence",
     "published_at": "2026-09-03",
-    "last_attempt_at": "2026-11-28T15:02:12+00:00",
+    "last_attempt_at": "2026-12-02T01:33:16+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/gpt-6-astra",
@@ -40701,7 +40737,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/gpt-6-astra",
-    "last_checked_at": "2026-11-28T15:02:15+00:00",
+    "last_checked_at": "2026-12-02T01:33:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -40875,10 +40911,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-11-27T06:34:16.935Z",
+    "sitemap_lastmod": "2026-12-01T20:25:32.153Z",
     "title": "ChatGPT Enterprise now available in AWS Marketplace",
     "published_at": "2026-11-09",
-    "last_attempt_at": "2026-11-28T15:01:58+00:00",
+    "last_attempt_at": "2026-12-02T01:33:14+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
@@ -40894,7 +40930,7 @@
     "tag_evidence": {},
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-    "last_checked_at": "2026-11-28T15:02:00+00:00",
+    "last_checked_at": "2026-12-02T01:33:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -63212,10 +63248,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/safety/"
     ],
-    "sitemap_lastmod": "2026-11-24T23:08:19.448Z",
+    "sitemap_lastmod": "2026-12-01T19:02:16.040Z",
     "title": "OpenAI Bio Bug Bounty",
     "published_at": "2026-07-09",
-    "last_attempt_at": "2026-11-25T00:43:28+00:00",
+    "last_attempt_at": "2026-12-02T01:33:16+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/bio-bug-bounty",
@@ -63225,8 +63261,8 @@
       "https://github.com/openai"
     ],
     "language": "en-US",
-    "content_hash": "9f8a03d14668bd12d836080328b3407db2dea3bba097958315efa7b8a5e867cc",
-    "word_count": 351,
+    "content_hash": "fb493fe83b41311650af432a2409e5c86c6ae2e3844c45fba5a2dd0ff7d11e20",
+    "word_count": 331,
     "tags": [
       "llm",
       "life-sciences"
@@ -63237,15 +63273,14 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/bio-bug-bounty",
-    "last_checked_at": "2026-11-25T00:43:32+00:00",
+    "last_checked_at": "2026-12-02T01:33:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:04:01+00:00",
-    "content_updated_at": "2026-11-13T05:04:01+00:00",
+    "content_updated_at": "2026-12-02T01:33:18+00:00",
     "path": "articles/openai/2026/07aa5a8a45a2217e5772",
     "feed_published_at": "2026-07-09",
-    "classification_input_hash": "50221e683807a8f5885b61c519d30c16bde9b86029b8bb4d871dba7df35a2c4a",
     "resource_links": [
       {
         "url": "https://github.com/openai",
@@ -63255,7 +63290,8 @@
     "page_published_at": "2026-07-09",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "bae0333eeef6b8333f3adef754863eb2a75ae466ab36f1cf04c4576a1eb737d8"
   },
   "85771c0fe867964da36e": {
     "id": "85771c0fe867964da36e",
@@ -71610,12 +71646,12 @@
       "https://www.anthropic.com/news",
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-10-29T04:43:29.000Z",
+    "sitemap_lastmod": "2026-12-01T19:43:34.236Z",
     "title": "AI for Science expands to foundations and research institutions",
-    "last_attempt_at": "2026-11-13T05:12:52+00:00",
+    "last_attempt_at": "2026-12-02T01:33:14+00:00",
     "published_at": "2026-10-28",
     "date_source": "structured_metadata",
-    "modified_at": "2026-10-29",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
     "description": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
     "author": {
@@ -71626,7 +71662,7 @@
     "resources": [],
     "language": "en",
     "content_hash": "96613e6284ae94ab32f23eb2cbb16189dd199aa5a599dbb1d48a26ede8faa3c6",
-    "word_count": 1199,
+    "word_count": 1238,
     "tags": [
       "productivity",
       "life-sciences"
@@ -71637,7 +71673,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-    "last_checked_at": "2026-11-13T05:12:53+00:00",
+    "last_checked_at": "2026-12-02T01:33:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -71645,7 +71681,10 @@
     "content_updated_at": "2026-11-13T05:12:53+00:00",
     "path": "articles/anthropic/2026/e63c44ee253751eb72ae",
     "classification_input_hash": "324860955778fb190f6b9114dbb36daa03c5bef9cb66b3d2779fb450096b1056",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [],
+    "extractor_version": 2,
+    "content_quality": "extracted"
   },
   "b36ba38b0f97a9f8abd3": {
     "id": "b36ba38b0f97a9f8abd3",
@@ -74096,12 +74135,12 @@
     "discovered_via": [
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-16T20:50:34.490Z",
-    "last_attempt_at": "2026-11-17T05:11:27+00:00",
+    "sitemap_lastmod": "2026-12-01T19:44:04.863Z",
+    "last_attempt_at": "2026-12-02T01:33:16+00:00",
     "title": "Anthropic commits $10 million to Canadian AI research",
     "published_at": "2026-07-14",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-16",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/news/canadian-ai-research",
     "description": "Anthropic is committing $10M to Canadian research institutions to fund the next generation of AI research.",
     "author": {
@@ -74111,30 +74150,24 @@
     },
     "resources": [],
     "language": "en",
-    "content_hash": "9d9af7231a138e21e7f5642c4f14a42f26ce7a1afa518899b0d91bc14eba56ed",
+    "content_hash": "7259efaa8a666cc4c97bfde901ae201a5ef662a25bcaa5e92b042991b0e54ca4",
     "word_count": 3162,
-    "tags": [
-      "productivity",
-      "life-sciences"
-    ],
-    "tag_evidence": {
-      "productivity": "used Claude Code to review 466 million lines of code across provincial systems in roughly 20 hours",
-      "life-sciences": "developing and evaluating predictive models of treatment for people with mental health conditions, and running large-scale evaluations of fairness in psychiatric AI systems"
-    },
+    "tags": [],
+    "tag_evidence": {},
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/canadian-ai-research",
-    "last_checked_at": "2026-11-17T05:11:27+00:00",
+    "last_checked_at": "2026-12-02T01:33:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:03:42+00:00",
-    "content_updated_at": "2026-11-13T05:03:42+00:00",
+    "content_updated_at": "2026-12-02T01:33:18+00:00",
     "path": "articles/anthropic/2026/0221b1d0649ec5f26c7e",
-    "classification_input_hash": "bac7c8bdd9fe8cb419b093d72eebeb6bfe48520dfabd7a8ff45b597eb397693e",
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "a1bda28d44dfe026e1d4996f0b09f67e83d5ed1f718d76093c9996dece3d3b3c"
   },
   "ed500889a8ff2381f73b": {
     "id": "ed500889a8ff2381f73b",
@@ -76804,12 +76837,12 @@
       "https://www.anthropic.com/news",
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-18T21:55:37.420Z",
+    "sitemap_lastmod": "2026-12-01T19:43:29.119Z",
     "title": "Expanding the Cyber Verification Program",
-    "last_attempt_at": "2026-11-19T03:42:38+00:00",
+    "last_attempt_at": "2026-12-02T01:33:15+00:00",
     "published_at": "2026-10-06",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-18",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/news/cyber-verification-program",
     "description": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
     "author": {
@@ -76819,28 +76852,28 @@
     },
     "resources": [],
     "language": "en",
-    "content_hash": "678ecedf94d8210876e2b998a893cc4e3b627f966028cd89e06f7bf074ac21b3",
+    "content_hash": "9d2965d9bce54d355574bb2fe756f3940b345f784d893c67c2fbc14d5e8a530d",
     "word_count": 1695,
     "tags": [
       "llm"
     ],
     "tag_evidence": {
-      "llm": "which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals"
+      "llm": "an evaluation that measures whether models can plan and execute multi-stage cyber operations under realistic constraints"
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/cyber-verification-program",
-    "last_checked_at": "2026-11-19T03:42:39+00:00",
+    "last_checked_at": "2026-12-02T01:33:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:05:27+00:00",
-    "content_updated_at": "2026-11-19T03:42:39+00:00",
+    "content_updated_at": "2026-12-02T01:33:17+00:00",
     "path": "articles/anthropic/2026/2bd8707fdab8226a9f67",
     "aliases": [],
     "resource_links": [],
     "extractor_version": 2,
     "content_quality": "extracted",
-    "classification_input_hash": "2f5db5d5207326fa19e508ce2dbfcdf3c764fcaf1bf9e286bb76bde61d207540"
+    "classification_input_hash": "b2da41df2cc57c0986f0723206e697ea69384240854c69e3b40285e6e7db9174"
   },
   "46e65537a7e36e9d56d7": {
     "id": "46e65537a7e36e9d56d7",
@@ -80777,12 +80810,12 @@
       "https://www.anthropic.com/news",
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-06T10:22:49.000Z",
+    "sitemap_lastmod": "2026-12-01T19:43:31.818Z",
     "title": "Open call for guest investigators in the life sciences",
-    "last_attempt_at": "2026-11-13T05:08:01+00:00",
+    "last_attempt_at": "2026-12-02T01:33:15+00:00",
     "published_at": "2026-10-22",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-06",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
     "description": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
     "author": {
@@ -80793,7 +80826,7 @@
     "resources": [],
     "language": "en",
     "content_hash": "a2e1d7c2eb88f348f4b2e19046712b107fc60ecd2117bd8a699024f14f542a4c",
-    "word_count": 416,
+    "word_count": 457,
     "tags": [
       "life-sciences"
     ],
@@ -80802,7 +80835,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-    "last_checked_at": "2026-11-13T05:08:03+00:00",
+    "last_checked_at": "2026-12-02T01:33:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -80810,7 +80843,10 @@
     "content_updated_at": "2026-11-13T05:08:03+00:00",
     "path": "articles/anthropic/2026/6950f6169e819866442d",
     "classification_input_hash": "2d8af8e6ecf6e22bba808b6583074128d55b9950b7ef6a53b727c82934db51d7",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [],
+    "extractor_version": 2,
+    "content_quality": "extracted"
   },
   "27a5c853589b704d00dc": {
     "id": "27a5c853589b704d00dc",
@@ -82030,12 +82066,12 @@
       "https://www.anthropic.com/news",
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-10T11:32:16.000Z",
+    "sitemap_lastmod": "2026-12-01T19:43:36.866Z",
     "title": "Anthropic launches roadshow for proposed initial public offering",
-    "last_attempt_at": "2026-11-17T05:11:04+00:00",
+    "last_attempt_at": "2026-12-02T01:33:14+00:00",
     "published_at": "2026-11-10",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-10",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
     "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
     "author": {
@@ -82051,7 +82087,7 @@
     "tag_evidence": {},
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/roadshow-launch",
-    "last_checked_at": "2026-11-17T05:11:05+00:00",
+    "last_checked_at": "2026-12-02T01:33:15+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -83880,12 +83916,12 @@
     "discovered_via": [
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-16T20:46:19.203Z",
-    "last_attempt_at": "2026-11-17T05:11:24+00:00",
+    "sitemap_lastmod": "2026-12-01T19:44:02.557Z",
+    "last_attempt_at": "2026-12-02T01:33:16+00:00",
     "title": "Funding better evaluations of AI’s impact on wellbeing",
     "published_at": "2026-08-25",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-16",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/news/wellbeing-research-grants",
     "description": "Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.",
     "author": {
@@ -83907,7 +83943,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/wellbeing-research-grants",
-    "last_checked_at": "2026-11-17T05:11:25+00:00",
+    "last_checked_at": "2026-12-02T01:33:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -85096,12 +85132,12 @@
     "discovered_via": [
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-18T17:12:33.281Z",
-    "last_attempt_at": "2026-11-19T03:43:12+00:00",
+    "sitemap_lastmod": "2026-12-01T13:28:23.563Z",
+    "last_attempt_at": "2026-12-02T01:33:19+00:00",
     "title": "Anthropic Economic Index: Insights from Claude 3.7 Sonnet",
     "published_at": "2025-03-27",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-18",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
     "description": "The second update from the Anthropic Economic Index on how people are using AI.",
     "author": {
@@ -85113,24 +85149,25 @@
       "https://huggingface.co/datasets/Anthropic/EconomicIndex/"
     ],
     "language": "en",
-    "content_hash": "03ea3005fe60bdfa750e448e42df913d48b2828dcf0c94cd11af1881878b55c5",
+    "content_hash": "131c407d9edf7cfba2fa90442cd7763e1dd7c0feb3781ccce9009463314c7228",
     "word_count": 2307,
     "tags": [
+      "llm",
       "productivity"
     ],
     "tag_evidence": {
-      "productivity": "the proportion of usage in several occupational categories has increased modestly, including coding, education and the sciences"
+      "llm": "Claude 3.7 Sonnet's extended thinking mode is predominantly used in technical and creative problem-solving contexts",
+      "productivity": "a rise in the share of usage for coding, as well as educational, science, and healthcare applications"
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
-    "last_checked_at": "2026-11-19T03:43:13+00:00",
+    "last_checked_at": "2026-12-02T01:33:20+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:11:17+00:00",
-    "content_updated_at": "2026-11-13T05:11:17+00:00",
+    "content_updated_at": "2026-12-02T01:33:20+00:00",
     "path": "articles/anthropic/2025/bd647c68a11953f3de3e",
-    "classification_input_hash": "f97f154137fadad874332cb8640f80144f464992f543d1efce87c6bc1091d732",
     "aliases": [],
     "resource_links": [
       {
@@ -85147,7 +85184,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "18d7dc0d412f949fc01eefe8731f65808d7e24b3bfc4b3d63a1a8b4289ab3647"
   },
   "428f6ba6fc7bede22e8e": {
     "id": "428f6ba6fc7bede22e8e",
@@ -85345,12 +85383,12 @@
     "discovered_via": [
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-10-23T20:56:26.000Z",
-    "last_attempt_at": "2026-11-13T05:04:55+00:00",
+    "sitemap_lastmod": "2026-12-01T13:29:32.658Z",
+    "last_attempt_at": "2026-12-02T01:33:18+00:00",
     "title": "Anthropic Education Report: How educators use Claude",
     "published_at": "2025-08-27",
     "date_source": "structured_metadata",
-    "modified_at": "2026-10-23",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
     "description": "Research on 74,000 educator conversations shows how faculty use Claude for teaching, research, and building interactive learning tools.",
     "author": {
@@ -85362,25 +85400,33 @@
       "https://arxiv.org/pdf/2503.04761"
     ],
     "language": "en",
-    "content_hash": "e36f9cdcbfadf745a8e6ecf58fa5f5370dd19fbe9acca45664f1124be934f475",
-    "word_count": 2213,
+    "content_hash": "577b93f1bdb5ea40c1507ea25c752cec1164e45da98d44e2c57364683aa6cc33",
+    "word_count": 2367,
     "tags": [
       "productivity"
     ],
     "tag_evidence": {
-      "productivity": "teachers reported that AI tools saved them an average of 5.9 hours per week"
+      "productivity": "automatically filtered conversations for educator-specific tasks—such as creating syllabi, grading assignments, or developing course materials"
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
-    "last_checked_at": "2026-11-13T05:04:56+00:00",
+    "last_checked_at": "2026-12-02T01:33:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:04:56+00:00",
-    "content_updated_at": "2026-11-13T05:04:56+00:00",
+    "content_updated_at": "2026-12-02T01:33:19+00:00",
     "path": "articles/anthropic/2025/20098dd31ad4a35ca716",
-    "classification_input_hash": "feeaa61490a21fdca152046c769bbd542dad0be486f2101962b51fa7fc150d22",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://arxiv.org/pdf/2503.04761",
+        "label": "research"
+      }
+    ],
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "classification_input_hash": "2ff1e68265d6a5ea7f5f16fac0656052749c32a283396ad8a21377307776c92c"
   },
   "bfcd15c9f4f391713b23": {
     "id": "bfcd15c9f4f391713b23",
@@ -85392,12 +85438,12 @@
     "discovered_via": [
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-10-23T20:56:29.000Z",
-    "last_attempt_at": "2026-11-13T05:11:21+00:00",
+    "sitemap_lastmod": "2026-12-01T13:27:44.421Z",
+    "last_attempt_at": "2026-12-02T01:33:19+00:00",
     "title": "Anthropic Education Report: How university students use Claude",
     "published_at": "2025-04-08",
     "date_source": "structured_metadata",
-    "modified_at": "2026-10-23",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
     "description": "AI systems are no longer just specialized research tools: they’re everyday academic companions. As AIs integrate more deeply into educational environments, we need to consider important questions about learning, assessment, and skill development. Until now, most discussions have relied on surveys and controlled experiments rather than direct evidence of how students naturally integrate AI into their academic work in real settings.",
     "author": {
@@ -85409,8 +85455,8 @@
       "https://arxiv.org/abs/2412.13678"
     ],
     "language": "en",
-    "content_hash": "2d8a833bd898c50421c72c133f4a3b3a8e14399ff3f6bd39dc04bd49534ab7e5",
-    "word_count": 2421,
+    "content_hash": "042b7affd4f1c1f783b01aaaf8744b960419d8e3a42406d76e811538e7e13335",
+    "word_count": 2748,
     "tags": [
       "productivity"
     ],
@@ -85419,15 +85465,23 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
-    "last_checked_at": "2026-11-13T05:11:22+00:00",
+    "last_checked_at": "2026-12-02T01:33:20+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:11:22+00:00",
-    "content_updated_at": "2026-11-13T05:11:22+00:00",
+    "content_updated_at": "2026-12-02T01:33:20+00:00",
     "path": "articles/anthropic/2025/bfcd15c9f4f391713b23",
-    "classification_input_hash": "f4fc724fd2618c627cfafebd2d27d48f8292a8fd921b734e3e49f5025005b95b",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://arxiv.org/abs/2412.13678",
+        "label": "previous paper on Clio"
+      }
+    ],
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "classification_input_hash": "c315282df56ee71f28b7af8f2b311a198ac6e5d7f5b8b4d56a0038a88ee160d8"
   },
   "e35f1b9db0c287fd5268": {
     "id": "e35f1b9db0c287fd5268",
@@ -85487,12 +85541,12 @@
     "discovered_via": [
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-10-23T20:56:17.000Z",
-    "last_attempt_at": "2026-11-13T05:13:49+00:00",
+    "sitemap_lastmod": "2026-12-01T13:25:00.777Z",
+    "last_attempt_at": "2026-12-02T01:33:16+00:00",
     "title": "Results from the first Anthropic Public Record",
     "published_at": "2026-06-12",
     "date_source": "structured_metadata",
-    "modified_at": "2026-10-23",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/research/anthropic-public-record",
     "description": "Anthropic Public Record is a national survey of attitudes and opinions towards AI.",
     "author": {
@@ -85502,21 +85556,24 @@
     },
     "resources": [],
     "language": "en",
-    "content_hash": "2970cf36274a598f2708963b571ea9905ae22ac1239f79d2579fa0d0efed27ec",
-    "word_count": 2332,
+    "content_hash": "6137c6c6e5fb75a2e76a572e31c73f3e924769a059d5560ec15613d27bd110cf",
+    "word_count": 2638,
     "tags": [],
     "tag_evidence": {},
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/anthropic-public-record",
-    "last_checked_at": "2026-11-13T05:13:50+00:00",
+    "last_checked_at": "2026-12-02T01:33:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:13:50+00:00",
-    "content_updated_at": "2026-11-13T05:13:50+00:00",
+    "content_updated_at": "2026-12-02T01:33:18+00:00",
     "path": "articles/anthropic/2026/feefa717668615c86e26",
-    "classification_input_hash": "2e8f17c2c4ea541ec2294ea763576e3cc7dd833c02f114a7e9cb64029a910810",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [],
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "classification_input_hash": "22b8f9ad99482b258ef03a19e18300b328d0536e67eb1207a64a44997a107961"
   },
   "0817f4ca347754c5703b": {
     "id": "0817f4ca347754c5703b",
@@ -91399,12 +91456,12 @@
     "discovered_via": [
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-10-23T20:56:28.000Z",
-    "last_attempt_at": "2026-11-13T05:07:31+00:00",
+    "sitemap_lastmod": "2026-12-01T13:29:02.900Z",
+    "last_attempt_at": "2026-12-02T01:33:18+00:00",
     "title": "Anthropic Economic Index: AI’s impact on software development",
     "published_at": "2025-04-28",
     "date_source": "structured_metadata",
-    "modified_at": "2026-10-23",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/research/impact-software-development",
     "description": "Data from the Anthropic Economic Index on how software developers are using Claude.",
     "author": {
@@ -91414,27 +91471,30 @@
     },
     "resources": [],
     "language": "en",
-    "content_hash": "a41e03a8b04182b460165f24dddf252f63d800978957749ef77aa3917a20d02d",
-    "word_count": 1999,
+    "content_hash": "8c003cd919a1f31aa92ad1ca885f9e47010dfb9b82adcb09d1d327c8dab535c7",
+    "word_count": 2245,
     "tags": [
       "llm",
       "productivity"
     ],
     "tag_evidence": {
-      "llm": "our new specialist coding “agent” that can independently accomplish chains of complex tasks using a variety of digital tools",
-      "productivity": "We analyzed the 500,000 total Claude interactions (split between Claude Code and Claude.ai"
+      "llm": "Claude Code (our new specialist coding “agent” that can independently accomplish chains of complex tasks using a variety of digital tools)",
+      "productivity": "we conducted an analysis of 500,000 coding-related interactions across Claude.ai"
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/impact-software-development",
-    "last_checked_at": "2026-11-13T05:07:32+00:00",
+    "last_checked_at": "2026-12-02T01:33:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:07:32+00:00",
-    "content_updated_at": "2026-11-13T05:07:32+00:00",
+    "content_updated_at": "2026-12-02T01:33:20+00:00",
     "path": "articles/anthropic/2025/5cdc927c522072475234",
-    "classification_input_hash": "526d321b9b4b890755819b4df739498362bc61b7a6566094dfd77dc4b27ce7e0",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [],
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "classification_input_hash": "da2ec03711dacb15c21cbe9500cb592ecea680aaaee2379fa059a518cb73a0fe"
   },
   "584b5247764d7166796c": {
     "id": "584b5247764d7166796c",
@@ -95623,12 +95683,12 @@
     "discovered_via": [
       "https://www.anthropic.com/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-18T17:12:33.280Z",
-    "last_attempt_at": "2026-11-19T03:43:13+00:00",
+    "sitemap_lastmod": "2026-12-01T13:28:07.892Z",
+    "last_attempt_at": "2026-12-02T01:33:19+00:00",
     "title": "The Anthropic Economic Index",
     "published_at": "2025-02-10",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-18",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
     "description": "Announcement of the new Anthropic Economic Index and description of the new data on AI use in occupations",
     "author": {
@@ -95642,24 +95702,23 @@
       "https://huggingface.co/datasets/Anthropic/EconomicIndex/"
     ],
     "language": "en",
-    "content_hash": "afc8dd805e6f5290a11f1709afdc2fc4fb457ed54dfa16f5a209bd2b70784369",
+    "content_hash": "0f87e1239f2814248e14a2f4bbff016e676cf04724e32157f43b71b4431aefb5",
     "word_count": 2332,
     "tags": [
       "productivity"
     ],
     "tag_evidence": {
-      "productivity": "Today, usage is concentrated in software development and technical writing tasks. Over one-third of occupations (roughly 36%) see AI use in at least a quarter of their associated tasks"
+      "productivity": "usage is concentrated in software development and technical writing tasks"
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
-    "last_checked_at": "2026-11-19T03:43:14+00:00",
+    "last_checked_at": "2026-12-02T01:33:21+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "first_archived_at": "2026-11-13T05:09:59+00:00",
-    "content_updated_at": "2026-11-13T05:09:59+00:00",
+    "content_updated_at": "2026-12-02T01:33:21+00:00",
     "path": "articles/anthropic/2025/9bab7650498e41740749",
-    "classification_input_hash": "2d9ebb9b452db5ec30b7a513505279df78b99d0c8a05ed90481c4f9b0c3faa80",
     "aliases": [],
     "resource_links": [
       {
@@ -95688,7 +95747,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "09748d2b0ae5551c1510f6acf58007cdfc6c1433ce2ad8806b9a752f07c15f3a"
   },
   "4d5e87f558b04761562c": {
     "id": "4d5e87f558b04761562c",
@@ -128520,12 +128580,12 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-26T12:37:52.297Z",
+    "sitemap_lastmod": "2026-12-01T20:33:30.782Z",
     "title": "Holiday Extras is rethinking what it can build with Codex",
     "published_at": "2026-11-12",
     "feed_published_at": "2026-11-12",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-27T02:30:25+00:00",
+    "last_attempt_at": "2026-12-02T01:33:14+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/holidays-extras-codex",
     "description": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
@@ -128547,7 +128607,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "last_checked_at": "2026-11-27T02:30:26+00:00",
+    "last_checked_at": "2026-12-02T01:33:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -153492,12 +153552,12 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-11-27T06:33:52.439Z",
+    "sitemap_lastmod": "2026-12-01T20:25:01.516Z",
     "title": "Introducing ChatGPT Wallet",
     "published_at": "2026-11-13",
     "feed_published_at": "2026-11-13",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-28T15:01:57+00:00",
+    "last_attempt_at": "2026-12-02T01:33:14+00:00",
     "last_error": null,
     "path": "articles/openai/2026/7d4d71d056da02862d0b",
     "modified_at": null,
@@ -153520,7 +153580,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/introducing-chatgpt-wallet",
-    "last_checked_at": "2026-11-28T15:01:59+00:00",
+    "last_checked_at": "2026-12-02T01:33:17+00:00",
     "etag": null,
     "http_last_modified": null,
     "tags": [
@@ -196302,7 +196362,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-12-01T11:59:36+00:00",
+    "last_attempt_at": "2026-12-02T01:33:20+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -196321,7 +196381,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-12-01T11:59:39+00:00",
+    "last_checked_at": "2026-12-02T01:33:23+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -196838,7 +196898,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-12-01T11:59:36+00:00",
+    "last_attempt_at": "2026-12-02T01:33:20+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -196864,7 +196924,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-12-01T11:59:38+00:00",
+    "last_checked_at": "2026-12-02T01:33:23+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -214116,7 +214176,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:17+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -214135,7 +214195,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-12-01T11:59:34+00:00",
+    "last_checked_at": "2026-12-02T01:33:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -242818,7 +242878,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-12-01T11:59:35+00:00",
+    "last_attempt_at": "2026-12-02T01:33:20+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -242844,7 +242904,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-12-01T11:59:38+00:00",
+    "last_checked_at": "2026-12-02T01:33:22+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -242883,7 +242943,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-12-01T11:59:35+00:00",
+    "last_attempt_at": "2026-12-02T01:33:20+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -242909,7 +242969,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-12-01T11:59:38+00:00",
+    "last_checked_at": "2026-12-02T01:33:22+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -243885,7 +243945,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-12-01T11:59:34+00:00",
+    "last_attempt_at": "2026-12-02T01:33:19+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -243904,7 +243964,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-12-01T11:59:37+00:00",
+    "last_checked_at": "2026-12-02T01:33:21+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -244133,7 +244193,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-12-01T11:59:34+00:00",
+    "last_attempt_at": "2026-12-02T01:33:19+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -244152,7 +244212,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-12-01T11:59:36+00:00",
+    "last_checked_at": "2026-12-02T01:33:21+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -244476,7 +244536,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:18+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -244495,7 +244555,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-12-01T11:59:36+00:00",
+    "last_checked_at": "2026-12-02T01:33:20+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -473560,7 +473620,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:17+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -473579,7 +473639,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-12-01T11:59:34+00:00",
+    "last_checked_at": "2026-12-02T01:33:18+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -474505,7 +474565,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:15+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -474531,7 +474591,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-12-01T11:59:33+00:00",
+    "last_checked_at": "2026-12-02T01:33:17+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -474572,7 +474632,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:15+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -474638,7 +474698,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-12-01T11:59:33+00:00",
+    "last_checked_at": "2026-12-02T01:33:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -478837,7 +478897,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-12-01T11:59:34+00:00",
+    "last_attempt_at": "2026-12-02T01:33:19+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -478863,7 +478923,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-12-01T11:59:37+00:00",
+    "last_checked_at": "2026-12-02T01:33:21+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -479162,7 +479222,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:18+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -479181,7 +479241,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-12-01T11:59:35+00:00",
+    "last_checked_at": "2026-12-02T01:33:20+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -489495,7 +489555,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:18+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -489521,7 +489581,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-12-01T11:59:35+00:00",
+    "last_checked_at": "2026-12-02T01:33:19+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -510135,13 +510195,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-26T12:37:52.714Z",
+    "sitemap_lastmod": "2026-12-01T20:16:05.660Z",
     "title": "At Holiday Extras, dots get to work before anyone asks",
     "published_at": "2026-11-16",
     "aliases": [],
     "feed_published_at": "2026-11-16",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-27T02:30:22+00:00",
+    "last_attempt_at": "2026-12-02T01:33:13+00:00",
     "last_error": null,
     "path": "articles/openai/2026/3d4aeac88b69acfaa9cd",
     "modified_at": null,
@@ -510164,7 +510224,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-    "last_checked_at": "2026-11-27T02:30:23+00:00",
+    "last_checked_at": "2026-12-02T01:33:15+00:00",
     "etag": null,
     "http_last_modified": null,
     "tags": [
@@ -510806,14 +510866,14 @@
       "https://blog.google/en-us/sitemap.xml",
       "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
     ],
-    "sitemap_lastmod": "2026-11-16",
+    "sitemap_lastmod": "2026-12-01",
     "title": "Regional voices are rolling out in the Gemini app.",
     "published_at": "2026-11-16",
     "aliases": [],
     "feed_published_at": "2026-11-16",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-23T03:50:35+00:00",
-    "modified_at": "2026-11-16",
+    "last_attempt_at": "2026-12-02T01:33:13+00:00",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices",
     "description": "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect for your app interactions. Pick your favorite voice today.",
     "author": {
@@ -510829,7 +510889,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices",
-    "last_checked_at": "2026-11-23T03:50:36+00:00",
+    "last_checked_at": "2026-12-02T01:33:21+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -511615,13 +511675,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-11-27T06:33:54.083Z",
+    "sitemap_lastmod": "2026-12-01T20:18:06.241Z",
     "title": "Introducing ChatGPT for Sales",
     "published_at": "2026-11-17",
     "aliases": [],
     "feed_published_at": "2026-11-17",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-28T15:01:56+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "path": "articles/openai/2026/3047d7657748ea760feb",
     "modified_at": null,
@@ -511644,7 +511704,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/introducing-chatgpt-for-sales",
-    "last_checked_at": "2026-11-28T15:01:58+00:00",
+    "last_checked_at": "2026-12-02T01:33:15+00:00",
     "etag": null,
     "http_last_modified": null,
     "tags": [
@@ -516952,13 +517012,13 @@
     "discovered_via": [
       "https://blog.google/en-us/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-19",
+    "sitemap_lastmod": "2026-12-01",
     "aliases": [],
-    "last_attempt_at": "2026-11-26T01:29:11+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "title": "Introducing Tool Retrieval in the Gemini API",
     "published_at": "2026-11-19",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-19",
+    "modified_at": "2026-12-01",
     "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
     "description": "Tool Retrieval in the Gemini API lets agents access hundreds of tools while reducing input tokens. Load schemas on demand. Get the details.",
     "author": {
@@ -516968,26 +517028,28 @@
     "resources": [],
     "resource_links": [],
     "language": "en-us",
-    "content_hash": "b4ee2a941b7cfd26272ba784a1b03097c28201c6c207f15572dec06bcdb251d5",
-    "word_count": 845,
+    "content_hash": "4b3b7266496008415e8828c79913d0f0b20a2ed9fab054677af9fe7c014be93d",
+    "word_count": 850,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-    "last_checked_at": "2026-11-26T01:29:15+00:00",
+    "last_checked_at": "2026-12-02T01:33:21+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "tags": [
-      "llm"
+      "llm",
+      "productivity"
     ],
     "tag_evidence": {
-      "llm": "Tool Retrieval lets your agent keep its full tool library on standby and load parameter schemas only when the current task needs them."
+      "llm": "When the model needs a tool, it asks for it by name, the API loads the full schema, and the model calls the function",
+      "productivity": "add a `tool_search` tool to your request and set `defer_loading: true` on the tools you want to hold back"
     },
     "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-20T00:34:43+00:00",
-    "content_updated_at": "2026-11-20T00:34:43+00:00",
+    "content_updated_at": "2026-12-02T01:33:21+00:00",
     "path": "articles/google/2026/056cf0b58a3dbace6833",
-    "classification_input_hash": "b03157960f321c43a094f5d7b0e6e5d00f0e49db4b837633c5cbbc17f1fd3849"
+    "classification_input_hash": "307e324c4114d66eba8448f8521f9addba01e530c10c7c8cef4cd96a5a1d8024"
   },
   "9d9675420d9516dbe7fe": {
     "id": "9d9675420d9516dbe7fe",
@@ -518104,13 +518166,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/learn-webinars/"
     ],
-    "sitemap_lastmod": "2026-11-29T08:31:18.593Z",
+    "sitemap_lastmod": "2026-12-01T15:32:49.776Z",
     "title": "Connected intelligence for in-house legal",
     "published_at": "2026-11-23",
     "aliases": [],
     "feed_published_at": "2026-11-23",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-30T02:07:43+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
     "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
@@ -518131,7 +518193,7 @@
     "extractor_version": 2,
     "content_quality": "short_page",
     "final_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "last_checked_at": "2026-11-30T02:07:44+00:00",
+    "last_checked_at": "2026-12-02T01:33:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -519966,13 +520028,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-11-26T12:37:50.618Z",
+    "sitemap_lastmod": "2026-12-01T19:56:18.052Z",
     "title": "How Intentful uses dots to make more time for growth",
     "published_at": "2026-11-24",
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:31+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/intentful-dots",
     "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
@@ -519993,7 +520055,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/intentful-dots",
-    "last_checked_at": "2026-12-01T04:34:33+00:00",
+    "last_checked_at": "2026-12-02T01:33:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520078,13 +520140,13 @@
       "https://openai.com/sitemap.xml/publication/",
       "https://openai.com/sitemap.xml/science/"
     ],
-    "sitemap_lastmod": "2026-11-30T23:11:38.170Z",
+    "sitemap_lastmod": "2026-12-01T15:17:38.524Z",
     "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
     "published_at": "2026-11-24",
     "aliases": [],
     "feed_published_at": "2026-11-24",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:30+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
@@ -520135,7 +520197,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "last_checked_at": "2026-12-01T04:34:32+00:00",
+    "last_checked_at": "2026-12-02T01:33:15+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520829,7 +520891,7 @@
     "sitemap_lastmod": "2026-11-25T16:27:43.869Z",
     "title": "Migrating our Messages API to Rust",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "published_at": "2026-11-25",
     "date_source": "structured_metadata",
     "modified_at": "2026-11-25",
@@ -520855,7 +520917,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://www.anthropic.com/research/migrating-api-to-rust",
-    "last_checked_at": "2026-12-01T04:34:31+00:00",
+    "last_checked_at": "2026-12-02T01:33:13+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -520887,7 +520949,7 @@
     "sitemap_lastmod": "2026-11-30",
     "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "published_at": "2026-11-25",
     "date_source": "structured_metadata",
     "modified_at": "2026-11-30",
@@ -520968,9 +521030,9 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-    "last_checked_at": "2026-12-01T04:34:31+00:00",
+    "last_checked_at": "2026-12-02T01:33:14+00:00",
     "last_error": null,
-    "etag": "\"9NYnyA\"",
+    "etag": "\"SGK4kg\"",
     "http_last_modified": null,
     "tags": [
       "llm",
@@ -521003,7 +521065,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-25",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:30+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html",
     "description": null,
@@ -521017,7 +521079,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html",
-    "last_checked_at": "2026-12-01T04:34:30+00:00",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521046,7 +521108,7 @@
     "aliases": [],
     "feed_published_at": "2026-11-27",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "modified_at": null,
     "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
     "description": null,
@@ -521060,7 +521122,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
-    "last_checked_at": "2026-12-01T04:34:29+00:00",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521090,7 +521152,7 @@
       "https://www.tencent.com/zh-cn/https-www-tencent-com-inside-hy4-tencents-ai-team-answers-reddits-questions"
     ],
     "sitemap_lastmod": "2026-11-27T08:14:36+00:00",
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:12+00:00",
     "title": "Inside Hy4: Tencent’s AI Team Answers Reddit’s Questions",
     "published_at": "2026-11-27",
     "date_source": "structured_metadata",
@@ -521109,7 +521171,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://www.tencent.net.cn/inside-hy4-tencents-ai-team-answers-reddits-questions",
-    "last_checked_at": "2026-12-01T04:34:33+00:00",
+    "last_checked_at": "2026-12-02T01:33:16+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521136,13 +521198,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-12-01T11:11:13.662Z",
+    "sitemap_lastmod": "2026-12-01T21:34:44.741Z",
     "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
     "published_at": "2026-11-30",
     "aliases": [],
     "feed_published_at": "2026-11-30",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
     "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
@@ -521163,7 +521225,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "last_checked_at": "2026-12-01T11:59:34+00:00",
+    "last_checked_at": "2026-12-02T01:33:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521191,13 +521253,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/company/"
     ],
-    "sitemap_lastmod": "2026-12-01T11:39:13.006Z",
+    "sitemap_lastmod": "2026-12-01T20:51:01.483Z",
     "title": "People must remain in control of the future",
     "published_at": "2026-11-30",
     "aliases": [],
     "feed_published_at": "2026-11-30",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
@@ -521218,7 +521280,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "last_checked_at": "2026-12-01T11:59:33+00:00",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521245,13 +521307,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/startup/"
     ],
-    "sitemap_lastmod": "2026-12-01T11:22:06.403Z",
+    "sitemap_lastmod": "2026-12-01T19:52:01.033Z",
     "title": "Netomi unlocks the agentic web for the enterprise",
     "published_at": "2026-11-30",
     "aliases": [],
     "feed_published_at": "2026-11-30",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/netomi-2026",
     "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
@@ -521272,7 +521334,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/netomi-2026",
-    "last_checked_at": "2026-12-01T11:59:33+00:00",
+    "last_checked_at": "2026-12-02T01:33:14+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521304,7 +521366,7 @@
     "sitemap_lastmod": "2026-11-30T16:23:25.152Z",
     "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "published_at": "2026-11-30",
     "date_source": "structured_metadata",
     "modified_at": "2026-11-30",
@@ -521328,9 +521390,9 @@
     "content_hash": "51b7f9f3b2a34efca3ab2d881133306bc36702799cad7cafd1ec33de5015d3bf",
     "word_count": 123,
     "extractor_version": 2,
-    "content_quality": "extracted",
+    "content_quality": "short_page",
     "final_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-    "last_checked_at": "2026-12-01T04:34:30+00:00",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521361,7 +521423,7 @@
     ],
     "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "published_at": "2026-11-30",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -521376,7 +521438,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "last_checked_at": "2026-12-01T04:34:31+00:00",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521405,7 +521467,7 @@
     ],
     "title": "Claude projects are now in beta on Team and Enterprise plans",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "published_at": "2026-11-30",
     "date_source": "structured_metadata",
     "modified_at": null,
@@ -521420,7 +521482,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-    "last_checked_at": "2026-12-01T04:34:31+00:00",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521500,7 +521562,7 @@
     ],
     "sitemap_lastmod": "2026-11-30",
     "aliases": [],
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "title": "How agents are reshaping software engineering",
     "published_at": "2026-11-30",
     "date_source": "structured_metadata",
@@ -521519,7 +521581,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-    "last_checked_at": "2026-12-01T04:34:30+00:00",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521556,7 +521618,7 @@
     ],
     "feed_published_at": "2026-11-30",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T04:34:29+00:00",
+    "last_attempt_at": "2026-12-02T01:33:11+00:00",
     "modified_at": null,
     "canonical_url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
     "description": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
@@ -521570,7 +521632,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
-    "last_checked_at": "2026-12-01T04:34:31+00:00",
+    "last_checked_at": "2026-12-02T01:33:13+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521603,7 +521665,7 @@
     "aliases": [],
     "feed_published_at": "2026-12-01",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-01T11:59:33+00:00",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
     "description": null,
     "author": null,
     "resources": [],
@@ -521617,15 +521679,270 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://hunyuan.tencent.com/hybiobench",
-    "last_checked_at": "2026-12-01T11:59:33+00:00",
+    "last_checked_at": "2026-12-02T01:33:10+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "All seven models ran at their highest supported reasoning effort (`high` for Hy4, `xhigh` for Qwen4-Max, and `max` for the rest)",
+      "life-sciences": "Spanning five domains—microbiology and genomics, single-cell and spatial omics, protein structure and interactions, genetic variants and clinical medicine"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-12-01T11:59:33+00:00",
+    "content_updated_at": "2026-12-01T11:59:33+00:00",
+    "path": "articles/tencent/2026/8b34079a68046c04309b",
+    "classification_input_hash": "2a974ae75fdefd1cfca60076dce62e1600b4a7d753fc97a6b366a32cb52d14db"
+  },
+  "0578a492dd719d534746": {
+    "id": "0578a492dd719d534746",
+    "source": "openai",
+    "publisher": "openai",
+    "status": "archived",
+    "first_seen_at": "2026-12-02T01:30:59+00:00",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "discovered_via": [
+      "https://openai.com/news/",
+      "https://openai.com/news/rss.xml",
+      "https://openai.com/sitemap.xml/company/",
+      "https://openai.com/sitemap.xml/security/"
+    ],
+    "sitemap_lastmod": "2026-12-01T21:33:30.224Z",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "published_at": "2026-12-01",
+    "aliases": [],
+    "feed_published_at": "2026-12-01",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
+    "modified_at": null,
+    "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "author": null,
+    "resources": [
+      "https://github.com/openai"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "language": "en-US",
+    "page_published_at": "2026-12-01",
+    "content_hash": "aacd840c03e7b74cd05964233824cce6fc74c35dbe6b6a402ee0dcea7e56fa1a",
+    "word_count": 719,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "last_checked_at": "2026-12-02T01:33:15+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Eligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT‑6 Luna through Daybreak Blue to find exploitable flaws in their applications",
+      "productivity": "AWS engineering teams are using Codex to build internal tools and keep code changes moving through review"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-12-02T01:33:15+00:00",
+    "content_updated_at": "2026-12-02T01:33:15+00:00",
+    "path": "articles/openai/2026/0578a492dd719d534746",
+    "classification_input_hash": "8d0469ee25134ca79b1c5b6c50391d315566de918e8f65bf7a4781460e2fbe15"
+  },
+  "8a3a6b050a30c2ccbf1c": {
+    "id": "8a3a6b050a30c2ccbf1c",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-12-02T01:31:24+00:00",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "discovered_via": [
+      "https://deepmind.google/blog/",
+      "https://deepmind.google/sitemap.xml"
+    ],
+    "sitemap_lastmod": "2026-12-01",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "aliases": [],
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
+    "published_at": "2026-12-01",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-12-01",
+    "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "description": "Learn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
+    "author": {
+      "@type": "Person",
+      "name": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl"
+    },
+    "resources": [
+      "https://doi.org/10.1038/s41598-018-21510-x",
+      "https://github.com/google-deepmind",
+      "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+      "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+      "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+        "label": "whitepaper"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+        "label": "whitepaper"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41598-018-21510-x",
+        "label": "Thinning Effects on Biomass and Carbon Stock for Young Taiwania Plantations"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf",
+        "label": "Google DeepMind Science Skills for Antigravity: Towards efficient and reliable scientific workflows."
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "80e2ef5a7448eac17db664d5a5f0df7b1194c3b44017dab65aec8f2b747663ea",
+    "word_count": 2931,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
+    "last_error": null,
+    "etag": "\"SGK4kg\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "we benchmarked models and agent harnesses across **12 manually curated benchmarks (1,036 papers)** from the natural, physical, and social sciences. Each benchmark programmatically scores precision, recall, and F1",
+      "productivity": "Dataset Curator:** Extracts and combines both quantitative and qualitative data across PDFs, figures, and supplementary materials. It condenses weeks of manual spreadsheet curation into hours"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-12-02T01:33:12+00:00",
+    "content_updated_at": "2026-12-02T01:33:12+00:00",
+    "path": "articles/google/2026/8a3a6b050a30c2ccbf1c",
+    "classification_input_hash": "85e5f746bc926e32961a7f6157b503ce5559ceeadf37b9e82796086371366236"
+  },
+  "aefb1c9234289f7ff7c5": {
+    "id": "aefb1c9234289f7ff7c5",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-12-02T01:31:28+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+    "discovered_via": [
+      "https://blog.google/en-us/sitemap.xml"
+    ],
+    "sitemap_lastmod": "2026-12-01",
+    "aliases": [],
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "published_at": "2026-12-01",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-12-01",
+    "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+    "description": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+    "author": {
+      "@type": "Person",
+      "name": "Shekoofeh Azizi"
+    },
+    "resources": [
+      "https://huggingface.co/google/cellgemma-e4b",
+      "https://huggingface.co/spaces/google/cellgemma",
+      "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+        "label": "CellGemma,"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+        "label": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma"
+      },
+      {
+        "url": "https://huggingface.co/spaces/google/cellgemma",
+        "label": "Hugging Face"
+      },
+      {
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "label": "Hugging Face"
+      }
+    ],
+    "language": "en-us",
+    "content_hash": "5d3481a21ad9a13266bc98fd6bf3bc7167245e711bc7200441a4c66397791b1e",
+    "word_count": 1248,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+    "last_checked_at": "2026-12-02T01:33:11+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "life-sciences": "CellGemma predicts how cells react across four major types of biological interventions",
+      "llm": "Built on the Gemma 4 E4B architecture, it doesn't require expensive cloud computing clusters for heavy workloads."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-12-02T01:33:11+00:00",
+    "content_updated_at": "2026-12-02T01:33:11+00:00",
+    "path": "articles/google/2026/aefb1c9234289f7ff7c5",
+    "classification_input_hash": "b9bf39c8aa003cd81992b4cd4569a91c12144cfce16c42e40bbdd85c84728f53"
+  },
+  "78c71abb22e8c65f823c": {
+    "id": "78c71abb22e8c65f823c",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-12-02T01:31:28+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls",
+    "discovered_via": [
+      "https://blog.google/en-us/sitemap.xml"
+    ],
+    "sitemap_lastmod": "2026-12-01",
+    "aliases": [],
+    "last_attempt_at": "2026-12-02T01:33:10+00:00",
+    "title": "Ask Family Link makes managing parental controls easier",
+    "published_at": "2026-12-01",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-12-01",
+    "canonical_url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls",
+    "description": "Ask Family Link simplifies parental controls on Google. Use this Gemini-powered assistant to adjust settings and get tailored digital guidance. Try it now.",
+    "author": {
+      "@type": "Person",
+      "name": "Mindy Brooks"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "content_hash": "e99ee994ff0d196785fc8a93d8989646168110217a281c6829c43d22d339ab23",
+    "word_count": 381,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls",
+    "last_checked_at": "2026-12-02T01:33:12+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
-    "first_archived_at": "2026-12-01T11:59:33+00:00",
-    "content_updated_at": "2026-12-01T11:59:33+00:00",
-    "path": "articles/tencent/2026/8b34079a68046c04309b"
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-12-02T01:33:12+00:00",
+    "content_updated_at": "2026-12-02T01:33:12+00:00",
+    "path": "articles/google/2026/78c71abb22e8c65f823c",
+    "classification_input_hash": "745b8a09b5dfb3685db8548201540639b6975f31a55448f6fba2cae1f8123ba9"
   }
 }

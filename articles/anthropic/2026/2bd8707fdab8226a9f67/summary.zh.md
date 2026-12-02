@@ -1,28 +1,28 @@
 ---
 article_id: 2bd8707fdab8226a9f67
-source_content_hash: 678ecedf94d8210876e2b998a893cc4e3b627f966028cd89e06f7bf074ac21b3
-generated_at: '2026-11-19T03:45:33+00:00'
+source_content_hash: 9d2965d9bce54d355574bb2fe756f3940b345f784d893c67c2fbc14d5e8a530d
+generated_at: '2026-12-02T01:35:19+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 678ecedf94d8210876e2
-source_anchor: In the Red Team Access tier, no blocks occurred, and Claude Opus 5.5
-  successfully completed 34
+batch_id: 9d2965d9bce54d355574
+source_anchor: the same capabilities that enable a security team to find and fix a
+  vulnerability
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:45:33+00:00'
-  source_content_hash: 678ecedf94d8210876e2b998a893cc4e3b627f966028cd89e06f7bf074ac21b3
+  checked_at: '2026-12-02T01:35:19+00:00'
+  source_content_hash: 9d2965d9bce54d355574bb2fe756f3940b345f784d893c67c2fbc14d5e8a530d
   reading_scope: full_text
 ---
 
-# Cyber Verification Program 扩展：面向安全从业者的三档访问计划
+# Anthropic 扩展 Cyber Verification Program：三档网络安全访问分级
 
-博客介绍 Anthropic 将 Project Glasswing 与原 Cyber Verification Program 合并为扩展版 CVP，设 Defense、Red Team、Specialized 三档访问，为通过审核的安全团队提供更强模型和减少拦截的分类器。评测显示 Claude Opus 5.5 在 Red Team Access 档 50 项 CyScenarioBench 任务中无拦截并完成 34 项，接近无防护时的 67.6% 成功率；合作方在 2026 年 4 至 7 月间经 Project Glasswing 报告至少 129,000 个已验证漏洞。
+博客介绍 Anthropic 将 Project Glasswing 与原 CVP 整合为扩展版 Cyber Verification Program，设 Defense Access、Red Team Access 和 Specialized Access 三档，向审核合格的安全团队提供先进模型与降低拦截的分类器。评测显示：无 CVP 时所有任务首条提示即被拦截，Defense Access 档 50 次试验中 46 次被拦截，Red Team Access 档无拦截且完成 34/50 任务，接近无防护时 67.6% 的成功率。博客还报告 Project Glasswing 合作伙伴在 2026 年 4 月至 7 月间发现至少 129,000 个经验证漏洞。
 
-**阅读价值：**帮助安全团队了解三档访问的资格条件、审核时长、数据保留要求与申请渠道，判断哪一档适合自身的防御、渗透测试或关键基础设施红队工作；也说明通用模型仍可用于代码审查、补丁和告警分诊。
+**阅读价值：**帮助网络安全从业者了解三档访问的资格要求、审核时长、安全与数据保留控制，以及申请渠道；也说明通用模型仍可用于代码审查、补丁、自有源码漏洞发现等防御任务。
 
-**证据与限制：**漏洞数量基于 Glasswing 合作方子集的调查数据，官方自认可能低估；CyScenarioBench 结果为官方自评，每项仅五次尝试；Specialized Access 需与美国政府协作深度审核，且当时要求 Enterprise 或 API 计划。
+**证据与限制：**漏洞数量基于 Glasswing 合作伙伴子集的调查数据，官方称可能是低估；CyScenarioBench 为官方自评，仅覆盖 10 个挑战、每档 5 次尝试；Specialized Access 审核需与美国政府协作，仅限组织申请。
 
 [原文](https://www.anthropic.com/news/cyber-verification-program)

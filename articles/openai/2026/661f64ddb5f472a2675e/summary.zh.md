@@ -1,22 +1,27 @@
 ---
 article_id: 661f64ddb5f472a2675e
-source_content_hash: 3883d99e7ede2f48d223f806fa3efc01b99e93aea6ebbd474a42826fbbed7528
-generated_at: '2026-11-13T08:19:03+00:00'
+source_content_hash: b3148ac09f71fe682ad31ca13791d953aab65bb883465d5c21772c742ece20a1
+generated_at: '2026-12-02T01:35:18+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: c96a2b61c76707
-source_anchor: College Planner brings together application requirements, deadlines,
-  tasks, and financial-aid steps
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b3148ac09f71fe682ad3
+source_anchor: those with access sent about 2.7 million more learning-related messages
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-02T01:35:17+00:00'
+  source_content_hash: b3148ac09f71fe682ad31ca13791d953aab65bb883465d5c21772c742ece20a1
+  reading_scope: full_text
 ---
 
-# 帮助青少年学习、规划升学并参与 AI 设计
+# OpenAI介绍ChatGPT for Teens使用情况并推出College Planner与学习工具
 
-文章介绍 ChatGPT for Teens 的早期学习工具使用情况，并预告 College Planner，将学校申请要求、截止日期、任务和助学金步骤汇总，初期面向计划就读四年制大学的美国十至十二年级学生。官方同时介绍多页笔记拍摄、闪卡和测验功能，并支持升学顾问项目及独立学生咨询委员会，让青少年参与工具测试和改进建议。
+博客介绍了ChatGPT for Teens的早期使用数据：有权限的青少年平均多发送约270万条学习相关消息，单周近120万青少年使用Learning Visualizations，超18万使用Study Mode，平均每日使用不足15分钟。官方宣布为美国10-12年级高中生推出College Planner，整合申请要求、截止日期、任务与助学金步骤，并新增多页笔记连续拍摄合成PDF、闪卡与测验功能。此外宣布资助College Advising Corps及波士顿儿童医院Digital Wellness Lab的青少年顾问委员会。
 
-**阅读价值：**为教育者和产品设计者提供学习材料转化、申请事务管理，以及结合顾问支持和学生反馈的设计参考。
+**阅读价值：**了解青少年AI学习工具的官方使用统计、大学申请规划功能设计思路，以及连续拍摄笔记生成闪卡和测验的具体用法；对关注青少年数字健康与AI产品设计的人有参考价值。
 
-**证据与限制：**使用量和休息提醒后的行为属于官方早期观察，不能证明学习成绩、健康或录取结果改善；College Planner 当时尚待推出，初期覆盖范围有限。
+**证据与限制：**数据为OpenAI自报的早期使用统计，未披露完整研究方法；College Planner初始仅面向美国10-12年级、计划就读四年制大学的学生；闪卡多页拍摄功能当时仅在iOS可用，其他功能与计划以博客介绍为准。
 
 [原文](https://openai.com/index/teens-learn-and-plan)
