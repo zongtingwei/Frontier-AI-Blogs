@@ -40322,10 +40322,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-12-02T18:11:04.310Z",
+    "sitemap_lastmod": "2026-12-02T18:25:01.724Z",
     "title": "Helping teens learn, plan, and shape the future of AI",
     "published_at": "2026-10-07",
-    "last_attempt_at": "2026-12-02T18:23:28+00:00",
+    "last_attempt_at": "2026-12-02T18:32:34+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/teens-learn-and-plan",
@@ -40345,7 +40345,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/teens-learn-and-plan",
-    "last_checked_at": "2026-12-02T18:23:30+00:00",
+    "last_checked_at": "2026-12-02T18:32:35+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -196536,7 +196536,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-12-02T18:24:14+00:00",
+    "last_attempt_at": "2026-12-02T18:32:38+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -196555,7 +196555,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-12-02T18:24:15+00:00",
+    "last_checked_at": "2026-12-02T18:32:41+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -197072,7 +197072,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-12-02T18:24:14+00:00",
+    "last_attempt_at": "2026-12-02T18:32:38+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -197098,7 +197098,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-12-02T18:24:14+00:00",
+    "last_checked_at": "2026-12-02T18:32:41+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -214350,7 +214350,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-12-02T18:24:01+00:00",
+    "last_attempt_at": "2026-12-02T18:32:34+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -214369,7 +214369,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-12-02T18:24:02+00:00",
+    "last_checked_at": "2026-12-02T18:32:37+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -243052,7 +243052,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-12-02T18:24:13+00:00",
+    "last_attempt_at": "2026-12-02T18:32:38+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -243078,7 +243078,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-12-02T18:24:14+00:00",
+    "last_checked_at": "2026-12-02T18:32:40+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -243117,7 +243117,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-12-02T18:24:13+00:00",
+    "last_attempt_at": "2026-12-02T18:32:37+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -243143,7 +243143,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-12-02T18:24:13+00:00",
+    "last_checked_at": "2026-12-02T18:32:40+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -244119,7 +244119,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-12-02T18:24:07+00:00",
+    "last_attempt_at": "2026-12-02T18:32:36+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -244138,7 +244138,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-12-02T18:24:08+00:00",
+    "last_checked_at": "2026-12-02T18:32:39+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -244367,7 +244367,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-12-02T18:24:07+00:00",
+    "last_attempt_at": "2026-12-02T18:32:36+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -244386,7 +244386,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-12-02T18:24:07+00:00",
+    "last_checked_at": "2026-12-02T18:32:38+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -244710,7 +244710,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-12-02T18:24:06+00:00",
+    "last_attempt_at": "2026-12-02T18:32:35+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -244729,7 +244729,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-12-02T18:24:06+00:00",
+    "last_checked_at": "2026-12-02T18:32:38+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -473794,7 +473794,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-12-02T18:23:50+00:00",
+    "last_attempt_at": "2026-12-02T18:32:34+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -473813,7 +473813,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-12-02T18:23:50+00:00",
+    "last_checked_at": "2026-12-02T18:32:36+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -474739,7 +474739,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-02T18:23:29+00:00",
+    "last_attempt_at": "2026-12-02T18:32:34+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -474765,7 +474765,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-12-02T18:23:29+00:00",
+    "last_checked_at": "2026-12-02T18:32:36+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -474806,7 +474806,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-02T18:23:27+00:00",
+    "last_attempt_at": "2026-12-02T18:32:34+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -474872,7 +474872,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-12-02T18:23:27+00:00",
+    "last_checked_at": "2026-12-02T18:32:35+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -479071,7 +479071,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-12-02T18:24:08+00:00",
+    "last_attempt_at": "2026-12-02T18:32:37+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -479097,7 +479097,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-12-02T18:24:10+00:00",
+    "last_checked_at": "2026-12-02T18:32:39+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -479396,7 +479396,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-12-02T18:24:06+00:00",
+    "last_attempt_at": "2026-12-02T18:32:35+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -479415,7 +479415,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-12-02T18:24:06+00:00",
+    "last_checked_at": "2026-12-02T18:32:38+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -489729,7 +489729,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-12-02T18:24:02+00:00",
+    "last_attempt_at": "2026-12-02T18:32:35+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -489755,7 +489755,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-12-02T18:24:02+00:00",
+    "last_checked_at": "2026-12-02T18:32:37+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521727,18 +521727,18 @@
     "discovered_via": [
       "https://blog.google/en-us/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-11-30",
+    "sitemap_lastmod": "2026-12-02",
     "aliases": [],
-    "last_attempt_at": "2026-12-02T01:33:10+00:00",
+    "last_attempt_at": "2026-12-02T18:32:34+00:00",
     "title": "How agents are reshaping software engineering",
     "published_at": "2026-11-30",
     "date_source": "structured_metadata",
-    "modified_at": "2026-11-30",
+    "modified_at": "2026-12-02",
     "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
     "description": "Google Antigravity lead Varun Mohan explains how autonomous agents and Gemini 4 models are transforming software engineering. Get the details.",
     "author": {
       "@type": "Person",
-      "name": "Lindsay Schneider"
+      "name": "News from Google Team"
     },
     "resources": [],
     "resource_links": [],
@@ -521748,7 +521748,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-    "last_checked_at": "2026-12-02T01:33:12+00:00",
+    "last_checked_at": "2026-12-02T18:32:35+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -521877,13 +521877,13 @@
       "https://openai.com/sitemap.xml/company/",
       "https://openai.com/sitemap.xml/security/"
     ],
-    "sitemap_lastmod": "2026-12-02T18:06:30.251Z",
+    "sitemap_lastmod": "2026-12-02T18:25:46.144Z",
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "published_at": "2026-12-01",
     "aliases": [],
     "feed_published_at": "2026-12-01",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-02T18:23:00+00:00",
+    "last_attempt_at": "2026-12-02T18:32:34+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
     "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
@@ -521904,7 +521904,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "last_checked_at": "2026-12-02T18:23:00+00:00",
+    "last_checked_at": "2026-12-02T18:32:34+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -523036,5 +523036,47 @@
     "tag_evidence": {},
     "classification_method": "pending_semantic_review",
     "file_updated_at": "2026-12-02T18:25:36+00:00"
+  },
+  "d75d27e44fe63040f902": {
+    "id": "d75d27e44fe63040f902",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-12-02T18:31:52+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+    "discovered_via": [
+      "https://blog.google/en-us/sitemap.xml"
+    ],
+    "sitemap_lastmod": "2026-12-02",
+    "aliases": [],
+    "last_attempt_at": "2026-12-02T18:32:34+00:00",
+    "title": "See what 14 builders are making with Gemini 4 models",
+    "published_at": "2026-12-02",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-12-02",
+    "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+    "description": "See how 14 builders use Google Gemini 4 Carbon, Hydrogen, and Neon to create 3D worlds, games, and data tools. Get the details on these projects.",
+    "author": {
+      "@type": "Person",
+      "name": "Lindsay Schneider"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "content_hash": "86fcf165380dd90cce225c13e69d1815922d91783e8c87cee8e7dbcffdd31e80",
+    "word_count": 919,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+    "last_checked_at": "2026-12-02T18:32:34+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "pending_semantic_review",
+    "first_archived_at": "2026-12-02T18:32:34+00:00",
+    "content_updated_at": "2026-12-02T18:32:34+00:00",
+    "path": "articles/google/2026/d75d27e44fe63040f902"
   }
 }

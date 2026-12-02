@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/all.md)
 
-**6,835 blog posts** · English summaries and archived originals
+**6,836 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 959 |
+| [2026](#2026) | 960 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,14 +33,15 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 959 blog posts</summary>
+<summary>View 960 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 5 blog posts</summary>
+<summary><strong>2026-12</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;02 | [We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.](../../../articles/google/2026/e97a78d5cce1946162fa/original.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) | — |
+| 2026&#8209;12&#8209;02 | [See what 14 builders are making with Gemini 4 models](../../../articles/google/2026/d75d27e44fe63040f902/original.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) | — |
 | 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/original.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | — |
 | 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
 | 2026&#8209;12&#8209;01 | [Accurate scientific data curation and citation verification with Google Antigravity](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.en.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) | [Chinese](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) |

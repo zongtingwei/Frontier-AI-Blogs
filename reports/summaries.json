@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02T18:26:55+00:00",
-  "catalog_total": 9821,
-  "originals_available": 9821,
+  "updated_at": "2026-12-02T18:35:34+00:00",
+  "catalog_total": 9822,
+  "originals_available": 9822,
   "current_summaries": 9790,
-  "pending_summaries": 31,
+  "pending_summaries": 32,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
@@ -16,7 +16,7 @@
       "summarized": 1236
     },
     "google": {
-      "total": 6835,
+      "total": 6836,
       "summarized": 6832
     },
     "qwen": {

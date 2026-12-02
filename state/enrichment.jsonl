@@ -29,3 +29,4 @@
 {"id": "ec5f5e52f3dab25a3a45", "publisher": "anthropic", "path": "articles/anthropic/2026/ec5f5e52f3dab25a3a45", "content_hash": "e2fe203499a20c6400018a722f61100f91694e35dc4884af40a16a5f666a1950", "tags": [], "task": "chinese_summary"}
 {"id": "e97a78d5cce1946162fa", "publisher": "google", "path": "articles/google/2026/e97a78d5cce1946162fa", "content_hash": "926a45b4a5e3bc597c5ebda7647bfe74ab4bf2782029bddb22677622b22d9351", "tags": [], "task": "chinese_summary"}
 {"id": "8914fd3ef0b5b92c8744", "publisher": "google", "path": "articles/google/2026/8914fd3ef0b5b92c8744", "content_hash": "6f35cc10dad61ebcc4c640e288c530da30c4973dec4e36adabbefc305beb1515", "tags": [], "task": "chinese_summary"}
+{"id": "d75d27e44fe63040f902", "publisher": "google", "path": "articles/google/2026/d75d27e44fe63040f902", "content_hash": "86fcf165380dd90cce225c13e69d1815922d91783e8c87cee8e7dbcffdd31e80", "tags": [], "task": "chinese_summary"}
