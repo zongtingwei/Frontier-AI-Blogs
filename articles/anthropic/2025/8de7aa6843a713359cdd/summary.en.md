@@ -1,30 +1,30 @@
 ---
 article_id: 8de7aa6843a713359cdd
-source_content_hash: a1bd850323e9b265ca2c1f5a849ab9e43dbfc754fb376edfda0ddcc4c3531f8c
-source_summary_hash: 73be53791da351300df613eea3b737633087ae26c2bf22f4816d83f83807fbf7
-generated_at: '2026-11-13T10:46:29+00:00'
+source_content_hash: 11b7f1e5d15204fb9a5c02504eaa17b54cf21f0a2f081c091b11043ed48239f0
+source_summary_hash: 6c55eacbc974bba4eec755daf90e00f1b66aa397eedefb8c53684f31daa87621
+generated_at: '2026-12-03T01:54:48+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The curriculum focuses on how staff can use AI more effectively for
-  grant writing,
+source_anchor: discounted access of up to 75% to Claude, connectors to new nonprofit
+  tools
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:13+00:00'
-  input_hash: e36cbc5812234c91bb6f45d0a4965c194546b71630dac8ef75e7ff857ad03b50
+  checked_at: '2026-12-03T01:55:42+00:00'
+  input_hash: 78136aaabc36539675ec53520e3dfa363c849eecb189d7ab7f00573081b85ba1
 ---
 
 # Claude for Nonprofits
 
-Anthropic, with GivingTuesday, launched Claude for Nonprofits, offering eligible nonprofits up to 75% off Team and Enterprise plans, new industry connectors, and a free starter course. Blackbaud, Candid, and Benevity connectors target donor management, grant discovery, and volunteering workflows. Anthropic also described a pilot with more than 60 grantee organizations exploring applications such as grant applications, program analysis, and impact reporting.
+Anthropic partnered with GivingTuesday to launch Claude for Nonprofits, which includes three components: discounts of up to 75% on Team and Enterprise plans (covering Claude Opus 4.6, Sonnet 4.5, and Haiku 4.5), three new open-source connectors for Benevity, Blackbaud, and Candid, and a free course called AI Fluency for Nonprofits aimed at people without technical backgrounds. The post cites usage by the Epilepsy Foundation, International Rescue Committee, and IDinsight, and describes a pilot with Constellation Fund, Robin Hood, and Tipping Point Community supporting over 60 grantees.
 
 ## Practical use
 
-Helps nonprofits identify entry points for grant writing, donor communication, and administrative support, and understand the training and industry tool integration described in the article.
+Nonprofits can use this to learn about discount eligibility, connectable nonprofit tools (donations, CRM, grant data), and how to access the free training course; the course and step-by-step guides can help staff with grant writing, program evaluation, and donor communications.
 
 ## Evidence and limitations
 
-The discount, model, and service list is as stated in the article and does not mean all organizations receive the maximum discount. Efficiency gains are self-reported by individual organizations, the epilepsy-related support case is not evidence of clinical efficacy, and the pilot provided no unified outcome evaluation.
+IDinsight's reported 'up to 16x speed improvement' is company-reported efficiency data; the Epilepsy Foundation and IRC examples are self-reported by the organizations in the blog post, with no independent verification. Discount levels, connector features, and pilot results are all officially published information, and actual eligibility conditions should be checked on the official page.
 
 [Source](https://www.anthropic.com/news/claude-for-nonprofits)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-10-27T10:10:29.869Z",
+  "sitemap_lastmod": "2026-12-02T19:48:15.081Z",
   "title": "OpenAI safety update",
   "published_at": "2024-05-21",
-  "last_attempt_at": "2026-11-13T05:07:09+00:00",
+  "last_attempt_at": "2026-12-03T01:50:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-safety-update",
@@ -27,7 +27,7 @@
   ],
   "language": "en-US",
   "content_hash": "83201afce4193139df141f135a50334d7c25a91dd22840fa0d6668b239ae7256",
-  "word_count": 1238,
+  "word_count": 1587,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-safety-update",
-  "last_checked_at": "2026-11-13T05:07:13+00:00",
+  "last_checked_at": "2026-12-03T01:50:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,30 @@
   "path": "articles/openai/2024/55d019e35eea52a2507c",
   "feed_published_at": "2024-05-21",
   "classification_input_hash": "84ca2a268f3d4b46f1986a4ff7b65bee9cd6d5f6477caac0bbe9eb31c12bda7b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.13208",
+      "label": "our systems’ robustness to attacks like jailbreaks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "early work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.04246",
+      "label": "influence operations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-05-21",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

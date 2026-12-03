@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:50.702Z",
+  "sitemap_lastmod": "2026-12-02T20:13:41.353Z",
   "title": "Vixen and Keyhole Panda: China-linked cyber operations",
   "published_at": "2025-06-01",
-  "last_attempt_at": "2026-11-16T08:41:32+00:00",
+  "last_attempt_at": "2026-12-03T01:49:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "e95d68b3f163a8fb1b99d9375298a0dad54ce9be5945ff209f465d4f0cdffc14",
-  "word_count": 625,
+  "word_count": 636,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
-  "last_checked_at": "2026-11-16T08:41:34+00:00",
+  "last_checked_at": "2026-12-03T01:49:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

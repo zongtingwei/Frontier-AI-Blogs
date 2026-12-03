@@ -1,30 +1,29 @@
 ---
 article_id: 056cf0b58a3dbace6833
-source_content_hash: 4b3b7266496008415e8828c79913d0f0b20a2ed9fab054677af9fe7c014be93d
-source_summary_hash: 8e8694331e6785a4b7937eb16a281349f667024d065b76b4ed7f4f8ca35925ad
-generated_at: '2026-12-02T01:36:03+00:00'
+source_content_hash: f47bae176d6b2896178d7318d8e4ee3d74ea32d7ae7d07c2bb83ee2fb8c0b73d
+source_summary_hash: 8aadf40847a6884b5ba7d80bb542f12685c727b9cfe829d25c2a8679b6a67ddb
+generated_at: '2026-12-03T01:54:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Tool Retrieval lets your agent keep its full tool library on standby
-  and load parameter schemas only when the current task needs them.
+source_anchor: sending every full parameter schema on every request adds up fast
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-02T01:36:56+00:00'
-  input_hash: c50a7b295f3109afefa00b8dfb0c4a1a18a28b89a0519503a59d76688e0ab8eb
+  checked_at: '2026-12-03T01:55:45+00:00'
+  input_hash: 93587488714a32c6b952de555cc184bc93edc36e970ffae2c593ba2054af3e8b
 ---
 
 # Introducing Tool Retrieval in the Gemini API
 
-The Gemini API introduces Tool Retrieval in preview within the Interactions API. Developers add a `tool_search` tool and set `defer_loading: true` on tools, so the model sees only deferred tools' names and descriptions while parameter schemas are loaded server-side on demand within the same request, reducing input tokens and latency and improving tool selection accuracy. The feature supports server-side search (no self-built index needed) and client-managed retrieval, works with prefix caching and remote MCP servers, applies to Gemini 3.6 and later models (including all Gemini 4 models), and has no separate charge.
+The Gemini API introduces Tool Retrieval in preview within the Interactions API. Setting defer_loading: true on tools and adding a tool_search tool keeps parameter schemas out of context; the model calls tools by name and description as needed, and the API loads the full schema and completes the function call within the same request, with search, loading, and invocation all recorded in interaction.steps. The feature supports server-side search (no self-built index), client-managed retrieval, on-demand loading for remote MCP servers, and is compatible with prefix caching.
 
 ## Practical use
 
-Useful for agents connected to many tools (tens to hundreds) to cut token costs and latency. The post includes Python code examples and the interaction.steps debugging structure, showing how to keep frequently used tools loaded while deferring long-tail ones for server-side or client-side on-demand loading.
+Helps agents connected to many tools (tens to hundreds) reduce input tokens, lower latency, and improve tool selection accuracy. Google states there is no separate charge; schemas are billed as standard input tokens, and loaded schemas are billed the same as pre-declared tools, though developers should evaluate based on their own traffic.
 
 ## Evidence and limitations
 
-The feature was in preview and limited to the Interactions API. Once loaded, deferred schemas count as input tokens in subsequent turns, so savings depend on actual tool library size and usage patterns; the blog recommends testing with your own traffic.
+The feature is in preview, applies only to the Interactions API, and requires Gemini 3.6 and later models (including all Gemini 4 models per official reports). Savings depend on the ratio of unloaded to loaded schemas, and the blog recommends users measure this themselves; the example code reflects the documentation at the time of writing.
 
 [Source](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval)

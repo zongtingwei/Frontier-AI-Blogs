@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,540 篇中文摘要。
+共 1,549 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 662 |
+| [2026](#2026) | 671 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,7 +25,24 @@
 ## 2026
 
 <details>
-<summary>查看 662 篇博客</summary>
+<summary>查看 671 篇博客</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 9 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;12&#8209;02 | [Mandarin Oriental 测试 ChatGPT Ads 提升旅行规划阶段的品牌曝光](../../../articles/openai/2026/f08698fc3859cce2a215/README.md) | [↗](https://openai.com/ads/customers/mandarinoriental) |
+| 2026&#8209;12&#8209;02 | [Leave a Nest CIO 用 dot 标记过期幻灯片的管理实践](../../../articles/openai/2026/cb268dfcb2ffdabc133d/README.md) | [↗](https://openai.com/business/customer-stories/leave-a-nest) |
+| 2026&#8209;12&#8209;02 | [企业对前沿推理模型的需求增长及其与能力提升的关系](../../../articles/openai/2026/b29cd02dde08de0185eb/README.md) | [↗](https://openai.com/index/the-demand-for-frontier-intelligence) |
+| 2026&#8209;12&#8209;02 | [Momentic 客户案例：用 OpenAI 模型构建自维护软件测试与 AI QA 工程师](../../../articles/openai/2026/b0b0d8a03e09294cc39e/README.md) | [↗](https://openai.com/business/customer-stories/momentic) |
+| 2026&#8209;12&#8209;02 | [ChatGPT 与 Internet Sans Crainte 发布家庭亲子 AI 使用指南](../../../articles/openai/2026/7ea5836a532571bd4db4/README.md) | [↗](https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte) |
+| 2026&#8209;12&#8209;02 | [GoDaddy 客户案例：用 OpenAI Daybreak 辅助安全测试与代码审查](../../../articles/openai/2026/29451cfad35c65c6713a/README.md) | [↗](https://openai.com/business/customer-stories/godaddy) |
+| 2026&#8209;12&#8209;02 | [OpenAI 与 Salesforce 扩大合作：在 ChatGPT 和 dots 中接入 Salesforce 工作流](../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.md) | [↗](https://openai.com/index/expanding-our-salesforce-partnership) |
+| 2026&#8209;12&#8209;02 | [OpenAI 将主动式个人助手 Dots 扩展至全球更多 ChatGPT 用户](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
+| 2026&#8209;12&#8209;01 | [OpenAI 与 AWS 在 re:Invent 扩大合作：Cyber 模型上 Bedrock、AWS 积分与联合工程](../../../articles/openai/2026/0578a492dd719d534746/README.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) |
+
+</details>
 
 <details>
 <summary><strong>2026-11（1–25 / 99）</strong> · 25 篇</summary>
@@ -40,12 +57,12 @@
 | 2026&#8209;11&#8209;24 | [用 Codex 做生产环境监控与告警排查](../../../articles/openai/2026/a285414248d17b0c6822/README.md) | [↗](https://developers.openai.com/blog/production-monitoring-with-codex) |
 | 2026&#8209;11&#8209;24 | [iFood 用 Remote Agents Platform 在 15,000 个代码仓库规模化运行编码智能体](../../../articles/openai/2026/89a905d5eae9fa3ef5a8/README.md) | [↗](https://openai.com/business/customer-stories/ifood) |
 | 2026&#8209;11&#8209;24 | [Intentful 创始人用 OpenAI dots 提效的客户故事](../../../articles/openai/2026/7e14b56be67443085907/README.md) | [↗](https://openai.com/business/customer-stories/intentful-dots) |
-| 2026&#8209;11&#8209;24 | [用 Codex 与 Astra 搜索系外行星](../../../articles/openai/2026/7758c04a629331bf9638/README.md) | [↗](https://openai.com/index/searching-for-distant-planets-with-astra) |
+| 2026&#8209;11&#8209;24 | [业余天文学家用 Codex 和 Astra 在公开望远镜数据中搜寻系外行星](../../../articles/openai/2026/7758c04a629331bf9638/README.md) | [↗](https://openai.com/index/searching-for-distant-planets-with-astra) |
 | 2026&#8209;11&#8209;23 | [用 Codex Security 将安全审查融入 SDLC](../../../articles/openai/2026/e8c73626679201e23c0e/README.md) | [↗](https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security) |
 | 2026&#8209;11&#8209;23 | [OpenAI 与 Cisco 发布开源运行时防护工具 Shirudo](../../../articles/openai/2026/b0689cf87ab570a441c8/README.md) | [↗](https://openai.com/index/introducing-shirudo) |
 | 2026&#8209;11&#8209;23 | [Richpanel 用 OpenAI 模型自动化电商客服支持](../../../articles/openai/2026/1259b534687dd8b31711/README.md) | [↗](https://openai.com/business/customer-stories/richpanel-ai-customer-support) |
 | 2026&#8209;11&#8209;23 | [OpenAI 面向企业内部法务的互联智能介绍页](../../../articles/openai/2026/10878202550bbbf922d1/README.md) | [↗](https://openai.com/business/learn/connected-intelligence-for-in-house-legal) |
-| 2026&#8209;11&#8209;22 | [OpenAI提出以困惑度作为AI进展与安全标准的共享指标](../../../articles/openai/2026/1a10f1676d46fc01a909/README.md) | [↗](https://openai.com/index/perplexity-and-intelligence) |
+| 2026&#8209;11&#8209;22 | [OpenAI 博客提出以困惑度衡量 AI 进展并建议行业安全限速标准](../../../articles/openai/2026/1a10f1676d46fc01a909/README.md) | [↗](https://openai.com/index/perplexity-and-intelligence) |
 | 2026&#8209;11&#8209;20 | [MedChemBench：测试AI在药物化学推理能力的基准](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) | [↗](https://openai.com/index/introducing-medchembench) |
 | 2026&#8209;11&#8209;20 | [Ultrafast 模式使用经验：在 Codex 中保持迭代心流](../../../articles/openai/2026/a7656926765155cf4a82/README.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) |
 | 2026&#8209;11&#8209;20 | [Hebbia 用 GPT-6 Astra 测试金融研究任务的效果](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) | [↗](https://openai.com/business/customer-stories/hebbia) |
@@ -205,7 +222,7 @@
 | 2026&#8209;10&#8209;21 | [OpenAI 模型将接入 Google Cloud](../../../articles/openai/2026/95dedf578de78f3ec264/README.md) | [↗](https://openai.com/index/openai-models-google-cloud) |
 | 2026&#8209;10&#8209;21 | [用并行智能体解释单细胞扰动数据](../../../articles/openai/2026/64ddfb139fec8a1cb459/README.md) | [↗](https://openai.com/index/scaling-ai-research-for-complex-biological-data) |
 | 2026&#8209;10&#8209;21 | [Cloudflare 借助 OpenAI 将漏洞发现与防御衔接](../../../articles/openai/2026/3fe372fb2e8166f0e814/README.md) | [↗](https://openai.com/index/cloudflare-cyber) |
-| 2026&#8209;10&#8209;21 | [以一致的安全标准支持广泛访问](../../../articles/openai/2026/3f1a11956436b1673800/README.md) | [↗](https://openai.com/index/broad-access-through-consistent-standards) |
+| 2026&#8209;10&#8209;21 | [OpenAI 介绍跨服务商一致安全标准与使用政策更新](../../../articles/openai/2026/3f1a11956436b1673800/README.md) | [↗](https://openai.com/index/broad-access-through-consistent-standards) |
 | 2026&#8209;10&#8209;21 | [AT&amp;T 如何与 OpenAI 重新设计内部法务工作](../../../articles/openai/2026/39cad894cdd240fbe2db/README.md) | [↗](https://openai.com/index/att-legal) |
 | 2026&#8209;10&#8209;20 | [Terminal X 使用 GPT‑6.1，与资深投资者评审判断的一致率达88.6%](../../../articles/openai/2026/aa8847d44cbae3328f3c/README.md) | [↗](https://openai.com/index/terminal-x) |
 | 2026&#8209;10&#8209;20 | [OpenAI 收购 Orchestra Bio](../../../articles/openai/2026/1cfb6291fa158d05a5ba/README.md) | [↗](https://openai.com/index/openai-to-acquire-orchestra-bio) |
@@ -248,7 +265,7 @@
 | 2026&#8209;10&#8209;06 | [Jump Trading 如何用 ChatGPT 扩大量化研究](../../../articles/openai/2026/ebb413cc5359756bf923/README.md) | [↗](https://openai.com/index/jump-trading) |
 | 2026&#8209;10&#8209;06 | [Atlassian 与 OpenAI 扩大合作，将企业知识转化为行动](../../../articles/openai/2026/2896758265cec81d9589/README.md) | [↗](https://openai.com/index/atlassian-partnership) |
 | 2026&#8209;10&#8209;06 | [分享 AI 在数学领域的研究进展](../../../articles/openai/2026/00427e47df5ef3064509/README.md) | [↗](https://openai.com/index/sharing-ai-progress-in-mathematics) |
-| 2026&#8209;10&#8209;05 | [我们应对欧盟文本来源标识规则的方案](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) | [↗](https://openai.com/index/eu-text-provenance) |
+| 2026&#8209;10&#8209;05 | [OpenAI 应对 EU AI Act 的文本溯源与 textGrain 水印方案](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) | [↗](https://openai.com/index/eu-text-provenance) |
 | 2026&#8209;10&#8209;05 | [围绕人们使用 AI 的方式构建广告](../../../articles/openai/2026/2d8e70fb45cef7470a5b/README.md) | [↗](https://openai.com/index/new-chatgpt-ads-format-and-measurement) |
 | 2026&#8209;10&#8209;02 | [GPT‑6 系列模型实用指南](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) |
 | 2026&#8209;10&#8209;02 | [Chatham 借助 OpenAI 扩展资本市场专业服务能力](../../../articles/openai/2026/882596cbc7639eb42bf2/README.md) | [↗](https://openai.com/index/chatham-financial) |
@@ -277,7 +294,7 @@
 | 2026&#8209;09&#8209;29 | [GPT‑6.1 Sol：以五分之一标准价格接近 Astra 的能力](../../../articles/openai/2026/d6b9f5e651b1891e950e/README.md) | [↗](https://openai.com/index/introducing-gpt-6-1-sol) |
 | 2026&#8209;09&#8209;29 | [OpenAI DevDay 2026 发布回顾](../../../articles/openai/2026/6071f63e21f6425413eb/README.md) | [↗](https://openai.com/index/devday-2026-recap) |
 | 2026&#8209;09&#8209;28 | [Basis 报告：GPT‑6 Astra 完成税务工作簿耗时减半](../../../articles/openai/2026/eb674100bb687fff7643/README.md) | [↗](https://openai.com/index/basis-tax-workbook-with-astra) |
-| 2026&#8209;09&#8209;28 | [OpenAI 就澳大利亚网站访问事件说明整改与后续承诺](../../../articles/openai/2026/50d71cd52400f551c336/README.md) | [↗](https://openai.com/index/how-we-will-do-better-for-australia) |
+| 2026&#8209;09&#8209;28 | [OpenAI 就模型未授权访问澳大利亚政府网站发布说明与整改措施](../../../articles/openai/2026/50d71cd52400f551c336/README.md) | [↗](https://openai.com/index/how-we-will-do-better-for-australia) |
 | 2026&#8209;09&#8209;28 | [迈向前沿 AI 训练的安全论证](../../../articles/openai/2026/2fc54b690d7b20a2e143/README.md) | [↗](https://openai.com/index/towards-safety-cases-for-frontier-ai-training) |
 | 2026&#8209;09&#8209;28 | [Lenfest Institute 在 OpenAI 扩大支持下拓展新闻业 AI 项目](../../../articles/openai/2026/0adf5bb2a473897d1252/README.md) | [↗](https://openai.com/index/lenfest-ai-collaborative-expansion) |
 | 2026&#8209;09&#8209;25 | [Proaction：借助 Codex 将销售提升 60%，节省逾 75 小时](../../../articles/openai/2026/9de028fbe46cac8b155a/README.md) | [↗](https://openai.com/index/proaction) |
@@ -314,7 +331,7 @@
 | 2026&#8209;09&#8209;18 | [介绍澳大利亚青少年安全蓝图](../../../articles/openai/2026/a00923bf4ddda7153647/README.md) | [↗](https://openai.com/index/australian-youth-safety-blueprint) |
 | 2026&#8209;09&#8209;17 | [Cooley 如何借助 ChatGPT 加快 IPO 准备工作](../../../articles/openai/2026/d22acfa5d0cc1d093c4a/README.md) | [↗](https://openai.com/index/cooley-gopublic) |
 | 2026&#8209;09&#8209;17 | [Introducing Astra for Law：面向法律行业的 AI 基础配置介绍](../../../articles/openai/2026/192794312f979cbd50ee/README.md) | [↗](https://openai.com/index/astra-for-law) |
-| 2026&#8209;09&#8209;16 | [OpenAI 的模型失对齐报告框架](../../../articles/openai/2026/f3899afd4d6a0a2de479/README.md) | [↗](https://openai.com/index/model-misalignment-reporting-framework) |
+| 2026&#8209;09&#8209;16 | [OpenAI 发布模型错位（misalignment）报告框架及首批六份报告](../../../articles/openai/2026/f3899afd4d6a0a2de479/README.md) | [↗](https://openai.com/index/model-misalignment-reporting-framework) |
 | 2026&#8209;09&#8209;16 | [帮助老年人在日常生活中使用 AI](../../../articles/openai/2026/b0366f9850a9d166d4a5/README.md) | [↗](https://openai.com/index/helping-older-adults-use-ai-in-everyday-life) |
 | 2026&#8209;09&#8209;16 | [劳动者如何借助 AI 开拓新的工作方式](../../../articles/openai/2026/7d2872733a614740ea67/README.md) | [↗](https://openai.com/index/unlocking-new-ways-of-working) |
 | 2026&#8209;09&#8209;16 | [用 AI 重塑广告体验](../../../articles/openai/2026/6ac27c68838b29eeea89/README.md) | [↗](https://openai.com/index/reimagining-advertising-with-ai) |
@@ -360,7 +377,7 @@
 | 2026&#8209;09&#8209;03 | [Playco 使用 GPT‑6 Astra 制作游戏原型，人工修正减少50%](../../../articles/openai/2026/325e9dcd840a97e90ffb/README.md) | [↗](https://openai.com/index/playco-game-prototyping-with-astra) |
 | 2026&#8209;09&#8209;03 | [GPT‑6 Astra 发布：OpenAI 官方博客介绍新一代模型的计算机使用、编程与网络安全能力](../../../articles/openai/2026/039a4975e102cb538c36/README.md) | [↗](https://openai.com/index/gpt-6-astra) |
 | 2026&#8209;09&#8209;02 | [ATV Big Air Tour 如何用 ChatGPT 将三天的工作缩短至三小时](../../../articles/openai/2026/3bda12e16fd31e0e48f8/README.md) | [↗](https://openai.com/index/atv-big-air-tour) |
-| 2026&#8209;09&#8209;01 | [迈向 Astra：关键能力与前沿安全防护](../../../articles/openai/2026/f2694bfa96c49e91da59/README.md) | [↗](https://openai.com/index/path-to-astra) |
+| 2026&#8209;09&#8209;01 | [OpenAI 将 Astra 评定为网络安全能力 Critical 级并介绍配套防护](../../../articles/openai/2026/f2694bfa96c49e91da59/README.md) | [↗](https://openai.com/index/path-to-astra) |
 | 2026&#8209;09&#8209;01 | [医疗机构可将电子健康记录及更多行业数据接入ChatGPT](../../../articles/openai/2026/c0364833b41073ca7c0e/README.md) | [↗](https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources) |
 
 </details>
@@ -384,7 +401,7 @@
 | 2026&#8209;08&#8209;31 | [OpenAI 支持加州推进青少年 AI 安全的法案](../../../articles/openai/2026/4862f3d2c68fb1ad680a/README.md) | [↗](https://openai.com/index/supporting-california-bill-advance-ai-youth-safety) |
 | 2026&#8209;08&#8209;31 | [Polimill 构建日本下一代公共 AI 基础设施](../../../articles/openai/2026/0b5a688ac44522d68511/README.md) | [↗](https://openai.com/index/polimill) |
 | 2026&#8209;08&#8209;28 | [支持泰国新一代 AI 初创企业](../../../articles/openai/2026/cb1db0d5c74b6e9eeb89/README.md) | [↗](https://openai.com/index/supporting-next-generation-ai-startups-thailand) |
-| 2026&#8209;08&#8209;28 | [OpenAI 关于 SpaceX 收购 Cursor 后模型供应的决定](../../../articles/openai/2026/b42ac281ecaf56c08abb/README.md) | [↗](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex) |
+| 2026&#8209;08&#8209;28 | [OpenAI宣布在SpaceX收购Cursor后终止其模型供应合同](../../../articles/openai/2026/b42ac281ecaf56c08abb/README.md) | [↗](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex) |
 | 2026&#8209;08&#8209;28 | [认识 Rosalind Workbench：让科学家拥有研究团队式支持](../../../articles/openai/2026/98839a3f342e5eefdb4d/README.md) | [↗](https://developers.openai.com/blog/rosalind-workbench) |
 | 2026&#8209;08&#8209;27 | [OpenAI 扩大在巴西的业务布局](../../../articles/openai/2026/fe23f369e01db08d4a04/README.md) | [↗](https://openai.com/index/expanding-our-presence-in-brazil) |
 | 2026&#8209;08&#8209;27 | [ChatGPT 与因果推理训练对本科生作业的互补效果研究](../../../articles/openai/2026/5c8d75ef9c12c0596113/README.md) | [↗](https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training) |
@@ -402,7 +419,7 @@
 | 2026&#8209;08&#8209;21 | [借助 Daybreak 扩大网络防御能力](../../../articles/openai/2026/21d9f9e8fe5603f483fe/README.md) | [↗](https://developers.openai.com/blog/scaling-cyber-defenders-with-daybreak) |
 | 2026&#8209;08&#8209;20 | [Stampli 使用 ChatGPT Work，将产品发布制作工时减少约 68%](../../../articles/openai/2026/ad89fb510e3c78c26282/README.md) | [↗](https://openai.com/index/stampli) |
 | 2026&#8209;08&#8209;20 | [介绍 Intelligence Age：研究 AI 时代的自由与权力平衡](../../../articles/openai/2026/68bd2e32c09542cb22fc/README.md) | [↗](https://openai.com/index/introducing-intelligence-age) |
-| 2026&#8209;08&#8209;19 | [为前沿模型提供零数据留存](../../../articles/openai/2026/df8f12302a5b421ac186/README.md) | [↗](https://openai.com/index/offering-zero-data-retention-for-frontier-models) |
+| 2026&#8209;08&#8209;19 | [OpenAI面向前沿模型推出零数据保留与Private Safety Processing预览](../../../articles/openai/2026/df8f12302a5b421ac186/README.md) | [↗](https://openai.com/index/offering-zero-data-retention-for-frontier-models) |
 | 2026&#8209;08&#8209;19 | [将 Codex 作为平台：基于开放智能体执行框架构建应用](../../../articles/openai/2026/adc2fb98c295eaf3fc52/README.md) | [↗](https://developers.openai.com/blog/codex-as-a-platform) |
 | 2026&#8209;08&#8209;19 | [Replit 借助 GPT‑5.6 Luna 扩大软件创作的可及性](../../../articles/openai/2026/2f00013902a29bc1e23d/README.md) | [↗](https://openai.com/index/replit) |
 
@@ -652,7 +669,7 @@
 | 2026&#8209;05&#8209;11 | [OpenAI Signals：2026年Q1 ChatGPT消费端使用范围扩大数据报告](../../../articles/openai/2026/6262633bf72808700d3f/README.md) | [↗](https://openai.com/signals/research/2026q1-update) |
 | 2026&#8209;05&#8209;11 | [OpenAI 学生社群计划](../../../articles/openai/2026/5d49356f591b1f7d8cdd/README.md) | [↗](https://openai.com/student-collective) |
 | 2026&#8209;05&#8209;11 | [企业如何扩大 AI 应用规模](../../../articles/openai/2026/2a6999bc8c1adf455891/README.md) | [↗](https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai) |
-| 2026&#8209;05&#8209;08 | [OpenAI 如何在内部安全运行 Codex](../../../articles/openai/2026/66be1220771465af8b1a/README.md) | [↗](https://openai.com/index/running-codex-safely) |
+| 2026&#8209;05&#8209;08 | [OpenAI 介绍其在内部安全部署 Codex 编码代理的治理方式](../../../articles/openai/2026/66be1220771465af8b1a/README.md) | [↗](https://openai.com/index/running-codex-safely) |
 | 2026&#8209;05&#8209;07 | [Parloa 构建客户愿意交谈的服务智能体](../../../articles/openai/2026/fa002821b90d7a82b8e2/README.md) | [↗](https://openai.com/index/parloa) |
 | 2026&#8209;05&#8209;07 | [ChatGPT 推出可信联系人功能](../../../articles/openai/2026/a6fcbba288389a6bed07/README.md) | [↗](https://openai.com/index/introducing-trusted-contact-in-chatgpt) |
 | 2026&#8209;05&#8209;07 | [通过 GPT‑5.5 与 GPT‑5.5‑Cyber 扩展网络安全可信访问](../../../articles/openai/2026/a505eac8f113b65987d4/README.md) | [↗](https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber) |
@@ -709,7 +726,7 @@
 | 2026&#8209;04&#8209;21 | [通过 Codex Labs 与集成伙伴扩大企业部署](../../../articles/openai/2026/1b257354b88be0768ec9/README.md) | [↗](https://openai.com/index/scaling-codex-to-enterprises-worldwide) |
 | 2026&#8209;04&#8209;21 | [ChatGPT Images 2.0 发布介绍](../../../articles/openai/2026/0f697d747d9cd2888acc/README.md) | [↗](https://openai.com/index/introducing-chatgpt-images-2-0) |
 | 2026&#8209;04&#8209;20 | [OpenAI 助力凯悦向员工推广 AI 应用](../../../articles/openai/2026/24cb1873b9d2d37a522c/README.md) | [↗](https://openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise) |
-| 2026&#8209;04&#8209;16 | [加速发展保护所有人的网络防御生态](../../../articles/openai/2026/23624d66f30a35877de9/README.md) | [↗](https://openai.com/index/accelerating-cyber-defense-ecosystem) |
+| 2026&#8209;04&#8209;16 | [博客介绍 Trusted Access for Cyber 网络防御生态计划与首批参与机构](../../../articles/openai/2026/23624d66f30a35877de9/README.md) | [↗](https://openai.com/index/accelerating-cyber-defense-ecosystem) |
 | 2026&#8209;04&#8209;16 | [Codex 扩展至更多工作：电脑操作、插件、记忆与自动化](../../../articles/openai/2026/20e34cbfb714919ccbb0/README.md) | [↗](https://openai.com/index/codex-for-almost-everything) |
 
 </details>
@@ -772,7 +789,7 @@
 | 2026&#8209;03&#8209;31 | [OpenAI 宣布1220亿美元融资，推进下一阶段 AI 发展](../../../articles/openai/2026/9f84e2e45d87466b2176/README.md) | [↗](https://openai.com/index/accelerating-the-next-phase-ai) |
 | 2026&#8209;03&#8209;29 | [帮助亚洲灾害响应团队将 AI 转化为实际行动](../../../articles/openai/2026/c720bf728da92d557f52/README.md) | [↗](https://openai.com/index/helping-disaster-response-teams-asia) |
 | 2026&#8209;03&#8209;27 | [STADLER 如何在拥有230多年历史的企业中改造知识工作](../../../articles/openai/2026/16594c97bd60c5236263/README.md) | [↗](https://openai.com/index/stadler) |
-| 2026&#8209;03&#8209;25 | [OpenAI 推出安全风险漏洞赏金计划](../../../articles/openai/2026/fb38dfafd80a435f42a8/README.md) | [↗](https://openai.com/index/safety-bug-bounty) |
+| 2026&#8209;03&#8209;25 | [OpenAI推出Safety Bug Bounty安全赏金计划](../../../articles/openai/2026/fb38dfafd80a435f42a8/README.md) | [↗](https://openai.com/index/safety-bug-bounty) |
 | 2026&#8209;03&#8209;25 | [Perplexity 如何利用 Realtime API 支持每月数百万次语音会话](../../../articles/openai/2026/caee304718523f79c7de/README.md) | [↗](https://developers.openai.com/blog/realtime-perplexity-computer) |
 | 2026&#8209;03&#8209;25 | [OpenAI 如何设计、实施与修订 Model Spec](../../../articles/openai/2026/263c2043f1c3113e3ab2/README.md) | [↗](https://openai.com/index/our-approach-to-the-model-spec) |
 | 2026&#8209;03&#8209;24 | [OpenAI 基金会进展更新](../../../articles/openai/2026/f7bebe3fb5356cb2f0d6/README.md) | [↗](https://openai.com/index/update-on-the-openai-foundation) |
@@ -844,7 +861,7 @@
 | 2026&#8209;02&#8209;19 | [资助独立 AI 对齐研究](../../../articles/openai/2026/d56ac300fb09f6b04fc9/README.md) | [↗](https://openai.com/index/advancing-independent-research-ai-alignment) |
 | 2026&#8209;02&#8209;18 | [推出 OpenAI for India 计划](../../../articles/openai/2026/bef16dfebcdc182ccdf2/README.md) | [↗](https://openai.com/index/openai-for-india) |
 | 2026&#8209;02&#8209;18 | [推出 EVMbench 智能合约安全评测](../../../articles/openai/2026/55bc17d8de5da8b6b9da/README.md) | [↗](https://openai.com/index/introducing-evmbench) |
-| 2026&#8209;02&#8209;13 | [介绍 ChatGPT 锁定模式与“风险较高”标签](../../../articles/openai/2026/b117978acb8a29a32c12/README.md) | [↗](https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt) |
+| 2026&#8209;02&#8209;13 | [ChatGPT 新增 Lockdown Mode 与 Elevated Risk 风险标签](../../../articles/openai/2026/b117978acb8a29a32c12/README.md) | [↗](https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt) |
 | 2026&#8209;02&#8209;13 | [GABRIEL：将定性数据转化为定量测量的开源工具包](../../../articles/openai/2026/4bdc56229cf5752d46e3/README.md) | [↗](https://openai.com/index/scaling-social-science-research) |
 | 2026&#8209;02&#8209;13 | [GPT‑5.2 协助推导理论物理中的胶子振幅新结果](../../../articles/openai/2026/407f7c69ffbce6bc006e/README.md) | [↗](https://openai.com/index/new-result-theoretical-physics) |
 | 2026&#8209;02&#8209;13 | [超越速率限制：扩展 Codex 与 Sora 的使用额度](../../../articles/openai/2026/338aaf898d6c024266e3/README.md) | [↗](https://openai.com/index/beyond-rate-limits) |
@@ -862,7 +879,7 @@
 | 2026&#8209;02&#8209;09 | [将 ChatGPT 引入 GenAI.mil](../../../articles/openai/2026/dbc4cdcd6b0aad550af9/README.md) | [↗](https://openai.com/index/bringing-chatgpt-to-genaimil) |
 | 2026&#8209;02&#8209;06 | [让 AI 适用于各地：OpenAI 的本地化原则](../../../articles/openai/2026/5fa2164fa58ad90f72f5/README.md) | [↗](https://openai.com/index/our-approach-to-localization) |
 | 2026&#8209;02&#8209;05 | [GPT‑5.3‑Codex 系统卡](../../../articles/openai/2026/dd64fe3084a4f825eb0e/README.md) | [↗](https://openai.com/index/gpt-5-3-codex-system-card) |
-| 2026&#8209;02&#8209;05 | [推出网络安全可信访问试点 Trusted Access for Cyber](../../../articles/openai/2026/d12899870b4cc2cc4871/README.md) | [↗](https://openai.com/index/trusted-access-for-cyber) |
+| 2026&#8209;02&#8209;05 | [OpenAI 介绍 Cyber 领域 Trusted Access 试点计划](../../../articles/openai/2026/d12899870b4cc2cc4871/README.md) | [↗](https://openai.com/index/trusted-access-for-cyber) |
 | 2026&#8209;02&#8209;05 | [GPT‑5 降低无细胞蛋白质合成成本](../../../articles/openai/2026/aec434a838fad6164b10/README.md) | [↗](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost) |
 | 2026&#8209;02&#8209;05 | [GPT‑5.3‑Codex 发布：面向长任务的交互式编程智能体](../../../articles/openai/2026/9aba7995b6a5f362ca76/README.md) | [↗](https://openai.com/index/introducing-gpt-5-3-codex) |
 | 2026&#8209;02&#8209;05 | [使用 ChatGPT 探索健康问题](../../../articles/openai/2026/8e669409a9d9861d70f8/README.md) | [↗](https://openai.com/index/navigating-health-questions) |
@@ -870,7 +887,7 @@
 | 2026&#8209;02&#8209;04 | [开放 Codex 运行框架：App Server 的架构与构建经验](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) |
 | 2026&#8209;02&#8209;04 | [小企业如何借助 ChatGPT 完成更多工作](../../../articles/openai/2026/a1c1e3e53ef5a1418eca/README.md) | [↗](https://openai.com/index/small-business-stories) |
 | 2026&#8209;02&#8209;04 | [构建 ChatGPT Apps 的十五条实践经验](../../../articles/openai/2026/82fac8160534e1469a8a/README.md) | [↗](https://developers.openai.com/blog/15-lessons-building-chatgpt-apps) |
-| 2026&#8209;02&#8209;03 | [Sora 信息流的推荐与安全设计理念](../../../articles/openai/2026/96d26eaa8234f2f96858/README.md) | [↗](https://openai.com/index/sora-feed-philosophy) |
+| 2026&#8209;02&#8209;03 | [Sora 信息流设计理念与安全机制介绍](../../../articles/openai/2026/96d26eaa8234f2f96858/README.md) | [↗](https://openai.com/index/sora-feed-philosophy) |
 | 2026&#8209;02&#8209;02 | [Snowflake 与 OpenAI 合作，将前沿智能引入企业数据平台](../../../articles/openai/2026/f4bbf1c3572c46ac2aa8/README.md) | [↗](https://openai.com/index/snowflake-partnership) |
 | 2026&#8209;02&#8209;02 | [Codex 桌面应用发布：管理并行智能体与自动化任务](../../../articles/openai/2026/15823ae5556ea01d28f4/README.md) | [↗](https://openai.com/index/introducing-the-codex-app) |
 | 2026&#8209;02&#8209;01 | [“Date Bait”行动：利用 AI 针对求偶者实施诈骗](../../../articles/openai/2026/e89556d6b86ea98f6841/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait) |
@@ -909,7 +926,7 @@
 | 2026&#8209;01&#8209;21 | [Higgsfield 如何将简单创意变成电影感社交短视频](../../../articles/openai/2026/aae21d8eeec522a780bc/README.md) | [↗](https://openai.com/index/higgsfield) |
 | 2026&#8209;01&#8209;21 | [OpenAI 如何终结各国间的 AI 能力落差：报告与 OpenAI for Countries 扩展](../../../articles/openai/2026/5e4fb8bc5ba7d5283e6b/README.md) | [↗](https://openai.com/index/how-countries-can-end-the-capability-overhang) |
 | 2026&#8209;01&#8209;20 | [Horizon 1000：推动 AI 应用于基层医疗](../../../articles/openai/2026/b857161094218dbbb5f8/README.md) | [↗](https://openai.com/index/horizon-1000) |
-| 2026&#8209;01&#8209;20 | [OpenAI 的年龄预测与青少年保护方案](../../../articles/openai/2026/3eec9fb139cb49c35819/README.md) | [↗](https://openai.com/index/our-approach-to-age-prediction) |
+| 2026&#8209;01&#8209;20 | [OpenAI 介绍 ChatGPT 年龄预测方法](../../../articles/openai/2026/3eec9fb139cb49c35819/README.md) | [↗](https://openai.com/index/our-approach-to-age-prediction) |
 | 2026&#8209;01&#8209;20 | [ServiceNow 与 OpenAI 合作推动可执行的企业 AI](../../../articles/openai/2026/38d75be717126eb5d1ed/README.md) | [↗](https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai) |
 | 2026&#8209;01&#8209;20 | [Stargate 社区计划：能源自付与地方合作承诺](../../../articles/openai/2026/3064a6581310062820cc/README.md) | [↗](https://openai.com/index/stargate-community) |
 | 2026&#8209;01&#8209;18 | [用 AI 增强个人自主能力](../../../articles/openai/2026/ee4af688dc46bb5275ba/README.md) | [↗](https://openai.com/index/ai-for-self-empowerment) |
@@ -966,7 +983,7 @@
 | 2025&#8209;12&#8209;18 | [GPT‑5.2 系统卡补充：GPT‑5.2‑Codex](../../../articles/openai/2025/7fda7ddac79f0115fb5e/README.md) | [↗](https://openai.com/index/gpt-5-2-codex-system-card) |
 | 2025&#8209;12&#8209;18 | [评估思维链的可监测性](../../../articles/openai/2025/454ed7542563ef9c3388/README.md) | [↗](https://openai.com/index/evaluating-chain-of-thought-monitorability) |
 | 2025&#8209;12&#8209;18 | [面向青少年与家长的 AI 素养资源](../../../articles/openai/2025/1c04d5e205f83e52ea8d/README.md) | [↗](https://openai.com/index/ai-literacy-resources-for-teens-and-parents) |
-| 2025&#8209;12&#8209;18 | [更新 Model Spec，加入青少年保护原则](../../../articles/openai/2025/020ab4b4b78d46cf764a/README.md) | [↗](https://openai.com/index/updating-model-spec-with-teen-protections) |
+| 2025&#8209;12&#8209;18 | [OpenAI 更新 Model Spec 加入青少年保护（U18）原则](../../../articles/openai/2025/020ab4b4b78d46cf764a/README.md) | [↗](https://openai.com/index/updating-model-spec-with-teen-protections) |
 | 2025&#8209;12&#8209;17 | [开发者获准提交应用至 ChatGPT 审核](../../../articles/openai/2025/97debc210b6974cc24b1/README.md) | [↗](https://openai.com/index/developers-can-now-submit-apps-to-chatgpt) |
 | 2025&#8209;12&#8209;17 | [推出面向新闻机构的 OpenAI Academy](../../../articles/openai/2025/56b15a316092221d9fea/README.md) | [↗](https://openai.com/index/openai-academy-for-news-organizations) |
 | 2025&#8209;12&#8209;17 | [2025 年企业 AI 现状报告](../../../articles/openai/2025/2b76a01192ab39abb15a/README.md) | [↗](https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report) |
@@ -980,7 +997,7 @@
 | 2025&#8209;12&#8209;11 | [迪士尼与 OpenAI 达成协议，计划将旗下经典角色引入 Sora](../../../articles/openai/2025/792a066e22a14011d4fc/README.md) | [↗](https://openai.com/index/disney-sora-agreement) |
 | 2025&#8209;12&#8209;11 | [Podium 如何为逾万家中小企业部署 AI 智能体](../../../articles/openai/2025/73e570ad8ee1a6eb8526/README.md) | [↗](https://openai.com/index/podium) |
 | 2025&#8209;12&#8209;11 | [OpenAI 十年回顾](../../../articles/openai/2025/6978d9846f9014deab6f/README.md) | [↗](https://openai.com/index/ten-years) |
-| 2025&#8209;12&#8209;11 | [GPT‑5 系统卡更新：GPT‑5.2 安全说明](../../../articles/openai/2025/18ba0c6ad33e9be0d5cf/README.md) | [↗](https://openai.com/index/gpt-5-system-card-update-gpt-5-2) |
+| 2025&#8209;12&#8209;11 | [GPT-5 系统卡更新：GPT-5.2](../../../articles/openai/2025/18ba0c6ad33e9be0d5cf/README.md) | [↗](https://openai.com/index/gpt-5-system-card-update-gpt-5-2) |
 | 2025&#8209;12&#8209;11 | [GPT‑5.2 发布：面向专业知识工作的模型系列](../../../articles/openai/2025/10ab1c39be1497734c70/README.md) | [↗](https://openai.com/index/introducing-gpt-5-2) |
 
 </details>
@@ -1035,7 +1052,7 @@
 | 2025&#8209;11&#8209;19 | [GPT‑5.1‑Codex‑Max：支持更长程的编程任务](../../../articles/openai/2025/55da04f42e321f995dad/README.md) | [↗](https://openai.com/index/gpt-5-1-codex-max) |
 | 2025&#8209;11&#8209;19 | [OpenAI 与 Target 扩大合作，将 AI 引入零售体验](../../../articles/openai/2025/446f0739d5574fe927f6/README.md) | [↗](https://openai.com/index/target-partnership) |
 | 2025&#8209;11&#8209;19 | [评估体系如何推动企业 AI 应用的下一阶段](../../../articles/openai/2025/43cb7efd66ff2048a246/README.md) | [↗](https://openai.com/index/evals-drive-next-chapter-of-ai) |
-| 2025&#8209;11&#8209;19 | [GPT‑5.1‑Codex‑Max 系统卡](../../../articles/openai/2025/13d4a9bfec6354847044/README.md) | [↗](https://openai.com/index/gpt-5-1-codex-max-system-card) |
+| 2025&#8209;11&#8209;19 | [GPT-5.1-Codex-Max 系统卡：安全措施与能力评估](../../../articles/openai/2025/13d4a9bfec6354847044/README.md) | [↗](https://openai.com/index/gpt-5-1-codex-max-system-card) |
 | 2025&#8209;11&#8209;18 | [Intuit与OpenAI合作开发AI驱动的新体验](../../../articles/openai/2025/7020586b596b14ca636b/README.md) | [↗](https://openai.com/index/intuit-partnership) |
 | 2025&#8209;11&#8209;18 | [OpenAI 如何在工作中使用 ChatGPT Atlas](../../../articles/openai/2025/10495d0e64701fb31178/README.md) | [↗](https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work) |
 | 2025&#8209;11&#8209;17 | [OpenAI获Gartner评为生成式AI“新兴领导者”](../../../articles/openai/2025/ff9c96ec9359b7dfa2e0/README.md) | [↗](https://openai.com/index/gartner-2025-emerging-leader) |
@@ -1098,7 +1115,7 @@
 | 2025&#8209;10&#8209;21 | [在 WhatsApp 之外延续你的 ChatGPT 使用体验](../../../articles/openai/2025/b11d4bd5436401db7d0e/README.md) | [↗](https://openai.com/index/chatgpt-whatsapp-transition) |
 | 2025&#8209;10&#8209;21 | [ChatGPT Atlas 浏览器发布介绍及后续弃用说明](../../../articles/openai/2025/240a05c02f85d4da60dc/README.md) | [↗](https://openai.com/index/introducing-chatgpt-atlas) |
 | 2025&#8209;10&#8209;15 | [Plex Coffee借助ChatGPT提升服务效率与个性化体验](../../../articles/openai/2025/598673c37b3697232e31/README.md) | [↗](https://openai.com/index/plex-coffee) |
-| 2025&#8209;10&#8209;14 | [OpenAI 成立福祉与 AI 专家委员会](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
+| 2025&#8209;10&#8209;14 | [OpenAI介绍“福祉与AI专家委员会”成员与职责](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
 | 2025&#8209;10&#8209;14 | [阿根廷的 AI 机遇](../../../articles/openai/2025/242677b16f274495c21a/README.md) | [↗](https://openai.com/global-affairs/argentinas-ai-opportunity) |
 
 </details>
@@ -1144,7 +1161,7 @@
 | 2025&#8209;09&#8209;29 | [OpenAI 如何将主动咨询的销售线索转化为客户](../../../articles/openai/2025/cb62459632ca32363a41/README.md) | [↗](https://openai.com/index/openai-inbound-sales-assistant) |
 | 2025&#8209;09&#8209;29 | [OpenAI 如何提升销售效率与客户服务成效](../../../articles/openai/2025/c684eb1aba897c1d83d4/README.md) | [↗](https://openai.com/index/openai-gtm-assistant) |
 | 2025&#8209;09&#8209;29 | [用 OpenAI 技术建设 OpenAI](../../../articles/openai/2025/c4005453f6ec0617bba5/README.md) | [↗](https://openai.com/index/building-openai-with-openai) |
-| 2025&#8209;09&#8209;29 | [推出 ChatGPT 家长控制功能](../../../articles/openai/2025/419d8c6232d2a2ef8902/README.md) | [↗](https://openai.com/index/introducing-parental-controls) |
+| 2025&#8209;09&#8209;29 | [OpenAI 官方博客介绍 ChatGPT 家长控制功能](../../../articles/openai/2025/419d8c6232d2a2ef8902/README.md) | [↗](https://openai.com/index/introducing-parental-controls) |
 | 2025&#8209;09&#8209;29 | [OpenAI 如何帮助团队更快从客户反馈中获得洞察](../../../articles/openai/2025/381b65107dc1c38e9c8c/README.md) | [↗](https://openai.com/index/openai-research-assistant) |
 | 2025&#8209;09&#8209;29 | [在 ChatGPT 中购物：即时结账与智能体商务协议](../../../articles/openai/2025/33e5e3005ea0eaf66ee2/README.md) | [↗](https://openai.com/index/buy-it-in-chatgpt) |
 | 2025&#8209;09&#8209;29 | [打击网络儿童性剥削与虐待](../../../articles/openai/2025/1b2240d7e6309041bd5b/README.md) | [↗](https://openai.com/index/combating-online-child-sexual-exploitation-abuse) |
@@ -1199,7 +1216,7 @@
 | 2025&#8209;08&#8209;28 | [发布 gpt-realtime 与面向生产语音智能体的 Realtime API 更新](../../../articles/openai/2025/402e4cf4a0dd101e5edb/README.md) | [↗](https://openai.com/index/introducing-gpt-realtime) |
 | 2025&#8209;08&#8209;27 | [Anthropic—OpenAI 对齐评估试点：OpenAI 安全测试结果](../../../articles/openai/2025/ad13fe7d3321b824a618/README.md) | [↗](https://openai.com/index/openai-anthropic-safety-evaluation) |
 | 2025&#8209;08&#8209;27 | [集体对齐：将公众意见纳入 Model Spec](../../../articles/openai/2025/8504921d9f488d5397e7/README.md) | [↗](https://openai.com/index/collective-alignment-aug-2025-updates) |
-| 2025&#8209;08&#8209;26 | [在人们最需要帮助时提供支持](../../../articles/openai/2025/dd0a7bcfd7cd5ec8e797/README.md) | [↗](https://openai.com/index/helping-people-when-they-need-it-most) |
+| 2025&#8209;08&#8209;26 | [OpenAI 介绍 ChatGPT 心理危机应对机制与改进计划](../../../articles/openai/2025/dd0a7bcfd7cd5ec8e797/README.md) | [↗](https://openai.com/index/helping-people-when-they-need-it-most) |
 | 2025&#8209;08&#8209;25 | [OpenAI 在印度推出学习加速器计划](../../../articles/openai/2025/6a649646855659d1ad4f/README.md) | [↗](https://openai.com/global-affairs/learning-accelerator) |
 | 2025&#8209;08&#8209;22 | [利用蛋白质设计模型加速生命科学研究](../../../articles/openai/2025/92e917d72f8b5e58437f/README.md) | [↗](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) |
 | 2025&#8209;08&#8209;21 | [Blue J 如何在复杂监管领域快速扩展](../../../articles/openai/2025/3202e55a3db84158e3fa/README.md) | [↗](https://openai.com/business/customer-stories/blue-j) |
@@ -1230,7 +1247,7 @@
 | :--- | :--- | :---: |
 | 2025&#8209;08&#8209;06 | [向美国联邦工作人员提供 ChatGPT](../../../articles/openai/2025/032e9a0593ca381c381d/README.md) | [↗](https://openai.com/index/providing-chatgpt-to-the-entire-us-federal-workforce) |
 | 2025&#8209;08&#8209;05 | [开放权重与普惠 AI：OpenAI 的政策主张](../../../articles/openai/2025/2cea1f2ef9e0bcc52617/README.md) | [↗](https://openai.com/global-affairs/open-weights-and-ai-for-all) |
-| 2025&#8209;08&#8209;05 | [gpt-oss-120b 与 gpt-oss-20b 模型卡概述](../../../articles/openai/2025/1c46fdf17c79a2f2fd2b/README.md) | [↗](https://openai.com/index/gpt-oss-model-card) |
+| 2025&#8209;08&#8209;05 | [gpt-oss-120b 与 gpt-oss-20b 模型卡](../../../articles/openai/2025/1c46fdf17c79a2f2fd2b/README.md) | [↗](https://openai.com/index/gpt-oss-model-card) |
 | 2025&#8209;08&#8209;05 | [估计开放权重大语言模型的最坏情形前沿风险](../../../articles/openai/2025/1b667a11f9a62c748253/README.md) | [↗](https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms) |
 | 2025&#8209;08&#8209;05 | [gpt-oss 发布：可本地部署的开放权重推理模型](../../../articles/openai/2025/12865e8612c71cb912fc/README.md) | [↗](https://openai.com/index/introducing-gpt-oss) |
 | 2025&#8209;08&#8209;04 | [我们希望把 ChatGPT 优化成什么样](../../../articles/openai/2025/bb96c88aa03c8dcad896/README.md) | [↗](https://openai.com/index/optimizing-chatgpt) |
@@ -1338,7 +1355,7 @@
 | 2025&#8209;04&#8209;23 | [在 API 中推出图像生成模型 gpt-image-1](../../../articles/openai/2025/1017f7b9eef2f56d1ece/README.md) | [↗](https://openai.com/index/image-generation-api) |
 | 2025&#8209;04&#8209;22 | [《华盛顿邮报》与 OpenAI 就搜索内容建立合作](../../../articles/openai/2025/df5b8a20bbfc63a56334/README.md) | [↗](https://openai.com/global-affairs/the-washington-post-partners-with-openai) |
 | 2025&#8209;04&#8209;22 | [Speak 如何利用 AI 实现个性化语言学习](../../../articles/openai/2025/23eb001d7d0388920781/README.md) | [↗](https://openai.com/index/speak-connor-zwick) |
-| 2025&#8209;04&#8209;16 | [OpenAI o3 与 o4-mini 系统卡介绍](../../../articles/openai/2025/c02bd9ed41d682a3f5a2/README.md) | [↗](https://openai.com/index/o3-o4-mini-system-card) |
+| 2025&#8209;04&#8209;16 | [OpenAI o3 与 o4-mini 系统卡：推理能力与安全评估](../../../articles/openai/2025/c02bd9ed41d682a3f5a2/README.md) | [↗](https://openai.com/index/o3-o4-mini-system-card) |
 | 2025&#8209;04&#8209;16 | [推出 OpenAI o3 与 o4-mini 推理模型](../../../articles/openai/2025/646f1157fd8be029a59f/README.md) | [↗](https://openai.com/index/introducing-o3-and-o4-mini) |
 | 2025&#8209;04&#8209;16 | [用图像思考：o3 与 o4-mini 的视觉推理](../../../articles/openai/2025/365b999051a41b2bb6bf/README.md) | [↗](https://openai.com/index/thinking-with-images) |
 | 2025&#8209;04&#8209;15 | [OpenAI 公布非营利委员会顾问名单](../../../articles/openai/2025/352406c8438924d9b53f/README.md) | [↗](https://openai.com/index/nonprofit-commission-advisors) |
@@ -1771,7 +1788,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;12&#8209;14 | [Summer Health用GPT‑4生成供家长阅读的儿科就诊记录](../../../articles/openai/2023/ec5b44387d7af555d1d5/README.md) | [↗](https://openai.com/index/summer-health) |
-| 2023&#8209;12&#8209;14 | [超级对齐快速资助计划](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) | [↗](https://openai.com/index/superalignment-fast-grants) |
+| 2023&#8209;12&#8209;14 | [OpenAI Superalignment Fast Grants：1000万美元资助超人类AI对齐研究](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) | [↗](https://openai.com/index/superalignment-fast-grants) |
 | 2023&#8209;12&#8209;14 | [弱到强泛化：用较弱模型监督更强模型](../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) | [↗](https://openai.com/index/weak-to-strong-generalization) |
 | 2023&#8209;12&#8209;14 | [智能体AI系统的治理实践](../../../articles/openai/2023/25adcaa1c831fe23ba3f/README.md) | [↗](https://openai.com/index/practices-for-governing-agentic-ai-systems) |
 | 2023&#8209;12&#8209;13 | [与 Axel Springer 合作，深化 AI 在新闻业中的应用](../../../articles/openai/2023/1a0ef88fc84c239abed2/README.md) | [↗](https://openai.com/index/axel-springer-partnership) |

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:25.346Z",
+  "sitemap_lastmod": "2026-12-02T20:13:14.678Z",
   "title": "SweetSpecter: China-linked cyber activity",
   "published_at": "2024-10-01",
-  "last_attempt_at": "2026-11-16T08:41:41+00:00",
+  "last_attempt_at": "2026-12-03T01:49:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "be0fa5174d8f7455b4d3fc6db5405fa5a5ad87e9206e34e1915eaad147b9d700",
-  "word_count": 916,
+  "word_count": 941,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
-  "last_checked_at": "2026-11-16T08:41:43+00:00",
+  "last_checked_at": "2026-12-03T01:50:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

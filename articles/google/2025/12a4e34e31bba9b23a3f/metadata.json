@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2025/08/pre-configured-appointment-booking-calendar.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
   ],
   "title": "Let others easily book time with you using the new pre-configured Google Calendar booking page ",
   "published_at": "2025-08-22",

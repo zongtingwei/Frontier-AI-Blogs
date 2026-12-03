@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/conclusion/"
   ],
-  "sitemap_lastmod": "2026-10-19T08:28:50.242Z",
+  "sitemap_lastmod": "2026-12-02T19:45:28.958Z",
   "title": "Attacking machine learning with adversarial examples",
   "published_at": "2017-02-24",
-  "last_attempt_at": "2026-11-13T05:10:30+00:00",
+  "last_attempt_at": "2026-12-03T01:50:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/attacking-machine-learning-with-adversarial-examples",
@@ -35,7 +35,7 @@
   ],
   "language": "en-US",
   "content_hash": "002e2c1b785f1e427c73326e9e723e2bac77f0a4d7fd0131d38949b8a82a3be9",
-  "word_count": 1850,
+  "word_count": 2097,
   "tags": [
     "llm"
   ],
@@ -44,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/attacking-machine-learning-with-adversarial-examples",
-  "last_checked_at": "2026-11-13T05:10:32+00:00",
+  "last_checked_at": "2026-12-03T01:50:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -53,5 +53,70 @@
   "path": "articles/openai/2017/aa725438d590ef1e5657",
   "feed_published_at": "2017-02-24",
   "classification_input_hash": "119259ce71251e0c1c251792162ff38dda11176ef8e829322948c77c71e3262e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1412.6572",
+      "label": "Explaining and Harnessing Adversarial Examples ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1607.02533",
+      "label": "recent research ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.02697",
+      "label": "Practical Black-Box Attacks against Deep Learning Systems using Adversarial Examples ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.04143",
+      "label": "Vulnerability of Deep Reinforcement Learning to Policy Induction Attacks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.5602",
+      "label": "DQN ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.05477",
+      "label": "TRPO ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.01783",
+      "label": "A3C ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/cleverhans",
+      "label": "cleverhans ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/cleverhans",
+      "label": "cleverhans ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/cleverhans/blob/master/tutorials/mnist_tutorial_tf.md",
+      "label": "tutorial ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.04508",
+      "label": "Defensive distillation ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.02531",
+      "label": "Distilling the Knowledge in a Neural Network ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.02697",
+      "label": "Practical Black-Box Attacks against Deep Learning Systems using Adversarial Examples ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.03814",
+      "label": "Towards the Science of Security and Privacy in Machine Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2017-02-24",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

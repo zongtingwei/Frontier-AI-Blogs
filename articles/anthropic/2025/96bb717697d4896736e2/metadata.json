@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "34ca40d2ba2976e26a6341984f688844a81f5ea5abc7d9b2ee1e96e67d175dfe",
   "word_count": 1029,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Skills are folders that include instructions, scripts, and resources that Claude can use to perform given tasks. Skills work across all Claude apps, including Claude.ai, Claude Code, and our API.",
+    "productivity": "This allows users to work directly with Claude in a sidebar in Microsoft Excel, where Claude can read, analyze, modify, and create new Excel workbooks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
   "last_checked_at": "2026-12-02T18:24:02+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0aafcd36c06ca85c03a397f439c316ee2519261956dd012562f68e4c4e43b8ca"
 }

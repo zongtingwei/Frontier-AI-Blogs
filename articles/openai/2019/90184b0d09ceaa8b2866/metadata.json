@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T04:45:57.025Z",
+  "sitemap_lastmod": "2026-12-02T19:45:54.621Z",
   "title": "Testing robustness against unforeseen adversaries",
   "published_at": "2019-08-22",
-  "last_attempt_at": "2026-11-13T05:09:31+00:00",
+  "last_attempt_at": "2026-12-03T01:50:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/testing-robustness",
@@ -31,7 +31,7 @@
   ],
   "language": "en-US",
   "content_hash": "35ad836fc46f665808e7af2a720b3d70636e01b4d683c9d5b343f5fb06b60549",
-  "word_count": 883,
+  "word_count": 1064,
   "tags": [
     "llm"
   ],
@@ -40,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/testing-robustness",
-  "last_checked_at": "2026-11-13T05:09:34+00:00",
+  "last_checked_at": "2026-12-03T01:50:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,5 +49,62 @@
   "path": "articles/openai/2019/90184b0d09ceaa8b2866",
   "feed_published_at": "2019-08-22",
   "classification_input_hash": "96c3822c24a05963d7f370ce582efe9dfe78a936ad3d5e8b1827f7c22abc36b4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/1908.08016",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/ddkang/advex-uar",
+      "label": "(opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.02779",
+      "label": "often ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.04114",
+      "label": "does ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1903.10484",
+      "label": "not ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.08265",
+      "label": "transfer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.13000",
+      "label": "to ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.09665",
+      "label": "adversarial stickers ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1908.08016",
+      "label": "show ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/ddkang/advex-uar",
+      "label": "code package ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/ddkang/advex-uar",
+      "label": "code package ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/ddkang/advex-uar",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-08-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

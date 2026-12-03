@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:51.481Z",
+  "sitemap_lastmod": "2026-12-02T20:14:30.563Z",
   "title": "Sora 2 System Card",
   "published_at": "2025-09-30",
-  "last_attempt_at": "2026-11-16T08:41:22+00:00",
+  "last_attempt_at": "2026-12-03T01:49:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/sora-2-system-card",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "a88d80137b7734dbf8edbfeac7951ae66dfe33a2832284a6010bcdf9d46866f8",
-  "word_count": 291,
+  "word_count": 305,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora-2-system-card",
-  "last_checked_at": "2026-11-16T08:41:25+00:00",
+  "last_checked_at": "2026-12-03T01:49:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

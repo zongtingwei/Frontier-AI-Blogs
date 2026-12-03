@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T11:20:44.435Z",
+  "sitemap_lastmod": "2026-12-02T19:57:07.787Z",
   "title": "Introducing Activation Atlases",
   "published_at": "2019-03-06",
-  "last_attempt_at": "2026-11-13T05:17:48+00:00",
+  "last_attempt_at": "2026-12-03T01:50:25+00:00",
   "last_error": null,
   "path": "articles/openai/2019/e4ccd46451d8f5ccd063",
   "feed_published_at": "2019-03-06",
@@ -32,7 +32,7 @@
   "language": "en-US",
   "page_published_at": "2019-03-06",
   "content_hash": "15dc963ef51b84d42fd9116ca11c72d6d1efa852331f2f23a45e9aa000c6e662",
-  "word_count": 667,
+  "word_count": 858,
   "tags": [
     "llm"
   ],
@@ -43,11 +43,37 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-activation-atlases",
-  "last_checked_at": "2026-11-13T05:17:50+00:00",
+  "last_checked_at": "2026-12-03T01:50:31+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:50+00:00",
   "content_updated_at": "2026-11-13T05:17:50+00:00",
   "classification_input_hash": "6f94854f87dd56ac9246545ccd306552aac872f549cef0938f434525c9dba5be",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/tensorflow/lucid/#activation-atlas-notebooks",
+      "label": "(opens in a new window)"
+    },
+    {
+      "url": "https://pdfs.semanticscholar.org/65d9/94fb778a8d9e0f632659fb33a082949a50d3.pdf",
+      "label": "Early ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1312.6034v2.pdf",
+      "label": "work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1312.6199.pdf",
+      "label": "attack ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1712.09665.pdf",
+      "label": "adversarial patches ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

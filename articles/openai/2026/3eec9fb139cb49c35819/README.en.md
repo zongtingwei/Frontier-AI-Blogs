@@ -1,17 +1,17 @@
-# Our approach to age prediction
+# Our Approach to Age Prediction
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-01-20
 
-OpenAI describes age prediction introduced for ChatGPT consumer accounts, which combines account age, activity times, usage patterns, and self-reported age to flag users who may be under 18 and apply additional content protections. Users misclassified can restore full access via a Persona selfie check, and parents can set controls such as quiet hours; a later page update noted the feature began rolling out in the EU in August 2026.
+OpenAI describes an age-prediction model introduced on the consumer version of ChatGPT that uses behavioral and account signals—including account age, activity times, usage patterns, and self-reported age—to determine whether an account may belong to a user under 18. Accounts flagged as potentially underage automatically receive content restrictions, with parental controls available; users misclassified as minors can verify their age via a selfie through the Persona identity verification service to regain full access.
 
 ## Practical use
 
-Helps readers understand how age prediction, protective measures, and correction of misclassifications relate in the product flow, and offers a reference for evaluating youth-facing product governance.
+Explains how ChatGPT estimates age from behavioral signals at the time, the appeal process for misclassifications, the content categories restricted in under-18 mode, and the available parental control options.
 
 ## Evidence and limitations
 
-No accuracy figures, misclassification distributions, or protection-effectiveness data are published; age estimation is not identity verification, and the rollout details and procedures reflect the historical state recorded in the article.
+This is an official OpenAI product description that does not disclose the model's specific algorithm or accuracy figures; it reflects rollout status as of publication (EU rollout beginning August 2026), and product details may change over time.
 
 [Source](https://openai.com/index/our-approach-to-age-prediction)

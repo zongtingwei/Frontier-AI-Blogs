@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:31.445Z",
+  "sitemap_lastmod": "2026-12-02T20:06:58.794Z",
   "title": "AI literacy resources for teens and parents",
   "published_at": "2025-12-18",
-  "last_attempt_at": "2026-11-16T08:41:08+00:00",
+  "last_attempt_at": "2026-12-03T01:49:31+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "9931a79acb2a20d8db6bce2a93b3fef1397eaefbff10bb706ef76c2d1dbb3073",
-  "word_count": 241,
+  "word_count": 284,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-literacy-resources-for-teens-and-parents",
-  "last_checked_at": "2026-11-16T08:41:10+00:00",
+  "last_checked_at": "2026-12-03T01:49:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

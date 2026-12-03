@@ -1,17 +1,17 @@
-# OpenAI o3 与 o4-mini 系统卡介绍
+# OpenAI o3 与 o4-mini 系统卡：推理能力与安全评估
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-04-16
 
-该页概述 o3 与 o4-mini 如何结合推理、视觉分析和工具调用，并通过大规模强化学习及审慎对齐处理潜在不安全请求。官方称，这是首次依照第二版 Preparedness Framework 发布模型与系统卡；安全咨询组审阅后判断，两款模型在生物与化学、网络安全、AI 自我改进三个跟踪类别中均未达到 High 门槛。
+系统卡介绍 o3 与 o4-mini 结合大规模强化学习训练的思维链推理与完整工具能力（浏览网页、Python、图像与文件分析、图像生成、文件搜索、记忆等），模型可在思考过程中调用工具。安全方面通过 deliberative alignment 让模型在响应时结合安全政策推理。这是 Preparedness Framework 第二版下首次发布，安全顾问组评定两模型在生物化学、网络安全与 AI 自我改进三个跟踪类别均未达到 High 阈值。
 
 ### 用途
 
-帮助读者了解这份系统卡的模型范围、主要安全训练思路和风险分类结论，并定位 Codex 与 Operator 的补充材料入口。
+用于了解两模型的工具使用机制、思维链推理训练方式，以及 Preparedness 框架 V2 下的安全评估结论与风险缓解工作；另附 Codex 与 o3 Operator 两个附录的链接。
 
 ### 证据与限制
 
-给定文本仅为概述，没有详细评测方法、数据或失败案例；低于框架门槛属于特定评估结论，不代表不存在风险，也不能推断链接中补充材料的具体结果。
+为官方自报的系统卡摘要，安全评估由 OpenAI 内部 SAG 审查，评估细节与缓解措施需阅读原文正文；博客未给出具体评测数字。
 
 [原文](https://openai.com/index/o3-o4-mini-system-card)

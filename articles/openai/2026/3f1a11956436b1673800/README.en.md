@@ -1,17 +1,17 @@
-# Broad access through consistent standards
+# Broad Access Through Consistent Standards
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-21
 
-The article describes OpenAI's push for consistent safety standards across direct supply, partner-hosted, and resale channels, requiring partners to maintain safeguards, investigate violations, and coordinate enforcement of restrictions. It announces that usage policies will be updated on November 20, 2026, requiring services that directly provide model access — such as model routers and AI gateways — to obtain review approval in advance, and introduces work on SafetyIDs to distinguish end users and address abuse more precisely without learning their identities.
+OpenAI describes working with customers and partners to align safety policies across services and updating its Usage Policies, effective November 20, 2026. The new policies require services offering direct model access (such as model routers or AI gateways) to first obtain OpenAI review and approval, and require partners to maintain consistent safeguards, investigate violations, and coordinate enforcement. The post also mentions pre-deployment evaluation of capabilities and risks, post-deployment abuse monitoring, and the introduction of SafetyIDs, which allow distinguishing individual end users during investigations without OpenAI learning their identities.
 
 ## Practical use
 
-It helps model distributors and enterprise developers understand cross-channel safety responsibilities, access review requirements, and a governance approach that balances investigation precision with user privacy.
+Helps developers and partners understand compliance requirements for accessing OpenAI models, the approval process, and how abuse-investigation mechanisms like SafetyIDs work.
 
 ## Evidence and limitations
 
-This is a policy statement as of the time of writing, with no complete implementation details or measurements of safeguard effectiveness. SafetyIDs' privacy and enforcement effects are described as mechanisms, and actual outcomes cannot be confirmed from it.
+This is a company-authored description of policies and safety measures; no data or verification is provided on enforcement details, review criteria, or the actual deployment of SafetyIDs.
 
 [Source](https://openai.com/index/broad-access-through-consistent-standards)

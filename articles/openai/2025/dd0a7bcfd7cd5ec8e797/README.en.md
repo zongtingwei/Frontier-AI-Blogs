@@ -1,17 +1,17 @@
-# Helping People When They Need It Most
+# Helping people when they need it most
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-08-26
 
-The article describes ChatGPT's layered safeguards at the time for psychological and emotional crises, including refusing self-harm instructions, providing supportive responses, referring to real-world resources, and human review of risks of harm to others. OpenAI reported GPT-5 produced over 25% fewer undesirable responses than GPT-4o in mental health emergency scenarios, while acknowledging that long conversations can weaken safeguards and that classifiers can miss cases. Planned follow-ups included strengthening real-world referrals, improving help access, and exploring trusted-contact connections and teen protections.
+OpenAI describes ChatGPT's layered safeguards for users in serious mental health crises: training the model to recognize self-harm intent and respond empathetically with help-seeking guidance, referring users to crisis hotlines in the US, UK and elsewhere, and manually reviewing conversations involving planned harm to others, which may be escalated to law enforcement. The company reports that GPT-5 reduces non-ideal responses in mental health emergencies by more than 25% compared to 4o. The post also acknowledges that safeguards may fail in long conversations and that classifiers may underestimate severity, and outlines plans for teen parental controls and possible connections to licensed therapists and emergency contacts.
 
 ## Practical use
 
-Helps clarify the division of labor among model training, content interception, human review, and real-world help channels in crisis support products, and offers design lessons on safeguard degradation in long conversations.
+Documents the specific safeguard design, known failure modes, and officially announced improvement directions for self-harm, harm-to-others, and crisis scenarios at the time, useful for assessing typical AI product safety mechanisms.
 
 ## Evidence and limitations
 
-The improvement figure is a company-reported model performance result, not evidence of clinical efficacy or reduced crisis events, and no full evaluation methodology is given. The professional network and contact-reach-out features were exploratory or planned at the time and should not be treated as launched.
+The content is OpenAI's own account and product planning; the effectiveness of safeguards and the GPT-5 improvement figure are not independently verified, and most described features are planned or exploratory rather than final. It does not cover clinical outcomes.
 
 [Source](https://openai.com/index/helping-people-when-they-need-it-most)

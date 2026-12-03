@@ -4,14 +4,14 @@
 
 Published: 2026-02-05
 
-Anthropic released Claude Opus 4.6, highlighting improvements in coding, long-running agentic tasks, code review, and long-context retrieval, plus a one-million-token context beta. The company reports it leads on multiple coding, reasoning, and knowledge-work benchmarks and scores 76% on the MRCR v2 eight-needle one-million-token retrieval test. Companion updates include adaptive thinking, reasoning effort levels, context compaction, agent teams in Claude Code, Excel enhancements, and a PowerPoint research preview.
+Anthropic introduces Claude Opus 4.6, highlighting improvements in coding, agent task persistence, and reliability on larger codebases, plus the first 1M-token context window (beta) for an Opus-class model. The company reports leading scores on Terminal-Bench 2.0, Humanity's Last Exam, GDPval-AA, and BrowseComp, including a roughly 144 Elo advantage over GPT-5.2 on GDPval-AA. The release also covers adaptive thinking, effort levels, context compaction, agent teams, Claude in Excel, and a PowerPoint research preview.
 
 ## Practical use
 
-Helps with model selection for long-document analysis, complex development, and office tasks, and clarifies trade-offs among reasoning effort, context length, and cost/latency.
+Developers can see the model's reported benchmark numbers, new API parameters (effort, adaptive thinking, context compaction, 128k output), and intended use cases to decide whether to upgrade and how to manage cost and latency.
 
 ## Evidence and limitations
 
-Capability and safety conclusions come from the benchmarks described, which do not guarantee real-world task performance; deeper thinking may raise cost and latency, and some features were in beta or research preview at the time.
+The results are vendor-reported benchmarks from officially selected evaluations, and long-term stability and real-world workflow performance are not independently verified. The 1M context and some features are beta or research previews, and prompts over 200k tokens are billed at higher rates.
 
 [Source](https://www.anthropic.com/news/claude-opus-4-6)

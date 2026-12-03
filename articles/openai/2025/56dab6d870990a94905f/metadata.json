@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:22.003Z",
+  "sitemap_lastmod": "2026-12-02T20:12:21.084Z",
   "title": "Task scam: AI-assisted fake review jobs",
   "published_at": "2025-02-01",
-  "last_attempt_at": "2026-11-16T08:41:38+00:00",
+  "last_attempt_at": "2026-12-03T01:49:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "b1bc61abb4aff686f25302c595853b0b8bef7aa4c7c69f070b596e41b2135793",
-  "word_count": 900,
+  "word_count": 939,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
-  "last_checked_at": "2026-11-16T08:41:40+00:00",
+  "last_checked_at": "2026-12-03T01:49:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

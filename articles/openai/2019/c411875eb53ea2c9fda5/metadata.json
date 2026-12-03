@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T10:47:50.581Z",
+  "sitemap_lastmod": "2026-12-02T19:45:45.790Z",
   "title": "Why responsible AI development needs cooperation on safety",
   "published_at": "2019-07-10",
-  "last_attempt_at": "2026-11-13T05:11:32+00:00",
+  "last_attempt_at": "2026-12-03T01:50:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/cooperation-on-safety",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "51e72aa8f7d82a6d5eb6205206ead4ca0e14937369699fc9886e5184bca9b615",
-  "word_count": 1767,
+  "word_count": 1851,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cooperation-on-safety",
-  "last_checked_at": "2026-11-13T05:11:35+00:00",
+  "last_checked_at": "2026-12-03T01:50:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2019/c411875eb53ea2c9fda5",
   "feed_published_at": "2019-07-10",
   "classification_input_hash": "1529c18ffb25fcd5ac6a0046801547afea16f13fa1c7668893ed7f2f7c7d11a4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/1907.04534",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-07-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

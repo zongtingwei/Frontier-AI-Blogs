@@ -1,21 +1,29 @@
 ---
 article_id: 0dba0c3d7be35ac47490
-source_content_hash: 12f9a872fd8c803698a579f37c645c58730209599e9f915cb251ca97f1f2ec9b
-generated_at: '2026-11-13T06:26:57+00:00'
+source_content_hash: d760a902d08d7a0ba9aa23f8a77abdedc9ddc0106711618a3e6aa9a3d2ec26f2
+generated_at: '2026-12-03T01:53:17+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: e03f6cbadfb298
-source_anchor: Describe what you need and Claude builds a first version.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d760a902d08d7a0ba9aa
+source_anchor: Today, we’re launching [Claude Design](https://claude.com/product/design),
+  a new [Anthropic Labs](https://www.anthropic.com/news/introducing-anthropic-labs)
+  product
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:17+00:00'
+  source_content_hash: d760a902d08d7a0ba9aa23f8a77abdedc9ddc0106711618a3e6aa9a3d2ec26f2
+  reading_scope: full_text
 ---
 
-# Anthropic Labs 推出 Claude Design
+# Anthropic Labs 发布 Claude Design：与 Claude 协作生成设计、原型与幻灯片
 
-文章介绍由 Claude Opus 4.7 驱动的 Claude Design，当时以研究预览形式向 Pro、Max、Team 和 Enterprise 订阅用户逐步开放，用于制作设计稿、交互原型、演示文稿等视觉作品。用户可从文字、文件或代码库起步，通过对话、行内评论和直接编辑迭代，并在授权后复用团队设计系统。作品支持组织内协作、多格式导出，以及打包交接给 Claude Code 实现。
+博客介绍 Anthropic Labs 推出 Claude Design，由 Claude Opus 4.7 驱动，用于创建设计稿、交互原型、幻灯片和营销素材。产品在 onboarding 时通过读取代码库和设计文件构建团队设计系统，支持从文本、图片、文档或网页抓取导入，并可内联评论、直接编辑和调节滑块进行细化。完成后可分享为组织内链接，或导出为 Canva、PDF、PPTX 或独立 HTML，也可打包交接给 Claude Code 实现。
 
-**阅读价值：**帮助设计师、产品经理和营销团队评估从构思、品牌一致性调整到开发交接的工作流程，并了解导出与协作方式。
+**阅读价值：**帮助订阅用户了解 Claude Design 的使用场景（原型、线框图、探索方向、pitch deck、营销素材）和工作流程，以及各订阅计划的可用性与 Enterprise 默认关闭、需管理员开启的设置方式。
 
-**证据与限制：**产品介绍未提供独立质量评测或效率对照；当时使用受订阅额度约束，Enterprise 默认关闭，功能与开放范围仅反映文章发布时状态。
+**证据与限制：**内容为官方产品发布页，属于产品介绍，无第三方评测或使用效果数据；该产品当时以 research preview 形式逐步推出，功能与可用性以官方后续更新为准。
 
 [原文](https://www.anthropic.com/news/claude-design-anthropic-labs)

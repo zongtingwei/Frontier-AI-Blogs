@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/global-affairs/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:53.709Z",
+  "sitemap_lastmod": "2026-12-02T20:11:01.584Z",
   "title": "Introducing the Child Safety Blueprint",
   "published_at": "2026-04-08",
-  "last_attempt_at": "2026-11-16T08:40:47+00:00",
+  "last_attempt_at": "2026-12-03T01:49:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-child-safety-blueprint",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "891c0665fc6897ccad82f80388d0100615c4c7d41da1c6a460ff0f8081f3a73b",
-  "word_count": 693,
+  "word_count": 718,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-child-safety-blueprint",
-  "last_checked_at": "2026-11-16T08:40:50+00:00",
+  "last_checked_at": "2026-12-03T01:49:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

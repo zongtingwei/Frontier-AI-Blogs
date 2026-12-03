@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/conclusion/"
   ],
-  "sitemap_lastmod": "2026-10-19T03:18:41.471Z",
+  "sitemap_lastmod": "2026-12-02T19:45:27.184Z",
   "title": "Lessons learned on language model safety and misuse",
   "published_at": "2022-03-03",
-  "last_attempt_at": "2026-11-13T05:06:20+00:00",
+  "last_attempt_at": "2026-12-03T01:50:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/language-model-safety-and-misuse",
@@ -30,7 +30,7 @@
   ],
   "language": "en-US",
   "content_hash": "a6f0929d00b0e146c90b35ea4f9016454983552c5ed411718097405a8eced6ff",
-  "word_count": 2074,
+  "word_count": 2432,
   "tags": [
     "llm"
   ],
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/language-model-safety-and-misuse",
-  "last_checked_at": "2026-11-13T05:06:23+00:00",
+  "last_checked_at": "2026-12-03T01:50:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,5 +48,50 @@
   "path": "articles/openai/2022/40010aa33c6bb36164e2",
   "feed_published_at": "2022-03-03",
   "classification_input_hash": "c9f43ca5845bf7b6dda778589c3c5eff1ddc794c8d3f05a21d589fa07606e8ed",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "very wide range of tasks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.07258",
+      "label": "remain ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.02503",
+      "label": "poorly ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "data ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.07228",
+      "label": "malicious use of AI ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.09203",
+      "label": "on GPT‑2 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.09203",
+      "label": "proofs of concept ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.06807",
+      "label": "careful ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cltc.berkeley.edu/wp-content/uploads/2020/08/Flight-to-Safety-Critical-AI.pdf",
+      "label": "subsequent ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-03-03",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

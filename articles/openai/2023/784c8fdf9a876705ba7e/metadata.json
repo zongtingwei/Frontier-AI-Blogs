@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-04T05:46:11.455Z",
+  "sitemap_lastmod": "2026-12-02T19:55:01.605Z",
   "title": "Language models can explain neurons in language models",
   "published_at": "2023-05-09",
-  "last_attempt_at": "2026-11-13T05:08:35+00:00",
+  "last_attempt_at": "2026-12-03T01:50:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/language-models-can-explain-neurons-in-language-models",
@@ -20,11 +20,12 @@
   "author": null,
   "resources": [
     "https://github.com/openai",
-    "https://github.com/openai/automated-interpretability"
+    "https://github.com/openai/automated-interpretability",
+    "https://transformer-circuits.pub/2022/solu/index.html"
   ],
   "language": "en-US",
   "content_hash": "e1ab7cf558255adee0f94be06950c22deea7ffc98eb3184c705ba040aecd2b4f",
-  "word_count": 842,
+  "word_count": 943,
   "tags": [
     "llm"
   ],
@@ -33,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/language-models-can-explain-neurons-in-language-models",
-  "last_checked_at": "2026-11-13T05:08:37+00:00",
+  "last_checked_at": "2026-12-03T01:50:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +43,26 @@
   "path": "articles/openai/2023/784c8fdf9a876705ba7e",
   "feed_published_at": "2023-05-09",
   "classification_input_hash": "eb03cde40729a95f1875265556d2320837c6c8c3491d7166cd7bfb9f703d5a3a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/automated-interpretability",
+      "label": "View code and dataset (opens in a new window)"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html",
+      "label": "neurons ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/automated-interpretability",
+      "label": "using publicly available models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-05-09",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

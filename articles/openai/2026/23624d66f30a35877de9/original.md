@@ -2,6 +2,8 @@
 
 Source: https://openai.com/index/accelerating-cyber-defense-ecosystem
 
+# Accelerating the cyber defense ecosystem that protects us all
+
 [<u>Trusted Access for Cyber</u>](https://openai.com/index/scaling-trusted-access-for-cyber-defense) is designed around a simple premise: advanced cyber capabilities should reach defenders broadly, but access should scale with trust, validation, and safeguards. Today we’re sharing the first organizations helping put that approach into practice, from open-source security teams and vulnerability researchers to enterprises operating some of the world’s most complex digital environments.
 
 The strength of this approach comes from the breadth of defenders involved. Cybersecurity is a team sport, and the systems people rely on are protected by organizations of many kinds, from major enterprises and security vendors to researchers, maintainers, public institutions, nonprofits, and smaller teams with limited security resources.

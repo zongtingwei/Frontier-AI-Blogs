@@ -1,22 +1,28 @@
 ---
 article_id: b42ac281ecaf56c08abb
-source_content_hash: cf9770bbf65a5f391f1b4c6c2147f8eced83330dd6a95a5c445ae8015aad9340
-generated_at: '2026-11-13T08:20:36+00:00'
+source_content_hash: 67bf79a7756a23a48f83a49f9494ed6f9c51db18e5deeb74f913523a7df8cb1b
+generated_at: '2026-12-03T01:53:06+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1fa6e1f7e78b2c
-source_anchor: We’ve temporarily extended Cursor’s access to our models beyond November
-  12.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 67bf79a7756a23a48f83
+source_anchor: intend to wind down our contract providing OpenAI models to Cursor,
+  with a proposed shutoff date
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:06+00:00'
+  source_content_hash: 67bf79a7756a23a48f83a49f9494ed6f9c51db18e5deeb74f913523a7df8cb1b
+  reading_scope: full_text
 ---
 
-# OpenAI 关于 SpaceX 收购 Cursor 后模型供应的决定
+# OpenAI宣布在SpaceX收购Cursor后终止其模型供应合同
 
-OpenAI 当时宣布拟终止向 Cursor 提供模型的合同，原建议停供日期为2026年11月12日，并表示将利用合同允许的最长通知期支持开发者过渡。其理由是对 SpaceX 遵守服务条款缺乏信心，并援引控制权变更后的解约窗口及未来模型的合规责任。文首11月12日更新明确，Cursor 的模型访问已获临时延长，未给出新的截止日期。
+OpenAI宣布按合同规定提前通知SpaceX，计划于2026年11月12日停止向Cursor提供OpenAI模型，理由是无法确信SpaceX会遵守其服务条款，并援引Twitter/X及xAI此前违反合同的案例。后续更新显示访问期限被临时延长，并于12月2日与SpaceX达成新协议，OpenAI模型将继续在Grok Build（原Cursor）中可用，Astra模型也将扩大开放。
 
-**阅读价值：**帮助理解模型供应商合作中的控制权变更、合同期限和条款执行问题，也提醒读者结合更新说明判断原停供计划。
+**阅读价值：**了解OpenAI与合作方合同终止及新协议的官方时间线与决策理由，可帮助依赖Cursor中OpenAI模型的开发者评估后续访问安排。
 
-**证据与限制：**违约经历和风险判断属于 OpenAI 单方陈述；文章未提供完整合同或对方回应，也未确定临时延期后的停供时间。
+**证据与限制：**内容为OpenAI单方声明，对合同违反的指控引用了媒体与庭上证言链接但未经第三方复核；文中提及的xAI蒸馏训练指控、Astra模型能力与推广细节均以官方叙述为准。
 
 [原文](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex)

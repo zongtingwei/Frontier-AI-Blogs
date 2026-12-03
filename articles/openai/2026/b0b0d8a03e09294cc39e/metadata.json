@@ -1,0 +1,56 @@
+{
+  "id": "b0b0d8a03e09294cc39e",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-03T01:45:40+00:00",
+  "url": "https://openai.com/business/customer-stories/momentic",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/startup/"
+  ],
+  "sitemap_lastmod": "2026-12-03T01:07:39.721Z",
+  "title": "Momentic builds software tests that adapt as products change",
+  "published_at": "2026-12-02",
+  "aliases": [],
+  "feed_published_at": "2026-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-03T01:47:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/momentic",
+  "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-02",
+  "content_hash": "970793517086aaa660ecda5f57a22d200732e7315af11e47e277aa12a02932d1",
+  "word_count": 1425,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/momentic",
+  "last_checked_at": "2026-12-03T01:48:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Momentic uses GPT‑6.2 Sol and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures, repair workflows",
+    "productivity": "Mo, an AI QA engineer that bug-bashes web, mobile, or desktop apps and hands back bugs it has already reproduced, each with repro steps"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-03T01:48:01+00:00",
+  "content_updated_at": "2026-12-03T01:48:01+00:00",
+  "path": "articles/openai/2026/b0b0d8a03e09294cc39e",
+  "classification_input_hash": "d59a3daaed2bda3c820a4b9a71adf90ac74ab81c809cb6a82815b75b920b9433"
+}

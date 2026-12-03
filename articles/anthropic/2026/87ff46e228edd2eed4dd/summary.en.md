@@ -1,30 +1,30 @@
 ---
 article_id: 87ff46e228edd2eed4dd
-source_content_hash: 45844b768bb3f02ea45ba7f063fba5ad58ce04bf06868ed99dd6eb4bc59ea140
-source_summary_hash: b7beb7ff0da903a75678fcd7a5b865723b9dc8eff941e194bd3039fffdb2e42c
-generated_at: '2026-11-13T10:45:45+00:00'
+source_content_hash: 56f982e34f7d067b9a46d2366f5e712326fbb43a99e8333dbfd6d61556c40630
+source_summary_hash: 7fa719edbdb70f81aae227e3ce2c47a85a15e7af85af0a15851419b8d84e4ff8
+generated_at: '2026-12-03T01:56:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: we’re expanding our focus to the clinical trial operations and regulatory
-  stages of the development chain.
+source_anchor: they can also access existing healthcare-related connectors, including
+  **PubMed**, which provides access to more than 35 million pieces of biomedical literature
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: ecbab988ec89a2990837a8c4b4f2c9ac86ac141cab7a43b49aeb602afb0617ee
+  checked_at: '2026-12-03T01:56:44+00:00'
+  input_hash: c1aba07b931092b082315c9a5449a2626c474d58a74f32e96efd14538af9720a
 ---
 
-# Advancing Claude in healthcare and the life sciences
+# Advancing Claude in Healthcare and the Life Sciences
 
-The article introduces Claude for Healthcare, launched at the time, plus life-sciences tools expanding into clinical trial operations and regulatory affairs. New connectors and skills cover insurance policy lookup, medical coding, prior authorization review, trial data access, and protocol drafting; personal health data connections are used to interpret records and prepare visit questions. Anthropic also reports Opus 4.5 improvements on simulated medical and science task benchmarks, and states personal data access requires active opt-in and health data is not used for model training.
+Anthropic announced Claude for Healthcare, built on Claude for Life Sciences: a HIPAA-ready offering for eligible organizations that adds connectors such as the CMS Coverage Database, ICD-10, the National Provider Identifier Registry, and PubMed, plus Agent Skills for FHIR development and prior authorization review. Individual users get beta integrations with HealthEx, Function, Apple Health, and Android Health Connect. The Life Sciences side adds connectors (Medidata, ClinicalTrials.gov, ToolUniverse, bioRxiv/medRxiv, Open Targets, ChEMBL, Owkin) and skills like clinical trial protocol drafting, supporting use cases such as prior auth review, claim appeals, patient message triage, trial operations, and regulatory document preparation; the blog claims Claude Opus 4.5 improved over earlier models on medical benchmarks including MedCalc and MedAgentBench and on honesty evaluations.
 
 ## Practical use
 
-Helps healthcare institutions and research teams map data connections, workflow templates, and human review steps for administrative support and research workflows.
+Helps healthcare payers, providers, and life sciences professionals understand the connector and Agent Skills lineup and concrete use cases (e.g., faster prior authorization, regulatory submission prep), plus the privacy design for personal health data (explicit consent, no use for model training, disconnectable at any time).
 
 ## Evidence and limitations
 
-Benchmark improvements are not clinical outcome improvements, and no trial results show the new features improving patient outcomes. HIPAA-ready wording does not imply automatic institutional compliance, and personal integrations faced regional, plan, and testing-stage limits at the time.
+Content is Anthropic's own product announcement with partner quotes; model capability claims come from benchmarks (MedCalc, MedAgentBench) and a proprietary honesty evaluation—benchmark and company-reported results, not clinical outcomes or real-world efficacy. Some connectors and skills are in beta, so availability and compliance status depend on official documentation.
 
 [Source](https://www.anthropic.com/news/healthcare-life-sciences)

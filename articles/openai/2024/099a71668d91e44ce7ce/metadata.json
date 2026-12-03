@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:24.862Z",
+  "sitemap_lastmod": "2026-12-02T20:19:35.601Z",
   "title": "STORM-0817: Iran-linked malware and scraping activity",
   "published_at": "2024-10-01",
-  "last_attempt_at": "2026-11-16T08:41:43+00:00",
+  "last_attempt_at": "2026-12-03T01:50:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "789c1affdac0440970c4adcad071c4f4965a82c2afcbc4912964e278eaf6e323",
-  "word_count": 745,
+  "word_count": 757,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
-  "last_checked_at": "2026-11-16T08:41:46+00:00",
+  "last_checked_at": "2026-12-03T01:50:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

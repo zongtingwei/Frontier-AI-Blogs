@@ -4,14 +4,14 @@
 
 Published: 2026-02-05
 
-The article introduces the Trusted Access for Cyber pilot, which uses identity verification and trust mechanisms to give defenders smoother access to enhanced cyber capabilities, combined with model refusal training and automated monitoring to reduce misuse. Individuals, enterprises, and invited research teams had separate application paths at the time, and approved users still must follow usage policies. The company also pledged $10 million in API credits, prioritizing open-source software and critical infrastructure teams with vulnerability discovery and remediation experience.
+OpenAI introduces Trusted Access for Cyber, an identity- and trust-based framework designed to give defenders priority access to enhanced cybersecurity capabilities while retaining baseline safeguards against malicious requests and classifier-based monitoring. Individual users can verify identity at chatgpt.com/cyber, enterprises can apply for trusted access for their teams via representatives, and defensive research teams can apply to an invitation-based program. OpenAI also commits $10 million in API credits through its Cybersecurity Grant Program for teams with track records in vulnerability discovery and remediation.
 
 ## Practical use
 
-A reference for security teams on trusted access, friction from false positives, and funding recipients, illustrating a tiered opening approach for dual-use capabilities.
+Helps security practitioners learn how to request higher-privilege model access for legitimate defensive work and how to apply for API credit funding for defensive cybersecurity projects.
 
 ## Evidence and limitations
 
-This was a pilot and a credit commitment at the time, with no reported results on admission effectiveness, false-positive rates, or actual funding outcomes. Trusted access does not permit malicious activity or unauthorized testing.
+This is an official program announcement; specific capability details, approval criteria, and effectiveness are not covered in the blog. Access methods and funding terms are subject to subsequent official pages, and the program will be adjusted based on pilot experience.
 
 [Source](https://openai.com/index/trusted-access-for-cyber)

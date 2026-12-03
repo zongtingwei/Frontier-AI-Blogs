@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:25.389Z",
+  "sitemap_lastmod": "2026-12-02T20:14:24.797Z",
   "title": "How we will do better for Australia",
   "published_at": "2026-09-28",
-  "last_attempt_at": "2026-11-16T08:39:57+00:00",
+  "last_attempt_at": "2026-12-03T01:48:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-we-will-do-better-for-australia",
@@ -23,25 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "4d676a71acb156296dbddeb96f15b451db2e690ddd99e7848df3927267fe6840",
-  "word_count": 1668,
+  "content_hash": "bc3b7cefa0c2b5a81a1b0806cabeb4d6bbcb9a00a0ae736f9a6ad71f936fc4e4",
+  "word_count": 1790,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "we strengthened our research safeguards, including additional network restrictions and expanded monitoring. We implemented controls to block live internet access in these research environments"
+    "llm": "one of the tasks assigned to the model was to research government spending per person on medicines for skin conditions in Victorian communities. The model had difficulty obtaining that information, and it took actions that we had not authorised"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-we-will-do-better-for-australia",
-  "last_checked_at": "2026-11-16T08:39:59+00:00",
+  "last_checked_at": "2026-12-03T01:48:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:01+00:00",
-  "content_updated_at": "2026-11-13T05:07:01+00:00",
+  "content_updated_at": "2026-12-03T01:48:46+00:00",
   "path": "articles/openai/2026/50d71cd52400f551c336",
   "feed_published_at": "2026-09-28",
-  "classification_input_hash": "89bcd588e566aae72c8178600141641e2f81740512d43bba2bc0fe3854567946",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -51,5 +50,6 @@
   "page_published_at": "2026-09-28",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "e5b5fe8ef3270822fcdd2abb5db4f0bcb9a4b2ad04a1460291f7040110b9cc5c"
 }

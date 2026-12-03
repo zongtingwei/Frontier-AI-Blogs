@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "d38d30009ce893069bdc808c5d36325c4b8a84acd8a33274495438de1ebbf685",
   "word_count": 3046,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "classifiers—smaller automated AI systems that, during an interaction, detect when the model is asked to perform a potentially harmful cybersecurity task"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/redeploying-fable-5",
   "last_checked_at": "2026-12-02T18:23:45+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dc40bc043b96a8e84ffe9a854f90a94f30fbe5b17ea88fc153a9eca7721c4e36"
 }

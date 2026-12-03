@@ -1,17 +1,17 @@
-# Expert Council on Well-Being and AI
+# OpenAI Introduces the Expert Council on Well-Being and AI
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-10-14
 
-OpenAI established an Expert Council on Well-Being and AI, bringing together experts in psychology, psychiatry, human-computer interaction and adolescent development to advise on healthy interactions with ChatGPT and Sora. Some members previously contributed to parental controls and the wording of notifications sent when a teen may be in distress; the council will regularly discuss sensitive situations and safeguards. OpenAI notes that final decision-making responsibility remains with the company, and it is separately collaborating with a global network of physicians to study model behavior.
+OpenAI's blog introduces its new Expert Council on Well-Being and AI, with six experts from psychology, psychiatry, and human-computer interaction: David Bickham, Mathilde Cerioli, Munmun De Choudhury, Tracy Dennis-Tiwary, David Mohr, and Robert K. Ross. The council advises on user well-being work for ChatGPT and Sora, including adolescent healthy development; members previously consulted on parental controls and the wording of teen distress notifications. The post also mentions collaboration with clinicians in the Global Physician Network to shape model behavior and policy.
 
 ## Practical use
 
-Helps explain how AI products incorporate external expert input, with concrete consultation topics around teen notification wording, sensitive interactions and product governance.
+Useful for understanding OpenAI's external advisory mechanisms for user well-being, the council's composition, and how expert feedback shapes product features like parental controls—relevant to studying AI companies' safety and well-being governance practices.
 
 ## Evidence and limitations
 
-The article describes organizational arrangements and consultation processes, reporting no mental health outcomes, clinical trials or safeguard effectiveness. Expert participation itself does not prove the product is therapeutic or that risks have been eliminated.
+The content is OpenAI's own account, describing only the council's formation and early work with no research findings or effectiveness data disclosed. The actual impact of expert consultation on product improvements has not been independently verified.
 
 [Source](https://openai.com/index/expert-council-on-well-being-and-ai)

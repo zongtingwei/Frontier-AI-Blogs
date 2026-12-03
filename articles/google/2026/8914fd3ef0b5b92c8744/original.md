@@ -21,11 +21,11 @@ Voice agents usually force a tradeoff. Fast models struggle with complex request
 
 Gemini 4 Live bridges this gap by pairing speed with strong reasoning and task competition. It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation). Plus, developers can also now adjust their thinking levels to match the situation, keeping responses faster for simple turns and turning up thinking levels for harder tasks. When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel. At high thinking, Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality. It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live), so agents can finish complex tasks reliably without slowing down the conversation.
 
-![AA Time to First Audio evaluation chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.width-1200.format-webp.webp) 
+![an evaluation chart showing AA Time to First Audio](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp) 
 
-![AA Speech reasoning vs speed evaluation](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini-audio-a2a-benchmark-light.width-1200.format-webp.webp) 
+![an evaluation chart showing AA Speech Reasoning vs Speed](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini-audio-a2a-benchmark-light.height-605.format-webp.webp) 
 
-![Tau Voice V2 accuracy evaluation](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Ta.width-1200.format-webp.webp) 
+![Tau Voice V2 accuracy evaluation](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Ta.height-605.format-webp.webp) 
 
 ## Smoother translation, at the pace of live conversation
 
@@ -35,15 +35,15 @@ Great live translation is more than just about speed, it's about balancing three
 
 Across these benchmarks, Gemini 4 Live Translate sits on the pareto frontier of translation quality and latency among evaluated models - with the fastest start time, natural voice quality, the highest speaker similarity, and consistent voice output.
 
-![Translation quality, voice quality and latency benchmark chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-live-translate__benchma.width-1200.format-webp.webp) 
+![a benchmark chart on Translation Quality, Voice Quality, and Latency](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-live-translate__benchma.height-605.format-webp.webp) 
 
 How to read the metrics: S2S AutoMQM scores translation accuracy and fluency. For voice quality, UTMOSv2 measures naturalness, WavLM Similarity measures how closely the output matches the original speaker's voice, and WavLM Consistency checks for mid-session voice drift. For latency, Start Offset is the initial wait before translation begins, and S2S YAAL is the ongoing word-level lag behind the speaker.
 
-![Translation quality vs initial wait time benchmark chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__be.width-1200.format-webp_LUx0NWi.webp) 
+![Translation quality vs initial wait time benchmark chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__be.height-605.format-webp_UJlOLxM.webp) 
 
 Gemini 4 Live Translate starts fastest among evaluated models while delivering near-top translation quality.
 
-![Translation quality vs ongoing streaming lag benchmark chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__be.width-1200.format-webp_gANIIvp.webp) 
+![Translation quality vs ongoing streaming lag benchmark chart](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__be.height-605.format-webp_JzeprUL.webp) 
 
 Gemini 4 Live Translate balances high translation quality with low mid-session lag.
 

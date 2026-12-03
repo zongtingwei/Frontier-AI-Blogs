@@ -1,0 +1,55 @@
+{
+  "id": "1e64b36b869d8d72f4a2",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-03T01:45:40+00:00",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-12-02T21:16:13.470Z",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "published_at": "2026-12-02",
+  "aliases": [],
+  "feed_published_at": "2026-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-03T01:47:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-02",
+  "content_hash": "7bb541a4b05513f9a4916bc304efe9f601a46cc75d5f12d21593bf794ac3255f",
+  "word_count": 984,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "last_checked_at": "2026-12-03T01:48:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-03T01:48:01+00:00",
+  "content_updated_at": "2026-12-03T01:48:01+00:00",
+  "path": "articles/openai/2026/1e64b36b869d8d72f4a2",
+  "classification_input_hash": "fd4a67ed2694ca912be9f594c966a7760bec41a912b786df57336e00e9269570"
+}

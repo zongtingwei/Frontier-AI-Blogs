@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "7812c7d3d92f03a2f39d086bac011ed8e941945779388b3319bff9ca5c9686c4",
   "word_count": 1966,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Sonnet 4.5 is state-of-the-art on the SWE-bench Verified evaluation, which measures real-world software coding abilities.",
+    "productivity": "we've added checkpoints—one of our most requested features—that save your progress and allow you to roll back instantly to a previous state."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
   "last_checked_at": "2026-12-02T18:24:04+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b3401212d98e478f2e021650a99d6e4772fed90ef325db218129bdd2f689e914"
 }

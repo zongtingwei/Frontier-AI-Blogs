@@ -2,14 +2,14 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/life-sciences.md)
 
-**73 blog posts** · English summaries and archived originals
+**74 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
 | [2026](#2026) | 42 |
-| [2025](#2025) | 13 |
+| [2025](#2025) | 14 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
 | [Undated](#undated) | 2 |
@@ -155,7 +155,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 13 blog posts</summary>
+<summary>View 14 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 3 blog posts</summary>
@@ -174,7 +174,7 @@ Expand a year, then a month to view blog posts.
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;10&#8209;27 | [Strengthening ChatGPT&#x27;s responses in sensitive conversations](../../../articles/openai/2025/087387dbcb427fbcaeda/README.en.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) | [Chinese](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) |
-| 2025&#8209;10&#8209;14 | [Expert Council on Well-Being and AI](../../../articles/openai/2025/ef12d7074e94053cd242/README.en.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) | [Chinese](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) |
+| 2025&#8209;10&#8209;14 | [OpenAI Introduces the Expert Council on Well-Being and AI](../../../articles/openai/2025/ef12d7074e94053cd242/README.en.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) | [Chinese](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) |
 
 </details>
 
@@ -188,10 +188,11 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-08</strong> · 3 blog posts</summary>
+<summary><strong>2025-08</strong> · 4 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2025&#8209;08&#8209;26 | [Helping people when they need it most](../../../articles/openai/2025/dd0a7bcfd7cd5ec8e797/README.en.md) | [↗](https://openai.com/index/helping-people-when-they-need-it-most) | [Chinese](../../../articles/openai/2025/dd0a7bcfd7cd5ec8e797/README.md) |
 | 2025&#8209;08&#8209;22 | [Accelerating life sciences research](../../../articles/openai/2025/92e917d72f8b5e58437f/README.en.md) | [↗](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) | [Chinese](../../../articles/openai/2025/92e917d72f8b5e58437f/README.md) |
 | 2025&#8209;08&#8209;07 | [GPT-5: Medical Research](../../../articles/openai/2025/a315f70061d32781b3fc/README.en.md) | [↗](https://openai.com/index/gpt-5-medical-research) | [Chinese](../../../articles/openai/2025/a315f70061d32781b3fc/README.md) |
 | 2025&#8209;08&#8209;05 | [Estimating worst case frontier risks of open weight LLMs](../../../articles/openai/2025/1b667a11f9a62c748253/README.en.md) | [↗](https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms) | [Chinese](../../../articles/openai/2025/1b667a11f9a62c748253/README.md) |

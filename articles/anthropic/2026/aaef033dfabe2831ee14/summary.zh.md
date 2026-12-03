@@ -1,21 +1,28 @@
 ---
 article_id: aaef033dfabe2831ee14
-source_content_hash: 6c9ea7d6006d5f757427f2126b477974ab3ad84d6912bdf8e450455cbb93b0f5
-generated_at: '2026-11-13T06:51:14+00:00'
+source_content_hash: 87399196a6adbaa9160fceec5ba2450faef07782d550e00e3770ef8e6879bea1
+generated_at: '2026-12-03T01:53:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 19c86e27033f6f
-source_anchor: The calculation of the overall CJS score is based on four axes.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 87399196a6adbaa9160f
+source_anchor: we provide more information on the cybersecurity safeguards—specifically,
+  the safety classifiers
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:11+00:00'
+  source_content_hash: 87399196a6adbaa9160fceec5ba2450faef07782d550e00e3770ef8e6879bea1
+  reading_scope: full_text
 ---
 
-# Fable 5 网络安全防护与越狱严重性框架详解
+# Claude Fable 5 网络安全防护分类详解与越狱严重性框架草案
 
-文章说明 Fable 5 网络安全分类器的预期边界，将用途分为禁止、高风险双重用途、低风险双重用途和良性活动，并解释扩大安全余量会拦截部分正常请求。官方同时提出 CJS 越狱严重性框架草案，按能力增益、增益广度、武器化难易和可发现性四个维度评估风险。框架强调应与评估时已有工具比较，初算等级只是下限，特殊风险可使最终等级上调。
+博客介绍重新部署后的 Claude Fable 5 的网络安全防护措施：安全分类器按禁止使用、高风险双用途、低风险双用途、良性使用四类区分请求，禁止类包括勒索软件、恶意软件研发、防御规避等，并说明高风险漏洞发现按 uplift 原则处理。博客同时与 Glasswing 合作提出 Cyber Jailbreak Severity（CJS）分级框架草案，从能力增益、增益广度、武器化难易度、可发现性四个维度评分，得出 CJS-0 至 CJS-4 分级，并以 Log4Shell 假想示例说明严重性随时间基线变化。
 
-**阅读价值：**为安全评估报告提供参考维度，帮助区分模型拒绝被绕过、攻击能力实际增加和技术容易传播等不同问题。
+**阅读价值：**了解 AI 模型网络安全双重用途的分级拦截逻辑与漏洞发现的 uplift 判定标准；CJS 框架可用于描述和沟通越狱风险的严重程度，欢迎通过邮箱反馈或经 HackerOne 项目提交越狱发现。
 
-**证据与限制：**这是尚待反馈的框架草案，并非行业共识；分类描述的是预期行为，不能证明实际拦截效果。所给文本未展示完整评分表，不能据此复现全部分级计算。
+**证据与限制：**分类器行为与框架均为博客发布时的草案或当前设定，可能随反馈调整；CJS 分级依赖假设性示例演示，未经独立验证；博客内容为官方自述，实际拦截效果未在文中给出实测数据。
 
 [原文](https://www.anthropic.com/news/fable-safeguards-jailbreak-framework)

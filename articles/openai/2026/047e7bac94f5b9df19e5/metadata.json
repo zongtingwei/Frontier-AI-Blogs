@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:32.392Z",
+  "sitemap_lastmod": "2026-12-02T20:11:16.161Z",
   "title": "Introducing the OpenAI Safety Fellowship",
   "published_at": "2026-04-06",
-  "last_attempt_at": "2026-11-16T08:40:47+00:00",
+  "last_attempt_at": "2026-12-03T01:49:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-openai-safety-fellowship",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "0e4fb4069738790af06d1f4c10d63632f44fda0454de85d287a5086c7645282e",
-  "word_count": 305,
+  "word_count": 335,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-safety-fellowship",
-  "last_checked_at": "2026-11-16T08:40:50+00:00",
+  "last_checked_at": "2026-12-03T01:49:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

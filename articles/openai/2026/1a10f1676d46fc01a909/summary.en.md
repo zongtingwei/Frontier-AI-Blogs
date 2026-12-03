@@ -1,30 +1,30 @@
 ---
 article_id: 1a10f1676d46fc01a909
-source_content_hash: e72fdba738145031985f629b94e5c5de5cca515c2abbe307461fad94f48d95b3
-source_summary_hash: d0af513c9692a095c1ef0c5c3ffaee287f52a995dbb32f5cc53a51588eafa208
-generated_at: '2026-11-23T05:42:11+00:00'
+source_content_hash: 1329f79dab31d4785390c136c86e26f8e321310a100a244dbaa02bab58d9befa
+source_summary_hash: d64f5afe9fda7c74996d8737114fd353d8242c8ffcaa9f92db7a239957b00180
+generated_at: '2026-12-03T01:54:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: I argue for establishing perplexity (or, equivalently, cross-entropy
-  loss) as a metric
+source_anchor: As a first step, I provide more transparency into pretraining progress
+  at OpenAI.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-23T05:42:57+00:00'
-  input_hash: f811c631d312149277d6331eba54ce59bc95c58aba89fa38c9aee5b1d09706a6
+  checked_at: '2026-12-03T01:55:45+00:00'
+  input_hash: d035bf3046419c7850a4edc7126660dfa30237a057d15151a4ee0cec8e986a6d
 ---
 
 # Perplexity and Intelligence
 
-An OpenAI blog post argues that modern AI development is essentially training compressors/predictors on large corpora, and proposes perplexity (cross-entropy loss) as a shared metric for cross-lab model comparison and common safety standards. It discloses internal pretraining figures: GPT-3.5 at roughly 0.99 log-perplexity and GPT-4 at about 0.91, with capability jumps in cybersecurity and math below 0.8, breakthrough math results starting around 0.76, and the authors' speculation that the 0.68-0.7 range may bring new transformative capabilities, alongside a proposal for industry-wide development ceilings based on perplexity.
+An OpenAI blog post proposes perplexity (or cross-entropy loss) as a shared metric for comparing pretraining progress across model developers, and discloses OpenAI's internal measurements: GPT-3.5 at about 0.99 and GPT-4 at about 0.91, with emergent capabilities in areas like cybersecurity and math appearing below 0.8, and models at roughly 0.76 beginning to produce breakthrough mathematical results. The authors recommend the industry establish common development limits and transparency standards based on perplexity-type measurements, and predict that new transformative capabilities will emerge in the roughly 0.68-0.7 log-perplexity range.
 
 ## Practical use
 
-Helps readers understand OpenAI's official view on pretraining progress, emergent capabilities, and its AI-safety speed-limit framework, including the four limitations it lists for perplexity as a shared metric: difficulty of direct cross-lab comparison, disconnect from specific tasks, failure to reflect progress beyond pretraining such as chain-of-thought, and unknown entropy floors inherent in the data.
+Shows how perplexity levels map to model capabilities along with OpenAI's specific figures; the limitations listed in the post (inconsistent datasets across labs, disconnect from tasks, failure to account for chain-of-thought reasoning, unknown entropy floor) help assess whether the metric is suitable as a safety benchmark.
 
 ## Evidence and limitations
 
-The figures come from OpenAI's internal datasets, and its claimed capability thresholds plus the speculation about pretraining breakthroughs before 2027 are the authors' opinions, not established causation. The post itself notes these capabilities cannot be predicted in advance from a perplexity threshold.
+This is an opinion piece by OpenAI authors, with capability descriptions based on measurements on their internal datasets that cannot be independently verified externally; the authors themselves acknowledge the link between emergent capabilities and specific perplexity thresholds cannot be determined in advance. The prediction of a pretraining breakthrough by 2027 is speculative, not a verified result.
 
 [Source](https://openai.com/index/perplexity-and-intelligence)

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:59.398Z",
+  "sitemap_lastmod": "2026-12-02T20:14:08.693Z",
   "title": "How we monitor internal coding agents for misalignment",
   "published_at": "2026-03-19",
-  "last_attempt_at": "2026-11-16T08:40:50+00:00",
+  "last_attempt_at": "2026-12-03T01:49:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
@@ -28,7 +28,7 @@
   ],
   "language": "en-US",
   "content_hash": "22a03fe166a8e51f68780e55bdc744eb60e5e570fa9ca8a119d14e106f779ef1",
-  "word_count": 1575,
+  "word_count": 1733,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
-  "last_checked_at": "2026-11-16T08:40:53+00:00",
+  "last_checked_at": "2026-12-03T01:49:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

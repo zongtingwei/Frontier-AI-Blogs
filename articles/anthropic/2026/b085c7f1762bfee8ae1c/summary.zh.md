@@ -1,22 +1,28 @@
 ---
 article_id: b085c7f1762bfee8ae1c
-source_content_hash: af8acac351e705f4b6db7dacc7a9eae54bb9c3b1429173a4bd5f029319dbf157
-generated_at: '2026-11-13T06:14:35+00:00'
+source_content_hash: bb4f90c8c877afdf43cb8cea8142d9e51e242f7cfbba4cc12ae92806c9862a45
+generated_at: '2026-12-03T01:53:03+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 3156a06da0659d
-source_anchor: EFS works by storing data in cloud infrastructure controlled by the
-  customer, not Anthropic.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: bb4f90c8c877afdf43cb
+source_anchor: storing data in cloud infrastructure controlled by the customer, not
+  Anthropic
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:03+00:00'
+  source_content_hash: bb4f90c8c877afdf43cb8cea8142d9e51e242f7cfbba4cc12ae92806c9862a45
+  reading_scope: full_text
 ---
 
-# 与客户共同开发企业前沿安全防护
+# Anthropic 宣布企业级前沿安全防护方案 EFS
 
-文章宣布Enterprise Frontier Safeguards（EFS），计划通过客户控制的云存储与自动化监控，兼顾企业数据隐私和跨会话滥用检测。系统分析滚动流量中的严重滥用或凭据泄露迹象，将警报交给客户审查，无需Anthropic员工人工查看；客户自有存储、加密密钥及全自动审查分别可选。方案当时计划分阶段推出，Anthropic不另收费，但云存储及相关操作可能产生费用。
+Anthropic 官方博客宣布推出 Enterprise Frontier Safeguards（EFS），结合零数据保留（ZDR）与滥用检测监控能力。EFS 将用于监控的活动数据存储在客户自己控制的云基础设施（如 Amazon S3、Azure Blob Storage、Google Cloud Storage）中，使用客户自管加密密钥和访问策略；自动监控系统检测跨会话和账户的严重滥用信号并直接发送给客户，无需 Anthropic 人工审查。该方案由超过 100 家行业客户参与设计，计划当年秋季起分阶段推出，Anthropic 不额外收费。
 
-**阅读价值：**为受监管企业评估AI安全监控提供架构参考，明确数据保管、加密控制、自动分析和人工处置可如何分配给供应商与客户。
+**阅读价值：**帮助了解受监管企业如何在数据隐私与跨时间、跨账户滥用检测之间取得平衡，以及企业级 AI 安全监控的典型设计思路：客户自管存储、自动化审查、监控信号交由客户处置。
 
-**证据与限制：**方案并非所有活动数据即时删除，而是可在客户控制的环境中保留用于监控。文章未提供检测准确率或实际部署验证，支持平台及开放时间属于当时公布的计划。
+**证据与限制：**内容为 Anthropic 官方产品公告，属于当时发布计划（分阶段推出），实际可用性、支持平台范围与价格细节以官方后续说明为准；滥用检测仅限官方自述的自动化信号识别，未提供检出率等量化效果数据。
 
 [原文](https://www.anthropic.com/news/enterprise-frontier-safeguards)

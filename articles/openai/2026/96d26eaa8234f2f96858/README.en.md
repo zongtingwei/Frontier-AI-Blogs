@@ -4,14 +4,14 @@
 
 Published: 2026-02-03
 
-The article describes the design principles for the Sora feed at the time: encouraging creation and active participation, letting users adjust recommendation direction, and prioritizing social connection. Personalization may combine signals such as Sora activity, ChatGPT history, and content interactions, while safety governance combines generation-side restrictions, automated scanning, human review, and report-based takedowns, with teen controls offered. The page also notes that the Sora product will no longer be available as of April 26, 2026.
+The blog explains Sora's feed design principles: optimizing for creativity, user-controllable tunable ranking, prioritizing connection (such as the Cameo feature), and balancing safety with freedom. It describes signals personalization may use, including user activity in Sora, ChatGPT history, content interactions, author signals, and safety signals, with an option to disable ChatGPT data use in settings. Safety measures include built-in guardrails at generation time, automated scanning, filtering for teen accounts, and human review plus takedowns via reports.
 
 ## Practical use
 
-A product design case study for studying recommendation goals, personalization data sources, and layered content governance on generative content platforms.
+Readers can learn the official explanation of Sora's ranking principles, available personalization controls (such as disabling ChatGPT data use and parental controls), and content moderation and reporting mechanisms—useful for researchers or parents seeking product policy details.
 
 ## Evidence and limitations
 
-This is a historical design description; no ranking weights, moderation accuracy, or user-effect experiments are disclosed, and stated safety goals do not prove all policy-violating content can be blocked.
+This is an official policy page, not an independent evaluation. The blog notes that as of April 26, 2026, the Sora product is no longer available; the features and policies described reflect the design at that time, and actual implementation details should be checked against official policy pages.
 
 [Source](https://openai.com/index/sora-feed-philosophy)

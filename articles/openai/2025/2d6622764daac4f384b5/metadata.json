@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:33.778Z",
+  "sitemap_lastmod": "2026-12-02T20:08:46.841Z",
   "title": "Addendum to GPT‑5 system card: GPT‑5‑Codex",
   "published_at": "2025-09-15",
-  "last_attempt_at": "2026-11-16T08:41:27+00:00",
+  "last_attempt_at": "2026-12-03T01:49:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "1c104da15d741ea2438feaa80404b89b6cba047c27b6dfea5f2c5368895e036c",
-  "word_count": 136,
+  "word_count": 149,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex",
-  "last_checked_at": "2026-11-16T08:41:30+00:00",
+  "last_checked_at": "2026-12-03T01:49:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

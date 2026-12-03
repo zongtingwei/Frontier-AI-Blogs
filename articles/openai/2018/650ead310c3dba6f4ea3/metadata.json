@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T05:09:52.603Z",
+  "sitemap_lastmod": "2026-12-02T19:46:42.908Z",
   "title": "Learning complex goals with iterated amplification",
   "published_at": "2018-10-22",
-  "last_attempt_at": "2026-11-13T05:07:51+00:00",
+  "last_attempt_at": "2026-12-03T01:50:26+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-complex-goals-with-iterated-amplification",
@@ -35,7 +35,7 @@
   ],
   "language": "en-US",
   "content_hash": "9906f69c688cfeff48caa746f781267424b2297a9836593a63d65c557f22c791",
-  "word_count": 1163,
+  "word_count": 1373,
   "tags": [
     "llm"
   ],
@@ -44,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-complex-goals-with-iterated-amplification",
-  "last_checked_at": "2026-11-13T05:07:53+00:00",
+  "last_checked_at": "2026-12-03T01:50:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -53,5 +53,62 @@
   "path": "articles/openai/2018/650ead310c3dba6f4ea3",
   "feed_published_at": "2018-10-22",
   "classification_input_hash": "c8778cc6526ac806d0d00a7ea61553629d626ce684110637d878a8e81af2abd3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1810.08575",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.03453",
+      "label": "sometimes ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.08417",
+      "label": "behavior ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.00448",
+      "label": "perform ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://ai.stanford.edu/~ang/papers/icml04-apprentice.pdf",
+      "label": "the ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.04615",
+      "label": "task ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1208.0984",
+      "label": "an ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.06049",
+      "label": "AI’s ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1705.08439.pdf",
+      "label": "expert iteration ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1807.04640.pdf",
+      "label": "several ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://people.eecs.berkeley.edu/~dawnsong/papers/iclr_2017_recursion.pdf",
+      "label": "recent ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.02401",
+      "label": "learning algorithms ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-10-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

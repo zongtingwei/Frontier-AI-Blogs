@@ -4,6 +4,10 @@ Source: https://openai.com/index/our-decision-on-cursor-following-its-acquisitio
 
 # Our decision on Cursor following its acquisition by SpaceX
 
+*Update on December 2, 2026: We’ve reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build (formerly Cursor) and will expand access to Astra models to more developers and businesses.*
+
+*The agreement puts stronger protections around how our models and their outputs can be used, alongside improvements and ongoing investments* *we’ve made to our own safeguards.*
+
 *Update on November 12, 2026: We’ve temporarily extended Cursor’s access to our models beyond November 12. We will provide updates as available.*
 
 Today, we notified SpaceX that we intend to wind down our contract providing OpenAI models to Cursor, with a proposed shutoff date of November 12, 2026. To maximize the time that developers can retain access to our models through Cursor, we are giving the maximum notice provided by our contract. This decision was incredibly tough, as we care deeply about our models being broadly available for developers. We are making this choice because we cannot be confident that SpaceX will use our technology within our terms of service, based on our experience with Elon Musk's companies violating contracts.

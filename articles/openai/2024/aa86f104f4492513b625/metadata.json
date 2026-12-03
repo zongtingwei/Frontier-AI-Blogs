@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-07-25T07:21:04.547Z",
-  "last_attempt_at": "2026-11-13T05:19:27+00:00",
+  "sitemap_lastmod": "2026-12-02T19:46:57.440Z",
+  "last_attempt_at": "2026-12-03T01:49:55+00:00",
   "title": "Early access for safety testing",
   "published_at": "2024-12-20",
   "date_source": "visible_article_header",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "bac717e14bb80e1de1307d8e233304bed5ebeaf83d79a4d49f78852374d0b86d",
-  "word_count": 426,
+  "word_count": 463,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/early-access-for-safety-testing",
-  "last_checked_at": "2026-11-13T05:19:30+00:00",
+  "last_checked_at": "2026-12-03T01:50:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "7bf7127eb3711968c1e5ee5c7d5eac994e217d68c72268011c5d061617738700",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.09024",
+      "label": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

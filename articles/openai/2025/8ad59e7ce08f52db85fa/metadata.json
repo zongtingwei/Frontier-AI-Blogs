@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:23.431Z",
+  "sitemap_lastmod": "2026-12-02T20:11:55.155Z",
   "title": "Operation “Wrong Number”: AI-assisted task scam",
   "published_at": "2025-06-01",
-  "last_attempt_at": "2026-11-16T08:41:32+00:00",
+  "last_attempt_at": "2026-12-03T01:49:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "99fff7fcd11a93e1db187e0e81601ba060f5c2a3c433f45abc6590e00dc8cca9",
-  "word_count": 835,
+  "word_count": 1016,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
-  "last_checked_at": "2026-11-16T08:41:35+00:00",
+  "last_checked_at": "2026-12-03T01:49:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -1,22 +1,28 @@
 ---
 article_id: 8de7aa6843a713359cdd
-source_content_hash: a1bd850323e9b265ca2c1f5a849ab9e43dbfc754fb376edfda0ddcc4c3531f8c
-generated_at: '2026-11-13T06:32:15+00:00'
+source_content_hash: 11b7f1e5d15204fb9a5c02504eaa17b54cf21f0a2f081c091b11043ed48239f0
+generated_at: '2026-12-03T01:53:36+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: a3ffb437e93195
-source_anchor: The curriculum focuses on how staff can use AI more effectively for
-  grant writing,
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 11b7f1e5d15204fb9a5c
+source_anchor: discounted access of up to 75% to Claude, connectors to new nonprofit
+  tools
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:36+00:00'
+  source_content_hash: 11b7f1e5d15204fb9a5c02504eaa17b54cf21f0a2f081c091b11043ed48239f0
+  reading_scope: full_text
 ---
 
-# 面向非营利组织的 Claude
+# Claude for Nonprofits：面向非营利组织的折扣计划、工具连接器与免费课程
 
-文章介绍 Anthropic 与 GivingTuesday 合作推出的 Claude for Nonprofits，向符合条件的非营利组织提供 Team 和 Enterprise 方案最高 75%的折扣、新增行业连接器及免费入门课程。Blackbaud、Candid 和 Benevity 连接器面向捐赠管理、资助机会发现和志愿服务等工作流。官方还介绍与超过 60 家受资助组织开展试点，探索申请书、项目分析和影响报告等应用。
+博客介绍 Anthropic 与 GivingTuesday 合作推出 Claude for Nonprofits，包含三项内容：Team 与 Enterprise 计划最高75%折扣（含 Claude Opus 4.6、Sonnet 4.5、Haiku 4.5），新增 Benevity、Blackbaud、Candid 三个开源连接器，以及面向无技术背景人员的免费课程 AI Fluency for Nonprofits。文中引用 Epilepsy Foundation、International Rescue Committee、IDinsight 等组织的使用情况，并与 Constellation Fund、Robin Hood、Tipping Point Community 试点支持超过60家受资助机构。
 
-**阅读价值：**帮助非营利组织识别资助申请、捐赠者沟通和行政支持等应用入口，并了解文中提供的培训与行业工具整合思路。
+**阅读价值：**非营利组织可据此了解折扣资格、可连接的非营利工具（捐赠、CRM、资助数据）及免费培训课程的获取方式；课程和分步指南可帮助员工开展 Grant 写作、项目评估、捐赠人沟通等工作。
 
-**证据与限制：**折扣、模型和服务清单是文章所述版本，并不表示所有组织均享最高优惠；效率提升属于个别机构自报，癫痫相关支持案例不构成临床疗效证据，试点也未提供统一成效评估。
+**证据与限制：**IDinsight 报告的“最高16倍速度提升”为企业自报效率数据；Epilepsy Foundation、IRC 等案例为博客介绍的组织自述，无独立验证；折扣幅度、连接器功能与试点结果均为官方发布信息，实际适用条件需查阅官方页面。
 
 [原文](https://www.anthropic.com/news/claude-for-nonprofits)

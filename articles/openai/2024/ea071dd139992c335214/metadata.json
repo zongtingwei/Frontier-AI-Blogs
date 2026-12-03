@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:23.026Z",
+  "sitemap_lastmod": "2026-12-02T20:10:05.013Z",
   "title": "Operation \"Spamouflage\": China-linked influence activity",
   "published_at": "2024-05-01",
-  "last_attempt_at": "2026-11-16T08:41:46+00:00",
+  "last_attempt_at": "2026-12-03T01:50:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "47bec401c73552925d62fb9655b60bc711c21e67be40d52dda4e031c55ddbcce",
-  "word_count": 1019,
+  "word_count": 1187,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
-  "last_checked_at": "2026-11-16T08:41:48+00:00",
+  "last_checked_at": "2026-12-03T01:50:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

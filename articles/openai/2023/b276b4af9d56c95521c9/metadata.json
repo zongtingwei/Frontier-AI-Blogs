@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-10-27T09:40:16.105Z",
+  "sitemap_lastmod": "2026-12-02T19:45:31.080Z",
   "title": "Weak-to-strong generalization",
   "published_at": "2023-12-14",
-  "last_attempt_at": "2026-11-13T05:10:50+00:00",
+  "last_attempt_at": "2026-12-03T01:50:08+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/weak-to-strong-generalization",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "195cd4440ba1dc259d53e42984842dfeec33d860ff01bf972a015a939546a832",
-  "word_count": 907,
+  "word_count": 1003,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/weak-to-strong-generalization",
-  "last_checked_at": "2026-11-13T05:10:52+00:00",
+  "last_checked_at": "2026-12-03T01:50:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2023/b276b4af9d56c95521c9",
   "feed_published_at": "2023-12-14",
   "classification_input_hash": "f7e0d8cbf0305a11c449232c0233d637df6ae978970110eb6211ec634caff99c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/weak-to-strong-generalization.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/weak-to-strong",
+      "label": "open source code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-12-14",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

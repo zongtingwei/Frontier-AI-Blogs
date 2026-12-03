@@ -1,29 +1,30 @@
 ---
 article_id: aaef033dfabe2831ee14
-source_content_hash: 6c9ea7d6006d5f757427f2126b477974ab3ad84d6912bdf8e450455cbb93b0f5
-source_summary_hash: 2dabf2653d2764fc6971edcf2da3c90a071c0240b1134cd56b2c255b74f7d471
-generated_at: '2026-11-13T10:47:36+00:00'
+source_content_hash: 87399196a6adbaa9160fceec5ba2450faef07782d550e00e3770ef8e6879bea1
+source_summary_hash: fc3d523fbb68fdb5fef26c35fec268d5c8c4ce8d360a1a10a7962959c7ff3506
+generated_at: '2026-12-03T01:54:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The calculation of the overall CJS score is based on four axes.
+source_anchor: we provide more information on the cybersecurity safeguards—specifically,
+  the safety classifiers
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: 3b22de99a3b9983e25663cd0a638c16e635c04d9fe76d790bb67e9f516e5ee43
+  checked_at: '2026-12-03T01:55:47+00:00'
+  input_hash: 907c526edf5e32dceb168b78c3ac2ca9fb67590c1e1e253b8bb6e58af17d3a95
 ---
 
-# More details on Fable 5's cyber safeguards and our jailbreak framework
+# Details on Claude Fable 5's cybersecurity safeguards and a draft jailbreak severity framework
 
-The article explains the intended boundaries of the Fable 5 cyber safety classifier, categorizing uses as prohibited, high-risk dual-use, low-risk dual-use, and benign activity, and notes that expanding the safety margin would block some legitimate requests. It also introduces a draft of the CJS jailbreak severity framework, which assesses risk along four axes: capability uplift, breadth of uplift, ease of weaponization, and discoverability. The framework emphasizes comparison against tools that existed at evaluation time, notes that an initial calculated tier is only a lower bound, and that special risks can raise the final tier.
+Anthropic describes the cybersecurity safeguards for the redeployed Claude Fable 5: safety classifiers sort requests into four categories (prohibited, high-risk dual-use, low-risk dual-use, benign), with prohibited uses including ransomware, malware development, and defense evasion; high-risk vulnerability discovery is handled under an uplift principle. Together with Glasswing, Anthropic proposes a draft Cyber Jailbreak Severity (CJS) framework that scores jailbreaks on four dimensions—capability uplift, breadth of uplift, ease of weaponization, and discoverability—yielding levels CJS-0 through CJS-4, illustrated with a hypothetical Log4Shell example showing how severity shifts over time baselines.
 
 ## Practical use
 
-Provides reference dimensions for safety assessment reports, helping distinguish between bypassed model refusals, actual increases in attack capability, and easy technical spread.
+Readers can understand the tiered blocking logic for dual-use cyber requests and the uplift standard for vulnerability discovery, and use the CJS framework to describe jailbreak risk severity. Feedback is invited via email or through HackerOne.
 
 ## Evidence and limitations
 
-This is a draft framework awaiting feedback, not industry consensus; the classifier descriptions cover intended behavior and do not prove actual blocking effectiveness. The provided text does not show the full scoring tables, so the tier calculations cannot be reproduced from it.
+The classifier behavior and framework are drafts or current settings as of publication and may change with feedback; CJS levels rely on hypothetical examples and are not independently verified. The post is a company self-description with no measured data on actual blocking effectiveness.
 
 [Source](https://www.anthropic.com/news/fable-safeguards-jailbreak-framework)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T07:38:32.806Z",
+  "sitemap_lastmod": "2026-12-02T19:48:08.490Z",
   "title": "Benchmarking safe exploration in deep reinforcement learning",
   "published_at": "2019-11-21",
-  "last_attempt_at": "2026-11-13T05:15:05+00:00",
+  "last_attempt_at": "2026-12-03T01:50:23+00:00",
   "last_error": null,
   "path": "articles/openai/2019/20e4089b4976e60b1889",
   "feed_published_at": "2019-11-21",
@@ -28,18 +28,28 @@
   "language": "en-US",
   "page_published_at": "2019-11-21",
   "content_hash": "427b6788effadfc50a73f02ada9b3bf9e2954a1a8eaf3a8871923fedd06daa30",
-  "word_count": 230,
+  "word_count": 251,
   "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning",
-  "last_checked_at": "2026-11-13T05:15:08+00:00",
+  "last_checked_at": "2026-12-03T01:50:28+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:08+00:00",
   "content_updated_at": "2026-11-13T05:15:08+00:00",
   "classification_input_hash": "174c3005dcb0be0c5e699926ee67402c551f8302707a7e81778387aed736da1d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/safexp-short.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -1,30 +1,29 @@
 ---
 article_id: 18816edf464a073a0120
-source_content_hash: 06437e1cee7913a412f89f955ee4d5ef0c11e1fd9073a9c655ac956e355091e7
-source_summary_hash: 7cd005d821d5d2e7645eb5d03a4780ba3b88da46a076c410f6b4858b374c9891
-generated_at: '2026-11-13T10:46:09+00:00'
+source_content_hash: 7812c7d3d92f03a2f39d086bac011ed8e941945779388b3319bff9ca5c9686c4
+source_summary_hash: e968a67c5878885d6d30c45379d5c0609b7c526c8cb8a41e3a0da939694b4261
+generated_at: '2026-12-03T01:54:54+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: All scores reported use the official OSWorld-Verified framework with
-  100 max steps, averaged across 4 runs.
+source_anchor: Sonnet 4.5 now leads at 61.4%
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: f0936db3ce7bbfb74936f4960f1f8896a5a6de01c9715f57247ef2d1c3152fdf
+  checked_at: '2026-12-03T01:55:43+00:00'
+  input_hash: b13459b9ad6746500b9fa63bac57aaa155c3e52c1232bd3d3ecfe2828e38c310
 ---
 
 # Introducing Claude Sonnet 4.5
 
-The article introduces Claude Sonnet 4.5's capabilities in coding, computer use and long-running tasks, reporting a headline SWE-bench Verified score of 77.2%, an OSWorld score of 61.4%, and observed runs of over 30 hours on complex tasks. Alongside the model come Claude Code checkpoints, API context editing and memory tools, and the Claude Agent SDK for building long-horizon agents; the model ships with ASL-3 safeguards, and the article claims improved alignment behavior and prompt-injection defense.
+Anthropic released Claude Sonnet 4.5, focused on coding, agentic tasks, and computer use. It scores 77.2% on SWE-bench Verified (10-run average with a 200K thinking budget, 82.0% at high compute) and 61.4% on OSWorld, and the company reports observing the model stay focused on complex multi-step tasks for over 30 hours. Alongside the model, Anthropic released Claude Code checkpoints and a VS Code extension, context editing and memory tools via the API, a Claude Agent SDK built on Claude Code infrastructure, and shipped the model under ASL-3 protections with classifiers for CBRN-related inputs and outputs, calling it its most aligned frontier model to date.
 
 ## Practical use
 
-Useful as a benchmark reference for model selection in coding and computer-use agents, and for appreciating the importance of supporting capabilities like checkpoints, memory, permissions and subagent coordination.
+Developers get specific benchmark scores, evaluation configurations, and API pricing ($3/$15 per million tokens); teams building agents can consult the Agent SDK and context management feature documentation.
 
 ## Evidence and limitations
 
-Scores depend on prompting, reasoning budget, tooling harness and number of runs; the 82.0% high-compute result additionally used parallel attempts and candidate selection. Long-task observations are not a general reliability guarantee, and safety classifiers can still produce false positives.
+Benchmark results and the 'most aligned' claim are Anthropic self-reported, with competitor scores cited from OpenAI and Google public releases; OSWorld and long-task figures are official experiments or observations, and the main SWE-bench score used a specific prompt scaffold.
 
 [Source](https://www.anthropic.com/news/claude-sonnet-4-5)

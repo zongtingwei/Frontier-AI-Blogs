@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "61336b91b661d41f4c04154f829b4d0fc32aeede6ab4a4aef7e8c59058f6e605",
   "word_count": 1544,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "it can plan payroll, close the month, run a sales campaign, chase invoices, and more"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-small-business",
   "last_checked_at": "2026-12-02T18:23:51+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "de355b486a095fad75d95423491131fd7dc3c3d7c26ee4b86c67f550c536b57f"
 }

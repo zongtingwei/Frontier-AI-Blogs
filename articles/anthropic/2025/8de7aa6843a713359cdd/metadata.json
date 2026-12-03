@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "11b7f1e5d15204fb9a5c02504eaa17b54cf21f0a2f081c091b11043ed48239f0",
   "word_count": 800,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Sonnet 4.5 is best suited to sophisticated tasks like grant writing and program analysis"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-nonprofits",
   "last_checked_at": "2026-12-02T18:24:01+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b0ea71d6748c2396c41a93ebb8da8df83d59b02e9dc170ae3261abb7cd4a2e28"
 }

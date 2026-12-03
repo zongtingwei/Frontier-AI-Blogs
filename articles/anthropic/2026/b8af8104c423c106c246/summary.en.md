@@ -1,30 +1,30 @@
 ---
 article_id: b8af8104c423c106c246
-source_content_hash: 164ebb9686ea244a5c7cb559747640fa05bd87a770f25e48f2dae9b49cd49ace
-source_summary_hash: 08b590395cef2aa22dafe5100bef994aea4e1330f59992b58206ed6ad3fbce55
-generated_at: '2026-11-13T10:49:27+00:00'
+source_content_hash: a104841ab52669a0c243090ac7b8497de9caace1adad627524e329695a941edd
+source_summary_hash: d45ff79fc75a7bdd7e71a139664cdd7d5f5cf46fbbdd48533bc0b494134e689b
+generated_at: '2026-12-03T01:54:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Opus 4.7 is a notable improvement on Opus 4.6 in advanced software
-  engineering
+source_anchor: 'Pricing remains the same as Opus 4.6: $5 per million input tokens
+  and $25 per million output tokens.'
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: d11404a7b19165d916173021299c08577b827dda6fd9edb1e0354d6ed51a04b5
+  checked_at: '2026-12-03T01:55:43+00:00'
+  input_hash: 14ecea4a4aff1bae518f4f9776e2e52d8a8482df0afe6f0d6416d22d51e1cabc
 ---
 
 # Introducing Claude Opus 4.7
 
-The article announces the then-current release of Claude Opus 4.7, with Anthropic-reported improvements over Opus 4.6 in complex software engineering, instruction following, high-resolution vision, and filesystem memory, plus a safeguard that automatically detects and blocks high-risk cybersecurity requests. Accompanying updates include the xhigh reasoning tier, a public beta of task budgets, and a code review command; migration notes flag stricter instruction execution, a new tokenizer, and possible increased token consumption at high reasoning tiers.
+Anthropic announced Claude Opus 4.7, which improves over Opus 4.6 in complex software engineering, instruction following, high-resolution images (up to 2,576 pixels on the long edge), and filesystem memory, with leading results on the Finance Agent and GDPval-AA benchmarks. Pricing is unchanged at $5 per million input tokens and $25 per million output tokens, but a new tokenizer may consume about 1.0–1.35x more tokens for the same input, and output increases at high effort. The release also adds an xhigh effort tier, an API task budget public beta, /ultrareview and auto mode in Claude Code, and safeguards that automatically detect and block high-risk cybersecurity uses.
 
 ## Practical use
 
-Provides a checklist of capabilities, prompts, and cost checks for model upgrades, suitable for designing tests on real business traffic and adjusting image inputs, reasoning tiers, and task budgets.
+Readers can assess token-cost changes and migration considerations before upgrading or choosing a model; developers can use the effort tiers, task budgets, and migration guide to adjust prompts and tooling, and should retune prompts that relied on the older model's more lenient interpretation, given the more literal instruction following.
 
 ## Evidence and limitations
 
-Capability judgments come mainly from official tests and early user feedback, and the supplied text excludes detailed benchmark data from charts; safety performance is not uniformly better than the previous generation, and internal cost results do not substitute for real-traffic measurement.
+Benchmark results, internal testing, and early user feedback are Anthropic self-reported, and the company recommends measuring differences with real traffic; the cybersecurity capability comparison with Mythos Preview is stated without specific evaluation numbers.
 
 [Source](https://www.anthropic.com/news/claude-opus-4-7)

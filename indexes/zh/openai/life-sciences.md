@@ -2,14 +2,14 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/life-sciences.md)
 
-共 73 篇中文摘要。
+共 74 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 42 |
-| [2025](#2025) | 13 |
+| [2025](#2025) | 14 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 2 |
@@ -154,7 +154,7 @@
 ## 2025
 
 <details>
-<summary>查看 13 篇博客</summary>
+<summary>查看 14 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 3 篇</summary>
@@ -173,7 +173,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;10&#8209;27 | [加强 ChatGPT 在敏感对话中的回应表现](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) |
-| 2025&#8209;10&#8209;14 | [OpenAI 成立福祉与 AI 专家委员会](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
+| 2025&#8209;10&#8209;14 | [OpenAI介绍“福祉与AI专家委员会”成员与职责](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
 
 </details>
 
@@ -187,10 +187,11 @@
 </details>
 
 <details>
-<summary><strong>2025-08</strong> · 3 篇</summary>
+<summary><strong>2025-08</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2025&#8209;08&#8209;26 | [OpenAI 介绍 ChatGPT 心理危机应对机制与改进计划](../../../articles/openai/2025/dd0a7bcfd7cd5ec8e797/README.md) | [↗](https://openai.com/index/helping-people-when-they-need-it-most) |
 | 2025&#8209;08&#8209;22 | [利用蛋白质设计模型加速生命科学研究](../../../articles/openai/2025/92e917d72f8b5e58437f/README.md) | [↗](https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences) |
 | 2025&#8209;08&#8209;07 | [GPT‑5：医学研究主题介绍](../../../articles/openai/2025/a315f70061d32781b3fc/README.md) | [↗](https://openai.com/index/gpt-5-medical-research) |
 | 2025&#8209;08&#8209;05 | [估计开放权重大语言模型的最坏情形前沿风险](../../../articles/openai/2025/1b667a11f9a62c748253/README.md) | [↗](https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms) |

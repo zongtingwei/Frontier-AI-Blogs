@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-04T17:17:53.636Z",
+  "sitemap_lastmod": "2026-12-02T19:46:49.364Z",
   "title": "Insights from global conversations",
   "published_at": "2023-06-29",
-  "last_attempt_at": "2026-11-13T05:06:51+00:00",
+  "last_attempt_at": "2026-12-03T01:50:14+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/insights-from-global-conversations",
@@ -29,12 +29,12 @@
   ],
   "language": "en-US",
   "content_hash": "556fcb04bdb9125d6ac837b360c3e26ebf46df3e445a3a11eeed680c3643c539",
-  "word_count": 1119,
+  "word_count": 1451,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/insights-from-global-conversations",
-  "last_checked_at": "2026-11-13T05:06:53+00:00",
+  "last_checked_at": "2026-12-03T01:50:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,38 @@
   "path": "articles/openai/2023/4ceca03d184bca539b67",
   "feed_published_at": "2023-06-29",
   "classification_input_hash": "d9fe056973eff61ebf2f42e404a98a404c227006981ed9a16e64c3db1c6fa3b2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/dalle-2-preview/blob/main/system-card.md",
+      "label": "safety evaluation ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "adversarial testing ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.10130",
+      "label": "implications ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.02818v1",
+      "label": "systems ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.08774",
+      "label": "we ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.03374",
+      "label": "build ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-06-29",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

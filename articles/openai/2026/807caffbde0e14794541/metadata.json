@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:49.321Z",
+  "sitemap_lastmod": "2026-12-02T22:31:31.112Z",
   "title": "An update on our mental health-related work",
   "published_at": "2026-02-27",
-  "last_attempt_at": "2026-11-16T08:40:54+00:00",
+  "last_attempt_at": "2026-12-03T01:49:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/update-on-mental-health-related-work",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "978f81a6420ebbd1a3ab79c885bcca14f1e2fa1f621547e4a5a5d51c17629b18",
-  "word_count": 582,
+  "word_count": 624,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/update-on-mental-health-related-work",
-  "last_checked_at": "2026-11-16T08:40:57+00:00",
+  "last_checked_at": "2026-12-03T01:49:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -2,6 +2,10 @@
 
 Source: https://openai.com/index/our-approach-to-age-prediction
 
+# Our approach to age prediction
+
+Building on our work to strengthen teen safety.
+
 *Update on August 25, 2026:* *Age prediction has begun rolling out in the EU, helping us deliver age-appropriate experiences to even more teens around the world.*
 
 We’re rolling out age prediction on ChatGPT consumer plans to help determine whether an account likely belongs to someone under 18, so the right experience and safeguards can be applied to teens. As we’ve outlined in our [Teen Safety Blueprint](https://openai.com/index/introducing-the-teen-safety-blueprint/) and [Under-18 Principles for Model Behavior](https://openai.com/index/updating-model-spec-with-teen-protections/), young people deserve technology that both expands opportunity and protects their well-being.

@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;22 | [OpenAI提出以困惑度作为AI进展与安全标准的共享指标](../../../articles/openai/2026/1a10f1676d46fc01a909/README.md) | [↗](https://openai.com/index/perplexity-and-intelligence) |
+| 2026&#8209;11&#8209;22 | [OpenAI 博客提出以困惑度衡量 AI 进展并建议行业安全限速标准](../../../articles/openai/2026/1a10f1676d46fc01a909/README.md) | [↗](https://openai.com/index/perplexity-and-intelligence) |
 
 </details>
 

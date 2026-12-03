@@ -4,14 +4,14 @@
 
 Published: 2025-09-29
 
-The article introduces linking parent and teen accounts to manage protections for sensitive content, disable hours, voice, memory, image generation, and training-data choices. OpenAI explains that suspected self-harm risk is first reviewed by trained staff, with parents notified when signs of acute crisis are found, and with limits on what is shared. Later updates added parent-activated study mode, and extension of notifications in July 2026 to linked accounts banned for violent activity.
+OpenAI's official blog introduces parental controls for ChatGPT: parents can link their account with a teen's account to manage settings and limit usage, including quiet hours, disabling voice mode and memory, removing image generation, and opting out of model training. Linked teen accounts automatically receive content protections to reduce exposure to sensitive content, and when the system detects potential signs of self-harm, parents are notified via email, text, and push notifications after human review. The blog also mentions a new parent resources page and previews an age-prediction system in development to automatically apply teen settings.
 
 ## Practical use
 
-Helps families understand the specific arrangements between account linking, feature restrictions, crisis notifications, and teen privacy.
+Helps parents understand how to configure safety options, notification mechanisms, and usage limits for teen ChatGPT accounts, offering direct practical guidance for families managing minors' AI use.
 
 ## Evidence and limitations
 
-OpenAI acknowledges safeguards may be circumvented and risk notifications may be false positives. The article does not demonstrate actual effects on mental health or harm reduction; descriptions are product statements at launch and updates.
+The content is OpenAI's official description of its own product; the actual effectiveness of the features and safeguards is not independently verified. The blog itself notes the protections are not foolproof and may produce false positives or be bypassed, and the July 2026 update only describes notification expansions and Study Mode integration as of that time.
 
 [Source](https://openai.com/index/introducing-parental-controls)

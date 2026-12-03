@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T17:05:08.879Z",
+  "sitemap_lastmod": "2026-12-02T23:27:11.875Z",
   "title": "Introducing Lockdown Mode and Elevated Risk labels in ChatGPT",
   "published_at": "2026-02-13",
-  "last_attempt_at": "2026-12-02T18:23:55+00:00",
+  "last_attempt_at": "2026-12-03T01:49:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
@@ -23,25 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "5a725ccb432ffb4352d7d200f1df2a49141a6625f66829086299f4bdca447433",
-  "word_count": 1155,
+  "content_hash": "5ee2ee03244aeede21a449558e072e5648d37617d2b38658559b1eea98b7a7f3",
+  "word_count": 1164,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Lockdown Mode deterministically disables certain tools and capabilities in ChatGPT that an adversary could attempt to exploit to exfiltrate sensitive data"
+    "llm": "Lockdown Mode deterministically disables certain tools and capabilities in ChatGPT that an adversary could attempt to exploit to exfiltrate sensitive data from users’ conversations or connected apps via attacks such as prompt injections."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
-  "last_checked_at": "2026-12-02T18:23:57+00:00",
+  "last_checked_at": "2026-12-03T01:49:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:50+00:00",
-  "content_updated_at": "2026-11-13T05:10:50+00:00",
+  "content_updated_at": "2026-12-03T01:49:29+00:00",
   "path": "articles/openai/2026/b117978acb8a29a32c12",
   "feed_published_at": "2026-02-13",
-  "classification_input_hash": "d2c511ee3af3df75ddfe071aec428688b8cbf64b22086158167f2f60a7a45081",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -51,5 +50,6 @@
   "page_published_at": "2026-02-13",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "7e5544b5329dfb272a5600a5381f33a7cc70f5373c488952692894cd9e663234"
 }

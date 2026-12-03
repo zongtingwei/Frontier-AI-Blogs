@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T11:12:14.551Z",
+  "sitemap_lastmod": "2026-12-02T19:48:39.583Z",
   "title": "Practices for Governing Agentic AI Systems",
   "published_at": "2023-12-14",
-  "last_attempt_at": "2026-11-13T05:05:11+00:00",
+  "last_attempt_at": "2026-12-03T01:50:09+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/practices-for-governing-agentic-ai-systems",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "94d46fe2df1370d13f98e44e35403525e4daa5c2f204503119578cc674de8024",
-  "word_count": 232,
+  "word_count": 259,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/practices-for-governing-agentic-ai-systems",
-  "last_checked_at": "2026-11-13T05:05:13+00:00",
+  "last_checked_at": "2026-12-03T01:50:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2023/25adcaa1c831fe23ba3f",
   "feed_published_at": "2023-12-14",
   "classification_input_hash": "7cc7944fdfa9a80ae1ed2eaa753ad16c0868b8f89ce19e85c11b04f179886bb9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/practices-for-governing-agentic-ai-systems.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-12-14",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

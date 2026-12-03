@@ -1,22 +1,28 @@
 ---
 article_id: d12899870b4cc2cc4871
-source_content_hash: 9564bbaee282f12b0a88170eee59cda3d8815b207ff6aa944df31d1d38705b1d
-generated_at: '2026-11-13T07:06:28+00:00'
+source_content_hash: 8a629f5506b09df372e2864860be4f02342e3077cab3a8ccb60d629369a023c4
+generated_at: '2026-12-03T01:53:25+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b1ac540a7f0c8d
-source_anchor: an identity and trust-based framework designed to help ensure enhanced
-  cyber capabilities
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8a629f5506b09df372e2
+source_anchor: 'We are piloting Trusted Access for Cyber: an identity and trust-based
+  framework'
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:24+00:00'
+  source_content_hash: 8a629f5506b09df372e2864860be4f02342e3077cab3a8ccb60d629369a023c4
+  reading_scope: full_text
 ---
 
-# 推出网络安全可信访问试点 Trusted Access for Cyber
+# OpenAI 介绍 Cyber 领域 Trusted Access 试点计划
 
-文章介绍 Trusted Access for Cyber 试点，通过身份核验与信任机制，让防御人员更顺畅地使用增强的网络安全能力，同时结合模型拒答训练和自动监测减少滥用。个人、企业及受邀研究团队当时设有不同申请路径，获得访问资格后仍须遵守使用政策。官方另承诺提供价值 1000 万美元的 API 额度，重点支持有漏洞发现与修复经验的开源软件及关键基础设施团队。
+博客介绍 Trusted Access for Cyber：一个基于身份与信任的框架，旨在让防御者优先获得增强的网络安全能力，同时保留针对恶意请求的基础安全防护和基于分类器的监控。普通用户可在 chatgpt.com/cyber 验证身份，企业可通过代表为团队申请信任访问，防御研究团队可申请邀请制计划。官方同时承诺通过 Cybersecurity Grant Program 提供 1000 万美元 API 额度，资助有漏洞发现与修复记录的团队。
 
-**阅读价值：**为安全团队理解可信访问、误判摩擦和资助对象提供参考，也展示了双重用途能力的分层开放思路。
+**阅读价值：**帮助安全从业者了解如何申请更高权限的模型访问以开展合法防御工作，以及如何申请防御性网络安全项目的 API 额度资助。
 
-**证据与限制：**这是当时的试点与额度承诺，未报告准入效果、误判率或实际资助成果；可信访问不意味着允许恶意活动或未授权测试。
+**证据与限制：**为官方项目介绍，具体能力细节、审批标准和效果未在博客中展开；访问方式与资助条款以后续官方页面为准，且计划将随试点经验调整。
 
 [原文](https://openai.com/index/trusted-access-for-cyber)

@@ -27,9 +27,17 @@
   "language": "en",
   "content_hash": "0bcce78e720654534ba9edbfcc6d8b796ad7b9e2c775b0cd049bead386c9c3a2",
   "word_count": 1074,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Our most capable model, Claude Sonnet 4.5, is significantly better than previous models at a range of life sciences tasks",
+    "life-sciences": "This skill performs quality control and filtering on single-cell RNA sequencing data",
+    "productivity": "Claude can draft study protocols, standard operating procedures and consent documents"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-life-sciences",
   "last_checked_at": "2026-12-02T18:24:03+00:00",
   "last_error": null,
@@ -46,5 +54,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c3d016058f771fe6fd92f1e468261fc2fea1399dc05e71621c44347ffa169423"
 }

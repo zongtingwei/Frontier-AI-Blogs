@@ -4,14 +4,14 @@
 
 Published: 2026-11-24
 
-The post describes two independent hobbyists using OpenAI tools to search for planetary transit signals in public telescope data. OpenAI engineer Kevin Bond used Codex to analyze observations of about 100,000 Kepler stars, with the program flagging more than 200 signals, two of which (KIC 5689121 with a period of roughly 13.8 days and KIC 6691030 with a period of roughly 4.8 days) were independently reviewed by SETI Institute astronomers. Ethan Byrd, founder of Primitive, used Astra on TESS and other data to design two searches, producing 49 candidates in the first round, one of which has been submitted to the TESS team for further analysis.
+The blog describes two amateur astronomers using OpenAI tools to search for exoplanets: Bond used Codex to analyze Kepler observations of about 100,000 stars, with the search flagging 200+ signals, including KIC 5689121 (a brightness dip every 13.8 days) and KIC 6691030 (every 4.8 days), both independently confirmed by a SETI Institute astronomer. Byrd used Astra to design two searches based on public data such as TESS, yielding 49 candidates in the first round, one of which was submitted to TESS mission researchers for analysis. Separately, Kuber Mehta independently found the same 13.8-day signal at KIC 5689121 using ChatGPT Work and Codex.
 
 ## Practical use
 
-Shows how hobbyists can use AI coding tools to reproduce published methods on public astronomy data, build search pipelines, and propose candidate signals; the post ends by listing ways to join exoplanet citizen science through NASA Exoplanet Watch and AAVSO.
+Shows that people without their own telescopes can use AI tools on public astronomical data to produce candidate signals suitable for professional review, and the post lists concrete ways to join exoplanet citizen science via NASA Exoplanet Watch, the AAVSO Exoplanet Observing Program, and UNITE.
 
 ## Evidence and limitations
 
-All candidates are unconfirmed, and determining their cause could take months or years; the results depend on further observation and peer review, and the blog does not claim any new planet has been discovered.
+These signals are not yet confirmed planets; establishing their cause may take months or years, and candidates still need further observations (such as radial velocity) and peer review. The SETI researcher's initial checks were encouraging assessments, not discovery conclusions.
 
 [Source](https://openai.com/index/searching-for-distant-planets-with-astra)

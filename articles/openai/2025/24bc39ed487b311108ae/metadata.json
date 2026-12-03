@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-05-31T20:06:17.609Z",
+  "sitemap_lastmod": "2026-12-02T19:47:19.622Z",
   "title": "Operator System Card",
   "published_at": "2025-01-23",
-  "last_attempt_at": "2026-11-13T05:05:09+00:00",
+  "last_attempt_at": "2026-12-03T01:49:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/operator-system-card",
@@ -29,7 +29,7 @@
   ],
   "language": "en-US",
   "content_hash": "e596bb3f807219327c92c4cf09ddfaea424823786fadb6fcaa173fc611bde7e4",
-  "word_count": 5385,
+  "word_count": 5434,
   "tags": [
     "llm"
   ],
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/operator-system-card",
-  "last_checked_at": "2026-11-13T05:05:11+00:00",
+  "last_checked_at": "2026-12-03T01:50:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -47,5 +47,50 @@
   "path": "articles/openai/2025/24bc39ed487b311108ae",
   "feed_published_at": "2025-01-23",
   "classification_input_hash": "b19a91e89cef94e264814d091f80ba4bdcebe9d54d0d6f2bbdcce2ffb87aaa48",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/operator_system_card.pdf",
+      "label": "Read the System Card (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "Preparedness Framework ⁠ ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.10260",
+      "label": "StrongREJECT (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.10260",
+      "label": "Souly et al (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.21276",
+      "label": "GPT-4o System Card, ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "OpenAI preparedness framework (beta). ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.10260",
+      "label": "A StrongREJECT for Empty Jailbreaks, ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.07972",
+      "label": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments, ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-01-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

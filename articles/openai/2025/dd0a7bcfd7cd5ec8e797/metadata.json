@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:33.149Z",
+  "sitemap_lastmod": "2026-12-02T20:17:18.235Z",
   "title": "Helping people when they need it most",
   "published_at": "2025-08-26",
-  "last_attempt_at": "2026-11-16T08:41:28+00:00",
+  "last_attempt_at": "2026-12-03T01:49:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/helping-people-when-they-need-it-most",
@@ -23,25 +23,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "5f518288de08868c906aa52ac9e0c0f297997a627d52479f24934ab23b9bf1bf",
-  "word_count": 1351,
+  "content_hash": "bfa5b25e5008f382e8f6be76b517799494aebf1b8e65f70aa9a91db32aebd892",
+  "word_count": 1500,
   "tags": [
-    "llm"
+    "llm",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "reducing the prevalence of non-ideal model responses in mental health emergencies by more than 25% compared to 4o"
+    "llm": "GPT‑5 also builds on a new safety training method called safe completions, which teaches the model to be as helpful as possible while staying within safety limits.",
+    "life-sciences": "If someone expresses suicidal intent, ChatGPT is trained to direct people to seek professional help. In the US, ChatGPT refers people to 988 (suicide and crisis hotline)"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-people-when-they-need-it-most",
-  "last_checked_at": "2026-11-16T08:41:31+00:00",
+  "last_checked_at": "2026-12-03T01:49:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:27+00:00",
-  "content_updated_at": "2026-11-13T05:12:27+00:00",
+  "content_updated_at": "2026-12-03T01:49:51+00:00",
   "path": "articles/openai/2025/dd0a7bcfd7cd5ec8e797",
   "feed_published_at": "2025-08-26",
-  "classification_input_hash": "4d98a208ecd7e96942485ef8a3dfee9f854bc84be11e1b699a1a4ffc2942bb4d",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -51,5 +52,6 @@
   "page_published_at": "2025-08-26",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "4049bd354008e967c7345cc02fe2cc15cc4280cf16f9dddd552784f199aa192e"
 }

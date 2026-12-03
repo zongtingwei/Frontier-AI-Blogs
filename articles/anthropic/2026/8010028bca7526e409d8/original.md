@@ -1,4 +1,4 @@
-# Wellbeing and AI use: a study of 2,000 Claude users
+# Wellbeing and AI use: A study of 2,000 Claude users
 
 Source: https://www.anthropic.com/research/wellbeing-ai-use
 

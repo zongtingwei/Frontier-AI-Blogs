@@ -4,14 +4,14 @@
 
 Published: 2026-08-19
 
-The article introduces Private Safety Processing, designed to support zero data retention (ZDR) while identifying potential misuse patterns across relevant interactions without OpenAI personnel accessing underlying content. In ZDR deployments content stays on customer-controlled infrastructure, with an alternative OpenAI encrypted storage option where customers hold the keys; the system returns only limited safety signals. A September 2026 update at the top of the page notes phased rollout to API customers had begun.
+OpenAI introduces Zero Data Retention for eligible API customers: prompts and model responses are not retained after a request is processed, and enterprise data is not used for training unless the customer explicitly opts in. It also previews Private Safety Processing, in which automated systems identify risk patterns across related interactions and return limited safety signals, with OpenAI staff unable to access underlying content. A September 22, 2026 update notes the feature is being rolled out in phases to API customers.
 
 ## Practical use
 
-Helps enterprises understand the boundaries around content storage, key control, personnel access, and alert handling in cross-interaction safety monitoring, informing privacy and deployment decisions.
+Helps enterprise API customers understand the specific scope of the ZDR commitment, the two storage options (customer-controlled infrastructure or OpenAI storage encrypted with customer-held keys), and the appeal and handling process for risk signals.
 
 ## Evidence and limitations
 
-It applies to eligible API customers and cannot be generalized to all products. ZDR does not mean customers store no content or perform no automated analysis; the article offers no full technical implementation or independent audit evidence, and phased rollout does not equal general availability.
+The content is an official OpenAI announcement and preview; rollout is ongoing in phases, with actual effects and details subject to official technical documentation and developer guides. No performance data or third-party verification is provided.
 
 [Source](https://openai.com/index/offering-zero-data-retention-for-frontier-models)

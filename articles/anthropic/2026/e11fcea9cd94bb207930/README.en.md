@@ -4,14 +4,14 @@
 
 Published: 2026-06-09
 
-Anthropic announced the release of Claude Fable 5, a Mythos-tier model, plus Claude Mythos 5 for specific partners—the same base model with some cybersecurity safeguards removed. Fable 5 includes safety classifiers for cybersecurity, biochemistry, and distillation requests that fall back to Claude Opus 4.8 when triggered, with officials saying fewer than 5% of sessions on average are diverted; pricing is $10 per million input tokens and $50 per million output tokens. The blog reports benchmarks in software engineering, vision, long-context memory, protein design, and genomics along with enterprise self-reported results, and introduces a 30-day traffic data retention policy.
+Anthropic released Claude Fable 5, a Mythos-class model for general users, and Claude Mythos 5, built on the same base but aimed at cyberdefenders in Project Glasswing with some cyber protections removed. Fable 5 includes safety classifiers that route requests touching cybersecurity, biochemistry, and model distillation to Claude Opus 4.8, with the vendor stating over ~95% of sessions avoid fallback. Benchmark claims cover software engineering, knowledge work, vision, and long context, plus company-reported cases: Stripe's migration of a 50-million-line Ruby codebase, ~10x faster internal protein design, and Mythos 5 independently completing a single-cell genomics study across 138 species. Pricing is $10 per million input tokens and $50 per million output tokens.
 
 ## Practical use
 
-Useful for understanding the models' capability positioning at the time, the classifier fallback mechanism, pricing, the phased rollout of subscription plans, and the scope limits of Mythos 5's Project Glasswing and biology trusted-access program.
+Useful for understanding the release scope, the safety classifier's coverage areas (cyberattacks, biochemistry, distillation), the 30-day data retention policy, and phased subscription availability; relevant for assessing Mythos-class model safeguards and false-positive tradeoffs.
 
 ## Evidence and limitations
 
-Benchmarks and enterprise evaluations are official or partner self-reported results, with details requiring the system card. Drug design, molecular biology hypotheses, and genomics research are early-stage validation—one hypothesis was independently corroborated but most remain under experimental evaluation; Mythos 5 access is restricted to trusted partners, and the blog announced suspending access to both models with no set restoration date.
+Performance figures are mostly company self-reported (Stripe, IMC, Hebbia) or vendor internal evaluations. Protein design candidates and molecular biology hypotheses are early-stage with only one hypothesis independently corroborated and no clinical outcomes; the genomics results are planned for publication but not yet published; classifier evaluations did not include attempts to evade protections, and the UK AISI made progress on generic jailbreaks during a brief test.
 
 [Source](https://www.anthropic.com/news/claude-fable-5-mythos-5)

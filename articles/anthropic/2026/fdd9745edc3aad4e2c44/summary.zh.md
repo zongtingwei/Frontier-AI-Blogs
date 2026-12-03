@@ -1,22 +1,27 @@
 ---
 article_id: fdd9745edc3aad4e2c44
-source_content_hash: 3b04550f924f98c90d336b6520dd1c92422fef7dc5c9a1665f0f6be6ecdf1fd1
-generated_at: '2026-11-13T06:51:14+00:00'
+source_content_hash: d38d30009ce893069bdc808c5d36325c4b8a84acd8a33274495438de1ebbf685
+generated_at: '2026-12-03T01:53:15+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 19c86e27033f6f
-source_anchor: The new classifier means that the specific technique described in the
-  Amazon report is blocked
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d38d30009ce893069bdc
+source_anchor: export controls on Fable 5 and Mythos 5 have been lifted
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:14+00:00'
+  source_content_hash: d38d30009ce893069bdc808c5d36325c4b8a84acd8a33274495438de1ebbf685
+  reading_scope: full_text
 ---
 
-# 重新部署 Fable 5：访问恢复与安全防护更新
+# Claude Fable 5 与 Mythos 5 重新开放：出口管制解除与越狱评级框架
 
-文章回顾 Fable 5 与 Mythos 5 因美国出口管制暂停访问的经过，并在6月30日宣布管制解除，计划次日恢复 Fable 5 全球访问，Mythos 5 则向部分获批机构恢复开放。官方称新增分类器可在超过99%的案例中阻断所报告的特定绕过方法，但会增加正常编码请求的误拦截。文章同时提出越狱严重性评估维度，以及扩大政府发布前测试、信息共享和联合研究的安排。
+2026年6月12日美国政府因 Amazon 研究员报告的越狱方法对 Claude Fable 5 和 Mythos 5 实施出口管制，Anthropic 暂停全部访问；6月30日管制解除，Fable 5 于7月1日恢复全球开放，Mythos 5 仍限美国获批准机构。Anthropic 确认该越狱仅触及安全边际内的低风险防御性任务，并训练新分类器使该技术在99%以上情况下被拦截。博客还介绍了网络攻击面的分类器安全边际方法、与 Amazon、Microsoft、Google 等合作起草的越狱严重性四维评级框架（能力增益、增益广度、武器化难度、可发现性），以及对美国政府承诺的四项安全合作。
 
-**阅读价值：**提供研究模型部署治理的案例，可用于分析访问限制、安全余量、误报代价与漏洞披露后的响应机制如何相互影响。
+**阅读价值：**了解前沿模型在政府出口管制下的部署流程、安全分类器的“安全边际”设计原理，以及正在讨论中的越狱严重性评级框架与 HackerOne 提交渠道，对研究 AI 安全治理和企业合规有直接参考价值。
 
-**证据与限制：**事件解释、能力比较和拦截率主要来自官方报告；超过99%的结果仅针对所述特定方法，不代表防住所有越狱。访问安排与合作承诺均应按公告时点理解。
+**证据与限制：**博客为 Anthropic 官方陈述，新分类器拦截率、政府认可等结论均为企业自报，CAISI 测试细节未公开；评级框架仍在起草中，内容可能演变；文中提到的模型与事件为博客当时的描述，后续可用性和访问情况以官方最新公告为准。
 
 [原文](https://www.anthropic.com/news/redeploying-fable-5)

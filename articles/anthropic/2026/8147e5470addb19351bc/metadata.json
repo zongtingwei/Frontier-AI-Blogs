@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "5ee9e14ff479be479473628089dee57711ef2a2d0aa37cbeec9e02898359b420",
   "word_count": 1397,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "building pitchbooks, screening KYC files, and closing the books at month-end"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/finance-agents",
   "last_checked_at": "2026-12-02T18:23:51+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "20201c6c7c0bcb1dcd333a16a29d3fc583fc6333f0bdd021a626bce91b4a1c46"
 }

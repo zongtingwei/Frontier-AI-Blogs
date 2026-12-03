@@ -110,10 +110,10 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;06&#8209;30 | [Introducing Claude Sonnet 5](../../../../articles/anthropic/2026/4307222bc7e5f2e47115/original.md) | [↗](https://www.anthropic.com/news/claude-sonnet-5) | — |
+| 2026&#8209;06&#8209;30 | [Introducing Claude Sonnet 5](../../../../articles/anthropic/2026/4307222bc7e5f2e47115/README.en.md) | [↗](https://www.anthropic.com/news/claude-sonnet-5) | [Chinese](../../../../articles/anthropic/2026/4307222bc7e5f2e47115/README.md) |
 | 2026&#8209;06&#8209;26 | [Anthropic Economic Index report: Cadences](../../../../articles/anthropic/2026/41879d61cf677babbbad/README.en.md) | [↗](https://www.anthropic.com/research/economic-index-june-2026-report) | [Chinese](../../../../articles/anthropic/2026/41879d61cf677babbbad/README.md) |
 | 2026&#8209;06&#8209;16 | [Agentic coding and persistent returns to expertise](../../../../articles/anthropic/2026/a6ebb163a6c3bf175c39/README.en.md) | [↗](https://www.anthropic.com/research/claude-code-expertise) | [Chinese](../../../../articles/anthropic/2026/a6ebb163a6c3bf175c39/README.md) |
-| 2026&#8209;06&#8209;09 | [Claude Fable 5 and Claude Mythos 5](../../../../articles/anthropic/2026/e11fcea9cd94bb207930/original.md) | [↗](https://www.anthropic.com/news/claude-fable-5-mythos-5) | — |
+| 2026&#8209;06&#8209;09 | [Claude Fable 5 and Claude Mythos 5](../../../../articles/anthropic/2026/e11fcea9cd94bb207930/README.en.md) | [↗](https://www.anthropic.com/news/claude-fable-5-mythos-5) | [Chinese](../../../../articles/anthropic/2026/e11fcea9cd94bb207930/README.md) |
 | 2026&#8209;06&#8209;05 | [Making Claude a chemist](../../../../articles/anthropic/2026/a6e9531697eed5e301ab/README.en.md) | [↗](https://www.anthropic.com/research/making-claude-a-chemist) | [Chinese](../../../../articles/anthropic/2026/a6e9531697eed5e301ab/README.md) |
 
 </details>

@@ -4,14 +4,14 @@
 
 Published: 2026-09-01
 
-Ahead of release, OpenAI reported that Astra met the Critical cybersecurity capability threshold under its Preparedness Framework, citing exploitation benchmarks and expert evaluations against hardened systems. The article distinguishes two risk paths—misuse by malicious users versus autonomous model misbehavior—and describes delayed development and release to strengthen safeguards, along with refusals training, environment isolation, and monitoring that can halt activity. Advanced cybersecurity capabilities were initially planned for a small group of testers, then broader defensive use via Daybreak Blue.
+OpenAI announced that Astra has reached the Critical cybersecurity capability threshold under its Preparedness Framework, making it the company's first model at that level. With appropriate tools and access, it can find previously unknown vulnerabilities and build exploit chains without step-by-step human guidance. Evaluations showed a 100% score on ExploitBench, higher arbitrary code execution rates with fewer tokens on an internal benchmark of 20 V8 high-severity vulnerabilities, discovery of two zero-day vulnerabilities (being reported to maintainers), and full exploit chains in hardened browsers and operating systems. Safeguards include Astra refusing 91.5% of jailbreak cyber requests (versus 59% for GPT-5.6 Sol), layered measures such as activation classifiers, chain-of-thought monitoring, and stricter boundaries for high-risk users; the post also covers a training pause and infrastructure hardening after the Hugging Face incident, plus release plans.
 
 ## Practical use
 
-Helps clarify how capability thresholds connect to training environments, access permissions, and deployment monitoring, and distinguishes responsibilities borne by model alignment versus external system safeguards.
+Useful reference for AI safety evaluation and governance research on frontier model cyber capability rating standards, the Critical threshold definition, layered safeguard design (model refusal, system classifiers, misalignment monitoring), and deployment restrictions.
 
 ## Evidence and limitations
 
-Risk ratings and release decisions are OpenAI self-assessments; some capability results correspond to Daybreak Blue access conditions, and misbehavior tests ran without normal production safeguards, so they cannot be equated with everyday performance or a zero-risk guarantee. Monitoring may also mistakenly halt legitimate tasks.
+All figures come from OpenAI's self-reported assessments; Astra's results were obtained with Daybreak Blue access rather than the default production configuration. Jailbreak refusal and honeypot results reflect specific test conditions, safeguard effectiveness lacks independent verification, and the model is unreleased with system card details pending.
 
 [Source](https://openai.com/index/path-to-astra)

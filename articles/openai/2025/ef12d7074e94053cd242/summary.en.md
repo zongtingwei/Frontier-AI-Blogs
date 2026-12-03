@@ -1,30 +1,30 @@
 ---
 article_id: ef12d7074e94053cd242
-source_content_hash: 582145f08fc33c56da2e15281c13c06bd84428d84b48ed2d716f5465b4a32bae
-source_summary_hash: 7e8169c902bac5144d7dd0a8bbe1a378db6ef7851877af11ffe8d90158e99b2b
-generated_at: '2026-11-13T10:46:11+00:00'
+source_content_hash: 21ba8c65ef8630147f3a381d7c8bac5f086e96d227859dde85f95f431418f09b
+source_summary_hash: 131c8f164552fcfcda56bcbc9ae19f5346a9ffd99fcb1e55b78add930df5d795
+generated_at: '2026-12-03T01:54:51+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Their feedback shaped the tone of the messages we use, so they feel
-  caring and respectful
+source_anchor: to help guide our ongoing work to [build more helpful ChatGPT and Sora
+  experiences
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:52+00:00'
-  input_hash: 5b450eb1f6d5022774538c0153656c1a11d957fe13fd40e9347474a4007269e1
+  checked_at: '2026-12-03T01:55:38+00:00'
+  input_hash: 5737d8efa45c65d7229c8cf54a6bb6ad41e88d9176eae38dd24b96cf2962d8b7
 ---
 
-# Expert Council on Well-Being and AI
+# OpenAI Introduces the Expert Council on Well-Being and AI
 
-OpenAI established an Expert Council on Well-Being and AI, bringing together experts in psychology, psychiatry, human-computer interaction and adolescent development to advise on healthy interactions with ChatGPT and Sora. Some members previously contributed to parental controls and the wording of notifications sent when a teen may be in distress; the council will regularly discuss sensitive situations and safeguards. OpenAI notes that final decision-making responsibility remains with the company, and it is separately collaborating with a global network of physicians to study model behavior.
+OpenAI's blog introduces its new Expert Council on Well-Being and AI, with six experts from psychology, psychiatry, and human-computer interaction: David Bickham, Mathilde Cerioli, Munmun De Choudhury, Tracy Dennis-Tiwary, David Mohr, and Robert K. Ross. The council advises on user well-being work for ChatGPT and Sora, including adolescent healthy development; members previously consulted on parental controls and the wording of teen distress notifications. The post also mentions collaboration with clinicians in the Global Physician Network to shape model behavior and policy.
 
 ## Practical use
 
-Helps explain how AI products incorporate external expert input, with concrete consultation topics around teen notification wording, sensitive interactions and product governance.
+Useful for understanding OpenAI's external advisory mechanisms for user well-being, the council's composition, and how expert feedback shapes product features like parental controls—relevant to studying AI companies' safety and well-being governance practices.
 
 ## Evidence and limitations
 
-The article describes organizational arrangements and consultation processes, reporting no mental health outcomes, clinical trials or safeguard effectiveness. Expert participation itself does not prove the product is therapeutic or that risks have been eliminated.
+The content is OpenAI's own account, describing only the council's formation and early work with no research findings or effectiveness data disclosed. The actual impact of expert consultation on product improvements has not been independently verified.
 
 [Source](https://openai.com/index/expert-council-on-well-being-and-ai)

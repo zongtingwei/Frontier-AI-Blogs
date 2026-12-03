@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "8771103f3a3beabc941cd96307a9beb27de46e24b83ffff1b1604f591aba78ca",
   "word_count": 1691,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Opus 4.5 is state-of-the-art on tests of real-world software engineering",
+    "productivity": "new ways to use Claude in Excel, Chrome, and on desktop"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-5",
   "last_checked_at": "2026-12-02T18:24:01+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "49cf48c5c537918c5046d33abfb11865f54f76acbb87fdda98330c403ef7843b"
 }

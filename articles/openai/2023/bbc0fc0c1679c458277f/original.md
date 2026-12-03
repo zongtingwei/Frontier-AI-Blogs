@@ -2,8 +2,6 @@
 
 Source: https://openai.com/index/superalignment-fast-grants
 
-# Superalignment Fast Grants
-
 ![Superalignment Fast Grants](https://images.ctfassets.net/kftzwdyauwt9/a351542d-47d2-4814-da8df306543a/a58d8b7ec0179c41600b748da144d0a4/superalignment-fast-grants.jpg?w=3840&q=90&fm=webp)
 
 Justin Jay Wang ✗ DALL·E

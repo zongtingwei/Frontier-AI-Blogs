@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2026-12-02",
   "aliases": [],
-  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "last_attempt_at": "2026-12-03T01:47:58+00:00",
   "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
   "published_at": "2026-12-02",
   "date_source": "structured_metadata",
@@ -26,14 +26,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia",
-  "last_checked_at": "2026-12-02T18:22:59+00:00",
+  "last_checked_at": "2026-12-03T01:48:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:22:59+00:00",
   "content_updated_at": "2026-12-02T18:22:59+00:00",
-  "path": "articles/google/2026/e97a78d5cce1946162fa"
+  "path": "articles/google/2026/e97a78d5cce1946162fa",
+  "classification_input_hash": "c0f71bae95f009d44aba6a745250906546ba5499147e99072f8d46c3839abf7c"
 }

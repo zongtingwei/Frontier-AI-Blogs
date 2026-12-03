@@ -4,14 +4,14 @@
 
 Published: 2023-12-14
 
-The article announces a $10 million grant program from OpenAI in partnership with Eric Schmidt to support weak-to-strong generalization, interpretability, scalable oversight, and other superhuman AI alignment research. It offers grants of $100K–$2M to academic labs, nonprofits, and individuals, plus one-year $150K fellowships for graduate students, encouraging newcomers without alignment research experience; the core question is how humans can supervise and control systems smarter than themselves.
+OpenAI, in partnership with Eric Schmidt, launched a $10 million grant program to fund technical research on aligning and securing superhuman AI systems. Grants of $100K–$2M go to academic labs, nonprofits, and individual researchers, plus a one-year $150K OpenAI Superalignment Fellowship for graduate students ($75K stipend plus $75K compute and research funding), with no prior alignment experience required. Priority topics include weak-to-strong generalization, interpretability, scalable oversight, and honesty, chain-of-thought faithfulness, adversarial robustness, evaluations, and testbeds.
 
 ## Practical use
 
-Serves as material for understanding the early superalignment research agenda, helping researchers identify topics like weak supervision, internal mechanism interpretability, and complex task evaluation.
+Useful for understanding eligibility, award sizes, funding directions, and review timelines (responses within four weeks of the application close) when applying for superalignment funding or choosing research topics.
 
 ## Evidence and limitations
 
-This is a historical grant announcement; applications may no longer be open and no results from funded research are reported. The claim that superintelligence could arrive within a decade is the article's judgment, and the listed methods have not been shown to solve superhuman alignment.
+The post is a program announcement as of publication; application procedures and grant details should be confirmed on the official Superalignment Fast Grants page. The claim that superintelligence could arrive within a decade is OpenAI's prediction, not a validated conclusion.
 
 [Source](https://openai.com/index/superalignment-fast-grants)

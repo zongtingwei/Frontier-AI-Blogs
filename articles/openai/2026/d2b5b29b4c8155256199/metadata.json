@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:33.112Z",
+  "sitemap_lastmod": "2026-12-03T01:22:29.683Z",
   "title": "Our approach to EU text provenance rules",
   "published_at": "2026-10-05",
-  "last_attempt_at": "2026-11-16T08:39:52+00:00",
+  "last_attempt_at": "2026-12-03T01:48:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/eu-text-provenance",
@@ -24,25 +24,24 @@
     "https://huggingface.co/datasets/rexarski/eli5_category"
   ],
   "language": "en-US",
-  "content_hash": "59ca0e04d7fb854b5333a2041c446d30fc23c3392e26a9be57092aefe8082191",
-  "word_count": 1384,
+  "content_hash": "f5b0beecc557a4316f75df8880c799471e0de64c0d470da64797a9201bf6abc0",
+  "word_count": 1605,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Our text watermarking technology, textGrain, adds an invisible statistical signal to the model’s word choices. Our detector looks for that signal"
+    "llm": "Our text watermarking technology, textGrain, adds an invisible statistical signal to the model’s word choices. Our detector looks for that signal to assess whether a passage contains an OpenAI watermark."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/eu-text-provenance",
-  "last_checked_at": "2026-11-16T08:39:55+00:00",
+  "last_checked_at": "2026-12-03T01:48:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:05+00:00",
-  "content_updated_at": "2026-11-13T05:12:05+00:00",
+  "content_updated_at": "2026-12-03T01:48:42+00:00",
   "path": "articles/openai/2026/d2b5b29b4c8155256199",
   "feed_published_at": "2026-10-05",
-  "classification_input_hash": "b2e19d08f3a7d896de896d6234879491d90a9be32ee0dcf07a4935e0dd73d46d",
   "resource_links": [
     {
       "url": "https://cdn.openai.com/pdf/e9508624-d767-41b6-a26d-e34ca798ada6/textgrain-entropy-calibrated-watermarking-for-language-model-text.pdf",
@@ -60,5 +59,6 @@
   "page_published_at": "2026-10-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "15ea9146b934cb9a09097d4290ce25a644b3859e61dde40a4b7cf7f54d588c48"
 }

@@ -2,6 +2,10 @@
 
 Source: https://openai.com/index/trusted-access-for-cyber
 
+# Introducing Trusted Access for Cyber
+
+Our approach to enhancing baseline safeguards for all users while piloting trusted access for defensive acceleration.
+
 ## Looking for the current cybersecurity solution?
 
 [GPT‑5.3‑Codex](https://openai.com/index/introducing-gpt-5-3-codex/) is our most cyber-capable frontier reasoning model to date. Cybersecurity is one of the clearest places where that progress can both meaningfully strengthen the broader ecosystem and introduce new risks. We’ve moved from models that can auto-complete a few lines in a code editor, to models that can work autonomously for hours or even days to accomplish complex tasks. These capabilities can dramatically strengthen cyber defense by accelerating vulnerability discovery and remediation.

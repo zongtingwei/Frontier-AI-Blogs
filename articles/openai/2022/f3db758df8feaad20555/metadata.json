@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-04T05:08:59.555Z",
+  "sitemap_lastmod": "2026-12-02T19:45:26.261Z",
   "title": "A hazard analysis framework for code synthesis large language models",
   "published_at": "2022-07-25",
-  "last_attempt_at": "2026-11-13T05:13:25+00:00",
+  "last_attempt_at": "2026-12-03T01:50:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/a-hazard-analysis-framework-for-code-synthesis-large-language-models",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "6788f83163cbd696261487b9be842a426208b264d50ddf1afaed193111fa1584",
-  "word_count": 187,
+  "word_count": 206,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/a-hazard-analysis-framework-for-code-synthesis-large-language-models",
-  "last_checked_at": "2026-11-13T05:13:27+00:00",
+  "last_checked_at": "2026-12-03T01:50:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2022/f3db758df8feaad20555",
   "feed_published_at": "2022-07-25",
   "classification_input_hash": "4a02cd9d8ed70985ce02892c30e16ae54cc7875504b1acfb77ed90b35a0d84f9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2207.14157",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-07-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

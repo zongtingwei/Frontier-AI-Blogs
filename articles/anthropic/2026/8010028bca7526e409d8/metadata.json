@@ -10,20 +10,77 @@
     "https://www.anthropic.com/research",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-02T18:17:10.110Z",
-  "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+  "sitemap_lastmod": "2026-12-02T19:23:51.443Z",
+  "title": "Wellbeing and AI use: A study of 2,000 Claude users",
   "aliases": [],
-  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "last_attempt_at": "2026-12-03T01:47:59+00:00",
   "published_at": "2026-12-02",
   "date_source": "structured_metadata",
   "modified_at": "2026-12-02",
   "canonical_url": "https://www.anthropic.com/research/wellbeing-ai-use",
   "description": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
-  "author": {
-    "@type": "Organization",
-    "name": "Anthropic",
-    "url": "https://www.anthropic.com"
-  },
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Saffron Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jerry Hong"
+    },
+    {
+      "@type": "Person",
+      "name": "Jane Leibrock"
+    },
+    {
+      "@type": "Person",
+      "name": "Mo Julapalli"
+    },
+    {
+      "@type": "Person",
+      "name": "Thomas Millar"
+    },
+    {
+      "@type": "Person",
+      "name": "Jake Eaton"
+    },
+    {
+      "@type": "Person",
+      "name": "Chelsea Larsson"
+    },
+    {
+      "@type": "Person",
+      "name": "Kunal Handa"
+    },
+    {
+      "@type": "Person",
+      "name": "Chloe Lubinski"
+    },
+    {
+      "@type": "Person",
+      "name": "Ryn Linthicum"
+    },
+    {
+      "@type": "Person",
+      "name": "Adam Farina"
+    },
+    {
+      "@type": "Person",
+      "name": "Miranda Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Monika Tuchowska"
+    },
+    {
+      "@type": "Person",
+      "name": "Deep Ganguli"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Stern"
+    }
+  ],
   "resources": [
     "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf",
     "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=21",
@@ -186,14 +243,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/wellbeing-ai-use",
-  "last_checked_at": "2026-12-02T18:22:59+00:00",
+  "last_checked_at": "2026-12-03T01:48:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:22:59+00:00",
   "content_updated_at": "2026-12-02T18:22:59+00:00",
-  "path": "articles/anthropic/2026/8010028bca7526e409d8"
+  "path": "articles/anthropic/2026/8010028bca7526e409d8",
+  "classification_input_hash": "c4d63666c7157a41977c242fdc54fcd6bd525ff3ed74163116b1c58f90a3fc41"
 }

@@ -2,6 +2,10 @@
 
 Source: https://openai.com/index/introducing-parental-controls
 
+# Introducing parental controls
+
+New tools and resources to support families, and notifications to keep teens safe
+
 *Update on July 13, 2026: We are expanding parent safety notifications to cover additional situations where a teen may need urgent adult support. This includes alerting parents when their linked teen’s account is banned for violent activity. These notifications are designed to be narrow and are not intended to apply  to content such as fictional writing, gaming, news discussion, political discussion, general anger, or abstract questions. Visit our* *<u>FAQ</u>*(opens in a new window) *to learn more.*
 
 *Now parents with linked teen accounts can also turn on* *<u>Study Mode</u>* (opens in a new window)*directly from Parental Controls. When enabled there, it is on by default whenever a teen starts a new chat, giving families another way to guide how ChatGPT is used for schoolwork and study.*

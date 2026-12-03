@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-21T03:49:15.875Z",
+  "sitemap_lastmod": "2026-12-02T19:45:55.986Z",
   "title": "Learning to summarize with human feedback",
   "published_at": "2020-09-04",
-  "last_attempt_at": "2026-11-13T05:12:48+00:00",
+  "last_attempt_at": "2026-12-03T01:50:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-to-summarize-with-human-feedback",
@@ -45,7 +45,7 @@
   ],
   "language": "en-US",
   "content_hash": "88135c9b69b26aed0007ccc3a6f76a2079716a26c248722cecbcc7a755ea956d",
-  "word_count": 2071,
+  "word_count": 2274,
   "tags": [
     "llm"
   ],
@@ -54,7 +54,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-summarize-with-human-feedback",
-  "last_checked_at": "2026-11-13T05:12:51+00:00",
+  "last_checked_at": "2026-12-03T01:50:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -63,5 +63,118 @@
   "path": "articles/openai/2020/e5838d162a66e8a61243",
   "feed_published_at": "2020-09-04",
   "classification_input_hash": "9f6d40d87a1e083ad4c07038306f932d6e8094b5960064e873394c2bb6a029b0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2009.01325",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/summarize-from-feedback",
+      "label": "(opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.08593",
+      "label": "our previous work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.aclweb.org/anthology/W17-4508.pdf",
+      "label": "TL; DR: Mining reddit to learn automatic summarization ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "Teaching machines to read and comprehend ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.00661",
+      "label": "On Faithfulness and Factuality in Abstractive Summarization. ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.01326",
+      "label": "The woman worked as a babysitter: On biases in language generation ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.03035",
+      "label": "Identifying and reducing gender bias in word-level language models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.09456",
+      "label": "StereoSet: Measuring stereotypical bias in pretrained language models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.08593",
+      "label": "Fine-tuning language models from human preferences ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.01214",
+      "label": "Better rewards yield better summaries: Learning to summarise without references ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1907.00456",
+      "label": "Way off-policy batch deep reinforcement learning of implicit human preferences in dialog ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.13015",
+      "label": "Towards coherent and engaging spoken dialog response generation using automatic conversation evaluators ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.05415",
+      "label": "Learning from dialogue after deployment: Feed yourself, chatbot! ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.01252",
+      "label": "Improving a neural semantic parser by counterfactual learning from human bandit feedback ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.05958",
+      "label": "Can Neural Machine Translation be Improved with User Feedback? ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1607.07086",
+      "label": "An actor-critic algorithm for sequence prediction ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.aaai.org/Papers/AAAI/2020GB/AAAI-ZhouW.1159.pdf",
+      "label": "Learning to Compare for Better Training and Evaluation of Open Domain Natural Language Generation Models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1811.00511.pdf",
+      "label": "Towards coherent and cohesive long-form text generation. ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1811.00511.pdf",
+      "label": "Finding generalizable eevidence by learning to convince Q&A models. ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/7017-deep-reinforcement-learning-from-human-preferences.pdf",
+      "label": "Deep reinforcement learning from human preferences ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/8025-reward-learning-from-human-preferences-and-demonstrations-in-atari.pdf",
+      "label": "Reward learning from human preferences and demonstrations in Atari ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "Language models are few-shot learners ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.10683",
+      "label": "Exploring the limits of transfer learning with a unified text-to-text transformer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.10683",
+      "label": "Exploring the limits of transfer learning with a unified text-to-text transformer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.08575",
+      "label": "Supervising strong learners by amplifying weak experts ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2020-09-04",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

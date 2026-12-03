@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:28.500Z",
+  "sitemap_lastmod": "2026-12-02T20:19:42.708Z",
   "title": "Strengthening our safety ecosystem with external testing",
   "published_at": "2025-11-19",
-  "last_attempt_at": "2026-11-16T08:41:14+00:00",
+  "last_attempt_at": "2026-12-03T01:49:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/strengthening-safety-with-external-testing",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "c0fe6c22941ab35527498936e7308a7d8f5720ad9c3e2040a924dca912bab9bc",
-  "word_count": 1776,
+  "word_count": 2035,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/strengthening-safety-with-external-testing",
-  "last_checked_at": "2026-11-16T08:41:17+00:00",
+  "last_checked_at": "2026-12-03T01:49:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

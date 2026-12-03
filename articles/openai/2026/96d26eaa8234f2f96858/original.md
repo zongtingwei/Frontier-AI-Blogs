@@ -2,6 +2,8 @@
 
 Source: https://openai.com/index/sora-feed-philosophy
 
+# The Sora feed philosophy
+
 *As of April 26, 2026, the Sora product is no longer available.*
 
 Our aim with the Sora feed is simple: help people learn what’s possible, and inspire them to create. Here are some of core starting principles to bring this vision to life:

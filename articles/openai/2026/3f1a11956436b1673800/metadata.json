@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:26.818Z",
+  "sitemap_lastmod": "2026-12-02T20:05:05.198Z",
   "title": "Broad access through consistent standards",
   "published_at": "2026-10-21",
-  "last_attempt_at": "2026-11-16T08:39:50+00:00",
+  "last_attempt_at": "2026-12-03T01:48:34+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/broad-access-through-consistent-standards",
@@ -23,25 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "eb8a559ca8a8b371d57824a32925773fc710f162e20acdd4b601372a06e87b8f",
-  "word_count": 611,
+  "content_hash": "59e62f46592d7b9f55927eda6f9df4c8ebfabb90e4ecd23f8d58d7a468ae1679",
+  "word_count": 662,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Before deploying a model, we evaluate its capabilities and risks, train it to follow safety requirements, and test whether its safeguards hold up"
+    "llm": "Before deploying a model, we evaluate its capabilities and risks, train it to follow safety requirements, and test whether its safeguards hold up when people deliberately try to bypass them"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/broad-access-through-consistent-standards",
-  "last_checked_at": "2026-11-16T08:39:53+00:00",
+  "last_checked_at": "2026-12-03T01:48:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:20+00:00",
-  "content_updated_at": "2026-11-13T05:06:20+00:00",
+  "content_updated_at": "2026-12-03T01:48:39+00:00",
   "path": "articles/openai/2026/3f1a11956436b1673800",
   "feed_published_at": "2026-10-21",
-  "classification_input_hash": "fc15a8e57444519a3a147f606d5bcf13c841469db053514e2d863629dc67c7d0",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -51,5 +50,6 @@
   "page_published_at": "2026-10-21",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "a5f9ceb36c9f61fdb6380ead15c4eeab3238a5bac83db9c32d062965c762331f"
 }

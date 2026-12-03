@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T08:07:27.404Z",
+  "sitemap_lastmod": "2026-12-02T21:52:03.028Z",
   "title": "Introducing parental controls",
   "published_at": "2025-09-29",
-  "last_attempt_at": "2026-12-02T18:24:03+00:00",
+  "last_attempt_at": "2026-12-03T01:49:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-parental-controls",
@@ -23,25 +23,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "a8db9c379cea1b90b9180515430a98f30c7c54c30c56995586586232c3b8f42c",
-  "word_count": 1463,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "building toward a long term age prediction system that will help us predict whether a user is under 18 so that ChatGPT can automatically apply teen-appropriate settings"
-  },
+  "content_hash": "ffc7ee8f7758dfbeef4e21540384a7947e09830bb371ff3c403170c98154d7c2",
+  "word_count": 1479,
+  "tags": [],
+  "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-parental-controls",
-  "last_checked_at": "2026-12-02T18:24:05+00:00",
+  "last_checked_at": "2026-12-03T01:49:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:26+00:00",
-  "content_updated_at": "2026-11-13T05:06:26+00:00",
+  "content_updated_at": "2026-12-03T01:49:47+00:00",
   "path": "articles/openai/2025/419d8c6232d2a2ef8902",
   "feed_published_at": "2025-09-29",
-  "classification_input_hash": "e378fed79d5d31163fe77f055abc33d49912bec444a710f9c46bed0b764149f6",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -51,5 +46,6 @@
   "page_published_at": "2025-09-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b500418855d33599427e0e8127b4fa34891060c5961731c52e0c16f5add6961b"
 }

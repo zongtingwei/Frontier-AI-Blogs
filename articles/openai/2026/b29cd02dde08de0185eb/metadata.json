@@ -1,0 +1,55 @@
+{
+  "id": "b29cd02dde08de0185eb",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-03T01:45:40+00:00",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml"
+  ],
+  "title": "The demand for frontier intelligence",
+  "published_at": "2026-12-02",
+  "aliases": [],
+  "feed_published_at": "2026-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-03T01:47:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-02",
+  "content_hash": "f60d50ffb76a957b7d1f0c1b6be1a955899e51edb4a2b40ab918731f66aac23c",
+  "word_count": 653,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "last_checked_at": "2026-12-03T01:48:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We used the GDPval benchmark to analyze the task categories that improved the most on GPT‑5.6",
+    "productivity": "Business users now send three times as many requests to large reasoning models as they did seven months ago."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-03T01:48:00+00:00",
+  "content_updated_at": "2026-12-03T01:48:00+00:00",
+  "path": "articles/openai/2026/b29cd02dde08de0185eb",
+  "classification_input_hash": "999dfc1c2b151a10a633d60f70e5e100938d571f017bf05112def2ecd499ec85"
+}

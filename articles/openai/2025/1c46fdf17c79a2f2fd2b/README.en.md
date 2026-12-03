@@ -4,14 +4,14 @@
 
 Published: 2025-08-05
 
-The page introduces two open-weight, text-only reasoning models released under the Apache 2.0 license and a usage policy, supporting adjustable reasoning effort, tool use, structured outputs, and full chain-of-thought. OpenAI reports that the default gpt-oss-120b did not reach High indicator thresholds across three tracked capability categories, and adversarial fine-tuning tests for biology-chemistry and cyber domains also did not reach those levels. It stresses that once weights are open, access cannot be revoked or uniform safeguards added, so deployers bear responsibility for system-level safety design.
+OpenAI released gpt-oss-120b and gpt-oss-20b as open-weight, text-only reasoning models under the Apache 2.0 license. Both support tool use, full chain-of-thought, structured outputs, adjustable reasoning effort, and compatibility with the Responses API. According to the model card, capability evaluations and adversarial fine-tuning tests under the Preparedness Framework concluded that gpt-oss-120b did not reach the High threshold in the biology/chemistry, cybersecurity, or AI self-improvement categories.
 
 ## Practical use
 
-Helps distinguish a model's default safety behavior from deployers' safeguards and explains why open-weight risk assessment needs to include malicious fine-tuning scenarios.
+Explains the architecture features of the two open models (customizability, CoT, structured outputs, reasoning-effort control), the official safety evaluation process and conclusions, and the special risks of open-weight models, including the note that deployers must add their own safeguards.
 
 ## Evidence and limitations
 
-The input is a model card overview without full experimental details; the primary safety testing targeted the 120b, and failure to reach thresholds in specific fine-tuning experiments does not prove all attack methods or downstream systems are safe.
+The safety conclusions are OpenAI's self-reported evaluation results, and SAG review is an internal process rather than independent third-party verification. The model card states that fine-tuning to bypass safeguards cannot be revoked or remedied by OpenAI, and users must implement system-level protections themselves.
 
 [Source](https://openai.com/index/gpt-oss-model-card)

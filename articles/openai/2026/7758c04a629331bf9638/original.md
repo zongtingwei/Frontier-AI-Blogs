@@ -28,11 +28,11 @@ Searching for that pattern across thousands of stars is partly a coding problem.
 
 Bond ran the program on public data from the Kepler Space Telescope. The search flagged more than 200 signals, including 10 from previously confirmed planets. Finding those known planets gave Bond confidence that the program could pick out the kinds of signals he was looking for.
 
-Two stars stood out. The first, KIC 5689121, is a relatively cool star about half the size of our sun in the constellation Lyra. The Codex search found a dip in brightness every 13.8 days. If a planet is causing it, the amount of light it blocks suggests it could be about 2.4 times Earth’s diameter.
+Two stars stood out. The first, KIC 5689121, is a relatively cool star about half the size of our sun in the constellation Lyra. The Codex search found a dip in brightness every 13.8 days. If a planet is causing it, the amount of light it blocks suggests it could be about 2.4 times Earth’s diameter. Another amateur astronomer, Kuber Mehta, independently found the same 13.8-day signal in public Kepler data using ChatGPT Work and Codex.
 
 These four curves show the same Kepler observations aligned on a 13.77-day cycle.
 
-The second star, KIC 6691030, is faint and lies in the northern sky. The Codex search found a dip in its brightness every 4.8 days, consistent with a planet smaller than Neptune. These were the two signals the SETI Institute astronomer found independently. Confirming what caused them could take months or years.
+The second star, KIC 6691030, is faint and lies in the northern sky. Bond’s Codex search found a dip in its brightness every 4.8 days, consistent with a planet smaller than Neptune. These were the two signals the SETI Institute astronomer found independently. Confirming what caused them could take months or years.
 
 “Kevin’s work shows how citizen scientists, equipped with AI, can help astronomers explore the Kepler Bonus Catalog—a vast collection of stars beyond Kepler’s original targets. His pipeline has surfaced promising candidates in data traditional searches may have missed. Our initial checks are encouraging, and follow-up observations will tell us more.”
 
@@ -65,6 +65,8 @@ If you have access to a telescope, Exoplanet Watch walks users through how to co
 Astronomy has a long history of people around the world following their curiosity and sharing what they find. Bond and Byrd are part of that tradition. Their searches are still open, but they turned a love of the night sky into leads that other astronomers can investigate. We want more people to have that opportunity, in astronomy and across science.
 
 If you want to follow along with new findings, practical guidance, and perspectives from researchers using AI to advance science [check out the OpenAI science blog](https://openai.com/news/science/).
+
+*Update: This story was updated with information on a second, independent search that found a potential exoplanet signal around the star KIC 5689121.*
 
 - 2026
 

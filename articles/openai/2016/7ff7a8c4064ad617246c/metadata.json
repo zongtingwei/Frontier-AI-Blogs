@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T11:04:33.735Z",
+  "sitemap_lastmod": "2026-12-02T19:46:45.625Z",
   "title": "Semi-supervised knowledge transfer for deep learning from private training data",
   "published_at": "2016-10-18",
-  "last_attempt_at": "2026-11-13T05:08:54+00:00",
+  "last_attempt_at": "2026-12-03T01:50:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "8bcda86f414b7fac44d8f38397ecc80ab990647632e9ff2684e0084830efbbe9",
-  "word_count": 260,
+  "word_count": 299,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data",
-  "last_checked_at": "2026-11-13T05:08:57+00:00",
+  "last_checked_at": "2026-12-03T01:50:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2016/7ff7a8c4064ad617246c",
   "feed_published_at": "2016-10-18",
   "classification_input_hash": "e52244e56c87a3af7afacfaca0b32761462786a33e11ae9b36b09229d5675de2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1610.05755",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2016-10-18",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

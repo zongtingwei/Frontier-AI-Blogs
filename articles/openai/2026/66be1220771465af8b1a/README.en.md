@@ -4,14 +4,14 @@
 
 Published: 2026-05-08
 
-The article describes OpenAI's internal controls for deploying Codex: admin-enforced configuration, sandboxes, network policies, and command rules define the execution boundary, with approvals required for out-of-bounds actions. An automated review subagent weighs planned actions against recent context to decide whether to proceed, reducing human interruptions on routine tasks. OpenAI also logs prompts, tool executions, approvals, and network decisions for security alert triage and deployment tuning, with security staff reviewing the analyses.
+OpenAI describes how it safely deploys the Codex coding agent internally: sandboxes define write and network boundaries, approval policies require human confirmation for out-of-bounds or high-risk actions, and an Auto-review mode auto-approves low-risk requests. Network access is restricted by managed policies to expected destinations, credentials are stored in the system keychain and bound to enterprise workspaces, and OpenTelemetry logs export prompts, approval decisions, tool executions, and network proxy events for analysis by compliance platforms and an internal AI security triage agent.
 
 ## Practical use
 
-Provides an architectural reference for enterprise deployment of coding agents, showing how to combine execution boundaries, user authorization, and interpretable audit records.
+Provides concrete controls for managing coding agents in enterprise environments — sandboxes, approval policies, network allowlists, credential management, and agent-native telemetry — and shows how logs can distinguish expected behavior, mistakes, and security incidents needing escalation.
 
 ## Evidence and limitations
 
-This is an account of OpenAI's internal practice, without attack interception rates, false-approval rates, or independent security validation; automated review and logging capabilities do not by themselves constitute a security guarantee.
+The content is OpenAI's own account of its internal deployment practices, an official report rather than an independent audit; specific configuration details are in the official configuration docs, and the setup is not a general-purpose security solution.
 
 [Source](https://openai.com/index/running-codex-safely)

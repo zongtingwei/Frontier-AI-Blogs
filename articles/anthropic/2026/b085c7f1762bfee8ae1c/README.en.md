@@ -4,14 +4,14 @@
 
 Published: 2026-09-01
 
-Anthropic announces Enterprise Frontier Safeguards (EFS), a planned system that combines enterprise data privacy with cross-session abuse detection through customer-controlled cloud storage and automated monitoring. The system analyzes rolling traffic for signs of severe abuse or credential compromise and routes alerts to customers for review without Anthropic employees manually viewing content; customer-owned storage, encryption keys, and fully automated review are optional. The rollout was planned in phases at the time, with no additional Anthropic fee, though cloud storage and related operations may cost customers.
+Anthropic announced Enterprise Frontier Safeguards (EFS), combining zero data retention (ZDR) with abuse-detection monitoring. Data used for monitoring is stored in cloud infrastructure controlled by the customer (e.g., Amazon S3, Azure Blob Storage, Google Cloud Storage) with customer-managed encryption keys and access policies; an automated system detects severe abuse signals across sessions and accounts and sends them directly to customers without Anthropic human review. The offering was designed with input from over 100 industry customers, is planned for phased rollout starting that fall, and carries no extra charge from Anthropic.
 
 ## Practical use
 
-Gives regulated enterprises an architecture reference for evaluating AI safety monitoring, clarifying how data custody, encryption control, automated analysis, and human handling can be split between the vendor and the customer.
+Helps readers understand how regulated enterprises can balance data privacy with cross-time, cross-account abuse detection, and illustrates a typical enterprise AI safety monitoring design: customer-managed storage, automated review, and monitoring signals handed to the customer for action.
 
 ## Evidence and limitations
 
-The scheme does not immediately delete all activity data; data can be retained in customer-controlled environments for monitoring. The article provides no detection accuracy figures or real deployment validation, and supported platforms and timing were plans as announced.
+The content is an official Anthropic product announcement describing a planned phased rollout; actual availability, supported platforms, and pricing details depend on subsequent official statements. Abuse detection is limited to the company's self-described automated signal identification, with no quantitative effectiveness data such as detection rates.
 
 [Source](https://www.anthropic.com/news/enterprise-frontier-safeguards)

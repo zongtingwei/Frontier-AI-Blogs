@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/disrupting-malicious-uses/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:23.922Z",
+  "sitemap_lastmod": "2026-12-02T20:07:54.378Z",
   "title": "Operation “Uncle Spam”: US polarization influence activity",
   "published_at": "2025-06-01",
-  "last_attempt_at": "2026-11-16T08:41:33+00:00",
+  "last_attempt_at": "2026-12-03T01:49:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "3a688be5ce51eb7f1ad3e3c75aa96fb5bc68af29f5b5fa30051b0741a961e4c7",
-  "word_count": 484,
+  "word_count": 588,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
-  "last_checked_at": "2026-11-16T08:41:36+00:00",
+  "last_checked_at": "2026-12-03T01:49:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

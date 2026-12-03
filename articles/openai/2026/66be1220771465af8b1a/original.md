@@ -2,6 +2,10 @@
 
 Source: https://openai.com/index/running-codex-safely
 
+# Running Codex safely at OpenAI
+
+A look at the controls, boundaries, and telemetry OpenAI uses to govern coding agents in real workflows.
+
 As AI systems become more capable, they increasingly act on behalf of users. Coding agents can autonomously review repositories, run commands, and interact with development tools. These are tasks that previously required direct human execution.
 
 With Codex, we’ve designed these capabilities alongside the controls organizations need for safe deployment. Security teams need ways to govern how agents operate: what they can access, when human approval is required, which systems they can interact with, and what telemetry exists to explain their behavior.

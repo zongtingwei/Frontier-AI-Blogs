@@ -1,17 +1,17 @@
-# Claude Opus 4.5发布：编码、代理能力与效率更新
+# Claude Opus 4.5 发布：编程、代理与效率更新
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-11-24
 
-文章发布Claude Opus 4.5，官方报告其编码、代理、计算机操作及提示注入防御能力提升，并介绍当时应用、API和云平台的上线安排。SWE-bench Verified测试中，中等effort达到Sonnet 4.5最佳成绩且少用76%的输出token；最高effort高出4.3个百分点且少用48%的token。同期更新包括effort控制、上下文压缩、高级工具使用，以及Claude Code桌面会话和Excel、Chrome访问范围扩展。
+博客介绍 Claude Opus 4.5 发布，称其在 SWE-bench Verified 等真实软件工程测试上达到先进水平，并在视觉、推理和数学方面优于前代。定价为每百万 tokens 5/25 美元，API 模型名为 claude-opus-4-5-20251101。新 API 提供 effort 参数：中等 effort 下匹配 Sonnet 4.5 在 SWE-bench Verified 的最佳成绩但输出 tokens 少 76%，最高 effort 下超出 4.3 个百分点且少用 48% tokens。博客还报告模型在内部工程考题上超过所有人类候选人、抗提示注入能力提升，并发布 Claude Code 桌面版、Plan Mode、Claude for Chrome 与 Excel 扩测等产品更新。
 
 ### 用途
 
-为评估模型能力与推理成本的取舍提供具体参照，也帮助开发者了解长任务代理所需的上下文管理、工具编排与工作流组件。
+开发者可据此了解 Opus 4.5 的定价、API 用法、effort 参数与上下文管理等新能力，以权衡成本与性能；企业用户可了解 Excel、Chrome 和桌面端集成及放宽的用量限制。
 
 ### 证据与限制
 
-性能和安全结论主要来自官方评测及早期反馈，受任务、配置和基准评分方式影响。内部招聘考试成绩不覆盖协作等完整职业能力；当时的价格、额度与产品开放范围不代表当前状态。
+评测数据与内部考题结果均为 Anthropic 自报，未含第三方复现；“最佳模型”“最强对齐”等为官方表述。τ2-bench 创意解题示例被基准判为失败，官方解读为优势。产品功能与用量限制属当时发布信息，可能随后调整。
 
 [原文](https://www.anthropic.com/news/claude-opus-4-5)

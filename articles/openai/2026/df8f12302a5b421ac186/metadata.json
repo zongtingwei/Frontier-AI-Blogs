@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:31.554Z",
+  "sitemap_lastmod": "2026-12-02T20:16:13.223Z",
   "title": "Offering Zero Data Retention for frontier models",
   "published_at": "2026-08-19",
-  "last_attempt_at": "2026-11-16T08:40:16+00:00",
+  "last_attempt_at": "2026-12-03T01:48:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
@@ -23,25 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "15f88ac97490f1fc5f5dc643e5e8b26d14fa4faf0036165181de54e2f8da2533",
-  "word_count": 793,
+  "content_hash": "343cd6e299c42b58e94e921c4d03c4b7227d62100e721dcf2d1b857e91b8a4ec",
+  "word_count": 839,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Private Safety Processing extends those protections across related interactions, allowing automated systems to identify patterns without OpenAI personnel having access to retained customer content"
+    "llm": "Existing ZDR-compatible safety systems evaluate each interaction individually. Today, we’re previewing Private Safety Processing, which is designed to identify patterns across related interactions without giving OpenAI personnel access to the underlying content."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
-  "last_checked_at": "2026-11-16T08:40:18+00:00",
+  "last_checked_at": "2026-12-03T01:48:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:37+00:00",
-  "content_updated_at": "2026-11-13T05:12:37+00:00",
+  "content_updated_at": "2026-12-03T01:48:59+00:00",
   "path": "articles/openai/2026/df8f12302a5b421ac186",
   "feed_published_at": "2026-08-19",
-  "classification_input_hash": "df0d8aa0014c970debc5e83b61ffbb59059b0419edd0768985d0a938de3c9ade",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -51,5 +50,6 @@
   "page_published_at": "2026-08-19",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "58a67dca09448a1756a308a111d24a635315f384c9474b780174f1ceb35133d1"
 }

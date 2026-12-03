@@ -1,30 +1,29 @@
 ---
 article_id: fdd9745edc3aad4e2c44
-source_content_hash: 3b04550f924f98c90d336b6520dd1c92422fef7dc5c9a1665f0f6be6ecdf1fd1
-source_summary_hash: d8283f8cebbf7ea84c5744d4f49655d3e536fd40f49a2bdbe3273250bc86147b
-generated_at: '2026-11-13T10:47:36+00:00'
+source_content_hash: d38d30009ce893069bdc808c5d36325c4b8a84acd8a33274495438de1ebbf685
+source_summary_hash: 48f64e381baefa5598fbdfff90479ec1c783ccba910ebeb0aa1d805f0110edc5
+generated_at: '2026-12-03T01:54:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The new classifier means that the specific technique described in the
-  Amazon report is blocked
+source_anchor: export controls on Fable 5 and Mythos 5 have been lifted
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: 096b3eb6ac28d94bfb46ef1f2ee6fcbcdf4f8749e80d9d774f735a4917fefa77
+  checked_at: '2026-12-03T01:55:46+00:00'
+  input_hash: c024e85aefd75ef2bde5303cb80d06d7485cde370a2ab35b99f13bd92c98bfd9
 ---
 
-# Redeploying Fable 5
+# Redeploying Fable 5: Export Controls Lifted and a Jailbreak Severity Rating Framework
 
-The article recounts how access to Fable 5 and Mythos 5 was paused due to US export controls, and announces on June 30 that controls were lifted, with plans to restore Fable 5 access globally the next day and Mythos 5 access for some approved institutions. The company says new classifiers block the reported specific bypass technique in over 99% of cases, but increase false positives on legitimate coding requests. The article also proposes jailbreak severity assessment dimensions and arrangements for expanded pre-deployment government testing, information sharing, and joint research.
+On June 12, 2026, the US government imposed export controls on Claude Fable 5 and Mythos 5 in response to a jailbreak method reported by an Amazon researcher, and Anthropic suspended all access; the controls were lifted on June 30, Fable 5 reopened globally on July 1, and Mythos 5 remained restricted to approved US institutions. Anthropic confirmed the jailbreak only reached low-risk defensive tasks within the safety classifier's margin, and trained a new classifier that blocks the technique in over 99% of cases. The post also describes the safety-margin approach for the cyber attack surface, a four-dimensional jailbreak severity rating framework drafted with Amazon, Microsoft, Google and others (capability uplift, breadth of uplift, weaponization difficulty, discoverability), and four security cooperation commitments to the US government.
 
 ## Practical use
 
-Provides a case study of research model deployment governance, useful for analyzing how access restrictions, safety margins, false-positive costs, and post-vulnerability-disclosure response mechanisms interact.
+Useful for understanding how frontier model deployments proceed under government export controls, the safety-margin design principle for safety classifiers, and the jailbreak severity rating framework and HackerOne submission channel being discussed—directly relevant to AI safety governance and enterprise compliance research.
 
 ## Evidence and limitations
 
-The incident explanation, capability comparisons, and blocking rates come mainly from official reports; the over-99% figure applies only to the specific described technique and does not mean all jailbreaks are prevented. Access arrangements and collaboration commitments should be understood as of the announcement date.
+The post is Anthropic's official account; the new classifier's blocking rate and government endorsement are company-reported, and CAISI testing details are not public. The rating framework is still in draft and may evolve; model availability and access described reflect the post's time and should be checked against official announcements.
 
 [Source](https://www.anthropic.com/news/redeploying-fable-5)

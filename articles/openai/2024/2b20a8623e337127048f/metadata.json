@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-04T18:24:01.187Z",
+  "sitemap_lastmod": "2026-12-02T19:46:27.492Z",
   "title": "How OpenAI is approaching 2024 worldwide elections",
   "published_at": "2024-01-15",
-  "last_attempt_at": "2026-11-13T05:05:24+00:00",
+  "last_attempt_at": "2026-12-03T01:50:08+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "e4db6354d7b374da81e0a339340f5d28ec1e04444f2de915d86f7ba1395b4bf1",
-  "word_count": 1607,
+  "word_count": 1802,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections",
-  "last_checked_at": "2026-11-13T05:05:26+00:00",
+  "last_checked_at": "2026-12-03T01:50:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2024/2b20a8623e337127048f",
   "feed_published_at": "2024-01-15",
   "classification_input_hash": "f62caef3bf1c59eee7565a03de6755f7df43fb525aea135533f254d4b3662e2c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+      "label": "October ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-01-15",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

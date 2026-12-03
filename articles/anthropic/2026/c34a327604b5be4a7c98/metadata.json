@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "5f9673c6cfde065feff47a2d4b0c12cfa9a015447e3c3a8c7cce56c38eb9733d",
   "word_count": 1685,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "on **Frontier-Bench v0.1,** Opus 5 surpasses all other models",
+    "life-sciences": "better performance than Opus 4.8 on every one of our life sciences evaluations, which cover topics including structural biology, organic chemistry, and bioinformatics"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-5",
   "last_checked_at": "2026-12-02T18:23:43+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bec692de1eda436d7b6e310572e8901cb2a1c668830dc96c98293018d0f615b4"
 }

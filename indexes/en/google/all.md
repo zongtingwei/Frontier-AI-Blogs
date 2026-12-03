@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/all.md)
 
-**6,836 blog posts** · English summaries and archived originals
+**6,838 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 960 |
+| [2026](#2026) | 962 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,16 +33,18 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 960 blog posts</summary>
+<summary>View 962 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 6 blog posts</summary>
+<summary><strong>2026-12</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;02 | [We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.](../../../articles/google/2026/e97a78d5cce1946162fa/original.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) | — |
-| 2026&#8209;12&#8209;02 | [See what 14 builders are making with Gemini 4 models](../../../articles/google/2026/d75d27e44fe63040f902/original.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) | — |
-| 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/original.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | — |
+| 2026&#8209;12&#8209;02 | [Google Announces New Energy, Infrastructure, and Community Investments in Columbia County, Georgia](../../../articles/google/2026/e97a78d5cce1946162fa/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) | [Chinese](../../../articles/google/2026/e97a78d5cce1946162fa/README.md) |
+| 2026&#8209;12&#8209;02 | [See what 14 builders are making with Gemini 4 models](../../../articles/google/2026/d75d27e44fe63040f902/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) | [Chinese](../../../articles/google/2026/d75d27e44fe63040f902/README.md) |
+| 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | [Chinese](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) |
+| 2026&#8209;12&#8209;02 | [Create and import scatter charts with straight and smooth lines in Google Sheets](../../../articles/google/2026/4fb77ff40f5807d880ff/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html) | [Chinese](../../../articles/google/2026/4fb77ff40f5807d880ff/README.md) |
+| 2026&#8209;12&#8209;02 | [Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet](../../../articles/google/2026/25f4cda964e0c8988b32/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/25f4cda964e0c8988b32/README.md) |
 | 2026&#8209;12&#8209;01 | [CellGemma: Predicting cell responses to help accelerate cancer research](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) | [Chinese](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) |
 | 2026&#8209;12&#8209;01 | [Accurate scientific data curation and citation verification with Google Antigravity](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.en.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) | [Chinese](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) |
 | 2026&#8209;12&#8209;01 | [Ask Family Link makes managing parental controls easier](../../../articles/google/2026/78c71abb22e8c65f823c/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls) | [Chinese](../../../articles/google/2026/78c71abb22e8c65f823c/README.md) |
@@ -97,7 +99,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;19 | [See some of the work from Google Flow and Flow Music Sessions artists](../../../articles/google/2026/5021ba6085ca6193f056/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists) | [Chinese](../../../articles/google/2026/5021ba6085ca6193f056/README.md) |
 | 2026&#8209;11&#8209;19 | [How we&#x27;re putting one of quantum mechanics&#x27; deepest features to the test at scale.](../../../articles/google/2026/2f5da7a01f727a3319a2/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale) | [Chinese](../../../articles/google/2026/2f5da7a01f727a3319a2/README.md) |
 | 2026&#8209;11&#8209;19 | [New admin setting to control collaboration steps in Workspace Studio flows](../../../articles/google/2026/07567b301e5cfaa39a5e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html) | [Chinese](../../../articles/google/2026/07567b301e5cfaa39a5e/README.md) |
-| 2026&#8209;11&#8209;19 | [Introducing Tool Retrieval in the Gemini API](../../../articles/google/2026/056cf0b58a3dbace6833/original.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) | — |
+| 2026&#8209;11&#8209;19 | [Introducing Tool Retrieval in the Gemini API](../../../articles/google/2026/056cf0b58a3dbace6833/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) | [Chinese](../../../articles/google/2026/056cf0b58a3dbace6833/README.md) |
 | 2026&#8209;11&#8209;18 | [Introducing Gemini 4 Neon](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) | [Chinese](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) |
 | 2026&#8209;11&#8209;18 | [Genie 4 is now available](../../../articles/google/2026/a261d2eee241a886eda0/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie) | [Chinese](../../../articles/google/2026/a261d2eee241a886eda0/README.md) |
 | 2026&#8209;11&#8209;18 | [Google Labs Introduces Stitch Loop: A Long-Running Agent for Continuous Product Improvement](../../../articles/google/2026/93cf5219423968c027a9/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop) | [Chinese](../../../articles/google/2026/93cf5219423968c027a9/README.md) |

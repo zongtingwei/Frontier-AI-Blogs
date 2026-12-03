@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-10-27T20:09:30.734Z",
+  "sitemap_lastmod": "2026-12-02T19:45:29.742Z",
   "title": "How should AI systems behave, and who should decide?",
   "published_at": "2023-02-16",
-  "last_attempt_at": "2026-11-13T05:10:51+00:00",
+  "last_attempt_at": "2026-12-03T01:50:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-should-ai-systems-behave",
@@ -27,7 +27,7 @@
   ],
   "language": "en-US",
   "content_hash": "30d574506451e2163f27491f5a7b9b860d101b2b477e33d56fcad20b921191d2",
-  "word_count": 1501,
+  "word_count": 1645,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-should-ai-systems-behave",
-  "last_checked_at": "2026-11-13T05:10:53+00:00",
+  "last_checked_at": "2026-12-03T01:50:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,30 @@
   "path": "articles/openai/2023/b34c98233be7b51ec97b",
   "feed_published_at": "2023-02-16",
   "classification_input_hash": "d10045f711a210e555af936d9c2563e18057c9e5778af05ffb85ac607bb7f256",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/snapshot-of-chatgpt-model-behavior-guidelines.pdf",
+      "label": "portion of our guidelines ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.14375",
+      "label": "rule based rewards ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "Constitutional AI ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/dalle-2-preview/blob/main/system-card.md",
+      "label": "red teaming ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-02-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

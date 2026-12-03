@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "f40ad0ceb07f15c2ba2886c067e49971dc1585e5feb1d2d4005e86ddb19a92f4",
   "word_count": 1076,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Opus 4.8 is around four times less likely than its predecessor to allow flaws in code it has written to pass unremarked",
+    "productivity": "Claude Code with Opus 4.8 can now carry out codebase-scale migrations across hundreds of thousands of lines of code"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-8",
   "last_checked_at": "2026-12-02T18:23:49+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "51d7c9e1a33e995dcd9f07edad0fe13f6b9d18776110332c44e64cf26676886f"
 }

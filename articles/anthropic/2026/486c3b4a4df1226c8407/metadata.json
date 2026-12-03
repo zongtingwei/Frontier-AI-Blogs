@@ -11,7 +11,7 @@
   ],
   "title": "New ways to build with Claude on AWS",
   "aliases": [],
-  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "last_attempt_at": "2026-12-03T01:48:00+00:00",
   "published_at": "2026-12-02",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -26,14 +26,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-  "last_checked_at": "2026-12-02T18:23:00+00:00",
+  "last_checked_at": "2026-12-03T01:48:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:23:00+00:00",
   "content_updated_at": "2026-12-02T18:23:00+00:00",
-  "path": "articles/anthropic/2026/486c3b4a4df1226c8407"
+  "path": "articles/anthropic/2026/486c3b4a4df1226c8407",
+  "classification_input_hash": "0059dfd1fccfe4a23ca84466bd49efeaf771ea9ab9978f520e5dd57c2b7f491f"
 }

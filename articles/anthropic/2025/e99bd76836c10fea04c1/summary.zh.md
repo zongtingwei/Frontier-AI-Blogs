@@ -1,22 +1,28 @@
 ---
 article_id: e99bd76836c10fea04c1
-source_content_hash: b7ba32f73d2f646a52bda5069b6a0ad9e8710a737761290c652fb59c351950f5
-generated_at: '2026-11-13T07:19:38+00:00'
+source_content_hash: fe552832898e3e6478fafc61ff9b70fa657b2b6589e6db02ebb223346ecbd04a
+generated_at: '2026-12-03T01:53:38+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b0e7e9b29aff48
-source_anchor: Claude Haiku 4.5 gives you similar levels of coding performance but
-  at one-third the cost
+method: api_reading
+generator: glm-5.3-flash
+batch_id: fe552832898e3e6478fa
+source_anchor: gives you similar levels of coding performance but at one-third the
+  cost
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:38+00:00'
+  source_content_hash: fe552832898e3e6478fafc61ff9b70fa657b2b6589e6db02ebb223346ecbd04a
+  reading_scope: full_text
 ---
 
-# Claude Haiku 4.5 发布：面向低成本与低延迟任务的小模型
+# Claude Haiku 4.5 发布：低成本高速小模型
 
-文章发布小模型 Claude Haiku 4.5，官方称其编程表现接近 Sonnet 4，成本为三分之一、速度超过两倍，并将其定位于客服、实时助手、结对编程和并行子任务。当时 API 每百万输入及输出 token 分别定价1美元和5美元；官方还报告其自动化对齐评估中的不对齐行为率较低，并依据安全测试以 ASL-2 标准发布。
+博客介绍 Anthropic 发布小型模型 Claude Haiku 4.5，官方称其编码性能接近 Claude Sonnet 4，成本约为其三分之一、速度超过两倍，部分任务（如计算机操作）甚至超越 Sonnet 4。定价为每百万输入/输出 token 1/5 美元，可通过 Claude API、Amazon Bedrock、Google Cloud Vertex AI 使用。安全评估显示对齐行为优于前代 Haiku 3.5，按 ASL-2 标准发布。
 
-**阅读价值：**为低延迟任务的模型选择、成本预算和大模型规划搭配小模型执行的方案提供历史参考。
+**阅读价值：**了解该小模型的定位、定价、可用渠道与适用场景（低延迟对话、客服、结对编程、Claude Code 快速原型及多模型编排），便于在成本与性能间做选型；细节可查官方系统卡与文档。
 
-**证据与限制：**性能、速度和安全性均为官方评测表述，输入文本未列出图表的完整数据及条件；“最安全”仅对应所述自动化指标，历史价格与渠道不代表当前状态。
+**证据与限制：**性能与安全结论均为 Anthropic 自报的基准测试与评估结果，具体数据以官方系统卡为准；产品与定价为发布时信息，可能随时间变化。
 
 [原文](https://www.anthropic.com/news/claude-haiku-4-5)

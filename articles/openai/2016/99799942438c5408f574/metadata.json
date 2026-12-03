@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T05:23:09.129Z",
+  "sitemap_lastmod": "2026-12-02T19:45:48.209Z",
   "title": "Concrete AI safety problems",
   "published_at": "2016-06-21",
-  "last_attempt_at": "2026-11-13T05:09:53+00:00",
+  "last_attempt_at": "2026-12-03T01:50:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/concrete-ai-safety-problems",
@@ -27,7 +27,7 @@
   ],
   "language": "en-US",
   "content_hash": "4ee91569bce58ffebfdeb0bd073ab29f93c572ba49bc6836e987116c0cabd832",
-  "word_count": 571,
+  "word_count": 684,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/concrete-ai-safety-problems",
-  "last_checked_at": "2026-11-13T05:09:56+00:00",
+  "last_checked_at": "2026-12-03T01:50:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,38 @@
   "path": "articles/openai/2016/99799942438c5408f574",
   "feed_published_at": "2016-06-21",
   "classification_input_hash": "517530fc174d7217bf4d986bf0fff12e0b83d527211e29de343029a7e90c4167",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "label": "Read Paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "label": "Concrete Problems in AI Safety ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "label": "Concrete Problems in AI Safety ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://intelligence.org/files/Interruptibility.pdf",
+      "label": "paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1412.6572",
+      "label": "potentially inapplicable ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.agroparistech.fr/mmip/maths/laurent_orseau/papers/ring-orseau-AGI-2011-delusion.pdf",
+      "label": "wireheading ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2016-06-21",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

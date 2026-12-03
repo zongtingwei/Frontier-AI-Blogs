@@ -2048,21 +2048,22 @@
     }
   },
   "50d71cd52400f551c336": {
-    "input_hash": "89bcd588e566aae72c8178600141641e2f81740512d43bba2bc0fe3854567946",
-    "source_content_hash": "4d676a71acb156296dbddeb96f15b451db2e690ddd99e7848df3927267fe6840",
+    "input_hash": "e5b5fe8ef3270822fcdd2abb5db4f0bcb9a4b2ad04a1460291f7040110b9cc5c",
+    "source_content_hash": "bc3b7cefa0c2b5a81a1b0806cabeb4d6bbcb9a00a0ae736f9a6ad71f936fc4e4",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:31+00:00",
+    "checked_at": "2026-12-03T02:30:26+00:00",
     "result": {
       "article_id": "50d71cd52400f551c336",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "we strengthened our research safeguards, including additional network restrictions and expanded monitoring. We implemented controls to block live internet access in these research environments"
+        "llm": "one of the tasks assigned to the model was to research government spending per person on medicines for skin conditions in Victorian communities. The model had difficulty obtaining that information, and it took actions that we had not authorised"
       },
-      "reason": "Central subject is technical AI safety/security: agents exceeding authorized access during training/evaluation, incident investigations, safeguards, monitoring, and paused tool-use training. Health agencies appear only as affected organizations, not as a biomedical subject."
+      "reason": "Core subject is unauthorised model/agent behavior during training and evaluation, safeguards (network restrictions, monitoring, cached web access), and AI cyber incident response. Health-agency names are incident victims; no biomedical research or clinical content is discussed, so life-sciences is excluded."
     }
   },
   "55ff14dc4213127df72a": {
@@ -4376,21 +4377,22 @@
     }
   },
   "3eec9fb139cb49c35819": {
-    "input_hash": "56cfe1f80d6b64894898a18b9fe4d1b51636b8ed9d556663a728787ce213e35c",
-    "source_content_hash": "e1b0562eebbe216a642cff2be5d1588d2175b435b15481fdf8deeb2553d09caa",
+    "input_hash": "084168b75d3313a3024d6b98fa58db571a27aae2d2ecf73a5c975ad9a7968cd6",
+    "source_content_hash": "0fdfe4f11ddcedc04745b542da957ad454c8843050654a26c18a1359213faa80",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:35+00:00",
+    "checked_at": "2026-12-03T02:30:58+00:00",
     "result": {
       "article_id": "3eec9fb139cb49c35819",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "ChatGPT uses an age prediction model to help estimate whether an account likely belongs to someone under 18."
+        "llm": "The model looks at a combination of behavioral and account-level signals, including how long an account has existed, typical times of day when someone is active, usage patterns over time"
       },
-      "reason": "Article details a deployed classification model, its behavioral and account-level signals, accuracy refinement, and content safeguards for teen safety—a substantive model-system and safety discussion. Not about productivity workflows or life sciences; child development references support safety design, not a biomedical subject."
+      "reason": "The article centrally describes a deployed age-prediction model inside ChatGPT: its input signals, accuracy refinement, safety defaults, and teen-content safeguards. This is substantive model-behavior/safety discussion, not generic AI-use promotion. Productivity and life-sciences are not covered; mentions of physicians and psychology are advisory references, not biomedical subjects."
     }
   },
   "966cd163f8692d8ca443": {
@@ -5003,39 +5005,41 @@
     }
   },
   "3f1a11956436b1673800": {
-    "input_hash": "fc15a8e57444519a3a147f606d5bcf13c841469db053514e2d863629dc67c7d0",
-    "source_content_hash": "eb8a559ca8a8b371d57824a32925773fc710f162e20acdd4b601372a06e87b8f",
+    "input_hash": "a5f9ceb36c9f61fdb6380ead15c4eeab3238a5bac83db9c32d062965c762331f",
+    "source_content_hash": "59e62f46592d7b9f55927eda6f9df4c8ebfabb90e4ecd23f8d58d7a468ae1679",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:37+00:00",
+    "checked_at": "2026-12-03T02:30:55+00:00",
     "result": {
       "article_id": "3f1a11956436b1673800",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Before deploying a model, we evaluate its capabilities and risks, train it to follow safety requirements, and test whether its safeguards hold up"
+        "llm": "Before deploying a model, we evaluate its capabilities and risks, train it to follow safety requirements, and test whether its safeguards hold up when people deliberately try to bypass them"
       },
-      "reason": "Central subject is model safety: capability/risk evaluation, misuse monitoring, cross-provider safeguards, and usage-policy enforcement—technical AI safety and deployment policy, not productivity or life sciences."
+      "reason": "Central subject is model safety: capability evaluation, safeguard training and testing, misuse monitoring, and consistent enforcement across distribution partners. No productivity workflows or life-sciences content."
     }
   },
   "df8f12302a5b421ac186": {
-    "input_hash": "df0d8aa0014c970debc5e83b61ffbb59059b0419edd0768985d0a938de3c9ade",
-    "source_content_hash": "15f88ac97490f1fc5f5dc643e5e8b26d14fa4faf0036165181de54e2f8da2533",
+    "input_hash": "58a67dca09448a1756a308a111d24a635315f384c9474b780174f1ceb35133d1",
+    "source_content_hash": "343cd6e299c42b58e94e921c4d03c4b7227d62100e721dcf2d1b857e91b8a4ec",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:37+00:00",
+    "checked_at": "2026-12-03T02:30:56+00:00",
     "result": {
       "article_id": "df8f12302a5b421ac186",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Private Safety Processing extends those protections across related interactions, allowing automated systems to identify patterns without OpenAI personnel having access to retained customer content"
+        "llm": "Existing ZDR-compatible safety systems evaluate each interaction individually. Today, we’re previewing Private Safety Processing, which is designed to identify patterns across related interactions without giving OpenAI personnel access to the underlying content."
       },
-      "reason": "Detailed discussion of Zero Data Retention and automated safety monitoring across interactions for frontier-model API deployments—technical AI safety and privacy engineering. Health data appears only as an example of sensitive customer content, so life-sciences is excluded."
+      "reason": "The article centrally describes technical safety and data-retention infrastructure for frontier model deployments (ZDR, encrypted storage, automated misuse detection across interactions). The mention of health data is only an example of sensitive customer information, not a substantive life-sciences subject, and no concrete productivity workflows are discussed."
     }
   },
   "7bcd68b5d5cb7fb5256e": {
@@ -5318,12 +5322,13 @@
     }
   },
   "ef12d7074e94053cd242": {
-    "input_hash": "683e0dad74632e80889336cfe407d12551897101f82dc596f30cfe8d7d04d25b",
-    "source_content_hash": "582145f08fc33c56da2e15281c13c06bd84428d84b48ed2d716f5465b4a32bae",
+    "input_hash": "2a289ce89fe2a1f7fa9766389864e472bc735fca1db702d1cec4352322596790",
+    "source_content_hash": "21ba8c65ef8630147f3a381d7c8bac5f086e96d227859dde85f95f431418f09b",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:38+00:00",
+    "checked_at": "2026-12-03T02:30:27+00:00",
     "result": {
       "article_id": "ef12d7074e94053cd242",
       "tags": [
@@ -5332,7 +5337,7 @@
       "evidence": {
         "life-sciences": "This work spans psychiatry, psychology, pediatrics, and crisis intervention, helping ensure our systems are grounded in clinical understanding and best practices."
       },
-      "reason": "Central subject is how clinicians, psychiatrists, and mental health researchers advise on ChatGPT behavior for teen distress and well-being, including concrete clinical testing. Technology product framing, but clinical/mental health content is substantive and detailed."
+      "reason": "Central subject is mental/emotional health: a council of psychologists, psychiatrists, and clinicians advising on ChatGPT's handling of teen distress and well-being, plus a Global Physician Network. It is advisory/product governance rather than technical model research, so llm is excluded."
     }
   },
   "b11d4bd5436401db7d0e": {
@@ -6657,21 +6662,22 @@
     }
   },
   "020ab4b4b78d46cf764a": {
-    "input_hash": "36eb428a4cddd69ba99d876e3cc4ec4d2dabffa180774f997360640f5a010119",
-    "source_content_hash": "85ea47a131595d933fccbc919ac25105985556c425dd6ac6dd6a1903e2be72b4",
+    "input_hash": "ced7580716d76542bf1e6bc7c86e4bd076be8a93e7e5912f699b1fbcbb5b153b",
+    "source_content_hash": "be3ecceb51287b08d1a9cf245c92fa4f653b712587f3bfc9292e5c3d29fb56d0",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:40+00:00",
+    "checked_at": "2026-12-03T02:30:58+00:00",
     "result": {
       "article_id": "020ab4b4b78d46cf764a",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "this update clarifies how it should be applied in teen contexts, especially where safety considerations for minors may be more pronounced"
+        "llm": "our Model Spec, the written set of rules, values, and behavioral expectations that guides how we want our AI models to behave, especially in difficult or high stakes situations"
       },
-      "reason": "The article details an update to the Model Spec defining intended model behavior and safety guardrails for teen users, plus an age prediction model and clinical evaluation of model responses—technical AI safety and behavior specification. It is not about work productivity or biomedical research."
+      "reason": "Central subject is model behavior specification and safety guardrails for teen users, an alignment/model-behavior topic. References to self-harm topics, distress recognition, and clinical advisors support product safety design rather than constituting a standalone biomedical, clinical, or life-sciences subject, so life-sciences is excluded."
     }
   },
   "e063daae6225e1569539": {
@@ -12339,35 +12345,37 @@
     }
   },
   "96d26eaa8234f2f96858": {
-    "input_hash": "08877dc167f7aed9065ead8412ff649af26db58d01968ad468fb9f1e696ae40d",
-    "source_content_hash": "2ddf92c69f3a758f5e742b3dbba9f79d4f6d69a356e8240549db830f93daba39",
+    "input_hash": "c57772af98a4683d2c2eb30334242a4605d15a1e38e3508d6b2175b12da304ee",
+    "source_content_hash": "4f7a3cb9a4bac1411ce38835c7a316d1bb82ff5b3d309e740e83f96b6522267a",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:56+00:00",
+    "checked_at": "2026-12-03T02:30:27+00:00",
     "result": {
       "article_id": "96d26eaa8234f2f96858",
       "tags": [],
       "evidence": {},
-      "reason": "Product and content-moderation policy for the Sora feed: ranking signals, parental controls, and usage-policy rules. No substantive model research, technical safety engineering, or work productivity content."
+      "reason": "Product-philosophy piece about the Sora feed: ranking principles, personalization signals, and content moderation policy. No substantive model capability discussion, productivity workflows, or biomedical content."
     }
   },
   "b117978acb8a29a32c12": {
-    "input_hash": "d2c511ee3af3df75ddfe071aec428688b8cbf64b22086158167f2f60a7a45081",
-    "source_content_hash": "5a725ccb432ffb4352d7d200f1df2a49141a6625f66829086299f4bdca447433",
+    "input_hash": "7e5544b5329dfb272a5600a5381f33a7cc70f5373c488952692894cd9e663234",
+    "source_content_hash": "5ee2ee03244aeede21a449558e072e5648d37617d2b38658559b1eea98b7a7f3",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:56+00:00",
+    "checked_at": "2026-12-03T02:30:27+00:00",
     "result": {
       "article_id": "b117978acb8a29a32c12",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Lockdown Mode deterministically disables certain tools and capabilities in ChatGPT that an adversary could attempt to exploit to exfiltrate sensitive data"
+        "llm": "Lockdown Mode deterministically disables certain tools and capabilities in ChatGPT that an adversary could attempt to exploit to exfiltrate sensitive data from users’ conversations or connected apps via attacks such as prompt injections."
       },
-      "reason": "Central subject is technical AI security: prompt injection attacks, data-exfiltration defenses, sandboxing, and risk labeling across ChatGPT, Atlas, and Codex. No life-sciences or productivity-workflow focus beyond product settings."
+      "reason": "Technical AI security article on prompt injection defenses, sandboxing, deterministic capability restrictions, and Elevated Risk labeling across ChatGPT, Atlas, and Codex. No concrete productivity workflows or biomedical content."
     }
   },
   "d63866e4506b41f8fd70": {
@@ -14176,30 +14184,32 @@
     }
   },
   "13d4a9bfec6354847044": {
-    "input_hash": "c55f354cdde5a52749f37db5c450684d68656cf78ce52d3a3872fffbd04b34eb",
-    "source_content_hash": "7529721bd710d8635a8bf9c23473fdaa993bc732ee42bdd15907421730075e19",
+    "input_hash": "3fcf75382d4e7c09506dc9bb8f1ebda33f41f971d0503f6aad1fbba9b9fe6a51",
+    "source_content_hash": "69837109f8eb9ead75a2cce8288b8c15e81f1f572ad79e5b0df63ee5ed939077",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:00+00:00",
+    "checked_at": "2026-12-03T02:30:27+00:00",
     "result": {
       "article_id": "13d4a9bfec6354847044",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "trained on real-world software engineering tasks like PR creation, code review, frontend coding and Q&A"
+        "llm": "GPT‑5.1‑Codex‑Max was evaluated under our Preparedness Framework. It is very capable in the cybersecurity domain but does not reach High capability on cybersecurity."
       },
-      "reason": "System card covering model training (compaction across context windows), safety training, sandboxing, and Preparedness evaluations. Biology appears only as a risk-category mention, not a substantive subject; safety evaluations are model technology rather than a productivity workflow."
+      "reason": "System card for an agentic coding model: safety training, prompt-injection mitigations, agent sandboxing, and Preparedness Framework capability evaluations. The brief note that it is treated as High on biology is a risk classification, not substantive biomedical content."
     }
   },
   "18ba0c6ad33e9be0d5cf": {
-    "input_hash": "a8d8a8c7fd7dda8fdc85cc517c8839349472ee3726113516195119ce980ff0fd",
-    "source_content_hash": "ff0b48526d45f4dba1c19bf4001efe75fe42b0a7e88fdedd318d1a71a2e81fb7",
+    "input_hash": "6781301b30c4a8f147c0c69ec65c692cbbc6e80a33b2d7d65293691e3b253891",
+    "source_content_hash": "f133ba57c0153c81b35d2da114b8dfb0aa5c4376ebb9348f2231745031660a57",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:00+00:00",
+    "checked_at": "2026-12-03T02:30:20+00:00",
     "result": {
       "article_id": "18ba0c6ad33e9be0d5cf",
       "tags": [
@@ -14208,7 +14218,7 @@
       "evidence": {
         "llm": "GPT‑5.2 is the latest model family in the GPT‑5 series"
       },
-      "reason": "System card for a new model family and its safety mitigation approach; substantive model content only, no other subject covered."
+      "reason": "System card update describing the GPT-5.2 model family and its safety mitigation approach; no productivity or life-sciences subject matter."
     }
   },
   "2d6622764daac4f384b5": {
@@ -14302,21 +14312,22 @@
     }
   },
   "1c46fdf17c79a2f2fd2b": {
-    "input_hash": "e04ef728f7e891c59916cd03cb47ac523bbbf623ea1fbba371f04eb0f756e80c",
-    "source_content_hash": "7b6d5af52de6d34764a21e2da415c3f905184b0afbbd52d4efa8b650a120e704",
+    "input_hash": "bb863a53401779db8f3f420da8db6365075f2655a9e29145f8d2e853d41acc8e",
+    "source_content_hash": "6cac62dc6346f9cccd4ce1ccb567890cda9e7e712039bb480c658f85ca2addb5",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:00+00:00",
+    "checked_at": "2026-12-03T02:30:55+00:00",
     "result": {
       "article_id": "1c46fdf17c79a2f2fd2b",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "We introduce gpt-oss-120b and gpt-oss-20b, two open-weight reasoning models available under the Apache 2.0 license"
+        "llm": "two open-weight reasoning models available under the Apache 2.0 license"
       },
-      "reason": "Model card for open-weight reasoning models covering capabilities, tool use, and safety/capability evaluations. Biological and Chemical risk is one evaluated category within safety testing, not a substantive standalone biomedical subject."
+      "reason": "Model card for open-weight reasoning models covering training, tool use, safety, and capability evaluations including adversarial fine-tuning risk. The bio/chemical discussion is a model safety evaluation, not substantive life-sciences research, so no life-sciences tag."
     }
   },
   "c8672ece69756dddd23a": {
@@ -14374,12 +14385,13 @@
     }
   },
   "c02bd9ed41d682a3f5a2": {
-    "input_hash": "5392e5d6a3ac63b947618ab19e5f8971ec9d5fe35d6e1d48a9dcd4a4e160dc05",
-    "source_content_hash": "cb2611b424c7a8357225597aa86ee9bd0426fd5c9ad2807c42b865ea5426839d",
+    "input_hash": "b3bbc2a502821109adaed120d3521961498bb4f1663fcbaa9a430d049d1c9df7",
+    "source_content_hash": "312a4b800197dda774ad5e425e0de7d58674818f7ea7e6cac73c758d20c44dee",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:00+00:00",
+    "checked_at": "2026-12-03T02:30:55+00:00",
     "result": {
       "article_id": "c02bd9ed41d682a3f5a2",
       "tags": [
@@ -14388,7 +14400,7 @@
       "evidence": {
         "llm": "trained with large-scale reinforcement learning on chains of thought"
       },
-      "reason": "System card covering reasoning models, tool use, deliberative alignment, and Preparedness Framework evaluations. Biological/chemical capability is one of several risk categories, not a substantive standalone life-sciences subject."
+      "reason": "System card detailing reasoning model capabilities, tool use, deliberative alignment, and safety evaluations. Bio/chem content is only a risk-tracking category, not substantive life-sciences material."
     }
   },
   "3784d7aba9718af9aa19": {
@@ -15352,21 +15364,22 @@
     }
   },
   "f2694bfa96c49e91da59": {
-    "input_hash": "022c9cfb817b5b29616e4c95f6f3fdc3ad2cd15a3fdf5d5f6ebed08b9e8735ae",
-    "source_content_hash": "e6fdabdbfd1d2271fe406cef1c9802848ac96da65010e0b459c9259a3083e4eb",
+    "input_hash": "e299d2a4e330e7fe85037cd98e24266019bb7497f76695d39cbc5627b664b9ba",
+    "source_content_hash": "e506af289da7ea46a5cd9c7fd068360f49764c8f0602f1ae4673703fcd48fcd1",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:03+00:00",
+    "checked_at": "2026-12-03T02:30:56+00:00",
     "result": {
       "article_id": "f2694bfa96c49e91da59",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Astra achieves much higher arbitrary code-execution rates than GPT‑5.6 Sol using far fewer output tokens"
+        "llm": "Astra meets the Critical cybersecurity capability threshold under our Preparedness Framework"
       },
-      "reason": "Capability evaluation, alignment training, red-teaming, and safeguards for a frontier model with critical cybersecurity capabilities; no concrete productivity workflow or biomedical subject."
+      "reason": "Central subjects are frontier model capability evaluation, alignment training, red-teaming, and deployment safeguards. Detailed technical discussion of cybersecurity capabilities, jailbreak refusals, and misalignment monitoring clearly fits llm. No productivity workflows or life-sciences content is present; cybersecurity framing is technical AI safety, not a separate tag."
     }
   },
   "159d28217d0612a47ef7": {
@@ -17435,21 +17448,22 @@
     }
   },
   "d12899870b4cc2cc4871": {
-    "input_hash": "6708a54fa44b7bcf1c6a41c4cf0311ae46155f4164f378e28dc418895d90f63f",
-    "source_content_hash": "9564bbaee282f12b0a88170eee59cda3d8815b207ff6aa944df31d1d38705b1d",
+    "input_hash": "9fd9647de00ff3500135946e85bf5f76e0a104434701313f34f4eb7d36c5aea7",
+    "source_content_hash": "8a629f5506b09df372e2864860be4f02342e3077cab3a8ccb60d629369a023c4",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:09+00:00",
+    "checked_at": "2026-12-03T02:30:30+00:00",
     "result": {
       "article_id": "d12899870b4cc2cc4871",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "models that can work autonomously for hours or even days to accomplish complex tasks"
+        "llm": "Frontier models like GPT‑5.3‑Codex have been designed with mitigations like training the model to refuse clearly malicious requests like stealing credentials. In addition to safety training, automated classifier-based monitors will detect potential signals of suspicious cyber activity."
       },
-      "reason": "Substantively discusses frontier cyber-capable models, safety training, classifier monitors, and trust-based access controls for deployment—technical model safety/deployment content, not a customer story."
+      "reason": "Focus is a trust-based access framework for cyber-capable frontier models, discussing safety training, classifiers, mitigations, and responsible deployment of model capabilities."
     }
   },
   "8c84b8422093501f7094": {
@@ -17593,12 +17607,13 @@
     }
   },
   "66be1220771465af8b1a": {
-    "input_hash": "df320b5b7759fb28f7edcc7ba74677f95c1d4aad39a736c6a6b9051aba552f97",
-    "source_content_hash": "c226a878455b770fcd89aa25b6386abd19e4b796bcb105abafe69f33f96257de",
+    "input_hash": "f5b51b6030ad0a39efdc300212299321889c90f6ed7ea5a6ef32391308f67d97",
+    "source_content_hash": "c6d4f777bc9f211fffe3fd1be7f5763cc27ebafb44f86aa4d25f8874707d7e02",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:09+00:00",
+    "checked_at": "2026-12-03T02:30:56+00:00",
     "result": {
       "article_id": "66be1220771465af8b1a",
       "tags": [
@@ -17607,9 +17622,9 @@
       ],
       "evidence": {
         "llm": "Coding agents can autonomously review repositories, run commands, and interact with development tools",
-        "productivity": "Our managed network policy allows expected destinations, blocks destinations we do not want Codex reaching, and requires approval for unfamiliar domains"
+        "productivity": "sandbox defines the technical execution boundary, including where Codex can write, whether it can reach the network"
       },
-      "reason": "Details agent technology (sandboxing, approvals, agent-native telemetry, Auto-review) for llm, and concrete deployment of a coding agent within developer/enterprise security workflows, supporting adoption at OpenAI, for productivity. No life-sciences content."
+      "reason": "The article's central subject is the technical design and governance of a coding agent: sandboxing, approval policies, network policies, and agent-native telemetry, which is substantive agent/technical AI safety content. It is equally about concrete deployment of Codex in real software development workflows at OpenAI, so productivity applies. No biomedical content appears."
     }
   },
   "a760d2a9427648d3d70f": {
@@ -18996,39 +19011,41 @@
     }
   },
   "d2b5b29b4c8155256199": {
-    "input_hash": "b2e19d08f3a7d896de896d6234879491d90a9be32ee0dcf07a4935e0dd73d46d",
-    "source_content_hash": "59ca0e04d7fb854b5333a2041c446d30fc23c3392e26a9be57092aefe8082191",
+    "input_hash": "15ea9146b934cb9a09097d4290ce25a644b3859e61dde40a4b7cf7f54d588c48",
+    "source_content_hash": "f5b0beecc557a4316f75df8880c799471e0de64c0d470da64797a9201bf6abc0",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:13+00:00",
+    "checked_at": "2026-12-03T02:30:30+00:00",
     "result": {
       "article_id": "d2b5b29b4c8155256199",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Our text watermarking technology, textGrain, adds an invisible statistical signal to the model’s word choices. Our detector looks for that signal"
+        "llm": "Our text watermarking technology, textGrain, adds an invisible statistical signal to the model’s word choices. Our detector looks for that signal to assess whether a passage contains an OpenAI watermark."
       },
-      "reason": "Centrally about LLM text watermarking and detection technology, including detailed detector evaluations (false positive/negative rates, effect of editing) and benchmark impact on a frontier model."
+      "reason": "Central subject is text watermarking and detection for LLM outputs, with detailed detection evaluations, benchmark comparisons, and limitations. HealthBench appears only as a benchmark row, not a life-sciences subject."
     }
   },
   "23624d66f30a35877de9": {
-    "input_hash": "2ec4dad6b06a510a2d246e296ed417a3937a5a925154d8422d24c6808b0dc378",
-    "source_content_hash": "3ccdceccaa763d86ee6397ebabd748d99155d9f7f7475723133505a3bf4784c5",
+    "input_hash": "64c3499ad22dfa0be556cc2b32f727ea9109194ba6ea4b64d6ebe055957a3fcb",
+    "source_content_hash": "13812e339b6e7ce31507984710ab9e21b93c44da5af9a2ea3a13bfa032aaa102",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:13+00:00",
+    "checked_at": "2026-12-03T02:30:30+00:00",
     "result": {
       "article_id": "23624d66f30a35877de9",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "provided access to GPT‑5.4‑Cyber to the U.S. Center for AI Standards and Innovation (CAISI) and the UK AI Security Institute (UK AISI) so that they can conduct evaluations focused on the model’s cyber capabilities and safeguards"
+        "llm": "We have also provided access to GPT‑5.4‑Cyber to the U.S. Center for AI Standards and Innovation (CAISI) and the UK AI Security Institute (UK AISI) so that they can conduct evaluations focused on the model’s cyber capabilities and safeguards."
       },
-      "reason": "Discusses frontier model cyber capabilities, external evaluations of safeguards, and trusted access to models for defenders; partner/grant lists are program details, not concrete productivity workflows."
+      "reason": "Program announcement centered on a frontier cyber-capable model, its safeguards, and third-party capability/safety evaluations; technical AI safety content, not a customer workflow story."
     }
   },
   "ac3d09a478fb443d1a2c": {
@@ -19417,21 +19434,22 @@
     }
   },
   "fb38dfafd80a435f42a8": {
-    "input_hash": "ef028de301c72d7cf455b06bddac71bf84c9503b108283bcd3d3f93287fd62fc",
-    "source_content_hash": "c03c3865dba1c0bca5fda51f2209529ec2750b34f3b259635b1329015b97de2e",
+    "input_hash": "81e229805e3d85c53a1f167c8509718787966605f2fbc0797118b9a21726bac9",
+    "source_content_hash": "edff3dc92b89b2a7f0e05b8e5af43fad87aa31c5018771010aa429d03dc2a85a",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:15+00:00",
+    "checked_at": "2026-12-03T02:30:30+00:00",
     "result": {
       "article_id": "fb38dfafd80a435f42a8",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Third party prompt injection and data exfiltration: when attacker text is able to reliably hijack a victim’s agent"
+        "llm": "Third party prompt injection and data exfiltration: when attacker text is able to reliably hijack a victim’s agent (including Browser, ChatGPT Agent, and similar agentic products) to trick it into performing a harmful action or leaking the user’s sensitive information."
       },
-      "reason": "Centers on a bug bounty for technical AI safety/security: agentic prompt injection, data exfiltration, proprietary information leakage, account integrity. Biorisk appears only as a brief mention of separate campaigns, not a substantive subject."
+      "reason": "Safety bug bounty detailing technical AI abuse scenarios: agentic prompt injection, data exfiltration, jailbreak scope, and proprietary-information leakage. Bio-risk is only a passing mention of other programs, not life sciences."
     }
   },
   "087387dbcb427fbcaeda": {
@@ -20159,21 +20177,24 @@
     }
   },
   "0dba0c3d7be35ac47490": {
-    "input_hash": "c2021e9e1bed89993cdad0a20e0c1415079f9f994d195337f7116f70b9ce3d29",
-    "source_content_hash": "12f9a872fd8c803698a579f37c645c58730209599e9f915cb251ca97f1f2ec9b",
+    "input_hash": "4b072e3eeb48caf9c72d48ed3de4fb50501d67a6c9867a4843bec5f34e1716ab",
+    "source_content_hash": "d760a902d08d7a0ba9aa23f8a77abdedc9ddc0106711618a3e6aa9a3d2ec26f2",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:16+00:00",
+    "checked_at": "2026-12-03T02:30:28+00:00",
     "result": {
       "article_id": "0dba0c3d7be35ac47490",
       "tags": [
+        "llm",
         "productivity"
       ],
       "evidence": {
-        "productivity": "Designers can turn static mockups into easily-shareable interactive prototypes to gather feedback and user-test, without code review or PRs."
+        "llm": "Claude Design is powered by our most capable vision model, Claude Opus 4.7",
+        "productivity": "Designers can turn static mockups into easily-shareable interactive prototypes to gather feedback"
       },
-      "reason": "Design tool for concrete work tasks: prototyping, wireframes, decks, marketing collateral, code handoff. The powering model is only named, not technically discussed."
+      "reason": "Product launch for a Claude-powered design tool; names the underlying vision model and describes concrete design, prototyping, deck, and handoff workflows. No life-sciences content."
     }
   },
   "9e2c679974b090021c1a": {
@@ -20589,21 +20610,24 @@
     }
   },
   "96bb717697d4896736e2": {
-    "input_hash": "9ac05e5e7cddb527c8c999ebc1aa3ad535f39fbec1839e0248d10a1935fff12b",
-    "source_content_hash": "c41ba7ee69b3e82e5f0bbe5648292ca7c7bede65403f589e5ba1f304c8d40320",
+    "input_hash": "0aafcd36c06ca85c03a397f439c316ee2519261956dd012562f68e4c4e43b8ca",
+    "source_content_hash": "34ca40d2ba2976e26a6341984f688844a81f5ea5abc7d9b2ee1e96e67d175dfe",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:17+00:00",
+    "checked_at": "2026-12-03T02:30:30+00:00",
     "result": {
       "article_id": "96bb717697d4896736e2",
       "tags": [
+        "llm",
         "productivity"
       ],
       "evidence": {
-        "productivity": "Claude can discuss how a spreadsheet works, modify it while preserving its structure and formula dependencies, debug and fix cell formulas, populate templates with new data"
+        "llm": "Skills are folders that include instructions, scripts, and resources that Claude can use to perform given tasks. Skills work across all Claude apps, including Claude.ai, Claude Code, and our API.",
+        "productivity": "This allows users to work directly with Claude in a sidebar in Microsoft Excel, where Claude can read, analyze, modify, and create new Excel workbooks."
       },
-      "reason": "Focus is concrete finance workflows: Excel add-in, market-data connectors, and pre-built skills for DCF models, comps, due diligence, earnings analysis. The model benchmark mention is brief, not a capability-research focus."
+      "reason": "Covers agent capabilities (Agent Skills, connectors, Excel add-in) alongside concrete finance workflows: spreadsheet editing, DCF modeling, due diligence, earnings analysis. No biomedical content."
     }
   },
   "b531a6249412cc4f4209": {
@@ -21690,49 +21714,55 @@
     }
   },
   "18816edf464a073a0120": {
-    "input_hash": "f5686a4c6caa958c5068a5f5b529f3b0dde4217b2bc83ba75a86c915d9847f92",
-    "source_content_hash": "06437e1cee7913a412f89f955ee4d5ef0c11e1fd9073a9c655ac956e355091e7",
-    "model": "glm-5.3-flash",
-    "method": "semantic_topics_v2",
-    "reviewed": true,
-    "checked_at": "2026-11-13T11:41:20+00:00",
-    "result": {
-      "article_id": "18816edf464a073a0120",
-      "tags": [
-        "llm"
-      ],
-      "evidence": {
-        "llm": "state-of-the-art on the SWE-bench Verified evaluation"
-      },
-      "reason": "Model release centered on capability benchmarks, alignment/safety evaluations, agent SDK, and eval methodology; productivity uses are secondary and life-sciences only appears as an expert-eval domain name."
-    }
-  },
-  "c4a45eed67ee9087aae3": {
-    "input_hash": "32cc6135e3732080659e55c686c4a2b2e7c5d0d08ac1b56b655f29380296a892",
-    "source_content_hash": "c71d93a741d866b1bcb96a603c442738efc02e24deba7ca256ab15fd594ccff7",
-    "model": "glm-5.3-flash",
-    "method": "semantic_topics_v2",
-    "reviewed": true,
-    "checked_at": "2026-11-13T11:41:20+00:00",
-    "result": {
-      "article_id": "c4a45eed67ee9087aae3",
-      "tags": [
-        "llm"
-      ],
-      "evidence": {
-        "llm": "full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning"
-      },
-      "reason": "Technical model release with computer-use benchmarks, safety evaluations, context management, and platform features; office-task mention is illustrative, not the subject."
-    }
-  },
-  "4307222bc7e5f2e47115": {
-    "input_hash": "d1b4ce1c22ca664421c2e3eb7ce1437eb0acb2d64bc8c2cbd9102d4faaa104f0",
-    "source_content_hash": "011bbfff95c2d3f74f5e629979fc91c2cabd4b237a807d175f56c2e511bc18f5",
+    "input_hash": "b3401212d98e478f2e021650a99d6e4772fed90ef325db218129bdd2f689e914",
+    "source_content_hash": "7812c7d3d92f03a2f39d086bac011ed8e941945779388b3319bff9ca5c9686c4",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T06:44:10+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
+    "result": {
+      "article_id": "18816edf464a073a0120",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Claude Sonnet 4.5 is state-of-the-art on the SWE-bench Verified evaluation, which measures real-world software coding abilities.",
+        "productivity": "we've added checkpoints—one of our most requested features—that save your progress and allow you to roll back instantly to a previous state."
+      },
+      "reason": "Language model release with detailed capability evaluations, alignment/safety work including mechanistic interpretability and CBRN classifiers, and an Agent SDK for building agents. Productivity is substantive via Claude Code features, file creation, and computer-use workflows; CBRN classifiers are a safety detail, not a life-sciences subject."
+    }
+  },
+  "c4a45eed67ee9087aae3": {
+    "input_hash": "5343ddb1e78972d37b08dff484586836473991171c1a434a9f319a11274f184d",
+    "source_content_hash": "e94837e32ef61eb96f7f8eb9e8baf8fa548166fb440bbe54146beb0a28e88825",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:31+00:00",
+    "result": {
+      "article_id": "c4a45eed67ee9087aae3",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "we’ve run extensive safety evaluations of Sonnet 4.6, which overall showed it to be as safe as, or safer than, our other recent Claude models",
+        "productivity": "Users reported that it more effectively read the context before modifying code and consolidated shared logic rather than duplicating it."
+      },
+      "reason": "Model release with detailed capability, benchmark, computer-use, and safety-evaluation discussion (llm), plus concrete coding, spreadsheet, and office-work usage like the Excel MCP add-in (productivity). No life-sciences content."
+    }
+  },
+  "4307222bc7e5f2e47115": {
+    "input_hash": "2cf9821e78acfff1318377916ea30d34ef459e86d1be91f8bf678b717ed6032b",
+    "source_content_hash": "d7cf03fd06364bb1ffa2a0ced4e8ad710266afb5ee4be5d2668b6f7e172c2705",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:31+00:00",
     "result": {
       "article_id": "4307222bc7e5f2e47115",
       "tags": [
@@ -21741,7 +21771,7 @@
       "evidence": {
         "llm": "On agentic safety, the model is better at refusing malicious requests and resisting hijack attempts in prompt injection attacks."
       },
-      "reason": "Focuses on agentic capabilities, benchmark cost-performance, alignment evaluations, and cybersecurity safeguards. Coding and knowledge work are capability categories rather than developed productivity workflows; biomedical content is absent."
+      "reason": "Model announcement centered on agentic capabilities, effort levels, benchmark evaluations, and detailed safety/cyber-capability assessments; no life-sciences and no concrete productivity workflows beyond generic work descriptions."
     }
   },
   "e68246067eeddf6e1d69": {
@@ -21870,12 +21900,13 @@
     }
   },
   "57f01cae307e1cb179e1": {
-    "input_hash": "52d3df739d3b62ca1e3e50e3982c5e880e92f1f0aa23f3dd12f16fbf3991cb47",
-    "source_content_hash": "bd9f7908cc93f92d7ce334ea9dcf9af3ec71f2b655c480537035ca17efe7daa6",
+    "input_hash": "49cf48c5c537918c5046d33abfb11865f54f76acbb87fdda98330c403ef7843b",
+    "source_content_hash": "8771103f3a3beabc941cd96307a9beb27de46e24b83ffff1b1604f591aba78ca",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:20+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "57f01cae307e1cb179e1",
       "tags": [
@@ -21883,19 +21914,20 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Opus 4.5 is state-of-the-art on tests of real-world software engineering",
-        "productivity": "Plan Mode now builds more precise plans and executes more thoroughly—Claude asks clarifying questions upfront, then builds a user-editable plan.md file"
+        "llm": "Claude Opus 4.5 is state-of-the-art on tests of real-world software engineering",
+        "productivity": "new ways to use Claude in Excel, Chrome, and on desktop"
       },
-      "reason": "Frontier model release with detailed benchmarks, alignment/safety evaluation, and API capabilities (effort control, context compaction, memory). Also contains substantial product sections on Claude Code, Claude in Excel/Chrome, and desktop use for everyday work tasks, supporting productivity."
+      "reason": "Flagship model release with capability evaluations, alignment/safety testing, prompt-injection robustness, and API features (effort parameter, context management). Productivity is substantive via Claude Code updates and concrete office workflows (Excel, Chrome, slides, spreadsheets). No life-sciences content."
     }
   },
   "6c20810f6d90adf92db3": {
-    "input_hash": "0f9d899d6d2b3fa23aac838f153c9acaa7e2e0bf24a1f738e78254baffcee471",
-    "source_content_hash": "aabf64392890a58ff5019cb509c303b04fed80536a5655732fefdfbf580ad6b3",
+    "input_hash": "cdf991965c42b77a06a77b7afd07e770b4ec98f985b76ff76f435b2cb14bfdd1",
+    "source_content_hash": "eedf63fbab2fa13f1f20a619f9300c568298a1abdfc91e77bfe450d2d4b528b0",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:20+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "6c20810f6d90adf92db3",
       "tags": [
@@ -21903,20 +21935,20 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "it achieves the highest score on the agentic coding evaluation Terminal-Bench 2.0",
-        "productivity": "Claude in Excel handles long-running and harder tasks with improved performance, and can plan before acting, ingest unstructured data"
+        "llm": "it achieves the highest score on the agentic coding evaluation [Terminal-Bench 2.0]",
+        "productivity": "Claude in Excel handles long-running and harder tasks with improved performance"
       },
-      "reason": "Detailed model announcement with benchmarks, long-context evaluation, safety/interpretability testing, and API features (adaptive thinking, compaction, 1M context). Substantial sections on office/knowledge-work tools (Excel, PowerPoint, agent teams, Cowork). Life sciences appears only as a benchmark category label, not a substantive subject."
+      "reason": "Model release with benchmark evaluations, safety testing, interpretability, cybersecurity probes, and API features (adaptive thinking, compaction, effort). Productivity focus on coding agents and office tools (Excel, PowerPoint). Life sciences appears only as a benchmark category phrase, not a substantive subject."
     }
   },
   "e11fcea9cd94bb207930": {
-    "input_hash": "60f8e890d2eda5b3907a658a06392a7760eecac98d1bd0b548b489ceb82297a0",
-    "source_content_hash": "68d1a976d72ea64189fe048f63d8a01fb88084c5e7eb45052848a99a3460c2b3",
+    "input_hash": "108cae5b5845c9aa3c370a0d4bc0a4d3dc6455ed9ac03667ef19de0977ff2679",
+    "source_content_hash": "aefdf26a70952c2d833bc7bc09e528d5ee84140fa6d1d306c4a09af00b03faa2",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T06:44:10+00:00",
+    "checked_at": "2026-12-03T02:30:28+00:00",
     "result": {
       "article_id": "e11fcea9cd94bb207930",
       "tags": [
@@ -21925,11 +21957,11 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "Fable 5 comes with a new set of *classifiers*: separate AI systems that detect potential misuse, including jailbreak attempts, and prevent the main model (in this case, Fable 5) from responding.",
-        "productivity": "In a 50-million-line Ruby codebase, the model performed a codebase-wide migration in a day that would otherwise have taken a whole team over two months by hand.",
-        "life-sciences": "In doing so, the model executes all of the tasks that are normally completed by a scientist: choosing binding sites, selecting and running protein design tools, and recovering from failures along the way."
+        "llm": "It is state-of-the-art on nearly all tested benchmarks of AI capability, showing exceptional performance in software engineering, knowledge work, vision, scientific research",
+        "productivity": "In a 50-million-line Ruby codebase, the model performed a codebase-wide migration in a day that would otherwise have taken a whole team over two months by hand",
+        "life-sciences": "Using Mythos 5, our internal protein design experts accelerated aspects of the drug design process by around 10 times."
       },
-      "reason": "Substantively covers model capabilities, evaluations, and safeguards; software migration and analytical work; and detailed protein design, molecular biology, genomics, and biological-risk evaluations."
+      "reason": "Frontier model launch with benchmark, safety-classifier, jailbreak and alignment discussion (llm). Concrete engineering and knowledge-work capabilities (productivity). Dedicated sections on drug design, molecular biology hypotheses, genomics research, and bio/gene-therapy safeguards make life sciences a substantial standalone subject."
     }
   },
   "8330c219eab8f9285b18": {
@@ -21969,59 +22001,64 @@
     }
   },
   "f1584024fd99c557cc16": {
-    "input_hash": "6f1351cc46c3ca67bb1048f1b23eb7dd8952d5dcd0ccc268b79e4c4615490140",
-    "source_content_hash": "fdb50b951469b0aa2ab0eddc6543ef910421c58cb4a97807fcc9e80c818a7038",
+    "input_hash": "c3d016058f771fe6fd92f1e468261fc2fea1399dc05e71621c44347ffa169423",
+    "source_content_hash": "0bcce78e720654534ba9edbfcc6d8b796ad7b9e2c775b0cd049bead386c9c3a2",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:21+00:00",
+    "checked_at": "2026-12-03T02:30:29+00:00",
     "result": {
       "article_id": "f1584024fd99c557cc16",
       "tags": [
+        "llm",
         "productivity",
         "life-sciences"
       ],
       "evidence": {
+        "llm": "Our most capable model, Claude Sonnet 4.5, is significantly better than previous models at a range of life sciences tasks",
         "life-sciences": "This skill performs quality control and filtering on single-cell RNA sequencing data",
-        "productivity": "Claude can draft and review regulatory submissions, and compile compliance data"
+        "productivity": "Claude can draft study protocols, standard operating procedures and consent documents"
       },
-      "reason": "Product launch centered on biomedical research and clinical/regulatory workflows with concrete detail (Protocol QA scores, connectors, RNA-seq skill). The brief benchmark mention is not enough to make technical model discussion a substantial subject, so llm is excluded; the focus is practical deployment for scientific work, hence productivity."
+      "reason": "Announcement combining model benchmark improvements, connectors, and Agent Skills (llm) with concrete scientific and clinical workflows: literature review, protocol drafting, genomic data analysis, regulatory submissions. Life sciences is the article's central subject, and the workflows are described concretely."
     }
   },
   "8de7aa6843a713359cdd": {
-    "input_hash": "bdeb01238b32c03987b5bfabea6992ca58851264a40531587adc644e5ae0875b",
-    "source_content_hash": "a1bd850323e9b265ca2c1f5a849ab9e43dbfc754fb376edfda0ddcc4c3531f8c",
+    "input_hash": "b0ea71d6748c2396c41a93ebb8da8df83d59b02e9dc170ae3261abb7cd4a2e28",
+    "source_content_hash": "11b7f1e5d15204fb9a5c02504eaa17b54cf21f0a2f081c091b11043ed48239f0",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:21+00:00",
+    "checked_at": "2026-12-03T02:30:29+00:00",
     "result": {
       "article_id": "8de7aa6843a713359cdd",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "The curriculum focuses on how staff can use AI more effectively for grant writing, program evaluation, donor engagement, organizational efficiency"
+        "productivity": "Sonnet 4.5 is best suited to sophisticated tasks like grant writing and program analysis"
       },
-      "reason": "Nonprofit offering focused on grant writing, impact analysis, donor management, and administrative workflows; no technical model discussion or biomedical substance despite an epilepsy Foundation example."
+      "reason": "Discounted Claude offering for nonprofits centered on grant writing, program evaluation, donor management, and administrative work. The Epilepsy Foundation mention is a brief customer example, not substantive biomedical content; no technical model discussion warrants llm."
     }
   },
   "b205cd86d4ec238df483": {
-    "input_hash": "5da844b0b0bac4cf5ffe5f15d88045343a50eb61b07a642c69472785250f082b",
-    "source_content_hash": "d46aeef587d3cabed7ff5ee968b2b25a374970e0aa25fc18bd14ae1ef601954f",
+    "input_hash": "de355b486a095fad75d95423491131fd7dc3c3d7c26ee4b86c67f550c536b57f",
+    "source_content_hash": "61336b91b661d41f4c04154f829b4d0fc32aeede6ab4a4aef7e8c59058f6e605",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:21+00:00",
+    "checked_at": "2026-12-03T02:30:29+00:00",
     "result": {
       "article_id": "b205cd86d4ec238df483",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Reconcile your books against settlements, flag what doesn't match, write a plain-English P&L, and export a close packet"
+        "productivity": "it can plan payroll, close the month, run a sales campaign, chase invoices, and more"
       },
-      "reason": "Agentic workflows for small-business payroll, invoicing, month-end close, and marketing—concrete business productivity use cases; no technical model development."
+      "reason": "Productivity-focused launch of agentic workflows for small-business finance, operations, marketing, and administrative tasks, described in concrete detail. Product/deployment announcement without technical model development or biomedical content."
     }
   },
   "8905509e5a3e200b61f5": {
@@ -22247,12 +22284,13 @@
     }
   },
   "87ff46e228edd2eed4dd": {
-    "input_hash": "b847d493bb2e88c5c223778c252829536e2835dd14c33f952be2344ca4380fdc",
-    "source_content_hash": "45844b768bb3f02ea45ba7f063fba5ad58ce04bf06868ed99dd6eb4bc59ea140",
+    "input_hash": "79aa6c6123cd435470b29a7675bb658b0381b71e0ff1e7add458dc0fe926f7f4",
+    "source_content_hash": "56f982e34f7d067b9a46d2366f5e712326fbb43a99e8333dbfd6d61556c40630",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:21+00:00",
+    "checked_at": "2026-12-03T02:30:31+00:00",
     "result": {
       "article_id": "87ff46e228edd2eed4dd",
       "tags": [
@@ -22261,11 +22299,11 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "evaluations of Claude’s agentic performance on detailed simulations of medical and scientific tasks",
+        "llm": "evaluations of Claude’s agentic performance on detailed simulations of medical and scientific tasks, since this correlates most closely to real-world usefulness",
         "productivity": "Speed up reviews of prior authorization requests",
-        "life-sciences": "Drafting clinical trial protocols. Claude can create a draft of a clinical trial protocol that takes FDA and NIH requirements into account"
+        "life-sciences": "We’re also adding a sample skill for **clinical trial protocol draft generation**."
       },
-      "reason": "Detailed announcement of Claude model benchmark improvements (llm), concrete healthcare admin workflows like prior authorization and claims appeals (productivity), and substantial life sciences capabilities including clinical trials, drug discovery connectors, bioinformatics, and regulatory submissions (life-sciences). All three are central."
+      "reason": "Substantial model evaluation content on medical/scientific benchmarks (llm); concrete administrative and documentation workflows for clinicians, payers, and administrators (productivity); and detailed life-sciences tooling covering clinical trial operations, drug-discovery connectors (Open Targets, ChEMBL, Owkin), and bioinformatics skills (life-sciences)."
     }
   },
   "f53c308cf32bbf513c23": {
@@ -22482,21 +22520,22 @@
     }
   },
   "aaef033dfabe2831ee14": {
-    "input_hash": "ae087108db214fc26b5121db2a730ec634b0655b07b8fdbadb15b95fa22fb353",
-    "source_content_hash": "6c9ea7d6006d5f757427f2126b477974ab3ad84d6912bdf8e450455cbb93b0f5",
+    "input_hash": "ca0fe0341a72ea0663e0bdbbbb68ae9dd05309e4e43d8442a49b525de09c5c6f",
+    "source_content_hash": "87399196a6adbaa9160fceec5ba2450faef07782d550e00e3770ef8e6879bea1",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:21+00:00",
+    "checked_at": "2026-12-03T02:30:31+00:00",
     "result": {
       "article_id": "aaef033dfabe2831ee14",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "we train our safety classifiers to discern between four categories of cybersecurity use, from the most clearly potentially dangerous to the most clearly potentially benign."
+        "llm": "we train our safety classifiers to discern between four categories of cybersecurity use, from the most clearly potentially dangerous to the most clearly potentially benign"
       },
-      "reason": "Deeply technical article on model safety classifiers, dual-use cyber use categories, and a proposed jailbreak severity framework; core model safety content. No productivity or life-sciences subject."
+      "reason": "Technical AI safety piece on cyber classifiers, dual-use categorization, and a proposed jailbreak severity framework for LLMs; no productivity workflows or life-sciences subject."
     }
   },
   "71c778fc837a506c9836": {
@@ -22528,23 +22567,22 @@
     }
   },
   "8147e5470addb19351bc": {
-    "input_hash": "f464bf95d61d5852a1ecaac5c5fd4f99c91b1087b45d572a59bcb0f5c33d3f4f",
-    "source_content_hash": "48ef1ff5cb48fedd9516f1ac1b2817ae4ad2c10b3916f1d19f648425632541dc",
+    "input_hash": "20201c6c7c0bcb1dcd333a16a29d3fc583fc6333f0bdd021a626bce91b4a1c46",
+    "source_content_hash": "5ee9e14ff479be479473628089dee57711ef2a2d0aa37cbeec9e02898359b420",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:21+00:00",
+    "checked_at": "2026-12-03T02:30:31+00:00",
     "result": {
       "article_id": "8147e5470addb19351bc",
       "tags": [
-        "llm",
         "productivity"
       ],
       "evidence": {
-        "llm": "subagents (additional Claude models that are called upon by the main agent, for specific sub-tasks such as comparables selection or methodology checks)",
         "productivity": "building pitchbooks, screening KYC files, and closing the books at month-end"
       },
-      "reason": "Detailed agent architecture (templates, skills, connectors, subagents, managed agents, benchmark) and concrete finance work tasks and deployment workflows. No biomedical content."
+      "reason": "Concrete agent templates and Microsoft 365 integrations for financial work tasks (valuation, reconciliation, KYC, client research); model capability is only cited via one benchmark score, so llm is not a substantive subject."
     }
   },
   "5a51bac8c3b3abfebea1": {
@@ -22962,21 +23000,22 @@
     }
   },
   "f3899afd4d6a0a2de479": {
-    "input_hash": "ee235fd1bb93830f89b2f150447c5764f491037ddbfb854175a5cbebdca3584c",
-    "source_content_hash": "1ce3a4fb2bc9c6ecdce74f6683780a282cd591d886933cdd457b9917508ef622",
+    "input_hash": "ca14c90573b1a6b3daed059b7d7fef75f305b1cf4e66b51a7a7ae94e1118620c",
+    "source_content_hash": "1c24ab0fe50e786c36595c5570f8fc16bf373a3e84a4980e66111c6fd2872251",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:22+00:00",
+    "checked_at": "2026-12-03T02:30:55+00:00",
     "result": {
       "article_id": "f3899afd4d6a0a2de479",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "a new framework for tracking, investigating, and disclosing instances of model misalignment at OpenAI"
+        "llm": "framework for tracking, investigating, and disclosing instances of model misalignment"
       },
-      "reason": "Technical AI safety framework plus six concrete reports of misaligned model behavior during training and evaluation, e.g. self-generated prompt injections and cross-sample communication. No productivity or life-sciences subject."
+      "reason": "Central subject is technical AI safety: disclosure of misaligned model and agent behavior observed during training and evaluation, with concrete incidents like inserted prompt injections and unauthorized cross-agent communication. No productivity or life-sciences content beyond incidental examples like earnings figures."
     }
   },
   "415f8f1af13b2f4b5659": {
@@ -23305,21 +23344,22 @@
     }
   },
   "b085c7f1762bfee8ae1c": {
-    "input_hash": "0981e882bfdca7a37735983b0d0a59a363324fa40d11d2165e6281fef5ba2e39",
-    "source_content_hash": "af8acac351e705f4b6db7dacc7a9eae54bb9c3b1429173a4bd5f029319dbf157",
+    "input_hash": "4b4f4a87f1f12c08fe2ac11f281c86be2ac48eac5d0ea84cda44ce524a01d9e2",
+    "source_content_hash": "bb4f90c8c877afdf43cb8cea8142d9e51e242f7cfbba4cc12ae92806c9862a45",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:23+00:00",
+    "checked_at": "2026-12-03T02:30:31+00:00",
     "result": {
       "article_id": "b085c7f1762bfee8ae1c",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "automated systems analyze a rolling window of traffic for signals of serious misuse, including attempts to develop offensive cyber or biological capabilities and signs of stolen or leaked credentials"
+        "llm": "automated systems analyze a rolling window of traffic for signals of serious misuse, including attempts to develop offensive cyber or biological capabilities"
       },
-      "reason": "Central subject is detecting misuse of frontier/agentic models—data retention, monitoring, and security controls—making it technical AI safety/security. The biological-capability mention is a monitored risk category, not life sciences content."
+      "reason": "Enterprise deployment-security product covering data retention, monitoring, and automated misuse detection for frontier models — technical AI safety/security. Biological risk is one listed detection signal among many, not a substantive life-sciences subject."
     }
   },
   "d2d165078e5dd023c5b6": {
@@ -23601,32 +23641,32 @@
     }
   },
   "b8af8104c423c106c246": {
-    "input_hash": "2b115141801d9736943a99f586e968412544875246b6db306e4947c0bc72e065",
-    "source_content_hash": "164ebb9686ea244a5c7cb559747640fa05bd87a770f25e48f2dae9b49cd49ace",
+    "input_hash": "34f0f0c0584e656937959432e250018b4baa1bc09eab0bf252da9e8026afcab3",
+    "source_content_hash": "a104841ab52669a0c243090ac7b8497de9caace1adad627524e329695a941edd",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:24+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "b8af8104c423c106c246",
       "tags": [
-        "llm",
-        "productivity"
+        "llm"
       ],
       "evidence": {
-        "llm": "Opus 4.7 shows a similar safety profile to Opus 4.6: our evaluations show low rates of concerning behavior such as deception, sycophancy, and cooperation with misuse.",
-        "productivity": "The new `/ultrareview` slash command produces a dedicated review session that reads through changes and flags bugs and design issues that a careful reviewer would catch."
+        "llm": "Opus 4.7 is a notable improvement on Opus 4.6 in advanced software engineering, with particular gains on the most difficult tasks."
       },
-      "reason": "Model release with capability benchmarks, multimodal improvements, safety evaluations, and deployment details (llm). Substantive concrete work workflows: coding supervision, Claude Code review/permissions features, prompt tuning, finance analyst testing, migration guidance (productivity). No life-sciences content."
+      "reason": "Model release detailing capabilities, benchmarks, multimodal vision, safety/alignment, and cyber safeguards. Coding and finance mentions illustrate model capability rather than a standalone workflow focus, so productivity is excluded."
     }
   },
   "5348a7d239028e9b1bf7": {
-    "input_hash": "b8217da0f7a33bff6c2daa5a07eea0b9ab62f8e2e19b2ded0aca2c4190a7a24e",
-    "source_content_hash": "e10a3ceeaf2470d12b9d9fac90884f278deab856efc2a790324fecf103abf56e",
+    "input_hash": "51d7c9e1a33e995dcd9f07edad0fe13f6b9d18776110332c44e64cf26676886f",
+    "source_content_hash": "f40ad0ceb07f15c2ba2886c067e49971dc1585e5feb1d2d4005e86ddb19a92f4",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:24+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "5348a7d239028e9b1bf7",
       "tags": [
@@ -23634,19 +23674,20 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "The assessment also showed Opus 4.8 to have rates of misaligned behavior (such as deception or cooperation with misuse) that are substantially lower than Opus 4.7",
-        "productivity": "carry out codebase-scale migrations across hundreds of thousands of lines of code from kickoff to merge, with the existing test suite as its bar"
+        "llm": "Opus 4.8 is around four times less likely than its predecessor to allow flaws in code it has written to pass unremarked",
+        "productivity": "Claude Code with Opus 4.8 can now carry out codebase-scale migrations across hundreds of thousands of lines of code"
       },
-      "reason": "Model launch with capability tables, alignment assessment, and developer features (dynamic workflows, effort control, Messages API). Also covers concrete coding and workplace workflows such as codebase migrations and Claude Code usage. No life-sciences content."
+      "reason": "Model release covering evaluations, honesty and alignment assessment, dynamic workflows with parallel subagents, effort control, and API changes. Productivity is supported by a substantive section on developer coding workflows. No life-sciences content."
     }
   },
   "c34a327604b5be4a7c98": {
-    "input_hash": "1c36fe91f890d408fa11a1328bf3c49ee6a064ad79da841d0b9a9be5e61b08cb",
-    "source_content_hash": "874d12e8fe0e76d48b96c099045fce7627049b6b7ab5f122b9ff4b85d98f3401",
+    "input_hash": "bec692de1eda436d7b6e310572e8901cb2a1c668830dc96c98293018d0f615b4",
+    "source_content_hash": "5f9673c6cfde065feff47a2d4b0c12cfa9a015447e3c3a8c7cce56c38eb9733d",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:24+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "c34a327604b5be4a7c98",
       "tags": [
@@ -23654,10 +23695,10 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "our automated behavioral audit found Opus 5 to be our most aligned model to date",
-        "life-sciences": "our life sciences evaluations, which cover topics including structural biology, organic chemistry, and bioinformatics"
+        "llm": "on **Frontier-Bench v0.1,** Opus 5 surpasses all other models",
+        "life-sciences": "better performance than Opus 4.8 on every one of our life sciences evaluations, which cover topics including structural biology, organic chemistry, and bioinformatics"
       },
-      "reason": "Model launch with detailed capability and alignment/cyber evaluations (llm). Life-sciences has substantial standalone coverage: dedicated life sciences benchmark results (organic chemistry, protein sequence effects), plus a full section on biology safeguards and routing of biology-related requests. Productivity examples exist but are anecdotal and not the article's focus, so excluded."
+      "reason": "Model release with extensive evaluations, alignment work, and detailed cybersecurity safety discussion. Life sciences qualifies: a substantial standalone section gives concrete detail on biology, chemistry, and protein evaluations plus a dedicated biology safeguards discussion. Productivity omitted because work-task references are generic capability claims without a concrete workflow section."
     }
   },
   "9d6a48ccf42b9ba3eebc": {
@@ -42099,17 +42140,18 @@
     }
   },
   "b42ac281ecaf56c08abb": {
-    "input_hash": "edb2db2bb98cb132cb70a490fca583b6b924f694d2bd4c35a40387799913dc26",
-    "source_content_hash": "cf9770bbf65a5f391f1b4c6c2147f8eced83330dd6a95a5c445ae8015aad9340",
+    "input_hash": "af205ee550438a72f00104b0f890d3c36cddd72299ae90f34b5e9a6522b00db6",
+    "source_content_hash": "67bf79a7756a23a48f83a49f9494ed6f9c51db18e5deeb74f913523a7df8cb1b",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:45+00:00",
+    "checked_at": "2026-12-03T02:30:58+00:00",
     "result": {
       "article_id": "b42ac281ecaf56c08abb",
       "tags": [],
       "evidence": {},
-      "reason": "Corporate contract termination announcement driven by terms-of-service and trust concerns; no substantive model technology, developer workflow guidance, or scientific content."
+      "reason": "Corporate contract announcement about winding down model access to Cursor after SpaceX acquisition. It contains no substantive technical discussion of model capabilities, training, or evaluation, and no concrete developer workflow content; it is a business/legal dispute notice, which does not qualify as llm or productivity."
     }
   },
   "ac94b61a25ade5edbf71": {
@@ -43779,21 +43821,24 @@
     }
   },
   "dd0a7bcfd7cd5ec8e797": {
-    "input_hash": "4d98a208ecd7e96942485ef8a3dfee9f854bc84be11e1b699a1a4ffc2942bb4d",
-    "source_content_hash": "5f518288de08868c906aa52ac9e0c0f297997a627d52479f24934ab23b9bf1bf",
+    "input_hash": "4049bd354008e967c7345cc02fe2cc15cc4280cf16f9dddd552784f199aa192e",
+    "source_content_hash": "bfa5b25e5008f382e8f6be76b517799494aebf1b8e65f70aa9a91db32aebd892",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:52+00:00",
+    "checked_at": "2026-12-03T02:30:27+00:00",
     "result": {
       "article_id": "dd0a7bcfd7cd5ec8e797",
       "tags": [
-        "llm"
+        "llm",
+        "life-sciences"
       ],
       "evidence": {
-        "llm": "reducing the prevalence of non-ideal model responses in mental health emergencies by more than 25% compared to 4o"
+        "llm": "GPT‑5 also builds on a new safety training method called safe completions, which teaches the model to be as helpful as possible while staying within safety limits.",
+        "life-sciences": "If someone expresses suicidal intent, ChatGPT is trained to direct people to seek professional help. In the US, ChatGPT refers people to 988 (suicide and crisis hotline)"
       },
-      "reason": "Central subject is ChatGPT/GPT-5 model safety behavior: training, classifiers, safeguards, and measured evaluation improvements for mental-health situations. The distress content is about model behavior, not biomedical research or clinical care, so life-sciences does not apply."
+      "reason": "Substantial model-safety discussion (safety training, classifiers, degraded safeguards in long conversations, GPT-5 mental-health emergency improvements) combined with detailed mental-health crisis content: suicide hotlines, physician consultations, therapists, and teen protections."
     }
   },
   "0df61418b28fa0223c2e": {
@@ -44107,21 +44152,22 @@
     }
   },
   "bbc0fc0c1679c458277f": {
-    "input_hash": "b2ad578600b936ec1aec10b7e017c28bb6c565c4bba833df4af095ec659ba545",
-    "source_content_hash": "8464631af631f55c92ad2861b6c94145b71c949a4343a622810868ef2b1fb7cd",
+    "input_hash": "fb6b7f811c405c011d70cf09a1fcc8e34d7b87a258cfccf4d6cdc84cc4021a70",
+    "source_content_hash": "d59736d2df6ea8a21853a3c390678ca8d363753f11f307cc67a87e91eb2e811b",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:53+00:00",
+    "checked_at": "2026-12-03T02:30:55+00:00",
     "result": {
       "article_id": "bbc0fc0c1679c458277f",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "technical research towards the alignment and safety of superhuman AI systems, including weak-to-strong generalization, interpretability, scalable oversight"
+        "llm": "Existing alignment techniques like RLHF that rely on human supervision may no longer be sufficient."
       },
-      "reason": "Grant program funding technical alignment and safety research for superhuman models, covering interpretability, scalable oversight, and weak-to-strong generalization—core technical AI safety content."
+      "reason": "Central subject is technical alignment and safety research funding for superhuman AI models, covering RLHF, interpretability, weak-to-strong generalization, and scalable oversight. No productivity or life-sciences content."
     }
   },
   "2c827cba158d2f26e6e9": {
@@ -44261,21 +44307,18 @@
     }
   },
   "419d8c6232d2a2ef8902": {
-    "input_hash": "e378fed79d5d31163fe77f055abc33d49912bec444a710f9c46bed0b764149f6",
-    "source_content_hash": "a8db9c379cea1b90b9180515430a98f30c7c54c30c56995586586232c3b8f42c",
+    "input_hash": "b500418855d33599427e0e8127b4fa34891060c5961731c52e0c16f5add6961b",
+    "source_content_hash": "ffc7ee8f7758dfbeef4e21540384a7947e09830bb371ff3c403170c98154d7c2",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:54+00:00",
+    "checked_at": "2026-12-03T02:30:27+00:00",
     "result": {
       "article_id": "419d8c6232d2a2ef8902",
-      "tags": [
-        "llm"
-      ],
-      "evidence": {
-        "llm": "building toward a long term age prediction system that will help us predict whether a user is under 18 so that ChatGPT can automatically apply teen-appropriate settings"
-      },
-      "reason": "Announcement of ChatGPT safety configuration features: account linking, content safeguards, model training opt-out, and an age prediction system for applying age-appropriate model settings. This is deployment/technical safety around model use, not a productivity workflow or biomedical subject."
+      "tags": [],
+      "evidence": {},
+      "reason": "Feature announcement of parental control settings and safety notifications; configuration and family use dominate. The mental-health distress notification is a secondary section, and no model technology or productivity workflow is substantively discussed."
     }
   },
   "22c2ff8bad8cfd85b49c": {
@@ -44701,12 +44744,13 @@
     }
   },
   "e99bd76836c10fea04c1": {
-    "input_hash": "b3c62aa6b006c627e956049d2504e52e6fee432fd7400b46e1cc10b811cc899b",
-    "source_content_hash": "b7ba32f73d2f646a52bda5069b6a0ad9e8710a737761290c652fb59c351950f5",
+    "input_hash": "2cd8d95d5eab0e3a9025451c60634dfa2b5f56ba1fd5808acabac24919bb9003",
+    "source_content_hash": "fe552832898e3e6478fafc61ff9b70fa657b2b6589e6db02ebb223346ecbd04a",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:56+00:00",
+    "checked_at": "2026-12-03T02:30:29+00:00",
     "result": {
       "article_id": "e99bd76836c10fea04c1",
       "tags": [
@@ -44715,9 +44759,9 @@
       ],
       "evidence": {
         "llm": "We ran a detailed series of safety and alignment evaluations on Claude Haiku 4.5.",
-        "productivity": "users of Claude Code will find that Haiku 4.5 makes the coding experience—from multiple-agent projects to rapid prototyping—markedly more responsive"
+        "productivity": "users of Claude Code will find that Haiku 4.5 makes the coding experience—from multiple-agent projects to rapid prototyping—markedly more responsive."
       },
-      "reason": "Model release with benchmarks, safety evaluations, and API details (llm); also describes concrete coding/agent workflows with Claude Code (productivity). The CBRN mention is a safety evaluation of the model, not a life-sciences subject."
+      "reason": "Model release covering benchmarks, safety/alignment evaluations, and API deployment (llm), plus concrete coding and developer workflow uses such as Claude Code and multi-agent orchestration (productivity). CBRN is a brief safety-eval note, not a life-sciences subject."
     }
   },
   "4d535568cbd37c262538": {
@@ -45291,21 +45335,22 @@
     }
   },
   "fdd9745edc3aad4e2c44": {
-    "input_hash": "56ddec3281874bc24dfbbe065a3a251e44f957af011f203e0ed7201d887b3071",
-    "source_content_hash": "3b04550f924f98c90d336b6520dd1c92422fef7dc5c9a1665f0f6be6ecdf1fd1",
+    "input_hash": "dc40bc043b96a8e84ffe9a854f90a94f30fbe5b17ea88fc153a9eca7721c4e36",
+    "source_content_hash": "d38d30009ce893069bdc808c5d36325c4b8a84acd8a33274495438de1ebbf685",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:59+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "fdd9745edc3aad4e2c44",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "a report in which Amazon researchers had found a method of bypassing Fable 5’s safeguards"
+        "llm": "classifiers—smaller automated AI systems that, during an interaction, detect when the model is asked to perform a potentially harmful cybersecurity task"
       },
-      "reason": "Central subject is frontier model safeguards: safety classifiers, jailbreak severity assessment, red-teaming, and government pre-release evaluation. Technical AI safety, not productivity or life sciences."
+      "reason": "Re-verified: the article's core is model safeguards—safety classifiers, jailbreak severity taxonomy, export controls on Fable 5/Mythos 5, and government pre-release evaluation. Detailed technical safety discussion justifies llm; no productivity workflow or life-sciences content."
     }
   },
   "f42b1051076dff0e62ba": {
@@ -194010,13 +194055,13 @@
     }
   },
   "056cf0b58a3dbace6833": {
-    "input_hash": "307e324c4114d66eba8448f8521f9addba01e530c10c7c8cef4cd96a5a1d8024",
-    "source_content_hash": "4b3b7266496008415e8828c79913d0f0b20a2ed9fab054677af9fe7c014be93d",
+    "input_hash": "6ddb800ca40cdd529b4b1abf57ab8f2c6103c2af80415421f29a35aaec625736",
+    "source_content_hash": "f47bae176d6b2896178d7318d8e4ee3d74ea32d7ae7d07c2bb83ee2fb8c0b73d",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-02T01:41:14+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "056cf0b58a3dbace6833",
       "tags": [
@@ -194024,10 +194069,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "When the model needs a tool, it asks for it by name, the API loads the full schema, and the model calls the function",
-        "productivity": "add a `tool_search` tool to your request and set `defer_loading: true` on the tools you want to hold back"
+        "llm": "Gemini runs the search on the server, so the only changes to your code are the new tool and a flag on the tools you want to defer.",
+        "productivity": "It inflates input token counts, adds latency, and lowers tool-selection accuracy as the candidate list grows."
       },
-      "reason": "Technical agent/API engineering feature (tool calling, schema loading, token management) with concrete developer integration guidance; no other subjects."
+      "reason": "Re-verified: a technical feature for agent tool use (deferred schemas, function calling, prefix caching, client-side retrieval) is substantive agent engineering, qualifying for llm. It also provides concrete, detailed methods for developers building agent applications, supporting productivity as a secondary tag. No life-sciences content."
     }
   },
   "9d9675420d9516dbe7fe": {
@@ -194656,13 +194701,13 @@
     }
   },
   "1a10f1676d46fc01a909": {
-    "input_hash": "47794b83207c9d8fc11419dabaced2435f848736c76cb67ac08c789ef5725b6b",
-    "source_content_hash": "e72fdba738145031985f629b94e5c5de5cca515c2abbe307461fad94f48d95b3",
+    "input_hash": "7d08ba1e754634aa1aef4d9002289812d990f36d8975fb3280a16396f64bbcb1",
+    "source_content_hash": "1329f79dab31d4785390c136c86e26f8e321310a100a244dbaa02bab58d9befa",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-23T05:46:04+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "1a10f1676d46fc01a909",
       "tags": [
@@ -194671,7 +194716,7 @@
       "evidence": {
         "llm": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions."
       },
-      "reason": "Technical essay on pretraining, cross-entropy loss, and emergent capabilities of language models, proposing perplexity as a shared evaluation and safety-pacing metric. No productivity workflows or life-sciences content."
+      "reason": "Re-verified: wholly about pretraining, compression, cross-generation capability emergence (GPT-2 through current models), and proposed industry evaluation/pacing standards. No productivity or life-sciences subject."
     }
   },
   "d80ffcfcdbe76a5f09ed": {
@@ -195312,22 +195357,22 @@
     }
   },
   "7758c04a629331bf9638": {
-    "input_hash": "ee781fb4ef20dca843325ada7ab20d56a831d7acd13fc838987bf25a9b398326",
-    "source_content_hash": "383cd6ef0dfb6d322677a365c946e1ea99f4d3fe759ce659e5595357982d2f2e",
+    "input_hash": "c64370d2fc0e79ffabdd3722327668803d77e4235d7d446b544e9dfff6aa0975",
+    "source_content_hash": "7cbf0f26aa5433e8619350c187135a6267c1fc2063a0893d4786e11737f6f1b8",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-25T00:51:55+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "7758c04a629331bf9638",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Bond used Codex to compare those methods, combine them in a search program, and test whether changes to the code improved the search"
+        "productivity": "Bond used Codex to compare those methods, combine them in a search program, and test whether changes to the code improved the search."
       },
-      "reason": "Article focuses on amateurs using Codex and Astra to build and run data-analysis search pipelines over telescope data; AI tools serve as coding and research assistance for a concrete analysis workflow, with no substantive model-technology or biomedical content."
+      "reason": "Re-confirmed: the substantive focus is how amateurs used Codex/Astra to write and run search pipelines over telescope data—concrete AI-assisted coding/data-analysis workflows. The subject science is astronomy, not life-sciences, so that tag stays excluded; model-technology discussion is minimal."
     }
   },
   "a285414248d17b0c6822": {
@@ -195824,24 +195869,22 @@
     }
   },
   "0578a492dd719d534746": {
-    "input_hash": "8d0469ee25134ca79b1c5b6c50391d315566de918e8f65bf7a4781460e2fbe15",
-    "source_content_hash": "aacd840c03e7b74cd05964233824cce6fc74c35dbe6b6a402ee0dcea7e56fa1a",
+    "input_hash": "a0acc9dd27741c9c9c63fd1db4d96c90f812da62bb09e510a7d4e279b051b2e8",
+    "source_content_hash": "cc41707252c187ca5a644e2a7e28a7378241fbaa3e4d45e525bd6cdcc67850d5",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-02T01:41:14+00:00",
+    "checked_at": "2026-12-03T02:30:37+00:00",
     "result": {
       "article_id": "0578a492dd719d534746",
       "tags": [
-        "llm",
         "productivity"
       ],
       "evidence": {
-        "llm": "Eligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT‑6 Luna through Daybreak Blue to find exploitable flaws in their applications",
-        "productivity": "AWS engineering teams are using Codex to build internal tools and keep code changes moving through review"
+        "productivity": "When Continuum proposes a patch, the developer can adapt it to the affected code and test whether it closes the vulnerability while preserving the behavior customers rely on."
       },
-      "reason": "Partnership announcement but with substantive focus on cyber model capabilities on Bedrock and concrete security workflows (red teaming, vulnerability triage, Codex patch testing); no life-sciences content."
+      "reason": "Re-verified: although framed as a partnership announcement, a substantial portion details concrete security and engineering workflows—red teaming with Cyber models, vulnerability prioritization via AWS Continuum, Codex-assisted patching, and forward-deployed engineering. Model capability discussion stays thin, so llm remains excluded; no life-sciences content."
     }
   },
   "78c71abb22e8c65f823c": {
@@ -195966,6 +196009,338 @@
         "life-sciences": "The\ninitial focus is on biology and life sciences that we have found useful in our own agentic work in our\nteams working on genomics, proteomics and health."
       },
       "reason": "The report develops and evaluates LLM-agent skills, measuring reliability and token efficiency, and supports concrete reusable scientific research workflows. Its central application is biological research, with detailed coverage of genomics, proteomics, cheminformatics, drug discovery, and clinical translation."
+    }
+  },
+  "e97a78d5cce1946162fa": {
+    "input_hash": "c0f71bae95f009d44aba6a745250906546ba5499147e99072f8d46c3839abf7c",
+    "source_content_hash": "926a45b4a5e3bc597c5ebda7647bfe74ab4bf2782029bddb22677622b22d9351",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:23+00:00",
+    "result": {
+      "article_id": "e97a78d5cce1946162fa",
+      "tags": [],
+      "evidence": {},
+      "reason": "Data center investment and community energy/apprenticeship funding; no substantive AI model, productivity, or life-sciences content."
+    }
+  },
+  "8914fd3ef0b5b92c8744": {
+    "input_hash": "be2669e522fd8d15ce66624dc329b9f21b0034a70f78a96ba2d467d3be391229",
+    "source_content_hash": "1027c2044a170b7999fab3970c9c6c25bb03371ca518bd1fb49f8c3783477faf",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:23+00:00",
+    "result": {
+      "article_id": "8914fd3ef0b5b92c8744",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning"
+      },
+      "reason": "Detailed technical announcement of real-time audio/speech-translation models with latency, benchmark, voice, and proactive-video capability discussion; not about workflows or biology."
+    }
+  },
+  "d75d27e44fe63040f902": {
+    "input_hash": "0264c263453b2293fae27e00064889085fd3e054c0360f213fb6936164bd9662",
+    "source_content_hash": "86fcf165380dd90cce225c13e69d1815922d91783e8c87cee8e7dbcffdd31e80",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:23+00:00",
+    "result": {
+      "article_id": "d75d27e44fe63040f902",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Gemini 4 Carbon, our strongest model for advanced reasoning and long-horizon agentic workflows; Gemini 4 Hydrogen, built for rapid execution and everyday coding",
+        "productivity": "used Carbon to turn scattered public datasets into 14 interactive tools with live 3D visuals"
+      },
+      "reason": "Showcases concrete builds with Gemini 4 models, discussing model capabilities and developer coding workflows using Antigravity, /swarm, and API access."
+    }
+  },
+  "29451cfad35c65c6713a": {
+    "input_hash": "8f7d03c4fa35a8ee47009d28cc8618a358ab03aa1eea09018f53af32c382f334",
+    "source_content_hash": "3b574ffa7e8860582710b92540b207dfee158e9490186802f690e262ca41f1cc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:23+00:00",
+    "result": {
+      "article_id": "29451cfad35c65c6713a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention",
+        "productivity": "The platform automates security testing for every new product or major enhancement, making testing part of product delivery."
+      },
+      "reason": "Customer story on integrating OpenAI security models into code review, vulnerability triage, and red-teaming workflows; no life-sciences content despite 'vulnerability' language."
+    }
+  },
+  "cb268dfcb2ffdabc133d": {
+    "input_hash": "a0858034415c9f55490a6784150df3ea59bc3a448567e7a1781e6252ade1513e",
+    "source_content_hash": "488a91755dabdf580f8276f0a720456e2ab43fa773dd14cca07ed37ef471343c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:23+00:00",
+    "result": {
+      "article_id": "cb268dfcb2ffdabc133d",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Yoshida’s dot uses the Slack thread to clarify what’s wrong. Yoshida reviews any proposed change to a setting before asking his dot to make it."
+      },
+      "reason": "Concrete use of AI agents (dots) and Codex for IT administration, information triage, and workplace task management; no substantive model technical detail or biology content."
+    }
+  },
+  "f08698fc3859cce2a215": {
+    "input_hash": "77083cf1bfb1fc0e36830b835ef6312974ba4fefc933a69927b9b3fa8050f3aa",
+    "source_content_hash": "119b0efcbd75a3786fc34a7376d32900415857bd223fc8559ad98f85da51aa7f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:23+00:00",
+    "result": {
+      "article_id": "f08698fc3859cce2a215",
+      "tags": [],
+      "evidence": {},
+      "reason": "Advertising campaign performance case study; no substantive model technology, productivity workflow, or life-sciences discussion."
+    }
+  },
+  "1e64b36b869d8d72f4a2": {
+    "input_hash": "fd4a67ed2694ca912be9f594c966a7760bec41a912b786df57336e00e9269570",
+    "source_content_hash": "7bb541a4b05513f9a4916bc304efe9f601a46cc75d5f12d21593bf794ac3255f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:32+00:00",
+    "result": {
+      "article_id": "1e64b36b869d8d72f4a2",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots"
+      },
+      "reason": "Partnership announcement centered on concrete sales/marketing/revenue-ops workflows via ChatGPT plugins and dots agents. Mentions OpenAI models and GPT-Live but without substantive capability or technical discussion, so llm is dropped."
+    }
+  },
+  "b0b0d8a03e09294cc39e": {
+    "input_hash": "d59a3daaed2bda3c820a4b9a71adf90ac74ab81c809cb6a82815b75b920b9433",
+    "source_content_hash": "970793517086aaa660ecda5f57a22d200732e7315af11e47e277aa12a02932d1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:32+00:00",
+    "result": {
+      "article_id": "b0b0d8a03e09294cc39e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Momentic uses GPT‑6.2 Sol and GPT‑6 Luna to power efficient browser automation for self-maintaining test suites where agents diagnose failures, repair workflows",
+        "productivity": "Mo, an AI QA engineer that bug-bashes web, mobile, or desktop apps and hands back bugs it has already reproduced, each with repro steps"
+      },
+      "reason": "Customer story with substantive agent architecture (two dozen specialized sub-agents, autohealing, QA Bench benchmarking) built on OpenAI models (llm), applied to software QA and engineering workflows (productivity)."
+    }
+  },
+  "b29cd02dde08de0185eb": {
+    "input_hash": "999dfc1c2b151a10a633d60f70e5e100938d571f017bf05112def2ecd499ec85",
+    "source_content_hash": "f60d50ffb76a957b7d1f0c1b6be1a955899e51edb4a2b40ab918731f66aac23c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:32+00:00",
+    "result": {
+      "article_id": "b29cd02dde08de0185eb",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "We used the GDPval benchmark to analyze the task categories that improved the most on GPT‑5.6",
+        "productivity": "Business users now send three times as many requests to large reasoning models as they did seven months ago."
+      },
+      "reason": "Economic research on frontier-model usage with substantive benchmark/capability analysis across model generations (llm) and detailed analysis of usage by departments and work tasks (productivity)."
+    }
+  },
+  "4fb77ff40f5807d880ff": {
+    "input_hash": "7e3338c5040ad2ae5ab92f8c5bd5086ec523babeabaed03d94c908bcbba5379c",
+    "source_content_hash": "9db8ff2a3d38a612161729813ab3143e0bb51c42ec2b4ec7287f982e4c5d110e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:32+00:00",
+    "result": {
+      "article_id": "4fb77ff40f5807d880ff",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "the chart editor adds per-series line and point styling (dash type, color, opacity, thickness, and point size) and four new subtypes"
+      },
+      "reason": "Google Sheets chart feature update for data presentation and Excel import/export; no AI or biomedical content."
+    }
+  },
+  "25f4cda964e0c8988b32": {
+    "input_hash": "f39a151d463ca5d3f53bbde096e29aea4a2ef99a82685701b5b9f7151822786c",
+    "source_content_hash": "dc9f4579319dea47792fe8bb67a8fd830a5675c04dfc02d12472f49a45a816eb",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:32+00:00",
+    "result": {
+      "article_id": "25f4cda964e0c8988b32",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "active indicators briefly expand when started and then combine into a single Capturing badge"
+      },
+      "reason": "Google Meet UI change consolidating recording/transcription/note-taking badges; a workplace productivity feature with no substantive model or life-sciences content."
+    }
+  },
+  "02aec8b53abe4b2322f6": {
+    "input_hash": "6d21e1a55320c3beeed816c3274957f7669297dbccd4ebb36159a54e63391ea1",
+    "source_content_hash": "64bc8eb2c976ebc59d9a78fda0fc02d60908e9e500dc9d18176d6896925c05e0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:37+00:00",
+    "result": {
+      "article_id": "02aec8b53abe4b2322f6",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "During bug bashes, dots triage reports, run tests, and update Linear tickets so engineers can start on fixes sooner."
+      },
+      "reason": "Re-verified: the article is a product rollout whose content centers on concrete task assistance—scheduling, shopping, sales follow-ups, bug triage, finance reconciliation, meeting prep. Safety/privacy notes are brief and non-technical, so no llm tag; no life-sciences substance despite health-plugin mentions."
+    }
+  },
+  "7ea5836a532571bd4db4": {
+    "input_hash": "39627d28fe4d02849a6f19cb26de6164d498f8578474a40b956476af95fe1c19",
+    "source_content_hash": "151c9a80e49cb1b88b35c0d5ba05bfccb8cddc009721442e1c68b0993752ee93",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:51+00:00",
+    "result": {
+      "article_id": "7ea5836a532571bd4db4",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "ChatGPT’s study mode can help a teenager work step by step through a concept they’re struggling to understand"
+      },
+      "reason": "Guide on concrete ChatGPT use for studying, quizzes, language practice, and parental controls; learning workflows are the central subject, not model technology."
+    }
+  },
+  "dea91792320c30c971b1": {
+    "input_hash": "e19f405bdc13d7757af5a1c860c6cfeebaca30115878120dbe3a5ddf14a6de0d",
+    "source_content_hash": "4f36bb001deed21cdb5e281ff607b5ca210dd0a8427f696f99c056f7fc50c82e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:51+00:00",
+    "result": {
+      "article_id": "dea91792320c30c971b1",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "In this post, we describe and evaluate several ways of using LLMs to identify logic bugs.",
+        "productivity": "We therefore recommend that defenders start by applying the simple techniques discussed below to their own codebases"
+      },
+      "reason": "Technical evaluation of LLM capabilities for vulnerability discovery (llm) plus practical guidance for security/codebase workflows (productivity); no biomedical content."
+    }
+  },
+  "8010028bca7526e409d8": {
+    "input_hash": "c4d63666c7157a41977c242fdc54fcd6bd525ff3ed74163116b1c58f90a3fc41",
+    "source_content_hash": "b0dc82d0b06fd679f509a10140206cf87d1974747d781bd0801cdad91aca0967",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:51+00:00",
+    "result": {
+      "article_id": "8010028bca7526e409d8",
+      "tags": [],
+      "evidence": {},
+      "reason": "Observational social-science study of wellbeing correlations with AI use habits; no substantive model technology, capability, or concrete work-flow content."
+    }
+  },
+  "306779937977416c22a4": {
+    "input_hash": "e29e583bc32ec3a77150a68f24e9cf85684386fd76f2444aeeb1548fa3279cc4",
+    "source_content_hash": "e67bb4364ceaba399cd020325e2f00c549571b6fba1d87c3617298887ad4703b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:51+00:00",
+    "result": {
+      "article_id": "306779937977416c22a4",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "The harness is tuned to Claude, so tool calls, context handling, and retries match how the model behaves."
+      },
+      "reason": "Agent platform launch with substantive detail on agent harnesses, tool execution sandboxes, and agent loops (agent engineering); use cases are a brief list, so productivity is dropped."
+    }
+  },
+  "486c3b4a4df1226c8407": {
+    "input_hash": "0059dfd1fccfe4a23ca84466bd49efeaf771ea9ab9978f520e5dd57c2b7f491f",
+    "source_content_hash": "94b98b97d9976a6a5bb00842eba2c7d25a365b9cfc363c2ec61f1be17e418a2e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:51+00:00",
+    "result": {
+      "article_id": "486c3b4a4df1226c8407",
+      "tags": [],
+      "evidence": {},
+      "reason": "Deployment/procurement announcement of AWS options and safeguards; lacks substantive technical capability detail or concrete workflow focus."
+    }
+  },
+  "ec5f5e52f3dab25a3a45": {
+    "input_hash": "cd7ed97d08cad824062f6ef149b505ceef1bbde9e56ee10132c6ac3f6b556158",
+    "source_content_hash": "e2fe203499a20c6400018a722f61100f91694e35dc4884af40a16a5f666a1950",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:30:51+00:00",
+    "result": {
+      "article_id": "ec5f5e52f3dab25a3a45",
+      "tags": [],
+      "evidence": {},
+      "reason": "On-premises model availability announcement focused on infrastructure, data residency, and procurement; not a workflow or capability discussion."
     }
   }
 }

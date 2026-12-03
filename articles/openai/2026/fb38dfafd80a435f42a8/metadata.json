@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-27T09:12:34.258Z",
+  "sitemap_lastmod": "2026-12-02T20:13:59.981Z",
   "title": "Introducing the OpenAI Safety Bug Bounty program",
   "published_at": "2026-03-25",
-  "last_attempt_at": "2026-11-28T15:02:30+00:00",
+  "last_attempt_at": "2026-12-03T01:49:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/safety-bug-bounty",
@@ -23,25 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "c03c3865dba1c0bca5fda51f2209529ec2750b34f3b259635b1329015b97de2e",
-  "word_count": 572,
+  "content_hash": "edff3dc92b89b2a7f0e05b8e5af43fad87aa31c5018771010aa429d03dc2a85a",
+  "word_count": 587,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Third party prompt injection and data exfiltration: when attacker text is able to reliably hijack a victim’s agent"
+    "llm": "Third party prompt injection and data exfiltration: when attacker text is able to reliably hijack a victim’s agent (including Browser, ChatGPT Agent, and similar agentic products) to trick it into performing a harmful action or leaking the user’s sensitive information."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/safety-bug-bounty",
-  "last_checked_at": "2026-11-28T15:02:33+00:00",
+  "last_checked_at": "2026-12-03T01:49:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:44+00:00",
-  "content_updated_at": "2026-11-13T05:13:44+00:00",
+  "content_updated_at": "2026-12-03T01:49:26+00:00",
   "path": "articles/openai/2026/fb38dfafd80a435f42a8",
   "feed_published_at": "2026-03-25",
-  "classification_input_hash": "ef028de301c72d7cf455b06bddac71bf84c9503b108283bcd3d3f93287fd62fc",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -51,5 +50,6 @@
   "page_published_at": "2026-03-25",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "81e229805e3d85c53a1f167c8509718787966605f2fbc0797118b9a21726bac9"
 }

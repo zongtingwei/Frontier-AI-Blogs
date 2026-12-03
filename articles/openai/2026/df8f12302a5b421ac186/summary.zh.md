@@ -1,22 +1,28 @@
 ---
 article_id: df8f12302a5b421ac186
-source_content_hash: 15f88ac97490f1fc5f5dc643e5e8b26d14fa4faf0036165181de54e2f8da2533
-generated_at: '2026-11-13T06:38:20+00:00'
+source_content_hash: 343cd6e299c42b58e94e921c4d03c4b7227d62100e721dcf2d1b857e91b8a4ec
+generated_at: '2026-12-03T01:53:06+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: db5c4776ad506a
-source_anchor: automated systems can identify potential misuse and return limited
-  safety signals
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 343cd6e299c42b58e94e
+source_anchor: OpenAI does not retain their prompts or model responses after a request
+  is processed
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:06+00:00'
+  source_content_hash: 343cd6e299c42b58e94e921c4d03c4b7227d62100e721dcf2d1b857e91b8a4ec
+  reading_scope: full_text
 ---
 
-# 为前沿模型提供零数据留存
+# OpenAI面向前沿模型推出零数据保留与Private Safety Processing预览
 
-文章介绍 Private Safety Processing，旨在支持零数据留存（ZDR）的同时，跨相关交互识别潜在滥用模式，而不让 OpenAI 人员访问底层内容。ZDR 部署的内容留在客户控制的基础设施，另有由客户掌握密钥的 OpenAI 加密存储方案；系统仅返回有限安全信号，文首 2026 年 9 月更新说明当时已向 API 客户分阶段推出。
+OpenAI介绍为符合条件的API客户提供零数据保留：请求处理后不保留提示词和模型响应，企业数据不用于训练除非客户明确同意。针对跨多次交互才显现的安全风险，博客介绍Private Safety Processing预览，自动系统可跨相关交互识别风险模式并返回有限安全信号，OpenAI人员无法访问底层内容。2026年9月22日更新称正向API客户分阶段推出该功能。
 
-**阅读价值：**帮助企业理解跨交互安全监测中的内容存放、密钥控制、人员访问与告警处理边界，为评估隐私需求和部署方案提供参考。
+**阅读价值：**帮助API企业客户理解ZDR承诺的具体范围、内容存储两种方式（客户控制的基础设施或客户持有密钥加密的OpenAI存储），以及风险信号的申诉与处理流程。
 
-**证据与限制：**适用于符合条件的 API 客户，不能泛化为所有产品。ZDR 不代表客户侧不存内容或不进行自动分析；文章未提供完整技术实现或独立审计证据，分阶段推出也不代表全面开放。
+**证据与限制：**内容为OpenAI官方介绍与预览公告，功能推出处于分阶段进行中，实际效果与细节以官方技术白皮书和开发者指南为准；文中未提供具体性能数据或第三方验证。
 
 [原文](https://openai.com/index/offering-zero-data-retention-for-frontier-models)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-02T18:06:45.274Z",
+  "sitemap_lastmod": "2026-12-03T00:37:18.316Z",
   "title": "Our decision on Cursor following its acquisition by SpaceX",
   "published_at": "2026-08-28",
-  "last_attempt_at": "2026-12-02T18:23:37+00:00",
+  "last_attempt_at": "2026-12-03T01:48:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
@@ -22,21 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "cf9770bbf65a5f391f1b4c6c2147f8eced83330dd6a95a5c445ae8015aad9340",
-  "word_count": 418,
+  "content_hash": "67bf79a7756a23a48f83a49f9494ed6f9c51db18e5deeb74f913523a7df8cb1b",
+  "word_count": 480,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
-  "last_checked_at": "2026-12-02T18:23:40+00:00",
+  "last_checked_at": "2026-12-03T01:48:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:55+00:00",
-  "content_updated_at": "2026-11-13T05:10:55+00:00",
+  "content_updated_at": "2026-12-03T01:48:57+00:00",
   "path": "articles/openai/2026/b42ac281ecaf56c08abb",
   "feed_published_at": "2026-08-28",
-  "classification_input_hash": "edb2db2bb98cb132cb70a490fca583b6b924f694d2bd4c35a40387799913dc26",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -46,5 +45,6 @@
   "page_published_at": "2026-08-28",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "af205ee550438a72f00104b0f890d3c36cddd72299ae90f34b5e9a6522b00db6"
 }

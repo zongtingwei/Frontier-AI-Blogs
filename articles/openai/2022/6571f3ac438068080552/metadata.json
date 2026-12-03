@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-04T11:07:16.973Z",
+  "sitemap_lastmod": "2026-12-02T19:45:48.537Z",
   "title": "Economic impacts research at OpenAI",
   "published_at": "2022-03-03",
-  "last_attempt_at": "2026-11-13T05:07:52+00:00",
+  "last_attempt_at": "2026-12-03T01:50:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/economic-impacts",
@@ -25,12 +25,12 @@
   ],
   "language": "en-US",
   "content_hash": "f247727080e7099675da02d15965cb45b4496bc4ada4d6578619081cb2c04fd3",
-  "word_count": 780,
+  "word_count": 835,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/economic-impacts",
-  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_checked_at": "2026-12-03T01:50:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,26 @@
   "path": "articles/openai/2022/6571f3ac438068080552",
   "feed_published_at": "2022-03-03",
   "classification_input_hash": "1e06fc4e392c42a3a2e60f0bc8f5186baee9dcd351b3914808b88f47cf1f119d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/Economic_Impacts_Research_Agenda.pdf",
+      "label": "first public research agenda on these topics ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/Economic_Impacts_Research_Agenda.pdf",
+      "label": "Read research agenda (opens in a new window)"
+    },
+    {
+      "url": "https://workofthefuture.mit.edu/wp-content/uploads/2021/01/2020-Final-Report4.pdf",
+      "label": "https://workofthefuture.mit.edu/wp-content/uploads/2021/01/2020-Final-Report4.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-03-03",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

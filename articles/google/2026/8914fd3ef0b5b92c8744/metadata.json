@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2026-12-02",
   "aliases": [],
-  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "last_attempt_at": "2026-12-03T01:47:58+00:00",
   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
   "published_at": "2026-12-02",
   "date_source": "structured_metadata",
@@ -46,19 +46,24 @@
     }
   ],
   "language": "en-us",
-  "content_hash": "6f35cc10dad61ebcc4c640e288c530da30c4973dec4e36adabbefc305beb1515",
-  "word_count": 2536,
+  "content_hash": "1027c2044a170b7999fab3970c9c6c25bb03371ca518bd1fb49f8c3783477faf",
+  "word_count": 2543,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-  "last_checked_at": "2026-12-02T18:23:00+00:00",
+  "last_checked_at": "2026-12-03T01:48:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:23:00+00:00",
-  "content_updated_at": "2026-12-02T18:23:00+00:00",
-  "path": "articles/google/2026/8914fd3ef0b5b92c8744"
+  "content_updated_at": "2026-12-03T01:48:01+00:00",
+  "path": "articles/google/2026/8914fd3ef0b5b92c8744",
+  "classification_input_hash": "be2669e522fd8d15ce66624dc329b9f21b0034a70f78a96ba2d467d3be391229"
 }

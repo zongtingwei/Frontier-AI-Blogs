@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "d760a902d08d7a0ba9aa23f8a77abdedc9ddc0106711618a3e6aa9a3d2ec26f2",
   "word_count": 748,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Design is powered by our most capable vision model, Claude Opus 4.7",
+    "productivity": "Designers can turn static mockups into easily-shareable interactive prototypes to gather feedback"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
   "last_checked_at": "2026-12-02T18:23:53+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4b072e3eeb48caf9c72d48ed3de4fb50501d67a6c9867a4843bec5f34e1716ab"
 }

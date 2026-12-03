@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-21T06:03:35.809Z",
+  "sitemap_lastmod": "2026-12-02T19:46:11.043Z",
   "title": "Improving language model behavior by training on a curated dataset",
   "published_at": "2021-06-10",
-  "last_attempt_at": "2026-11-13T05:06:41+00:00",
+  "last_attempt_at": "2026-12-03T01:50:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/improving-language-model-behavior",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "bcd921634124af3f91ec69be2c26db1b059db112bb18933447fbf88d76114795",
-  "word_count": 1189,
+  "word_count": 1345,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improving-language-model-behavior",
-  "last_checked_at": "2026-11-13T05:06:44+00:00",
+  "last_checked_at": "2026-12-03T01:50:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,34 @@
   "path": "articles/openai/2021/49090b5da7f8294943b4",
   "feed_published_at": "2021-06-10",
   "classification_input_hash": "73ab25208aaf55b158d253ed8022ee7161dc735320612c3076e93987ce2674fa",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/palms.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "Brown, Mann, Ryder, Subbiah et al ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/palms.pdf",
+      "label": "paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "Brown, Mann, Ryder, Subbiah et al ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/gpt-3/blob/master/model-card.md",
+      "label": "GPT-3 Model Card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2021-06-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

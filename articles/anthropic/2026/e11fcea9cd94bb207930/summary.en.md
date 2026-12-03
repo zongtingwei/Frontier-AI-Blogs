@@ -1,29 +1,30 @@
 ---
 article_id: e11fcea9cd94bb207930
-source_content_hash: 68d1a976d72ea64189fe048f63d8a01fb88084c5e7eb45052848a99a3460c2b3
-source_summary_hash: 5f3b251a7f385836e386c398d985e926397842f541c910be323f35e0832b0d9d
-generated_at: '2026-11-16T06:35:31+00:00'
+source_content_hash: aefdf26a70952c2d833bc7bc09e528d5ee84140fa6d1d306c4a09af00b03faa2
+source_summary_hash: 11f15261e0ed5446ec152eb58d7050811db8759663151b3d6f7466a45a6a81b5
+generated_at: '2026-12-03T01:54:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It is state-of-the-art on nearly all tested benchmarks of AI capability
+source_anchor: For a small group of cyberdefenders and infrastructure providers, we’re
+  also launching
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:30+00:00'
-  input_hash: 7bd4d98a746205c448231dae9334825a4c51a46d0960ec0d279c7a29539a1a48
+  checked_at: '2026-12-03T01:55:43+00:00'
+  input_hash: c7f670f3cdc19b5c57cde75b40c9196cca97f11416c25049106c2888e13a4bc3
 ---
 
 # Claude Fable 5 and Claude Mythos 5
 
-Anthropic announced the release of Claude Fable 5, a Mythos-tier model, plus Claude Mythos 5 for specific partners—the same base model with some cybersecurity safeguards removed. Fable 5 includes safety classifiers for cybersecurity, biochemistry, and distillation requests that fall back to Claude Opus 4.8 when triggered, with officials saying fewer than 5% of sessions on average are diverted; pricing is $10 per million input tokens and $50 per million output tokens. The blog reports benchmarks in software engineering, vision, long-context memory, protein design, and genomics along with enterprise self-reported results, and introduces a 30-day traffic data retention policy.
+Anthropic released Claude Fable 5, a Mythos-class model for general users, and Claude Mythos 5, built on the same base but aimed at cyberdefenders in Project Glasswing with some cyber protections removed. Fable 5 includes safety classifiers that route requests touching cybersecurity, biochemistry, and model distillation to Claude Opus 4.8, with the vendor stating over ~95% of sessions avoid fallback. Benchmark claims cover software engineering, knowledge work, vision, and long context, plus company-reported cases: Stripe's migration of a 50-million-line Ruby codebase, ~10x faster internal protein design, and Mythos 5 independently completing a single-cell genomics study across 138 species. Pricing is $10 per million input tokens and $50 per million output tokens.
 
 ## Practical use
 
-Useful for understanding the models' capability positioning at the time, the classifier fallback mechanism, pricing, the phased rollout of subscription plans, and the scope limits of Mythos 5's Project Glasswing and biology trusted-access program.
+Useful for understanding the release scope, the safety classifier's coverage areas (cyberattacks, biochemistry, distillation), the 30-day data retention policy, and phased subscription availability; relevant for assessing Mythos-class model safeguards and false-positive tradeoffs.
 
 ## Evidence and limitations
 
-Benchmarks and enterprise evaluations are official or partner self-reported results, with details requiring the system card. Drug design, molecular biology hypotheses, and genomics research are early-stage validation—one hypothesis was independently corroborated but most remain under experimental evaluation; Mythos 5 access is restricted to trusted partners, and the blog announced suspending access to both models with no set restoration date.
+Performance figures are mostly company self-reported (Stripe, IMC, Hebbia) or vendor internal evaluations. Protein design candidates and molecular biology hypotheses are early-stage with only one hypothesis independently corroborated and no clinical outcomes; the genomics results are planned for publication but not yet published; classifier evaluations did not include attempts to evade protections, and the UK AISI made progress on generic jailbreaks during a brief test.
 
 [Source](https://www.anthropic.com/news/claude-fable-5-mythos-5)

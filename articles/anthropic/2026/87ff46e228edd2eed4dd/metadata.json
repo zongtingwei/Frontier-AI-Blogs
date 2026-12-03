@@ -27,9 +27,17 @@
   "language": "en",
   "content_hash": "56f982e34f7d067b9a46d2366f5e712326fbb43a99e8333dbfd6d61556c40630",
   "word_count": 1847,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "evaluations of Claude’s agentic performance on detailed simulations of medical and scientific tasks, since this correlates most closely to real-world usefulness",
+    "productivity": "Speed up reviews of prior authorization requests",
+    "life-sciences": "We’re also adding a sample skill for **clinical trial protocol draft generation**."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/healthcare-life-sciences",
   "last_checked_at": "2026-12-02T18:23:59+00:00",
   "last_error": null,
@@ -46,5 +54,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "79aa6c6123cd435470b29a7675bb658b0381b71e0ff1e7add458dc0fe926f7f4"
 }

@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "a104841ab52669a0c243090ac7b8497de9caace1adad627524e329695a941edd",
   "word_count": 1336,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Opus 4.7 is a notable improvement on Opus 4.6 in advanced software engineering, with particular gains on the most difficult tasks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-7",
   "last_checked_at": "2026-12-02T18:23:53+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "34f0f0c0584e656937959432e250018b4baa1bc09eab0bf252da9e8026afcab3"
 }

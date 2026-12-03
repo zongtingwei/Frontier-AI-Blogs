@@ -28,9 +28,17 @@
   "language": "en",
   "content_hash": "aefdf26a70952c2d833bc7bc09e528d5ee84140fa6d1d306c4a09af00b03faa2",
   "word_count": 3401,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "It is state-of-the-art on nearly all tested benchmarks of AI capability, showing exceptional performance in software engineering, knowledge work, vision, scientific research",
+    "productivity": "In a 50-million-line Ruby codebase, the model performed a codebase-wide migration in a day that would otherwise have taken a whole team over two months by hand",
+    "life-sciences": "Using Mythos 5, our internal protein design experts accelerated aspects of the drug design process by around 10 times."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
   "last_checked_at": "2026-12-02T18:23:47+00:00",
   "last_error": null,
@@ -51,5 +59,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "108cae5b5845c9aa3c370a0d4bc0a4d3dc6455ed9ac03667ef19de0977ff2679"
 }

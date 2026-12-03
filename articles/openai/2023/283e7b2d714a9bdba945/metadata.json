@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-05-31T20:06:12.156Z",
-  "last_attempt_at": "2026-11-13T05:16:20+00:00",
+  "sitemap_lastmod": "2026-12-02T19:45:30.354Z",
+  "last_attempt_at": "2026-12-03T01:50:13+00:00",
   "title": "Introducing Superalignment",
   "published_at": "2023-07-05",
   "date_source": "visible_article_header",
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "33c40dae0fdddbcaabddad8660572c48322976af3e6efb5ef420e04f37ffbbdb",
-  "word_count": 882,
+  "word_count": 1007,
   "tags": [
     "llm"
   ],
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-superalignment",
-  "last_checked_at": "2026-11-13T05:16:21+00:00",
+  "last_checked_at": "2026-12-03T01:50:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "4354b20b1d7da7b289f11ae0c004d289136c1898f1d0b51d7bd0a1638a0d965b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

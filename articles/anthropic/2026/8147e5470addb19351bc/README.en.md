@@ -4,14 +4,14 @@
 
 Published: 2026-05-05
 
-Anthropic introduced ten financial agent templates covering pitch decks, financial modeling, valuation review, KYC screening, and month-end close, combining domain skills, data connectors, and sub-agents into customizable reference architectures. The templates could be deployed via Cowork, as Claude Code plugins, or as Managed Agents examples, alongside Microsoft 365 add-ins and new financial data connectors. Human review and approval remain required before external sends, submissions, or execution; the Outlook add-in was not yet available and Managed Agents was in public beta.
+Anthropic released ten ready-to-use agent templates for financial services, covering work like pitchbook creation, KYC screening, and month-end close. The templates can be used as plugins for Claude Cowork/Code or as cookbooks for Claude Managed Agents, with each template bundling skills, connectors, and subagents. Anthropic also announced Claude integration with Excel, PowerPoint, and Word via add-ins (Outlook coming soon) with automatic context passing across apps, eight new data connectors including Dun & Bradstreet, Guidepoint, and Third Bridge plus a Moody's MCP app, and a company-reported Claude Opus 4.7 score of 64.37% on the Vals AI Finance Agent benchmark.
 
 ## Practical use
 
-Helps structure financial automation pilots by incorporating task boundaries, data permissions, audit trails, and human approvals into deployment design.
+Financial services teams can review the specific roles of the ten templates (e.g., Pitch builder, Month-end closer, KYC screener), choose between plugin or managed agent deployment, and assess whether the new connectors can plug into their own data sources; templates are available in the official financial services marketplace repository.
 
 ## Evidence and limitations
 
-This is a product and reference-architecture introduction and does not demonstrate production accuracy for the various financial tasks. Opus 4.7's 64.37% is a specific benchmark result, not a compliance guarantee or real-world business success rate, and connector use is subject to customer and plan conditions.
+The content is product-launch promotional material; template effectiveness and the benchmark score are company-reported with no independent third-party evaluation attached. The Outlook add-in was not yet available at the time, Managed Agents is in public beta, and users must verify actual availability and accuracy themselves.
 
 [Source](https://www.anthropic.com/news/finance-agents)

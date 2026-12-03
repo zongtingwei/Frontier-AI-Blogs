@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:30.924Z",
+  "sitemap_lastmod": "2026-12-02T20:16:17.618Z",
   "title": "OpenAI’s Frontier Governance Framework",
   "published_at": "2026-05-28",
-  "last_attempt_at": "2026-11-16T08:40:34+00:00",
+  "last_attempt_at": "2026-12-03T01:49:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-frontier-governance-framework",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "a16fd915542422ad786413da34dedc2b675f815f0976bc4cdca1e515650ef199",
-  "word_count": 189,
+  "word_count": 212,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-frontier-governance-framework",
-  "last_checked_at": "2026-11-16T08:40:37+00:00",
+  "last_checked_at": "2026-12-03T01:49:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

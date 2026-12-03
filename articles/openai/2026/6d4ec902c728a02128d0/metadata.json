@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:53:00.464Z",
+  "sitemap_lastmod": "2026-12-02T22:31:35.891Z",
   "title": "Partnering with CodeAI to prepare the first AI generation",
   "published_at": "2026-08-18",
-  "last_attempt_at": "2026-11-13T05:08:13+00:00",
+  "last_attempt_at": "2026-12-03T01:48:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/partnering-with-codeai",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "9a3f18f241ca7db7f1428d729be24b08f172784b13cccb5ca51cb68dacd372ef",
-  "word_count": 830,
+  "word_count": 907,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/partnering-with-codeai",
-  "last_checked_at": "2026-11-13T05:08:14+00:00",
+  "last_checked_at": "2026-12-03T01:49:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/6d4ec902c728a02128d0",
   "feed_published_at": "2026-08-18",
   "classification_input_hash": "cf7541b8defddc1fcb2a8c02129513704ab0c0612bff3a2a7e6a19bce51df3dc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-08-18",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

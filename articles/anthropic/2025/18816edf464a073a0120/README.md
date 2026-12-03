@@ -1,17 +1,17 @@
-# 推出 Claude Sonnet 4.5
+# Anthropic 发布 Claude Sonnet 4.5：主打编码、智能体与计算机使用能力
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-09-29
 
-文章介绍 Claude Sonnet 4.5 在编程、计算机操作和长任务上的能力，官方报告其 SWE-bench Verified 主结果为 77.2%，OSWorld 得分为 61.4%，并观察到复杂任务持续运行超过 30 小时。同期发布 Claude Code 检查点、API 上下文编辑与记忆工具及 Claude Agent SDK，支持构建长程智能体；模型采用 ASL-3 防护，文章称其对齐表现和提示注入防御有所改善。
+博客介绍 Claude Sonnet 4.5 在 SWE-bench Verified 达 77.2%（10 次平均、200K 思考预算），高算力配置达 82.0%；OSWorld 计算机任务基准达 61.4%，官方称观察到其在复杂多步任务上可保持专注超过 30 小时。同时发布 Claude Code 检查点与 VS Code 扩展、API 的上下文编辑与记忆工具，并推出基于 Claude Code 基础设施的 Claude Agent SDK。模型以 ASL-3 保护级别发布，配备针对 CBRN 相关输入输出的分类器，官方称其为此前对齐程度最高的前沿模型。
 
 ### 用途
 
-为编程与计算机操作智能体的模型选型提供评测参考，也展示了检查点、记忆、权限和子智能体协调等配套能力的重要性。
+开发者可了解该模型在各基准的具体成绩与评测配置，以及 API 定价（每百万 token $3/$15）；构建智能体的团队可参考 Agent SDK 与上下文管理功能的用途说明。
 
 ### 证据与限制
 
-成绩受提示、推理预算、工具框架和运行次数影响；82.0% 的高计算量成绩另用了并行尝试与候选筛选。长任务观察不等于普遍可靠性保证，安全分类器仍可能误报。
+基准成绩与“最对齐”结论来自 Anthropic 自报，部分竞品分数引自 OpenAI 与 Google 公开发布；OSWorld、长时任务时长等为官方实验或观察数据，SWE-bench 主分数使用了特定提示补充。
 
 [原文](https://www.anthropic.com/news/claude-sonnet-4-5)

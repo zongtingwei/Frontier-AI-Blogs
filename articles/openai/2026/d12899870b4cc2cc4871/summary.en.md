@@ -1,30 +1,30 @@
 ---
 article_id: d12899870b4cc2cc4871
-source_content_hash: 9564bbaee282f12b0a88170eee59cda3d8815b207ff6aa944df31d1d38705b1d
-source_summary_hash: d53971824eb0ada65ddfab662bdd091cdcbec2bc1ff1aa1da174529b780856dc
-generated_at: '2026-11-13T10:48:52+00:00'
+source_content_hash: 8a629f5506b09df372e2864860be4f02342e3077cab3a8ccb60d629369a023c4
+source_summary_hash: 603f0320fa63acee0926abb0acda8baec79e7b0508ad9dc5d32e99bd95a3ec11
+generated_at: '2026-12-03T01:54:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: an identity and trust-based framework designed to help ensure enhanced
-  cyber capabilities
+source_anchor: 'We are piloting Trusted Access for Cyber: an identity and trust-based
+  framework'
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:08+00:00'
-  input_hash: 6b2cfe4b2c707d4e0a29269e3de213f7580f019dc0cc7595c4043f5f2da21680
+  checked_at: '2026-12-03T01:55:40+00:00'
+  input_hash: 75b2ba48dbeb954f1e8803925add0a08e12c58adca82643a4bfcef4dd5e91838
 ---
 
 # Introducing Trusted Access for Cyber
 
-The article introduces the Trusted Access for Cyber pilot, which uses identity verification and trust mechanisms to give defenders smoother access to enhanced cyber capabilities, combined with model refusal training and automated monitoring to reduce misuse. Individuals, enterprises, and invited research teams had separate application paths at the time, and approved users still must follow usage policies. The company also pledged $10 million in API credits, prioritizing open-source software and critical infrastructure teams with vulnerability discovery and remediation experience.
+OpenAI introduces Trusted Access for Cyber, an identity- and trust-based framework designed to give defenders priority access to enhanced cybersecurity capabilities while retaining baseline safeguards against malicious requests and classifier-based monitoring. Individual users can verify identity at chatgpt.com/cyber, enterprises can apply for trusted access for their teams via representatives, and defensive research teams can apply to an invitation-based program. OpenAI also commits $10 million in API credits through its Cybersecurity Grant Program for teams with track records in vulnerability discovery and remediation.
 
 ## Practical use
 
-A reference for security teams on trusted access, friction from false positives, and funding recipients, illustrating a tiered opening approach for dual-use capabilities.
+Helps security practitioners learn how to request higher-privilege model access for legitimate defensive work and how to apply for API credit funding for defensive cybersecurity projects.
 
 ## Evidence and limitations
 
-This was a pilot and a credit commitment at the time, with no reported results on admission effectiveness, false-positive rates, or actual funding outcomes. Trusted access does not permit malicious activity or unauthorized testing.
+This is an official program announcement; specific capability details, approval criteria, and effectiveness are not covered in the blog. Access methods and funding terms are subject to subsequent official pages, and the program will be adjusted based on pilot experience.
 
 [Source](https://openai.com/index/trusted-access-for-cyber)

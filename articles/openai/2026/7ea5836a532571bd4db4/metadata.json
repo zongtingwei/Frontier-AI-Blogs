@@ -8,9 +8,9 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T18:06:29.512Z",
+  "sitemap_lastmod": "2026-12-03T00:37:18.958Z",
   "aliases": [],
-  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "last_attempt_at": "2026-12-03T01:48:00+00:00",
   "title": "Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte",
   "published_at": "2026-12-02",
   "date_source": "visible_article_header",
@@ -42,14 +42,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte",
-  "last_checked_at": "2026-12-02T18:22:59+00:00",
+  "last_checked_at": "2026-12-03T01:48:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "ChatGPT’s study mode can help a teenager work step by step through a concept they’re struggling to understand"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:22:59+00:00",
   "content_updated_at": "2026-12-02T18:22:59+00:00",
-  "path": "articles/openai/2026/7ea5836a532571bd4db4"
+  "path": "articles/openai/2026/7ea5836a532571bd4db4",
+  "classification_input_hash": "39627d28fe4d02849a6f19cb26de6164d498f8578474a40b956476af95fe1c19"
 }

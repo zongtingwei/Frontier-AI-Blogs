@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-10-21T00:43:50.551Z",
+  "sitemap_lastmod": "2026-12-02T19:49:30.902Z",
   "title": "Improving language understanding with unsupervised learning",
   "published_at": "2018-06-11",
-  "last_attempt_at": "2026-11-13T05:09:35+00:00",
+  "last_attempt_at": "2026-12-03T01:50:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/language-unsupervised",
@@ -41,7 +41,7 @@
   ],
   "language": "en-US",
   "content_hash": "99981c70d9d79d017d99ed3e932d22452c3e8b57a4f7f7bb8bfe93344fe23c53",
-  "word_count": 1654,
+  "word_count": 1906,
   "tags": [
     "llm"
   ],
@@ -50,7 +50,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/language-unsupervised",
-  "last_checked_at": "2026-11-13T05:09:37+00:00",
+  "last_checked_at": "2026-12-03T01:50:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -59,5 +59,94 @@
   "path": "articles/openai/2018/91c4184aef84fc42daf5",
   "feed_published_at": "2018-06-11",
   "classification_input_hash": "26dee235a4ea194e104a1cad336848013c1d28267c50d20c04b170c38ba8992f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/finetune-transformer-lm",
+      "label": "(opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "transformers ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.01432",
+      "label": "unsupervised pre-training ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.01432",
+      "label": "Semi-supervised Sequence Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.06146",
+      "label": "ULMFiT ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.04683",
+      "label": "RACE ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.09842",
+      "label": "very ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.03657",
+      "label": "active ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.05579",
+      "label": "area ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.09246",
+      "label": "of ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.06651",
+      "label": "research ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1310.4546",
+      "label": "word2vec ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.06726",
+      "label": "Skip-Thought Vectors ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://nlp.stanford.edu/~socherr/EMNLP2013_RNTN.pdf",
+      "label": "~80% accuracy ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.11168",
+      "label": "Recent work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.02324",
+      "label": "other work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.02266",
+      "label": "Glockner et al. (2018) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.04289",
+      "label": "KIM ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.06146",
+      "label": "ULMFiT ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-06-11",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

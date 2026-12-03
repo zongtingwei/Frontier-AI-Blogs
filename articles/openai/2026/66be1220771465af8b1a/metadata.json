@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-18T19:25:39.878Z",
+  "sitemap_lastmod": "2026-12-02T20:07:08.211Z",
   "title": "Running Codex safely at OpenAI",
   "published_at": "2026-05-08",
-  "last_attempt_at": "2026-11-19T03:42:59+00:00",
+  "last_attempt_at": "2026-12-03T01:49:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/running-codex-safely",
@@ -23,27 +23,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "c226a878455b770fcd89aa25b6386abd19e4b796bcb105abafe69f33f96257de",
-  "word_count": 978,
+  "content_hash": "c6d4f777bc9f211fffe3fd1be7f5763cc27ebafb44f86aa4d25f8874707d7e02",
+  "word_count": 1000,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
     "llm": "Coding agents can autonomously review repositories, run commands, and interact with development tools",
-    "productivity": "Our managed network policy allows expected destinations, blocks destinations we do not want Codex reaching, and requires approval for unfamiliar domains"
+    "productivity": "sandbox defines the technical execution boundary, including where Codex can write, whether it can reach the network"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/running-codex-safely",
-  "last_checked_at": "2026-11-19T03:43:05+00:00",
+  "last_checked_at": "2026-12-03T01:49:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:59+00:00",
-  "content_updated_at": "2026-11-13T05:07:59+00:00",
+  "content_updated_at": "2026-12-03T01:49:20+00:00",
   "path": "articles/openai/2026/66be1220771465af8b1a",
   "feed_published_at": "2026-05-08",
-  "classification_input_hash": "df320b5b7759fb28f7edcc7ba74677f95c1d4aad39a736c6a6b9051aba552f97",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -53,5 +52,6 @@
   "page_published_at": "2026-05-08",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "f5b51b6030ad0a39efdc300212299321889c90f6ed7ea5a6ef32391308f67d97"
 }

@@ -4,14 +4,14 @@
 
 Published: 2025-12-18
 
-The article introduces new U18 principles in the Model Spec for users aged 13–17, committing to safety first, promoting real-world support, respecting adolescent development, and maintaining transparency. OpenAI states that high-risk conversations should use stronger safeguards, offer safe alternatives, and encourage seeking trusted offline help, alongside parental controls, family resources, and break reminders. At the time, the age-prediction model was in early rollout, with an under-18 experience as the default when age is uncertain.
+OpenAI updated its Model Spec to add U18 Principles for users aged 13 to 17, built on four commitments: prioritizing teen safety, promoting real-world support, treating teens as teens, and staying transparent. The principles are grounded in developmental science, were previewed by external experts including the American Psychological Association (APA), and specify stronger protections and referrals to offline help for high-risk topics such as self-harm and sexualized roleplay.
 
 ## Practical use
 
-Provides behavioral guidelines for designing teen-facing AI products and reviewing model responses, and helps parents understand the support and communication approaches platforms envision.
+Useful for understanding the model behavior framework OpenAI set for minors at the time, and how it relates to companion measures like parental controls, an expert council, and age-prediction models.
 
 ## Evidence and limitations
 
-The U18 principles describe intended behavior and cannot be treated as a guarantee that all responses comply; the article provides no quantitative effectiveness or clinical validation of the protections, and age prediction is not claimed to be fully accurate.
+The content reflects OpenAI's self-reported design intent and product measures, not independent evaluation; the blog describes the behaviors as intended, and actual effectiveness and later evolution are not verified in the post.
 
 [Source](https://openai.com/index/updating-model-spec-with-teen-protections)

@@ -26,8 +26,6 @@ Your dot spots what needs to be done and helps take care of it, so you can focus
 
 We’re also rolling out an updated mobile experience for all Plus, Pro, and Business users that makes it faster to get to your dot and the parts of ChatGPT you use the most. You can pin your favorite features to the tab bar, and click into the new More tab to discover more of what ChatGPT can do.
 
-## What’s new in dots
-
 Since [introducing dots in September](https://openai.com/index/introducing-dots/), we’ve expanded the family of models that power them and made them faster and more reliable. Your dot is better at following your instructions and remembering how you like to work. Your dot is also better at knowing when to follow through and when to check in. It’s less likely to ask for permission you’ve already given while still checking with you before taking important actions – so it acts on your terms.
 
 We’ve also added new ways to see what your dot is working on, let it check out for you, and reach it throughout your day.
@@ -40,8 +38,6 @@ We’ve also added new ways to see what your dot is working on, let it check out
 
 See what your dot is working on and what it’s keeping an eye on in the background.
 
-## Dots work with the apps and websites you already use
-
 Your dot can use context from the apps you choose to connect to spot changes you might have missed and flag them before you ask. You can connect your email and calendar from Google, Microsoft, or iCloud and add Google Drive for your files.
 
 Your dot can also draw on information you choose to share through ChatGPT plugins like Health and Finances. It might suggest a better time for a training run when your schedule changes ahead of your first 5K, or flag a subscription that’s quietly gone up in price.
@@ -50,8 +46,6 @@ We’re working with partners to help your dot take care of everyday tasks. Ask 
 
 You can browse the full list of 10,000+ plugins in ChatGPT in the [Plugin directory(opens in a new window)](https://chatgpt.com/plugins). We’re also working with more website providers so your dot can use its cloud computer on websites that don’t have a plugin.
 
-## Your dot, on your terms
-
 For an assistant to be truly helpful, you need to feel comfortable trusting it with the things that matter to you. That’s why we’ve [built privacy, security, and safety into dots](https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/) from the ground up.
 
 As we bring dots to more people, we’ve continued to test and improve the safety protections built into them. We use what we learn from testing to strengthen the safety checks that help dots follow your instructions, such as drafting an email and waiting for your approval to send it. Our dots [system card (opens in a new window)](https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus)shares more about how we test these protections.
@@ -59,8 +53,6 @@ As we bring dots to more people, we’ve continued to test and improve the safet
 We’re also introducing a new [dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy/) to make it easier to understand and manage your privacy choices, from what dots can access and do to how your information is used.
 
 ![Privacy controls let users uninstall plugins, set instructions, and approve an email before sending.](https://images.ctfassets.net/kftzwdyauwt9/1qMkAuhkaT4lfLZjm73paq/965c6cd6939abb8b113606302db4eed0/privacy.png?w=3840&q=90&fm=webp)
-
-## Dots are powering businesses big and small
 
 Dots are now available across all ChatGPT Business seat types, and turned on by default in Enterprise workspaces, giving businesses of every size access to their own proactive assistant that can also function as a teammate across their organization.
 
@@ -74,11 +66,9 @@ At larger companies, dots are taking on ongoing responsibilities.
 
 For executives, dots cut through the noise of Slack and email to help them prepare for meetings and flag decisions their teams are waiting on. They pull together what’s changed since the last conversation and research open questions in the background. Leaders can spend the meeting listening and weighing the trade-offs instead of catching up.
 
-## Getting started with dots
-
 Dots are included with ChatGPT Plus, Pro, and Business plans with temporarily extended usage. If your dot needs to start or manage a task in Codex or ChatGPT Work, like analyzing files on your computer, that work counts toward your plan’s usage allowance as usual.
 
-Enterprise teams can try dots at no additional charge through January 13, 2027. That gives teams time to evaluate where dots can help, understand what controls your teams need, and plan how to deploy them before billing begins on January 14.[1](https://openai.com#citation-bottom-1)
+Enterprise teams can try dots at no additional charge through January 13, 2027. That gives teams time to evaluate where dots can help, understand what controls your teams need, and plan how to deploy them before billing begins on January 14.
 
 ## Keep reading
 

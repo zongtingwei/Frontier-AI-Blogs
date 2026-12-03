@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-06-03T18:57:25.117Z",
+  "sitemap_lastmod": "2026-12-02T19:47:12.324Z",
   "title": "Best practices for deploying language models",
   "published_at": "2022-06-02",
-  "last_attempt_at": "2026-11-13T05:13:29+00:00",
+  "last_attempt_at": "2026-12-03T01:50:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/best-practices-for-deploying-language-models",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "91e21bbbe2105df6bf9e9a67acf6eb903e2e7f8d9381506285a0dc9a938a8013",
-  "word_count": 945,
+  "word_count": 1003,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/best-practices-for-deploying-language-models",
-  "last_checked_at": "2026-11-13T05:13:31+00:00",
+  "last_checked_at": "2026-12-03T01:50:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2022/f5110c1c36aeeeeb6564",
   "feed_published_at": "2022-06-02",
   "classification_input_hash": "a993a9a1b97e7c2ed61f2e545d2fb5466be631c025944a037dbdcd8f77591f1f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/joint-recommendation-for-language-model-deployment.pdf",
+      "label": "Download as PDF (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-06-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

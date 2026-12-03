@@ -1,17 +1,17 @@
-# 推出 Claude Opus 5
+# Claude Opus 5 发布：性能、成本与安全评测详情
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-24
 
-文章发布 Claude Opus 5，主打以较低成本完成编程、知识工作和计算机操作，并通过 effort 设置调节性能与开销。官方报告其在多项评测中领先，生命科学任务也较 Opus 4.8 改善，同时指出长期自主研究仍有明显限制。发布时基础价格为每百万输入与输出 token 分别五美元和二十五美元，并介绍了网络安全防护、请求回退及会话中工具变更功能。
+博客介绍 Claude Opus 5 发布，定价与 Opus 4.8 相同（每百万输入/输出 token 为 $5/$25），官方称其性能接近 Claude Fable 5 但价格减半。在 Frontier-Bench v0.1 上超过所有模型，性能超过 Opus 4.8 两倍以上；在 ARC-AGI 3 上得分为次优模型的三倍。安全方面，官方报告称其在漏洞发现上接近 Mythos 5，但漏洞利用能力仍明显落后，且未在双用途风险能力上推进前沿。
 
 ### 用途
 
-提供按任务成本、推理强度和安全限制选择模型的参考，也为科学研究辅助任务提供待验证的评测线索。
+可作为选用模型的参考：了解 Opus 5 在编程、计算机使用、科研类评测上的具体成绩与价格、Fast mode（约2.5倍速度、双倍价格）等信息，以及新的 mid-conversation tool changes 和 automatic fallbacks 两项 beta 功能的适用场景。
 
 ### 证据与限制
 
-性能与安全结论主要来自官方评测及早期客户案例，不能直接推及所有真实任务；生命科学基准提升不等于湿实验验证或临床效果，价格与功能属于发布时状态。
+各项成绩均来自 Anthropic 自报的评测与早期用户报告，属厂商发布信息；安全与对齐结论基于其部署前测试，与 Mythos 5、Fable 5 的对比依赖其私有评测方法，无法独立验证。
 
 [原文](https://www.anthropic.com/news/claude-opus-5)

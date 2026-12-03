@@ -1,22 +1,28 @@
 ---
 article_id: 419d8c6232d2a2ef8902
-source_content_hash: a8db9c379cea1b90b9180515430a98f30c7c54c30c56995586586232c3b8f42c
-generated_at: '2026-11-13T08:25:46+00:00'
+source_content_hash: ffc7ee8f7758dfbeef4e21540384a7947e09830bb371ff3c403170c98154d7c2
+generated_at: '2026-12-03T01:53:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d228aa738f1a1c
-source_anchor: After the teen accepts, the parent can manage the teen’s settings from
-  their own account.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ffc7ee8f7758dfbeef4e
+source_anchor: parental controls allow parents to link their account with their teen’s
+  account and customize settings
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:53:41+00:00'
+  source_content_hash: ffc7ee8f7758dfbeef4e21540384a7947e09830bb371ff3c403170c98154d7c2
+  reading_scope: full_text
 ---
 
-# 推出 ChatGPT 家长控制功能
+# OpenAI 官方博客介绍 ChatGPT 家长控制功能
 
-文章介绍通过家长与青少年账户关联，管理敏感内容保护、禁用时段、语音、记忆、图像生成及训练数据选择的功能。官方说明，对疑似自伤风险先进行专门人员复核，再在发现急性危机迹象时通知家长，并限制共享信息范围。页面后续补充了家长启用学习模式，以及2026年7月将通知扩展至关联账户因暴力活动被封禁的情况。
+博客介绍 ChatGPT 上线的家长控制功能：家长可与青少年账户关联，管理设置并限制使用，包括设置安静时段、关闭语音模式、关闭记忆、移除图像生成和退出模型训练。关联后的青少年账户自动获得内容保护，降低敏感内容接触；系统检测到潜在自伤迹象时，经人工复核会通过邮件、短信和推送通知家长。博客还提到新增家长资源页面，并预告正在开发年龄预测系统以自动应用青少年设置。
 
-**阅读价值：**帮助家庭理解账户关联、功能限制、危机通知与青少年隐私之间的具体安排。
+**阅读价值：**帮助家长了解如何配置青少年 ChatGPT 账户的安全选项、通知机制和使用限制；对关注未成年人 AI 使用管理的家庭有直接操作参考价值。
 
-**证据与限制：**官方承认防护可能被绕过、风险通知可能误报；本文未证明其改善心理健康或减少伤害的实际效果，各项描述属于发布及更新时的产品说明。
+**证据与限制：**内容为 OpenAI 对自身产品的官方介绍，功能细节与保护措施的实际效果未经独立验证；博客自述防护机制并非万无一失，可能误报或被绕过；2026 年 7 月的更新仅描述当时的通知扩展和 Study Mode 接入情况。
 
 [原文](https://openai.com/index/introducing-parental-controls)

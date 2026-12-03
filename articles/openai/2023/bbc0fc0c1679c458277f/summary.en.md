@@ -1,30 +1,30 @@
 ---
 article_id: bbc0fc0c1679c458277f
-source_content_hash: 8464631af631f55c92ad2861b6c94145b71c949a4343a622810868ef2b1fb7cd
-source_summary_hash: 68c837f65e987c7f3b8ad2a69b93c2954a7f4c7b977b7f0a5b3d54fe50820d0b
-generated_at: '2026-11-13T10:50:55+00:00'
+source_content_hash: d59736d2df6ea8a21853a3c390678ca8d363753f11f307cc67a87e91eb2e811b
+source_summary_hash: 13916afdbf3f15d2d695d36f4a3012157017ac8a5bd3148205895273e47b2c76
+generated_at: '2026-12-03T01:54:53+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: We are offering $100K–$2M grants for academic labs, nonprofits, and
   individual researchers.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:09+00:00'
-  input_hash: d8bfbb0438817af76f69b77e2989f348149265c936deea06e4fa3946ddd62d0f
+  checked_at: '2026-12-03T01:55:40+00:00'
+  input_hash: 56272c2b14b2b78c92ed8b1d10508b60397247dc0e45f5fb852af723e1f53359
 ---
 
 # Superalignment Fast Grants
 
-The article announces a $10 million grant program from OpenAI in partnership with Eric Schmidt to support weak-to-strong generalization, interpretability, scalable oversight, and other superhuman AI alignment research. It offers grants of $100K–$2M to academic labs, nonprofits, and individuals, plus one-year $150K fellowships for graduate students, encouraging newcomers without alignment research experience; the core question is how humans can supervise and control systems smarter than themselves.
+OpenAI, in partnership with Eric Schmidt, launched a $10 million grant program to fund technical research on aligning and securing superhuman AI systems. Grants of $100K–$2M go to academic labs, nonprofits, and individual researchers, plus a one-year $150K OpenAI Superalignment Fellowship for graduate students ($75K stipend plus $75K compute and research funding), with no prior alignment experience required. Priority topics include weak-to-strong generalization, interpretability, scalable oversight, and honesty, chain-of-thought faithfulness, adversarial robustness, evaluations, and testbeds.
 
 ## Practical use
 
-Serves as material for understanding the early superalignment research agenda, helping researchers identify topics like weak supervision, internal mechanism interpretability, and complex task evaluation.
+Useful for understanding eligibility, award sizes, funding directions, and review timelines (responses within four weeks of the application close) when applying for superalignment funding or choosing research topics.
 
 ## Evidence and limitations
 
-This is a historical grant announcement; applications may no longer be open and no results from funded research are reported. The claim that superintelligence could arrive within a decade is the article's judgment, and the listed methods have not been shown to solve superhuman alignment.
+The post is a program announcement as of publication; application procedures and grant details should be confirmed on the official Superalignment Fast Grants page. The claim that superintelligence could arrive within a decade is OpenAI's prediction, not a validated conclusion.
 
 [Source](https://openai.com/index/superalignment-fast-grants)

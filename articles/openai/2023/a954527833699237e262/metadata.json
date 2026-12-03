@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-10-23T22:29:00.812Z",
+  "sitemap_lastmod": "2026-12-02T19:48:35.405Z",
   "title": "GPT‑4V(ision) system card",
   "published_at": "2023-09-25",
-  "last_attempt_at": "2026-11-13T05:10:27+00:00",
+  "last_attempt_at": "2026-12-03T01:50:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-4v-system-card",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "450a269b4383fb1fddf004e1784b28cfbadacfae3edc97e26c8b07b617f8060e",
-  "word_count": 134,
+  "word_count": 163,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4v-system-card",
-  "last_checked_at": "2026-11-13T05:10:30+00:00",
+  "last_checked_at": "2026-12-03T01:50:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2023/a954527833699237e262",
   "feed_published_at": "2023-09-25",
   "classification_input_hash": "b5647d06abce96e7e5985b2fda965df05f99b2270c6441a4c96558ac1830d23c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/GPTV_System_Card.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-09-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

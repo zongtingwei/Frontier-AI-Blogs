@@ -1,22 +1,28 @@
 ---
 article_id: 3f1a11956436b1673800
-source_content_hash: eb8a559ca8a8b371d57824a32925773fc710f162e20acdd4b601372a06e87b8f
-generated_at: '2026-11-13T06:20:00+00:00'
+source_content_hash: 59e62f46592d7b9f55927eda6f9df4c8ebfabb90e4ecd23f8d58d7a468ae1679
+generated_at: '2026-12-03T01:52:57+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 69486825ea4b67
-source_anchor: These policies require partners that provide access to OpenAI models
-  to maintain safeguards consistent with our own
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 59e62f46592d7b9f5592
+source_anchor: We're also working with customers to introduce SafetyIDs, which customers
+  can provide to help us distinguish between individual end users
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-03T01:52:56+00:00'
+  source_content_hash: 59e62f46592d7b9f55927eda6f9df4c8ebfabb90e4ecd23f8d58d7a468ae1679
+  reading_scope: full_text
 ---
 
-# 以一致的安全标准支持广泛访问
+# OpenAI 介绍跨服务商一致安全标准与使用政策更新
 
-文章介绍 OpenAI 推动直供、合作伙伴托管和转售渠道采用一致安全标准，要求合作方维持防护、调查违规并协调执行限制。文中宣布使用政策将于2026年11月20日更新，要求模型路由器、AI 网关等直接提供模型访问的服务事先获得审核批准，并介绍通过 SafetyIDs 区分终端用户、在不获知其身份的情况下更精准处理滥用的工作。
+博客介绍 OpenAI 与客户及合作伙伴协作，在不同服务间对齐安全政策，并更新 Usage Policies（自2026年11月20日生效）。新政策要求提供模型直接访问的服务（如模型路由器或 AI 网关）先获得 OpenAI 审核与批准，并要求合作伙伴维持一致的安全防护、调查违规行为并协调执行。博客还提到部署前评估能力与风险、部署后监测滥用，以及引入 SafetyIDs，使调查中可区分个别终端用户而 OpenAI 不获知其身份。
 
-**阅读价值：**帮助模型分发商与企业开发者理解跨渠道安全责任、接入审核要求，以及兼顾调查精度与用户隐私的治理思路。
+**阅读价值：**帮助开发者与合作伙伴了解访问 OpenAI 模型的合规要求、审批流程，以及 SafetyIDs 等滥用调查机制的运作方式。
 
-**证据与限制：**这是当时的政策说明，未提供完整实施细则或防护效果评测；SafetyIDs 的隐私与处置效果属于机制描述，不能据此确认实际成效。
+**证据与限制：**属企业自述的政策与安全措施说明；具体执行细节、审核标准与 SafetyIDs 的实际部署情况文中未给出数据或验证结果。
 
 [原文](https://openai.com/index/broad-access-through-consistent-standards)

@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-02T15:29:35.204Z",
+  "sitemap_lastmod": "2026-12-02T21:11:42.294Z",
   "title": "Bringing dots to more people in ChatGPT",
   "published_at": "2026-12-02",
   "aliases": [],
   "feed_published_at": "2026-12-02",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-02T18:22:59+00:00",
+  "last_attempt_at": "2026-12-03T01:48:00+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
   "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
@@ -32,19 +32,24 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-02",
-  "content_hash": "d1abf86f6e6b5b846f7279bbd5f25dc0f74b6be48e4a80dadfbc15ec15af1431",
-  "word_count": 1611,
+  "content_hash": "64bc8eb2c976ebc59d9a78fda0fc02d60908e9e500dc9d18176d6896925c05e0",
+  "word_count": 1573,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "last_checked_at": "2026-12-02T18:23:00+00:00",
+  "last_checked_at": "2026-12-03T01:48:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "During bug bashes, dots triage reports, run tests, and update Linear tickets so engineers can start on fixes sooner."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:23:00+00:00",
-  "content_updated_at": "2026-12-02T18:23:00+00:00",
-  "path": "articles/openai/2026/02aec8b53abe4b2322f6"
+  "content_updated_at": "2026-12-03T01:48:03+00:00",
+  "path": "articles/openai/2026/02aec8b53abe4b2322f6",
+  "classification_input_hash": "6d21e1a55320c3beeed816c3274957f7669297dbccd4ebb36159a54e63391ea1"
 }

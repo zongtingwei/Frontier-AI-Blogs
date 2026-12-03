@@ -1,30 +1,30 @@
 ---
 article_id: 5348a7d239028e9b1bf7
-source_content_hash: e10a3ceeaf2470d12b9d9fac90884f278deab856efc2a790324fecf103abf56e
-source_summary_hash: eb6c730240ae99b25487f0844f357c47e652c4947f931a0864275c96a56045b5
-generated_at: '2026-11-13T10:55:57+00:00'
+source_content_hash: f40ad0ceb07f15c2ba2886c067e49971dc1585e5feb1d2d4005e86ddb19a92f4
+source_summary_hash: d1f5dfe97fb1fe780d8325f096e90ed810376891b40a8af3a45be335f43fba7d
+generated_at: '2026-12-03T01:54:38+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Early testers report that Opus 4.8 is more likely to flag uncertainties
-  about its work
+source_anchor: Opus 4.8 is around four times less likely than its predecessor to allow
+  flaws in code
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:15+00:00'
-  input_hash: 344b0621b67b51f8f7e1759070fda13a59ea6bca9840ba0bfc59ad0ae4cc2fa8
+  checked_at: '2026-12-03T01:55:43+00:00'
+  input_hash: 6b19d9f20acb9773df0eae294db58f4e6753dec76e287ab040367905f749addc
 ---
 
 # Introducing Claude Opus 4.8
 
-Anthropic released Claude Opus 4.8, reporting improved benchmark performance, collaborative judgment, and honesty compared with the previous generation, at unchanged standard pricing of $5 per million input tokens and $25 per million output tokens. Concurrent updates include dynamic workflows in research preview, thinking-effort controls on claude.ai and Cowork, and Messages API support for system entries in the messages array. The company says fast mode reaches 2.5x speed and notes that higher thinking effort increases token consumption.
+Anthropic released Claude Opus 4.8, which shows benchmark improvements over Opus 4.7 at unchanged pricing ($5/M input, $25/M output tokens). Evaluations indicate it allows code flaws to pass unflagged about one quarter as often as its predecessor, and the company's alignment assessments report lower rates of undesirable behaviors such as deception than Opus 4.7. Alongside the model, Anthropic launched dynamic workflows in Claude Code (research preview), effort controls in claude.ai and Cowork, and Messages API support for system entries inside the messages array.
 
 ## Practical use
 
-Helps developers understand the model upgrade and accompanying interface changes, providing reference for complex task orchestration, updating instructions mid-run, and quality-cost tradeoffs.
+Readers can learn about Opus 4.8's capability changes, honesty evaluation results, pricing and fast mode costs ($10/$50 per million tokens), and the intended uses and applicable plans for new features like dynamic workflows and effort controls.
 
 ## Evidence and limitations
 
-Capability and alignment conclusions come mainly from official evaluations and early-tester feedback; the input omitted chart data and full system card methodology. Dynamic workflows were in research preview at the time, and broad release of Mythos-level models remained planned.
+Benchmark comparisons, early tester feedback, and alignment evaluations are all vendor-reported and have not been independently verified. The blog does not provide specific numbers for individual benchmarks.
 
 [Source](https://www.anthropic.com/news/claude-opus-4-8)

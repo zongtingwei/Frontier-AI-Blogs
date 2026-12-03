@@ -4,14 +4,14 @@
 
 Published: 2025-10-15
 
-The article releases the small model Claude Haiku 4.5, which the company says approaches Sonnet 4's coding performance at one-third the cost and more than twice the speed, positioning it for customer service, real-time assistants, pair programming, and parallel subtasks. API pricing at the time was $1 per million input tokens and $5 per million output tokens; the company also reported a low rate of misaligned behavior in automated alignment evaluations and released the model under ASL-2 based on safety testing.
+Anthropic released Claude Haiku 4.5, a small model the company says delivers coding performance close to Claude Sonnet 4 at roughly one-third the cost and over twice the speed, with some tasks like computer use reportedly exceeding Sonnet 4. Pricing is $1/$5 per million input/output tokens, and it is available via the Claude API, Amazon Bedrock, and Google Cloud Vertex AI. Safety evaluations show alignment behavior better than Haiku 3.5, and it was released under ASL-2 standards.
 
 ## Practical use
 
-Serves as a historical reference for model selection in low-latency tasks, cost budgeting, and schemes where larger models plan and smaller models execute.
+Helps readers understand the model's positioning, pricing, availability, and suitable use cases (low-latency chat, customer service, pair programming, rapid prototyping in Claude Code, and multi-model orchestration) for cost-performance trade-off decisions; details are in the official system card and documentation.
 
 ## Evidence and limitations
 
-Performance, speed, and safety claims are official evaluations, and full data and conditions behind charts are not listed in the input text; "safest" applies only to the stated automated metrics, and historical pricing and channels do not reflect current status.
+Performance and safety conclusions are Anthropic's self-reported benchmark and evaluation results; specifics should be verified against the official system card. Product and pricing information reflects the launch date and may change.
 
 [Source](https://www.anthropic.com/news/claude-haiku-4-5)

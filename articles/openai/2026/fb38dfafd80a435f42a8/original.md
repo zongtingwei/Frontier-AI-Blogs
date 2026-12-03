@@ -2,6 +2,10 @@
 
 Source: https://openai.com/index/safety-bug-bounty
 
+# Introducing the OpenAI Safety Bug Bounty program
+
+Testing for safety and abuse issues across OpenAI
+
 Today, OpenAI is launching a public [Safety Bug Bounty(opens in a new window)](https://bugcrowd.com/engagements/openai-safety) program focused on identifying AI abuse and safety risks across our products. As AI technology rapidly evolves, so do the potential ways it can be misused. Our goal is to ensure our systems remain safe and secure against misuse or abuse that could lead to tangible harm.
 
 This new program will complement OpenAI’s [Security Bug Bounty(opens in a new window)](https://bugcrowd.com/engagements/openai) by accepting issues that pose meaningful abuse and safety risks, even if they don’t meet the criteria for a security vulnerability. Through this program, we look forward to continuing to partner with safety and security researchers to help us identify and address issues that fall outside conventional security vulnerabilities but still pose real risks. Submissions will be triaged by OpenAI’s Safety and Security Bug Bounty teams, and may be rerouted between the two programs depending on scope and ownership.

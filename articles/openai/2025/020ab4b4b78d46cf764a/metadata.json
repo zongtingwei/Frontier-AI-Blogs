@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:42.145Z",
+  "sitemap_lastmod": "2026-12-02T20:12:05.276Z",
   "title": "Updating our Model Spec with teen protections",
   "published_at": "2025-12-18",
-  "last_attempt_at": "2026-11-16T08:41:08+00:00",
+  "last_attempt_at": "2026-12-03T01:49:31+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
@@ -25,25 +25,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "85ea47a131595d933fccbc919ac25105985556c425dd6ac6dd6a1903e2be72b4",
-  "word_count": 927,
+  "content_hash": "be3ecceb51287b08d1a9cf245c92fa4f653b712587f3bfc9292e5c3d29fb56d0",
+  "word_count": 1152,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "this update clarifies how it should be applied in teen contexts, especially where safety considerations for minors may be more pronounced"
+    "llm": "our Model Spec, the written set of rules, values, and behavioral expectations that guides how we want our AI models to behave, especially in difficult or high stakes situations"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/updating-model-spec-with-teen-protections",
-  "last_checked_at": "2026-11-16T08:41:11+00:00",
+  "last_checked_at": "2026-12-03T01:49:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:44+00:00",
-  "content_updated_at": "2026-11-13T05:03:44+00:00",
+  "content_updated_at": "2026-12-03T01:49:37+00:00",
   "path": "articles/openai/2025/020ab4b4b78d46cf764a",
   "feed_published_at": "2025-12-18",
-  "classification_input_hash": "36eb428a4cddd69ba99d876e3cc4ec4d2dabffa180774f997360640f5a010119",
   "resource_links": [
     {
       "url": "https://cdn.openai.com/pdf/a-family-guide-to-help-teens-use-ai-responsibly.pdf",
@@ -61,5 +60,6 @@
   "page_published_at": "2025-12-18",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "ced7580716d76542bf1e6bc7c86e4bd076be8a93e7e5912f699b1fbcbb5b153b"
 }
