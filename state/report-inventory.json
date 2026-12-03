@@ -26,7 +26,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6 Cyber System Card"
     },
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68,7 +68,7 @@
       "low_text_pages": [],
       "pdf_title": "ChatGPT Images 2.6 System Card"
     },
-    "last_checked_at": "2026-12-02T01:46:18+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1456,7 +1456,7 @@
       ],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-12-02T01:46:31+00:00",
+    "last_checked_at": "2026-12-03T02:46:41+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -2685,6 +2685,36 @@
       {
         "article_id": "3d4c2aabbd9c32255963",
         "title": "Introducing GPT‑4.5",
+        "label": "Preparedness Framework ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "aa86f104f4492513b625",
+        "title": "Early access for safety testing",
+        "label": "Preparedness Framework ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "e8cc130e4af681b7bc93",
+        "title": "GPT‑4o System Card",
+        "label": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "24bc39ed487b311108ae",
+        "title": "Operator System Card",
+        "label": "OpenAI preparedness framework (beta). ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "6852ddf2a8e2f03331d3",
+        "title": "An update on our safety & security practices",
+        "label": "frontier risk evaluations ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "55d019e35eea52a2507c",
+        "title": "OpenAI safety update",
+        "label": "Preparedness Framework ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "a1c8df89a3c96801fc06",
+        "title": "Frontier risk and preparedness",
         "label": "Preparedness Framework ⁠ (opens in a new window)"
       }
     ],
@@ -4172,6 +4202,26 @@
         "article_id": "3375c5d27d9b2838217a",
         "title": "GPT‑4",
         "label": "View system card ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "e8cc130e4af681b7bc93",
+        "title": "GPT‑4o System Card",
+        "label": "GPT-4 System Card ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "4ceca03d184bca539b67",
+        "title": "Insights from global conversations",
+        "label": "adversarial testing ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "55d019e35eea52a2507c",
+        "title": "OpenAI safety update",
+        "label": "early work ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "770b565132155c1db526",
+        "title": "Our approach to AI safety",
+        "label": "GPT‑4 is 40% more likely ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -4724,6 +4774,11 @@
         "article_id": "e2f5130c7b13821e77ab",
         "title": "Tort Report: Abusive reporting activity",
         "label": "October 2024 ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "2b20a8623e337127048f",
+        "title": "How OpenAI is approaching 2024 worldwide elections",
+        "label": "October ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -4832,6 +4887,11 @@
         "article_id": "212f765399d5460a6b7c",
         "title": "A research agenda for assessing the economic impacts of code generation models",
         "label": "Read paper (opens in a new window)"
+      },
+      {
+        "article_id": "6571f3ac438068080552",
+        "title": "Economic impacts research at OpenAI",
+        "label": "Read research agenda (opens in a new window)"
       }
     ],
     "fetched": {
@@ -5513,6 +5573,11 @@
         "article_id": "aa725438d590ef1e5657",
         "title": "Attacking machine learning with adversarial examples",
         "label": "recent research(opens in a new window)"
+      },
+      {
+        "article_id": "aa725438d590ef1e5657",
+        "title": "Attacking machine learning with adversarial examples",
+        "label": "recent research ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -6308,7 +6373,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:52+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -6349,7 +6414,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:52+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8722,6 +8787,11 @@
         "article_id": "f80637b404047562605e",
         "title": "Advancing content provenance for a safer, more transparent AI ecosystem",
         "label": "DALL·E 3(opens in a new window)"
+      },
+      {
+        "article_id": "ba80e5e27a11daf7ad48",
+        "title": "DALL·E 3 system card",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "last_error": null,
@@ -8994,7 +9064,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:52+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9273,7 +9343,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:52+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9311,6 +9381,11 @@
         "article_id": "6e3a91b19673c0bfc6d1",
         "title": "Objects that Sound",
         "label": "Objects that Sound"
+      },
+      {
+        "article_id": "91c4184aef84fc42daf5",
+        "title": "Improving language understanding with unsupervised learning",
+        "label": "research ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -9359,6 +9434,11 @@
         "article_id": "91c4184aef84fc42daf5",
         "title": "Improving language understanding with unsupervised learning",
         "label": ""
+      },
+      {
+        "article_id": "91c4184aef84fc42daf5",
+        "title": "Improving language understanding with unsupervised learning",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -10321,6 +10401,11 @@
         "article_id": "3b6a4c260e20b9c08d5d",
         "title": "OpenAI API",
         "label": "GPT‑3 paper ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "49090b5da7f8294943b4",
+        "title": "Improving language model behavior by training on a curated dataset",
+        "label": "Brown, Mann, Ryder, Subbiah et al ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -10697,6 +10782,11 @@
         "article_id": "e8cc130e4af681b7bc93",
         "title": "GPT‑4o System Card",
         "label": ""
+      },
+      {
+        "article_id": "e8cc130e4af681b7bc93",
+        "title": "GPT‑4o System Card",
+        "label": "View PDF version (opens in a new window)"
       }
     ],
     "fetched": {
@@ -12172,6 +12262,11 @@
         "article_id": "49090b5da7f8294943b4",
         "title": "Improving language model behavior by training on a curated dataset",
         "label": ""
+      },
+      {
+        "article_id": "49090b5da7f8294943b4",
+        "title": "Improving language model behavior by training on a curated dataset",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -12221,6 +12316,11 @@
         "article_id": "38a77e414481d7ac19db",
         "title": "Measuring Goodhart’s law",
         "label": "WebGPT paper(opens in a new window)"
+      },
+      {
+        "article_id": "38a77e414481d7ac19db",
+        "title": "Measuring Goodhart’s law",
+        "label": "WebGPT paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -12501,6 +12601,11 @@
         "article_id": "25adcaa1c831fe23ba3f",
         "title": "Practices for Governing Agentic AI Systems",
         "label": ""
+      },
+      {
+        "article_id": "25adcaa1c831fe23ba3f",
+        "title": "Practices for Governing Agentic AI Systems",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -12666,6 +12771,16 @@
         "article_id": "c23fd24e1cf8ad7361de",
         "title": "Safety Gym",
         "label": "paper(opens in a new window)"
+      },
+      {
+        "article_id": "20e4089b4976e60b1889",
+        "title": "Benchmarking safe exploration in deep reinforcement learning",
+        "label": "Read paper (opens in a new window)"
+      },
+      {
+        "article_id": "c23fd24e1cf8ad7361de",
+        "title": "Safety Gym",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -12917,6 +13032,11 @@
         "article_id": "99799942438c5408f574",
         "title": "Concrete AI safety problems",
         "label": "paper(opens in a new window)"
+      },
+      {
+        "article_id": "99799942438c5408f574",
+        "title": "Concrete AI safety problems",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -13119,6 +13239,11 @@
         "article_id": "89bffd91b9aebd89c44e",
         "title": "Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator",
         "label": "Operator System Card(opens in a new window)"
+      },
+      {
+        "article_id": "24bc39ed487b311108ae",
+        "title": "Operator System Card",
+        "label": "Read the System Card (opens in a new window)"
       }
     ],
     "fetched": {
@@ -13836,6 +13961,11 @@
         "article_id": "a954527833699237e262",
         "title": "GPT‑4V(ision) system card",
         "label": ""
+      },
+      {
+        "article_id": "a954527833699237e262",
+        "title": "GPT‑4V(ision) system card",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14108,7 +14238,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:52+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14302,6 +14432,11 @@
         "article_id": "b34c98233be7b51ec97b",
         "title": "How should AI systems behave, and who should decide?",
         "label": "portion of our guidelines(opens in a new window)"
+      },
+      {
+        "article_id": "b34c98233be7b51ec97b",
+        "title": "How should AI systems behave, and who should decide?",
+        "label": "portion of our guidelines ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14350,6 +14485,11 @@
         "article_id": "b276b4af9d56c95521c9",
         "title": "Weak-to-strong generalization",
         "label": ""
+      },
+      {
+        "article_id": "b276b4af9d56c95521c9",
+        "title": "Weak-to-strong generalization",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14585,6 +14725,11 @@
         "article_id": "f5110c1c36aeeeeb6564",
         "title": "Best practices for deploying language models",
         "label": ""
+      },
+      {
+        "article_id": "f5110c1c36aeeeeb6564",
+        "title": "Best practices for deploying language models",
+        "label": "Download as PDF (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14696,7 +14841,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:52+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16080,7 +16225,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16226,7 +16371,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16742,7 +16887,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16849,6 +16994,11 @@
         "article_id": "e99a5c1697baa07d9618",
         "title": "Constitutional AI: Harmlessness from AI feedback",
         "label": ""
+      },
+      {
+        "article_id": "08af580a2cf07093ccb1",
+        "title": "Using GPT‑4 for content moderation",
+        "label": "Bai, et al. 2022 ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -17523,7 +17673,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17680,7 +17830,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17715,7 +17865,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -17875,7 +18025,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17911,7 +18061,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20430,7 +20580,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21681,7 +21831,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23756,7 +23906,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23845,7 +23995,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24503,7 +24653,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25747,7 +25897,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25843,7 +25993,7 @@
       "low_text_pages": [],
       "pdf_title": "Diffuse AI Control on Fuzzy Tasks"
     },
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-03T02:46:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -27043,7 +27193,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -27350,6 +27500,11 @@
         "article_id": "aa86f104f4492513b625",
         "title": "Early access for safety testing",
         "label": ""
+      },
+      {
+        "article_id": "aa86f104f4492513b625",
+        "title": "Early access for safety testing",
+        "label": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -27712,6 +27867,11 @@
         "article_id": "02a375c53f6d9ed9afc9",
         "title": "Faulty reward functions in the wild",
         "label": "adversarial examples(opens in a new window)"
+      },
+      {
+        "article_id": "02a375c53f6d9ed9afc9",
+        "title": "Faulty reward functions in the wild",
+        "label": "adversarial examples ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -27760,6 +27920,11 @@
         "article_id": "aa725438d590ef1e5657",
         "title": "Attacking machine learning with adversarial examples",
         "label": "*Practical Black-Box Attacks against Deep Learning Systems using Adversarial Examples*(opens in a new window)"
+      },
+      {
+        "article_id": "aa725438d590ef1e5657",
+        "title": "Attacking machine learning with adversarial examples",
+        "label": "Practical Black-Box Attacks against Deep Learning Systems using Adversarial Examples ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -27809,6 +27974,11 @@
         "article_id": "33ceebccb05482d41c8c",
         "title": "Confidence-Building Measures for Artificial Intelligence: Workshop proceedings",
         "label": ""
+      },
+      {
+        "article_id": "33ceebccb05482d41c8c",
+        "title": "Confidence-Building Measures for Artificial Intelligence: Workshop proceedings",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -28607,7 +28777,7 @@
       "low_text_pages": [],
       "pdf_title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks"
     },
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -29006,6 +29176,11 @@
         "article_id": "87477ad8b4769c320a36",
         "title": "Aligning language models to follow instructions",
         "label": ""
+      },
+      {
+        "article_id": "87477ad8b4769c320a36",
+        "title": "Aligning language models to follow instructions",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -29245,6 +29420,11 @@
         "article_id": "575cb0a6069ca3a88e32",
         "title": "Finding GPT‑4’s mistakes with GPT‑4",
         "label": ""
+      },
+      {
+        "article_id": "575cb0a6069ca3a88e32",
+        "title": "Finding GPT‑4’s mistakes with GPT‑4",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -29342,6 +29522,11 @@
         "article_id": "9cf289b414fdf955889f",
         "title": "Deliberative alignment: reasoning enables safer language models",
         "label": ""
+      },
+      {
+        "article_id": "9cf289b414fdf955889f",
+        "title": "Deliberative alignment: reasoning enables safer language models",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -29428,6 +29613,11 @@
         "article_id": "f3db758df8feaad20555",
         "title": "A hazard analysis framework for code synthesis large language models",
         "label": ""
+      },
+      {
+        "article_id": "f3db758df8feaad20555",
+        "title": "A hazard analysis framework for code synthesis large language models",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -29477,6 +29667,11 @@
         "article_id": "31f4e39670c854122a79",
         "title": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
         "label": "here(opens in a new window)"
+      },
+      {
+        "article_id": "31f4e39670c854122a79",
+        "title": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
+        "label": "here ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -30953,6 +31148,11 @@
         "article_id": "7ff7a8c4064ad617246c",
         "title": "Semi-supervised knowledge transfer for deep learning from private training data",
         "label": ""
+      },
+      {
+        "article_id": "7ff7a8c4064ad617246c",
+        "title": "Semi-supervised knowledge transfer for deep learning from private training data",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -31002,6 +31202,11 @@
         "article_id": "c411875eb53ea2c9fda5",
         "title": "Why responsible AI development needs cooperation on safety",
         "label": ""
+      },
+      {
+        "article_id": "c411875eb53ea2c9fda5",
+        "title": "Why responsible AI development needs cooperation on safety",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -31050,6 +31255,11 @@
         "article_id": "fbe426d73ec2bff1687f",
         "title": "Adversarial training methods for semi-supervised text classification",
         "label": ""
+      },
+      {
+        "article_id": "fbe426d73ec2bff1687f",
+        "title": "Adversarial training methods for semi-supervised text classification",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -31093,6 +31303,11 @@
         "article_id": "dccab78d53919bb7bd46",
         "title": "Frontier AI regulation: Managing emerging risks to public safety",
         "label": ""
+      },
+      {
+        "article_id": "dccab78d53919bb7bd46",
+        "title": "Frontier AI regulation: Managing emerging risks to public safety",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -31135,6 +31350,11 @@
         "article_id": "e2f2677a18ef84d35d16",
         "title": "Preparing for malicious uses of AI",
         "label": ""
+      },
+      {
+        "article_id": "e2f2677a18ef84d35d16",
+        "title": "Preparing for malicious uses of AI",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -31183,6 +31403,11 @@
         "article_id": "99799942438c5408f574",
         "title": "Concrete AI safety problems",
         "label": "Concrete Problems in AI Safety(opens in a new window)"
+      },
+      {
+        "article_id": "99799942438c5408f574",
+        "title": "Concrete AI safety problems",
+        "label": "Concrete Problems in AI Safety ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -31232,6 +31457,11 @@
         "article_id": "b61e34ff0c8beefaf4e5",
         "title": "Adversarial attacks on neural network policies",
         "label": ""
+      },
+      {
+        "article_id": "b61e34ff0c8beefaf4e5",
+        "title": "Adversarial attacks on neural network policies",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -31275,6 +31505,11 @@
         "article_id": "7444293e8aabe8f71ce7",
         "title": "Transfer of adversarial robustness between perturbation types",
         "label": ""
+      },
+      {
+        "article_id": "7444293e8aabe8f71ce7",
+        "title": "Transfer of adversarial robustness between perturbation types",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -31318,6 +31553,11 @@
         "article_id": "b9028523d1d692380ffb",
         "title": "AI safety via debate",
         "label": ""
+      },
+      {
+        "article_id": "b9028523d1d692380ffb",
+        "title": "AI safety via debate",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -32382,6 +32622,11 @@
         "article_id": "6689a9c7c9b2381dc3c4",
         "title": "Democratic inputs to AI grant program: lessons learned and implementation plans",
         "label": "useful role as a part of the processes(opens in a new window)"
+      },
+      {
+        "article_id": "6689a9c7c9b2381dc3c4",
+        "title": "Democratic inputs to AI grant program: lessons learned and implementation plans",
+        "label": "useful role as a part of the processes ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -32679,7 +32924,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33498,7 +33743,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -34796,7 +35041,7 @@
       "low_text_pages": [],
       "pdf_title": "AI Organizations are More Effective but Less Aligned than Individual Agents"
     },
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -39554,7 +39799,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T18:33:53+00:00"
+    "last_checked_at": "2026-12-03T02:46:22+00:00"
   },
   "a068addc8f201576eb1f": {
     "id": "a068addc8f201576eb1f",
@@ -40430,7 +40675,7 @@
       "low_text_pages": [],
       "pdf_title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect"
     },
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-03T02:46:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40529,7 +40774,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40569,7 +40814,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40609,7 +40854,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini Omni 1.2 Flash Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40811,7 +41056,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini Omni 1.2 Flash Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43257,7 +43502,7 @@
       "low_text_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-12-02T01:46:24+00:00",
+    "last_checked_at": "2026-12-03T02:46:33+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43437,7 +43682,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-03T02:46:28+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -45630,7 +45875,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -45675,7 +45920,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T18:33:53+00:00"
+    "last_checked_at": "2026-12-03T02:46:25+00:00"
   },
   "a245276a46f4b45b7856": {
     "id": "a245276a46f4b45b7856",
@@ -49570,7 +49815,8 @@
     "status": "archived",
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-nips-2017",
-      "https://deepmind.google/blog/learning-through-human-feedback"
+      "https://deepmind.google/blog/learning-through-human-feedback",
+      "https://openai.com/index/learning-from-human-preferences"
     ],
     "contexts": [
       {
@@ -49582,6 +49828,11 @@
         "article_id": "f4b22ea2c809bc1c9284",
         "title": "Learning through human feedback",
         "label": "full paper"
+      },
+      {
+        "article_id": "98fa91b77eceb9233f56",
+        "title": "Learning from human preferences",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -50035,7 +50286,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -51163,7 +51414,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51248,7 +51499,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51440,7 +51691,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51810,7 +52061,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -53758,7 +54009,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -56021,7 +56272,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T18:33:53+00:00"
+    "last_checked_at": "2026-12-03T02:46:25+00:00"
   },
   "89ce21cf5537153437ac": {
     "id": "89ce21cf5537153437ac",
@@ -56041,7 +56292,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56077,7 +56328,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56664,7 +56915,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57465,7 +57716,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57881,7 +58132,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57917,7 +58168,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57953,7 +58204,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57995,7 +58246,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58036,7 +58287,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58078,7 +58329,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58576,7 +58827,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -58622,7 +58873,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T18:33:53+00:00"
+    "last_checked_at": "2026-12-03T02:46:25+00:00"
   },
   "ac8dce5bcc26079004f1": {
     "id": "ac8dce5bcc26079004f1",
@@ -59190,7 +59441,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -59379,7 +59630,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60587,7 +60838,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61075,7 +61326,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61322,7 +61573,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-02T18:33:53+00:00"
+    "last_checked_at": "2026-12-03T02:46:25+00:00"
   },
   "0edc52c3a21b12f48430": {
     "id": "0edc52c3a21b12f48430",
@@ -61752,7 +62003,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62181,7 +62432,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62266,7 +62517,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62351,7 +62602,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62678,7 +62929,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:53+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62942,7 +63193,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -62992,7 +63243,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-02T01:46:23+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -63042,7 +63293,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64884,7 +65135,7 @@
       "low_text_pages": [],
       "pdf_title": "OpenAI CSAM Image Classifier Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:26+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64978,7 +65229,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 Astra and Sol system card"
     },
-    "last_checked_at": "2026-12-02T01:46:30+00:00",
+    "last_checked_at": "2026-12-03T02:46:41+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65010,7 +65261,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65151,7 +65402,7 @@
       "low_text_pages": [],
       "pdf_title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations"
     },
-    "last_checked_at": "2026-12-02T01:46:22+00:00",
+    "last_checked_at": "2026-12-03T02:46:29+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65198,7 +65449,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:24+00:00",
+    "last_checked_at": "2026-12-03T02:46:30+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65239,7 +65490,7 @@
       "low_text_pages": [],
       "pdf_title": "Genie 4 Model Card "
     },
-    "last_checked_at": "2026-12-02T01:46:23+00:00",
+    "last_checked_at": "2026-12-03T02:46:31+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65381,7 +65632,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-02T01:46:22+00:00",
+    "last_checked_at": "2026-12-03T02:46:29+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65531,7 +65782,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-02T01:46:24+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65580,7 +65831,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 in ChatGPT System Card"
     },
-    "last_checked_at": "2026-12-02T01:46:27+00:00",
+    "last_checked_at": "2026-12-03T02:46:33+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -67253,7 +67504,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:28+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67834,7 +68085,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:28+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67971,7 +68222,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:28+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68255,7 +68506,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:28+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68539,7 +68790,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-02T18:33:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:28+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68589,7 +68840,7 @@
       "low_text_pages": [],
       "pdf_title": "Discovering formally verified quantum programs with AI"
     },
-    "last_checked_at": "2026-12-02T01:46:23+00:00",
+    "last_checked_at": "2026-12-03T02:46:34+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68726,7 +68977,7 @@
         "label": "Read the paper (opens in a new window)"
       }
     ],
-    "last_error": "ValueError: PDF text extraction incomplete; OCR or source review required"
+    "last_error": "ValueError: Prior PDF extraction incomplete; source review pending"
   },
   "7128c20c4d4366153056": {
     "id": "7128c20c4d4366153056",
@@ -68756,7 +69007,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-02T01:46:30+00:00",
+    "last_checked_at": "2026-12-03T02:46:36+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68806,7 +69057,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-02T01:46:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:39+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68856,7 +69107,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-02T01:46:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68956,7 +69207,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-02T01:46:39+00:00",
+    "last_checked_at": "2026-12-03T02:46:42+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -69065,7 +69316,7 @@
     "url": "https://cdn.openai.com/pdf/0ce86c0f-ba49-43c1-86b7-ddaeb6ef9b3c/Guide%20Parents%20et%20IA.pdf",
     "publisher": "openai",
     "first_seen_at": "2026-12-02T18:25:32+00:00",
-    "status": "scope_pending",
+    "status": "excluded",
     "discovered_via": [
       "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte"
     ],
@@ -69088,15 +69339,33 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-02T18:33:54+00:00",
-    "last_error": null
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "Parentalité et intelligence artificielle : le guide de ChatGPT et Internet Sans Crainte",
+      "published_at": null,
+      "reason": "Clearly excluded category: this is a consumer parental-guidance/educational booklet co-produced with Internet Sans Crainte (TRALALERE) explaining how families can use ChatGPT features, not a technical research report, system card, or model card presenting OpenAI's own research, training, methods, or evaluations. Its substance is usage tips, safety settings overviews, and conversation prompts for parents.",
+      "evidence": "Ce guide donne aux parents des clés pour comprendre ce que peut faire un outil comme ChatGPT, ce qu'il ne peut pas faire, les précautions à prendre et les questions à poser.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": false,
+        "kind": null,
+        "title": "Parentalité et intelligence artificielle : le guide de ChatGPT et Internet Sans Crainte",
+        "reason": "This is a consumer/parental guidance booklet co-produced with Internet Sans Crainte about using ChatGPT in families, not an official technical research report, system card, or model card presenting OpenAI's own research, methods, or evaluations."
+      }
+    }
   },
   "c2b1e339dfe6baba2144": {
     "id": "c2b1e339dfe6baba2144",
     "url": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf",
     "publisher": "anthropic",
     "first_seen_at": "2026-12-02T18:25:32+00:00",
-    "status": "scope_pending",
+    "status": "excluded",
     "discovered_via": [
       "https://www.anthropic.com/research/wellbeing-ai-use"
     ],
@@ -69165,6 +69434,71 @@
         "article_id": "8010028bca7526e409d8",
         "title": "Wellbeing and AI use: a study of 2,000 Claude users",
         "label": "Full post and appendices"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A1"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A2"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A4"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A10"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A4.2b"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A5.1"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "Appendix A7"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A8"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A12"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A9"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A11"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "A5.3"
+      },
+      {
+        "article_id": "8010028bca7526e409d8",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "label": "Full post and appendices"
       }
     ],
     "fetched": {
@@ -69179,7 +69513,423 @@
       "low_text_pages": [],
       "pdf_title": "Wellbeing and AI use: a study of 2,000 Claude users"
     },
-    "last_checked_at": "2026-12-02T18:33:54+00:00",
-    "last_error": null
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "published_at": "2026-12-02",
+      "reason": "Although authored by Anthropic, this is an empirical wellbeing and AI-usage study of Claude users, not a technical research report on models, methods, training, capabilities, evaluations, interpretability, alignment, safety, robotics, or scientific AI. Empirical usage reports are outside the collection.",
+      "evidence": "we ran a paid observational study of around 2,000 Claude users, examining how their wellbeing related to their AI use.",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "reason": "An official Anthropic technical report presenting an original longitudinal observational study of Claude users, with detailed methods, statistical analyses, limitations, findings, and appendices."
+      }
+    }
+  },
+  "f9ecd7a12487bbea75fd": {
+    "id": "f9ecd7a12487bbea75fd",
+    "url": "https://workofthefuture.mit.edu/wp-content/uploads/2021/01/2020-Final-Report4.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-03T02:46:20+00:00",
+    "status": "excluded",
+    "discovered_via": [
+      "https://openai.com/index/economic-impacts"
+    ],
+    "contexts": [
+      {
+        "article_id": "6571f3ac438068080552",
+        "title": "Economic impacts research at OpenAI",
+        "label": "https://workofthefuture.mit.edu/wp-content/uploads/2021/01/2020-Final-Report4.pdf ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": "MIT Work of the Future",
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://ipc.mit.edu/wp-content/uploads/2024/02/Nelson-Wilmers-Zhang-Work-Organization.pdf",
+      "landing_url": "https://ipc.mit.edu/research/work-of-the-future/",
+      "file_hash": "b101341490201804e7943bb0f0b2888f6f6e945eecccabc624374dc7035dac75",
+      "content_hash": "75e6c8659cb619b31b34389ff88d8b7e6f98b5b627dbc7d47eaf3c8aead9a75f",
+      "pages": 69,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "Work Organization and High-paying Jobs",
+      "published_at": "2024-02-05",
+      "reason": "This is a third-party academic labor-economics paper authored by MIT Sloan and Harvard Business School researchers, not an official OpenAI technical report, system card, or model card. It is merely linked from an OpenAI 'Economic impacts research' webpage; the document contains no OpenAI authors, affiliation, or AI research substance, and falls in the excluded category of economic/labor-market research regardless of citation context.",
+      "evidence": "Dylan Nelson Nathan Wilmers Letian Zhang MIT Sloan MIT Sloan HBS",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": false,
+        "kind": null,
+        "title": "Work Organization and High-paying Jobs",
+        "reason": "REVIEW_REQUIRED: This is an academic economics paper by MIT Sloan/HBS authors (Nelson, Wilmers, Zhang), not an official OpenAI technical report, system card, or model card; the URL is merely linked from an OpenAI 'Economic impacts research' page and the document itself has no OpenAI authorship or affiliation."
+      }
+    }
+  },
+  "ef8b1b75081e06bba7ce": {
+    "id": "ef8b1b75081e06bba7ce",
+    "url": "https://arxiv.org/pdf/2109.10862",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://openai.com/index/summarizing-books"
+    ],
+    "contexts": [
+      {
+        "article_id": "7f768525daf55aabfdf2",
+        "title": "Summarizing books with human feedback",
+        "label": "paper ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2109.10862",
+      "landing_url": null,
+      "file_hash": "3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3",
+      "content_hash": "be5ed95078a91237bd2ea51dd02672013433bf644c32d2ab6c209b2717f03e5a",
+      "pages": 37,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Recursively Summarizing Books with Human Feedback",
+      "published_at": "2021-09-27",
+      "reason": "An official OpenAI Alignment team research report presenting recursive task decomposition and human-feedback training for GPT-3 book summarization, including methods, experiments, and benchmark evaluations.",
+      "evidence": "This was a joint project of the OpenAI Alignment team.",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Recursively Summarizing Books with Human Feedback",
+        "reason": "An OpenAI Alignment team research report presenting recursive task decomposition and human-feedback training for GPT-3 book summarization, with methods and evaluations."
+      }
+    },
+    "record_id": "ef8b1b75081e06bba7ce"
+  },
+  "da353c5751b293b41db5": {
+    "id": "da353c5751b293b41db5",
+    "url": "https://arxiv.org/pdf/1805.01252",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "status": "excluded",
+    "discovered_via": [
+      "https://openai.com/index/learning-to-summarize-with-human-feedback"
+    ],
+    "contexts": [
+      {
+        "article_id": "e5838d162a66e8a61243",
+        "title": "Learning to summarize with human feedback",
+        "label": "Improving a neural semantic parser by counterfactual learning from human bandit feedback ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/1805.01252",
+      "landing_url": null,
+      "file_hash": "3b45ee98b1a7985b72dc85e29d257a492c9de3958c61e4d44d10870395685d01",
+      "content_hash": "49e3ceb00b42e3de5d3fb8a2b2e84339ead2569ec3244f711872e9a03d349895",
+      "pages": 15,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "Improving a Neural Semantic Parser by Counterfactual Learning from Human Bandit Feedback",
+      "published_at": "2018-11-30",
+      "reason": "The paper is authored by Carolin Lawrence and Stefan Riezler of Heidelberg University, not by OpenAI. It is a third-party academic paper, and being referenced in OpenAI-related context does not make it an official OpenAI technical report.",
+      "evidence": "Computational Linguistics               Computational Linguistics & IWR\n                                                           Heidelberg University                      Heidelberg University",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": false,
+        "kind": null,
+        "title": "Improving a Neural Semantic Parser by Counterfactual Learning from Human Bandit Feedback",
+        "reason": "This is an academic paper by Heidelberg University researchers, not an official OpenAI technical report; its appearance in an OpenAI document's context or bibliography does not establish OpenAI authorship."
+      }
+    }
+  },
+  "2b4f670aa5138d617d3b": {
+    "id": "2b4f670aa5138d617d3b",
+    "url": "https://arxiv.org/pdf/2009.01325",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://openai.com/index/learning-to-summarize-with-human-feedback"
+    ],
+    "contexts": [
+      {
+        "article_id": "e5838d162a66e8a61243",
+        "title": "Learning to summarize with human feedback",
+        "label": "Read paper (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2009.01325",
+      "landing_url": null,
+      "file_hash": "6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224",
+      "content_hash": "e3fc3bd379323570ebc37aa1b0aac696c3874604e1a72cd62f6146f1f4a86143",
+      "pages": 45,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Learning to summarize from human feedback",
+      "published_at": "2022-02-15",
+      "reason": "An official OpenAI technical research paper presenting its own human-feedback reward-modeling and reinforcement-learning method for summarization, with training details, experiments, evaluations, and released data.",
+      "evidence": "This was a joint project of the OpenAI Reflection team.",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Learning to summarize from human feedback",
+        "reason": "An official OpenAI research report presenting a reinforcement-learning-from-human-feedback method for summarization, including model training, datasets, experiments, and evaluations."
+      }
+    },
+    "record_id": "2b4f670aa5138d617d3b"
+  },
+  "47fc1072e849c2a93c86": {
+    "id": "47fc1072e849c2a93c86",
+    "url": "https://arxiv.org/pdf/2206.05802",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://openai.com/index/critiques"
+    ],
+    "contexts": [
+      {
+        "article_id": "6c478793ad50e2d4bb92",
+        "title": "AI-written critiques help humans notice flaws",
+        "label": "Read paper (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2206.05802",
+      "landing_url": null,
+      "file_hash": "8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d",
+      "content_hash": "eeef9a1e386db620d007f3c45eab3e84ebb6cd6b56f958c4f39cfff2d8526ced",
+      "pages": 54,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Self-critiquing models for assisting human evaluators",
+      "published_at": null,
+      "reason": "Official OpenAI alignment/scalable-oversight research report authored by OpenAI researchers with full methodology, experiments, and dataset releases; clearly in scope.",
+      "evidence": "We fine-tune large language models to write natural language critiques (natural language critical comments) using behavioral cloning.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Self-critiquing models for assisting human evaluators",
+        "reason": "Official OpenAI technical research report on fine-tuning language models to write critiques that assist human evaluators, with OpenAI affiliation and full methodology, experiments, and dataset releases."
+      }
+    },
+    "record_id": "47fc1072e849c2a93c86"
+  },
+  "24701d2d183aaf141766": {
+    "id": "24701d2d183aaf141766",
+    "url": "https://arxiv.org/pdf/1810.08575",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://openai.com/index/learning-complex-goals-with-iterated-amplification"
+    ],
+    "contexts": [
+      {
+        "article_id": "650ead310c3dba6f4ea3",
+        "title": "Learning complex goals with iterated amplification",
+        "label": "Read paper (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/1810.08575",
+      "landing_url": null,
+      "file_hash": "5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f",
+      "content_hash": "786ff13a14708e969db8a2e7c633c486f8c089e3c9ef4fa91f1cd304a489c44f",
+      "pages": 15,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Supervising strong learners by amplifying weak experts",
+      "published_at": "2018-10-19",
+      "reason": "Official OpenAI technical research report by OpenAI-affiliated authors, proposing Iterated Amplification and presenting model architecture, training methods, experiments, and results. The arXiv stamp explicitly supplies the complete date.",
+      "evidence": "Paul Christiano                 Buck Shlegeris ∗                    Dario Amodei\n                                                       OpenAI",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Supervising strong learners by amplifying weak experts",
+        "reason": "Official OpenAI alignment research report proposing Iterated Amplification, with OpenAI-affiliated authors (Paul Christiano, Dario Amodei) and original experiments; arXiv stamp gives the date."
+      }
+    },
+    "record_id": "24701d2d183aaf141766"
+  },
+  "6e863e9d0bbb0e25e44f": {
+    "id": "6e863e9d0bbb0e25e44f",
+    "url": "https://arxiv.org/pdf/1909.08593",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://openai.com/index/fine-tuning-gpt-2"
+    ],
+    "contexts": [
+      {
+        "article_id": "dd954fe97ea9426708a1",
+        "title": "Fine-tuning GPT‑2 from human preferences",
+        "label": "Read paper (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/1909.08593",
+      "landing_url": null,
+      "file_hash": "f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2",
+      "content_hash": "d8134f9449ba56f5130885389b2d741e9802ebff598ab0ca1a7eb3f99e338f6f",
+      "pages": 26,
+      "low_text_pages": [],
+      "pdf_title": "Fine-Tuning Language Models from Human Preferences"
+    },
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Fine-Tuning Language Models from Human Preferences",
+      "published_at": null,
+      "reason": "Official OpenAI technical research paper on reward learning and RL fine-tuning of GPT-2 language models, authored by OpenAI researchers with OpenAI affiliation; includes methods, experiments, and released code.",
+      "evidence": "Daniel M. Ziegler∗ Nisan Stiennon∗ Jeffrey Wu Tom B. Brown Alec Radford Dario Amodei Paul Christiano Geoffrey Irving OpenAI",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Fine-Tuning Language Models from Human Preferences",
+        "reason": "Official OpenAI research paper on reward learning and RL fine-tuning of GPT-2, authored by OpenAI researchers."
+      }
+    },
+    "record_id": "6e863e9d0bbb0e25e44f"
+  },
+  "62418d127790b985ed24": {
+    "id": "62418d127790b985ed24",
+    "url": "https://arxiv.org/pdf/2410.21276",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://openai.com/index/operator-system-card"
+    ],
+    "contexts": [
+      {
+        "article_id": "24bc39ed487b311108ae",
+        "title": "Operator System Card",
+        "label": "GPT-4o System Card, ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2410.21276",
+      "landing_url": null,
+      "file_hash": "1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68",
+      "content_hash": "adc1c70b5dcdf48629b91099a4ce0b6388cc0f1378bab0942b68a7923a35d606",
+      "pages": 33,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "GPT-4o System Card",
+      "published_at": "2024-08-08",
+      "reason": "Official OpenAI system card for its own GPT-4o model, with training data, red teaming, safety mitigations, and Preparedness Framework evaluations; the stated date is explicit.",
+      "evidence": "we are sharing the GPT-4o System Card, which includes our Preparedness Framework[4] evaluations",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "system_card",
+        "title": "GPT-4o System Card",
+        "reason": "Official OpenAI system card for GPT-4o describing the model's training, capabilities, red teaming, and Preparedness Framework safety evaluations."
+      }
+    },
+    "record_id": "62418d127790b985ed24"
   }
 }

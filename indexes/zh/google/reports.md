@@ -35,7 +35,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-02 | [Gemini 4 Audio (Live, Live Translate) Model Card](../../../articles/google/2026/b8d0060e95154b54be1a/original.md) | 其他 | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
+| 2026-12-02 | [Gemini 4 Audio（Live 与 Live Translate）模型卡中文摘要](../../../articles/google/2026/b8d0060e95154b54be1a/README.md) | 大模型 | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
 | 2026-11-18 | [Genie 4 模型卡：实时交互式世界生成系统技术报告](../../../articles/google/undated/e07c09c3302d28e71abc/README.md) | 大模型 | [PDF](../../../articles/google/undated/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | 2026-11-18 | [Gemini 4 Neon 模型卡：复杂编码与企业级工作流模型的技术报告](../../../articles/google/undated/93dc5dee213209423c58/README.md) | 大模型 | [PDF](../../../articles/google/undated/93dc5dee213209423c58/files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf?raw=1) |
 | 2026-11-12 | [Gemini 4 Hydrogen 模型卡：轻量级智能体与编码模型报告](../../../articles/google/undated/441ce58c897f3f19acda/README.md) | 大模型 | [PDF](../../../articles/google/undated/441ce58c897f3f19acda/files/08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03.pdf?raw=1) |

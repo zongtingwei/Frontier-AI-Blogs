@@ -1,0 +1,57 @@
+{
+  "id": "6e863e9d0bbb0e25e44f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Fine-Tuning Language Models from Human Preferences",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1909.08593",
+  "canonical_url": "https://arxiv.org/pdf/1909.08593",
+  "final_url": "https://arxiv.org/pdf/1909.08593",
+  "aliases": [
+    "https://arxiv.org/pdf/1909.08593"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/6e863e9d0bbb0e25e44f",
+  "content_hash": "d8134f9449ba56f5130885389b2d741e9802ebff598ab0ca1a7eb3f99e338f6f",
+  "file_hash": "f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2",
+  "file_path": "files/f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2",
+      "content_hash": "d8134f9449ba56f5130885389b2d741e9802ebff598ab0ca1a7eb3f99e338f6f",
+      "path": "files/f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2.pdf",
+      "archived_at": "2026-12-03T02:46:32+00:00"
+    }
+  ],
+  "word_count": 15278,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-03T02:46:21+00:00",
+  "first_archived_at": "2026-12-03T02:46:32+00:00",
+  "last_checked_at": "2026-12-03T02:46:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/fine-tuning-gpt-2"
+  ],
+  "content_updated_at": "2026-12-03T02:46:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We have demonstrated RL fine-tuning of language models to\nfour NLP tasks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-03T02:46:32+00:00",
+  "classification_input_hash": "a6f557e7a1c5edb58b6bd6b649255a323dbb294795f95e7ae61cdf2c8d09634e"
+}

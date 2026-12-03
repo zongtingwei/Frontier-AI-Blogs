@@ -1,0 +1,57 @@
+{
+  "id": "24701d2d183aaf141766",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Supervising strong learners by amplifying weak experts",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1810.08575",
+  "canonical_url": "https://arxiv.org/pdf/1810.08575",
+  "final_url": "https://arxiv.org/pdf/1810.08575",
+  "aliases": [
+    "https://arxiv.org/pdf/1810.08575"
+  ],
+  "published_at": "2018-10-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/24701d2d183aaf141766",
+  "content_hash": "786ff13a14708e969db8a2e7c633c486f8c089e3c9ef4fa91f1cd304a489c44f",
+  "file_hash": "5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f",
+  "file_path": "files/5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f",
+      "content_hash": "786ff13a14708e969db8a2e7c633c486f8c089e3c9ef4fa91f1cd304a489c44f",
+      "path": "files/5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f.pdf",
+      "archived_at": "2026-12-03T02:46:32+00:00"
+    }
+  ],
+  "word_count": 7927,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-03T02:46:21+00:00",
+  "first_archived_at": "2026-12-03T02:46:32+00:00",
+  "last_checked_at": "2026-12-03T02:46:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/learning-complex-goals-with-iterated-amplification"
+  ],
+  "content_updated_at": "2026-12-03T02:46:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We propose a new method, Iterated Amplification, for a human expert H to train an ML agent X."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-03T02:46:32+00:00",
+  "classification_input_hash": "12a32fff39a54648982306938a25bdb08744a6d593975e3efd8836e209d4874c"
+}

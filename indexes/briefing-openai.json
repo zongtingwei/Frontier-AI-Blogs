@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:32:52+00:00",
+  "generated_at": "2026-12-03T02:56:08+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-03T01:44:45+00:00",
@@ -123,6 +123,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/7ea5836a532571bd4db4/README.md",
       "summary_en_path": "articles/openai/2026/7ea5836a532571bd4db4/README.en.md"
+    },
+    {
+      "id": "2b3d8cfffe0cafcc422b",
+      "source": "model-reports",
+      "title": "Expanding Dots to ChatGPT Plus System Card",
+      "description": null,
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-02T18:25:29+00:00",
+      "content_updated_at": "2026-12-02T18:25:36+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+      "content_hash": "495a80f4ed9a98751e516e563eebaf782f5fd3f85fdcf3429970492fc3dafc2c",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/2b3d8cfffe0cafcc422b",
+      "word_count": 1798,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/2b3d8cfffe0cafcc422b/README.md",
+      "summary_en_path": "articles/openai/2026/2b3d8cfffe0cafcc422b/README.en.md"
     },
     {
       "id": "29451cfad35c65c6713a",
@@ -1098,37 +1125,36 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/68ddb817fe4001c0fc7b/README.md",
       "summary_en_path": "articles/openai/2026/68ddb817fe4001c0fc7b/README.en.md"
-    },
-    {
-      "id": "67952d9a918d2536a7bf",
-      "source": "openai",
-      "title": "Inside the Codex sandbox",
-      "description": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-      "published_at": "2026-11-18",
-      "first_seen_at": "2026-11-19T03:39:53+00:00",
-      "content_updated_at": "2026-11-19T03:42:07+00:00",
-      "canonical_url": "https://openai.com/index/inside-the-codex-sandbox",
-      "content_hash": "aee139ba002dccce7a27d45f9ba36ebf3bf7270892996ce8f77336c2ae6293f1",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/67952d9a918d2536a7bf",
-      "word_count": 5003,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/engineering/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/67952d9a918d2536a7bf/README.md",
-      "summary_en_path": "articles/openai/2026/67952d9a918d2536a7bf/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "2b3d8cfffe0cafcc422b",
+      "source": "model-reports",
+      "title": "Expanding Dots to ChatGPT Plus System Card",
+      "description": null,
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-02T18:25:29+00:00",
+      "content_updated_at": "2026-12-02T18:25:36+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+      "content_hash": "495a80f4ed9a98751e516e563eebaf782f5fd3f85fdcf3429970492fc3dafc2c",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/2b3d8cfffe0cafcc422b",
+      "word_count": 1798,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/2b3d8cfffe0cafcc422b/README.md",
+      "summary_en_path": "articles/openai/2026/2b3d8cfffe0cafcc422b/README.en.md"
+    },
     {
       "id": "96c81d7f4ff6551a2dc6",
       "source": "model-reports",
@@ -2180,32 +2206,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0294688d48baf8e6ff81/README.md",
       "summary_en_path": "articles/openai/2026/0294688d48baf8e6ff81/README.en.md"
-    },
-    {
-      "id": "950c18796bb736c13418",
-      "source": "model-reports",
-      "title": "Reasoning Models Struggle to Control their Chains of Thought",
-      "description": null,
-      "published_at": "2026-03-05",
-      "first_seen_at": "2026-11-16T15:17:49+00:00",
-      "content_updated_at": "2026-11-16T15:21:08+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2603.05706",
-      "content_hash": "920219441b8143f45dce0caa6ee745ff73004d1b856603abf7831d2bcfe28313",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/950c18796bb736c13418",
-      "word_count": 20984,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/0739b5d4b8da2d1b9956216e7111ceaa1625d232ec137cc6cd3cf8658eaafb0f.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/reasoning-models-chain-of-thought-controllability"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/950c18796bb736c13418/README.md",
-      "summary_en_path": "articles/openai/2026/950c18796bb736c13418/README.en.md"
     }
   ]
 }

@@ -1,0 +1,57 @@
+{
+  "id": "47fc1072e849c2a93c86",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Self-critiquing models for assisting human evaluators",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2206.05802",
+  "canonical_url": "https://arxiv.org/pdf/2206.05802",
+  "final_url": "https://arxiv.org/pdf/2206.05802",
+  "aliases": [
+    "https://arxiv.org/pdf/2206.05802"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/47fc1072e849c2a93c86",
+  "content_hash": "eeef9a1e386db620d007f3c45eab3e84ebb6cd6b56f958c4f39cfff2d8526ced",
+  "file_hash": "8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d",
+  "file_path": "files/8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d.pdf",
+  "pages": 54,
+  "extraction_quality": {
+    "pages": 54,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d",
+      "content_hash": "eeef9a1e386db620d007f3c45eab3e84ebb6cd6b56f958c4f39cfff2d8526ced",
+      "path": "files/8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d.pdf",
+      "archived_at": "2026-12-03T02:46:32+00:00"
+    }
+  ],
+  "word_count": 26450,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-03T02:46:21+00:00",
+  "first_archived_at": "2026-12-03T02:46:32+00:00",
+  "last_checked_at": "2026-12-03T02:46:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/critiques"
+  ],
+  "content_updated_at": "2026-12-03T02:46:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We fine-tune large language models to write natural language critiques (natural language critical comments) using behavioral cloning."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-03T02:46:32+00:00",
+  "classification_input_hash": "8897cbeb43c91408bb39c7a6d9269d007d9c3808b73e80d897d18b5f722db91d"
+}

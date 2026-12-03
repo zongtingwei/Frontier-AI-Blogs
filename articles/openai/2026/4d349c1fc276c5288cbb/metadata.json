@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-21T03:27:56+00:00",
   "first_archived_at": "2026-11-21T03:35:43+00:00",
-  "last_checked_at": "2026-12-02T01:46:24+00:00",
+  "last_checked_at": "2026-12-03T02:46:32+00:00",
   "resources": [],
   "discovered_via": [
     "https://openai.com/index/introducing-medchembench"

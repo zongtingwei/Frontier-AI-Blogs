@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**218 份报告** · PDF、原文与中英文摘要
+**224 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deploymentsafety.openai.com/)
 
@@ -17,7 +17,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-02 | [Expanding Dots to ChatGPT Plus System Card](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/original.md) | 其他 | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
+| 2026-12-02 | [Expanding Dots to ChatGPT Plus 系统卡：dots 智能体扩展的安全评估](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
 | 2026-11-23 | [GPT-6.2 ChatGPT 版系统卡：Preparedness 评估、安全防护与行为评测](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf?raw=1) |
 | 2026-11-17 | [GPT-6.2 Astra 与 Sol 系统卡：Preparedness 评估与安全防护报告](../../../articles/openai/2026/7ebd05a029938b05305c/README.md) | 大模型 | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card：网络安全特化模型的安全评测报告](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
@@ -71,7 +71,7 @@
 </details>
 
 <details>
-<summary><strong>2024</strong> · 5 份报告</summary>
+<summary><strong>2024</strong> · 6 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -80,6 +80,7 @@
 | 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告](../../../articles/openai/2024/f53c824cf961fafa9541/README.md) | 大模型 | [PDF](../../../articles/openai/2024/f53c824cf961fafa9541/files/504f98072cf732afb89d728e5be94a1c1ec663c2e70f3299d8676f7dfad1d55a.pdf?raw=1) |
 | 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告](../../../articles/openai/2024/725d3582402dbbe43bc4/README.md) | 大模型 | [PDF](../../../articles/openai/2024/725d3582402dbbe43bc4/files/badc23682ab6717ee4451a8a994728b4959594be5bcfc146479dbcca309d6178.pdf?raw=1) |
 | 2024-08-08 | [GPT-4o System Card：多模态模型能力与安全评估报告](../../../articles/openai/2024/664376d90ea0b0c25e50/README.md) | 大模型 | [PDF](../../../articles/openai/2024/664376d90ea0b0c25e50/files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf?raw=1) |
+| 2024-08-08 | [GPT-4o System Card：多模态模型能力与安全评测报告](../../../articles/openai/2024/62418d127790b985ed24/README.md) | 大模型 | [PDF](../../../articles/openai/2024/62418d127790b985ed24/files/1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68.pdf?raw=1) |
 
 </details>
 
@@ -213,7 +214,7 @@
 </details>
 
 <details>
-<summary><strong>2022</strong> · 13 份报告</summary>
+<summary><strong>2022</strong> · 14 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -229,17 +230,19 @@
 | 2022-04-13 | [unCLIP：基于 CLIP 潜表示的层级式文本条件图像生成技术报告](../../../articles/openai/2022/037740aca2c3ab83f801/README.md) | 大模型 | [PDF](../../../articles/openai/2022/037740aca2c3ab83f801/files/21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea.pdf?raw=1) |
 | 2022-03-08 | [GLIDE：文本引导扩散模型的写实图像生成与编辑](../../../articles/openai/2022/761e685eac3e57a5db36/README.md) | 大模型 | [PDF](../../../articles/openai/2022/761e685eac3e57a5db36/files/0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15.pdf?raw=1) |
 | 2022-03-04 | [InstructGPT：用人类反馈训练语言模型遵循指令](../../../articles/openai/2022/4b8cf107df7118e0ffe8/README.md) | 大模型 | [PDF](../../../articles/openai/2022/4b8cf107df7118e0ffe8/files/c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98.pdf?raw=1) |
+| 2022-02-15 | [通过人类反馈学习摘要：用奖励模型与PPO微调GPT-3的技术报告](../../../articles/openai/2022/2b4f670aa5138d617d3b/README.md) | 大模型 | [PDF](../../../articles/openai/2022/2b4f670aa5138d617d3b/files/6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224.pdf?raw=1) |
 | 2022-01-24 | [通过对比预训练学习文本与代码嵌入](../../../articles/openai/2022/3b15d1c53ffbb1b637d7/README.md) | 大模型 | [PDF](../../../articles/openai/2022/3b15d1c53ffbb1b637d7/files/6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d.pdf?raw=1) |
 
 </details>
 
 <details>
-<summary><strong>2021</strong> · 6 份报告</summary>
+<summary><strong>2021</strong> · 7 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2021-11-18 | [训练验证器提升数学应用题求解能力](../../../articles/openai/2021/24399c3ca2bf9370f2d9/README.md) | 大模型 | [PDF](../../../articles/openai/2021/24399c3ca2bf9370f2d9/files/a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4.pdf?raw=1) |
 | 2021-11-16 | [半监督文本分类中的对抗训练与虚拟对抗训练](../../../articles/openai/2021/9d49b3a45bb6dcd3bc2e/README.md) | 大模型 | [PDF](../../../articles/openai/2021/9d49b3a45bb6dcd3bc2e/files/8300274a01123e048301065024a84639cd67d6945ac2a20d662222e1cf1b22a7.pdf?raw=1) |
+| 2021-09-27 | [基于人类反馈递归摘要整本小说书籍的技术报告](../../../articles/openai/2021/ef8b1b75081e06bba7ce/README.md) | 大模型 | [PDF](../../../articles/openai/2021/ef8b1b75081e06bba7ce/files/3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3.pdf?raw=1) |
 | 2021-07-14 | [Codex 技术报告：代码训练、功能正确性评测与安全限制](../../../articles/openai/2021/c41850b212e88f282029/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2021/c41850b212e88f282029/files/ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855.pdf?raw=1) |
 | 2021-03-10 | [OpenAI Five：大规模深度强化学习在 Dota 2 中的训练与评估](../../../articles/openai/2021/13f7cf10cef7a7c240ca/README.md) | 其他 | [PDF](../../../articles/openai/2021/13f7cf10cef7a7c240ca/files/9af6c436cf61b4e48fadfebe067d5e1779fff4d687ccbe59ca9e5abb1e1a6b70.pdf?raw=1) |
 | 2021-02-26 | [CLIP 技术报告：基于自然语言监督学习可迁移的视觉模型](../../../articles/openai/2021/7db0b9244bb1fd42ae98/README.md) | 大模型 | [PDF](../../../articles/openai/2021/7db0b9244bb1fd42ae98/files/6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5.pdf?raw=1) |
@@ -274,13 +277,14 @@
 </details>
 
 <details>
-<summary><strong>2018</strong> · 18 份报告</summary>
+<summary><strong>2018</strong> · 19 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2018-12-21 | [GamePad：面向 Coq 定理证明的机器学习环境](../../../articles/openai/2018/d84a2cab2dadc52309ed/README.md) | 其他 | [PDF](../../../articles/openai/2018/d84a2cab2dadc52309ed/files/77c77676368e1775f8077d7625c3ad69927dc8f8cff55f16f197b24f917496fb.pdf?raw=1) |
 | 2018-10-22 | [通过辩论实现 AI 安全：理论框架与 MNIST 初步实验](../../../articles/openai/2018/860e42cfd6d14408e6ea/README.md) | 大模型 | [PDF](../../../articles/openai/2018/860e42cfd6d14408e6ea/files/58b8999dda10e3c6bc3552287dd8d7b696a042b827765ceabf27f7cb5895da8f.pdf?raw=1) |
 | 2018-10-22 | [FFJORD：用连续动力学构建可扩展的可逆生成模型](../../../articles/openai/2018/23d0852bdc284fcdaf7b/README.md) | 大模型 | [PDF](../../../articles/openai/2018/23d0852bdc284fcdaf7b/files/8c1cde6ce5101c980ecb028e8917672c69161b6b5229ec02f1cbeb9a4f46fa03.pdf?raw=1) |
+| 2018-10-19 | [Iterated Amplification：通过放大弱专家监督强学习者的技术报告](../../../articles/openai/2018/24701d2d183aaf141766/README.md) | 大模型 | [PDF](../../../articles/openai/2018/24701d2d183aaf141766/files/5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f.pdf?raw=1) |
 | 2018-10-14 | [策略梯度与软Q学习在熵正则化条件下的等价关系](../../../articles/openai/2018/dd011cb92ac858d57817/README.md) | 其他 | [PDF](../../../articles/openai/2018/dd011cb92ac858d57817/files/50523490ab88188d7582918a4060b06eb247da5cc6e6a953abfec6458538edad.pdf?raw=1) |
 | 2018-09-19 | [LOLA：通过感知对手学习过程促进多智能体合作](../../../articles/openai/2018/c293a6f13793e2c8e82e/README.md) | 其他 | [PDF](../../../articles/openai/2018/c293a6f13793e2c8e82e/files/aa91a4634e8d84bc3b83f6a165eafd53a873f7802a2093c5a60f7d781978f2e2.pdf?raw=1) |
 | 2018-08-13 | [好奇心驱动学习的大规模评估：特征选择、迁移与随机性限制](../../../articles/openai/2018/ac681cd0663a3bbe19ff/README.md) | 其他 | [PDF](../../../articles/openai/2018/ac681cd0663a3bbe19ff/files/281286c46691742b94e901aa0ff1eada4a16738854191c051ed12849b18d8005.pdf?raw=1) |
@@ -337,7 +341,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 48 份报告</summary>
+<summary><strong>未标注日期</strong> · 50 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -363,6 +367,7 @@
 | 未标注日期 | [OpenAI报告：用思维链监控推理模型的奖励作弊及其导致隐蔽化的风险](../../../articles/openai/undated/8b00be44385b0bc24319/README.md) | 大模型 | [PDF](../../../articles/openai/undated/8b00be44385b0bc24319/files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf?raw=1) |
 | 未标注日期 | [一阶元学习算法报告：Reptile的方法、理论与少样本评估](../../../articles/openai/undated/7f84fa715e690339a4bf/README.md) | 其他 | [PDF](../../../articles/openai/undated/7f84fa715e690339a4bf/files/cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a.pdf?raw=1) |
 | 未标注日期 | [FrontierScience报告：专家级科学推理的双轨评测](../../../articles/openai/undated/7bb0924e59cc780cc3b7/README.md) | 大模型 | [PDF](../../../articles/openai/undated/7bb0924e59cc780cc3b7/files/d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56.pdf?raw=1) |
+| 未标注日期 | [从人类偏好微调语言模型：OpenAI 奖励学习技术报告](../../../articles/openai/undated/6e863e9d0bbb0e25e44f/README.md) | 大模型 | [PDF](../../../articles/openai/undated/6e863e9d0bbb0e25e44f/files/f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2.pdf?raw=1) |
 | 未标注日期 | [Whisper：通过大规模弱监督实现稳健语音识别](../../../articles/openai/undated/6c6daf70e2163515b32f/README.md) | 大模型 | [PDF](../../../articles/openai/undated/6c6daf70e2163515b32f/files/03ea2a4bd8074d252b75657a49a707259e73c4b187dc9ba6ebfc7bf5043ae675.pdf?raw=1) |
 | 未标注日期 | [HealthBench Professional：基于真实临床医生对话的大语言模型评测基准技术报告](../../../articles/openai/undated/69e6b4258c214d48d798/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/undated/69e6b4258c214d48d798/files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf?raw=1) |
 | 未标注日期 | [Evolution Strategies 作为强化学习的可扩展替代方案技术报告](../../../articles/openai/undated/688c0e9989126a6eee1b/README.md) | 其他 | [PDF](../../../articles/openai/undated/688c0e9989126a6eee1b/files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf?raw=1) |
@@ -375,6 +380,7 @@
 | 未标注日期 | [Safety Gym：面向深度强化学习安全探索的约束式基准评测报告](../../../articles/openai/undated/585dc2f254f33577bc24/README.md) | 其他 | [PDF](../../../articles/openai/undated/585dc2f254f33577bc24/files/08dae8a4fd032874021c98d12dfc7e61eed148dcaff0e222aed30e81bed1f8c1.pdf?raw=1) |
 | 未标注日期 | [MRC 与 SRv6：大规模 AI 训练网络的多路径容错设计](../../../articles/openai/undated/572018fa571958940016/README.md) | 大模型 | [PDF](../../../articles/openai/undated/572018fa571958940016/files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf?raw=1) |
 | 未标注日期 | [HealthBench 技术报告：面向医疗健康的大语言模型开放式评测基准](../../../articles/openai/undated/4c7117fdbe92a84a8f00/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/undated/4c7117fdbe92a84a8f00/files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf?raw=1) |
+| 未标注日期 | [用自我批评模型辅助人类评估：基于主题式摘要的批评任务技术报告](../../../articles/openai/undated/47fc1072e849c2a93c86/README.md) | 大模型 | [PDF](../../../articles/openai/undated/47fc1072e849c2a93c86/files/8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d.pdf?raw=1) |
 | 未标注日期 | [利用示范缓解强化学习中的稀疏奖励探索难题](../../../articles/openai/undated/46490f478447a99f8aad/README.md) | 其他 | [PDF](../../../articles/openai/undated/46490f478447a99f8aad/files/d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1.pdf?raw=1) |
 | 未标注日期 | [弱到强泛化：弱监督能否激发强模型能力](../../../articles/openai/undated/429b485cb82e3bfdc250/README.md) | 大模型 | [PDF](../../../articles/openai/undated/429b485cb82e3bfdc250/files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf?raw=1) |
 | 未标注日期 | [OpenAI外部红队测试方法白皮书：设计流程与实践经验](../../../articles/openai/undated/4108575ec872080ed1d7/README.md) | 大模型 | [PDF](../../../articles/openai/undated/4108575ec872080ed1d7/files/74c90c81680caee9b808369d0001318a3d7f936b6c6adecec1560d2aefa1c858.pdf?raw=1) |

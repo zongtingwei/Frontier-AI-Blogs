@@ -1,493 +1,86 @@
 {
-  "checked_at": "2026-12-03T02:31:09+00:00",
-  "scope": "blogs",
-  "total": 9830,
-  "reviewed": 9830,
+  "checked_at": "2026-12-03T02:54:27+00:00",
+  "scope": "all",
+  "total": 10542,
+  "reviewed": 10542,
   "pending": 0,
-  "changed": 57,
+  "changed": 9,
   "topics": {
-    "llm": 2770,
-    "productivity": 6103,
-    "life-sciences": 467
+    "llm": 3295,
+    "productivity": 6205,
+    "life-sciences": 526
   },
   "changes": [
     {
-      "article_id": "50d71cd52400f551c336",
-      "title": "How we will do better for Australia",
+      "article_id": "a2cadac0f94d0864a5cd",
+      "title": "Gemini Omni 1.2 Flash Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "3f1a11956436b1673800",
-      "title": "Broad access through consistent standards",
+      "article_id": "2b3d8cfffe0cafcc422b",
+      "title": "Expanding Dots to ChatGPT Plus System Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "df8f12302a5b421ac186",
-      "title": "Offering Zero Data Retention for frontier models",
+      "article_id": "b8d0060e95154b54be1a",
+      "title": "Gemini 4 Audio (Live, Live Translate) Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "3eec9fb139cb49c35819",
-      "title": "Our approach to age prediction",
+      "article_id": "ef8b1b75081e06bba7ce",
+      "title": "Recursively Summarizing Books with Human Feedback",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "020ab4b4b78d46cf764a",
-      "title": "Updating our Model Spec with teen protections",
+      "article_id": "2b4f670aa5138d617d3b",
+      "title": "Learning to summarize from human feedback",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "ef12d7074e94053cd242",
-      "title": "Expert Council on Well-Being and AI",
-      "before": [],
-      "after": [
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "b117978acb8a29a32c12",
-      "title": "Introducing Lockdown Mode and Elevated Risk labels in ChatGPT",
+      "article_id": "47fc1072e849c2a93c86",
+      "title": "Self-critiquing models for assisting human evaluators",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "dd0a7bcfd7cd5ec8e797",
-      "title": "Helping people when they need it most",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "13d4a9bfec6354847044",
-      "title": "GPT‑5.1‑Codex‑Max System Card",
+      "article_id": "24701d2d183aaf141766",
+      "title": "Supervising strong learners by amplifying weak experts",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "18ba0c6ad33e9be0d5cf",
-      "title": "Update to GPT‑5 System Card: GPT‑5.2",
+      "article_id": "6e863e9d0bbb0e25e44f",
+      "title": "Fine-Tuning Language Models from Human Preferences",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "1c46fdf17c79a2f2fd2b",
-      "title": "gpt-oss-120b & gpt-oss-20b Model Card",
+      "article_id": "62418d127790b985ed24",
+      "title": "GPT-4o System Card",
       "before": [],
       "after": [
         "llm"
-      ]
-    },
-    {
-      "article_id": "c02bd9ed41d682a3f5a2",
-      "title": "OpenAI o3 and o4-mini System Card",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "f3899afd4d6a0a2de479",
-      "title": "Our framework for reporting model misalignment",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "f2694bfa96c49e91da59",
-      "title": "Path to Astra: critical capabilities and frontier safeguards",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "66be1220771465af8b1a",
-      "title": "Running Codex safely at OpenAI",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d2b5b29b4c8155256199",
-      "title": "Our approach to EU text provenance rules",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "23624d66f30a35877de9",
-      "title": "Accelerating the cyber defense ecosystem that protects us all",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "fb38dfafd80a435f42a8",
-      "title": "Introducing the OpenAI Safety Bug Bounty program",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "d12899870b4cc2cc4871",
-      "title": "Introducing Trusted Access for Cyber",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "bbc0fc0c1679c458277f",
-      "title": "Superalignment Fast Grants",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "96bb717697d4896736e2",
-      "title": "Advancing Claude for Financial Services",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0dba0c3d7be35ac47490",
-      "title": "Introducing Claude Design by Anthropic Labs",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e11fcea9cd94bb207930",
-      "title": "Claude Fable 5 and Claude Mythos 5",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "f1584024fd99c557cc16",
-      "title": "Claude for Life Sciences",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "8de7aa6843a713359cdd",
-      "title": "Claude for Nonprofits",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b205cd86d4ec238df483",
-      "title": "Introducing Claude for Small Business",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e99bd76836c10fea04c1",
-      "title": "Introducing Claude Haiku 4.5",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "57f01cae307e1cb179e1",
-      "title": "Introducing Claude Opus 4.5",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "6c20810f6d90adf92db3",
-      "title": "Introducing Claude Opus 4.6",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b8af8104c423c106c246",
-      "title": "Introducing Claude Opus 4.7",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "5348a7d239028e9b1bf7",
-      "title": "Introducing Claude Opus 4.8",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c34a327604b5be4a7c98",
-      "title": "Introducing Claude Opus 5",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "18816edf464a073a0120",
-      "title": "Introducing Claude Sonnet 4.5",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c4a45eed67ee9087aae3",
-      "title": "Introducing Claude Sonnet 4.6",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4307222bc7e5f2e47115",
-      "title": "Introducing Claude Sonnet 5",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "b085c7f1762bfee8ae1c",
-      "title": "Developing Enterprise Frontier Safeguards with our customers",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "aaef033dfabe2831ee14",
-      "title": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "8147e5470addb19351bc",
-      "title": "Agents for financial services",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "87ff46e228edd2eed4dd",
-      "title": "Advancing Claude in healthcare and the life sciences",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "fdd9745edc3aad4e2c44",
-      "title": "Redeploying Fable 5",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "056cf0b58a3dbace6833",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "1a10f1676d46fc01a909",
-      "title": "Perplexity and Intelligence",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "7758c04a629331bf9638",
-      "title": "Searching for distant planets with Astra",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0578a492dd719d534746",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "02aec8b53abe4b2322f6",
-      "title": "Bringing dots to more people in ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7ea5836a532571bd4db4",
-      "title": "Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "dea91792320c30c971b1",
-      "title": "Finding logic bugs without general-purpose bug oracles",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "306779937977416c22a4",
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "8914fd3ef0b5b92c8744",
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "d75d27e44fe63040f902",
-      "title": "See what 14 builders are making with Gemini 4 models",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "29451cfad35c65c6713a",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "cb268dfcb2ffdabc133d",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "1e64b36b869d8d72f4a2",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b0b0d8a03e09294cc39e",
-      "title": "Momentic builds software tests that adapt as products change",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b29cd02dde08de0185eb",
-      "title": "The demand for frontier intelligence",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4fb77ff40f5807d880ff",
-      "title": "Create and import scatter charts with straight and smooth lines in Google Sheets",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "25f4cda964e0c8988b32",
-      "title": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet",
-      "before": [],
-      "after": [
-        "productivity"
       ]
     }
   ]

@@ -1,0 +1,57 @@
+{
+  "id": "ef8b1b75081e06bba7ce",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Recursively Summarizing Books with Human Feedback",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2109.10862",
+  "canonical_url": "https://arxiv.org/pdf/2109.10862",
+  "final_url": "https://arxiv.org/pdf/2109.10862",
+  "aliases": [
+    "https://arxiv.org/pdf/2109.10862"
+  ],
+  "published_at": "2021-09-27",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2021/ef8b1b75081e06bba7ce",
+  "content_hash": "be5ed95078a91237bd2ea51dd02672013433bf644c32d2ab6c209b2717f03e5a",
+  "file_hash": "3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3",
+  "file_path": "files/3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3.pdf",
+  "pages": 37,
+  "extraction_quality": {
+    "pages": 37,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3",
+      "content_hash": "be5ed95078a91237bd2ea51dd02672013433bf644c32d2ab6c209b2717f03e5a",
+      "path": "files/3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3.pdf",
+      "archived_at": "2026-12-03T02:46:32+00:00"
+    }
+  ],
+  "word_count": 21174,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-03T02:46:21+00:00",
+  "first_archived_at": "2026-12-03T02:46:32+00:00",
+  "last_checked_at": "2026-12-03T02:46:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/summarizing-books"
+  ],
+  "content_updated_at": "2026-12-03T02:46:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "fine-tune GPT-3 using behavioral cloning and reward modeling to do summarization recursively"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-03T02:46:32+00:00",
+  "classification_input_hash": "93eddaa3240214e6f806b51ecc6188479243a4ada382e2f3cf7acd2c58168235"
+}

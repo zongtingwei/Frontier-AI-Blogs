@@ -46,8 +46,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-12-02T18:25:36+00:00",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-12-02T18:25:36+00:00"
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 4 Audio (Live, Live Translate) advances real-time speech and interactive audio capabilities to the Gemini model family."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-02T18:25:36+00:00",
+  "classification_input_hash": "45386ee102d37c1e5a5ba3501349d4d7d966bd444ae63170fdbcd2270c79ed58"
 }

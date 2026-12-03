@@ -1,4 +1,4 @@
-# Gemini Omni Flash Model Card
+# Gemini Omni 1.2 Flash Model Card
 
 Source: https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf
 

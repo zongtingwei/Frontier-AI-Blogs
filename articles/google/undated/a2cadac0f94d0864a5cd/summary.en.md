@@ -11,8 +11,8 @@ source_anchor: Gemini Omni 1.2 Flash does not have meaningful new capabilities o
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-30T05:43:17+00:00'
-  input_hash: f8963d4b012fcbfc6846e632508bcefe90e6ecb23e736548aeb0cfa2d920743b
+  checked_at: '2026-12-03T02:49:14+00:00'
+  input_hash: fce25a1bd92807f23bffda3d87f42d2d045aa5c09bcc83250209b49e92454e35
 ---
 
 # Gemini Omni 1.2 Flash Model Card: Conversational Video Generation and Editing

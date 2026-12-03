@@ -187409,22 +187409,22 @@
     }
   },
   "a2cadac0f94d0864a5cd": {
-    "input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec",
+    "input_hash": "22e723f3a4fb08ef7317196ac2df336d608cd85af4d76244ad299b6caa468ac5",
     "source_content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-26T01:51:38+00:00",
+    "checked_at": "2026-11-29T11:00:41+00:00",
     "result": {
       "article_id": "a2cadac0f94d0864a5cd",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
+        "llm": "It combines Gemini’s intelligence with our generative media models, representing a leap forward in world understanding, multimodality, and editing."
       },
-      "reason": "Multimodal generative model card covering inputs/outputs, intended usage, frontier safety assessment, and risk mitigations. No productivity workflows or life-sciences content."
+      "reason": "Model card for a multimodal generative model covering inputs/outputs, architecture, intended usage, frontier safety assessment, and mitigations. This is substantive model technology discussion; no productivity workflows or life-sciences content is present, so those tags are excluded."
     }
   },
   "2783cdecc00d8c4482eb": {
@@ -196341,6 +196341,158 @@
       "tags": [],
       "evidence": {},
       "reason": "On-premises model availability announcement focused on infrastructure, data residency, and procurement; not a workflow or capability discussion."
+    }
+  },
+  "2b3d8cfffe0cafcc422b": {
+    "input_hash": "bad1282f47a19675a5597ede584dfa5a6c3eadad70d9baf99440bc8b786bbaa1",
+    "source_content_hash": "495a80f4ed9a98751e516e563eebaf782f5fd3f85fdcf3429970492fc3dafc2c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:43:36+00:00",
+    "result": {
+      "article_id": "2b3d8cfffe0cafcc422b",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We evaluate whether dots can complete tasks in workplace settings without causing unintended consequences like data disclosure or unauthorized transactions."
+      },
+      "reason": "System card for the agentic deployment of GPT-6.2 Sol in dots, covering alignment evaluations, agentic safe completions, monitorability, misalignment monitoring, and preparedness. The Biological/Chemical and Cyber sections only defer to the parent model card, and the mental-health section describes safety safeguards for the general model, so life-sciences and productivity are not warranted."
+    }
+  },
+  "b8d0060e95154b54be1a": {
+    "input_hash": "45386ee102d37c1e5a5ba3501349d4d7d966bd444ae63170fdbcd2270c79ed58",
+    "source_content_hash": "9923df8de27776140d9980288cf9b972c6debb30c0e080b17679fea944e5fcdb",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:43:36+00:00",
+    "result": {
+      "article_id": "b8d0060e95154b54be1a",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Gemini 4 Audio (Live, Live Translate) advances real-time speech and interactive audio capabilities to the Gemini model family."
+      },
+      "reason": "Model card for a multimodal speech/audio model family describing architecture, inputs/outputs, training data, distribution, evaluations, and frontier safety assessment. It is a technical multimodal model document with no substantive productivity workflows or biomedical subject matter."
+    }
+  },
+  "ef8b1b75081e06bba7ce": {
+    "input_hash": "93eddaa3240214e6f806b51ecc6188479243a4ada382e2f3cf7acd2c58168235",
+    "source_content_hash": "be5ed95078a91237bd2ea51dd02672013433bf644c32d2ab6c209b2717f03e5a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:43:36+00:00",
+    "result": {
+      "article_id": "ef8b1b75081e06bba7ce",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "fine-tune GPT-3 using behavioral cloning and reward modeling to do summarization recursively"
+      },
+      "reason": "OpenAI research paper on training GPT-3 language models with human feedback (behavioral cloning, reward modeling, RL) for recursive book-length summarization, including scalable oversight and benchmark evaluations. While summarization touches document work, the article's central subject is model training and alignment research, so only llm fits; no life-sciences content."
+    }
+  },
+  "2b4f670aa5138d617d3b": {
+    "input_hash": "8e763caef7fb3c0376ca004e8c71fcdcb3b8c227c740e6038dc7d5132448a581",
+    "source_content_hash": "e3fc3bd379323570ebc37aa1b0aac696c3874604e1a72cd62f6146f1f4a86143",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:44:47+00:00",
+    "result": {
+      "article_id": "2b4f670aa5138d617d3b",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "In this work, we show that it is possible to significantly improve summary quality by training a model to optimize for human preferences."
+      },
+      "reason": "The paper substantively studies language-model training and alignment through human preference comparisons, reward modeling, PPO fine-tuning, and summarization evaluations. Summarization is the experimental task rather than a practical workplace-productivity deployment, and there is no life-sciences subject."
+    }
+  },
+  "47fc1072e849c2a93c86": {
+    "input_hash": "8897cbeb43c91408bb39c7a6d9269d007d9c3808b73e80d897d18b5f722db91d",
+    "source_content_hash": "eeef9a1e386db620d007f3c45eab3e84ebb6cd6b56f958c4f39cfff2d8526ced",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:43:36+00:00",
+    "result": {
+      "article_id": "47fc1072e849c2a93c86",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We fine-tune large language models to write natural language critiques (natural language critical comments) using behavioral cloning."
+      },
+      "reason": "Research paper fine-tuning large language models to write critiques and assist human evaluation, studying scaling, self-critiquing, refinements, and generator-discriminator-critique gaps for scalable oversight. This is technical model training/alignment work, not a concrete workplace productivity deployment and contains no biomedical content."
+    }
+  },
+  "62418d127790b985ed24": {
+    "input_hash": "e752bc2b4ea8bd8a4ea02a4446ac14fbf2c4f3c3d500a90d999a5c36af2168fa",
+    "source_content_hash": "adc1c70b5dcdf48629b91099a4ce0b6388cc0f1378bab0942b68a7923a35d606",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:44:47+00:00",
+    "result": {
+      "article_id": "62418d127790b985ed24",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "GPT-4o[1] is an autoregressive omni model, which accepts as input any combination of text, audio, image, and video and generates any combination of text, audio, and image outputs."
+      },
+      "reason": "This general-purpose multimodal system card substantively covers model training, capabilities, red teaming, safety mitigations, autonomy, and preparedness evaluations. Its biological-threat tests and medical-knowledge benchmarks assess the general model and do not make life sciences the report's primary research purpose; practical workplace adoption is also not a central subject."
+    }
+  },
+  "6e863e9d0bbb0e25e44f": {
+    "input_hash": "a6f557e7a1c5edb58b6bd6b649255a323dbb294795f95e7ae61cdf2c8d09634e",
+    "source_content_hash": "d8134f9449ba56f5130885389b2d741e9802ebff598ab0ca1a7eb3f99e338f6f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:54:03+00:00",
+    "result": {
+      "article_id": "6e863e9d0bbb0e25e44f",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We have demonstrated RL fine-tuning of language models to\nfour NLP tasks"
+      },
+      "reason": "Technical paper on reward learning from human preferences to fine-tune large language models for text continuation and summarization; no productivity workflows or life-sciences content."
+    }
+  },
+  "24701d2d183aaf141766": {
+    "input_hash": "12a32fff39a54648982306938a25bdb08744a6d593975e3efd8836e209d4874c",
+    "source_content_hash": "786ff13a14708e969db8a2e7c633c486f8c089e3c9ef4fa91f1cd304a489c44f",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-03T02:54:16+00:00",
+    "result": {
+      "article_id": "24701d2d183aaf141766",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We propose a new method, Iterated Amplification, for a human expert H to train an ML agent X."
+      },
+      "reason": "The paper substantively develops and evaluates Iterated Amplification, a model-training and alignment method for supervising difficult tasks through recursive decomposition. It does not focus on workplace productivity or life sciences."
     }
   }
 }

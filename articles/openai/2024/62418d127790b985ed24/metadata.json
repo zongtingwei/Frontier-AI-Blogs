@@ -1,0 +1,57 @@
+{
+  "id": "62418d127790b985ed24",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "GPT-4o System Card",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2410.21276",
+  "canonical_url": "https://arxiv.org/pdf/2410.21276",
+  "final_url": "https://arxiv.org/pdf/2410.21276",
+  "aliases": [
+    "https://arxiv.org/pdf/2410.21276"
+  ],
+  "published_at": "2024-08-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2024/62418d127790b985ed24",
+  "content_hash": "adc1c70b5dcdf48629b91099a4ce0b6388cc0f1378bab0942b68a7923a35d606",
+  "file_hash": "1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68",
+  "file_path": "files/1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68.pdf",
+  "pages": 33,
+  "extraction_quality": {
+    "pages": 33,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68",
+      "content_hash": "adc1c70b5dcdf48629b91099a4ce0b6388cc0f1378bab0942b68a7923a35d606",
+      "path": "files/1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68.pdf",
+      "archived_at": "2026-12-03T02:46:32+00:00"
+    }
+  ],
+  "word_count": 11784,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-03T02:46:21+00:00",
+  "first_archived_at": "2026-12-03T02:46:32+00:00",
+  "last_checked_at": "2026-12-03T02:46:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/operator-system-card"
+  ],
+  "content_updated_at": "2026-12-03T02:46:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT-4o[1] is an autoregressive omni model, which accepts as input any combination of text, audio, image, and video and generates any combination of text, audio, and image outputs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-03T02:46:32+00:00",
+  "classification_input_hash": "e752bc2b4ea8bd8a4ea02a4446ac14fbf2c4f3c3d500a90d999a5c36af2168fa"
+}

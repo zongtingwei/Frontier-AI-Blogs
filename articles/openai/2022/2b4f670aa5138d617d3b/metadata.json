@@ -1,0 +1,57 @@
+{
+  "id": "2b4f670aa5138d617d3b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning to summarize from human feedback",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2009.01325",
+  "canonical_url": "https://arxiv.org/pdf/2009.01325",
+  "final_url": "https://arxiv.org/pdf/2009.01325",
+  "aliases": [
+    "https://arxiv.org/pdf/2009.01325"
+  ],
+  "published_at": "2022-02-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2022/2b4f670aa5138d617d3b",
+  "content_hash": "e3fc3bd379323570ebc37aa1b0aac696c3874604e1a72cd62f6146f1f4a86143",
+  "file_hash": "6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224",
+  "file_path": "files/6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224.pdf",
+  "pages": 45,
+  "extraction_quality": {
+    "pages": 45,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224",
+      "content_hash": "e3fc3bd379323570ebc37aa1b0aac696c3874604e1a72cd62f6146f1f4a86143",
+      "path": "files/6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224.pdf",
+      "archived_at": "2026-12-03T02:46:32+00:00"
+    }
+  ],
+  "word_count": 21704,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-03T02:46:21+00:00",
+  "first_archived_at": "2026-12-03T02:46:32+00:00",
+  "last_checked_at": "2026-12-03T02:46:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/learning-to-summarize-with-human-feedback"
+  ],
+  "content_updated_at": "2026-12-03T02:46:32+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In this work, we show that it is possible to significantly improve summary quality by training a model to optimize for human preferences."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-03T02:46:32+00:00",
+  "classification_input_hash": "8e763caef7fb3c0376ca004e8c71fcdcb3b8c227c740e6038dc7d5132448a581"
+}

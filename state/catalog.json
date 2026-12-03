@@ -134856,7 +134856,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:52+00:00",
-    "last_checked_at": "2026-12-02T01:46:18+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135997,7 +135997,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:06+00:00",
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -138082,7 +138082,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:08+00:00",
-    "last_checked_at": "2026-12-02T01:46:31+00:00",
+    "last_checked_at": "2026-12-03T02:46:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -147526,7 +147526,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:45+00:00",
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-03T02:46:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/diffuse-ai-control"
@@ -152014,7 +152014,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/lifeval"
@@ -154928,7 +154928,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/ai-organizations"
@@ -495493,7 +495493,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:26+00:00",
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
@@ -495609,7 +495609,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
@@ -495634,7 +495634,7 @@
     "report_kind": "model_card",
     "report_authority": "official_hub",
     "format": "pdf",
-    "title": "Gemini Omni Flash Model Card",
+    "title": "Gemini Omni 1.2 Flash Model Card",
     "description": null,
     "url": "https://deepmind.google/models/model-cards/gemini-omni-1-2-flash",
     "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
@@ -495646,7 +495646,7 @@
       "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf"
     ],
     "published_at": "2026-11-05",
-    "publication_label": "Updated 27 August 2026",
+    "publication_label": "Updated 5 November 2026",
     "date_source": "official_report",
     "path": "articles/google/undated/a2cadac0f94d0864a5cd",
     "content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
@@ -495676,7 +495676,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-12-02T01:46:20+00:00",
+    "last_checked_at": "2026-12-03T02:46:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -495688,9 +495688,9 @@
     "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-25T05:34:40+00:00",
     "tag_evidence": {
-      "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
+      "llm": "It combines Gemini’s intelligence with our generative media models, representing a leap forward in world understanding, multimodality, and editing."
     },
-    "classification_input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec"
+    "classification_input_hash": "22e723f3a4fb08ef7317196ac2df336d608cd85af4d76244ad299b6caa468ac5"
   },
   "ef204f120a474233f3b1": {
     "id": "ef204f120a474233f3b1",
@@ -495911,7 +495911,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-14T03:27:49+00:00",
     "first_archived_at": "2026-11-16T15:20:34+00:00",
-    "last_checked_at": "2026-12-02T01:46:19+00:00",
+    "last_checked_at": "2026-12-03T02:46:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/homeopathic-learning"
@@ -499103,7 +499103,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:17+00:00",
-    "last_checked_at": "2026-12-02T01:46:21+00:00",
+    "last_checked_at": "2026-12-03T02:46:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/introducing-alphaproof-code"
@@ -499162,7 +499162,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:18+00:00",
-    "last_checked_at": "2026-12-02T01:46:24+00:00",
+    "last_checked_at": "2026-12-03T02:46:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
@@ -511344,7 +511344,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-16T15:36:55+00:00",
-    "last_checked_at": "2026-12-02T01:46:23+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
@@ -513168,7 +513168,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:52+00:00",
     "first_archived_at": "2026-11-17T05:13:25+00:00",
-    "last_checked_at": "2026-12-02T01:46:26+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -514002,7 +514002,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:12+00:00",
     "first_archived_at": "2026-11-18T04:37:54+00:00",
-    "last_checked_at": "2026-12-02T01:46:30+00:00",
+    "last_checked_at": "2026-12-03T02:46:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -515068,7 +515068,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:15+00:00",
-    "last_checked_at": "2026-12-02T01:46:24+00:00",
+    "last_checked_at": "2026-12-03T02:46:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -515127,7 +515127,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:16+00:00",
-    "last_checked_at": "2026-12-02T01:46:23+00:00",
+    "last_checked_at": "2026-12-03T02:46:31+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -516573,7 +516573,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:15+00:00",
     "first_archived_at": "2026-11-19T05:28:12+00:00",
-    "last_checked_at": "2026-12-02T01:46:22+00:00",
+    "last_checked_at": "2026-12-03T02:46:29+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report"
@@ -519829,7 +519829,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-21T03:27:56+00:00",
     "first_archived_at": "2026-11-21T03:35:43+00:00",
-    "last_checked_at": "2026-12-02T01:46:24+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-medchembench"
@@ -521237,7 +521237,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-12-02T01:46:27+00:00",
+    "last_checked_at": "2026-12-03T02:46:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -521695,7 +521695,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:15:03+00:00",
     "first_archived_at": "2026-11-24T06:24:35+00:00",
-    "last_checked_at": "2026-12-02T01:46:23+00:00",
+    "last_checked_at": "2026-12-03T02:46:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
@@ -522608,7 +522608,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:22:37+00:00",
-    "last_checked_at": "2026-12-02T01:46:30+00:00",
+    "last_checked_at": "2026-12-03T02:46:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
@@ -523793,7 +523793,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:39+00:00",
-    "last_checked_at": "2026-12-02T01:46:39+00:00",
+    "last_checked_at": "2026-12-03T02:46:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
@@ -523852,7 +523852,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-02T01:46:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -523911,7 +523911,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-02T01:46:54+00:00",
+    "last_checked_at": "2026-12-03T02:46:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -524653,10 +524653,15 @@
       "https://deploymentsafety.openai.com/sitemap.xml"
     ],
     "content_updated_at": "2026-12-02T18:25:36+00:00",
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
-    "file_updated_at": "2026-12-02T18:25:36+00:00"
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We evaluate whether dots can complete tasks in workplace settings without causing unintended consequences like data disclosure or unauthorized transactions."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-02T18:25:36+00:00",
+    "classification_input_hash": "bad1282f47a19675a5597ede584dfa5a6c3eadad70d9baf99440bc8b786bbaa1"
   },
   "b8d0060e95154b54be1a": {
     "id": "b8d0060e95154b54be1a",
@@ -524706,10 +524711,15 @@
       "https://deepmind.google/models/model-cards/"
     ],
     "content_updated_at": "2026-12-02T18:25:36+00:00",
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
-    "file_updated_at": "2026-12-02T18:25:36+00:00"
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Gemini 4 Audio (Live, Live Translate) advances real-time speech and interactive audio capabilities to the Gemini model family."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-02T18:25:36+00:00",
+    "classification_input_hash": "45386ee102d37c1e5a5ba3501349d4d7d966bd444ae63170fdbcd2270c79ed58"
   },
   "d75d27e44fe63040f902": {
     "id": "d75d27e44fe63040f902",
@@ -525175,5 +525185,347 @@
     "content_updated_at": "2026-12-03T01:47:58+00:00",
     "path": "articles/google/2026/25f4cda964e0c8988b32",
     "classification_input_hash": "f39a151d463ca5d3f53bbde096e29aea4a2ef99a82685701b5b9f7151822786c"
+  },
+  "ef8b1b75081e06bba7ce": {
+    "id": "ef8b1b75081e06bba7ce",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Recursively Summarizing Books with Human Feedback",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2109.10862",
+    "canonical_url": "https://arxiv.org/pdf/2109.10862",
+    "final_url": "https://arxiv.org/pdf/2109.10862",
+    "aliases": [
+      "https://arxiv.org/pdf/2109.10862"
+    ],
+    "published_at": "2021-09-27",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2021/ef8b1b75081e06bba7ce",
+    "content_hash": "be5ed95078a91237bd2ea51dd02672013433bf644c32d2ab6c209b2717f03e5a",
+    "file_hash": "3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3",
+    "file_path": "files/3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3.pdf",
+    "pages": 37,
+    "extraction_quality": {
+      "pages": 37,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3",
+        "content_hash": "be5ed95078a91237bd2ea51dd02672013433bf644c32d2ab6c209b2717f03e5a",
+        "path": "files/3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3.pdf",
+        "archived_at": "2026-12-03T02:46:32+00:00"
+      }
+    ],
+    "word_count": 21174,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "first_archived_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/summarizing-books"
+    ],
+    "content_updated_at": "2026-12-03T02:46:32+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "fine-tune GPT-3 using behavioral cloning and reward modeling to do summarization recursively"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-03T02:46:32+00:00",
+    "classification_input_hash": "93eddaa3240214e6f806b51ecc6188479243a4ada382e2f3cf7acd2c58168235"
+  },
+  "2b4f670aa5138d617d3b": {
+    "id": "2b4f670aa5138d617d3b",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Learning to summarize from human feedback",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2009.01325",
+    "canonical_url": "https://arxiv.org/pdf/2009.01325",
+    "final_url": "https://arxiv.org/pdf/2009.01325",
+    "aliases": [
+      "https://arxiv.org/pdf/2009.01325"
+    ],
+    "published_at": "2022-02-15",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2022/2b4f670aa5138d617d3b",
+    "content_hash": "e3fc3bd379323570ebc37aa1b0aac696c3874604e1a72cd62f6146f1f4a86143",
+    "file_hash": "6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224",
+    "file_path": "files/6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224.pdf",
+    "pages": 45,
+    "extraction_quality": {
+      "pages": 45,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224",
+        "content_hash": "e3fc3bd379323570ebc37aa1b0aac696c3874604e1a72cd62f6146f1f4a86143",
+        "path": "files/6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224.pdf",
+        "archived_at": "2026-12-03T02:46:32+00:00"
+      }
+    ],
+    "word_count": 21704,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "first_archived_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/learning-to-summarize-with-human-feedback"
+    ],
+    "content_updated_at": "2026-12-03T02:46:32+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "In this work, we show that it is possible to significantly improve summary quality by training a model to optimize for human preferences."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-03T02:46:32+00:00",
+    "classification_input_hash": "8e763caef7fb3c0376ca004e8c71fcdcb3b8c227c740e6038dc7d5132448a581"
+  },
+  "47fc1072e849c2a93c86": {
+    "id": "47fc1072e849c2a93c86",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Self-critiquing models for assisting human evaluators",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2206.05802",
+    "canonical_url": "https://arxiv.org/pdf/2206.05802",
+    "final_url": "https://arxiv.org/pdf/2206.05802",
+    "aliases": [
+      "https://arxiv.org/pdf/2206.05802"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/openai/undated/47fc1072e849c2a93c86",
+    "content_hash": "eeef9a1e386db620d007f3c45eab3e84ebb6cd6b56f958c4f39cfff2d8526ced",
+    "file_hash": "8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d",
+    "file_path": "files/8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d.pdf",
+    "pages": 54,
+    "extraction_quality": {
+      "pages": 54,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d",
+        "content_hash": "eeef9a1e386db620d007f3c45eab3e84ebb6cd6b56f958c4f39cfff2d8526ced",
+        "path": "files/8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d.pdf",
+        "archived_at": "2026-12-03T02:46:32+00:00"
+      }
+    ],
+    "word_count": 26450,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "first_archived_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/critiques"
+    ],
+    "content_updated_at": "2026-12-03T02:46:32+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We fine-tune large language models to write natural language critiques (natural language critical comments) using behavioral cloning."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-03T02:46:32+00:00",
+    "classification_input_hash": "8897cbeb43c91408bb39c7a6d9269d007d9c3808b73e80d897d18b5f722db91d"
+  },
+  "24701d2d183aaf141766": {
+    "id": "24701d2d183aaf141766",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Supervising strong learners by amplifying weak experts",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1810.08575",
+    "canonical_url": "https://arxiv.org/pdf/1810.08575",
+    "final_url": "https://arxiv.org/pdf/1810.08575",
+    "aliases": [
+      "https://arxiv.org/pdf/1810.08575"
+    ],
+    "published_at": "2018-10-19",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2018/24701d2d183aaf141766",
+    "content_hash": "786ff13a14708e969db8a2e7c633c486f8c089e3c9ef4fa91f1cd304a489c44f",
+    "file_hash": "5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f",
+    "file_path": "files/5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f.pdf",
+    "pages": 15,
+    "extraction_quality": {
+      "pages": 15,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f",
+        "content_hash": "786ff13a14708e969db8a2e7c633c486f8c089e3c9ef4fa91f1cd304a489c44f",
+        "path": "files/5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f.pdf",
+        "archived_at": "2026-12-03T02:46:32+00:00"
+      }
+    ],
+    "word_count": 7927,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "first_archived_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/learning-complex-goals-with-iterated-amplification"
+    ],
+    "content_updated_at": "2026-12-03T02:46:32+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We propose a new method, Iterated Amplification, for a human expert H to train an ML agent X."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-03T02:46:32+00:00",
+    "classification_input_hash": "12a32fff39a54648982306938a25bdb08744a6d593975e3efd8836e209d4874c"
+  },
+  "6e863e9d0bbb0e25e44f": {
+    "id": "6e863e9d0bbb0e25e44f",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Fine-Tuning Language Models from Human Preferences",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1909.08593",
+    "canonical_url": "https://arxiv.org/pdf/1909.08593",
+    "final_url": "https://arxiv.org/pdf/1909.08593",
+    "aliases": [
+      "https://arxiv.org/pdf/1909.08593"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/openai/undated/6e863e9d0bbb0e25e44f",
+    "content_hash": "d8134f9449ba56f5130885389b2d741e9802ebff598ab0ca1a7eb3f99e338f6f",
+    "file_hash": "f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2",
+    "file_path": "files/f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2.pdf",
+    "pages": 26,
+    "extraction_quality": {
+      "pages": 26,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2",
+        "content_hash": "d8134f9449ba56f5130885389b2d741e9802ebff598ab0ca1a7eb3f99e338f6f",
+        "path": "files/f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2.pdf",
+        "archived_at": "2026-12-03T02:46:32+00:00"
+      }
+    ],
+    "word_count": 15278,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "first_archived_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/fine-tuning-gpt-2"
+    ],
+    "content_updated_at": "2026-12-03T02:46:32+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We have demonstrated RL fine-tuning of language models to\nfour NLP tasks"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-03T02:46:32+00:00",
+    "classification_input_hash": "a6f557e7a1c5edb58b6bd6b649255a323dbb294795f95e7ae61cdf2c8d09634e"
+  },
+  "62418d127790b985ed24": {
+    "id": "62418d127790b985ed24",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "system_card",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "GPT-4o System Card",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2410.21276",
+    "canonical_url": "https://arxiv.org/pdf/2410.21276",
+    "final_url": "https://arxiv.org/pdf/2410.21276",
+    "aliases": [
+      "https://arxiv.org/pdf/2410.21276"
+    ],
+    "published_at": "2024-08-08",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2024/62418d127790b985ed24",
+    "content_hash": "adc1c70b5dcdf48629b91099a4ce0b6388cc0f1378bab0942b68a7923a35d606",
+    "file_hash": "1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68",
+    "file_path": "files/1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68.pdf",
+    "pages": 33,
+    "extraction_quality": {
+      "pages": 33,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68",
+        "content_hash": "adc1c70b5dcdf48629b91099a4ce0b6388cc0f1378bab0942b68a7923a35d606",
+        "path": "files/1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68.pdf",
+        "archived_at": "2026-12-03T02:46:32+00:00"
+      }
+    ],
+    "word_count": 11784,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-03T02:46:21+00:00",
+    "first_archived_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/operator-system-card"
+    ],
+    "content_updated_at": "2026-12-03T02:46:32+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "GPT-4o[1] is an autoregressive omni model, which accepts as input any combination of text, audio, image, and video and generates any combination of text, audio, and image outputs."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-03T02:46:32+00:00",
+    "classification_input_hash": "e752bc2b4ea8bd8a4ea02a4446ac14fbf2c4f3c3d500a90d999a5c36af2168fa"
   }
 }
