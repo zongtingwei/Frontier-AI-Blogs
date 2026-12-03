@@ -17,7 +17,7 @@ import yaml
 from archive.pipeline import ROOT, read_json, write_json, now
 from archive import english_summaries as en, english_review as review
 
-REMOTE = 'git@github.com:zongtingwei/OpenAI-Anthropic-blog.git'
+REMOTE = 'git@github.com:zongtingwei/Frontier-AI-Blogs.git'
 CODE_ROOT = Path(__file__).resolve().parents[2]
 
 
