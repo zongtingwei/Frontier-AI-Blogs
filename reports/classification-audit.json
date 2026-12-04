@@ -1,86 +1,285 @@
 {
-  "checked_at": "2026-12-03T02:54:27+00:00",
-  "scope": "all",
-  "total": 10542,
-  "reviewed": 10542,
+  "checked_at": "2026-12-04T02:27:19+00:00",
+  "scope": "blogs",
+  "total": 9862,
+  "reviewed": 9862,
   "pending": 0,
-  "changed": 9,
+  "changed": 33,
   "topics": {
-    "llm": 3295,
-    "productivity": 6205,
-    "life-sciences": 526
+    "llm": 2781,
+    "productivity": 6124,
+    "life-sciences": 469
   },
   "changes": [
     {
-      "article_id": "a2cadac0f94d0864a5cd",
-      "title": "Gemini Omni 1.2 Flash Model Card",
+      "article_id": "b0e284183065467e6e46",
+      "title": "Project Glasswing",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "2b3d8cfffe0cafcc422b",
-      "title": "Expanding Dots to ChatGPT Plus System Card",
+      "article_id": "a577f205a73beafce77a",
+      "title": "Claude Science, an AI workbench for scientists, is now available",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "0578a492dd719d534746",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "02aec8b53abe4b2322f6",
+      "title": "Bringing dots to more people in ChatGPT",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4cb875fa8c036c79f5f0",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3e66faa090f5761e701a",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "00fdfabe10ed61190843",
+      "title": "Angi scales efficient lead growth reaching homeowners in ChatGPT",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e0df34b213a4c2406753",
+      "title": "Jotform builds a new discovery and acquisition playbook",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "48bfebd5789dd11ad23b",
+      "title": "LegalNature turns conversational intent into completed legal documents",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b40c79b05a416d1d07dd",
+      "title": "Loop Earplugs builds on early success with product-feed ads",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "da8d06545b35be556c44",
+      "title": "Newegg reaches PC builders with product feed ads",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ed2c642b50d26a43fdb5",
+      "title": "Omnilux sees early signs of new-customer lift with ChatGPT Ads",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0bdce28f74c45d31df93",
+      "title": "Stream turns developer questions into qualified pipeline",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "f6907e088230216e08b3",
+      "title": "Talkpal grows ChatGPT Ads into a top acquisition channel",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "945434b71ed25cba0649",
+      "title": "How we measure alignment",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "b8d0060e95154b54be1a",
-      "title": "Gemini 4 Audio (Live, Live Translate) Model Card",
+      "article_id": "e54294d7c674b628d992",
+      "title": "Looking back on the 2026 midterms",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "ef8b1b75081e06bba7ce",
-      "title": "Recursively Summarizing Books with Human Feedback",
+      "article_id": "642c054c7600c4bdd7bc",
+      "title": "Containing AI agents with honeytokens",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "2b4f670aa5138d617d3b",
-      "title": "Learning to summarize from human feedback",
+      "article_id": "887e2b9debca8e86bea0",
+      "title": "How Capitec uses Claude to safely serve 26 million bank clients",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9cf5f449f7003e81d353",
+      "title": "etoro rebuilds its apps, agents, and brand with Claude",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "253d220df4f045c1e372",
+      "title": "MVB Bank gives its teams 87,000 hours back with Claude",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8e4beb1a1b993347cb02",
+      "title": "Solve Intelligence delivers quality and efficiency gains in patent work with Claude",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0e8ddebd38ae72276bcc",
+      "title": "Understanding the business value of Claude Code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e8038d297049c75953d9",
+      "title": "Interpretability team priorities update",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "47fc1072e849c2a93c86",
-      "title": "Self-critiquing models for assisting human evaluators",
+      "article_id": "f72d1d40936600152823",
+      "title": "3 Gemini holiday trends — and prompts to try",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "24701d2d183aaf141766",
-      "title": "Supervising strong learners by amplifying weak experts",
+      "article_id": "45744e479f0b4392f258",
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b609acd62fea23332e1a",
+      "title": "The latest AI news we announced in November 2026",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "4346a676d698d15a2edc",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "6e863e9d0bbb0e25e44f",
-      "title": "Fine-Tuning Language Models from Human Preferences",
+      "article_id": "2ea956b89775aa4a05c9",
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
       "before": [],
       "after": [
-        "llm"
+        "llm",
+        "life-sciences"
       ]
     },
     {
-      "article_id": "62418d127790b985ed24",
-      "title": "GPT-4o System Card",
+      "article_id": "ff51c8bb5c69a9f804b4",
+      "title": "Redesigned homepage agenda for Google Meet hardware devices",
       "before": [],
       "after": [
-        "llm"
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6b3b9577ed92bf8d14d5",
+      "title": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "46f71ee89f53025a18d8",
+      "title": "Pre-launch admin controls to manage room controls on Google Meet hardware devices from Companion mode (turning on by default starting in January 2027)",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e23eee3d5ba2848d0044",
+      "title": "Catch up on missed meetings with video recaps in Google Meet",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "100c36cc6e13529abf2a",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
       ]
     }
   ]

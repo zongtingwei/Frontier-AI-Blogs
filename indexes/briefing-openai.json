@@ -1,20 +1,129 @@
 {
-  "generated_at": "2026-12-03T02:56:08+00:00",
+  "generated_at": "2026-12-04T02:29:06+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-03T01:44:45+00:00",
-    "finished_at": "2026-12-03T01:50:48+00:00",
+    "started_at": "2026-12-04T02:13:29+00:00",
+    "finished_at": "2026-12-04T02:18:32+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10536,
-    "archived": 10536,
+    "discovered": 10574,
+    "archived": 10574,
     "pending": 0,
-    "new": 8,
-    "updated": 27,
+    "new": 32,
+    "updated": 4,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "ed2c642b50d26a43fdb5",
+      "source": "openai",
+      "title": "Omnilux sees early signs of new-customer lift with ChatGPT Ads",
+      "description": "Omnilux, an at-home red-light skincare brand, is using ChatGPT Ads to reach new shoppers, with early measurement pointing to additional website visits and new-customer orders.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-04T02:16:56+00:00",
+      "canonical_url": "https://openai.com/ads/customers/omnilux",
+      "content_hash": "4fa2e0143819bdd4eca6ff0e48c252c0148e94f0c89f1a3e583f4cb65f67fec0",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/ed2c642b50d26a43fdb5",
+      "word_count": 673,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/ed2c642b50d26a43fdb5/README.md",
+      "summary_en_path": "articles/openai/2026/ed2c642b50d26a43fdb5/README.en.md"
+    },
+    {
+      "id": "945434b71ed25cba0649",
+      "source": "openai",
+      "title": "How we measure alignment",
+      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-04T02:16:54+00:00",
+      "canonical_url": "https://openai.com/index/how-we-measure-alignment",
+      "content_hash": "8e9286d0f52b567e618f7cd054afe5dfd5e90a2c7ca4809ee3b8ccb1cb143ce7",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/945434b71ed25cba0649",
+      "word_count": 1493,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/945434b71ed25cba0649/README.md",
+      "summary_en_path": "articles/openai/2026/945434b71ed25cba0649/README.en.md"
+    },
+    {
+      "id": "4cb875fa8c036c79f5f0",
+      "source": "openai",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-04T02:16:54+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/intuit",
+      "content_hash": "a569f91b1bfff2424be1ba7de65eb469cdb968ed033de562793a41e9b07654b5",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/4cb875fa8c036c79f5f0",
+      "word_count": 974,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4cb875fa8c036c79f5f0/README.md",
+      "summary_en_path": "articles/openai/2026/4cb875fa8c036c79f5f0/README.en.md"
+    },
+    {
+      "id": "3e66faa090f5761e701a",
+      "source": "openai",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-04T02:16:55+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/pillsbury",
+      "content_hash": "fd4a86eecd634864eae7fca725c80acc95c2b1a193db2405202c09afa1effb7c",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/3e66faa090f5761e701a",
+      "word_count": 612,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/3e66faa090f5761e701a/README.md",
+      "summary_en_path": "articles/openai/2026/3e66faa090f5761e701a/README.en.md"
+    },
     {
       "id": "cb268dfcb2ffdabc133d",
       "source": "openai",
@@ -214,14 +323,14 @@
       "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "published_at": "2026-12-02",
       "first_seen_at": "2026-12-02T18:21:59+00:00",
-      "content_updated_at": "2026-12-03T01:48:03+00:00",
+      "content_updated_at": "2026-12-04T02:17:03+00:00",
       "canonical_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "content_hash": "64bc8eb2c976ebc59d9a78fda0fc02d60908e9e500dc9d18176d6896925c05e0",
+      "content_hash": "0c4c0c45bb535769b6743aff7cd508bcb16ee0e613064b54eeeb60cd5c934bc0",
       "tags": [
         "productivity"
       ],
       "path": "articles/openai/2026/02aec8b53abe4b2322f6",
-      "word_count": 1573,
+      "word_count": 1566,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -242,14 +351,14 @@
       "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "published_at": "2026-12-01",
       "first_seen_at": "2026-12-02T01:30:59+00:00",
-      "content_updated_at": "2026-12-02T18:23:00+00:00",
+      "content_updated_at": "2026-12-04T02:17:03+00:00",
       "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "content_hash": "cc41707252c187ca5a644e2a7e28a7378241fbaa3e4d45e525bd6cdcc67850d5",
+      "content_hash": "b20f7c8de33f3627bc39da17a1d721667a214f322514a8d56769467b5b20b65d",
       "tags": [
         "productivity"
       ],
       "path": "articles/openai/2026/0578a492dd719d534746",
-      "word_count": 791,
+      "word_count": 792,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -370,6 +479,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/f08698fc3859cce2a215/README.md",
       "summary_en_path": "articles/openai/2026/f08698fc3859cce2a215/README.en.md"
+    },
+    {
+      "id": "5bd1befd09e03063d77c",
+      "source": "openai",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-04T02:16:55+00:00",
+      "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "content_hash": "b3b777f42b54a412643e2a076bf4f660991dd8204c57e597cbec6360215578e3",
+      "tags": [],
+      "path": "articles/openai/2026/5bd1befd09e03063d77c",
+      "word_count": 94,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/5bd1befd09e03063d77c/README.md",
+      "summary_en_path": "articles/openai/2026/5bd1befd09e03063d77c/README.en.md"
     },
     {
       "id": "991ad48e8559b2fefa9f",
@@ -985,146 +1120,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/a890a236270cc5e31862/README.md",
       "summary_en_path": "articles/openai/2026/a890a236270cc5e31862/README.en.md"
-    },
-    {
-      "id": "9342dbf934e428aa00c1",
-      "source": "openai",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "description": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:40+00:00",
-      "canonical_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "content_hash": "8d004c92cfea886fcedd74b5cefe27342521f00001638f905f96e54b1138599f",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/9342dbf934e428aa00c1",
-      "word_count": 3317,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/engineering/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9342dbf934e428aa00c1/README.md",
-      "summary_en_path": "articles/openai/2026/9342dbf934e428aa00c1/README.en.md"
-    },
-    {
-      "id": "82fe289fe466dcc1d4f7",
-      "source": "openai",
-      "title": "Explore the Codex Security Plugin",
-      "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:40+00:00",
-      "canonical_url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "content_hash": "71cbcf9d8f92db5689147b9d772b3e5e755ce6c81b8748dc45a36180c9bb5d36",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/82fe289fe466dcc1d4f7",
-      "word_count": 33,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/learn-demos/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/82fe289fe466dcc1d4f7/README.md",
-      "summary_en_path": "articles/openai/2026/82fe289fe466dcc1d4f7/README.en.md"
-    },
-    {
-      "id": "17b7a2b39f098895a220",
-      "source": "openai",
-      "title": "See PR scans in action",
-      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:41+00:00",
-      "canonical_url": "https://openai.com/business/learn/pr-scans-demo",
-      "content_hash": "316e55f069683ea5498325bb47c4e259bbaeb564a6963bc2a90d2c1df327a24e",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/17b7a2b39f098895a220",
-      "word_count": 27,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/learn-demos/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/17b7a2b39f098895a220/README.md",
-      "summary_en_path": "articles/openai/2026/17b7a2b39f098895a220/README.en.md"
-    },
-    {
-      "id": "99be0c0a7e074380d1a5",
-      "source": "openai",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "published_at": "2026-11-18",
-      "first_seen_at": "2026-11-19T03:39:53+00:00",
-      "content_updated_at": "2026-11-19T03:42:06+00:00",
-      "canonical_url": "https://openai.com/index/managing-frontier-ai-risk",
-      "content_hash": "e8f819925266e7f07ffdfe48815353b6365a23b930e7dd333a3bbc179ef66c6f",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/99be0c0a7e074380d1a5",
-      "word_count": 2975,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/99be0c0a7e074380d1a5/README.md",
-      "summary_en_path": "articles/openai/2026/99be0c0a7e074380d1a5/README.en.md"
-    },
-    {
-      "id": "68ddb817fe4001c0fc7b",
-      "source": "openai",
-      "title": "Advancing chip design with OpenAI models",
-      "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "published_at": "2026-11-18",
-      "first_seen_at": "2026-11-19T03:39:53+00:00",
-      "content_updated_at": "2026-11-19T03:42:06+00:00",
-      "canonical_url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "content_hash": "b538b12c0248249668ace163735301eef1270737c69ff4b4c22bc9e6c25bbf85",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/68ddb817fe4001c0fc7b",
-      "word_count": 1237,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/publication/",
-        "https://openai.com/sitemap.xml/research/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/68ddb817fe4001c0fc7b/README.md",
-      "summary_en_path": "articles/openai/2026/68ddb817fe4001c0fc7b/README.en.md"
     }
   ],
   "report_candidates": [

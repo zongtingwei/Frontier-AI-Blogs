@@ -1,29 +1,30 @@
 ---
 article_id: a577f205a73beafce77a
-source_content_hash: a4000a3d1d6a80bc3321a7d07de0c14230c7d241bcdf043be73fa9c4037c5776
-source_summary_hash: 89a6eda4e2d373a86085f60745c0482b7c64ef92bd8db6128777e38803b1f52d
-generated_at: '2026-11-13T10:43:28+00:00'
+source_content_hash: 3c98d4754249b5a67cc491ab56ca9dd833876974f320354130bfba289b200859
+source_summary_hash: 10706de8b520ded9ef6b43c68b2f3f08f01b90e55a7196123c6f3b3ea2afde6a
+generated_at: '2026-12-04T02:21:53+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Every output carries an auditable history of how it was made
+source_anchor: Every output carries an auditable history of how it was made, so you
+  can validate
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: efa8fab88febf15a07fd468b6a31c1ff215a31a66489a999ecf968f78357f66c
+  checked_at: '2026-12-04T02:22:42+00:00'
+  input_hash: 3c6bc70362f4aa70058d4e5e2f4021b28a2a4dd1ab1f5b0c2832396562518d2d
 ---
 
 # Claude Science, an AI workbench for scientists, is now available
 
-The article introduces Claude Science, launched at the time as a beta, which integrates literature, scientific databases, analysis tools, and compute resources into a single work environment where orchestrating, specialist, and review agents carry out research tasks. The platform keeps code, environments, and operation histories for artifacts such as charts, connects to local or cluster resources, and can reuse laboratory workflows. Cases cover target nomination for an organization, long-form literature reviews, and glioma genetic analysis; research teams self-reported analysis speedups, though the validation methods and evidence scope differ across the cases.
+Anthropic announced the beta of Claude Science, an AI workbench that integrates literature analysis, code execution, figure and manuscript generation, and database queries in one research environment, with outputs accompanied by auditable code and environment records for reproducibility. It runs on local machines, Anthropic cloud, lab Linux servers, HPC, or users' own clusters, includes domain plugins (genomics, single-cell, proteomics, cheminformatics), and a reviewer agent that checks citations and calculations. Case studies include Manifold Bio's target screening, the Allen Institute's multi-agent review workflow (previously taking about two years, now about 10 reviews), and UCSF's glioma germline variant analysis (about one-tenth the original time, independently verified).
 
 ## Practical use
 
-Useful for planning traceable single-cell analysis, structure prediction, and literature review workflows, and shows how to bring existing tools, clusters, and human review into a research workbench.
+Readers learn the workbench's core features (reproducible outputs, compute hosting, queries across sources like UniProt, PDB, and Ensembl, custom pipelines saved as skills), availability (beta for Pro/Max/Ultra/Team/Enterprise), and discounted Team plans for academic institutions and nonprofit labs.
 
 ## Evidence and limitations
 
-This is a beta product introduction; the efficiency cases are mainly user-reported, and while some analyses were independently verified by teams, that does not mean the results generalize. Target nomination is not drug efficacy or clinical validation, and although raw data can stay in lab systems, the context needed for analysis is still sent to Claude.
+The product is in beta; features and availability are subject to official updates. Efficiency figures in user cases (e.g., two years reduced to about one-tenth the time) are user-reported; the UCSF case says the team independently verified results, but the post does not disclose verification details, and no general guarantee of analytical correctness is implied.
 
 [Source](https://www.anthropic.com/news/claude-science-ai-workbench)

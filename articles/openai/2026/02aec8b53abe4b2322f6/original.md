@@ -2,8 +2,6 @@
 
 Source: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
 
-# Bringing dots to more people in ChatGPT
-
 We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.
 
 Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask.

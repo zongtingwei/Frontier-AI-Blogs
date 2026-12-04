@@ -1,0 +1,50 @@
+{
+  "id": "da8d06545b35be556c44",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/ads/customers/newegg",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:54+00:00",
+  "title": "Newegg reaches PC builders with product feed ads",
+  "published_at": "2026-08-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/newegg",
+  "description": "Newegg reached PC builders with relevant product feed and seasonal campaigns through ChatGPT Ads, driving high-quality traffic to Newegg.com. The retailer achieved a 3x return on ad spend over 28 days and a 7x return on ad spend during its two-week Fantastech Sale campaign.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "52876a0bc98b92118a4369b83a865bc5e183bd3339e6900a1115c1f925477bae",
+  "word_count": 674,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/newegg",
+  "last_checked_at": "2026-12-04T02:16:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To create a product feed campaign, the team uploads its product feed to Ads Manager, which automatically generates ads for the products the team designates."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:58+00:00",
+  "content_updated_at": "2026-12-04T02:16:58+00:00",
+  "path": "articles/openai/2026/da8d06545b35be556c44",
+  "classification_input_hash": "ddf961b22d82f91f47a42411730f8cee50c6751ebeb346c49f4c4ea6a2decb5d"
+}

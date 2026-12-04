@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T05:05:27.000Z",
-  "last_attempt_at": "2026-11-13T05:10:20+00:00",
+  "sitemap_lastmod": "2026-12-03T23:47:46.030Z",
+  "last_attempt_at": "2026-12-04T02:17:48+00:00",
   "title": "Claude Science, an AI workbench for scientists, is now available",
   "published_at": "2026-06-30",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-12-03",
   "canonical_url": "https://www.anthropic.com/news/claude-science-ai-workbench",
   "description": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
   "author": {
@@ -21,31 +21,30 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [
-    "https://github.com/NVIDIA-BioNeMo"
-  ],
+  "resources": [],
   "language": "en",
-  "content_hash": "a4000a3d1d6a80bc3321a7d07de0c14230c7d241bcdf043be73fa9c4037c5776",
-  "word_count": 1540,
+  "content_hash": "3c98d4754249b5a67cc491ab56ca9dd833876974f320354130bfba289b200859",
+  "word_count": 1501,
   "tags": [
     "llm",
-    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "Users interact with a generalist coordinating agent with access to over 60 curated skills and connectors",
-    "productivity": "brings these fragmented tools into a single research environment where scientists can conduct all stages of their work",
-    "life-sciences": "single-cell RNA sequencing analysis, CRISPR screen design, protein structure prediction, cheminformatics"
+    "llm": "Users interact with a generalist coordinating agent, and Claude Science’s life sciences plugin includes analysis skills and tools for genomics, single-cell, proteomics, structural biology, cheminformatics, and more.",
+    "life-sciences": "tasks like single-cell RNA sequencing analysis, CRISPR screen design, protein structure prediction, cheminformatics, and more."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-science-ai-workbench",
-  "last_checked_at": "2026-11-13T05:10:20+00:00",
+  "last_checked_at": "2026-12-04T02:17:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:20+00:00",
-  "content_updated_at": "2026-11-13T05:10:20+00:00",
+  "content_updated_at": "2026-12-04T02:17:49+00:00",
   "path": "articles/anthropic/2026/a577f205a73beafce77a",
-  "classification_input_hash": "7bb5255d76f89bbe4164974d928f910c19a2aac3eee5c5a1a5887d94971c04d9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "632eb699b5d6d155001092ae1104dc4485dd4ce76b9ba508358b4e541ac35d1b"
 }

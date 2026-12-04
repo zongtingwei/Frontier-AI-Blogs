@@ -1,0 +1,43 @@
+{
+  "id": "29abd12de52c35a882b2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:48+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-03",
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+  "published_at": "2026-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
+  "description": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
+  "author": {
+    "@type": "Person",
+    "name": "Heather Adkins"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "007864b49d2c80bac864c6040ee892625ce46f9c5adcb287df28b8081d950611",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
+  "last_checked_at": "2026-12-04T02:16:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:56+00:00",
+  "content_updated_at": "2026-12-04T02:16:56+00:00",
+  "path": "articles/google/2026/29abd12de52c35a882b2",
+  "classification_input_hash": "2ffa947b6c818b6662a8266e1ecb25b8f26afd236cb3df33bd891925558c81ef"
+}

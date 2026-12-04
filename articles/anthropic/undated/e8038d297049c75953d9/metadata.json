@@ -1,0 +1,104 @@
+{
+  "id": "e8038d297049c75953d9",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:41+00:00",
+  "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Interpretability team priorities update",
+  "feed_updated_at": "2026-12-03T00:00:00+00:00",
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:54+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+  "description": "We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model cognition and generalization.",
+  "author": null,
+  "resources": [
+    "https://alignment.anthropic.com/2026/neuron-basis-theory/",
+    "https://arxiv.org/abs/2502.17424",
+    "https://arxiv.org/abs/2601.22594",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2026/headvis/index.html",
+    "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
+    "https://transformer-circuits.pub/2026/workspace/",
+    "https://transformer-circuits.pub/2026/workspace/#app-oracle-lens",
+    "https://transformer-circuits.pub/2026/workspace/#app-template-lens"
+  ],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "emergent misalignment"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/workspace/",
+      "label": "Jacobian lens"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/workspace/#app-template-lens",
+      "label": "template lens"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/workspace/#app-oracle-lens",
+      "label": "oracle lens"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
+      "label": "interference weights"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/headvis/index.html",
+      "label": "attention"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/headvis/index.html",
+      "label": "heads"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.22594",
+      "label": "recent"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/neuron-basis-theory/",
+      "label": "suggests"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/workspace/",
+      "label": ""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/workspace/",
+      "label": "oracle lens"
+    }
+  ],
+  "language": "en",
+  "content_hash": "9df6362f6af8e0cf6e1bb801d8bde78dc5992dfd55257f02298b40c5a44102bc",
+  "word_count": 1853,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+  "last_checked_at": "2026-12-04T02:16:55+00:00",
+  "last_error": null,
+  "etag": "W/\"cccf4c18a1543b4e3714526039ef012b\"",
+  "http_last_modified": "Thu, 03 Dec 2026 19:55:39 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’re applying our white-box methods at large scale in our production training runs and internal deployments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:55+00:00",
+  "content_updated_at": "2026-12-04T02:16:55+00:00",
+  "path": "articles/anthropic/undated/e8038d297049c75953d9",
+  "classification_input_hash": "49f98e9d34727fe16a2772d3634afb8383e988c954ee1f0c7b8bd9d32b7ff45a"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "48bfebd5789dd11ad23b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/ads/customers/legalnature",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:55+00:00",
+  "title": "LegalNature turns conversational intent into completed legal documents",
+  "published_at": "2026-09-03",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/legalnature",
+  "description": "After building much of its growth through search advertising, LegalNature began testing ChatGPT Ads as a new way to reach users who had already articulated a legal need in conversation.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "529325f232f6aceb026b608e30e286b7569a086322b42275d859db95bd7f93c0",
+  "word_count": 830,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/legalnature",
+  "last_checked_at": "2026-12-04T02:16:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users may begin by asking ChatGPT what a power of attorney does, whether they need a will, or how to start an LLC"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:58+00:00",
+  "content_updated_at": "2026-12-04T02:16:58+00:00",
+  "path": "articles/openai/2026/48bfebd5789dd11ad23b",
+  "classification_input_hash": "e955e14ee8e76eb42d159725e33a7cd4a4fdda57f57c64c79af7aa8cd4e519c2"
+}

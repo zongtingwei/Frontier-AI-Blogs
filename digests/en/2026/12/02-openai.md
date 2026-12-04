@@ -11,7 +11,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;01 | [OpenAI and AWS Expand Partnership at re:Invent: Cyber Models on Bedrock, AWS Credits, and Joint Engineering](../../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../../articles/openai/2026/0578a492dd719d534746/README.md) |
+| 2026&#8209;12&#8209;01 | [OpenAI and AWS Expand Partnership at re:Invent: Cyber Models on Bedrock and Security Tooling Integration](../../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../../articles/openai/2026/0578a492dd719d534746/README.md) |
 
 </details>
 

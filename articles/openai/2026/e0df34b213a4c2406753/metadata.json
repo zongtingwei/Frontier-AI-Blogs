@@ -1,0 +1,50 @@
+{
+  "id": "e0df34b213a4c2406753",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/ads/customers/jotform",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:54+00:00",
+  "title": "Jotform builds a new discovery and acquisition playbook",
+  "published_at": "2026-09-03",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/jotform",
+  "description": "Jotform used ChatGPT Ads to reach high-intent audiences and acquire quality users as they build forms, collect leads, and automate workflows. More than 10% of clicks converted into signups, with cost per signup about 30% lower than paid search and 60% lower than paid social.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "363f934556e7cb008cb00a5d3012a5d866fc1583f90731a4e95b3210395ed40a",
+  "word_count": 1044,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/jotform",
+  "last_checked_at": "2026-12-04T02:16:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Jotform has completed more than 100 optimizations across campaign settings, bidding strategies, ad units, conversion events, messaging, audience delivery, creative, and landing pages"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:56+00:00",
+  "content_updated_at": "2026-12-04T02:16:56+00:00",
+  "path": "articles/openai/2026/e0df34b213a4c2406753",
+  "classification_input_hash": "235db32da38e5485f57b1b72dfeadd73b0c68ba43aac69653480603d637efb4b"
+}

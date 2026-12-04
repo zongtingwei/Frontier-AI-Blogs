@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/tencent/README.md)
 
-**28 blog posts** · **28 English summaries**
+**29 blog posts** · **29 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,18 +12,19 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 28 |
-| [💼 Work & productivity](productivity.md) | 18 |
+| [🧠 LLM research & capabilities](llm.md) | 29 |
+| [💼 Work & productivity](productivity.md) | 19 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 3 |
 
 ## Browse by year
 
-[2026 (23)](by-year/2026.md) · [2025 (2)](by-year/2025.md) · [2024 (1)](by-year/2024.md) · [2023 (2)](by-year/2023.md)
+[2026 (24)](by-year/2026.md) · [2025 (2)](by-year/2025.md) · [2024 (1)](by-year/2024.md) · [2023 (2)](by-year/2023.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;03 | [Tencent Hunyuan Hy4: Benchmarking Open-Source Models on 140 Unsolved Math Problems](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.en.md) | [↗](https://hunyuan.tencent.com/hymath) | [Chinese](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.md) |
 | 2026&#8209;12&#8209;01 | [HyBioBench: Evaluating AI Agents on Real-World Life Science Research](../../../articles/tencent/2026/8b34079a68046c04309b/README.en.md) | [↗](https://hunyuan.tencent.com/hybiobench) | [Chinese](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) |
 | 2026&#8209;11&#8209;27 | [Inside Hy4: Tencent&#x27;s AI Team Answers Reddit&#x27;s Questions](../../../articles/tencent/2026/9c17a43a4e75d5ec98c9/README.en.md) | [↗](https://www.tencent.com/inside-hy4-tencents-ai-team-answers-reddits-questions) | [Chinese](../../../articles/tencent/2026/9c17a43a4e75d5ec98c9/README.md) |
 | 2026&#8209;11&#8209;16 | [Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.en.md) | [↗](https://hunyuan.tencent.com/hy4-flash) | [Chinese](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) |
@@ -35,4 +36,3 @@
 | 2026&#8209;09&#8209;22 | [Hy Image3.5 Preview Released: Image Generation with Improved Text Rendering, Realism, and Editing Consistency](../../../articles/tencent/2026/43a0eb705c4154f72bc9/README.en.md) | [↗](https://hunyuan.tencent.com/hy-image35-preview) | [Chinese](../../../articles/tencent/2026/43a0eb705c4154f72bc9/README.md) |
 | 2026&#8209;09&#8209;22 | [When Larger Batches Speed Up LLM Reinforcement Learning: Tencent Hunyuan&#x27;s Analysis of Sample and System Efficiency](../../../articles/tencent/2026/31d2c54679ae2a416cc7/README.en.md) | [↗](https://hunyuan.tencent.com/blog/100116) | [Chinese](../../../articles/tencent/2026/31d2c54679ae2a416cc7/README.md) |
 | 2026&#8209;08&#8209;28 | [Tencent Releases and Open-Sources Tencent Hy4 Preview](../../../articles/tencent/2026/f55004a573850a672386/README.en.md) | [↗](https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview) | [Chinese](../../../articles/tencent/2026/f55004a573850a672386/README.md) |
-| 2026&#8209;08&#8209;28 | [Hy4 preview: A model preview for software engineering, office work, and research](../../../articles/tencent/2026/3dc327a2f01772d1795c/README.en.md) | [↗](https://hunyuan.tencent.com/hy4-preview) | [Chinese](../../../articles/tencent/2026/3dc327a2f01772d1795c/README.md) |

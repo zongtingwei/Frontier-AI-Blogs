@@ -1,0 +1,43 @@
+{
+  "id": "253d220df4f045c1e372",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:33+00:00",
+  "url": "https://claude.com/customers/mvb-bank",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:55+00:00",
+  "title": "MVB Bank gives its teams 87,000 hours back with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/mvb-bank",
+  "description": "MVB Bank saves 87,000 hours a year across 37 digital workers. Read the case study to see how they use Claude.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e61733d27a7884efcf3f365f33d5809bd8e584f5e3180fc470afb160ce89b9ee",
+  "word_count": 952,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/mvb-bank",
+  "last_checked_at": "2026-12-04T02:16:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a task that took 6 hours takes 30 minutes, with a person still reviewing the result"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:58+00:00",
+  "content_updated_at": "2026-12-04T02:16:58+00:00",
+  "path": "articles/anthropic/undated/253d220df4f045c1e372",
+  "classification_input_hash": "b508ac9ca17ae9cf511e8c9cad31026d6ac6ac59c585ff38e96f7e5d87661ef6"
+}

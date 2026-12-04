@@ -18,7 +18,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;12&#8209;02 | [Parenting and artificial intelligence: a guide from ChatGPT and Internet Sans Crainte](../../../../articles/openai/2026/7ea5836a532571bd4db4/README.en.md) | [↗](https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte) | [Chinese](../../../../articles/openai/2026/7ea5836a532571bd4db4/README.md) |
 | 2026&#8209;12&#8209;02 | [GoDaddy customer story: using OpenAI Daybreak to assist security testing and code review](../../../../articles/openai/2026/29451cfad35c65c6713a/README.en.md) | [↗](https://openai.com/business/customer-stories/godaddy) | [Chinese](../../../../articles/openai/2026/29451cfad35c65c6713a/README.md) |
 | 2026&#8209;12&#8209;02 | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](../../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.en.md) | [↗](https://openai.com/index/expanding-our-salesforce-partnership) | [Chinese](../../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.md) |
-| 2026&#8209;12&#8209;02 | [Bringing dots to more people in ChatGPT](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.en.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | [Chinese](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) |
+| 2026&#8209;12&#8209;02 | [Bringing Dots to More People in ChatGPT](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.en.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | [Chinese](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) |
 
 </details>
 
@@ -29,8 +29,8 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;02 | [Bringing dots to more people in ChatGPT](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.en.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | [Chinese](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) |
-| 2026&#8209;12&#8209;01 | [OpenAI and AWS Expand Partnership at re:Invent: Cyber Models on Bedrock, AWS Credits, and Joint Engineering](../../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../../articles/openai/2026/0578a492dd719d534746/README.md) |
+| 2026&#8209;12&#8209;02 | [Bringing Dots to More People in ChatGPT](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.en.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | [Chinese](../../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) |
+| 2026&#8209;12&#8209;01 | [OpenAI and AWS Expand Partnership at re:Invent: Cyber Models on Bedrock and Security Tooling Integration](../../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../../articles/openai/2026/0578a492dd719d534746/README.md) |
 
 </details>
 

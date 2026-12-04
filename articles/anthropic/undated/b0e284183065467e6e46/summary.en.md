@@ -1,30 +1,30 @@
 ---
 article_id: b0e284183065467e6e46
-source_content_hash: 608203d59805b13caf148966315833a3c545197da8a7163d1683f2a63823ec28
-source_summary_hash: 05795fe7cd0319c154c48cca603ea5c92b758155c093d42aefac93fd2f0a1365
-generated_at: '2026-11-13T10:46:47+00:00'
+source_content_hash: 62bff85ad99b66b5320b60950159d8f7c260c2bce00d9c6a902ad90d5ba9a1f4
+source_summary_hash: 999b20416c5c8138670a53c3ecfe2e6452772d439897e7f5531dae76488a2201
+generated_at: '2026-12-04T02:21:55+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We have reported the above vulnerabilities to the maintainers of the
-  relevant software
+source_anchor: AI models have reached a level of coding capability where they can
+  surpass
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:13+00:00'
-  input_hash: 20e362002cac9a57c89dcfd31d68ce6abd3b8f6b71b0fdb9bc69d4fe927f017f
+  checked_at: '2026-12-04T02:22:42+00:00'
+  input_hash: f8c3ddc3ed2d19077f700953a17c7cad75e436ee39faf9f888d0e02ad932d744
 ---
 
-# Project Glasswing
+# Project Glasswing: Defensive Vulnerability Discovery in Critical Software with Claude Mythos Preview
 
-Anthropic's Project Glasswing partners with tech companies and infrastructure maintainers to find and fix critical software vulnerabilities using Claude Mythos Preview, with commitments of up to $100 million in model credits and $4 million in donations. The company says the models found thousands of zero-day vulnerabilities, citing fixed cases in OpenBSD, FFmpeg, and Linux. A later update notes that original project members are moving into an expanded Cyber Verification Program special access tier.
+Anthropic launched Project Glasswing in April 2026, partnering with 12 institutions including AWS, Apple, Google, and Microsoft, plus 40+ organizations maintaining critical software, to use the unreleased Claude Mythos Preview for defensive security work. According to Anthropic, the model autonomously found thousands of zero-day vulnerabilities across all major operating systems and browsers, including a 27-year-old remotely exploitable OpenBSD crash, a 16-year-old FFmpeg bug touched by automated tests five million times, and a privilege-escalation chain in the Linux kernel; the vulnerabilities were reported and patched. Anthropic pledged $100 million in model usage credits and $4 million in open-source security donations, with a public summary planned within 90 days.
 
 ## Practical use
 
-A reference for critical software maintainers on controlled model access, vulnerability disclosure, patch collaboration, and open source security funding, and a demonstration of the scope of defensive vulnerability research.
+Provides official disclosure of Claude Mythos Preview's autonomous vulnerability discovery cases (OpenBSD, FFmpeg, Linux kernel), CyberGym benchmark comparisons, partnership scope, pricing, and planned safeguards, useful for assessing frontier models' impact on defensive security workflows.
 
 ## Evidence and limitations
 
-Vulnerability counts and capability comparisons are mainly official reports, with no full benchmark scores or details for all vulnerabilities provided. Patched individual cases do not guarantee overall software security, and future collaboration outcomes remain plans.
+All capability figures are Anthropic-reported or from partner usage; the model is unreleased and details are limited to the patched subset in the Red Team blog, with most vulnerability details only shown as hashes for now. Threat forecasts and cost estimates cited (e.g., roughly $500 billion in global cybercrime losses) are external estimates.
 
 [Source](https://www.anthropic.com/glasswing)

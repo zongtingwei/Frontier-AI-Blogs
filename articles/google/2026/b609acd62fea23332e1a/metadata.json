@@ -1,0 +1,54 @@
+{
+  "id": "b609acd62fea23332e1a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:48+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "sitemap_lastmod": "2026-12-03",
+  "title": "The latest AI news we announced in November 2026",
+  "published_at": "2026-12-03",
+  "aliases": [],
+  "feed_published_at": "2026-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "modified_at": "2026-12-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+  "description": "Here are Google’s latest AI updates from November 2026",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-12-03",
+  "content_hash": "4d951562cbfde6613572eff93f949a3f8e4aab88400fc8b07b1c382c9fae09c1",
+  "word_count": 1737,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+  "last_checked_at": "2026-12-04T02:16:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion.",
+    "productivity": "Gemini 4 Hydrogen is available globally. By more deeply understanding your intent (hard-to-understand typos and all) and improving query fan out, Search now delivers richer, even more visual responses",
+    "life-sciences": "Our new model AlphaGenome 2 predicts how DNA sequences and their variations impact specific human cell types, giving scientists a powerful new tool to uncover the cellular drivers of disease."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:54+00:00",
+  "content_updated_at": "2026-12-04T02:16:54+00:00",
+  "path": "articles/google/2026/b609acd62fea23332e1a",
+  "classification_input_hash": "c0471705f92370a28f4e48b5ced6f7cf58897e33713723b4337e2be03edca9ce"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "f6907e088230216e08b3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/ads/customers/talkpal",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:54+00:00",
+  "title": "Talkpal grows ChatGPT Ads into a top acquisition channel",
+  "published_at": "2026-09-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/talkpal",
+  "description": "Within two months, ChatGPT Ads became one of Talkpal’s top acquisition channels by total new trials, as the team tested and refined campaigns to reach more language learners.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "b1e4662e76736c11cea8987877cef871b8ffa39febc2df9cb1dc60048fe779a0",
+  "word_count": 792,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/talkpal",
+  "last_checked_at": "2026-12-04T02:16:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The team organized campaigns by geography and built ad groups around different language-learning intents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:56+00:00",
+  "content_updated_at": "2026-12-04T02:16:56+00:00",
+  "path": "articles/openai/2026/f6907e088230216e08b3",
+  "classification_input_hash": "8f3191d86b62a73ef648f6c101823b8a89d5ca909994bf046bddbdf9157566d1"
+}

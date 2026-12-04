@@ -20,7 +20,7 @@ As part of Project Glasswing, the launch partners listed above will use Mythos P
 
 Project Glasswing is a starting point. No one organization can solve these cybersecurity problems alone: frontier AI developers, other software companies, security researchers, open-source maintainers, and governments across the world all have essential roles to play. The work of defending the world’s cyber infrastructure might take years; frontier AI capabilities are likely to advance substantially over just the next few months. For cyber defenders to come out ahead, we need to act now.
 
-![](https://assets.claude.com/510e859d32fce0109359069afa2734b3ca8eb90b.png?w=256&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/510e859d32fce0109359069afa2734b3ca8eb90b.png?w=256&q=70&fm=webp&fit=max)
 
 ## Cybersecurity in the age of AI
 
@@ -34,7 +34,7 @@ Ten years after the first [DARPA Cyber Grand Challenge](https://www.darpa.mil/re
 
 Although the risks from AI-augmented cyberattacks are serious, there is reason for optimism: the same capabilities that make AI models dangerous in the wrong hands make them invaluable for finding and fixing flaws in important software—and for producing new software with far fewer security bugs. Project Glasswing is an important step toward giving defenders a durable advantage in the coming AI-driven era of cybersecurity.
 
-![](https://assets.claude.com/1c8f5ce2d49c7f8eb2c615e14d06eb70131e96fe.png?w=256&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/1c8f5ce2d49c7f8eb2c615e14d06eb70131e96fe.png?w=256&q=70&fm=webp&fit=max)
 
 ## Identifying vulnerabilities and exploits with Claude Mythos Preview
 
@@ -60,7 +60,7 @@ More information on the model’s capabilities, its safety properties, and its g
 
 We do not plan to make Claude Mythos Preview generally available, but our eventual goal is to enable our users to safely deploy Mythos-class models at scale—for cybersecurity purposes, but also for the myriad other benefits that such highly capable models will bring. To do so, we need to make progress in developing cybersecurity (and other) safeguards that detect and block the model’s most dangerous outputs. We plan to launch new safeguards with an upcoming Claude Opus model, allowing us to improve and refine them with a model that does not pose the same level of risk as Mythos Preview<sup>3</sup>.
 
-![](https://assets.claude.com/c22ac01f7f4b8d2e963a5958d2f8dc7565cd9c8d.png?w=256&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/c22ac01f7f4b8d2e963a5958d2f8dc7565cd9c8d.png?w=256&q=70&fm=webp&fit=max)
 
 ## Plans for Project Glasswing
 

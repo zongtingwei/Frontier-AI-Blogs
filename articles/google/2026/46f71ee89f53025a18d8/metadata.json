@@ -1,0 +1,47 @@
+{
+  "id": "46f71ee89f53025a18d8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:15:41+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Pre-launch admin controls to manage room controls on Google Meet hardware devices from Companion mode (turning on by default starting in January 2027)",
+  "published_at": "2026-12-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5097035538084474443",
+  "aliases": [],
+  "feed_published_at": "2026-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-03",
+  "content_hash": "5fdcfb8f181ca74deae13bd09783b49609a1e7fedae33a2961124c9b7df405e6",
+  "word_count": 772,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+  "last_checked_at": "2026-12-04T02:16:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "they can mute or unmute the room microphone, turn the room camera on or off, adjust camera framing"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:52+00:00",
+  "content_updated_at": "2026-12-04T02:16:52+00:00",
+  "path": "articles/google/2026/46f71ee89f53025a18d8",
+  "classification_input_hash": "0c47e76be3b15cbc8bb739ee447fc913a10229f6ac3448dd625483aa92dc518f"
+}

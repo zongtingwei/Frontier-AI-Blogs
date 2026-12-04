@@ -1,0 +1,50 @@
+{
+  "id": "ed2c642b50d26a43fdb5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/ads/customers/omnilux",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:54+00:00",
+  "title": "Omnilux sees early signs of new-customer lift with ChatGPT Ads",
+  "published_at": "2026-12-03",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/omnilux",
+  "description": "Omnilux, an at-home red-light skincare brand, is using ChatGPT Ads to reach new shoppers, with early measurement pointing to additional website visits and new-customer orders.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "4fa2e0143819bdd4eca6ff0e48c252c0148e94f0c89f1a3e583f4cb65f67fec0",
+  "word_count": 673,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/omnilux",
+  "last_checked_at": "2026-12-04T02:16:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Omnilux built its ads around the questions people ask as they explore red-light skincare"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:56+00:00",
+  "content_updated_at": "2026-12-04T02:16:56+00:00",
+  "path": "articles/openai/2026/ed2c642b50d26a43fdb5",
+  "classification_input_hash": "23d37f2e30b00af7294a42be12e2fb51cb2feb44bf8d23a56a077af05d9d01e2"
+}

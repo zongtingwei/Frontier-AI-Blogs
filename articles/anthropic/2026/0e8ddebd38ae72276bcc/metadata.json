@@ -1,0 +1,44 @@
+{
+  "id": "0e8ddebd38ae72276bcc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:33+00:00",
+  "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Understanding the business value of Claude Code",
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:56+00:00",
+  "published_at": "2026-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+  "description": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "53152e03ec9ce329ac77cbedddc6651fe0dc672b82ca50fcf1dbcac2d14c4c82",
+  "word_count": 623,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+  "last_checked_at": "2026-12-04T02:16:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "software engineering teams using Claude Code reported an average time saving of 46.7% across the four organizations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:58+00:00",
+  "content_updated_at": "2026-12-04T02:16:58+00:00",
+  "path": "articles/anthropic/2026/0e8ddebd38ae72276bcc",
+  "classification_input_hash": "23d42f6921c2253a3658bf771822afc9a76a34cf1907cf43942affa0227a7120"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "887e2b9debca8e86bea0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:33+00:00",
+  "url": "https://claude.com/customers/capitec",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:55+00:00",
+  "title": "How Capitec uses Claude to safely serve 26 million bank clients",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/capitec",
+  "description": "Capitec cut call-center handling time by about 30%. Read the case study to see how they use Claude.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c7c286b36f057c6b24461bad6f0dd0cc6563f4baa6228fc6d142c2674fbc911a",
+  "word_count": 1395,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/capitec",
+  "last_checked_at": "2026-12-04T02:16:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Rebuilt internet banking to staff pilot in four months with a single engineer and Claude Code"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:57+00:00",
+  "content_updated_at": "2026-12-04T02:16:57+00:00",
+  "path": "articles/anthropic/undated/887e2b9debca8e86bea0",
+  "classification_input_hash": "cc180da8b853c74926bd4dcde79f05655f3cef46552c79af4498158db1ada298"
+}

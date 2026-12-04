@@ -2,20 +2,29 @@
 
 [Tencent Hunyuan blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/tencent/productivity.md)
 
-**18 blog posts** · English summaries and archived originals
+**19 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 16 |
+| [2026](#2026) | 17 |
 | [2025](#2025) | 1 |
 | [2024](#2024) | 1 |
 
 ## 2026
 
 <details>
-<summary>View 16 blog posts</summary>
+<summary>View 17 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;03 | [Tencent Hunyuan Hy4: Benchmarking Open-Source Models on 140 Unsolved Math Problems](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.en.md) | [↗](https://hunyuan.tencent.com/hymath) | [Chinese](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 5 blog posts</summary>

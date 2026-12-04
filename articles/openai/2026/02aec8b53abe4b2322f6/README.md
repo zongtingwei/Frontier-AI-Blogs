@@ -1,17 +1,17 @@
-# OpenAI 将主动式个人助手 Dots 扩展至全球更多 ChatGPT 用户
+# ChatGPT Dots 个人助理扩大全球可用范围
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-12-02
 
-博客介绍 OpenAI 将 Dots——可持续承担任务、主动提供帮助的个人助手——面向全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划开放，并扩展至欧洲经济区、英国和瑞士，ChatGPT Enterprise 中默认启用。Dots 能主动处理日常与工作事务，例如监控账单异常、比价并申请退款、寻找房源、跟进销售线索和协助修 bug，并支持通过 1Password、ChatGPT Wallet（与美国运通、Chase、Mastercard、Visa 合作）完成登录和付款，以及通过 ChatGPT、Slack、电话、iMessage/RCS 等方式联系。博客还介绍了可查看任务进度的 Activity 视图、隐私中心、安全测试机制，以及工程师、财务和企业管理层的使用场景。
+博客宣布 Dots 主动式个人助理面向全球 Plus、Pro、Business Standard 和 Business Premium 计划开放，并在 ChatGPT Enterprise 默认启用，同时扩展至欧洲经济区、英国和瑞士。官方报告称自9月发布以来 Dots 在遵循指令、记忆偏好和判断何时执行或确认方面有改进。新增功能包括用 ChatGPT Wallet（与美国运通、Chase、万事达和Visa合作，仅限美国Plus/Pro用户）代为登录与结账、通过Slack、电话、iMessage/RCS等渠道联系 Dots、查看其进行中任务的活动视图，以及连接Google、Microsoft、iCloud等应用和10,000+插件目录。
 
 ### 用途
 
-了解 Dots 的适用计划范围与地区、具体功能（登录结账、多渠道触达、插件目录、企业工作流示例）以及隐私控制和使用额度规则，可用于评估其日常任务自动化和企业部署方案。
+了解 Dots 各订阅计划的具体可用范围、企业免费试用截止2027年1月13日及1月14日起计费的安排，以及隐私中心、钱包支付、插件生态等功能细节，可用于评估是否在企业或个人工作流中部署该助理。
 
 ### 证据与限制
 
-内容来自 OpenAI 官方博客，属于产品宣传性介绍；功能示例为官方描述或个别用户场景，未附独立评测数据。部分功能有地区和计划限制（如 Wallet 仅限美国 Plus 和 Pro 用户），Enterprise 免费试用截至 2027 年 1 月 13 日，之后于 1 月 14 日开始计费，实际可用性和定价以官方最新信息为准。
+文中列举的省钱、找房源、追踪销售等场景均为官方示例性描述，非独立验证结果；部分功能有地区和计划限制（如 Wallet 仅限美国Plus/Pro用户）；Enterprise 免费试用和计费日期为博客发布时信息，可能随后调整。
 
 [原文](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)

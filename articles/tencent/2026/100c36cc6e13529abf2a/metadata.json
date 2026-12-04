@@ -1,0 +1,49 @@
+{
+  "id": "100c36cc6e13529abf2a",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:16:02+00:00",
+  "url": "https://hunyuan.tencent.com/hymath",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+  "published_at": "2026-12-03",
+  "source_language": "en",
+  "source_identity": "hunyuan:100153",
+  "aliases": [],
+  "feed_published_at": "2026-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-04T02:16:53+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hymath",
+  "language": "en",
+  "page_published_at": "2026-12-03",
+  "content_hash": "7cfae0d010cf0b9e398638e20b443631a4de4c7670cd8965f6b915c6307ac0c7",
+  "word_count": 3424,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hymath",
+  "last_checked_at": "2026-12-04T02:16:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluated the closed-source frontier model GPT-6.1 Sol and its predecessor GPT-5.6 Sol",
+    "productivity": "AI to be a capable research assistant for mathematicians—helping search scattered literature, explore candidate proof strategies, and verify technical details"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:53+00:00",
+  "content_updated_at": "2026-12-04T02:16:53+00:00",
+  "path": "articles/tencent/2026/100c36cc6e13529abf2a",
+  "classification_input_hash": "6eb4dc9a28302f9807f2752f6024f0ff8ef4c2efe8a1a7796d6c641a07b42c81"
+}

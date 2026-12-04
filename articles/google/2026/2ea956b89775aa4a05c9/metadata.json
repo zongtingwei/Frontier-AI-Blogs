@@ -1,0 +1,71 @@
+{
+  "id": "2ea956b89775aa4a05c9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:48+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-03",
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+  "published_at": "2026-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+  "description": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+  "author": {
+    "@type": "Person",
+    "name": "Gaurav Mohta"
+  },
+  "resources": [
+    "https://huggingface.co/collections/ggml-org/medgemma-2",
+    "https://huggingface.co/collections/google/medgemma-2",
+    "https://huggingface.co/collections/nativ-community/medgemma-2",
+    "https://huggingface.co/litert-community/medgemma-2-e4b-it-litert-lm"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/google/medgemma-2",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/collections/ggml-org/medgemma-2",
+      "label": "llama.cpp"
+    },
+    {
+      "url": "https://huggingface.co/collections/nativ-community/medgemma-2",
+      "label": "MLX"
+    },
+    {
+      "url": "https://huggingface.co/litert-community/medgemma-2-e4b-it-litert-lm",
+      "label": "Hugging Face"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d823d2293b0b86f8a6edbc9fdc17ea3a996863991af403ecf0258d80c88a0d6d",
+  "word_count": 819,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+  "last_checked_at": "2026-12-04T02:16:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Built on Gemma 4 and trained on an expanded body of clinical knowledge",
+    "life-sciences": "Designed for clinician oversight, applications built on MedGemma 2 can help clinicians flag missing information, pull from authorized medical records"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:56+00:00",
+  "content_updated_at": "2026-12-04T02:16:56+00:00",
+  "path": "articles/google/2026/2ea956b89775aa4a05c9",
+  "classification_input_hash": "c1722d4438d2cfb8a71ba8a43c12cc48e46266c80131ba21d485a3872b6519aa"
+}

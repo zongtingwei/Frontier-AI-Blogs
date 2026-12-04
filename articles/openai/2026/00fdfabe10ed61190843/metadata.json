@@ -1,0 +1,50 @@
+{
+  "id": "00fdfabe10ed61190843",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/ads/customers/angi",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:56+00:00",
+  "title": "Angi scales efficient lead growth reaching homeowners in ChatGPT",
+  "published_at": "2026-09-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/angi",
+  "description": "Angi is scaling ChatGPT Ads from an early category test into an efficient growth channel for reaching homeowners as they research, plan, and decide whether to hire a pro.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "3b28a2eca568cacdf2ac1b7f26322875c4eb1bf95003c65e212f35dbcf093a26",
+  "word_count": 814,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/angi",
+  "last_checked_at": "2026-12-04T02:16:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "conversion-optimized campaigns allowed Angi to optimize toward lead growth, resulting in a meaningful step change in performance"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:59+00:00",
+  "content_updated_at": "2026-12-04T02:16:59+00:00",
+  "path": "articles/openai/2026/00fdfabe10ed61190843",
+  "classification_input_hash": "175faee7d8edfdd0d51d2436ff6b94dff218f7c8275b35522abafd4d84f138d5"
+}

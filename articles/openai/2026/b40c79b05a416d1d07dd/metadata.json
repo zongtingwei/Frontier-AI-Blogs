@@ -1,0 +1,50 @@
+{
+  "id": "b40c79b05a416d1d07dd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/ads/customers/loop",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:54+00:00",
+  "title": "Loop Earplugs builds on early success with product-feed ads",
+  "published_at": "2026-10-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/loop",
+  "description": "Early product-feed results are helping Loop Earplugs build a repeatable approach to ChatGPT Ads, with customer needs shaping its creative and purchase data guiding investment.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "f344fca110b3eb0345b92669a996a3fd96ab643d08f1dfa33889fbf8055be3d2",
+  "word_count": 811,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/loop",
+  "last_checked_at": "2026-12-04T02:16:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Loop uses purchase performance to guide its investment in ChatGPT Ads. The team starts campaigns with Maximize results, an automated bidding strategy."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:58+00:00",
+  "content_updated_at": "2026-12-04T02:16:58+00:00",
+  "path": "articles/openai/2026/b40c79b05a416d1d07dd",
+  "classification_input_hash": "049264f8b06aea3308a4436f99c8ccd35a039b780ac5120e05848e7e16619de0"
+}

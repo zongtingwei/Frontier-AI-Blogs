@@ -1,0 +1,49 @@
+{
+  "id": "e54294d7c674b628d992",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:28+00:00",
+  "url": "https://www.anthropic.com/research/2026-midterms",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-03T19:05:01.815Z",
+  "title": "Looking back on the 2026 midterms",
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "published_at": "2026-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-03",
+  "canonical_url": "https://www.anthropic.com/research/2026-midterms",
+  "description": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "583bf3e7c904e1499a4580c7b5c7f822a40250700e84fd47135354e38bb609b6",
+  "word_count": 1838,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/2026-midterms",
+  "last_checked_at": "2026-12-04T02:16:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude classified these conversations and we looked only at aggregated results, never at the conversations themselves."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:54+00:00",
+  "content_updated_at": "2026-12-04T02:16:54+00:00",
+  "path": "articles/anthropic/2026/e54294d7c674b628d992",
+  "classification_input_hash": "3d1324f83572ac5e14a5d5642b3dbeb569ed9b2315cdf96db4999d88444db0cc"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "0bdce28f74c45d31df93",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/ads/customers/stream",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:56+00:00",
+  "title": "Stream turns developer questions into qualified pipeline",
+  "published_at": "2026-09-01",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/stream",
+  "description": "By translating specific developer problems into context-rich campaigns, Stream is using ChatGPT Ads to reach technical buyers as they work out how to build and turn a new-channel test into a measurable pipeline.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "90799f93162b65d995c09d61a53ab62bd91e57f7325e5a3d66ab5b9e57e380c6",
+  "word_count": 905,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/stream",
+  "last_checked_at": "2026-12-04T02:16:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "They’re asking AI assistants, ‘How do I do this function with my app?’"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:58+00:00",
+  "content_updated_at": "2026-12-04T02:16:58+00:00",
+  "path": "articles/openai/2026/0bdce28f74c45d31df93",
+  "classification_input_hash": "454ca31e61e5f6771a65c0041ec5fe5b72958f44aecfd0c792abfe4c59ace790"
+}

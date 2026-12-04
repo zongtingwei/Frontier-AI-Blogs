@@ -1,0 +1,47 @@
+{
+  "id": "4346a676d698d15a2edc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:48+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-03",
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "published_at": "2026-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+  "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+  "author": {
+    "@type": "Person",
+    "name": "Trey Nguyen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "43150a96d1d4c8e210a4b7183575667de5f37165d84b09a40e9a6e42b44a85ed",
+  "word_count": 1302,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+  "last_checked_at": "2026-12-04T02:16:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The Interactions API now allows you to send a `system_input` step at any turn with system instruction or tool changes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:55+00:00",
+  "content_updated_at": "2026-12-04T02:16:55+00:00",
+  "path": "articles/google/2026/4346a676d698d15a2edc",
+  "classification_input_hash": "72e9b52c0046102911a70956994b8f8afbd1bde8e238b0dcc2b34082b189f77d"
+}

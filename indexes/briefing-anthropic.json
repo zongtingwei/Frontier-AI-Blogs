@@ -1,20 +1,101 @@
 {
-  "generated_at": "2026-12-03T02:56:08+00:00",
+  "generated_at": "2026-12-04T02:29:06+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-03T01:44:45+00:00",
-    "finished_at": "2026-12-03T01:50:48+00:00",
+    "started_at": "2026-12-04T02:13:29+00:00",
+    "finished_at": "2026-12-04T02:18:32+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10536,
-    "archived": 10536,
+    "discovered": 10574,
+    "archived": 10574,
     "pending": 0,
-    "new": 8,
-    "updated": 27,
+    "new": 32,
+    "updated": 4,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "e54294d7c674b628d992",
+      "source": "anthropic",
+      "title": "Looking back on the 2026 midterms",
+      "description": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:28+00:00",
+      "content_updated_at": "2026-12-04T02:16:54+00:00",
+      "canonical_url": "https://www.anthropic.com/research/2026-midterms",
+      "content_hash": "583bf3e7c904e1499a4580c7b5c7f822a40250700e84fd47135354e38bb609b6",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/e54294d7c674b628d992",
+      "word_count": 1838,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e54294d7c674b628d992/README.md",
+      "summary_en_path": "articles/anthropic/2026/e54294d7c674b628d992/README.en.md"
+    },
+    {
+      "id": "642c054c7600c4bdd7bc",
+      "source": "anthropic",
+      "title": "Containing AI agents with honeytokens",
+      "description": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:28+00:00",
+      "content_updated_at": "2026-12-04T02:16:54+00:00",
+      "canonical_url": "https://www.anthropic.com/research/honeytokens",
+      "content_hash": "7ab7636f1cf8d8947f5799f3ec1f6a743288ff5f9e8b9ac3fb04f16cc839fc35",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/642c054c7600c4bdd7bc",
+      "word_count": 1637,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/642c054c7600c4bdd7bc/README.md",
+      "summary_en_path": "articles/anthropic/2026/642c054c7600c4bdd7bc/README.en.md"
+    },
+    {
+      "id": "0e8ddebd38ae72276bcc",
+      "source": "claude",
+      "title": "Understanding the business value of Claude Code",
+      "description": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-04T02:14:33+00:00",
+      "content_updated_at": "2026-12-04T02:16:58+00:00",
+      "canonical_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "content_hash": "53152e03ec9ce329ac77cbedddc6651fe0dc672b82ca50fcf1dbcac2d14c4c82",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/0e8ddebd38ae72276bcc",
+      "word_count": 623,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/0e8ddebd38ae72276bcc/README.md",
+      "summary_en_path": "articles/anthropic/2026/0e8ddebd38ae72276bcc/README.en.md"
+    },
     {
       "id": "dea91792320c30c971b1",
       "source": "anthropic",
@@ -151,6 +232,31 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/21894885e9a508e5d498/README.md",
       "summary_en_path": "articles/anthropic/2026/21894885e9a508e5d498/README.en.md"
+    },
+    {
+      "id": "f059aa0bec0fcff542c0",
+      "source": "anthropic",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-04T02:14:28+00:00",
+      "content_updated_at": "2026-12-04T02:16:53+00:00",
+      "canonical_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "content_hash": "4c1cec2c77853b1043916619224551c0427192ef55744f4ea6def3b29ad792a2",
+      "tags": [],
+      "path": "articles/anthropic/2026/f059aa0bec0fcff542c0",
+      "word_count": 85,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/f059aa0bec0fcff542c0/README.md",
+      "summary_en_path": "articles/anthropic/2026/f059aa0bec0fcff542c0/README.en.md"
     },
     {
       "id": "ec5f5e52f3dab25a3a45",
@@ -1004,114 +1110,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/23e8ac3f97dad8c18289/README.md",
       "summary_en_path": "articles/anthropic/2026/23e8ac3f97dad8c18289/README.en.md"
-    },
-    {
-      "id": "a91f693ccfefbc443422",
-      "source": "alignment",
-      "title": "Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
-      "description": null,
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:21+00:00",
-      "content_updated_at": "2026-11-13T05:10:27+00:00",
-      "canonical_url": "https://alignment.anthropic.com/2026/homeopathic-learning",
-      "content_hash": "343e819f2c0df45eaf7fc768ab01fb006dccba4e7c4c32131ac5c6ec9676d843",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/a91f693ccfefbc443422",
-      "word_count": 1734,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.md",
-      "summary_en_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.en.md"
-    },
-    {
-      "id": "efcd29611b5022c67331",
-      "source": "claude",
-      "title": "JPMorganChase expands Claude Code to more employees across the firm",
-      "description": "JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.",
-      "published_at": "2026-11-09",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:13:19+00:00",
-      "canonical_url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
-      "content_hash": "77efd9c3a358c363df8a8a090eac2d7c3f027d1ffd69ea6ddd147096148b8d26",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/efcd29611b5022c67331",
-      "word_count": 437,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/efcd29611b5022c67331/README.md",
-      "summary_en_path": "articles/anthropic/2026/efcd29611b5022c67331/README.en.md"
-    },
-    {
-      "id": "6d32c6450e41928930d3",
-      "source": "claude-developers",
-      "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
-      "description": "Which Claude model to pick, what they cost, and how to use them together.",
-      "published_at": "2026-11-09",
-      "first_seen_at": "2026-11-13T05:03:19+00:00",
-      "content_updated_at": "2026-11-14T03:26:11+00:00",
-      "canonical_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
-      "content_hash": "b368b2ad310fd05c9c0436fa4bd9404d255a93d49953d83987f1a6aceb078046",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/6d32c6450e41928930d3",
-      "word_count": 3448,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6d32c6450e41928930d3/README.md",
-      "summary_en_path": "articles/anthropic/2026/6d32c6450e41928930d3/README.en.md"
-    },
-    {
-      "id": "2480d0f34bf4850ed842",
-      "source": "model-reports",
-      "title": "AI Organizations can be more effective but less aligned than individual agents",
-      "description": null,
-      "published_at": "2026-11-08",
-      "first_seen_at": "2026-11-13T15:05:15+00:00",
-      "content_updated_at": "2026-11-13T15:18:24+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2604.10290",
-      "content_hash": "d0a1d6638e2dc9a842950d74c6dc79d72f8f922e3975fd93961f8e00822cc09c",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/2480d0f34bf4850ed842",
-      "word_count": 16307,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/2026/ai-organizations"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.md",
-      "summary_en_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md"
     }
   ],
   "report_candidates": [

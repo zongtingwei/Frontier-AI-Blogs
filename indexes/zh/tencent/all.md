@@ -2,13 +2,13 @@
 
 [腾讯混元 博客索引](README.md) · [全部博客](all.md) · [English](../../en/tencent/all.md)
 
-共 28 篇中文摘要。
+共 29 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 23 |
+| [2026](#2026) | 24 |
 | [2025](#2025) | 2 |
 | [2024](#2024) | 1 |
 | [2023](#2023) | 2 |
@@ -16,13 +16,14 @@
 ## 2026
 
 <details>
-<summary>查看 23 篇博客</summary>
+<summary>查看 24 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 1 篇</summary>
+<summary><strong>2026-12</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;03 | [腾讯混元 Hy4：用140个未解数学问题评测开源模型并给出证明结果](../../../articles/tencent/2026/100c36cc6e13529abf2a/README.md) | [↗](https://hunyuan.tencent.com/hymath) |
 | 2026&#8209;12&#8209;01 | [HyBioBench：基于真实生命科研任务的 AI Agent 基准](../../../articles/tencent/2026/8b34079a68046c04309b/README.md) | [↗](https://hunyuan.tencent.com/hybiobench) |
 
 </details>

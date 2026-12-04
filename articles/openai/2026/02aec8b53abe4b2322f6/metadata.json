@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-12-02T21:11:42.294Z",
+  "sitemap_lastmod": "2026-12-03T23:21:29.754Z",
   "title": "Bringing dots to more people in ChatGPT",
   "published_at": "2026-12-02",
   "aliases": [],
   "feed_published_at": "2026-12-02",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-03T01:48:00+00:00",
+  "last_attempt_at": "2026-12-04T02:16:59+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
   "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
@@ -32,12 +32,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-02",
-  "content_hash": "64bc8eb2c976ebc59d9a78fda0fc02d60908e9e500dc9d18176d6896925c05e0",
-  "word_count": 1573,
+  "content_hash": "0c4c0c45bb535769b6743aff7cd508bcb16ee0e613064b54eeeb60cd5c934bc0",
+  "word_count": 1566,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "last_checked_at": "2026-12-03T01:48:03+00:00",
+  "last_checked_at": "2026-12-04T02:17:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,11 +45,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "During bug bashes, dots triage reports, run tests, and update Linear tickets so engineers can start on fixes sooner."
+    "productivity": "For finance teams, dots gather each department’s budget and flag discrepancies at month-end, leaving more time to investigate why the numbers don’t match."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:23:00+00:00",
-  "content_updated_at": "2026-12-03T01:48:03+00:00",
+  "content_updated_at": "2026-12-04T02:17:03+00:00",
   "path": "articles/openai/2026/02aec8b53abe4b2322f6",
-  "classification_input_hash": "6d21e1a55320c3beeed816c3274957f7669297dbccd4ebb36159a54e63391ea1"
+  "classification_input_hash": "9c5ab9f3f0d03af7cfaf5e47785bff03a26c2b30346cb8b7c5e04ed9f6b067f8"
 }

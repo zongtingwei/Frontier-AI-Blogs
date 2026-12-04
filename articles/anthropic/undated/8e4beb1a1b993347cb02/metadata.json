@@ -1,0 +1,43 @@
+{
+  "id": "8e4beb1a1b993347cb02",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:33+00:00",
+  "url": "https://claude.com/customers/solve-intelligence",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:55+00:00",
+  "title": "Solve Intelligence delivers quality and efficiency gains in patent work with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/solve-intelligence",
+  "description": "Solve Intelligence delivers efficiency gains averaging around 60%. Read the case study to see how they build on the Claude Platform. ",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e20cc6998a06fe2dd49680ab3a2b049d00e5475a16b78af98d3a7237ee26eedb",
+  "word_count": 1017,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/solve-intelligence",
+  "last_checked_at": "2026-12-04T02:16:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "invalidity work, where a team must show a patent’s claims aren’t new, Claude interprets the claims, generates search strategies"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:57+00:00",
+  "content_updated_at": "2026-12-04T02:16:57+00:00",
+  "path": "articles/anthropic/undated/8e4beb1a1b993347cb02",
+  "classification_input_hash": "21628707c1bdc2cd0d1a49539aa9a48d5c0309aaf18be37a2dd4ff1510e048b3"
+}

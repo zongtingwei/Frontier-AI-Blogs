@@ -1,0 +1,47 @@
+{
+  "id": "ff51c8bb5c69a9f804b4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:15:41+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Redesigned homepage agenda for Google Meet hardware devices",
+  "published_at": "2026-12-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-668920414143362926",
+  "aliases": [],
+  "feed_published_at": "2026-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-03",
+  "content_hash": "b35d4903138fdab893f5e0d972db34ffcbf8ab65d468d8869a6d43c76ed1a03a",
+  "word_count": 335,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html",
+  "last_checked_at": "2026-12-04T02:16:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The room home screen now displays today’s scheduled meetings as redesigned agenda cards."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:52+00:00",
+  "content_updated_at": "2026-12-04T02:16:52+00:00",
+  "path": "articles/google/2026/ff51c8bb5c69a9f804b4",
+  "classification_input_hash": "9e57213931af5b7889eaa3327a0d07c43f99468036bdcd49e355a227a4bbca56"
+}

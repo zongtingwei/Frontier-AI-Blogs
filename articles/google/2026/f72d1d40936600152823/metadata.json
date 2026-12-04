@@ -1,0 +1,50 @@
+{
+  "id": "f72d1d40936600152823",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:48+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "sitemap_lastmod": "2026-12-03",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "published_at": "2026-12-03",
+  "aliases": [],
+  "feed_published_at": "2026-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "modified_at": "2026-12-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+  "description": "Simplify your 2026 holiday planning with Gemini trends for gift shopping, travel, and cooking. Use these expert prompts to get started. Try them now.",
+  "author": {
+    "@type": "Person",
+    "name": "Sarah Armstrong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-12-03",
+  "content_hash": "d8cdf1181293c634c86563b8f564f960a47b3422852dc44ab03843ec4172bc79",
+  "word_count": 1685,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+  "last_checked_at": "2026-12-04T02:16:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "people are turning to the Gemini app for help keeping on top of it all — in all sorts of ways"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:54+00:00",
+  "content_updated_at": "2026-12-04T02:16:54+00:00",
+  "path": "articles/google/2026/f72d1d40936600152823",
+  "classification_input_hash": "f6f7244fa948a829f0cd2387f2618a02b6ce703fef69009579a7931330370fea"
+}

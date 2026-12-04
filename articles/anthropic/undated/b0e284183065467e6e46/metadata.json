@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-10T17:15:14.000Z",
-  "last_attempt_at": "2026-11-13T05:19:27+00:00",
+  "sitemap_lastmod": "2026-12-03T17:21:00.557Z",
+  "last_attempt_at": "2026-12-04T02:16:56+00:00",
   "title": "Project Glasswing",
   "published_at": null,
   "date_source": null,
@@ -19,8 +19,8 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "608203d59805b13caf148966315833a3c545197da8a7163d1683f2a63823ec28",
-  "word_count": 2004,
+  "content_hash": "62bff85ad99b66b5320b60950159d8f7c260c2bce00d9c6a902ad90d5ba9a1f4",
+  "word_count": 2312,
   "tags": [
     "llm"
   ],
@@ -29,15 +29,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/glasswing",
-  "last_checked_at": "2026-11-13T05:19:28+00:00",
+  "last_checked_at": "2026-12-04T02:16:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:47+00:00",
-  "content_updated_at": "2026-11-13T05:10:47+00:00",
+  "content_updated_at": "2026-12-04T02:16:58+00:00",
   "path": "articles/anthropic/undated/b0e284183065467e6e46",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "8764f9e64aac4c7c397dc03a4cbb3537ae1b2e8f2c74c6f6ebe19008d9a2a240",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "classification_input_hash": "7d64280e7ac3f589ae34c8d3b2898ddf2688032ec080a9521157b7689ee3d066"
 }

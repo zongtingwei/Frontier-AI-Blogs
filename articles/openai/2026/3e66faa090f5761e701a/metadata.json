@@ -1,0 +1,54 @@
+{
+  "id": "3e66faa090f5761e701a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:16+00:00",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-12-03T18:41:43.281Z",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "published_at": "2026-12-03",
+  "aliases": [],
+  "feed_published_at": "2026-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/pillsbury",
+  "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-03",
+  "content_hash": "fd4a86eecd634864eae7fca725c80acc95c2b1a193db2405202c09afa1effb7c",
+  "word_count": 612,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/pillsbury",
+  "last_checked_at": "2026-12-04T02:16:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:55+00:00",
+  "content_updated_at": "2026-12-04T02:16:55+00:00",
+  "path": "articles/openai/2026/3e66faa090f5761e701a",
+  "classification_input_hash": "5a1894e30745f4a855547b838894fbc822e15b6705aea27955c86fde12798d0d"
+}

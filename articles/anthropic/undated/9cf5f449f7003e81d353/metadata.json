@@ -1,0 +1,43 @@
+{
+  "id": "9cf5f449f7003e81d353",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:33+00:00",
+  "url": "https://claude.com/customers/etoro",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:55+00:00",
+  "title": "etoro rebuilds its apps, agents, and brand with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/etoro",
+  "description": "etoro fixes bugs 19x faster and rebuilt its mobile app in months. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e3db61c06a5fb2b1a50ae02771d8d0d4209fc93a9adb25ab5329f234e2a1a31e",
+  "word_count": 1533,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/etoro",
+  "last_checked_at": "2026-12-04T02:16:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AutoFix picks up bugs in the new mobile app and resolves them unattended. According to etoro, bug fixing is 19 times faster"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:56+00:00",
+  "content_updated_at": "2026-12-04T02:16:56+00:00",
+  "path": "articles/anthropic/undated/9cf5f449f7003e81d353",
+  "classification_input_hash": "887274827849e9ac38b26fd34086360b1cfce9feec830f975da7b0911df4760f"
+}

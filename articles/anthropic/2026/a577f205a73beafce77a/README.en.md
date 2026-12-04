@@ -4,14 +4,14 @@
 
 Published: 2026-06-30
 
-The article introduces Claude Science, launched at the time as a beta, which integrates literature, scientific databases, analysis tools, and compute resources into a single work environment where orchestrating, specialist, and review agents carry out research tasks. The platform keeps code, environments, and operation histories for artifacts such as charts, connects to local or cluster resources, and can reuse laboratory workflows. Cases cover target nomination for an organization, long-form literature reviews, and glioma genetic analysis; research teams self-reported analysis speedups, though the validation methods and evidence scope differ across the cases.
+Anthropic announced the beta of Claude Science, an AI workbench that integrates literature analysis, code execution, figure and manuscript generation, and database queries in one research environment, with outputs accompanied by auditable code and environment records for reproducibility. It runs on local machines, Anthropic cloud, lab Linux servers, HPC, or users' own clusters, includes domain plugins (genomics, single-cell, proteomics, cheminformatics), and a reviewer agent that checks citations and calculations. Case studies include Manifold Bio's target screening, the Allen Institute's multi-agent review workflow (previously taking about two years, now about 10 reviews), and UCSF's glioma germline variant analysis (about one-tenth the original time, independently verified).
 
 ## Practical use
 
-Useful for planning traceable single-cell analysis, structure prediction, and literature review workflows, and shows how to bring existing tools, clusters, and human review into a research workbench.
+Readers learn the workbench's core features (reproducible outputs, compute hosting, queries across sources like UniProt, PDB, and Ensembl, custom pipelines saved as skills), availability (beta for Pro/Max/Ultra/Team/Enterprise), and discounted Team plans for academic institutions and nonprofit labs.
 
 ## Evidence and limitations
 
-This is a beta product introduction; the efficiency cases are mainly user-reported, and while some analyses were independently verified by teams, that does not mean the results generalize. Target nomination is not drug efficacy or clinical validation, and although raw data can stay in lab systems, the context needed for analysis is still sent to Claude.
+The product is in beta; features and availability are subject to official updates. Efficiency figures in user cases (e.g., two years reduced to about one-tenth the time) are user-reported; the UCSF case says the team independently verified results, but the post does not disclose verification details, and no general guarantee of analytical correctness is implied.
 
 [Source](https://www.anthropic.com/news/claude-science-ai-workbench)

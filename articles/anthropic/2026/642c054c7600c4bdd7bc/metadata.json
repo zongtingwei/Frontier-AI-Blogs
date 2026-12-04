@@ -1,0 +1,56 @@
+{
+  "id": "642c054c7600c4bdd7bc",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T02:14:28+00:00",
+  "url": "https://www.anthropic.com/research/honeytokens",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-03T16:05:18.153Z",
+  "title": "Containing AI agents with honeytokens",
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T02:16:52+00:00",
+  "published_at": "2026-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-03",
+  "canonical_url": "https://www.anthropic.com/research/honeytokens",
+  "description": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/honeytokens"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/honeytokens",
+      "label": "Rust implementation"
+    }
+  ],
+  "language": "en",
+  "content_hash": "7ab7636f1cf8d8947f5799f3ec1f6a743288ff5f9e8b9ac3fb04f16cc839fc35",
+  "word_count": 1637,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/honeytokens",
+  "last_checked_at": "2026-12-04T02:16:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T02:16:54+00:00",
+  "content_updated_at": "2026-12-04T02:16:54+00:00",
+  "path": "articles/anthropic/2026/642c054c7600c4bdd7bc",
+  "classification_input_hash": "da59c7f5ba81e32b6c86f93a601319396ad30815cf9aa18705cb53eb0958aa8a"
+}
