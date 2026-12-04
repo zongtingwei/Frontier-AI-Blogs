@@ -81,7 +81,6 @@ Google 包含 Gemini、Workspace 与 DeepMind；Qwen、混元和豆包包含各�
 
 [OpenAI](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=openai&topic=life-sciences) · [Anthropic](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=anthropic&topic=life-sciences) · [Google](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=google&topic=life-sciences) · [阿里 Qwen](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=qwen&topic=life-sciences) · [腾讯混元](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=tencent&topic=life-sciences) · [字节豆包](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=bytedance&topic=life-sciences)
 
-按正文内容归类，同一博客可属于多个专题。
 
 ## 技术报告与模型卡
 
@@ -94,6 +93,6 @@ Google 包含 Gemini、Workspace 与 DeepMind；Qwen、混元和豆包包含各�
 
 ## 每日更新
 
-每天收录更新大厂博客
+每天收录更新大厂博客.
 
 [更新记录](digests/README.md) · [收录概览](reports/coverage.md)
