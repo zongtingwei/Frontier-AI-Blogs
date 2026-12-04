@@ -87,7 +87,7 @@ Categories follow the substantive content; a blog may belong to multiple topics.
 
 ## Technical reports & model cards
 
-[OpenAI](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=openai&kind=report) · [Anthropic](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=anthropic&kind=report)
+[OpenAI](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=openai&kind=report) · [Anthropic](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=anthropic&kind=report) · [Google](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=google&kind=report) · [Alibaba Qwen](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=qwen&kind=report) · [Tencent Hunyuan](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=tencent&kind=report) · [ByteDance Doubao](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=bytedance&kind=report)
 
 Reports have separate Chinese and English summaries, official source links and archived PDFs.
 

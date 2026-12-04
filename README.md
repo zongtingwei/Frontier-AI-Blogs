@@ -85,7 +85,7 @@ Google 包含 Gemini、Workspace 与 DeepMind；Qwen、混元和豆包包含各�
 
 ## 技术报告与模型卡
 
-[OpenAI](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=openai&kind=report) · [Anthropic](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=anthropic&kind=report)
+[OpenAI](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=openai&kind=report) · [Anthropic](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=anthropic&kind=report) · [Google](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=google&kind=report) · [阿里 Qwen](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=qwen&kind=report) · [腾讯混元](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=tencent&kind=report) · [字节豆包](https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=bytedance&kind=report)
 
 
 ## 搜索与趋势
