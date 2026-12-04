@@ -50,5 +50,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:36:39+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "672f4dee2a7e0ff8db3dfbad86247fbb505c36bb996ea1f465b74af41b6e259f"
+  "classification_input_hash": "672f4dee2a7e0ff8db3dfbad86247fbb505c36bb996ea1f465b74af41b6e259f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "507248648d2f25f7e22945a1e2b581f94bf42d15fecf81435680abff3743fb10",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Correspondence: Tharun Sankar (tsankar@google.com)",
+    "reason": "Google Research is listed as an author affiliation, reinforced by the corresponding author's Google email; the other affiliations are not eligible companies.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:15+00:00"
+  }
 }

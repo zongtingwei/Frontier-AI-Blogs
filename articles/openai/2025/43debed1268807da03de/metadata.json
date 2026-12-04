@@ -56,5 +56,16 @@
     "llm": "GPT-4o’s vision capabilities with advanced reasoning through reinforcement learning.",
     "productivity": "integrate and automate short, repetitive tasks in broader environments—ranging from internal\nprocess automation and end-to-end browser testing to consumer applications."
   },
-  "classification_input_hash": "776c9642e465b6f9419e4c9d5766d54791e8189a25af7e12ad3a28b31136a607"
+  "classification_input_hash": "776c9642e465b6f9419e4c9d5766d54791e8189a25af7e12ad3a28b31136a607",
+  "ownership": {
+    "version": 1,
+    "file_hash": "72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/operator_system_card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

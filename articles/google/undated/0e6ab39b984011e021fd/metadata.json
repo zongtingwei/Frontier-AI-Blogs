@@ -49,5 +49,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:27:15+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "cc22bd7493f428b3f3d37ca2ccd0a50e931718df5b5cbbf118968b78afcc760f"
+  "classification_input_hash": "cc22bd7493f428b3f3d37ca2ccd0a50e931718df5b5cbbf118968b78afcc760f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "59ae9aac4ba8a6243e36ca5b86bc6cb5e03d74b910bd40cf1b3cc38d97e9ddf9",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepMind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment/sc2le.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

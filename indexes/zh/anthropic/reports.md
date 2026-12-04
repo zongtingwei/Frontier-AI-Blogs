@@ -4,7 +4,7 @@
 
 **149 份报告** · PDF、原文与中英文摘要
 
-[官方 System Cards 目录](https://www.anthropic.com/system-cards)
+[官方来源](https://www.anthropic.com/system-cards)
 
 [System Card](#system-card) · [Model Card](#model-card) · [技术报告](#technical-report)
 
@@ -149,7 +149,7 @@
 </details>
 
 <details>
-<summary><strong>2025</strong> · 22 份报告</summary>
+<summary><strong>2025</strong> · 21 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -173,7 +173,6 @@
 | 2025-05-01 | [Anthropic ASL-3 部署与安全标准实施报告](../../../articles/anthropic/undated/9c03dfa6d00f2c18f25a/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/9c03dfa6d00f2c18f25a/files/df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124.pdf?raw=1) |
 | 2025-03-28 | [Auditing language models for hidden objectives：训练隐藏目标模型并测试对齐审计技术的研究报告](../../../articles/anthropic/2025/187750e670423f1505f1/README.md) | 大模型 | [PDF](../../../articles/anthropic/2025/187750e670423f1505f1/files/6cea87ef4a49ef861ce9c37a3aeef3d82dced5c70028a5b924211bb27773b60a.pdf?raw=1) |
 | 2025-02-24 | [Forecasting Rare Language Model Behaviors：用elicitation probability scaling law预测大规模部署下的罕见风险](../../../articles/anthropic/2025/233f08ae0846aadbc2e6/README.md) | 大模型 | [PDF](../../../articles/anthropic/2025/233f08ae0846aadbc2e6/files/650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc.pdf?raw=1) |
-| 2025-02-08 | [SAE 研究报告：语言模型中的实体识别方向与知识感知幻觉机制](../../../articles/anthropic/2025/c9e869448429e5997616/README.md) | 大模型 | [PDF](../../../articles/anthropic/2025/c9e869448429e5997616/files/e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b.pdf?raw=1) |
 | 2025-01-31 | [Constitutional Classifiers：基于宪法的分类器防御通用越狱攻击技术报告](../../../articles/anthropic/2025/2d454deae01c7a1e75af/README.md) | 大模型 | [PDF](../../../articles/anthropic/2025/2d454deae01c7a1e75af/files/9eeb537ebf4bf47a76284f5c82fe37c6c71f5ca57d93dedc7a9a269beb3c1a7e.pdf?raw=1) |
 
 </details>
@@ -194,7 +193,7 @@
 </details>
 
 <details>
-<summary><strong>2023</strong> · 5 份报告</summary>
+<summary><strong>2023</strong> · 6 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -202,6 +201,7 @@
 | 2023-12-06 | [语言模型决策中的歧视评估与提示干预](../../../articles/anthropic/2023/3964682ae26d5a779bcb/README.md) | 大模型 | [PDF](../../../articles/anthropic/2023/3964682ae26d5a779bcb/files/d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725.pdf?raw=1) |
 | 2023-10-20 | [宪法式 AI 中具体原则与一般原则的效果比较](../../../articles/anthropic/2023/7f7c80d8e39292f21616/README.md) | 大模型 | [PDF](../../../articles/anthropic/2023/7f7c80d8e39292f21616/files/c7032c9efe26a2999efd333b9a99995d327d8e4e75705b8d715e1fb6dda854e5.pdf?raw=1) |
 | 2023-08-07 | [利用影响函数研究大语言模型的训练数据归因与泛化](../../../articles/anthropic/2023/c5778bf66b0166550951/README.md) | 大模型 | [PDF](../../../articles/anthropic/2023/c5778bf66b0166550951/files/74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e.pdf?raw=1) |
+| 2023-06-20 | [大语言模型辅助 Polis 大规模公共讨论的机会与风险](../../../articles/anthropic/2023/25ee161a9d20c8278065/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2023/25ee161a9d20c8278065/files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf?raw=1) |
 | 2023-02-18 | [大型语言模型道德自我纠正能力评估报告](../../../articles/anthropic/2023/8cec42a82018e48a29d9/README.md) | 大模型 | [PDF](../../../articles/anthropic/2023/8cec42a82018e48a29d9/files/5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487.pdf?raw=1) |
 
 </details>
@@ -266,5 +266,3 @@
 | 未标注日期 | [2026年8月风险报告：模型失配、研发自动化与生化风险](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
-
-

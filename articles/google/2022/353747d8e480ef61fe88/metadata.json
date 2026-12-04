@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:30:59+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "f1e1722cb6bcfe7c32255ee198991d326f706daa60096ecf81acf298261b349a"
+  "classification_input_hash": "f1e1722cb6bcfe7c32255ee198991d326f706daa60096ecf81acf298261b349a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e2dfe1e7e977dc07723506c82bf237d42c4d24bb14960529222ad95a734e4158",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Matthew W. Hoffman*† , Bobak Shahriari*† , John Aslanides† , Gabriel Barth-Maron†\n                                         DeepMind",
+    "reason": "The author list explicitly includes both DeepMind and Google Research, Brain Team affiliations.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:09+00:00"
+  }
 }

@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Gemma outperforms similarly sized open models on 11 out of 18 text-based tasks, and we present comprehensive evaluations of safety and responsibility aspects of the models, alongside a detailed description of model development."
   },
-  "classification_input_hash": "788334ad63df5d8cab14b74286d4257d398391f732dc80f9e34485069f6f9f72"
+  "classification_input_hash": "788334ad63df5d8cab14b74286d4257d398391f732dc80f9e34485069f6f9f72",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f8910d5657c8b26d8e3ce98ddbfe798d6f96be236b1e9598cad65736f5578a18",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

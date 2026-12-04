@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 3.5 Flash-Lite was evaluated across a range of benchmarks, including reasoning, coding, agentic, multimodal capabilities, and long-context."
   },
-  "classification_input_hash": "3550edeea557021cf52fd40b41ab71b8631d51b6afb6c0ed79f93127a38c20c8"
+  "classification_input_hash": "3550edeea557021cf52fd40b41ab71b8631d51b6afb6c0ed79f93127a38c20c8",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d4d8e79d69377a5d1add81b7833197f3e84dd6ebe983b5d5a39f1530e2052571",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-5-Flash-Lite-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

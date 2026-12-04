@@ -6,7 +6,7 @@
 
 **[浏览全部博客](all.md)**
 
-
+**[技术报告与 System/Model Card](reports.md)**
 
 ## 按专题浏览
 

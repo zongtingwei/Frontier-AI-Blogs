@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:27:46+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "436aac3d45d05985b2ec20d4b72b603071df6964437d947a75e67b1b204e036a"
+  "classification_input_hash": "436aac3d45d05985b2ec20d4b72b603071df6964437d947a75e67b1b204e036a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "edba899be9381aaba69f71467e83fe64aac5bc4a61a779a8ecbaafa270c60e48",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Alexander Sasha Vezhnevets                                                                      VEZHNICK @ GOOGLE . COM\n                                        Simon Osindero                                                                                  OSINDERO @ GOOGLE . COM\n                                        Tom Schaul                                                                                        SCHAUL @ GOOGLE . COM",
+    "reason": "The authors have Google email addresses and the paper explicitly lists DeepMind as their affiliation.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:17+00:00"
+  }
 }

@@ -50,5 +50,16 @@
   "file_updated_at": "2026-11-13T14:59:51+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {},
-  "classification_input_hash": "4b57168978a3b929786d95ad6c30efa1a9564fac6652fa2d6dcde13fec84ebb2"
+  "classification_input_hash": "4b57168978a3b929786d95ad6c30efa1a9564fac6652fa2d6dcde13fec84ebb2",
+  "ownership": {
+    "version": 1,
+    "file_hash": "056faead316ea9a8eb01000cb9c548e79e21ad09a0684c3d52bbc1093183ac89",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/e8d50c167ad47beeb03d6109a4a484be95cb38ea.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

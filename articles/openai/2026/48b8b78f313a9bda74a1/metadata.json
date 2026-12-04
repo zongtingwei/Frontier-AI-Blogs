@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "In this section, we evaluate model robustness to jailbreaks: adversarial\npromptsdesignedtocircumventmodelrefusaltrainingandelicitharmful\nassistance."
   },
-  "classification_input_hash": "40fa70397f722da1c6a01d103d9e167471de58b381cebe3d17b601de936824ec"
+  "classification_input_hash": "40fa70397f722da1c6a01d103d9e167471de58b381cebe3d17b601de936824ec",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-october/gpt-6-october.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

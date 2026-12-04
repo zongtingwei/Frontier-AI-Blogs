@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:24:49+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "b081f9edf43bb35f982d1a887f65eaf1909124af8f750533423fb8aba99d3a5c"
+  "classification_input_hash": "b081f9edf43bb35f982d1a887f65eaf1909124af8f750533423fb8aba99d3a5c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "325d47327e008eb8606ece1017e1812607402cada7ce79b5f0d490ef2c816d96",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Max Jaderberg∗, Volodymyr Mnih* , Wojciech Marian Czarnecki*\nTom Schaul, Joel Z Leibo, David Silver & Koray Kavukcuoglu\nDeepMind\nLondon, UK",
+    "reason": "All authors affiliated with DeepMind, London.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:08+00:00"
+  }
 }

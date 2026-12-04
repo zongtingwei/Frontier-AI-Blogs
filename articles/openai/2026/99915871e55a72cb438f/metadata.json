@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "In these newly developed evaluations, we use real audio examples from\nusers who have chosen to share their voice interactions to help improve\nourmodels."
   },
-  "classification_input_hash": "06294bc755d87667110fee8731094306377564d53838bdc742cccece04ef23dc"
+  "classification_input_hash": "06294bc755d87667110fee8731094306377564d53838bdc742cccece04ef23dc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-live/gpt-live.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

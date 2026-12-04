@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Flamingo models fuse large LMs with powerful visual embeddings – each separately pretrained and\nfrozen – by adding novel architecture components in between."
   },
-  "classification_input_hash": "a654cf77d64b0eab2ef62aa4aa966d5570c6cc6e5e5320017ef02583b38b2eaf"
+  "classification_input_hash": "a654cf77d64b0eab2ef62aa4aa966d5570c6cc6e5e5320017ef02583b38b2eaf",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1ab9af1df6d6c74c0ed712bb4ebdb2edd13bd3e76590ce0cd944cbb1d43593e2",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/tackling-multiple-tasks-with-a-single-visual-language-model/flamingo.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

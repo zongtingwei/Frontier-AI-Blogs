@@ -60,5 +60,16 @@
     "llm": "Claude Opus 4.8 is a new large language model from Anthropic.",
     "productivity": "Claude was asked to babysit pull requests and to diagnose and fix CI (continuous\nintegration) failures until a set of pull requests were mergeable."
   },
-  "classification_input_hash": "fe032fa25d47ef7e9f60f6fd304b8382e917d75cc09a8a797cb8d7da623a1ab9"
+  "classification_input_hash": "fe032fa25d47ef7e9f60f6fd304b8382e917d75cc09a8a797cb8d7da623a1ab9",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

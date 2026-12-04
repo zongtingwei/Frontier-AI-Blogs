@@ -59,5 +59,16 @@
     "llm": "We assessed Claude Sonnet 5 for the presence of concerning misalignment-related \n behaviors",
     "productivity": "Tasks mirror actual professional work products including \n documents, slides, diagrams, and spreadsheets."
   },
-  "classification_input_hash": "ecba2364ed6f62cd7e268859384a40c0baf4d786d836affce7e3940e51ae86d3"
+  "classification_input_hash": "ecba2364ed6f62cd7e268859384a40c0baf4d786d836affce7e3940e51ae86d3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

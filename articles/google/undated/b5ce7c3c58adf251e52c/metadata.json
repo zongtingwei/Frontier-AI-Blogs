@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "We develop an approach to address the risk of harms consequential enough to significantly harm humanity. We identify four areas of risk: misuse, misalignment, mistakes, and structural risks."
   },
-  "classification_input_hash": "3d3528f385890aaf3cda7ae977398b6863af529067465e13e4d1795faf891052"
+  "classification_input_hash": "3d3528f385890aaf3cda7ae977398b6863af529067465e13e4d1795faf891052",
+  "ownership": {
+    "version": 1,
+    "file_hash": "df07271eead6a248a9f591f6c3f2f0bd3bbb2cf5b19bc1f04463bada732be285",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

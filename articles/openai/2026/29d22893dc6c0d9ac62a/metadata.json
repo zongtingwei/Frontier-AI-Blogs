@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "This case study asks whether an analyst can recover direct disease log-odds effects for two nearby\nproteins from protein and disease association summaries, a locus correlation reference, and pro-\ntein measurement records."
   },
-  "classification_input_hash": "a96504fcfc32d2b3fa200a61e4ca0f2c6398dcb4a4bf3f3331f1c5b90756d537"
+  "classification_input_hash": "a96504fcfc32d2b3fa200a61e4ca0f2c6398dcb4a4bf3f3331f1c5b90756d537",
+  "ownership": {
+    "version": 1,
+    "file_hash": "fdc06b6f69b570b0f91523c81ac3016030f2c04c42453b35c2b3a04a29a0c94d",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/genebench-pro/protein-drug-targets-linked-genetic-locus.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

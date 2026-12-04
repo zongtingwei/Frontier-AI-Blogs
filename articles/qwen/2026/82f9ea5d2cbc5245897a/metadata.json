@@ -56,5 +56,16 @@
     "llm": "We present Qwen3-Coder-Next, an open-weight language model specialized for coding agents.",
     "productivity": "delivers strong performance across a wide range of coding benchmarks and real-world developer workflows"
   },
-  "classification_input_hash": "61bafdadaed3bf41cc805224c5f967d5439594a387aaab9634c4fc3f6818d8fc"
+  "classification_input_hash": "61bafdadaed3bf41cc805224c5f967d5439594a387aaab9634c4fc3f6818d8fc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a0a957439a2f069556b8f50b2e48630368014b507a6a8f9f8b6f233461efd252",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen3-Coder/main/qwen3_coder_next_tech_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

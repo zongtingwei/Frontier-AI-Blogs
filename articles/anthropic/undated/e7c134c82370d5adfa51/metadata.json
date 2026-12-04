@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "A team of Claude agents working in parallel wrote the statements, checked one another’s statements, and proved them."
   },
-  "classification_input_hash": "6f34bddb4644a7c50bbeac0ceb84d967a9120203fcc69df3ac0247481da4db0c"
+  "classification_input_hash": "6f34bddb4644a7c50bbeac0ceb84d967a9120203fcc69df3ac0247481da4db0c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0e469ae87a0318cef9aa9fc653aabaeead0d5ebd3e31f3f1fa9b077be746a118",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

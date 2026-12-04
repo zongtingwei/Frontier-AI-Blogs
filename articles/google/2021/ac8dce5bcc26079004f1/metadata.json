@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:34:24+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "7ee71a8a47525d59ada2713ef0efdae86f4d5a665c80f9db5f8b9525aed2542a"
+  "classification_input_hash": "7ee71a8a47525d59ada2713ef0efdae86f4d5a665c80f9db5f8b9525aed2542a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "545e43aac6b013aecb94e628c912b144729003b2259c23cce059bf3968471cf7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google Quantum AI, Mountain View, CA, USA",
+    "reason": "Several authors from Google Quantum AI; others from Berkeley and Columbia (not listed companies).",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:21+00:00"
+  }
 }

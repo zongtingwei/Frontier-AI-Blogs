@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We pre-trained an LSTM and apply MbPA to the weights and biases of the output softmax layer."
   },
-  "classification_input_hash": "591290a0f233a3506602933c2b278dcd372123789cc9b1e2c466bdd475bb15e7"
+  "classification_input_hash": "591290a0f233a3506602933c2b278dcd372123789cc9b1e2c466bdd475bb15e7",
+  "ownership": {
+    "version": 1,
+    "file_hash": "52cdd78bcb464e536e9d3f269b1d5518589a92057fac77bccb22f228d7e40ce3",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "DeepMind\n                                            London, UK\n                                            {psprechmann, sidmj, jwrae, apritzel,\n                                            adriap, buria, vinyals,\n                                            dhcontact, razp, cblundell}@google.com",
+    "reason": "All authors are affiliated with DeepMind, and their author emails use google.com addresses.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:04+00:00"
+  }
 }

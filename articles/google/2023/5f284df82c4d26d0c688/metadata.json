@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "we propose a three-layered framework that takes a structured, sociotechnical approach to evaluating these risks. This framework encompasses capability evaluations, which are the main current approach to safety evaluation."
   },
-  "classification_input_hash": "9144cf56b9ae0609675dcd27f407cc6f5b9c4d9e01b46256c7005dd9491b82fe"
+  "classification_input_hash": "9144cf56b9ae0609675dcd27f407cc6f5b9c4d9e01b46256c7005dd9491b82fe",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2c028d816dc79774f97f6f2f293521bf64cb97aa67ad45ebc2c41f521b8625c8",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google DeepMind, London N1C 4DN, United Kingdom",
+    "reason": "All listed authors carry affiliation marker 1, which identifies Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:06+00:00"
+  }
 }

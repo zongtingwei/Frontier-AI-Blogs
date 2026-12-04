@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "we introduce CL-bench Life, a fully human-curated benchmark comprising 405 context-task pairs and 5,348 verification rubrics"
   },
-  "classification_input_hash": "e2e8663b65053d34a90fe874f73ceacbd83875bb88645bb4b18a54c1aa7f509b"
+  "classification_input_hash": "e2e8663b65053d34a90fe874f73ceacbd83875bb88645bb4b18a54c1aa7f509b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4089eb2eab7c5ca6405eea67c6a84099dd6daa25dd7acc8b88b79bc5b7bfbd52",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/CL-bench/main/clbench-life-paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Introspection adapters (IAs) change LLMs to report their own learned behaviors."
   },
-  "classification_input_hash": "4c7e91e465d1010a0eeefb32ec46d187b033a4782994de53e4f43dfd0cb6f0aa"
+  "classification_input_hash": "4c7e91e465d1010a0eeefb32ec46d187b033a4782994de53e4f43dfd0cb6f0aa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Anthropic Fellows 2 Ashwood Centre on AI Science and Policy,\nUniversity of Cambridge 3 Anthropic.",
+    "reason": "The author affiliations include Anthropic Fellows and three authors directly affiliated with Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:45+00:00"
+  }
 }

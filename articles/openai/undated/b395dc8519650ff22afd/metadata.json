@@ -57,5 +57,16 @@
     "productivity": "Iterative\nexperimental design, experiment execution, data capture and analysis, data interpretation, and\nnew hypothesis generation were all handled by the LLM-driven autonomous lab.",
     "life-sciences": "We used an autonomous lab, comprising a large language model (LLM) and a fully automated\ncloud laboratory, to optimize the cost eﬃciency of cell-free protein synthesis (CFPS)."
   },
-  "classification_input_hash": "4c461f3948c903b08bc4353991be474dc56b3965278f72037c98eb7a68f5f7be"
+  "classification_input_hash": "4c461f3948c903b08bc4353991be474dc56b3965278f72037c98eb7a68f5f7be",
+  "ownership": {
+    "version": 1,
+    "file_hash": "af3339839d7c047232fff790c17e3d0e1ea638092a2c4b3e6ef9e27ec3dee1a0",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

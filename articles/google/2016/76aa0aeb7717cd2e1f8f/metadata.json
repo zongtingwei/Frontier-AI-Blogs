@@ -50,5 +50,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:24:22+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "4d199883cf97c85c8f70ee01f6f61912a02ca5bbec8a054b73158ed55e71a7cc"
+  "classification_input_hash": "4d199883cf97c85c8f70ee01f6f61912a02ca5bbec8a054b73158ed55e71a7cc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ebeda654574bb69a345ab953e0f163e06f077b70892e2b79444580fae86270ba",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Google DeepMind          University of Oxford       Canadian Institute for Advanced Research",
+    "reason": "The authors’ numbered affiliations identify Google DeepMind; the other listed affiliations are academic institutions outside the valid company set.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:10+00:00"
+  }
 }

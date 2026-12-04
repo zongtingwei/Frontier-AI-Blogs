@@ -55,5 +55,17 @@
     "llm": "We use decoder-only Transformers similar to GPT-2 [20] and GPT-3 [21].",
     "productivity": "We used it to formalize more than 200 theorems and exercises."
   },
-  "classification_input_hash": "ab667312b4679e75f3e6e4904839160288661fb0f0dfee911fe366b651beb4dd"
+  "classification_input_hash": "ab667312b4679e75f3e6e4904839160288661fb0f0dfee911fe366b651beb4dd",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1dd67ac4df0796dd196a14aa6382e74d4c7e7b12e40d829d1c305a4401790e46",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Stanislas Polu                           Ilya Sutskever\n                                                                 OpenAI                                    OpenAI\n                                                           spolu@openai.com                         ilyasu@openai.com",
+    "reason": "Both authors are explicitly affiliated with OpenAI and use OpenAI email addresses.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:47+00:00"
+  }
 }

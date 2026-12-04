@@ -63,5 +63,16 @@
     "llm": "We assessed Claude Mythos 5.1 for the presence of concerning misalignment-related\nbehaviors, with particular attention to risks that we expect to increase in importance as\nmodel capabilities improve.",
     "productivity": "AutomationBench27 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow."
   },
-  "classification_input_hash": "a761b75d477575181de2185564afbeb57514ecfb6a8ecb4d0525e6e5056c8137"
+  "classification_input_hash": "a761b75d477575181de2185564afbeb57514ecfb6a8ecb4d0525e6e5056c8137",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

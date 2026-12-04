@@ -55,5 +55,16 @@
     "llm": "Τα μοντέλα της Τεχνητής Νοημοσύνης για επεξεργασία γλώσσας εκπαιδεύονται συνήθως εισάγοντας προτάσεις σε μορφή λέξεων",
     "productivity": "χρησιμοποιώντας την Ιθάκη, η απόδοσή τους αυξάνεται στο 72%, ξεπερνώντας την απόδοση της ίδιας της Ιθάκης"
   },
-  "classification_input_hash": "d0c7b133ae0e275ef91dbae4d711c8b1875582d31af21ac618ffc2107eb58bfd"
+  "classification_input_hash": "d0c7b133ae0e275ef91dbae4d711c8b1875582d31af21ac618ffc2107eb58bfd",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e95c63122c9e8ec402226c9adb02fe602da58a7cf57129db9fb92125869c15db",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/restoring-and-attributing-ancient-texts-using-deep-neural-networks/Ancient_Texts_(Greek).pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

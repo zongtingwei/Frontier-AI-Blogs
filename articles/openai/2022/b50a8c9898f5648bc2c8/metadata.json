@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "The capabilities evaluation informs a hazard analysis specifically tailored for large language models that\ngenerate code, like Codex."
   },
-  "classification_input_hash": "d0e71fd817772643939795c504a32e008d6f6a073ccf1d28d65dbaa39b1543ad"
+  "classification_input_hash": "d0e71fd817772643939795c504a32e008d6f6a073ccf1d28d65dbaa39b1543ad",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f9e548108eb6bae842ec105c550e0d346e0e84803f989d702f6bceebd13c9be9",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "PAMELA MISHKIN∗ , OpenAI, USA\nJOSHUA ACHIAM, OpenAI, USA\nGRETCHEN KRUEGER, OpenAI, USA\nMILES BRUNDAGE, OpenAI, USA",
+    "reason": "The listed authors are affiliated with OpenAI, and Heidy Khlaaf's footnote states that the work was done while at OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:47+00:00"
+  }
 }

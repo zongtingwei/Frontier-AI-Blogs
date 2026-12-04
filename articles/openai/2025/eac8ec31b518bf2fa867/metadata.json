@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "OpenAI reasoning models are trained to reason through reinforcement learning."
   },
-  "classification_input_hash": "1ca6f07be9f53e6871f8748d4f61338866141196e375a1c4b55dab5fa78bcfd6"
+  "classification_input_hash": "1ca6f07be9f53e6871f8748d4f61338866141196e375a1c4b55dab5fa78bcfd6",
+  "ownership": {
+    "version": 1,
+    "file_hash": "37df7ab47f5c142891d25a1f351a7b3e9d1e38f5e13b8346ac15ed6470074db0",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/3a4153c8-c748-4b71-8e31-aecbde944f8d/oai_5_2_system-card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

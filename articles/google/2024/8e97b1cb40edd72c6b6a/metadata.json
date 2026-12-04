@@ -54,5 +54,17 @@
   "tag_evidence": {
     "llm": "We do not find evidence of strong dangerous capabilities in the models we evaluated, but we flag early warning signs."
   },
-  "classification_input_hash": "fbfd04145652ce88840cf8e8d803bbbe63a3783a226deb34dd86f8e9eca1d34f"
+  "classification_input_hash": "fbfd04145652ce88840cf8e8d803bbbe63a3783a226deb34dd86f8e9eca1d34f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "89225ba18d3823a3b766d00833bf77c4540749b4279a2628c1f78e15aadb560e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Corresponding author(s): maryphuong@google.com\n© 2024 Google DeepMind. All rights reserved",
+    "reason": "The report identifies a Google author email and claims Google DeepMind copyright.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:00+00:00"
+  }
 }

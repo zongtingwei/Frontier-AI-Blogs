@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "An agent waking up triggered a fresh call to the model with the prompt shown in Appendix C."
   },
-  "classification_input_hash": "30223ef0c16a894f9c394e47c7e51715ba81815b5d6421e66d565009870ead82"
+  "classification_input_hash": "30223ef0c16a894f9c394e47c7e51715ba81815b5d6421e66d565009870ead82",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5b6eaaccef4c22f708f5c9c30123a19ba4933a6dd1d0db30da80af8e8c5799a5",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/7dcd7d8de6e132048f391f5201439c5e11b9fb2c.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

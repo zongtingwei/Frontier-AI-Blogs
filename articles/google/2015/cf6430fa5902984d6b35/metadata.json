@@ -51,5 +51,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:27:22+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "a0551763c54507b756fcb752d40c747f3d803ae8b6e8c732709b822a6051a767"
+  "classification_input_hash": "a0551763c54507b756fcb752d40c747f3d803ae8b6e8c732709b822a6051a767",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3ae04e292f2882483ad539e24cd532743165afce51d45df4e31bd1e3ed9753bb",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://deepmind-media.storage.googleapis.com/dqn/DQNNaturePaper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

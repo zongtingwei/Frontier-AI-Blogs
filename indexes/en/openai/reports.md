@@ -4,7 +4,7 @@
 
 **224 reports** · PDFs, original text and bilingual summaries
 
-[Official system cards](https://deploymentsafety.openai.com/)
+[Official source](https://deploymentsafety.openai.com/)
 
 [System Card](#system-card) · [Model Card](#model-card) · [Technical reports](#technical-report)
 
@@ -71,11 +71,12 @@
 </details>
 
 <details>
-<summary><strong>2024</strong> · 6 reports</summary>
+<summary><strong>2024</strong> · 7 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2024-12-05 | [OpenAI o1 System Card: Safety Evaluations and Risk Assessment for Reasoning Models](../../../articles/openai/2024/e17881f4b6c6a40f8749/README.en.md) | LLMs | [PDF](../../../articles/openai/2024/e17881f4b6c6a40f8749/files/3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033.pdf?raw=1) |
+| 2024-12-05 | [OpenAI o1 System Card](../../../articles/openai/2024/0582d5bd3e94b9114c27/README.en.md) | LLMs | [PDF](../../../articles/openai/2024/0582d5bd3e94b9114c27/files/12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a.pdf?raw=1) |
 | 2024-09-12 | [OpenAI o1 System Card: Safety Evaluations of o1-preview and o1-mini](../../../articles/openai/2024/f89f35a3ebc10ca1320c/README.en.md) | LLMs | [PDF](../../../articles/openai/2024/f89f35a3ebc10ca1320c/files/228ef12983ba9bc93aa7d64f95b711b89652be045550585c5e0a9d3b74795bfd.pdf?raw=1) |
 | 2024-09-12 | [OpenAI o1 System Card: Safety Assessment of o1-preview and o1-mini](../../../articles/openai/2024/f53c824cf961fafa9541/README.en.md) | LLMs | [PDF](../../../articles/openai/2024/f53c824cf961fafa9541/files/504f98072cf732afb89d728e5be94a1c1ec663c2e70f3299d8676f7dfad1d55a.pdf?raw=1) |
 | 2024-09-12 | [OpenAI o1 System Card: Safety Assessment of o1-preview and o1-mini](../../../articles/openai/2024/725d3582402dbbe43bc4/README.en.md) | LLMs | [PDF](../../../articles/openai/2024/725d3582402dbbe43bc4/files/badc23682ab6717ee4451a8a994728b4959594be5bcfc146479dbcca309d6178.pdf?raw=1) |
@@ -198,13 +199,12 @@
 </details>
 
 <details>
-<summary><strong>2023</strong> · 8 reports</summary>
+<summary><strong>2023</strong> · 7 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2023-12-18 | [OpenAI Preparedness Framework (Beta): A Technical Report on Tracking and Governing Catastrophic Risks from Frontier Models](../../../articles/openai/2023/45f5df091824b27c1869/README.en.md) | LLMs | [PDF](../../../articles/openai/2023/45f5df091824b27c1869/files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf?raw=1) |
 | 2023-10-22 | [Improved Direct Training of Consistency Models and Image Generation Evaluation](../../../articles/openai/2023/f46017bf5f77e5177263/README.en.md) | LLMs | [PDF](../../../articles/openai/2023/f46017bf5f77e5177263/files/2c77b5ae689be478b2afe9f3a8149b4e4755a357c67be0a0c96fa06ac0d45b31.pdf?raw=1) |
-| 2023-06-20 | [Opportunities and Risks of Using LLMs to Support Large-Scale Public Deliberation with Polis](../../../articles/openai/2023/25ee161a9d20c8278065/README.en.md) | LLMs · Productivity | [PDF](../../../articles/openai/2023/25ee161a9d20c8278065/files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf?raw=1) |
 | 2023-05-31 | [Consistency Models: One-Step Image Generation, Diffusion Distillation, and Zero-Shot Editing](../../../articles/openai/2023/c129e904a22d86f9e0a4/README.en.md) | LLMs | [PDF](../../../articles/openai/2023/c129e904a22d86f9e0a4/files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf?raw=1) |
 | 2023-05-31 | [Step-by-Step Verification: Comparing Process and Outcome Supervision for Mathematical Reasoning](../../../articles/openai/2023/16e5e83b6544701468c6/README.en.md) | LLMs | [PDF](../../../articles/openai/2023/16e5e83b6544701468c6/files/fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123.pdf?raw=1) |
 | 2023-03-27 | [GPT-4 Technical Report: Capability Evaluations, Predictable Scaling, and Safety Analysis](../../../articles/openai/2023/227c865a2154436efcc7/README.en.md) | LLMs | [PDF](../../../articles/openai/2023/227c865a2154436efcc7/files/c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7.pdf?raw=1) |
@@ -397,5 +397,3 @@
 | Undated | [OpenAI’s Technical Report on Undesired Content Detection: A Holistic Approach to Real-World Content Moderation](../../../articles/openai/undated/05da11cc5948ac57b3c4/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/05da11cc5948ac57b3c4/files/6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422.pdf?raw=1) |
 
 </details>
-
-

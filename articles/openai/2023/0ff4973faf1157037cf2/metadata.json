@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "In this system card, [4, 5] 1 we analyze the safety properties of GPT-4V."
   },
-  "classification_input_hash": "655253353a27987d5d037330313597b2da98e28c0205c9e6f78cbc5060aa7800"
+  "classification_input_hash": "655253353a27987d5d037330313597b2da98e28c0205c9e6f78cbc5060aa7800",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/GPTV_System_Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

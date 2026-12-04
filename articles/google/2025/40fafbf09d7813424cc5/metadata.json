@@ -54,5 +54,17 @@
   "tag_evidence": {
     "llm": "we introduce the Gemini Robotics family of embodied AI models, built on top of Gemini 2.0, our most advanced multimodal foundation model"
   },
-  "classification_input_hash": "01d23bffe4843ab5fe61c69fe78028e6a756eefa24b65a51f8d314fe7d5e404c"
+  "classification_input_hash": "01d23bffe4843ab5fe61c69fe78028e6a756eefa24b65a51f8d314fe7d5e404c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f2c1ab4e73a76013b9ebf5a4ff90bb3d291eee0730304d3ebf4531256a204b78",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Gemini Robotics Team, Google DeepMind1",
+    "reason": "The corporate author statement explicitly attributes the report to the Gemini Robotics Team at Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:57+00:00"
+  }
 }

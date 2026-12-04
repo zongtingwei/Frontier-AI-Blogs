@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "In the Framework, we specify protocols for the detection of capability levels at which models may pose severe risks (which we call \"Critical Capability Levels (CCLs)\")"
   },
-  "classification_input_hash": "a4ad7920b6b67e7ab98510ddaab9ae2194740c4d119e737dac0f66cee4f68d26"
+  "classification_input_hash": "a4ad7920b6b67e7ab98510ddaab9ae2194740c4d119e737dac0f66cee4f68d26",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3c073cd5c7a0dd03a07d0cc826fd9d5c76801f57441ac37ef6b2163e9261543d",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

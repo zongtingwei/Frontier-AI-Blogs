@@ -58,5 +58,16 @@
     "productivity": "In one week, one of us, working with Claude, took a data package to one plan across five CROs",
     "life-sciences": "We hypothesized that a bispecific antibody bridging\nlaminin-α4 to β-dystroglycan (β-DG), the transmembrane subunit of dystroglycan, would restore basement membrane\nanchorage and sarcolemma stability."
   },
-  "classification_input_hash": "9ba4d50bf4afdb3e8cf6ac7b19e5c7cc86022420753f4136b4d99035e111360e"
+  "classification_input_hash": "9ba4d50bf4afdb3e8cf6ac7b19e5c7cc86022420753f4136b4d99035e111360e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

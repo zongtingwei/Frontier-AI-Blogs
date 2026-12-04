@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Gemini 2.5 Pro is a thinking model, capable of reasoning before responding, resulting in enhanced performance and improved accuracy."
   },
-  "classification_input_hash": "4ee4b8760de1b67bf659d384c2dcffd9b7b38a3ece8c2de2616ebc24a5f7ef41"
+  "classification_input_hash": "4ee4b8760de1b67bf659d384c2dcffd9b7b38a3ece8c2de2616ebc24a5f7ef41",
+  "ownership": {
+    "version": 1,
+    "file_hash": "247f1ba6fc665333ade40fa8871b668e6f652e285c9561de2c57194183e6cf53",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

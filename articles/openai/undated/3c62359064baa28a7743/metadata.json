@@ -58,5 +58,16 @@
   "tag_evidence": {
     "llm": "At the core of our approach is language modeling."
   },
-  "classification_input_hash": "5262234a9c10aaec8e7835de839c9b8301c5ce5d7d168a4a689282b99948af14"
+  "classification_input_hash": "5262234a9c10aaec8e7835de839c9b8301c5ce5d7d168a4a689282b99948af14",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d9d852e2894556e73f53cb22b7c605a9643d6f0b19bf604b429ed6192fa24f4e",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

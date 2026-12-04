@@ -65,5 +65,16 @@
     "llm": "The model refused direct requests to\ngenerate malicious content, so typical operator use of the model involved eliciting\nbuilding-block code",
     "productivity": "The operator used a small number of ChatGPT accounts and\niterated on the same code across conversations, a pattern consistent with ongoing\ndevelopment rather than occasional testing."
   },
-  "classification_input_hash": "06962c1876c0af83b4cceccb96af876ba60b7ca9ee340a743a89181160d4b31b"
+  "classification_input_hash": "06962c1876c0af83b4cceccb96af876ba60b7ca9ee340a743a89181160d4b31b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e119c3e9ebbbc321838a1fc5720305ed40853dccbfef5b8b26cf7f31777dc535",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

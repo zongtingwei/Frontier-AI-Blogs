@@ -1,6 +1,6 @@
 {
   "id": "25ee161a9d20c8278065",
-  "publisher": "openai",
+  "publisher": "anthropic",
   "source": "model-reports",
   "kind": "model_report",
   "report_kind": "technical_report",
@@ -17,7 +17,7 @@
   "published_at": "2023-06-20",
   "publication_label": null,
   "date_source": "official_report",
-  "path": "articles/openai/2023/25ee161a9d20c8278065",
+  "path": "articles/anthropic/2023/25ee161a9d20c8278065",
   "content_hash": "391ebcf3ca0fb133853e0d7f9d8b0b98b80c335c0114957d81bdff023558f89c",
   "file_hash": "314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b",
   "file_path": "files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf",
@@ -55,5 +55,17 @@
     "llm": "We evaluated vote prediction by prompting an LLM with a participant’s previous voting\nhistory and asking if the participant would agree or disagree with a given comment",
     "productivity": "Both of these summaries concur with manual analysis of the data, and demonstrate\nthat LLMs are capable of summarizing data from Polis conversations."
   },
-  "classification_input_hash": "81aa0f18b628a5d9229de26e1f1240841d00d4b18a2976c4431c369a77ecfa9e"
+  "classification_input_hash": "81aa0f18b628a5d9229de26e1f1240841d00d4b18a2976c4431c369a77ecfa9e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "1 The Computational Democracy Project 2 Anthropic",
+    "reason": "Several authors (Vendrov, Durmus, Ganguli) are affiliated with Anthropic; others with the Computational Democracy Project.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:48+00:00"
+  }
 }

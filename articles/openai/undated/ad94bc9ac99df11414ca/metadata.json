@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Despite the simplicity of BrowseComp, it nonetheless measures the AI agent’s core browsing skills:"
   },
-  "classification_input_hash": "326fea56265f2e2c3a3b9ee980a7da0b1876dddf6236a7dfeb2bc63678401962"
+  "classification_input_hash": "326fea56265f2e2c3a3b9ee980a7da0b1876dddf6236a7dfeb2bc63678401962",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1bd473341db82cb66ad7cdff3ee911f9d157c083bad08d33440fa7244a4b1916",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

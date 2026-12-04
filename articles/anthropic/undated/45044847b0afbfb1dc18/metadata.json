@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Here is a breakdown of results across datasets, embedding providers, choice of top-k, use of\nBM25 in addition to embeddings, use of contextual retrieval, and use of reranking."
   },
-  "classification_input_hash": "6c7beb6dd441628f06a272b3e97cc53ccfeb3d3f9d9b93f6cfdc5a5d084c4821"
+  "classification_input_hash": "6c7beb6dd441628f06a272b3e97cc53ccfeb3d3f9d9b93f6cfdc5a5d084c4821",
+  "ownership": {
+    "version": 1,
+    "file_hash": "24d4a563ebaa787ed82697d08642c0c216cdfc35e47e2c62aabc5926bc8b3a88",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

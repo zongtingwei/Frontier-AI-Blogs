@@ -1,6 +1,6 @@
 # Opportunities and Risks of Using LLMs to Support Large-Scale Public Deliberation with Polis
 
-[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2023-06-20
 

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "In this work we study the robustness of blocking monitors against the threat of persistent adversarial\nagents."
   },
-  "classification_input_hash": "8435e60e2697c2653ee9be61e875c427f24c3f6dc0dea83c79befa27a700defb"
+  "classification_input_hash": "8435e60e2697c2653ee9be61e875c427f24c3f6dc0dea83c79befa27a700defb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Alex Remedios∗ Simon Storf∗ Fabien Roger John Hughes Anthropic Fellows Program Anthropic Fellows Program Anthropic Anthropic",
+    "reason": "Author affiliations list Anthropic and the Anthropic Fellows Program for all authors.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:36+00:00"
+  }
 }

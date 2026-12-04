@@ -60,5 +60,16 @@
   "tag_evidence": {
     "llm": "This system card introduces Claude 3.7 Sonnet, a hybrid reasoning model."
   },
-  "classification_input_hash": "8ef1412d572641d06b3aea2e2d9d0d5a5ac32a453dbf783182cb06b6695affad"
+  "classification_input_hash": "8ef1412d572641d06b3aea2e2d9d0d5a5ac32a453dbf783182cb06b6695affad",
+  "ownership": {
+    "version": 1,
+    "file_hash": "82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

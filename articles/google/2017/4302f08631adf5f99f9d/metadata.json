@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:26:14+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "88dae5b21b3acc9aa0702c4ed9f65fc0ed9c89e55d4817eacaefc11b2f1fa79e"
+  "classification_input_hash": "88dae5b21b3acc9aa0702c4ed9f65fc0ed9c89e55d4817eacaefc11b2f1fa79e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3831739d12bb480d13c40e81d13ddc031279e32458768ca33d4258bae7a0b1fe",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Nicholas Watters, Andrea Tacchetti, Théophane Weber, Razvan Pascanu, Peter Battaglia, and Daniel Zoran {nwatters, atacchet, theophane, razp, peterbattaglia, danielzoran}@google.com DeepMind London, United Kingdom",
+    "reason": "Authors affiliated with DeepMind (Google).",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:07+00:00"
+  }
 }

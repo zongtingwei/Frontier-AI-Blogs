@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Gemini 2.0 Flash is a member of the Gemini 2.0 series of models, a suite of highly-capable, natively multimodal models designed to power a new era of agentic systems."
   },
-  "classification_input_hash": "c3c493ba03bf79ca9f141cff1b446eb72b2f224092c2787028cb57d3782a8521"
+  "classification_input_hash": "c3c493ba03bf79ca9f141cff1b446eb72b2f224092c2787028cb57d3782a8521",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b1575ae4e9dcbc6aef722adab208b9798d26dc39eb2fb63fc7d04bd47b9bd597",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Like its predecessors, Claude 3 models employ various training methods, such as unsupervised learning and\nConstitutional AI [6]."
   },
-  "classification_input_hash": "b978372f8e46d9f7643a37bf1030bc09c300c4557d546465566b0b5b9035578c"
+  "classification_input_hash": "b978372f8e46d9f7643a37bf1030bc09c300c4557d546465566b0b5b9035578c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a96214e5d495dec76f6120891233aa97a73386b35b065a6709840b07588ed118",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

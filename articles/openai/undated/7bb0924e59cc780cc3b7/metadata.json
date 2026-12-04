@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Language models’ reasoning capabilities have significantly advanced in scientific domains."
   },
-  "classification_input_hash": "660d959c330062ded34ed6a0ffaf1ffc7bc005c7cfb023b46badb3e7eee7ec43"
+  "classification_input_hash": "660d959c330062ded34ed6a0ffaf1ffc7bc005c7cfb023b46badb3e7eee7ec43",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d0c29c896cf089fffd8d3917af0ae307743dfee5342c4d4ef5b9d4bb23d34a56",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/2fcd284c-b468-4c21-8ee0-7a783933efcc/frontierscience-paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

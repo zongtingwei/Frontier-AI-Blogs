@@ -57,5 +57,16 @@
     "llm": "We also evaluate GPT-Rosalind-6’s instruction following, honesty, resistance to prompt injection,\nand behavior when using tools.",
     "life-sciences": "GPT-Rosalind-6 is a frontier reasoning model for biology, drug discovery, and translational\nmedicine."
   },
-  "classification_input_hash": "9dd797a5067a012a05cec0ebbfc1e592a8734fc7613f49b275564091cb8f82c1"
+  "classification_input_hash": "9dd797a5067a012a05cec0ebbfc1e592a8734fc7613f49b275564091cb8f82c1",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-rosalind-6/gpt-rosalind-6.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

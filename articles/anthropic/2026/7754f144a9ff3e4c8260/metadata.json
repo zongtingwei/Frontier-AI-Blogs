@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We evaluated five models: the closed frontier models Claude Opus 4.8, Sonnet 5,\nMythos 5, and GPT-5.5, and the fully open-weights GLM-5.2."
   },
-  "classification_input_hash": "aad496fd66918cdc98b888d7ad02ba58fdbdcdf0440113d5012327539273ce3a"
+  "classification_input_hash": "aad496fd66918cdc98b888d7ad02ba58fdbdcdf0440113d5012327539273ce3a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "ETH Zurich 2 Anthropic",
+    "reason": "Nicholas Carlini, Matthew Jagielski, and Milad Nasr are marked with affiliation 2, Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:56+00:00"
+  }
 }

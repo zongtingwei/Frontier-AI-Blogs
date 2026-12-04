@@ -58,5 +58,16 @@
     "llm": "This\n \nsystem\n \ncard\n \ndescribes\n \nClaude\n \nOpus\n \n5,\n \nthe\n \nlatest\n \nlarge\n \nlanguage\n \nmodel\n \nfrom\n \nAnthropic.",
     "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets."
   },
-  "classification_input_hash": "005c21039c3b41c5f0a273e67f4879a280c45c35c77bb6a2ac7e9172ed6b453f"
+  "classification_input_hash": "005c21039c3b41c5f0a273e67f4879a280c45c35c77bb6a2ac7e9172ed6b453f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/ceaf5c7ff2783855203fde8208ec311252dced5b.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

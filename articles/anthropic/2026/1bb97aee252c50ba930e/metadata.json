@@ -58,5 +58,16 @@
     "llm": "This system card reports a range of evaluations of Opus 4.8’s\ncapabilities and its safety-related characteristics and behaviors.",
     "productivity": "AutomationBench60 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow."
   },
-  "classification_input_hash": "06420420cfc1e63b6af37dfd17f4590749ecf0eeebb9dd45d2bf37621dcab8a0"
+  "classification_input_hash": "06420420cfc1e63b6af37dfd17f4590749ecf0eeebb9dd45d2bf37621dcab8a0",
+  "ownership": {
+    "version": 1,
+    "file_hash": "97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

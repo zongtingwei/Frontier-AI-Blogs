@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "The Frontier Safety Framework is a set of protocols that aims to address severe risks that may arise from powerful capabilities of foundation models."
   },
-  "classification_input_hash": "371f441c62e81be48ec4829af4f1c7299388198538c2493109393ba9ad0f32c0"
+  "classification_input_hash": "371f441c62e81be48ec4829af4f1c7299388198538c2493109393ba9ad0f32c0",
+  "ownership": {
+    "version": 1,
+    "file_hash": "14a48e4ef052fba75b651ea23845c2e9557f5c638e2767656decc6410861aae3",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/updating-the-frontier-safety-framework/Frontier%20Safety%20Framework%202.0.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

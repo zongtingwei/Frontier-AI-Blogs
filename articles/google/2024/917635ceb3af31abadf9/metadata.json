@@ -55,5 +55,17 @@
     "llm": "Building upon Gemini’s multimodal models, we develop several models within the new Med-Gemini family that inherit core capabilities of Gemini and are optimized for medical use via fine-tuning",
     "life-sciences": "fine-tuned from Gemini, capable of performing a diverse set of medical tasks including medical image classification, VQA, report generation, and genomic risk prediction"
   },
-  "classification_input_hash": "7759e6667e5d22a07b5ab9733a3fc79b579622d7fc0c73f7091d160b80cf1cb2"
+  "classification_input_hash": "7759e6667e5d22a07b5ab9733a3fc79b579622d7fc0c73f7091d160b80cf1cb2",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2f8d13b2cdcc68ecc3e01bd3bac480d00e470473f2e99257774d3f6f15176779",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Google Research and Google DeepMind †",
+    "reason": "The report is corporately authored by Google Research and Google DeepMind, both represented by the Google publisher ID.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:19+00:00"
+  }
 }

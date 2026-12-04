@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We report the development of GPT-4, a large-scale, multimodal model which can"
   },
-  "classification_input_hash": "5e6f7c7d98ef47404983b7787eafd34c3a7500b640650cb078616628300c14bb"
+  "classification_input_hash": "5e6f7c7d98ef47404983b7787eafd34c3a7500b640650cb078616628300c14bb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/gpt-4.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

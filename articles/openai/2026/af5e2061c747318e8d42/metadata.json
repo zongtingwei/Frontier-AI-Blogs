@@ -59,5 +59,16 @@
     "productivity": "based on realistic scientific data, can an\nagent plan valid analysis, QC, modeling, and corrections to arrive at decision-relative answers?",
     "life-sciences": "GPT-Rosalind-5.5 is a new model in the GPT-Rosalind series, our frontier reasoning model built\nto support research across biology, drug discovery, and translational medicine."
   },
-  "classification_input_hash": "43ce5e3af9bf5abd9d370896c6bd20981ffe7208c8e4d7f2718510d68812a900"
+  "classification_input_hash": "43ce5e3af9bf5abd9d370896c6bd20981ffe7208c8e4d7f2718510d68812a900",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7406f84297f46c901c1a49a5626f256c1c48b6abd64a79fbc1633d876146043d",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-rosalind-5-5/gpt-rosalind-5-5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

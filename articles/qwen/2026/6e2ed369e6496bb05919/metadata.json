@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "sparse autoencoders (SAEs) emerging as one of the most promising tools for decomposing model activations into sparse, interpretable feature representations"
   },
-  "classification_input_hash": "4f9270e805d0a271199a7bdecefcc235b26b9776471ff82a1706ea39b9c800df"
+  "classification_input_hash": "4f9270e805d0a271199a7bdecefcc235b26b9776471ff82a1706ea39b9c800df",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7c6b649be63cc27566297be11b6bd3dfbd616cc8240e343a2ebe91886655f5ad",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwen-scope/Qwen_Scope.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -1,6 +1,6 @@
 # OpenAI o1 System Card
 
-[Tencent Hunyuan reports](../../../../indexes/en/tencent/reports.md) · [Archived PDF](files/12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2024-12-05
 

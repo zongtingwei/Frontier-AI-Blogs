@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:24:37+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "d758ff2abd48f1334edeb8c951afa9f956d140d8c273cec962f0f0a4c4e78b8a"
+  "classification_input_hash": "d758ff2abd48f1334edeb8c951afa9f956d140d8c273cec962f0f0a4c4e78b8a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7a4d94d5b8c182f1303cce1c8897b495b4a6161fa3f17f1317156f2ebbf3d565",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Alexander (Sasha) Vezhnevets, Volodymyr Mnih, John Agapiou, Simon Osindero, Alex Graves, Oriol Vinyals, Koray Kavukcuoglu Google DeepMind",
+    "reason": "All authors affiliated with Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:01+00:00"
+  }
 }

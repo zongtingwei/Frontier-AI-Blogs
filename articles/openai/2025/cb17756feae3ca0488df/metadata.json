@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Using the same datasets and techniques used to train the previous CUA model, we trained the\no3 Operator model to address product-specific risks like prompt injections."
   },
-  "classification_input_hash": "55a8a595d59cdb905a41e7667d99ff139e90e74a2d47eb199e3e56b5fe2c2578"
+  "classification_input_hash": "55a8a595d59cdb905a41e7667d99ff139e90e74a2d47eb199e3e56b5fe2c2578",
+  "ownership": {
+    "version": 1,
+    "file_hash": "84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/4375e605-f9a6-438d-bcc8-190599c183a6/o3_cua_system_card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

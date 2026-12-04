@@ -61,5 +61,16 @@
   "tag_evidence": {
     "llm": "OpenAI reasoning models are trained to reason through reinforcement learning. These models are trained to think before they answer: they can produce a long internal chain of thought before responding to the user."
   },
-  "classification_input_hash": "0a0b6e595f3c12720e036cbe1dadb4f27ed772d486444fb9641bdad2d00eafcc"
+  "classification_input_hash": "0a0b6e595f3c12720e036cbe1dadb4f27ed772d486444fb9641bdad2d00eafcc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

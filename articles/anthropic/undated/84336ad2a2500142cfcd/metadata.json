@@ -56,5 +56,16 @@
     "llm": "The technical contributions in this paper were developed by a language model, including\nthe Möbius bridge technique, the optimization techniques, and the correctness arguments.",
     "productivity": "The human authors on this paper have validated the results and believe them to be correct\nby designing the numerical calculations and asking a language model to perform the\nexperiments."
   },
-  "classification_input_hash": "9d73f5a036d6dc94304a0bbfa118298d24a44981ff3b107122b9b1d9fe9238ad"
+  "classification_input_hash": "9d73f5a036d6dc94304a0bbfa118298d24a44981ff3b107122b9b1d9fe9238ad",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0857732bb46795de3d14a9df403a5537b4f06c0bf924e0dcb7d9f23ec22cf7ad",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/c88771e1bf5ee8885349eed05e5484c0e5f7e02b.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -49,5 +49,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:23:57+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "def65a19e275e9f53aa40e89a773a96e7f88065cdaa7343920e03c3618bacbf3"
+  "classification_input_hash": "def65a19e275e9f53aa40e89a773a96e7f88065cdaa7343920e03c3618bacbf3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "18cbc55ef3457377353b13fdc565950e58d04ffebc8a1eb0b3f359d7cc64fac7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/how-we-re-supporting-better-tropical-cyclone-prediction-with-ai/skillful-joint-probabilistic-weather-forecasting-from-marginals.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

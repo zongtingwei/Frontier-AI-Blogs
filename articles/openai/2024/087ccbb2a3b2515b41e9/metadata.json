@@ -55,5 +55,17 @@
     "llm": "Our LLM critics are auto-regressive Transformer policies similar to InstructGPT and ChatGPT [19].",
     "productivity": "Humans write substantially more comprehensive critiques with help from LLM critics.."
   },
-  "classification_input_hash": "f74ac99c725d73f539049f50a8808137c035d512515be81229a20dfaf2ede83c"
+  "classification_input_hash": "f74ac99c725d73f539049f50a8808137c035d512515be81229a20dfaf2ede83c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "dc44559c2d7c01c6500541c9909aaa28d2cea549d91b1be105b141e1464b258c",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "OpenAI",
+    "reason": "The author block identifies OpenAI as the authors' affiliation; the correspondence footnote also uses an OpenAI email address.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

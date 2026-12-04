@@ -49,5 +49,18 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:29:43+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "d1dec53e8f6a85a023254d881b355ccf35f04104523cb7d9173750a8d02be1bb"
+  "classification_input_hash": "d1dec53e8f6a85a023254d881b355ccf35f04104523cb7d9173750a8d02be1bb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "909a80cf8cb7208d74c6ae2fe2ef57d19962899306c0d65f62f7d70bec6892f6",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Matteo Hessel",
+    "reason": "Official DeepMind publication announcement names the same six authors and explicitly describes this work as its own: https://deepmind.google/blog/preserving-outputs-precisely-while-adaptively-rescaling-targets/",
+    "method": "manual_source_review",
+    "checked_at": "2026-12-04T12:52:18+00:00",
+    "supporting_source": "https://deepmind.google/blog/preserving-outputs-precisely-while-adaptively-rescaling-targets/"
+  }
 }

@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Based on our experiments, both prompting and feature steering show the ability to\ninfluence model selections, though their effects are not always predictable."
   },
-  "classification_input_hash": "ba2761b5597b21e31f18e844d14979403e108d30ec4f341b1538c2cbf619b176"
+  "classification_input_hash": "ba2761b5597b21e31f18e844d14979403e108d30ec4f341b1538c2cbf619b176",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a2b6a12f62749ecfbe7c2bdc142a8a9c7892600b14e558e32c4d2369932c62ee",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/e59c8132361154578d02bbae252965bbd873d845.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

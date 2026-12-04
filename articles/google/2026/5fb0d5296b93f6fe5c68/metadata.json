@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "We report evaluations of our latest Gemini Robotics Embodied Reasoning (ER-2) model on this benchmark."
   },
-  "classification_input_hash": "5020cc1c8d08d9afc6770d62c2a9c0a7484bb48f33e0d63db649cae177466eb5"
+  "classification_input_hash": "5020cc1c8d08d9afc6770d62c2a9c0a7484bb48f33e0d63db649cae177466eb5",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0ce23ac5909394696970fcc9fc7777cb20033b5234b7777d3d5b1d38919baf7d",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

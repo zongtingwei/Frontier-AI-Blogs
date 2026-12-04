@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "516010b2790e22bcd65890376ea6495d48a10781909d9178fc1edf98303469dc"
+  "classification_input_hash": "516010b2790e22bcd65890376ea6495d48a10781909d9178fc1edf98303469dc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Sandy Huang† , Nicolas Papernot‡ , Ian Goodfellow§ , Yan Duan†§ , Pieter Abbeel†§\n                                            †\n                                                University of California, Berkeley, Department of Electrical Engineering and Computer Sciences\n                                                  ‡\n                                                    Pennsylvania State University, School of Electrical Engineering and Computer Science\n                                                                                          §\n                                                                                            OpenAI",
+    "reason": "The author affiliation key identifies Ian Goodfellow, Yan Duan, and Pieter Abbeel with OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:56+00:00"
+  }
 }

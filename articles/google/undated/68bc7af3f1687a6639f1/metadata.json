@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "natively multimodal, reasoning models. The models are cost-efficient and fast, optimized for high-volume, latency-sensitive tasks like dialogue and translation."
   },
-  "classification_input_hash": "2782d13de4f32755c4d58b305b2b3e131a1e99bb77c002b1511e34dc10c80dd8"
+  "classification_input_hash": "2782d13de4f32755c4d58b305b2b3e131a1e99bb77c002b1511e34dc10c80dd8",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5e53491613a6f3b78d1f308b02b63526ccea79fc74bc5334eb1fbd34dd348085",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-5-Audio-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

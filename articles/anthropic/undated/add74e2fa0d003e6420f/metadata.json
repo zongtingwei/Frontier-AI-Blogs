@@ -61,5 +61,16 @@
     "llm": "Claude\n \nSonnet\n \n5.5\n \nis\n \na\n \nnew\n \nlarge\n \nlanguage\n \nmodel\n \nfrom\n \nAnthropic,\n \nreleased\n \nfor\n \ngeneral\n \naccess.",
     "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts,\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets."
   },
-  "classification_input_hash": "4a03695648bd583869728c3d83c3e3ea09ea32d6613db6830843da4e85e52178"
+  "classification_input_hash": "4a03695648bd583869728c3d83c3e3ea09ea32d6613db6830843da4e85e52178",
+  "ownership": {
+    "version": 1,
+    "file_hash": "89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

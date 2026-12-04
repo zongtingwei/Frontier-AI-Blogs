@@ -4,7 +4,7 @@
 
 **312 份报告** · PDF、原文与中英文摘要
 
-[官方 System Cards 目录](https://deepmind.google/models/model-cards/)
+[官方来源](https://deepmind.google/models/model-cards/)
 
 [System Card](#system-card) · [Model Card](#model-card) · [技术报告](#technical-report)
 
@@ -477,5 +477,3 @@
 | 未标注日期 | [LearnLM技术报告：Gemini Guided Learning在塞拉利昂初中数学课堂的随机对照试验](../../../articles/google/undated/02858fb05f70b1fe4e60/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/undated/02858fb05f70b1fe4e60/files/d93cfeab0f388f39e09bab3832b51e1c07ce77c62b3034bd8cfb4c70e04371d3.pdf?raw=1) |
 
 </details>
-
-

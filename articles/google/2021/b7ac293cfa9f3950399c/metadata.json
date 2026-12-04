@@ -57,5 +57,17 @@
   "tag_evidence": {
     "llm": "This paper aims to help structure the risk landscape associated with large-scale Language Models (LMs)."
   },
-  "classification_input_hash": "2fc765ec5074c9e05bc9d3c8820a9aafb7e84afb6bc95b9d9968f78f23e9fbdb"
+  "classification_input_hash": "2fc765ec5074c9e05bc9d3c8820a9aafb7e84afb6bc95b9d9968f78f23e9fbdb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "515dd05c875f2d329cc035f081fcb1982d6a38884fa3476cc08ba8d6d850a2c1",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 DeepMind, 2 California Institute of Technology, 3 University of Toronto, 4 University College Dublin",
+    "reason": "The author affiliation list identifies DeepMind as the primary institutional affiliation; DeepMind maps to Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:08+00:00"
+  }
 }

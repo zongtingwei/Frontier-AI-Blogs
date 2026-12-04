@@ -54,5 +54,17 @@
   "tag_evidence": {
     "llm": "We explore this hypothesis, and find that standard behavioral safety paradigms are ineffective in\nLLMs trained to behave like deceptively aligned models."
   },
-  "classification_input_hash": "41950d964d8038dff26bfbb381817cbff2c8cb843077b79c177b6515a604ab03"
+  "classification_input_hash": "41950d964d8038dff26bfbb381817cbff2c8cb843077b79c177b6515a604ab03",
+  "ownership": {
+    "version": 1,
+    "file_hash": "988e62785a47533775a543c78415dd0994341987f3124d57a81f46c931227bed",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Anthropic, † Redwood Research, ‡ Mila Quebec AI Institute, ◦ University of Oxford, ⋄ Alignment Research Center, □ Open Philanthropy, △ Apart Research evan@anthropic.com",
+    "reason": "Majority of authors affiliated with Anthropic; work conducted at Anthropic per footnote.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:36+00:00"
+  }
 }

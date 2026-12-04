@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "we introduce a joint learning pipeline for computing a diffusion loss and a reward loss"
   },
-  "classification_input_hash": "a2a99a5cf2552e819d4402d52c601843acef46a5d9f1ad33d0d454cacd5daeda"
+  "classification_input_hash": "a2a99a5cf2552e819d4402d52c601843acef46a5d9f1ad33d0d454cacd5daeda",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "Peng Wang∗† , Yichun Shi∗ , Xiaochen Lian , Zhonghua Zhai , Xin Xia , Xuefeng Xiao ,\n                                                                 Weilin Huang , Jianchao Yang\n                                                                                            ByteDance Seed",
+    "reason": "The named authors are affiliated with ByteDance Seed.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:59+00:00"
+  }
 }

@@ -50,5 +50,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:20:48+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "76b50c43628d000d20367198736a252ecedcd43be7189c26f9f01b68ec110a25"
+  "classification_input_hash": "76b50c43628d000d20367198736a252ecedcd43be7189c26f9f01b68ec110a25",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d7fe703c0fba456137c7e9cd7c22c997c78e67a24be6a44ed1078b25a492a568",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Robotics-On-Device-2-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

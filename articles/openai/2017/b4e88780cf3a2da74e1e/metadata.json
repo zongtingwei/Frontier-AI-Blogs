@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "879750dc0dc5332f3c7bd89ccf7b001a7072cda74cdd84362b15f7c11b92c05e"
+  "classification_input_hash": "879750dc0dc5332f3c7bd89ccf7b001a7072cda74cdd84362b15f7c11b92c05e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "32b3ea1551e95b02cbd7e1e9463d03495f86a66fc3ae22ace300a9b5cf5e3572",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "John Schulman\n                                          OpenAI",
+    "reason": "John Schulman is explicitly affiliated with OpenAI, and Kevin Frans states that the work was done as an OpenAI intern.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

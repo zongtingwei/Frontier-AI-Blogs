@@ -56,5 +56,16 @@
   "tag_evidence": {
     "life-sciences": "takes as input 1 megabase of DNA sequence and predicts thousands of functional genomic tracks up to single base pair resolution across diverse modalities – including gene expression, transcription initiation, chromatin accessibility"
   },
-  "classification_input_hash": "f3e107988fe38cf81f2ed5edcec658adddc8f39e7450194417c0d896854b5b9c"
+  "classification_input_hash": "f3e107988fe38cf81f2ed5edcec658adddc8f39e7450194417c0d896854b5b9c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c88fa5167f331bf99a98fd726c5e1e06b19f7098668df5c63f19dd1e8f1259bc",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/alphagenome.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

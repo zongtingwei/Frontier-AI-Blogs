@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "The resulting system is capable of generating high-fidelity speech samples at more than 20 times faster than real-time, and is deployed online by Google Assistant"
   },
-  "classification_input_hash": "d6075966ddf19496178346b08f1b7d7ae6e01d696835d050227758ed939b3f7c"
+  "classification_input_hash": "d6075966ddf19496178346b08f1b7d7ae6e01d696835d050227758ed939b3f7c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "cd227bdc81c5ca084b359f08e61b528d23de796152fdd67472c6f9c3c77eac6a",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "avdnoord,yazhe,ibab,simonyan,vinyals,korayk@google.com",
+    "reason": "The author block provides Google email addresses for the authors.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:06+00:00"
+  }
 }

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We present EmbeddingGemma 2, an open multimodal embedding model which natively represents text, images, audio, video, and combinations thereof in a unified space."
   },
-  "classification_input_hash": "c3926d40d3b677ed61f652718e8fe693d08fa7ea3153607329cf61b95b066ccc"
+  "classification_input_hash": "c3926d40d3b677ed61f652718e8fe693d08fa7ea3153607329cf61b95b066ccc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "EmbeddingGemma Team, Google1",
+    "reason": "The author list explicitly identifies the EmbeddingGemma Team as Google; the Google email and DeepMind copyright further corroborate this.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:23+00:00"
+  }
 }

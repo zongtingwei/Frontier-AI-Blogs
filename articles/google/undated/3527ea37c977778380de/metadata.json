@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Gemini 2.0 Flash-Lite is a member of the Gemini 2.0 series of models, a suite of highly-capable, natively multimodal models designed to power a new era of agentic systems."
   },
-  "classification_input_hash": "6472a8bfced26bccc398cb66f9e8644dc1cf51b17a4acc26d82f16e85a6d29f1"
+  "classification_input_hash": "6472a8bfced26bccc398cb66f9e8644dc1cf51b17a4acc26d82f16e85a6d29f1",
+  "ownership": {
+    "version": 1,
+    "file_hash": "fafcad388912b4108943b9332399c34e55001e102cb67432a78e32d05db62757",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Lite-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

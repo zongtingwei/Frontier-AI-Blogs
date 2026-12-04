@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 3.8 Audio models process continuous streams of audio, video, and text to deliver spoken responses in real-time to create natural conversational experiences"
   },
-  "classification_input_hash": "52f63d2f3ae3795ae488c763b53792421878ced2dc0a3776726452f0ae3cf154"
+  "classification_input_hash": "52f63d2f3ae3795ae488c763b53792421878ced2dc0a3776726452f0ae3cf154",
+  "ownership": {
+    "version": 1,
+    "file_hash": "03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Audio-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

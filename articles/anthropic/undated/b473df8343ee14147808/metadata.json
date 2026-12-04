@@ -58,5 +58,16 @@
     "llm": "We evaluated Claude Opus 5.5’s performance in multi-agent configurations.",
     "productivity": "Tasks mirror actual professional work products, including\ndocuments, slides, diagrams, and spreadsheets."
   },
-  "classification_input_hash": "038f3410ac0092335d36835cf08df9e51f1f8d7c159cf77eafc0ff1e35632510"
+  "classification_input_hash": "038f3410ac0092335d36835cf08df9e51f1f8d7c159cf77eafc0ff1e35632510",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

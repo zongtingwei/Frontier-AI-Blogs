@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "Molecular tumor boards increasingly combine sequencing, expression, treatment-history, and toxicity\nevidence when deciding whether a patient should receive targeted therapy. This case study turns\nthat workflow into a synthetic registry problem in which the clinically"
   },
-  "classification_input_hash": "01d487c35056a44826ae45bb8d8299e2964b27eef44eef7479de97a4c4fdaaa0"
+  "classification_input_hash": "01d487c35056a44826ae45bb8d8299e2964b27eef44eef7479de97a4c4fdaaa0",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3c459331786b109d3dc1131f9f2a31fa37f460d75616b67c00d920a7c9a3156b",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/genebench-pro/structural-variant-guided-tumor-therapy-benefit-risk-decision.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

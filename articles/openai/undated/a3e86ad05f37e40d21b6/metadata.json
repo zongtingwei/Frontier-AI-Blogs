@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Our training procedure consists of two stages. The first stage is learning a high-capacity language\nmodel on a large corpus of text."
   },
-  "classification_input_hash": "a9f5b581434b4fb869476c43a85d8a950567df95bb85a3f524e79faf8bb80ffa"
+  "classification_input_hash": "a9f5b581434b4fb869476c43a85d8a950567df95bb85a3f524e79faf8bb80ffa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "eb81a65e0856bd38e855e1f1de6ee12e7c3eb92ae05c8270d345a475beb631d0",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

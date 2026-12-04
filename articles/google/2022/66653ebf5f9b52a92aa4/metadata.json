@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "We present Sparrow, an information-seeking dialogue agent trained to be more helpful, correct, and harmless compared to prompted language model baselines."
   },
-  "classification_input_hash": "1ba0e27e212e3ee6c856dca55e64317ce3135347abeb9ecdbf96314b0b093434"
+  "classification_input_hash": "1ba0e27e212e3ee6c856dca55e64317ce3135347abeb9ecdbf96314b0b093434",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9ae6a6dc290da219790d5cb1cd4778773ec45a28b50a91a96c9abb37904d4a28",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

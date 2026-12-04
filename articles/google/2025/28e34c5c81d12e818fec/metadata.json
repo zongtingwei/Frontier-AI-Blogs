@@ -57,5 +57,16 @@
     "llm": "The arena evaluated a slate of state-of-the-art models: Gemini 2.5 Pro, Claude 3.7 Sonnet, GPT-4o, and OpenAI o3.",
     "productivity": "our goal is to develop AI for learning that is pedagogically sound and demonstrably effective"
   },
-  "classification_input_hash": "2e24532762dcc071cf87693fcde336dff1317fc47f0cf9341b578f91c5b91195"
+  "classification_input_hash": "2e24532762dcc071cf87693fcde336dff1317fc47f0cf9341b578f91c5b91195",
+  "ownership": {
+    "version": 1,
+    "file_hash": "80735939d3ed962a3daeb60678b051d7055a3823f52a7d48fdbbab4a2e88b766",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_may25.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

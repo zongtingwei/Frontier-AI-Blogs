@@ -54,5 +54,17 @@
   "tag_evidence": {
     "llm": "Gemini 2.5 Flash Preview is the next iteration in the Gemini 2.0 series of models, a suite of highly-capable, natively multimodal, reasoning models"
   },
-  "classification_input_hash": "605daee8b344acbce2a7eccf5247dd813b4b58d025f727cb992d499a60288a9d"
+  "classification_input_hash": "605daee8b344acbce2a7eccf5247dd813b4b58d025f727cb992d499a60288a9d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e0a339de833714e7a397010f3fae565d23b109ee79e485f98f431b8699e376d7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Gemini 2.5 Flash Preview was developed in partnership with internal safety, security, and responsibility teams.",
+    "reason": "This is Google's own model card, with development and governance described as internal Google and Google DeepMind work.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:19+00:00"
+  }
 }

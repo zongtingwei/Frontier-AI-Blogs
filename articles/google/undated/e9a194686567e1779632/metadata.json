@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We evaluated Gemini 4 Carbon across a range of benchmarks, including agentic coding, computer use, knowledge work, science and math, multimodal capabilities, long-context, cybersecurity."
   },
-  "classification_input_hash": "438052e76b26835fe208c5f603271d31016cabec2365fa789d66e76e9e7869f7"
+  "classification_input_hash": "438052e76b26835fe208c5f603271d31016cabec2365fa789d66e76e9e7869f7",
+  "ownership": {
+    "version": 1,
+    "file_hash": "256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

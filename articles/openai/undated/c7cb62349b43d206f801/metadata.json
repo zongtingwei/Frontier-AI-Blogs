@@ -57,5 +57,16 @@
     "productivity": "The intervention consisted of a backend rewrite/migration of a mature, numerically sensitive scientific\nlibrary, followed by targeted feature development (multi-GPU training) on a pre-release branch.",
     "life-sciences": "we present an exploratory field report of eight early case studies in the application of\n          LLM agents to scientific computing across a range of project scopes, from lightweight maintenance tasks\n          to full performance-oriented rewrites of"
   },
-  "classification_input_hash": "80b38600f5b2a0d02ca1e7613197354633c4f62020e5e51ed9b52215b06b79fb"
+  "classification_input_hash": "80b38600f5b2a0d02ca1e7613197354633c4f62020e5e51ed9b52215b06b79fb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

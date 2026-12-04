@@ -73,5 +73,16 @@
   "tag_evidence": {
     "llm": "A central part of meeting our safety baselines is implementing mitigations to address various\ntypes of model risk."
   },
-  "classification_input_hash": "9a68580bd7af3f127b759cb7a2382b9949655ea96b87317248b1df2ffc154d4e"
+  "classification_input_hash": "9a68580bd7af3f127b759cb7a2382b9949655ea96b87317248b1df2ffc154d4e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

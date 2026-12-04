@@ -53,5 +53,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-03T02:46:32+00:00",
-  "classification_input_hash": "8897cbeb43c91408bb39c7a6d9269d007d9c3808b73e80d897d18b5f722db91d"
+  "classification_input_hash": "8897cbeb43c91408bb39c7a6d9269d007d9c3808b73e80d897d18b5f722db91d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Equal contribution. Correspondence to jeffwu@openai.com",
+    "reason": "The paper has an OpenAI corporate byline and an OpenAI correspondence address for one of its authors.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:24+00:00"
+  }
 }

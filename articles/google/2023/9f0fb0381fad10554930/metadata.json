@@ -53,5 +53,19 @@
   "tag_evidence": {
     "llm": "Developers must be able to identify dangerous capabilities (through \"dangerous capability evaluations\") and the propensity of models to apply their capabilities for harm (through \"alignment evaluations\")"
   },
-  "classification_input_hash": "1006273019f836032121d8a4284a29fa3f8885c9311ba5354330641977b33ad9"
+  "classification_input_hash": "1006273019f836032121d8a4284a29fa3f8885c9311ba5354330641977b33ad9",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ecf79ca43258103066592940d96e4c050ec1c4c6e99fcf3c2ea524b21aff817f",
+    "publisher": "google",
+    "authors": [
+      "google",
+      "openai",
+      "anthropic"
+    ],
+    "evidence": "1 Google DeepMind, 2 Centre for the Governance of AI, 3 Centre for Long-Term Resilience, 4 OpenAI, 5 University of Toronto,\n                                         6 University of Oxford, 7 Collective Intelligence Project, 8 University of Cambridge, 9 Anthropic, 10 Université de Montréal, 11 Mila –",
+    "reason": "The author affiliation list explicitly includes Google DeepMind, OpenAI, and Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:10+00:00"
+  }
 }

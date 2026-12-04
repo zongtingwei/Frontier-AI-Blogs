@@ -55,5 +55,16 @@
     "llm": "We’ve also built classifiers designed specifically to detect adversarial extraction.",
     "productivity": "In parallel, the actor used Claude, combined with browser automation agents, to run the\nback office for these procurement efforts."
   },
-  "classification_input_hash": "5ed36585138513c265e62be902a0d883b530eccb510317d8ab8a569ac742ee1f"
+  "classification_input_hash": "5ed36585138513c265e62be902a0d883b530eccb510317d8ab8a569ac742ee1f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

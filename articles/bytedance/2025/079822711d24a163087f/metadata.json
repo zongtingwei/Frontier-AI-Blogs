@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We present VeOmni, a modular and efficient training framework to accelerate the development of omni-modal LLMs."
   },
-  "classification_input_hash": "d866b6bb3cbb5222a4643c0a2a9fdc762e606e8c8d866793928ae560aea04aac"
+  "classification_input_hash": "d866b6bb3cbb5222a4643c0a2a9fdc762e606e8c8d866793928ae560aea04aac",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0ec84abdbbc84a4510f42e38eef94c67f894ea2e1f2c09e676a151c8390472d6",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "ByteDance Seed",
+    "reason": "The author list is explicitly followed by the corporate affiliation ByteDance Seed.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:15+00:00"
+  }
 }

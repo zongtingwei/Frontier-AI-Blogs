@@ -1,6 +1,6 @@
 {
   "id": "c9e869448429e5997616",
-  "publisher": "anthropic",
+  "publisher": null,
   "source": "model-reports",
   "kind": "model_report",
   "report_kind": "technical_report",
@@ -34,7 +34,7 @@
     }
   ],
   "word_count": 19767,
-  "status": "archived",
+  "status": "ownership_unverified",
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:01:57+00:00",
@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "In this paper, we use sparse autoencoders to identify directions in the model’s representation space\nthat suggest the presence of encoded knowledge awareness about entities."
   },
-  "classification_input_hash": "9d84fc9c26e5e9f47ced5f0abbb9d6db7888dd89f710678c6e7bf0de073b6fb3"
+  "classification_input_hash": "9d84fc9c26e5e9f47ced5f0abbb9d6db7888dd89f710678c6e7bf0de073b6fb3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b",
+    "publisher": null,
+    "authors": [],
+    "method": "manual_source_review",
+    "evidence": "U. Politècnica de Catalunya",
+    "checked_at": "2026-12-04T12:52:25+00:00",
+    "outcome": "ownership_unverified",
+    "reason": "The paper lists academic affiliations and MATS work, but no Anthropic or other six-company affiliation. Anthropic only cites it as related research. Preserve the archive, withhold it from company report listings until ownership is established."
+  }
 }

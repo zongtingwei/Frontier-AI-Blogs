@@ -66,5 +66,16 @@
   "tag_evidence": {
     "llm": "The actors used our models for coding assistance and debugging, along with researching\nsecurity-related open-source code."
   },
-  "classification_input_hash": "4eb353a5ca81753548ab624eeafa0f6ea23e2abbc9d76d89e177788ba6570167"
+  "classification_input_hash": "4eb353a5ca81753548ab624eeafa0f6ea23e2abbc9d76d89e177788ba6570167",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c6c713850164b0479f7679ceb8ba605c0bf5c1fd38eec470a3217e1b5acfd923",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

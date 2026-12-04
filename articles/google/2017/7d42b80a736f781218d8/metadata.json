@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:24:47+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "f80456aa4900bc7b5aba1d40429c7332b6b737042e23c435a16db5fe9e6f404e"
+  "classification_input_hash": "f80456aa4900bc7b5aba1d40429c7332b6b737042e23c435a16db5fe9e6f404e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b7de55ec0d5ba731f1646e6734167551b98253c2de7a7e8f26944de5c3095844",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Oriol Vinyals                 Charles Blundell                   Timothy Lillicrap\nGoogle DeepMind                 Google DeepMind                    Google DeepMind",
+    "reason": "All five authors show Google DeepMind affiliations.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:08+00:00"
+  }
 }

@@ -4,7 +4,7 @@
 
 **312 reports** · PDFs, original text and bilingual summaries
 
-[Official system cards](https://deepmind.google/models/model-cards/)
+[Official source](https://deepmind.google/models/model-cards/)
 
 [System Card](#system-card) · [Model Card](#model-card) · [Technical reports](#technical-report)
 
@@ -477,5 +477,3 @@
 | Undated | [LearnLM technical report: randomized controlled trial of Gemini Guided Learning in Sierra Leone junior secondary math classrooms](../../../articles/google/undated/02858fb05f70b1fe4e60/README.en.md) | LLMs · Productivity | [PDF](../../../articles/google/undated/02858fb05f70b1fe4e60/files/d93cfeab0f388f39e09bab3832b51e1c07ce77c62b3034bd8cfb4c70e04371d3.pdf?raw=1) |
 
 </details>
-
-

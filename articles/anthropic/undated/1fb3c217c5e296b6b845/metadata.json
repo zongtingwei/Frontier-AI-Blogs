@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We demonstrate that production LLMs will fake alignment in at least some plausibly realistic setups."
   },
-  "classification_input_hash": "485aa5a11d2705531250289d4f01f4b55c801c1a0d7000f84ebf9034a3506776"
+  "classification_input_hash": "485aa5a11d2705531250289d4f01f4b55c801c1a0d7000f84ebf9034a3506776",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5adb167ab2512d29f0c2e5566e419eac3d3326fe1ae61ee5bacf01137cd5bc0c",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/6c89adec4e3241a22e2929aea41660923d2c7927.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

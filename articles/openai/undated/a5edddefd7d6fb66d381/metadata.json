@@ -55,5 +55,16 @@
     "llm": "the ability of agents to detect, patch, and exploit smart contract vulnerabilities.",
     "productivity": "The agent has access to the existing\ntest suite in the repo and pre-installed dependencies so that it can compile and run tests."
   },
-  "classification_input_hash": "acdb0c98d8afd0311f772cfbeb27c0bc4a6398c977e235faaa8ce38160b69263"
+  "classification_input_hash": "acdb0c98d8afd0311f772cfbeb27c0bc4a6398c977e235faaa8ce38160b69263",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1fcb1a3aaa2de03228df646d83418de197686edcc42c4896b16a871a758958b7",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/evmbench/evmbench.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

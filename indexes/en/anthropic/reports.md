@@ -4,7 +4,7 @@
 
 **149 reports** · PDFs, original text and bilingual summaries
 
-[Official system cards](https://www.anthropic.com/system-cards)
+[Official source](https://www.anthropic.com/system-cards)
 
 [System Card](#system-card) · [Model Card](#model-card) · [Technical reports](#technical-report)
 
@@ -149,7 +149,7 @@
 </details>
 
 <details>
-<summary><strong>2025</strong> · 22 reports</summary>
+<summary><strong>2025</strong> · 21 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -173,7 +173,6 @@
 | 2025-05-01 | [Anthropic ASL-3 Deployment and Security Standards Implementation Report](../../../articles/anthropic/undated/9c03dfa6d00f2c18f25a/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/9c03dfa6d00f2c18f25a/files/df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124.pdf?raw=1) |
 | 2025-03-28 | [Auditing Language Models for Hidden Objectives: Training a Model with a Hidden Objective and Testing Alignment Audits](../../../articles/anthropic/2025/187750e670423f1505f1/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2025/187750e670423f1505f1/files/6cea87ef4a49ef861ce9c37a3aeef3d82dced5c70028a5b924211bb27773b60a.pdf?raw=1) |
 | 2025-02-24 | [Forecasting Rare Language Model Behaviors: Predicting Rare Risks at Deployment Scale with an Elicitation Probability Scaling Law](../../../articles/anthropic/2025/233f08ae0846aadbc2e6/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2025/233f08ae0846aadbc2e6/files/650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc.pdf?raw=1) |
-| 2025-02-08 | [SAE Research Report: Entity Recognition Directions, Knowledge Awareness, and Hallucination Mechanisms in Language Models](../../../articles/anthropic/2025/c9e869448429e5997616/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2025/c9e869448429e5997616/files/e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b.pdf?raw=1) |
 | 2025-01-31 | [Constitutional Classifiers: A Technical Report on Defending Against Universal Jailbreaks](../../../articles/anthropic/2025/2d454deae01c7a1e75af/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2025/2d454deae01c7a1e75af/files/9eeb537ebf4bf47a76284f5c82fe37c6c71f5ca57d93dedc7a9a269beb3c1a7e.pdf?raw=1) |
 
 </details>
@@ -194,7 +193,7 @@
 </details>
 
 <details>
-<summary><strong>2023</strong> · 5 reports</summary>
+<summary><strong>2023</strong> · 6 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -202,6 +201,7 @@
 | 2023-12-06 | [Assessing Discrimination in Language Model Decisions and Prompt-Based Interventions](../../../articles/anthropic/2023/3964682ae26d5a779bcb/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2023/3964682ae26d5a779bcb/files/d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725.pdf?raw=1) |
 | 2023-10-20 | [Comparing Specific and General Principles for Constitutional AI](../../../articles/anthropic/2023/7f7c80d8e39292f21616/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2023/7f7c80d8e39292f21616/files/c7032c9efe26a2999efd333b9a99995d327d8e4e75705b8d715e1fb6dda854e5.pdf?raw=1) |
 | 2023-08-07 | [Studying Language Model Training-Data Attribution and Generalization with Influence Functions](../../../articles/anthropic/2023/c5778bf66b0166550951/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2023/c5778bf66b0166550951/files/74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e.pdf?raw=1) |
+| 2023-06-20 | [Opportunities and Risks of Using LLMs to Support Large-Scale Public Deliberation with Polis](../../../articles/anthropic/2023/25ee161a9d20c8278065/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2023/25ee161a9d20c8278065/files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf?raw=1) |
 | 2023-02-18 | [Evaluating Moral Self-Correction in Large Language Models](../../../articles/anthropic/2023/8cec42a82018e48a29d9/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2023/8cec42a82018e48a29d9/files/5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487.pdf?raw=1) |
 
 </details>
@@ -266,5 +266,3 @@
 | Undated | [August 2026 Risk Report: Model Misalignment, R&D Automation, and Biological and Chemical Risks](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
-
-

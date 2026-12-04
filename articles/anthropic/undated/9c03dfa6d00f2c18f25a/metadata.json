@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "LLMs fine tuned to block harmful interactions related to our threat model while allowing\npermitted ones."
   },
-  "classification_input_hash": "310f83fe3f4b44de9e789ee42a739df312288c74f11805154f4c10c61d4b17db"
+  "classification_input_hash": "310f83fe3f4b44de9e789ee42a739df312288c74f11805154f4c10c61d4b17db",
+  "ownership": {
+    "version": 1,
+    "file_hash": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/807c59454757214bfd37592d6e048079cd7a7728.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

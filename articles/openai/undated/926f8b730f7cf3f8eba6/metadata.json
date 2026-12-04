@@ -58,5 +58,16 @@
     "llm": "OpenAI reasoning models are trained to reason through reinforcement learning.",
     "productivity": "We test models on their ability to replicate pull request\ncontributions by OpenAI employees, which measures our progress towards this capability."
   },
-  "classification_input_hash": "e5a147a00325cc88858c9b196cd86baf6007c8823a258dd79eadd1bee282d6a3"
+  "classification_input_hash": "e5a147a00325cc88858c9b196cd86baf6007c8823a258dd79eadd1bee282d6a3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

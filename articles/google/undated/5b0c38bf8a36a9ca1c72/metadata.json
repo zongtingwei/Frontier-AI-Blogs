@@ -60,5 +60,16 @@
   "tag_evidence": {
     "llm": "They are text-to-text, decoder-only large language models, available in English, with open weights for both pre-trained variants and instruction-tuned variants."
   },
-  "classification_input_hash": "4fda34e65dcda539614e873579f9df8fc278b806d6c1ed71232ec2702dc6917e"
+  "classification_input_hash": "4fda34e65dcda539614e873579f9df8fc278b806d6c1ed71232ec2702dc6917e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b39559fd41a80b32b5daa090445b9cef8706d449fc05b1447282c3f047e1eb04",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://ai.google.dev/gemma/docs/core/model_card_2",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

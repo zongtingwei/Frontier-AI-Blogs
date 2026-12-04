@@ -54,5 +54,17 @@
   "tag_evidence": {
     "llm": "We now outline our approach for training linear probes to detect harmful content in language model\noutputs, examining key design choices that enable real-time detection during streaming."
   },
-  "classification_input_hash": "2140eeddc66d0bf41f5d86bb92241cdf730e82d88fee448901c5af44056f3fbf"
+  "classification_input_hash": "2140eeddc66d0bf41f5d86bb92241cdf730e82d88fee448901c5af44056f3fbf",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ba8ec6570a41c42554ac89b9869020a2356cead5bdcf2618fc9c6208a89afdb5",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Equal contribution. All authors are at Anthropic. First and last author blocks are core contributors.",
+    "reason": "The affiliation footnote explicitly states that every author is at Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:47+00:00"
+  }
 }

@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "2853b46adcf4f7bc4b9af8ee8f1673bb90c0a790287850666ba0b1cfbd07334f"
+  "classification_input_hash": "2853b46adcf4f7bc4b9af8ee8f1673bb90c0a790287850666ba0b1cfbd07334f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0527e5f70100dd555c6ce08d94f19d20184ae5ea7053bf5c32a6aabfbba86df4",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Cathy Wu1 , Aravind Rajeswaran2 , Yan Duan13 , Vikash Kumar23 ,\n                                          Alexandre M Bayen14 , Sham Kakade2 , Igor Mordatch3 , Pieter Abbeel13",
+    "reason": "Duan, Kumar, Mordatch, and Abbeel carry affiliation marker 3, which the paper identifies as OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:55+00:00"
+  }
 }

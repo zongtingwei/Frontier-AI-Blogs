@@ -55,5 +55,16 @@
     "llm": "Codex is a cloud-based coding agent. Codex is powered by codex-1, a version of OpenAI o3\noptimized for software engineering.",
     "productivity": "Users can ask Codex to perform coding tasks or to answer questions about a codebase."
   },
-  "classification_input_hash": "34de3dc7679e53bb83ef5404d694323e0eee34eeda81ec30c3971a00bbc3f2f8"
+  "classification_input_hash": "34de3dc7679e53bb83ef5404d694323e0eee34eeda81ec30c3971a00bbc3f2f8",
+  "ownership": {
+    "version": 1,
+    "file_hash": "066d1d99a6c812207754fb2d7c6904509d252275994d30dc054931d04fbfa695",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/8df7697b-c1b2-4222-be00-1fd3298f351d/codex_system_card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

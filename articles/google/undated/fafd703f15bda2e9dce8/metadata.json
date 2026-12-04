@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "We present our latest family of natively multimodal models with advanced reasoning through thinking, long context and tool-use capabilities"
   },
-  "classification_input_hash": "145acaf92f096c1ebad12fde5425c9c4aac271cdf6e93b71f2f9f1128ac4e733"
+  "classification_input_hash": "145acaf92f096c1ebad12fde5425c9c4aac271cdf6e93b71f2f9f1128ac4e733",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d10cf3e99841b6411901de4a1fb8538a3cd9aab3cc84880941811d8dd7e86a1a",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:27:32+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "4ccf61672dec18b6e02f2b9faaa11f00910502a3604036434b0d13e9022abadb"
+  "classification_input_hash": "4ccf61672dec18b6e02f2b9faaa11f00910502a3604036434b0d13e9022abadb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c361bf9b2da337893a5072143127b74904178e79d14a430471fb26ca2a1e09e5",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "DeepMind, London UK",
+    "reason": "All authors list DeepMind, London UK affiliation with google.com emails.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:08+00:00"
+  }
 }

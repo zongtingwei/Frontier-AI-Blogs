@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We have shown that it’s possible to use reinforcement learning from human feedback to train language models"
   },
-  "classification_input_hash": "0431bf92083b7ae5c939e9e37e1235f4df713cc94ed13b383e773e2f570568dc"
+  "classification_input_hash": "0431bf92083b7ae5c939e9e37e1235f4df713cc94ed13b383e773e2f570568dc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "26e390d4f76938d2e2591225603637c643cc108e94afb756c65f5d2e0fc9037b",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Sam McCandlish, Chris Olah, Ben Mann, Jared Kaplan∗\n\n                                                                                            Anthropic",
+    "reason": "Authors with corporate affiliation Anthropic; correspondence {yuntao, jared}@anthropic.com.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:45+00:00"
+  }
 }

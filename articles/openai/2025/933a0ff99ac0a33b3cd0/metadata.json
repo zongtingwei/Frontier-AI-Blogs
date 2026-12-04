@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "In this paper, we\nformalize the threat model of these attacks and present mitigations developed\nfor ChatGPT Agents."
   },
-  "classification_input_hash": "b567ac0d3feaef10214e26f26469b3a60a0fe67c8b78d5e161ab7c9d0e7bffa6"
+  "classification_input_hash": "b567ac0d3feaef10214e26f26469b3a60a0fe67c8b78d5e161ab7c9d0e7bffa6",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9cc9d988cd84c05be101f69295c542865e0d0261d8ef78e83f5e776f5c4f2b56",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

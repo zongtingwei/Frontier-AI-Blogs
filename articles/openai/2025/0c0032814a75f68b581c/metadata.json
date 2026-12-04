@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "This system card outlines how we built and trained GPT-4.5, evaluated its capabilities, and"
   },
-  "classification_input_hash": "b4319165938298ab28a3793a32dd2a44d42ff7db7c65dcf40e91ce035e29b687"
+  "classification_input_hash": "b4319165938298ab28a3793a32dd2a44d42ff7db7c65dcf40e91ce035e29b687",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f8fd0acc416faf11d15a36de01bd520f0aa90e2048018ee5098eb516c20446c8",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/gpt-4-5-system-card-2272025.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

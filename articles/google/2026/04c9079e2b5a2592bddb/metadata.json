@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "PARDIG, an artificial intelligence framework based on a spherical graph-mesh transformer architecture that produces near-real-time global precipitation estimates"
   },
-  "classification_input_hash": "1ec68bc12aa5809815c161545403bfd1ccc84ff9341b6f103f5b55e0ee81fa97"
+  "classification_input_hash": "1ec68bc12aa5809815c161545403bfd1ccc84ff9341b6f103f5b55e0ee81fa97",
+  "ownership": {
+    "version": 1,
+    "file_hash": "414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "* Equal contribution, 1 Google DeepMind, 2 Google Research",
+    "reason": "All listed author affiliations are Google DeepMind or Google Research, both represented by the google publisher ID.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:58+00:00"
+  }
 }

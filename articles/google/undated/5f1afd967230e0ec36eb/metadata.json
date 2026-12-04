@@ -56,5 +56,16 @@
     "llm": "an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks",
     "productivity": "AlphaEvolve developed a more efficient scheduling algorithm for data centers, found a functionally equivalent simplification in the circuit design of hardware accelerators"
   },
-  "classification_input_hash": "4cd3493225b808fe7c3ce52e3f4c113ef693b1e4d91d98a38b66fece4eb26e6a"
+  "classification_input_hash": "4cd3493225b808fe7c3ce52e3f4c113ef693b1e4d91d98a38b66fece4eb26e6a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3bd3647f94fcd7b29c7c197585dfaf42127db79999222cba6a8cb9d5abc1583e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

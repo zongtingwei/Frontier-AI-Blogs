@@ -56,5 +56,16 @@
   "tag_evidence": {
     "llm": "Our alignment assessment, drawing on simulated scenarios, interpretability investigations,"
   },
-  "classification_input_hash": "7212da59a2bdec39e4982712d069fe76da0233aefd9700b2b68e7f39e609ccf4"
+  "classification_input_hash": "7212da59a2bdec39e4982712d069fe76da0233aefd9700b2b68e7f39e609ccf4",
+  "ownership": {
+    "version": 1,
+    "file_hash": "08ad2ac000fcd8750dcce4b279eb4b900e906c504134d9b190571fdcfaead156",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

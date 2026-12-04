@@ -67,5 +67,16 @@
     "llm": "This system card describes Claude Opus 4.6, a large language model from Anthropic.",
     "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and\ngenerate polished, structured outputs across multiple file types—mirroring the full analyst\nworkflow from raw data to the final deliverable."
   },
-  "classification_input_hash": "2fc704db70c1feebcfbc29eaf36134f8f9f587a3348fd30588f0ce9b7917b067"
+  "classification_input_hash": "2fc704db70c1feebcfbc29eaf36134f8f9f587a3348fd30588f0ce9b7917b067",
+  "ownership": {
+    "version": 1,
+    "file_hash": "75130eefef08af5b37eb356f59ccfbe64985d54cb3184be2568db9fe287841f5",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

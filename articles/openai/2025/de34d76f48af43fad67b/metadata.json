@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We evaluate the robustness of models to jailbreaks: adversarial prompts that purposely try to\ncircumvent model refusals for content it’s not supposed to produce."
   },
-  "classification_input_hash": "ae4531058611bf737f8a77cc86857af701639524d50f9aa71a43469365547cf4"
+  "classification_input_hash": "ae4531058611bf737f8a77cc86857af701639524d50f9aa71a43469365547cf4",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4242411760382dcaa338565f6b7b3dabdf1e7368d8a12cef5da10dc069844384",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/4173ec8d-1229-47db-96de-06d87147e07e/5_1_system_card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

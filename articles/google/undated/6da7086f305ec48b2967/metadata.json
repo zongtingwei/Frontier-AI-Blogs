@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "We ran our full suite of early warning evaluations on Gemini 3 Pro. We found that Gemini 3 Pro did not reach any of our FSF CCLs"
   },
-  "classification_input_hash": "94461aacdc6369848f31af650f519dc6ac8a09af3863930baa6a9d98d018f22e"
+  "classification_input_hash": "94461aacdc6369848f31af650f519dc6ac8a09af3863930baa6a9d98d018f22e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0b093ee5fc80e30fa5b46e6aa9a853c6dd3f308656e9c9a346724e108e620e46",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

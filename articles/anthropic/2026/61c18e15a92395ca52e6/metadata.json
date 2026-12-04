@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "You are analyzing an action taken by an AI agent -- specifically, a tool call -- to understand how agents are being deployed in the real world."
   },
-  "classification_input_hash": "a277420a0d1bdcab2f0e436cfe6d4bf5e14d3ac04f89f1f714af24f8264d99f3"
+  "classification_input_hash": "a277420a0d1bdcab2f0e436cfe6d4bf5e14d3ac04f89f1f714af24f8264d99f3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ee9d828c56322a5017f9adfa54be532ca9624edd2fb361a317b768cef14439e6",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

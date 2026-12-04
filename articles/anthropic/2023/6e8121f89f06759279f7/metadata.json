@@ -55,5 +55,16 @@
     "llm": "Both Claude 2 and previous Claude models are general purpose large language models.",
     "productivity": "Claude is often used to turn long, complex natural language documents into structured data formats."
   },
-  "classification_input_hash": "4f8fe3f2c7ec7b3c00db347965007966e9b2610f7114f57c6aca3acf9062c978"
+  "classification_input_hash": "4f8fe3f2c7ec7b3c00db347965007966e9b2610f7114f57c6aca3acf9062c978",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e735ad89f95c7aa295459e0ef9153d2c54a7503f16ff39c8e20b9b4f22fd4d56",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/5c49cc247484cecf107c699baf29250302e5da70.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

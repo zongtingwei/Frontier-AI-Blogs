@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We derive dialogue models, with various safety interventions, from a general language model"
   },
-  "classification_input_hash": "ed5d2ac26993fe7b891b8f6fe3557b8b33b0f9c64a8ae12b85aa44797f5fc0ea"
+  "classification_input_hash": "ed5d2ac26993fe7b891b8f6fe3557b8b33b0f9c64a8ae12b85aa44797f5fc0ea",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4396213de970d6fcdf9f6659056ad0d8cde5ee88cc522713ae9918105496b794",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Correspondence to: {deep, liane, jackson, jared, jack}@anthropic.com",
+    "reason": "The author list is followed by the corporate affiliation Anthropic, and the correspondence addresses use Anthropic email accounts.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:58+00:00"
+  }
 }

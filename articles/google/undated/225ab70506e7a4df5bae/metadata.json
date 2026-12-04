@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 3.1 Pro is the next iteration in the Gemini 3 series of models, a suite of highly capable, natively multimodal reasoning models."
   },
-  "classification_input_hash": "b342792b4cd2b2e5355e22a0997d4630161c3eaa99589c7a1e09f82f9ddc3f2c"
+  "classification_input_hash": "b342792b4cd2b2e5355e22a0997d4630161c3eaa99589c7a1e09f82f9ddc3f2c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "70bcda79a248255d2c858600cb1fecae9ea30278c942684754df0bca71ca8315",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Pro-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

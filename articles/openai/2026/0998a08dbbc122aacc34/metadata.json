@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "The classifier provides risk scores that can help platforms route or prioritize images for trained human review and support other safety actions."
   },
-  "classification_input_hash": "9d189eef90775f750a05ef6e01f9979726f1a526af5a8397c365b60ea41a5da0"
+  "classification_input_hash": "9d189eef90775f750a05ef6e01f9979726f1a526af5a8397c365b60ea41a5da0",
+  "ownership": {
+    "version": 1,
+    "file_hash": "011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/csam-image-classifier/csam-image-classifier.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -357,23 +357,21 @@ def decide(entry, fetched, key, provider, root=ROOT, proposal=None, overview=Fal
 
 
 def report_publisher(entry, fetched, existing=None):
-    # A cross-company citation must not transfer report ownership to its citer.
-    if entry.get('trusted_report'):
-        return entry['publisher']
-    if existing and existing.get('report_authority') == 'official_hub':
-        return existing['publisher']
-    for url in (fetched.get('final_url'), entry.get('url')):
-        host = urlsplit(url or '').hostname or ''
-        if host == 'openai.com' or host.endswith('.openai.com'):
-            return 'openai'
-        if host in ('anthropic.com', 'claude.com') or host.endswith(('.anthropic.com', '.claude.com')):
-            return 'anthropic'
-        if host in ('deepmind.google', 'ai.google.dev', 'research.google', 'storage.googleapis.com') or host.endswith('.google.com'):
-            return 'google'
-    return (existing or {}).get('publisher') or entry['publisher']
+    from archive.report_ownership import VERSION, PUBLISHERS, official_publisher
+    proof = entry.get('ownership') or (existing or {}).get('ownership', {})
+    if (proof.get('version') == VERSION and proof.get('file_hash') == fetched.get('file_hash')
+            and proof.get('publisher') in PUBLISHERS and proof['publisher'] in proof.get('authors', [])):
+        return proof['publisher']
+    owner = official_publisher(fetched.get('final_url')) or official_publisher(entry.get('url'))
+    if owner:
+        return owner
+    raise ValueError('Report publisher requires current ownership evidence')
 
 
 def persist(entry, fetched, decision, records, root=ROOT):
+    from archive.report_ownership import resolve
+    entry['ownership'] = resolve(dict(id=entry['id'], file_hash=fetched['file_hash'],
+                                     url=fetched['final_url'], ownership=entry.get('ownership')), {}, root)
     # Deduplicate identical files and redirects, while retaining every source URL.
     existing = next((r for r in records.values() if r.get('kind')=='model_report' and
                     (r.get('file_hash')==fetched['file_hash'] or fetched['final_url'] in r.get('aliases',[]) or
@@ -397,7 +395,11 @@ def persist(entry, fetched, decision, records, root=ROOT):
     report_kind = rec.get('report_kind') if rec.get('report_authority') == 'official_hub' and not entry.get('trusted_report') else decision['kind']
     publisher = report_publisher(entry, fetched, existing)
     year = (published or '')[:4] or 'undated'
-    path = rec.get('path') or f'articles/{publisher}/{year}/{rid}'
+    path = f'articles/{publisher}/{year}/{rid}'
+    if rec.get('path') and rec['path'] != path:
+        previous_folder = root / rec['path']
+        (root / path).parent.mkdir(parents=True, exist_ok=True)
+        previous_folder.rename(root / path)
     folder = root / path
     folder.mkdir(parents=True,exist_ok=True)
     fmt = fetched['format']
@@ -423,6 +425,8 @@ def persist(entry, fetched, decision, records, root=ROOT):
         revisions=revisions,word_count=len(body.split()),status='archived',last_error=None,
         first_seen_at=rec.get('first_seen_at') or entry['first_seen_at'],first_archived_at=rec.get('first_archived_at') or now(),
         last_checked_at=now(),resources=[],discovered_via=sorted(set(rec.get('discovered_via',[])+entry['discovered_via'])))
+    if entry.get('ownership'):
+        rec['ownership'] = entry['ownership']
     if previous_hash != rec['content_hash']:
         rec['content_updated_at'] = now()
     if (not existing or previous_hash != rec['content_hash'] or existing.get('title') != title
@@ -471,7 +475,7 @@ def sync(docx=None, workers=12, root=ROOT, discover_sources=True, inventory_only
     overrides = read_json(root/'config/report-overrides.json',{})
     def process(entry):
         override = overrides.get(entry['url'])
-        if override and 'include' in override:
+        if override and 'include' in override and not override.get('file_hash'):
             decision = dict(override, reviewed=True, scope_version=SCOPE_VERSION, method='source_checked_override')
             if not decision['include']:
                 return {}, decision
@@ -479,20 +483,35 @@ def sync(docx=None, workers=12, root=ROOT, discover_sources=True, inventory_only
         recent_cutoff = (datetime.now(timezone.utc)-timedelta(hours=20)).isoformat()
         due=refresh or entry.get('last_checked_at','') < (recent_cutoff if recent else cutoff)
         old=entry.get('fetched',{})
-        if old and not due and entry.get('scope',{}).get('scope_version')==SCOPE_VERSION and entry.get('scope',{}).get('reviewed') and entry.get('status') in ('archived','excluded'):
+        if old and (entry.get('status') == 'excluded' or entry.get('ownership', {}).get('file_hash') == old.get('file_hash')) and not due and entry.get('scope',{}).get('scope_version')==SCOPE_VERSION and entry.get('scope',{}).get('reviewed') and entry.get('status') in ('archived','excluded'):
             return None,None
         fetch_entry = dict(entry, fetch_url=override['fetch_url']) if override and override.get('fetch_url') else entry
         fetched=fetch(fetch_entry,root,force=due and bool(old))
-        if override and 'include' in override:
+        if override and override.get('file_hash'):
+            if override['file_hash'] == fetched['file_hash']:
+                return fetched, dict(override, reviewed=True, scope_version=SCOPE_VERSION, method='source_checked_override')
+            override = None  # A revised PDF must be reviewed again.
+        def attribute(decision):
+            if decision.get('include'):
+                from archive.report_ownership import resolve
+                ownership = resolve(dict(id=entry['id'], title=fetched.get('title') or entry.get('title', ''),
+                                         publisher=entry['publisher'], url=fetched['final_url'],
+                                         file_hash=fetched['file_hash'], ownership=entry.get('ownership'),
+                                         body=(root / '.cache/model-reports' / entry['id'] / 'body.md').read_text()),
+                                    keys, root)
+                entry['ownership'] = ownership
+                entry['publisher'] = ownership['publisher']
             return fetched, decision
+        if override and 'include' in override:
+            return attribute(decision)
         proposal = entry.get('scope') if entry.get('scope',{}).get('scope_version')==SCOPE_VERSION and old.get('file_hash')==fetched['file_hash'] else None
         cached_decision = read_json(root/'.cache/model-reports'/entry['id']/(fetched['file_hash']+'.scope.json'),{})
         if cached_decision.get('scope_version') == SCOPE_VERSION and cached_decision.get('reviewed'):
-            return fetched, cached_decision
+            return attribute(cached_decision)
         if proposal and proposal.get('reviewed'):
-            return fetched,proposal
+            return attribute(proposal)
         if entry.get('trusted_report'):
-            return fetched,decide(entry,fetched,'','glm',root)
+            return attribute(decide(entry,fetched,'','glm',root))
         if inventory_only:
             return fetched,None
         for provider,key in keys.items():
@@ -501,7 +520,7 @@ def sync(docx=None, workers=12, root=ROOT, discover_sources=True, inventory_only
                 reviewed = decide(entry,fetched,key,provider,root,proposal=proposal)
                 reviewed['initial_decision'] = {k:proposal.get(k) for k in ('include','kind','title','reason')}
                 write_json(root/'.cache/model-reports'/entry['id']/(fetched['file_hash']+'.scope.json'),reviewed)
-                return fetched,reviewed
+                return attribute(reviewed)
             except ContentRestricted: return fetched,None
             except Exception: continue
         return fetched,None
@@ -562,7 +581,7 @@ def render(records,root=ROOT):
             return ''
     for language in ('zh','en'):
         en=language=='en'
-        for publisher,company in [('openai','OpenAI'),('anthropic','Anthropic'),('google','Google')]:
+        for publisher,company in [('openai','OpenAI'),('anthropic','Anthropic'),('google','Google'),('qwen','Qwen'),('tencent','Tencent Hunyuan'),('bytedance','ByteDance Seed')]:
             selected=sorted([r for r in rows if r['publisher']==publisher],key=lambda r:(period(r),r.get('published_at') or '',r['id']),reverse=True)
             page=root/f'indexes/{language}/{publisher}/reports.md'
             page.parent.mkdir(parents=True,exist_ok=True)
@@ -571,7 +590,7 @@ def render(records,root=ROOT):
                    ('[Blog index](README.md)' if en else '[博客索引](README.md)')+
                    f' · [{"中文" if en else "English"}](../../{other}/{publisher}/reports.md)', '',
                    (f'**{len(selected)} reports** · PDFs, original text and bilingual summaries' if en else f'**{len(selected)} 份报告** · PDF、原文与中英文摘要'),'',
-                   f'[{"Official system cards" if en else "官方 System Cards 目录"}]({HUBS[publisher]})','',
+                   f'[{"Official source" if en else "官方来源"}]({HUBS.get(publisher, {"qwen":"https://qwen.ai/","tencent":"https://hunyuan.tencent.com/","bytedance":"https://seed.bytedance.com/"}.get(publisher))})','',
                    ' · '.join(f'[{labels[1 if en else 0]}](#{kind.replace("_","-")})' for kind,labels in KINDS.items()),'']
             for kind,labels in KINDS.items():
                 lines += [f'<a id="{kind.replace("_","-")}"></a>','',f'## {labels[1 if en else 0]}','']
@@ -605,7 +624,7 @@ def render(records,root=ROOT):
                     lines.append(f'| {date} | [{title}]({target}) | {tags} | [{r["format"].upper()}]({file}?raw=1) |')
                 if current_year is not None: lines += ['', '</details>', '']
                 lines.append('')
-            page.write_text('\n'.join(lines)+'\n')
+            page.write_text('\n'.join(lines).rstrip()+'\n')
     public=root/'indexes/public/model-reports.jsonl';public.parent.mkdir(parents=True,exist_ok=True)
     fields=('id','publisher','title','report_kind','published_at','publication_label','format','pages','path','file_path','file_hash','canonical_url','tags')
     public.write_text(''.join(json.dumps({k:r.get(k) for k in fields},ensure_ascii=False)+'\n' for r in rows))

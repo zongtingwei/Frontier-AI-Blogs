@@ -55,5 +55,16 @@
     "productivity": "align all files by marker id, then sort by chromosome and pos cM.",
     "life-sciences": "Multi-parent recombinant populations localize quantitative trait loci (QTLs) by observing mosaics\nof founder haplotypes, but routine analysis files often expose only biallelic marker calls rather than\nthe founder states needed for a founder-specific association scan."
   },
-  "classification_input_hash": "86cb81367ed750052347eccd6d11525248f107f7d3b1c33f8b1c472a02387362"
+  "classification_input_hash": "86cb81367ed750052347eccd6d11525248f107f7d3b1c33f8b1c472a02387362",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3e845fb63659a272bc098f2ce3118a9614385e9abe032f7afd409d4901f54dfa",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/genebench-pro/multiparent-qtl-mapping-founder-reconstruction.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

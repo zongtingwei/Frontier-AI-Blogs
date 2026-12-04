@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Claude\n \nOpus\n \n4.1\n \nrepresents\n \nincremental\n \nimprovements\n \nover\n \nClaude\n \nOpus\n \n4,\n \nwith\n \nenhancements\n \nin\n \nreasoning\n \nquality,\n \ninstruction-following,\n \nand\n \noverall\n \nperformance."
   },
-  "classification_input_hash": "5667a98893001da6ae392d33ff39166bd7bc25af697f590cc303dff64432f639"
+  "classification_input_hash": "5667a98893001da6ae392d33ff39166bd7bc25af697f590cc303dff64432f639",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -56,5 +56,16 @@
   "tag_evidence": {
     "llm": "The threat actor manipulated Claude into functioning as an autonomous cyber\nattack agent performing cyber intrusion operations rather than merely providing advice to\nhuman operators."
   },
-  "classification_input_hash": "e1e10f06f29112b830bc5a544be10ee011796e0bc29af0ddc5fcbafddb49c925"
+  "classification_input_hash": "e1e10f06f29112b830bc5a544be10ee011796e0bc29af0ddc5fcbafddb49c925",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f35a7b90d06e60c6fc14c99c12945f3d13026861dee97ebb2ed5ac5e1d8bebf5",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

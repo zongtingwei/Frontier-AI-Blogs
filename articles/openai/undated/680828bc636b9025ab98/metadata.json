@@ -55,5 +55,16 @@
     "llm": "The evaluation pairs occupation titles with 2024 OEWS benchmark wages and\nasks the model for a mean annual wage estimate.",
     "productivity": "Users most often come to ChatGPT either to translate pay format calculations\n(e.g., convert hourly wages to a yearly salary) or to benchmark a concrete outside\noption."
   },
-  "classification_input_hash": "c2812639231cb959238ef139de3501b5eea3a075b4d39009ff6077986b416f1f"
+  "classification_input_hash": "c2812639231cb959238ef139de3501b5eea3a075b4d39009ff6077986b416f1f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/ChatGPT-and-the-price-of-work_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

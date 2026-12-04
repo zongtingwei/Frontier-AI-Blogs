@@ -58,5 +58,16 @@
   "tag_evidence": {
     "llm": "This report describes the safety, security, and alignment testing for Gemini 4 Argon, the first model in our next-generation Gemini 4 series"
   },
-  "classification_input_hash": "6acdebf3f8a25fe99a77ec05cd211056120fb4c4ee746b29e0295a7e0d38ba13"
+  "classification_input_hash": "6acdebf3f8a25fe99a77ec05cd211056120fb4c4ee746b29e0295a7e0d38ba13",
+  "ownership": {
+    "version": 1,
+    "file_hash": "8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

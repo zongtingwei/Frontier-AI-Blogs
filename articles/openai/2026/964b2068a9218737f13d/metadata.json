@@ -61,5 +61,16 @@
   "tag_evidence": {
     "llm": "At a high level, we built safeguards in largely the same way for the GPT-Live-1.1 models as for their predecessors, including training the models to respond safely and measuring performance on voice-specific evaluations"
   },
-  "classification_input_hash": "58e8d1d899ade84e775127d68a738bdbf877485830fb156861cdfcc0e67daea5"
+  "classification_input_hash": "58e8d1d899ade84e775127d68a738bdbf877485830fb156861cdfcc0e67daea5",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0660b7f61b7e87e1efd33b44027cbd7b0d40495f491cd235184332a3792bf9d8",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

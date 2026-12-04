@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:34:23+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "705dd0d5d2e690ace21d2ca533ccdf44fbacb10061724352d65716c6c1c5d89f"
+  "classification_input_hash": "705dd0d5d2e690ace21d2ca533ccdf44fbacb10061724352d65716c6c1c5d89f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "bf0b284782accee60826c5163c45014d7738a7855097d5cd6d49fdfb76a17956",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google 2 Fermi National Accelerator Laboratory",
+    "reason": "Most authors affiliated with Google; some with Fermilab (not a listed company).",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:21+00:00"
+  }
 }

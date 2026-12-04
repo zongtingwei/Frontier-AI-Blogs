@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Chain-of-thought (CoT) monitorability measures whether a monitor can\ninferparticularpropertiesofamodel’sbehaviorfromitsreasoningtrace."
   },
-  "classification_input_hash": "12017a3e41bad78f4acb044e438ca02600be6cd6504bc3a7e49adef4cb3a5b79"
+  "classification_input_hash": "12017a3e41bad78f4acb044e438ca02600be6cd6504bc3a7e49adef4cb3a5b79",
+  "ownership": {
+    "version": 1,
+    "file_hash": "679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-5-6-preview/gpt-5-6-preview.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

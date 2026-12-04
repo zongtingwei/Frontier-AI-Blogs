@@ -55,5 +55,16 @@
     "llm": "LearnLM—a generative AI model fine-tuned for pedagogy—into chat-based tutoring sessions",
     "productivity": "students guided by LearnLM performed at least as well as students chatting with human tutors"
   },
-  "classification_input_hash": "17c3d0335ff72b090a52ebeb6c1a435c31b2c63e2333502473b10245ee6ac88d"
+  "classification_input_hash": "17c3d0335ff72b090a52ebeb6c1a435c31b2c63e2333502473b10245ee6ac88d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "64bcc6a60e4977642a353b3cf17975321242e7dbe43ba59aa236594b2b4c475c",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_nov25.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

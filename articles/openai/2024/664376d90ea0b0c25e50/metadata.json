@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "GPT-4o[1] is an autoregressive omni model, which accepts as input any combination of text, audio,\nimage, and video and generates any combination of text, audio, and image outputs."
   },
-  "classification_input_hash": "c1cc2777d3a3081d1589c8c40b4919bc3cda2216fecc04189a138c84601bf50e"
+  "classification_input_hash": "c1cc2777d3a3081d1589c8c40b4919bc3cda2216fecc04189a138c84601bf50e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/gpt-4o-system-card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -55,5 +55,17 @@
   "tag_evidence": {
     "llm": "This paper introduces WaveNet, a deep neural network for generating raw audio waveforms. The model is fully probabilistic and autoregressive"
   },
-  "classification_input_hash": "888576934493762b84282b8e20aa416042bc3b978fb98ff5d50d834b68e42db1"
+  "classification_input_hash": "888576934493762b84282b8e20aa416042bc3b978fb98ff5d50d834b68e42db1",
+  "ownership": {
+    "version": 1,
+    "file_hash": "8cc5d189c0cbed8b2da8177ce20b3fe50fa32eb105d699b86859eec71b4ba64e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "{avdnoord, sedielem, heigazen, simonyan, vinyals, gravesa, nalk, andrewsenior, korayk}@google.com\n\n\n\narXiv:1609.03499v2 [cs.SD] 19 Sep 2016\n                                          Google DeepMind, London, UK\n                                          †\n                                            Google, London, UK",
+    "reason": "The author block assigns all authors to Google DeepMind or Google and provides Google email addresses.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:06+00:00"
+  }
 }

@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:32:42+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "d3700cf0a66f419bdef21e6b18d24c55dc17ce160f26979d79abf5c40e0efabf"
+  "classification_input_hash": "d3700cf0a66f419bdef21e6b18d24c55dc17ce160f26979d79abf5c40e0efabf",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e06afa7a3dd652e293046a664c8c79a30e23b49fe7c989a13adf8ae3c48d5ad0",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Candice Schumann, Google, 2021",
+    "reason": "The data card lists the authors with Google affiliations.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:15+00:00"
+  }
 }

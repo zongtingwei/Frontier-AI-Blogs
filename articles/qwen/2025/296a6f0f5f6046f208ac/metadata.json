@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "we present Qwen2.5-Omni, an end-to-end multimodal model designed to perceive diverse modalities, including text, images, audio, and video"
   },
-  "classification_input_hash": "0f696977aadb9501e6157a8e20cb04bd35cf632ae3ea9dade418446f71b91adb"
+  "classification_input_hash": "0f696977aadb9501e6157a8e20cb04bd35cf632ae3ea9dade418446f71b91adb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e0c9e0042ad20bc0c95cbbfc96f63f4ff1f28727c5b32973e7fd597557b6b15f",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen2.5-Omni/main/assets/Qwen2.5_Omni.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

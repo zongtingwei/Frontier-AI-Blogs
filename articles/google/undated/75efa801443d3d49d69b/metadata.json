@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 2.5 Deep Think is an enhanced reasoning model that is part of our Gemini 2.5 family that uses parallel thinking and reinforcement learning to test multiple hypotheses at once."
   },
-  "classification_input_hash": "aeaa79257bcc4a80ce3614b3680102a1299601a48a9e0dd04ad75ee9c2812c7b"
+  "classification_input_hash": "aeaa79257bcc4a80ce3614b3680102a1299601a48a9e0dd04ad75ee9c2812c7b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4f38096e3dffa489aeb429f85a17e07e0870ad1e8ebd480cb55bf0819515c267",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

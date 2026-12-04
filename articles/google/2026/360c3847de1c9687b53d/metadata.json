@@ -57,5 +57,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-02T01:46:36+00:00",
-  "classification_input_hash": "57465a1a837d522dedf4c2f03306c3d700257e9db9ac401b38e42020595e5af2"
+  "classification_input_hash": "57465a1a837d522dedf4c2f03306c3d700257e9db9ac401b38e42020595e5af2",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0059653264b6f4e44d54718d3609a40cc0e9a9cb230abb94664276e3b3925309",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_skills_for_antigravity_towards_efficient_and_reliable_scientific_workflows.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

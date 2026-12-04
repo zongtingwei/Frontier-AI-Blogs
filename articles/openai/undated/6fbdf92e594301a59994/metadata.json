@@ -57,5 +57,16 @@
     "llm": "GPT-5-Codex is a version of GPT-5 optimized for agentic coding in Codex.",
     "productivity": "We are enabling users to decide on a per-project basis which sites, if any, to let the agent access\nwhile it is running. This includes the ability to provide a custom allowlist or denylist."
   },
-  "classification_input_hash": "3124070743009f5e6d69fe05db9dfc0f4519928c0618282972c700478f9d4720"
+  "classification_input_hash": "3124070743009f5e6d69fe05db9dfc0f4519928c0618282972c700478f9d4720",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0ad81e8b6fd3bd5c32868fd80312d64780cc5b08298af7fc60187bc4b1489c20",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/97cc5669-7a25-4e63-b15f-5fd5bdc4d149/gpt-5-codex-system-card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

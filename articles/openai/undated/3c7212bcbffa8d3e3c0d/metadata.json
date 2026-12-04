@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "we assessed that model misalignment—rather than deliberate misuse by an internal user—was the primary source of risk of severe harm"
   },
-  "classification_input_hash": "bed7daca607ca3f9893d8ebf1d6bcaef24bb1ffe047e0612ba2dd5f42caf2a02"
+  "classification_input_hash": "bed7daca607ca3f9893d8ebf1d6bcaef24bb1ffe047e0612ba2dd5f42caf2a02",
+  "ownership": {
+    "version": 1,
+    "file_hash": "12d14ae95ef84f19b5090c16d0cf26a506637065f00eafe200841e86068c20b4",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

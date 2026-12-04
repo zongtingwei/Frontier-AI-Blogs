@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Generative adversarial networks (GANs) are a family of generative models that do not minimize a single training criterion."
   },
-  "classification_input_hash": "fdb5c79090c86f88bf27203746163eec7bace35214abf0e23b9f60193d6b0f7c"
+  "classification_input_hash": "fdb5c79090c86f88bf27203746163eec7bace35214abf0e23b9f60193d6b0f7c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0bd58d03d4e8f56ead1ca9469ebdaed288f081f2aedfe940ca103ea36dc2cbb4",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Google Brain\n                                                                                            2\n                                                                                              DeepMind",
+    "reason": "The authors are affiliated with Google Brain and DeepMind, both represented by google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:06+00:00"
+  }
 }

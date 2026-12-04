@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "This case study asks whether an analyst can convert compact carrier-screening assay evidence\ninto residual reproductive risk for an autosomal recessive DRX1 condition."
   },
-  "classification_input_hash": "15cdc7b8efc56d2568bc2a82775cfb704e22603de28bb15b0d58739c8a0872cf"
+  "classification_input_hash": "15cdc7b8efc56d2568bc2a82775cfb704e22603de28bb15b0d58739c8a0872cf",
+  "ownership": {
+    "version": 1,
+    "file_hash": "05097045111f7fee64ca4ac1d37cc232c06835978609a6d1825fe3d42642a55c",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/genebench-pro/drx1-carrier-screening-residual-risk-cnv-pseudogene-calibration.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

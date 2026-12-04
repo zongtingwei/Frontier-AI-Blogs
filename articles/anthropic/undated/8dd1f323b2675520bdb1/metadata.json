@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Opus 4.6 to grade the resampled response for sycophancy."
   },
-  "classification_input_hash": "a6d4baf7f56a2c3697a99f493408de6183702427d0be639762874a5926a93e5a"
+  "classification_input_hash": "a6d4baf7f56a2c3697a99f493408de6183702427d0be639762874a5926a93e5a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "01bab7fc7492eb79af2944f48b8621860c9644afd0878e29365284dada4f6925",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/files/4zrzovbb/website/0a540acdf3e1678274f0fe04b3a70ea7fd99ed36.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

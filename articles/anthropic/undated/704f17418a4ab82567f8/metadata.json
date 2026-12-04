@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We train LLM assistants on environments from our curriculum and measure whether they learn\ngaming behaviors which generalize to unseen environments."
   },
-  "classification_input_hash": "653775cc44184653be43c819643cd37109e339cbb83b1707b2ffc19ba118e4fa"
+  "classification_input_hash": "653775cc44184653be43c819643cd37109e339cbb83b1707b2ffc19ba118e4fa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "13d4293ad3146ec3e612351693e4036758bd83a7ec1b0f5decff7454db2c8022",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Anthropic, ‡ Redwood Research, † University of Oxford",
+    "reason": "The author byline lists Anthropic as the primary affiliation; the other affiliations are outside the valid company IDs.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "we present Qwen3Guard, a series of multilingual safety guardrail models with two specialized variants: Generative Qwen3Guard, which casts safety classification as an instruction-following task"
   },
-  "classification_input_hash": "c15947aed98f5d32a71fc852f52ca4fcb27b99a76beac8cbaa6e9a2d09a46332"
+  "classification_input_hash": "c15947aed98f5d32a71fc852f52ca4fcb27b99a76beac8cbaa6e9a2d09a46332",
+  "ownership": {
+    "version": 1,
+    "file_hash": "902e79a6fd6537bb6b1bb727917ed0c02c9bf31fdce20e17a2d4eacacf822af3",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen3Guard/main/Qwen3Guard_Technical_Report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

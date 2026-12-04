@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "To identify which individual values are distinctive to a model version or language, we fit a\nseparate logistic regression model for each of the 339 values."
   },
-  "classification_input_hash": "6c5266c4d63786967be9577d3cfe36b61dc2c049cd698e7779739ee4ae01f2e5"
+  "classification_input_hash": "6c5266c4d63786967be9577d3cfe36b61dc2c049cd698e7779739ee4ae01f2e5",
+  "ownership": {
+    "version": 1,
+    "file_hash": "19f46911fcdef2d41d27bc8706c3656aaf3b6c89997df028d170c05ff6e1e050",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/files/4zrzovbb/website/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

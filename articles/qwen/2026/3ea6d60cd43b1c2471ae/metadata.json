@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "we introduce Qwen3-ASR family, which includes two powerful all-in-one speech recognition models and a novel non-autoregressive speech forced alignment model"
   },
-  "classification_input_hash": "1d078b15022e7a25377c759929b88e9a705e0a266b73798c83863f5337c4e759"
+  "classification_input_hash": "1d078b15022e7a25377c759929b88e9a705e0a266b73798c83863f5337c4e759",
+  "ownership": {
+    "version": 1,
+    "file_hash": "492996412f932d854ac928d55e0dabe0c7740c030ade79659ae6088b0e278661",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen3-ASR/main/assets/Qwen3_ASR.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

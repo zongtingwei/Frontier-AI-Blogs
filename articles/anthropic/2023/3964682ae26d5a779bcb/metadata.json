@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Prompt-based interventions can significantly reduce the discrimination score."
   },
-  "classification_input_hash": "917daa9e1fdb51a2fbe410b6f52d13c067de31f49e013914ec22ba54eb151bbb"
+  "classification_input_hash": "917daa9e1fdb51a2fbe410b6f52d13c067de31f49e013914ec22ba54eb151bbb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Anthropic, San Francisco, USA.",
+    "reason": "All authors share affiliation 1, explicitly identified as Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:56+00:00"
+  }
 }

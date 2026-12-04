@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "this document provides details on how we evaluated the Gemini 2.5 Computer Use model, including environments, prompts, and methodologies"
   },
-  "classification_input_hash": "c9938afa56615d9e59a1f2d6729101eaef877081a4229ce55364f8de3bc4df8b"
+  "classification_input_hash": "c9938afa56615d9e59a1f2d6729101eaef877081a4229ce55364f8de3bc4df8b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "32a6e01c8a75811ce51fc674560ff03d7768a6bec21e7426fa4ae2e06c0522e0",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/computer_use_eval_additional_info.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

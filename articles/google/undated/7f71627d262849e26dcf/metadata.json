@@ -63,5 +63,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:25:15+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "a4cafe23dad49bcd0859b9a006aa77a18887d17c74c936cfae22e3a4e738bf6c"
+  "classification_input_hash": "a4cafe23dad49bcd0859b9a006aa77a18887d17c74c936cfae22e3a4e738bf6c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0ba6026c1cd6d75dcfc7444aaa8f15184a0bedaeaf9fe84faecc9117455ce5bc",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/navigating-with-grid-like-representations-in-artificial-agents/Vector-based%20Navigation%20using%20Grid-like%20Representations%20in%20Artificial%20Agents.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

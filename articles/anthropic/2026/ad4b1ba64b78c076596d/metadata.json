@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We study homeopathic learning, a phenomenon where poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added."
   },
-  "classification_input_hash": "d673cde9b9caa54691ac60b36a8641409c1e32180082651ba68f542a0763575e"
+  "classification_input_hash": "d673cde9b9caa54691ac60b36a8641409c1e32180082651ba68f542a0763575e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Matt Clarke∗                                             Jan Dubiński∗                                            James Chua\n                                         Anthropic Fellows Program                                Truthful AI                                               Anthropic†\n                                         Anthropic",
+    "reason": "Matt Clarke is listed under the Anthropic Fellows Program and Anthropic, while James Chua is listed with Anthropic, establishing Anthropic authorship.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:58+00:00"
+  }
 }

@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 3 Flash is the next iteration in the Gemini 3 series of highly-capable, natively multimodal, reasoning models."
   },
-  "classification_input_hash": "55b412d4c452f5debd266a67224f9bcfcba4395e83300d874704fa48e78cf1de"
+  "classification_input_hash": "55b412d4c452f5debd266a67224f9bcfcba4395e83300d874704fa48e78cf1de",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b2800104a47322d76d80a72bfb128ba7f0bacffc419ae9bb630eae289c761ba0",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Flash-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:27:46+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "b60783d3bfbe1ffdbbd24a9305f146e3f48497d14266fc7149e97c1729aeae3d"
+  "classification_input_hash": "b60783d3bfbe1ffdbbd24a9305f146e3f48497d14266fc7149e97c1729aeae3d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9f38af6de4690e850909487d423bb64c8e4c2c47a02bed5150aed6ac2d83ad5b",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "DeepMind, London, United Kingdom. Correspondence to:\n                                        WM Czarnecki <lejlot@google.com>.",
+    "reason": "All listed authors share the DeepMind affiliation, so the report is attributed to Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:11+00:00"
+  }
 }

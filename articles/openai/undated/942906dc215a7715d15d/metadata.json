@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "In this work, we studied worst-case harms from gpt-oss via malicious fine-tuning."
   },
-  "classification_input_hash": "5adf421b170c0b6889507129937088b8de9f57972f1a52dfeffa9584ede4893d"
+  "classification_input_hash": "5adf421b170c0b6889507129937088b8de9f57972f1a52dfeffa9584ede4893d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -74,5 +74,16 @@
     "llm": "Claude Sonnet 4.5 is a new large language model from Anthropic.",
     "productivity": "When attempting to fix vulnerabilities, we similarly found that\nautomation-via-self-improvement was an effective strategy to improve the model’s ability\nto write patches and verify their validity."
   },
-  "classification_input_hash": "2cab174a2d75b9d1d3c061ddd85b944755131139fbec13e960c0273bd71837db"
+  "classification_input_hash": "2cab174a2d75b9d1d3c061ddd85b944755131139fbec13e960c0273bd71837db",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

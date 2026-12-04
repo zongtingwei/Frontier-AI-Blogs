@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "scaling up the size of models affects the persuasiveness of their outputs,"
   },
-  "classification_input_hash": "e4b7a550979b708cdc8167cbdcae396a84669b26c871757c6352e603a4dd9051"
+  "classification_input_hash": "e4b7a550979b708cdc8167cbdcae396a84669b26c871757c6352e603a4dd9051",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3ee3e5654c1b885b7cd0fcd1db23280bbe4bb4e860760cec20a306adc6f65afc",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/files/4zrzovbb/website/5f5bf833a83e4c85550768e8b16ff282f268d7a3.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

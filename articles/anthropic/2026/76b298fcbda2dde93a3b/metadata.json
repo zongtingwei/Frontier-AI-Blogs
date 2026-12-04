@@ -58,5 +58,16 @@
     "productivity": "Claude designed the binders, helped us draft our prompt and four follow-ups, analyzed the data, drew the figures, and\ndrafted this report under our supervision.",
     "life-sciences": "Here\nwe evaluated whether Claude can design binders against medically relevant scorpion toxins."
   },
-  "classification_input_hash": "175da570d5d98bba95382cccc3efc742e107d9411773142958073d9c321fc81d"
+  "classification_input_hash": "175da570d5d98bba95382cccc3efc742e107d9411773142958073d9c321fc81d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

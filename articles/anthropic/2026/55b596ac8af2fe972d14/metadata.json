@@ -66,5 +66,16 @@
     "llm": "This System Card assesses the model’s capabilities and reports many detailed safety\nevaluations.",
     "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results."
   },
-  "classification_input_hash": "a5cb8f442e438368415c8f6d9b27f675ad9bfc4706b072750db0f12ab9398bbb"
+  "classification_input_hash": "a5cb8f442e438368415c8f6d9b27f675ad9bfc4706b072750db0f12ab9398bbb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

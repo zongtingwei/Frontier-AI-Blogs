@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "OpenAI reasoning models are trained to reason through reinforcement learning."
   },
-  "classification_input_hash": "6f452b0ed524a74410b8172952dfe8bedd8983628697d46735c7119be7ba6621"
+  "classification_input_hash": "6f452b0ed524a74410b8172952dfe8bedd8983628697d46735c7119be7ba6621",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e1d430988982bb6617c19db37bec03cbefba1771657d5ab57743dbfc53e7aa50",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-5-4-thinking/gpt-5-4-thinking.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

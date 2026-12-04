@@ -55,5 +55,16 @@
     "productivity": "After ambient subtraction, state recovery, and batch discovery, aggregate corrected CXCL10 and\ntotal UMIs across activated cells within each donor, then fit the Poisson rate model:",
     "life-sciences": "This case study asks an analyst to recover a state-restricted single-cell eQTL effect from a small\npanel of five genes measured in 588 cells across 24 donors."
   },
-  "classification_input_hash": "aef43b7518d8e410c31f0e338883e8cfdd6cff7d2c18db9119cb055d3dc35e3a"
+  "classification_input_hash": "aef43b7518d8e410c31f0e338883e8cfdd6cff7d2c18db9119cb055d3dc35e3a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1d18cbb9f63d288fc8ffb41a5901e0f1f97d06fcc63b25415e69dca0fa823e77",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/genebench-pro/activated-monocyte-eqtl-ambient-rna-correction.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

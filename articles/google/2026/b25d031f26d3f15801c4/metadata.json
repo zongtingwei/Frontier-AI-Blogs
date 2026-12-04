@@ -53,5 +53,17 @@
   "tag_evidence": {
     "life-sciences": "Bioacoustics is an important tool in the fields of biology and ecology with vital applications in conservation and biodiversity monitoring"
   },
-  "classification_input_hash": "f797deaec9fbda5779557559e5aa861d45b4eb43a3bbd5796a1d4c3341828bbc"
+  "classification_input_hash": "f797deaec9fbda5779557559e5aa861d45b4eb43a3bbd5796a1d4c3341828bbc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "8eccd47d0301abb38a4713a8aa7d29dfd2ee63ba3a4d88a9e60d9c40b700149e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google DeepMind, 2 Google Research",
+    "reason": "The authors' numbered affiliations are Google DeepMind and Google Research.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:10+00:00"
+  }
 }

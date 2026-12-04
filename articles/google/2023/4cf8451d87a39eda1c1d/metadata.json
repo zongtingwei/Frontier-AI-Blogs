@@ -56,5 +56,16 @@
   "tag_evidence": {
     "llm": "AlphaCode 2 relies on the combination of powerful language models and a bespoke search and reranking mechanism."
   },
-  "classification_input_hash": "f59d1e23e1435a7e1598f8fd04f37a667bd8a03e168685c005d1a607eba0032f"
+  "classification_input_hash": "f59d1e23e1435a7e1598f8fd04f37a667bd8a03e168685c005d1a607eba0032f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9685851543135291fb712aaa0023b9c03260518a453e0878c2f77ccabe4e2a9a",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

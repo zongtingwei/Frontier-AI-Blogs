@@ -57,5 +57,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-02T01:46:54+00:00",
-  "classification_input_hash": "bd04ef042d6291108a1b2983883a473e90b239e2a42f348b9b078e5591f99506"
+  "classification_input_hash": "bd04ef042d6291108a1b2983883a473e90b239e2a42f348b9b078e5591f99506",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

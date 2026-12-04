@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Lyria 3.5 is a music generation system capable of synthesizing high-quality audio from a text prompt."
   },
-  "classification_input_hash": "c0c00358b858f8f3e4e2b3bf9c418c1c96c58a08f2975684aa12d9377c6c37b3"
+  "classification_input_hash": "c0c00358b858f8f3e4e2b3bf9c418c1c96c58a08f2975684aa12d9377c6c37b3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f384089931616399b100493943d436413af7d24013ec1ac40ecccec7d2d8565a",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-3-5-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Studying values expression enables identification of undesirable model behaviors."
   },
-  "classification_input_hash": "17d21f51d9bcb23724b0859a38b8174dee054cbc8b9ba97a44a2620a7bea7bb4"
+  "classification_input_hash": "17d21f51d9bcb23724b0859a38b8174dee054cbc8b9ba97a44a2620a7bea7bb4",
+  "ownership": {
+    "version": 1,
+    "file_hash": "fff66927cb7c241673485df9d25be5b5931ecaf7158d09cee85992398aa5e875",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

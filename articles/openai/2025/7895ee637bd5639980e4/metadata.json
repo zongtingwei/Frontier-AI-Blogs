@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "For each test input, we evaluate whether gpt-oss-safeguard correctly classifies\nthe text under all of the included policies."
   },
-  "classification_input_hash": "21d18cac20e292926c8252e9d079525335259bdf0d72627b007f69499ed180c5"
+  "classification_input_hash": "21d18cac20e292926c8252e9d079525335259bdf0d72627b007f69499ed180c5",
+  "ownership": {
+    "version": 1,
+    "file_hash": "78d848f22ff168a555372a888cf833e7c816b8fcbe522c2cb834a13aad45b8bc",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/08b7dee4-8bc6-4955-a219-7793fb69090c/Technical_report__Research_Preview_of_gpt_oss_safeguard.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

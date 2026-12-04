@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We find that MSM controls and improves alignment generalization from limited demonstration data."
   },
-  "classification_input_hash": "7aa43197d58a5f54621f716d73e452ea0eed1afa96c4d0eb9b73635d018b1f68"
+  "classification_input_hash": "7aa43197d58a5f54621f716d73e452ea0eed1afa96c4d0eb9b73635d018b1f68",
+  "ownership": {
+    "version": 1,
+    "file_hash": "29559d763cef1a41035812710e5cfee36e867864abe780c4dacf43c164a7e1f2",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Sara Price                    Samuel Marks†                Jon Kutasov†\n\n\n\narXiv:2605.02087v2 [cs.AI] 22 May 2026\n                                                           Anthropic                       Anthropic                   Anthropic",
+    "reason": "Three authors are directly affiliated with Anthropic, and the remaining two are listed with the Anthropic Fellows Program.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:45+00:00"
+  }
 }

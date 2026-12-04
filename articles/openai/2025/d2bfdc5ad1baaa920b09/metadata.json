@@ -66,5 +66,16 @@
   "tag_evidence": {
     "llm": "The threat actor utilized our model to assist in developing the malware iteratively, by\ncontinually requesting ChatGPT to implement further specific features."
   },
-  "classification_input_hash": "5c54ec6bad485e722e38321e5bdf1fcd1da13ca3ac479d66e7fda516120ed6fa"
+  "classification_input_hash": "5c54ec6bad485e722e38321e5bdf1fcd1da13ca3ac479d66e7fda516120ed6fa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

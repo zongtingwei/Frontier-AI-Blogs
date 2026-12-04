@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:27:34+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "3256f3e53844bb7425ad8107c9e5c65c7a1b7c6cb48141849ccb08e2549552ce"
+  "classification_input_hash": "3256f3e53844bb7425ad8107c9e5c65c7a1b7c6cb48141849ccb08e2549552ce",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c86331629e8ca724ab005546e46313cb24af87518e1ad170e0e46a32cbdc60c2",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "DeepMind, London, UK. Correspondence to: Georg Ostro-",
+    "reason": "All authors listed with affiliation 1 DeepMind, London, UK.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:43+00:00"
+  }
 }

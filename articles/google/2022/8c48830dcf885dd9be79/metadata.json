@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We present Imagen, a text-to-image diffusion model with an unprecedented degree of photorealism and a deep level of language understanding."
   },
-  "classification_input_hash": "469a12507c3dd13b4cce0aaa08c60a50f8e833d2b2c12afd0459e6a1d2e1274a"
+  "classification_input_hash": "469a12507c3dd13b4cce0aaa08c60a50f8e833d2b2c12afd0459e6a1d2e1274a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0c168c11ddb3757d82a8f45355118df679bbd254364cc3370dfb3034b396c53a",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "{sahariac,williamchan,mnorouzi}@google.com\n                                                              {srbs,lala,jwhang,jonathanho,davidfleet}@google.com\n                                                                                Google Research, Brain Team",
+    "reason": "The authors list Google email addresses and explicitly identify their affiliation as Google Research, Brain Team.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:18+00:00"
+  }
 }

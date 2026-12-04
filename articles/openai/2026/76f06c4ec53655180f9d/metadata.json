@@ -57,5 +57,16 @@
     "productivity": "an agent must filter and correct data, identify QC or ascertainment problems, choose methods, revise the\nanalysis when intermediate results disagree with the initial plan/hypothesis, and produce a final quantitative\nanswer.",
     "life-sciences": "We introduce GeneBench, a benchmark for AI agents on realistic multi-stage scientific data analysis\n       in genetics and quantitative biology."
   },
-  "classification_input_hash": "bac5011b4f130ff4312589169bd7d09fa10d1b3e193fa4c444fd3ccc9a264c28"
+  "classification_input_hash": "bac5011b4f130ff4312589169bd7d09fa10d1b3e193fa4c444fd3ccc9a264c28",
+  "ownership": {
+    "version": 1,
+    "file_hash": "85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

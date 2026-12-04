@@ -55,5 +55,16 @@
     "llm": "Our first step in validating the accuracy of LLM measurements is to compare the ratings directly to\nestablished human labels.",
     "productivity": "The package constructs standardized prompts, executes them\nthrough the GPT API, and converts the results into structured spreadsheets ready for analysis."
   },
-  "classification_input_hash": "9bafdf4b40e52c8dc2eebf9ca481df1ecbe0d174f1838e056ed05ef9bbd3fd80"
+  "classification_input_hash": "9bafdf4b40e52c8dc2eebf9ca481df1ecbe0d174f1838e056ed05ef9bbd3fd80",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/7517a586-5bfa-4b87-bd3d-6ea0e9e844c7/GPT-as-a-measurement-tool.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

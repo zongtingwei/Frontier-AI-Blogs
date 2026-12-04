@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:27:11+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "41c3a2fc185521f5d8addc0b85c23891512446a22ba01c1664af2c09e6c941c3"
+  "classification_input_hash": "41c3a2fc185521f5d8addc0b85c23891512446a22ba01c1664af2c09e6c941c3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "fd2e714ff33586fc668b105846cbfd364dd1ce3f36708c924facc2ec9f4d8dd6",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Jan Leike         Miljan Martic          Victoria Krakovna            Pedro A. Ortega\n                                                  DeepMind           DeepMind                  DeepMind                    DeepMind",
+    "reason": "The visible author affiliations identify DeepMind; the additional university affiliation adds no listed company publisher.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:06+00:00"
+  }
 }

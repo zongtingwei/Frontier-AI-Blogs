@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:33:11+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "be7c47278dab56f437db7066e64428f88cc430ec6e313a56de6f0b6a2276230c"
+  "classification_input_hash": "be7c47278dab56f437db7066e64428f88cc430ec6e313a56de6f0b6a2276230c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f8229e4dc31682afcf7044b366ebd480a4af4133633ef38398ff316d192b15a6",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Google AI, New York, NY\n                                                                                          3\n                                                                                            Google AI, Mountain View, CA",
+    "reason": "The listed company affiliations are Google AI; the remaining author is from Stanford and states that the work was done during a Google internship.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:19+00:00"
+  }
 }

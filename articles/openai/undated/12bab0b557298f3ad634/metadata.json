@@ -49,5 +49,16 @@
   "file_updated_at": "2026-11-13T14:58:19+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {},
-  "classification_input_hash": "faac75f0006e9084b53df96f74dc7ad16cfce5728b9e1c6e35ff664b07c9c06b"
+  "classification_input_hash": "faac75f0006e9084b53df96f74dc7ad16cfce5728b9e1c6e35ff664b07c9c06b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d1dbd9f309b938c5435401b08d9bb5f67583720c0df0e44716a0a4e7af5dd537",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/7136bb75-6d47-4834-8fff-c07c0e06708a/tempo-improves-generality-and-decreases-oxidative-deboronation.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

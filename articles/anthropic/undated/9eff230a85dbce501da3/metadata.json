@@ -63,5 +63,16 @@
     "llm": "This system card describes Claude Opus 4.6, a large language model from Anthropic.",
     "productivity": "Real-World Finance is an internal evaluation designed by Anthropic to measure end-to-end \n performance on the kind of work ﬁnance professionals actually produce."
   },
-  "classification_input_hash": "bca403f8d5e1013470daca9f776ff48bdbf66de9f43fa491c0675352e9b1fdfc"
+  "classification_input_hash": "bca403f8d5e1013470daca9f776ff48bdbf66de9f43fa491c0675352e9b1fdfc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

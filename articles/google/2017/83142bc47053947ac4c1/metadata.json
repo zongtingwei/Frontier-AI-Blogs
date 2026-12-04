@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "The training objective is to maximize log P(x; θ)."
   },
-  "classification_input_hash": "c301df3468d6e7cbd9464c42e691c2db5c8e46e7041c52d47a5f13c1f1477a0e"
+  "classification_input_hash": "c301df3468d6e7cbd9464c42e691c2db5c8e46e7041c52d47a5f13c1f1477a0e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "26d17587fa382262cc26416f4768f7752045b76f489d17d9f5ce1307fd6c8e5e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1\n                                               DeepMind.   Correspondence to:             Scott Reed <reed-\n                                         scot@google.com>.",
+    "reason": "All authors carry the DeepMind affiliation marker, and the corresponding author has a Google email address.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:17+00:00"
+  }
 }

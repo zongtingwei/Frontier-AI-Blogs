@@ -41,6 +41,11 @@ def export(root=ROOT):
     records=read_json(root/'state/catalog.json',{}); classifications=read_json(root/'state/classifications.json',{}); items=[]; hidden=0
     for r in records.values():
         if r.get('status')!='archived':continue
+        if r.get('kind') == 'model_report':
+            from archive.report_ownership import cached
+            proof = cached(r, root)
+            if not proof or proof['publisher'] != r['publisher']:
+                raise ValueError('Report ownership review required before export: ' + r['id'])
         if not (summary_current(r) and english_current(r,root) and classified(r,classifications.get(r['id'],{}),root) and reviewed(r,root)):
             hidden+=1;continue
         try:

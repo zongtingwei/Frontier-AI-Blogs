@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "We evaluate ways to prompt LLMs to answer questions"
   },
-  "classification_input_hash": "9cdc605b7fc201e851d3c2e64d8c25623ee483c2b68ee0e73593ab3992b97f8f"
+  "classification_input_hash": "9cdc605b7fc201e851d3c2e64d8c25623ee483c2b68ee0e73593ab3992b97f8f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "eee3a9c1e7dacf52fce12d8f0f0a77494dde779b08f729373f184e69528c013d",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/8154fb1d828cdc390dc1fa442d84034948679c47.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

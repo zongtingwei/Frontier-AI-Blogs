@@ -53,5 +53,18 @@
   "tag_evidence": {
     "llm": "We presented the first large-scale benchmark for indirect prompt injection spanning tool use, coding,"
   },
-  "classification_input_hash": "c6d99e81d22e0e77265b523578eff597ad9f4662d13341bdf7ff0fa427a0e3cc"
+  "classification_input_hash": "c6d99e81d22e0e77265b523578eff597ad9f4662d13341bdf7ff0fa427a0e3cc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d",
+    "publisher": "openai",
+    "authors": [
+      "openai",
+      "anthropic"
+    ],
+    "evidence": "Lama Ahmad OpenAI                          Klaudia Krawiecka Meta\n                                                              Kamalika Chaudhuri Meta                    Riccardo Patana Anthropic",
+    "reason": "The author list explicitly identifies OpenAI and Anthropic contributors; other listed organizations are outside the valid company IDs.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

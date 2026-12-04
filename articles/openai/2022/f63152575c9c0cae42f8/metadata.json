@@ -53,5 +53,18 @@
   "tag_evidence": {
     "llm": "Overall, these results show that an LLM can effectively integrate synthetic\ndata generated through ELM in a novel domain."
   },
-  "classification_input_hash": "0253b2a2a67c7fce1048113e1d0ad4d56da04a18f419dc480580171bca7d0caa"
+  "classification_input_hash": "0253b2a2a67c7fce1048113e1d0ad4d56da04a18f419dc480580171bca7d0caa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "16cbbfb8d37e593ce462b7083bff625c992072d98fb16d92965cfd55f8347f8b",
+    "publisher": "openai",
+    "authors": [
+      "openai",
+      "anthropic"
+    ],
+    "evidence": "Shawn Jain                        Kamal Ndousse\n                                                        OpenAI                            Anthropic∗\n                                                   jains@openai.com                kamal.ndousse@gmail.com",
+    "reason": "The author block represents OpenAI and Anthropic. Ndousse’s Anthropic affiliation is marked with a footnote stating that the work was done at OpenAI, so both companies are represented.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:50+00:00"
+  }
 }

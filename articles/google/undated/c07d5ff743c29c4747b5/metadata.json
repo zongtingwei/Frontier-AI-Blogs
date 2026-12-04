@@ -61,5 +61,16 @@
   "tag_evidence": {
     "llm": "Gemini models build on top of Transformer decoders (Vaswani et al., 2017b) that are enhanced with improvements in architecture and model optimization"
   },
-  "classification_input_hash": "c0fe78eab4e18171e5c4e6b8c3ff87c953bcf54dd32d5be21ce20b5afaaf41e0"
+  "classification_input_hash": "c0fe78eab4e18171e5c4e6b8c3ff87c953bcf54dd32d5be21ce20b5afaaf41e0",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

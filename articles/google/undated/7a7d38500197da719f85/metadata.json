@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "we use secure enclaves that encrypt data in RAM at the hardware level. In a world-first pilot, we test this approach by evaluating a proprietary Google DeepMind model (Gemini 2.5 Flash Lite)"
   },
-  "classification_input_hash": "e6c3826e8af16a8e6c2de4f5ba662bc719c77832b3f911a244242ffff15a24b9"
+  "classification_input_hash": "e6c3826e8af16a8e6c2de4f5ba662bc719c77832b3f911a244242ffff15a24b9",
+  "ownership": {
+    "version": 1,
+    "file_hash": "99f600a98a59d3fad6ed21334f524c4eb4350578e3c47c147b6355756fa0f257",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

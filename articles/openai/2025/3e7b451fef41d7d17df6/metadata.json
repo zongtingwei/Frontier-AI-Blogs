@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Sora 2 is our new state of the art video and audio generation model."
   },
-  "classification_input_hash": "e4e273feae69515d92adb10a9f1ae9968520923c9e30aab7cf7f9847f199e62a"
+  "classification_input_hash": "e4e273feae69515d92adb10a9f1ae9968520923c9e30aab7cf7f9847f199e62a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1a74678aacf0499a3b4d2ae71da9bdbb1221a8211a9c3890fe87748a5ccdcd51",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/50d5973c-c4ff-4c2d-986f-c72b5d0ff069/sora_2_system_card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

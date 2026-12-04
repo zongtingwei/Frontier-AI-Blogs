@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We can also use SHADE-Arena to measure the capability of current frontier LLMs to identify attacks."
   },
-  "classification_input_hash": "1c1fc0989326abdef5084717e0ea89f24840927b41dad238e0b5984f74535a9b"
+  "classification_input_hash": "1c1fc0989326abdef5084717e0ea89f24840927b41dad238e0b5984f74535a9b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "910d89567c4f6daa22cd43ca981d6e28d450f5144e50f81c4ba11086b1be6018",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/f4a31075d4763a01db68760733bb7b059e528781.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

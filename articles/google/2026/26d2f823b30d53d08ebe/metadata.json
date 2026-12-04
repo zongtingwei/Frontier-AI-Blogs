@@ -53,5 +53,16 @@
   "tag_evidence": {
     "productivity": "a rapid randomised controlled trial (RCT) in Sierra Leone (LearnLM Team, Google and Fab AI, 2026) measuring the impact of an in-classroom AI intervention on students’ learning outcomes"
   },
-  "classification_input_hash": "258e536c639d47b9acee1dfc38344ca97962415cf9dabb3473e0099c16247d28"
+  "classification_input_hash": "258e536c639d47b9acee1dfc38344ca97962415cf9dabb3473e0099c16247d28",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4439a8393bc56de17995ecce4a3098423f2efbdf1d2488e69002884b3a926e18",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_playbook_jun26.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "we introduce Humanity’s First Exam (HFE), a benchmark consisting of 544 text and multimodal prompts across 20 foundational subcategories"
   },
-  "classification_input_hash": "917ae87ac29ca7ca8f14399a644fa43aa5df94841283cb1cf71beb92f9538758"
+  "classification_input_hash": "917ae87ac29ca7ca8f14399a644fa43aa5df94841283cb1cf71beb92f9538758",
+  "ownership": {
+    "version": 1,
+    "file_hash": "85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Monitoring classifiers can\noutperform real-time classifiers because they are not subject to the same latency and\ncomputation constraints."
   },
-  "classification_input_hash": "fe43f2ca876257af3c208dc52a2af53460ac4b7ae983e667b33d03d88a4aedcd"
+  "classification_input_hash": "fe43f2ca876257af3c208dc52a2af53460ac4b7ae983e667b33d03d88a4aedcd",
+  "ownership": {
+    "version": 1,
+    "file_hash": "de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

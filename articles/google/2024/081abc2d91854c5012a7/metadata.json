@@ -56,5 +56,17 @@
     "llm": "we develop HeAR, a scalable self-supervised learning-based deep learning system using masked autoencoders trained on a large dataset of 313 million two-second long audio clips",
     "life-sciences": "Through linear probes, we establish HeAR as a state-of-the-art health audio embedding model on a benchmark of 33 health acoustic tasks across 6 datasets."
   },
-  "classification_input_hash": "429833c307ad94fc8819a588ca525938bdf90414e3bc26b46158af1185a337e5"
+  "classification_input_hash": "429833c307ad94fc8819a588ca525938bdf90414e3bc26b46158af1185a337e5",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7232eb80ee17d2b2186ea1627bcfa1d7e2695a58debbce80a90ea2fec97d28c7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1\n                                         Google Research, USA\n                                        2\n                                         TB department, Center of Infectious Disease Research in Zambia, Zambia",
+    "reason": "Most authors are affiliated with Google Research; the other listed affiliation is a Zambian research center, not a listed company.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:19+00:00"
+  }
 }

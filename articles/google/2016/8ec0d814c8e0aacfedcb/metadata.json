@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:24:14+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "9b823b0aff7f6e6ff217c410705c72c7ee6924580c486f757a65a54c9317689c"
+  "classification_input_hash": "9b823b0aff7f6e6ff217c410705c72c7ee6924580c486f757a65a54c9317689c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "07a1d3c827f2b173f422ba33115a2c8be6ff558baa751d5aeaa77fb667bdd1cd",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "DeepMind Lab is already a major research platform within DeepMind.",
+    "reason": "The paper presents DeepMind Lab as an internal DeepMind research platform, identifying DeepMind as the organization behind the work.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:59+00:00"
+  }
 }

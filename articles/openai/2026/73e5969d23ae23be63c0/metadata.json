@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We have continued to scale our\nGPT-Red approach, where we use adversarial training with an automated red-teaming agent to\nstrengthen resistance to malicious instructions while preserving the ability to complete legitimate\ntasks."
   },
-  "classification_input_hash": "bc6e4cd4d14afafa9487bd9f75fc9545ec612fddc0a4b0b0fbe293769c07c96e"
+  "classification_input_hash": "bc6e4cd4d14afafa9487bd9f75fc9545ec612fddc0a4b0b0fbe293769c07c96e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

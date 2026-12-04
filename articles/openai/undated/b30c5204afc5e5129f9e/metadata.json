@@ -55,5 +55,16 @@
     "llm": "We are also working with the University of Oregon to develop a battery of bias probes\nfor language models,",
     "productivity": "Grammarly published a paper highlighting GPT-2’s utility in grammatical\nerror correction [2]."
   },
-  "classification_input_hash": "299f25bba815b2c623f16c2c8c0f7bdea57fc829f19b9bd5061728699e7059d6"
+  "classification_input_hash": "299f25bba815b2c623f16c2c8c0f7bdea57fc829f19b9bd5061728699e7059d6",
+  "ownership": {
+    "version": 1,
+    "file_hash": "493ec0999766ff064d1caf564dac37b9e8257e511ec4b95512753b16eb13e0b5",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/GPT_2_August_Report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

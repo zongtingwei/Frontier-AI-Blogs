@@ -50,5 +50,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:24:46+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "8af8d59a859ea0bcc95d8231df3d3993f7f5aa7b0ef5eb282eed4d74e105cf1d"
+  "classification_input_hash": "8af8d59a859ea0bcc95d8231df3d3993f7f5aa7b0ef5eb282eed4d74e105cf1d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "542cb34ca82d5e270fa43a1b68df8381cdc054cb330e36c2cd72c98bf6d45515",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "DeepMind, London, UK. Correspondence to: Max Jaderberg <jaderberg@google.com>.",
+    "reason": "All authors (Jaderberg, Czarnecki, Osindero, Vinyals, Graves, Silver, Kavukcuoglu) affiliated with DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:08+00:00"
+  }
 }

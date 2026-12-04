@@ -53,5 +53,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-03T02:46:32+00:00",
-  "classification_input_hash": "12a32fff39a54648982306938a25bdb08744a6d593975e3efd8836e209d4874c"
+  "classification_input_hash": "12a32fff39a54648982306938a25bdb08744a6d593975e3efd8836e209d4874c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5ba134ec379dd65a31507e19da81b14d9aebed6fe55e475be6d7e58ea38cc12f",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Paul Christiano                 Buck Shlegeris ∗                    Dario Amodei\n                                                       OpenAI                   bshlegeris@gmail.com                       OpenAI\n                                                   paul@openai.com                                                   damodei@openai.com",
+    "reason": "Christiano and Amodei are explicitly affiliated with OpenAI, and Shlegeris’s footnote states that his work was done while at OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:17+00:00"
+  }
 }

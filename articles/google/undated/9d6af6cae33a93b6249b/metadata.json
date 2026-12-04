@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "New prompts are created by “best-shot prompting” from the programs database, and are then fed to the LLM to generate a new program."
   },
-  "classification_input_hash": "793036f7c0e693552d853cc3df8bca9199a3d60df928e9fbb0d0487e99dda369"
+  "classification_input_hash": "793036f7c0e693552d853cc3df8bca9199a3d60df928e9fbb0d0487e99dda369",
+  "ownership": {
+    "version": 1,
+    "file_hash": "bfb903bf99a6ad6633e2f12869ddd9fb2abcb8babfa83783b6aaa41f62b91fd0",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/Mathematical-discoveries-from-program-search-with-large-language-models.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

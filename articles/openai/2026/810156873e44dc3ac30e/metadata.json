@@ -55,5 +55,16 @@
     "llm": "Privacy Filter is a bidirectional token classification model with span decoding.",
     "productivity": "Alternatively, the CLI may be used to redact spans by collapsing all categories to a single label:"
   },
-  "classification_input_hash": "58bc88f4439764c5714d66ce58291c13340df8cb0ac2f35f60aff89f1b616c70"
+  "classification_input_hash": "58bc88f4439764c5714d66ce58291c13340df8cb0ac2f35f60aff89f1b616c70",
+  "ownership": {
+    "version": 1,
+    "file_hash": "841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/c66281ed-b638-456a-8ce1-97e9f5264a90/OpenAI-Privacy-Filter-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

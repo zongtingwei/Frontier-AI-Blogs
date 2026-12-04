@@ -56,5 +56,16 @@
   "tag_evidence": {
     "llm": "Lyria 3 utilizes latent diffusion, applied to temporal audio latents."
   },
-  "classification_input_hash": "6727e870a6ac350e84f40af7c03929a79efbcc127ca6d0fabfaf2b40a8aa7031"
+  "classification_input_hash": "6727e870a6ac350e84f40af7c03929a79efbcc127ca6d0fabfaf2b40a8aa7031",
+  "ownership": {
+    "version": 1,
+    "file_hash": "aaee77c7f6f1a01a49c272d3372ead8b4dba2009e472296863716be7044760d8",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-3-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

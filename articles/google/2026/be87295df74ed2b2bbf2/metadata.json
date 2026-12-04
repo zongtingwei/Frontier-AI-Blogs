@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "We present the GDM AI Control Roadmap (v0.1) – our plan for implementing and adopting internal guardrails designed to catch potential adversarial behaviour by AI agents"
   },
-  "classification_input_hash": "d8452137ba3f16d38dcd89becb005c2bf7630b5f1b8970b86075a8bdbdb8275f"
+  "classification_input_hash": "d8452137ba3f16d38dcd89becb005c2bf7630b5f1b8970b86075a8bdbdb8275f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "34de351c3fb7f0a404d1db6615587d38231588c2ddb9f91f906d9c6536a0d746",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

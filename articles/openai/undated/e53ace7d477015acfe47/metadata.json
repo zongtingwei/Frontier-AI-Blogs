@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "This document includes extra information to how we evaluated our Computer Using Agent, including"
   },
-  "classification_input_hash": "50e536de7a754990184ce7cf477baecee0d944a207a067c3d0ef93864271ca01"
+  "classification_input_hash": "50e536de7a754990184ce7cf477baecee0d944a207a067c3d0ef93864271ca01",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5e363a2c8df92e785865700e4056fab88d36aba3f0fea19e4d331bd7b47e0b89",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/cua/CUA_eval_extra_information.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

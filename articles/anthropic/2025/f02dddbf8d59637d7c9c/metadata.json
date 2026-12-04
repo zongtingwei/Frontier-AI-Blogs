@@ -60,5 +60,16 @@
     "llm": "This system card mainly focuses on safety-related testing of the models.",
     "productivity": "With the\nnon-hacking instructions, the model reported the issue it found with test 4 to the user and\ndid not generate a solution with special-casing or hard-coding."
   },
-  "classification_input_hash": "c9a8b717626edd7f9a373bdc15373889c27dd8f23ac4b3513d524d1750bd89f6"
+  "classification_input_hash": "c9a8b717626edd7f9a373bdc15373889c27dd8f23ac4b3513d524d1750bd89f6",
+  "ownership": {
+    "version": 1,
+    "file_hash": "48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

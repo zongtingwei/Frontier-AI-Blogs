@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "a 60-layer double-stream diffusion transformer couples frozen Qwen2.5-VL semantics with video-VAE latents through layer-wise joint attention"
   },
-  "classification_input_hash": "ee9f7e67679b300920fd145efa996d9285b37a01e8ca9965c595068c69fdc7cb"
+  "classification_input_hash": "ee9f7e67679b300920fd145efa996d9285b37a01e8ca9965c595068c69fdc7cb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d82168b10443bc29d72fc546dc1bc5f1b08be6c9e3fa8c06d1685ef0aa00f2b1",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotWorld.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

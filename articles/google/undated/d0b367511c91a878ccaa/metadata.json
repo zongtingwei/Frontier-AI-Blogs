@@ -59,5 +59,16 @@
   "tag_evidence": {
     "llm": "Gemma 3n models use selective parameter activation technology to reduce resource requirements."
   },
-  "classification_input_hash": "225aa4e0f3dfb620b5fe79580afa87d40eb14db291fe0024867f09b6bfcca03c"
+  "classification_input_hash": "225aa4e0f3dfb620b5fe79580afa87d40eb14db291fe0024867f09b6bfcca03c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://ai.google.dev/gemma/docs/gemma-3n/model_card",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

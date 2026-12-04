@@ -66,5 +66,16 @@
     "llm": "We evaluated Claude Mythos 5 in a variety of multi-agent configurations.",
     "productivity": "They had a successful design discussion\nwith Claude, after which Claude implemented an initial version with tests."
   },
-  "classification_input_hash": "d4f033c8fc7d06facad9a554bc951731316877e0d35afc49e507590cc2c13fcd"
+  "classification_input_hash": "d4f033c8fc7d06facad9a554bc951731316877e0d35afc49e507590cc2c13fcd",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

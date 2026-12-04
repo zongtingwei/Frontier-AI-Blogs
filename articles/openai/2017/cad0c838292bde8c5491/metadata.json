@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "d1ae5f174ba5838f1c7bf6ef566d41ea00e2afddcbb63f986e2bf6a0dc5b67b1"
+  "classification_input_hash": "d1ae5f174ba5838f1c7bf6ef566d41ea00e2afddcbb63f986e2bf6a0dc5b67b1",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2096fc214d67c2aa4588124bc5d029e66d414313a585589304aab1df734a0027",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "† Berkeley AI Research Lab, ‡ OpenAI § Work done while at OpenAI",
+    "reason": "Multiple authors affiliated with OpenAI alongside Berkeley.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:51+00:00"
+  }
 }

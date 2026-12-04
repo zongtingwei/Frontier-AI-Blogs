@@ -49,5 +49,16 @@
   "file_updated_at": "2026-11-13T14:58:02+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {},
-  "classification_input_hash": "658eae7cfdd94cc420ac48ec309fb6bd578342ec61c4d6f4beefdca2155d3b09"
+  "classification_input_hash": "658eae7cfdd94cc420ac48ec309fb6bd578342ec61c4d6f4beefdca2155d3b09",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/dota-2.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

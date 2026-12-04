@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "We show that chain-of-thought monitorability is very fragile."
   },
-  "classification_input_hash": "30d1b2fc0c214fffa8cd8a83dee9bbb937e93980ff5254e508d657a7c3985f25"
+  "classification_input_hash": "30d1b2fc0c214fffa8cd8a83dee9bbb937e93980ff5254e508d657a7c3985f25",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/34f2ada6-870f-4c26-9790-fd8def56387f/CoT_Monitoring.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

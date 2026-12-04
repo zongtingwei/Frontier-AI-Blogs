@@ -54,5 +54,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-02T18:25:36+00:00",
-  "classification_input_hash": "45386ee102d37c1e5a5ba3501349d4d7d966bd444ae63170fdbcd2270c79ed58"
+  "classification_input_hash": "45386ee102d37c1e5a5ba3501349d4d7d966bd444ae63170fdbcd2270c79ed58",
+  "ownership": {
+    "version": 1,
+    "file_hash": "62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Audio-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

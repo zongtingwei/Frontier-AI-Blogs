@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "a very deep residual convolutional neural network was trained on a non­redundant database of proteins selected from the Protein Data Bank (PDB) to predict the distances between C­beta atoms of different residues"
   },
-  "classification_input_hash": "7eda5b74fae5995a9b9a85d35a9b9cb90457fc928f5f97005b04236c5806f6d0"
+  "classification_input_hash": "7eda5b74fae5995a9b9a85d35a9b9cb90457fc928f5f97005b04236c5806f6d0",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c67b8663c34adc8409b09a27e7e4026afa921ee4518393ca501495b44c943049",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-using-ai-for-scientific-discovery/A7D_AlphaFold.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "This paper outlines OpenAI’s design decisions and processes for external red teaming."
   },
-  "classification_input_hash": "7bae7901ea95be604da03f1eacb2bb4913ba850fe7026956419395f418bad392"
+  "classification_input_hash": "7bae7901ea95be604da03f1eacb2bb4913ba850fe7026956419395f418bad392",
+  "ownership": {
+    "version": 1,
+    "file_hash": "74c90c81680caee9b808369d0001318a3d7f936b6c6adecec1560d2aefa1c858",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/openais-approach-to-external-red-teaming.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

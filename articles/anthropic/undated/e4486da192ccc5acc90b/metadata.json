@@ -58,5 +58,16 @@
     "llm": "This\n \nsystem\n \ncard\n \nmainly\n \nfocuses\n \non\n \nsafety-related\n \ntesting\n \nof\n \nthe\n \nmodels.",
     "productivity": "With\n \nthe\n \nnon-hacking\n \ninstructions,\n \nthe\n \nmodel\n \nreported\n \nthe\n \nissue\n \nit\n \nfound\n \nwith\n \ntest\n \n4\n \nto\n \nthe\n \nuser"
   },
-  "classification_input_hash": "2809577e6d24f59f1392725fea8f0c863afb22d54a78f27810bb579ad6ccd114"
+  "classification_input_hash": "2809577e6d24f59f1392725fea8f0c863afb22d54a78f27810bb579ad6ccd114",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

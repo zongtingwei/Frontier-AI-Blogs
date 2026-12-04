@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "The actor used Claude to centralize decision making"
   },
-  "classification_input_hash": "92da0e75e269621a3ce6fd3002d30555e541e4f4888a68c5f3e48f6768f6e7c7"
+  "classification_input_hash": "92da0e75e269621a3ce6fd3002d30555e541e4f4888a68c5f3e48f6768f6e7c7",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f2f3f40699887fed0551786fe5719ff8d1e5afc9a613beba7cb8471e15bdd7ae",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/files/4zrzovbb/website/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

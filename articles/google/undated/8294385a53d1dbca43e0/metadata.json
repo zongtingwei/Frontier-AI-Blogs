@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:26:27+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "e9dcb172c9e86a42ab170ea3b5f10d4ca5b423a376cad3be8df57d9f034fbb5f"
+  "classification_input_hash": "e9dcb172c9e86a42ab170ea3b5f10d4ca5b423a376cad3be8df57d9f034fbb5f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "900efd0f3f74c6a3d3ea2b59a8d8b5ff6e6e98ed5e38ab177ec0934cc6f7c92c",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Julien Perolat∗                Joel Z. Leibo∗              Vinicius Zambaldi\n                                                        DeepMind                       DeepMind                      DeepMind",
+    "reason": "The authors are affiliated with DeepMind; Karl Tuyls's University of Liverpool affiliation adds no listed company.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:07+00:00"
+  }
 }

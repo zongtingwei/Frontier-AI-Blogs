@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:23:51+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "b52caf9e3df4b7f636f638a4e088a3f9eb824ad2e1448f4580dabb237135edc8"
+  "classification_input_hash": "b52caf9e3df4b7f636f638a4e088a3f9eb824ad2e1448f4580dabb237135edc8",
+  "ownership": {
+    "version": 1,
+    "file_hash": "8b3ec66f143e36ea6f97fcff60dcddf79bd8301f60a2b59f31b6f285628fa154",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google DeepMind.",
+    "reason": "The numbered affiliation attached to every author identifies Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:57+00:00"
+  }
 }

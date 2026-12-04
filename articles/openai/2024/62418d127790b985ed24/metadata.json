@@ -53,5 +53,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-03T02:46:32+00:00",
-  "classification_input_hash": "e752bc2b4ea8bd8a4ea02a4446ac14fbf2c4f3c3d500a90d999a5c36af2168fa"
+  "classification_input_hash": "e752bc2b4ea8bd8a4ea02a4446ac14fbf2c4f3c3d500a90d999a5c36af2168fa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1d7dbfdec9e1f04402165657ae40012da73dbda4e7581f7489738a4df22deb68",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "GPT-4o System Card\n\n                                                                                            OpenAI∗",
+    "reason": "The system card lists OpenAI as its corporate author.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:17+00:00"
+  }
 }

@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:49:02+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "4ab32be4aca245402361c493e789e973bbd958a048ef758f8d5b2e2c3fb9e55b"
+  "classification_input_hash": "4ab32be4aca245402361c493e789e973bbd958a048ef758f8d5b2e2c3fb9e55b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c5c28ee1672e6d59dd84cfacf33f07d64b59e26aba556c0435de206aa42f2ae7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Equal contribution 1 DeepMind, 6 Pancras Square, Kings",
+    "reason": "All listed authors share the DeepMind affiliation, represented by Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:56+00:00"
+  }
 }

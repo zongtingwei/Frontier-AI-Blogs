@@ -51,5 +51,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:27:56+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "013771d06e2f14a8b9d496b978c9faf66dedd3b5cc00afab12e3aa0279fa8cac"
+  "classification_input_hash": "013771d06e2f14a8b9d496b978c9faf66dedd3b5cc00afab12e3aa0279fa8cac",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9d5686230a1d60271888ee57411c49253bda3e94075d867ae62e70a4979f3d4c",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

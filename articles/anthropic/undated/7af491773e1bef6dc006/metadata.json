@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "As frontier language models become increasingly capable, there is widespread recognition\nof the importance of accurately characterizing potential catastrophic risks posed by these\nmodels"
   },
-  "classification_input_hash": "cd10ff725d741093c4785ef4a43b4bd1ebb109e9822a7d14ee574b65c60efd74"
+  "classification_input_hash": "cd10ff725d741093c4785ef4a43b4bd1ebb109e9822a7d14ee574b65c60efd74",
+  "ownership": {
+    "version": 1,
+    "file_hash": "cc11d135552b49c7e96567545962182ad6a173eb79bbde0e7d2caf26cefc75fa",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/0012334379a0f2d430789b407c4910bb4e89e740.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

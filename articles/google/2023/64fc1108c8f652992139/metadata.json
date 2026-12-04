@@ -54,5 +54,17 @@
   "tag_evidence": {
     "llm": "We introduce PaLM 2, a new state-of-the-art language model that has better multilingual and reasoning capabilities"
   },
-  "classification_input_hash": "bba1e232537f7765dfd00d78b4e605bc6b44ea43bea3759f0c15564d5257781b"
+  "classification_input_hash": "bba1e232537f7765dfd00d78b4e605bc6b44ea43bea3759f0c15564d5257781b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "485141e0b2073dc11b3926eb8e7736789f87faba85219a311bd6fa20a462f120",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Google*",
+    "reason": "Google is explicitly listed as the corporate author of the technical report.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:23+00:00"
+  }
 }

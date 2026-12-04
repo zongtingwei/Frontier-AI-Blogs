@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "To demonstrate the viability of confessions, we apply light RL training on top of GPT-5-Thinking."
   },
-  "classification_input_hash": "932e674971bb445e7e7b9281f2e67cc3028a40973c01842f05472167ee5d2e2e"
+  "classification_input_hash": "932e674971bb445e7e7b9281f2e67cc3028a40973c01842f05472167ee5d2e2e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "976a8522770fc407295972a6cf18fa07588d17f53913f697c193c9394074949d",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Boaz Barak†           Amelia Glaese†\n                                                                                                OpenAI",
+    "reason": "The author block explicitly lists OpenAI as the authors' affiliation.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

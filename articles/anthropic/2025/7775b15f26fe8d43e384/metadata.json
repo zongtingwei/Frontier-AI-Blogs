@@ -53,5 +53,18 @@
   "tag_evidence": {
     "llm": "LLMs could transform current approaches to polymorphic malware."
   },
-  "classification_input_hash": "281952f86819314af249a3dac8c37ba5f7a3dd865bf78a35ff9b9763dd4dc07c"
+  "classification_input_hash": "281952f86819314af249a3dac8c37ba5f7a3dd865bf78a35ff9b9763dd4dc07c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e526d32f8228a0c44030b98e69486aa9eac86dad7eaec8b404ff424371ac2767",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic",
+      "google"
+    ],
+    "evidence": "Nicholas Carlini1 Milad Nasr2 Edoardo Debenedetti3 Barry Wang4\n                                               Christopher A. Choquette-Choo2 Daphne Ippolito4 Florian Tramèr3 Matthew Jagielski2\n                                                                1 Anthropic  2 Google DeepMind 3 ETH Zurich 4 CMU",
+    "reason": "Nicholas Carlini is affiliated with Anthropic, and Milad Nasr, Christopher A. Choquette-Choo, and Matthew Jagielski are affiliated with Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

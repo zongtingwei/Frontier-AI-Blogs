@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:23:15+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "a6b469207b5007f6a88ded82af1ab14b1b1800ab7a6d725dd8be5ae6622ea996"
+  "classification_input_hash": "a6b469207b5007f6a88ded82af1ab14b1b1800ab7a6d725dd8be5ae6622ea996",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f37b81b45acc5812327eef2afe4b2c81c15ac0d97b49759406edc1d365f5fd97",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Tony Z. Zhao∗, Jonathan Tompson, Danny Driess, Pete Florence, Kamyar Ghasemipour, Chelsea Finn, Ayzaan Wahid∗\nGoogle DeepMind",
+    "reason": "All authors listed with Google DeepMind affiliation.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:57+00:00"
+  }
 }

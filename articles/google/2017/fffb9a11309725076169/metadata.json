@@ -49,5 +49,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:28:03+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "8c0ecaf4aa4f8aca88697cd8641de534ea74374b54bcb4a3512fb5c63c4db0b5"
+  "classification_input_hash": "8c0ecaf4aa4f8aca88697cd8641de534ea74374b54bcb4a3512fb5c63c4db0b5",
+  "ownership": {
+    "version": 1,
+    "file_hash": "24cdd7282acb17d851b84ee27ef05cdeae5c978dd6f4531fbe493b3fce812659",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/ai-and-neuroscience-a-virtuous-circle/Neuron.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

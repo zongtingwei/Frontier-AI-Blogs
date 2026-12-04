@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "In this section, we introduce a method to stabilize the Assistant persona called activation capping,"
   },
-  "classification_input_hash": "f554e2e790f1be7105b0335c3d5b44a3d0ac2b777e6971cd0d8e55ad1b14daeb"
+  "classification_input_hash": "f554e2e790f1be7105b0335c3d5b44a3d0ac2b777e6971cd0d8e55ad1b14daeb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "MATS        Anthropic Fellows Program            University of Oxford         Anthropic",
+    "reason": "The listed author affiliations include both the Anthropic Fellows Program and Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:47+00:00"
+  }
 }

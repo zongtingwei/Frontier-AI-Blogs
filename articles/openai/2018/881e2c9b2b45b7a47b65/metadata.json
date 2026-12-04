@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:08:03+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "9a0a306c6ec59ea69924adc2fdf4330dc9783536dae340da84f6d103d36c468b"
+  "classification_input_hash": "9a0a306c6ec59ea69924adc2fdf4330dc9783536dae340da84f6d103d36c468b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Diederik P. Kingma\n                                            University of Amsterdam              University of Amsterdam          OpenAI\n                                            TNO, Intelligent Imaging             CIFAR                            dpkingma@openai.com",
+    "reason": "Diederik P. Kingma is explicitly affiliated with OpenAI, and Louizos's footnote states that his work was done while interning at OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:48+00:00"
+  }
 }

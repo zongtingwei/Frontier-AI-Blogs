@@ -62,5 +62,16 @@
   "tag_evidence": {
     "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
   },
-  "classification_input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec"
+  "classification_input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a9e0417b3f941e529f86d2a91d0ee07e6482b3871579e350b1f54cb205a6d1e7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

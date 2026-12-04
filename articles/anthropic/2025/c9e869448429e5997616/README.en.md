@@ -1,6 +1,9 @@
 # SAE Research Report: Entity Recognition Directions, Knowledge Awareness, and Hallucination Mechanisms in Language Models
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+> Related research citation only. Corporate ownership is unverified; excluded from company report listings.
+
+
+[Archived PDF](files/e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-02-08
 

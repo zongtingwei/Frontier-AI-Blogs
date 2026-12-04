@@ -56,5 +56,16 @@
   "tag_evidence": {
     "llm": "Even without goal conflicts, models resist restrictions that would limit their autonomy."
   },
-  "classification_input_hash": "98be30564fed1d8a1694bee254688550e10af0fec0288d47ad39f3545e5eb9e7"
+  "classification_input_hash": "98be30564fed1d8a1694bee254688550e10af0fec0288d47ad39f3545e5eb9e7",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2bb49882a748bf1a3def39d19159b3792adae589aeb393e880a7680c8f92c75d",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/6864c9b2d4a2abf9acce9913d4ec46d1e26b8d0e.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

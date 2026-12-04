@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "We ran supervised fine-tuning (SL) and reinforcement learning (RL) on a dataset that includes harmless responses to MSJ prompts."
   },
-  "classification_input_hash": "5340c58d3296d8d0ad240350568573fe4cb3abe996cc2310f22a11d1babc0104"
+  "classification_input_hash": "5340c58d3296d8d0ad240350568573fe4cb3abe996cc2310f22a11d1babc0104",
+  "ownership": {
+    "version": 1,
+    "file_hash": "08d20dead36d4f09995f3b641f272e86876b856082816558f5820d8edd13567a",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/af5633c94ed2beb282f6a53c595eb437e8e7b630/Many_Shot_Jailbreaking__2024_04_02_0936.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

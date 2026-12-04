@@ -55,5 +55,16 @@
     "life-sciences": "MedChemBench (MCB), a retrospective multimodal benchmark comprising 99 medicinal chemistry problems based on cases reported in recent papers and patents",
     "llm": "We evaluated eleven GPT models at all reasoning effort settings available at the time of evaluation"
   },
-  "classification_input_hash": "c5851e65992b44902fcd1eef883958353cdc98c3616246c045cd7ad4be17f873"
+  "classification_input_hash": "c5851e65992b44902fcd1eef883958353cdc98c3616246c045cd7ad4be17f873",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

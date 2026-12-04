@@ -60,5 +60,16 @@
     "llm": "In this section we assess the risk that catastrophic harm might be caused by misalignment\nin current Anthropic models.",
     "productivity": "Several interviewees also reported significant time savings in research and\nresearch-adjacent tasks such as figure-making, data analysis, and in non-R&D support\ntasks such as planning and decision-making."
   },
-  "classification_input_hash": "d7b216af8aa4bdbae2e1f8a21f266c9881f1c692aede99ef1d110f9c48d38324"
+  "classification_input_hash": "d7b216af8aa4bdbae2e1f8a21f266c9881f1c692aede99ef1d110f9c48d38324",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

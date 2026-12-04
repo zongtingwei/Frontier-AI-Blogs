@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:27:15+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "30a3179c820b7e1a36bc5baeb1512c7854e0154a14e705e877408c33c80fedc4"
+  "classification_input_hash": "30a3179c820b7e1a36bc5baeb1512c7854e0154a14e705e877408c33c80fedc4",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1e3860b8d62c615f591e767045b428949e33aa6f16d2a058f3f1ecaf2e14e3a9",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Audrūnas Gruslys                 Remi Munos                    Ivo Danihelka\n                                                Google DeepMind                 Google DeepMind                Google DeepMind",
+    "reason": "The visible authors are explicitly affiliated with Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:18+00:00"
+  }
 }

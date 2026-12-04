@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We introduce the notion of a generative ghost, an agentic, AI-powered representation of a deceased individual."
   },
-  "classification_input_hash": "9e101b92cf569c72ae2ea09156b05c75416340ca1b8b0d177ef294a62b46657d"
+  "classification_input_hash": "9e101b92cf569c72ae2ea09156b05c75416340ca1b8b0d177ef294a62b46657d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9a72eb7c0e2eeafd2ef22c87d7476d9aa16c5c4e4d2b605df92d4a80c6d51557",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "MEREDITH RINGEL MORRIS, Google DeepMind, USA\n                                         JED R. BRUBAKER, University of Colorado Boulder, USA",
+    "reason": "One author is explicitly affiliated with Google DeepMind, while the other is affiliated with the University of Colorado Boulder.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:19+00:00"
+  }
 }

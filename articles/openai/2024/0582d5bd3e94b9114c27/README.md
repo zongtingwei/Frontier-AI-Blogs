@@ -1,6 +1,6 @@
 # OpenAI o1 System Card：思维链推理模型的安全评测报告
 
-[腾讯混元 报告目录](../../../../indexes/zh/tencent/reports.md) · [原始 PDF](files/12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2024-12-05
 

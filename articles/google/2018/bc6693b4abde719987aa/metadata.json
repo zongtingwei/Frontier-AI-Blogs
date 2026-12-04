@@ -50,5 +50,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:49:25+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "559966ed499d0d2271c7f59ce6cc22cc1b5c5746f4c2e08ae74bf311b69286b7"
+  "classification_input_hash": "559966ed499d0d2271c7f59ce6cc22cc1b5c5746f4c2e08ae74bf311b69286b7",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c2a36522973e336dc5e066f478c9ae705486ae6f747f56c1e64d270965fce767",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/Neural_Scene_Representation_and_Rendering_preprint.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

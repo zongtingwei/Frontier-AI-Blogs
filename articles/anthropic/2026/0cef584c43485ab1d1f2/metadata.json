@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Overall, we believe that the risk of Mythos Preview Goodharting our alignment evaluations\ndue to contamination or overfitting during training is low."
   },
-  "classification_input_hash": "11bd3ac63fe7fc19d0db629afdaa77e61463f0de822a612e0058f9b7d5fadc8f"
+  "classification_input_hash": "11bd3ac63fe7fc19d0db629afdaa77e61463f0de822a612e0058f9b7d5fadc8f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

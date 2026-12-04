@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "The o1 large language model family is trained with reinforcement learning to perform complex\nreasoning."
   },
-  "classification_input_hash": "50ca1edb4605a5da6ed9a6e03920fb4079e8fa195c9a6c92ca33ca19669c1d7b"
+  "classification_input_hash": "50ca1edb4605a5da6ed9a6e03920fb4079e8fa195c9a6c92ca33ca19669c1d7b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/o1-system-card-20241205.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

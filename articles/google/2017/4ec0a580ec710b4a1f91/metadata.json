@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:26:26+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "fd5c2daadfd4b8ae7e7af0fa3a9a2c5dbec651910dcf5169444a981a8ba5c86c"
+  "classification_input_hash": "fd5c2daadfd4b8ae7e7af0fa3a9a2c5dbec651910dcf5169444a981a8ba5c86c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7295302c6a2209a047ab0164aaa11d8fb71cb21c5dd948d460da4d439d0f889c",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 DeepMind, 2 Google Brain, 3 University of Oxford {cmaddis, dieterichl, gjt}@google.com",
+    "reason": "Authors from DeepMind and Google Brain (both Google); Oxford affiliation for one author is academic, not a valid company ID.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:08+00:00"
+  }
 }

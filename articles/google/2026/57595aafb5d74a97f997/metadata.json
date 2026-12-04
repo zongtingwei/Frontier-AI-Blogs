@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "we introduce a Cognitive Taxonomy that deconstructs general intelligence into 10 key cognitive faculties"
   },
-  "classification_input_hash": "430e61ec10c074a12d038bff5835ef4b6cd26cad22a4179cdb4433a4544f915a"
+  "classification_input_hash": "430e61ec10c074a12d038bff5835ef4b6cd26cad22a4179cdb4433a4544f915a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "323c3ea760e0a61f59de4ab7454612fc9f56d40dd1f076f9c22d2114b7b103fc",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

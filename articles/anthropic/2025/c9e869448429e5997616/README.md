@@ -1,6 +1,9 @@
 # SAE 研究报告：语言模型中的实体识别方向与知识感知幻觉机制
 
-[Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+> 此条仅为相关研究引用，尚无证据确认六家公司归属，已移出公司报告列表。
+
+
+[原始 PDF](files/e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2025-02-08
 

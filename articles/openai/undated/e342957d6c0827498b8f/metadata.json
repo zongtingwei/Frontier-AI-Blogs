@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "We then chose one of two pre-training objectives, auto-regressive next pixel prediction or masked pixel prediction."
   },
-  "classification_input_hash": "380be22510d0d29195e2fb814ca38e2084728f8b2525fed45a4560953f2f0376"
+  "classification_input_hash": "380be22510d0d29195e2fb814ca38e2084728f8b2525fed45a4560953f2f0376",
+  "ownership": {
+    "version": 1,
+    "file_hash": "40d22d27be3c78db5547a31dae2ca1e5217ec7c2dfcc460c175943e31edab716",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V2.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

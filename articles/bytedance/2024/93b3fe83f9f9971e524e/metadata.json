@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "the effective context lengths of open-source LLMs often fall short, typically not exceeding half of their training lengths"
   },
-  "classification_input_hash": "4ac8a560b694c5b04c205e4606a49845e80f4e64423be06fb9c684063c21dea4"
+  "classification_input_hash": "4ac8a560b694c5b04c205e4606a49845e80f4e64423be06fb9c684063c21dea4",
+  "ownership": {
+    "version": 1,
+    "file_hash": "14014e32937f6a50019c5cde49d5df1e09f86c9599cfc99a1f25cb240763d688",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "1 The University of Hong Kong 2 ByteDance Inc. 3 University of Illinois Urbana-Champaign",
+    "reason": "Multiple authors affiliated with ByteDance Inc.; first author's internship also at ByteDance.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:28+00:00"
+  }
 }

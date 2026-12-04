@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Our largest model, iGPT-L, is essentially identical to GPT-2."
   },
-  "classification_input_hash": "dcc55bf564f2d4a107132c78cfa7021fbf234f56c2e39b31ce307fe5ae130d0b"
+  "classification_input_hash": "dcc55bf564f2d4a107132c78cfa7021fbf234f56c2e39b31ce307fe5ae130d0b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V1_ICML.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

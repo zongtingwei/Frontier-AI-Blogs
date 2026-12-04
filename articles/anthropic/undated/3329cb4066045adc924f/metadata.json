@@ -58,5 +58,16 @@
     "llm": "After pretraining, the model underwent substantial post-training and fine-tuning to make\nit an assistant whose behavior aligns with the values described in Claude’s constitution.",
     "productivity": "AutomationBench25 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow."
   },
-  "classification_input_hash": "81bd02674215719f593c3d8ba8b528b7a4b05d01ee062ac2a4921581af3c8219"
+  "classification_input_hash": "81bd02674215719f593c3d8ba8b528b7a4b05d01ee062ac2a4921581af3c8219",
+  "ownership": {
+    "version": 1,
+    "file_hash": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

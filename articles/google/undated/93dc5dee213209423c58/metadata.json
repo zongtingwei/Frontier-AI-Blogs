@@ -61,5 +61,16 @@
   "tag_evidence": {
     "llm": "Gemini 4 Neon is built for complex coding, analytical reasoning, and production-grade enterprise workflows."
   },
-  "classification_input_hash": "5946d13b664f5fb81c78328d6afcffb90660696bbd2960c80d6e3fd608a03649"
+  "classification_input_hash": "5946d13b664f5fb81c78328d6afcffb90660696bbd2960c80d6e3fd608a03649",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

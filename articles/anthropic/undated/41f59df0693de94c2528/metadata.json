@@ -70,5 +70,16 @@
     "llm": "Claude Opus 4.5 is a new large language model developed by Anthropic. In this system card,\nwe describe its characteristics, capabilities, and safety profile.",
     "productivity": "Nine of 18 participants reported ≥100% productivity improvements, with a median estimate\nof 100% and a mean estimate of 220%. Several users reported successfully managing\nmultiple concurrent Claude sessions."
   },
-  "classification_input_hash": "eae6d3b162dc1d9708cab20fd6183e75db2c01609bbe43dae992419ff4c90538"
+  "classification_input_hash": "eae6d3b162dc1d9708cab20fd6183e75db2c01609bbe43dae992419ff4c90538",
+  "ownership": {
+    "version": 1,
+    "file_hash": "33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

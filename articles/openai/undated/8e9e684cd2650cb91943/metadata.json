@@ -59,5 +59,16 @@
     "productivity": "Penda coached providers to document in real-time and trigger AI Consult before taking the next steps to\nensure AI Consult recommendations were considered.",
     "life-sciences": "We evaluate the impact of large language model-based clinical decision support in live care."
   },
-  "classification_input_hash": "75cd96571347cab490cfa85b895105af9b929f726826669c9466411e94af3dfb"
+  "classification_input_hash": "75cd96571347cab490cfa85b895105af9b929f726826669c9466411e94af3dfb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/a794887b-5a77-4207-bb62-e52c900463f1/penda_paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

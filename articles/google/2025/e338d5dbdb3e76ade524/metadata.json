@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:33:58+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "8326528d69840ad87aa5dbb43e2d2d0b08cdb874fedf66251e832811f68e039e"
+  "classification_input_hash": "8326528d69840ad87aa5dbb43e2d2d0b08cdb874fedf66251e832811f68e039e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Craig Gidney\nGoogle Quantum AI, Santa Barbara, California 93117, USA",
+    "reason": "Sole author affiliated with Google Quantum AI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:17+00:00"
+  }
 }

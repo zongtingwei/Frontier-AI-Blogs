@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "textGrain applies OT to keyed blocks of vocabulary tokens."
   },
-  "classification_input_hash": "c5a6e5a29dfaf48c33ef92d363fe46d1758881eeb96d08e1b055fee46b46a752"
+  "classification_input_hash": "c5a6e5a29dfaf48c33ef92d363fe46d1758881eeb96d08e1b055fee46b46a752",
+  "ownership": {
+    "version": 1,
+    "file_hash": "206e7345bb7d73fe98cf1d560df4cdd8f41b4e9125e98cda22d057c34e7bced8",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/e9508624-d767-41b6-a26d-e34ca798ada6/textgrain-entropy-calibrated-watermarking-for-language-model-text.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

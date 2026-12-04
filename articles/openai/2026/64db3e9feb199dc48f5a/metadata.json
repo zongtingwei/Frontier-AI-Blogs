@@ -57,5 +57,16 @@
   "tag_evidence": {
     "llm": "On both the static and multiturn jailbreak evaluations, GPT-6.1 Sol achieves\n               comparable or higher defender success rates than GPT-6 Sol."
   },
-  "classification_input_hash": "14ac184ee363fea765f6745520513d79f0ddde9559da1fc731ca68ab81f16a41"
+  "classification_input_hash": "14ac184ee363fea765f6745520513d79f0ddde9559da1fc731ca68ab81f16a41",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1ae4ad6f0e2425a0f85623d3ccfc2a747c13611432a504ef0a7b5f4228789884",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-1-sol/gpt-6-1-sol.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

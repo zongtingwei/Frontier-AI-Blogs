@@ -54,5 +54,17 @@
   "tag_evidence": {
     "life-sciences": "To develop and validate a deep learning (DL) algorithm to predict 1-year progression of eyes with no, early, or intermediate AMD to nvAMD, using color fundus photographs (CFP)."
   },
-  "classification_input_hash": "619c32b06135f832a3abe9a50293bc858ad90c49401a5248c68abe8566e7dd3d"
+  "classification_input_hash": "619c32b06135f832a3abe9a50293bc858ad90c49401a5248c68abe8566e7dd3d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "03182cfa4e2887811983bae8c1af79dc75fc99922b2a5e5a4c78d0ae07f50d8f",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Affiliations: 1​   Google AI Healthcare, Google LLC, Mountain View, CA, USA",
+    "reason": "All authors affiliated with Google AI Healthcare, Google LLC.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:13+00:00"
+  }
 }

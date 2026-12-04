@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Gemini 4 Hydrogen did not show a material increase in general capability under our MCC assessment compared with Gemini 4 Argon"
   },
-  "classification_input_hash": "57778c2a8e94fbab08266168632f54acdc19094d7f2b55db947bac5cf9a12c1f"
+  "classification_input_hash": "57778c2a8e94fbab08266168632f54acdc19094d7f2b55db947bac5cf9a12c1f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

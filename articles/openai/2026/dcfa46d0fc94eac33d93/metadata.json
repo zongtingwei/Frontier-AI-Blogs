@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "Long-noncoding-RNA CRISPR interference (CRISPRi) screens often nominate loci before it is\nclear whether the growth phenotype is caused by the RNA transcript, the promoter, or a nearby\ncoding gene. This case study makes that ambiguity the central bottleneck:"
   },
-  "classification_input_hash": "4200f575553afbfa7a4a3a8a97ed2f3c5915fd70ca97932e6d4cbc4dc078b796"
+  "classification_input_hash": "4200f575553afbfa7a4a3a8a97ed2f3c5915fd70ca97932e6d4cbc4dc078b796",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a0a0e124d546c9cd6667246ed98e4c2fcaeed8df914b6cb90bdc28a205d50e83",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/genebench-pro/crispr-target-validation-lncrna-transcript-or-genomic-locus.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

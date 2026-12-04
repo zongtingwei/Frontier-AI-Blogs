@@ -64,5 +64,16 @@
   "tag_evidence": {
     "llm": "The network used ChatGPT and API access to our models to conduct a scaled, semi-automated romance task scam, following a structured workflow and operating model reminiscent of cold-outreach sales programs."
   },
-  "classification_input_hash": "846fabaac66281ef7f851a4166deaa1fe850b6cc2d39e6848776de528b232e88"
+  "classification_input_hash": "846fabaac66281ef7f851a4166deaa1fe850b6cc2d39e6848776de528b232e88",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4b6ceb7ffaa49e4f7ff129f320eb6e32b5d715f6ae27977e3866c8c754345902",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

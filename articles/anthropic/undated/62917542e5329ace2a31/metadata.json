@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Using OpenAI’s GPT-5 as a grader, we ran tests on a subsample of 250 prompts for additional\nvalidity of the automated Claude graders."
   },
-  "classification_input_hash": "97f9fe80316019eb617fbe41d0a2157ef73c99b43ebfdfb9e3a9d4e7590be464"
+  "classification_input_hash": "97f9fe80316019eb617fbe41d0a2157ef73c99b43ebfdfb9e3a9d4e7590be464",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a98922ab9a03f28beef9b95c643703a8cdeb7ce67eacaee4d861dd50b2aacfbb",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

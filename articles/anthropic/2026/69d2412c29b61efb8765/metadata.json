@@ -58,5 +58,16 @@
     "productivity": "Claude produced optimized packages for 36 model implementations, covering more than 30 open-source models",
     "life-sciences": "Open-source deep-learning models for biomolecular structure prediction, protein design, genomics, and protein lan-\nguage modeling are widely used. Running them at scale is expensive, and modeling the largest molecular machines\nrequires more GPU memory than"
   },
-  "classification_input_hash": "c2f31016d29405016dc363e52c53517972008b69387c50a031550beb891743e0"
+  "classification_input_hash": "c2f31016d29405016dc363e52c53517972008b69387c50a031550beb891743e0",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

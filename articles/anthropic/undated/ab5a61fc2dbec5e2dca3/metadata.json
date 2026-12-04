@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "confidential computing technologies to implement an AI model"
   },
-  "classification_input_hash": "82e8b57b794b97bf1c91d05a718dc7a58c2fd21e8866a5b22ac357e8c727ef0f"
+  "classification_input_hash": "82e8b57b794b97bf1c91d05a718dc7a58c2fd21e8866a5b22ac357e8c727ef0f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "62c937b22479003cd22eae25923a8e28796f9d40760c0a93f49a1628cdff636c",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/8bdb51c584ff7c2eaa286e44311b0a45b57c3ec4.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

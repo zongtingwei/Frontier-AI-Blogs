@@ -57,5 +57,16 @@
     "productivity": "GPT-5 translated and explained the proofs from [Pom59]\nto us so that we could verify them ourselves.",
     "life-sciences": "In the follow-up, GPT-5 Pro provided another key mechanistic interpretation of why LAG-3\nand PD-1 could be lower on CD8+ T cells due to glycosylation impairment"
   },
-  "classification_input_hash": "e5ef5fef2bec550a43526e74ff73f877b3d8cd041c225598487fc4a8cf16cc1f"
+  "classification_input_hash": "e5ef5fef2bec550a43526e74ff73f877b3d8cd041c225598487fc4a8cf16cc1f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5295c9c3584250c6bbea5845309c0659183362ba1eccc351a665f6f2f3675ab7",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

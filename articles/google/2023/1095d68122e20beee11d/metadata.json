@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "capable of joint structure prediction of complexes including proteins, nucleic acids, small molecules, ions, and modified residues"
   },
-  "classification_input_hash": "4d329c84555a5926db18c503e3126e3f57aedc3eefeb9fb6a35d235d9bdbf0dd"
+  "classification_input_hash": "4d329c84555a5926db18c503e3126e3f57aedc3eefeb9fb6a35d235d9bdbf0dd",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a0fc862cef636ed2022ce42be12e2c5d1d1d7aad986d71485a96e1719913f22b",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "ChatGPT agent includes specialized prompt injection robustness training designed to mitigate\nthe risk of prompt injection attacks."
   },
-  "classification_input_hash": "57878087909ad7c97d1a2d2ef6199e8dbd8dd09d533ab58bcd67e344dbd42265"
+  "classification_input_hash": "57878087909ad7c97d1a2d2ef6199e8dbd8dd09d533ab58bcd67e344dbd42265",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/839e66fc-602c-48bf-81d3-b21eacc3459d/chatgpt_agent_system_card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -56,5 +56,17 @@
   "tag_evidence": {
     "llm": "We evaluate chain-of-thought (CoT) monitorability: whether a monitor can infer safety-relevant\nproperties of a model’s behavior from its reasoning trace."
   },
-  "classification_input_hash": "f981397e443f3ea579e02b5ab392939c624902b5e2d0e276e2a042bc5e74a3d3"
+  "classification_input_hash": "f981397e443f3ea579e02b5ab392939c624902b5e2d0e276e2a042bc5e74a3d3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "GPT-5 System Card\nOpenAI\nAugust 13, 2025",
+    "reason": "Corporate authorship stated as OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:38+00:00"
+  }
 }

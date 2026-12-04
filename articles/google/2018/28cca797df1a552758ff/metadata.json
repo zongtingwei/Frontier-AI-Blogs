@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:25:21+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "013cc2eb6d08cf4a8476db8e780beda606e6630c27c1e1f988db65ddae785d05"
+  "classification_input_hash": "013cc2eb6d08cf4a8476db8e780beda606e6630c27c1e1f988db65ddae785d05",
+  "ownership": {
+    "version": 1,
+    "file_hash": "08e650b5dbf6228886979c35d14d9d4f0a6d2c5edfde6e867a8fb63fc9159340",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Dan Horgan                         John Quan                              David Budden\n                                         DeepMind                           DeepMind                               DeepMind",
+    "reason": "The author block lists every author as affiliated with DeepMind, with Google email addresses.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:06+00:00"
+  }
 }

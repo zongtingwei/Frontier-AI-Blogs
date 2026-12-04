@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:28:32+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "9c52b17df71da8b6512db3309e9a04d721d87a40b3aee22a187a4da18353a08b"
+  "classification_input_hash": "9c52b17df71da8b6512db3309e9a04d721d87a40b3aee22a187a4da18353a08b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "634df5ff36bf63c0eae6b2ac1d13bcc152d966a17fd93ff4044ab2c33b423af2",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Zhongwen Xu                  Hado van Hasselt                  David Silver\n                                                    DeepMind                       DeepMind                        DeepMind",
+    "reason": "All three authors are explicitly affiliated with DeepMind, part of Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:08+00:00"
+  }
 }

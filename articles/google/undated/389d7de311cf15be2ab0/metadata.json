@@ -49,5 +49,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:27:15+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "b70ad3b2662d95d7173b18bb0284a2ca5982d1dac43867f33aba57267ecfd31f"
+  "classification_input_hash": "b70ad3b2662d95d7173b18bb0284a2ca5982d1dac43867f33aba57267ecfd31f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "71819e4922308234073131837183603f975f338cd64a29cfc1853e1a13759ab0",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/multi-agent-rl-in-ssd.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

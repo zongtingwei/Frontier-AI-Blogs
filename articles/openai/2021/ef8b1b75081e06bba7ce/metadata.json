@@ -53,5 +53,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-03T02:46:32+00:00",
-  "classification_input_hash": "93eddaa3240214e6f806b51ecc6188479243a4ada382e2f3cf7acd2c58168235"
+  "classification_input_hash": "93eddaa3240214e6f806b51ecc6188479243a4ada382e2f3cf7acd2c58168235",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3864112dae48b2ef4adb134e813301282f19f9debe58e769a94ca781349d4dc3",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "This was a joint project of the OpenAI Alignment team.",
+    "reason": "The contribution footnote explicitly identifies the report as an OpenAI Alignment team project, and the author block carries the OpenAI byline.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:24+00:00"
+  }
 }

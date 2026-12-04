@@ -59,5 +59,16 @@
   "tag_evidence": {
     "llm": "Gemma 4 models are multimodal, handling text and image input (with audio supported on E2B, E4B, and 12B models) and generating text output"
   },
-  "classification_input_hash": "4b4712a03244088cd9ea45144bf7e5390b76e9a6e6c7600a6d8ed43250cd186a"
+  "classification_input_hash": "4b4712a03244088cd9ea45144bf7e5390b76e9a6e6c7600a6d8ed43250cd186a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6da7464cb040401ccf80e24412f9ceaf038075f23abfee235f30bf7fd5e7af11",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://ai.google.dev/gemma/docs/core/model_card_4",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

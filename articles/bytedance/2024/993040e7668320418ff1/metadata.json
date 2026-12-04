@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Semantic features are then distilled into 3D Gaussians to achieve object-level disentanglement."
   },
-  "classification_input_hash": "92379aa5778954be43c791b8ae98b13c1ac964833cc12ebcf8cbe042c2fad073"
+  "classification_input_hash": "92379aa5778954be43c791b8ae98b13c1ac964833cc12ebcf8cbe042c2fad073",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7dd2a1616ebb15fff0aed12666fa2fdb5ba02e32cb5f44ecd2580d1145e728e8",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "CEYUAN YANG, ByteDance, China",
+    "reason": "Author affiliation lists ByteDance among Snap/Stanford/CUHK/UCLA; only ByteDance matches valid IDs.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:28+00:00"
+  }
 }

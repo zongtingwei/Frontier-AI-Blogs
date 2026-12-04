@@ -69,5 +69,16 @@
   "tag_evidence": {
     "llm": "RLHF fine-tuning makes our models significantly safer."
   },
-  "classification_input_hash": "4b1794e4aa4b6bf7b7e9d278c6ad3819ca1d857b570b2230a0693b2cbf764849"
+  "classification_input_hash": "4b1794e4aa4b6bf7b7e9d278c6ad3819ca1d857b570b2230a0693b2cbf764849",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

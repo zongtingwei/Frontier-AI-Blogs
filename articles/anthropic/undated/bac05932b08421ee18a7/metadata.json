@@ -68,5 +68,16 @@
     "llm": "This system card describes Claude Opus 4.7, a large language model from Anthropic.",
     "productivity": "answering tasks derived from documents, spreadsheets, and presentations that knowledge"
   },
-  "classification_input_hash": "da29b911e34b9e8f278ce9b5cbc8d320f77f4342e4da5febf8a25a1b10e47fe6"
+  "classification_input_hash": "da29b911e34b9e8f278ce9b5cbc8d320f77f4342e4da5febf8a25a1b10e47fe6",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

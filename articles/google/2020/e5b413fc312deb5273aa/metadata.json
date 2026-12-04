@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:23:45+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "70c2a7309531c2a2d7c8d41b60124ab56ecbce5ff25455da0f51b8fc914c872f"
+  "classification_input_hash": "70c2a7309531c2a2d7c8d41b60124ab56ecbce5ff25455da0f51b8fc914c872f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "040c72a4bec5885c7b7fb5f5dfcb6d2d999d7385ab000b72dc4f15848347010a",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "{azalia, agoldie, mustafay, wenjiej, esonghori, shenwang, youngjoonlee}@google.com",
+    "reason": "Authors with google.com emails; Google TPU chip design work.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:58+00:00"
+  }
 }

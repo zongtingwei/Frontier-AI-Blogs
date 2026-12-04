@@ -58,5 +58,16 @@
     "productivity": "What the campaigns establish is that an AI agent can exercise this expertise autonomously, across 16 targets\nat once and within one to two days.",
     "life-sciences": "Two independent contract research organizations synthesized every design exactly as delivered and measured its binding,\nwith 15 of the 16 targets giving interpretable measurements."
   },
-  "classification_input_hash": "a86f4e87db4cbe8edc0eafb58222d5c73ecbf445a61a0a7356cd2347ef3c5fda"
+  "classification_input_hash": "a86f4e87db4cbe8edc0eafb58222d5c73ecbf445a61a0a7356cd2347ef3c5fda",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

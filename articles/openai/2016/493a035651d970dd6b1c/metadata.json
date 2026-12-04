@@ -49,5 +49,18 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:08:10+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "129015df5f120d679703af4005de8fee87d537d03de93004c4ef068f4880a8de"
+  "classification_input_hash": "129015df5f120d679703af4005de8fee87d537d03de93004c4ef068f4880a8de",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a3ac7eda67026d6d95f2182b1202ac371b7d9feabcc10a48dc90e417fbac023e",
+    "publisher": "openai",
+    "authors": [
+      "openai",
+      "google"
+    ],
+    "evidence": "Google Brain                  Google Brain          Stanford University               UC Berkeley\n\n                                                                         John Schulman                   Dan Mané\n                                                                            OpenAI                       Google Brain",
+    "reason": "Multiple coauthors are affiliated with Google Brain, while John Schulman is affiliated with OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:48+00:00"
+  }
 }

@@ -55,5 +55,16 @@
     "llm": "Claude ended up writing around one billion lines of Rocq proofs in this project in its attempt to prove a few hundred OSS Fuzz entry points ASan-crash-free.",
     "productivity": "We asked Claude to develop an interpreter for a realistic fragment of Python in safe Rust, and to prove it using formal semantics"
   },
-  "classification_input_hash": "c026cbf8acd8d5c850e386c1d05940c3287debe5846695525e76c9e5ae1d4858"
+  "classification_input_hash": "c026cbf8acd8d5c850e386c1d05940c3287debe5846695525e76c9e5ae1d4858",
+  "ownership": {
+    "version": 1,
+    "file_hash": "96abe7c2eb1e6e5c9243190f2b64636c70e6609d9c07672c420a532c50f36135",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

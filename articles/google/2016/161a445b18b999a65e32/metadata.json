@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:24:27+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "2d4a9425677350b68af85c5278cbe2add9310f910fed76ec6fb635acf97019db"
+  "classification_input_hash": "2d4a9425677350b68af85c5278cbe2add9310f910fed76ec6fb635acf97019db",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e284689154610a66e6bee2ebe7b641210ef4858483c7d67aa93e168834d3a807",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Peter W. Battaglia               Razvan Pascanu                   Matthew Lai\n                                                  Google DeepMind                  Google DeepMind                Google DeepMind",
+    "reason": "The author block lists Google DeepMind affiliations and Google email addresses for the authors, with no other company represented.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:10+00:00"
+  }
 }

@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "a 900-prompt benchmark for evaluating agents on difficult multi-step information-seeking tasks across 17 different fields"
   },
-  "classification_input_hash": "d0f88132d5de036f8a8c5e004e1a09d9a20585ac00b3b0e87fb7f8bf79f99f63"
+  "classification_input_hash": "d0f88132d5de036f8a8c5e004e1a09d9a20585ac00b3b0e87fb7f8bf79f99f63",
+  "ownership": {
+    "version": 1,
+    "file_hash": "46d7f2668c09444ac8a0cf756a8a2b95d7396c699d9f35d735fcb2dc12b27e5e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

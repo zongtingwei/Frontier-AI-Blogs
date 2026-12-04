@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "featuring algorithmic improvements to its core reasoning foundation and support for agentic video understanding."
   },
-  "classification_input_hash": "a978f7363ae18da762c3a87d9cfb7ebe978eb150add75e6aba785a5380e7dfb2"
+  "classification_input_hash": "a978f7363ae18da762c3a87d9cfb7ebe978eb150add75e6aba785a5380e7dfb2",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6d7f1347e7f55d44a634bef40bd96fd3e70d331826382c75733b633af3be9aef",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-7-Flash-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

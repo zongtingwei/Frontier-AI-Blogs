@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "This\ncase study asks an analyst to estimate the positive haploid selection coefficient for the more strongly\nselected of two loci from four compressed tables: two per-locus read-count time series, a variant-\norientation table, and a time-varying effective-population-size schedule."
   },
-  "classification_input_hash": "217d19cd9c21bbed9ea12cf787d76bf54e4082f1b1d42e2c398966f1d10d8414"
+  "classification_input_hash": "217d19cd9c21bbed9ea12cf787d76bf54e4082f1b1d42e2c398966f1d10d8414",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d0af059c538232b17b1195b290ae308170f19fb04728964131f9788396ea6e17",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/genebench-pro/noisy-ancient-dna-selection-time-series.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

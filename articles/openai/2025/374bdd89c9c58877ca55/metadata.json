@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "safe-completions smoothly penalize unsafe\noutputs based on their severity, while optimizing for helpfulness on policy-compliant outputs."
   },
-  "classification_input_hash": "ae7541aa1c242cd7a599b178b404431f12bfe4aebb6716b52b1417c87e511c0c"
+  "classification_input_hash": "ae7541aa1c242cd7a599b178b404431f12bfe4aebb6716b52b1417c87e511c0c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/be60c07b-6bc2-4f54-bcee-4141e1d6c69a/gpt-5-safe_completions.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

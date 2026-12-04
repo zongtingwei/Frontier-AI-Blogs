@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "This report describes the results of safety, security, and alignment testing conducted on Gemini 4 Neon"
   },
-  "classification_input_hash": "e568dfa1dccf876130f9ef9cf44ed2399f4fe214649cbffb77754dea53dab1aa"
+  "classification_input_hash": "e568dfa1dccf876130f9ef9cf44ed2399f4fe214649cbffb77754dea53dab1aa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f5e879d5883f44857c32b151fc7dda7c2577f5b33b71eb66adf0a043013b115b",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -54,5 +54,17 @@
   "tag_evidence": {
     "llm": "we provide an overview of approaches that can be used to mitigate against process harms of persuasion, including prompt engineering for manipulation classification and red teaming."
   },
-  "classification_input_hash": "c912e6b9db76f28b529e397321e09c7b48a1f3c5d758c380d5bb4b28655c814c"
+  "classification_input_hash": "c912e6b9db76f28b529e397321e09c7b48a1f3c5d758c380d5bb4b28655c814c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "05c231a18fefd03fd015c892e97747b6482bb849125a337fd345ead07902a3d8",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google DeepMind, 2 University College London, 3 Jigsaw, 4 Google Research, 5 Cornell University, 6 University of Edinburgh",
+    "reason": "Most authors affiliated with Google DeepMind/Google Research/Jigsaw; © 2024 Google DeepMind. Corresponding authors at google.com.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:17+00:00"
+  }
 }

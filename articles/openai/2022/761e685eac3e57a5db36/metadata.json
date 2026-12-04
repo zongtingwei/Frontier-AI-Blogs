@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "text-conditional diffusion model at 64 × 64 resolution"
   },
-  "classification_input_hash": "ac55f0cbde15db2cc4a8679e511997487ea230ebed6b5870f21d99f6743f1b90"
+  "classification_input_hash": "ac55f0cbde15db2cc4a8679e511997487ea230ebed6b5870f21d99f6743f1b90",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Correspondence to alex@openai.com,",
+    "reason": "The corresponding author’s OpenAI email address identifies OpenAI authorship.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

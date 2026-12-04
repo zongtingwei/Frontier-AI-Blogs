@@ -55,5 +55,16 @@
     "llm": "Using HealthBench, we evaluate a range of state-of-the-art LLMs.",
     "life-sciences": "We present HealthBench, an open-source benchmark measuring the performance and safety of large\n       language models in healthcare."
   },
-  "classification_input_hash": "5f24c3936e3df209748f267c38adeea78496331d1b2f73b4db9781da5bbd043a"
+  "classification_input_hash": "5f24c3936e3df209748f267c38adeea78496331d1b2f73b4db9781da5bbd043a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

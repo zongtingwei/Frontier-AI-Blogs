@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We present Seed1.5-VL, a vision-language foundation model designed to advance general-purpose multimodal understanding and reasoning."
   },
-  "classification_input_hash": "679a6e9f16ae744395d576d10c092fae4f90a5eea3d0dc9d75d6fdf3727a05de"
+  "classification_input_hash": "679a6e9f16ae744395d576d10c092fae4f90a5eea3d0dc9d75d6fdf3727a05de",
+  "ownership": {
+    "version": 1,
+    "file_hash": "31f4a473f3653102aa2db5c13c9cfad6e667fe0a5440d2916a02e086b9f1d5e4",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "Seed1.5-VL Technical Report\n\n                                                                                  ByteDance Seed",
+    "reason": "ByteDance Seed is listed as the corporate author of the report.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:59+00:00"
+  }
 }

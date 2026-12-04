@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Imagen 4 is a latent diffusion model that generates high quality images from text prompts."
   },
-  "classification_input_hash": "baa003595f8bcbfed326a005152aac38cf2e12347345cef052465d5648c597a7"
+  "classification_input_hash": "baa003595f8bcbfed326a005152aac38cf2e12347345cef052465d5648c597a7",
+  "ownership": {
+    "version": 1,
+    "file_hash": "23632fbcba0a1bb785eff161571238310410485255b435f9849326cc7b29360e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "life-sciences": "Given a gigapixel pathology image (slide 1 ), the goal is to classify if the image contains tumor and localize the tumors for a pathologist’s review."
   },
-  "classification_input_hash": "2318c1aec5aaa8e303687dfda7bb0976af0cb9a3ed60505ebd2b12831bb7831e"
+  "classification_input_hash": "2318c1aec5aaa8e303687dfda7bb0976af0cb9a3ed60505ebd2b12831bb7831e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9a221d660a543813369a660bea67f0440f28925e8613f908db13ba361e4d9991",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "{liuyun,mnorouzi,gdahl,lhpeng,mstumpe}@google.com 1 Google Brain, 2 Google Inc, 3 Verily Life Sciences, Mountain View, CA, USA",
+    "reason": "All authors from Google Brain, Google Inc, or Verily with google.com emails.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:22+00:00"
+  }
 }

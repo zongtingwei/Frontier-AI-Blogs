@@ -56,5 +56,16 @@
   "tag_evidence": {
     "llm": "a set twenty-five of automatic conversation classifiers that use an LLM to detect"
   },
-  "classification_input_hash": "8786c5229f1d035e372fe6c2d87c7e66abb5ac76455adeaabb9e0ca7acddae7e"
+  "classification_input_hash": "8786c5229f1d035e372fe6c2d87c7e66abb5ac76455adeaabb9e0ca7acddae7e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

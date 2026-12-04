@@ -104,6 +104,9 @@ def test_blog_phase_leaves_unfinished_report_enrichment_for_later(tmp_path, monk
     rec.update(kind='model_report', source='model-reports', report_kind='system_card',
                format='pdf', file_hash=file_hash, file_path='files/report.pdf', pages=1,
                revisions=[dict(path='files/report.pdf', file_hash=file_hash)])
+    rec['ownership'] = dict(version=1, file_hash=file_hash, publisher=rec['publisher'],
+                            authors=[rec['publisher']], method='official_publication_url',
+                            evidence=f'https://www.{rec["publisher"]}.com/report')
     folder = tmp_path / rec['path']
     (folder / 'files').mkdir(); (folder / 'files/report.pdf').write_bytes(pdf)
     write_json(folder / 'metadata.json', rec)
@@ -249,6 +252,9 @@ def test_report_runs_through_bilingual_classification_and_briefing_pipeline(tmp_
     rec.update(kind='model_report', source='model-reports', report_kind='system_card',
                format='pdf', file_hash=file_hash, file_path='files/report.pdf', pages=1,
                revisions=[dict(path='files/report.pdf', file_hash=file_hash)])
+    rec['ownership'] = dict(version=1, file_hash=file_hash, publisher=rec['publisher'],
+                            authors=[rec['publisher']], method='official_publication_url',
+                            evidence=f'https://www.{rec["publisher"]}.com/report')
     folder = tmp_path / rec['path']
     (folder/'files').mkdir(); (folder/'files/report.pdf').write_bytes(pdf)
     write_json(folder/'metadata.json',rec)

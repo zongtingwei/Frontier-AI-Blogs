@@ -50,5 +50,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-19T05:49:02+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "471c70082739f9e574c7f85d31f0f79c2892c466c7daa933d55150f1c65bbf97"
+  "classification_input_hash": "471c70082739f9e574c7f85d31f0f79c2892c466c7daa933d55150f1c65bbf97",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ea38de471ff8fb9bdf5a36a57cecea924b353a0f2394cbcd419bfa72f052aabb",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://static.googleusercontent.com/media/research.google.com/en//archive/unsupervised_icml2012.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

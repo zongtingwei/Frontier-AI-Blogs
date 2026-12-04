@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Analyz- ing roughly 38,000 hours of agent interaction with the environment across 134 real world tasks, we nd, to the best of our knowledge, the rst evidence that overall performance during environment learning follows a log-sigmoid scaling law"
   },
-  "classification_input_hash": "07f67f41797348c5b6dd900cc05ca26b7db8724956320b9f477eef8f63ce638e"
+  "classification_input_hash": "07f67f41797348c5b6dd900cc05ca26b7db8724956320b9f477eef8f63ce638e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b1089ca94b391dda45a7bbcdc6a7a024161107043828aded5c72c10e5a39172b",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "Real-World Environments\n\n                                                                      ByteDance Seed",
+    "reason": "ByteDance Seed is presented as the corporate author, so the report is attributed to ByteDance Seed.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:58+00:00"
+  }
 }

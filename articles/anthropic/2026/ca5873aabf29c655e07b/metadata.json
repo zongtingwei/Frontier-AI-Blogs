@@ -58,5 +58,16 @@
     "llm": "This system card describes Claude Opus 5, the latest large language model from Anthropic.",
     "productivity": "Toolathlon is an agentic benchmark of 108 real-world tool-use tasks spanning office\nproductivity, e-commerce and operations, data analysis, and web research."
   },
-  "classification_input_hash": "2dc81ebbdd20ff42c716d72d0d8fe2d3e2b368ee2a65488090323c15593a8f47"
+  "classification_input_hash": "2dc81ebbdd20ff42c716d72d0d8fe2d3e2b368ee2a65488090323c15593a8f47",
+  "ownership": {
+    "version": 1,
+    "file_hash": "897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -216,3 +216,49 @@ def test_month_only_recent_reports_receive_daily_revision_checks():
     assert not m.recently_published({'publication_label':'September 2026'}, {}, at)
     assert m.recently_published({'record_id':'r'}, {'r':{'published_at':'2026-11-01'}}, at)
     assert not m.recently_published({}, {}, at)
+
+
+def test_shared_host_does_not_imply_google_ownership():
+    from archive.report_ownership import official_publisher
+    assert official_publisher('https://storage.googleapis.com/other-company/report.pdf') is None
+    assert official_publisher('https://storage.googleapis.com') is None
+    assert official_publisher('https://storage.googleapis.com/deepmind-media/report.pdf') == 'google'
+    assert official_publisher('https://raw.githubusercontent.com/Tencent-Hunyuan/CL-bench/main/paper.pdf') == 'tencent'
+
+
+def test_arxiv_report_uses_reviewed_authors_instead_of_citing_blog(tmp_path):
+    from archive.report_ownership import resolve
+    source = dict(id='o1', url='https://arxiv.org/pdf/2412.16720', file_hash='pdfhash',
+                  publisher='tencent')
+    with pytest.raises(ValueError, match='authorship requires review'):
+        resolve(source, {}, tmp_path)
+    source['ownership'] = dict(version=1, file_hash='pdfhash', publisher='openai',
+                               authors=['openai'], evidence='OpenAI')
+    proof = resolve(source, {}, tmp_path)
+    assert proof['publisher'] == 'openai'
+    assert m.report_publisher(dict(source, ownership=proof), dict(file_hash='pdfhash')) == 'openai'
+    source['file_hash'] = 'revised-pdf'
+    with pytest.raises(ValueError, match='authorship requires review'):
+        resolve(source, {}, tmp_path)
+
+
+def test_cross_company_citation_cannot_override_current_proof(tmp_path):
+    from archive.report_ownership import resolve
+    rec = dict(id='o1', url='https://arxiv.org/pdf/2412.16720', file_hash='current',
+               publisher='tencent', ownership=dict(version=1, file_hash='old',
+               publisher='tencent', authors=['tencent'], evidence='Tencent'))
+    with pytest.raises(ValueError, match='authorship requires review'):
+        resolve(rec, {}, tmp_path)
+    with pytest.raises(ValueError, match='current ownership evidence'):
+        m.report_publisher(dict(rec, trusted_report=True),
+                          dict(file_hash='current', final_url=rec['url']))
+
+
+def test_export_rejects_wrong_report_owner(tmp_path):
+    from archive.site_export import export
+    rec = dict(id='o1', status='archived', kind='model_report', publisher='tencent',
+               file_hash='pdf', ownership=dict(version=1, file_hash='pdf',
+               publisher='openai', authors=['openai'], evidence='OpenAI'))
+    write_json(tmp_path/'state/catalog.json', {'o1': rec})
+    with pytest.raises(ValueError, match='ownership review required'):
+        export(tmp_path)

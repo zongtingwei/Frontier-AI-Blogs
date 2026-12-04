@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Measuring Faithfulness in Chain-of-Thought Reasoning"
   },
-  "classification_input_hash": "f90c1c3f4e68adf3a8c70951cea82c9338d4dc694b54117bfba4d6fa01133a57"
+  "classification_input_hash": "f90c1c3f4e68adf3a8c70951cea82c9338d4dc694b54117bfba4d6fa01133a57",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e4674d07138e06728821a486b2e76de255651378920bfbd7643528f040b629ea",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/827afa7dd36e4afbb1a49c735bfbb2c69749756e.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

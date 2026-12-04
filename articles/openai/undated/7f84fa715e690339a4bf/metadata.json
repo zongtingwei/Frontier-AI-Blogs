@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:07:57+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "770e7a8ce3d65ae68875ae3fdeb679a5afdf3e465627f8ca50fa672ef1bb576c"
+  "classification_input_hash": "770e7a8ce3d65ae68875ae3fdeb679a5afdf3e465627f8ca50fa672ef1bb576c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Alex Nichol and Joshua Achiam and John Schulman\n                                                                                     OpenAI\n                                                                     {alex, jachiam, joschu}@openai.com",
+    "reason": "All authors share an explicit OpenAI affiliation and OpenAI email addresses.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:50+00:00"
+  }
 }

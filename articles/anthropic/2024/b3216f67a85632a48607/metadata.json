@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We develop a dataset and evaluation framework to help analyze which global values and opinions\nLLMs align with by default, as well as when prompted with different contexts."
   },
-  "classification_input_hash": "28dd0969e83bad117eea6e2cf8e4b7490d48c27adc1b4f013454dd01928bd5bc"
+  "classification_input_hash": "28dd0969e83bad117eea6e2cf8e4b7490d48c27adc1b4f013454dd01928bd5bc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "60382997c6901e4bed010e247897007ab638c3482f517925d6c402b525151d1b",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Jared Kaplan        Jack Clark      Deep Ganguli\n\n                                                                                          Anthropic",
+    "reason": "Author list followed by corporate affiliation 'Anthropic'; correspondence email at anthropic.com.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:45+00:00"
+  }
 }

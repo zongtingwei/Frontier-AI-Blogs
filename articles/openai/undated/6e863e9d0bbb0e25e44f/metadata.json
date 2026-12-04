@@ -53,5 +53,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-03T02:46:32+00:00",
-  "classification_input_hash": "a6f557e7a1c5edb58b6bd6b649255a323dbb294795f95e7ae61cdf2c8d09634e"
+  "classification_input_hash": "a6f557e7a1c5edb58b6bd6b649255a323dbb294795f95e7ae61cdf2c8d09634e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f3004c3128281cb373f71e0f22aef81cdc295cef9b07450d1fa07cdc79abe5b2",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Daniel M. Ziegler∗ Nisan Stiennon∗ Jeffrey Wu Tom B. Brown Alec Radford Dario Amodei Paul Christiano Geoffrey Irving OpenAI {dmz,nisan,jeffwu,tom,alec,damodei,paul,irving}@openai.com",
+    "reason": "Corporate authorship via OpenAI and all-openai.com author emails.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:32+00:00"
+  }
 }

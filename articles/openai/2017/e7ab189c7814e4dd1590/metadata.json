@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "be8113671cafb230c900cb7e3ac8e24345c12b17ab96cbb0c239f091c29ec24e"
+  "classification_input_hash": "be8113671cafb230c900cb7e3ac8e24345c12b17ab96cbb0c239f091c29ec24e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7375e05a7e9194549dfaccd42cdcb116a60d1733fbcbb414eb8c349cdae3825f",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "University of California, Berkeley 2 OpenAI.",
+    "reason": "The author-affiliation footnote identifies affiliation 2, held by Pieter Abbeel and Igor Mordatch, as OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:54+00:00"
+  }
 }

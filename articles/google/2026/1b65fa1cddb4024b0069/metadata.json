@@ -55,5 +55,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-02T01:46:54+00:00",
-  "classification_input_hash": "b8ac83638e7c1c4ca0d6a78124a8110513d7b02de968ef38b8181bf5e5d771d2"
+  "classification_input_hash": "b8ac83638e7c1c4ca0d6a78124a8110513d7b02de968ef38b8181bf5e5d771d2",
+  "ownership": {
+    "version": 1,
+    "file_hash": "77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

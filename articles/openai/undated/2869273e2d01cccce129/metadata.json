@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "The internal-only research model is comparable in scale to GPT-5.6 Sol and was trained to advance\npersistence and multiagent collaboration, among other capabilities."
   },
-  "classification_input_hash": "ede49978a633838de90e81e08fdbf1286bd18c0400317029e4a74f473f579737"
+  "classification_input_hash": "ede49978a633838de90e81e08fdbf1286bd18c0400317029e4a74f473f579737",
+  "ownership": {
+    "version": 1,
+    "file_hash": "dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

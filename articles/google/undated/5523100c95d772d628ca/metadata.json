@@ -55,5 +55,16 @@
     "llm": "we introduce the Gemini 1.5 family of models, representing the next generation of highly compute-efficient multimodal models capable of recalling and reasoning over fine-grained information from millions of tokens of context",
     "productivity": "Overall, raters estimated a 56.4% time saving for our prompt set with the 1.5 Pro model"
   },
-  "classification_input_hash": "192c046aa52f72c4c7ec391af7a935f249ac5178adafcfb85aba0022a6ce1c4e"
+  "classification_input_hash": "192c046aa52f72c4c7ec391af7a935f249ac5178adafcfb85aba0022a6ce1c4e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e9cabd1672ad0d32c2aa9c4e42d04dd55b519ea1945fbc2237bcbcb24b16add0",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

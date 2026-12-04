@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "train a 16 million latent autoencoder on GPT-4 activations for 40 billion tokens."
   },
-  "classification_input_hash": "2e57b0ab5cb9e4b45250a2598445c1e4b0288e2995d1fd26ca2f467072939e04"
+  "classification_input_hash": "2e57b0ab5cb9e4b45250a2598445c1e4b0288e2995d1fd26ca2f467072939e04",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b6dc71ddd391811b0d1a47d5d4cb417e0539d271ac2c5adf87e2185f20bf1e6b",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

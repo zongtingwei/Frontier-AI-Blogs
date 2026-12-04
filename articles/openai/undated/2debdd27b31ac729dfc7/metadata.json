@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "GPT‐Red is trained using self‐play reinforcement learning,"
   },
-  "classification_input_hash": "e39e4cf1a72697366f8d4289f0391711aa25d59e44fba41cc1746998c5b20746"
+  "classification_input_hash": "e39e4cf1a72697366f8d4289f0391711aa25d59e44fba41cc1746998c5b20746",
+  "ownership": {
+    "version": 1,
+    "file_hash": "0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/gpt-red-automated-red-teaming-via-self-play-at-scale.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

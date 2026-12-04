@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Deep research was trained on new browsing datasets created specifically for research use cases."
   },
-  "classification_input_hash": "b676423632fcd02e1e1ce4f4bd78d078441027a651177841badf980091be6018"
+  "classification_input_hash": "b676423632fcd02e1e1ce4f4bd78d078441027a651177841badf980091be6018",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/deep-research-system-card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

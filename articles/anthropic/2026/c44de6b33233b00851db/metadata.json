@@ -64,5 +64,16 @@
     "llm": "Claude Opus 4.6 is a new large language model developed by Anthropic. In this system card,\nwe describe its characteristics, capabilities, and safety profile.",
     "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and\ngenerate polished, structured outputs across multiple file types—mirroring the full analyst\nworkflow from raw data to the final deliverable."
   },
-  "classification_input_hash": "fc6f2e85b3bb1a2f998223718f4a28814bc385c5c8b002a26281b9a3c3ca9d09"
+  "classification_input_hash": "fc6f2e85b3bb1a2f998223718f4a28814bc385c5c8b002a26281b9a3c3ca9d09",
+  "ownership": {
+    "version": 1,
+    "file_hash": "dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

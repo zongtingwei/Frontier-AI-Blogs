@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 3.1 Flash-Lite Image is a member of the Gemini series of models, a suite of highly-capable, natively multimodal reasoning models."
   },
-  "classification_input_hash": "99069498b70d98449c6f2a26080651e9a26d318ff782caeaf061a8b25018f5b7"
+  "classification_input_hash": "99069498b70d98449c6f2a26080651e9a26d318ff782caeaf061a8b25018f5b7",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f03d4a695a24c480f5ace904589072919f65f4d23cca91c666811c1dcc984f80",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Flash-Lite-Image-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

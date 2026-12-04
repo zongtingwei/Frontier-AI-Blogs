@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Token mixing uses a layer-wise hybrid of Gated DeltaNet (GDN) and global attention, with one full-attention layer in every four"
   },
-  "classification_input_hash": "cef7a0ea5ecef3dd818e6dcd00681976136cd117dd54c69677d1e06c6cb52e56"
+  "classification_input_hash": "cef7a0ea5ecef3dd818e6dcd00681976136cd117dd54c69677d1e06c6cb52e56",
+  "ownership": {
+    "version": 1,
+    "file_hash": "04f263446d74a35cb7cea368574e0c561f3b05c133be2c777ac884404063655d",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 3.1 Flash Live enables low-latency, real-time voice and video interactions. It processes continuous streams of audio, video, or text"
   },
-  "classification_input_hash": "a907d3b408839401bdda8de75debcfc2dd95c5b5230c415475cc52652fe00816"
+  "classification_input_hash": "a907d3b408839401bdda8de75debcfc2dd95c5b5230c415475cc52652fe00816",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1235c0888b07e6b01467346079f8dbd39ec52d7026f4bf63b22ed8c0601b347d",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Flash-Audio-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

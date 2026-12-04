@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 3 Pro Image is now Google’s most advanced model for image generation and can comprehend vast datasets"
   },
-  "classification_input_hash": "ebba454fb20f147bab29985403222efc1d6442340a4e5b8d7667997a71b50f8a"
+  "classification_input_hash": "ebba454fb20f147bab29985403222efc1d6442340a4e5b8d7667997a71b50f8a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "41109d8b6467be8aeb42df84132894a321d64145a4152ac2153211e2d018dea1",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Image-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

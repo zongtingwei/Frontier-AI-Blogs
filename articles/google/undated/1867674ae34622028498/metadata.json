@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Gemini 3.8 Flash was evaluated across a range of benchmarks, including coding, knowledge work, multimodal capabilities, long-context, computer use, scientific reasoning."
   },
-  "classification_input_hash": "7630cea6c5247ef55967f92fd13911f01c5283f4025b1fea9b05b3be07814b88"
+  "classification_input_hash": "7630cea6c5247ef55967f92fd13911f01c5283f4025b1fea9b05b3be07814b88",
+  "ownership": {
+    "version": 1,
+    "file_hash": "fd9b9494c8cb0da6dc16777c3df70d9f9226708e08ba7c9337222207c5d482af",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Flash-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -55,5 +55,16 @@
     "llm": "Claude Science was given the raw files and prompts of one to three short sentences.",
     "productivity": "That processing recurs with every sample, stands between each experiment and subsequent iteration, and carries a cost that grows with the number of samples."
   },
-  "classification_input_hash": "54499468f7cd8720e24e9b77e4e207802d04ea4af6d00fe8029c8706a61859c3"
+  "classification_input_hash": "54499468f7cd8720e24e9b77e4e207802d04ea4af6d00fe8029c8706a61859c3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

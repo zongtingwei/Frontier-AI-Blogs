@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "All large-scale models are finetuned from the base GPT-4 model (OpenAI, 2023)."
   },
-  "classification_input_hash": "107078e32f039aae15bc360d86d5b0ee68d70c6754145b03858fd8f76b3e5bdc"
+  "classification_input_hash": "107078e32f039aae15bc360d86d5b0ee68d70c6754145b03858fd8f76b3e5bdc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Karl Cobbe∗\n\n\n                                                                                 OpenAI",
+    "reason": "The author block gives OpenAI as the corporate affiliation for the report's authors.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:48+00:00"
+  }
 }

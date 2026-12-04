@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Figure 3. Two 2d factorized attention schemes we evaluated in comparison to the full attention of a standard Transformer (a)."
   },
-  "classification_input_hash": "7d8b09350082e214944b923e6878fc86b1a48f73dd0bd7e2731172c34c265b2e"
+  "classification_input_hash": "7d8b09350082e214944b923e6878fc86b1a48f73dd0bd7e2731172c34c265b2e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5b6a655a493557f38d2a40fc6ed4f88f0f111ee32197cebddceb4f4fdd10b415",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Rewon Child 1 Scott Gray 1 Alec Radford 1 Ilya Sutskever 1",
+    "reason": "All four authors share affiliation 1; authors are OpenAI researchers and blog link is openai.com.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:50+00:00"
+  }
 }

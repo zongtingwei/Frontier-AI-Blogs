@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We evaluate CoT faithfulness of two reasoning models: Claude 3.7 Sonnet (Anthropic, 2025) and"
   },
-  "classification_input_hash": "d6b3d1f46946d6b91e57c146b5daefcb668853dac36c94f199ca635e7349dacc"
+  "classification_input_hash": "d6b3d1f46946d6b91e57c146b5daefcb668853dac36c94f199ca635e7349dacc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9bc9d90ce398d960681a05d2295aa5e80d0dc60170040a6a5d4727e332b32129",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Strong pretrained models naturally generalize beyond their weak supervisors."
   },
-  "classification_input_hash": "dcdda97012f1a76e3c01d4e0c578c06023b6e44cba8a471bf4cda863775943ff"
+  "classification_input_hash": "dcdda97012f1a76e3c01d4e0c578c06023b6e44cba8a471bf4cda863775943ff",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/weak-to-strong-generalization.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "GPT-6 Cyber’s post-training focuses on cybersecurity capabilities and alignment."
   },
-  "classification_input_hash": "214243e277452e018cc7ddd7fd310ea544ee63123f2e6b04ee2b00a966c6885d"
+  "classification_input_hash": "214243e277452e018cc7ddd7fd310ea544ee63123f2e6b04ee2b00a966c6885d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

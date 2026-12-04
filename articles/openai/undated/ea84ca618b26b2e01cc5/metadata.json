@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "We found that ﬁne-tuning on a small but curated dataset can help improve language model\nbehavior and have a larger impact as model size increases."
   },
-  "classification_input_hash": "c02e6778067f8b2f8e73a0807026e9e1cb2933c6491c85954954837122924a7a"
+  "classification_input_hash": "c02e6778067f8b2f8e73a0807026e9e1cb2933c6491c85954954837122924a7a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/palms.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

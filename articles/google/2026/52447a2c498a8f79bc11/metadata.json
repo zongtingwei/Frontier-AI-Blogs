@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "State-of-the-art AI weather models have shown impressive medium-range forecast skill and computational efficiency"
   },
-  "classification_input_hash": "e74eabe2d7d113e53b81e305cd1fafbe0d2eac54a089bad23e4d159d813e8c7f"
+  "classification_input_hash": "e74eabe2d7d113e53b81e305cd1fafbe0d2eac54a089bad23e4d159d813e8c7f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "111cd32ff40ca75dcb2a765d70865b8d74fecb22defe7b2f018860383e978c89",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "* Equal contribution, 1 Google DeepMind, 2 Google Research, 3 Google",
+    "reason": "The author affiliations explicitly identify Google DeepMind, Google Research, and Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:18+00:00"
+  }
 }

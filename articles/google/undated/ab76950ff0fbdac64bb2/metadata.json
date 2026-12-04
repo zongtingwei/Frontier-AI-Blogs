@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Gemini 2.5 Flash-Lite is an addition to our hybrid reasoning model family, giving developers the ability to turn a model's thinking on or off."
   },
-  "classification_input_hash": "03fb1a4a027222a8ce9cf3939a535b84e96cf2c53f837cdb92ddc581a5f722e8"
+  "classification_input_hash": "03fb1a4a027222a8ce9cf3939a535b84e96cf2c53f837cdb92ddc581a5f722e8",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3fd8835ea1b38974d88fab496b89f1d0587e4955ab030b0c844f17652c893a7b",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

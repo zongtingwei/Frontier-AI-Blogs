@@ -55,5 +55,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-02T18:25:36+00:00",
-  "classification_input_hash": "bad1282f47a19675a5597ede584dfa5a6c3eadad70d9baf99440bc8b786bbaa1"
+  "classification_input_hash": "bad1282f47a19675a5597ede584dfa5a6c3eadad70d9baf99440bc8b786bbaa1",
+  "ownership": {
+    "version": 1,
+    "file_hash": "cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

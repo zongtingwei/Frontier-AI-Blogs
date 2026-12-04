@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "OpenAI reasoning models are trained with reinforcement learning to perform complex reasoning."
   },
-  "classification_input_hash": "1344b2ecab557f5ecd6574df178615638511e0899eacb4a96ea68ab6072eeb56"
+  "classification_input_hash": "1344b2ecab557f5ecd6574df178615638511e0899eacb4a96ea68ab6072eeb56",
+  "ownership": {
+    "version": 1,
+    "file_hash": "420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/o3-mini-system-card-feb10.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

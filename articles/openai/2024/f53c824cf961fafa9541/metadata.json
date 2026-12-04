@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "The o1 model series is trained with large-scale reinforcement learning to reason using chain of\nthought."
   },
-  "classification_input_hash": "9c05ffcd3a592280337a69ebb79795bd3f8a7dd0624c3e5ee38a0fc1859e666d"
+  "classification_input_hash": "9c05ffcd3a592280337a69ebb79795bd3f8a7dd0624c3e5ee38a0fc1859e666d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "504f98072cf732afb89d728e5be94a1c1ec663c2e70f3299d8676f7dfad1d55a",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/o1-system-card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

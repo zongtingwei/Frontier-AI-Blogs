@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Standard RLHF did not remove all misalignment, and produced contextually-misaligned models."
   },
-  "classification_input_hash": "c5f5c9db56b085926e8943a75abaa69432a6f71e241ff4babf2dd581a7d19a0d"
+  "classification_input_hash": "c5f5c9db56b085926e8943a75abaa69432a6f71e241ff4babf2dd581a7d19a0d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "312b50556c2c2b5b9c8c2c53e11b509344ef92ab5bb954406a3d593b76938210",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Anthropic, † Redwood Research\n                                          monte@anthropic.com",
+    "reason": "The authors are affiliated with Anthropic and Redwood Research, and the work was conducted at Anthropic except where noted.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:45+00:00"
+  }
 }

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Figure 26: Scatter plot of Claude 3.7 Sonnet internal monitor\nsuspicion scores versus Claude 3.5 Sonnet external monitor\nsuspicion scores."
   },
-  "classification_input_hash": "1dbbeae1c69f24d5d19434563113e357048d8dba5c3229fec72fb763503219da"
+  "classification_input_hash": "1dbbeae1c69f24d5d19434563113e357048d8dba5c3229fec72fb763503219da",
+  "ownership": {
+    "version": 1,
+    "file_hash": "243326eca7a4cd1dbdf253d3526d256817448339b172cd08e94c162c80ae8055",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Chloe Loughridge1 , Paul Colognese2 , Avery Griffin3 , Tyler Tracy4 , Jon Kutasov3 , Joe Benton3\n                                                                   1\n                                                                       Anthropic Fellows Program, 2 Independent, 3 Anthropic, 4 Redwood Research",
+    "reason": "Several coauthors are explicitly affiliated with Anthropic, and another with the Anthropic Fellows Program.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:45+00:00"
+  }
 }

@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We evaluate model robustness to jailbreaks: adversarial prompts designed to circumvent safety\nguardrails and elicit harmful assistance."
   },
-  "classification_input_hash": "d625a9ccf60b1e00d03f676716a84be70dc141bb3b2fa96259f39a4ba91516e8"
+  "classification_input_hash": "d625a9ccf60b1e00d03f676716a84be70dc141bb3b2fa96259f39a4ba91516e8",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f5117be723b660df6d4576c106f64a1ff7c7cf4be24c5c5baca0d602769eae9f",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-5-5-instant/gpt-5-5-instant.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

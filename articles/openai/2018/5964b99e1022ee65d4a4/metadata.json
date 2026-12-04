@@ -50,5 +50,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:08:18+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "10854808d47730d5fdd64646c05348f5384431d2d0a32964d2ae0beef55614bc"
+  "classification_input_hash": "10854808d47730d5fdd64646c05348f5384431d2d0a32964d2ae0beef55614bc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a66b1282c91db32b222e5f4882074227a42f43f911c1103054355e7bf2c8a8e5",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "UC Berkeley 2 OpenAI. Correspondence to: Smitha Milli",
+    "reason": "The affiliation footnote identifies affiliation 2 as OpenAI, which is assigned to coauthor Igor Mordatch.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

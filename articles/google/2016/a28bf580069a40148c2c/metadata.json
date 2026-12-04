@@ -49,5 +49,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:26:41+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "b1b5f4c908678075361e185baadd5d95a9a686783fc9c3e5676da497a0c70885"
+  "classification_input_hash": "b1b5f4c908678075361e185baadd5d95a9a686783fc9c3e5676da497a0c70885",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9c9184385a3d37b4f4e9d9715270986c43172747b1d08f29093128c1ef878b60",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

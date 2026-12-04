@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Generative adversarial networks are a promising class of generative models that has so far been\nheld back by unstable training and by the lack of a proper evaluation metric."
   },
-  "classification_input_hash": "ecb8d69070759b2ab036ce5f7c77a88e9b28ae89c575b2ab51dac0d2adb8216d"
+  "classification_input_hash": "ecb8d69070759b2ab036ce5f7c77a88e9b28ae89c575b2ab51dac0d2adb8216d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "933d18b2f2767ea157e77c73b60d46f96135ac1984633a765c5e7d5b49da3301",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "tim@openai.com        ian@openai.com            woj@openai.com           vicki@openai.com",
+    "reason": "Authors' emails at openai.com indicate OpenAI authorship.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:38+00:00"
+  }
 }

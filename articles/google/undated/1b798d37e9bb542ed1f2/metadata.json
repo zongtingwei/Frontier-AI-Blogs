@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "This report describes the results of safety, security, and alignment testing conducted on Gemini 4 Carbon, the next model in our Gemini 4 series."
   },
-  "classification_input_hash": "c63a9cf644929ae31a87b3bca4a38e8dfb8cb8e6fcf9ef7706342a5c17e9a523"
+  "classification_input_hash": "c63a9cf644929ae31a87b3bca4a38e8dfb8cb8e6fcf9ef7706342a5c17e9a523",
+  "ownership": {
+    "version": 1,
+    "file_hash": "78179c76c34e3f6f57cbc36fc672c8fb5d15afb0209bd98a46adacebb43774eb",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

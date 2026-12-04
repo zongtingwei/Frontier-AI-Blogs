@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "we show that repeated data disproportionately damages induction heads."
   },
-  "classification_input_hash": "43bc825b62871dd409836254d350e9bca65f30bc5512a25d5f224fe6389e619c"
+  "classification_input_hash": "43bc825b62871dd409836254d350e9bca65f30bc5512a25d5f224fe6389e619c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "43358820e4c4d95f01571b912682a68ff01ea4d77889f9819fb6d21fbbf13ba9",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "All authors are at Anthropic. Author contributions are listed at the end of the paper.",
+    "reason": "The paper explicitly states that every author was at Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

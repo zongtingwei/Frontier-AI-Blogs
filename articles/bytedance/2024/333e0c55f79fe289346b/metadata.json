@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "DiG: Scalable and Efficient Diffusion Models with Gated Linear Attention"
   },
-  "classification_input_hash": "6525a190ce36f42d74a70e803f4ec09796c8296e9192b4fadbaa72ffaeefc367"
+  "classification_input_hash": "6525a190ce36f42d74a70e803f4ec09796c8296e9192b4fadbaa72ffaeefc367",
+  "ownership": {
+    "version": 1,
+    "file_hash": "26effa272930fdb328de80e80d1a6768c0eddbf2cd87240f3a815a5b522daff3",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "School of EIC, Huazhong University of Science & Technology                            ByteDance",
+    "reason": "The listed affiliations include ByteDance alongside Huazhong University of Science & Technology.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:18+00:00"
+  }
 }

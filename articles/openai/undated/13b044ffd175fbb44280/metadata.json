@@ -56,5 +56,16 @@
   "tag_evidence": {
     "llm": "Here we aim to improve how we train a red-teamer LLM to obtain diverse yet\neffective attacks."
   },
-  "classification_input_hash": "7f4c7eb566bdbfecf6e7f5859877d84d47945c140904dc9b11883ba130ceb345"
+  "classification_input_hash": "7f4c7eb566bdbfecf6e7f5859877d84d47945c140904dc9b11883ba130ceb345",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/diverse-and-effective-red-teaming.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

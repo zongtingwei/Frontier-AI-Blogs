@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "can “harden” models against various types of attack."
   },
-  "classification_input_hash": "41e32eb73734d0a728fc4415f412ed63e1a4035ea5e1a8767bd44081d5b431b1"
+  "classification_input_hash": "41e32eb73734d0a728fc4415f412ed63e1a4035ea5e1a8767bd44081d5b431b1",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5ba1b22a1d5040f946860c0ec42d9a6b476094a8a4443ce57b198c80b70d402b",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/82564d4ec2451b2eed2e0796b7c658fc989f0c1a.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

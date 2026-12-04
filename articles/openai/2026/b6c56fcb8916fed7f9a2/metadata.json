@@ -55,5 +55,16 @@
     "llm": "The agent ran through\nthe Codex app with no specialized harness beyond a simple EQuS in-house Jupyter MCP.",
     "productivity": "Nevertheless, agents save researcher time by measuring overnight or while researchers work on\nother tasks."
   },
-  "classification_input_hash": "5eefd05c25c1df4db92c483c50c7ba9bbb0c1b6ad97a1c4e2f73b43e9a1be2ee"
+  "classification_input_hash": "5eefd05c25c1df4db92c483c50c7ba9bbb0c1b6ad97a1c4e2f73b43e9a1be2ee",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e571194e475d3f1420100574c708c1b7085cba908bc6ddd2471ed5bbe4ae7af1",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/case-study-agentic-calibration-of-superconducting-qubits.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

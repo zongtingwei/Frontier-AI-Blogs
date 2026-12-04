@@ -61,5 +61,16 @@
   "tag_evidence": {
     "llm": "Our work aligning Astra spans the entire training stack."
   },
-  "classification_input_hash": "4f270c05a935d1e518c538bf241c6d41ad6ec384c9a7a2bfc6571143bb08b799"
+  "classification_input_hash": "4f270c05a935d1e518c538bf241c6d41ad6ec384c9a7a2bfc6571143bb08b799",
+  "ownership": {
+    "version": 1,
+    "file_hash": "003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

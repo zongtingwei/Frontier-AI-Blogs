@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:33:57+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "0cb77a8c4cb7de278fe7438e2ead64f3c92950bb0f8c4d1377a7d88e5f885833"
+  "classification_input_hash": "0cb77a8c4cb7de278fe7438e2ead64f3c92950bb0f8c4d1377a7d88e5f885833",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ffe747c69935602e9a721480310f0ab8d70a590e4f7fc9ab3edaa2ab10b18118",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "MAHIMA PUSHKARNA, ANDREW ZALDIVAR, ODDUR KJARTANSSON, Google Research, Canada, United States, United Kingdom",
+    "reason": "Authors affiliated with Google Research.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:17+00:00"
+  }
 }

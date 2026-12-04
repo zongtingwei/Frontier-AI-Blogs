@@ -65,5 +65,16 @@
     "llm": "In this section, we report the results of evaluations of Claude Sonnet 4.6’s capabilities.",
     "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and \n generate polished, structured outputs across multiple ﬁle types—mirroring the full analyst \n workﬂow from raw data to the ﬁnal deliverable."
   },
-  "classification_input_hash": "51f0524165f292a2734fd3b86a986d109f286ba47d7bee51cc1788fd5f0f616c"
+  "classification_input_hash": "51f0524165f292a2734fd3b86a986d109f286ba47d7bee51cc1788fd5f0f616c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "672339ab327e8798578b3559e8489561db5ad25e81b427de4e306393108e90b6",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

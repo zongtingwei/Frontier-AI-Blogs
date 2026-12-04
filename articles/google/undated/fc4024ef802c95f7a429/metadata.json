@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:33:01+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "e7147de61de1ca879c2ca05857f6009575ded863d736debfbe6e8c60ed92582c"
+  "classification_input_hash": "e7147de61de1ca879c2ca05857f6009575ded863d736debfbe6e8c60ed92582c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "961363cd60e862203c203de74b73fb6b38f70d36dab45ca9c8092b6caf2f1e0d",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google Research, Tel-Aviv, Israel\n\n2 Hebrew University of Jerusalem, Jerusalem, Israel",
+    "reason": "Most authors at Google Research; one author (Efrat Morin) at Hebrew University of Jerusalem, which is not a listed company ID, so only google is included.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:18+00:00"
+  }
 }

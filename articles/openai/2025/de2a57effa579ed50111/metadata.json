@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "This paper demystifies hallucinations in modern language models, from their origin during pretraining\nto their persistence through post-training."
   },
-  "classification_input_hash": "3eb7ffe50cbb9ee05715143810c7891f16406634ee2347171a5a9a5ddd36e7bf"
+  "classification_input_hash": "3eb7ffe50cbb9ee05715143810c7891f16406634ee2347171a5a9a5ddd36e7bf",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Adam Tauman Kalai∗ Ofir Nachum Santosh S. Vempala† Edwin Zhang OpenAI OpenAI Georgia Tech OpenAI",
+    "reason": "Three of four authors affiliated with OpenAI; Vempala is Georgia Tech.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:34+00:00"
+  }
 }

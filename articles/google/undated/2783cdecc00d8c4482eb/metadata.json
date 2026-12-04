@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Nano Banana 2.1 is a member of the Gemini 3 series of models, a suite of highly-capable, natively multimodal reasoning models."
   },
-  "classification_input_hash": "e7c9e28b0b3050030ae2b66af7f36e02d6303661445d9983907007f766ee8fa7"
+  "classification_input_hash": "e7c9e28b0b3050030ae2b66af7f36e02d6303661445d9983907007f766ee8fa7",
+  "ownership": {
+    "version": 1,
+    "file_hash": "397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-2-1-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

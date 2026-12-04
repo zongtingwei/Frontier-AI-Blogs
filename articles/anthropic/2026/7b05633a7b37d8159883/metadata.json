@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "Judged by Claude’s rankings, trading floors composed of stronger models were more efficient."
   },
-  "classification_input_hash": "0081e0b12c6d4d37935c64245a3b5f0e6292275a4d0b2685e1a218fd358156f5"
+  "classification_input_hash": "0081e0b12c6d4d37935c64245a3b5f0e6292275a4d0b2685e1a218fd358156f5",
+  "ownership": {
+    "version": 1,
+    "file_hash": "10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/3818cf6119b88f9714d995f6549fa8aac0bd5ab5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

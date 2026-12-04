@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We next include the full forecasting details and results for the probability of jailbreaking the model"
   },
-  "classification_input_hash": "f9f3626f31ceee04d489bc89340a95adfa1e14c9507ab57ec45cac21c946fb2f"
+  "classification_input_hash": "f9f3626f31ceee04d489bc89340a95adfa1e14c9507ab57ec45cac21c946fb2f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "650d620d0a3176012ae56cc51181ec41aa6f2669f2da3c56a4cfa53daad37edc",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Equal contribution  1\n                                                                    Anthropic 2 Mila – Québec AI",
+    "reason": "The numbered author affiliations identify affiliation 1, used by most authors, as Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:47+00:00"
+  }
 }

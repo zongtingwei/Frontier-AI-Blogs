@@ -65,5 +65,16 @@
     "llm": "Reducing hallucinations and improving honesty is a core training objective for Claude.",
     "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results."
   },
-  "classification_input_hash": "1ef6a7c02ca35a1042afc323e792a80c6114f17abc37533e96f86f17bbbd626b"
+  "classification_input_hash": "1ef6a7c02ca35a1042afc323e792a80c6114f17abc37533e96f86f17bbbd626b",
+  "ownership": {
+    "version": 1,
+    "file_hash": "55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

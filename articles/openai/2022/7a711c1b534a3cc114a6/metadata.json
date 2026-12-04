@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "a GPT-3-6.7B model finetuned to classify answers\nto the questions in TruthfulQA as true or false."
   },
-  "classification_input_hash": "48a4c47cb18e2ba469e1dde3b3e45f03480e9577d692f97d0de7928759fe8c6e"
+  "classification_input_hash": "48a4c47cb18e2ba469e1dde3b3e45f03480e9577d692f97d0de7928759fe8c6e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Stephanie Lin                        Jacob Hilton                      Owain Evans\n                                             University of Oxford                      OpenAI                       University of Oxford\n                                            sylin07@gmail.com                    jhilton@openai.com                owaine@gmail.com",
+    "reason": "Coauthor Jacob Hilton is explicitly affiliated with OpenAI and has an OpenAI author email; the other listed affiliations are universities.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:58+00:00"
+  }
 }

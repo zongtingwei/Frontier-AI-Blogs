@@ -55,5 +55,17 @@
   "tag_evidence": {
     "llm": "are language models, with a small scalar head that outputs predictions on a\nper-token basis."
   },
-  "classification_input_hash": "9c578e06bf7ecdc94fa32e5b90dfb52d8a89574172effe4a40129a4c89863e8e"
+  "classification_input_hash": "9c578e06bf7ecdc94fa32e5b90dfb52d8a89574172effe4a40129a4c89863e8e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "OpenAI",
+    "reason": "The paper lists OpenAI beneath the full author group, and the corresponding authors use OpenAI email addresses.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

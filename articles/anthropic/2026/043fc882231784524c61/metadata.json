@@ -56,5 +56,16 @@
     "llm": "We assessed Claude in both directions: 20 compounds for forward shift prediction against\nChemDraw and MestReNova, and 15 for inverse structure elucidation.",
     "productivity": "Confirming the product of a known reaction, ruling out a regioisomer,\nsanity-checking an assignment, and triaging which compounds need 2D experiments"
   },
-  "classification_input_hash": "cad28f997df2a0393d5856c3b3fcd7322167a58d8e2050bccef05082236a3e2f"
+  "classification_input_hash": "cad28f997df2a0393d5856c3b3fcd7322167a58d8e2050bccef05082236a3e2f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "accf77f9c1d2f7557852c579fa4b653fa4a37e86b20296bb7103a14f95cb6efe",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

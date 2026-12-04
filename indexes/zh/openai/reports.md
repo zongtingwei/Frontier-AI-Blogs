@@ -4,7 +4,7 @@
 
 **224 份报告** · PDF、原文与中英文摘要
 
-[官方 System Cards 目录](https://deploymentsafety.openai.com/)
+[官方来源](https://deploymentsafety.openai.com/)
 
 [System Card](#system-card) · [Model Card](#model-card) · [技术报告](#technical-report)
 
@@ -71,11 +71,12 @@
 </details>
 
 <details>
-<summary><strong>2024</strong> · 6 份报告</summary>
+<summary><strong>2024</strong> · 7 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2024-12-05 | [OpenAI o1 System Card：推理模型的安全评测与风险评估报告](../../../articles/openai/2024/e17881f4b6c6a40f8749/README.md) | 大模型 | [PDF](../../../articles/openai/2024/e17881f4b6c6a40f8749/files/3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033.pdf?raw=1) |
+| 2024-12-05 | [OpenAI o1 System Card：思维链推理模型的安全评测报告](../../../articles/openai/2024/0582d5bd3e94b9114c27/README.md) | 大模型 | [PDF](../../../articles/openai/2024/0582d5bd3e94b9114c27/files/12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a.pdf?raw=1) |
 | 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 的安全评测报告](../../../articles/openai/2024/f89f35a3ebc10ca1320c/README.md) | 大模型 | [PDF](../../../articles/openai/2024/f89f35a3ebc10ca1320c/files/228ef12983ba9bc93aa7d64f95b711b89652be045550585c5e0a9d3b74795bfd.pdf?raw=1) |
 | 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告](../../../articles/openai/2024/f53c824cf961fafa9541/README.md) | 大模型 | [PDF](../../../articles/openai/2024/f53c824cf961fafa9541/files/504f98072cf732afb89d728e5be94a1c1ec663c2e70f3299d8676f7dfad1d55a.pdf?raw=1) |
 | 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告](../../../articles/openai/2024/725d3582402dbbe43bc4/README.md) | 大模型 | [PDF](../../../articles/openai/2024/725d3582402dbbe43bc4/files/badc23682ab6717ee4451a8a994728b4959594be5bcfc146479dbcca309d6178.pdf?raw=1) |
@@ -198,13 +199,12 @@
 </details>
 
 <details>
-<summary><strong>2023</strong> · 8 份报告</summary>
+<summary><strong>2023</strong> · 7 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2023-12-18 | [OpenAI Preparedness Framework（Beta版）：前沿模型灾难性风险追踪与治理框架技术报告](../../../articles/openai/2023/45f5df091824b27c1869/README.md) | 大模型 | [PDF](../../../articles/openai/2023/45f5df091824b27c1869/files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf?raw=1) |
 | 2023-10-22 | [一致性模型直接训练的改进方法与图像生成评估](../../../articles/openai/2023/f46017bf5f77e5177263/README.md) | 大模型 | [PDF](../../../articles/openai/2023/f46017bf5f77e5177263/files/2c77b5ae689be478b2afe9f3a8149b4e4755a357c67be0a0c96fa06ac0d45b31.pdf?raw=1) |
-| 2023-06-20 | [大语言模型辅助 Polis 大规模公共讨论的机会与风险](../../../articles/openai/2023/25ee161a9d20c8278065/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2023/25ee161a9d20c8278065/files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf?raw=1) |
 | 2023-05-31 | [一致性模型：单步图像生成、扩散蒸馏与零样本编辑](../../../articles/openai/2023/c129e904a22d86f9e0a4/README.md) | 大模型 | [PDF](../../../articles/openai/2023/c129e904a22d86f9e0a4/files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf?raw=1) |
 | 2023-05-31 | [逐步验证：数学推理中过程监督与结果监督的比较报告](../../../articles/openai/2023/16e5e83b6544701468c6/README.md) | 大模型 | [PDF](../../../articles/openai/2023/16e5e83b6544701468c6/files/fbd170e2042c32950c3fe97d3a558d89e8a8dffaadc942e774ccb4b751abc123.pdf?raw=1) |
 | 2023-03-27 | [GPT-4 技术报告：能力评测、可预测扩展与安全分析](../../../articles/openai/2023/227c865a2154436efcc7/README.md) | 大模型 | [PDF](../../../articles/openai/2023/227c865a2154436efcc7/files/c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7.pdf?raw=1) |
@@ -397,5 +397,3 @@
 | 未标注日期 | [OpenAIundesired内容检测系统技术报告：真实世界内容审核的整体方法](../../../articles/openai/undated/05da11cc5948ac57b3c4/README.md) | 大模型 | [PDF](../../../articles/openai/undated/05da11cc5948ac57b3c4/files/6af3d91714bf3bd57a6da678afe053bcacf6debe6b6ecb3dad97e97d3f4f8422.pdf?raw=1) |
 
 </details>
-
-

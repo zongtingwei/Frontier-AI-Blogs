@@ -56,5 +56,16 @@
     "llm": "agents are capable of synthesizing short specifications for more complex programs.",
     "productivity": "We asked Claude to develop an interpreter for a realistic fragment of Python in safe Rust,"
   },
-  "classification_input_hash": "dde0175f28e09c882c453b25691101c23a93277f25a519c4693adb92db3349d9"
+  "classification_input_hash": "dde0175f28e09c882c453b25691101c23a93277f25a519c4693adb92db3349d9",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We show humans and PMs sometimes prefer sycophantic responses over truthful ones (§4)."
   },
-  "classification_input_hash": "175a20ae7987ba543b0df4115a864c7e1c3abdfaa5b8f479a7f36c9ff1040569"
+  "classification_input_hash": "175a20ae7987ba543b0df4115a864c7e1c3abdfaa5b8f479a7f36c9ff1040569",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Equal contribution. All authors are at Anthropic. Mrinank Sharma is also at the University of Oxford.",
+    "reason": "The affiliation footnote explicitly states that all authors are at Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:58+00:00"
+  }
 }

@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We evaluated GPT-6.1 Terra’s ability to respond safely in sensitive or unsafe agentic scenarios."
   },
-  "classification_input_hash": "0fcfd8f6bf1d13ee01fa0dd95bf00874f4db3f3dc20348c33c002b40007d165c"
+  "classification_input_hash": "0fcfd8f6bf1d13ee01fa0dd95bf00874f4db3f3dc20348c33c002b40007d165c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

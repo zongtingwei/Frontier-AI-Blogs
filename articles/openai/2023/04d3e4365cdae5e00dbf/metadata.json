@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Detecting AI-generated outputs of language models is currently a hard problem that is only getting\nharder as models improve."
   },
-  "classification_input_hash": "ef3ac724fa3f6af06633b16ebf4c472dede2df5b7c1d516510b6bf5ec0d10bec"
+  "classification_input_hash": "ef3ac724fa3f6af06633b16ebf4c472dede2df5b7c1d516510b6bf5ec0d10bec",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5b79c714add31173517ac63fc1f0f12c66eb16691648103c71a8545d22a526a3",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Josh A. Goldstein 1,3 , Girish Sastry∗2 , Micah Musser∗1 ,\n                                                                Renée DiResta3 , Matthew Gentzel2 , and Katerina Sedova1\n                                                        1\n                                                            Georgetown University’s Center for Security and Emerging Technology\n                                                                                         2\n                                                                                           OpenAI",
+    "reason": "Authors Girish Sastry and Matthew Gentzel carry affiliation 2, explicitly identified as OpenAI; the other affiliations are academic institutions.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:50+00:00"
+  }
 }

@@ -59,5 +59,16 @@
   "tag_evidence": {
     "llm": "ShieldGemma is a series of safety content moderation models built upon Gemma 2 that target four harm categories (sexually explicit, dangerous content, hate, and harassment)."
   },
-  "classification_input_hash": "01363b377870950e377286a52f8120b907655d419bccdd821dd58977dcd8cbe0"
+  "classification_input_hash": "01363b377870950e377286a52f8120b907655d419bccdd821dd58977dcd8cbe0",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4370f6be34bbde8f95543db1838b398b13069d6050134e49185c50935b5c2f81",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://ai.google.dev/gemma/docs/shieldgemma/model_card",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

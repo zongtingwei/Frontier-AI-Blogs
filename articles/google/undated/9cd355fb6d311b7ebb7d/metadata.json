@@ -50,5 +50,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:20:47+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "b0bbeb06893701d24e24c33c58d546d5abd7302b399ab6a1109f09f97b751307"
+  "classification_input_hash": "b0bbeb06893701d24e24c33c58d546d5abd7302b399ab6a1109f09f97b751307",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ee70c1f2fed8ff9f57327eff04a6c252adee215e564524de5fd7dd018751c63b",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Robotics-ER-2-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

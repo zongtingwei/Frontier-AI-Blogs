@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Anthropic Insights works by having Claude read a sample of conversations and answer a fixed set of researcher-written questions about each one"
   },
-  "classification_input_hash": "5cf9a05db7c99e01ff4d202077518bc62d16c8dd5075900e42faa4dc933e7bd9"
+  "classification_input_hash": "5cf9a05db7c99e01ff4d202077518bc62d16c8dd5075900e42faa4dc933e7bd9",
+  "ownership": {
+    "version": 1,
+    "file_hash": "80048e40f245ed9c8f67f2cf19b23a0a4cf88a4edc847d9888a1720fa10a1eb9",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

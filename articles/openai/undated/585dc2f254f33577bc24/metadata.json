@@ -50,5 +50,16 @@
   "file_updated_at": "2026-11-13T14:57:51+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {},
-  "classification_input_hash": "e459ef2e4b3c3ad4c2ae93d529b9087e7f6729585ef7299cd878854396bf8bfa"
+  "classification_input_hash": "e459ef2e4b3c3ad4c2ae93d529b9087e7f6729585ef7299cd878854396bf8bfa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "08dae8a4fd032874021c98d12dfc7e61eed148dcaff0e222aed30e81bed1f8c1",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/safexp-short.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

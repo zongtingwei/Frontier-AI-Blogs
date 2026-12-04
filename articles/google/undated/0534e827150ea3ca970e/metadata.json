@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "AlphaGenome 2 predicts regulatory activity and variant effects across cell states"
   },
-  "classification_input_hash": "001d64ac28ca0be418b2665a2512df7b9cdb153371709d80809028ffc21e34a9"
+  "classification_input_hash": "001d64ac28ca0be418b2665a2512df7b9cdb153371709d80809028ffc21e34a9",
+  "ownership": {
+    "version": 1,
+    "file_hash": "bf9a560ce501f252a397df40d1ebb28879a026ffc4b150aa7478bbafaede10e9",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

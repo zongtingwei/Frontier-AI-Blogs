@@ -64,5 +64,16 @@
     "llm": "We evaluated Claude Mythos 5 in a variety of multi-agent configurations. In these setups,\nseveral instances of the model collaborate on a single task.",
     "productivity": "Claude managed to launch all four arms successfully, added API error handling\nafter a crash, addressed a background security finding, and generated a proposal for\nautomating the extension of this evaluation."
   },
-  "classification_input_hash": "97dbfd78fe48771fb01ef2df4a04f4443a3167c978da9f77df988df0d746c2a8"
+  "classification_input_hash": "97dbfd78fe48771fb01ef2df4a04f4443a3167c978da9f77df988df0d746c2a8",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

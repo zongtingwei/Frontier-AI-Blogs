@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "Our contribution is in\nbuilding a novel, descriptive image captioning system and measuring the impact of using synthetic\ncaptions when training generative models."
   },
-  "classification_input_hash": "55518bb6cb92af7dc941016510511850fce1cb584e369d6efab26f690c95ce25"
+  "classification_input_hash": "55518bb6cb92af7dc941016510511850fce1cb584e369d6efab26f690c95ce25",
+  "ownership": {
+    "version": 1,
+    "file_hash": "dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/dall-e-3.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

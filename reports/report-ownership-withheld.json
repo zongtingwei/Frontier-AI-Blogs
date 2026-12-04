@@ -1,0 +1,70 @@
+{
+  "c9e869448429e5997616": {
+    "id": "c9e869448429e5997616",
+    "publisher": null,
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "format": "pdf",
+    "title": "Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2411.14257",
+    "canonical_url": "https://arxiv.org/pdf/2411.14257",
+    "final_url": "https://arxiv.org/pdf/2411.14257",
+    "aliases": [
+      "https://arxiv.org/pdf/2411.14257"
+    ],
+    "published_at": "2025-02-08",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2025/c9e869448429e5997616",
+    "content_hash": "5f932a0d600807cfad470b3fb585fe9a21e34d4eb95ec0062898e221119fdeea",
+    "file_hash": "e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b",
+    "file_path": "files/e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b.pdf",
+    "pages": 36,
+    "extraction_quality": {
+      "pages": 36,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b",
+        "content_hash": "5f932a0d600807cfad470b3fb585fe9a21e34d4eb95ec0062898e221119fdeea",
+        "path": "files/e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b.pdf",
+        "archived_at": "2026-11-13T15:01:57+00:00"
+      }
+    ],
+    "word_count": 19767,
+    "status": "ownership_unverified",
+    "last_error": null,
+    "first_seen_at": "2026-11-13T14:51:48+00:00",
+    "first_archived_at": "2026-11-13T15:01:57+00:00",
+    "last_checked_at": "2026-11-28T15:05:40+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://www.anthropic.com/research/tracing-thoughts-language-model"
+    ],
+    "content_updated_at": "2026-11-13T15:01:57+00:00",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-11-13T15:01:57+00:00",
+    "report_authority": "official_reference",
+    "tag_evidence": {
+      "llm": "In this paper, we use sparse autoencoders to identify directions in the model’s representation space\nthat suggest the presence of encoded knowledge awareness about entities."
+    },
+    "classification_input_hash": "9d84fc9c26e5e9f47ced5f0abbb9d6db7888dd89f710678c6e7bf0de073b6fb3",
+    "ownership": {
+      "version": 1,
+      "file_hash": "e59843c25d2c1914053392e947240ab27c9e8c4c729ea2a2ee278c0a33d37f2b",
+      "publisher": null,
+      "authors": [],
+      "method": "manual_source_review",
+      "evidence": "U. Politècnica de Catalunya",
+      "checked_at": "2026-12-04T12:52:25+00:00",
+      "outcome": "ownership_unverified",
+      "reason": "The paper lists academic affiliations and MATS work, but no Anthropic or other six-company affiliation. Anthropic only cites it as related research. Preserve the archive, withhold it from company report listings until ownership is established."
+    }
+  }
+}

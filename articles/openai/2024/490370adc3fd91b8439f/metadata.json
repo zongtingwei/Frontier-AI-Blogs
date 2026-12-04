@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "This paper introduces a privacy-preserving methodology for analyzing name-based biases in name-sensitive\nchatbots."
   },
-  "classification_input_hash": "7f5197ba3a98c5e82bdf8bbafb68a61a487d2cc270c414cdef127c48555c9230"
+  "classification_input_hash": "7f5197ba3a98c5e82bdf8bbafb68a61a487d2cc270c414cdef127c48555c9230",
+  "ownership": {
+    "version": 1,
+    "file_hash": "80c31a2609f54a686c406be5f449f7ad35d6239efc8544bf7e0c67ca2de3d059",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/first-person-fairness-in-chatbots.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

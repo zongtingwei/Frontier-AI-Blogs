@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "The original PixelCNN factorizes the generative model over these 3 sub-pixels."
   },
-  "classification_input_hash": "c940bbdbed23b560e5d8f4c5199f45ff4dada8c408160bea9cdadef09453761d"
+  "classification_input_hash": "c940bbdbed23b560e5d8f4c5199f45ff4dada8c408160bea9cdadef09453761d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Tim Salimans, Andrej Karpathy, Xi Chen, Diederik P. Kingma {tim,karpathy,peter,dpkingma}@openai.com",
+    "reason": "All authors have OpenAI email addresses.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:49:48+00:00"
+  }
 }

@@ -57,5 +57,16 @@
     "productivity": "The tasks cover core research capabilities such as interpreting evidence, analyzing data, designing\nexperiments, troubleshooting results, and communicating scientific conclusions.",
     "life-sciences": "We introduce LifeSciBench, a benchmark of 750 expert-authored tasks designed to evaluate\n     whether language models can handle realistic life science research work."
   },
-  "classification_input_hash": "a6c63e31f720a3cf0c1f7a49399a75e24b01e530179f9964b75b63d21784e06a"
+  "classification_input_hash": "a6c63e31f720a3cf0c1f7a49399a75e24b01e530179f9964b75b63d21784e06a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

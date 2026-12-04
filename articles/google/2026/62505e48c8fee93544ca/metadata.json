@@ -61,5 +61,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-04T02:32:32+00:00",
-  "classification_input_hash": "77b492181cc81bd71e769ded1a83416f6d45d405018680f99a22cd1730dee270"
+  "classification_input_hash": "77b492181cc81bd71e769ded1a83416f6d45d405018680f99a22cd1730dee270",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

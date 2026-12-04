@@ -58,5 +58,16 @@
     "llm": "We provide updated\nkey evaluations and results from our safety testing.",
     "productivity": "Our evaluation tests a model’s ability to understand an open source codebase and implement a\npull request, such as a bug fix or new feature, given a natural language description of the desired improvement."
   },
-  "classification_input_hash": "2551752d2a18af2ed90f9db1bda445aed1e15a02877e3240aba14cc6a6cb6021"
+  "classification_input_hash": "2551752d2a18af2ed90f9db1bda445aed1e15a02877e3240aba14cc6a6cb6021",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ac396c7f155dcbfb33ceb342b48647e330ca518c01c7f508001d6aad93257a03",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

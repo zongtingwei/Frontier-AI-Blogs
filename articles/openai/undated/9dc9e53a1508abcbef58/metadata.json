@@ -55,5 +55,16 @@
     "llm": "Each rubric criterion is graded independently using GPT-5.6 Sol at high reasoning effort.",
     "life-sciences": "We introduce MentalHealthBench, a\n       benchmark of 1,215 realistic mental health conversations aimed at evaluating the mental health capabilities\n       of LLMs in diverse scenarios spanning everything from daily well-being topics to urgent mental health\n       emergencies."
   },
-  "classification_input_hash": "4ed215cee371011fe4d2c22e5022367ff535bd632c25bc1c99def582ef466a14"
+  "classification_input_hash": "4ed215cee371011fe4d2c22e5022367ff535bd632c25bc1c99def582ef466a14",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f4ce5da8db2c7c3ec3512363f57b82a07367b30eb1b5ff20f0349f09bfcabd75",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/ctf-cdn/MentalHealthBench_A_Comprehensive_Benchmark_of_AI_Capabilities_in_Realistic_Mental_Health_Conversations.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

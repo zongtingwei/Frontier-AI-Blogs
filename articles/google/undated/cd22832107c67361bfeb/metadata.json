@@ -49,5 +49,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:29:04+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "fa149fe19297aeb81fc6a2161e2fc21cec2852492cd260aff49a5d0689f4bf10"
+  "classification_input_hash": "fa149fe19297aeb81fc6a2161e2fc21cec2852492cd260aff49a5d0689f4bf10",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9e298fbfbcfbb50c46379707cc77a9eaec303e9d310dbbb85a31d04896da4b5f",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

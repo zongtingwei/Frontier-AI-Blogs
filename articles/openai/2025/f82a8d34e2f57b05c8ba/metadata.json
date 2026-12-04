@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "It details both model-level mitigations, such as specialized safety training for harmful tasks and\nprompt injections, and product-level mitigations like agent sandboxing and configurable network\naccess."
   },
-  "classification_input_hash": "74ae3c1c0eef3e37edfa75231deb6315067da9b3622116e87856ad8acc3c49a8"
+  "classification_input_hash": "74ae3c1c0eef3e37edfa75231deb6315067da9b3622116e87856ad8acc3c49a8",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/ac7c37ae-7f4c-4442-b741-2eabdeaf77e0/oai_5_2_Codex.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

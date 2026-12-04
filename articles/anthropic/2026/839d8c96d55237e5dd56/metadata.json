@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "These results show that GRAM enables robust capability removal via architectural separation during training."
   },
-  "classification_input_hash": "2ba9bbcfa9f7d7774124f688511922f45619e8ad2e48e7aa33351c3898252134"
+  "classification_input_hash": "2ba9bbcfa9f7d7774124f688511922f45619e8ad2e48e7aa33351c3898252134",
+  "ownership": {
+    "version": 1,
+    "file_hash": "959ac837af0b066871c6576e4b31f388a68a51995cebebcc47ec8d69e2ba381b",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Equal contribution 1 AE Studio 2 Independent 3 Anthropic. Cor-",
+    "reason": "The affiliation footnote identifies affiliation 3 as Anthropic, which is assigned to authors Cem Anil and Alex Cloud.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

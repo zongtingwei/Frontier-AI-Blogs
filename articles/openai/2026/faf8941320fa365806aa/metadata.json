@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "Codex agents are intended to operate within isolated, secure environments to minimize potential\nrisks during task execution."
   },
-  "classification_input_hash": "e4cb54b0251e992fd46f681805dba820bae92fe09e4f271334a96d69dc0a81ca"
+  "classification_input_hash": "e4cb54b0251e992fd46f681805dba820bae92fe09e4f271334a96d69dc0a81ca",
+  "ownership": {
+    "version": 1,
+    "file_hash": "320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-5-3-codex/gpt-5-3-codex.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

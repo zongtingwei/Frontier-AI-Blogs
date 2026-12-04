@@ -56,5 +56,16 @@
   "tag_evidence": {
     "llm": "we set out Google DeepMind's approach to evaluating the adversarial robustness of Gemini models and describe the main lessons learned from the process"
   },
-  "classification_input_hash": "fd7c261b49b16d7ac359e58f8ae7e8e4bffd8d732497dec762b508a12e7f579c"
+  "classification_input_hash": "fd7c261b49b16d7ac359e58f8ae7e8e4bffd8d732497dec762b508a12e7f579c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "983a784dd2a2088347725c183981bee60b5e7ba94cd53053276574c022dff772",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

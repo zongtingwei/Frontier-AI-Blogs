@@ -49,5 +49,16 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:25:10+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "886189bdbbbc887bb53d1481292df0e7c8cd532aa1c0c25af5d74f2f94e14657"
+  "classification_input_hash": "886189bdbbbc887bb53d1481292df0e7c8cd532aa1c0c25af5d74f2f94e14657",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7c3248def9f28373681fafbca13e70ceede7653c9d3fd33d4e4e8b660f404303",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/Learning_skillful_medium-range_global_weather_forecasting.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

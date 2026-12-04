@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "Density functional theory describes matter at the quantum level, but all pop- ular approximations suffer from systematic errors that arise due to the vio- lation of mathematical properties of the exact functional."
   },
-  "classification_input_hash": "39ac0d4b2e09ed6f3553e0ecf15588ebc3a1a91fce7b092d4c288cd1afcc1784"
+  "classification_input_hash": "39ac0d4b2e09ed6f3553e0ecf15588ebc3a1a91fce7b092d4c288cd1afcc1784",
+  "ownership": {
+    "version": 1,
+    "file_hash": "452b855a4390aaead0ef409b4edbcc25c18f575938e80ba70d19cca5ff57e72f",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/Data_Driven_Density_Functional_Design/data_driven_density_functional_design_unformatted.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

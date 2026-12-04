@@ -55,5 +55,16 @@
     "llm": "We introduce the Multimodal Knowledge Agent (MKA) benchmark, which measures how well autonomous agents perform end-to-end professional knowledge work that depends on visual understanding.",
     "productivity": "Each task requires an agent to extract and combine information from multiple visually dense files, such as CAD blueprints, electronics schematics, radiographs, complex charts and geospatial maps, and to produce a standalone deliverable"
   },
-  "classification_input_hash": "fe2c3925620e3c5435e309b4196c90e4e290cd87237550d357a2c6c27b5ab316"
+  "classification_input_hash": "fe2c3925620e3c5435e309b4196c90e4e290cd87237550d357a2c6c27b5ab316",
+  "ownership": {
+    "version": 1,
+    "file_hash": "f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/papers/mka_tech_paper.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "life-sciences": "Ecologists employed our system in three novel case studies: analyzing coral reef health through unidentified sounds; identifying juvenile bird calls in Hawai‘i to quantify breeding success and improve endangered species monitoring"
   },
-  "classification_input_hash": "2a78397503f8a57d485a9d2211fdea925ee4e67753155caaf79226ee5e3f2b1c"
+  "classification_input_hash": "2a78397503f8a57d485a9d2211fdea925ee4e67753155caaf79226ee5e3f2b1c",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9257bfd7cbc4f8ba39afcbd909502be83e725fcd8e3ca84ce6c0fe903cc6de46",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "a Google Deepmind, b Google Research",
+    "reason": "Affiliations footnote lists authors at Google DeepMind and Google Research.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:17+00:00"
+  }
 }

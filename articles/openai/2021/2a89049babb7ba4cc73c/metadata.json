@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "Our model is a decoder-only sparse transformer of the same kind described in Child et al. (2019), with broadcasted row and\ncolumn embeddings for the part of the context for the image tokens."
   },
-  "classification_input_hash": "26cdf6dc840e4ff03b665922a390c21333d6e323953f55dbe69556d7158e691f"
+  "classification_input_hash": "26cdf6dc840e4ff03b665922a390c21333d6e323953f55dbe69556d7158e691f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "794e3bd5c486ef87bf527d95c97170fe096a58defe372224c9797590ea436795",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "OpenAI, San Francisco, California, United States.",
+    "reason": "The affiliation footnote applies OpenAI to all marked authors.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

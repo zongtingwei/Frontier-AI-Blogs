@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "natively multimodal, reasoning models. Gemini 3.6 Flash is our workhorse model that delivers better coding, knowledge work, and multimodal performance"
   },
-  "classification_input_hash": "01c2d29c3be2eab54bda98d81f25d60bc406c9fa112197d28c6177255cc28001"
+  "classification_input_hash": "01c2d29c3be2eab54bda98d81f25d60bc406c9fa112197d28c6177255cc28001",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2c54f031b6fdee883e562eaa1a9f5e3d43bee4e81f5dd55edc6b965fba03b4a2",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-6-Flash-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -54,5 +54,16 @@
   "tag_evidence": {
     "llm": "evaluated across a range of benchmarks, including reasoning, coding, agentic tool use, multimodal capabilities, multi-lingual performance, and long-context."
   },
-  "classification_input_hash": "8eb647115bad6e604024f87c3c9b38cd855316f3273c59a3251f4fb65df90e4d"
+  "classification_input_hash": "8eb647115bad6e604024f87c3c9b38cd855316f3273c59a3251f4fb65df90e4d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "eed86d38a5f69732eea4ef3dd5662e526496a77d1cdf61679319d45461a2c195",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-5-Flash-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

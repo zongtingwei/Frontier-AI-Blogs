@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "train a 16 million latent autoencoder on GPT-4 activations for 40 billion tokens."
   },
-  "classification_input_hash": "1c20f8333c4166d8fdcd2cbc0ada71205543faf59ac5f945e4558cf6ac94451a"
+  "classification_input_hash": "1c20f8333c4166d8fdcd2cbc0ada71205543faf59ac5f945e4558cf6ac94451a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Ilya Sutskever                    Jan Leike                    Jeffrey Wu†\n\n\n\narXiv:2406.04093v1 [cs.LG] 6 Jun 2024\n                                                                                          OpenAI",
+    "reason": "The title page places OpenAI as the affiliation for the listed research authors.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:47+00:00"
+  }
 }

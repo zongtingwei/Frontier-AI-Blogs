@@ -55,5 +55,17 @@
     "llm": "Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset",
     "life-sciences": "we present MultiMedQA, a benchmark combining six existing open question answering datasets spanning professional medical exams, research, and consumer queries"
   },
-  "classification_input_hash": "78845884a3885623d971f6c12f1906b682f8be09bd5abcec4ba6add27769e1f3"
+  "classification_input_hash": "78845884a3885623d971f6c12f1906b682f8be09bd5abcec4ba6add27769e1f3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "e83a6fecf5820a49b2b1c716f4c1839a7301300a6e27aa53c3cb7212b7db9f4e",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Google Research, 2 DeepMind",
+    "reason": "The authors’ listed affiliations are Google Research and DeepMind, both represented by Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:18+00:00"
+  }
 }

@@ -57,5 +57,16 @@
     "productivity": "Writing and documentation: note generation, summarization, medical coding, patient messaging, and\n  structured documentation.",
     "life-sciences": "We introduce HealthBench Professional, an open\n     benchmark for evaluating large language models on real tasks that clinicians bring to ChatGPT in the\n     course of their work."
   },
-  "classification_input_hash": "b5716f2729f38bc2394ffbd852b681f6429f511d4f04f4d40f4e111fa4c37a4e"
+  "classification_input_hash": "b5716f2729f38bc2394ffbd852b681f6429f511d4f04f4d40f4e111fa4c37a4e",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

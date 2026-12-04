@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:07:18+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "beb0f9424c1cc3e828c3d615e9d69cfded32156998ebd7293e41570556d3c232"
+  "classification_input_hash": "beb0f9424c1cc3e828c3d615e9d69cfded32156998ebd7293e41570556d3c232",
+  "ownership": {
+    "version": 1,
+    "file_hash": "da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "OpenAI∗, Marcin Andrychowicz, Bowen Baker, Maciek Chociej,",
+    "reason": "OpenAI is listed as the corporate author alongside the individual researchers.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:46+00:00"
+  }
 }

@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "“Constitutional AI” training method, which is a method for aligning"
   },
-  "classification_input_hash": "a695e06997cf9933a693c411c4fd54121230e0789b5abe54b080321e4be37477"
+  "classification_input_hash": "a695e06997cf9933a693c411c4fd54121230e0789b5abe54b080321e4be37477",
+  "ownership": {
+    "version": 1,
+    "file_hash": "4741aacd931f90fdaf36ce72408d451731b54fef1a043870b36a2268794a814a",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/b43359be43cabdbe3a8ffd60ea8a68acf25cb22e.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

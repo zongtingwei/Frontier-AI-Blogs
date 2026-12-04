@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:07:22+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "70e57585ac869bbdc5272bd40387c835e12ba5cb974b044fbecbca608353556d"
+  "classification_input_hash": "70e57585ac869bbdc5272bd40387c835e12ba5cb974b044fbecbca608353556d",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "2 OpenAI, {rfong,   aray, jonas, woj}@openai.com",
+    "reason": "The author affiliation footnotes explicitly identify OpenAI, alongside academic affiliations.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:55+00:00"
+  }
 }

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "standard LSTM architectures, when properly regularised, outperform more recent models. We establish a new state of the art on the Penn Treebank and Wikitext-2 corpora"
   },
-  "classification_input_hash": "8ab6af924c7f8dac494d973b3f4bc4daa4fec6f7a26ae888ae6c6bde8c706822"
+  "classification_input_hash": "8ab6af924c7f8dac494d973b3f4bc4daa4fec6f7a26ae888ae6c6bde8c706822",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a4f5bd479f3e660d6d9a0a8b3fbb2960066975e3846e21defdc4f9ac537a7e89",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Gábor Melis† , Chris Dyer† , Phil Blunsom†‡\n                                          {melisgl,cdyer,pblunsom}@google.com\n                                          †\n                                            DeepMind",
+    "reason": "The authors are affiliated with DeepMind and use Google email addresses; DeepMind is included under Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:17+00:00"
+  }
 }

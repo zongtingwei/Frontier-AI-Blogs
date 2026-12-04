@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "The Translated Wikipedia Biographies dataset has been designed to evaluate gender accuracy in long text translations"
   },
-  "classification_input_hash": "87681b5692e6aeb7147afb249e910cfe80858392079df5402ad7cd5b0504957a"
+  "classification_input_hash": "87681b5692e6aeb7147afb249e910cfe80858392079df5402ad7cd5b0504957a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b3d86069ac53a0bd517dcd24da3d8f92de706f271e98164ffe6110647c110055",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "Anja Austermann, Google Michelle Linch, Google",
+    "reason": "The dataset authors are explicitly affiliated with Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:51:15+00:00"
+  }
 }

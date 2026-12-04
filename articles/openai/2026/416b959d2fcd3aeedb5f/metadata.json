@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "This model is a safety-focused multimodal model trained\nto reason about content policies."
   },
-  "classification_input_hash": "694ce456feb343423057559b02059898cd259a8249d3f58dc3e6cc7f599f8e58"
+  "classification_input_hash": "694ce456feb343423057559b02059898cd259a8249d3f58dc3e6cc7f599f8e58",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/chatgpt-images-2-0/chatgpt-images-2-0.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

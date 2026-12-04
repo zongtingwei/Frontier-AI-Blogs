@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "CLIP jointly trains an image encoder and a text encoder to predict the correct pairings"
   },
-  "classification_input_hash": "11d480766a5b210946a6f3770b83d42f1e5d4662ac184953b274469a797f5bba"
+  "classification_input_hash": "11d480766a5b210946a6f3770b83d42f1e5d4662ac184953b274469a797f5bba",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Equal contribution 1 OpenAI, San Francisco, CA 94110, USA.   (2017) then extended this approach to predicting phrase n-\n                                         Correspondence to: <{alec, jongwook}@openai.com>.",
+    "reason": "The authors' numbered affiliation is OpenAI, and the correspondence addresses are OpenAI email addresses.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:47+00:00"
+  }
 }

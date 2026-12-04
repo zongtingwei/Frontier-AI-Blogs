@@ -56,5 +56,16 @@
     "llm": "This suggests that deferral is a serious risk in alignment research, where judgment calls, such as which research directions look promising and how to interpret evidence, can set the course of individual projects",
     "productivity": "50 causal-inference practitioners analyzed observational data with an AI coding agent and delivered a policy recommendation"
   },
-  "classification_input_hash": "2b37f5650ac2b5d0ac10a849a32cdde379b5c5973bc9531965d79df02739ebdc"
+  "classification_input_hash": "2b37f5650ac2b5d0ac10a849a32cdde379b5c5973bc9531965d79df02739ebdc",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ab13c3f167809608f18da3017051b6a1b28b8ed5442de1d1c4dbf10ebc760b06",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

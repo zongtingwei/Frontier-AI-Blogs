@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "The re-\nquested output contains four target quantities: the ancestry-A fraction and single-pulse admixture\ntime for the lower-A parental haplotype and for the higher-A parental haplotype."
   },
-  "classification_input_hash": "315a31a0100bc24a812aee5a433e4657d635a94c6bfd6bd00ad638e950ce67d5"
+  "classification_input_hash": "315a31a0100bc24a812aee5a433e4657d635a94c6bfd6bd00ad638e950ce67d5",
+  "ownership": {
+    "version": 1,
+    "file_hash": "2b7283d929470bb7e102e15aa14121d444677c370faadfca5af9e8bb4b25093c",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/genebench-pro/parent-specific-ancestry-recent-admixture-timing.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

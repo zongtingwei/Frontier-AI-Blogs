@@ -55,5 +55,16 @@
     "llm": "In turn, Gemini supported students by posing scaffolding questions (76.4% of its messages) far more frequently than providing direct solutions (2.1%).",
     "productivity": "Use of the Guided Learning feature in Gemini significantly improved students’ learning outcomes, yielding a gain of +0.258 standard deviations across the Guided Learning classrooms"
   },
-  "classification_input_hash": "48c09c948c6fdc673a65038cb76580116c01df3192e51b1174170da99430d74a"
+  "classification_input_hash": "48c09c948c6fdc673a65038cb76580116c01df3192e51b1174170da99430d74a",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d93cfeab0f388f39e09bab3832b51e1c07ce77c62b3034bd8cfb4c70e04371d3",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

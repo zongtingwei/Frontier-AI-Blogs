@@ -55,5 +55,16 @@
     "llm": "The SL2T 1.0 model is a transformer-based network that conditions on a sequence representing a signer's movements and generates a text translation autoregressively.",
     "productivity": "Productivity Gains: Advisors reported strong performance when drafting notes and brainstorming within Google Docs, noting that sign-to-text significantly reduced typing fatigue."
   },
-  "classification_input_hash": "099abe32187f638057801767f0b54539121a9dd1403f56db190a13e6847cc0cb"
+  "classification_input_hash": "099abe32187f638057801767f0b54539121a9dd1403f56db190a13e6847cc0cb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "9a7a76fec30ac38d1ff62292af69fa65e4e855ea61534a4a80cea5409986c2f0",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/putting-sign-language-ai-into-users-hands/aislac-joint-impact-report-for-sl2t-1-0.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

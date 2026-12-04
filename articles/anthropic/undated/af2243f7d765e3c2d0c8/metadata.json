@@ -56,5 +56,16 @@
     "llm": "Across ten alignment failures, AARs find training methods that close much of the safety headroom",
     "productivity": "Each librarian searches the web, reads the papers it finds, and writes one structured entry per method"
   },
-  "classification_input_hash": "157ed91aad699a8a1994b51dfaa5ad9c4d733ea0d5592d45e2d0d3f348478559"
+  "classification_input_hash": "157ed91aad699a8a1994b51dfaa5ad9c4d733ea0d5592d45e2d0d3f348478559",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a4d6b53eb486b9335f0652a3675c1a08ccdde056df62345d3740c6c2c621fbb6",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

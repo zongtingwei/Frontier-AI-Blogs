@@ -49,5 +49,16 @@
   "file_updated_at": "2026-11-13T14:56:28+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {},
-  "classification_input_hash": "33332d84a4485c275dcb22f546bf9f1c15d23c5c3367e18b839301cccbcf8ffa"
+  "classification_input_hash": "33332d84a4485c275dcb22f546bf9f1c15d23c5c3367e18b839301cccbcf8ffa",
+  "ownership": {
+    "version": 1,
+    "file_hash": "5357280b5545f8826ac8d3d9fa7146dd10191ae967ef4c1906bbbc5abc1f6bc4",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/research-covers/openai-five/network-architecture.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

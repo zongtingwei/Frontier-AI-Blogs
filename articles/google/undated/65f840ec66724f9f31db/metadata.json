@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We demonstrate that PATHWAYS can achieve performance parity (∼ 100% accelerator utilization) with state-of-the-art systems when running SPMD computations over 2048 TPUs"
   },
-  "classification_input_hash": "6471457211e906f1f41251b0e2528b2f6724046df507f0d1acdc4cb198d4f5ee"
+  "classification_input_hash": "6471457211e906f1f41251b0e2528b2f6724046df507f0d1acdc4cb198d4f5ee",
+  "ownership": {
+    "version": 1,
+    "file_hash": "3b490caa41d395159f050e9f057bb8a2024f7b6a874d429d9242a200826eb4e2",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "1 Google. Correspondence to: PATHWAYS authors <pathways-mlsys@google.com>.",
+    "reason": "All authors affiliated with Google.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:26+00:00"
+  }
 }

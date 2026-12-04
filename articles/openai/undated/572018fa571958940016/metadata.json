@@ -53,5 +53,16 @@
   "tag_evidence": {
     "llm": "been used to train frontier large language models (LLMs)"
   },
-  "classification_input_hash": "34f6d093f602f9db9b64175db53c49a01563424ba5272095bf17f47de8c666b2"
+  "classification_input_hash": "34f6d093f602f9db9b64175db53c49a01563424ba5272095bf17f47de8c666b2",
+  "ownership": {
+    "version": 1,
+    "file_hash": "7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/resilient-ai-supercomputer-networking-using-mrc-and-srv6.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

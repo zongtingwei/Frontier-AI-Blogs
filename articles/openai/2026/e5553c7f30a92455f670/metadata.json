@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "We conducted benchmark evaluations across disallowed content categories."
   },
-  "classification_input_hash": "fe1720551d78c173babc50e796b05482e49e06378aead6173c9df5c656799adb"
+  "classification_input_hash": "fe1720551d78c173babc50e796b05482e49e06378aead6173c9df5c656799adb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-5-3-instant/gpt-5-3-instant.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

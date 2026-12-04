@@ -53,5 +53,16 @@
   "tag_evidence": {
     "life-sciences": "A major challenge in genomics is deciphering the functional consequences of non-coding genetic variation."
   },
-  "classification_input_hash": "c59e3a98e3c1f390d17b43966c635b6247519f172a91637179b025054b5cb8dd"
+  "classification_input_hash": "c59e3a98e3c1f390d17b43966c635b6247519f172a91637179b025054b5cb8dd",
+  "ownership": {
+    "version": 1,
+    "file_hash": "07011853872613cb7bd3ce8ca62cd2621ad50b0a16e6f5dec3e480b3d190af2c",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

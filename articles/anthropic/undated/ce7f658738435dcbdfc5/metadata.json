@@ -58,5 +58,16 @@
   "tag_evidence": {
     "llm": "This system card introduces Claude Haiku 4.5, a new hybrid reasoning large language\nmodel from Anthropic in our small, fast model class."
   },
-  "classification_input_hash": "a77f1c6328830fa5f3630fae6f69be6d13bdc3fb0b23107281f81fe54ed81ecb"
+  "classification_input_hash": "a77f1c6328830fa5f3630fae6f69be6d13bdc3fb0b23107281f81fe54ed81ecb",
+  "ownership": {
+    "version": 1,
+    "file_hash": "1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://www-cdn.anthropic.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

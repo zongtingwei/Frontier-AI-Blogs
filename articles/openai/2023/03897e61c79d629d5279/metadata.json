@@ -55,5 +55,16 @@
   "tag_evidence": {
     "llm": "The classifier architecture\ncombines a frozen CLIP image encoder (clip) for feature extraction with a small auxiliary model for\nsafety score prediction."
   },
-  "classification_input_hash": "0e16d567c588d145dd7e4de5646f415a00786f8d77dcc745b7f1db5fc0d057f3"
+  "classification_input_hash": "0e16d567c588d145dd7e4de5646f415a00786f8d77dcc745b7f1db5fc0d057f3",
+  "ownership": {
+    "version": 1,
+    "file_hash": "d2bf58b8ab4531778a48a3b77d65f654a87ce60beaf08eaa5ea222012f6751d6",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }

@@ -53,5 +53,17 @@
   "tag_evidence": {
     "llm": "We focus on fine-tuning approaches to aligning language models."
   },
-  "classification_input_hash": "aa14144ea116ca683e069278559cbc23a684d52aa0f65a9e7e01e1e5177b8359"
+  "classification_input_hash": "aa14144ea116ca683e069278559cbc23a684d52aa0f65a9e7e01e1e5177b8359",
+  "ownership": {
+    "version": 1,
+    "file_hash": "c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "This was a joint project of the OpenAI Alignment team. RL and JL are the team leads.",
+    "reason": "The work was conducted at OpenAI. Amanda Askell's Anthropic affiliation is explicitly only a current affiliation, with the work done while at OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:47+00:00"
+  }
 }

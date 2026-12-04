@@ -49,5 +49,17 @@
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-16T15:30:20+00:00",
   "tag_evidence": {},
-  "classification_input_hash": "6892e0436d990297475d24b78ee9500ce2b5ce6bec6b869a870a612eba284baf"
+  "classification_input_hash": "6892e0436d990297475d24b78ee9500ce2b5ce6bec6b869a870a612eba284baf",
+  "ownership": {
+    "version": 1,
+    "file_hash": "ec66c1579baaada787820abf4ce99a9a59143b583ddcc6dfc4814623d1969831",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "All authors are affiliated with Google DeepMind, * Equal contributions",
+    "reason": "Explicit affiliation statement: Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-04T12:50:15+00:00"
+  }
 }

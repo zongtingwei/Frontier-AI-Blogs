@@ -67,5 +67,16 @@
   "tag_evidence": {
     "llm": "STORM-0817 asked our models for debugging and coding support in implementing Android\nmalware and the corresponding command and control infrastructure."
   },
-  "classification_input_hash": "fbf0f49d762261298a1bf03c179fa752b87da987e62b3185043aafa049acbe61"
+  "classification_input_hash": "fbf0f49d762261298a1bf03c179fa752b87da987e62b3185043aafa049acbe61",
+  "ownership": {
+    "version": 1,
+    "file_hash": "6472a9816f34e78b0c7ba61a07af0aadb6e7daa40ad64c02609df85b485ca76b",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
 }
