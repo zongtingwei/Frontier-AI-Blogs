@@ -1,0 +1,43 @@
+{
+  "id": "75bc8c8e6aafec8a9e74",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/mcp-2026-07-28",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:08+00:00",
+  "title": "MCP's fifth spec release lets servers run on serverless and edge infrastructure",
+  "published_at": "2026-07-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mcp-2026-07-28",
+  "description": "The fifth MCP spec release brings a stateless core, a versioned extensions framework, and hardened authorization.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "04db3cb29eea28adf9cbbfcc9058935cc117e28f969aee566c0fdae806db7390",
+  "word_count": 100,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mcp-2026-07-28",
+  "last_checked_at": "2026-12-04T12:13:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "MCP moves from a bidirectional stateful protocol to a request/response model, so servers can deploy on serverless and edge infrastructure."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:13+00:00",
+  "content_updated_at": "2026-12-04T12:13:13+00:00",
+  "path": "articles/anthropic/2026/75bc8c8e6aafec8a9e74",
+  "classification_input_hash": "241325343ad27a9656afbd20d1dfbe0883754c92df1535cadb3a216d3c811bcf"
+}

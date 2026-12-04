@@ -1,0 +1,43 @@
+{
+  "id": "8bf426e25d70c1b41f68",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-directory-submission-portal",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:56+00:00",
+  "title": "Submit plugins to the Claude directory with a new submission portal",
+  "published_at": "2026-09-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-directory-submission-portal",
+  "description": "Developers on paid Claude plans can now submit plugins to the Claude directory through a new submission portal.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a448a104abe3b003813f62549ad0d4c44cf718be9dbbf05daaa86fd4f65d30a0",
+  "word_count": 118,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-directory-submission-portal",
+  "last_checked_at": "2026-12-04T12:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can point it at a remote MCP server, or submit a GitHub repo that bundles MCP servers and skills."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:02+00:00",
+  "content_updated_at": "2026-12-04T12:13:02+00:00",
+  "path": "articles/anthropic/2026/8bf426e25d70c1b41f68",
+  "classification_input_hash": "ba3a6ebcb528e7502a3d69eed07bc951cff55482c41bc805c572ee8e348e9573"
+}

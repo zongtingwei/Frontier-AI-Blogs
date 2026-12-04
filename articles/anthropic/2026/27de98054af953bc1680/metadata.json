@@ -1,0 +1,43 @@
+{
+  "id": "27de98054af953bc1680",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:39+00:00",
+  "title": "Claude Managed Agents for Amazon Bedrock is now available in beta",
+  "published_at": "2026-12-01",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
+  "description": "Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "9df18e51a5b8717a3fa856e3342be0e89301568918a9d7d313825248ec960da9",
+  "word_count": 40,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
+  "last_checked_at": "2026-12-04T12:13:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta, without hosting the agent harness themselves."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:48+00:00",
+  "content_updated_at": "2026-12-04T12:13:48+00:00",
+  "path": "articles/anthropic/2026/27de98054af953bc1680",
+  "classification_input_hash": "3a49e5ba0c548204d43a76f222cbf2c4e98e164f3aa8ddd68031894b4cbf475a"
+}

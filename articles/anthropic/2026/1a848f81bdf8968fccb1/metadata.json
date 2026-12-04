@@ -1,0 +1,43 @@
+{
+  "id": "1a848f81bdf8968fccb1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compliance-api-claude-in-chrome",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:48+00:00",
+  "title": "Compliance teams can now get transcripts of Claude in Chrome sessions",
+  "published_at": "2026-09-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-claude-in-chrome",
+  "description": "The Compliance API's local session endpoints now also return transcripts of Claude in Chrome sessions, in beta for Claude Enterprise organizations.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "070b2bb519a5437b42b24ed3d6cbbe61e060bf66504f0af97e300d1975aa4180",
+  "word_count": 62,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-claude-in-chrome",
+  "last_checked_at": "2026-12-04T12:13:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Compliance API's local session endpoints return transcripts of Claude in Chrome sessions, in beta for Claude Enterprise organizations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:52+00:00",
+  "content_updated_at": "2026-12-04T12:13:52+00:00",
+  "path": "articles/anthropic/2026/1a848f81bdf8968fccb1",
+  "classification_input_hash": "98d5746cc98870d12f797ad11bb42bc2993c758da5b88c8c9a7353a4096c3a48"
+}

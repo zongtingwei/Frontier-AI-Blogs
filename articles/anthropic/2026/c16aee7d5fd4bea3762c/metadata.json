@@ -1,0 +1,43 @@
+{
+  "id": "c16aee7d5fd4bea3762c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/share-plugins",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:28+00:00",
+  "title": "You can now share plugins",
+  "published_at": "2026-09-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/share-plugins",
+  "description": "On Team and Enterprise plans, you can now share a plugin with specific colleagues the way you share skills, or with groups on Enterprise plans once an admin allows it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "1d109ba518aafe09485c6ab9b9a679cb66b5bbc6f4e8134f0869e972127b1019",
+  "word_count": 87,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/share-plugins",
+  "last_checked_at": "2026-12-04T12:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now share a plugin with specific people in your organization, the same way you share skills, when it's one you uploaded or created."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:33+00:00",
+  "content_updated_at": "2026-12-04T12:12:33+00:00",
+  "path": "articles/anthropic/2026/c16aee7d5fd4bea3762c",
+  "classification_input_hash": "582c03b7f4f91758e078ab3afce24f0bac1cc6043eeecf55573a1ead3e5189e3"
+}

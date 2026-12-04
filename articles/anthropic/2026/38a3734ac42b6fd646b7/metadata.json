@@ -1,0 +1,45 @@
+{
+  "id": "38a3734ac42b6fd646b7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-security-continuous-scanning",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:31+00:00",
+  "title": "Claude Security keeps scanning as your code changes",
+  "published_at": "2026-10-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-security-continuous-scanning",
+  "description": "It now follows your repositories, tracks findings until they are fixed, and connects to your tools by API and MCP.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "28bca0d3f9a11679aedc40ea14021be198f0921fe2373ce13fb045011b5873dc",
+  "word_count": 139,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-security-continuous-scanning",
+  "last_checked_at": "2026-12-04T12:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Security no longer waits for someone to start a scan. It follows your repositories as the code changes and stays on each finding until it is fixed.",
+    "productivity": "Findings reach your tools through an API, and Claude Security is available as an MCP connector in claude.ai and Claude Code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:37+00:00",
+  "content_updated_at": "2026-12-04T12:13:37+00:00",
+  "path": "articles/anthropic/2026/38a3734ac42b6fd646b7",
+  "classification_input_hash": "7a8accda0e173c5f6323bdca5e895440e537d144c0628ec0ef4f560417f1cc1c"
+}

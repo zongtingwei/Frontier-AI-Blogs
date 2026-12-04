@@ -1,0 +1,43 @@
+{
+  "id": "0aa02f3d4e92e4f999b6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-financial-advisors",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:55+00:00",
+  "title": "Claude for Financial Advisors is now available",
+  "published_at": "2026-09-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-financial-advisors",
+  "description": "A plugin that bundles advisor skills with new connectors to portfolio platforms, CRMs, and planning tools.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "30604a13ce3fbae2deeee3e1dea9c7b649ee0f27fda59696f5f875950e2bfd8f",
+  "word_count": 95,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-financial-advisors",
+  "last_checked_at": "2026-12-04T12:14:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The skills cover meeting prep, portfolio rebalance reviews, estate and tax briefs, post-meeting follow-up, and compliance review."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:01+00:00",
+  "content_updated_at": "2026-12-04T12:14:01+00:00",
+  "path": "articles/anthropic/2026/0aa02f3d4e92e4f999b6",
+  "classification_input_hash": "4ad1d8cb0fed2030752ba9590fb4a2e8a672b982a0ee3b4f7a4998548d05f924"
+}

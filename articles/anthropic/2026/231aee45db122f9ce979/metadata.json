@@ -1,0 +1,43 @@
+{
+  "id": "231aee45db122f9ce979",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/cowork-artifacts-replace-live-artifacts",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:43+00:00",
+  "title": "Claude Cowork now makes standard artifacts",
+  "published_at": "2026-08-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cowork-artifacts-replace-live-artifacts",
+  "description": "Artifacts you make in Claude Cowork now work like any other artifact in Claude, and they're generally available.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "522af4b177f36c30240f0b1d8ba9122160c1fbd4708e058c0bd652dc2b63e255",
+  "word_count": 52,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/cowork-artifacts-replace-live-artifacts",
+  "last_checked_at": "2026-12-04T12:13:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Cowork now makes the same artifacts you get elsewhere in Claude"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:48+00:00",
+  "content_updated_at": "2026-12-04T12:13:48+00:00",
+  "path": "articles/anthropic/2026/231aee45db122f9ce979",
+  "classification_input_hash": "3f4874def3dcef38afd69f0d66232f57cec49dbecd526408c30afaf3e18baad9"
+}

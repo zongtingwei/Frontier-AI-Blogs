@@ -1,0 +1,43 @@
+{
+  "id": "75e3a53dd2d606e9e808",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-manufacturing",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:07+00:00",
+  "title": "Claude for Manufacturing is now available",
+  "published_at": "2026-11-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-manufacturing",
+  "description": "Claude for Manufacturing is a plugin with 17 skills and four connectors that drafts quotes, quality reports, and supplier requests from the systems you already run.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "1e3f6cb0b32aa292ced720cbcc43c2626ee4a9dd2d4315c2b3653016f78a223f",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-manufacturing",
+  "last_checked_at": "2026-12-04T12:13:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "an estimator can have Claude read a customer's request, compare costs on similar jobs, and draft the quote"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:13+00:00",
+  "content_updated_at": "2026-12-04T12:13:13+00:00",
+  "path": "articles/anthropic/2026/75e3a53dd2d606e9e808",
+  "classification_input_hash": "a238920e020d242bbbdfb1563a2dbcb90acd5cf1450422d4a78de79b65c9ca76"
+}

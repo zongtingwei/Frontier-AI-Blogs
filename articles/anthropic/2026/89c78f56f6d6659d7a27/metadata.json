@@ -1,0 +1,43 @@
+{
+  "id": "89c78f56f6d6659d7a27",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/managed-agents-dreaming-preview",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:58+00:00",
+  "title": "Build self-improving agents with dreaming in Claude Managed Agents",
+  "published_at": "2026-05-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/managed-agents-dreaming-preview",
+  "description": "Claude Managed Agents can now use dreaming to review past sessions and saved memory, remove duplicates and outdated notes, and find patterns that help agents improve, in research preview.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "2495987d1097d9cb13e9529fb95ceb37dc1d6de2fece946838b61bdada958cac",
+  "word_count": 114,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/managed-agents-dreaming-preview",
+  "last_checked_at": "2026-12-04T12:13:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It extends memory by reviewing an agent's past sessions alongside its memory store to find patterns, then produces a reorganized version of that memory."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:04+00:00",
+  "content_updated_at": "2026-12-04T12:13:04+00:00",
+  "path": "articles/anthropic/2026/89c78f56f6d6659d7a27",
+  "classification_input_hash": "f52436cb51c62f89cdcf4fa4b49d956a26a5b8d1021b2282df117fe43fe37807"
+}

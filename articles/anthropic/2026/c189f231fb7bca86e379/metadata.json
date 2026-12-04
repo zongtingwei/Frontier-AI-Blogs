@@ -1,0 +1,43 @@
+{
+  "id": "c189f231fb7bca86e379",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/inference-hooks-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:27+00:00",
+  "title": "Your security tools can now check prompts before they reach Claude",
+  "published_at": "2026-08-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/inference-hooks-beta",
+  "description": "Each governed prompt in claude.ai, Cowork, and Claude Code waits for your AI security server's allow or deny verdict.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "56d1bd0cffe485d3a9900594e4194f37311957807b31ced08e42d955ada2698b",
+  "word_count": 91,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/inference-hooks-beta",
+  "last_checked_at": "2026-12-04T12:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "each governed prompt across claude.ai, Cowork, and Claude Code is held for the server's allow or deny verdict"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:33+00:00",
+  "content_updated_at": "2026-12-04T12:12:33+00:00",
+  "path": "articles/anthropic/2026/c189f231fb7bca86e379",
+  "classification_input_hash": "18cf7a22514c88a8f94dc0199c4401e5aa684c777fccde332ab95e0cb48ca425"
+}

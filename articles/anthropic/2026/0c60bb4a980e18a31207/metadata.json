@@ -1,0 +1,45 @@
+{
+  "id": "0c60bb4a980e18a31207",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/interactive-connectors-full-tool",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:53+00:00",
+  "title": "Interactive connectors can now open the whole tool in Claude",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/interactive-connectors-full-tool",
+  "description": "Where a connector supports it, interactive connectors can now open the whole tool in Claude, beside your conversation or in full screen, and Claude can make changes in it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "3e1b25a44300146a49ac296617236aee7c9b58d6c8b8531d4d74a6d41340ea96",
+  "word_count": 175,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/interactive-connectors-full-tool",
+  "last_checked_at": "2026-12-04T12:13:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Interactive connectors run on MCP Apps. Support for more of that extension, including app tools and embedded sites, is now in public preview for developers.",
+    "productivity": "Ask Claude to change a page, row, or file you have open, and the change appears in the tool as Claude makes it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:58+00:00",
+  "content_updated_at": "2026-12-04T12:13:58+00:00",
+  "path": "articles/anthropic/2026/0c60bb4a980e18a31207",
+  "classification_input_hash": "6426c879f9c5dcac2cf3d877c50d5e9dac885f4efcbafda065732b5f5721f060"
+}

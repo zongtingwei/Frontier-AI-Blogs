@@ -1,0 +1,43 @@
+{
+  "id": "35964deb5c7a8cfef70d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/agent-skills-agentic-ai-foundation",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:33+00:00",
+  "title": "Agent Skills moves to the Agentic AI Foundation",
+  "published_at": "2026-10-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/agent-skills-agentic-ai-foundation",
+  "description": "We donated the open standard to the foundation under the Linux Foundation. More than 70 agent platforms have integrated it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "74395cfe7a9e39b810570d1398a373ab4369529999c79ff215cc8e563d80e696",
+  "word_count": 70,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/agent-skills-agentic-ai-foundation",
+  "last_checked_at": "2026-12-04T12:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A skill is a folder with a `SKILL.md` file that teaches an agent a task, along with any scripts or reference material it needs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:39+00:00",
+  "content_updated_at": "2026-12-04T12:13:39+00:00",
+  "path": "articles/anthropic/2026/35964deb5c7a8cfef70d",
+  "classification_input_hash": "2eed96a84b64198ad437755dcd7464c1a6f098db2fdfafb1c7b6eaae5046a111"
+}

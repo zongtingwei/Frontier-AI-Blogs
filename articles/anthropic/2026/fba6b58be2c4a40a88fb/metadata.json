@@ -1,0 +1,43 @@
+{
+  "id": "fba6b58be2c4a40a88fb",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-settings-by-group",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Claude Code settings by group",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-settings-by-group",
+  "description": "Enterprise Owners can now give each group of members its own Claude Code settings instead of one configuration for everyone.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "dd747b39c3dc0c50fcf4bf2a80c50082bd0180ac754cc8f7963ad4c94c657670",
+  "word_count": 168,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-code-settings-by-group",
+  "last_checked_at": "2026-12-04T12:12:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Owners on Enterprise plans can now give each group its own Claude Code server-managed settings"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:06+00:00",
+  "content_updated_at": "2026-12-04T12:12:06+00:00",
+  "path": "articles/anthropic/2026/fba6b58be2c4a40a88fb",
+  "classification_input_hash": "b4bf88148e80df994bea557bb1601b997b6adb9d5b3491ce59cce958b4c01c34"
+}

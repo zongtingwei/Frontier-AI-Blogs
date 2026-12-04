@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/life-sciences.md)
 
-**70 blog posts** · English summaries and archived originals
+**71 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 34 |
+| [2026](#2026) | 35 |
 | [2025](#2025) | 9 |
 | [2023](#2023) | 1 |
 | [Undated](#undated) | 26 |
@@ -16,7 +16,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 34 blog posts</summary>
+<summary>View 35 blog posts</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 blog posts</summary>
@@ -43,13 +43,14 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-09</strong> · 4 blog posts</summary>
+<summary><strong>2026-09</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;09&#8209;23 | [Claude discovers a novel enzyme system with CRISPR-like repeats](../../../articles/anthropic/2026/73e86071f981e7f05e2d/README.en.md) | [↗](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system) | [Chinese](../../../articles/anthropic/2026/73e86071f981e7f05e2d/README.md) |
 | 2026&#8209;09&#8209;17 | [How Claude is uplifting biomolecular modeling](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.en.md) | [↗](https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling) | [Chinese](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.md) |
 | 2026&#8209;09&#8209;17 | [Introducing the Life Sciences Verification Program](../../../articles/anthropic/2026/a3c8e138d995ff558ec9/README.en.md) | [↗](https://www.anthropic.com/news/life-sciences-verification-program) | [Chinese](../../../articles/anthropic/2026/a3c8e138d995ff558ec9/README.md) |
+| 2026&#8209;09&#8209;17 | [Life Sciences Verification Program opens to teams and institutions](../../../articles/anthropic/2026/2f585b484aa88d978058/README.en.md) | [↗](https://claude.com/changelog/life-sciences-verification-program) | [Chinese](../../../articles/anthropic/2026/2f585b484aa88d978058/README.md) |
 | 2026&#8209;09&#8209;14 | [How healthcare organizations use Claude Tag](../../../articles/anthropic/2026/29741e0c3c539d6a2765/README.en.md) | [↗](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag) | [Chinese](../../../articles/anthropic/2026/29741e0c3c539d6a2765/README.md) |
 
 </details>

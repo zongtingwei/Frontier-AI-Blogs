@@ -1,0 +1,43 @@
+{
+  "id": "925986c3aedf1d5ac433",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/cowork-and-chat-are-one-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:52+00:00",
+  "title": "Claude Cowork and chat are now one Claude",
+  "published_at": "2026-09-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cowork-and-chat-are-one-claude",
+  "description": "Everything Cowork does is rolling out to any conversation, starting on Pro, Max, and Ultra plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "12f123f0afaaef15cb6e18e191163f40c154edb77a477c784bc7a33306f4e367",
+  "word_count": 87,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/cowork-and-chat-are-one-claude",
+  "last_checked_at": "2026-12-04T12:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "hand Claude a bigger task, like a report, a spreadsheet, or a presentation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:58+00:00",
+  "content_updated_at": "2026-12-04T12:12:58+00:00",
+  "path": "articles/anthropic/2026/925986c3aedf1d5ac433",
+  "classification_input_hash": "24d040cd75b8e4da674cadc99f92bd4405203862e630159229e740e7f18b0e1f"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "a69222cf383b611e48be",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-design-design-systems",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:40+00:00",
+  "title": "Claude Design now follows your design system",
+  "published_at": "2026-06-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-design-design-systems",
+  "description": "Claude Design keeps to your components across projects, edits on the canvas, and hands off to Claude Code.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "76234a00fb3f51f25b720be3f864192514475d40256a0d0c04843df882c3d04e",
+  "word_count": 141,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-design-design-systems",
+  "last_checked_at": "2026-12-04T12:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Use `/design-sync` to pull in your design system, hand a finished design to Claude Code, or start from a Claude Code session with `/design`."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:45+00:00",
+  "content_updated_at": "2026-12-04T12:12:45+00:00",
+  "path": "articles/anthropic/2026/a69222cf383b611e48be",
+  "classification_input_hash": "daf03aeed3d8f6a75df1a68b96ce1183a095d49c176e0ede218c7d79a947b37c"
+}

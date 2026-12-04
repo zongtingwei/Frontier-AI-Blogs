@@ -1,0 +1,43 @@
+{
+  "id": "4d90b5122f8653acf8ae",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/computer-use-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:24+00:00",
+  "title": "Computer use is now generally available",
+  "published_at": "2026-08-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/computer-use-generally-available",
+  "description": "The computer use tool is now out of beta, with a new toolset version.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "362b8d739717ef6d5834fb66c06a83cef09dfca4e070126c6f90ad8f9df11280",
+  "word_count": 96,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/computer-use-generally-available",
+  "last_checked_at": "2026-12-04T12:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Batch actions let a click, a type, and a screenshot come back as one turn, so your agent makes fewer round trips for the same work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:30+00:00",
+  "content_updated_at": "2026-12-04T12:13:30+00:00",
+  "path": "articles/anthropic/2026/4d90b5122f8653acf8ae",
+  "classification_input_hash": "48780cb1b51362ce89f016993a432e77c7197724091cd076aa67e334a8710c63"
+}

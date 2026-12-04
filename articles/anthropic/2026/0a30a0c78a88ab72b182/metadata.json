@@ -1,0 +1,43 @@
+{
+  "id": "0a30a0c78a88ab72b182",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-dynamic-workflows",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:56+00:00",
+  "title": "Dynamic workflows let Claude Code run hundreds of subagents",
+  "published_at": "2026-05-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-dynamic-workflows",
+  "description": "Claude writes its own orchestration script, fans a big job out to parallel subagents, and checks the work first.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "bf0b8403c2202c3918df044f9ebbc3bbf65c0dc8578bfa0763c86686622cb292",
+  "word_count": 80,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-dynamic-workflows",
+  "last_checked_at": "2026-12-04T12:14:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "write an orchestration script and run tens to hundreds of subagents in parallel in a single session, checking the results before anything reaches you"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:01+00:00",
+  "content_updated_at": "2026-12-04T12:14:01+00:00",
+  "path": "articles/anthropic/2026/0a30a0c78a88ab72b182",
+  "classification_input_hash": "3542f508da12e09b5644fef0211874b5778fbad105b10e7c90155d7065db021d"
+}

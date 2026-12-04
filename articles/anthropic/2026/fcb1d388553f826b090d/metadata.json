@@ -1,0 +1,43 @@
+{
+  "id": "fcb1d388553f826b090d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/unified-claude-on-by-default-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Unified Claude default-on for Enterprise",
+  "published_at": "2026-11-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/unified-claude-on-by-default-enterprise",
+  "description": "Unified Claude, which brings chat and Claude Cowork together, is now on by default for eligible existing Claude Enterprise organizations.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5c48a94ee309df52811aaa1ea6f58e45099e0256de610edf35fcb72b952998b7",
+  "word_count": 83,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/unified-claude-on-by-default-enterprise",
+  "last_checked_at": "2026-12-04T12:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Members no longer choose between chat and Claude Cowork, on web, desktop, and mobile."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:05+00:00",
+  "content_updated_at": "2026-12-04T12:12:05+00:00",
+  "path": "articles/anthropic/2026/fcb1d388553f826b090d",
+  "classification_input_hash": "7c0e943b4d2441fe8de7ee11d5b630853e663aa8bcf3a487d279fd5228cb3448"
+}

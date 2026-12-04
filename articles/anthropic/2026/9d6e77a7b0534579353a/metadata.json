@@ -1,0 +1,43 @@
+{
+  "id": "9d6e77a7b0534579353a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/thinking-tokens-in-usage",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:45+00:00",
+  "title": "See how many output tokens went to thinking",
+  "published_at": "2026-05-27",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/thinking-tokens-in-usage",
+  "description": "Messages API responses now break thinking tokens out of the output tokens you are billed for.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "6e57ac220acaf84d2fb64056be8c3699866b8efe2b56248e00fa4289dc847115",
+  "word_count": 51,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/thinking-tokens-in-usage",
+  "last_checked_at": "2026-12-04T12:12:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Messages API responses include `usage.output_tokens_details.thinking_tokens`, which tells you how many of the billed output tokens were thinking tokens."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:49+00:00",
+  "content_updated_at": "2026-12-04T12:12:49+00:00",
+  "path": "articles/anthropic/2026/9d6e77a7b0534579353a",
+  "classification_input_hash": "37f8a6e8e00380849332e910cf51c0eb3a6d430a9ddfe051da55b4bdd01b7052"
+}

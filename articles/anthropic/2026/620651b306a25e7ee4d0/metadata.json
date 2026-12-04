@@ -1,0 +1,43 @@
+{
+  "id": "620651b306a25e7ee4d0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/code-review-levels",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:16+00:00",
+  "title": "Code Review now has three review levels",
+  "published_at": "2026-10-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/code-review-levels",
+  "description": "Owners can now choose how thorough Code Review is: Quick, Standard, or Deep.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "764839bdc19ef621cb85183ffdccbfa72ebf11dacebf498ba1dbcd7f2f02b756",
+  "word_count": 70,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/code-review-levels",
+  "last_checked_at": "2026-12-04T12:13:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you choose a level for each repository in [Code Review admin settings](https://claude.ai/admin-settings/claude-code)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:21+00:00",
+  "content_updated_at": "2026-12-04T12:13:21+00:00",
+  "path": "articles/anthropic/2026/620651b306a25e7ee4d0",
+  "classification_input_hash": "eb6910b0fc8cf03c70d8227b27331a5d26ee3e852b13379c4387ac78212b06f3"
+}

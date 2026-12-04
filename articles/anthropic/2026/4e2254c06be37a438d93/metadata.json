@@ -1,0 +1,43 @@
+{
+  "id": "4e2254c06be37a438d93",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-block-outside-edits",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:23+00:00",
+  "title": "Claude Code's file tools can refuse edits outside your working directories",
+  "published_at": "2026-10-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-block-outside-edits",
+  "description": "A new setting makes Write, Edit, and NotebookEdit refuse paths outside your working directories, in every permission mode.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ab0787ec72f3552cebb0ef275f3774d26062122a9b196606f0a748ca7d9d56ea",
+  "word_count": 73,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-block-outside-edits",
+  "last_checked_at": "2026-12-04T12:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Code's Write, Edit, and NotebookEdit tools can now refuse paths outside your working directories, in every permission mode."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:29+00:00",
+  "content_updated_at": "2026-12-04T12:13:29+00:00",
+  "path": "articles/anthropic/2026/4e2254c06be37a438d93",
+  "classification_input_hash": "30ffb3d7d7bd089f54d5a2c04f20048e05ce648ebf1c8abac278bcdc5351306b"
+}

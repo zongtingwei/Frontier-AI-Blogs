@@ -1,0 +1,43 @@
+{
+  "id": "8c26d6e66b85345aa001",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/mcp-elicitation",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:55+00:00",
+  "title": "MCP elicitation is now generally available",
+  "published_at": "2026-11-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mcp-elicitation",
+  "description": "MCP servers can pause a call to ask you for input with a form or a link, now generally available on Pro, Max, and Ultra plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "2779b6cda00bbeeec3b8a9ec9a37a96325d99c2823fc1e4bb34bfa02480bba70",
+  "word_count": 110,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mcp-elicitation",
+  "last_checked_at": "2026-12-04T12:13:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a Model Context Protocol (MCP) server can stop partway through a call to show you a form or send you a link, then pick up where it left off."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:01+00:00",
+  "content_updated_at": "2026-12-04T12:13:01+00:00",
+  "path": "articles/anthropic/2026/8c26d6e66b85345aa001",
+  "classification_input_hash": "4e23ae82973037f737734a66a8a9b70069772f4b204142c66a317967b12d998b"
+}

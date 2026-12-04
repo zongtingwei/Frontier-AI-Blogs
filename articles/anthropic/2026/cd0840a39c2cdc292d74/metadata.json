@@ -1,0 +1,45 @@
+{
+  "id": "cd0840a39c2cdc292d74",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/network-secrets-for-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:22+00:00",
+  "title": "Network secrets for Claude Code",
+  "published_at": "2026-10-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/network-secrets-for-claude-code",
+  "description": "You can now store API keys as network secrets in Claude Code cloud environments, so Claude can use a key without seeing it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "26df1e16e6bbe28b82991c7ea42daa778aef8dc4b01a443ef2e91469a6ac3450",
+  "word_count": 123,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/network-secrets-for-claude-code",
+  "last_checked_at": "2026-12-04T12:12:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Anthropic's agent proxy adds the key if the request goes to a host you listed, so the key stays outside the VM.",
+    "productivity": "store an API key or token as a network secret on a Claude Code cloud environment"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:27+00:00",
+  "content_updated_at": "2026-12-04T12:12:27+00:00",
+  "path": "articles/anthropic/2026/cd0840a39c2cdc292d74",
+  "classification_input_hash": "8a6c0cacecf055856563ed3dcf75b43b9b9ae1f7d4d500e84e9447c314e3f5ec"
+}

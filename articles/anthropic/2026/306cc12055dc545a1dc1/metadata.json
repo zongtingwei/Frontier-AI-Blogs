@@ -1,0 +1,43 @@
+{
+  "id": "306cc12055dc545a1dc1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/smart-reports-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:37+00:00",
+  "title": "Smart reports are now available in beta",
+  "published_at": "2026-09-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/smart-reports-beta",
+  "description": "Smart reports show the work getting done with Claude, what it costs, and where sessions run into friction.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "28076ba60f4d6dd7fd279bc70e9350a3be920a1796afb2e9cc82c4d9b7bd98eb",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/smart-reports-beta",
+  "last_checked_at": "2026-12-04T12:13:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Reports are for understanding adoption. They aren't designed and should not be used for evaluating individual performance or making employment decisions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:43+00:00",
+  "content_updated_at": "2026-12-04T12:13:43+00:00",
+  "path": "articles/anthropic/2026/306cc12055dc545a1dc1",
+  "classification_input_hash": "d014f43055c6eabed7bc81ab092e457793e6297d290ab29ebd53260661dd6378"
+}

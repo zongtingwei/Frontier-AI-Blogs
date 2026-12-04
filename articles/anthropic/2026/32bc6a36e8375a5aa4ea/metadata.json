@@ -1,0 +1,43 @@
+{
+  "id": "32bc6a36e8375a5aa4ea",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/cowork-edr-sensors-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:36+00:00",
+  "title": "Claude Cowork now supports EDR sensors",
+  "published_at": "2026-11-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cowork-edr-sensors-beta",
+  "description": "In beta, admins can now run their EDR sensor inside the virtual machine where Claude Cowork runs code on the user's computer.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "54965ba28408e59b831339cae61fd33fa1af297de8da9e466ae0ffc09016e392",
+  "word_count": 94,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/cowork-edr-sensors-beta",
+  "last_checked_at": "2026-12-04T12:13:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "run your endpoint detection and response (EDR) sensor inside the virtual machine where Claude Cowork runs code"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:41+00:00",
+  "content_updated_at": "2026-12-04T12:13:41+00:00",
+  "path": "articles/anthropic/2026/32bc6a36e8375a5aa4ea",
+  "classification_input_hash": "162cf410286106e310fcb4aaa97956ea637b188bf536ec6b916bc986bf90c284"
+}

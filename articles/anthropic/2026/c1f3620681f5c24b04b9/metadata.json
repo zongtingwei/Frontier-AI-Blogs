@@ -1,0 +1,43 @@
+{
+  "id": "c1f3620681f5c24b04b9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/sign-out-everywhere",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:27+00:00",
+  "title": "Sign a member out of Claude by API",
+  "published_at": "2026-11-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/sign-out-everywhere",
+  "description": "A new Admin API endpoint ends a member's sessions and trusted devices without removing them from your organization. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d944a50370c8af55aa8af1a33e97fd438251a7f0faeebe5e6467f314552bc1a3",
+  "word_count": 105,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/sign-out-everywhere",
+  "last_checked_at": "2026-12-04T12:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now sign a member of your Claude Enterprise organization out of Claude with one Admin API call."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:33+00:00",
+  "content_updated_at": "2026-12-04T12:12:33+00:00",
+  "path": "articles/anthropic/2026/c1f3620681f5c24b04b9",
+  "classification_input_hash": "289b7e8dd012d83c7503b14d606e876fcb0b86ee74644577042a7b637041a1cb"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "fb1813c85417b7ec31bb",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/financial-services-agent-templates",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Ten ready-to-run agents for financial services",
+  "published_at": "2026-05-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/financial-services-agent-templates",
+  "description": "Agent templates for pitchbooks, KYC screening, month-end close, and more, as plugins or Claude Managed Agents cookbooks.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/financial-services"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/financial-services",
+      "label": "financial services marketplace"
+    }
+  ],
+  "language": "en",
+  "content_hash": "033093c7b86faff49076c267558faf157448195877511911c6ab9859e259a2c5",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/financial-services-agent-templates",
+  "last_checked_at": "2026-12-04T12:12:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "building pitchbooks, screening KYC files, and closing the books at month-end."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:06+00:00",
+  "content_updated_at": "2026-12-04T12:12:06+00:00",
+  "path": "articles/anthropic/2026/fb1813c85417b7ec31bb",
+  "classification_input_hash": "8c533f396cfdfef84238d88ed56f39060bf077f8755c64cd098088c09b86b006"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "35364b1503f2b0aadfe6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-plugin-eval",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:34+00:00",
+  "title": "Test whether a change made a plugin better or worse with claude plugin eval",
+  "published_at": "2026-09-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-plugin-eval",
+  "description": "The claude plugin eval command runs a plugin's eval suite against Claude Code and returns scored, reproducible results as JSON and an HTML report.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "1fa26a26b5eeb6507bb8e42d27e58fd6a7953e755132bc0008409a5ea82a882e",
+  "word_count": 50,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-plugin-eval",
+  "last_checked_at": "2026-12-04T12:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "runs a plugin's eval suite against Claude Code and returns scored, reproducible results as JSON and an HTML report"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:39+00:00",
+  "content_updated_at": "2026-12-04T12:13:39+00:00",
+  "path": "articles/anthropic/2026/35364b1503f2b0aadfe6",
+  "classification_input_hash": "4c5d5f0a006cfd3d76e37afde898819f02f9603b063555aa5954cf9ca4ea1fcc"
+}

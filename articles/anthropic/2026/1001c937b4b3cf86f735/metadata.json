@@ -1,0 +1,43 @@
+{
+  "id": "1001c937b4b3cf86f735",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-in-microsoft-foundry-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:51+00:00",
+  "title": "Claude in Microsoft Foundry is now generally available",
+  "published_at": "2026-06-29",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-in-microsoft-foundry-generally-available",
+  "description": "Claude models now run hosted on Azure, with Azure authentication, billing, and governance, and a US data zone.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c8ae628a24d7b5571c798ebc2ea51f94133cd0bc9f711b553ebb19e86889a307",
+  "word_count": 112,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-in-microsoft-foundry-generally-available",
+  "last_checked_at": "2026-12-04T12:13:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Opus 4.8 and Claude Haiku 4.5 are available in the Messages API with core capabilities such as prompt caching and extended thinking."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:56+00:00",
+  "content_updated_at": "2026-12-04T12:13:56+00:00",
+  "path": "articles/anthropic/2026/1001c937b4b3cf86f735",
+  "classification_input_hash": "c03d8f5b9534290ce6f5c83b0d9180811e649f2444eecd0a8deded1ad7b4f320"
+}

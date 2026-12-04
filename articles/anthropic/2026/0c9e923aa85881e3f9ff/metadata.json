@@ -1,0 +1,45 @@
+{
+  "id": "0c9e923aa85881e3f9ff",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-artifacts-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:53+00:00",
+  "title": "Claude Code can turn its work into shareable artifacts",
+  "published_at": "2026-06-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-artifacts-beta",
+  "description": "Capture a session as a live web page, like a PR walkthrough or a dashboard, that updates as the work moves on.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "79ff68d389fc4f1f913bfcfc81bff3cdbb5303f688d3d2c6a69dafa1bb5a3d14",
+  "word_count": 96,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-artifacts-beta",
+  "last_checked_at": "2026-12-04T12:13:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a live, interactive web page built from your full session context",
+    "productivity": "Think pull request walkthroughs, system explainers, dashboards, and release checklists that update as the session works."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:58+00:00",
+  "content_updated_at": "2026-12-04T12:13:58+00:00",
+  "path": "articles/anthropic/2026/0c9e923aa85881e3f9ff",
+  "classification_input_hash": "1b0188893fb7a432d43beddbf164ab18b74200f2a5bdef023f3b773f77e8c836"
+}

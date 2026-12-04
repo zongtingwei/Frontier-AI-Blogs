@@ -1,0 +1,43 @@
+{
+  "id": "1cae24c803438c406a04",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/cache-diagnostics-out-of-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:48+00:00",
+  "title": "Cache diagnostics is now out of beta",
+  "published_at": "2026-09-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cache-diagnostics-out-of-beta",
+  "description": "See why a prompt cache missed, now out of beta on the Claude API.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5e3553bcbc87903f485b4000a17bff740a3278157ff1d85bb7792ed097e6486a",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/cache-diagnostics-out-of-beta",
+  "last_checked_at": "2026-12-04T12:13:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Include the `diagnostics` object on a Messages request to opt in, and send it on every turn, with `previous_message_id` set to `null` on the first, since a fingerprint is stored only for requests that include it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:51+00:00",
+  "content_updated_at": "2026-12-04T12:13:51+00:00",
+  "path": "articles/anthropic/2026/1cae24c803438c406a04",
+  "classification_input_hash": "9e882e84c0d3433ef55b2a60b26c4ce6ef293a039206e08381a82466ba883bc6"
+}

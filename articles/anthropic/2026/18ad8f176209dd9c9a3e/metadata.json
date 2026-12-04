@@ -1,0 +1,43 @@
+{
+  "id": "18ad8f176209dd9c9a3e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/api-version-2026-10-21",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:48+00:00",
+  "title": "API version 2026-10-21 and new major SDK versions",
+  "published_at": "2026-10-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/api-version-2026-10-21",
+  "description": "New SDK and CLI majors send the new API version by default, carry breaking changes, and move to Apache 2.0.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "6a0fc15aa451a654ad26c4b576a5a93a4b1d34e996ad02ae127b389c452532ae",
+  "word_count": 101,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/api-version-2026-10-21",
+  "last_checked_at": "2026-12-04T12:13:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "API version `2026-10-21` is out, and a migration guide walks you through the upgrade"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:54+00:00",
+  "content_updated_at": "2026-12-04T12:13:54+00:00",
+  "path": "articles/anthropic/2026/18ad8f176209dd9c9a3e",
+  "classification_input_hash": "de9f5aec018c47407978e025ff5a8b8b0fd6b8c54f3bf2d55787d538054cea2a"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "d88172f68122de3449fa",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:17+00:00",
+  "title": "Claude Fable 5.2 and Claude Mythos 5.2",
+  "published_at": "2026-11-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2",
+  "description": "For your hardest, longest-running technical work, up to 30% faster than Claude Fable 5.1 and 20% cheaper.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "da0ec623180f243730a991c9a98e66350153a65dc20d67d2cefbb36083ab05e5",
+  "word_count": 191,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2",
+  "last_checked_at": "2026-12-04T12:12:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It generates output up to 30% faster than Fable 5.1 and costs less: $8 and $40 per million input and output tokens"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:22+00:00",
+  "content_updated_at": "2026-12-04T12:12:22+00:00",
+  "path": "articles/anthropic/2026/d88172f68122de3449fa",
+  "classification_input_hash": "1b714b97e78cd939e9fd195569d486099a8b4fa3818ef407c20a26d2b853f0ad"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "beb751d6e9d92dfef99a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/analytics-api-session-counting",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:30+00:00",
+  "title": "Claude Enterprise Analytics API changes session counting",
+  "published_at": "2026-11-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/analytics-api-session-counting",
+  "description": "The Claude Enterprise Analytics API now counts a chat in Chat and Cowork unified as a session on each UTC day that Claude successfully runs a Bash command or creates or edits a file in that chat, and the change is rolling out gradually.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "f69ae629c4735f3b028366a52173a8d0e617d6e151843be8083cca62f346347a",
+  "word_count": 202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/analytics-api-session-counting",
+  "last_checked_at": "2026-12-04T12:12:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "counts a chat as a session in Chat and Cowork unified from the first time each UTC day that Claude successfully runs a Bash command"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:35+00:00",
+  "content_updated_at": "2026-12-04T12:12:35+00:00",
+  "path": "articles/anthropic/2026/beb751d6e9d92dfef99a",
+  "classification_input_hash": "a1510bbefd3375e7c501f03f90bb8a9a5501b075ede89457bb687185a7fe9031"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "97d11cc0be0496c53eb1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/earlier-claude-security-version-retires",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:49+00:00",
+  "title": "Earlier Claude Security version retires",
+  "published_at": "2026-11-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/earlier-claude-security-version-retires",
+  "description": "The earlier version of Claude Security is retired, and most Enterprise projects have moved automatically to the latest version.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "87f4d7bbac77fcf307527ed7788e70ed3edbc4bc443164061d13f9af3ad9e2ff",
+  "word_count": 173,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/earlier-claude-security-version-retires",
+  "last_checked_at": "2026-12-04T12:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the latest version, which is in public beta and scans repositories as code changes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:54+00:00",
+  "content_updated_at": "2026-12-04T12:12:54+00:00",
+  "path": "articles/anthropic/2026/97d11cc0be0496c53eb1",
+  "classification_input_hash": "d684d0390843a50904f205f9361c776a57edb9514353db0f29eca0bf7dbdddad"
+}

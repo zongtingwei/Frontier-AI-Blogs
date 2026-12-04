@@ -1,0 +1,43 @@
+{
+  "id": "822b86400f4ea78f6d46",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-api-adds-ramp-limits",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:02+00:00",
+  "title": "Claude API adds ramp limits",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-api-adds-ramp-limits",
+  "description": "Ramp limits cap how fast your organization's token usage on a model can grow, and they're rolling out to Claude API organizations.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e88e8fa0399c3cd0b17f0027952920fd29dbb77cf20c0c92d500ebf3f5d2110b",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-api-adds-ramp-limits",
+  "last_checked_at": "2026-12-04T12:13:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "After a sharp jump in traffic, a request can return a 429 `rate_limit_error` even under your rate limits, with `ramp_limit_exceeded` in `error.details.error_code`"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:08+00:00",
+  "content_updated_at": "2026-12-04T12:13:08+00:00",
+  "path": "articles/anthropic/2026/822b86400f4ea78f6d46",
+  "classification_input_hash": "7a227171f43eab05ceb8e0b25d5711218a3d333ce53ea5cbaf752fa2c6cafe1a"
+}

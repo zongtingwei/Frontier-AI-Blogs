@@ -1,0 +1,43 @@
+{
+  "id": "94934da2b42d407e900a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/memory-as-entries",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:50+00:00",
+  "title": "Claude's memory is now a set of entries, not a daily summary",
+  "published_at": "2026-07-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/memory-as-entries",
+  "description": "Claude now keeps what it remembers as separate entries, sorted by category, and updates them as you talk.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "112b86234dbf8aee3990f2bb34a90e56c11fa09ff703863697621749cfab7a77",
+  "word_count": 60,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/memory-as-entries",
+  "last_checked_at": "2026-12-04T12:12:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude's memory is now a set of separate entries, each filed under a category, instead of one summary written once a day."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:56+00:00",
+  "content_updated_at": "2026-12-04T12:12:56+00:00",
+  "path": "articles/anthropic/2026/94934da2b42d407e900a",
+  "classification_input_hash": "1755ff54578396b2df0323180e07b91fe842d9c1c471799928d4d2d54db8d724"
+}

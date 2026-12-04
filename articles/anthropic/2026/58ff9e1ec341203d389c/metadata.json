@@ -1,0 +1,43 @@
+{
+  "id": "58ff9e1ec341203d389c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-google-workspace-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:20+00:00",
+  "title": "Claude now works inside Google Docs, Sheets, and Slides",
+  "published_at": "2026-10-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-google-workspace-beta",
+  "description": "The Claude for Google Workspace add-on is now in public beta on paid plans, with connectors to edit files from Claude.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4335b745649fc3537d75f88d39d3c56a1e980c18c1c3c12ebc16e39f34616bce",
+  "word_count": 144,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-google-workspace-beta",
+  "last_checked_at": "2026-12-04T12:13:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude can read the open file, see what you have selected, and make changes directly in it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:25+00:00",
+  "content_updated_at": "2026-12-04T12:13:25+00:00",
+  "path": "articles/anthropic/2026/58ff9e1ec341203d389c",
+  "classification_input_hash": "9761ee54011fb143c89080400ab529f71f0f11237744229077b81126d1946255"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "86809d8e5b7aff561668",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/design-and-slides-in-claude-desktop-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:59+00:00",
+  "title": "Design and Slides in beta on Claude Desktop with a third-party provider",
+  "published_at": "2026-11-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/design-and-slides-in-claude-desktop-beta",
+  "description": "Organizations that run Claude Desktop version 4.16336.0 or later through a third-party provider can now ask Claude for a design or slide deck and edit it, in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "bb87afebf3a2fed2d2aaa6aa41e5807e0fa6fab99cfb0e13ce98ea154aac5c0d",
+  "word_count": 147,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/design-and-slides-in-claude-desktop-beta",
+  "last_checked_at": "2026-12-04T12:13:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now ask Claude for a design, such as a wireframe, or a slide deck in Claude Desktop"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:05+00:00",
+  "content_updated_at": "2026-12-04T12:13:05+00:00",
+  "path": "articles/anthropic/2026/86809d8e5b7aff561668",
+  "classification_input_hash": "69d67b05c0df679efd77aa3bad2a52323d4ce1d0b3707ee825436ff341add2a9"
+}

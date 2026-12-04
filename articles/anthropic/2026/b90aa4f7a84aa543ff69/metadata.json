@@ -1,0 +1,43 @@
+{
+  "id": "b90aa4f7a84aa543ff69",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/legal-connectors-and-plugins",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:32+00:00",
+  "title": "Claude now connects to legal software with 20+ connectors and 12 plugins",
+  "published_at": "2026-05-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/legal-connectors-and-plugins",
+  "description": "New connectors reach the legal software stack, and 12 practice-area plugins package the tasks lawyers run most.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "65347b7a62907a204f370aef6ff88460fb3bb165d420b9a577fb38621f2da436",
+  "word_count": 83,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/legal-connectors-and-plugins",
+  "last_checked_at": "2026-12-04T12:12:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A plugin begins with a short setup interview, where it picks up your playbook, escalation chain, risk calibration, and house style."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:37+00:00",
+  "content_updated_at": "2026-12-04T12:12:37+00:00",
+  "path": "articles/anthropic/2026/b90aa4f7a84aa543ff69",
+  "classification_input_hash": "26932bbc637333bff547fb97c74e00ca83c3bd3abf843778401c5259a624cfd6"
+}

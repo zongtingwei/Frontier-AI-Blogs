@@ -1,0 +1,43 @@
+{
+  "id": "9368a9085f80141c699b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compliance-api-microsoft-365-out-of-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:52+00:00",
+  "title": "Compliance API transcripts of Microsoft 365 sessions are now generally available",
+  "published_at": "2026-09-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-microsoft-365-out-of-beta",
+  "description": "The Compliance API's local session endpoints are now generally available for Claude for Microsoft 365 sessions in Excel, PowerPoint, Word, and Outlook.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "6194dae16c806cd685d3a4c9e94d5644b26f037e83fa37cd6d6a3e427d1cd014",
+  "word_count": 60,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-microsoft-365-out-of-beta",
+  "last_checked_at": "2026-12-04T12:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Compliance API's local session endpoints are now generally available for Claude for Microsoft 365 sessions in Excel, PowerPoint, Word, and Outlook"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:57+00:00",
+  "content_updated_at": "2026-12-04T12:12:57+00:00",
+  "path": "articles/anthropic/2026/9368a9085f80141c699b",
+  "classification_input_hash": "2150144e40ab66084b34f7509d640075544639b0daf57807aa8532e08454caa3"
+}

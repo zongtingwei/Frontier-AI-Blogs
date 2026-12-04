@@ -1,0 +1,43 @@
+{
+  "id": "634d91fa4675e1170779",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-in-chrome-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:14+00:00",
+  "title": "Claude in Chrome is now generally available",
+  "published_at": "2026-08-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-in-chrome-generally-available",
+  "description": "Claude in Chrome is now out of beta and available on every paid plan.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d79d3d28313f5f72c293d5283c802de55cc6a0ada4fdd32042cbc91e923a7c48",
+  "word_count": 89,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-in-chrome-generally-available",
+  "last_checked_at": "2026-12-04T12:13:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A safety classifier validates each action before it's performed, and separate probes screen web content for prompt injection."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:19+00:00",
+  "content_updated_at": "2026-12-04T12:13:19+00:00",
+  "path": "articles/anthropic/2026/634d91fa4675e1170779",
+  "classification_input_hash": "71a1ca5ad2175c8de513685c4728916e90dfb049daefa16618fb385b508f24d5"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "289706f5b59c8cf98ad0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compliance-api-cowork-cloud-sessions",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:39+00:00",
+  "title": "Compliance teams can now get transcripts of Cowork sessions started on web or mobile",
+  "published_at": "2026-08-03",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-cowork-cloud-sessions",
+  "description": "Claude Enterprise organizations can retrieve transcripts of Cowork sessions started on web or mobile. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c231065af17872739ab0357c1616f800074ad65e1aec769357903704dfc381a8",
+  "word_count": 78,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-cowork-cloud-sessions",
+  "last_checked_at": "2026-12-04T12:13:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Enterprise organizations can retrieve the transcripts, in beta."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:45+00:00",
+  "content_updated_at": "2026-12-04T12:13:45+00:00",
+  "path": "articles/anthropic/2026/289706f5b59c8cf98ad0",
+  "classification_input_hash": "e3c2671c3ebeaf43115153f0ef5e267bf5f44be887a3adbd7d74368e74ae4fd2"
+}

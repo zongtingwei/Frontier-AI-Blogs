@@ -1,0 +1,43 @@
+{
+  "id": "f120d71fbae9237ae23f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/managed-agents-security-check-in-claude-code",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:06+00:00",
+  "title": "Check a Claude Managed Agents agent against our security guide with one command",
+  "published_at": "2026-10-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/managed-agents-security-check-in-claude-code",
+  "description": "Run /claude-api managed-agents-secure in Claude Code to compare a Claude Managed Agents agent's settings with Anthropic's published security guide.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ec856e613a0e0ad2d66eadaacd279e7f41a140b30c0bf8f09ad10ea699c47ce1",
+  "word_count": 48,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/managed-agents-security-check-in-claude-code",
+  "last_checked_at": "2026-12-04T12:12:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "compare a Claude Managed Agents agent's settings with Anthropic's published security guide. Before an agent goes to production, you get the check in one command"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:11+00:00",
+  "content_updated_at": "2026-12-04T12:12:11+00:00",
+  "path": "articles/anthropic/2026/f120d71fbae9237ae23f",
+  "classification_input_hash": "4847d176bb4f7aae2e11a56d22d28eafa65e3973d2605216cdb7bfe1030059d2"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "9a09d128cbd9959694b2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-outlook-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:46+00:00",
+  "title": "Claude for Outlook is now generally available",
+  "published_at": "2026-11-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-outlook-generally-available",
+  "description": "Claude for Outlook, the Claude add-in for your Outlook inbox and calendar, is now out of public beta and available on all paid plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "1f9ba425a783e12940062e9fdf843c8640ddd6f0728504870b243309f45e6f56",
+  "word_count": 140,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-outlook-generally-available",
+  "last_checked_at": "2026-12-04T12:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude can triage unread mail, summarize long threads, and draft replies"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:52+00:00",
+  "content_updated_at": "2026-12-04T12:12:52+00:00",
+  "path": "articles/anthropic/2026/9a09d128cbd9959694b2",
+  "classification_input_hash": "54f84794b9f913c419df9503f357157779f17c1929dcaf3eda40d89302da6558"
+}

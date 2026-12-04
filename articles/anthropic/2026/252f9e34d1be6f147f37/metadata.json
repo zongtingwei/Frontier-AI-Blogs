@@ -1,0 +1,43 @@
+{
+  "id": "252f9e34d1be6f147f37",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-reads-agents-md",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:41+00:00",
+  "title": "Claude Code now reads AGENTS.md when a project has no CLAUDE.md",
+  "published_at": "2026-09-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-reads-agents-md",
+  "description": "In a project with no CLAUDE.md, Claude Code now reads AGENTS.md instead, so projects that already keep their instructions there work as they are.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "f7cc0dc35f7bcf8f9c0ef9d298013ca4ef741f4a7ae75fe094f4333332b6d70c",
+  "word_count": 83,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-reads-agents-md",
+  "last_checked_at": "2026-12-04T12:13:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If your team keeps one instructions file for several coding tools, you don't need a second copy"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:48+00:00",
+  "content_updated_at": "2026-12-04T12:13:48+00:00",
+  "path": "articles/anthropic/2026/252f9e34d1be6f147f37",
+  "classification_input_hash": "a7df17baaeeef5e8040851e554314964e7371bab41cf3199cf0ccf4966d868ae"
+}

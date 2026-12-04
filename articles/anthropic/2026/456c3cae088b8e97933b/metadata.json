@@ -1,0 +1,43 @@
+{
+  "id": "456c3cae088b8e97933b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/mcp-tunnels-research-preview",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:27+00:00",
+  "title": "MCP tunnels are now available as a research preview",
+  "published_at": "2026-05-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mcp-tunnels-research-preview",
+  "description": "A research preview lets you connect Claude to MCP servers that live inside your private network.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ddd172847436eac23760a2d153d61e751af1b6a3e7af62101cb0a326cc060560",
+  "word_count": 58,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mcp-tunnels-research-preview",
+  "last_checked_at": "2026-12-04T12:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "They connect Claude to MCP servers inside your private network without opening inbound ports or exposing services to the public internet"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:32+00:00",
+  "content_updated_at": "2026-12-04T12:13:32+00:00",
+  "path": "articles/anthropic/2026/456c3cae088b8e97933b",
+  "classification_input_hash": "7b7bfe3cd0af52b176261729fb2353bda95c29629a56a05e575b4a2be5d7c5a9"
+}

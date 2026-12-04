@@ -1,0 +1,43 @@
+{
+  "id": "e88694bff23407673294",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:09+00:00",
+  "title": "Projects is now in beta on Team and Enterprise",
+  "published_at": "2026-11-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
+  "description": "The new Projects, where Claude runs related work as parallel threads, is now in beta on Team and Enterprise plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "b4be5e74843f8bedbe29fbca7956bfa248a6e8ce590ffc01ef7ebf499fbd27c3",
+  "word_count": 114,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
+  "last_checked_at": "2026-12-04T12:12:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Send Claude related work in one conversation, and Claude splits it into threads, runs them in parallel"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:15+00:00",
+  "content_updated_at": "2026-12-04T12:12:15+00:00",
+  "path": "articles/anthropic/2026/e88694bff23407673294",
+  "classification_input_hash": "eb0bd29f12e6a5de66ebcf4932968174145e02b703cb04f8ce84d2e0a88ff859"
+}

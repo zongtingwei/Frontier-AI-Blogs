@@ -1,0 +1,43 @@
+{
+  "id": "806954f36d2cfa70440c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-small-business",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:04+00:00",
+  "title": "Claude for Small Business is now available",
+  "published_at": "2026-05-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-small-business",
+  "description": "One toggle puts Claude to work in QuickBooks, PayPal, HubSpot, Canva, Docusign, Google Workspace, and Microsoft 365.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "23cefe13b26f10847123c7d6ae412974d9a8627e987b1d5bb46320a01faa75cd",
+  "word_count": 82,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-small-business",
+  "last_checked_at": "2026-12-04T12:13:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "pick the job, such as planning payroll, closing the month, or chasing invoices"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:09+00:00",
+  "content_updated_at": "2026-12-04T12:13:09+00:00",
+  "path": "articles/anthropic/2026/806954f36d2cfa70440c",
+  "classification_input_hash": "a1c7daf4553284928c61002d057ff706122cf6715a97e4d59dec3386087f3681"
+}

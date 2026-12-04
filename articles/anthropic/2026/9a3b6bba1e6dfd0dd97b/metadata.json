@@ -1,0 +1,43 @@
+{
+  "id": "9a3b6bba1e6dfd0dd97b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:46+00:00",
+  "title": "MCP servers now deliver skills",
+  "published_at": "2026-11-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
+  "description": "In beta, an MCP server can now bring its own skills. For Team and Enterprise members who sign in with /login, Skills over MCP is off until an admin turns it on.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "334b5441eb0daefdbf841a1ff6784ab4212eb2470209a3dda9c923ff7656c497",
+  "word_count": 319,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
+  "last_checked_at": "2026-12-04T12:12:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "MCP servers can now deliver skills alongside their tools, in beta."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:51+00:00",
+  "content_updated_at": "2026-12-04T12:12:51+00:00",
+  "path": "articles/anthropic/2026/9a3b6bba1e6dfd0dd97b",
+  "classification_input_hash": "892e6ee525b611a336c52e878a03f6e422e4c67721d665156b84d8dabb45d844"
+}

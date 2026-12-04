@@ -1,0 +1,43 @@
+{
+  "id": "c08623db4eadd8ff4fe8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-sonnet-5",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:28+00:00",
+  "title": "Claude Sonnet 5",
+  "published_at": "2026-06-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-sonnet-5",
+  "description": "Our most agentic Sonnet yet comes close to Claude Opus 4.8 at a lower price, and is the default on Free and Pro.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "04dc828fc612cd9eec0e42c8c8c6271a2aac09afb8a00c05e6e1c9bba3ca3d5c",
+  "word_count": 150,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-sonnet-5",
+  "last_checked_at": "2026-12-04T12:12:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "substantial gains over Sonnet 4.6 in reasoning, tool use, coding, and knowledge work"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:34+00:00",
+  "content_updated_at": "2026-12-04T12:12:34+00:00",
+  "path": "articles/anthropic/2026/c08623db4eadd8ff4fe8",
+  "classification_input_hash": "d407b1e34d9a2cf05d8341c558ac90c5b89eee19285acce81f7709363d770c88"
+}

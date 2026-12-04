@@ -1,0 +1,43 @@
+{
+  "id": "515ee85aebcd46720e0a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compliance-api-self-serve",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:22+00:00",
+  "title": "Compliance API is now self-serve",
+  "published_at": "2026-08-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-self-serve",
+  "description": "Admins of eligible standalone Claude API and Claude Platform on AWS organizations can now turn on the Compliance API in Claude Console.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "097d8eadc3b9916b47c145dd266d6d19fd52adc7018e3f617f0ca5f8dcdee3d1",
+  "word_count": 106,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-self-serve",
+  "last_checked_at": "2026-12-04T12:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now turn on the Compliance API yourself in Claude Console"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:27+00:00",
+  "content_updated_at": "2026-12-04T12:13:27+00:00",
+  "path": "articles/anthropic/2026/515ee85aebcd46720e0a",
+  "classification_input_hash": "ac6dada1bad824886045f43481676d13527aedebde3f62df584693b4cda05f14"
+}

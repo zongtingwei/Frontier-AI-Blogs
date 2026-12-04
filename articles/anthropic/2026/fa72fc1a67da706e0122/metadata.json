@@ -1,0 +1,43 @@
+{
+  "id": "fa72fc1a67da706e0122",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-tag-slack-connect",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Claude Tag is now supported in Slack Connect channels",
+  "published_at": "2026-10-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-tag-slack-connect",
+  "description": "Admins can let Claude answer in channels shared with another organization. It is off by default.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "310868a638eb4f2f02f2bd7fb94d40a4ef5dda4aec903c0815971b7ae25d2c64",
+  "word_count": 102,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-tag-slack-connect",
+  "last_checked_at": "2026-12-04T12:12:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "An Owner or [Claude Tag admin](https://claude.ai/admin-settings/claude-tag) can now let Claude answer in Slack Connect channels"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:08+00:00",
+  "content_updated_at": "2026-12-04T12:12:08+00:00",
+  "path": "articles/anthropic/2026/fa72fc1a67da706e0122",
+  "classification_input_hash": "27ab8f50ea7a76e4a51d9feb81fb471a67c8e55bae4cb5afd87c97a54aebb611"
+}

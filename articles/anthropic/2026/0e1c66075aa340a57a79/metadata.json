@@ -1,0 +1,43 @@
+{
+  "id": "0e1c66075aa340a57a79",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/managed-agents-scheduled-deployments",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:52+00:00",
+  "title": "Run Claude Managed Agents on a schedule",
+  "published_at": "2026-06-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/managed-agents-scheduled-deployments",
+  "description": "Scheduled deployments start a new agent session on a cron schedule, with no scheduler for you to build or host.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c66e8a0d5ccb6607b3e8caa4741e7da760e512cbcefda2cfe232dfff269fd0fd",
+  "word_count": 104,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/managed-agents-scheduled-deployments",
+  "last_checked_at": "2026-12-04T12:13:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A scheduled deployment runs a Claude Managed Agents agent on a cron schedule. Each time it fires, the agent starts a new session and completes its task"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:57+00:00",
+  "content_updated_at": "2026-12-04T12:13:57+00:00",
+  "path": "articles/anthropic/2026/0e1c66075aa340a57a79",
+  "classification_input_hash": "f7c5332499457c69f205c3ea1facce7e1c243532facd1d0194c519a7959d490b"
+}

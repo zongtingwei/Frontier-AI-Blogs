@@ -1,0 +1,45 @@
+{
+  "id": "d6cfbbaee6ce130d849c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-ultrathink",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:19+00:00",
+  "title": "Type ultrathink to run one turn at xhigh effort",
+  "published_at": "2026-10-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-ultrathink",
+  "description": "In the terminal, ultrathink can raise that turn to xhigh effort on supported models without changing your session's setting.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "7f055ee62d9b207b8a627a07a871c0291a3ea7c0e0eee5284547c633e904d0c9",
+  "word_count": 112,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-ultrathink",
+  "last_checked_at": "2026-12-04T12:12:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "ultrathink can now raise that turn to `xhigh` effort on Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, and Claude Fable 5.1 through the Claude API",
+    "productivity": "Typed in the terminal, `ultrathink` can now raise that turn"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:24+00:00",
+  "content_updated_at": "2026-12-04T12:12:24+00:00",
+  "path": "articles/anthropic/2026/d6cfbbaee6ce130d849c",
+  "classification_input_hash": "d73d91efb90c5a8f767bb560ff472aec84a2716fa193a684764da0053f57f7ed"
+}

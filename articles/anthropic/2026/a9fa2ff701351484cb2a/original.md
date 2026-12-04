@@ -1,0 +1,7 @@
+# Set up your own IP allowlist in the Claude Console
+
+Source: https://claude.com/changelog/ip-allowlist-self-serve
+
+You can now limit where your organization's API keys work by setting up an IP allowlist in the [Claude Console](https://platform.claude.com/settings/identity). If a key leaks, requests to covered services from addresses outside your list are refused, which makes the key much harder to use. Add IPv4 and IPv6 addresses or CIDR ranges, up to 1,000 per organization.
+
+An allowlist limits where a key works but not for how long, so pair it with a short key expiration or Workload Identity Federation. IP allowlists are in beta, and Claude Enterprise admins can manage their own the same way, without going through Anthropic.

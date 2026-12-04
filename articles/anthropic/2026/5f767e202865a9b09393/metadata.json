@@ -1,0 +1,45 @@
+{
+  "id": "5f767e202865a9b09393",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-tag-reads-the-channel",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:18+00:00",
+  "title": "Claude Tag now replies with the channel's context in mind",
+  "published_at": "2026-08-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-tag-reads-the-channel",
+  "description": "Claude Tag now reads the whole channel before it decides whether to jump in.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "aaa82d23e3490f52c5abc8c3de53ce3315bfac606ac8d6f51f8adbe2dde70c00",
+  "word_count": 65,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-tag-reads-the-channel",
+  "last_checked_at": "2026-12-04T12:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "it now uses context from across the entire channel, its memory, and your standing instructions",
+    "productivity": "It's about 30% better at knowing when to respond and when to stay quiet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:23+00:00",
+  "content_updated_at": "2026-12-04T12:13:23+00:00",
+  "path": "articles/anthropic/2026/5f767e202865a9b09393",
+  "classification_input_hash": "f6d0814ef67baa9a6d746b99e148e971060bb19b92270efb307c5f77abf927cb"
+}

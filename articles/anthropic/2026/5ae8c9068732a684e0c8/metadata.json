@@ -1,0 +1,43 @@
+{
+  "id": "5ae8c9068732a684e0c8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/cache-diagnostics-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:18+00:00",
+  "title": "Cache diagnostics tells you why a prompt cache missed",
+  "published_at": "2026-05-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cache-diagnostics-beta",
+  "description": "A new public beta reports where your prompt diverged from the previous turn, so a cache miss is no longer a guess.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "f4d3289b5284b1424b6851693c1b1a48a01e50e793a07c829d97cb00bf4989c8",
+  "word_count": 77,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/cache-diagnostics-beta",
+  "last_checked_at": "2026-12-04T12:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Pass `diagnostics.previous_message_id` on a Messages request and the API reports a `cache_miss_reason` that shows whether the model, system prompt, tools, or messages changed from the previous turn."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:24+00:00",
+  "content_updated_at": "2026-12-04T12:13:24+00:00",
+  "path": "articles/anthropic/2026/5ae8c9068732a684e0c8",
+  "classification_input_hash": "29ff49723210287d406d1eb3859dc1e04a5500a7734ede482f9c27f5271f8e3a"
+}

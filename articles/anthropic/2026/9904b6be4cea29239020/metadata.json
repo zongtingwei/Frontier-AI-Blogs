@@ -1,0 +1,45 @@
+{
+  "id": "9904b6be4cea29239020",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-security-plugin-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:48+00:00",
+  "title": "Vulnerability scanning in Claude Code",
+  "published_at": "2026-07-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-security-plugin-beta",
+  "description": "Claude Security now runs in Claude Code as a beta plugin that finds and verifies vulnerabilities, then drafts patches for you to apply.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "840a6276fdf7bc93f24444432cff68af77023566b396f7c3cdb5187c8018e4fd",
+  "word_count": 105,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-security-plugin-beta",
+  "last_checked_at": "2026-12-04T12:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The plugin maps your repository, sends agents to look for vulnerabilities, and has separate agents verify each finding.",
+    "productivity": "It can also draft fixes as patch files that you review and apply yourself."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:54+00:00",
+  "content_updated_at": "2026-12-04T12:12:54+00:00",
+  "path": "articles/anthropic/2026/9904b6be4cea29239020",
+  "classification_input_hash": "c59c2431cffc8da0a312b1ea77049e6c5ae6a94bbefb37d579ccfcf47a20f2f0"
+}

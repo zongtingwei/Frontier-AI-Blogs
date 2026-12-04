@@ -1,31 +1,1985 @@
 {
-  "checked_at": "2026-12-04T02:41:01+00:00",
+  "checked_at": "2026-12-04T12:28:10+00:00",
   "scope": "all",
-  "total": 10574,
-  "reviewed": 10574,
+  "total": 10847,
+  "reviewed": 10847,
   "pending": 0,
-  "changed": 2,
+  "changed": 242,
   "topics": {
-    "llm": 3306,
-    "productivity": 6226,
-    "life-sciences": 528
+    "llm": 3429,
+    "productivity": 6379,
+    "life-sciences": 529
   },
   "changes": [
     {
-      "article_id": "a2cadac0f94d0864a5cd",
-      "title": "Gemini Omni Flash Model Card",
+      "article_id": "c39ed457b35fe32f338a",
+      "title": "Approve 1Password sign-ins for Claude's browser tasks",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8b3b031eadd3b4524699",
+      "title": "Access Transparency is now available",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "62505e48c8fee93544ca",
-      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+      "article_id": "7fdedca4de2621f128af",
+      "title": "Manage Claude Enterprise members with the Admin API",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f0d84457b9dde10b6ee9",
+      "title": "Manage your organization from the ant CLI or any SDK",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "35964deb5c7a8cfef70d",
+      "title": "Agent Skills moves to the Agentic AI Foundation",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "089620e54bb632b0181c",
+      "title": "Claude Enterprise Analytics API now reports cost",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "beb751d6e9d92dfef99a",
+      "title": "Claude Enterprise Analytics API changes session counting",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "85eb404b9618b94df778",
+      "title": "Analytics Chat is now generally available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7650434a4f67c7bd11fa",
+      "title": "Manage agents as code with ant apply",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "25251f920d0272bb9a3f",
+      "title": "Set an expiration date on API keys",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "238be1c88101f2ecc3b9",
+      "title": "Higher API rate limits and three simpler usage tiers",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "18ad8f176209dd9c9a3e",
+      "title": "API version 2026-10-21 and new major SDK versions",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "edf4ce448cfa624bc6a8",
+      "title": "Artifacts for organizations with Claude Code Zero Data Retention",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e01c7977813d0d600442",
+      "title": "Claude for Legal gets a gallery of artifacts",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8f8a5524628b098d8be9",
+      "title": "/auto-mode-setup is now supported on Amazon Bedrock, Google Cloud, and Microsoft Foundry",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4b32dda7fc61f8ff5b20",
+      "title": "MCP tools start background tasks",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d12241f3503fda03f8ca",
+      "title": "Block files and email from Claude by sensitivity label",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "84ce37351d840da80413",
+      "title": "Your agent can now read and act in a browser your app hosts",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5ae8c9068732a684e0c8",
+      "title": "Cache diagnostics tells you why a prompt cache missed",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1cae24c803438c406a04",
+      "title": "Cache diagnostics is now out of beta",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4b122b71c4ee2b92ac1c",
+      "title": "Quiz, translation, and link cards on mobile",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7b727a53bf68b258e1a1",
+      "title": "Centralized management is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5a69c823b0bf69b6326b",
+      "title": "The Claude in Chrome side panel is now a Cowork session",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "25e023ffd749d7f7b0d2",
+      "title": "Claude Academy is now available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "822b86400f4ea78f6d46",
+      "title": "Claude API adds ramp limits",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f741799dee14d763f53a",
+      "title": "Manage Claude Code deployments on your cloud provider with the Claude apps gateway",
       "before": [],
       "after": [
         "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6e9247b666d37266cf77",
+      "title": "Claude auto-connect is now generally available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c746afa0a8e837c20f69",
+      "title": "Three new role-based Claude certifications",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "eb9a8f8fed17a1d708fb",
+      "title": "Agent view is now available in Claude Code",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0c9e923aa85881e3f9ff",
+      "title": "Claude Code can turn its work into shareable artifacts",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c01ab1ab932c1aac122c",
+      "title": "Auto mode is becoming the default mode in Claude Code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4e2254c06be37a438d93",
+      "title": "Claude Code's file tools can refuse edits outside your working directories",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "858dc1857981d19b0fed",
+      "title": "Enterprise custom roles now cover cloud sessions and Remote Control",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d8716536654b589599ba",
+      "title": "Code Mode trims tool output",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "fc4b373ad1f91614effa",
+      "title": "Admins can block specific models in Claude Code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9d3abd60c14658c51a97",
+      "title": "Claude Code can now keep working instead of stopping at a permission prompt",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "61c8d7575c4b70d87798",
+      "title": "See your changes in a diff panel in Claude Code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0a30a0c78a88ab72b182",
+      "title": "Dynamic workflows let Claude Code run hundreds of subagents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "067ff432cd2f49dcaa22",
+      "title": "Fast mode in Claude Code is now supported on Google Cloud",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b953bf2e2d3b4cbf23cd",
+      "title": "Set a goal and Claude Code keeps working until it is met",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "be09b19c3e97baafce76",
+      "title": "Claude Code now summarizes long conversations you leave idle",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "83dd06968675060dfe63",
+      "title": "Organizations can give every Claude Code user the same MCP servers",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "90cf8703f95239409289",
+      "title": "Admins can now cap the effort level in Claude Code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0bf83365eeef6fc4df6c",
+      "title": "Claude Code keeps working while an MCP server runs a long job",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "62ece83077a3358bc6ee",
+      "title": "Organizations can curate Claude Code's model list and show contracted prices",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "31b1b91d9187d5b65f90",
+      "title": "You can now customize what Claude Code does with mods",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "941f1b2c78336dd7851d",
+      "title": "A mod can now let read-only tool calls through and ask a person about the rest",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e63dc34b40709888cc1a",
+      "title": "The Monitor tool is now supported on Amazon Bedrock, Google Cloud, and Microsoft Foundry",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "25afda4cb1cd72f9a422",
+      "title": "Claude Code's redesigned projects are now available in beta",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "252f9e34d1be6f147f37",
+      "title": "Claude Code now reads AGENTS.md when a project has no CLAUDE.md",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ddd7baa69c454602847f",
+      "title": "Chromium can now run inside Claude Code's sandbox on Linux",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "cffe713a9de0bbe71acc",
+      "title": "Run Claude Code sessions on your own compute",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "fba6b58be2c4a40a88fb",
+      "title": "Claude Code settings by group",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0d77275fad17816f4a4c",
+      "title": "/skill-doctor shows what your skills cost",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "01350c0ba42350992d96",
+      "title": "Claude Code's native downloads are smaller, and it uses less memory",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "cb256239c5c702dd490d",
+      "title": "Forked subagents in Claude Code now start out knowing your conversation",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "16a76ebbd7dd0c46d389",
+      "title": "Your claude.ai skills and plugins come with you to Claude Code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d6cfbbaee6ce130d849c",
+      "title": "Type ultrathink to run one turn at xhigh effort",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b3a8c5ec9d12b721fff0",
+      "title": "Claude Dashboards and Claude Motion are now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "00b846b756eccf3b61d6",
+      "title": "Claude Dashboards is now generally available as Claude Data",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a69222cf383b611e48be",
+      "title": "Claude Design now follows your design system",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4bb23473cbbabc2bf226",
+      "title": "Claude Desktop is now available on Linux",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b5db9fdcb7fc4bb39497",
+      "title": "The full Claude Desktop app is now available on AWS, Google Cloud, and Microsoft Foundry",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8bf426e25d70c1b41f68",
+      "title": "Submit plugins to the Claude directory with a new submission portal",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a7f119d9310e5d48b48d",
+      "title": "Claude Duet is now available as a research preview",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "c8b1d5b17f8df8c1b76e",
+      "title": "Claude Fable 5.1 and Claude Mythos 5.1",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d88172f68122de3449fa",
+      "title": "Claude Fable 5.2 and Claude Mythos 5.2",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b1e2ec8435621666313f",
+      "title": "Claude Fable 5 and Claude Mythos 5",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "70b3747c8599b33cf9b7",
+      "title": "Claude for Excel, PowerPoint, and Word are now generally available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0aa02f3d4e92e4f999b6",
+      "title": "Claude for Financial Advisors is now available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "58ff9e1ec341203d389c",
+      "title": "Claude now works inside Google Docs, Sheets, and Slides",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "64944bf1fdff052d3d0c",
+      "title": "Claude Code and Cowork are now available in Claude for Government",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "75e3a53dd2d606e9e808",
+      "title": "Claude for Manufacturing is now available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9a09d128cbd9959694b2",
+      "title": "Claude for Outlook is now generally available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "806954f36d2cfa70440c",
+      "title": "Claude for Small Business is now available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0a67f07a08836dbc9c96",
+      "title": "Claude for Small Business adds 27 integrations",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8c262468b9814b717934",
+      "title": "Claude for Teachers is free for verified US K-12 educators",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "380a1acb9777745f9ca7",
+      "title": "Claude for Teachers is now available to US K-12 schools and districts",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3ba5eb5d4b1f33284db3",
+      "title": "Claude Haiku 5.5",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "634d91fa4675e1170779",
+      "title": "Claude in Chrome is now generally available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1001c937b4b3cf86f735",
+      "title": "Claude in Microsoft Foundry is now generally available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "27de98054af953bc1680",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in beta",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d4df04b1babcd4eadfbe",
+      "title": "Claude Meetings is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0b1e7777bb0c8627e8dc",
+      "title": "Claude Models on Google Cloud is now available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "939d3759f9be21d32d5f",
+      "title": "Claude Mythos 5 is now available in Claude Security",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ddcbbde86ec5e25fce97",
+      "title": "Claude Opus 4.1 is now retired",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ca260a09aa3144fae2f7",
+      "title": "Claude Opus 4.5 is now deprecated",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ee7d788615a17e3a9e9f",
+      "title": "Claude Opus 4.8",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ef15acbc170a6cf3dba2",
+      "title": "Claude Opus 5",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "83aa29ad46607306ded2",
+      "title": "Claude Opus 5.5",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "11fd06ee63a70728fdfb",
+      "title": "Claude Platform on AWS is now generally available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "35364b1503f2b0aadfe6",
+      "title": "Test whether a change made a plugin better or worse with claude plugin eval",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e88694bff23407673294",
+      "title": "Projects is now in beta on Team and Enterprise",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "302591b404da69a4fd79",
+      "title": "Work with your Gmail attachments in Claude",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5a251afc448ff2de1c0d",
+      "title": "Claude Science is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4d94be3261a3723a3240",
+      "title": "Access to Claude Science is moving into Claude",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "38a3734ac42b6fd646b7",
+      "title": "Claude Security keeps scanning as your code changes",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9904b6be4cea29239020",
+      "title": "Vulnerability scanning in Claude Code",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "eb588ba26bd8b5dac362",
+      "title": "Claude Security plugin triages findings",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a4b3781b07dc1f3240fb",
+      "title": "Claude Security is now available in public beta for Enterprise",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "1470e9da46e9ca76cb47",
+      "title": "Claude Sheets is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c21768760a15fed0bd76",
+      "title": "Claude Ship is now available in beta",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e5241eebe4da0920c01e",
+      "title": "Claude Sonnet 4.5 retires on November 30",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "41b4e719102ec9d44b65",
+      "title": "Claude Sonnet 4.5 is now retired",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d381a8eac67954884ea0",
+      "title": "Claude Sonnet 4.6 leaves the model selector December 8",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "c08623db4eadd8ff4fe8",
+      "title": "Claude Sonnet 5",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9b3041f605384154769b",
+      "title": "Claude Sonnet 5.5",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "bca831078e00c85efef4",
+      "title": "Set up Claude for a public Slack channel before it joins",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "33fb3186823967463d07",
+      "title": "Claude Tag API is now available to manage Slack settings from code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a2ec799d8ea84bcd7cbc",
+      "title": "Claude Tag is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "2ea96f8271d901b6c57c",
+      "title": "Use your own connectors with Claude Tag in channels",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5f767e202865a9b09393",
+      "title": "Claude Tag now replies with the channel's context in mind",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "fa72fc1a67da706e0122",
+      "title": "Claude Tag is now supported in Slack Connect channels",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5143175819308316c3ec",
+      "title": "Claude Whiteboards is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b0805506b43cecb4cc97",
+      "title": "Code Review is now generally available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "620651b306a25e7ee4d0",
+      "title": "Code Review now has three review levels",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4d8d3ac732e7ce2d4e49",
+      "title": "Build shopping and merchant agents from a working blueprint",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d3835bdb74f1f75568c3",
+      "title": "Your app can now decide when a conversation gets summarized",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "19215112c35fd466a7d6",
+      "title": "Over 100 Claude Compliance API integrations",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "1a848f81bdf8968fccb1",
+      "title": "Compliance teams can now get transcripts of Claude in Chrome sessions",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "1fad1ad0c50f28c1c395",
+      "title": "The Compliance API returns Claude Tag sessions",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "289706f5b59c8cf98ad0",
+      "title": "Compliance teams can now get transcripts of Cowork sessions started on web or mobile",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "1da24b3bd3d560fbe2ce",
+      "title": "Compliance teams can now get transcripts of sessions on people's own machines",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9368a9085f80141c699b",
+      "title": "Compliance API transcripts of Microsoft 365 sessions are now generally available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "99e3cf45513bf60b9467",
+      "title": "Introducing integrations with 28 security and compliance tools",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "515ee85aebcd46720e0a",
+      "title": "Compliance API is now self-serve",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "767ce3b4c47b4be16632",
+      "title": "Compliance API session transcripts are now out of beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8b06abf56ead4c63b31c",
+      "title": "Background mode for computer use",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9af0a2af66470f6ee9df",
+      "title": "Computer use in beta for Team and Enterprise",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4d90b5122f8653acf8ae",
+      "title": "Computer use is now generally available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "337f729859b71874db6a",
+      "title": "See how your connector performs across Claude",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "925986c3aedf1d5ac433",
+      "title": "Claude Cowork and chat are now one Claude",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "231aee45db122f9ce979",
+      "title": "Claude Cowork now makes standard artifacts",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "686d23777c1aa69eb13e",
+      "title": "Claude gets its own browser in Cowork",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "32bc6a36e8375a5aa4ea",
+      "title": "Claude Cowork now supports EDR sensors",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8e7af5ee92b3fac9f4fc",
+      "title": "Claude Cowork is now available on web and mobile",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "adc109e61dd7a623150a",
+      "title": "New connectors for Blender, Adobe, Ableton, and other creative tools",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c8253e5063908ed1e666",
+      "title": "Grant admin permissions without making someone an Owner",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a3495dd2820a913978af",
+      "title": "The Cyber Verification Program now has three access tiers",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "86809d8e5b7aff561668",
+      "title": "Design and Slides in beta on Claude Desktop with a third-party provider",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "badcdc4fd7455e9e099c",
+      "title": "Ask for designs, decks, and docs in any conversation",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "86f131b2f39f97edb679",
+      "title": "Admins can block outside Claude accounts in Claude Desktop",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b8642ee40317de8f166a",
+      "title": "Enterprise Admin Console now manages Claude Desktop on third-party clouds",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "08b87afa6242f1c5d394",
+      "title": "Claude Desktop's browser now lets you allow a site to reach your local network",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ad815546cee5c99d3c51",
+      "title": "Claude Docs, Slides, and Design are now out of beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "97d11cc0be0496c53eb1",
+      "title": "Earlier Claude Security version retires",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "370a4b9879eab5b36f51",
+      "title": "Explore the Anthropic Economic Index from inside Claude",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c3483b51151ab1c01e44",
+      "title": "Highlight part of a draft and Claude edits it right there",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ba341b9c7961ff32d930",
+      "title": "Enterprise Admin Console adds Claude Code and Claude for Excel, PowerPoint, Word, and Outlook",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e4edbb4dc4851c4976dc",
+      "title": "Enterprise Frontier Safeguards (EFS) is now in public beta",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0632fadba82a2090f9ea",
+      "title": "Give teams access to connectors automatically through your identity provider",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6600a56af96a0eea5a24",
+      "title": "Enterprise-managed authorization for connectors is now generally available",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "f2ce8794c5812cf1616e",
+      "title": "The security center is now available in beta for Claude Enterprise",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "27185f2affc42e8111a4",
+      "title": "More visibility and control over Claude spend for admins",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b5da3cadd132af88464a",
+      "title": "Let the API pick the fallback model after a refusal",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "2418ad9753f74fb88b46",
+      "title": "Fast mode is now available for Claude Fable 5.2",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8c673b2084a64edbde05",
+      "title": "Fast mode now supports Claude Opus 4.7",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "62d57a203574d9e775ee",
+      "title": "Fast mode for Claude Opus 4.8 is three times less expensive",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6adb268fe24a414d90ab",
+      "title": "Fast mode for Claude Opus 4.8 ends on November 30",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "58822a6545818bde72ee",
+      "title": "Fast mode now runs on Claude Opus 5",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8f3e5c5adcc7793b6456",
+      "title": "Fast mode for Claude Opus 5.5 leaves research preview",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7df5aede5692db8a4f3e",
+      "title": "Files API, Skills API, and Enterprise user management are now out of beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6306d6a7efebc808e724",
+      "title": "11 partner connectors for Claude for Financial Advisors",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "fb1813c85417b7ec31bb",
+      "title": "Ten ready-to-run agents for financial services",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "76ad03faef3513544778",
+      "title": "HIPAA coverage for local Claude Code and Claude Cowork",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "606d29d2755e1f6952c5",
+      "title": "HIPAA configuration is now self-serve",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8135256ef89c72df6ad5",
+      "title": "Long idle conversations get summarized in VS Code and the desktop app",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "36d3670e6ff39286b63f",
+      "title": "In-app surveys ask your team how Claude is helping",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c189f231fb7bca86e379",
+      "title": "Your security tools can now check prompts before they reach Claude",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7df08757440b0b0a2fd8",
+      "title": "Inference hooks, which check prompts before they reach Claude, are now out of beta",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "648ca35a1e4887c64371",
+      "title": "Install Claude artifacts as apps",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0c60bb4a980e18a31207",
+      "title": "Interactive connectors can now open the whole tool in Claude",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a9fa2ff701351484cb2a",
+      "title": "Set up your own IP allowlist in the Claude Console",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b90aa4f7a84aa543ff69",
+      "title": "Claude now connects to legal software with 20+ connectors and 12 plugins",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "2f585b484aa88d978058",
+      "title": "The Life Sciences Verification Program opens to teams and institutions",
+      "before": [],
+      "after": [
         "life-sciences"
+      ]
+    },
+    {
+      "article_id": "f86c1b16bcaf59354d72",
+      "title": "Claude Managed Agents can now run routine tool calls automatically",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "89c78f56f6d6659d7a27",
+      "title": "Build self-improving agents with dreaming in Claude Managed Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "413f27a5a488469ab257",
+      "title": "Claude Managed Agents now supports dynamic workflows for large jobs",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0ac93a0fa122cc37d185",
+      "title": "Memory is now available on Claude Managed Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "89ccbee91af879d969fc",
+      "title": "Claude Managed Agents can now delegate to specialist agents and grade the work",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b065c0e3bfdcf07031a2",
+      "title": "Agent security with Claude Managed Agents and NVIDIA",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0e1c66075aa340a57a79",
+      "title": "Run Claude Managed Agents on a schedule",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f120d71fbae9237ae23f",
+      "title": "Check a Claude Managed Agents agent against our security guide with one command",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fb9dd3a0beb93ff1a743",
+      "title": "Self-hosted sandboxes for tool execution in Claude Managed Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "046b792fcbb07365e7ae",
+      "title": "Set spend limits on your sessions in Claude Managed Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f40069cdeed2e027169f",
+      "title": "Choose which websites a Claude Managed Agents agent can read",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "75bc8c8e6aafec8a9e74",
+      "title": "MCP's fifth spec release lets servers run on serverless and edge infrastructure",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8c26d6e66b85345aa001",
+      "title": "MCP elicitation is now generally available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9a3b6bba1e6dfd0dd97b",
+      "title": "MCP servers now deliver skills",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "456c3cae088b8e97933b",
+      "title": "MCP tunnels are now available as a research preview",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "da8aed551595633247c5",
+      "title": "Memory now works across chat and Cowork, and you decide what is in it",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "94934da2b42d407e900a",
+      "title": "Claude's memory is now a set of entries, not a daily summary",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5968318e5a06068c683d",
+      "title": "Agents no longer have to resend the whole conversation on every turn",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f33a077550d34a95268b",
+      "title": "Messages API requests can now be up to 128 MB",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "448cdad40675f29b3344",
+      "title": "The Microsoft 365 connector can now write, not just search",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "407cad9f2ec87786bcc0",
+      "title": "Connect a personal Microsoft account to Claude",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "95e83a5f41592ba8a7fa",
+      "title": "Change effort and instructions partway through a long conversation",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7494549b6a7ab8963b87",
+      "title": "Change instructions mid-conversation and keep your cache",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6440910907971001861d",
+      "title": "Add or remove tools mid-conversation and keep your cache",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "445922333f5c9e6140a6",
+      "title": "Enterprise admins can now control model access for their team",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "18b4ccdc4e9a23349838",
+      "title": "The Model Hardware Standard is now available as a research preview",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "04b7ac5c550012131f8e",
+      "title": "Monthly API credits now come with Max, Ultra, and Team plans",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "cd0840a39c2cdc292d74",
+      "title": "Network secrets for Claude Code",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "191beaf4e51d2ac31189",
+      "title": "Claude for Nonprofits adds a plugin for fundraising, marketing, and hiring",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b642fb2dd75f9d678028",
+      "title": "Trace API requests and agent sessions with OpenTelemetry",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d5060477c1f25d3114b2",
+      "title": "OSS Scanner is now available for open-source projects",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "dac6a8763631fd1d42ab",
+      "title": "Personal Finance in Claude is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0ebf437038886fa63816",
+      "title": "Plugins auto-connect at Claude login",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "45a15888aa76daf009c5",
+      "title": "Plugins are now available in chat",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "f250ac89f874d1df568a",
+      "title": "Plugins, skills, and connectors move to one Plugins page",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8941c2dd086edbdd94ae",
+      "title": "Plugins page starts rolling out to Team plans",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "31ed7a1049daaa3e5001",
+      "title": "Project tags show Claude Enterprise spend by cost code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c42d1a50a52cc4fa24b9",
+      "title": "Publish to your organization's library",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6156d691f052b4f60318",
+      "title": "Python SDK 1.0",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d8a75ef77d13f9782e95",
+      "title": "Record a skill in Claude Cowork",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "510ac2dfb43721b7345d",
+      "title": "Refusal responses now say why",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f08b093992d65e6fc7e5",
+      "title": "Salesforce in Claude is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ffa5eaee94885cbf247c",
+      "title": "The Python and TypeScript SDKs now run the tool loop for browser and computer use",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d87c2752850002db38c9",
+      "title": "Block files and email by sensitivity label, now generally available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c16aee7d5fd4bea3762c",
+      "title": "You can now share plugins",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9af74277b8abc422d2e6",
+      "title": "Share skills with groups",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "358be18b3566e5a649ed",
+      "title": "Share project threads by link",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c1f3620681f5c24b04b9",
+      "title": "Sign a member out of Claude by API",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a5e1f4dfd2721c4d485b",
+      "title": "Scan skills and plugins for malicious content on Enterprise plans",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "306cc12055dc545a1dc1",
+      "title": "Smart reports are now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "03a55c91451757cfceb3",
+      "title": "Smart reports show what a team gets done with Claude and what it costs",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "99343fbce0834dd1ba8c",
+      "title": "Claude Sonnet 4 and Claude Opus 4 are now retired",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5b3eedeff723719e2c9a",
+      "title": "Cache reads on Claude Sonnet 5.5 now cost half as much",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "447aff15a00ad923c39a",
+      "title": "Manage spend limits through the Claude Enterprise Admin API",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "fb02f321e94e7bedab39",
+      "title": "Claude Tag analytics show which skills get used",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9d6e77a7b0534579353a",
+      "title": "See how many output tokens went to thinking",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "dddb5ca222bf77d8e754",
+      "title": "Change a tool's definition mid-conversation and keep your cache",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "025d4964d2434f5c3508",
+      "title": "Admins can now require a verified device for Remote Control in Claude Code",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9fff9d54c46d6e0273bf",
+      "title": "Unified Claude on by default on third-party clouds",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ae03f4ddcf44e58c3838",
+      "title": "Unified Claude is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "5197bc4c80d639612999",
+      "title": "Unified Claude is now generally available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "fcb1d388553f826b090d",
+      "title": "Unified Claude default-on for Enterprise",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ae7fd30645c96fbb1579",
+      "title": "Unified Claude is now available on Team plans",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8ff977a7d9fd0990603e",
+      "title": "The Usage and Cost Analytics API is now available in beta",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "635c539a9d780f31b47e",
+      "title": "Voice mode now runs on Claude Opus and Claude Sonnet and reaches your tools",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a7d7d77bfe82df910c39",
+      "title": "Workbench is now Playground",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7f2efa09593a221e5cd2",
+      "title": "Authenticate to the Claude API without static keys",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
       ]
     }
   ]

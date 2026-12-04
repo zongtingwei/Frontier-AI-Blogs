@@ -1,0 +1,43 @@
+{
+  "id": "7494549b6a7ab8963b87",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/mid-conversation-system-messages",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:08+00:00",
+  "title": "Change instructions mid-conversation and keep your cache",
+  "published_at": "2026-05-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mid-conversation-system-messages",
+  "description": "Send system messages after a user turn, so instructions can change in a long session without losing cache hits.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8065d3ff7023b2a92efa0b65a8c58219ea12859b83a939c845eaa357303f585d",
+  "word_count": 62,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mid-conversation-system-messages",
+  "last_checked_at": "2026-12-04T12:13:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can send a role: \"system\" message inside the messages array, after a user turn, and keep your prompt cache hits"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:14+00:00",
+  "content_updated_at": "2026-12-04T12:13:14+00:00",
+  "path": "articles/anthropic/2026/7494549b6a7ab8963b87",
+  "classification_input_hash": "322f00adbb550abfc3ee00ed6a2dfc38cbf89ca5c10540b57c6ac2dd66183084"
+}

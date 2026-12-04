@@ -1,0 +1,43 @@
+{
+  "id": "941f1b2c78336dd7851d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-mods-read-only-check",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:51+00:00",
+  "title": "A mod can now let read-only tool calls through and ask a person about the rest",
+  "published_at": "2026-10-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-mods-read-only-check",
+  "description": "A mod can now see when a tool reports its call as read-only, so a hook can let those calls through and ask about the rest.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4ce2abcbfa613bb6ae1e921c59871ded153fc514319b69aeea79b8d51fc975d4",
+  "word_count": 120,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-mods-read-only-check",
+  "last_checked_at": "2026-12-04T12:12:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A mod's `tool.check` event now has `e.isReadOnly`, set when the tool reports the call as read-only, so a hook can now let those calls through and ask about the rest."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:56+00:00",
+  "content_updated_at": "2026-12-04T12:12:56+00:00",
+  "path": "articles/anthropic/2026/941f1b2c78336dd7851d",
+  "classification_input_hash": "7e224b4b0e749dee0fd95a987b5d7d4084ca64ca83a412a45be5ca3641f42b0c"
+}

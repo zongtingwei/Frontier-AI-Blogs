@@ -1,0 +1,45 @@
+{
+  "id": "cb256239c5c702dd490d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-subagent-forking",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:22+00:00",
+  "title": "Forked subagents in Claude Code now start out knowing your conversation",
+  "published_at": "2026-08-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-subagent-forking",
+  "description": "A forked subagent inherits the full conversation and prompt cache, so it starts with everything you already covered.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "30fdaa45d3db5042a5116eabca23a5ecd027c038c8df69a2b0ea82bac46c1497",
+  "word_count": 66,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-subagent-forking",
+  "last_checked_at": "2026-12-04T12:12:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "inherits the full conversation and its prompt cache, instead of starting from a blank context",
+    "productivity": "agent spawns that aren't teammates also run in the background by default, so you can keep working while they go"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:28+00:00",
+  "content_updated_at": "2026-12-04T12:12:28+00:00",
+  "path": "articles/anthropic/2026/cb256239c5c702dd490d",
+  "classification_input_hash": "9db011c5dc8529dfad11854a00990a2946809a3972a0aee880ca6058f604958e"
+}

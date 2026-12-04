@@ -1,0 +1,43 @@
+{
+  "id": "5143175819308316c3ec",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-whiteboards-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:22+00:00",
+  "title": "Claude Whiteboards is now available in beta",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-whiteboards-beta",
+  "description": "Brainstorm with your team and Claude on one shared board, then turn it into a doc or a deck, or take it into another tool.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "7f1270b976b5e47d3e0ad54c0ba6754f07a746aa1fa2d16ae4c2676c9fddbe1a",
+  "word_count": 142,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-whiteboards-beta",
+  "last_checked_at": "2026-12-04T12:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In a retro, everyone adds their notes, and Claude can group them by theme and draft each person's action items."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:28+00:00",
+  "content_updated_at": "2026-12-04T12:13:28+00:00",
+  "path": "articles/anthropic/2026/5143175819308316c3ec",
+  "classification_input_hash": "043e8c7459b8cd8dff349a03f1c925eb1cc3ed96531ed82b06763ff90ad0b634"
+}

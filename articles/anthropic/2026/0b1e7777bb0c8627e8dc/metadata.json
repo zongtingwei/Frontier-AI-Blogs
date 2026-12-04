@@ -1,0 +1,43 @@
+{
+  "id": "0b1e7777bb0c8627e8dc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-models-on-google-cloud",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:54+00:00",
+  "title": "Claude Models on Google Cloud is now available",
+  "published_at": "2026-10-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-models-on-google-cloud",
+  "description": "The Claude API, operated by Anthropic, with Google Cloud IAM for access and Google Cloud Marketplace for billing.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "41534ecfd40e8d8612748e6acc185c2361e3a64d7ea49267d1af7e0b1fde273e",
+  "word_count": 97,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-models-on-google-cloud",
+  "last_checked_at": "2026-12-04T12:14:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It's the Claude API, run by Anthropic and reached through your Google Cloud project."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:00+00:00",
+  "content_updated_at": "2026-12-04T12:14:00+00:00",
+  "path": "articles/anthropic/2026/0b1e7777bb0c8627e8dc",
+  "classification_input_hash": "766fa8346576d5d490533093f71c5308094ac88cafcb0a1676d6a2de8ce05d34"
+}

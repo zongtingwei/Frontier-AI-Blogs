@@ -1,0 +1,43 @@
+{
+  "id": "64944bf1fdff052d3d0c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-government-desktop-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:12+00:00",
+  "title": "Claude Code and Cowork are now available in Claude for Government",
+  "published_at": "2026-07-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-government-desktop-beta",
+  "description": "Both are now in public beta in Claude for Government Desktop, delivered through a FedRAMP High authorized environment.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4df495d962e18e78ce598a2cd8159c3c9c54f4fcd1cf9dda3121a8dc1d9ed8b5",
+  "word_count": 91,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-government-desktop-beta",
+  "last_checked_at": "2026-12-04T12:13:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a team can modernize the software behind a public service or work directly with files on the desktop"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:18+00:00",
+  "content_updated_at": "2026-12-04T12:13:18+00:00",
+  "path": "articles/anthropic/2026/64944bf1fdff052d3d0c",
+  "classification_input_hash": "8ce17e70cbcbc2f7e747766313e8ab9a95ef0f3c28398d703750746b0abdd64d"
+}

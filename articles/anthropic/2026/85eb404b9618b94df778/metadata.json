@@ -1,0 +1,43 @@
+{
+  "id": "85eb404b9618b94df778",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/analytics-chat",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:00+00:00",
+  "title": "Analytics Chat is now generally available",
+  "published_at": "2026-04-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/analytics-chat",
+  "description": "On the Enterprise plan, you can now ask Claude plain-language questions about your organization's usage and get back a chart, table, or stat card.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "cb0b0ac9f89c5305a2ee9cfab90fc55082a7b245308701fa5f6b93d195bffec6",
+  "word_count": 106,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/analytics-chat",
+  "last_checked_at": "2026-12-04T12:13:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "ask Claude about your organization's usage in Analytics Chat instead of clicking through dashboard tabs or exporting data"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:05+00:00",
+  "content_updated_at": "2026-12-04T12:13:05+00:00",
+  "path": "articles/anthropic/2026/85eb404b9618b94df778",
+  "classification_input_hash": "1f908f564413301688312f6fa3523012c25c99a2b4c40f682c17f3243b02f529"
+}

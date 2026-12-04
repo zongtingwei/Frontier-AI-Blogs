@@ -1,0 +1,43 @@
+{
+  "id": "99343fbce0834dd1ba8c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/sonnet-4-and-opus-4-retired",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:48+00:00",
+  "title": "Claude Sonnet 4 and Claude Opus 4 are now retired",
+  "published_at": "2026-06-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/sonnet-4-and-opus-4-retired",
+  "description": "Requests to Claude Sonnet 4 and Claude Opus 4 on the Claude API now return an error.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "2c59f9aad4328c812d713b6a0be27fe28ccc5cbf7837b14dfed73ffd84e4c009",
+  "word_count": 63,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/sonnet-4-and-opus-4-retired",
+  "last_checked_at": "2026-12-04T12:12:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Sonnet 4 (`claude-sonnet-4-20250514`) and Claude Opus 4 (`claude-opus-4-20250514`) are now retired, and all requests to them on the Claude API return an error"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:53+00:00",
+  "content_updated_at": "2026-12-04T12:12:53+00:00",
+  "path": "articles/anthropic/2026/99343fbce0834dd1ba8c",
+  "classification_input_hash": "330d0300f6e8fc3c0d40158a3e3934156141c05c5aa8afed844cc892a012a4d7"
+}

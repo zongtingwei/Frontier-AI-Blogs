@@ -1,0 +1,45 @@
+{
+  "id": "c39ed457b35fe32f338a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/1password-for-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:26+00:00",
+  "title": "Approve 1Password sign-ins for Claude's browser tasks",
+  "published_at": "2026-07-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/1password-for-claude",
+  "description": "In beta on Mac, Claude can now use logins stored in 1Password to finish browser tasks that need a sign-in, without seeing the password.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "aff03ac8d8a0e4e613397c97187a912ac5bd713a0211e9d67ab0f9569c4ad971",
+  "word_count": 122,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/1password-for-claude",
+  "last_checked_at": "2026-12-04T12:12:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When Claude reaches a login, 1Password shows which item Claude requested, and you approve, swap, or deny it with biometrics.",
+    "productivity": "Claude can now sign in with your 1Password logins during browser tasks, so a task doesn't stall at a login screen."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:31+00:00",
+  "content_updated_at": "2026-12-04T12:12:31+00:00",
+  "path": "articles/anthropic/2026/c39ed457b35fe32f338a",
+  "classification_input_hash": "7891cf8d27fafb38c2caa77729442454556913e212877d5e518362a178ff5862"
+}

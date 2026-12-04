@@ -1,0 +1,45 @@
+{
+  "id": "eb9a8f8fed17a1d708fb",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-agent-view",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:09+00:00",
+  "title": "Agent view is now available in Claude Code",
+  "published_at": "2026-05-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-agent-view",
+  "description": "Run several Claude Code sessions in parallel, send them to the background, and see which ones need you, from one screen in the Claude Code CLI.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d43cef2316b042ef681b47f4b57af8f4380339912d9d76f02c01f1ccc0379ba9",
+  "word_count": 124,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-agent-view",
+  "last_checked_at": "2026-12-04T12:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "run multiple Claude Code sessions in parallel without losing track of them",
+    "productivity": "Each row shows the session, its last response, and when you last touched it. Select a row to peek at the last turn and answer inline"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:14+00:00",
+  "content_updated_at": "2026-12-04T12:12:14+00:00",
+  "path": "articles/anthropic/2026/eb9a8f8fed17a1d708fb",
+  "classification_input_hash": "425ee0ec8792b815e9e86e71086c51354973e393f58e56bb6eedf4cd38f05e61"
+}

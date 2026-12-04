@@ -1,0 +1,45 @@
+{
+  "id": "448cdad40675f29b3344",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/microsoft-365-connector-write-tools",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:28+00:00",
+  "title": "The Microsoft 365 connector can now write, not just search",
+  "published_at": "2026-07-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/microsoft-365-connector-write-tools",
+  "description": "Claude can now send email, manage calendar events, and update files in OneDrive and SharePoint, with write tools turned on.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c1cc9464fe995f4aa44042e3973c518753cf339cfac3b75dbfece3db94a06de6",
+  "word_count": 90,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/microsoft-365-connector-write-tools",
+  "last_checked_at": "2026-12-04T12:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Turn on write tools and Claude can also act",
+    "productivity": "draft, send, and organize email, manage events on your calendar, change mailbox settings, and create or update files in OneDrive and SharePoint"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:33+00:00",
+  "content_updated_at": "2026-12-04T12:13:33+00:00",
+  "path": "articles/anthropic/2026/448cdad40675f29b3344",
+  "classification_input_hash": "08c2cfe143bfbbb112c2064fa3ce4e0f348559e35c17418f2e1c986da239bf70"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ddcbbde86ec5e25fce97",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-opus-4-1-retired",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:14+00:00",
+  "title": "Claude Opus 4.1 is now retired",
+  "published_at": "2026-08-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-opus-4-1-retired",
+  "description": "Requests to Claude Opus 4.1 on the Claude API now return an error.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a7bc1bee966d562d0130d8db9d38c24309e0ca3106cd55e9d4c181590d929b22",
+  "word_count": 49,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-opus-4-1-retired",
+  "last_checked_at": "2026-12-04T12:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "requests to `claude-opus-4-1-20250805` on the Claude API return an error"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:20+00:00",
+  "content_updated_at": "2026-12-04T12:12:20+00:00",
+  "path": "articles/anthropic/2026/ddcbbde86ec5e25fce97",
+  "classification_input_hash": "c4b122294930e7adf557a5de9c65a26f762385b6dc1d1c4a8b79b5f41bb73f38"
+}

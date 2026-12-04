@@ -1,0 +1,43 @@
+{
+  "id": "358be18b3566e5a649ed",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/share-threads-by-link",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:34+00:00",
+  "title": "Share project threads by link",
+  "published_at": "2026-11-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/share-threads-by-link",
+  "description": "In beta, you can share a thread from a personal project by link, and signed-in viewers can read it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "1f397cc9a6f057e12f461d4c2069f6945c25e550bf9aeb2d8c0d96099643e11b",
+  "word_count": 50,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/share-threads-by-link",
+  "last_checked_at": "2026-12-04T12:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now share a thread from a personal project by link. Sharing is in beta on Pro and Max plans."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:39+00:00",
+  "content_updated_at": "2026-12-04T12:13:39+00:00",
+  "path": "articles/anthropic/2026/358be18b3566e5a649ed",
+  "classification_input_hash": "63c5c5daeb19151b077b080622d74e6fadfea6a14ff2f7c277c50cc32d6dc52a"
+}

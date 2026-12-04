@@ -1,0 +1,45 @@
+{
+  "id": "25afda4cb1cd72f9a422",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-projects-redesigned-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:41+00:00",
+  "title": "Claude Code's redesigned projects are now available in beta",
+  "published_at": "2026-09-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-projects-redesigned-beta",
+  "description": "Describe what needs to get done and Claude manages the work: it scopes, runs parallel threads, reviews, and assembles.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4c0fa8209bb5aa383e7124644c7d4c149212c5faa1739e1378b142df05ec9508",
+  "word_count": 136,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-projects-redesigned-beta",
+  "last_checked_at": "2026-12-04T12:13:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "it scopes the request, runs parallel threads that open pull requests and run your tests, reviews what comes back, and assembles the result",
+    "productivity": "In a [Claude Code project](https://claude.ai/code/projects/browse), you describe what needs to get done and Claude manages the work"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:47+00:00",
+  "content_updated_at": "2026-12-04T12:13:47+00:00",
+  "path": "articles/anthropic/2026/25afda4cb1cd72f9a422",
+  "classification_input_hash": "63d4d45acb704e9f7f40116b5329bf3011e626176f5a2f94414bc628daeb5a88"
+}

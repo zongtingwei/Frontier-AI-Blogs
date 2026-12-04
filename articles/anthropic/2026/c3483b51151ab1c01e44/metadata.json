@@ -1,0 +1,43 @@
+{
+  "id": "c3483b51151ab1c01e44",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/edit-drafts-in-place",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:26+00:00",
+  "title": "Highlight part of a draft and Claude edits it right there",
+  "published_at": "2026-06-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/edit-drafts-in-place",
+  "description": "Drafts open beside your chat. Mark the part you want changed, type the change, and Claude edits that spot.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a0fc7979368f4cf4c21100c8e821fa27da7ee5a0a3a4612d3d073a506ebf78e0",
+  "word_count": 59,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/edit-drafts-in-place",
+  "last_checked_at": "2026-12-04T12:12:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Select the passage you want to change and say what you want, and Claude changes that spot and leaves the parts you liked alone."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:32+00:00",
+  "content_updated_at": "2026-12-04T12:12:32+00:00",
+  "path": "articles/anthropic/2026/c3483b51151ab1c01e44",
+  "classification_input_hash": "c4b9281adc8d127eea74bfd244bfa304488c9b54883f7f5010e2167707dc0f48"
+}

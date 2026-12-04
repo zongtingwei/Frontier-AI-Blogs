@@ -1,0 +1,43 @@
+{
+  "id": "7df08757440b0b0a2fd8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/inference-hooks-out-of-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:05+00:00",
+  "title": "Inference hooks, which check prompts before they reach Claude, are now out of beta",
+  "published_at": "2026-10-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/inference-hooks-out-of-beta",
+  "description": "Inference hooks are now out of beta for Claude Enterprise organizations.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "586fe57580a8290186016086755e5b2f35e375e5e37e40cd3e82a506e647879f",
+  "word_count": 110,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/inference-hooks-out-of-beta",
+  "last_checked_at": "2026-12-04T12:13:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "They send each governed prompt to an AI security server that you or your security vendor run, and wait for an allow or deny verdict before inference starts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:11+00:00",
+  "content_updated_at": "2026-12-04T12:13:11+00:00",
+  "path": "articles/anthropic/2026/7df08757440b0b0a2fd8",
+  "classification_input_hash": "01ea3e85926859853404d7bec381e7bb3d60cfcd3a2471217791246708022d56"
+}

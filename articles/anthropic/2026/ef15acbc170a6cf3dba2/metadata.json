@@ -1,0 +1,43 @@
+{
+  "id": "ef15acbc170a6cf3dba2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-opus-5",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:07+00:00",
+  "title": "Claude Opus 5",
+  "published_at": "2026-07-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-opus-5",
+  "description": "Claude Opus 5 comes close to Claude Fable 5 at half the price, costs the same as Opus 4.8, and is the new default on Max.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "b71a2fb17b4c36f651b8b9c4f66c0e71396e40910fd438cca1fa9f21f69a110b",
+  "word_count": 160,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-opus-5",
+  "last_checked_at": "2026-12-04T12:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Thinking is on by default and can be turned off only up to effort `high`."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:12+00:00",
+  "content_updated_at": "2026-12-04T12:12:12+00:00",
+  "path": "articles/anthropic/2026/ef15acbc170a6cf3dba2",
+  "classification_input_hash": "2718ab9594ef077e6441081fd8d28b22361e4506bf0f5a419c9fdf86c82ff8b6"
+}

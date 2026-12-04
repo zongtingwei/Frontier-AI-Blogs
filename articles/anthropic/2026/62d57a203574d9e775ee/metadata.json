@@ -1,0 +1,43 @@
+{
+  "id": "62d57a203574d9e775ee",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/fast-mode-opus-4-8",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:15+00:00",
+  "title": "Fast mode for Claude Opus 4.8 is three times less expensive",
+  "published_at": "2026-05-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/fast-mode-opus-4-8",
+  "description": "Claude Opus 4.8 runs at 2.5x speed in fast mode, at a third of what fast mode cost on earlier models.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "900d424915ee5a248516ff7e0e8b8c78e19326444cc243cf1a2955a7705ac2ef",
+  "word_count": 93,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/fast-mode-opus-4-8",
+  "last_checked_at": "2026-12-04T12:13:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Fast mode now supports Claude Opus 4.8 and runs the model at 2.5 times its normal speed"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:21+00:00",
+  "content_updated_at": "2026-12-04T12:13:21+00:00",
+  "path": "articles/anthropic/2026/62d57a203574d9e775ee",
+  "classification_input_hash": "f940e4c5e775d164890ffd2500afba89671f2d99700b0e8baab46fafbb4121c5"
+}

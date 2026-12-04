@@ -1,0 +1,43 @@
+{
+  "id": "ee7d788615a17e3a9e9f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-opus-4-8",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:07+00:00",
+  "title": "Claude Opus 4.8",
+  "published_at": "2026-05-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-opus-4-8",
+  "description": "Claude Opus 4.8 improves on Opus 4.7 in coding, agentic work, reasoning, and knowledge work, at the same price.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "6a55dd1794613cec4fe8905ecc058ea710f963e58f11c6bde0f1e53b950c61f9",
+  "word_count": 143,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-opus-4-8",
+  "last_checked_at": "2026-12-04T12:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The context window is 1M tokens by default on the Claude API, Amazon Bedrock, and Google Cloud, and 200K on Microsoft Foundry."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:14+00:00",
+  "content_updated_at": "2026-12-04T12:12:14+00:00",
+  "path": "articles/anthropic/2026/ee7d788615a17e3a9e9f",
+  "classification_input_hash": "10fc8488797eacbb7fdffe38b3a5683378954fd70e5fd8bdc64bab31b33d5575"
+}

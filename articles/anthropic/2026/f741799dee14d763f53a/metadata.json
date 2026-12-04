@@ -1,0 +1,45 @@
+{
+  "id": "f741799dee14d763f53a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-apps-gateway",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Manage Claude Code deployments on your cloud provider with the Claude apps gateway",
+  "published_at": "2026-06-29",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-apps-gateway",
+  "description": "The self-hosted Claude apps gateway adds SSO login, central policy, role-based access, and per-user cost tracking.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "37c272e1a7fad3426b600be0267ba8996c29ab2b756d9b78c5bff386603364b6",
+  "word_count": 91,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-apps-gateway",
+  "last_checked_at": "2026-12-04T12:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "self-hosted control plane for running Claude Code on Amazon Bedrock, Google Cloud, or Microsoft Foundry",
+    "productivity": "Onboarding a developer means adding them to your identity provider, and offboarding means removing them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:09+00:00",
+  "content_updated_at": "2026-12-04T12:12:09+00:00",
+  "path": "articles/anthropic/2026/f741799dee14d763f53a",
+  "classification_input_hash": "7a2ea499e0f56c8a96a89da3fe532bfc2ddbbfeb9ff3751232e80e3a0387c1e4"
+}

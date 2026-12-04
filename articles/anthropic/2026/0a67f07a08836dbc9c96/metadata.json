@@ -1,0 +1,43 @@
+{
+  "id": "0a67f07a08836dbc9c96",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-small-business-27-integrations",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:56+00:00",
+  "title": "Claude for Small Business adds 27 integrations",
+  "published_at": "2026-09-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-small-business-27-integrations",
+  "description": "Claude for Small Business now includes 43 workflows and 27 new integrations, including Shopify, Xero, Gusto, and Square.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "315614a4b7bb6d3525fd9228c0e3d85fe5cfb78d02580d2d4741e75db7d77334",
+  "word_count": 79,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-small-business-27-integrations",
+  "last_checked_at": "2026-12-04T12:14:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "running the back office to growing the business"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:01+00:00",
+  "content_updated_at": "2026-12-04T12:14:01+00:00",
+  "path": "articles/anthropic/2026/0a67f07a08836dbc9c96",
+  "classification_input_hash": "2efee2056d3dab59e71259ad51f11e5af41bdeaa6dbcbf98852d02e7b13b68e9"
+}

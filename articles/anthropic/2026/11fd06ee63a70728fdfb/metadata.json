@@ -1,0 +1,43 @@
+{
+  "id": "11fd06ee63a70728fdfb",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-platform-on-aws",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:50+00:00",
+  "title": "Claude Platform on AWS is now generally available",
+  "published_at": "2026-05-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-platform-on-aws",
+  "description": "Get the full set of Claude Platform features with AWS authentication, billing, and commitment retirement.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "0d48e06c101cd937f8c6e0340022ad77fe086616e017979d5cd5a9cc44aefe86",
+  "word_count": 94,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-platform-on-aws",
+  "last_checked_at": "2026-12-04T12:13:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "That covers the Messages, Files, and Message Batches APIs, Claude Managed Agents, Agent Skills, tool use, and code execution."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:55+00:00",
+  "content_updated_at": "2026-12-04T12:13:55+00:00",
+  "path": "articles/anthropic/2026/11fd06ee63a70728fdfb",
+  "classification_input_hash": "df16b62b54e7a82b836bb21c3bd1f0485a249a91fbf4c0c90b3cb4be053e507c"
+}

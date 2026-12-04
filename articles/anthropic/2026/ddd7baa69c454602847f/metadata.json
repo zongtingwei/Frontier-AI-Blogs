@@ -1,0 +1,43 @@
+{
+  "id": "ddd7baa69c454602847f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-sandbox-user-namespaces",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:14+00:00",
+  "title": "Chromium can now run inside Claude Code's sandbox on Linux",
+  "published_at": "2026-10-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-sandbox-user-namespaces",
+  "description": "A new setting lets sandboxed commands on Linux create user namespaces, which Chromium needs.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "3907826bca4bd7a6b477527d5cd51bc412e92847383ea5d98ec09c744565e390",
+  "word_count": 75,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-sandbox-user-namespaces",
+  "last_checked_at": "2026-12-04T12:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "There's a real tradeoff: code from a sandboxed command can end up running outside the sandbox, so don't rely on any of the sandbox's restrictions while it's on"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:19+00:00",
+  "content_updated_at": "2026-12-04T12:12:19+00:00",
+  "path": "articles/anthropic/2026/ddd7baa69c454602847f",
+  "classification_input_hash": "74a429a8323b0270a73b9003b5a2a9164e616313b1ea57505ef0e8a6abebedc7"
+}

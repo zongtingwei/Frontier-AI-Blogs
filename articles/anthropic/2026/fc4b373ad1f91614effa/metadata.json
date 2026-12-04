@@ -1,0 +1,43 @@
+{
+  "id": "fc4b373ad1f91614effa",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-denied-models",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Admins can block specific models in Claude Code",
+  "published_at": "2026-09-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-denied-models",
+  "description": "A new managed setting blocks specific models, even when your list of available models allows them.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "302f7850124dd473c9b66a8146c7ad6498459aba139f212a7c4843669284c0bd",
+  "word_count": 52,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-denied-models",
+  "last_checked_at": "2026-12-04T12:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now block specific models in Claude Code with the `deniedModels` managed setting, even when `availableModels` allows them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:05+00:00",
+  "content_updated_at": "2026-12-04T12:12:05+00:00",
+  "path": "articles/anthropic/2026/fc4b373ad1f91614effa",
+  "classification_input_hash": "7a23c926abb9018e0c523f565183361f034b49c7de76f9635bb0b72610124cc9"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "238be1c88101f2ecc3b9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/api-rate-limits-raised",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:43+00:00",
+  "title": "Higher API rate limits and three simpler usage tiers",
+  "published_at": "2026-06-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/api-rate-limits-raised",
+  "description": "Claude Sonnet and Haiku limits now match Claude Opus at every tier, and the usage tiers are now Start, Build, and Scale.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4ffb7c8ba9af431ccc611918d85045517818b6876c09c8c5349a6c80415f7ebb",
+  "word_count": 78,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/api-rate-limits-raised",
+  "last_checked_at": "2026-12-04T12:13:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "at every usage tier Claude Sonnet and Claude Haiku get the same limits as Claude Opus"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:48+00:00",
+  "content_updated_at": "2026-12-04T12:13:48+00:00",
+  "path": "articles/anthropic/2026/238be1c88101f2ecc3b9",
+  "classification_input_hash": "1e0218ca925ec0d37a375796e622075a3c97a3c76e1ab1570c61e2b620d6d442"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "c746afa0a8e837c20f69",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-certifications",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:25+00:00",
+  "title": "Three new role-based Claude certifications",
+  "published_at": "2026-07-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-certifications",
+  "description": "Three new role-based Claude certifications are now available to Claude Partner Network members, joining Claude Certified Architect: Foundations.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "f03e69389cde6e758c66c88a8a2957a5888681ea1bc0eda63dd6a8c10ce107a4",
+  "word_count": 88,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-certifications",
+  "last_checked_at": "2026-12-04T12:12:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a services firm can show that its practitioners can design and deliver Claude solutions for clients"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:30+00:00",
+  "content_updated_at": "2026-12-04T12:12:30+00:00",
+  "path": "articles/anthropic/2026/c746afa0a8e837c20f69",
+  "classification_input_hash": "772fed7ef7cfa839235db735fc8b39372b1065fc228c507b72c5ed5719438e52"
+}

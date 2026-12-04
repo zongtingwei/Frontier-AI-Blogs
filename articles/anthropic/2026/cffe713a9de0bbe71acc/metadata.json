@@ -1,0 +1,43 @@
+{
+  "id": "cffe713a9de0bbe71acc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-self-hosted-environments",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:22+00:00",
+  "title": "Run Claude Code sessions on your own compute",
+  "published_at": "2026-08-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-self-hosted-environments",
+  "description": "Self-hosted environments, in public beta, run sessions inside your network instead of on our infrastructure.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "93894918127aceacd2380709c6a674fe0e1a0dec44a506451f8cc9ec692fdc89",
+  "word_count": 134,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-self-hosted-environments",
+  "last_checked_at": "2026-12-04T12:12:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now run Claude Code sessions on infrastructure you own with self-hosted environments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:27+00:00",
+  "content_updated_at": "2026-12-04T12:12:27+00:00",
+  "path": "articles/anthropic/2026/cffe713a9de0bbe71acc",
+  "classification_input_hash": "0a658c01ca4bbb8cd06844233503221fddf0cdd49a6c672e26706d81bc610183"
+}

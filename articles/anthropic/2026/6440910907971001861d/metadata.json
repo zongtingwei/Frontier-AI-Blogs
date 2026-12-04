@@ -1,0 +1,43 @@
+{
+  "id": "6440910907971001861d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/mid-conversation-tool-changes-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:13+00:00",
+  "title": "Add or remove tools mid-conversation and keep your cache",
+  "published_at": "2026-07-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mid-conversation-tool-changes-beta",
+  "description": "A new beta lets you change a conversation's tool list from one turn to the next without losing the prompt cache.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "97c0b8e26e0ddb8b1b3cc122e4c5eb4ea6c71528a86e04925c1f32753d67759a",
+  "word_count": 78,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mid-conversation-tool-changes-beta",
+  "last_checked_at": "2026-12-04T12:13:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can add or remove tools from one turn to the next and the prompt cache stays intact"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:18+00:00",
+  "content_updated_at": "2026-12-04T12:13:18+00:00",
+  "path": "articles/anthropic/2026/6440910907971001861d",
+  "classification_input_hash": "2476b1274d1e0deadfedbe650248de70a2d837537637e871e9864a36966a23e3"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "62ece83077a3358bc6ee",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-model-picker-setting",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:15+00:00",
+  "title": "Organizations can curate Claude Code's model list and show contracted prices",
+  "published_at": "2026-08-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-model-picker-setting",
+  "description": "A new setting curates the model list with an ordered, labeled set of models, including Amazon Bedrock and Google Cloud IDs.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a9fdb14de5d168707d93d6eee61d338cf859e12d7343aab6cb35b8d0d5154b9a",
+  "word_count": 99,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-model-picker-setting",
+  "last_checked_at": "2026-12-04T12:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Organizations can now decide which models developers see under `/model`, and show the prices they pay for them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:20+00:00",
+  "content_updated_at": "2026-12-04T12:13:20+00:00",
+  "path": "articles/anthropic/2026/62ece83077a3358bc6ee",
+  "classification_input_hash": "49517652ae6df76253e77cbb72ad9d2135217c5371cff2a2ab4cb9414612812c"
+}

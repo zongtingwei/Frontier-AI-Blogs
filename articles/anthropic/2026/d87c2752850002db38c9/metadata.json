@@ -1,0 +1,43 @@
+{
+  "id": "d87c2752850002db38c9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:17+00:00",
+  "title": "Block files and email by sensitivity label, now generally available",
+  "published_at": "2026-12-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
+  "description": "Sensitivity label blocking is now generally available, so Claude won't read content with the Microsoft Purview labels your organization blocks in the Microsoft 365 connector or Claude for Word, Excel, PowerPoint, and Outlook, on a best-effort basis.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ea5926408eb782228b729f7921dffede7e4b32aeb0ccb74869de3236bae431b6",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
+  "last_checked_at": "2026-12-04T12:12:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude won't read files and email with those labels in the Microsoft 365 connector, or in Claude for Word, Excel, PowerPoint, and Outlook"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:22+00:00",
+  "content_updated_at": "2026-12-04T12:12:22+00:00",
+  "path": "articles/anthropic/2026/d87c2752850002db38c9",
+  "classification_input_hash": "1b5da12cd49f431dec10e17146ae581b378a84b63a975838aa4d31526f8a6809"
+}

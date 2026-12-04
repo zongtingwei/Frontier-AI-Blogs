@@ -1,0 +1,43 @@
+{
+  "id": "9fff9d54c46d6e0273bf",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/unified-claude-desktop-on-by-default",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:45+00:00",
+  "title": "Unified Claude on by default on third-party clouds",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/unified-claude-desktop-on-by-default",
+  "description": "Unified Claude, combining chat and Claude Cowork, is now on by default in current versions of Claude Desktop through Amazon Bedrock, Google Cloud, and Microsoft Foundry.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "29398d73ab25609a764f1d902ab71c05069669411728fa7400ca45fd3fa665c2",
+  "word_count": 149,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/unified-claude-desktop-on-by-default",
+  "last_checked_at": "2026-12-04T12:12:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You type into one message box without first picking chat or Claude Cowork."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:48+00:00",
+  "content_updated_at": "2026-12-04T12:12:48+00:00",
+  "path": "articles/anthropic/2026/9fff9d54c46d6e0273bf",
+  "classification_input_hash": "22a17fff7ac571e4fc7c1b80eca24c02d3d40f804b1e97462616898e1af1d5ae"
+}

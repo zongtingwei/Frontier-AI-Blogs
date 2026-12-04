@@ -1,0 +1,45 @@
+{
+  "id": "635c539a9d780f31b47e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/voice-mode-models-tools-languages",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:13+00:00",
+  "title": "Voice mode now runs on Claude Opus and Claude Sonnet and reaches your tools",
+  "published_at": "2026-07-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/voice-mode-models-tools-languages",
+  "description": "Pick Claude Opus, Sonnet, or Haiku in voice mode, use connected tools like Gmail and Slack, and speak in more languages.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "00153aae2c456546d3666130639c89454097fbe72a1aa26d9844ef646128ca3d",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/voice-mode-models-tools-languages",
+  "last_checked_at": "2026-12-04T12:13:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Voice mode now runs on Claude Opus and Claude Sonnet as well as Claude Haiku, and you can switch models mid-conversation from the model picker.",
+    "productivity": "Voice mode can also reach the tools you've connected, such as Gmail and Slack"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:19+00:00",
+  "content_updated_at": "2026-12-04T12:13:19+00:00",
+  "path": "articles/anthropic/2026/635c539a9d780f31b47e",
+  "classification_input_hash": "49cd338f87aed8844e5f6fde27b35ae4784ff362b4d5aa50dad44a292bcef32a"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "f0d84457b9dde10b6ee9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/admin-api-in-cli-and-sdks",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:06+00:00",
+  "title": "Manage your organization from the ant CLI or any SDK",
+  "published_at": "2026-08-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/admin-api-in-cli-and-sdks",
+  "description": "The Admin API is now available in the ant CLI and the Python, TypeScript, C#, Go, Java, PHP, and Ruby SDKs.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "3e6ad6d256bcb4d05755a81b8f1d8efbbd48f4bde08f983fc092c6dc4e8c3e58",
+  "word_count": 87,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/admin-api-in-cli-and-sdks",
+  "last_checked_at": "2026-12-04T12:12:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can now manage your organization from the `ant` CLI or from the Python, TypeScript, C#, Go, Java, PHP, and Ruby SDKs, under `client.beta.organization`"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:11+00:00",
+  "content_updated_at": "2026-12-04T12:12:11+00:00",
+  "path": "articles/anthropic/2026/f0d84457b9dde10b6ee9",
+  "classification_input_hash": "842082e629152e3043b362f5b1f53622e436e2027ff255d6decec012ca328ba7"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "95e83a5f41592ba8a7fa",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/mid-conversation-effort-and-system-context",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:50+00:00",
+  "title": "Change effort and instructions partway through a long conversation",
+  "published_at": "2026-09-01",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mid-conversation-effort-and-system-context",
+  "description": "Three betas for long conversations: per-message effort, turn-scoped system messages, and progress notes from thinking.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "58666400bb87a9e1e8d50e1826d1da790aeb5a1464fa3cfc10eea628cc154c30",
+  "word_count": 127,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mid-conversation-effort-and-system-context",
+  "last_checked_at": "2026-12-04T12:12:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Add a system message with output_config.effort inside messages to change effort for later turns while preserving the prompt cache"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:55+00:00",
+  "content_updated_at": "2026-12-04T12:12:55+00:00",
+  "path": "articles/anthropic/2026/95e83a5f41592ba8a7fa",
+  "classification_input_hash": "f6db04035dae2ffd652be38265d912fc449c990b28f743da5a484f2feecfd353"
+}

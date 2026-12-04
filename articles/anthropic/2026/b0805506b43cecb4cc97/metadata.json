@@ -1,0 +1,43 @@
+{
+  "id": "b0805506b43cecb4cc97",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/code-review-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:36+00:00",
+  "title": "Code Review is now generally available",
+  "published_at": "2026-10-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/code-review-generally-available",
+  "description": "Code Review leaves research preview for Team and Enterprise, with reviews about 3x faster and a level per repository.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8e29ebd04e686a2a0e89351b9529a3a585c80f7087e269a0b1da5962a12132d4",
+  "word_count": 139,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/code-review-generally-available",
+  "last_checked_at": "2026-12-04T12:12:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To start, an admin enables Code Review in [Claude Code settings](https://claude.ai/admin-settings/claude-code), installs the GitHub App, and selects repositories."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:41+00:00",
+  "content_updated_at": "2026-12-04T12:12:41+00:00",
+  "path": "articles/anthropic/2026/b0805506b43cecb4cc97",
+  "classification_input_hash": "24b737ecdb636faeb6982ba9cb5a3acd6094c1bfc65b2b23eb6f9c2d9490517a"
+}

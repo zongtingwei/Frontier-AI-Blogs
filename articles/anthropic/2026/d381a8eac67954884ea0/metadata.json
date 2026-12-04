@@ -1,0 +1,43 @@
+{
+  "id": "d381a8eac67954884ea0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:20+00:00",
+  "title": "Claude Sonnet 4.6 leaves the model selector December 8",
+  "published_at": "2026-11-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
+  "description": "Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "844e46a74650cad849905c63111db24f1f6dab620d95544e287dbad16f84ae5f",
+  "word_count": 96,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
+  "last_checked_at": "2026-12-04T12:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Sonnet 4.6 leaves the model selector in chat and Claude Cowork on Free, Pro, Max, and Ultra plans"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:26+00:00",
+  "content_updated_at": "2026-12-04T12:12:26+00:00",
+  "path": "articles/anthropic/2026/d381a8eac67954884ea0",
+  "classification_input_hash": "f8d1e187fd2c0c213021940bc13b898424a003cfdd032bb7f4291a053b518972"
+}

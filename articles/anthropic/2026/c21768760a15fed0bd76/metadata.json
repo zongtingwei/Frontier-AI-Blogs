@@ -1,0 +1,45 @@
+{
+  "id": "c21768760a15fed0bd76",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-ship-unblocks-pull-requests",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:27+00:00",
+  "title": "Claude Ship is now available in beta",
+  "published_at": "2026-11-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-ship-unblocks-pull-requests",
+  "description": "Claude Ship is now available for GitHub repositories on Team and Enterprise plans. It brings together Code Review, which is already generally available, with PR Steward and Claude Approvals, both in public beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "20d9b1ef43564a62cb9c6acc54d8761ece17fb77e62ccbbc7d12b772cc0b0bbb",
+  "word_count": 298,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-ship-unblocks-pull-requests",
+  "last_checked_at": "2026-12-04T12:12:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "PR Steward works on failing checks, merge conflicts, and review feedback, and is designed not to approve or merge pull requests. Claude Approvals applies an approval policy your team writes as a file in the repository",
+    "productivity": "PR Steward works on failing checks, merge conflicts, and review feedback, and is designed not to approve or merge pull requests."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:32+00:00",
+  "content_updated_at": "2026-12-04T12:12:32+00:00",
+  "path": "articles/anthropic/2026/c21768760a15fed0bd76",
+  "classification_input_hash": "503b2f89eb22ccecfcf3acce3d786500408119ce358906722c70648f401fd7ba"
+}

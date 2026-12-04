@@ -1,0 +1,43 @@
+{
+  "id": "33fb3186823967463d07",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-tag-api",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:35+00:00",
+  "title": "Claude Tag API is now available to manage Slack settings from code",
+  "published_at": "2026-10-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-tag-api",
+  "description": "New endpoints for Claude Enterprise let you read and change Claude Tag settings on channels and workspaces. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "79ce6211921f2245cbc6f573b6cc3c710769998037560871e121bd435c1fc05c",
+  "word_count": 103,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-tag-api",
+  "last_checked_at": "2026-12-04T12:13:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Turn Claude on channel by channel from an approval workflow, keep your configuration in version control, or audit what applies in every Slack channel"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:40+00:00",
+  "content_updated_at": "2026-12-04T12:13:40+00:00",
+  "path": "articles/anthropic/2026/33fb3186823967463d07",
+  "classification_input_hash": "8be1441a54eeb40657ac2ff90be4c8fb238b09cbb759bbafc3420279a99faa79"
+}

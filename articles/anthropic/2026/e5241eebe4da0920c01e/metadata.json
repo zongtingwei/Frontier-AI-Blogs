@@ -1,0 +1,43 @@
+{
+  "id": "e5241eebe4da0920c01e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-sonnet-4-5-deprecated",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:11+00:00",
+  "title": "Claude Sonnet 4.5 retires on November 30",
+  "published_at": "2026-09-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-sonnet-4-5-deprecated",
+  "description": "Claude Sonnet 4.5 is deprecated and retires on the Claude API on November 30, 2026.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "aee72125b68e6d1fd21f2b461724c31068a9f496b4a5be8e2d9ac33ee0000d1e",
+  "word_count": 57,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-sonnet-4-5-deprecated",
+  "last_checked_at": "2026-12-04T12:12:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Sonnet 4.5 (`claude-sonnet-4-5-20250929`) retires on the Claude API on November 30, 2026"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:17+00:00",
+  "content_updated_at": "2026-12-04T12:12:17+00:00",
+  "path": "articles/anthropic/2026/e5241eebe4da0920c01e",
+  "classification_input_hash": "2d9dd1b55dc7c2bae048d8a83ededc0015962acf4bc74e3160f1a2ccd5088809"
+}

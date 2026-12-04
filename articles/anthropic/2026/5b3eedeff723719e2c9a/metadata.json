@@ -1,0 +1,43 @@
+{
+  "id": "5b3eedeff723719e2c9a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/sonnet-5-5-cache-read-price-cut",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:18+00:00",
+  "title": "Cache reads on Claude Sonnet 5.5 now cost half as much",
+  "published_at": "2026-10-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/sonnet-5-5-cache-read-price-cut",
+  "description": "Prompt cache reads drop from $0.20 to $0.10 per million tokens, so Claude Sonnet 5.5 runs about 20% cheaper on most agentic work.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "902deba93d8a72781616f39e1d0d7fe396cfa1098b7a5a99a9d694674f00e74e",
+  "word_count": 40,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/sonnet-5-5-cache-read-price-cut",
+  "last_checked_at": "2026-12-04T12:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Cache reads on Claude Sonnet 5.5 now cost $0.10 per million tokens, down from $0.20. Long agent conversations read from the cache on every turn"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:23+00:00",
+  "content_updated_at": "2026-12-04T12:13:23+00:00",
+  "path": "articles/anthropic/2026/5b3eedeff723719e2c9a",
+  "classification_input_hash": "581a712e77988b11d4e1d8687c61eddc16b909487964617d58a9e1efb6eeae57"
+}

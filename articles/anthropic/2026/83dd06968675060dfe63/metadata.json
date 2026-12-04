@@ -1,0 +1,45 @@
+{
+  "id": "83dd06968675060dfe63",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-managed-mcp-servers",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:02+00:00",
+  "title": "Organizations can give every Claude Code user the same MCP servers",
+  "published_at": "2026-09-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-managed-mcp-servers",
+  "description": "A new managed setting lets an organization provide HTTP or SSE MCP servers to every user.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "3812eed37317bd369d0136819bb54283d8119f44505d944d49676cacf02f32fe",
+  "word_count": 57,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-managed-mcp-servers",
+  "last_checked_at": "2026-12-04T12:13:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The `managedMcpServers` managed setting provides HTTP or SSE servers using the same entry shape as `.mcp.json`.",
+    "productivity": "Organizations can now give every Claude Code user the same MCP servers from day one."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:07+00:00",
+  "content_updated_at": "2026-12-04T12:13:07+00:00",
+  "path": "articles/anthropic/2026/83dd06968675060dfe63",
+  "classification_input_hash": "1c8eb1bb4ea910eada4c2403dccf9b75f31cf8f1f85ddfb0bcf160b2087f6b49"
+}

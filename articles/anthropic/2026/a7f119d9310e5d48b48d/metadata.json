@@ -1,0 +1,43 @@
+{
+  "id": "a7f119d9310e5d48b48d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-duet-research-preview",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:39+00:00",
+  "title": "Claude Duet is now available as a research preview",
+  "published_at": "2026-10-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-duet-research-preview",
+  "description": "Claude Duet is a new app with Claude as a proactive agent. Access is by waitlist, starting with US Pro, Max, and Ultra subscribers.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "181f97a66384f6e25bd2ddef4f75ecb100f9eade079fda868064eede027cb1a5",
+  "word_count": 128,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-duet-research-preview",
+  "last_checked_at": "2026-12-04T12:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "has a virtual machine with its own browser, so your laptop or phone doesn't have to be on"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:45+00:00",
+  "content_updated_at": "2026-12-04T12:12:45+00:00",
+  "path": "articles/anthropic/2026/a7f119d9310e5d48b48d",
+  "classification_input_hash": "95f95bdb47a0913288bdc030c120869e152d127e599e9258b5715fc9d6be6c2b"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "f40069cdeed2e027169f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/managed-agents-web-domains",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Choose which websites a Claude Managed Agents agent can read",
+  "published_at": "2026-08-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/managed-agents-web-domains",
+  "description": "Set allowed or blocked domains on an agent's web search and web fetch tools.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "435e84fffa5acb07232d65098335006c52a6af2631f0eb7df4e40b58ae6f99fb",
+  "word_count": 100,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/managed-agents-web-domains",
+  "last_checked_at": "2026-12-04T12:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "setting `allowed_domains` or `blocked_domains` on its `web_search` and `web_fetch` tools"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:09+00:00",
+  "content_updated_at": "2026-12-04T12:12:09+00:00",
+  "path": "articles/anthropic/2026/f40069cdeed2e027169f",
+  "classification_input_hash": "27f216c41018623f7daa02f2d592e2b3fb5d75e81306fcc9e0924827085b4d2f"
+}

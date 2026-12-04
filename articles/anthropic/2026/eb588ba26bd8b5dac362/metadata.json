@@ -1,0 +1,45 @@
+{
+  "id": "eb588ba26bd8b5dac362",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-security-plugin-triages-findings",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:09+00:00",
+  "title": "Claude Security plugin triages findings",
+  "published_at": "2026-11-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-security-plugin-triages-findings",
+  "description": "The Claude Security plugin for Claude Code now triages findings you already have, analyzes a repository's attack surface, and reviews pull requests in GitHub Actions, in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c2518786a6fe9323a2bef4d3034a7e14b93b510716feb5e7a4c39d238e451fb5",
+  "word_count": 317,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-security-plugin-triages-findings",
+  "last_checked_at": "2026-12-04T12:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It takes findings from your existing scanners as a SARIF file, checks each one, and returns the ones it judges valid, in fix order.",
+    "productivity": "The plugin now analyzes a repository's attack surface, and it also reviews pull requests in GitHub Actions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:14+00:00",
+  "content_updated_at": "2026-12-04T12:12:14+00:00",
+  "path": "articles/anthropic/2026/eb588ba26bd8b5dac362",
+  "classification_input_hash": "1b6a5ca8c25b9a5e9f5f3115181e7e3ba1ac51811e494cb4cfc2573c5b575d5f"
+}

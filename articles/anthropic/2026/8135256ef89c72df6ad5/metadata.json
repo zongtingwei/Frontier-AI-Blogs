@@ -1,0 +1,43 @@
+{
+  "id": "8135256ef89c72df6ad5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/idle-compaction-vs-code-and-desktop",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:03+00:00",
+  "title": "Long idle conversations get summarized in VS Code and the desktop app",
+  "published_at": "2026-10-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/idle-compaction-vs-code-and-desktop",
+  "description": "Conversations of 200K tokens or more left idle for about an hour are summarized, so your next message sends the summary.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "48adf82fca649b5615c7dd811001da47d025fa7e4468d844a323f5a7262177bf",
+  "word_count": 84,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/idle-compaction-vs-code-and-desktop",
+  "last_checked_at": "2026-12-04T12:13:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Idle compaction also runs in the VS Code extension, and in Claude Desktop's Code tab"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:08+00:00",
+  "content_updated_at": "2026-12-04T12:13:08+00:00",
+  "path": "articles/anthropic/2026/8135256ef89c72df6ad5",
+  "classification_input_hash": "ac66471c8ffed711159175f773b6b0866c6e594f90c98d39a4e0d019aa8f344f"
+}

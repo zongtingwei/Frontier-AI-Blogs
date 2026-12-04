@@ -1,0 +1,43 @@
+{
+  "id": "90cf8703f95239409289",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-max-effort-level",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:53+00:00",
+  "title": "Admins can now cap the effort level in Claude Code",
+  "published_at": "2026-09-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-max-effort-level",
+  "description": "A new setting caps the effort level on every provider, including Amazon Bedrock, Google Cloud, and Microsoft Foundry.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "18f5adf8f0015598c8d1655e428e697c8ba56baa7cf3e9327c839b55ffbf37b9",
+  "word_count": 49,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-max-effort-level",
+  "last_checked_at": "2026-12-04T12:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now keep spend predictable by capping the effort level in Claude Code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:58+00:00",
+  "content_updated_at": "2026-12-04T12:12:58+00:00",
+  "path": "articles/anthropic/2026/90cf8703f95239409289",
+  "classification_input_hash": "9efc7e085f37f6bd56c88f384720ac80633fa4912a4c4565acc0538a9ab367d9"
+}

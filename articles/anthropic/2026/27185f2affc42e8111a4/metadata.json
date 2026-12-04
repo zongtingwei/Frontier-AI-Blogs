@@ -1,0 +1,43 @@
+{
+  "id": "27185f2affc42e8111a4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/enterprise-spend-analytics-and-alerts",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:40+00:00",
+  "title": "More visibility and control over Claude spend for admins",
+  "published_at": "2026-07-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/enterprise-spend-analytics-and-alerts",
+  "description": "Enterprise admins get usage and cost by group and user, new Claude Code value and usage tabs, and spend alerts.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "90557bca425bc66496ee46e00af86558f22f59af90ba000798559e21fe58dad5",
+  "word_count": 147,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/enterprise-spend-analytics-and-alerts",
+  "last_checked_at": "2026-12-04T12:13:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The value tab estimates productivity lift, cost per commit, and annual value."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:48+00:00",
+  "content_updated_at": "2026-12-04T12:13:48+00:00",
+  "path": "articles/anthropic/2026/27185f2affc42e8111a4",
+  "classification_input_hash": "30a9f5e054fde07b87f54d4149b7b953e7bc155e07cb0624504de41fa33d4f17"
+}

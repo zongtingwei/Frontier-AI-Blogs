@@ -1,0 +1,43 @@
+{
+  "id": "5968318e5a06068c683d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/message-threads",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:20+00:00",
+  "title": "Agents no longer have to resend the whole conversation on every turn",
+  "published_at": "2026-11-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/message-threads",
+  "description": "Long conversations and agent loops send smaller requests and get a lower time to first token. In public beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "223f5731b445a0989a492d452626a5eb9343c175ec2da3d6e066d8e896b43e25",
+  "word_count": 128,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/message-threads",
+  "last_checked_at": "2026-12-04T12:13:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the first request now includes the full conversation and starts a `thread`, and each one after that sends just the new messages and the ID of the previous response"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:25+00:00",
+  "content_updated_at": "2026-12-04T12:13:25+00:00",
+  "path": "articles/anthropic/2026/5968318e5a06068c683d",
+  "classification_input_hash": "3f6abfafa8a0b16be055cf0ba35c11da057caecff02ea65932359fb65cd9932c"
+}

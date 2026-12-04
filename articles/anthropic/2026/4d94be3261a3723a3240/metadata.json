@@ -1,0 +1,43 @@
+{
+  "id": "4d94be3261a3723a3240",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-science-moving-into-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:24+00:00",
+  "title": "Access to Claude Science is moving into Claude",
+  "published_at": "2026-12-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-science-moving-into-claude",
+  "description": "Access to Claude Science (beta) is rolling out inside Claude, on the web and in the Claude desktop app. Access via the standalone Claude Science app will close.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "05d4c0e19a1469f978a5385b20077ab3f05be6a291aa6b4879fa1e3cb5fdac76",
+  "word_count": 152,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-science-moving-into-claude",
+  "last_checked_at": "2026-12-04T12:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Chats, projects, and artifacts from the standalone app don't move into Claude on their own, so you choose what to copy over to Claude"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:30+00:00",
+  "content_updated_at": "2026-12-04T12:13:30+00:00",
+  "path": "articles/anthropic/2026/4d94be3261a3723a3240",
+  "classification_input_hash": "e82ce2e7acfd8e8319f60737b3a68f720ff30a0fd611f40dd7cbbf527ac9a57f"
+}

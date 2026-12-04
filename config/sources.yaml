@@ -58,6 +58,7 @@ sources:
   - ^/resources/(articles|guides)/[^/]+/?$
   - ^/customers/[^/]+/?$
   - ^/blog/[^/]+/?$
+  - ^/changelog/[^/]+/?$
 - id: claude-developers
   publisher: anthropic
   host: claude.dev

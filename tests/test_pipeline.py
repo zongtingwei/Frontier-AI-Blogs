@@ -287,3 +287,20 @@ def test_digest_uses_original_when_saved_summary_is_stale(tmp_path, monkeypatch)
     text = digest.with_name('13-openai.md').read_text()
     assert '[Updated article](https://example.org/a)' in text
     assert 'articles/openai/2026/a/README.md' not in text
+
+
+def test_changelog_collects_dated_entry_without_related_updates():
+    from archive import pipeline as p
+    import yaml
+    source = next(s for s in yaml.safe_load((p.ROOT / 'config/sources.yaml').read_text())['sources'] if s['id'] == 'claude')
+    url = 'https://claude.com/changelog/claude-comes-to-apple-watch'
+    assert p.accepted(url, source)
+    assert not p.accepted('https://claude.com/changelog', source)
+    page = """<main><div class="Changelog__postKicker">Dec 1, 2026</div><h1>Claude on Apple Watch</h1>
+    <article><div class="w-richtext"><p>Start a voice conversation from your wrist.</p></div></article>
+    <aside>Earlier updates: Nov 30, 2026 <a href="https://github.com/other/example">Unrelated link</a></aside></main>"""
+    item = p.extract(page, url)
+    assert item['published_at'] == '2026-12-01'
+    assert 'from your wrist' in item['body']
+    assert 'Earlier updates' not in item['body']
+    assert not item['resources']

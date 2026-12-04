@@ -1,0 +1,43 @@
+{
+  "id": "86f131b2f39f97edb679",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/desktop-admin-controls",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:59+00:00",
+  "title": "Admins can block outside Claude accounts in Claude Desktop",
+  "published_at": "2026-11-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/desktop-admin-controls",
+  "description": "Set the most-used Desktop settings with no device management push, and block personal accounts on managed computers. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ae0fe6ba759aa4c041ac4aa8b04e1bb359741de2e9ee636aecc94a0a109cd648",
+  "word_count": 62,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/desktop-admin-controls",
+  "last_checked_at": "2026-12-04T12:13:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now block personal and other outside Claude accounts in Claude Desktop on managed computers, which helps prevent shadow IT."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:04+00:00",
+  "content_updated_at": "2026-12-04T12:13:04+00:00",
+  "path": "articles/anthropic/2026/86f131b2f39f97edb679",
+  "classification_input_hash": "e2a9857c5697ddef12ac1e401bf8a65d8521a0a53ddaed77fe976b4eda4ad0d7"
+}

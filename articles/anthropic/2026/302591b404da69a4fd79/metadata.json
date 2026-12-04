@@ -1,0 +1,43 @@
+{
+  "id": "302591b404da69a4fd79",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-reads-gmail-attachments",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:38+00:00",
+  "title": "Work with your Gmail attachments in Claude",
+  "published_at": "2026-11-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-reads-gmail-attachments",
+  "description": "With the Gmail connector, Claude can now download a file attached to an email, such as a PDF or Office file, and work with it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "13e43ef892f0277527aad00988e67af7050017135fe3b1d50caa409ba4d296e8",
+  "word_count": 116,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-reads-gmail-attachments",
+  "last_checked_at": "2026-12-04T12:13:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude can now download a file attached to one of your emails, like a PDF or Office file, through the Gmail connector"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:43+00:00",
+  "content_updated_at": "2026-12-04T12:13:43+00:00",
+  "path": "articles/anthropic/2026/302591b404da69a4fd79",
+  "classification_input_hash": "d18d2f8e4c454b6fbd3eefc665d149e635bb6bd6a38fb9300c08553ca363a14e"
+}

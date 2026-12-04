@@ -1,0 +1,43 @@
+{
+  "id": "d8a75ef77d13f9782e95",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/record-a-skill",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:16+00:00",
+  "title": "Record a skill in Claude Cowork",
+  "published_at": "2026-07-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/record-a-skill",
+  "description": "You can now record your screen in Claude Cowork while you do a task, and Claude turns the recording into a skill that repeats your steps.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "78194e8999da38d96ded80576170686ddb730c9da3a8a3746096761e6ca62e3e",
+  "word_count": 103,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/record-a-skill",
+  "last_checked_at": "2026-12-04T12:12:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude turns the recording into a skill it can run again"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:22+00:00",
+  "content_updated_at": "2026-12-04T12:12:22+00:00",
+  "path": "articles/anthropic/2026/d8a75ef77d13f9782e95",
+  "classification_input_hash": "64b2053273c94f8cd86044eeb34255c35502f887b2b58aaa326ff0809aa5bd75"
+}

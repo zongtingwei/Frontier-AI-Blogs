@@ -1,0 +1,43 @@
+{
+  "id": "4b122b71c4ee2b92ac1c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/cards-come-to-iphone-and-android",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:26+00:00",
+  "title": "Quiz, translation, and link cards on mobile",
+  "published_at": "2026-11-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cards-come-to-iphone-and-android",
+  "description": "The Claude apps for iPhone and Android can now answer with quiz, translation, and link cards, like those on claude.ai.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4b6166e835d8fa073a3f9197f4e38041360e29f070d1fcfc9efd42d56b2e0e15",
+  "word_count": 105,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/cards-come-to-iphone-and-android",
+  "last_checked_at": "2026-12-04T12:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Claude apps for iPhone and Android can now show quiz, translation, and link cards, as on the web."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:31+00:00",
+  "content_updated_at": "2026-12-04T12:13:31+00:00",
+  "path": "articles/anthropic/2026/4b122b71c4ee2b92ac1c",
+  "classification_input_hash": "dc46cbd2a9365c2ed061436d49fbc7e06a434767f3d3a2a807d4d0282913bff3"
+}

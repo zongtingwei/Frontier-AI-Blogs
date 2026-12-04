@@ -1,0 +1,43 @@
+{
+  "id": "c8b1d5b17f8df8c1b76e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-fable-5-1-and-mythos-5-1",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:24+00:00",
+  "title": "Claude Fable 5.1 and Claude Mythos 5.1",
+  "published_at": "2026-09-01",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-fable-5-1-and-mythos-5-1",
+  "description": "Claude Fable 5.1 succeeds Claude Fable 5 for long-running agentic coding, knowledge work, and research.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "6d122a5b1a2b4ab9c25380cb5df196403a3a3f5d14302a7063c5a39b0816b233",
+  "word_count": 119,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-fable-5-1-and-mythos-5-1",
+  "last_checked_at": "2026-12-04T12:12:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Both models have a 1M token context window by default, 128K max output tokens, and always-on adaptive thinking"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:29+00:00",
+  "content_updated_at": "2026-12-04T12:12:29+00:00",
+  "path": "articles/anthropic/2026/c8b1d5b17f8df8c1b76e",
+  "classification_input_hash": "553383a215bc8257f26bf23a4f9bfff283f87dd85f46b587f60a79e0ca9da791"
+}

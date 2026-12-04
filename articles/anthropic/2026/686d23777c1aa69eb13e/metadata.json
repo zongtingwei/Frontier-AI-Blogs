@@ -1,0 +1,43 @@
+{
+  "id": "686d23777c1aa69eb13e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/cowork-built-in-browser",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:11+00:00",
+  "title": "Claude gets its own browser in Cowork",
+  "published_at": "2026-08-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cowork-built-in-browser",
+  "description": "Cowork now has a built-in browser, so Claude can check pages and fill forms without borrowing your Chrome browser.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c2ec51689eed80e8170a5a8a1a1b27bb6d6159ce718239f2fdd2ab57d4cc51ae",
+  "word_count": 124,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/cowork-built-in-browser",
+  "last_checked_at": "2026-12-04T12:13:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a browser opens in the side panel and Claude navigates, reads, clicks, and types, whether that's filling in a form or pulling numbers from a dashboard."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:16+00:00",
+  "content_updated_at": "2026-12-04T12:13:16+00:00",
+  "path": "articles/anthropic/2026/686d23777c1aa69eb13e",
+  "classification_input_hash": "8e734aa7c267f5c4839514b56577878121b39b1df0b4c749fc498040a8263d0a"
+}

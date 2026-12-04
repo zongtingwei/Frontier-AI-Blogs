@@ -1,0 +1,45 @@
+{
+  "id": "8b06abf56ead4c63b31c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/computer-use-background-mode",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:57+00:00",
+  "title": "Background mode for computer use",
+  "published_at": "2026-09-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/computer-use-background-mode",
+  "description": "In beta on Pro and Max plans, Claude can now use apps on your Mac in the background in Claude Cowork and Claude Code.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8dd4959b783d82507c62ca066a0590c3ad922c575f52074a600f50e2eebc3ec6",
+  "word_count": 111,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/computer-use-background-mode",
+  "last_checked_at": "2026-12-04T12:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude can now use apps on your Mac in the background in Claude Cowork and Claude Code, clicking, typing, and opening apps",
+    "productivity": "Background mode is for tasks that don't have a connector, like an internal dashboard or a legacy portal"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:02+00:00",
+  "content_updated_at": "2026-12-04T12:13:02+00:00",
+  "path": "articles/anthropic/2026/8b06abf56ead4c63b31c",
+  "classification_input_hash": "6870b282dd4ce97e2d73dad42a31d19d83056e401147e474cdbb9ff9513206a3"
+}

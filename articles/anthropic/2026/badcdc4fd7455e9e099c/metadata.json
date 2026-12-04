@@ -1,0 +1,43 @@
+{
+  "id": "badcdc4fd7455e9e099c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/designs-decks-docs-in-any-conversation",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:31+00:00",
+  "title": "Ask for designs, decks, and docs in any conversation",
+  "published_at": "2026-09-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/designs-decks-docs-in-any-conversation",
+  "description": "Ask for a design, a deck, or a document in any conversation, and edit it with Claude or directly.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "942a40cfe9fa8962cb3b9913f2bd3aa060e4a1752203f8691b47f7519eda8101",
+  "word_count": 112,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/designs-decks-docs-in-any-conversation",
+  "last_checked_at": "2026-12-04T12:12:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Slides lets you start a presentation from a slide template instead of a blank page, and Claude Docs lets you write a document with Claude and your team"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:36+00:00",
+  "content_updated_at": "2026-12-04T12:12:36+00:00",
+  "path": "articles/anthropic/2026/badcdc4fd7455e9e099c",
+  "classification_input_hash": "64ed0b17ed8f37cf7359909a8d9e914d30b6596ef71f76df3ffefbd82674fc34"
+}

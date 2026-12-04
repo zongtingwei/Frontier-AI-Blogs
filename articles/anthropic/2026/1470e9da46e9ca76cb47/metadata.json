@@ -1,0 +1,43 @@
+{
+  "id": "1470e9da46e9ca76cb47",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-sheets-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:49+00:00",
+  "title": "Claude Sheets is now available in beta",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-sheets-beta",
+  "description": "Claude builds a spreadsheet from a prompt, with tabs and formulas, and you, your team, and Claude edit it together.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d6293b357f1509b244c7e329bd39986a11d5fd309e74f9fe25e909416dd4dcd8",
+  "word_count": 146,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-sheets-beta",
+  "last_checked_at": "2026-12-04T12:13:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ask for a campaign tracker or a hiring budget, and Claude can build it as a spreadsheet with tabs, formulas, formatting, and drop-downs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:55+00:00",
+  "content_updated_at": "2026-12-04T12:13:55+00:00",
+  "path": "articles/anthropic/2026/1470e9da46e9ca76cb47",
+  "classification_input_hash": "6d02575f06c59e31afcf73cf445333742f220a44fb4ace4f7ef0027982d7b8c9"
+}

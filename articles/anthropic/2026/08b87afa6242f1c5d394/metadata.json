@@ -1,0 +1,43 @@
+{
+  "id": "08b87afa6242f1c5d394",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/desktop-local-network",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:57+00:00",
+  "title": "Claude Desktop's browser now lets you allow a site to reach your local network",
+  "published_at": "2026-10-29",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/desktop-local-network",
+  "description": "The built-in browser has a per-site setting and asks the first time a site tries to reach your computer or network.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "787876a561096ba14bff274284fba9fd1ddfdbd5d8367f77c04378ce0d1adfb5",
+  "word_count": 74,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/desktop-local-network",
+  "last_checked_at": "2026-12-04T12:14:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The first time an HTTPS site tries to reach an app on your computer or a device on your network, you decide whether to allow it"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:02+00:00",
+  "content_updated_at": "2026-12-04T12:14:02+00:00",
+  "path": "articles/anthropic/2026/08b87afa6242f1c5d394",
+  "classification_input_hash": "7c7b9bc8b19e894b68a955ac577eb7fec00952abd5402f73ae8da706253850ae"
+}

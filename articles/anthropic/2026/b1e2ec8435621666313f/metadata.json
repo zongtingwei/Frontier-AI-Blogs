@@ -1,0 +1,43 @@
+{
+  "id": "b1e2ec8435621666313f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-fable-5-and-mythos-5",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:35+00:00",
+  "title": "Claude Fable 5 and Claude Mythos 5",
+  "published_at": "2026-06-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-fable-5-and-mythos-5",
+  "description": "Claude Fable 5 is our most capable model open to all customers. Claude Mythos 5 goes to Project Glasswing participants.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "548ff4ae760b3d1bc8e535de460a0ca8ce7e3017ba388ba35e505efb020da027",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-fable-5-and-mythos-5",
+  "last_checked_at": "2026-12-04T12:12:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Both have a 1M token context window with adaptive thinking always on, and Fable 5 runs safety classifiers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:40+00:00",
+  "content_updated_at": "2026-12-04T12:12:40+00:00",
+  "path": "articles/anthropic/2026/b1e2ec8435621666313f",
+  "classification_input_hash": "462fec77a5c2df745b385a6bb440d726e345246489ce8a496e1f1b9f5e9f76bf"
+}

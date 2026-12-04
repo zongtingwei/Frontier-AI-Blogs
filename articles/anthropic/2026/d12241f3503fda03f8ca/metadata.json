@@ -1,0 +1,43 @@
+{
+  "id": "d12241f3503fda03f8ca",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/block-files-and-email-by-sensitivity-label",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:21+00:00",
+  "title": "Block files and email from Claude by sensitivity label",
+  "published_at": "2026-11-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/block-files-and-email-by-sensitivity-label",
+  "description": "In a public beta rolling out on Enterprise plans, your organization can now pick Microsoft Purview sensitivity labels, and Claude won't read the content of Microsoft 365 files and email that carry them, on a best-effort basis.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "edf038a5d41273f48982696b3f66487ecd12dbbbdf5e431461838d62ec6c9c7d",
+  "word_count": 358,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/block-files-and-email-by-sensitivity-label",
+  "last_checked_at": "2026-12-04T12:12:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Your organization can now pick Microsoft Purview sensitivity labels, and Claude won't read the content of Microsoft 365 files and email that carry them"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:27+00:00",
+  "content_updated_at": "2026-12-04T12:12:27+00:00",
+  "path": "articles/anthropic/2026/d12241f3503fda03f8ca",
+  "classification_input_hash": "c26ca8e7bcef5b0bb09201d8b989a887003d1f5b7c099aec8cfddb2dbb3c9a74"
+}

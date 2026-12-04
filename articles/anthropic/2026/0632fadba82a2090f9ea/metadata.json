@@ -1,0 +1,43 @@
+{
+  "id": "0632fadba82a2090f9ea",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/enterprise-managed-authorization-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:58+00:00",
+  "title": "Give teams access to connectors automatically through your identity provider",
+  "published_at": "2026-06-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/enterprise-managed-authorization-beta",
+  "description": "Admins authorize a connector once and teams get access on first login through their IdP groups. Okta comes first.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "55abe3785d43574eafbbd65d062a1d32100665bf829de6381aacf577fd4fbb27",
+  "word_count": 91,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/enterprise-managed-authorization-beta",
+  "last_checked_at": "2026-12-04T12:14:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now provision MCP connectors for the whole organization through their identity provider"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:04+00:00",
+  "content_updated_at": "2026-12-04T12:14:04+00:00",
+  "path": "articles/anthropic/2026/0632fadba82a2090f9ea",
+  "classification_input_hash": "3ecd11d9073ae6ee7c4ed73ece752663e3dd646250d4ae07206a44fb364352b1"
+}

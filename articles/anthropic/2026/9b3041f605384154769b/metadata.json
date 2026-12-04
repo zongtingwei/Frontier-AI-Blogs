@@ -1,0 +1,43 @@
+{
+  "id": "9b3041f605384154769b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-sonnet-5-5",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:45+00:00",
+  "title": "Claude Sonnet 5.5",
+  "published_at": "2026-09-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-sonnet-5-5",
+  "description": "Claude Sonnet 5.5, the second model in the Claude 5.5 family, is a faster, lower-cost complement to Claude Opus 5.5.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "f934b242ec7292ff388dd742307f0d3421556de887356fff53f9a0c71bf58fbb",
+  "word_count": 164,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-sonnet-5-5",
+  "last_checked_at": "2026-12-04T12:12:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "it's the first Sonnet model to launch with cyber safeguards and fallbacks like those we've developed for our most capable models"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:49+00:00",
+  "content_updated_at": "2026-12-04T12:12:49+00:00",
+  "path": "articles/anthropic/2026/9b3041f605384154769b",
+  "classification_input_hash": "373409a029b1f0eeedeebbd448f4499b36fa1e4f334f094a8111de5a2e4624c3"
+}

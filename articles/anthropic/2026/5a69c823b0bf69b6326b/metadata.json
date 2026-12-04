@@ -1,0 +1,43 @@
+{
+  "id": "5a69c823b0bf69b6326b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/chrome-side-panel-is-cowork",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:19+00:00",
+  "title": "The Claude in Chrome side panel is now a Cowork session",
+  "published_at": "2026-08-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/chrome-side-panel-is-cowork",
+  "description": "Browser conversations are saved to your history, use your skills and connectors, and continue in the Claude apps.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a783ce41e53d579419e301982e767ff1f639302b8d2d1aced44e2883c78e8bf1",
+  "word_count": 100,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/chrome-side-panel-is-cowork",
+  "last_checked_at": "2026-12-04T12:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can start a task in a tab and finish it later in the Claude desktop, web, or mobile app."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:24+00:00",
+  "content_updated_at": "2026-12-04T12:13:24+00:00",
+  "path": "articles/anthropic/2026/5a69c823b0bf69b6326b",
+  "classification_input_hash": "23304f8c49f66085663fc47dc8341dc6e74a3915b7c8b81b2c781399709ec3f7"
+}

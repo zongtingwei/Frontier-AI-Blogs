@@ -1,0 +1,43 @@
+{
+  "id": "ba341b9c7961ff32d930",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/enterprise-admin-console-adds-products",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:31+00:00",
+  "title": "Enterprise Admin Console adds Claude Code and Claude for Excel, PowerPoint, Word, and Outlook",
+  "published_at": "2026-11-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/enterprise-admin-console-adds-products",
+  "description": "Admins who manage Claude Desktop from the Enterprise Admin Console can now manage Claude Code and Claude for Excel, PowerPoint, Word, and Outlook there, in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c986e106d26d4f6074a84c8dd7d3ff5d23c32806fe6218017e607d46d59cab75",
+  "word_count": 243,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/enterprise-admin-console-adds-products",
+  "last_checked_at": "2026-12-04T12:12:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Developers sign in to the organization from Claude Code in the terminal or VS Code, and Claude Code applies the console settings as managed settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:37+00:00",
+  "content_updated_at": "2026-12-04T12:12:37+00:00",
+  "path": "articles/anthropic/2026/ba341b9c7961ff32d930",
+  "classification_input_hash": "728b89e34896cd3f93a1ed5e9b2eaa5fbc34fe7c6562a8aac672f0ad89322e24"
+}

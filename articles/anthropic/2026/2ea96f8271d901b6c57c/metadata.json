@@ -1,0 +1,43 @@
+{
+  "id": "2ea96f8271d901b6c57c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-tag-personal-connectors",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:39+00:00",
+  "title": "Use your own connectors with Claude Tag in channels",
+  "published_at": "2026-09-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-tag-personal-connectors",
+  "description": "Claude Tag (beta) can now use your own connectors, like your calendar, your drive, or your accounts in the CRM, for a request you make in a Slack channel.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "07d8e46ca76c4a0b125c05a3ae441569f02dabf0948992b8467e83b6f9440800",
+  "word_count": 118,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-tag-personal-connectors",
+  "last_checked_at": "2026-12-04T12:13:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Tag (beta) can now use your own connectors, like your calendar, your drive, or your accounts in the CRM, for a request you make in a Slack channel"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:44+00:00",
+  "content_updated_at": "2026-12-04T12:13:44+00:00",
+  "path": "articles/anthropic/2026/2ea96f8271d901b6c57c",
+  "classification_input_hash": "12eb439b7ff787155ead2562158393cb4d4ae63103e85092da77bbb409d12d75"
+}

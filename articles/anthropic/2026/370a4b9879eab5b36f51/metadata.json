@@ -1,0 +1,43 @@
+{
+  "id": "370a4b9879eab5b36f51",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/economic-index-connector",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:33+00:00",
+  "title": "Explore the Anthropic Economic Index from inside Claude",
+  "published_at": "2026-07-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/economic-index-connector",
+  "description": "A new connector lets anyone ask Claude how AI is being used across occupations, tasks, and places.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "bb882486b332cb43c1f2b66b3404b625ddba1c4b3ceadef5f30e2b0fbf4b5f95",
+  "word_count": 80,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/economic-index-connector",
+  "last_checked_at": "2026-12-04T12:13:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the connector gets you to that data in plain language, without downloading a dataset or writing analysis code"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:38+00:00",
+  "content_updated_at": "2026-12-04T12:13:38+00:00",
+  "path": "articles/anthropic/2026/370a4b9879eab5b36f51",
+  "classification_input_hash": "9428357350cc464008a7b89d11ca31f0ea96f82b9ac91d8cce036d11b9344fb1"
+}

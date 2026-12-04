@@ -1,0 +1,43 @@
+{
+  "id": "16a76ebbd7dd0c46d389",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-syncs-skills-and-plugins",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:49+00:00",
+  "title": "Your claude.ai skills and plugins come with you to Claude Code",
+  "published_at": "2026-09-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-syncs-skills-and-plugins",
+  "description": "Skills and plugins you've enabled on your claude.ai account now sync to Claude Code sessions in the terminal that are signed in with the same account.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "201a52badb5726dff4ecdf4d986bc5175237b5071f501a048f0bafe4048114b8",
+  "word_count": 78,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-syncs-skills-and-plugins",
+  "last_checked_at": "2026-12-04T12:13:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Skills and plugins you've enabled on your claude.ai account now sync to Claude Code sessions in the terminal"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:54+00:00",
+  "content_updated_at": "2026-12-04T12:13:54+00:00",
+  "path": "articles/anthropic/2026/16a76ebbd7dd0c46d389",
+  "classification_input_hash": "d1babc9e24d515bed808edfaa487468912ebf0ebdf6d1a7c3cad1254b666ada4"
+}

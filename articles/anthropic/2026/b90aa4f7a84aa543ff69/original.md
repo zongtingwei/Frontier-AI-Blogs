@@ -1,0 +1,9 @@
+# Claude now connects to legal software with 20+ connectors and 12 plugins
+
+Source: https://claude.com/changelog/legal-connectors-and-plugins
+
+More than 20 new MCP connectors now link Claude to the software legal teams already rely on, from contract lifecycle systems and research platforms to document management and e-discovery.
+
+On top of them sit 12 practice-area plugins, one per legal role. A plugin begins with a short setup interview, where it picks up your playbook, escalation chain, risk calibration, and house style.
+
+The connectors and plugins are open source and available in Claude Cowork. Enterprise admins enable them in workspace settings.

@@ -1,0 +1,45 @@
+{
+  "id": "337f729859b71874db6a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/connector-observability-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:35+00:00",
+  "title": "See how your connector performs across Claude",
+  "published_at": "2026-06-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/connector-observability-beta",
+  "description": "Published connectors get a dashboard for adoption, errors, and latency, and you can submit to the directory in-app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "65884f0f317fd766e22c98052f94e0befef15d5fdd0e6d21536a7ce7297bcc44",
+  "word_count": 105,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/connector-observability-beta",
+  "last_checked_at": "2026-12-04T12:13:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Usage by product: tool calls in Claude, Claude Code, Cowork, and more.",
+    "productivity": "You can also submit connectors to the directory from inside Claude."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:40+00:00",
+  "content_updated_at": "2026-12-04T12:13:40+00:00",
+  "path": "articles/anthropic/2026/337f729859b71874db6a",
+  "classification_input_hash": "daf334a1f27abb99a0e066f1c41ca158ee871df789dc18e870db9a7350bae8e9"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "31ed7a1049daaa3e5001",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/project-tags",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:36+00:00",
+  "title": "Project tags show Claude Enterprise spend by cost code",
+  "published_at": "2026-11-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/project-tags",
+  "description": "Tag projects with your charge codes or client-matter numbers and see most project spend grouped by tag. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c8ae38ce376241571ac98f0df0de49779b045910649ed6a757c74598b1ed7ee5",
+  "word_count": 165,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/project-tags",
+  "last_checked_at": "2026-12-04T12:13:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "report spend against the codes your finance team already uses, like a charge code or a client-matter number"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:42+00:00",
+  "content_updated_at": "2026-12-04T12:13:42+00:00",
+  "path": "articles/anthropic/2026/31ed7a1049daaa3e5001",
+  "classification_input_hash": "df46616be1960e20193dff6f20ff181b216ae778339098a444b47542a572cc2a"
+}

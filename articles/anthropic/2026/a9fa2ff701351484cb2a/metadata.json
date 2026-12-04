@@ -1,0 +1,43 @@
+{
+  "id": "a9fa2ff701351484cb2a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/ip-allowlist-self-serve",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:39+00:00",
+  "title": "Set up your own IP allowlist in the Claude Console",
+  "published_at": "2026-11-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/ip-allowlist-self-serve",
+  "description": "Refuse requests to covered services from addresses not on your list, which limits where a leaked API key can be used. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "cb84d239ec9d9dd7fe22978ca220a4762e65d2720d3db309b4d4dd3478ef6d25",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/ip-allowlist-self-serve",
+  "last_checked_at": "2026-12-04T12:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can now limit where your organization's API keys work by setting up an IP allowlist in the Claude Console."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:45+00:00",
+  "content_updated_at": "2026-12-04T12:12:45+00:00",
+  "path": "articles/anthropic/2026/a9fa2ff701351484cb2a",
+  "classification_input_hash": "93359efa319fa361ddb2e6ae641d232d7403bd987e057dec485f9cb290b269e4"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "70b3747c8599b33cf9b7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-excel-powerpoint-word-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:09+00:00",
+  "title": "Claude for Excel, PowerPoint, and Word are now generally available",
+  "published_at": "2026-05-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-excel-powerpoint-word-generally-available",
+  "description": "The three add-ins leave beta, Claude for Outlook enters public beta, and one conversation carries across all four.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d4e6432e42aaf817a3faf268468671c0568cb74159200bab003369879c4ac07f",
+  "word_count": 102,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-excel-powerpoint-word-generally-available",
+  "last_checked_at": "2026-12-04T12:13:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can triage an email in Outlook, draft the memo in Word, build the analysis in Excel, and turn it into a deck in PowerPoint without explaining the work again."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:14+00:00",
+  "content_updated_at": "2026-12-04T12:13:14+00:00",
+  "path": "articles/anthropic/2026/70b3747c8599b33cf9b7",
+  "classification_input_hash": "e686633cfb407601d6808088fc304f140648c5c4144a67762715e963b1de3d9c"
+}

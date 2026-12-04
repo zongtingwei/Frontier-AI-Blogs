@@ -1,0 +1,43 @@
+{
+  "id": "36d3670e6ff39286b63f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/in-app-surveys",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:33+00:00",
+  "title": "In-app surveys ask your team how Claude is helping",
+  "published_at": "2026-10-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/in-app-surveys",
+  "description": "Now generally available for Claude Enterprise. Members see a short card at a natural break, and admins choose the questions and who gets them.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "735c26c501222591e2d34663e66f6241a0662f47aa8086d32419a36a9df5fcc9",
+  "word_count": 132,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/in-app-surveys",
+  "last_checked_at": "2026-12-04T12:13:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Members see a short card at a natural break in their work: after a reply in chat, between tasks in Cowork, or after Claude finishes responding in Claude Code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:38+00:00",
+  "content_updated_at": "2026-12-04T12:13:38+00:00",
+  "path": "articles/anthropic/2026/36d3670e6ff39286b63f",
+  "classification_input_hash": "cfd674f6b3ce80797d4acd375db86dfb04acab0fcb346a5fec1289fcfc7a598f"
+}

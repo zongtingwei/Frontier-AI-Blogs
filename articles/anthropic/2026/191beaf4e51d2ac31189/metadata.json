@@ -1,0 +1,43 @@
+{
+  "id": "191beaf4e51d2ac31189",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/nonprofits-plugin",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:48+00:00",
+  "title": "Claude for Nonprofits adds a plugin for fundraising, marketing, and hiring",
+  "published_at": "2026-10-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/nonprofits-plugin",
+  "description": "A set of skills and connectors built with about 30 nonprofits, installed automatically for nonprofits on Team and Enterprise at no added cost.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "81efaa072f39cab2aa9e8c3899e53b60d47db9c85dbca23e74f555c985422a18",
+  "word_count": 86,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/nonprofits-plugin",
+  "last_checked_at": "2026-12-04T12:13:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "supports fundraising from finding funders through proposals and reports, and takes on work in marketing, hiring, and board support"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:53+00:00",
+  "content_updated_at": "2026-12-04T12:13:53+00:00",
+  "path": "articles/anthropic/2026/191beaf4e51d2ac31189",
+  "classification_input_hash": "aeb7750b65464f8877a8753a27590982e29b4a408d5a357a983c9fcdf3727cb5"
+}

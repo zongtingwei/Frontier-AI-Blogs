@@ -1,0 +1,43 @@
+{
+  "id": "fb02f321e94e7bedab39",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/tag-skills-analytics",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Claude Tag analytics show which skills get used",
+  "published_at": "2026-10-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/tag-skills-analytics",
+  "description": "A new Skills view shows how often Claude runs each attached skill in Slack channels, so you can see which skills are earning their place in your spend.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "772d048e00f1183f427880ed18ec498640c186bbaddb9990af4a71e5440e9164",
+  "word_count": 103,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/tag-skills-analytics",
+  "last_checked_at": "2026-12-04T12:12:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "shows how often Claude runs each skill attached in your Slack channels, and which ones go unused, so you can now see which skills are earning their place"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:07+00:00",
+  "content_updated_at": "2026-12-04T12:12:07+00:00",
+  "path": "articles/anthropic/2026/fb02f321e94e7bedab39",
+  "classification_input_hash": "0d6889d10bebd581ef3df2e329fbf3b647f8ddbeca9ac092cfee937bd37ef227"
+}

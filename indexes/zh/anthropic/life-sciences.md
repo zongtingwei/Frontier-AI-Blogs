@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/life-sciences.md)
 
-共 70 篇中文摘要。
+共 71 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 34 |
+| [2026](#2026) | 35 |
 | [2025](#2025) | 9 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 26 |
@@ -16,7 +16,7 @@
 ## 2026
 
 <details>
-<summary>查看 34 篇博客</summary>
+<summary>查看 35 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 篇</summary>
@@ -43,13 +43,14 @@
 </details>
 
 <details>
-<summary><strong>2026-09</strong> · 4 篇</summary>
+<summary><strong>2026-09</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;09&#8209;23 | [Claude 发现具有类 CRISPR 重复序列的新型酶系统](../../../articles/anthropic/2026/73e86071f981e7f05e2d/README.md) | [↗](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system) |
 | 2026&#8209;09&#8209;17 | [Claude 加速生物分子建模：优化 30 余个开源模型并降低蛋白质设计成本](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.md) | [↗](https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling) |
 | 2026&#8209;09&#8209;17 | [推出生命科学验证计划](../../../articles/anthropic/2026/a3c8e138d995ff558ec9/README.md) | [↗](https://www.anthropic.com/news/life-sciences-verification-program) |
+| 2026&#8209;09&#8209;17 | [生命科学验证计划面向团队和机构开放](../../../articles/anthropic/2026/2f585b484aa88d978058/README.md) | [↗](https://claude.com/changelog/life-sciences-verification-program) |
 | 2026&#8209;09&#8209;14 | [医疗机构如何使用 Claude Tag](../../../articles/anthropic/2026/29741e0c3c539d6a2765/README.md) | [↗](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag) |
 
 </details>

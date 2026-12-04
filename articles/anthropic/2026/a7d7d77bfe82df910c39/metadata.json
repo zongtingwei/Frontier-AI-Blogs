@@ -1,0 +1,45 @@
+{
+  "id": "a7d7d77bfe82df910c39",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/workbench-is-now-playground",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:40+00:00",
+  "title": "Workbench is now Playground",
+  "published_at": "2026-08-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/workbench-is-now-playground",
+  "description": "Playground supports every Messages API parameter and includes templates for features like code execution and web search.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8c3b3f6d96809329175e5d8b95f73546119e87135394402b403fa723b95d2bd0",
+  "word_count": 76,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/workbench-is-now-playground",
+  "last_checked_at": "2026-12-04T12:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "it supports every Messages API parameter, with templates for features like code execution and web search",
+    "productivity": "what works there carries straight into your code"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:45+00:00",
+  "content_updated_at": "2026-12-04T12:12:45+00:00",
+  "path": "articles/anthropic/2026/a7d7d77bfe82df910c39",
+  "classification_input_hash": "4c0a023b59783583391c701fc2e142d14cdd2cae6f0c8f880d28a94855d3f1af"
+}

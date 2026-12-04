@@ -1,0 +1,43 @@
+{
+  "id": "089620e54bb632b0181c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/analytics-api-cost-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:58+00:00",
+  "title": "Claude Enterprise Analytics API now reports cost",
+  "published_at": "2026-05-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/analytics-api-cost-beta",
+  "description": "Admins of Claude Enterprise organizations on consumption plans can now pull token usage and USD cost through four new Analytics API endpoints, in public beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e9025b8684bce23bfe34b359cef6062e05b4a65015dd6283b1cd00d5b9be5b87",
+  "word_count": 113,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/analytics-api-cost-beta",
+  "last_checked_at": "2026-12-04T12:14:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "`user_usage_report` and `user_cost_report` show tokens and cost by user, while `usage_report` and `cost_report` show totals over time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:03+00:00",
+  "content_updated_at": "2026-12-04T12:14:03+00:00",
+  "path": "articles/anthropic/2026/089620e54bb632b0181c",
+  "classification_input_hash": "a4a56e864277a071a7621e1aa09bbdb0c82d33ecb5500e68fdeb82c614b94324"
+}

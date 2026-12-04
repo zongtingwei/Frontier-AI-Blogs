@@ -1,0 +1,45 @@
+{
+  "id": "6600a56af96a0eea5a24",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/enterprise-managed-authorization-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:12+00:00",
+  "title": "Enterprise-managed authorization for connectors is now generally available",
+  "published_at": "2026-08-24",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/enterprise-managed-authorization-generally-available",
+  "description": "Central authorization for MCP connectors leaves beta and adds support for Datadog, Notion, and Slack.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "17516b486da20848c536369cd15a85dcbdcf43f84f5e32cff51681c07be420a7",
+  "word_count": 57,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/enterprise-managed-authorization-generally-available",
+  "last_checked_at": "2026-12-04T12:13:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Admins can now provision [MCP connectors](https://claude.ai/admin-settings/connectors) through their identity provider",
+    "productivity": "People get connector access automatically on first login, and IT controls it in the system it already runs, starting with Okta."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:17+00:00",
+  "content_updated_at": "2026-12-04T12:13:17+00:00",
+  "path": "articles/anthropic/2026/6600a56af96a0eea5a24",
+  "classification_input_hash": "eb83cbf31dc65fa275217d32feaeb7a8b973c01e4ae2f5faa8cc13371690b97f"
+}

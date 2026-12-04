@@ -1,0 +1,43 @@
+{
+  "id": "4bb23473cbbabc2bf226",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-desktop-linux-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:25+00:00",
+  "title": "Claude Desktop is now available on Linux",
+  "published_at": "2026-06-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-desktop-linux-beta",
+  "description": "Claude Desktop is now in beta on Ubuntu and Debian, with chat, Claude Cowork, and Claude Code in one app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a399d2a5d71e78344fd1c490f07b9cdca224398a73b1007837d4282b635da074",
+  "word_count": 93,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-desktop-linux-beta",
+  "last_checked_at": "2026-12-04T12:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Desktop now runs on Linux in beta, so you can work with Claude in its own app instead of a browser tab or the terminal."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:30+00:00",
+  "content_updated_at": "2026-12-04T12:13:30+00:00",
+  "path": "articles/anthropic/2026/4bb23473cbbabc2bf226",
+  "classification_input_hash": "74c59e445c07701fd64ba9808918ff3db546f36557904dd15d10b0dcca48862a"
+}

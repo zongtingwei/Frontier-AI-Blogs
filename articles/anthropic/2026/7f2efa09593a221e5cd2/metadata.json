@@ -1,0 +1,45 @@
+{
+  "id": "7f2efa09593a221e5cd2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/workload-identity-federation",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:04+00:00",
+  "title": "Authenticate to the Claude API without static keys",
+  "published_at": "2026-05-04",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/workload-identity-federation",
+  "description": "Workload Identity Federation swaps long-lived API keys for short-lived tokens from your own identity provider.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "27f8d3dd46dd90140a15dfa0473cb744536d1f3e4dd323fc34a8b2a67b272333",
+  "word_count": 91,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/workload-identity-federation",
+  "last_checked_at": "2026-12-04T12:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can now authenticate workloads to the Claude API with short-lived OIDC tokens from the identity provider you already run",
+    "productivity": "the SDKs handle token exchange and refresh for you"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:10+00:00",
+  "content_updated_at": "2026-12-04T12:13:10+00:00",
+  "path": "articles/anthropic/2026/7f2efa09593a221e5cd2",
+  "classification_input_hash": "7b66ae1af4b2be360640eb63eb6c6584f8415a96887b5b5849d2988ffd070ca6"
+}

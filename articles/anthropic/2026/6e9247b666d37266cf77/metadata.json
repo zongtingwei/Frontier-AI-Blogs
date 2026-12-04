@@ -1,0 +1,43 @@
+{
+  "id": "6e9247b666d37266cf77",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:10+00:00",
+  "title": "Claude auto-connect is now generally available",
+  "published_at": "2026-12-01",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
+  "description": "Once an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c18d43f99acb92b3e75b5bf39d46c512dfd1833a739ed2c94f0c354297bf23a5",
+  "word_count": 118,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
+  "last_checked_at": "2026-12-04T12:13:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Members with an account in a connected app, matched by email, are connected the first time they use it, with no sign-in screen or consent step."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:15+00:00",
+  "content_updated_at": "2026-12-04T12:13:15+00:00",
+  "path": "articles/anthropic/2026/6e9247b666d37266cf77",
+  "classification_input_hash": "31e76ef505d771f3e21fa4ddcd021e25172a53c46ad6c8930de3446b079fd5c9"
+}

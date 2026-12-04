@@ -1,0 +1,43 @@
+{
+  "id": "a2ec799d8ea84bcd7cbc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-tag-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:42+00:00",
+  "title": "Claude Tag is now available in beta",
+  "published_at": "2026-06-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-tag-beta",
+  "description": "Team and Enterprise customers can tag @Claude in Slack channels and delegate work to it. Now in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "0cb05905ee5641bcef766fd11b2fab0352aefeac72e062fd1bf51790c3d43e49",
+  "word_count": 123,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-tag-beta",
+  "last_checked_at": "2026-12-04T12:12:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "anyone in the channel can tag @Claude and delegate a task while they get on with other work"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:47+00:00",
+  "content_updated_at": "2026-12-04T12:12:47+00:00",
+  "path": "articles/anthropic/2026/a2ec799d8ea84bcd7cbc",
+  "classification_input_hash": "01127e8c2a659134423923a1b2296de87a2d833471935a4c43444aec9c1b0cf8"
+}

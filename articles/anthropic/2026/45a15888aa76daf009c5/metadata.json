@@ -1,0 +1,43 @@
+{
+  "id": "45a15888aa76daf009c5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/plugins-in-chat",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:26+00:00",
+  "title": "Plugins are now available in chat",
+  "published_at": "2026-05-29",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/plugins-in-chat",
+  "description": "Plugins now appear in chat on the web and in the Chat tab of Claude Desktop.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "627af00e26e86ba6036c65cfcc1cac569ce49e5a8f1e98c72229f7cd49fd7d64",
+  "word_count": 43,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/plugins-in-chat",
+  "last_checked_at": "2026-12-04T12:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now install and use plugins in chat. Type `/` or click **+** to see their skills"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:33+00:00",
+  "content_updated_at": "2026-12-04T12:13:33+00:00",
+  "path": "articles/anthropic/2026/45a15888aa76daf009c5",
+  "classification_input_hash": "28aaaa97725f638c228bd9232dc010f5c0e75cd179ef3dabe9b15b727706b283"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "e63dc34b40709888cc1a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-monitor-on-cloud-providers",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:11+00:00",
+  "title": "The Monitor tool is now supported on Amazon Bedrock, Google Cloud, and Microsoft Foundry",
+  "published_at": "2026-10-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-monitor-on-cloud-providers",
+  "description": "The tool that lets Claude watch logs and status as they change now works on all three clouds, and with telemetry off.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "bbac4bb5af8869d616e954e33e3cb6dc983fedacaaa64ad6f5ccc0276979a38d",
+  "word_count": 79,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-monitor-on-cloud-providers",
+  "last_checked_at": "2026-12-04T12:12:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Monitor runs a command in the background and feeds each output line back to Claude, so it can wait on a build or a deploy and respond when something happens"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:16+00:00",
+  "content_updated_at": "2026-12-04T12:12:16+00:00",
+  "path": "articles/anthropic/2026/e63dc34b40709888cc1a",
+  "classification_input_hash": "768b29f13088d7dc53357002aa254d9c7b5bac79aca4960a2ba70a3b596884ba"
+}

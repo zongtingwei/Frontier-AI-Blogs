@@ -1,0 +1,43 @@
+{
+  "id": "e01c7977813d0d600442",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/artifacts-for-legal",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:13+00:00",
+  "title": "Claude for Legal gets a gallery of artifacts",
+  "published_at": "2026-10-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/artifacts-for-legal",
+  "description": "Interactive tools for specific legal tasks, each opening with an example you can adapt with your own data and connectors.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "6b6319e1259be1a3fe7c1905472f9809ed111e8db0cca178d7a4e9dac4dfc9f5",
+  "word_count": 101,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/artifacts-for-legal",
+  "last_checked_at": "2026-12-04T12:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "interactive tools such as trackers and dashboards, for specific legal tasks: Cite check, Jurisdiction survey matrix, Matter board"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:19+00:00",
+  "content_updated_at": "2026-12-04T12:12:19+00:00",
+  "path": "articles/anthropic/2026/e01c7977813d0d600442",
+  "classification_input_hash": "85393db4485a9045c1ceae3319a245808b20b51fcd33ae0c2b96c3884c50ad2c"
+}

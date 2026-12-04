@@ -1,0 +1,43 @@
+{
+  "id": "8941c2dd086edbdd94ae",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:59+00:00",
+  "title": "Plugins page starts rolling out to Team plans",
+  "published_at": "2026-11-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise",
+  "description": "The Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c1874a88edf5a664f30cf3dd16f0ba7d1dbb7c3f44a8b89d65c49f2db0dbf358",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise",
+  "last_checked_at": "2026-12-04T12:13:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "one page to find, add, and manage skills, connectors, and plugins"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:04+00:00",
+  "content_updated_at": "2026-12-04T12:13:04+00:00",
+  "path": "articles/anthropic/2026/8941c2dd086edbdd94ae",
+  "classification_input_hash": "f11d6e6376f9b54a7c5449f0d576622723411761b15531dd4aedde258c43e933"
+}

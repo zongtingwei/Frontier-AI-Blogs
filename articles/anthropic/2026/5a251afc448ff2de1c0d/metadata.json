@@ -1,0 +1,43 @@
+{
+  "id": "5a251afc448ff2de1c0d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-science-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:19+00:00",
+  "title": "Claude Science is now available in beta",
+  "published_at": "2026-06-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-science-beta",
+  "description": "A new app brings together the tools researchers use most, produces auditable artifacts, and runs jobs on your compute.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "10aab05b361500a318cc4003c42b222f482143e920ab8ee618dd5e1963c3735b",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-science-beta",
+  "last_checked_at": "2026-12-04T12:13:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For large analyses, Claude drafts a plan, asks before it reaches new resources, and submits the job to the compute your lab already uses"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:25+00:00",
+  "content_updated_at": "2026-12-04T12:13:25+00:00",
+  "path": "articles/anthropic/2026/5a251afc448ff2de1c0d",
+  "classification_input_hash": "3e2c3bae60aa4c6949933cad984f9bc0532cecdb69f6c64cbb2f9337ec7ec8ca"
+}

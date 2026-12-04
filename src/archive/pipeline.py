@@ -255,6 +255,7 @@ def extract(html, url):
             el = soup.find('meta', attrs={'property': name}) or soup.find('meta', attrs={'name': name})
             if el and el.get('content'):
                 return el['content']
+    changelog = urlsplit(url).hostname == 'claude.com' and urlsplit(url).path.startswith('/changelog/')
     objects = []
     def walk(value):
         if isinstance(value, dict):
@@ -293,7 +294,7 @@ def extract(html, url):
         if published:
             date_source = 'time_element'
     if not published:
-        scope = soup.select_one('.section-authors')
+        scope = soup.select_one('[class*=__postKicker]' if changelog else '.section-authors')
         if urlsplit(url).netloc in ('openai.com', 'developers.openai.com', 'deepmind.google', 'seed.bytedance.com'):
             scope = soup.find('main')
         if scope:
@@ -313,18 +314,26 @@ def extract(html, url):
         if match:
             published = date_value(match[1]); date_source = 'visible_article_header'
     # Deterministic extraction; never use an LLM to invent missing original text.
+    if changelog:
+        entry = soup.select_one('main article .w-richtext')
+        if entry is None or not entry.get_text(strip=True) or not published:
+            raise ValueError('Missing Claude Changelog entry or publication date')
+        html = str(entry)
     body = trafilatura.extract(html, url=url, output_format='markdown', include_links=True,
                                include_images=True, include_tables=True, include_comments=False,
                                favor_recall=True) or ''
+    if changelog and not body.strip():
+        body = entry.get_text(' ', strip=True)
     c = soup.find('link', rel='canonical')
     canon = canonical(urljoin(url, c['href'])) if c and c.get('href') else canonical(url)
-    attachments = sorted(set(urljoin(url, a['href']) for a in soup.select('a[href]')
+    resource_scope = entry if changelog else soup
+    attachments = sorted(set(urljoin(url, a['href']) for a in resource_scope.select('a[href]')
                              if re.search(r'\.pdf(?:[?#]|$)|(?:arxiv|biorxiv|medrxiv)\.org/|doi\.org/|github\.com/|huggingface\.co/|transformer-circuits\.pub/|alignment\.anthropic\.com/', a['href'])))
     return dict(title=title, published_at=published, date_source=date_source,
                 modified_at=modified, canonical_url=canon, description=meta('description', 'og:description'),
                 author=structured.get('author') or meta('author'), resources=attachments,
                 resource_links=[dict(url=urljoin(url,a['href']),label=a.get_text(' ',strip=True))
-                                for a in soup.select('a[href]') if urljoin(url,a['href']) in attachments], body=body,
+                                for a in resource_scope.select('a[href]') if urljoin(url,a['href']) in attachments], body=body,
                 language=soup.html.get('lang', 'und') if soup.html else 'und')
 
 
@@ -396,7 +405,8 @@ def fetch_article(record, client, topics):
         reading_words = len(re.findall(r'[A-Za-z0-9]+', body)) + len(re.findall(r'[\u3400-\u9fff]', body)) // 2
         reference_page = 10 <= reading_words < 30 and (bool(data['resources']) or
                          (rec.get('source') == 'google-workspace' and bool(data.get('published_at'))))
-        if not data['title'] or (reading_words < 30 and not reference_page) or data['title'].lower().strip() in ('just a moment...', 'access denied', '403 forbidden'):
+        short_notice = rec.get('source') == 'claude' and urlsplit(rec['url']).path.startswith('/changelog/') and data.get('published_at') and reading_words > 0
+        if not data['title'] or (reading_words < 30 and not reference_page and not short_notice) or data['title'].lower().strip() in ('just a moment...', 'access denied', '403 forbidden'):
             raise ValueError(f'incomplete extraction: {len(body.split())} words')
         if urlsplit(data['canonical_url']).netloc not in OFFICIAL_HOSTS:
             raise ValueError('canonical target outside configured official sources')

@@ -138,7 +138,9 @@ def complete(docx=None, workers=6, allow_pending_reports=False, allow_pending_re
     queue = read_json(queue_path, {})
     # Large historical imports use paired generation and an independent full-source
     # bilingual audit. The regular resumable passes below repair any remaining gaps.
-    backlog = [r for r in zh.eligible(records) if r.get('kind') != 'model_report' and r['publisher'] in ('google','qwen','tencent','bytedance')]
+    backlog = [r for r in zh.eligible(records) if r.get('kind') != 'model_report' and (
+        r['publisher'] in ('google','qwen','tencent','bytedance') or
+        r.get('url', '').startswith('https://claude.com/changelog/'))]
     if len(backlog) >= 16:
         from archive.history_enrich import process, PROVIDER
         try:

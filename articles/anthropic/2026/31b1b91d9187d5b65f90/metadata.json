@@ -1,0 +1,45 @@
+{
+  "id": "31b1b91d9187d5b65f90",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-mods",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:37+00:00",
+  "title": "You can now customize what Claude Code does with mods",
+  "published_at": "2026-10-01",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-mods",
+  "description": "Mods are now available in Claude Code, letting you add small TypeScript functions that run before, after, or instead of what Claude Code does.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d9c4a5f10f05a50083556a87b4d0d17f78d68f573d4d3a2a6d3e5549ecc64c6c",
+  "word_count": 174,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-code-mods",
+  "last_checked_at": "2026-12-04T12:13:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "They're small TypeScript functions that hook into what Claude Code does, like calling a tool, asking for permission, or drawing part of the screen",
+    "productivity": "You can now use a mod to rewrite a prompt, block or retry a tool call, redact secrets from tool output"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:42+00:00",
+  "content_updated_at": "2026-12-04T12:13:42+00:00",
+  "path": "articles/anthropic/2026/31b1b91d9187d5b65f90",
+  "classification_input_hash": "067ed1cd588ffdd94d7ad83fe2b90b51d22b0711868289d1b8848dba2579176e"
+}

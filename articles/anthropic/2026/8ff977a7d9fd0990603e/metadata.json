@@ -1,0 +1,43 @@
+{
+  "id": "8ff977a7d9fd0990603e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/usage-cost-analytics-api",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:53+00:00",
+  "title": "The Usage and Cost Analytics API is now available in beta",
+  "published_at": "2026-10-29",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/usage-cost-analytics-api",
+  "description": "The new API reports token usage and cost for Claude Console and Claude Enterprise through the same endpoints, in beta. The older reports are now legacy.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a295c94ef5a9a417a765b9a2c08c82a4b7fb7eb4ff0b3fd32f3c06dae8ce7562",
+  "word_count": 117,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/usage-cost-analytics-api",
+  "last_checked_at": "2026-12-04T12:12:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Filter and group by model, workspace, API key (Console only), or the user or service account behind each request"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:59+00:00",
+  "content_updated_at": "2026-12-04T12:12:59+00:00",
+  "path": "articles/anthropic/2026/8ff977a7d9fd0990603e",
+  "classification_input_hash": "6afd2bacb9f198d19033b59ea957086c0fe6e7397bf84cdbf622d76d55022dc2"
+}

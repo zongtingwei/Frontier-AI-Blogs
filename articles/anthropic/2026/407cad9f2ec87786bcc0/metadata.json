@@ -1,0 +1,45 @@
+{
+  "id": "407cad9f2ec87786bcc0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/microsoft-365-personal-accounts",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:30+00:00",
+  "title": "Connect a personal Microsoft account to Claude",
+  "published_at": "2026-11-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/microsoft-365-personal-accounts",
+  "description": "Outlook.com, Hotmail, Live, and MSN accounts connect Outlook and OneDrive on Free, Pro, Max, and Ultra, with no admin.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "65763f99cdbd5981c0e316e682b5db96f7e36cae03e025edf317f2a28f91cc02",
+  "word_count": 105,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/microsoft-365-personal-accounts",
+  "last_checked_at": "2026-12-04T12:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "add the Microsoft 365 connector in Connectors and choose Personal account",
+    "productivity": "have it search your mail and files, draft and send email, manage your calendar, and create or update files in OneDrive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:36+00:00",
+  "content_updated_at": "2026-12-04T12:13:36+00:00",
+  "path": "articles/anthropic/2026/407cad9f2ec87786bcc0",
+  "classification_input_hash": "56581d0b92aa4bc3731ad0dd2d58ba2904488241769cac3d65529d32bb930bce"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "be09b19c3e97baafce76",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-idle-compaction",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:30+00:00",
+  "title": "Claude Code now summarizes long conversations you leave idle",
+  "published_at": "2026-10-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-idle-compaction",
+  "description": "Leave a long terminal conversation idle and Claude Code compacts it before the prompt cache runs out.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d32b7c2dea0460f2dd5311aff0c36633a543abff68be4886fafe1df43ebf9774",
+  "word_count": 93,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-idle-compaction",
+  "last_checked_at": "2026-12-04T12:12:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "After about 54 minutes idle, a conversation of 200K tokens or more gets compacted, just ahead of the one-hour prompt cache expiry, so your next message doesn't have to reprocess all of it.",
+    "productivity": "Step away from a long conversation in the terminal and Claude Code acts before the cache runs out."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:35+00:00",
+  "content_updated_at": "2026-12-04T12:12:35+00:00",
+  "path": "articles/anthropic/2026/be09b19c3e97baafce76",
+  "classification_input_hash": "c473f03fd5b61386cc637df919e2ec20312690faa12e9d63ae5327b656b18432"
+}

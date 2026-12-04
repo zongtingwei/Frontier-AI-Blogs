@@ -1,0 +1,43 @@
+{
+  "id": "858dc1857981d19b0fed",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-cloud-sessions-custom-roles",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:01+00:00",
+  "title": "Enterprise custom roles now cover cloud sessions and Remote Control",
+  "published_at": "2026-10-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-cloud-sessions-custom-roles",
+  "description": "Owners can control access to Claude Code cloud sessions and Remote Control by role.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c7387e327f5f625c99fc61a4ae113431641a1dad82ec795ae1c5a38be7906a28",
+  "word_count": 85,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-cloud-sessions-custom-roles",
+  "last_checked_at": "2026-12-04T12:13:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Code cloud sessions and Remote Control are permissions in Enterprise custom roles, so you can now roll them out to the teams that are ready"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:06+00:00",
+  "content_updated_at": "2026-12-04T12:13:06+00:00",
+  "path": "articles/anthropic/2026/858dc1857981d19b0fed",
+  "classification_input_hash": "c9dbf6906d43418a89f4a635cb790cf91f7308f14b0711d8fb7a1912706c30c9"
+}

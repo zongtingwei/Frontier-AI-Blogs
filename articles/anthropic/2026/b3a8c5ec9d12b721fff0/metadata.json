@@ -1,0 +1,43 @@
+{
+  "id": "b3a8c5ec9d12b721fff0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-dashboards-and-motion-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:35+00:00",
+  "title": "Claude Dashboards and Claude Motion are now available in beta",
+  "published_at": "2026-10-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-dashboards-and-motion-beta",
+  "description": "Ask Claude for a dashboard that stays current with your data, or an animated explainer built as code you can edit.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "208beecf4fd1b0af190f64882117da0af0629c3f1040683aa499984ea1add6eb",
+  "word_count": 128,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-dashboards-and-motion-beta",
+  "last_checked_at": "2026-12-04T12:12:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "connects to a data platform such as Amazon Redshift, BigQuery, ClickHouse, Databricks, or Snowflake, and works with your other connectors, such as Salesforce"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:40+00:00",
+  "content_updated_at": "2026-12-04T12:12:40+00:00",
+  "path": "articles/anthropic/2026/b3a8c5ec9d12b721fff0",
+  "classification_input_hash": "0dbde33d621f15ee430549ae31691f306aafd68c2539129849309329cf585c28"
+}

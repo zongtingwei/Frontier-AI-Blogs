@@ -1,0 +1,43 @@
+{
+  "id": "f2ce8794c5812cf1616e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/enterprise-security-center",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:05+00:00",
+  "title": "The security center is now available in beta for Claude Enterprise",
+  "published_at": "2026-11-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/enterprise-security-center",
+  "description": "A new page in Organization settings shows each control's current value, the recommended value where there is one, and where to change it. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "929b63b58f45ea16b4950220b12af36342d2fc1bad470ee023cd1a8b5b94f4c7",
+  "word_count": 138,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/enterprise-security-center",
+  "last_checked_at": "2026-12-04T12:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "They can work through a review together with attestations, recording each control's state and accepting risks in one place, and download the page as a report for auditors."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:10+00:00",
+  "content_updated_at": "2026-12-04T12:12:10+00:00",
+  "path": "articles/anthropic/2026/f2ce8794c5812cf1616e",
+  "classification_input_hash": "3b555dbdb9e0651e42ddf6c64e4e081e61fa1281b1cebfe31b6a90a6b08ec045"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "a5e1f4dfd2721c4d485b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/skill-and-plugin-security-scanning-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:40+00:00",
+  "title": "Scan skills and plugins for malicious content on Enterprise plans",
+  "published_at": "2026-08-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/skill-and-plugin-security-scanning-beta",
+  "description": "Enterprise plans can automatically check third-party skills and plugins for malicious content on upload or edit.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4b2a5744489cbb2d7156abfc27b6590aacaf179714d912217f8959e7b6facd45",
+  "word_count": 63,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/skill-and-plugin-security-scanning-beta",
+  "last_checked_at": "2026-12-04T12:12:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Enterprise plans can now scan third-party skills and plugins for malicious content automatically when someone uploads or edits them, before they can run in your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:46+00:00",
+  "content_updated_at": "2026-12-04T12:12:46+00:00",
+  "path": "articles/anthropic/2026/a5e1f4dfd2721c4d485b",
+  "classification_input_hash": "ae95716ac3077306f5ae258269a637e286d98de7f1440d1dc76b15b8b1921112"
+}

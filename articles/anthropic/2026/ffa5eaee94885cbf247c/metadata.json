@@ -1,0 +1,43 @@
+{
+  "id": "ffa5eaee94885cbf247c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/sdk-browser-computer-use-classes",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "The Python and TypeScript SDKs now run the tool loop for browser and computer use",
+  "published_at": "2026-10-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/sdk-browser-computer-use-classes",
+  "description": "The Python and TypeScript SDKs now run the tool loop, your URL and file policies, and your approval callback. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "87a292121af7c411a021fa32566d8c0a1bf2567a3a325a39c5584c3094412628",
+  "word_count": 74,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/sdk-browser-computer-use-classes",
+  "last_checked_at": "2026-12-04T12:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The SDK runs the tool loop, applies the URL and file policies you set for the browser, and calls your approval callback"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:04+00:00",
+  "content_updated_at": "2026-12-04T12:12:04+00:00",
+  "path": "articles/anthropic/2026/ffa5eaee94885cbf247c",
+  "classification_input_hash": "0fd22664dd0886ea71b27ea48c3e40756c64643269dd0b20cc13360bffd11bd0"
+}

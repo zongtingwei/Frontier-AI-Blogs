@@ -1,0 +1,43 @@
+{
+  "id": "939d3759f9be21d32d5f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-mythos-5-in-claude-security",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:51+00:00",
+  "title": "Claude Mythos 5 is now available in Claude Security",
+  "published_at": "2026-08-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-mythos-5-in-claude-security",
+  "description": "Claude Mythos 5 is now available in Claude Security, and it's coming soon to partners' cyber defense tools.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "1af5c40b60e6748623b4ba88e349574188ff241a2638af02d4cb93677302bc67",
+  "word_count": 59,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-mythos-5-in-claude-security",
+  "last_checked_at": "2026-12-04T12:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Security teams on Claude Enterprise plans can now use Claude Mythos 5 in Claude Security, in public beta."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:57+00:00",
+  "content_updated_at": "2026-12-04T12:12:57+00:00",
+  "path": "articles/anthropic/2026/939d3759f9be21d32d5f",
+  "classification_input_hash": "d63eab8d535959657b6e26e85da36f36000f5e15722e9b3d25ee322a7aa9ab13"
+}

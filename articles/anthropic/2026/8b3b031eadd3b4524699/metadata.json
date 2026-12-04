@@ -1,0 +1,43 @@
+{
+  "id": "8b3b031eadd3b4524699",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/access-transparency",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:57+00:00",
+  "title": "Access Transparency is now available",
+  "published_at": "2026-06-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/access-transparency",
+  "description": "Eligible organizations can now request Access Transparency, which records an event when Anthropic personnel read retained Claude Messages API and Claude Code content.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d0ef02f753d2af2081522c14abacdc672401252166929f1db157bcbf26cd8033",
+  "word_count": 72,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/access-transparency",
+  "last_checked_at": "2026-12-04T12:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Access Transparency adds an `anthropic_access` event to your Compliance API Activity Feed each time Anthropic personnel read your retained Messages API or Claude Code content"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:02+00:00",
+  "content_updated_at": "2026-12-04T12:13:02+00:00",
+  "path": "articles/anthropic/2026/8b3b031eadd3b4524699",
+  "classification_input_hash": "d86a482a3efcc7b318f0691155501fe1c911857016829816476df360c3d007cd"
+}

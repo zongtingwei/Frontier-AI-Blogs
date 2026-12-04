@@ -1,0 +1,43 @@
+{
+  "id": "18b4ccdc4e9a23349838",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/model-hardware-standard-preview",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:48+00:00",
+  "title": "The Model Hardware Standard is now available as a research preview",
+  "published_at": "2026-08-27",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/model-hardware-standard-preview",
+  "description": "A shared specification for AI agents to safely operate lab and manufacturing devices. Access is by application.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "060468e7b6577ebf92af2a316ec56c397412246fe3d8ca6f63e867ef73b3c2e0",
+  "word_count": 90,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/model-hardware-standard-preview",
+  "last_checked_at": "2026-12-04T12:13:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It lets agents run several lab and manufacturing instruments in parallel, such as microscopes, liquid handlers, and robotic arms, and cuts integration work"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:53+00:00",
+  "content_updated_at": "2026-12-04T12:13:53+00:00",
+  "path": "articles/anthropic/2026/18b4ccdc4e9a23349838",
+  "classification_input_hash": "e8a778faef9fbc908ea2ce6951fcb802237a257d240b159e1ac41cb58c8330b1"
+}

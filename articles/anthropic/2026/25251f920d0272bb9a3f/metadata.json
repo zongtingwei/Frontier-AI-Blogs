@@ -1,0 +1,43 @@
+{
+  "id": "25251f920d0272bb9a3f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/api-key-expiration",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:42+00:00",
+  "title": "Set an expiration date on API keys",
+  "published_at": "2026-07-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/api-key-expiration",
+  "description": "When you create an API key or Admin API key in the Claude Console, pick a preset expiration, a custom duration, or Never.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "1003362e49ffe35baff3e3e60b6844f4d6e43480fdfbd2d6200914fb570dc651",
+  "word_count": 132,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/api-key-expiration",
+  "last_checked_at": "2026-12-04T12:13:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "give an API key or an [Admin API key](https://platform.claude.com/settings/admin-keys) an end date, which limits the damage if it leaks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:48+00:00",
+  "content_updated_at": "2026-12-04T12:13:48+00:00",
+  "path": "articles/anthropic/2026/25251f920d0272bb9a3f",
+  "classification_input_hash": "7c17eec4e6ece258dfe56f7af5c4a75b6f7d4b02250dbf1798e92a275b0f5107"
+}

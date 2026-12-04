@@ -1,0 +1,45 @@
+{
+  "id": "9af0a2af66470f6ee9df",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/computer-use-beta-team-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:45+00:00",
+  "title": "Computer use in beta for Team and Enterprise",
+  "published_at": "2026-11-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/computer-use-beta-team-enterprise",
+  "description": "Computer use is rolling out gradually in beta to Team and Enterprise plans, and it stays off until an Owner or Primary Owner turns it on for the organization.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "83af63a0d2290ad9e5774d4a2c2eb2590fef350e00c782a16453aff1a7ff9f9c",
+  "word_count": 202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/computer-use-beta-team-enterprise",
+  "last_checked_at": "2026-12-04T12:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude takes screenshots and works in the apps each member approves",
+    "productivity": "computer use works in the new Claude experience, where **Chat and Cowork unified** is turned on"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:50+00:00",
+  "content_updated_at": "2026-12-04T12:12:50+00:00",
+  "path": "articles/anthropic/2026/9af0a2af66470f6ee9df",
+  "classification_input_hash": "5934dc65e9c6b220c1b241bce6a68f95ffdeadb7e8a1f05cf153036bf4b9c01e"
+}

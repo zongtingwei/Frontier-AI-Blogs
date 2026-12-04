@@ -1,0 +1,43 @@
+{
+  "id": "19215112c35fd466a7d6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compliance-api-100-integrations",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:48+00:00",
+  "title": "Over 100 Claude Compliance API integrations",
+  "published_at": "2026-09-29",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-100-integrations",
+  "description": "IT and security teams on Claude Enterprise and the Claude Platform can now send Claude data to over 100 security and compliance tools.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "260bd977010562d2095f295ee37fad9d63037a02c1fd5988846cd28352cb654c",
+  "word_count": 81,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-100-integrations",
+  "last_checked_at": "2026-12-04T12:13:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "send Claude data to over 100 security and compliance tools you already use"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:53+00:00",
+  "content_updated_at": "2026-12-04T12:13:53+00:00",
+  "path": "articles/anthropic/2026/19215112c35fd466a7d6",
+  "classification_input_hash": "db9759ba0db6346d6b6f78e4080810ba3aa40b6e116163a80d5199aecd1ec32f"
+}

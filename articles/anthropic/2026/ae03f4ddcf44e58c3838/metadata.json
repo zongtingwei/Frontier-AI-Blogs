@@ -1,0 +1,43 @@
+{
+  "id": "ae03f4ddcf44e58c3838",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/unified-claude-enterprise-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:37+00:00",
+  "title": "Unified Claude is now available in beta",
+  "published_at": "2026-10-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/unified-claude-enterprise-beta",
+  "description": "Admins on Team and Enterprise plans can now opt in to the public beta of unified Claude, one place for chat and Cowork.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "64002128438a7a2a1eb0d34a2cf0526789bf7df47662d3a1e4e4f31b7f450146",
+  "word_count": 133,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/unified-claude-enterprise-beta",
+  "last_checked_at": "2026-12-04T12:12:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Every conversation starts as a chat, and when a task needs to run code or work with files, Claude continues the same conversation in an Anthropic-managed cloud environment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:43+00:00",
+  "content_updated_at": "2026-12-04T12:12:43+00:00",
+  "path": "articles/anthropic/2026/ae03f4ddcf44e58c3838",
+  "classification_input_hash": "46eac6074da51f73451ed3465f6dec30db04bf5da272d2879c19df773527a841"
+}

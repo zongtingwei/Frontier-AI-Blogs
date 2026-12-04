@@ -1,0 +1,43 @@
+{
+  "id": "c42d1a50a52cc4fa24b9",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/publish-to-organization-library",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:25+00:00",
+  "title": "Publish to your organization's library",
+  "published_at": "2026-09-16",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/publish-to-organization-library",
+  "description": "Members on the Team plan can now publish a skill or plugin they built to their organization's library, and the Enterprise plan follows on September 18.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "730f4d768adf43543a188a41d89b66410ec244eff4ed537c4fad352854d3db40",
+  "word_count": 94,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/publish-to-organization-library",
+  "last_checked_at": "2026-12-04T12:12:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Members can now publish a skill or plugin they built to the organization's library, where everyone in the organization can find and use it"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:31+00:00",
+  "content_updated_at": "2026-12-04T12:12:31+00:00",
+  "path": "articles/anthropic/2026/c42d1a50a52cc4fa24b9",
+  "classification_input_hash": "d369f13ae2625c359df72dbda23d9735421ed47184be7fef62e6c0eab1941a2c"
+}

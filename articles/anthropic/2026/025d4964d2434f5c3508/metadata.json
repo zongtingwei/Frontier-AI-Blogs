@@ -1,0 +1,43 @@
+{
+  "id": "025d4964d2434f5c3508",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/trusted-devices-remote-control",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:14:00+00:00",
+  "title": "Admins can now require a verified device for Remote Control in Claude Code",
+  "published_at": "2026-06-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/trusted-devices-remote-control",
+  "description": "Team and Enterprise admins can now make members verify a device before they view or steer local Claude Code sessions remotely.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ae76a18dbf706aa7774494e4384125b769d592960ada7a18fb01ba9456d4c62e",
+  "word_count": 88,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/trusted-devices-remote-control",
+  "last_checked_at": "2026-12-04T12:14:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "members have to verify their device before they can view or steer local Claude Code sessions remotely."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:05+00:00",
+  "content_updated_at": "2026-12-04T12:14:05+00:00",
+  "path": "articles/anthropic/2026/025d4964d2434f5c3508",
+  "classification_input_hash": "74266c0e876f0ce7e6270a184f2dac99788f4833f9694b72536d077fb43fb2a5"
+}

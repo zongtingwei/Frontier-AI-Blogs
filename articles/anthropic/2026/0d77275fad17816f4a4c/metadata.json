@@ -1,0 +1,45 @@
+{
+  "id": "0d77275fad17816f4a4c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-skill-doctor",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:53+00:00",
+  "title": "/skill-doctor shows what your skills cost",
+  "published_at": "2026-09-04",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-skill-doctor",
+  "description": "The /skill-doctor command lists which loaded skills go unused and what each one costs in context, so you can prune the ones you don't need.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "98df9d396855a97896c909ad7cd7edfc2bc4f314fb90ae39a818a74c55bde9e5",
+  "word_count": 42,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-skill-doctor",
+  "last_checked_at": "2026-12-04T12:13:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Every skill that loads takes up room in the conversation",
+    "productivity": "/skill-doctor now lists which loaded skills go unused in Claude Code"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:58+00:00",
+  "content_updated_at": "2026-12-04T12:13:58+00:00",
+  "path": "articles/anthropic/2026/0d77275fad17816f4a4c",
+  "classification_input_hash": "35170ad0a644c64dc60ce170cba7ebb451c4327bfe2ee3854e37689a4fcb3c34"
+}

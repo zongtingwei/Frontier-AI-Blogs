@@ -1,0 +1,43 @@
+{
+  "id": "b8642ee40317de8f166a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/desktop-enterprise-admin-console-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:33+00:00",
+  "title": "Enterprise Admin Console now manages Claude Desktop on third-party clouds",
+  "published_at": "2026-09-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/desktop-enterprise-admin-console-beta",
+  "description": "Admins of Claude Desktop on third-party clouds can now manage it from the Enterprise Admin Console, an optional web console in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8f6babdfd1c39969b8779bd7a17e34d6383522cc9dc1d30ac5feec405f04a9ff",
+  "word_count": 122,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/desktop-enterprise-admin-console-beta",
+  "last_checked_at": "2026-12-04T12:12:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can now manage Claude Desktop on third-party clouds from the Enterprise Admin Console without pushing an MDM profile or running a bootstrap server"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:38+00:00",
+  "content_updated_at": "2026-12-04T12:12:38+00:00",
+  "path": "articles/anthropic/2026/b8642ee40317de8f166a",
+  "classification_input_hash": "e602c478157f6bea7d0b15e5e151fa0392e8546e7bb314443f6eee7d7cb9f3de"
+}

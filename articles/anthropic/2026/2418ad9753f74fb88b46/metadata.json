@@ -1,0 +1,43 @@
+{
+  "id": "2418ad9753f74fb88b46",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/fast-mode-fable-5-2",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:42+00:00",
+  "title": "Fast mode is now available for Claude Fable 5.2",
+  "published_at": "2026-11-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/fast-mode-fable-5-2",
+  "description": "Up to 2.5 times the output speed at $16 and $80 per million input and output tokens.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "34861d6c7b493e8e575b8eb811908464a182963e96180844649653587568caf6",
+  "word_count": 96,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/fast-mode-fable-5-2",
+  "last_checked_at": "2026-12-04T12:13:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Fast mode speeds up its output by as much as 2.5 times. It's the same model with a faster setup"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:48+00:00",
+  "content_updated_at": "2026-12-04T12:13:48+00:00",
+  "path": "articles/anthropic/2026/2418ad9753f74fb88b46",
+  "classification_input_hash": "da53095bf1693db1bdeee11232508acd46eeeaca512b000976905a135b8ccf12"
+}

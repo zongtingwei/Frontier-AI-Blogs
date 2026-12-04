@@ -1,0 +1,43 @@
+{
+  "id": "adc109e61dd7a623150a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/creative-tool-connectors",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:37+00:00",
+  "title": "New connectors for Blender, Adobe, Ableton, and other creative tools",
+  "published_at": "2026-04-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/creative-tool-connectors",
+  "description": "Claude now works alongside Ableton, Adobe, Affinity, Autodesk Fusion, Blender, Resolume, SketchUp, and Splice.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "2d909a125449726fd64c2aea52d62b117d05168b25c113123d66a8a1e0a4a62a",
+  "word_count": 103,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/creative-tool-connectors",
+  "last_checked_at": "2026-12-04T12:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a natural-language way into its Python API and documentation, built by the Blender developers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:45+00:00",
+  "content_updated_at": "2026-12-04T12:12:45+00:00",
+  "path": "articles/anthropic/2026/adc109e61dd7a623150a",
+  "classification_input_hash": "09dfd9db9248095fb71103d59bf6890d31049d8c767bafc1672e922757ee6b4c"
+}

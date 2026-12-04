@@ -1,0 +1,43 @@
+{
+  "id": "3ba5eb5d4b1f33284db3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-haiku-5-5",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:31+00:00",
+  "title": "Claude Haiku 5.5",
+  "published_at": "2026-10-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-haiku-5-5",
+  "description": "Our cheapest, fastest, and most capable small model costs around 75% less to run than Claude Haiku 4.5.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "bc5bfd1103fccfccf94bc70b748ba8e966e3ea6567f5b09911305979fd4519c0",
+  "word_count": 205,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-haiku-5-5",
+  "last_checked_at": "2026-12-04T12:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The context window is 1M tokens, output runs to 128K tokens, and adaptive thinking works with the effort parameter."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:36+00:00",
+  "content_updated_at": "2026-12-04T12:13:36+00:00",
+  "path": "articles/anthropic/2026/3ba5eb5d4b1f33284db3",
+  "classification_input_hash": "308959372c040b9dc10e745eba567cf2d2befe3c50984b6c93a216c7cf4a30dc"
+}

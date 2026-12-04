@@ -1,0 +1,43 @@
+{
+  "id": "99e3cf45513bf60b9467",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compliance-api-partner-integrations",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:47+00:00",
+  "title": "Introducing integrations with 28 security and compliance tools",
+  "published_at": "2026-05-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-partner-integrations",
+  "description": "New Compliance API integrations let IT and security teams govern Claude like the rest of their stack.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "069f8da9252c2221755cb6531bac1ec638063df877a7eea974328e7109881464",
+  "word_count": 79,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-partner-integrations",
+  "last_checked_at": "2026-12-04T12:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "connect Claude to the security and compliance tools your team already runs, in categories such as DLP, SIEM, identity, and eDiscovery"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:52+00:00",
+  "content_updated_at": "2026-12-04T12:12:52+00:00",
+  "path": "articles/anthropic/2026/99e3cf45513bf60b9467",
+  "classification_input_hash": "67d19cf9fb15f5e11c704b294e41874ce540a91954d4914e76263075a84e7ef3"
+}

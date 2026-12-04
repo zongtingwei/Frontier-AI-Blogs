@@ -1,0 +1,43 @@
+{
+  "id": "9af74277b8abc422d2e6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/share-projects-and-skills-with-groups",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:45+00:00",
+  "title": "Share skills with groups",
+  "published_at": "2026-08-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/share-projects-and-skills-with-groups",
+  "description": "Claude Enterprise organizations can now share skills with a whole group, once an admin turns on group sharing for skills and allows sharing with that group.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "22177984501aa87fde91736da52d71ab0af652e0e5896e1b87b879ded9e48161",
+  "word_count": 131,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/share-projects-and-skills-with-groups",
+  "last_checked_at": "2026-12-04T12:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now share a skill with a whole group on Claude Enterprise, in beta. You could already share projects with groups."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:50+00:00",
+  "content_updated_at": "2026-12-04T12:12:50+00:00",
+  "path": "articles/anthropic/2026/9af74277b8abc422d2e6",
+  "classification_input_hash": "39b7f764881354efc42ae94f17f159e2f55ac87a7a751bbb8bb876b4f6f02801"
+}

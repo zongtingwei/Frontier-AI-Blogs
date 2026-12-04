@@ -1,0 +1,43 @@
+{
+  "id": "f33a077550d34a95268b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/messages-128mb",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:04+00:00",
+  "title": "Messages API requests can now be up to 128 MB",
+  "published_at": "2026-10-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/messages-128mb",
+  "description": "The limit for the Messages API and Token Counting API rose from 32 MB on the native Claude API.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e28c1db7bf7ee3e846ed8c6b0119059b550bd28fce7c5afe693f5334680216ba",
+  "word_count": 72,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/messages-128mb",
+  "last_checked_at": "2026-12-04T12:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Requests to the Messages API and the Token Counting API can now be up to 128 MB on the native Claude API"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:09+00:00",
+  "content_updated_at": "2026-12-04T12:12:09+00:00",
+  "path": "articles/anthropic/2026/f33a077550d34a95268b",
+  "classification_input_hash": "a738386d1dfc71b0f0ebd68debbfae929033c139b1c44bb80ffae44b96d118f2"
+}

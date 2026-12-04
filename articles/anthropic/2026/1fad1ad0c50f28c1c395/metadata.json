@@ -1,0 +1,43 @@
+{
+  "id": "1fad1ad0c50f28c1c395",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compliance-api-claude-tag",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:43+00:00",
+  "title": "The Compliance API returns Claude Tag sessions",
+  "published_at": "2026-11-03",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-claude-tag",
+  "description": "Transcripts of Claude Tag sessions started in Slack, with the key and scope you already use. In beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "2d063944517281fb0e069346c193e0a5c15d560d5955e4d76608bc1b50b71a21",
+  "word_count": 101,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-claude-tag",
+  "last_checked_at": "2026-12-04T12:13:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Compliance API's remote session endpoints return transcripts of Claude Tag sessions started in Slack, in beta for Claude Enterprise organizations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:49+00:00",
+  "content_updated_at": "2026-12-04T12:13:49+00:00",
+  "path": "articles/anthropic/2026/1fad1ad0c50f28c1c395",
+  "classification_input_hash": "35b9bed46479f92a028359b5b7872fcf0073b5fdc0d24756767c24691b7d2a2c"
+}

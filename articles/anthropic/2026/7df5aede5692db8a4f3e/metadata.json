@@ -1,0 +1,43 @@
+{
+  "id": "7df5aede5692db8a4f3e",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/files-and-skills-apis-out-of-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:05+00:00",
+  "title": "Files API, Skills API, and Enterprise user management are now out of beta",
+  "published_at": "2026-08-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/files-and-skills-apis-out-of-beta",
+  "description": "The Files API, the Skills API, and Enterprise user management are now stable APIs.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "975298853edbba416e56cfdac8b5005d18854a76273fa7c966d815ea05f63655",
+  "word_count": 85,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/files-and-skills-apis-out-of-beta",
+  "last_checked_at": "2026-12-04T12:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Files API, the Skills API, and Enterprise user management are now out of beta, so you can build on all three as stable APIs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:10+00:00",
+  "content_updated_at": "2026-12-04T12:13:10+00:00",
+  "path": "articles/anthropic/2026/7df5aede5692db8a4f3e",
+  "classification_input_hash": "cc15a9c8abb3efbb86280cb823d0552135cd1f384a7a485ced508ac8672ca380"
+}

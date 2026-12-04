@@ -1,0 +1,43 @@
+{
+  "id": "dddb5ca222bf77d8e754",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/tools-in-mid-conversation-system-messages",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:14+00:00",
+  "title": "Change a tool's definition mid-conversation and keep your cache",
+  "published_at": "2026-09-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/tools-in-mid-conversation-system-messages",
+  "description": "A mid-conversation system message can now carry a tool's full definition.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "34c7c792bf0387d7fdb5152697b83e8e2c53121036ff2d257d5d0dc0f5731397",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/tools-in-mid-conversation-system-messages",
+  "last_checked_at": "2026-12-04T12:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can now add a tool, change its schema, or move a server tool to a newer version partway through a conversation without invalidating the prompt cache."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:19+00:00",
+  "content_updated_at": "2026-12-04T12:12:19+00:00",
+  "path": "articles/anthropic/2026/dddb5ca222bf77d8e754",
+  "classification_input_hash": "522d2a6e7fa194fa4d4ddd5b63ff0b4dcca3e2e51401f2c4cb0713464c089e49"
+}

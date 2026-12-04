@@ -1,0 +1,43 @@
+{
+  "id": "01350c0ba42350992d96",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-smaller-install",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:14:01+00:00",
+  "title": "Claude Code's native downloads are smaller, and it uses less memory",
+  "published_at": "2026-08-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-smaller-install",
+  "description": "The native binary is now zstd compressed, so native install and auto-update downloads drop from about 340 MB to about 75 MB on Linux x64.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8aefd063e507c05f84a8a8b1d8ffb8a65d4aa991ec02fdc5621aa955af4c41e8",
+  "word_count": 64,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-smaller-install",
+  "last_checked_at": "2026-12-04T12:14:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "native install and auto-update downloads drop from about 340 MB to about 75 MB on Linux x64"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:06+00:00",
+  "content_updated_at": "2026-12-04T12:14:06+00:00",
+  "path": "articles/anthropic/2026/01350c0ba42350992d96",
+  "classification_input_hash": "2904e6307304f96a21eb0d84a4bbc2f8c53561deb37b67611969589afaf6134e"
+}

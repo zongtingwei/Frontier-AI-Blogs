@@ -1,0 +1,43 @@
+{
+  "id": "b5db9fdcb7fc4bb39497",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-desktop-on-your-cloud",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:33+00:00",
+  "title": "The full Claude Desktop app is now available on AWS, Google Cloud, and Microsoft Foundry",
+  "published_at": "2026-06-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-desktop-on-your-cloud",
+  "description": "Organizations on AWS, Google Cloud, and Microsoft Foundry now get chat, Cowork, and Claude Code in one desktop app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "9fd582a2beaafa898c0fc25b14a37ad60a47021c8653c010b1dc7166cf50e4ca",
+  "word_count": 87,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-desktop-on-your-cloud",
+  "last_checked_at": "2026-12-04T12:12:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "IT teams can roll the app out with per-user SSO, MDM policy templates, and an offline installer"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:39+00:00",
+  "content_updated_at": "2026-12-04T12:12:39+00:00",
+  "path": "articles/anthropic/2026/b5db9fdcb7fc4bb39497",
+  "classification_input_hash": "d80296e237774d480dcd7ab55864b6e1356dd82c974ddafbda9ae783228b6a52"
+}

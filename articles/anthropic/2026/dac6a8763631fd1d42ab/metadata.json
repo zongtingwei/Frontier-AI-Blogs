@@ -1,0 +1,43 @@
+{
+  "id": "dac6a8763631fd1d42ab",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/personal-finance-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:15+00:00",
+  "title": "Personal Finance in Claude is now available in beta",
+  "published_at": "2026-11-05",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/personal-finance-beta",
+  "description": "Connect your bank and card accounts and ask about your money in your own words. Read-only, on Pro, Max, and Ultra in the US.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "aea06ae5b8c414634acaddad509f506d7ed0e8f9cbeeb45f1e6f803f35fd3df4",
+  "word_count": 155,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/personal-finance-beta",
+  "last_checked_at": "2026-12-04T12:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It can add up spending across accounts, point to charges that hit twice or a bill that has crept up, and build a spending chart or a calendar of what's due."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:20+00:00",
+  "content_updated_at": "2026-12-04T12:12:20+00:00",
+  "path": "articles/anthropic/2026/dac6a8763631fd1d42ab",
+  "classification_input_hash": "79ca8597dae1ad292ad40aa4d07f6868b382796ddb38d002d2ad3f92e9aebbb2"
+}

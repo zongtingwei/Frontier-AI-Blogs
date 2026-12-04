@@ -1,0 +1,43 @@
+{
+  "id": "8f3e5c5adcc7793b6456",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/fast-mode-opus-5-5-leaves-research-preview",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:54+00:00",
+  "title": "Fast mode for Claude Opus 5.5 leaves research preview",
+  "published_at": "2026-10-15",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/fast-mode-opus-5-5-leaves-research-preview",
+  "description": "You no longer need to request access, and fast mode for Claude Opus 5.5 reaches Microsoft Foundry.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "608fac872b76829cddd2842d8cb12192dd3c9f1194bb2285bc1c6dd27b38c467",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/fast-mode-opus-5-5-leaves-research-preview",
+  "last_checked_at": "2026-12-04T12:12:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the `fast-mode-2026-02-01` beta header is no longer needed, though nothing breaks if your code still sends it"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:59+00:00",
+  "content_updated_at": "2026-12-04T12:12:59+00:00",
+  "path": "articles/anthropic/2026/8f3e5c5adcc7793b6456",
+  "classification_input_hash": "cd0610966a11a79b72a6914983efcbc3ba05fc33c3b6da506a0cb217b4c02829"
+}

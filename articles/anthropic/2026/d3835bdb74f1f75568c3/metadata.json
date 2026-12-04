@@ -1,0 +1,43 @@
+{
+  "id": "d3835bdb74f1f75568c3",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compaction-on-demand",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:20+00:00",
+  "title": "Your app can now decide when a conversation gets summarized",
+  "published_at": "2026-09-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compaction-on-demand",
+  "description": "Send the top-level compaction parameter and the API returns a signed compaction block that summarizes the messages you sent.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "cec59675c8abce415a3144aa2a26e376fc67a68b21a3d3eda633b7055af99963",
+  "word_count": 89,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compaction-on-demand",
+  "last_checked_at": "2026-12-04T12:12:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Send the top-level `compaction` parameter and the API returns a signed compaction block that summarizes the messages you sent."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:25+00:00",
+  "content_updated_at": "2026-12-04T12:12:25+00:00",
+  "path": "articles/anthropic/2026/d3835bdb74f1f75568c3",
+  "classification_input_hash": "6c0fd01a16842688b695ecba3aa4879d39d8b777e48bc3e868c7161fa5eb702a"
+}

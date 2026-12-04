@@ -1,0 +1,43 @@
+{
+  "id": "f86c1b16bcaf59354d72",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/managed-agents-auto-permission-policy",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:03+00:00",
+  "title": "Claude Managed Agents can now run routine tool calls automatically",
+  "published_at": "2026-09-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/managed-agents-auto-permission-policy",
+  "description": "Permission policies now include an automatic option: the server evaluates each agent or MCP tool call and runs it, denies it, or pauses for your approval.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ab2f74abe3443b1f086841e23fd263d02e33bea6824bfb3424c638c172d5d29f",
+  "word_count": 101,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/managed-agents-auto-permission-policy",
+  "last_checked_at": "2026-12-04T12:12:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With the `auto` permission policy, the server evaluates each agent or MCP tool call and runs it, denies it, or pauses for your approval"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:08+00:00",
+  "content_updated_at": "2026-12-04T12:12:08+00:00",
+  "path": "articles/anthropic/2026/f86c1b16bcaf59354d72",
+  "classification_input_hash": "e048f4c65ca4f3414fe234371583220dab5ad85d691fbba33a9669092d4da64e"
+}

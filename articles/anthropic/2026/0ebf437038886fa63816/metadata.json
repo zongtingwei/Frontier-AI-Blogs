@@ -1,0 +1,43 @@
+{
+  "id": "0ebf437038886fa63816",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/plugins-auto-connect-at-login",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:51+00:00",
+  "title": "Plugins auto-connect at Claude login",
+  "published_at": "2026-11-03",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/plugins-auto-connect-at-login",
+  "description": "In beta, plugins an admin sets up now connect automatically on eligible plans when members with a matching email log in to Claude, if the plugin's MCP server accepts Claude as a trusted issuer, with no sign-in page or re-authorizing.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "615b0d37eeec2e92cb88ae0a5a79fcc0b7155ef1bc7b98de409fd8631f996145",
+  "word_count": 162,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/plugins-auto-connect-at-login",
+  "last_checked_at": "2026-12-04T12:13:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins on eligible Team and Enterprise plans can now set up a plugin once, even without an identity provider, and members with a matching email connect automatically when they log in to Claude."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:57+00:00",
+  "content_updated_at": "2026-12-04T12:13:57+00:00",
+  "path": "articles/anthropic/2026/0ebf437038886fa63816",
+  "classification_input_hash": "f6dbc29214e855fb939d3decdbcceaa5fe39e34e536fd565d30fded30a95feff"
+}

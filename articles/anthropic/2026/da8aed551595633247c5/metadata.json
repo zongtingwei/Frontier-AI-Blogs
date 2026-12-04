@@ -1,0 +1,43 @@
+{
+  "id": "da8aed551595633247c5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/memory-across-chat-and-cowork",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:15+00:00",
+  "title": "Memory now works across chat and Cowork, and you decide what is in it",
+  "published_at": "2026-08-25",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/memory-across-chat-and-cowork",
+  "description": "Memory now works across chat and Cowork in the cloud.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "2bd2167017391c2589a449e3e58f642068cadfa826933c7ad2678fc4377bbd1b",
+  "word_count": 109,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/memory-across-chat-and-cowork",
+  "last_checked_at": "2026-12-04T12:12:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "What Claude remembers in chat now comes with you into Cowork, so you don't have to re-explain yourself when you move from a conversation to a task."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:21+00:00",
+  "content_updated_at": "2026-12-04T12:12:21+00:00",
+  "path": "articles/anthropic/2026/da8aed551595633247c5",
+  "classification_input_hash": "9800889d6a8f1ad1619e89c9716979c617518ebb2b78c2ea27759bf6afbb6af4"
+}

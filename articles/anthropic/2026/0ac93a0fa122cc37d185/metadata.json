@@ -1,0 +1,43 @@
+{
+  "id": "0ac93a0fa122cc37d185",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/managed-agents-memory-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:55+00:00",
+  "title": "Memory is now available on Claude Managed Agents",
+  "published_at": "2026-04-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/managed-agents-memory-beta",
+  "description": "Agents built on Claude Managed Agents can now keep what they learn in one session and use it in the next.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ba4b51c5fe87259ddbb7b7811e623a4a846ff0a7682cc85a188da64e518df0b6",
+  "word_count": 78,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/managed-agents-memory-beta",
+  "last_checked_at": "2026-12-04T12:14:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Memory mounts onto a filesystem, and Claude reads and writes it with the same bash and code execution tools it already uses for agentic work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:00+00:00",
+  "content_updated_at": "2026-12-04T12:14:00+00:00",
+  "path": "articles/anthropic/2026/0ac93a0fa122cc37d185",
+  "classification_input_hash": "7be3011e543aac1964b5190dc494809911138d56c651a5ef34028a655e3aabec"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "606d29d2755e1f6952c5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/hipaa-self-serve",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:17+00:00",
+  "title": "HIPAA configuration is now self-serve",
+  "published_at": "2026-07-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/hipaa-self-serve",
+  "description": "Eligible admins on Claude Enterprise and the Claude Platform can review the BAA and enable HIPAA settings in one flow.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "9d66cefba9a3ef831aad60f8df16af6b82ff7d72469621fb0692be5ca7090e3f",
+  "word_count": 103,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/hipaa-self-serve",
+  "last_checked_at": "2026-12-04T12:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "review and accept the Business Associate Agreement, download the implementation guide, and enable the HIPAA configuration"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:22+00:00",
+  "content_updated_at": "2026-12-04T12:13:22+00:00",
+  "path": "articles/anthropic/2026/606d29d2755e1f6952c5",
+  "classification_input_hash": "cc81351adecb4a8c8f1b088ff043c4e529e25ae5300a809f2f8da51f2ae254dc"
+}

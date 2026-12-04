@@ -1,0 +1,45 @@
+{
+  "id": "9d3abd60c14658c51a97",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-deny-instead-of-prompting",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:45+00:00",
+  "title": "Claude Code can now keep working instead of stopping at a permission prompt",
+  "published_at": "2026-11-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-deny-instead-of-prompting",
+  "description": "With one setting, a call that would wait for your approval is denied and the turn goes on, so unattended sessions stop less often.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "71271b9fa3c3ca10a761223ebc2fd7f3752ce775ca77d959bcea6390cc221d4e",
+  "word_count": 121,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-deny-instead-of-prompting",
+  "last_checked_at": "2026-12-04T12:12:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a tool call that would have waited for you is denied while the turn continues",
+    "productivity": "An unattended Claude Code session no longer has to stop and wait at a permission prompt"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:49+00:00",
+  "content_updated_at": "2026-12-04T12:12:49+00:00",
+  "path": "articles/anthropic/2026/9d3abd60c14658c51a97",
+  "classification_input_hash": "210e25bcd52b364dcd5243c507282165a9436a8bed56c674bc966b61733235b2"
+}

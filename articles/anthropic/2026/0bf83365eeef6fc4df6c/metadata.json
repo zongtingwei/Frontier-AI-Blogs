@@ -1,0 +1,45 @@
+{
+  "id": "0bf83365eeef6fc4df6c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-mcp-tasks",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:54+00:00",
+  "title": "Claude Code keeps working while an MCP server runs a long job",
+  "published_at": "2026-11-06",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-mcp-tasks",
+  "description": "When a server runs a call as a task, it moves to the background right away and Claude gets the result when it finishes.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c2cabff4a35e40270c476517beebd2fd6382483961d275d80fb5773f65e17273",
+  "word_count": 126,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-mcp-tasks",
+  "last_checked_at": "2026-12-04T12:13:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When the server runs a tool call as a task, Claude Code moves it to the background right away, Claude keeps working, and the result comes back when the job ends.",
+    "productivity": "A long job on an MCP server, like a report export or a build, no longer holds up your session."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:59+00:00",
+  "content_updated_at": "2026-12-04T12:13:59+00:00",
+  "path": "articles/anthropic/2026/0bf83365eeef6fc4df6c",
+  "classification_input_hash": "cc04f6cdebfe7c47c8b6adccb290e5d4162a155609601b39716ec56e1f111897"
+}

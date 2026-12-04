@@ -1,0 +1,43 @@
+{
+  "id": "510ac2dfb43721b7345d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/refusal-stop-details",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:23+00:00",
+  "title": "Refusal responses now say why",
+  "published_at": "2026-05-28",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/refusal-stop-details",
+  "description": "A refusal response returns a category and an explanation, so your app can route each kind.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "b4e2a5e76f4eb58225b3a5669621520fe113b04efd3f62685e106b88f9c8b54a",
+  "word_count": 49,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/refusal-stop-details",
+  "last_checked_at": "2026-12-04T12:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the stop_details field on the response gives you a category ( cyber , bio , or null ) and a human-readable explanation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:28+00:00",
+  "content_updated_at": "2026-12-04T12:13:28+00:00",
+  "path": "articles/anthropic/2026/510ac2dfb43721b7345d",
+  "classification_input_hash": "f6fb38b6385808ab4eff9a07b087d71fa160b98b4b96a2537a35f41d8285f8aa"
+}

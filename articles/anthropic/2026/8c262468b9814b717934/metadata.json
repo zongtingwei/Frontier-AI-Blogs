@@ -1,0 +1,43 @@
+{
+  "id": "8c262468b9814b717934",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-for-teachers",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:56+00:00",
+  "title": "Claude for Teachers is free for verified US K-12 educators",
+  "published_at": "2026-07-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-for-teachers",
+  "description": "Verified teachers get premium Claude capabilities, teaching skills, and curricula mapped to standards in all 50 states.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e35996d2f01038e6853f45897b602177c5948e8db5fd14c7fcabf09bab285fe2",
+  "word_count": 71,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-for-teachers",
+  "last_checked_at": "2026-12-04T12:13:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a library of teaching skills, and a link to evidence-based curricula"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:01+00:00",
+  "content_updated_at": "2026-12-04T12:13:01+00:00",
+  "path": "articles/anthropic/2026/8c262468b9814b717934",
+  "classification_input_hash": "e77ee95ac545a4f6f835910074ebdaa35c6c1e3f5a484842c8fcfce51d7e133e"
+}

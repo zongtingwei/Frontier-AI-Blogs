@@ -1,0 +1,43 @@
+{
+  "id": "8c673b2084a64edbde05",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/fast-mode-opus-4-7",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:55+00:00",
+  "title": "Fast mode now supports Claude Opus 4.7",
+  "published_at": "2026-05-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/fast-mode-opus-4-7",
+  "description": "The fast mode research preview adds Claude Opus 4.7, with the same pricing, rate limits, and access as on Opus 4.6.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ebd1afb226fc14f45b2ea74bc8a28e8673948f6d2d375a3a7ae9146591c4e4a8",
+  "word_count": 58,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/fast-mode-opus-4-7",
+  "last_checked_at": "2026-12-04T12:13:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Set `speed: \"fast\"` with `model: \"claude-opus-4-7\"` and send the `fast-mode-2026-02-01` header"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:01+00:00",
+  "content_updated_at": "2026-12-04T12:13:01+00:00",
+  "path": "articles/anthropic/2026/8c673b2084a64edbde05",
+  "classification_input_hash": "f7384abf3c9918d8ea2941fec4c82c66275f1c9f92757cc13ee16aef2ba87fb1"
+}

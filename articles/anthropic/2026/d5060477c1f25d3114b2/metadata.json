@@ -1,0 +1,45 @@
+{
+  "id": "d5060477c1f25d3114b2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/oss-scanner",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:19+00:00",
+  "title": "OSS Scanner is now available for open-source projects",
+  "published_at": "2026-10-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/oss-scanner",
+  "description": "OSS Scanner is an opt-in service that scans eligible open-source projects with our strongest models, at no cost.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "3d9f9892f9e2929c67ddaf034dfa73ba7de3640866aed30b33d97da2ee5f5be7",
+  "word_count": 115,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/oss-scanner",
+  "last_checked_at": "2026-12-04T12:12:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "scanned regularly and in depth by our strongest models, Claude Mythos among them",
+    "productivity": "Each report brings a self-contained reproducer, an explanation of the vulnerability, and, when there is one, a candidate patch"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:24+00:00",
+  "content_updated_at": "2026-12-04T12:12:24+00:00",
+  "path": "articles/anthropic/2026/d5060477c1f25d3114b2",
+  "classification_input_hash": "4d1dd6e53b17bdb69ab95037805e3363de900590fb52f86d857c37d40f09574e"
+}

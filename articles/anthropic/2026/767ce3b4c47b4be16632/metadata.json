@@ -1,0 +1,43 @@
+{
+  "id": "767ce3b4c47b4be16632",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/compliance-api-sessions-out-of-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:07+00:00",
+  "title": "Compliance API session transcripts are now out of beta",
+  "published_at": "2026-08-26",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-sessions-out-of-beta",
+  "description": "The Compliance API session endpoints are now generally available for Cowork and Claude Code sessions.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "db38d4944dac59af76f2b572f8cf385ebabb5f1a7b58427fccc0891e6f071dc7",
+  "word_count": 79,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-sessions-out-of-beta",
+  "last_checked_at": "2026-12-04T12:13:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "audit and governance teams can build on them as a stable part of their process"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:12+00:00",
+  "content_updated_at": "2026-12-04T12:13:12+00:00",
+  "path": "articles/anthropic/2026/767ce3b4c47b4be16632",
+  "classification_input_hash": "965d8a7b124dbe25c9b53d28840245c39aa13b0b5efd280c89d240ad4ce7c044"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "83aa29ad46607306ded2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-opus-5-5",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:02+00:00",
+  "title": "Claude Opus 5.5",
+  "published_at": "2026-09-22",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-opus-5-5",
+  "description": "Claude Opus 5.5 performs at the level of Claude Fable 5.1 on most work and costs about 40% less to run than Opus 5.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "3735b172378b3c573ecdd7271317fe1e33f294fca0660354ee22ce4f919a69ee",
+  "word_count": 200,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-opus-5-5",
+  "last_checked_at": "2026-12-04T12:13:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It has a 1M token context window by default, 128K max output tokens, and always-on adaptive thinking"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:07+00:00",
+  "content_updated_at": "2026-12-04T12:13:07+00:00",
+  "path": "articles/anthropic/2026/83aa29ad46607306ded2",
+  "classification_input_hash": "a407ec3a33d450a48bcdc3fa2ff8b15c23958e21aacc0ef377cf8eb025d31416"
+}

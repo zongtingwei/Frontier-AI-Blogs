@@ -1,0 +1,45 @@
+{
+  "id": "4d8d3ac732e7ce2d4e49",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/commerce-agents-blueprint",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:25+00:00",
+  "title": "Build shopping and merchant agents from a working blueprint",
+  "published_at": "2026-09-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/commerce-agents-blueprint",
+  "description": "A blueprint for two kinds of agent: a shopping agent that acts for the customer and a merchant agent that acts for the store.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8916c3f34c80ccd08eab54e3f4ef3ad0b10ef66b930ff9b08a40b47e2ba2a3da",
+  "word_count": 93,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/commerce-agents-blueprint",
+  "last_checked_at": "2026-12-04T12:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "A companion guide walks through the architecture, latency, and cost techniques, and how to evaluate an agent",
+    "productivity": "includes a Claude Code plugin, and runs on the Claude API, Amazon Bedrock, Google Cloud, and Microsoft Foundry"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:30+00:00",
+  "content_updated_at": "2026-12-04T12:13:30+00:00",
+  "path": "articles/anthropic/2026/4d8d3ac732e7ce2d4e49",
+  "classification_input_hash": "9b34a9bdf35d15ec0066f0a6fa047c30ccc2123c18b36b08eecfb56ad4be781a"
+}

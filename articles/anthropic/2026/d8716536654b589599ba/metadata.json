@@ -1,0 +1,45 @@
+{
+  "id": "d8716536654b589599ba",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-code-mode",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:18+00:00",
+  "title": "Code Mode trims tool output",
+  "published_at": "2026-11-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-code-mode",
+  "description": "In Claude Code, Claude can now write JavaScript that calls your tools, including MCP tools, and reads back only what it needs, as an experimental opt-in.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "f1348cc04da16029ddf22543254e5ae75a402d619b3824649d911b72af8f9ad7",
+  "word_count": 204,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-code-code-mode",
+  "last_checked_at": "2026-12-04T12:12:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude writes JavaScript that makes several tool calls in one step",
+    "productivity": "The code can call MCP tools, use one result in the next call, and return only the part Claude needs to read"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:23+00:00",
+  "content_updated_at": "2026-12-04T12:12:23+00:00",
+  "path": "articles/anthropic/2026/d8716536654b589599ba",
+  "classification_input_hash": "85911a0616d135cce44f5b1314a6b074168ecacdd2a0ca8673c6b35a437ff78d"
+}

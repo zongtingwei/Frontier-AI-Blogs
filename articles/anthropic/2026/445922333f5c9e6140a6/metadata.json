@@ -1,0 +1,45 @@
+{
+  "id": "445922333f5c9e6140a6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/model-entitlements-and-defaults",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:29+00:00",
+  "title": "Enterprise admins can now control model access for their team",
+  "published_at": "2026-07-01",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/model-entitlements-and-defaults",
+  "description": "Model entitlements, in beta, control which models and effort levels are available. Admins can also set a default.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5638dbc98766d07df659db4f0bab526f689c665ddbd0fb317426a3e8a8b147b7",
+  "word_count": 104,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/model-entitlements-and-defaults",
+  "last_checked_at": "2026-12-04T12:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Admins on Enterprise plans can now control which models their users have access to and which effort levels they can use",
+    "productivity": "You can also set the model that new conversations start with across chat, Cowork, and Claude Code, so routine work doesn't default to the most expensive option."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:34+00:00",
+  "content_updated_at": "2026-12-04T12:13:34+00:00",
+  "path": "articles/anthropic/2026/445922333f5c9e6140a6",
+  "classification_input_hash": "2dc133d55e99d41d148d9037464b0ebb736c4fe34a9c2622e0928930ae99b463"
+}

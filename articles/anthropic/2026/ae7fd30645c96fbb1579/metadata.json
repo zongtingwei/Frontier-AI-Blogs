@@ -1,0 +1,43 @@
+{
+  "id": "ae7fd30645c96fbb1579",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/unified-claude-team-plans",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:12:37+00:00",
+  "title": "Unified Claude is now available on Team plans",
+  "published_at": "2026-11-12",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/unified-claude-team-plans",
+  "description": "Unified Claude, which brings chat and Claude Cowork together in one conversation, is now generally available on Team plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a05f7ac9e71d8fb25a970c21eb4618eff421de8814a7314c1a69e9101f5df7a9",
+  "word_count": 169,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/unified-claude-team-plans",
+  "last_checked_at": "2026-12-04T12:12:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When a task needs to run code or work with files, Claude continues the same conversation in the cloud and returns the finished work"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:12:42+00:00",
+  "content_updated_at": "2026-12-04T12:12:42+00:00",
+  "path": "articles/anthropic/2026/ae7fd30645c96fbb1579",
+  "classification_input_hash": "d8662f563740d46e104ad3d8f44cfef825a4798f1fd901927e0507223a4796c9"
+}

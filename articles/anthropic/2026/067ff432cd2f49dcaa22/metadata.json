@@ -1,0 +1,43 @@
+{
+  "id": "067ff432cd2f49dcaa22",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/claude-code-fast-mode-google-cloud",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:58+00:00",
+  "title": "Fast mode in Claude Code is now supported on Google Cloud",
+  "published_at": "2026-11-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-code-fast-mode-google-cloud",
+  "description": "In the Global, US, and EU regions, falling back to standard speed if Google Cloud refuses it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "3bb8c2993dc7683f3878ef9864f9b6a6c0592384f41b7e9e7d0bd24d269f500c",
+  "word_count": 48,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-code-fast-mode-google-cloud",
+  "last_checked_at": "2026-12-04T12:14:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now use fast mode in Claude Code on Google Cloud with Claude Fable 5.2, in the Global, US, and EU regions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:14:03+00:00",
+  "content_updated_at": "2026-12-04T12:14:03+00:00",
+  "path": "articles/anthropic/2026/067ff432cd2f49dcaa22",
+  "classification_input_hash": "561fcff8bab71c80a1c7793f784ee0af2cb7dd45cd047afa1e1e4bf51eda3655"
+}

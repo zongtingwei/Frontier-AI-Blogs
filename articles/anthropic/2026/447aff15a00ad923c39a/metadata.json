@@ -1,0 +1,43 @@
+{
+  "id": "447aff15a00ad923c39a",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-04T12:12:03+00:00",
+  "url": "https://claude.com/changelog/spend-limits-api",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-04T12:13:28+00:00",
+  "title": "Manage spend limits through the Claude Enterprise Admin API",
+  "published_at": "2026-06-18",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/spend-limits-api",
+  "description": "Spend limits in the Claude Enterprise Admin API are now generally available, so admins can set member limits and approve or deny requests for more.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "eda8f70f3e7c0f83b29054482fd9409158cb73d4b397c85497880f85f5b9eb0d",
+  "word_count": 97,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/spend-limits-api",
+  "last_checked_at": "2026-12-04T12:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can read the effective limit, where that limit comes from, and spend so far this month. They can also set or clear a per-user override"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-04T12:13:34+00:00",
+  "content_updated_at": "2026-12-04T12:13:34+00:00",
+  "path": "articles/anthropic/2026/447aff15a00ad923c39a",
+  "classification_input_hash": "61ed1131f6956d17d7bd57f935799c4da01fa7d204fa2c00c702210f397d6644"
+}
