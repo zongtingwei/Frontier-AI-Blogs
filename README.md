@@ -94,6 +94,6 @@ Google 包含 Gemini、Workspace 与 DeepMind；Qwen、混元和豆包包含各�
 
 ## 每日更新
 
-每天收录新增与修订内容，生成并核验中英文摘要，更新分类、目录和网站检索数据。OpenAI 与 Anthropic 的两条每日推送继续独立交付。
+每天收录更新大厂博客
 
 [更新记录](digests/README.md) · [收录概览](reports/coverage.md)
