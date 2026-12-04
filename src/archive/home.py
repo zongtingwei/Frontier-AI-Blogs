@@ -5,7 +5,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from archive.publishers import LABELS, EN_LABELS
 
-READING_SITE = 'https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/'
+READING_SITE = 'https://zongtingwei.github.io/Frontier-AI-Blogs/'
 
 
 def company_cards(counts, language):

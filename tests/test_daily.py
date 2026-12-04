@@ -196,7 +196,7 @@ def test_record_is_idempotent_and_rejects_changed_or_wrong_company(tmp_path, mon
 
 def test_readme_counts_refresh_without_losing_design(tmp_path):
     from archive.home import refresh
-    site = 'https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/'
+    site = 'https://zongtingwei.github.io/Frontier-AI-Blogs/'
     publishers = ('openai', 'anthropic', 'google', 'qwen', 'tencent', 'bytedance')
     for name in ('README.md', 'README.en.md'):
         shutil.copy(name, tmp_path / name)
