@@ -13,7 +13,6 @@ KEYWORDS = {
  'agents': ('智能体','Agents',r'\bagent(?:ic|s)?\b|智能体'),
  'coding': ('编程','Coding',r'\bcod(?:ing|e|ex)\b|software engineer|编程'),
  'office': ('办公协作','Office & collaboration',r'\b(?:workspace|spreadsheet|slides|meeting|documents|office|gmail|sheets|calendar)\b|办公|会议|文档|表格'),
- 'reasoning': ('推理','Reasoning',r'\breasoning\b|推理能力|思考强度'),
  'multimodal': ('多模态','Multimodal',r'\b(?:multimodal|image|video|audio|speech|vision)\b|多模态'),
  'biology': ('生物与医疗','Biology & health',r'\b(?:biology|biological|genom\w*|clinical|medical|healthcare|drug discovery|protein\w*)\b|生物|医疗|药物'),
  'safety': ('安全与对齐','Safety & alignment',r'\b(?:safety|alignment|cybersecurity|interpretability|red.team)\b|安全|对齐'),
