@@ -1235,15 +1235,16 @@ and Elisa Wong for their valuable feedback. We thank Radu Lazar, James Walker, R
 Rob Brisk, Valentin Liévin, Tao Tu, Sarah Fitzgerald, Sahar Abdulrahman, Mavish Mahomed-Silva,
 Rebeca Santamaria-Fernandez, Shanice Onike, Chelsea Kwakye, Scott Crowell, Uchechi Okereke,
 Rishad Patel, Anand Rao, Andrew Lingao, Abigail Trueblood, Carey Radebaugh, Fred Alcober,
-Andrew Fuchs, Kevin Kal, S. Sara Mahdavi, Alvin Rajkomar, Catherine Pollard, Aleksandra Faust,
-Lizzie Dorfman, Katherine Chou, Michael Howell, Susan Thomas, Ronit Levavi Morad, Yossi Matias,
-James Manyika, and Koray Kavukcuoglu for technical, cross-functional, legal, governance, and release
-support. We especially thank the Google DeepMind compute and infrastructure team, including Alex
-Siegman, Amy Shen, Kris Prabhu, and Michael Huber, for managing the computational resources
-essential for training and evaluating our models. We thank Annalisa Pawlosky for valuable discussions
-regarding experimental design. We also thank Luciano Martins, Sherif El Abd, Omar Sanseviero,
-Maarten Grootendorst, Sara Smoot, Kat Black, and Olivier Lacombe for their support with the
-open-weight release, developer tooling, and interactive demos.
+Andrew Fuchs, Kevin Kal, S. Sara Mahdavi, Alvin Rajkomar, Catherine Pollard, Abhishek Bapna,
+Aleksandra Faust, Lizzie Dorfman, Katherine Chou, Michael Howell, Susan Thomas, Ronit Levavi
+Morad, Yossi Matias, James Manyika, and Koray Kavukcuoglu for technical, cross-functional,
+legal, governance, and release support. We especially thank the Google DeepMind compute and
+infrastructure team, including Alex Siegman, Amy Shen, Kris Prabhu, and Michael Huber, for
+managing the computational resources essential for training and evaluating our models. We thank
+Annalisa Pawlosky for valuable discussions regarding experimental design. We also thank Luciano
+Martins, Sherif El Abd, Omar Sanseviero, Maarten Grootendorst, Sara Smoot, Kat Black, and
+Olivier Lacombe for their support with the open-weight release, developer tooling, and interactive
+demos.
 We thank Abhinav Adduri, Hani Goodarzi, Yusuf Roohani, Johnny Yu, and Nima Alidoust for
 helpful discussions and clarification regarding the STATE model architecture, preprocessing pipelines,
 and benchmark data, as well as valuable insights into the Tahoe-100M dataset. We thank Hamed
@@ -1275,7 +1276,6 @@ GSE117988, GSE120575, GSE123813, GSE125881, GSE136394, GSE141383, GSE143317, GSE
 GSE147989, GSE152469, GSE153697, GSE159251, GSE161801, GSE164551, GSE166181, and
 GSE176021. Pretraining corpora and reference databases: Single-cell pretraining corpora
 were obtained from CZ CELLxGENE Discover and the Human Cell Atlas [38, 40, 42], as well as
-scBaseCount [66]. Literature-derived functional gene summaries were sourced from WikiCrow [51].
 
 
                                                                                                    17
@@ -1285,6 +1285,8 @@ scBaseCount [66]. Literature-derived functional gene summaries were sourced from
 Predicting Transcriptional Responses to Diverse Perturbations with CellGemma
 
 
+
+scBaseCount [66]. Literature-derived functional gene summaries were sourced from WikiCrow [51].
 
 Code availability
 

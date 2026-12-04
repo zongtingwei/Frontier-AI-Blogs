@@ -26,7 +26,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6 Cyber System Card"
     },
-    "last_checked_at": "2026-12-03T02:46:27+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68,7 +68,7 @@
       "low_text_pages": [],
       "pdf_title": "ChatGPT Images 2.6 System Card"
     },
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1456,7 +1456,7 @@
       ],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-12-03T02:46:41+00:00",
+    "last_checked_at": "2026-12-04T02:32:25+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -6373,7 +6373,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -6414,7 +6414,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9064,7 +9064,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9343,7 +9343,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14238,7 +14238,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14841,7 +14841,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16225,7 +16225,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16371,7 +16371,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16887,7 +16887,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17673,7 +17673,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17830,7 +17830,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17865,7 +17865,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -18025,7 +18025,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18061,7 +18061,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19726,7 +19726,7 @@
       "low_text_pages": [],
       "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
     },
-    "last_checked_at": "2026-11-26T05:16:15+00:00",
+    "last_checked_at": "2026-12-04T02:32:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -20580,7 +20580,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21831,7 +21831,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23906,7 +23906,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23995,7 +23995,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24653,7 +24653,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25897,7 +25897,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25993,7 +25993,7 @@
       "low_text_pages": [],
       "pdf_title": "Diffuse AI Control on Fuzzy Tasks"
     },
-    "last_checked_at": "2026-12-03T02:46:26+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -27193,7 +27193,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -28777,7 +28777,7 @@
       "low_text_pages": [],
       "pdf_title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks"
     },
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -32924,7 +32924,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33743,7 +33743,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:22+00:00",
+    "last_checked_at": "2026-12-04T02:32:05+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -35041,7 +35041,7 @@
       "low_text_pages": [],
       "pdf_title": "AI Organizations are More Effective but Less Aligned than Individual Agents"
     },
-    "last_checked_at": "2026-12-03T02:46:26+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -38647,16 +38647,16 @@
       "low_text_pages": [],
       "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
     },
-    "last_checked_at": "2026-11-26T05:16:15+00:00",
+    "last_checked_at": "2026-12-04T02:32:28+00:00",
     "last_error": null,
     "scope": {
       "include": true,
       "kind": "technical_report",
       "title": "De novo design of protein binders against scorpion toxins with Claude",
       "published_at": "2026-10-20",
-      "reason": "An Anthropic-affiliated technical research report presenting the methods, experimental evaluation, results, and limitations of Claude's autonomous design of protein binders against scorpion toxins.",
-      "evidence": "In this report, Claude runs a binder-design campaign against these toxins with considerable autonomy, from choosing epitope residues to selecting designs to test.",
-      "method": "k3.1-pro-highspeed",
+      "reason": "An original joint technical research paper with Anthropic-affiliated authors evaluating Claude's protein-design capabilities through documented methods, experimental characterization, results, and limitations. It analyzes the AI-assisted research process rather than merely presenting a model-generated scientific artifact.",
+      "evidence": "Here we evaluated whether Claude can design binders against medically relevant scorpion toxins.",
+      "method": "authorized logged-in Codex CLI",
       "reading_scope": "source_sections",
       "scope_version": 1,
       "reviewed": true,
@@ -38664,7 +38664,7 @@
         "include": true,
         "kind": "technical_report",
         "title": "De novo design of protein binders against scorpion toxins with Claude",
-        "reason": "An Anthropic-affiliated technical research report presenting methods, experimental results, and limitations for Claude's autonomous design of protein binders against scorpion toxins."
+        "reason": "Anthropic-affiliated authors report original technical biomedical AI research evaluating Claude's protein-design capabilities, with methods, experimental results, and explicit limitations."
       }
     },
     "record_id": "76b298fcbda2dde93a3b"
@@ -39799,7 +39799,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-03T02:46:22+00:00"
+    "last_checked_at": "2026-12-04T02:32:05+00:00"
   },
   "a068addc8f201576eb1f": {
     "id": "a068addc8f201576eb1f",
@@ -40675,7 +40675,7 @@
       "low_text_pages": [],
       "pdf_title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect"
     },
-    "last_checked_at": "2026-12-03T02:46:24+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40774,7 +40774,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:27+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40814,7 +40814,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:27+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40854,7 +40854,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini Omni 1.2 Flash Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:27+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -41056,7 +41056,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini Omni 1.2 Flash Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:27+00:00",
+    "last_checked_at": "2026-12-04T02:32:11+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43502,7 +43502,7 @@
       "low_text_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-12-03T02:46:33+00:00",
+    "last_checked_at": "2026-12-04T02:32:26+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43682,7 +43682,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:28+00:00",
+    "last_checked_at": "2026-12-04T02:32:11+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -45875,7 +45875,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -45920,7 +45920,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-03T02:46:25+00:00"
+    "last_checked_at": "2026-12-04T02:32:08+00:00"
   },
   "a245276a46f4b45b7856": {
     "id": "a245276a46f4b45b7856",
@@ -50286,7 +50286,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -51414,7 +51414,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51499,7 +51499,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51691,7 +51691,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -52061,7 +52061,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -54009,7 +54009,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -56272,7 +56272,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-03T02:46:25+00:00"
+    "last_checked_at": "2026-12-04T02:32:09+00:00"
   },
   "89ce21cf5537153437ac": {
     "id": "89ce21cf5537153437ac",
@@ -56292,7 +56292,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56328,7 +56328,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56915,7 +56915,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57716,7 +57716,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58132,7 +58132,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58168,7 +58168,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58204,7 +58204,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58246,7 +58246,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58287,7 +58287,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58329,7 +58329,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58827,7 +58827,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -58873,7 +58873,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-03T02:46:25+00:00"
+    "last_checked_at": "2026-12-04T02:32:09+00:00"
   },
   "ac8dce5bcc26079004f1": {
     "id": "ac8dce5bcc26079004f1",
@@ -59441,7 +59441,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -59630,7 +59630,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60838,7 +60838,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61326,7 +61326,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61573,7 +61573,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-03T02:46:25+00:00"
+    "last_checked_at": "2026-12-04T02:32:09+00:00"
   },
   "0edc52c3a21b12f48430": {
     "id": "0edc52c3a21b12f48430",
@@ -61652,7 +61652,7 @@
       "low_text_pages": [],
       "pdf_title": "Planetary Geospatial Foundation Models: A New Paradigm for Global Public Health"
     },
-    "last_checked_at": "2026-11-26T05:16:12+00:00",
+    "last_checked_at": "2026-12-04T02:32:13+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -62003,7 +62003,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62432,7 +62432,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62517,7 +62517,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62602,7 +62602,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62929,7 +62929,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:25+00:00",
+    "last_checked_at": "2026-12-04T02:32:09+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -63193,7 +63193,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:26+00:00",
+    "last_checked_at": "2026-12-04T02:32:11+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -63243,7 +63243,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-04T02:32:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -63293,7 +63293,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:27+00:00",
+    "last_checked_at": "2026-12-04T02:32:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65135,7 +65135,7 @@
       "low_text_pages": [],
       "pdf_title": "OpenAI CSAM Image Classifier Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-04T02:32:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65229,7 +65229,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 Astra and Sol system card"
     },
-    "last_checked_at": "2026-12-03T02:46:41+00:00",
+    "last_checked_at": "2026-12-04T02:32:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65261,7 +65261,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:27+00:00",
+    "last_checked_at": "2026-12-04T02:32:10+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65402,7 +65402,7 @@
       "low_text_pages": [],
       "pdf_title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations"
     },
-    "last_checked_at": "2026-12-03T02:46:29+00:00",
+    "last_checked_at": "2026-12-04T02:32:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65449,7 +65449,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:30+00:00",
+    "last_checked_at": "2026-12-04T02:32:14+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65490,7 +65490,7 @@
       "low_text_pages": [],
       "pdf_title": "Genie 4 Model Card "
     },
-    "last_checked_at": "2026-12-03T02:46:31+00:00",
+    "last_checked_at": "2026-12-04T02:32:14+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65632,7 +65632,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-03T02:46:29+00:00",
+    "last_checked_at": "2026-12-04T02:32:13+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65782,7 +65782,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-04T02:32:15+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -65831,7 +65831,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 in ChatGPT System Card"
     },
-    "last_checked_at": "2026-12-03T02:46:33+00:00",
+    "last_checked_at": "2026-12-04T02:32:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -67504,7 +67504,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:28+00:00",
+    "last_checked_at": "2026-12-04T02:32:12+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68085,7 +68085,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:28+00:00",
+    "last_checked_at": "2026-12-04T02:32:12+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68222,7 +68222,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:28+00:00",
+    "last_checked_at": "2026-12-04T02:32:12+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68506,7 +68506,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:28+00:00",
+    "last_checked_at": "2026-12-04T02:32:12+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68790,7 +68790,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-03T02:46:28+00:00",
+    "last_checked_at": "2026-12-04T02:32:12+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68840,7 +68840,7 @@
       "low_text_pages": [],
       "pdf_title": "Discovering formally verified quantum programs with AI"
     },
-    "last_checked_at": "2026-12-03T02:46:34+00:00",
+    "last_checked_at": "2026-12-04T02:32:15+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68977,7 +68977,7 @@
         "label": "Read the paper (opens in a new window)"
       }
     ],
-    "last_error": "ValueError: Prior PDF extraction incomplete; source review pending"
+    "last_error": "ValueError: Source review pending"
   },
   "7128c20c4d4366153056": {
     "id": "7128c20c4d4366153056",
@@ -69007,7 +69007,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:36+00:00",
+    "last_checked_at": "2026-12-04T02:32:17+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -69057,7 +69057,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:39+00:00",
+    "last_checked_at": "2026-12-04T02:32:16+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -69107,7 +69107,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-04T02:32:16+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -69201,21 +69201,21 @@
       "format": "pdf",
       "final_url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
       "landing_url": null,
-      "file_hash": "2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8",
-      "content_hash": "a357e5b6608e67014a6b102f84ba3443acc76059301a622ff6419c540504ffa0",
+      "file_hash": "2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff",
+      "content_hash": "cca950071dea36e32d02d64a650c7e59103e6beff32cee92180b1b9be54589e2",
       "pages": 92,
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:42+00:00",
+    "last_checked_at": "2026-12-04T02:32:32+00:00",
     "last_error": null,
     "scope": {
       "include": true,
       "kind": "technical_report",
       "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
       "published_at": "2026-12-01",
-      "reason": "Official Google DeepMind technical report introducing CellGemma, an AI biology foundation model, with architecture, training, benchmark evaluations, and prospective wet-lab validation; Google DeepMind authors including Demis Hassabis and Pushmeet Kohli, hosted on deepmind-media.",
-      "evidence": "Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations.",
+      "reason": "Official Google DeepMind technical research report introducing CellGemma, a biological foundation model for predicting transcriptional responses, with Google DeepMind/Google Research authors and detailed methods, benchmarks, and wet-lab validation. In scope as AI-assisted scientific/biology research by the publisher.",
+      "evidence": "1 Google DeepMind, 2 University of Pennsylvania, 3 Google Research, 4 University of Michigan",
       "method": "glm-5.3-flash",
       "reading_scope": "source_sections",
       "scope_version": 1,
@@ -69224,7 +69224,7 @@
         "include": true,
         "kind": "technical_report",
         "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
-        "reason": "Official Google DeepMind technical report introducing CellGemma, its model architecture, training, evaluations, and experimental validation, with Google DeepMind authors and affiliation."
+        "reason": "Official Google DeepMind technical research report introducing CellGemma, a biological foundation model, with Google DeepMind authors and Affiliations listed on the title page."
       }
     },
     "record_id": "62505e48c8fee93544ca"
@@ -69256,7 +69256,7 @@
       "low_text_pages": [],
       "pdf_title": "Expanding Dots to ChatGPT Plus System Card"
     },
-    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_checked_at": "2026-12-04T02:32:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -69296,7 +69296,7 @@
       "low_text_pages": [],
       "pdf_title": "Gemini 4 Audio Model Card"
     },
-    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_checked_at": "2026-12-04T02:32:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -69931,5 +69931,54 @@
       }
     },
     "record_id": "62418d127790b985ed24"
+  },
+  "5388b7f4bf38d9a14e69": {
+    "id": "5388b7f4bf38d9a14e69",
+    "url": "https://arxiv.org/pdf/2307.03555v2",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-04T02:32:05+00:00",
+    "status": "excluded",
+    "discovered_via": [
+      "https://hunyuan.tencent.com/hymath"
+    ],
+    "contexts": [
+      {
+        "article_id": "100c36cc6e13529abf2a",
+        "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+        "label": "Conjecture 3.4"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2307.03555v2",
+      "landing_url": null,
+      "file_hash": "36ac0c9242c6d0a76be55e3f6adadd890416e5bb57daa81cdfcd0590cef6bb42",
+      "content_hash": "89c44251433246c2260402a1a29b5313f9d806ae33974367299502c9ed1d0718",
+      "pages": 63,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-04T02:32:55+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "Spreading, flattening and logarithmic lag for reaction-diffusion equations in R^N: old and new results",
+      "published_at": "2024-07-01",
+      "reason": "This is a third-party pure mathematics paper on reaction-diffusion equations by François Hamel and Luca Rossi of French and Italian academic institutions. It is not authored by Tencent and does not analyze an AI model or method.",
+      "evidence": "a Aix Marseille Univ, CNRS, I2M, Marseille, France",
+      "method": "k3.1-pro-highspeed",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": false,
+        "kind": null,
+        "title": "Spreading, flattening and logarithmic lag for reaction-diffusion equations in R^N: old and new results",
+        "reason": "This is a third-party mathematics paper on reaction-diffusion equations by François Hamel and Luca Rossi, affiliated with French and Italian academic institutions, not an official Tencent technical report or model/system card."
+      }
+    }
   }
 }

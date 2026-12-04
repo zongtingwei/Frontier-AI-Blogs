@@ -134,7 +134,7 @@
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-12-01 | [Gemini科学数据集自动整理技术报告：dataset-curator技能与跨学科基准评测](../../../articles/google/2026/e9a4516e037d30eae17e/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/google/2026/e9a4516e037d30eae17e/files/6c0b3a10644bdb2a6166bb8e49c0f5f21e2c10c60cfd6f4b619e7c7ac084e1ee.pdf?raw=1) |
-| 2026-12-01 | [CellGemma：用残差扰动建模预测跨小分子、基因、细胞因子与临床扰动的转录响应](../../../articles/google/2026/62505e48c8fee93544ca/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/62505e48c8fee93544ca/files/2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8.pdf?raw=1) |
+| 2026-12-01 | [CellGemma技术报告：用自回归语言模型预测细胞对多样扰动的转录响应](../../../articles/google/2026/62505e48c8fee93544ca/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/62505e48c8fee93544ca/files/2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff.pdf?raw=1) |
 | 2026-11-30 | [Antigravity 科学引用核查技能技术报告](../../../articles/google/2026/1b65fa1cddb4024b0069/README.md) | 大模型 · 生产力 | [PDF](../../../articles/google/2026/1b65fa1cddb4024b0069/files/77fdcffc318b6acb56bc3ab3dc7f3f31948a4150660ac3aa34c1b37daadc7ef2.pdf?raw=1) |
 | 2026-11-24 | [Humanity's First Exam（HFE）：衡量 LLM 可靠性下限的技术报告](../../../articles/google/2026/7128c20c4d4366153056/README.md) | 大模型 | [PDF](../../../articles/google/2026/7128c20c4d4366153056/files/85e79e40d23a12f8834e6f3e8608cf698388b4a9aa9570a13ce2548ff0623ba5.pdf?raw=1) |
 | 2026-11-17 | [用AI自动发现经形式化验证的量子程序（技术报告）](../../../articles/google/2026/47e5e195e412074182a9/README.md) | 大模型 | [PDF](../../../articles/google/2026/47e5e195e412074182a9/files/2974341a78b3a13e3378b9e9b39aef9f2b486ee1610d1af220698f2b46fd7ec8.pdf?raw=1) |

@@ -18,9 +18,9 @@
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/google/2026/62505e48c8fee93544ca",
-  "content_hash": "a357e5b6608e67014a6b102f84ba3443acc76059301a622ff6419c540504ffa0",
-  "file_hash": "2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8",
-  "file_path": "files/2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8.pdf",
+  "content_hash": "cca950071dea36e32d02d64a650c7e59103e6beff32cee92180b1b9be54589e2",
+  "file_hash": "2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff",
+  "file_path": "files/2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff.pdf",
   "pages": 92,
   "extraction_quality": {
     "pages": 92,
@@ -32,28 +32,34 @@
       "content_hash": "a357e5b6608e67014a6b102f84ba3443acc76059301a622ff6419c540504ffa0",
       "path": "files/2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8.pdf",
       "archived_at": "2026-12-02T01:46:39+00:00"
+    },
+    {
+      "file_hash": "2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff",
+      "content_hash": "cca950071dea36e32d02d64a650c7e59103e6beff32cee92180b1b9be54589e2",
+      "path": "files/2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff.pdf",
+      "archived_at": "2026-12-04T02:32:32+00:00"
     }
   ],
-  "word_count": 52175,
+  "word_count": 52177,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-12-02T01:46:16+00:00",
   "first_archived_at": "2026-12-02T01:46:39+00:00",
-  "last_checked_at": "2026-12-03T02:46:42+00:00",
+  "last_checked_at": "2026-12-04T02:32:32+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
   ],
-  "content_updated_at": "2026-12-02T01:46:39+00:00",
+  "content_updated_at": "2026-12-04T02:32:32+00:00",
   "tags": [
     "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations.",
-    "life-sciences": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development."
+    "life-sciences": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development.",
+    "llm": "Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations."
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-02T01:46:39+00:00",
-  "classification_input_hash": "b2c505e8b6a196a42cd24213859c5f5c37a86a06e394aeae164585f2d0e5b25b"
+  "file_updated_at": "2026-12-04T02:32:32+00:00",
+  "classification_input_hash": "77b492181cc81bd71e769ded1a83416f6d45d405018680f99a22cd1730dee270"
 }

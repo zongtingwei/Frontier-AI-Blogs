@@ -187409,22 +187409,22 @@
     }
   },
   "a2cadac0f94d0864a5cd": {
-    "input_hash": "22e723f3a4fb08ef7317196ac2df336d608cd85af4d76244ad299b6caa468ac5",
+    "input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec",
     "source_content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-29T11:00:41+00:00",
+    "checked_at": "2026-11-26T01:51:38+00:00",
     "result": {
       "article_id": "a2cadac0f94d0864a5cd",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "It combines Gemini’s intelligence with our generative media models, representing a leap forward in world understanding, multimodality, and editing."
+        "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
       },
-      "reason": "Model card for a multimodal generative model covering inputs/outputs, architecture, intended usage, frontier safety assessment, and mitigations. This is substantive model technology discussion; no productivity workflows or life-sciences content is present, so those tags are excluded."
+      "reason": "Multimodal generative model card covering inputs/outputs, intended usage, frontier safety assessment, and risk mitigations. No productivity workflows or life-sciences content."
     }
   },
   "2783cdecc00d8c4482eb": {
@@ -195924,13 +195924,13 @@
     }
   },
   "62505e48c8fee93544ca": {
-    "input_hash": "b2c505e8b6a196a42cd24213859c5f5c37a86a06e394aeae164585f2d0e5b25b",
-    "source_content_hash": "a357e5b6608e67014a6b102f84ba3443acc76059301a622ff6419c540504ffa0",
+    "input_hash": "77b492181cc81bd71e769ded1a83416f6d45d405018680f99a22cd1730dee270",
+    "source_content_hash": "cca950071dea36e32d02d64a650c7e59103e6beff32cee92180b1b9be54589e2",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-02T01:53:30+00:00",
+    "checked_at": "2026-12-04T02:40:45+00:00",
     "result": {
       "article_id": "62505e48c8fee93544ca",
       "tags": [
@@ -195938,10 +195938,10 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations.",
-        "life-sciences": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development."
+        "life-sciences": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development.",
+        "llm": "Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations."
       },
-      "reason": "The report's core is a dedicated biomedical foundation model: an autoregressive Gemma-based LLM predicting single-cell transcriptional responses to perturbations, with detailed model architecture, training, benchmarking, and ablations. Its primary application purpose is life-sciences—cellular biology, virtual perturbation screens, and prospective CAR T therapy validation with wet-lab experiments. Not productivity: no workplace workflow content."
+      "reason": "The report's primary purpose is biomedical: predicting cellular transcriptional responses to perturbations and a prospective CAR T immunotherapy validation in thyroid carcinoma models, so life-sciences fits. It also substantively describes a foundation language model built on Gemma 4, gene-native tokenization, residual training, evaluation, and ablations, so llm fits. No productivity content: this is a research model, not a work-tool adoption or workflow piece."
     }
   },
   "1b65fa1cddb4024b0069": {
