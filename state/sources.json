@@ -1,137 +1,137 @@
 {
   "openai": {
-    "last_attempt_at": "2026-12-05T00:35:20+00:00",
+    "last_attempt_at": "2026-12-05T04:27:19+00:00",
     "discovered_this_run": 1524,
     "errors": [],
-    "last_success_at": "2026-12-05T00:35:20+00:00",
+    "last_success_at": "2026-12-05T04:27:19+00:00",
     "last_healthy_discovered_count": 1524,
     "discovery_health": "healthy",
-    "last_usable_discovery_at": "2026-12-05T00:35:20+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:19+00:00"
   },
   "openai-developers": {
-    "last_attempt_at": "2026-12-05T00:35:26+00:00",
+    "last_attempt_at": "2026-12-05T04:27:21+00:00",
     "discovered_this_run": 40,
     "errors": [],
-    "last_success_at": "2026-12-05T00:35:26+00:00",
+    "last_success_at": "2026-12-05T04:27:21+00:00",
     "last_healthy_discovered_count": 40,
     "discovery_health": "healthy",
-    "last_usable_discovery_at": "2026-12-05T00:35:26+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:21+00:00"
   },
   "anthropic": {
-    "last_attempt_at": "2026-12-05T00:35:39+00:00",
+    "last_attempt_at": "2026-12-05T04:27:24+00:00",
     "discovered_this_run": 517,
     "errors": [],
-    "last_success_at": "2026-12-05T00:35:39+00:00",
+    "last_success_at": "2026-12-05T04:27:24+00:00",
     "last_healthy_discovered_count": 517,
     "discovery_health": "healthy",
-    "last_usable_discovery_at": "2026-12-05T00:35:39+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:24+00:00"
   },
   "claude": {
-    "last_attempt_at": "2026-12-05T00:35:47+00:00",
-    "discovered_this_run": 892,
+    "last_attempt_at": "2026-12-05T04:27:26+00:00",
+    "discovered_this_run": 893,
     "errors": [],
-    "last_success_at": "2026-12-05T00:35:47+00:00",
-    "last_healthy_discovered_count": 892,
+    "last_success_at": "2026-12-05T04:27:26+00:00",
+    "last_healthy_discovered_count": 893,
     "discovery_health": "healthy",
-    "last_usable_discovery_at": "2026-12-05T00:35:47+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:26+00:00"
   },
   "claude-developers": {
-    "last_attempt_at": "2026-12-05T00:35:52+00:00",
+    "last_attempt_at": "2026-12-05T04:27:27+00:00",
     "discovered_this_run": 21,
     "errors": [],
-    "last_success_at": "2026-12-05T00:35:52+00:00",
+    "last_success_at": "2026-12-05T04:27:27+00:00",
     "last_healthy_discovered_count": 21,
     "discovery_health": "healthy",
-    "last_usable_discovery_at": "2026-12-05T00:35:52+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:27+00:00"
   },
   "alignment": {
-    "last_attempt_at": "2026-12-05T00:35:56+00:00",
+    "last_attempt_at": "2026-12-05T04:27:28+00:00",
     "discovered_this_run": 63,
     "errors": [],
-    "last_success_at": "2026-12-05T00:35:56+00:00",
+    "last_success_at": "2026-12-05T04:27:28+00:00",
     "last_healthy_discovered_count": 63,
     "discovery_health": "healthy",
-    "last_usable_discovery_at": "2026-12-05T00:35:56+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:28+00:00"
   },
   "transformer-circuits": {
-    "last_attempt_at": "2026-12-05T00:36:01+00:00",
+    "last_attempt_at": "2026-12-05T04:27:30+00:00",
     "discovered_this_run": 52,
     "errors": [],
-    "last_success_at": "2026-12-05T00:36:01+00:00",
+    "last_success_at": "2026-12-05T04:27:30+00:00",
     "last_healthy_discovered_count": 52,
     "discovery_health": "healthy",
-    "last_usable_discovery_at": "2026-12-05T00:36:01+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:30+00:00"
   },
   "google-deepmind": {
-    "last_attempt_at": "2026-12-05T00:36:07+00:00",
-    "last_success_at": "2026-12-05T00:36:07+00:00",
+    "last_attempt_at": "2026-12-05T04:27:31+00:00",
+    "last_success_at": "2026-12-05T04:27:31+00:00",
     "discovered_this_run": 362,
     "errors": [],
     "discovery_health": "healthy",
     "last_healthy_discovered_count": 362,
-    "last_usable_discovery_at": "2026-12-05T00:36:07+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:31+00:00"
   },
   "google-gemini": {
-    "last_attempt_at": "2026-12-05T00:36:15+00:00",
-    "last_success_at": "2026-12-05T00:36:15+00:00",
+    "last_attempt_at": "2026-12-05T04:27:33+00:00",
+    "last_success_at": "2026-12-05T04:27:33+00:00",
     "discovered_this_run": 1955,
     "errors": [],
     "discovery_health": "healthy",
     "last_healthy_discovered_count": 1955,
-    "last_usable_discovery_at": "2026-12-05T00:36:15+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:33+00:00"
   },
   "google-workspace": {
-    "last_attempt_at": "2026-12-05T00:37:37+00:00",
-    "last_success_at": "2026-12-05T00:37:37+00:00",
+    "last_attempt_at": "2026-12-05T04:27:47+00:00",
+    "last_success_at": "2026-12-05T04:27:47+00:00",
     "discovered_this_run": 4484,
     "errors": [],
     "discovery_health": "healthy",
     "last_healthy_discovered_count": 4484,
-    "last_usable_discovery_at": "2026-12-05T00:37:37+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:47+00:00"
   },
   "qwen": {
-    "last_attempt_at": "2026-12-05T00:37:54+00:00",
-    "last_success_at": "2026-12-05T00:37:54+00:00",
+    "last_attempt_at": "2026-12-05T04:27:52+00:00",
+    "last_success_at": "2026-12-05T04:27:52+00:00",
     "discovered_this_run": 85,
     "errors": [],
     "discovery_health": "healthy",
     "last_healthy_discovered_count": 85,
-    "last_usable_discovery_at": "2026-12-05T00:37:54+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:27:52+00:00"
   },
   "hunyuan": {
-    "last_attempt_at": "2026-12-05T00:38:04+00:00",
-    "last_success_at": "2026-12-05T00:38:04+00:00",
+    "last_attempt_at": "2026-12-05T04:28:00+00:00",
+    "last_success_at": "2026-12-05T04:28:00+00:00",
     "discovered_this_run": 16,
     "errors": [],
     "discovery_health": "healthy",
     "last_healthy_discovered_count": 16,
-    "last_usable_discovery_at": "2026-12-05T00:38:04+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:28:00+00:00"
   },
   "bytedance-seed": {
-    "last_attempt_at": "2026-12-05T00:38:31+00:00",
-    "last_success_at": "2026-12-05T00:38:31+00:00",
+    "last_attempt_at": "2026-12-05T04:28:11+00:00",
+    "last_success_at": "2026-12-05T04:28:11+00:00",
     "discovered_this_run": 67,
     "errors": [],
     "discovery_health": "healthy",
     "last_healthy_discovered_count": 67,
-    "last_usable_discovery_at": "2026-12-05T00:38:31+00:00"
+    "last_usable_discovery_at": "2026-12-05T04:28:11+00:00"
   },
   "tencent-news": {
     "last_healthy_discovered_count": 13,
-    "last_attempt_at": "2026-12-05T00:38:51+00:00",
+    "last_attempt_at": "2026-12-05T04:28:21+00:00",
     "discovered_this_run": 13,
     "errors": [],
     "discovery_health": "healthy",
-    "last_success_at": "2026-12-05T00:38:51+00:00",
-    "last_usable_discovery_at": "2026-12-05T00:38:51+00:00"
+    "last_success_at": "2026-12-05T04:28:21+00:00",
+    "last_usable_discovery_at": "2026-12-05T04:28:21+00:00"
   },
   "google-chinese": {
     "last_healthy_discovered_count": 71,
-    "last_attempt_at": "2026-12-05T00:38:53+00:00",
+    "last_attempt_at": "2026-12-05T04:28:22+00:00",
     "discovered_this_run": 71,
     "errors": [],
     "discovery_health": "healthy",
-    "last_success_at": "2026-12-05T00:38:53+00:00",
-    "last_usable_discovery_at": "2026-12-05T00:38:53+00:00"
+    "last_success_at": "2026-12-05T04:28:22+00:00",
+    "last_usable_discovery_at": "2026-12-05T04:28:22+00:00"
   }
 }

@@ -2,12 +2,12 @@
 
 [Home](../README.en.md) · [Chinese page](summaries.md)
 
-**10,145 archived blog posts**.
+**10,146 archived blog posts**.
 
 | Company | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
 | [OpenAI](../indexes/en/openai/README.md) | 1,564 | 1,564 | 1,564 |
-| [Anthropic](../indexes/en/anthropic/README.md) | 1,546 | 1,546 | 1,546 |
+| [Anthropic](../indexes/en/anthropic/README.md) | 1,547 | 1,546 | 1,546 |
 | [Google](../indexes/en/google/README.md) | 6,852 | 6,852 | 6,852 |
 | [Alibaba Qwen](../indexes/en/qwen/README.md) | 85 | 85 | 85 |
 | [Tencent Hunyuan](../indexes/en/tencent/README.md) | 29 | 29 | 29 |

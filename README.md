@@ -28,7 +28,7 @@
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/anthropic.svg" width="56" height="56" alt="Anthropic" /></p>
 <h3 align="center">Anthropic</h3>
-<p align="center"><strong data-company="anthropic">1,546 篇博客</strong></p>
+<p align="center"><strong data-company="anthropic">1,547 篇博客</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=anthropic">开始阅读&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=anthropic">按年份</a></p>
 </td>
 <td width="33%" align="center" valign="top">
