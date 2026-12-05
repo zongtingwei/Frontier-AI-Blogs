@@ -262,3 +262,30 @@ def test_export_rejects_wrong_report_owner(tmp_path):
     write_json(tmp_path/'state/catalog.json', {'o1': rec})
     with pytest.raises(ValueError, match='ownership review required'):
         export(tmp_path)
+
+
+@pytest.mark.parametrize('shared_url', [
+    'https://arxiv.org/abs/2612.00001',
+    'https://storage.googleapis.com/unrelated-bucket/paper.pdf',
+])
+def test_discovery_keeps_shared_host_candidate_without_claiming_authorship(monkeypatch, tmp_path, shared_url):
+    monkeypatch.setattr(m, 'HUBS', {})
+    article = tmp_path / 'article'
+    article.mkdir()
+    (article / 'original.md').write_text('[Read paper](' + shared_url + ')')
+    records = {'blog': dict(id='blog', publisher='tencent', status='archived',
+        path='article', title='Research announcement', url='https://hunyuan.tencent.com/blog/example')}
+    inventory = {}
+    m.discover(records, inventory, tmp_path)
+    entry = next(iter(inventory.values()))
+    assert entry['status'] == 'pending'
+    assert entry['discovered_by'] == ['tencent']
+    assert records['blog']['url'] in entry['discovered_via']
+    with pytest.raises(ValueError, match='current ownership evidence'):
+        m.report_publisher(entry, dict(final_url=m.normalize(shared_url), file_hash='new'))
+    entry['publisher'] = 'openai'
+    entry['ownership'] = dict(version=1, file_hash='verified', publisher='openai',
+        authors=['openai'], evidence='OpenAI')
+    m.discover(records, inventory, tmp_path)
+    assert entry['publisher'] == 'openai'
+    assert m.report_publisher(entry, dict(final_url=m.normalize(shared_url), file_hash='verified')) == 'openai'

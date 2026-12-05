@@ -150,12 +150,19 @@ def discover(records, inventory, root=ROOT):
     previous_states = read_json(root / 'state/report-sources.json', {})
     def add(url, publisher, origin, **details):
         url = normalize(url)
-        publisher = report_publisher(dict(publisher=publisher, url=url, trusted_report=details.get('trusted_report')), dict(final_url=url))
+        from archive.report_ownership import official_publisher
+        # Discovery has no PDF hash or author text yet. Keep the citing company
+        # only as a candidate hint; persist() still requires verified ownership.
+        discovered_by = publisher
+        owner = official_publisher(url)
+        publisher = owner or publisher
         rid = article_id(url)
         entry = inventory.setdefault(rid, dict(id=rid, url=url, publisher=publisher,
             first_seen_at=now(), status='pending', discovered_via=[]))
-        if urlsplit(url).hostname in FIRST_PARTY or details.get('trusted_report'):
-            entry['publisher'] = publisher
+        if owner:
+            entry['publisher'] = owner
+        if discovered_by not in entry.setdefault('discovered_by', []):
+            entry['discovered_by'].append(discovered_by)
         if origin not in entry['discovered_via']:
             entry['discovered_via'].append(origin)
         for key, val in details.items():
