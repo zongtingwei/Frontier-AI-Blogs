@@ -12,6 +12,12 @@
 
 </div>
 
+## 操作演示
+
+48 秒浏览网站操作：筛选公司、搜索文章、切换中英文、查看报告、收藏与主题趋势。
+
+https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
+
 ## 按公司浏览
 
 <!-- company-cards:start -->

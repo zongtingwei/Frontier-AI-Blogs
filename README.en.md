@@ -14,6 +14,12 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 
 </div>
 
+## Website walkthrough
+
+A 48-second tour: filter companies, search articles, switch languages, browse reports, save bookmarks and explore topic trends.
+
+https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
+
 ## Browse by company
 
 <!-- company-cards:start -->
