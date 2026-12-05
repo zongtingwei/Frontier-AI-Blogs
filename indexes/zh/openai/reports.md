@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**224 份报告** · PDF、原文与中英文摘要
+**225 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deploymentsafety.openai.com/)
 
@@ -134,10 +134,11 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 18 份报告</summary>
+<summary><strong>2026</strong> · 19 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-11-24 | [GPT-6 通用蛋白质生物模型技术报告：超越专用模型](../../../articles/openai/2026/5e213a573c9a59af412f/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/5e213a573c9a59af412f/files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf?raw=1) |
 | 2026-11-09 | [MedChemBench：评估药物化学中多模态推理能力的基准报告](../../../articles/openai/2026/4d349c1fc276c5288cbb/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/4d349c1fc276c5288cbb/files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf?raw=1) |
 | 2026-11-05 | [LifeVal：评估个性化生活任务中的智能体能力](../../../articles/openai/2026/fcd2fb82d694530d891b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/fcd2fb82d694530d891b/files/d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37.pdf?raw=1) |
 | 2026-10-05 | [textGrain 技术报告：以熵预算校准语言模型文本水印](../../../articles/openai/2026/a51f9ad7d1108bf48fb1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/a51f9ad7d1108bf48fb1/files/206e7345bb7d73fe98cf1d560df4cdd8f41b4e9125e98cda22d057c34e7bced8.pdf?raw=1) |

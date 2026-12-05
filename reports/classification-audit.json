@@ -1,122 +1,31 @@
 {
-  "checked_at": "2026-12-05T00:48:52+00:00",
-  "scope": "blogs",
-  "total": 10145,
-  "reviewed": 10145,
+  "checked_at": "2026-12-05T01:22:07+00:00",
+  "scope": "all",
+  "total": 10857,
+  "reviewed": 10857,
   "pending": 0,
-  "changed": 13,
+  "changed": 2,
   "topics": {
-    "llm": 2909,
-    "productivity": 6285,
-    "life-sciences": 470
+    "llm": 3434,
+    "productivity": 6387,
+    "life-sciences": 530
   },
   "changes": [
     {
-      "article_id": "e2ed7680c50ae3f074e0",
-      "title": "The future of the firm",
+      "article_id": "a2cadac0f94d0864a5cd",
+      "title": "Gemini Omni Flash Model Card",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "a577f205a73beafce77a",
-      "title": "Claude Science, an AI workbench for scientists, is now available",
+      "article_id": "5e213a573c9a59af412f",
+      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
       "before": [],
       "after": [
         "llm",
-        "productivity",
         "life-sciences"
-      ]
-    },
-    {
-      "article_id": "b9840fd67063a36a400d",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0578a492dd719d534746",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5c1e9b70c7f53e5c1f66",
-      "title": "Leadtech scales a new acquisition channel with ChatGPT Ads",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7dd96501f27b5a89d487",
-      "title": "Expanding AI access for California’s public servants",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d5586bff1aad9fb6a4c5",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "a01aee818330be8c2154",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "0c0cc3fbc6d8b474cafa",
-      "title": "Inference hooks can now check uploaded files",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "9acd1896ca5f2b916dd9",
-      "title": "Helpful, Honest, and Harmless Robots",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "23dd1413b3689259fa44",
-      "title": "Google Workspace Weekly Recap - December 4, 2026",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "0567bee2bb9ee3d619e4",
-      "title": "Use file upload questions in Google Forms stored in shared drives",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "281cc853e3533138816d",
-      "title": "Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides",
-      "before": [],
-      "after": [
-        "productivity"
       ]
     }
   ]

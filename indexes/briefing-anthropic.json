@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:50:33+00:00",
+  "generated_at": "2026-12-05T01:23:51+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-05T00:34:01+00:00",
@@ -1288,6 +1288,34 @@
       "summary_en_path": "articles/anthropic/2026/f1b421eabbce060d3366/README.en.md"
     },
     {
+      "id": "64f682d56dcdee02080e",
+      "source": "model-reports",
+      "title": "Claude Haiku 5.5 System Card",
+      "description": null,
+      "published_at": "2026-10-07",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:52:24+00:00",
+      "canonical_url": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
+      "content_hash": "a7fc6b7b8be1673903aa6e5c3ccbec55bfbc6d61e9ab96dae97d7503aa462059",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/64f682d56dcdee02080e",
+      "word_count": 33619,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf",
+      "publication_label": "October 2026",
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/hhh-robots",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/64f682d56dcdee02080e/README.md",
+      "summary_en_path": "articles/anthropic/2026/64f682d56dcdee02080e/README.en.md"
+    },
+    {
       "id": "85d8462fc5046ac4f3af",
       "source": "model-reports",
       "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
@@ -2137,32 +2165,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/55b596ac8af2fe972d14/README.md",
       "summary_en_path": "articles/anthropic/2026/55b596ac8af2fe972d14/README.en.md"
-    },
-    {
-      "id": "0cef584c43485ab1d1f2",
-      "source": "model-reports",
-      "title": "Alignment Risk Update: Claude Mythos Preview",
-      "description": null,
-      "published_at": "2026-04-07",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:58:49+00:00",
-      "canonical_url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
-      "content_hash": "d9967d2bb7215492b8819b3969ff41f50fbeff197b812a434d3125215a47419a",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/0cef584c43485ab1d1f2",
-      "word_count": 21467,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/de07fda57950f3a638fb64bee89cb67645583a5f73f47981ec120e717abbe129.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news/improving-alignment-security-efforts"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/0cef584c43485ab1d1f2/README.md",
-      "summary_en_path": "articles/anthropic/2026/0cef584c43485ab1d1f2/README.en.md"
     }
   ]
 }

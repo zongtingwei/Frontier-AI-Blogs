@@ -136294,7 +136294,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:06+00:00",
-    "last_checked_at": "2026-12-04T02:32:09+00:00",
+    "last_checked_at": "2026-12-05T01:11:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136553,12 +136553,13 @@
     "final_url": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
     "aliases": [
       "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
+      "https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf",
       "https://www.anthropic.com/claude-haiku-5-5-system-card"
     ],
-    "published_at": null,
+    "published_at": "2026-10-07",
     "publication_label": "October 2026",
-    "date_source": null,
-    "path": "articles/anthropic/undated/64f682d56dcdee02080e",
+    "date_source": "official_report",
+    "path": "articles/anthropic/2026/64f682d56dcdee02080e",
     "content_hash": "a7fc6b7b8be1673903aa6e5c3ccbec55bfbc6d61e9ab96dae97d7503aa462059",
     "file_hash": "d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9",
     "file_path": "files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf",
@@ -136583,9 +136584,10 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:24+00:00",
-    "last_checked_at": "2026-11-30T02:09:17+00:00",
+    "last_checked_at": "2026-12-05T01:12:58+00:00",
     "resources": [],
     "discovered_via": [
+      "https://alignment.anthropic.com/2026/hhh-robots",
       "https://www.anthropic.com/system-cards"
     ],
     "content_updated_at": "2026-11-13T14:52:24+00:00",
@@ -136610,7 +136612,7 @@
       ],
       "evidence": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-05T01:12:58+00:00"
     }
   },
   "926f8b730f7cf3f8eba6": {
@@ -138744,7 +138746,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:08+00:00",
-    "last_checked_at": "2026-12-04T02:32:25+00:00",
+    "last_checked_at": "2026-12-05T01:12:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -154638,7 +154640,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:02+00:00",
+    "last_checked_at": "2026-12-05T01:11:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/claude-fable-5-mythos-5"
@@ -154707,7 +154709,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:16+00:00",
+    "last_checked_at": "2026-12-05T01:11:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/claude-personal-guidance"
@@ -155332,7 +155334,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-04T02:32:08+00:00",
+    "last_checked_at": "2026-12-05T01:11:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/lifeval"
@@ -158872,7 +158874,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-04T02:32:08+00:00",
+    "last_checked_at": "2026-12-05T01:12:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/ai-organizations"
@@ -499689,7 +499691,7 @@
     "published_at": "2026-11-12",
     "publication_label": "Updated 12 November 2026",
     "date_source": "official_report",
-    "path": "articles/google/undated/441ce58c897f3f19acda",
+    "path": "articles/google/2026/441ce58c897f3f19acda",
     "content_hash": "3fd79264b0bf1bf0293b6b6037a27712d989ba5856c9574f2adffed037cba715",
     "file_hash": "08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03",
     "file_path": "files/08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03.pdf",
@@ -499711,7 +499713,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:26+00:00",
-    "last_checked_at": "2026-12-04T02:32:10+00:00",
+    "last_checked_at": "2026-12-05T01:12:29+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
@@ -499827,7 +499829,7 @@
     "published_at": "2026-11-10",
     "publication_label": "Updated 10 November 2026",
     "date_source": "official_report",
-    "path": "articles/google/undated/e9a194686567e1779632",
+    "path": "articles/google/2026/e9a194686567e1779632",
     "content_hash": "8a31007f43d044b39e927832af4743747a5f2f98719496f3f76ca4d19495776d",
     "file_hash": "256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67",
     "file_path": "files/256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67.pdf",
@@ -499849,7 +499851,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-12-04T02:32:11+00:00",
+    "last_checked_at": "2026-12-05T01:12:29+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
@@ -499899,7 +499901,7 @@
     "published_at": "2026-11-05",
     "publication_label": "Updated 27 August 2026",
     "date_source": "official_report",
-    "path": "articles/google/undated/a2cadac0f94d0864a5cd",
+    "path": "articles/google/2026/a2cadac0f94d0864a5cd",
     "content_hash": "55908021e696d74ae26f78507cdce96dba4bd4c2392feed9c211c22ceea7db7f",
     "file_hash": "a9e0417b3f941e529f86d2a91d0ee07e6482b3871579e350b1f54cb205a6d1e7",
     "file_path": "files/a9e0417b3f941e529f86d2a91d0ee07e6482b3871579e350b1f54cb205a6d1e7.pdf",
@@ -499927,7 +499929,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-12-04T02:32:11+00:00",
+    "last_checked_at": "2026-12-05T01:11:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -499941,7 +499943,6 @@
     "tag_evidence": {
       "llm": "Gemini Omni 1.2 Flash enables high-quality video creation and a more natural way to edit videos through conversation."
     },
-    "classification_input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec",
     "ownership": {
       "version": 1,
       "file_hash": "a9e0417b3f941e529f86d2a91d0ee07e6482b3871579e350b1f54cb205a6d1e7",
@@ -499952,7 +499953,8 @@
       "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
       "method": "official_publication_url",
       "checked_at": "2026-12-04T12:49:26+00:00"
-    }
+    },
+    "classification_input_hash": "574d084addc72a86c8c4a980189910d92f28ba68591cd3f898702cf32c9b23ec"
   },
   "ef204f120a474233f3b1": {
     "id": "ef204f120a474233f3b1",
@@ -500206,7 +500208,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-14T03:27:49+00:00",
     "first_archived_at": "2026-11-16T15:20:34+00:00",
-    "last_checked_at": "2026-12-04T02:32:08+00:00",
+    "last_checked_at": "2026-12-05T01:11:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/homeopathic-learning"
@@ -503995,7 +503997,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:17+00:00",
-    "last_checked_at": "2026-12-04T02:32:11+00:00",
+    "last_checked_at": "2026-12-05T01:11:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/introducing-alphaproof-code"
@@ -504065,7 +504067,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:18+00:00",
-    "last_checked_at": "2026-12-04T02:32:26+00:00",
+    "last_checked_at": "2026-12-05T01:12:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
@@ -518830,7 +518832,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-16T15:36:55+00:00",
-    "last_checked_at": "2026-12-04T02:32:12+00:00",
+    "last_checked_at": "2026-12-05T01:12:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
@@ -520785,7 +520787,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:52+00:00",
     "first_archived_at": "2026-11-17T05:13:25+00:00",
-    "last_checked_at": "2026-12-04T02:32:12+00:00",
+    "last_checked_at": "2026-12-05T01:12:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -521630,7 +521632,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:12+00:00",
     "first_archived_at": "2026-11-18T04:37:54+00:00",
-    "last_checked_at": "2026-12-04T02:32:19+00:00",
+    "last_checked_at": "2026-12-05T01:12:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -522679,7 +522681,7 @@
     "published_at": "2026-11-18",
     "publication_label": "Updated 18 November 2026",
     "date_source": "official_report",
-    "path": "articles/google/undated/93dc5dee213209423c58",
+    "path": "articles/google/2026/93dc5dee213209423c58",
     "content_hash": "235d1178525213ead5eb00eec8d6198aedfa44deab5ca5802a160c574ad015f8",
     "file_hash": "7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5",
     "file_path": "files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf",
@@ -522707,7 +522709,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:15+00:00",
-    "last_checked_at": "2026-12-04T02:32:14+00:00",
+    "last_checked_at": "2026-12-05T01:12:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -522755,7 +522757,7 @@
     "published_at": "2026-11-18",
     "publication_label": "Updated 18 November 2026",
     "date_source": "official_report",
-    "path": "articles/google/undated/e07c09c3302d28e71abc",
+    "path": "articles/google/2026/e07c09c3302d28e71abc",
     "content_hash": "56523dfb9a6fc0cefc6ba342b6853c7538c4621815ef48a7fd1c04e454bc3047",
     "file_hash": "d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc",
     "file_path": "files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf",
@@ -522777,7 +522779,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:16+00:00",
-    "last_checked_at": "2026-12-04T02:32:14+00:00",
+    "last_checked_at": "2026-12-05T01:12:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -522845,7 +522847,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:53:58+00:00",
+    "last_checked_at": "2026-12-05T01:12:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/shaping-the-future-of-advanced-robotics"
@@ -522914,7 +522916,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:53:30+00:00",
+    "last_checked_at": "2026-12-05T01:12:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model"
@@ -522983,7 +522985,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:53:29+00:00",
+    "last_checked_at": "2026-12-05T01:11:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/understanding-agent-cooperation"
@@ -523047,7 +523049,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:54:31+00:00",
+    "last_checked_at": "2026-12-05T01:12:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models"
@@ -523115,7 +523117,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:53:30+00:00",
+    "last_checked_at": "2026-12-05T01:11:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-nips-part-2"
@@ -523180,7 +523182,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:53:31+00:00",
+    "last_checked_at": "2026-12-05T01:11:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
@@ -523249,7 +523251,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:53:32+00:00",
+    "last_checked_at": "2026-12-05T01:11:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/understanding-deep-learning-through-neuron-deletion"
@@ -523314,7 +523316,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:53:42+00:00",
+    "last_checked_at": "2026-12-05T01:12:00+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment"
@@ -523378,7 +523380,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-11-27T02:53:35+00:00",
+    "last_checked_at": "2026-12-05T01:12:02+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three"
@@ -523444,7 +523446,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:22+00:00",
-    "last_checked_at": "2026-11-27T02:53:34+00:00",
+    "last_checked_at": "2026-12-05T01:11:52+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/products/alphago-machine-learning-game-go",
@@ -523510,7 +523512,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:37+00:00",
-    "last_checked_at": "2026-11-27T02:53:23+00:00",
+    "last_checked_at": "2026-12-05T01:11:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwen.ai/blog?id=qwen3asr"
@@ -523578,7 +523580,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:37+00:00",
-    "last_checked_at": "2026-11-27T02:53:57+00:00",
+    "last_checked_at": "2026-12-05T01:12:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one"
@@ -523648,7 +523650,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:40+00:00",
-    "last_checked_at": "2026-11-27T02:54:15+00:00",
+    "last_checked_at": "2026-12-05T01:12:04+00:00",
     "resources": [],
     "discovered_via": [
       "https://hunyuan.tencent.com/blog/100039"
@@ -523716,7 +523718,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:42+00:00",
-    "last_checked_at": "2026-11-27T02:53:40+00:00",
+    "last_checked_at": "2026-12-05T01:12:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/is-curiosity-all-you-need-on-the-utility-of-emergent-behaviours-from-curious-exploration"
@@ -523781,7 +523783,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:46+00:00",
-    "last_checked_at": "2026-11-27T02:53:36+00:00",
+    "last_checked_at": "2026-12-05T01:12:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three"
@@ -523846,7 +523848,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:46+00:00",
-    "last_checked_at": "2026-11-27T02:53:32+00:00",
+    "last_checked_at": "2026-12-05T01:11:56+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scaling-up-learning-across-many-different-robot-types"
@@ -523911,7 +523913,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:47+00:00",
-    "last_checked_at": "2026-11-27T02:53:52+00:00",
+    "last_checked_at": "2026-12-05T01:12:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions"
@@ -523947,10 +523949,11 @@
     "description": null,
     "url": "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
     "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
-    "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
+    "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen4/main/tech_report.pdf",
     "aliases": [
       "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
-      "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf"
+      "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
+      "https://raw.githubusercontent.com/QwenLM/Qwen4/main/tech_report.pdf"
     ],
     "published_at": "2026-08-26",
     "publication_label": null,
@@ -523977,7 +523980,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:47+00:00",
-    "last_checked_at": "2026-11-27T02:54:03+00:00",
+    "last_checked_at": "2026-12-05T01:11:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwen.ai/blog?id=qwen3.8-flash-next"
@@ -524045,7 +524048,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:49+00:00",
-    "last_checked_at": "2026-11-27T02:53:46+00:00",
+    "last_checked_at": "2026-12-05T01:12:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/products/2024-ai-extraordinary-progress-advancement"
@@ -524115,7 +524118,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:56+00:00",
-    "last_checked_at": "2026-11-27T02:53:49+00:00",
+    "last_checked_at": "2026-12-05T01:12:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/safety-security/tool-of-first-resort-israel-hamas-war-in-cyber"
@@ -524179,7 +524182,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:56+00:00",
-    "last_checked_at": "2026-11-27T02:55:33+00:00",
+    "last_checked_at": "2026-12-05T01:12:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/health/ask-a-techspert-what-does-ai-do-when-it-doesnt-know"
@@ -524249,7 +524252,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:56+00:00",
-    "last_checked_at": "2026-11-27T02:53:23+00:00",
+    "last_checked_at": "2026-12-05T01:11:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwen.ai/blog?id=qwen3-coder-next"
@@ -524319,7 +524322,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:28:07+00:00",
-    "last_checked_at": "2026-11-27T02:53:46+00:00",
+    "last_checked_at": "2026-12-05T01:12:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/developers-tools/t5gemma-2"
@@ -524388,7 +524391,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:28:08+00:00",
-    "last_checked_at": "2026-11-27T02:53:47+00:00",
+    "last_checked_at": "2026-12-05T01:12:31+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/safety-security/cybersecurity-updates-summer-2025"
@@ -524455,7 +524458,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:55+00:00",
     "first_archived_at": "2026-11-19T05:28:10+00:00",
-    "last_checked_at": "2026-11-27T02:55:51+00:00",
+    "last_checked_at": "2026-12-05T01:12:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen"
@@ -524523,7 +524526,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:15+00:00",
     "first_archived_at": "2026-11-19T05:28:12+00:00",
-    "last_checked_at": "2026-12-04T02:32:12+00:00",
+    "last_checked_at": "2026-12-05T01:12:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report"
@@ -524592,7 +524595,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:36+00:00",
     "first_archived_at": "2026-11-19T05:28:12+00:00",
-    "last_checked_at": "2026-11-27T02:54:03+00:00",
+    "last_checked_at": "2026-12-05T01:12:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/managing-frontier-ai-risk"
@@ -524661,7 +524664,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:28:16+00:00",
-    "last_checked_at": "2026-11-27T02:53:45+00:00",
+    "last_checked_at": "2026-12-05T01:12:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/products/google-responsible-generative-ai-best-practices"
@@ -524731,7 +524734,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-19T05:28:21+00:00",
-    "last_checked_at": "2026-11-27T02:53:51+00:00",
+    "last_checked_at": "2026-12-05T01:12:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwenlm.github.io/blog/qwen2.5-omni"
@@ -524800,7 +524803,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-19T05:28:27+00:00",
-    "last_checked_at": "2026-11-27T02:53:51+00:00",
+    "last_checked_at": "2026-12-05T01:12:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwenlm.github.io/blog/qwen3guard"
@@ -524868,7 +524871,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:00+00:00",
-    "last_checked_at": "2026-11-27T02:53:44+00:00",
+    "last_checked_at": "2026-12-05T01:12:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
@@ -524933,7 +524936,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:00+00:00",
-    "last_checked_at": "2026-11-27T02:53:43+00:00",
+    "last_checked_at": "2026-12-05T01:12:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/perceiver-ar-general-purpose-long-context-autoregressive-generation"
@@ -525002,7 +525005,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:00+00:00",
-    "last_checked_at": "2026-11-27T02:53:38+00:00",
+    "last_checked_at": "2026-12-05T01:12:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
@@ -525067,7 +525070,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:01+00:00",
-    "last_checked_at": "2026-11-27T02:53:37+00:00",
+    "last_checked_at": "2026-12-05T01:12:05+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/learning-to-write-programs-that-generate-images"
@@ -525131,7 +525134,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:01+00:00",
-    "last_checked_at": "2026-11-27T02:53:24+00:00",
+    "last_checked_at": "2026-12-05T01:11:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source"
@@ -525202,7 +525205,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-11-27T02:53:40+00:00",
+    "last_checked_at": "2026-12-05T01:12:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data"
@@ -525271,7 +525274,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-11-27T02:53:39+00:00",
+    "last_checked_at": "2026-12-05T01:12:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
@@ -525337,7 +525340,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-11-27T02:53:43+00:00",
+    "last_checked_at": "2026-12-05T01:12:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/products/using-large-scale-brain-simulations-for"
@@ -525402,7 +525405,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-11-27T02:53:56+00:00",
+    "last_checked_at": "2026-12-05T01:12:29+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025"
@@ -525471,7 +525474,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-11-27T02:53:45+00:00",
+    "last_checked_at": "2026-12-05T01:12:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond"
@@ -525542,7 +525545,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:25+00:00",
-    "last_checked_at": "2026-11-27T02:53:58+00:00",
+    "last_checked_at": "2026-12-05T01:13:05+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/neural-scene-representation-and-rendering"
@@ -525606,7 +525609,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:26+00:00",
-    "last_checked_at": "2026-11-27T02:53:41+00:00",
+    "last_checked_at": "2026-12-05T01:12:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/protecting-people-from-harmful-manipulation"
@@ -527987,7 +527990,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-21T03:27:56+00:00",
     "first_archived_at": "2026-11-21T03:35:43+00:00",
-    "last_checked_at": "2026-12-04T02:32:15+00:00",
+    "last_checked_at": "2026-12-05T01:13:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-medchembench"
@@ -529406,7 +529409,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-12-04T02:32:19+00:00",
+    "last_checked_at": "2026-12-05T01:12:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -529959,7 +529962,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:15:03+00:00",
     "first_archived_at": "2026-11-24T06:24:35+00:00",
-    "last_checked_at": "2026-12-04T02:32:15+00:00",
+    "last_checked_at": "2026-12-05T01:12:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
@@ -530895,7 +530898,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:22:37+00:00",
-    "last_checked_at": "2026-12-04T02:32:17+00:00",
+    "last_checked_at": "2026-12-05T01:13:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
@@ -532108,7 +532111,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:39+00:00",
-    "last_checked_at": "2026-12-04T02:32:32+00:00",
+    "last_checked_at": "2026-12-05T01:13:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
@@ -532178,7 +532181,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-04T02:32:16+00:00",
+    "last_checked_at": "2026-12-05T01:12:56+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -532248,7 +532251,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-04T02:32:16+00:00",
+    "last_checked_at": "2026-12-05T01:12:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -532994,7 +532997,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-04T02:32:18+00:00",
+    "last_checked_at": "2026-12-05T01:13:01+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -533064,7 +533067,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-04T02:32:19+00:00",
+    "last_checked_at": "2026-12-05T01:13:05+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -548010,5 +548013,75 @@
     "content_updated_at": "2026-12-05T00:38:53+00:00",
     "path": "articles/google/2026/281cc853e3533138816d",
     "classification_input_hash": "25dd37ea666c2f03042858467daf0039c1926a1eef979d502b923c24744cdbff"
+  },
+  "5e213a573c9a59af412f": {
+    "id": "5e213a573c9a59af412f",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+    "description": null,
+    "url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+    "canonical_url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+    "final_url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+    "aliases": [
+      "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf"
+    ],
+    "published_at": "2026-11-24",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2026/5e213a573c9a59af412f",
+    "content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
+    "file_hash": "09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3",
+    "file_path": "files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf",
+    "pages": 183,
+    "extraction_quality": {
+      "pages": 183,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3",
+        "content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
+        "path": "files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf",
+        "archived_at": "2026-12-05T01:14:07+00:00"
+      }
+    ],
+    "word_count": 42213,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-11-25T01:20:41+00:00",
+    "first_archived_at": "2026-12-05T01:14:07+00:00",
+    "last_checked_at": "2026-12-05T01:14:07+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-05T01:14:07+00:00"
+    },
+    "content_updated_at": "2026-12-05T01:14:07+00:00",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints.",
+      "life-sciences": "Antibody inverse folding and therapeutic antibody redesign likewise\nyielded variants that retained binding despite substantial substitutions in their complementarity-\ndetermining regions."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-05T01:14:07+00:00",
+    "classification_input_hash": "cd2b35beb8bfd3a3c2c754990e87f25d0b6a8b28ab746de1fe0ea134961de5a1"
   }
 }

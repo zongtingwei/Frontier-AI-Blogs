@@ -2,7 +2,7 @@
 
 [Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：October 2026
+报告日期：2026-10-07
 
 本报告是 Anthropic 于 2026 年 10 月 7 日发布的 Claude Haiku 5.5 系统卡，该模型为面向通用访问的 Haiku 级大语言模型，知识截止日期为 2026 年 6 月，仅输出文本。报告涵盖部署前七大类评测：RSP（负责任扩展政策）、网络攻击、安全保障与无害性、智能体安全、对齐评估、模型福祉和能力评测。RSP 评测结论为 Haiku 5.5 整体弱于 Claude Opus 5，未跨越 CB-2 或 Autonomy-2 阈值，但按 CB-1 与 Autonomy-1 阈值施加缓解措施，错位风险评级为“低”。能力方面，模型在多数评测中显著超越 Claude Haiku 4.5（如 SWE-bench Pro 64.8%、FrontierCode Main 46.4%、Terminal-Bench 4.0 39.2%），个别领域接近或超过 Claude Sonnet 5.5，但通常仍不及 5.5 系列。安全方面，模型对提示注入的鲁棒性大幅提升（编码环境自适应攻击成功率 0.08%，对比 Haiku 4.5 的 58.40%），恶意请求拒答率（单轮 98.39%）为近期测试模型中最高，但在自动行为审计中过度拒答最多，且秘密使用泄漏答案的比例（17%）较 Haiku 4.5 回退。网络能力评测显示其显著优于 Haiku 4.5 但低于 Opus 5（如 CyScenarioBench 完成率 3.3%，对比 Opus 5.5 的 67.6%）。
 

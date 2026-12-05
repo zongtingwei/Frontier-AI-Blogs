@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:50:33+00:00",
+  "generated_at": "2026-12-05T01:23:51+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-05T00:34:01+00:00",
@@ -784,6 +784,33 @@
       "summary_en_path": "articles/openai/2026/7758c04a629331bf9638/README.en.md"
     },
     {
+      "id": "5e213a573c9a59af412f",
+      "source": "model-reports",
+      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+      "description": null,
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T01:20:41+00:00",
+      "content_updated_at": "2026-12-05T01:14:07+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+      "content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/5e213a573c9a59af412f",
+      "word_count": 42213,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/5e213a573c9a59af412f/README.md",
+      "summary_en_path": "articles/openai/2026/5e213a573c9a59af412f/README.en.md"
+    },
+    {
       "id": "e8c73626679201e23c0e",
       "source": "openai-developers",
       "title": "Building security review into your SDLC with Codex Security",
@@ -1091,34 +1118,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.md",
       "summary_en_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.en.md"
-    },
-    {
-      "id": "53667231565195567351",
-      "source": "openai-developers",
-      "title": "Time awareness and async input for personal agents",
-      "description": "How to build agents that consider time constraints and keep working while waiting for user input",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:37+00:00",
-      "content_updated_at": "2026-11-21T03:14:16+00:00",
-      "canonical_url": "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents",
-      "content_hash": "dad4f5115422866ec28993fbf25c7b4cbd46714bb8fb9e9fc2aa696db2a8310c",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/53667231565195567351",
-      "word_count": 4284,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/53667231565195567351/README.md",
-      "summary_en_path": "articles/openai/2026/53667231565195567351/README.en.md"
     }
   ],
   "report_candidates": [
@@ -1148,6 +1147,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/2b3d8cfffe0cafcc422b/README.md",
       "summary_en_path": "articles/openai/2026/2b3d8cfffe0cafcc422b/README.en.md"
+    },
+    {
+      "id": "5e213a573c9a59af412f",
+      "source": "model-reports",
+      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+      "description": null,
+      "published_at": "2026-11-24",
+      "first_seen_at": "2026-11-25T01:20:41+00:00",
+      "content_updated_at": "2026-12-05T01:14:07+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+      "content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/5e213a573c9a59af412f",
+      "word_count": 42213,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/5e213a573c9a59af412f/README.md",
+      "summary_en_path": "articles/openai/2026/5e213a573c9a59af412f/README.en.md"
     },
     {
       "id": "96c81d7f4ff6551a2dc6",
@@ -2174,32 +2200,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/416b959d2fcd3aeedb5f/README.md",
       "summary_en_path": "articles/openai/2026/416b959d2fcd3aeedb5f/README.en.md"
-    },
-    {
-      "id": "0294688d48baf8e6ff81",
-      "source": "model-reports",
-      "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
-      "description": null,
-      "published_at": "2026-03-16",
-      "first_seen_at": "2026-11-13T15:05:15+00:00",
-      "content_updated_at": "2026-11-13T15:18:24+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2603.15714",
-      "content_hash": "b73332590af7c2b439ed0d4692f4b3c672a3d75a4093f7c5a6665b67cf07dda3",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/0294688d48baf8e6ff81",
-      "word_count": 14845,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/unlocking-self-improvement-gpt-red"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/0294688d48baf8e6ff81/README.md",
-      "summary_en_path": "articles/openai/2026/0294688d48baf8e6ff81/README.en.md"
     }
   ]
 }

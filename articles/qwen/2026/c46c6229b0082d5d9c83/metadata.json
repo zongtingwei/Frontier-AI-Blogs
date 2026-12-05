@@ -10,10 +10,11 @@
   "description": null,
   "url": "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
   "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
-  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen4/main/tech_report.pdf",
   "aliases": [
     "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
-    "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf"
+    "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen4/main/tech_report.pdf"
   ],
   "published_at": "2026-08-26",
   "publication_label": null,
@@ -40,7 +41,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-19T05:27:47+00:00",
-  "last_checked_at": "2026-11-27T02:54:03+00:00",
+  "last_checked_at": "2026-12-05T01:11:50+00:00",
   "resources": [],
   "discovered_via": [
     "https://qwen.ai/blog?id=qwen3.8-flash-next"

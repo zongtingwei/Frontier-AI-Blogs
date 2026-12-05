@@ -12,12 +12,13 @@
   "final_url": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
   "aliases": [
     "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
+    "https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf",
     "https://www.anthropic.com/claude-haiku-5-5-system-card"
   ],
-  "published_at": null,
+  "published_at": "2026-10-07",
   "publication_label": "October 2026",
-  "date_source": null,
-  "path": "articles/anthropic/undated/64f682d56dcdee02080e",
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/64f682d56dcdee02080e",
   "content_hash": "a7fc6b7b8be1673903aa6e5c3ccbec55bfbc6d61e9ab96dae97d7503aa462059",
   "file_hash": "d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9",
   "file_path": "files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf",
@@ -42,9 +43,10 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:52:24+00:00",
-  "last_checked_at": "2026-11-30T02:09:17+00:00",
+  "last_checked_at": "2026-12-05T01:12:58+00:00",
   "resources": [],
   "discovered_via": [
+    "https://alignment.anthropic.com/2026/hhh-robots",
     "https://www.anthropic.com/system-cards"
   ],
   "content_updated_at": "2026-11-13T14:52:24+00:00",
@@ -69,6 +71,6 @@
     ],
     "evidence": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
+    "checked_at": "2026-12-05T01:12:58+00:00"
   }
 }

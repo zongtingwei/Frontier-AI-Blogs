@@ -202434,5 +202434,26 @@
       },
       "reason": "Changelog describing Claude inference hooks endpoint configuration for file checks—a technical deployment/administration feature of the model, not a use-case story or biomedical topic."
     }
+  },
+  "5e213a573c9a59af412f": {
+    "input_hash": "cd2b35beb8bfd3a3c2c754990e87f25d0b6a8b28ab746de1fe0ea134961de5a1",
+    "source_content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T01:21:55+00:00",
+    "result": {
+      "article_id": "5e213a573c9a59af412f",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints.",
+        "life-sciences": "Antibody inverse folding and therapeutic antibody redesign likewise\nyielded variants that retained binding despite substantial substitutions in their complementarity-\ndetermining regions."
+      },
+      "reason": "The report substantively evaluates GPT-6 models' reasoning, coding, prompting, and inference capabilities across protein tasks. Its primary application is biological research and drug design, including protein structure and sequence design, docking, variant prediction, and wet-lab binder and antibody validation. It is not focused on general workplace productivity."
+    }
   }
 }

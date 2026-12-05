@@ -18,7 +18,7 @@
   "published_at": "2026-11-18",
   "publication_label": "Updated 18 November 2026",
   "date_source": "official_report",
-  "path": "articles/google/undated/93dc5dee213209423c58",
+  "path": "articles/google/2026/93dc5dee213209423c58",
   "content_hash": "235d1178525213ead5eb00eec8d6198aedfa44deab5ca5802a160c574ad015f8",
   "file_hash": "7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5",
   "file_path": "files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf",
@@ -46,7 +46,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-19T04:19:34+00:00",
   "first_archived_at": "2026-11-19T04:20:15+00:00",
-  "last_checked_at": "2026-12-04T02:32:14+00:00",
+  "last_checked_at": "2026-12-05T01:12:40+00:00",
   "resources": [],
   "discovered_via": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",

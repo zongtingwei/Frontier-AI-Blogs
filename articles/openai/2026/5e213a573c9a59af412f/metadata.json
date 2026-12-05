@@ -1,0 +1,70 @@
+{
+  "id": "5e213a573c9a59af412f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+  "final_url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf"
+  ],
+  "published_at": "2026-11-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/5e213a573c9a59af412f",
+  "content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
+  "file_hash": "09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3",
+  "file_path": "files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf",
+  "pages": 183,
+  "extraction_quality": {
+    "pages": 183,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3",
+      "content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
+      "path": "files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf",
+      "archived_at": "2026-12-05T01:14:07+00:00"
+    }
+  ],
+  "word_count": 42213,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-25T01:20:41+00:00",
+  "first_archived_at": "2026-12-05T01:14:07+00:00",
+  "last_checked_at": "2026-12-05T01:14:07+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-05T01:14:07+00:00"
+  },
+  "content_updated_at": "2026-12-05T01:14:07+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints.",
+    "life-sciences": "Antibody inverse folding and therapeutic antibody redesign likewise\nyielded variants that retained binding despite substantial substitutions in their complementarity-\ndetermining regions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-05T01:14:07+00:00",
+  "classification_input_hash": "cd2b35beb8bfd3a3c2c754990e87f25d0b6a8b28ab746de1fe0ea134961de5a1"
+}
