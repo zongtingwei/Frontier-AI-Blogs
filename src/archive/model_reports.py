@@ -18,6 +18,8 @@ import re
 import shutil
 import subprocess
 import threading
+import tempfile
+import sys
 import time
 from urllib.parse import urljoin, urlsplit, urlunsplit, unquote
 import xml.etree.ElementTree as ET
@@ -231,6 +233,22 @@ def discover(records, inventory, root=ROOT):
     return statuses
 
 
+def ocr_pdf_pages(data, pages):
+    """Use local macOS OCR for image appendices; keep extraction strict elsewhere."""
+    script = Path(__file__).resolve().parents[2] / 'scripts/pdf_ocr.swift'
+    if sys.platform != 'darwin' or not shutil.which('swift') or not script.is_file():
+        return {}
+    with tempfile.TemporaryDirectory(prefix='archive-pdf-ocr-') as folder:
+        pdf = Path(folder) / 'original.pdf'
+        pdf.write_bytes(data)
+        result = subprocess.run(['swift', str(script), str(pdf), ','.join(map(str, pages))],
+                                capture_output=True, timeout=600, check=True)
+    values = json.loads(result.stdout)
+    if not isinstance(values, dict):
+        raise ValueError('Invalid PDF OCR output')
+    return {page: values.get(str(page), '') for page in pages}
+
+
 def extract_pdf(data):
     if not data.startswith(b'%PDF-'):
         raise ValueError('Response is not a PDF')
@@ -253,10 +271,18 @@ def extract_pdf(data):
         texts = [(p.extract_text() or '').strip() for p in reader.pages]
     texts = [t.replace('\r\n', '\n').replace('\r', '\n') for t in texts]
     empty = [i+1 for i,t in enumerate(texts) if len(t.split()) < 5]
+    ocr_pages = []
+    if len(empty) > max(2, len(texts) // 5):
+        recovered = ocr_pdf_pages(data, empty)
+        for number, text in recovered.items():
+            if isinstance(text, str) and len(text.split()) >= 5:
+                texts[number-1] = text.strip()
+                ocr_pages.append(number)
+        empty = [i+1 for i,t in enumerate(texts) if len(t.split()) < 5]
     body = '\n\n'.join(f'## Page {i+1}\n\n{t}' for i,t in enumerate(texts))
     if len(body.split()) < 100 or len(empty) > max(2, len(texts) // 5):
         raise ValueError('PDF text extraction incomplete; OCR or source review required')
-    return body, dict(pages=len(texts), low_text_pages=empty,
+    return body, dict(pages=len(texts), low_text_pages=empty, ocr_pages=ocr_pages,
                      pdf_title=str((reader.metadata or {}).get('/Title', '')))
 
 

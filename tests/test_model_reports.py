@@ -289,3 +289,22 @@ def test_discovery_keeps_shared_host_candidate_without_claiming_authorship(monke
     m.discover(records, inventory, tmp_path)
     assert entry['publisher'] == 'openai'
     assert m.report_publisher(entry, dict(final_url=m.normalize(shared_url), file_hash='verified')) == 'openai'
+
+
+def test_image_appendix_ocr_is_complete_and_records_page_provenance(monkeypatch):
+    writer = PdfWriter()
+    for _ in range(4): writer.add_blank_page(width=300, height=400)
+    data = io.BytesIO(); writer.write(data)
+    seen = []
+    def ocr(raw, pages):
+        assert raw == data.getvalue()
+        seen.extend(pages)
+        return {p: ('Extracted source text ' * 40) for p in pages}
+    monkeypatch.setattr(m, 'ocr_pdf_pages', ocr)
+    body, info = m.extract_pdf(data.getvalue())
+    assert seen == [1, 2, 3, 4]
+    assert info['ocr_pages'] == seen and info['low_text_pages'] == []
+    assert all(f'## Page {p}' in body for p in seen)
+    monkeypatch.setattr(m, 'ocr_pdf_pages', lambda raw, pages: {1: 'Too little'})
+    with pytest.raises(ValueError, match='incomplete'):
+        m.extract_pdf(data.getvalue())
