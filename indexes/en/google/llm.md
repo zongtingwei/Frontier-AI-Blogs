@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**940 blog posts** · English summaries and archived originals
+**941 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 335 |
+| [2026](#2026) | 336 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 335 blog posts</summary>
+<summary>View 336 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 9 blog posts</summary>
+<summary><strong>2026-12</strong> · 10 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;04 | [Google Workspace Weekly Recap - December 4, 2026](../../../articles/google/2026/23dd1413b3689259fa44/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) | [Chinese](../../../articles/google/2026/23dd1413b3689259fa44/README.md) |
 | 2026&#8209;12&#8209;03 | [3 Gemini holiday trends — and prompts to try](../../../articles/google/2026/f72d1d40936600152823/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | [Chinese](../../../articles/google/2026/f72d1d40936600152823/README.md) |
 | 2026&#8209;12&#8209;03 | [The latest AI news we announced in November 2026](../../../articles/google/2026/b609acd62fea23332e1a/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) | [Chinese](../../../articles/google/2026/b609acd62fea23332e1a/README.md) |
 | 2026&#8209;12&#8209;03 | [Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) | [Chinese](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.md) |

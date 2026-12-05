@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-03T23:47:46.030Z",
-  "last_attempt_at": "2026-12-04T02:17:48+00:00",
+  "sitemap_lastmod": "2026-12-04T19:59:32.280Z",
+  "last_attempt_at": "2026-12-05T00:39:45+00:00",
   "title": "Claude Science, an AI workbench for scientists, is now available",
   "published_at": "2026-06-30",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-03",
+  "modified_at": "2026-12-04",
   "canonical_url": "https://www.anthropic.com/news/claude-science-ai-workbench",
   "description": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
   "author": {
@@ -23,28 +23,30 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "3c98d4754249b5a67cc491ab56ca9dd833876974f320354130bfba289b200859",
-  "word_count": 1501,
+  "content_hash": "058e9819e735a686cf5184e355f918e1a50d51f1a2ca83f6ec108d72a5cfa008",
+  "word_count": 1502,
   "tags": [
     "llm",
+    "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "Users interact with a generalist coordinating agent, and Claude Science’s life sciences plugin includes analysis skills and tools for genomics, single-cell, proteomics, structural biology, cheminformatics, and more.",
-    "life-sciences": "tasks like single-cell RNA sequencing analysis, CRISPR screen design, protein structure prediction, cheminformatics, and more."
+    "llm": "Users interact with a generalist coordinating agent, and Claude Science’s life sciences plugin includes analysis skills and tools for genomics, single-cell, proteomics, structural biology, cheminformatics",
+    "productivity": "It helps you analyze literature and execute multi-step research, produces detailed artifacts, and lets you iteratively refine figures and manuscripts until they’re ready for publication.",
+    "life-sciences": "researchers have worked with Claude Science in beta for tasks like single-cell RNA sequencing analysis, CRISPR screen design, protein structure prediction, cheminformatics"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-science-ai-workbench",
-  "last_checked_at": "2026-12-04T02:17:49+00:00",
+  "last_checked_at": "2026-12-05T00:39:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:20+00:00",
-  "content_updated_at": "2026-12-04T02:17:49+00:00",
+  "content_updated_at": "2026-12-05T00:39:47+00:00",
   "path": "articles/anthropic/2026/a577f205a73beafce77a",
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "632eb699b5d6d155001092ae1104dc4485dd4ce76b9ba508358b4e541ac35d1b"
+  "classification_input_hash": "a1a2230160087471eef29bdc6683cba2a120721daf5bd784535869efa80bbcb6"
 }

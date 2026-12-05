@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,561 篇中文摘要。
+共 1,564 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 683 |
+| [2026](#2026) | 686 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,13 +25,16 @@
 ## 2026
 
 <details>
-<summary>查看 683 篇博客</summary>
+<summary>查看 686 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 14 篇</summary>
+<summary><strong>2026-12</strong> · 17 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;04 | [Sierra 用 Codex 搭建内部 AI 平台 Pinecone 的客户案例](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
+| 2026&#8209;12&#8209;04 | [OpenAI 与加州达成全州协议，向公职人员开放 AI 工具](../../../articles/openai/2026/7dd96501f27b5a89d487/README.md) | [↗](https://openai.com/index/expanding-ai-access-california-government) |
+| 2026&#8209;12&#8209;04 | [Leadtech 用 ChatGPT Ads 为 Cosmic PDF 拓展获客渠道](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md) | [↗](https://openai.com/ads/customers/leadtech) |
 | 2026&#8209;12&#8209;03 | [Omnilux 早期测试：ChatGPT Ads 带来新客户增长迹象](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) | [↗](https://openai.com/ads/customers/omnilux) |
 | 2026&#8209;12&#8209;03 | [OpenAI 介绍对齐测量的三类方法](../../../articles/openai/2026/945434b71ed25cba0649/README.md) | [↗](https://openai.com/index/how-we-measure-alignment) |
 | 2026&#8209;12&#8209;03 | [Intuit 与 OpenAI 联合构建 NightFalcon AI 安审系统](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.md) | [↗](https://openai.com/business/customer-stories/intuit) |
@@ -45,7 +48,7 @@
 | 2026&#8209;12&#8209;02 | [GoDaddy 客户案例：用 OpenAI Daybreak 辅助安全测试与代码审查](../../../articles/openai/2026/29451cfad35c65c6713a/README.md) | [↗](https://openai.com/business/customer-stories/godaddy) |
 | 2026&#8209;12&#8209;02 | [OpenAI 与 Salesforce 扩大合作：在 ChatGPT 和 dots 中接入 Salesforce 工作流](../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.md) | [↗](https://openai.com/index/expanding-our-salesforce-partnership) |
 | 2026&#8209;12&#8209;02 | [ChatGPT Dots 个人助理扩大全球可用范围](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
-| 2026&#8209;12&#8209;01 | [OpenAI 与 AWS 在 re:Invent 扩大合作：Cyber 模型上架 Bedrock 与安全工具集成](../../../articles/openai/2026/0578a492dd719d534746/README.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) |
+| 2026&#8209;12&#8209;01 | [OpenAI 与 AWS 在 re:Invent 扩大合作：Bedrock 上的 Cyber 模型、积分与联合工程支持](../../../articles/openai/2026/0578a492dd719d534746/README.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) |
 
 </details>
 
@@ -125,7 +128,7 @@
 | 2026&#8209;11&#8209;13 | [ChatGPT Wallet 介绍：代理支付钱包](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) |
 | 2026&#8209;11&#8209;12 | [支持人工智能与儿童安全研究](../../../articles/openai/2026/d7c1da8cb7dc41da688b/README.md) | [↗](https://openai.com/index/children-first-declaration) |
 | 2026&#8209;11&#8209;12 | [OpenAI 如何保障 OpenClaw 等持久运行智能体的安全](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) |
-| 2026&#8209;11&#8209;12 | [Gondola 借助 Codex 扩大开发产出，营收同比翻倍](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) | [↗](https://openai.com/business/customer-stories/gondola) |
+| 2026&#8209;11&#8209;12 | [Gondola 官方客户案例：团队用 Codex 提升产出并实现收入翻倍](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) | [↗](https://openai.com/business/customer-stories/gondola) |
 | 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 模型用 Wave 在 1–2 天内上线产品改进](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
 | 2026&#8209;11&#8209;12 | [Gilbert + Tobin 如何用 AI 重新思考律所业务](../../../articles/openai/2026/65b96c238445cdedc96b/README.md) | [↗](https://openai.com/index/gilbert-tobin-sam-nickless) |
 | 2026&#8209;11&#8209;12 | [Holiday Extras 借助 Codex 重新思考软件开发的可能性](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) |
@@ -192,7 +195,7 @@
 | 2026&#8209;10&#8209;29 | [更新 Model Spec：让更强大的 AI 更好地造福人类](../../../articles/openai/2026/9349f418e7bc7ab45091/README.md) | [↗](https://openai.com/index/updated-model-spec) |
 | 2026&#8209;10&#8209;29 | [Credit Saison 报告 ChatGPT Enterprise 试点投资回报率达954%](../../../articles/openai/2026/85f94c0fe8f02a81789b/README.md) | [↗](https://openai.com/index/credit-saison) |
 | 2026&#8209;10&#8209;29 | [我们如何检测前沿模型的失对齐行为](../../../articles/openai/2026/0f01adb2acab0a67ba71/README.md) | [↗](https://openai.com/index/how-we-detect-frontier-model-misalignment) |
-| 2026&#8209;10&#8209;28 | [企业的未来：AI 将如何进入组织架构](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.md) | [↗](https://openai.com/index/the-future-of-the-firm) |
+| 2026&#8209;10&#8209;28 | [企业的未来：AI 进入组织架构的三种方式](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.md) | [↗](https://openai.com/index/the-future-of-the-firm) |
 | 2026&#8209;10&#8209;28 | [OpenAI 与 ServiceNow 扩大企业工作流合作](../../../articles/openai/2026/a395c7da350b5086cc15/README.md) | [↗](https://openai.com/index/openai-servicenow-partnership-expansion) |
 | 2026&#8209;10&#8209;28 | [Legora 正在构建面向法律工作的智能体操作系统](../../../articles/openai/2026/709cc8e2bd467b791689/README.md) | [↗](https://openai.com/index/legora) |
 | 2026&#8209;10&#8209;28 | [Evernote 将 AI 场景中的产品发现转化为付费订阅](../../../articles/openai/2026/16681fd606d5f6994d06/README.md) | [↗](https://openai.com/ads/customers/evernote) |
@@ -275,7 +278,7 @@
 | 2026&#8209;10&#8209;05 | [围绕人们使用 AI 的方式构建广告](../../../articles/openai/2026/2d8e70fb45cef7470a5b/README.md) | [↗](https://openai.com/index/new-chatgpt-ads-format-and-measurement) |
 | 2026&#8209;10&#8209;02 | [GPT‑6 系列模型实用指南](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) |
 | 2026&#8209;10&#8209;02 | [Chatham 借助 OpenAI 扩展资本市场专业服务能力](../../../articles/openai/2026/882596cbc7639eb42bf2/README.md) | [↗](https://openai.com/index/chatham-financial) |
-| 2026&#8209;10&#8209;01 | [永恒的互补：天才与执行能力](../../../articles/openai/2026/b8087b88cb63ae7fc829/README.md) | [↗](https://openai.com/index/the-eternal-complement) |
+| 2026&#8209;10&#8209;01 | [永恒的补充：论AI在“深度文明”与“宽度文明”中的角色](../../../articles/openai/2026/b8087b88cb63ae7fc829/README.md) | [↗](https://openai.com/index/the-eternal-complement) |
 
 </details>
 

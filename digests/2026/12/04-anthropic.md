@@ -427,7 +427,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;06&#8209;30 | [Claude Science：面向科学家的 AI 工作台](../../../articles/anthropic/2026/a577f205a73beafce77a/README.md) | [↗](https://www.anthropic.com/news/claude-science-ai-workbench) |
+| 2026&#8209;06&#8209;30 | [Claude Science：面向科学家的 AI 工作台（Beta 上线）](../../../articles/anthropic/2026/a577f205a73beafce77a/README.md) | [↗](https://www.anthropic.com/news/claude-science-ai-workbench) |
 
 </details>
 

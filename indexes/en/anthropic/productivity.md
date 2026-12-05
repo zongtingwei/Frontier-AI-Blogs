@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/productivity.md)
 
-**880 blog posts** · English summaries and archived originals
+**881 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 446 |
+| [2026](#2026) | 447 |
 | [2025](#2025) | 99 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,7 +17,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 446 blog posts</summary>
+<summary>View 447 blog posts</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 5 blog posts</summary>
@@ -407,11 +407,12 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-06 (1–25 / 44)</strong> · 25 blog posts</summary>
+<summary><strong>2026-06 (1–25 / 45)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;06&#8209;30 | [Loop engineering: Getting started with loops](../../../articles/anthropic/2026/d0bdb0a44331be9cadef/README.en.md) | [↗](https://claude.com/resources/articles/getting-started-with-loops) | [Chinese](../../../articles/anthropic/2026/d0bdb0a44331be9cadef/README.md) |
+| 2026&#8209;06&#8209;30 | [Claude Science, an AI workbench for scientists, is now available](../../../articles/anthropic/2026/a577f205a73beafce77a/README.en.md) | [↗](https://www.anthropic.com/news/claude-science-ai-workbench) | [Chinese](../../../articles/anthropic/2026/a577f205a73beafce77a/README.md) |
 | 2026&#8209;06&#8209;30 | [Claude Science Research App Launches in Beta](../../../articles/anthropic/2026/5a251afc448ff2de1c0d/README.en.md) | [↗](https://claude.com/changelog/claude-science-beta) | [Chinese](../../../articles/anthropic/2026/5a251afc448ff2de1c0d/README.md) |
 | 2026&#8209;06&#8209;30 | [Claude Desktop Launches in Beta for Linux](../../../articles/anthropic/2026/4bb23473cbbabc2bf226/README.en.md) | [↗](https://claude.com/changelog/claude-desktop-linux-beta) | [Chinese](../../../articles/anthropic/2026/4bb23473cbbabc2bf226/README.md) |
 | 2026&#8209;06&#8209;29 | [Claude Apps Gateway Provides a Self-Hosted Control Plane for Claude Code Cloud Deployments](../../../articles/anthropic/2026/f741799dee14d763f53a/README.en.md) | [↗](https://claude.com/changelog/claude-apps-gateway) | [Chinese](../../../articles/anthropic/2026/f741799dee14d763f53a/README.md) |
@@ -435,15 +436,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;06&#8209;17 | [Anthropic opens Seoul office and announces new partnerships across the Korean AI ecosystem](../../../articles/anthropic/2026/47e96fb85bcbcad48e72/README.en.md) | [↗](https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem) | [Chinese](../../../articles/anthropic/2026/47e96fb85bcbcad48e72/README.md) |
 | 2026&#8209;06&#8209;17 | [Meet the winners of our Claude Opus 4.8 Build Day hackathon](../../../articles/anthropic/2026/11d72999a576c5f40960/README.en.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon) | [Chinese](../../../articles/anthropic/2026/11d72999a576c5f40960/README.md) |
 | 2026&#8209;06&#8209;16 | [Agentic coding and persistent returns to expertise](../../../articles/anthropic/2026/a6ebb163a6c3bf175c39/README.en.md) | [↗](https://www.anthropic.com/research/claude-code-expertise) | [Chinese](../../../articles/anthropic/2026/a6ebb163a6c3bf175c39/README.md) |
-| 2026&#8209;06&#8209;15 | [Meet the winners of the Built with Opus 4.7 Claude Code hackathon](../../../articles/anthropic/2026/2759900a2af00962512c/README.en.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) | [Chinese](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-06 (26–44 / 44)</strong> · 19 blog posts</summary>
+<summary><strong>2026-06 (26–45 / 45)</strong> · 20 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;06&#8209;15 | [Meet the winners of the Built with Opus 4.7 Claude Code hackathon](../../../articles/anthropic/2026/2759900a2af00962512c/README.en.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) | [Chinese](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) |
 | 2026&#8209;06&#8209;12 | [Claude Edits a Selected Draft Passage in Place](../../../articles/anthropic/2026/c3483b51151ab1c01e44/README.en.md) | [↗](https://claude.com/changelog/edit-drafts-in-place) | [Chinese](../../../articles/anthropic/2026/c3483b51151ab1c01e44/README.md) |
 | 2026&#8209;06&#8209;12 | [TCS and Anthropic partner to bring Claude to regulated industries](../../../articles/anthropic/2026/7f42ae0d5b44a6eff498/README.en.md) | [↗](https://www.anthropic.com/news/tcs-anthropic-partnership) | [Chinese](../../../articles/anthropic/2026/7f42ae0d5b44a6eff498/README.md) |
 | 2026&#8209;06&#8209;11 | [DXC will integrate Claude into the systems banks, airlines, and other regulated industries rely on](../../../articles/anthropic/2026/bf5c018b2741ad1d6647/README.en.md) | [↗](https://www.anthropic.com/news/dxc-anthropic-alliance) | [Chinese](../../../articles/anthropic/2026/bf5c018b2741ad1d6647/README.md) |

@@ -23,21 +23,21 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/openai.svg" width="56" height="56" alt="OpenAI" /></p>
 <h3 align="center">OpenAI</h3>
-<p align="center"><strong data-company="openai">1,561 blogs</strong></p>
+<p align="center"><strong data-company="openai">1,564 blogs</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=openai">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=openai">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/anthropic.svg" width="56" height="56" alt="Anthropic" /></p>
 <h3 align="center">Anthropic</h3>
-<p align="center"><strong data-company="anthropic">1,543 blogs</strong></p>
+<p align="center"><strong data-company="anthropic">1,546 blogs</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=anthropic">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=anthropic">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
 <h3 align="center">Google</h3>
-<p align="center"><strong data-company="google">6,848 blogs</strong></p>
+<p align="center"><strong data-company="google">6,852 blogs</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=google">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=google">By&nbsp;year</a></p>
 </td>
 </tr>

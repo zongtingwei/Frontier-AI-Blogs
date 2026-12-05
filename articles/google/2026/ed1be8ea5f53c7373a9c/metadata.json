@@ -13,7 +13,7 @@
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
   ],
-  "last_attempt_at": "2026-12-04T02:17:25+00:00",
+  "last_attempt_at": "2026-12-05T00:39:26+00:00",
   "title": "Gemini 4 Argon: Built to solve your hardest problems",
   "published_at": "2026-10-13",
   "date_source": "structured_metadata",
@@ -79,7 +79,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-  "last_checked_at": "2026-12-04T02:17:26+00:00",
+  "last_checked_at": "2026-12-05T00:39:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

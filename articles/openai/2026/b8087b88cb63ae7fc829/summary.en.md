@@ -1,30 +1,29 @@
 ---
 article_id: b8087b88cb63ae7fc829
-source_content_hash: f0714e6b06e3109e944e684da0981ca4986ec422ca3587686d1322166cac53da
-source_summary_hash: 707251d0555c9bde1efbb173c9d62f80f6d41571d504cf72928d23008764e5b0
-generated_at: '2026-11-13T10:46:23+00:00'
+source_content_hash: 6fa64c8b813130acbb832b1e7b815389edd013cc346fb5cbc7f21173f71beb34
+source_summary_hash: c22c1c170d0a0cb9b623b419caa2dbac8b4e047af9b66d96c9cadcbee329aa34
+generated_at: '2026-12-05T00:45:07+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Almost all machine intelligence would be deployed not to do the brilliant,
-  but to do the boring.
+source_anchor: It reflects our views, not those of OpenAI or our colleagues.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:57+00:00'
-  input_hash: 6bb2d494e978619c8b96fabd7e962d76bd06ae01f94e77bd1d75492ba9d89a8a
+  checked_at: '2026-12-05T00:45:10+00:00'
+  input_hash: 116b13277dd1adf4fc9504f0b2e82f301db6a123d458044f076563fb0494cac1
 ---
 
-# The eternal complement
+# The Eternal Complement: On AI's Role in 'Deep' and 'Wide' Civilizations
 
-This independent opinion piece treats frontier insight and the equipment, resources, and institutional execution capacity needed to implement ideas as complementary inputs, arguing AI's major value may lie in automating large amounts of repetitive organizational work. The author sketches two futures: a 'deep civilization' that raises resource efficiency through reasoning and precise experiments, and a 'broad civilization' that expands experiments and infrastructure because new problems keep appearing. The article discusses physical bottlenecks to scientific progress and stresses that human curiosity and creative diversity retain value even if machine capabilities surpass human ones.
+This first essay in OpenAI's 'Next Economy' series argues that frontier intelligence and the ability to realize ideas are economic complements. It cites evidence of declining research productivity (the number of researchers needed to sustain Moore's law has grown to more than 18 times that of the early 1970s) and distinguishes two paths: a 'deep civilization' that relies on deep thinking and efficient simulation to reduce the need for experiments, and a 'wide civilization' requiring vast physical resources and bureaucratic coordination (such as Dyson sphere engineering). The author suggests the greatest value of genius machines may lie in handling monotonous organizational and execution work, leaving humans with curiosity, taste, and a creative division of labor.
 
 ## Practical use
 
-Provides an analytical framework for research planning and AI investment: distinguishing lack of good ideas, lack of evidence, and lack of execution capacity, and deciding which bottleneck intelligence should target.
+Helps understand how scarcity shifts in the AI era: as execution costs fall, 'taste'—the judgment of what to do—becomes the new scarce input. The cited research-productivity data and three paths of knowledge growth (reasoning from principles, mining existing data, gathering new evidence) can inform discussions of research resource planning.
 
 ## Evidence and limitations
 
-This is the author's personal scenario speculation and does not represent OpenAI's position; historical cases and research statistics cannot prove either path is inevitable, and no verifiable progress predictions are given.
+This is the author's opinion essay and does not represent OpenAI's official position; the two future civilization paths are speculation, not forecasts. The research-productivity figures come from existing economics studies and cannot directly predict AI-era development speed.
 
 [Source](https://openai.com/index/the-eternal-complement)

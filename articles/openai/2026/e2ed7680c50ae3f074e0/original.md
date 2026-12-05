@@ -6,7 +6,7 @@ Source: https://openai.com/index/the-future-of-the-firm
 
 How AI might enter the org chart—beneath, beside, and between us.
 
-![A cutaway building with people on interconnected floors and stairways, representing the structure of a firm.](https://images.ctfassets.net/kftzwdyauwt9/7lRSQJ7Rw4r60Qygy5SQ8t/6955cc97ff76059ae31cc1aa5642c27d/future-of-the-firm-inline-01.png?w=3840&q=90&fm=webp)
+![A cutaway building with people on interconnected floors and stairways, representing the structure of a firm.](https://images.ctfassets.net/kftzwdyauwt9/7lRSQJ7Rw4r60Qygy5SQ8t/6955cc97ff76059ae31cc1aa5642c27d/future-of-the-firm-inline-01.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 **Authors’ note:** *This is the second essay in our series on the next economy, part of a new platform to host independent voices exploring an AGI future. It reflects our views, not those of OpenAI or our colleagues.*
 
@@ -21,7 +21,7 @@ Neither of us climbed the corporate ladder. Management has instead come down to 
 
 When AI enters the firm, where does it go? We present three illustrative scenarios:
 
-![Three organization charts show AI beneath human workers, beside human workers, and between layers of human workers; open circles represent humans and filled purple circles represent AI.](https://images.ctfassets.net/kftzwdyauwt9/1dmyQehG1nXTl2eiFJIk1X/e0cb8f75e09ce71f812efd1cd016dd5d/the-future-of-the-firm-diagram-promoting.png?w=3840&q=90&fm=webp)
+![Three organization charts show AI beneath human workers, beside human workers, and between layers of human workers; open circles represent humans and filled purple circles represent AI.](https://images.ctfassets.net/kftzwdyauwt9/1dmyQehG1nXTl2eiFJIk1X/e0cb8f75e09ce71f812efd1cd016dd5d/the-future-of-the-firm-diagram-promoting.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 **Beneath us.** Everyone keeps their seat, and a new basement of AI labor grows underneath. We all become managers. First we get assistants, then chiefs of staff, and eventually entire miniature firms reporting up to each of us. Every person gets a promotion.
 
@@ -45,7 +45,7 @@ At first, this basement is unfinished. We start with one or two agents apiece, l
 
 But as models improve, our agents take on more tasks with less supervision. They coordinate with each other. There might be manager AIs and grunt AIs, accountants and lawyers, all working together at your behest. Far from handholding an intern, your operation eventually looks like a small firm in its own right, with its own org chart and you as its board of directors.
 
-![A worker and manager stand over a desk containing a miniature team working beneath its surface.](https://images.ctfassets.net/kftzwdyauwt9/1AcQEckpoJjYFREM6KBXe8/75b31c80a49a2912216fc819635bca85/future-of-the-firm-inline-03.png?w=3840&q=90&fm=webp)
+![A worker and manager stand over a desk containing a miniature team working beneath its surface.](https://images.ctfassets.net/kftzwdyauwt9/1AcQEckpoJjYFREM6KBXe8/75b31c80a49a2912216fc819635bca85/future-of-the-firm-inline-03.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 *Jace still does the accounting at his firm, but he’s no longer clicking around the spreadsheets. His agent underlings do that. Jace’s job is more like his manager’s from a few years ago. His manager, in turn, now has an even bigger remit.*
 
@@ -61,7 +61,7 @@ This all depends on whether we still [<u>add value</u>(opens in a new window)](h
 
 It also depends on our appetite. If, as consumers, we don’t care for ten times more output, the equilibrium will shift toward fewer workers or fewer hours worked. Historically, increases in output have not satiated us. We have a [<u>lot more</u>(opens in a new window)](https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?tab=line) but work only a [<u>little less</u>(opens in a new window)](https://ourworldindata.org/grapher/annual-working-hours-per-worker). Should our appetite continue to grow as output multiplies—and we remain additive to production—we will choose to keep trading our labor for more consumption. If instead production becomes so abundant that we are satiated, we might volunteer a smaller labor force.
 
-![A small house-shaped cake on a plate sits in front of a row of larger house-shaped cakes.](https://images.ctfassets.net/kftzwdyauwt9/1bAaulVVPzLcYygfAT7KZh/66dd61a5e0e61e39a1cc75fa0f3fdfb1/future-of-the-firm-inline-04.png?w=3840&q=90&fm=webp)
+![A small house-shaped cake on a plate sits in front of a row of larger house-shaped cakes.](https://images.ctfassets.net/kftzwdyauwt9/1bAaulVVPzLcYygfAT7KZh/66dd61a5e0e61e39a1cc75fa0f3fdfb1/future-of-the-firm-inline-04.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 There are more objections we discuss later (e.g. whether we’ll have a larger number of smaller firms). We still think this scenario is important because adoption has to start somewhere. Firms need a way to stably evolve from their current org structures. Bolstering the work of existing employees may be an easier first step than wholesale restructuring. We see this in action today: one worker after another delegating to AI, without an organizational revolution so far.
 
@@ -73,7 +73,7 @@ The biggest change in this scenario is for entry-level workers. There would no l
 
 With that, we lose some traditional routes to educate young workers: the [<u>apprenticeship</u>(opens in a new window)](https://www.cambridge.org/highereducation/books/situated-learning/6915ABD21C8E4619F750A4D4ACA616CD#overview), the learning-by-grunt-work, the earning of stripes. These are genuine costs, but we mostly see this as a privilege. The greenest hire with a good idea has resources to experiment. The oldest excuse in the building, *we just don’t have the manpower*, is dying. A junior employee with a great video game in her head and no path to the headcount can now simply build it.
 
-![Unfinished clay bowls and finished ceramic bowls sit on a potter’s workbench.](https://images.ctfassets.net/kftzwdyauwt9/6FecOjcwMZaDSwvZX1QbSo/0384239d77fe87d9eac7f94b076d4831/future-of-the-firm-inline-05.png?w=3840&q=90&fm=webp)
+![Unfinished clay bowls and finished ceramic bowls sit on a potter’s workbench.](https://images.ctfassets.net/kftzwdyauwt9/6FecOjcwMZaDSwvZX1QbSo/0384239d77fe87d9eac7f94b076d4831/future-of-the-firm-inline-05.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 In our view, this “promoting” scenario still has much for junior workers to learn—judgment, taste, the muscles of management and creative vision. We will be incentivized to cultivate these skills because they show up in our work product. We will still [<u>learn by doing</u>(opens in a new window)](https://academic.oup.com/restud/article-abstract/29/3/155/1539235), but at a higher level of scope. Firm elders remain incentivized to help us as responsible stewards (with equity stakes in our success). The opportunity here is a more stimulating role for everyone at every rung. Any worker can showcase their talents with a bigger remit, which matters most to entry workers who had no remit at all.
 
@@ -81,7 +81,7 @@ AI’s second way into the firm weaves through the existing org chart. Here the 
 
 The key difference from the first scenario: here, productive AI is adopted by *existing human managers*, not only by current individual contributors. To do so, it must be competent enough to be a fully fledged team member.
 
-![A manager directs a blue AI marketing team alongside human teams in adjacent workspaces.](https://images.ctfassets.net/kftzwdyauwt9/5XUfQSDLmF5880uuOX8tTt/ff58e584946f7a0b66144c03cc019b26/future-of-the-firm-inline-06.png?w=3840&q=90&fm=webp)
+![A manager directs a blue AI marketing team alongside human teams in adjacent workspaces.](https://images.ctfassets.net/kftzwdyauwt9/5XUfQSDLmF5880uuOX8tTt/ff58e584946f7a0b66144c03cc019b26/future-of-the-firm-inline-06.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 *Sheila is a VP at a furniture company. She has never run an ad campaign. She gives an AI marketing team a budget and a new sofa to sell. It divides the launch tasks among its own agents. Some interview the salespeople. Others coordinate with the factory on what they can actually deliver. One subagent launches an online survey while a few more prototype different visual styles.*
 
@@ -93,7 +93,7 @@ A job is a suitcase full of many tasks. For a whole team, that suitcase is cramm
 
 AI that can handle bigger scope is harder to build. But for firms—and this is the central asymmetry of the whole transition—*bigger scope is easier to adopt*.
 
-![The scope of automation expands from task to worker, team, and firm; larger scope is harder to automate but easier to adopt.](https://images.ctfassets.net/kftzwdyauwt9/4fbMwMaAB1l1xGnHXsritP/c2ce9ef3258890c1ac3e3b0b7df27224/future-of-the-firm-inline-07.png?w=3840&q=90&fm=webp)
+![The scope of automation expands from task to worker, team, and firm; larger scope is harder to automate but easier to adopt.](https://images.ctfassets.net/kftzwdyauwt9/4fbMwMaAB1l1xGnHXsritP/c2ce9ef3258890c1ac3e3b0b7df27224/future-of-the-firm-inline-07.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 An end-to-end automated team or broad function can be directly adopted by an executive. A tool with narrower capabilities can’t so simply be implemented from on high. The simpler tool relies on widespread buy-in and retraining across the workforce.
 
@@ -103,7 +103,7 @@ Labor is the opposite. An intern, an employee, and a good team figure out how to
 
 The more AI becomes like labor in this sense, with initiative and adaptability, the less the firm must learn how to harness it and the more it figures out how to be useful to the firm. An executive probably won’t sit through a design software 101 lecture to learn a new tool. But he will happily entertain an offer that sounds like: *say the word, and I’ll set up your whole marketing function*.
 
-![Two wooden blocks show a square-shaped opening and a stepped opening fitted by different arrangements of smaller blocks.](https://images.ctfassets.net/kftzwdyauwt9/6a2kD9WCOh3xlhruc0jioF/5ab2c96ad64dddc31a0663cfa3e6e348/future-of-the-firm-inline-08.png?w=3840&q=90&fm=webp)
+![Two wooden blocks show a square-shaped opening and a stepped opening fitted by different arrangements of smaller blocks.](https://images.ctfassets.net/kftzwdyauwt9/6a2kD9WCOh3xlhruc0jioF/5ab2c96ad64dddc31a0663cfa3e6e348/future-of-the-firm-inline-08.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 Too often, we name the holy grail of AGI as automating a job. Granted, we haven’t even reached that yet. Jobs are so extraordinarily complicated because we are so impressively capable. Even so, [<u>very little</u>(opens in a new window)](https://www.census.gov/fedcasic/fc2021/pdf/4A_Noon.pdf#page=3) of our economy’s output comes from lone-wolf workers. Productive jobs contribute to teams, teams to firms, and firms produce most everything we consume.
 
@@ -113,7 +113,7 @@ As a result, the “interleaving” scenario may be quite inefficient if the AI 
 
 We see a race between earlier, less capable implementations and later, more capable models. The victor hinges on whether adoption of future models is so much faster that it overcomes the extra time it takes to reach those competencies.
 
-![Workers cross a river using stepping stones beside a bridge awaiting its final span.](https://images.ctfassets.net/kftzwdyauwt9/55vsoUIDzCiO03DEcKy45g/83d2c352c93598fc80c2a6ae2c75bd21/future-of-the-firm-inline-09.png?w=3840&q=90&fm=webp)
+![Workers cross a river using stepping stones beside a bridge awaiting its final span.](https://images.ctfassets.net/kftzwdyauwt9/55vsoUIDzCiO03DEcKy45g/83d2c352c93598fc80c2a6ae2c75bd21/future-of-the-firm-inline-09.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 This “interleaving” scenario can coexist with the first “promoting” scenario. We may see firms shrink their human footprint as AI automates certain functions, while the remaining humans get much broader mandates aided by their agent workforces. Importantly, by itself this scenario doesn’t imply lower overall human employment. We could find ourselves with more firms, each with a lower headcount.
 
@@ -121,7 +121,7 @@ Our third scenario is the most confounding. Here, AI enters the firm *above* peo
 
 It sounds far-fetched, especially as a starting point for firm adoption. But we think, in less radical ways, this has already begun.
 
-![Colored layers of connected points flow toward a seated executive, representing AI coordination across a firm.](https://images.ctfassets.net/kftzwdyauwt9/64jOTW7fp4tDorGg7MlUhb/fabf669e262266e97fd1b516b592ad90/future-of-the-firm-inline-10.png?w=3840&q=90&fm=webp)
+![Colored layers of connected points flow toward a seated executive, representing AI coordination across a firm.](https://images.ctfassets.net/kftzwdyauwt9/64jOTW7fp4tDorGg7MlUhb/fabf669e262266e97fd1b516b592ad90/future-of-the-firm-inline-10.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 *Asha, the chief executive, is pinged by her AI consultancy that there is a problem with an upcoming launch. It has already investigated the issue and found that sales promised a feature engineering isn’t building. The evidence is pulled from ordinary work threads in Slack; nobody has written her a report or even realized the miscommunication between the teams.*
 
@@ -135,7 +135,7 @@ Managerial decision-making is hard to teach to a model, because success is ambig
 
 It is still worth considering that today’s models may actually be *closer* in capability to human managers than ground-level workers. Some managerial functions may automate before the work they oversee.
 
-![A ladder burns at its top while a skeletal hand rests on one of the upper rungs.](https://images.ctfassets.net/kftzwdyauwt9/6cOUUwGdiF1afAtn5IOfrn/c71a33f245812979faf1b26231588f55/future-of-the-firm-inline-11.png?w=3840&q=90&fm=webp)
+![A ladder burns at its top while a skeletal hand rests on one of the upper rungs.](https://images.ctfassets.net/kftzwdyauwt9/6cOUUwGdiF1afAtn5IOfrn/c71a33f245812979faf1b26231588f55/future-of-the-firm-inline-11.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 Perhaps the full version of this “layering” scenario is an AI that does the thinking, then fills its capability gaps with human contractors who report to it. That world seems quite foreign to us. A lot would need to change.
 
@@ -155,7 +155,7 @@ AI offers a monitor that *understands*. It can look at what a person produces an
 
 If the monitor comprehends the many disparate paths that can lead to good work product, employees can work more the way they want. Progress toward good results will matter more, rather than one prescribed method easy for bosses to track. An intelligent monitor affords flexibility and punishes the performative productivity we all loathe.
 
-![Six maps show different routes across the same landscape.](https://images.ctfassets.net/kftzwdyauwt9/5hlcrARfqvITH9IbuTIDAQ/8585a9c267a88b053c2496f08be37569/future-of-the-firm-inline-12.png?w=3840&q=90&fm=webp)
+![Six maps show different routes across the same landscape.](https://images.ctfassets.net/kftzwdyauwt9/5hlcrARfqvITH9IbuTIDAQ/8585a9c267a88b053c2496f08be37569/future-of-the-firm-inline-12.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 The value proposition here resembles that of the insurers who reduce your rates if you install a tracker in your car. If you were trying to game the system, this hurts you; if you were simply doing your job, the monitor can vindicate you, and management trusts you more.
 
@@ -171,7 +171,7 @@ Building is generally quite expensive. An app, a film, a deck, a feature, an ana
 
 Across many domains, AI is collapsing the cost of building—at least to the level of prototyping, if not to final completion. We believe the firm’s approach should shift with it: aim less, fire more. A firm can build a prototype, observe, learn fast, reorient itself, and build it again. [<u>Easy prototyping</u>(opens in a new window)](https://pubsonline.informs.org/doi/10.1287/mnsc.44.6.743) should drift firms away from the institutions which underpin planning-intensive production.
 
-![Sheets of a blueprint fold into a sequence of paper chairs.](https://images.ctfassets.net/kftzwdyauwt9/5tezQuA7m1lKKRSkSpvUqq/3143bce7b54d2b4abc22afcb4a8f9230/future-of-the-firm-inline-13.png?w=3840&q=90&fm=webp)
+![Sheets of a blueprint fold into a sequence of paper chairs.](https://images.ctfassets.net/kftzwdyauwt9/5tezQuA7m1lKKRSkSpvUqq/3143bce7b54d2b4abc22afcb4a8f9230/future-of-the-firm-inline-13.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 The simplest version of this is a team that iterates more quickly. In a more radical interpretation, the team itself is called into question. If collaborative planning matters less and uncorrelated diverse ideas matter more, is it better to have a single team that iterates quickly, or many individuals each putting forward their own working prototypes? If a real prototype transmits a vision better than any scoping document ever could, will our norms for communication change: sharing more, earlier, and sharing artifacts rather than memos?
 
@@ -191,7 +191,7 @@ Our view is, on net, workers will gain agency. Our optimism rests on firms using
 
 We believe that AI will act as a scaffold—even if executives wish to maintain a coherent brand, this will merely be a constraint to operate within. Workers are made better aware of the business constraints at play and are better insured for creativity outside those restrictions. With their bases covered, execs can let employees try potentially lucrative new approaches. Aided by AI helpers beneath us, workers will also be responsible for more substantial outputs. We see more opportunities for creativity when commanding more complex work.
 
-![A flowering clematis grows beyond the edges of a supporting trellis.](https://images.ctfassets.net/kftzwdyauwt9/38piIie3vANEZNY0vzj8K/6d9300a39835463230e38d51edc8c3f8/future-of-the-firm-inline-14.png?w=3840&q=90&fm=webp)
+![A flowering clematis grows beyond the edges of a supporting trellis.](https://images.ctfassets.net/kftzwdyauwt9/38piIie3vANEZNY0vzj8K/6d9300a39835463230e38d51edc8c3f8/future-of-the-firm-inline-14.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 The same logic on worker autonomy also applies to firm size. [<u>Ronald Coase</u>(opens in a new window)](https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0335.1937.tb00002.x) asked why we organize production inside firms rather than through a web of contracts. Even an airplane could be constructed purely through peer-to-peer contracting, but it would be very inefficient. Firms muster economies of scale, align incentives, organize large projects, and absolve the need for constant bartering.
 
@@ -203,7 +203,7 @@ A major motivation for vertical integration is to align incentives. There’s th
 
 We expect to see many smaller firms, but also sprawling AI “holding companies” where a huge number of different projects are conducted within one enterprise. The conglomerate is economical where there is some *common asset* leveraged by all the different projects. This common asset could be compute, though compute can easily be provisioned in small ad hoc quantities. A common factory or robot fleet is a better motivation.
 
-![One crane lifts a roof among several projects along a quay.](https://images.ctfassets.net/kftzwdyauwt9/4BNsHoGPLT0lLnaAFg5QNW/76a437c60b8ec001466dc7b70bc01b75/future-of-the-firm-inline-15.png?w=3840&q=90&fm=webp)
+![One crane lifts a roof among several projects along a quay.](https://images.ctfassets.net/kftzwdyauwt9/4BNsHoGPLT0lLnaAFg5QNW/76a437c60b8ec001466dc7b70bc01b75/future-of-the-firm-inline-15.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 The large “holding company” can also be justified by *aligned incentives*. If a large organization of AIs and capital is entirely devoted to a common mission—say, curing cancer—there is less need for separate smaller initiatives. An AI firm could avoid power struggles, share all information, and, where needed, *instantiate* creative diversity among its agents so that different paths are explored.
 
@@ -219,7 +219,7 @@ The more at stake, the more your small edge over someone else shows up in your p
 
 Here and elsewhere, the prevailing force will perhaps hinge on whether we are mostly providing judgment or following it.
 
-![A director sits in front of robot arms constructing a colorful architectural scene.](https://images.ctfassets.net/kftzwdyauwt9/127acAaZ8RENLM6S9GVmYx/9639ddf6a0a15fac785958d526465ca1/future-of-the-firm-inline-16.png?w=3840&q=90&fm=webp)
+![A director sits in front of robot arms constructing a colorful architectural scene.](https://images.ctfassets.net/kftzwdyauwt9/127acAaZ8RENLM6S9GVmYx/9639ddf6a0a15fac785958d526465ca1/future-of-the-firm-inline-16.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 - 2026
 - The Next Economy

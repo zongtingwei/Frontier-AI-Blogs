@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/productivity.md)
 
-共 4,676 篇中文摘要。
+共 4,679 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 680 |
+| [2026](#2026) | 683 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,13 +33,16 @@
 ## 2026
 
 <details>
-<summary>查看 680 篇博客</summary>
+<summary>查看 683 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 10 篇</summary>
+<summary><strong>2026-12</strong> · 13 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;04 | [Google Slides  beta 支持直接编辑客户端加密的 Microsoft PowerPoint 文件](../../../articles/google/2026/281cc853e3533138816d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html) |
+| 2026&#8209;12&#8209;04 | [Google Workspace 周报（2026年12月4日）：Meet、Sheets、Slides、Forms 八项更新](../../../articles/google/2026/23dd1413b3689259fa44/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) |
+| 2026&#8209;12&#8209;04 | [Google Forms 文件上传题支持存储在共享云端硬盘的表单](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html) |
 | 2026&#8209;12&#8209;03 | [Google Meet 硬件设备主页新增重新设计的议程界面](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html) |
 | 2026&#8209;12&#8209;03 | [Google Meet 推出会议视频回顾功能](../../../articles/google/2026/e23eee3d5ba2848d0044/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html) |
 | 2026&#8209;12&#8209;03 | [谷歌 2026 年 11 月 AI 动态汇总](../../../articles/google/2026/b609acd62fea23332e1a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) |

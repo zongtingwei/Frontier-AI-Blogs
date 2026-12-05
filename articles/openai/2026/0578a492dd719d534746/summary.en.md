@@ -1,8 +1,8 @@
 ---
 article_id: 0578a492dd719d534746
-source_content_hash: b20f7c8de33f3627bc39da17a1d721667a214f322514a8d56769467b5b20b65d
-source_summary_hash: c8aceccd6d1fc06c0e62f37a53354dd031b6a53c9fd22808b764816a3742a2aa
-generated_at: '2026-12-04T02:21:45+00:00'
+source_content_hash: 1b41bf9dced93276df3f51b6e8b0b813b73384980b08007a93c138271cd560ca
+source_summary_hash: 1a74ae55009124adac318f8052ca9dd8fd1e6fe74f15a651a8c5111aa0f65f1d
+generated_at: '2026-12-05T00:43:04+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: expanding our work with AWS to help enterprises strengthen their 
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-04T02:22:42+00:00'
-  input_hash: 085db7e328d97ba9b630b3166dab394e048cb9e935bf9b3bd02f6e0f12320972
+  checked_at: '2026-12-05T00:44:25+00:00'
+  input_hash: 2b7d9acf61ed1cf1cd46df55fb1b0b29b2aae27d77872e325d2f7e331c364861
 ---
 
-# OpenAI and AWS Expand Partnership at re:Invent: Cyber Models on Bedrock and Security Tooling Integration
+# OpenAI and AWS expand partnership at re:Invent
 
-The post covers an expanded OpenAI-AWS partnership: GPT-6 Cyber, GPT-6 Sol, and GPT-6 Luna are available on Amazon Bedrock via Daybreak Red/Blue for red-teaming and penetration testing, and AWS Continuum is now generally available in Daybreak to assess vulnerability exploitability and generate patches. The partnership also includes up to $25 million in AWS credits for eligible customers, a joint AWS-OpenAI embedded engineer program, and deployment of OpenAI models in customer data centers via AWS AI Factories.
+OpenAI's blog describes an expanded AWS partnership: GPT-6 Cyber (via Daybreak Red) and GPT-6 Sol and GPT-6 Luna (via Daybreak Blue) are available on Amazon Bedrock for red-teaming and penetration testing, with GPT-6.2 Cyber coming soon. AWS Continuum is now generally available in Daybreak, using network paths and permission evidence from customer environments to validate vulnerability exploitability and propose patches. The announcement also includes up to $25 million in AWS credits for eligible customers ($50,000 each, expiring March 31, 2027), a joint resident engineer program, deployment of OpenAI models in customer data centers via AWS AI Factories, a JPMorgan Chase red-teaming example, and a claim that OpenAI models on Bedrock grew faster than other providers' in under six months.
 
 ## Practical use
 
-Enterprise security teams can learn how to use Daybreak models to test defenses and prioritize vulnerabilities with AWS Continuum; developers can learn about Bedrock availability, a managed agent preview, credit eligibility ($50,000 per company, expiring March 31, 2027), and on-premises deployment options.
+Useful for understanding the form of OpenAI's security-testing products on Amazon Bedrock (Daybreak, Continuum), the credit eligibility criteria and deadline, and how to access on-premises deployment (AI Factories) and joint engineering support when evaluating enterprise security testing and deployment options.
 
 ## Evidence and limitations
 
-The content is an official OpenAI partnership announcement; efficiency and partnership-effectiveness claims are vendor-reported, including the JPMorgan Chase use case, with no independent evaluation. GPT-6.2 Cyber was not yet live at the time, and credits are limited to eligible AWS customers in critical-service industries.
+The information comes from OpenAI's own blog and is vendor self-reported; the JPMorgan Chase use case and growth figures are company-reported and not independently verified, and red-teaming effectiveness is presented via customer testimonials without independent audit.
 
 [Source](https://openai.com/index/openai-aws-reinvent-2026)

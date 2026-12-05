@@ -1,22 +1,28 @@
 ---
 article_id: b9840fd67063a36a400d
-source_content_hash: 78c0cc735c69d239581ee9afd6022581789c8eec317bcebebcc52e5b9bf9f588
-generated_at: '2026-11-13T06:11:51+00:00'
+source_content_hash: c5a28333dff3af8152376bdabc075df6a4ca08ca54876280e63d4d916a1b67bf
+generated_at: '2026-12-05T00:42:24+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2cd452fd327a74
-source_anchor: Across the team, output is up about 25%, with no change in engineering
-  headcount.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c5a28333dff3af815237
+source_anchor: Company revenue has more than doubled year over year, with no added
+  payroll costs
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-05T00:42:23+00:00'
+  source_content_hash: c5a28333dff3af8152376bdabc075df6a4ca08ca54876280e63d4d916a1b67bf
+  reading_scope: full_text
 ---
 
-# Gondola 借助 Codex 扩大开发产出，营收同比翻倍
+# Gondola 官方客户案例：团队用 Codex 提升产出并实现收入翻倍
 
-案例介绍 Gondola 如何让产品与商务人员使用 Codex 制作可运行原型，再由工程师完善上线，并通过 ChatGPT 整合日程、提案和内部信息。企业自报工程团队月度产出增长约百分之二十五，首席工程师按合并变更衡量的产出增长约百分之五十，同期营收同比超过翻倍。工程师仍负责架构、安全、数据处理和生产就绪度，重要业务输出也需人工审核。
+博客介绍 Gondola 帮助创意从业者展示作品并获得雇佣的平台，其小团队自 2026 年初采用 Codex 后，首席工程师每月合并代码变更增加约 50%，全团队工程产出提升约 25%，工程人数不变。产品与商务人员用 Codex Cloud 探索代码库并快速原型（如 Programs 工具和世界杯 Creator Map），团队先后使用 GPT-5.4、GPT-5.5 和 GPT-6.1；另用 ChatGPT 整合 Google Workspace、Asana、Slack 等生成每日报告。公司报告年收入同比翻倍以上，经平台被品牌雇佣的创作者数同比增至 2.5 倍。
 
-**阅读价值：**展示小团队将业务人员原型开发、工程交付和日常运营辅助串联起来的方式，可用于设计职责分工与试点指标。
+**阅读价值：**展示小团队如何让非工程人员用 Codex 完成原型并合并首个代码贡献、工程师负责架构与安全的分工模式，可为类似小型团队的 AI 辅助开发流程设计提供参考。
 
-**证据与限制：**指标与节省开发时间、减少缺陷的判断均来自客户自报，未提供对照实验；合并变更量不等同于软件质量，营收增长也不能直接归因于 Codex。
+**证据与限制：**产出与收入数据为 Gondola 自报，属单一企业案例，未经独立验证；收入翻倍与工具使用的因果关系未排除其他因素；效率提升以合并变更数衡量，不等同于软件质量提升。
 
 [原文](https://openai.com/business/customer-stories/gondola)

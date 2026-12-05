@@ -7,14 +7,15 @@
   "url": "https://openai.com/business/customer-stories/gondola",
   "discovered_via": [
     "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-12-02T22:31:18.751Z",
+  "sitemap_lastmod": "2026-12-04T19:37:08.521Z",
   "title": "Gondola doubles revenue as its team builds more with Codex",
   "published_at": "2026-11-12",
   "feed_published_at": "2026-11-12",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-03T01:48:14+00:00",
+  "last_attempt_at": "2026-12-05T00:39:08+00:00",
   "last_error": null,
   "path": "articles/openai/2026/b9840fd67063a36a400d",
   "modified_at": null,
@@ -26,29 +27,29 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-12",
-  "content_hash": "78c0cc735c69d239581ee9afd6022581789c8eec317bcebebcc52e5b9bf9f588",
-  "word_count": 1072,
+  "content_hash": "c5a28333dff3af8152376bdabc075df6a4ca08ca54876280e63d4d916a1b67bf",
+  "word_count": 1061,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "the team uses Codex to turn more ideas into software and ChatGPT to simplify daily operations"
+    "productivity": "the team uses Codex to turn more ideas into software and ChatGPT to simplify daily operations. Monthly engineering output is up 25% across the team"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/gondola",
-  "last_checked_at": "2026-12-03T01:48:21+00:00",
+  "last_checked_at": "2026-12-05T00:39:13+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:49+00:00",
-  "content_updated_at": "2026-11-13T05:17:49+00:00",
-  "classification_input_hash": "54e4bcaf2b0083de730e99bd73a81f828b404e83a77677aa761b5e1ca19e1e4e",
+  "content_updated_at": "2026-12-05T00:39:13+00:00",
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c2c6ff01f3e4f3014e6ec7c576aa444f69e3678c5cc156eb4d06747004147771"
 }

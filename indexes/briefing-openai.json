@@ -1,21 +1,101 @@
 {
-  "generated_at": "2026-12-04T12:30:01+00:00",
+  "generated_at": "2026-12-05T00:50:33+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-04T12:11:58+00:00",
-    "finished_at": "2026-12-04T12:14:19+00:00",
-    "mode": "backfill",
+    "started_at": "2026-12-05T00:34:01+00:00",
+    "finished_at": "2026-12-05T00:40:32+00:00",
+    "mode": "daily",
     "status": "success",
-    "discovered": 10847,
-    "archived": 10847,
+    "discovered": 10856,
+    "archived": 10856,
     "pending": 0,
-    "new": 273,
-    "updated": 0,
-    "failures": 0,
-    "full_scan": false
+    "new": 10,
+    "updated": 6,
+    "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "d5586bff1aad9fb6a4c5",
+      "source": "openai",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "published_at": "2026-12-04",
+      "first_seen_at": "2026-12-05T00:35:20+00:00",
+      "content_updated_at": "2026-12-05T00:38:56+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "content_hash": "9e591dd442af980eb56af99dfef7d05608f9122557b92d538353bde15fe2d3cc",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/d5586bff1aad9fb6a4c5",
+      "word_count": 754,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/startup/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/d5586bff1aad9fb6a4c5/README.md",
+      "summary_en_path": "articles/openai/2026/d5586bff1aad9fb6a4c5/README.en.md"
+    },
+    {
+      "id": "7dd96501f27b5a89d487",
+      "source": "openai",
+      "title": "Expanding AI access for California’s public servants",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "published_at": "2026-12-04",
+      "first_seen_at": "2026-12-05T00:35:20+00:00",
+      "content_updated_at": "2026-12-05T00:38:56+00:00",
+      "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "content_hash": "89c3d1cd91d53e8dd40799f1efe83fa9cdedb0dbcd21796770c7f09ca9db1f3b",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/7dd96501f27b5a89d487",
+      "word_count": 521,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7dd96501f27b5a89d487/README.md",
+      "summary_en_path": "articles/openai/2026/7dd96501f27b5a89d487/README.en.md"
+    },
+    {
+      "id": "5c1e9b70c7f53e5c1f66",
+      "source": "openai",
+      "title": "Leadtech scales a new acquisition channel with ChatGPT Ads",
+      "description": "Leadtech expanded Cosmic PDF’s acquisition mix with ChatGPT Ads, scaling investment with lower acquisition costs.",
+      "published_at": "2026-12-04",
+      "first_seen_at": "2026-12-05T00:35:20+00:00",
+      "content_updated_at": "2026-12-05T00:38:56+00:00",
+      "canonical_url": "https://openai.com/ads/customers/leadtech",
+      "content_hash": "a743a1e707d6870d2cb3ee1d650de6f216527cb8c958c22ecdb2cddc2b1664ed",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/5c1e9b70c7f53e5c1f66",
+      "word_count": 683,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md",
+      "summary_en_path": "articles/openai/2026/5c1e9b70c7f53e5c1f66/README.en.md"
+    },
     {
       "id": "ed2c642b50d26a43fdb5",
       "source": "openai",
@@ -352,14 +432,14 @@
       "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "published_at": "2026-12-01",
       "first_seen_at": "2026-12-02T01:30:59+00:00",
-      "content_updated_at": "2026-12-04T02:17:03+00:00",
+      "content_updated_at": "2026-12-05T00:39:07+00:00",
       "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "content_hash": "b20f7c8de33f3627bc39da17a1d721667a214f322514a8d56769467b5b20b65d",
+      "content_hash": "1b41bf9dced93276df3f51b6e8b0b813b73384980b08007a93c138271cd560ca",
       "tags": [
         "productivity"
       ],
       "path": "articles/openai/2026/0578a492dd719d534746",
-      "word_count": 792,
+      "word_count": 791,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1039,88 +1119,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/53667231565195567351/README.md",
       "summary_en_path": "articles/openai/2026/53667231565195567351/README.en.md"
-    },
-    {
-      "id": "da30645137037f0052cd",
-      "source": "openai",
-      "title": "Get started with Daybreak Blue",
-      "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:39+00:00",
-      "canonical_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "content_hash": "c058179e8ff613bdc3061a6d860798cfdf94a2bcf298d543bac18fecce6e5e32",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/da30645137037f0052cd",
-      "word_count": 29,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/learn-demos/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/da30645137037f0052cd/README.md",
-      "summary_en_path": "articles/openai/2026/da30645137037f0052cd/README.en.md"
-    },
-    {
-      "id": "ae9f706a66d5f1b1e44c",
-      "source": "openai-developers",
-      "title": "Prompting GPT-Live for languages and regional accents",
-      "description": "Design a regional voice, test pronunciation and local conventions, and customize prompts for multilingual voice agents.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:30+00:00",
-      "content_updated_at": "2026-11-24T06:01:22+00:00",
-      "canonical_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
-      "content_hash": "ebd0425a66d86a40341ba9e6c42409033b713d201ca38dec216824740af7f3b6",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/ae9f706a66d5f1b1e44c",
-      "word_count": 1909,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/ae9f706a66d5f1b1e44c/README.md",
-      "summary_en_path": "articles/openai/2026/ae9f706a66d5f1b1e44c/README.en.md"
-    },
-    {
-      "id": "a890a236270cc5e31862",
-      "source": "openai",
-      "title": "Deploying Daybreak Red",
-      "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "published_at": "2026-11-19",
-      "first_seen_at": "2026-11-20T00:32:25+00:00",
-      "content_updated_at": "2026-11-20T00:34:39+00:00",
-      "canonical_url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "content_hash": "95f90653dc338ece263bd052d42ee6e92e34ebc65f81c9c049cb4a8e74a8faf2",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/a890a236270cc5e31862",
-      "word_count": 51,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/learn-guides/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a890a236270cc5e31862/README.md",
-      "summary_en_path": "articles/openai/2026/a890a236270cc5e31862/README.en.md"
     }
   ],
   "report_candidates": [

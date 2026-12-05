@@ -1,0 +1,50 @@
+{
+  "id": "5c1e9b70c7f53e5c1f66",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-05T00:35:20+00:00",
+  "url": "https://openai.com/ads/customers/leadtech",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-05T00:38:53+00:00",
+  "title": "Leadtech scales a new acquisition channel with ChatGPT Ads",
+  "published_at": "2026-12-04",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/leadtech",
+  "description": "Leadtech expanded Cosmic PDF’s acquisition mix with ChatGPT Ads, scaling investment with lower acquisition costs.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "a743a1e707d6870d2cb3ee1d650de6f216527cb8c958c22ecdb2cddc2b1664ed",
+  "word_count": 683,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/leadtech",
+  "last_checked_at": "2026-12-05T00:38:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "ChatGPT Ads offered a way to introduce the product while people are exploring how to improve their document workflows"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-05T00:38:56+00:00",
+  "content_updated_at": "2026-12-05T00:38:56+00:00",
+  "path": "articles/openai/2026/5c1e9b70c7f53e5c1f66",
+  "classification_input_hash": "c6a2b74fd3b9e227e76aefa714d3384aa1c6a2155739e0502d18adbbdc6b723c"
+}

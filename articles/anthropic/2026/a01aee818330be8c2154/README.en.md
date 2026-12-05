@@ -1,0 +1,17 @@
+# Measuring model capabilities for pacing the frontier
+
+[Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
+
+Published: 2026-12-04
+
+Jared Kaplan responds to OpenAI chief scientist Jakub Pachocki's proposal to use pretraining loss (perplexity) as a shared 'pacing' metric for AI progress, publishing Anthropic's pretraining loss curve and internal capabilities index (AECI) data. He argues loss has three drawbacks: it does not reflect capability gains from large-scale RL (GPT-4o to o3 showed nearly unchanged loss while AECI rose from 127 to 149), it can be gamed by reasonable training choices, and capping pretraining alone would push labs toward RL-heavy paths. Anthropic reports most Claude frontier models trained this year used under 1e26 FLOPs, showing compute metrics have been outpaced by algorithmic progress; he proposes pacing via combined metrics (post-training capability, ability to evade oversight, degree of AI-accelerated AI research) with embedded independent evaluators.
+
+## Practical use
+
+Quantified arguments and counterexample data on using loss as a frontier pacing metric, discussion of pretraining-vs-RL alignment trade-offs, and design ideas for multi-metric pacing with independent evaluation.
+
+## Evidence and limitations
+
+Loss and AECI data are self-reported by labs and not directly comparable across the two loss scales; alignment and oversight arguments are preliminary and indirect, with the author acknowledging no mature science of alignment yet. Model evaluation figures come from Anthropic's internal test setup and are not fully equivalent to public benchmarks.
+
+[Source](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)

@@ -1,17 +1,17 @@
-# The future of the firm
+# The Future of the Firm: Three Ways AI Enters Organizational Structures
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-28
 
-This article, explicitly marked as representing the author's views only, proposes three scenarios for how AI enters the firm: as a subordinate of employees, as a peer alongside human colleagues, or embedded within human management hierarchies to take on coordination and supervision. The author argues that AI able to carry broader responsibilities end to end is harder to develop but may be adopted directly by senior leadership more readily. On that basis it discusses junior employee development, organizational centralization, work autonomy, firm size, and pay gaps, noting that the same technology could push organizations in opposite directions.
+A commentary by two young OpenAI managers explores how AI enters corporate organizational structures through three scenarios: AI below employees (everyone becomes a manager), AI alongside employees as coworkers adopted by managers, and AI between employees as a consultant coordinating layers. The authors argue that more capable AI is more easily adopted because labor onboards itself. They discuss implications for bureaucratic processes, employee autonomy, firm size, and pay gaps.
 
 ## Practical use
 
-It gives managers a framework for organizational scenario planning, especially for discussing agent delegation, employee development, and the power relationships AI supervision may change.
+Provides a concrete framework for thinking about organizational change in the AI era: the three structural scenarios and their implications for junior employees' career paths, management layers, monitoring and trust mechanisms, and firm boundaries, useful for enterprise AI adoption strategy and career planning discussions.
 
 ## Evidence and limitations
 
-The piece is the author's reasoning and opinion, not OpenAI's position, and is not an empirical prediction of employment, wage, or firm-size changes. The scenarios depend on conditions such as model capabilities, demand, and governance choices.
+The authors state the piece is their personal view and does not represent OpenAI's position; it is speculative, with cited economics literature serving only as analogy. The three scenarios are illustrative assumptions, actual organizational evolution may differ, and fictional character vignettes are for illustration only.
 
 [Source](https://openai.com/index/the-future-of-the-firm)

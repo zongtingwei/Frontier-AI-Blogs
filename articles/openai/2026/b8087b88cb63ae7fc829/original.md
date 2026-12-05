@@ -6,7 +6,7 @@ Source: https://openai.com/index/the-eternal-complement
 
 Why genius machines might prove their greatest value doing monotonous work.
 
-![A suspended mobile balances a small Earth against branching stars, planets, and galaxies.](https://images.ctfassets.net/kftzwdyauwt9/2SriBHnRbkKqujCTeSRFfd/be5217b9b1eef580a9ed16372418f2e9/eternal-01.png?w=3840&q=90&fm=webp)
+![A suspended mobile balances a small Earth against branching stars, planets, and galaxies.](https://images.ctfassets.net/kftzwdyauwt9/2SriBHnRbkKqujCTeSRFfd/be5217b9b1eef580a9ed16372418f2e9/eternal-01.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 **Authors’ note:** *This is the first essay in our series on the next economy, part of a new platform to host independent voices exploring an AGI future. It reflects our views, not those of OpenAI or our colleagues.*
 
@@ -29,7 +29,7 @@ Galileo widened our sight with two lenses and a tube. To widen it again today, h
 
 It didn’t just take brighter minds to see farther. It took a larger bureaucracy.
 
-![James Webb telescope and supporting civilization](https://images.ctfassets.net/kftzwdyauwt9/5G9bp7wFN0Av3uecNujFIV/021258f790caaaa8a15863de5561ffc0/02-source-image.png?w=3840&q=90&fm=webp)
+![James Webb telescope and supporting civilization](https://images.ctfassets.net/kftzwdyauwt9/5G9bp7wFN0Av3uecNujFIV/021258f790caaaa8a15863de5561ffc0/02-source-image.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 We question more than we can investigate. We design more experiments than we can run. We dream up creative possibilities faster than we can realize them. And across many fields: the further we advance, the more complicated it becomes to build what we imagine.
 
@@ -49,7 +49,7 @@ Other complements are harder to see with your eyes. An idea, on its own, is a fr
 
 A great idea must survive a long chain of correct local actions across these institutions. Call this **institutional intelligence**: the uncelebrated intelligence of execution. Genius designs the monument; institutions lay the stone. One is brilliant, the other seems boring; both are absolutely crucial.
 
-![Ribbons labeled genius, capital, and bureaucracy intertwine to form progress.](https://images.ctfassets.net/kftzwdyauwt9/3DJ7KKSEkhot2FQQPVIKQb/da0775954a917fbad03dd30ee167e7c2/eternal-03.png?w=3840&q=90&fm=webp)
+![Ribbons labeled genius, capital, and bureaucracy intertwine to form progress.](https://images.ctfassets.net/kftzwdyauwt9/3DJ7KKSEkhot2FQQPVIKQb/da0775954a917fbad03dd30ee167e7c2/eternal-03.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 We sometimes imagine superintelligence as a billion Einsteins. But a civilization of a billion Einsteins still needs most of them to mine the quarries and manage the accounting. Frontier innovation can only happen when the normal world works seamlessly around it. Progress calls on everyone—from the welder of a screw that goes in the telescope, to the insurer for a grade school that taught a nurse who treated the astronomer. Progress is built on a humming economy we often ignore in the tales of our greatest feats.
 
@@ -83,7 +83,7 @@ Neither pathway will perfectly describe our actual future, but they can be thoug
 
 Intelligence can advance knowledge in three ways. It can <u>reason from principles</u>. It can draw <u>new insights from existing evidence</u>. Or it can <u>gather new evidence</u> by observing and intervening in the world.
 
-![Three paths to knowledge: reasoning from basic principles, new theories from existing data, and collecting new data.](https://images.ctfassets.net/kftzwdyauwt9/54zobqdBPVotlMJ1IhQLkk/d3e0be8037ea7a08112a811751b29baf/eternal-05.png?w=3840&q=90&fm=webp)
+![Three paths to knowledge: reasoning from basic principles, new theories from existing data, and collecting new data.](https://images.ctfassets.net/kftzwdyauwt9/54zobqdBPVotlMJ1IhQLkk/d3e0be8037ea7a08112a811751b29baf/eternal-05.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 The first mode can travel far through thought alone. Math is the purest example. At the many crossroads in a proof or project, a powerful mind can consistently make the right call. It replaces years of floundering search with a short, more directed chain of reasoning.
 
@@ -101,7 +101,7 @@ This is a staple of science. Mendeleev could describe undiscovered elements beca
 
 Superintelligence might achieve a civilization of depth by understanding the patterns of the world so well that it knows precisely what new data it needs. It would drive progress through deeper thought, not relying on the slow march of physical expansion.
 
-![A partly assembled jigsaw reveals a globe, illustrating discovery through a more complete picture.](https://images.ctfassets.net/kftzwdyauwt9/5CbdWsMNxwQ2seNSRFPKeT/b16e4044b5a443e3b31b7bc5bc5c354f/eternal-06.png?w=3840&q=90&fm=webp)
+![A partly assembled jigsaw reveals a globe, illustrating discovery through a more complete picture.](https://images.ctfassets.net/kftzwdyauwt9/5CbdWsMNxwQ2seNSRFPKeT/b16e4044b5a443e3b31b7bc5bc5c354f/eternal-06.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 If those efficiencies dominate, civilization could rapidly deepen its mastery over nature, with less need for institutional intelligence to govern vast new experimental apparatuses. Its physical footprint may stay small while its wisdom ripens.
 
@@ -119,7 +119,7 @@ The effect will compound if each further step requires more and more support inf
 
 Here we would see relatively less thinking and relatively more building. Labs automate. Factories multiply. Energy production rises. Institutional intelligence dominates to make all this happen. Physical expansion becomes the engine of knowledge, and civilization spreads because its questions have outgrown the means of obtaining answers. More materials, more energy, more data to keep going.
 
-![An illuminated spiral galaxy filled with domed settlements illustrates a civilization of width.](https://images.ctfassets.net/kftzwdyauwt9/5jAkJvOxKNgJlFWaeWTGBl/61e0a39462b8f43298b6ed0d5f4b6183/eternal-07.png?w=3840&q=90&fm=webp)
+![An illuminated spiral galaxy filled with domed settlements illustrates a civilization of width.](https://images.ctfassets.net/kftzwdyauwt9/5jAkJvOxKNgJlFWaeWTGBl/61e0a39462b8f43298b6ed0d5f4b6183/eternal-07.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 A Dyson sphere is an extreme image of this future. Designing one requires extraordinary breakthroughs, yet most of the project wouldn’t consist of breakthrough thought. It would be construction and logistics on an astronomical scale.
 
@@ -131,13 +131,13 @@ If this is so: the superpower of superintelligence might not be its genius. It w
 
 Almost all machine intelligence would be deployed not to do the brilliant, but to do the boring.
 
-![Dyson sphere and orbiting construction](https://images.ctfassets.net/kftzwdyauwt9/5AlXLFVy7T2IhHgX7bkeTm/8d4a482654cc6f9ef667902f8173c035/08-source-image.png?w=3840&q=90&fm=webp)
+![Dyson sphere and orbiting construction](https://images.ctfassets.net/kftzwdyauwt9/5AlXLFVy7T2IhHgX7bkeTm/8d4a482654cc6f9ef667902f8173c035/08-source-image.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 Nature’s speed limits on physical expansion may then bottleneck further progress. Building the machinery to harvest a star’s energy is a project in matter, however quickly the plans are drawn. Beyond it lie other stars and other galaxies, and distance (as far as we know) is its own throttle: no ship can travel and no signal can return faster than light. A civilization of width is a slow civilization. Its great changes might come millennia apart, perhaps millions of years apart. Each next step takes longer.
 
 The revolutions of agriculture and industry would look like the frenzied opening of a much longer history, with a much slower rate of progress.
 
-![Conceptual graph of pace of progress over time: after AI, a civilization of depth accelerates while a civilization of width slows.](https://images.ctfassets.net/kftzwdyauwt9/6cGJOZyKF9yhDyH0AhFu9U/afe5239c9a60ae1c36458290184986c4/eternal-09.png?w=3840&q=90&fm=webp)
+![Conceptual graph of pace of progress over time: after AI, a civilization of depth accelerates while a civilization of width slows.](https://images.ctfassets.net/kftzwdyauwt9/6cGJOZyKF9yhDyH0AhFu9U/afe5239c9a60ae1c36458290184986c4/eternal-09.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 It may well be the case that future AI systems surpass humans in both the production of frontier insights and the coordination of resources needed to make those insights practically useful. But this possibility does not diminish the importance of human curiosity.
 
@@ -147,7 +147,7 @@ Second, we may have a comparative advantage in frontier intelligence over instit
 
 Third, we gain value from variety. Even if machines can emulate most human thinking, if we maintain some uniqueness, we offer creative diversity. Much of machine intelligence would stay in its own self-sustaining apparatus, but a small fraction would be deployed by us at our creative behest. A sliver of the whole, but luxurious for our scope and far more than the resources we have today.
 
-![A person looks through a telescope beside a small illuminated home beneath a vast starry sky.](https://images.ctfassets.net/kftzwdyauwt9/6gvGhFijqS15HgPBLnaAyH/14183b94fdd308b8e96a7de6f4a1edad/eternal-10.png?w=3840&q=90&fm=webp)
+![A person looks through a telescope beside a small illuminated home beneath a vast starry sky.](https://images.ctfassets.net/kftzwdyauwt9/6gvGhFijqS15HgPBLnaAyH/14183b94fdd308b8e96a7de6f4a1edad/eternal-10.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 Ingenuity isn’t a lonely thing. It needs the world, and genius needs builders to realize its creative vision.
 
@@ -155,7 +155,7 @@ Much of human intelligence today goes toward the unsung work of turning ideas in
 
 Our story to come—and the pace of its progress—depend on whether great minds need more of the world, or whether they do more with less.
 
-![A person stands on a thin line between an orange cosmic spiral and a sweeping blue field of stars.](https://images.ctfassets.net/kftzwdyauwt9/43NJfTUsEJ1JviLHhMbD4O/8f9ec16b8a002a6a2fbe3fbaa65ae19f/eternal-11.png?w=3840&q=90&fm=webp)
+![A person stands on a thin line between an orange cosmic spiral and a sweeping blue field of stars.](https://images.ctfassets.net/kftzwdyauwt9/43NJfTUsEJ1JviLHhMbD4O/8f9ec16b8a002a6a2fbe3fbaa65ae19f/eternal-11.png?w=3840&q=90&fm=webp) Made with ChatGPT
 
 - 2026
 - The Next Economy

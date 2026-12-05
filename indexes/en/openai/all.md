@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/all.md)
 
-**1,561 blog posts** · English summaries and archived originals
+**1,564 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 683 |
+| [2026](#2026) | 686 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,13 +25,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 683 blog posts</summary>
+<summary>View 686 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 14 blog posts</summary>
+<summary><strong>2026-12</strong> · 17 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;04 | [Sierra completes 3 months of work in 2 days with Codex](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.en.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) | [Chinese](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) |
+| 2026&#8209;12&#8209;04 | [Expanding AI access for California&#x27;s public servants](../../../articles/openai/2026/7dd96501f27b5a89d487/README.en.md) | [↗](https://openai.com/index/expanding-ai-access-california-government) | [Chinese](../../../articles/openai/2026/7dd96501f27b5a89d487/README.md) |
+| 2026&#8209;12&#8209;04 | [Leadtech scales a new acquisition channel with ChatGPT Ads](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.en.md) | [↗](https://openai.com/ads/customers/leadtech) | [Chinese](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md) |
 | 2026&#8209;12&#8209;03 | [Omnilux sees early signs of new-customer lift with ChatGPT Ads](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.en.md) | [↗](https://openai.com/ads/customers/omnilux) | [Chinese](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) |
 | 2026&#8209;12&#8209;03 | [How we measure alignment](../../../articles/openai/2026/945434b71ed25cba0649/README.en.md) | [↗](https://openai.com/index/how-we-measure-alignment) | [Chinese](../../../articles/openai/2026/945434b71ed25cba0649/README.md) |
 | 2026&#8209;12&#8209;03 | [Intuit and OpenAI build NightFalcon to secure complex workflows](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.en.md) | [↗](https://openai.com/business/customer-stories/intuit) | [Chinese](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.md) |
@@ -45,7 +48,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;02 | [GoDaddy customer story: using OpenAI Daybreak to assist security testing and code review](../../../articles/openai/2026/29451cfad35c65c6713a/README.en.md) | [↗](https://openai.com/business/customer-stories/godaddy) | [Chinese](../../../articles/openai/2026/29451cfad35c65c6713a/README.md) |
 | 2026&#8209;12&#8209;02 | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.en.md) | [↗](https://openai.com/index/expanding-our-salesforce-partnership) | [Chinese](../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.md) |
 | 2026&#8209;12&#8209;02 | [Bringing Dots to More People in ChatGPT](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.en.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | [Chinese](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) |
-| 2026&#8209;12&#8209;01 | [OpenAI and AWS Expand Partnership at re:Invent: Cyber Models on Bedrock and Security Tooling Integration](../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../articles/openai/2026/0578a492dd719d534746/README.md) |
+| 2026&#8209;12&#8209;01 | [OpenAI and AWS expand partnership at re:Invent](../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../articles/openai/2026/0578a492dd719d534746/README.md) |
 
 </details>
 
@@ -192,7 +195,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;29 | [An updated Model Spec for more capable and beneficial AI](../../../articles/openai/2026/9349f418e7bc7ab45091/README.en.md) | [↗](https://openai.com/index/updated-model-spec) | [Chinese](../../../articles/openai/2026/9349f418e7bc7ab45091/README.md) |
 | 2026&#8209;10&#8209;29 | [Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot](../../../articles/openai/2026/85f94c0fe8f02a81789b/README.en.md) | [↗](https://openai.com/index/credit-saison) | [Chinese](../../../articles/openai/2026/85f94c0fe8f02a81789b/README.md) |
 | 2026&#8209;10&#8209;29 | [How we detect frontier model misalignment](../../../articles/openai/2026/0f01adb2acab0a67ba71/README.en.md) | [↗](https://openai.com/index/how-we-detect-frontier-model-misalignment) | [Chinese](../../../articles/openai/2026/0f01adb2acab0a67ba71/README.md) |
-| 2026&#8209;10&#8209;28 | [The future of the firm](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.en.md) | [↗](https://openai.com/index/the-future-of-the-firm) | [Chinese](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.md) |
+| 2026&#8209;10&#8209;28 | [The Future of the Firm: Three Ways AI Enters Organizational Structures](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.en.md) | [↗](https://openai.com/index/the-future-of-the-firm) | [Chinese](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.md) |
 | 2026&#8209;10&#8209;28 | [OpenAI and ServiceNow expand partnership across enterprise workflows](../../../articles/openai/2026/a395c7da350b5086cc15/README.en.md) | [↗](https://openai.com/index/openai-servicenow-partnership-expansion) | [Chinese](../../../articles/openai/2026/a395c7da350b5086cc15/README.md) |
 | 2026&#8209;10&#8209;28 | [Legora is building the agentic operating system for legal work](../../../articles/openai/2026/709cc8e2bd467b791689/README.en.md) | [↗](https://openai.com/index/legora) | [Chinese](../../../articles/openai/2026/709cc8e2bd467b791689/README.md) |
 | 2026&#8209;10&#8209;28 | [Evernote turns AI-driven discovery into paid subscriptions](../../../articles/openai/2026/16681fd606d5f6994d06/README.en.md) | [↗](https://openai.com/ads/customers/evernote) | [Chinese](../../../articles/openai/2026/16681fd606d5f6994d06/README.md) |
@@ -275,7 +278,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;05 | [Building advertising for the way people use AI](../../../articles/openai/2026/2d8e70fb45cef7470a5b/README.en.md) | [↗](https://openai.com/index/new-chatgpt-ads-format-and-measurement) | [Chinese](../../../articles/openai/2026/2d8e70fb45cef7470a5b/README.md) |
 | 2026&#8209;10&#8209;02 | [A Practical Guide to the GPT-6 Model Family](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.en.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) | [Chinese](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) |
 | 2026&#8209;10&#8209;02 | [Chatham scales its capital markets expertise with OpenAI](../../../articles/openai/2026/882596cbc7639eb42bf2/README.en.md) | [↗](https://openai.com/index/chatham-financial) | [Chinese](../../../articles/openai/2026/882596cbc7639eb42bf2/README.md) |
-| 2026&#8209;10&#8209;01 | [The eternal complement](../../../articles/openai/2026/b8087b88cb63ae7fc829/README.en.md) | [↗](https://openai.com/index/the-eternal-complement) | [Chinese](../../../articles/openai/2026/b8087b88cb63ae7fc829/README.md) |
+| 2026&#8209;10&#8209;01 | [The Eternal Complement: On AI&#x27;s Role in &#x27;Deep&#x27; and &#x27;Wide&#x27; Civilizations](../../../articles/openai/2026/b8087b88cb63ae7fc829/README.en.md) | [↗](https://openai.com/index/the-eternal-complement) | [Chinese](../../../articles/openai/2026/b8087b88cb63ae7fc829/README.md) |
 
 </details>
 

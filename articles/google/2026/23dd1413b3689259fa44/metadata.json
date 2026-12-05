@@ -1,0 +1,49 @@
+{
+  "id": "23dd1413b3689259fa44",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-05T00:37:37+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Google Workspace Weekly Recap - December 4, 2026",
+  "published_at": "2026-12-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8995193267776442805",
+  "aliases": [],
+  "feed_published_at": "2026-12-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-05T00:38:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-04",
+  "content_hash": "a1ecde6a4002ab0bf2c29d6f29231c0b4c4e1e38dd125bcfbcbc30bcc079f9dc",
+  "word_count": 580,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html",
+  "last_checked_at": "2026-12-05T00:38:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Real-time speech translation in Google Meet is upgrading to Gemini 4 Live Translate, our latest real-time speech-to-speech translation model.",
+    "productivity": "Google Meet now creates a short video recap for meetings when recording and Take notes for me are active."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-05T00:38:53+00:00",
+  "content_updated_at": "2026-12-05T00:38:53+00:00",
+  "path": "articles/google/2026/23dd1413b3689259fa44",
+  "classification_input_hash": "4b03ee720535ff5a27cc04d593d553b2761ca765fabfd10b90ca55f7a3f3c1b2"
+}

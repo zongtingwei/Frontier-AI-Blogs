@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-04T12:13:39+00:00",
+  "last_attempt_at": "2026-12-05T00:39:03+00:00",
   "title": "Claude Managed Agents for Amazon Bedrock is now available in beta",
   "published_at": "2026-12-01",
   "date_source": "visible_article_header",
@@ -25,7 +25,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
-  "last_checked_at": "2026-12-04T12:13:48+00:00",
+  "last_checked_at": "2026-12-05T00:39:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

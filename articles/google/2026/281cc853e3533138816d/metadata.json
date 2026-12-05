@@ -1,0 +1,47 @@
+{
+  "id": "281cc853e3533138816d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-05T00:37:37+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides",
+  "published_at": "2026-12-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7931637097738392723",
+  "aliases": [],
+  "feed_published_at": "2026-12-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-05T00:38:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-04",
+  "content_hash": "f8ba319b5562a7cfcc147052b32e915321e1bb812b5b94074a72697e5e351506",
+  "word_count": 578,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html",
+  "last_checked_at": "2026-12-05T00:38:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "eligible customers can now directly open, view, edit, and save client-side encrypted (CSE) Microsoft PowerPoint (.pptx) files in Google Slides"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-05T00:38:53+00:00",
+  "content_updated_at": "2026-12-05T00:38:53+00:00",
+  "path": "articles/google/2026/281cc853e3533138816d",
+  "classification_input_hash": "25dd37ea666c2f03042858467daf0039c1926a1eef979d502b923c24744cdbff"
+}

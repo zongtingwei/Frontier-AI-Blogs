@@ -22,7 +22,7 @@ Developers with AWS Continuum access can bring a finding and the evidence behind
 
 Enterprise customers have asked us to work with AWS to bring their AI projects into production. We’re introducing a joint engineering program to help them do that. AWS and OpenAI are the first cloud provider and AI lab to jointly staff and deliver forward deployed engineering inside the customer’s own environment, helping enterprises put AI into production and drive measurable business results. FDEs from AWS, OpenAI, and OpenAI Deployment Company will work alongside customers to tackle high-value business problems in their own AWS environments, with their data, systems, and controls.
 
-We’re also bringing OpenAI models on-premises to customers’ own data centers through Amazon on Bedrock via AWS AI Factories. AWS deploys and operates the dedicated infrastructure, with inference—including prompts and responses—processed within the customer’s security perimeter. This gives governments and enterprises with strict security, regulatory, or data sovereignty requirements a way to use frontier AI in their own data centers through the same Bedrock APIs they use in AWS Regions.
+We’re also bringing OpenAI models on-premises to customers’ own data centers through Amazon Bedrock via AWS AI Factories. AWS deploys and operates the dedicated infrastructure, with inference—including prompts and responses—processed within the customer’s security perimeter. This gives governments and enterprises with strict security, regulatory, or data sovereignty requirements a way to use frontier AI in their own data centers through the same Bedrock APIs they use in AWS Regions.
 
 Learn more and get started [<u>here</u>](https://openai.com/business/partners/aws/).
 

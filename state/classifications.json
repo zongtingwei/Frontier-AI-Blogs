@@ -9931,31 +9931,37 @@
     }
   },
   "b8087b88cb63ae7fc829": {
-    "input_hash": "0ed0561f255be07402710c9fa9428c1dccce85b6fdee59419989b4da31eb7636",
-    "source_content_hash": "f0714e6b06e3109e944e684da0981ca4986ec422ca3587686d1322166cac53da",
+    "input_hash": "05a68be5b7d5b81003b8f1bffcbfaf852933dbf5bc08c09f24fee05078fd13ba",
+    "source_content_hash": "6fa64c8b813130acbb832b1e7b815389edd013cc346fb5cbc7f21173f71beb34",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:51+00:00",
+    "checked_at": "2026-12-05T00:48:41+00:00",
     "result": {
       "article_id": "b8087b88cb63ae7fc829",
       "tags": [],
       "evidence": {},
-      "reason": "Speculative essay on execution versus ideation in a future economy; AI capability references are hypothetical illustration, not technical model discussion or concrete workflows."
+      "reason": "Speculative economic essay about execution versus ideas in a future AI economy. It discusses civilizational-scale scenarios rather than model technology, capabilities, training, or concrete deployment, so it does not meet the llm bar."
     }
   },
   "e2ed7680c50ae3f074e0": {
-    "input_hash": "f2d46a181f0ca54d03b64671418a321e58596d68e421b9a4d258ca8ea00275da",
-    "source_content_hash": "9299f226c23de18cf0e72e07c12543775055eba4fdf410d4826549869493e424",
+    "input_hash": "98a446a1dd675855f821a5ff279986d8f47768374a7faac1362c6927d77b25cd",
+    "source_content_hash": "1bc33f0535d3abe56a4c3559a0a2fe1c328bc5ba021b85924cac0891eb68fd99",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:51+00:00",
+    "checked_at": "2026-12-05T00:48:41+00:00",
     "result": {
       "article_id": "e2ed7680c50ae3f074e0",
-      "tags": [],
-      "evidence": {},
-      "reason": "Speculative scenarios about how AI might reorganize firms; hypothetical vignettes rather than concrete workflows or substantive technical discussion of models."
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "productive adoption of AI isn't instantaneous. When the models only do a subset of tasks, adoption may be easiest by ground-level employees"
+      },
+      "reason": "Substantial discussion of concrete enterprise adoption and workflows: employees delegating to agents, executives using ChatGPT to parse Slack and documents, monitoring, org restructuring. Organizational/economic analysis of deployment, not model research, so llm excluded."
     }
   },
   "68bd2e32c09542cb22fc": {
@@ -23739,24 +23745,26 @@
     }
   },
   "a577f205a73beafce77a": {
-    "input_hash": "632eb699b5d6d155001092ae1104dc4485dd4ce76b9ba508358b4e541ac35d1b",
-    "source_content_hash": "3c98d4754249b5a67cc491ab56ca9dd833876974f320354130bfba289b200859",
+    "input_hash": "a1a2230160087471eef29bdc6683cba2a120721daf5bd784535869efa80bbcb6",
+    "source_content_hash": "058e9819e735a686cf5184e355f918e1a50d51f1a2ca83f6ec108d72a5cfa008",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-04T02:26:45+00:00",
+    "checked_at": "2026-12-05T00:48:41+00:00",
     "result": {
       "article_id": "a577f205a73beafce77a",
       "tags": [
         "llm",
+        "productivity",
         "life-sciences"
       ],
       "evidence": {
-        "llm": "Users interact with a generalist coordinating agent, and Claude Science’s life sciences plugin includes analysis skills and tools for genomics, single-cell, proteomics, structural biology, cheminformatics, and more.",
-        "life-sciences": "tasks like single-cell RNA sequencing analysis, CRISPR screen design, protein structure prediction, cheminformatics, and more."
+        "llm": "Users interact with a generalist coordinating agent, and Claude Science’s life sciences plugin includes analysis skills and tools for genomics, single-cell, proteomics, structural biology, cheminformatics",
+        "productivity": "It helps you analyze literature and execute multi-step research, produces detailed artifacts, and lets you iteratively refine figures and manuscripts until they’re ready for publication.",
+        "life-sciences": "researchers have worked with Claude Science in beta for tasks like single-cell RNA sequencing analysis, CRISPR screen design, protein structure prediction, cheminformatics"
       },
-      "reason": "Describes a multi-agent AI workbench (specialist agents, reviewer agents, code execution, reproducible artifacts) with detailed biomedical use cases: genomics pipelines, protein structure prediction, drug-target nomination at Manifold Bio, glioma germline epidemiology at UCSF. Life sciences is a central, substantial subject, not incidental."
+      "reason": "Product launch for an agentic research workbench: describes agent orchestration, compute management, and reproducibility (llm), concrete research and manuscript workflows (productivity), and substantial life-sciences capabilities plus case studies in genomics, protein structure, and glioma epidemiology (life-sciences)."
     }
   },
   "0fdcee56178e3cbc065f": {
@@ -40522,21 +40530,22 @@
     }
   },
   "b9840fd67063a36a400d": {
-    "input_hash": "54e4bcaf2b0083de730e99bd73a81f828b404e83a77677aa761b5e1ca19e1e4e",
-    "source_content_hash": "78c0cc735c69d239581ee9afd6022581789c8eec317bcebebcc52e5b9bf9f588",
+    "input_hash": "c2c6ff01f3e4f3014e6ec7c576aa444f69e3678c5cc156eb4d06747004147771",
+    "source_content_hash": "c5a28333dff3af8152376bdabc075df6a4ca08ca54876280e63d4d916a1b67bf",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:42:07+00:00",
+    "checked_at": "2026-12-05T00:48:41+00:00",
     "result": {
       "article_id": "b9840fd67063a36a400d",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "the team uses Codex to turn more ideas into software and ChatGPT to simplify daily operations"
+        "productivity": "the team uses Codex to turn more ideas into software and ChatGPT to simplify daily operations. Monthly engineering output is up 25% across the team"
       },
-      "reason": "Customer story with concrete workflows: Codex prototyping/engineering acceleration and ChatGPT daily operational reports. No model research or life sciences. Unchanged."
+      "reason": "Customer story about coding workflows with Codex (prototyping, CLI, GitHub review) and daily operational uses of ChatGPT. Model versions are named only incidentally; the focus is practical adoption and output gains, not model technology."
     }
   },
   "f01dd809dd4b1b5f3e70": {
@@ -85224,18 +85233,18 @@
     }
   },
   "c44e7f2bbc49ceca54e9": {
-    "input_hash": "59a3762261f6758a22df00437a3c38525a0f2d77c67ada06cc827a25035ce12b",
-    "source_content_hash": "966318d86d10101e2b9857f2407aa2a35bc16c4f8df99eaef4ee7952b2b2159f",
-    "model": "authorized logged-in Codex CLI",
+    "input_hash": "fcf5f248f3046ab39d91d63145bcd364c8d394875885d26230a393f3d9da4092",
+    "source_content_hash": "78d3f5d7516e9933a193d7b9f45f42963e3a931e91ce0a0ce1ce12819b10315d",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T11:27:26+00:00",
+    "checked_at": "2026-12-05T00:48:41+00:00",
     "result": {
       "article_id": "c44e7f2bbc49ceca54e9",
       "tags": [],
       "evidence": {},
-      "reason": "Covers post-quantum cryptography migration and threats to encryption and digital signatures. It does not substantively cover models, productivity workflows or life sciences."
+      "reason": "Post-quantum cryptography migration timeline. Quantum computing security and NIST standards, with no language/foundation model content, productivity workflows, or life-sciences subject."
     }
   },
   "d6b697f0dd0c282757e9": {
@@ -195869,22 +195878,22 @@
     }
   },
   "0578a492dd719d534746": {
-    "input_hash": "72af1140b5a90ebb8049db97becde66fc7a57341cd667e032b41d81ab3a4168a",
-    "source_content_hash": "b20f7c8de33f3627bc39da17a1d721667a214f322514a8d56769467b5b20b65d",
+    "input_hash": "152cb71cab503f0164ffd9337423c5208153b9e7bfe588f0ba81c40704ecfa7a",
+    "source_content_hash": "1b41bf9dced93276df3f51b6e8b0b813b73384980b08007a93c138271cd560ca",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-04T02:26:45+00:00",
+    "checked_at": "2026-12-05T00:48:41+00:00",
     "result": {
       "article_id": "0578a492dd719d534746",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "AWS Continuum for code vulnerabilities is now generally available in Daybreak. Teams can use it to prioritize vulnerabilities and test fixes before shipping them."
+        "productivity": "Developers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. When Continuum proposes a patch, the developer can adapt it to the affected code"
       },
-      "reason": "Primarily a partnership/distribution and deployment announcement (Bedrock, credits, marketplace, FDE program, on-prem). It does include concrete security workflows — vulnerability triage, patching via Codex, red teaming — supporting productivity, but model technology itself is not substantively discussed, so llm is excluded."
+      "reason": "Partnership announcement but with substantive concrete workflows: security teams red teaming with Cyber models, vulnerability prioritization and patching via Codex, on-premises deployment. It is deployment/use rather than substantive model research, so llm excluded."
     }
   },
   "78c71abb22e8c65f823c": {
@@ -202234,6 +202243,196 @@
         "productivity": "Step away from a long conversation in the terminal and Claude Code acts before the cache runs out."
       },
       "reason": "The article substantively describes automatic context compaction for an LLM-based coding agent, including token thresholds and prompt-cache expiry. It also gives concrete configuration and disabling instructions for a terminal-based development workflow."
+    }
+  },
+  "a08f84abab93e0c85dcf": {
+    "input_hash": "ebd150451f2de670dead17b87e27874627a4c1c802f7160ee9c38799275b1ae6",
+    "source_content_hash": "17a0f81bb3836d084d1d27721fd1ebb9ec953776c5ffa6914a29b266f7014eae",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:30+00:00",
+    "result": {
+      "article_id": "a08f84abab93e0c85dcf",
+      "tags": [],
+      "evidence": {},
+      "reason": "Google account security incident and recovery process. Gemini/Antigravity are mentioned only to deny involvement; no substantive model technology, productivity workflow, or life sciences content."
+    }
+  },
+  "23dd1413b3689259fa44": {
+    "input_hash": "4b03ee720535ff5a27cc04d593d553b2761ca765fabfd10b90ca55f7a3f3c1b2",
+    "source_content_hash": "a1ecde6a4002ab0bf2c29d6f29231c0b4c4e1e38dd125bcfbcbc30bcc079f9dc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:30+00:00",
+    "result": {
+      "article_id": "23dd1413b3689259fa44",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Real-time speech translation in Google Meet is upgrading to Gemini 4 Live Translate, our latest real-time speech-to-speech translation model.",
+        "productivity": "Google Meet now creates a short video recap for meetings when recording and Take notes for me are active."
+      },
+      "reason": "Workspace feature roundup centered on workplace meeting/document tools, including a new Gemini speech-to-speech translation model (multimodal model technology) among general office productivity features."
+    }
+  },
+  "0567bee2bb9ee3d619e4": {
+    "input_hash": "10302ffd33e305832022cd642e71c8b12fb0611748bada2e31179b22151eae92",
+    "source_content_hash": "a1c9fa0c8140e0657d089d5cc3be4b9f5bef9231a79b0590fdcd6ee15038c6de",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:30+00:00",
+    "result": {
+      "article_id": "0567bee2bb9ee3d619e4",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Use a form as the starting point for business processes such as vendor onboarding, document requests, or project submissions"
+      },
+      "reason": "Concrete Google Forms/shared drives workflow change for collecting business documents and intake processes; no model technology or life sciences content."
+    }
+  },
+  "281cc853e3533138816d": {
+    "input_hash": "25dd37ea666c2f03042858467daf0039c1926a1eef979d502b923c24744cdbff",
+    "source_content_hash": "f8ba319b5562a7cfcc147052b32e915321e1bb812b5b94074a72697e5e351506",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:30+00:00",
+    "result": {
+      "article_id": "281cc853e3533138816d",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "eligible customers can now directly open, view, edit, and save client-side encrypted (CSE) Microsoft PowerPoint (.pptx) files in Google Slides"
+      },
+      "reason": "Enterprise document editing and encryption interoperability feature for office workflows; no substantive model/agent technology or life sciences content."
+    }
+  },
+  "9acd1896ca5f2b916dd9": {
+    "input_hash": "c2fc9bab7373e2e241a13490f79fb30bf6d277dec6d4c4181c60949a3d5e9998",
+    "source_content_hash": "ebcaba35bd4ee34d9253ebcb07a05d7e5be4b8ec3b231b08c17cf17be07f7398",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:31+00:00",
+    "result": {
+      "article_id": "9acd1896ca5f2b916dd9",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios."
+      },
+      "reason": "Re-reviewed the full article. It is a technical alignment/safety evaluation of Claude language models, comparing text-only versus embodied (simulated robot) behavior, covering evaluations, failure modes, harness design, and layered safety mitigations — squarely within llm. Productivity does not apply: no workplace workflow or deployment guidance is a focus. Life-sciences does not apply: the hearing-aid and care-home scenarios are household/robot-safety test cases, not substantive biomedical research or healthcare content; the centrifuge is a lab-safety scenario, not molecular science."
+    }
+  },
+  "5c1e9b70c7f53e5c1f66": {
+    "input_hash": "c6a2b74fd3b9e227e76aefa714d3384aa1c6a2155739e0502d18adbbdc6b723c",
+    "source_content_hash": "a743a1e707d6870d2cb3ee1d650de6f216527cb8c958c22ecdb2cddc2b1664ed",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:32+00:00",
+    "result": {
+      "article_id": "5c1e9b70c7f53e5c1f66",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "ChatGPT Ads offered a way to introduce the product while people are exploring how to improve their document workflows"
+      },
+      "reason": "Customer story about advertising campaign setup, pixel/event quality optimization, and lowering CPA for a document tool; marketing workflows, not model research or biology."
+    }
+  },
+  "7dd96501f27b5a89d487": {
+    "input_hash": "f2489b42b54461245a5a5409b8d705f298c46d9231a4353d2a89f7d769484cfc",
+    "source_content_hash": "89c3d1cd91d53e8dd40799f1efe83fa9cdedb0dbcd21796770c7f09ca9db1f3b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:32+00:00",
+    "result": {
+      "article_id": "7dd96501f27b5a89d487",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work"
+      },
+      "reason": "Partnership/procurement announcement, but it substantively details concrete government work uses: document review, budgeting, translation drafting, and unclaimed-property searches; no model technology or biomedical content."
+    }
+  },
+  "d5586bff1aad9fb6a4c5": {
+    "input_hash": "18bdee1c7be6998e39246bd8fd5037e8165f74dd883a60b91d62e1c68376428e",
+    "source_content_hash": "9e591dd442af980eb56af99dfef7d05608f9122557b92d538353bde15fe2d3cc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:32+00:00",
+    "result": {
+      "article_id": "d5586bff1aad9fb6a4c5",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "building an agent harness, the software around a model that manages how it uses tools and carries out tasks",
+        "productivity": "Codex delegated work to sub-agents that produced the pull requests in parallel"
+      },
+      "reason": "Covers agent-harness architecture, Codex app server, MCP, and agentic sub-agent workflows (llm) plus a concrete internal coding platform and employee work acceleration (productivity)."
+    }
+  },
+  "a01aee818330be8c2154": {
+    "input_hash": "426a1e47b7bf9c0794487bcc4836bf4843b4dc10e7de3c578e54cfb50b2eb021",
+    "source_content_hash": "4b74fdbf8e79238f6e545278c95a1a494d6cae3d79c1f76faceec4b43f62837a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:32+00:00",
+    "result": {
+      "article_id": "a01aee818330be8c2154",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Pretraining loss (often expressed as “perplexity”) measures the ability of raw pretrained LLMs to compress information in text."
+      },
+      "reason": "Deep technical discussion of pretraining loss curves, RL training, capability benchmarking, gaming/Goodharting metrics, and alignment/monitorability of frontier language models; no productivity or life-sciences subject."
+    }
+  },
+  "0c0cc3fbc6d8b474cafa": {
+    "input_hash": "4b092d7a951f7a8fefa68361c89716d587487632938f6b72afb9767e9bb3a644",
+    "source_content_hash": "27089762f5b579f85816fa52ec7749859b4fb428ecf37db5e2300ae90f6c71c3",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-05T00:48:32+00:00",
+    "result": {
+      "article_id": "0c0cc3fbc6d8b474cafa",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Your organization's endpoint can use a file's details, Microsoft sensitivity label, or content to allow or deny it before Claude stores it"
+      },
+      "reason": "Changelog describing Claude inference hooks endpoint configuration for file checks—a technical deployment/administration feature of the model, not a use-case story or biomedical topic."
     }
   }
 }

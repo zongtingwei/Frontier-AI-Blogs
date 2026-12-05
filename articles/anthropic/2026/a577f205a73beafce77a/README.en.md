@@ -4,14 +4,14 @@
 
 Published: 2026-06-30
 
-Anthropic announced the beta of Claude Science, an AI workbench that integrates literature analysis, code execution, figure and manuscript generation, and database queries in one research environment, with outputs accompanied by auditable code and environment records for reproducibility. It runs on local machines, Anthropic cloud, lab Linux servers, HPC, or users' own clusters, includes domain plugins (genomics, single-cell, proteomics, cheminformatics), and a reviewer agent that checks citations and calculations. Case studies include Manifold Bio's target screening, the Allen Institute's multi-agent review workflow (previously taking about two years, now about 10 reviews), and UCSF's glioma germline variant analysis (about one-tenth the original time, independently verified).
+Anthropic's blog introduces Claude Science, a beta AI workbench for scientists that integrates literature analysis, code execution, figure and manuscript generation, and outputs results with auditable histories. It includes built-in analysis skills and expert agents for genomics, single-cell, proteomics, structural biology, and cheminformatics, can run code on local machines, Anthropic cloud, HPC, or users' own clusters, and uses a reviewer agent to check citations and computational errors. Examples cited: Manifold Bio used it to screen tissue-targeting candidates; the Allen Institute's Jérôme Lecoq built a multi-agent review pipeline with about 20 custom skills (reviews that previously took two years, with about 10 reviews now produced); and UCSF's Stephen Francis reports germline variant analysis time cut to about one-tenth, independently verified by his team.
 
 ## Practical use
 
-Readers learn the workbench's core features (reproducible outputs, compute hosting, queries across sources like UniProt, PDB, and Ensembl, custom pipelines saved as skills), availability (beta for Pro/Max/Ultra/Team/Enterprise), and discounted Team plans for academic institutions and nonprofit labs.
+Readers can learn the workbench's architecture (reproducible figures, compute management, multi-source queries, custom workflows savable as skills), beta subscription availability (Pro/Max/Ultra/Team/Enterprise), and Team plan discounts for academic labs, to evaluate adoption in lab analysis workflows.
 
 ## Evidence and limitations
 
-The product is in beta; features and availability are subject to official updates. Efficiency figures in user cases (e.g., two years reduced to about one-tenth the time) are user-reported; the UCSF case says the team independently verified results, but the post does not disclose verification details, and no general guarantee of analytical correctness is implied.
+Product information comes from Anthropic's own announcement and the product is in beta, so features may change with feedback. Efficiency claims (reviews cut from two years, ~10x faster analysis) are user-reported; the UCSF case was independently verified by the user, but all are specific-task, small-sample cases, not general benchmarks.
 
 [Source](https://www.anthropic.com/news/claude-science-ai-workbench)

@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 880 篇中文摘要。
+共 881 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 446 |
+| [2026](#2026) | 447 |
 | [2025](#2025) | 99 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,7 +17,7 @@
 ## 2026
 
 <details>
-<summary>查看 446 篇博客</summary>
+<summary>查看 447 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 5 篇</summary>
@@ -407,11 +407,12 @@
 </details>
 
 <details>
-<summary><strong>2026-06（1–25 / 44）</strong> · 25 篇</summary>
+<summary><strong>2026-06（1–25 / 45）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;06&#8209;30 | [循环工程：智能体工作循环入门](../../../articles/anthropic/2026/d0bdb0a44331be9cadef/README.md) | [↗](https://claude.com/resources/articles/getting-started-with-loops) |
+| 2026&#8209;06&#8209;30 | [Claude Science：面向科学家的 AI 工作台（Beta 上线）](../../../articles/anthropic/2026/a577f205a73beafce77a/README.md) | [↗](https://www.anthropic.com/news/claude-science-ai-workbench) |
 | 2026&#8209;06&#8209;30 | [Claude Science 研究应用推出测试版](../../../articles/anthropic/2026/5a251afc448ff2de1c0d/README.md) | [↗](https://claude.com/changelog/claude-science-beta) |
 | 2026&#8209;06&#8209;30 | [Claude Desktop 推出 Linux 测试版](../../../articles/anthropic/2026/4bb23473cbbabc2bf226/README.md) | [↗](https://claude.com/changelog/claude-desktop-linux-beta) |
 | 2026&#8209;06&#8209;29 | [Claude apps gateway 提供自托管 Claude Code 云部署控制面](../../../articles/anthropic/2026/f741799dee14d763f53a/README.md) | [↗](https://claude.com/changelog/claude-apps-gateway) |
@@ -435,15 +436,15 @@
 | 2026&#8209;06&#8209;17 | [Anthropic 开设首尔办公室并公布韩国 AI 生态合作](../../../articles/anthropic/2026/47e96fb85bcbcad48e72/README.md) | [↗](https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem) |
 | 2026&#8209;06&#8209;17 | [Claude Opus 4.8 Build Day 黑客松获奖项目介绍](../../../articles/anthropic/2026/11d72999a576c5f40960/README.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon) |
 | 2026&#8209;06&#8209;16 | [智能体编程中的人机分工与领域知识价值](../../../articles/anthropic/2026/a6ebb163a6c3bf175c39/README.md) | [↗](https://www.anthropic.com/research/claude-code-expertise) |
-| 2026&#8209;06&#8209;15 | [认识 Built with Opus 4.7 Claude Code 黑客松获奖项目](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) |
 
 </details>
 
 <details>
-<summary><strong>2026-06（26–44 / 44）</strong> · 19 篇</summary>
+<summary><strong>2026-06（26–45 / 45）</strong> · 20 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;06&#8209;15 | [认识 Built with Opus 4.7 Claude Code 黑客松获奖项目](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) |
 | 2026&#8209;06&#8209;12 | [Claude 支持选中草稿段落原地编辑](../../../articles/anthropic/2026/c3483b51151ab1c01e44/README.md) | [↗](https://claude.com/changelog/edit-drafts-in-place) |
 | 2026&#8209;06&#8209;12 | [TCS 与 Anthropic 合作，将 Claude 引入受监管行业](../../../articles/anthropic/2026/7f42ae0d5b44a6eff498/README.md) | [↗](https://www.anthropic.com/news/tcs-anthropic-partnership) |
 | 2026&#8209;06&#8209;11 | [DXC 计划将 Claude 集成到银行、航空等受监管行业的核心系统](../../../articles/anthropic/2026/bf5c018b2741ad1d6647/README.md) | [↗](https://www.anthropic.com/news/dxc-anthropic-alliance) |

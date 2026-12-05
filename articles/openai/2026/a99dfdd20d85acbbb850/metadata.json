@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-26T12:37:52.784Z",
+  "sitemap_lastmod": "2026-12-04T21:08:40.856Z",
   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
   "published_at": "2026-11-13",
   "feed_published_at": "2026-11-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-27T02:30:23+00:00",
+  "last_attempt_at": "2026-12-05T00:39:08+00:00",
   "last_error": null,
   "path": "articles/openai/2026/a99dfdd20d85acbbb850",
   "modified_at": null,
@@ -37,7 +37,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/business/customer-stories/shield",
-  "last_checked_at": "2026-11-27T02:30:24+00:00",
+  "last_checked_at": "2026-12-05T00:39:12+00:00",
   "etag": null,
   "http_last_modified": null,
   "tags": [

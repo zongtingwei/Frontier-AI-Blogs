@@ -69,9 +69,3 @@ Gondola reports that company revenue has more than doubled year over year, with 
 Looking ahead, Gondola wants AI to help complete more of the work that connects companies and creatives. For Programs, that could mean reducing the coordination involved in finding talent, managing budgets and approvals, handling contracts, and getting people paid.
 
 Gondola aims to keep expanding what its small team can deliver to advance its founding mission: helping creatives get credit for their work and turn it into their next opportunity.
-
-## OpenAI \<3 startups
-
-## Keep reading
-
-[View all](https://openai.com/news/)

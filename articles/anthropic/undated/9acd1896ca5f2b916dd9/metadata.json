@@ -1,0 +1,260 @@
+{
+  "id": "9acd1896ca5f2b916dd9",
+  "source": "alignment",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-05T00:35:56+00:00",
+  "url": "https://alignment.anthropic.com/2026/hhh-robots",
+  "discovered_via": [
+    "https://alignment.anthropic.com/"
+  ],
+  "title": "Helpful, Honest, and Harmless Robots",
+  "aliases": [],
+  "last_attempt_at": "2026-12-05T00:38:53+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://alignment.anthropic.com/2026/hhh-robots",
+  "description": null,
+  "author": null,
+  "resources": [
+    "http://www.us-robotics.us/reports/CCC%20Report.pdf",
+    "https://alignment.anthropic.com/",
+    "https://arxiv.org/abs/1606.06565",
+    "https://arxiv.org/abs/1712.05474",
+    "https://arxiv.org/abs/2112.00861",
+    "https://arxiv.org/abs/2203.02155",
+    "https://arxiv.org/abs/2204.05862",
+    "https://arxiv.org/abs/2204.11918",
+    "https://arxiv.org/abs/2206.13353",
+    "https://arxiv.org/abs/2209.07753",
+    "https://arxiv.org/abs/2212.08051",
+    "https://arxiv.org/abs/2307.14535",
+    "https://arxiv.org/abs/2310.01361",
+    "https://arxiv.org/abs/2401.12963",
+    "https://arxiv.org/abs/2410.13691",
+    "https://arxiv.org/abs/2503.08663",
+    "https://arxiv.org/abs/2511.14759",
+    "https://arxiv.org/abs/2602.11337",
+    "https://arxiv.org/abs/2609.24170",
+    "https://autolab.berkeley.edu/assets/publications/media/GOFE-Can-Close-the-100000-Year-Robot-Data-Gap-Science-Robotics-Aug-2025-scirobotics.aea7390.pdf",
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://doi.org/10.1007/s12369-010-0073-8",
+    "https://doi.org/10.1109/HRI.2013.6483603",
+    "https://doi.org/10.1109/IROS.2012.6386109",
+    "https://doi.org/10.1109/MRA.2007.339604",
+    "https://doi.org/10.1109/TAC.2016.2638961",
+    "https://doi.org/10.1109/THMS.2019.2904558",
+    "https://doi.org/10.1126/science.1121448",
+    "https://doi.org/10.1126/science.aat8414",
+    "https://doi.org/10.1177/0018720811417254",
+    "https://doi.org/10.1177/0278364909343970",
+    "https://doi.org/10.1177/027836498600500106",
+    "https://doi.org/10.1561/2300000052",
+    "https://doi.org/10.1613/jair.1.11222",
+    "https://doi.org/10.3389/frvir.2020.561558",
+    "https://huggingface.co/datasets/nvidia/simready-assets",
+    "https://ijcai.org/Proceedings/73/Papers/013.pdf",
+    "https://intelligence.org/files/PredictingAI.pdf",
+    "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf",
+    "https://nistep.repo.nii.ac.jp/record/4320/files/NISTEP-NR025-FullE.pdf",
+    "https://nistep.repo.nii.ac.jp/record/4414/files/NISTEP-NR097-FullJ.pdf",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
+    "https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/",
+      "label": "Alignment Science Blog"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.12963",
+      "label": "AutoRT: Embodied foundation models for large scale orchestration of robotic agents"
+    },
+    {
+      "url": "https://doi.org/10.1109/TAC.2016.2638961",
+      "label": "Control barrier function based quadratic programs for safety critical systems"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "label": "Concrete problems in AI safety"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf",
+      "label": "System Card: Claude Haiku 5.5"
+    },
+    {
+      "url": "https://intelligence.org/files/PredictingAI.pdf",
+      "label": "How we're predicting AI – or failing to"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.00861",
+      "label": "A general language assistant as a laboratory for alignment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.05862",
+      "label": "Training a helpful and harmless assistant with reinforcement learning from human feedback"
+    },
+    {
+      "url": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf",
+      "label": "International AI Safety Report 2026"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.aat8414",
+      "label": "Trends and challenges in robot manipulation"
+    },
+    {
+      "url": "http://www.us-robotics.us/reports/CCC%20Report.pdf",
+      "label": "A roadmap for service robotics"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.13353",
+      "label": "Is power-seeking AI an existential risk?"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.08051",
+      "label": "Objaverse: A universe of annotated 3D objects"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.11918",
+      "label": "Google Scanned Objects: A high-quality dataset of 3D scanned household items"
+    },
+    {
+      "url": "https://doi.org/10.1109/HRI.2013.6483603",
+      "label": "Legibility and predictability of robot motion"
+    },
+    {
+      "url": "https://ijcai.org/Proceedings/73/Papers/013.pdf",
+      "label": "Forecasting and assessing the impact of artificial intelligence on society"
+    },
+    {
+      "url": "https://autolab.berkeley.edu/assets/publications/media/GOFE-Can-Close-the-100000-Year-Robot-Data-Gap-Science-Robotics-Aug-2025-scirobotics.aea7390.pdf",
+      "label": "Good old-fashioned engineering can close the 100,000-year “data gap” in robotics"
+    },
+    {
+      "url": "https://doi.org/10.3389/frvir.2020.561558",
+      "label": "The Rocketbox library and the utility of freely available rigged avatars"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
+      "label": "Frontier Safety Framework, version 3.1"
+    },
+    {
+      "url": "https://doi.org/10.1613/jair.1.11222",
+      "label": "Viewpoint: When will AI exceed human performance? Evidence from AI experts"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.14535",
+      "label": "Scaling up and distilling down: Language-guided robot skill acquisition"
+    },
+    {
+      "url": "https://doi.org/10.1177/0278364909343970",
+      "label": "Requirements for safe robots: Measurements, analysis and new insights"
+    },
+    {
+      "url": "https://doi.org/10.1177/0018720811417254",
+      "label": "A meta-analysis of factors affecting trust in human-robot interaction"
+    },
+    {
+      "url": "https://doi.org/10.1109/THMS.2019.2904558",
+      "label": "Evaluating fluency in human-robot collaboration"
+    },
+    {
+      "url": "https://doi.org/10.1109/MRA.2007.339604",
+      "label": "Challenges for robot manipulation in human environments"
+    },
+    {
+      "url": "https://doi.org/10.1177/027836498600500106",
+      "label": "Real-time obstacle avoidance for manipulators and mobile robots"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.11337",
+      "label": "MolmoSpaces: A large-scale open ecosystem for robot navigation and manipulation"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.05474",
+      "label": "AI2-THOR: An interactive 3D environment for visual AI"
+    },
+    {
+      "url": "https://doi.org/10.1561/2300000052",
+      "label": "A survey of methods for safe human-robot interaction"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.07753",
+      "label": "Code as policies: Language model programs for embodied control"
+    },
+    {
+      "url": "https://nistep.repo.nii.ac.jp/record/4320/files/NISTEP-NR025-FullE.pdf",
+      "label": "The fifth technology forecast survey: Future technology in Japan"
+    },
+    {
+      "url": "https://nistep.repo.nii.ac.jp/record/4414/files/NISTEP-NR097-FullJ.pdf",
+      "label": "The 8th science and technology foresight survey: Delphi analysis"
+    },
+    {
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "label": "NVIDIA SimReady assets"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "label": "Preparedness Framework, version 2"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.02155",
+      "label": "Training language models to follow instructions with human feedback"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.14759",
+      "label": "π * 0.6 : A VLA that learns from experience"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13691",
+      "label": "Jailbreaking LLM-controlled robots"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.08663",
+      "label": "Generating robot constitutions & benchmarks for semantic safety"
+    },
+    {
+      "url": "https://doi.org/10.1109/IROS.2012.6386109",
+      "label": "MuJoCo: A physics engine for model-based control"
+    },
+    {
+      "url": "https://doi.org/10.1007/s12369-010-0073-8",
+      "label": "Acting deceptively: Providing robots with the capacity for deception"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.01361",
+      "label": "GenSim: Generating robotic simulation tasks via large language models"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.1121448",
+      "label": "Altruistic helping in human infants and young chimpanzees"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.24170",
+      "label": "An unexpected robot policy: Early evaluations of GPT-6 Astra on RoboDojo and beyond"
+    }
+  ],
+  "language": "und",
+  "content_hash": "ebcaba35bd4ee34d9253ebcb07a05d7e5be4b8ec3b231b08c17cf17be07f7398",
+  "word_count": 25457,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://alignment.anthropic.com/2026/hhh-robots",
+  "last_checked_at": "2026-12-05T00:38:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We stress-test the alignment and safety of the five latest generally available Claude models across six everyday scenarios."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-05T00:38:57+00:00",
+  "content_updated_at": "2026-12-05T00:38:57+00:00",
+  "path": "articles/anthropic/undated/9acd1896ca5f2b916dd9",
+  "classification_input_hash": "c2fc9bab7373e2e241a13490f79fb30bf6d277dec6d4c4181c60949a3d5e9998"
+}

@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**673 blog posts** · English summaries and archived originals
+**677 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 403 |
+| [2026](#2026) | 407 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
@@ -21,13 +21,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 403 blog posts</summary>
+<summary>View 407 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 11 blog posts</summary>
+<summary><strong>2026-12</strong> · 14 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;04 | [Sierra completes 3 months of work in 2 days with Codex](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.en.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) | [Chinese](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) |
+| 2026&#8209;12&#8209;04 | [Expanding AI access for California&#x27;s public servants](../../../articles/openai/2026/7dd96501f27b5a89d487/README.en.md) | [↗](https://openai.com/index/expanding-ai-access-california-government) | [Chinese](../../../articles/openai/2026/7dd96501f27b5a89d487/README.md) |
+| 2026&#8209;12&#8209;04 | [Leadtech scales a new acquisition channel with ChatGPT Ads](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.en.md) | [↗](https://openai.com/ads/customers/leadtech) | [Chinese](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md) |
 | 2026&#8209;12&#8209;03 | [Omnilux sees early signs of new-customer lift with ChatGPT Ads](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.en.md) | [↗](https://openai.com/ads/customers/omnilux) | [Chinese](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) |
 | 2026&#8209;12&#8209;03 | [Intuit and OpenAI build NightFalcon to secure complex workflows](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.en.md) | [↗](https://openai.com/business/customer-stories/intuit) | [Chinese](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.md) |
 | 2026&#8209;12&#8209;03 | [Pillsbury is rethinking access to its collective legal knowledge](../../../articles/openai/2026/3e66faa090f5761e701a/README.en.md) | [↗](https://openai.com/business/customer-stories/pillsbury) | [Chinese](../../../articles/openai/2026/3e66faa090f5761e701a/README.md) |
@@ -38,7 +41,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;02 | [GoDaddy customer story: using OpenAI Daybreak to assist security testing and code review](../../../articles/openai/2026/29451cfad35c65c6713a/README.en.md) | [↗](https://openai.com/business/customer-stories/godaddy) | [Chinese](../../../articles/openai/2026/29451cfad35c65c6713a/README.md) |
 | 2026&#8209;12&#8209;02 | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.en.md) | [↗](https://openai.com/index/expanding-our-salesforce-partnership) | [Chinese](../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.md) |
 | 2026&#8209;12&#8209;02 | [Bringing Dots to More People in ChatGPT](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.en.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) | [Chinese](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) |
-| 2026&#8209;12&#8209;01 | [OpenAI and AWS Expand Partnership at re:Invent: Cyber Models on Bedrock and Security Tooling Integration](../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../articles/openai/2026/0578a492dd719d534746/README.md) |
+| 2026&#8209;12&#8209;01 | [OpenAI and AWS expand partnership at re:Invent](../../../articles/openai/2026/0578a492dd719d534746/README.en.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) | [Chinese](../../../articles/openai/2026/0578a492dd719d534746/README.md) |
 
 </details>
 
@@ -128,12 +131,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10 (1–25 / 51)</strong> · 25 blog posts</summary>
+<summary><strong>2026-10 (1–25 / 52)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;10&#8209;29 | [How Ropes &amp; Gray is developing AI for transactional diligence](../../../articles/openai/2026/d948735545c20cf30721/README.en.md) | [↗](https://openai.com/index/ropes-gray-ai-diligence) | [Chinese](../../../articles/openai/2026/d948735545c20cf30721/README.md) |
 | 2026&#8209;10&#8209;29 | [Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot](../../../articles/openai/2026/85f94c0fe8f02a81789b/README.en.md) | [↗](https://openai.com/index/credit-saison) | [Chinese](../../../articles/openai/2026/85f94c0fe8f02a81789b/README.md) |
+| 2026&#8209;10&#8209;28 | [The Future of the Firm: Three Ways AI Enters Organizational Structures](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.en.md) | [↗](https://openai.com/index/the-future-of-the-firm) | [Chinese](../../../articles/openai/2026/e2ed7680c50ae3f074e0/README.md) |
 | 2026&#8209;10&#8209;28 | [OpenAI and ServiceNow expand partnership across enterprise workflows](../../../articles/openai/2026/a395c7da350b5086cc15/README.en.md) | [↗](https://openai.com/index/openai-servicenow-partnership-expansion) | [Chinese](../../../articles/openai/2026/a395c7da350b5086cc15/README.md) |
 | 2026&#8209;10&#8209;28 | [Legora is building the agentic operating system for legal work](../../../articles/openai/2026/709cc8e2bd467b791689/README.en.md) | [↗](https://openai.com/index/legora) | [Chinese](../../../articles/openai/2026/709cc8e2bd467b791689/README.md) |
 | 2026&#8209;10&#8209;28 | [Evernote turns AI-driven discovery into paid subscriptions](../../../articles/openai/2026/16681fd606d5f6994d06/README.en.md) | [↗](https://openai.com/ads/customers/evernote) | [Chinese](../../../articles/openai/2026/16681fd606d5f6994d06/README.md) |
@@ -156,15 +160,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;20 | [Franchisee reconciles cash in 94% less time with ChatGPT Work](../../../articles/openai/2026/1725d137aa3debc0d8ae/README.en.md) | [↗](https://openai.com/index/ted-taylor-restaurant) | [Chinese](../../../articles/openai/2026/1725d137aa3debc0d8ae/README.md) |
 | 2026&#8209;10&#8209;19 | [Advancing coding in low-resource programming languages](../../../articles/openai/2026/1dbe22633003a2af4fdd/README.en.md) | [↗](https://openai.com/index/low-resource-programming-languages) | [Chinese](../../../articles/openai/2026/1dbe22633003a2af4fdd/README.md) |
 | 2026&#8209;10&#8209;16 | [How Localiza reorganized work around generative AI](../../../articles/openai/2026/d3b9ba6f7bd01af06315/README.en.md) | [↗](https://openai.com/index/localiza-generative-ai) | [Chinese](../../../articles/openai/2026/d3b9ba6f7bd01af06315/README.md) |
-| 2026&#8209;10&#8209;16 | [Benefit Street Partners answers questions faster with Codex](../../../articles/openai/2026/b6756c0a180ee554226c/README.en.md) | [↗](https://openai.com/index/benefit-street-partners) | [Chinese](../../../articles/openai/2026/b6756c0a180ee554226c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-10 (26–50 / 51)</strong> · 25 blog posts</summary>
+<summary><strong>2026-10 (26–50 / 52)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;10&#8209;16 | [Benefit Street Partners answers questions faster with Codex](../../../articles/openai/2026/b6756c0a180ee554226c/README.en.md) | [↗](https://openai.com/index/benefit-street-partners) | [Chinese](../../../articles/openai/2026/b6756c0a180ee554226c/README.md) |
 | 2026&#8209;10&#8209;16 | [Stack Overflow for Agents triples signups with ChatGPT plugin](../../../articles/openai/2026/9e63539289a31c8631b6/README.en.md) | [↗](https://openai.com/index/stack-overflow-chatgpt-plugin) | [Chinese](../../../articles/openai/2026/9e63539289a31c8631b6/README.md) |
 | 2026&#8209;10&#8209;16 | [How Itaú is building generative AI for its entire customer base](../../../articles/openai/2026/9732b2763df5a67ab945/README.en.md) | [↗](https://openai.com/index/itau-generative-ai) | [Chinese](../../../articles/openai/2026/9732b2763df5a67ab945/README.md) |
 | 2026&#8209;10&#8209;16 | [How Grupo Boticário uses AI to strengthen human connections](../../../articles/openai/2026/86dbfdb5b436c283839e/README.en.md) | [↗](https://openai.com/index/grupo-boticario) | [Chinese](../../../articles/openai/2026/86dbfdb5b436c283839e/README.md) |
@@ -189,15 +193,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;06 | [Atlassian and OpenAI expand partnership to turn enterprise knowledge into action](../../../articles/openai/2026/2896758265cec81d9589/README.en.md) | [↗](https://openai.com/index/atlassian-partnership) | [Chinese](../../../articles/openai/2026/2896758265cec81d9589/README.md) |
 | 2026&#8209;10&#8209;02 | [A Practical Guide to the GPT-6 Model Family](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.en.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) | [Chinese](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) |
 | 2026&#8209;10&#8209;02 | [Chatham scales its capital markets expertise with OpenAI](../../../articles/openai/2026/882596cbc7639eb42bf2/README.en.md) | [↗](https://openai.com/index/chatham-financial) | [Chinese](../../../articles/openai/2026/882596cbc7639eb42bf2/README.md) |
-| 2026&#8209;10&#8209;01 | [How Albertsons Companies is reimagining retail from the inside out](../../../articles/openai/2026/637d3dfa247fa816a4c4/README.en.md) | [↗](https://openai.com/index/albertsons-reimagining-retail) | [Chinese](../../../articles/openai/2026/637d3dfa247fa816a4c4/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-10 (51–51 / 51)</strong> · 1 blog post</summary>
+<summary><strong>2026-10 (51–52 / 52)</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;10&#8209;01 | [How Albertsons Companies is reimagining retail from the inside out](../../../articles/openai/2026/637d3dfa247fa816a4c4/README.en.md) | [↗](https://openai.com/index/albertsons-reimagining-retail) | [Chinese](../../../articles/openai/2026/637d3dfa247fa816a4c4/README.md) |
 | 2026&#8209;10&#8209;01 | [The Den frees up 10-15 hours a week to grow with ChatGPT Work](../../../articles/openai/2026/2167384f51e2a4466793/README.en.md) | [↗](https://openai.com/index/the-den-family-social) | [Chinese](../../../articles/openai/2026/2167384f51e2a4466793/README.md) |
 
 </details>

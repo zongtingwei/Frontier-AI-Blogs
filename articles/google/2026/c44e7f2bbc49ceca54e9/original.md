@@ -6,6 +6,8 @@ Source: https://blog.google/innovation-and-ai/technology/safety-security/cryptog
 
 ![A lock and key in front of a web](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/post-quantum_cryptography_migrati.width-200.format-webp.webp) 
 
+**Update, December 4:** Following [our joint statement](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/) supporting new U.S. government guidance on post-quantum cryptography, Google Cloud provided an update on the current state and how to prepare now. [Read more on the Google Cloud blog](https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now?e=48754805).
+
 Google’s introducing a 2029 timeline to secure the quantum era with post-quantum cryptography (PQC) migration.
 
 Last month, [we called to secure the quantum era](https://blog.google/innovation-and-ai/technology/safety-security/the-quantum-era-is-coming-are-we-ready-to-secure-it/) before a future quantum computer can break current encryption. This new timeline reflects migration needs for the PQC era in light of progress on quantum computing [hardware development](https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/), [quantum error correction](https://www.nature.com/articles/s41586-024-08449-y), and [quantum factoring resource estimates](https://security.googleblog.com/2025/05/tracking-cost-of-quantum-factori.html).

@@ -1,0 +1,43 @@
+{
+  "id": "a08f84abab93e0c85dcf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-05T00:36:15+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/google-account-suspensions-recovery-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-12-05T00:38:53+00:00",
+  "title": "An update on Google Account suspensions and recovery",
+  "published_at": "2026-11-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-account-suspensions-recovery-update",
+  "description": "Google explains how account protections work and shares updates to reduce false positives and expand self-service recovery. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "17a0f81bb3836d084d1d27721fd1ebb9ec953776c5ffa6914a29b266f7014eae",
+  "word_count": 470,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-account-suspensions-recovery-update",
+  "last_checked_at": "2026-12-05T00:38:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-05T00:38:56+00:00",
+  "content_updated_at": "2026-12-05T00:38:56+00:00",
+  "path": "articles/google/2026/a08f84abab93e0c85dcf",
+  "classification_input_hash": "ebd150451f2de670dead17b87e27874627a4c1c802f7160ee9c38799275b1ae6"
+}

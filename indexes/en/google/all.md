@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/all.md)
 
-**6,848 blog posts** · English summaries and archived originals
+**6,852 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 972 |
+| [2026](#2026) | 976 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,13 +33,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 972 blog posts</summary>
+<summary>View 976 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 18 blog posts</summary>
+<summary><strong>2026-12</strong> · 21 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;04 | [Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides](../../../articles/google/2026/281cc853e3533138816d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html) | [Chinese](../../../articles/google/2026/281cc853e3533138816d/README.md) |
+| 2026&#8209;12&#8209;04 | [Google Workspace Weekly Recap - December 4, 2026](../../../articles/google/2026/23dd1413b3689259fa44/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) | [Chinese](../../../articles/google/2026/23dd1413b3689259fa44/README.md) |
+| 2026&#8209;12&#8209;04 | [Use file upload questions in Google Forms stored in shared drives](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html) | [Chinese](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.md) |
 | 2026&#8209;12&#8209;03 | [Redesigned homepage agenda for Google Meet hardware devices](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html) | [Chinese](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.md) |
 | 2026&#8209;12&#8209;03 | [3 Gemini holiday trends — and prompts to try](../../../articles/google/2026/f72d1d40936600152823/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | [Chinese](../../../articles/google/2026/f72d1d40936600152823/README.md) |
 | 2026&#8209;12&#8209;03 | [Catch up on missed meetings with video recaps in Google Meet](../../../articles/google/2026/e23eee3d5ba2848d0044/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/e23eee3d5ba2848d0044/README.md) |
@@ -62,11 +65,12 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-11 (1–25 / 110)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 111)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;30 | [Varun Mohan interview: How agents in Google Antigravity are reshaping software engineering](../../../articles/google/2026/af6f245f558be2b21504/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan) | [Chinese](../../../articles/google/2026/af6f245f558be2b21504/README.md) |
+| 2026&#8209;11&#8209;29 | [An update on Google Account suspensions and recovery](../../../articles/google/2026/a08f84abab93e0c85dcf/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/google-account-suspensions-recovery-update) | [Chinese](../../../articles/google/2026/a08f84abab93e0c85dcf/README.md) |
 | 2026&#8209;11&#8209;27 | [Google Workspace Weekly Recap - November 27, 2026](../../../articles/google/2026/b26237d30396e2f097f0/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html) | [Chinese](../../../articles/google/2026/b26237d30396e2f097f0/README.md) |
 | 2026&#8209;11&#8209;25 | [From Spectrum to Structure: Identifying Molecules with Mass Spec Skills for Google Antigravity](../../../articles/google/2026/616293296550946fa78f/README.en.md) | [↗](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity) | [Chinese](../../../articles/google/2026/616293296550946fa78f/README.md) |
 | 2026&#8209;11&#8209;25 | [Rooms &quot;More actions&quot; Panel Reordering](../../../articles/google/2026/35117ea2a06e63a75687/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html) | [Chinese](../../../articles/google/2026/35117ea2a06e63a75687/README.md) |
@@ -90,15 +94,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;20 | [How Watch Duty is using Gemini to get wildfire alerts out faster](../../../articles/google/2026/20a6c91a795bac88eb08/README.en.md) | [↗](https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool) | [Chinese](../../../articles/google/2026/20a6c91a795bac88eb08/README.md) |
 | 2026&#8209;11&#8209;19 | [Let Gemini tackle repetitive chores on your Mac](../../../articles/google/2026/efdbd6c83627cffee94d/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac) | [Chinese](../../../articles/google/2026/efdbd6c83627cffee94d/README.md) |
 | 2026&#8209;11&#8209;19 | [Google Partners with Blue Origin for Project Suncatcher&#x27;s First Heavy-Lift Launch](../../../articles/google/2026/e5ce7f7c8c7deb12d1d5/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership) | [Chinese](../../../articles/google/2026/e5ce7f7c8c7deb12d1d5/README.md) |
-| 2026&#8209;11&#8209;19 | [Genie 4 is now available on the Gemini API](../../../articles/google/2026/dc88cc571d8c777142e5/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api) | [Chinese](../../../articles/google/2026/dc88cc571d8c777142e5/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–50 / 110)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (26–50 / 111)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;19 | [Genie 4 is now available on the Gemini API](../../../articles/google/2026/dc88cc571d8c777142e5/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api) | [Chinese](../../../articles/google/2026/dc88cc571d8c777142e5/README.md) |
 | 2026&#8209;11&#8209;19 | [ICYMI: Transfer your history from other AI apps into Gemini.](../../../articles/google/2026/a89c20fefc5a11322a22/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history) | [Chinese](../../../articles/google/2026/a89c20fefc5a11322a22/README.md) |
 | 2026&#8209;11&#8209;19 | [Seamlessly share presented file links with viewers in Google Meet](../../../articles/google/2026/a2da8d25362e3937e6e0/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/a2da8d25362e3937e6e0/README.md) |
 | 2026&#8209;11&#8209;19 | [Building the right way: Lessons from 20 years in The Dalles](../../../articles/google/2026/a2352d09abdc412c3d01/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/the-dalles-data-center-20-years) | [Chinese](../../../articles/google/2026/a2352d09abdc412c3d01/README.md) |
@@ -123,15 +127,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;17 | [Introduction to the EmbeddingGemma 2 Technical Report](../../../articles/google/2026/ac3cfd0cc9d0d9918b01/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report) | [Chinese](../../../articles/google/2026/ac3cfd0cc9d0d9918b01/README.md) |
 | 2026&#8209;11&#8209;17 | [Gemini Tasks Expand to Appointments, Shopping and Schedule Management](../../../articles/google/2026/830da74434e8505c737e/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features) | [Chinese](../../../articles/google/2026/830da74434e8505c737e/README.md) |
 | 2026&#8209;11&#8209;17 | [Five Developer Projects Demonstrating Uses of Gemini 4 Carbon](../../../articles/google/2026/73687e4d2d12cc3c627a/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) | [Chinese](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) |
-| 2026&#8209;11&#8209;17 | [Gemini-Powered Data Classification Becomes Generally Available in Google Drive](../../../articles/google/2026/4cd3ebbc71211260b70b/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html) | [Chinese](../../../articles/google/2026/4cd3ebbc71211260b70b/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (51–75 / 110)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (51–75 / 111)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;17 | [Gemini-Powered Data Classification Becomes Generally Available in Google Drive](../../../articles/google/2026/4cd3ebbc71211260b70b/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html) | [Chinese](../../../articles/google/2026/4cd3ebbc71211260b70b/README.md) |
 | 2026&#8209;11&#8209;16 | [Google Docs Supports Direct Comparison of Word .docx Files](../../../articles/google/2026/f25395729d436f845a0e/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) | [Chinese](../../../articles/google/2026/f25395729d436f845a0e/README.md) |
 | 2026&#8209;11&#8209;16 | [Google Cloud Publishes MLPerf Training v6.1 Results for TPUs and GPUs](../../../articles/google/2026/e8b857e8ee7e26563438/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) | [Chinese](../../../articles/google/2026/e8b857e8ee7e26563438/README.md) |
 | 2026&#8209;11&#8209;16 | [Using Google AI Threat Defense Against Automated Cyber Threats](../../../articles/google/2026/e064cdc0ef6bfc1ede43/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026) | [Chinese](../../../articles/google/2026/e064cdc0ef6bfc1ede43/README.md) |
@@ -156,15 +160,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;12 | [Privacy protections designed for Gemini-enabled intelligent eyewear](../../../articles/google/2026/5ed48d94baf2eb29cec8/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections) | [Chinese](../../../articles/google/2026/5ed48d94baf2eb29cec8/README.md) |
 | 2026&#8209;11&#8209;12 | [Google Intelligent Eyewear Lineup Opens for Pre-order, Including Gentle Monster, Warby Parker, and Samsung Collaborations](../../../articles/google/2026/0f04357d1e0890d108fa/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order) | [Chinese](../../../articles/google/2026/0f04357d1e0890d108fa/README.md) |
 | 2026&#8209;11&#8209;11 | [Sheets Canvas Can Be Published as a Standalone Read-Only Link](../../../articles/google/2026/d58ce595eaae05b58831/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html) | [Chinese](../../../articles/google/2026/d58ce595eaae05b58831/README.md) |
-| 2026&#8209;11&#8209;11 | [AlphaGenome 2: Deciphering how cells read DNA to better understand disease](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.en.md) | [↗](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) | [Chinese](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (76–100 / 110)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (76–100 / 111)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;11 | [AlphaGenome 2: Deciphering how cells read DNA to better understand disease](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.en.md) | [↗](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) | [Chinese](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.md) |
 | 2026&#8209;11&#8209;11 | [Gemini comes to Apple CarPlay with voice conversations and synced chat history](../../../articles/google/2026/b675b12cfc53ea49f00e/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay) | [Chinese](../../../articles/google/2026/b675b12cfc53ea49f00e/README.md) |
 | 2026&#8209;11&#8209;11 | [Google Cloud Professional Agentic Architect Certification](../../../articles/google/2026/72b4397871537d44e938/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect) | [Chinese](../../../articles/google/2026/72b4397871537d44e938/README.md) |
 | 2026&#8209;11&#8209;11 | [Google Labs Introduces Tabletop, a Collaborative Experiment](../../../articles/google/2026/3d65ccc2f5cdce6978b3/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop) | [Chinese](../../../articles/google/2026/3d65ccc2f5cdce6978b3/README.md) |
@@ -189,15 +193,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;06 | [Google Workspace Weekly Recap - November 6, 2026](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) | [Chinese](../../../articles/google/2026/0ad0cdda433d9b3ba018/README.md) |
 | 2026&#8209;11&#8209;05 | [Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files](../../../articles/google/2026/c56fa4766921b68d7290/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) | [Chinese](../../../articles/google/2026/c56fa4766921b68d7290/README.md) |
 | 2026&#8209;11&#8209;05 | [Get actionable insights with Gemini in Google Forms](../../../articles/google/2026/9e323c37109d16218f2c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) | [Chinese](../../../articles/google/2026/9e323c37109d16218f2c/README.md) |
-| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality](../../../articles/google/2026/6aa8935159471a507c5c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) | [Chinese](../../../articles/google/2026/6aa8935159471a507c5c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (101–110 / 110)</strong> · 10 blog posts</summary>
+<summary><strong>2026-11 (101–111 / 111)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality](../../../articles/google/2026/6aa8935159471a507c5c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) | [Chinese](../../../articles/google/2026/6aa8935159471a507c5c/README.md) |
 | 2026&#8209;11&#8209;05 | [Transform a quick drawing into a live app with Gemini](../../../articles/google/2026/502c395cb72e52281f58/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini) | [Chinese](../../../articles/google/2026/502c395cb72e52281f58/README.md) |
 | 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash: 15-Second Video Generation and Conversational Editing](../../../articles/google/2026/485654c1f98a7cdcb606/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) | [Chinese](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) |
 | 2026&#8209;11&#8209;05 | [Google Announces $17 Billion First Data Center in Wyoming](../../../articles/google/2026/0a5cae75efd808fbf19d/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center) | [Chinese](../../../articles/google/2026/0a5cae75efd808fbf19d/README.md) |
@@ -1094,7 +1098,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;03&#8209;26 | [Evaluating AI capability and propensity for harmful manipulation](../../../articles/google/2026/2b837339b9ee9aacbd29/README.en.md) | [↗](https://deepmind.google/blog/protecting-people-from-harmful-manipulation) | [Chinese](../../../articles/google/2026/2b837339b9ee9aacbd29/README.md) |
 | 2026&#8209;03&#8209;26 | [Google Meet detects meeting language and prompts users to correct recording settings](../../../articles/google/2026/1a4c80272ba225e0129d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/ensure-accurate-meeting-records-with-automatic-language-detection-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/1a4c80272ba225e0129d/README.md) |
 | 2026&#8209;03&#8209;25 | [Lyria 3 Pro: Music Generation up to Three Minutes Across More Products](../../../articles/google/2026/e7804e853781af2651db/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro) | [Chinese](../../../articles/google/2026/e7804e853781af2651db/README.md) |
-| 2026&#8209;03&#8209;25 | [Google Announces a 2029 Timeline for Post-Quantum Cryptography Migration](../../../articles/google/2026/c44e7f2bbc49ceca54e9/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline) | [Chinese](../../../articles/google/2026/c44e7f2bbc49ceca54e9/README.md) |
+| 2026&#8209;03&#8209;25 | [Quantum frontiers may be closer than they appear](../../../articles/google/2026/c44e7f2bbc49ceca54e9/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline) | [Chinese](../../../articles/google/2026/c44e7f2bbc49ceca54e9/README.md) |
 | 2026&#8209;03&#8209;25 | [Lyria 3 Pro in Gemini supports music up to three minutes long and prompts for song structure](../../../articles/google/2026/a64da95ecdc982b71e2a/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/create-longer-musical-tracks-in-gemini-app-with-Lyria-3-Pro.html) | [Chinese](../../../articles/google/2026/a64da95ecdc982b71e2a/README.md) |
 | 2026&#8209;03&#8209;25 | [Google Vids uses Lyria 3 models to generate video soundtracks from text prompts](../../../articles/google/2026/93ebaaed3060f5d0ff5b/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/03/generate-custom-music-in-google-vids-powered-by-Lyria-3-and-Lyria-3-Pro.html) | [Chinese](../../../articles/google/2026/93ebaaed3060f5d0ff5b/README.md) |
 | 2026&#8209;03&#8209;25 | [Lyria 3 music generation: short clips, full songs and section-level control](../../../articles/google/2026/4b9012fd9475a982020a/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/lyria-3-developers) | [Chinese](../../../articles/google/2026/4b9012fd9475a982020a/README.md) |

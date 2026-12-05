@@ -11,13 +11,13 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-03T20:50:49.145Z",
+  "sitemap_lastmod": "2026-12-04T21:22:50.177Z",
   "title": "OpenAI and AWS expand partnership at re:Invent",
   "published_at": "2026-12-01",
   "aliases": [],
   "feed_published_at": "2026-12-01",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-04T02:17:01+00:00",
+  "last_attempt_at": "2026-12-05T00:39:04+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
   "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
@@ -33,12 +33,12 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-12-01",
-  "content_hash": "b20f7c8de33f3627bc39da17a1d721667a214f322514a8d56769467b5b20b65d",
-  "word_count": 792,
+  "content_hash": "1b41bf9dced93276df3f51b6e8b0b813b73384980b08007a93c138271cd560ca",
+  "word_count": 791,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/openai-aws-reinvent-2026",
-  "last_checked_at": "2026-12-04T02:17:03+00:00",
+  "last_checked_at": "2026-12-05T00:39:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,11 +46,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "AWS Continuum for code vulnerabilities is now generally available in Daybreak. Teams can use it to prioritize vulnerabilities and test fixes before shipping them."
+    "productivity": "Developers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. When Continuum proposes a patch, the developer can adapt it to the affected code"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T01:33:15+00:00",
-  "content_updated_at": "2026-12-04T02:17:03+00:00",
+  "content_updated_at": "2026-12-05T00:39:07+00:00",
   "path": "articles/openai/2026/0578a492dd719d534746",
-  "classification_input_hash": "72af1140b5a90ebb8049db97becde66fc7a57341cd667e032b41d81ab3a4168a"
+  "classification_input_hash": "152cb71cab503f0164ffd9337423c5208153b9e7bfe588f0ba81c40704ecfa7a"
 }

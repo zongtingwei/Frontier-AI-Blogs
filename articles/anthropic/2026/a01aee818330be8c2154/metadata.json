@@ -1,0 +1,56 @@
+{
+  "id": "a01aee818330be8c2154",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-05T00:35:39+00:00",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-04T19:19:20.399Z",
+  "title": "Measuring model capabilities for pacing the frontier",
+  "aliases": [],
+  "last_attempt_at": "2026-12-05T00:38:53+00:00",
+  "published_at": "2026-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-04",
+  "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
+      "label": "controlled its chain of thought"
+    }
+  ],
+  "language": "en",
+  "content_hash": "4b74fdbf8e79238f6e545278c95a1a494d6cae3d79c1f76faceec4b43f62837a",
+  "word_count": 3842,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "last_checked_at": "2026-12-05T00:38:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Pretraining loss (often expressed as “perplexity”) measures the ability of raw pretrained LLMs to compress information in text."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-05T00:38:55+00:00",
+  "content_updated_at": "2026-12-05T00:38:55+00:00",
+  "path": "articles/anthropic/2026/a01aee818330be8c2154",
+  "classification_input_hash": "426a1e47b7bf9c0794487bcc4836bf4843b4dc10e7de3c578e54cfb50b2eb021"
+}
