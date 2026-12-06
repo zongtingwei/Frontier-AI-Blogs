@@ -137464,11 +137464,15 @@
       "https://www.anthropic.com/system-cards"
     ],
     "content_updated_at": "2026-11-13T14:58:30+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-13T14:53:08+00:00",
     "report_authority": "official_hub",
-    "tag_evidence": {},
+    "tag_evidence": {
+      "llm": "This report includes the model card [1] for Claude models, focusing on Claude 2, along with the results of a range of safety, alignment, and capabilities evaluations."
+    },
     "ownership": {
       "version": 1,
       "file_hash": "48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b",
@@ -137479,7 +137483,8 @@
       "evidence": "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf",
       "method": "official_publication_url",
       "checked_at": "2026-12-04T12:49:26+00:00"
-    }
+    },
+    "classification_input_hash": "9f6ae77344f630b99c24446f568777a94e245e1b835634acd8974d9621f0ce63"
   },
   "cbe31d3a0cee38f570a8": {
     "id": "cbe31d3a0cee38f570a8",
@@ -548051,7 +548056,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-12-05T01:14:07+00:00",
-    "last_checked_at": "2026-12-05T01:14:07+00:00",
+    "last_checked_at": "2026-12-06T08:48:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
