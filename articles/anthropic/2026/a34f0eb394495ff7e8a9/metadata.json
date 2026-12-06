@@ -18,7 +18,7 @@
   "published_at": "2026-04-07",
   "publication_label": "April 2026",
   "date_source": "official_report",
-  "path": "articles/anthropic/undated/a34f0eb394495ff7e8a9",
+  "path": "articles/anthropic/2026/a34f0eb394495ff7e8a9",
   "content_hash": "a0d92df00a87be69a0d45887b30b8170e5add0ecfc060ef4ee45c3da6c35dea7",
   "file_hash": "55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225",
   "file_path": "files/55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225.pdf",
@@ -47,7 +47,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:55:31+00:00",
-  "last_checked_at": "2026-11-28T15:05:33+00:00",
+  "last_checked_at": "2026-12-06T04:04:08+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/natural-language-autoencoders",

@@ -19,7 +19,7 @@
   "published_at": "2025-09-29",
   "publication_label": "September 2025",
   "date_source": "official_report",
-  "path": "articles/anthropic/undated/86836a603686c9565176",
+  "path": "articles/anthropic/2025/86836a603686c9565176",
   "content_hash": "5c15ebaf5497e58a88dd054a001777e527e101190826a313d8623c70623e531f",
   "file_hash": "d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e",
   "file_path": "files/d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e.pdf",
@@ -43,7 +43,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:54:24+00:00",
-  "last_checked_at": "2026-11-28T15:06:23+00:00",
+  "last_checked_at": "2026-12-06T04:04:38+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2025/bloom-auto-evals",

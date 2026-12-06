@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T00:53:32+00:00",
+  "generated_at": "2026-12-06T04:05:38+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-06T00:29:32+00:00",
-    "finished_at": "2026-12-06T00:33:10+00:00",
+    "started_at": "2026-12-06T04:00:37+00:00",
+    "finished_at": "2026-12-06T04:02:18+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 10861,
     "archived": 10861,
     "pending": 0,
-    "new": 3,
-    "updated": 1,
+    "new": 0,
+    "updated": 0,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -1487,7 +1487,7 @@
         "llm",
         "productivity"
       ],
-      "path": "articles/anthropic/undated/d01ddd4901865d8d9bef",
+      "path": "articles/anthropic/2026/d01ddd4901865d8d9bef",
       "word_count": 56407,
       "kind": "model_report",
       "report_kind": "system_card",
@@ -1497,11 +1497,12 @@
         "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",
         "https://openai.com/index/gpt-6-astra",
         "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
         "https://www.anthropic.com/system-cards"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/undated/d01ddd4901865d8d9bef/README.md",
-      "summary_en_path": "articles/anthropic/undated/d01ddd4901865d8d9bef/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/d01ddd4901865d8d9bef/README.md",
+      "summary_en_path": "articles/anthropic/2026/d01ddd4901865d8d9bef/README.en.md"
     },
     {
       "id": "d76d0f74ccf94506eef5",
@@ -1757,7 +1758,7 @@
         "llm",
         "productivity"
       ],
-      "path": "articles/anthropic/undated/9e7091939d4986c91f78",
+      "path": "articles/anthropic/2026/9e7091939d4986c91f78",
       "word_count": 35049,
       "kind": "model_report",
       "report_kind": "system_card",
@@ -1768,8 +1769,8 @@
         "https://www.anthropic.com/system-cards"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/undated/9e7091939d4986c91f78/README.md",
-      "summary_en_path": "articles/anthropic/undated/9e7091939d4986c91f78/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/9e7091939d4986c91f78/README.md",
+      "summary_en_path": "articles/anthropic/2026/9e7091939d4986c91f78/README.en.md"
     },
     {
       "id": "80bedfc9d0a860b1df83",
@@ -1842,7 +1843,7 @@
         "llm",
         "productivity"
       ],
-      "path": "articles/anthropic/undated/62e81ca8e899a0dd2992",
+      "path": "articles/anthropic/2026/62e81ca8e899a0dd2992",
       "word_count": 82891,
       "kind": "model_report",
       "report_kind": "system_card",
@@ -1853,8 +1854,8 @@
         "https://www.anthropic.com/system-cards"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/undated/62e81ca8e899a0dd2992/README.md",
-      "summary_en_path": "articles/anthropic/undated/62e81ca8e899a0dd2992/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/62e81ca8e899a0dd2992/README.md",
+      "summary_en_path": "articles/anthropic/2026/62e81ca8e899a0dd2992/README.en.md"
     },
     {
       "id": "043fc882231784524c61",
@@ -1925,7 +1926,7 @@
         "llm",
         "productivity"
       ],
-      "path": "articles/anthropic/undated/e3783fada3f61ec4a987",
+      "path": "articles/anthropic/2026/e3783fada3f61ec4a987",
       "word_count": 62690,
       "kind": "model_report",
       "report_kind": "system_card",
@@ -1936,8 +1937,8 @@
         "https://www.anthropic.com/system-cards"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/undated/e3783fada3f61ec4a987/README.md",
-      "summary_en_path": "articles/anthropic/undated/e3783fada3f61ec4a987/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/e3783fada3f61ec4a987/README.md",
+      "summary_en_path": "articles/anthropic/2026/e3783fada3f61ec4a987/README.en.md"
     },
     {
       "id": "1bb97aee252c50ba930e",
@@ -2032,7 +2033,7 @@
         "llm",
         "productivity"
       ],
-      "path": "articles/anthropic/undated/bac05932b08421ee18a7",
+      "path": "articles/anthropic/2026/bac05932b08421ee18a7",
       "word_count": 62409,
       "kind": "model_report",
       "report_kind": "system_card",
@@ -2046,8 +2047,8 @@
         "https://www.anthropic.com/system-cards"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/undated/bac05932b08421ee18a7/README.md",
-      "summary_en_path": "articles/anthropic/undated/bac05932b08421ee18a7/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/bac05932b08421ee18a7/README.md",
+      "summary_en_path": "articles/anthropic/2026/bac05932b08421ee18a7/README.en.md"
     },
     {
       "id": "0c2202271521231ffbab",
@@ -2089,7 +2090,7 @@
         "llm",
         "productivity"
       ],
-      "path": "articles/anthropic/undated/a34f0eb394495ff7e8a9",
+      "path": "articles/anthropic/2026/a34f0eb394495ff7e8a9",
       "word_count": 69252,
       "kind": "model_report",
       "report_kind": "system_card",
@@ -2100,8 +2101,8 @@
         "https://www.anthropic.com/system-cards"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/undated/a34f0eb394495ff7e8a9/README.md",
-      "summary_en_path": "articles/anthropic/undated/a34f0eb394495ff7e8a9/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/a34f0eb394495ff7e8a9/README.md",
+      "summary_en_path": "articles/anthropic/2026/a34f0eb394495ff7e8a9/README.en.md"
     },
     {
       "id": "8365daac58ea3a83175b",

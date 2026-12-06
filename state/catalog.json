@@ -14900,10 +14900,10 @@
       "https://openai.com/sitemap.xml/company/",
       "https://openai.com/sitemap.xml/product/"
     ],
-    "sitemap_lastmod": "2026-12-05T15:18:05.632Z",
+    "sitemap_lastmod": "2026-12-06T02:21:24.289Z",
     "title": "Introducing dots",
     "published_at": "2026-09-29",
-    "last_attempt_at": "2026-12-06T00:32:52+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/introducing-dots",
@@ -14923,7 +14923,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/introducing-dots",
-    "last_checked_at": "2026-12-06T00:32:53+00:00",
+    "last_checked_at": "2026-12-06T04:02:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -134803,7 +134803,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:51+00:00",
-    "last_checked_at": "2026-11-28T15:04:02+00:00",
+    "last_checked_at": "2026-12-06T04:03:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -134873,7 +134873,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:51+00:00",
-    "last_checked_at": "2026-11-28T15:03:58+00:00",
+    "last_checked_at": "2026-12-06T04:03:04+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135013,7 +135013,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:52+00:00",
-    "last_checked_at": "2026-11-28T15:04:01+00:00",
+    "last_checked_at": "2026-12-06T04:03:05+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135093,7 +135093,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:54+00:00",
-    "last_checked_at": "2026-11-28T15:03:57+00:00",
+    "last_checked_at": "2026-12-06T04:03:02+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135163,7 +135163,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:54+00:00",
-    "last_checked_at": "2026-11-28T15:04:03+00:00",
+    "last_checked_at": "2026-12-06T04:03:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135233,7 +135233,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:55+00:00",
-    "last_checked_at": "2026-11-28T15:03:57+00:00",
+    "last_checked_at": "2026-12-06T04:03:02+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135305,7 +135305,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:55+00:00",
-    "last_checked_at": "2026-11-28T15:03:58+00:00",
+    "last_checked_at": "2026-12-06T04:03:01+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135375,7 +135375,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:55+00:00",
-    "last_checked_at": "2026-11-28T15:04:01+00:00",
+    "last_checked_at": "2026-12-06T04:03:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135445,7 +135445,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:56+00:00",
-    "last_checked_at": "2026-11-28T15:03:57+00:00",
+    "last_checked_at": "2026-12-06T04:03:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135515,7 +135515,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:58+00:00",
-    "last_checked_at": "2026-11-28T15:04:05+00:00",
+    "last_checked_at": "2026-12-06T04:03:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135585,7 +135585,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:59+00:00",
-    "last_checked_at": "2026-11-28T15:04:41+00:00",
+    "last_checked_at": "2026-12-06T04:03:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135658,7 +135658,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:00+00:00",
-    "last_checked_at": "2026-11-28T15:04:03+00:00",
+    "last_checked_at": "2026-12-06T04:03:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135728,7 +135728,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:00+00:00",
-    "last_checked_at": "2026-11-28T15:04:06+00:00",
+    "last_checked_at": "2026-12-06T04:03:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135798,7 +135798,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:01+00:00",
-    "last_checked_at": "2026-11-28T15:04:55+00:00",
+    "last_checked_at": "2026-12-06T04:03:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135869,7 +135869,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:01+00:00",
-    "last_checked_at": "2026-11-28T15:04:44+00:00",
+    "last_checked_at": "2026-12-06T04:03:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -135940,7 +135940,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:01+00:00",
-    "last_checked_at": "2026-11-28T15:04:06+00:00",
+    "last_checked_at": "2026-12-06T04:03:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136010,7 +136010,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:01+00:00",
-    "last_checked_at": "2026-11-28T15:04:06+00:00",
+    "last_checked_at": "2026-12-06T04:03:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136058,7 +136058,7 @@
     "published_at": "2025-09-15",
     "publication_label": null,
     "date_source": "official_report",
-    "path": "articles/openai/undated/6fbdf92e594301a59994",
+    "path": "articles/openai/2025/6fbdf92e594301a59994",
     "content_hash": "04d2908840147a94f7344380a59e80e37ba8989c22293fd2cc5c29b3c237e7da",
     "file_hash": "0ad81e8b6fd3bd5c32868fd80312d64780cc5b08298af7fc60187bc4b1489c20",
     "file_path": "files/0ad81e8b6fd3bd5c32868fd80312d64780cc5b08298af7fc60187bc4b1489c20.pdf",
@@ -136080,7 +136080,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:47+00:00",
     "first_archived_at": "2026-11-13T14:52:02+00:00",
-    "last_checked_at": "2026-11-28T15:04:44+00:00",
+    "last_checked_at": "2026-12-06T04:03:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/sitemap.xml",
@@ -136152,7 +136152,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:03+00:00",
-    "last_checked_at": "2026-11-28T15:04:52+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136224,7 +136224,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:03+00:00",
-    "last_checked_at": "2026-11-28T15:04:06+00:00",
+    "last_checked_at": "2026-12-06T04:03:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136364,7 +136364,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:09+00:00",
-    "last_checked_at": "2026-11-28T15:04:10+00:00",
+    "last_checked_at": "2026-12-06T04:03:13+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136434,7 +136434,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:11+00:00",
-    "last_checked_at": "2026-11-28T15:04:09+00:00",
+    "last_checked_at": "2026-12-06T04:03:13+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136509,7 +136509,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:21+00:00",
-    "last_checked_at": "2026-11-28T15:04:12+00:00",
+    "last_checked_at": "2026-12-06T04:03:13+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -136634,7 +136634,7 @@
     "published_at": "2025-04-16",
     "publication_label": null,
     "date_source": "official_report",
-    "path": "articles/openai/undated/926f8b730f7cf3f8eba6",
+    "path": "articles/openai/2025/926f8b730f7cf3f8eba6",
     "content_hash": "e11d44348947ad4948a7c41deed2b9bec506705607eb7b2ac23769dabc09f80b",
     "file_hash": "32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab",
     "file_path": "files/32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab.pdf",
@@ -136656,7 +136656,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:47+00:00",
     "first_archived_at": "2026-11-13T14:52:35+00:00",
-    "last_checked_at": "2026-11-28T15:05:01+00:00",
+    "last_checked_at": "2026-12-06T04:03:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/sitemap.xml",
@@ -136707,7 +136707,7 @@
     "published_at": "2026-06-30",
     "publication_label": "June 2026",
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/9e7091939d4986c91f78",
+    "path": "articles/anthropic/2026/9e7091939d4986c91f78",
     "content_hash": "2d6da642c68266184df168d92e436f2e93489514b3409021110b2f0d8d9e52e5",
     "file_hash": "33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed",
     "file_path": "files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf",
@@ -136731,7 +136731,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:36+00:00",
-    "last_checked_at": "2026-12-01T12:01:19+00:00",
+    "last_checked_at": "2026-12-06T04:03:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/building-strong-safety-evaluations",
@@ -136806,7 +136806,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:37+00:00",
-    "last_checked_at": "2026-11-28T15:06:21+00:00",
+    "last_checked_at": "2026-12-06T04:04:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
@@ -136876,7 +136876,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:43+00:00",
-    "last_checked_at": "2026-11-28T15:04:00+00:00",
+    "last_checked_at": "2026-12-06T04:03:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -136948,7 +136948,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:44+00:00",
-    "last_checked_at": "2026-11-28T15:04:04+00:00",
+    "last_checked_at": "2026-12-06T04:03:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -137018,7 +137018,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:46+00:00",
-    "last_checked_at": "2026-11-28T15:03:58+00:00",
+    "last_checked_at": "2026-12-06T04:03:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -137088,7 +137088,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:51+00:00",
-    "last_checked_at": "2026-11-28T15:06:21+00:00",
+    "last_checked_at": "2026-12-06T04:04:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -137157,7 +137157,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:53+00:00",
-    "last_checked_at": "2026-11-28T15:05:57+00:00",
+    "last_checked_at": "2026-12-06T04:04:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -137229,7 +137229,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:55+00:00",
-    "last_checked_at": "2026-11-28T15:06:22+00:00",
+    "last_checked_at": "2026-12-06T04:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/claude-3-5-sonnet",
@@ -137311,7 +137311,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:53:02+00:00",
-    "last_checked_at": "2026-11-28T15:04:15+00:00",
+    "last_checked_at": "2026-12-06T04:03:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -137383,7 +137383,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:53:04+00:00",
-    "last_checked_at": "2026-11-28T15:06:21+00:00",
+    "last_checked_at": "2026-12-06T04:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/computer-using-agent",
@@ -137456,7 +137456,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:53:08+00:00",
-    "last_checked_at": "2026-11-28T15:05:00+00:00",
+    "last_checked_at": "2026-12-06T04:03:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/claude-2",
@@ -137464,16 +137464,11 @@
       "https://www.anthropic.com/system-cards"
     ],
     "content_updated_at": "2026-11-13T14:58:30+00:00",
-    "tags": [
-      "llm"
-    ],
-    "classification_method": "semantic_topics_v2",
+    "tags": [],
+    "classification_method": "pending_semantic_review",
     "file_updated_at": "2026-11-13T14:53:08+00:00",
     "report_authority": "official_hub",
-    "tag_evidence": {
-      "llm": "This report includes the model card [1] for Claude models, focusing on Claude 2, along with the results of a range of safety, alignment, and capabilities evaluations."
-    },
-    "classification_input_hash": "9f6ae77344f630b99c24446f568777a94e245e1b835634acd8974d9621f0ce63",
+    "tag_evidence": {},
     "ownership": {
       "version": 1,
       "file_hash": "48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b",
@@ -137528,7 +137523,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:53:16+00:00",
-    "last_checked_at": "2026-11-28T15:06:22+00:00",
+    "last_checked_at": "2026-12-06T04:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/bumpers",
@@ -137581,7 +137576,7 @@
     "published_at": "2025-11-24",
     "publication_label": "November 2025",
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/41f59df0693de94c2528",
+    "path": "articles/anthropic/2025/41f59df0693de94c2528",
     "content_hash": "7320df29cea26d816ee841e92fa7676c67be3cae4bda8da50123d9f9b7c956b6",
     "file_hash": "33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8",
     "file_path": "files/33be92efcb58f901d9d2c17e61bf277afbd514a1ac70a642f21e918c21ca25a8.pdf",
@@ -137605,7 +137600,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:53:18+00:00",
-    "last_checked_at": "2026-11-28T15:06:23+00:00",
+    "last_checked_at": "2026-12-06T04:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
@@ -137666,7 +137661,7 @@
     "published_at": "2026-09-01",
     "publication_label": "September 2026",
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/d01ddd4901865d8d9bef",
+    "path": "articles/anthropic/2026/d01ddd4901865d8d9bef",
     "content_hash": "328facc3817277ca7777dcf42b7492a10697700f76de1228da400b9af7583482",
     "file_hash": "b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39",
     "file_path": "files/b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39.pdf",
@@ -137691,12 +137686,13 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:53:51+00:00",
-    "last_checked_at": "2026-12-01T12:01:07+00:00",
+    "last_checked_at": "2026-12-06T04:03:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",
       "https://openai.com/index/gpt-6-astra",
       "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "https://www.anthropic.com/system-cards"
     ],
     "content_updated_at": "2026-11-13T14:56:37+00:00",
@@ -137765,7 +137761,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:53:53+00:00",
-    "last_checked_at": "2026-11-28T15:04:03+00:00",
+    "last_checked_at": "2026-12-06T04:03:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -137837,7 +137833,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:53:55+00:00",
-    "last_checked_at": "2026-11-28T15:04:02+00:00",
+    "last_checked_at": "2026-12-06T04:03:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -137914,7 +137910,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:53:59+00:00",
-    "last_checked_at": "2026-11-28T15:04:16+00:00",
+    "last_checked_at": "2026-12-06T04:03:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -138055,7 +138051,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:54:10+00:00",
-    "last_checked_at": "2026-11-28T15:06:22+00:00",
+    "last_checked_at": "2026-12-06T04:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/subliminal-learning",
@@ -138108,7 +138104,7 @@
     "published_at": "2026-04-16",
     "publication_label": "April 2026",
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/bac05932b08421ee18a7",
+    "path": "articles/anthropic/2026/bac05932b08421ee18a7",
     "content_hash": "d78b176d6ac81cc0beb0dc438301f1411e91868988e30160ab2f646bd1064525",
     "file_hash": "a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2",
     "file_path": "files/a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2.pdf",
@@ -138136,7 +138132,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:54:18+00:00",
-    "last_checked_at": "2026-11-28T15:05:19+00:00",
+    "last_checked_at": "2026-12-06T04:04:00+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/institute/recursive-self-improvement",
@@ -138213,7 +138209,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:54:19+00:00",
-    "last_checked_at": "2026-11-28T15:04:14+00:00",
+    "last_checked_at": "2026-12-06T04:03:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -138264,7 +138260,7 @@
     "published_at": "2025-09-29",
     "publication_label": "September 2025",
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/86836a603686c9565176",
+    "path": "articles/anthropic/2025/86836a603686c9565176",
     "content_hash": "5c15ebaf5497e58a88dd054a001777e527e101190826a313d8623c70623e531f",
     "file_hash": "d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e",
     "file_path": "files/d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e.pdf",
@@ -138288,7 +138284,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:54:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:23+00:00",
+    "last_checked_at": "2026-12-06T04:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/bloom-auto-evals",
@@ -138374,7 +138370,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:54:49+00:00",
-    "last_checked_at": "2026-11-28T15:04:23+00:00",
+    "last_checked_at": "2026-12-06T04:03:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/an-early-warning-system-for-novel-ai-risks",
@@ -138456,7 +138452,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:54:57+00:00",
-    "last_checked_at": "2026-11-28T15:04:25+00:00",
+    "last_checked_at": "2026-12-06T04:03:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/affective-use-study",
@@ -138527,7 +138523,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:54:58+00:00",
-    "last_checked_at": "2026-11-28T15:04:24+00:00",
+    "last_checked_at": "2026-12-06T04:03:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/graft",
@@ -138577,7 +138573,7 @@
     "published_at": "2026-06-09",
     "publication_label": "June 2026",
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/62e81ca8e899a0dd2992",
+    "path": "articles/anthropic/2026/62e81ca8e899a0dd2992",
     "content_hash": "570d64feab7cf290dd3c40b8e772b2bd376878d92fef71bac63373cb803849e7",
     "file_hash": "f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca",
     "file_path": "files/f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca.pdf",
@@ -138605,7 +138601,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:54:58+00:00",
-    "last_checked_at": "2026-12-01T12:01:05+00:00",
+    "last_checked_at": "2026-12-06T04:03:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/improving-alignment-security-efforts",
@@ -138676,7 +138672,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:04+00:00",
-    "last_checked_at": "2026-11-28T15:04:26+00:00",
+    "last_checked_at": "2026-12-06T04:03:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gotta-learn-fast",
@@ -138746,7 +138742,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:08+00:00",
-    "last_checked_at": "2026-12-05T01:12:06+00:00",
+    "last_checked_at": "2026-12-06T04:03:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -138796,7 +138792,7 @@
     "published_at": "2026-05-28",
     "publication_label": "May 2026",
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/e3783fada3f61ec4a987",
+    "path": "articles/anthropic/2026/e3783fada3f61ec4a987",
     "content_hash": "472c2f7725bf9ee6459fd75ca78d4f4aaef40724c73e32d4cdf0833004f91ec1",
     "file_hash": "0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f",
     "file_path": "files/0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f.pdf",
@@ -138820,7 +138816,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:08+00:00",
-    "last_checked_at": "2026-11-28T15:05:47+00:00",
+    "last_checked_at": "2026-12-06T04:04:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/reward-seeker",
@@ -138891,7 +138887,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:12+00:00",
-    "last_checked_at": "2026-11-28T15:04:21+00:00",
+    "last_checked_at": "2026-12-06T04:03:19+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/codex-quantum-computing-experiments"
@@ -138961,7 +138957,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:14+00:00",
-    "last_checked_at": "2026-11-28T15:04:27+00:00",
+    "last_checked_at": "2026-12-06T04:03:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
@@ -139041,7 +139037,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:16+00:00",
-    "last_checked_at": "2026-11-28T15:04:25+00:00",
+    "last_checked_at": "2026-12-06T04:03:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/global-affairs/openai-academy",
@@ -139110,7 +139106,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:25+00:00",
-    "last_checked_at": "2026-11-28T15:04:27+00:00",
+    "last_checked_at": "2026-12-06T04:03:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations",
@@ -139184,7 +139180,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:26+00:00",
-    "last_checked_at": "2026-11-28T15:04:27+00:00",
+    "last_checked_at": "2026-12-06T04:03:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai",
@@ -139265,7 +139261,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:29+00:00",
-    "last_checked_at": "2026-11-28T15:04:26+00:00",
+    "last_checked_at": "2026-12-06T04:03:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/learning-montezumas-revenge-from-a-single-demonstration"
@@ -139310,7 +139306,7 @@
     "published_at": "2026-04-07",
     "publication_label": "April 2026",
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/a34f0eb394495ff7e8a9",
+    "path": "articles/anthropic/2026/a34f0eb394495ff7e8a9",
     "content_hash": "a0d92df00a87be69a0d45887b30b8170e5add0ecfc060ef4ee45c3da6c35dea7",
     "file_hash": "55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225",
     "file_path": "files/55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225.pdf",
@@ -139339,7 +139335,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:31+00:00",
-    "last_checked_at": "2026-11-28T15:05:33+00:00",
+    "last_checked_at": "2026-12-06T04:04:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/natural-language-autoencoders",
@@ -139413,7 +139409,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:34+00:00",
-    "last_checked_at": "2026-11-28T15:04:13+00:00",
+    "last_checked_at": "2026-12-06T04:03:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -139483,7 +139479,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:38+00:00",
-    "last_checked_at": "2026-11-28T15:04:25+00:00",
+    "last_checked_at": "2026-12-06T04:03:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/global-affairs/an-update-on-disrupting-deceptive-uses-of-ai",
@@ -139565,7 +139561,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:39+00:00",
-    "last_checked_at": "2026-11-28T15:04:27+00:00",
+    "last_checked_at": "2026-12-06T04:03:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-june-2025",
@@ -139646,7 +139642,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:46+00:00",
-    "last_checked_at": "2026-11-28T15:04:36+00:00",
+    "last_checked_at": "2026-12-06T04:03:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
@@ -139726,7 +139722,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:55:56+00:00",
-    "last_checked_at": "2026-11-28T15:06:26+00:00",
+    "last_checked_at": "2026-12-06T04:04:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/system-cards"
@@ -139796,7 +139792,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:04+00:00",
-    "last_checked_at": "2026-11-28T15:04:34+00:00",
+    "last_checked_at": "2026-12-06T04:03:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/equipping-workers-with-insights-about-compensation"
@@ -139866,7 +139862,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:14+00:00",
-    "last_checked_at": "2026-11-28T15:04:36+00:00",
+    "last_checked_at": "2026-12-06T04:03:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/scaling-social-science-research"
@@ -139936,7 +139932,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:17+00:00",
-    "last_checked_at": "2026-11-28T15:04:26+00:00",
+    "last_checked_at": "2026-12-06T04:03:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/vpt"
@@ -140007,7 +140003,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:24+00:00",
-    "last_checked_at": "2026-11-28T15:04:20+00:00",
+    "last_checked_at": "2026-12-06T04:03:19+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/global-affairs/openai-at-the-paris-ai-action-summit",
@@ -140093,7 +140089,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:26+00:00",
-    "last_checked_at": "2026-11-28T15:04:28+00:00",
+    "last_checked_at": "2026-12-06T04:03:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/attacking-machine-learning-with-adversarial-examples"
@@ -140159,7 +140155,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:28+00:00",
-    "last_checked_at": "2026-11-28T15:04:38+00:00",
+    "last_checked_at": "2026-12-06T04:03:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/openai-five"
@@ -140223,7 +140219,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:32+00:00",
-    "last_checked_at": "2026-11-28T15:04:39+00:00",
+    "last_checked_at": "2026-12-06T04:03:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/making-chatgpt-better-for-clinicians"
@@ -140295,7 +140291,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:34+00:00",
-    "last_checked_at": "2026-11-28T15:04:38+00:00",
+    "last_checked_at": "2026-12-06T04:03:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/language-unsupervised"
@@ -140363,7 +140359,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:44+00:00",
-    "last_checked_at": "2026-11-28T15:04:42+00:00",
+    "last_checked_at": "2026-12-06T04:03:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-gpt-5-5"
@@ -140435,7 +140431,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:48+00:00",
-    "last_checked_at": "2026-11-28T15:04:42+00:00",
+    "last_checked_at": "2026-12-06T04:03:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/a-holistic-approach-to-undesired-content-detection-in-the-real-world",
@@ -140505,7 +140501,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:56:49+00:00",
-    "last_checked_at": "2026-11-28T15:04:41+00:00",
+    "last_checked_at": "2026-12-06T04:03:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
@@ -140574,7 +140570,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:00+00:00",
-    "last_checked_at": "2026-11-28T15:04:42+00:00",
+    "last_checked_at": "2026-12-06T04:03:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/computer-using-agent",
@@ -140645,7 +140641,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:01+00:00",
-    "last_checked_at": "2026-11-28T15:04:36+00:00",
+    "last_checked_at": "2026-12-06T04:03:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-4-research"
@@ -140714,7 +140710,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:06+00:00",
-    "last_checked_at": "2026-11-28T15:04:46+00:00",
+    "last_checked_at": "2026-12-06T04:03:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-evmbench"
@@ -140784,7 +140780,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:06+00:00",
-    "last_checked_at": "2026-11-28T15:04:46+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-life-sci-bench"
@@ -140856,7 +140852,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:07+00:00",
-    "last_checked_at": "2026-11-28T15:04:46+00:00",
+    "last_checked_at": "2026-12-06T04:03:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost"
@@ -140928,7 +140924,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:08+00:00",
-    "last_checked_at": "2026-11-28T15:04:43+00:00",
+    "last_checked_at": "2026-12-06T04:03:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/expanding-on-sycophancy",
@@ -140997,7 +140993,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:10+00:00",
-    "last_checked_at": "2026-11-28T15:04:44+00:00",
+    "last_checked_at": "2026-12-06T04:03:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-mentalhealthbench"
@@ -141067,7 +141063,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:13+00:00",
-    "last_checked_at": "2026-11-28T15:04:47+00:00",
+    "last_checked_at": "2026-12-06T04:03:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/accelerating-science-gpt-5"
@@ -141139,7 +141135,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:18+00:00",
-    "last_checked_at": "2026-11-28T15:04:48+00:00",
+    "last_checked_at": "2026-12-06T04:03:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/scientific-computing-agentic-ai"
@@ -141211,7 +141207,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:20+00:00",
-    "last_checked_at": "2026-11-28T15:04:48+00:00",
+    "last_checked_at": "2026-12-06T04:03:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/healthbench"
@@ -141281,7 +141277,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:21+00:00",
-    "last_checked_at": "2026-11-28T15:04:44+00:00",
+    "last_checked_at": "2026-12-06T04:03:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-5-safe-completions"
@@ -141349,7 +141345,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:22+00:00",
-    "last_checked_at": "2026-11-28T15:04:42+00:00",
+    "last_checked_at": "2026-12-06T04:03:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
@@ -141423,7 +141419,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:47+00:00",
+    "last_checked_at": "2026-12-06T04:03:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/why-language-models-hallucinate"
@@ -141492,7 +141488,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:38+00:00",
+    "last_checked_at": "2026-12-06T04:03:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/clip"
@@ -141561,7 +141557,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:26+00:00",
-    "last_checked_at": "2026-11-28T15:04:49+00:00",
+    "last_checked_at": "2026-12-06T04:03:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/improving-language-model-behavior"
@@ -141629,7 +141625,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:28+00:00",
-    "last_checked_at": "2026-11-28T15:04:42+00:00",
+    "last_checked_at": "2026-12-06T04:03:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/customizing-gpt-3",
@@ -141703,7 +141699,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:32+00:00",
-    "last_checked_at": "2026-11-28T15:04:49+00:00",
+    "last_checked_at": "2026-12-06T04:03:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/evaluating-fairness-in-chatgpt"
@@ -141771,7 +141767,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:36+00:00",
-    "last_checked_at": "2026-11-28T15:04:50+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/advancing-red-teaming-with-people-and-ai"
@@ -141841,7 +141837,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:37+00:00",
-    "last_checked_at": "2026-11-28T15:04:51+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/advancing-red-teaming-with-people-and-ai",
@@ -141910,7 +141906,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:38+00:00",
-    "last_checked_at": "2026-11-28T15:04:50+00:00",
+    "last_checked_at": "2026-12-06T04:03:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/evolution-strategies"
@@ -141975,7 +141971,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:41+00:00",
-    "last_checked_at": "2026-11-28T15:04:48+00:00",
+    "last_checked_at": "2026-12-06T04:03:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards"
@@ -142043,7 +142039,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:44+00:00",
-    "last_checked_at": "2026-11-28T15:04:51+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/openai-o1-system-card"
@@ -142111,7 +142107,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:46+00:00",
-    "last_checked_at": "2026-11-28T15:04:52+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
@@ -142182,7 +142178,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:46+00:00",
-    "last_checked_at": "2026-11-28T15:04:48+00:00",
+    "last_checked_at": "2026-12-06T04:03:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/extracting-concepts-from-gpt-4"
@@ -142251,7 +142247,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:48+00:00",
-    "last_checked_at": "2026-11-28T15:04:46+00:00",
+    "last_checked_at": "2026-12-06T04:03:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/understanding-neural-networks-through-sparse-circuits"
@@ -142320,7 +142316,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:51+00:00",
-    "last_checked_at": "2026-11-28T15:04:52+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning",
@@ -142385,7 +142381,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:51+00:00",
-    "last_checked_at": "2026-11-28T15:04:51+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/openai-o1-system-card"
@@ -142453,7 +142449,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:51+00:00",
-    "last_checked_at": "2026-11-28T15:04:52+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/o3-mini-system-card",
@@ -142522,7 +142518,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:51+00:00",
-    "last_checked_at": "2026-11-28T15:04:52+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/o3-o4-mini-codex-system-card-addendum"
@@ -142592,7 +142588,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:54+00:00",
-    "last_checked_at": "2026-11-28T15:04:47+00:00",
+    "last_checked_at": "2026-12-06T04:03:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/how-confessions-can-keep-language-models-honest"
@@ -142661,7 +142657,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:55+00:00",
-    "last_checked_at": "2026-11-28T15:04:53+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-4-5-system-card"
@@ -142729,7 +142725,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:58+00:00",
-    "last_checked_at": "2026-11-28T15:04:51+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/openai-o1-system-card",
@@ -142798,7 +142794,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:58+00:00",
-    "last_checked_at": "2026-11-28T15:04:46+00:00",
+    "last_checked_at": "2026-12-06T04:03:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/unlocking-self-improvement-gpt-red"
@@ -142866,7 +142862,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:59+00:00",
-    "last_checked_at": "2026-11-28T15:04:53+00:00",
+    "last_checked_at": "2026-12-06T04:03:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-oss-safeguard-technical-report"
@@ -142934,7 +142930,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:00+00:00",
-    "last_checked_at": "2026-11-28T15:04:39+00:00",
+    "last_checked_at": "2026-12-06T04:03:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/dall-e"
@@ -143003,7 +142999,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:02+00:00",
-    "last_checked_at": "2026-11-28T15:04:53+00:00",
+    "last_checked_at": "2026-12-06T04:03:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-openai-privacy-filter"
@@ -143073,7 +143069,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:02+00:00",
-    "last_checked_at": "2026-11-28T15:04:53+00:00",
+    "last_checked_at": "2026-12-06T04:03:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/block-sparse-gpu-kernels"
@@ -143141,7 +143137,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:02+00:00",
-    "last_checked_at": "2026-11-28T15:04:52+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3"
@@ -143209,7 +143205,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:02+00:00",
-    "last_checked_at": "2026-11-28T15:04:52+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/ai-and-efficiency"
@@ -143273,7 +143269,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:03+00:00",
-    "last_checked_at": "2026-11-28T15:04:51+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-2-6-month-follow-up"
@@ -143343,7 +143339,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:06+00:00",
-    "last_checked_at": "2026-11-28T15:04:54+00:00",
+    "last_checked_at": "2026-12-06T04:03:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-4v-system-card"
@@ -143411,7 +143407,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:07+00:00",
-    "last_checked_at": "2026-11-28T15:04:43+00:00",
+    "last_checked_at": "2026-12-06T04:03:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/dall-e-3",
@@ -143480,7 +143476,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:08+00:00",
-    "last_checked_at": "2026-11-28T15:04:54+00:00",
+    "last_checked_at": "2026-12-06T04:03:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/ai-agent-link-safety"
@@ -143550,7 +143546,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:10+00:00",
-    "last_checked_at": "2026-11-28T15:04:54+00:00",
+    "last_checked_at": "2026-12-06T04:03:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/ai-clinical-copilot-penda-health"
@@ -143622,7 +143618,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:11+00:00",
-    "last_checked_at": "2026-11-28T15:04:53+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/ingredients-for-robotics-research",
@@ -143688,7 +143684,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:18+00:00",
-    "last_checked_at": "2026-11-28T15:04:39+00:00",
+    "last_checked_at": "2026-12-06T04:03:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/glow"
@@ -143757,7 +143753,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:19+00:00",
-    "last_checked_at": "2026-11-28T15:04:56+00:00",
+    "last_checked_at": "2026-12-06T04:03:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/ai-chemist-improves-reaction"
@@ -143823,7 +143819,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:56+00:00",
+    "last_checked_at": "2026-12-06T04:03:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors"
@@ -143856,7 +143852,7 @@
     "publisher": "anthropic",
     "source": "model-reports",
     "kind": "model_report",
-    "report_kind": "technical_report",
+    "report_kind": "system_card",
     "format": "pdf",
     "title": "Risk Report: August 2026",
     "description": null,
@@ -143892,7 +143888,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:23+00:00",
-    "last_checked_at": "2026-12-01T12:00:59+00:00",
+    "last_checked_at": "2026-12-06T04:03:48+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/reward-seeker",
@@ -143974,7 +143970,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:26+00:00",
-    "last_checked_at": "2026-12-01T12:00:59+00:00",
+    "last_checked_at": "2026-12-06T04:03:49+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/institute/recursive-self-improvement",
@@ -144049,7 +144045,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:28+00:00",
-    "last_checked_at": "2026-11-28T15:04:58+00:00",
+    "last_checked_at": "2026-12-06T04:03:48+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/2028-ai-leadership",
@@ -144119,7 +144115,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:30+00:00",
-    "last_checked_at": "2026-12-01T12:00:59+00:00",
+    "last_checked_at": "2026-12-06T04:03:48+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/psm",
@@ -144193,7 +144189,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:34+00:00",
-    "last_checked_at": "2026-11-28T15:04:55+00:00",
+    "last_checked_at": "2026-12-06T04:03:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/weak-to-strong-generalization"
@@ -144239,7 +144235,7 @@
     "published_at": "2020-06-30",
     "publication_label": null,
     "date_source": "official_report",
-    "path": "articles/openai/undated/dd06445ec8a655e38217",
+    "path": "articles/openai/2020/dd06445ec8a655e38217",
     "content_hash": "d84b9fd8f5a8cb759f588b5a07382cbc6135fd97ce01644d3cdbdeff29a234b5",
     "file_hash": "1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4",
     "file_path": "files/1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4.pdf",
@@ -144261,7 +144257,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:35+00:00",
-    "last_checked_at": "2026-11-28T15:04:51+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/energy-based-models"
@@ -144331,7 +144327,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:36+00:00",
-    "last_checked_at": "2026-11-28T15:05:01+00:00",
+    "last_checked_at": "2026-12-06T04:03:49+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/claude-2-1"
@@ -144402,7 +144398,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:41+00:00",
-    "last_checked_at": "2026-12-01T12:01:00+00:00",
+    "last_checked_at": "2026-12-06T04:03:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/sleight-bench",
@@ -144472,7 +144468,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:46+00:00",
-    "last_checked_at": "2026-12-01T12:00:59+00:00",
+    "last_checked_at": "2026-12-06T04:03:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
@@ -144548,7 +144544,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:58:48+00:00",
-    "last_checked_at": "2026-11-28T15:03:58+00:00",
+    "last_checked_at": "2026-12-06T04:03:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -144620,7 +144616,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:48+00:00",
-    "last_checked_at": "2026-12-01T12:01:00+00:00",
+    "last_checked_at": "2026-12-06T04:03:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/claude-sonnet-5"
@@ -144691,7 +144687,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:49+00:00",
-    "last_checked_at": "2026-12-01T12:01:01+00:00",
+    "last_checked_at": "2026-12-06T04:03:52+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/improving-alignment-security-efforts"
@@ -144760,7 +144756,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:52+00:00",
-    "last_checked_at": "2026-12-01T12:00:59+00:00",
+    "last_checked_at": "2026-12-06T04:03:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
@@ -144830,7 +144826,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:54+00:00",
-    "last_checked_at": "2026-12-01T12:01:03+00:00",
+    "last_checked_at": "2026-12-06T04:03:53+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/automated-auditing",
@@ -144869,7 +144865,7 @@
     "publisher": "anthropic",
     "source": "model-reports",
     "kind": "model_report",
-    "report_kind": "technical_report",
+    "report_kind": "system_card",
     "format": "pdf",
     "title": "Responsible Scaling Policy Evaluations Report – Claude 3 Opus",
     "description": null,
@@ -144905,7 +144901,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:55+00:00",
-    "last_checked_at": "2026-12-01T12:01:02+00:00",
+    "last_checked_at": "2026-12-06T04:03:53+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy"
@@ -144938,7 +144934,7 @@
     "publisher": "anthropic",
     "source": "model-reports",
     "kind": "model_report",
-    "report_kind": "technical_report",
+    "report_kind": "system_card",
     "format": "pdf",
     "title": "AI Safety Level 3 Deployment Safeguards Report",
     "description": null,
@@ -144974,7 +144970,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:58:56+00:00",
-    "last_checked_at": "2026-12-01T12:01:01+00:00",
+    "last_checked_at": "2026-12-06T04:03:53+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/responsible-scaling-policy-v3"
@@ -145042,7 +145038,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:01+00:00",
-    "last_checked_at": "2026-11-28T15:04:51+00:00",
+    "last_checked_at": "2026-12-06T04:03:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/quantifying-generalization-in-reinforcement-learning"
@@ -145109,7 +145105,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:06+00:00",
-    "last_checked_at": "2026-11-28T15:05:11+00:00",
+    "last_checked_at": "2026-12-06T04:03:56+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/alignment-faking"
@@ -145178,7 +145174,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:07+00:00",
-    "last_checked_at": "2026-12-01T12:01:04+00:00",
+    "last_checked_at": "2026-12-06T04:03:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/agents-judgment-calls"
@@ -145227,7 +145223,7 @@
     "published_at": "2025-05-01",
     "publication_label": null,
     "date_source": "official_report",
-    "path": "articles/anthropic/undated/9c03dfa6d00f2c18f25a",
+    "path": "articles/anthropic/2025/9c03dfa6d00f2c18f25a",
     "content_hash": "ab94bb109dfbbe7d01099562f47468eccd634f3b90e4cbf680d000d50aa43360",
     "file_hash": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
     "file_path": "files/df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124.pdf",
@@ -145249,7 +145245,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:14+00:00",
-    "last_checked_at": "2026-12-01T12:01:06+00:00",
+    "last_checked_at": "2026-12-06T04:03:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/biorisk"
@@ -145317,7 +145313,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:17+00:00",
-    "last_checked_at": "2026-11-28T15:05:03+00:00",
+    "last_checked_at": "2026-12-06T04:03:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/using-gpt-4-for-content-moderation",
@@ -145393,7 +145389,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:17+00:00",
-    "last_checked_at": "2026-12-01T12:01:09+00:00",
+    "last_checked_at": "2026-12-06T04:03:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
@@ -145464,7 +145460,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:19+00:00",
-    "last_checked_at": "2026-11-28T15:05:14+00:00",
+    "last_checked_at": "2026-12-06T04:03:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
@@ -145535,7 +145531,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:23+00:00",
-    "last_checked_at": "2026-12-01T12:01:08+00:00",
+    "last_checked_at": "2026-12-06T04:03:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/claude-values-models-languages"
@@ -145603,7 +145599,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:17+00:00",
+    "last_checked_at": "2026-12-06T04:03:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input"
@@ -145673,7 +145669,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:26+00:00",
-    "last_checked_at": "2026-11-28T15:05:09+00:00",
+    "last_checked_at": "2026-12-06T04:03:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/openai-findings",
@@ -145749,7 +145745,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:27+00:00",
-    "last_checked_at": "2026-12-01T12:01:04+00:00",
+    "last_checked_at": "2026-12-06T04:03:54+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/reward-seeker",
@@ -145825,7 +145821,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:32+00:00",
-    "last_checked_at": "2026-11-28T15:05:19+00:00",
+    "last_checked_at": "2026-12-06T04:04:00+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/contextual-retrieval"
@@ -145893,7 +145889,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:33+00:00",
-    "last_checked_at": "2026-11-28T15:05:11+00:00",
+    "last_checked_at": "2026-12-06T04:03:56+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/alignment-faking-revisited",
@@ -145964,7 +145960,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:33+00:00",
-    "last_checked_at": "2026-12-01T12:01:10+00:00",
+    "last_checked_at": "2026-12-06T04:04:01+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/automated-auditing",
@@ -146037,7 +146033,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:35+00:00",
-    "last_checked_at": "2026-11-28T15:05:21+00:00",
+    "last_checked_at": "2026-12-06T04:04:01+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
@@ -146115,7 +146111,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:37+00:00",
-    "last_checked_at": "2026-12-01T12:01:04+00:00",
+    "last_checked_at": "2026-12-06T04:03:52+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/chive",
@@ -146189,7 +146185,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:39+00:00",
-    "last_checked_at": "2026-11-28T15:05:20+00:00",
+    "last_checked_at": "2026-12-06T04:04:00+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/constitutional-classifiers"
@@ -146260,7 +146256,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:39+00:00",
-    "last_checked_at": "2026-11-28T15:05:19+00:00",
+    "last_checked_at": "2026-12-06T04:04:01+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/confidential-inference-trusted-vms"
@@ -146336,7 +146332,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:43+00:00",
-    "last_checked_at": "2026-12-01T12:01:08+00:00",
+    "last_checked_at": "2026-12-06T04:04:00+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/psm",
@@ -146411,7 +146407,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:43+00:00",
-    "last_checked_at": "2026-12-01T12:01:11+00:00",
+    "last_checked_at": "2026-12-06T04:04:02+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/enabling-independent-research"
@@ -146481,7 +146477,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:46+00:00",
-    "last_checked_at": "2026-11-28T15:05:24+00:00",
+    "last_checked_at": "2026-12-06T04:04:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/evaluating-feature-steering"
@@ -146550,7 +146546,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:46+00:00",
-    "last_checked_at": "2026-11-28T15:05:25+00:00",
+    "last_checked_at": "2026-12-06T04:04:04+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
@@ -146619,7 +146615,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:47+00:00",
-    "last_checked_at": "2026-12-01T12:01:14+00:00",
+    "last_checked_at": "2026-12-06T04:04:02+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling"
@@ -146693,7 +146689,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:48+00:00",
-    "last_checked_at": "2026-11-28T15:05:24+00:00",
+    "last_checked_at": "2026-12-06T04:04:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/emergent-misalignment-reward-hacking"
@@ -146762,7 +146758,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:49+00:00",
-    "last_checked_at": "2026-11-28T15:06:22+00:00",
+    "last_checked_at": "2026-12-06T04:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/formal-verification"
@@ -146833,7 +146829,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:59:51+00:00",
-    "last_checked_at": "2026-11-28T15:05:20+00:00",
+    "last_checked_at": "2026-12-06T04:04:01+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
@@ -146971,7 +146967,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:00+00:00",
-    "last_checked_at": "2026-11-28T15:05:30+00:00",
+    "last_checked_at": "2026-12-06T04:04:05+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/measuring-agent-autonomy"
@@ -147040,7 +147036,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:02+00:00",
-    "last_checked_at": "2026-12-01T12:01:14+00:00",
+    "last_checked_at": "2026-12-06T04:04:05+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/making-claude-a-chemist"
@@ -147112,7 +147108,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:02+00:00",
-    "last_checked_at": "2026-11-28T15:05:31+00:00",
+    "last_checked_at": "2026-12-06T04:04:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/political-even-handedness"
@@ -147181,7 +147177,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:02+00:00",
-    "last_checked_at": "2026-11-28T15:05:31+00:00",
+    "last_checked_at": "2026-12-06T04:04:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/measuring-model-persuasiveness"
@@ -147249,7 +147245,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:03+00:00",
-    "last_checked_at": "2026-11-28T15:05:31+00:00",
+    "last_checked_at": "2026-12-06T04:04:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/forecasting-rare-behaviors"
@@ -147326,7 +147322,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:03+00:00",
-    "last_checked_at": "2026-12-01T12:01:16+00:00",
+    "last_checked_at": "2026-12-06T04:04:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://claude.com/resources/articles/harnessing-claudes-intelligence",
@@ -147398,7 +147394,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:03+00:00",
-    "last_checked_at": "2026-12-01T12:01:06+00:00",
+    "last_checked_at": "2026-12-06T04:03:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/Claude-accelerates-protein-design"
@@ -147470,7 +147466,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:05+00:00",
-    "last_checked_at": "2026-11-28T15:05:31+00:00",
+    "last_checked_at": "2026-12-06T04:04:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/neuron-basis-applications",
@@ -147541,7 +147537,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:09+00:00",
-    "last_checked_at": "2026-12-01T12:01:12+00:00",
+    "last_checked_at": "2026-12-06T04:04:03+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/evaluating-feature-steering"
@@ -147610,7 +147606,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:10+00:00",
-    "last_checked_at": "2026-11-28T15:05:30+00:00",
+    "last_checked_at": "2026-12-06T04:04:05+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/many-shot-jailbreaking"
@@ -147678,7 +147674,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:11+00:00",
-    "last_checked_at": "2026-11-28T15:05:34+00:00",
+    "last_checked_at": "2026-12-06T04:04:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning"
@@ -147746,7 +147742,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:11+00:00",
-    "last_checked_at": "2026-11-28T15:05:33+00:00",
+    "last_checked_at": "2026-12-06T04:04:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned"
@@ -147814,7 +147810,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:11+00:00",
-    "last_checked_at": "2026-11-28T15:05:12+00:00",
+    "last_checked_at": "2026-12-06T04:03:56+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/assistant-axis"
@@ -147883,7 +147879,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:13+00:00",
-    "last_checked_at": "2026-11-28T15:05:32+00:00",
+    "last_checked_at": "2026-12-06T04:04:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/property-based-testing"
@@ -147954,7 +147950,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:16+00:00",
-    "last_checked_at": "2026-11-28T15:05:33+00:00",
+    "last_checked_at": "2026-12-06T04:04:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/project-swap"
@@ -148097,7 +148093,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:19+00:00",
-    "last_checked_at": "2026-11-28T15:05:34+00:00",
+    "last_checked_at": "2026-12-06T04:04:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/reasoning-models-dont-say-think"
@@ -148165,7 +148161,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:11+00:00",
+    "last_checked_at": "2026-12-06T04:03:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/auditing-hidden-objectives"
@@ -148236,7 +148232,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:25+00:00",
-    "last_checked_at": "2026-11-28T15:05:37+00:00",
+    "last_checked_at": "2026-12-06T04:04:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/values-wild"
@@ -148306,7 +148302,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:32+00:00",
-    "last_checked_at": "2026-11-28T15:05:36+00:00",
+    "last_checked_at": "2026-12-06T04:04:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/sabotage-evaluations"
@@ -148374,7 +148370,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:35+00:00",
-    "last_checked_at": "2026-11-28T15:05:40+00:00",
+    "last_checked_at": "2026-12-06T04:04:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/threat-intelligence-report-september-2026"
@@ -148444,7 +148440,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:36+00:00",
-    "last_checked_at": "2026-11-28T15:05:38+00:00",
+    "last_checked_at": "2026-12-06T04:04:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/neuron-basis-applications",
@@ -148516,7 +148512,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:42+00:00",
-    "last_checked_at": "2026-11-28T15:05:37+00:00",
+    "last_checked_at": "2026-12-06T04:04:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/shade-arena-sabotage-monitoring"
@@ -148587,7 +148583,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:47+00:00",
-    "last_checked_at": "2026-11-28T15:05:42+00:00",
+    "last_checked_at": "2026-12-06T04:04:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://claude.com/resources/articles/claude-in-chrome-generally-available"
@@ -148658,7 +148654,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:52+00:00",
-    "last_checked_at": "2026-11-28T15:05:45+00:00",
+    "last_checked_at": "2026-12-06T04:04:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/taste"
@@ -148728,7 +148724,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:59+00:00",
-    "last_checked_at": "2026-11-28T15:05:31+00:00",
+    "last_checked_at": "2026-12-06T04:04:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/persona-vectors"
@@ -148797,7 +148793,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:59+00:00",
-    "last_checked_at": "2026-11-28T15:05:44+00:00",
+    "last_checked_at": "2026-12-06T04:04:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/red-teaming-auto-mode"
@@ -148866,7 +148862,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:09+00:00",
-    "last_checked_at": "2026-11-28T15:05:47+00:00",
+    "last_checked_at": "2026-12-06T04:04:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/subliminal-learning",
@@ -148936,7 +148932,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:11+00:00",
-    "last_checked_at": "2026-11-28T15:05:33+00:00",
+    "last_checked_at": "2026-12-06T04:04:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/probes-catch-sleeper-agents",
@@ -149006,7 +149002,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:15+00:00",
-    "last_checked_at": "2026-11-28T15:05:44+00:00",
+    "last_checked_at": "2026-12-06T04:04:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/graft"
@@ -149075,7 +149071,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:17+00:00",
-    "last_checked_at": "2026-11-28T15:05:45+00:00",
+    "last_checked_at": "2026-12-06T04:04:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/chive"
@@ -149144,7 +149140,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:18+00:00",
-    "last_checked_at": "2026-11-28T15:05:18+00:00",
+    "last_checked_at": "2026-12-06T04:03:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
@@ -149218,7 +149214,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:20+00:00",
-    "last_checked_at": "2026-11-28T15:05:44+00:00",
+    "last_checked_at": "2026-12-06T04:04:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/worse-together"
@@ -149289,7 +149285,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:23+00:00",
-    "last_checked_at": "2026-11-28T15:05:45+00:00",
+    "last_checked_at": "2026-12-06T04:04:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/graft"
@@ -149358,7 +149354,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:28+00:00",
-    "last_checked_at": "2026-11-28T15:05:49+00:00",
+    "last_checked_at": "2026-12-06T04:04:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/bumpers"
@@ -149426,7 +149422,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:29+00:00",
-    "last_checked_at": "2026-11-28T15:05:48+00:00",
+    "last_checked_at": "2026-12-06T04:04:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://transformer-circuits.pub/2026/june-update/index.html"
@@ -149495,7 +149491,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:30+00:00",
-    "last_checked_at": "2026-11-28T15:05:49+00:00",
+    "last_checked_at": "2026-12-06T04:04:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://transformer-circuits.pub/2024/august-update/index.html",
@@ -149564,7 +149560,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:35+00:00",
-    "last_checked_at": "2026-11-28T15:05:47+00:00",
+    "last_checked_at": "2026-12-06T04:04:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/inoculation-prompting"
@@ -149633,7 +149629,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:37+00:00",
-    "last_checked_at": "2026-11-28T15:05:51+00:00",
+    "last_checked_at": "2026-12-06T04:04:18+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -149701,7 +149697,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:37+00:00",
-    "last_checked_at": "2026-11-28T15:05:49+00:00",
+    "last_checked_at": "2026-12-06T04:04:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/believe-it-or-not",
@@ -149771,7 +149767,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:41+00:00",
-    "last_checked_at": "2026-11-28T15:05:49+00:00",
+    "last_checked_at": "2026-12-06T04:04:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -149841,7 +149837,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:45+00:00",
-    "last_checked_at": "2026-11-28T15:05:48+00:00",
+    "last_checked_at": "2026-12-06T04:04:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/strengthening-red-teams"
@@ -149910,7 +149906,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:45+00:00",
-    "last_checked_at": "2026-11-28T15:05:49+00:00",
+    "last_checked_at": "2026-12-06T04:04:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -150049,7 +150045,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:47+00:00",
-    "last_checked_at": "2026-11-28T15:05:50+00:00",
+    "last_checked_at": "2026-12-06T04:04:18+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -150117,7 +150113,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:48+00:00",
-    "last_checked_at": "2026-11-28T15:05:49+00:00",
+    "last_checked_at": "2026-12-06T04:04:18+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -150185,7 +150181,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:50+00:00",
-    "last_checked_at": "2026-11-28T15:05:50+00:00",
+    "last_checked_at": "2026-12-06T04:04:18+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -150253,7 +150249,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:51+00:00",
-    "last_checked_at": "2026-11-28T15:05:50+00:00",
+    "last_checked_at": "2026-12-06T04:04:18+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -150321,7 +150317,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:51+00:00",
-    "last_checked_at": "2026-11-28T15:05:50+00:00",
+    "last_checked_at": "2026-12-06T04:04:18+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -150389,7 +150385,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:02:08+00:00",
-    "last_checked_at": "2026-11-28T15:05:45+00:00",
+    "last_checked_at": "2026-12-06T04:04:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/training-alignment-auditors"
@@ -150466,7 +150462,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T15:05:16+00:00",
-    "last_checked_at": "2026-11-28T15:04:06+00:00",
+    "last_checked_at": "2026-12-06T04:03:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -150535,7 +150531,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:05:44+00:00",
-    "last_checked_at": "2026-11-28T15:04:42+00:00",
+    "last_checked_at": "2026-12-06T04:03:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models"
@@ -150604,7 +150600,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:05:54+00:00",
-    "last_checked_at": "2026-11-28T15:04:43+00:00",
+    "last_checked_at": "2026-12-06T04:03:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/dall-e-now-available-without-waitlist",
@@ -150674,7 +150670,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:06:55+00:00",
-    "last_checked_at": "2026-11-28T15:04:41+00:00",
+    "last_checked_at": "2026-12-06T04:03:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/advancing-content-provenance",
@@ -150744,7 +150740,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:06:56+00:00",
-    "last_checked_at": "2026-11-28T15:05:46+00:00",
+    "last_checked_at": "2026-12-06T04:04:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/modular-pretraining"
@@ -150813,7 +150809,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:16+00:00",
-    "last_checked_at": "2026-11-28T15:05:54+00:00",
+    "last_checked_at": "2026-12-06T04:04:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/new-and-improved-embedding-model",
@@ -150883,7 +150879,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:18+00:00",
-    "last_checked_at": "2026-11-28T15:05:53+00:00",
+    "last_checked_at": "2026-12-06T04:04:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/spinning-up-in-deep-rl-workshop-review"
@@ -150949,7 +150945,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:20+00:00",
-    "last_checked_at": "2026-11-28T15:05:56+00:00",
+    "last_checked_at": "2026-12-06T04:04:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/health-in-chatgpt",
@@ -151023,7 +151019,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:22+00:00",
-    "last_checked_at": "2026-11-28T15:05:53+00:00",
+    "last_checked_at": "2026-12-06T04:04:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/spam-detection-in-the-physical-world"
@@ -151088,7 +151084,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:28+00:00",
-    "last_checked_at": "2026-11-28T15:05:52+00:00",
+    "last_checked_at": "2026-12-06T04:04:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/infrastructure-for-deep-learning"
@@ -151157,7 +151153,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:29+00:00",
-    "last_checked_at": "2026-11-28T15:05:57+00:00",
+    "last_checked_at": "2026-12-06T04:04:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/instruction-following"
@@ -151226,7 +151222,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:29+00:00",
-    "last_checked_at": "2026-11-28T15:05:53+00:00",
+    "last_checked_at": "2026-12-06T04:04:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record"
@@ -151295,7 +151291,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:31+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/a-hazard-analysis-framework-for-code-synthesis-large-language-models"
@@ -151364,7 +151360,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:32+00:00",
-    "last_checked_at": "2026-11-28T15:05:56+00:00",
+    "last_checked_at": "2026-12-06T04:04:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://claude.com/resources/articles/harnessing-claudes-intelligence",
@@ -151435,7 +151431,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:33+00:00",
-    "last_checked_at": "2026-11-28T15:05:54+00:00",
+    "last_checked_at": "2026-12-06T04:04:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/attacking-machine-learning-with-adversarial-examples"
@@ -151501,7 +151497,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:39+00:00",
-    "last_checked_at": "2026-11-28T15:05:56+00:00",
+    "last_checked_at": "2026-12-06T04:04:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/chain-of-thought-monitoring",
@@ -151571,7 +151567,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:40+00:00",
-    "last_checked_at": "2026-11-28T15:06:00+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/generative-language-modeling-for-automated-theorem-proving"
@@ -151642,7 +151638,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:44+00:00",
-    "last_checked_at": "2026-11-28T15:06:00+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/variational-option-discovery-algorithms"
@@ -151707,7 +151703,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:48+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/scaling-laws-for-reward-model-overoptimization"
@@ -151776,7 +151772,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:52+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/forecasting-misuse"
@@ -151845,7 +151841,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:52+00:00",
-    "last_checked_at": "2026-11-28T15:06:00+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/evolution-through-large-models"
@@ -151915,7 +151911,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:53+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/ucb-exploration-via-q-ensembles"
@@ -151980,7 +151976,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:07:57+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/on-first-order-meta-learning-algorithms"
@@ -152045,7 +152041,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:03+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/learning-sparse-neural-networks-through-l0-regularization"
@@ -152110,7 +152106,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:06+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/learning-policy-representations-in-multiagent-systems"
@@ -152175,7 +152171,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:06+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision"
@@ -152244,7 +152240,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:10+00:00",
-    "last_checked_at": "2026-11-28T15:06:03+00:00",
+    "last_checked_at": "2026-12-06T04:04:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/concrete-ai-safety-problems"
@@ -152310,7 +152306,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:14+00:00",
-    "last_checked_at": "2026-11-28T15:06:03+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/large-scale-study-of-curiosity-driven-learning"
@@ -152375,7 +152371,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:15+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/exploration"
@@ -152440,7 +152436,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:17+00:00",
-    "last_checked_at": "2026-11-28T15:06:05+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/asymmetric-actor-critic-for-image-based-robot-learning"
@@ -152505,7 +152501,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:18+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/some-considerations-on-learning-to-explore-via-meta-reinforcement-learning"
@@ -152570,7 +152566,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:18+00:00",
-    "last_checked_at": "2026-11-28T15:06:05+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/interpretable-and-pedagogical-examples",
@@ -152636,7 +152632,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:22+00:00",
-    "last_checked_at": "2026-11-28T15:06:05+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/pixelcnn-plus-plus"
@@ -152705,7 +152701,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data"
@@ -152775,7 +152771,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:28+00:00",
-    "last_checked_at": "2026-11-28T15:06:04+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/ffjord"
@@ -152844,7 +152840,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:32+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/improved-techniques-for-training-consistency-models"
@@ -152913,7 +152909,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:33+00:00",
-    "last_checked_at": "2026-11-28T15:06:04+00:00",
+    "last_checked_at": "2026-12-06T04:04:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gamepad"
@@ -152978,7 +152974,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:33+00:00",
-    "last_checked_at": "2026-11-28T15:06:06+00:00",
+    "last_checked_at": "2026-12-06T04:04:29+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/democratic-inputs-to-ai-grant-program-update"
@@ -153049,7 +153045,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:55+00:00",
-    "last_checked_at": "2026-11-28T15:06:09+00:00",
+    "last_checked_at": "2026-12-06T04:04:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment"
@@ -153118,7 +153114,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:55+00:00",
-    "last_checked_at": "2026-11-28T15:06:10+00:00",
+    "last_checked_at": "2026-12-06T04:04:31+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/cyber-competitions"
@@ -153188,7 +153184,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:08:58+00:00",
-    "last_checked_at": "2026-11-28T15:06:14+00:00",
+    "last_checked_at": "2026-12-06T04:04:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/reward-tampering"
@@ -153257,7 +153253,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:04+00:00",
-    "last_checked_at": "2026-11-28T15:06:14+00:00",
+    "last_checked_at": "2026-12-06T04:04:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/wont-vs-cant",
@@ -153327,7 +153323,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:04+00:00",
-    "last_checked_at": "2026-11-28T15:06:17+00:00",
+    "last_checked_at": "2026-12-06T04:04:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions"
@@ -153396,7 +153392,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:04+00:00",
-    "last_checked_at": "2026-11-28T15:06:14+00:00",
+    "last_checked_at": "2026-12-06T04:04:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models"
@@ -153465,7 +153461,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:08+00:00",
-    "last_checked_at": "2026-11-28T15:06:15+00:00",
+    "last_checked_at": "2026-12-06T04:04:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai"
@@ -153534,7 +153530,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:11+00:00",
-    "last_checked_at": "2026-11-28T15:06:13+00:00",
+    "last_checked_at": "2026-12-06T04:04:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/language-models-mostly-know-what-they-know"
@@ -153603,7 +153599,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:15+00:00",
-    "last_checked_at": "2026-11-28T15:06:15+00:00",
+    "last_checked_at": "2026-12-06T04:04:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data"
@@ -153672,7 +153668,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:17+00:00",
-    "last_checked_at": "2026-11-28T15:06:15+00:00",
+    "last_checked_at": "2026-12-06T04:04:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models"
@@ -153741,7 +153737,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:39+00:00",
-    "last_checked_at": "2026-11-28T15:06:17+00:00",
+    "last_checked_at": "2026-12-06T04:04:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback"
@@ -153810,7 +153806,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:09:43+00:00",
-    "last_checked_at": "2026-11-28T15:06:23+00:00",
+    "last_checked_at": "2026-12-06T04:04:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/hot-mess-of-ai"
@@ -153879,7 +153875,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:28+00:00",
+    "last_checked_at": "2026-12-06T04:03:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/mrc-supercomputer-networking"
@@ -153947,7 +153943,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:37+00:00",
+    "last_checked_at": "2026-12-06T04:03:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/clip",
@@ -154016,7 +154012,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:43+00:00",
+    "last_checked_at": "2026-12-06T04:03:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/dall-e-now-available-without-waitlist"
@@ -154085,7 +154081,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:37+00:00",
+    "last_checked_at": "2026-12-06T04:03:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/challenges-in-detoxifying-language-models",
@@ -154158,7 +154154,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:49+00:00",
+    "last_checked_at": "2026-12-06T04:03:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/image-gpt"
@@ -154226,7 +154222,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:49+00:00",
+    "last_checked_at": "2026-12-06T04:03:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/measuring-goodharts-law"
@@ -154295,7 +154291,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:48+00:00",
+    "last_checked_at": "2026-12-06T04:03:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/frontierscience"
@@ -154363,7 +154359,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:54+00:00",
+    "last_checked_at": "2026-12-06T04:03:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/eu-text-provenance"
@@ -154431,7 +154427,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:43+00:00",
+    "last_checked_at": "2026-12-06T04:03:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering",
@@ -154500,7 +154496,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:23+00:00",
-    "last_checked_at": "2026-11-28T15:04:53+00:00",
+    "last_checked_at": "2026-12-06T04:03:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/whisper"
@@ -154569,7 +154565,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-01T12:01:01+00:00",
+    "last_checked_at": "2026-12-06T04:03:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025"
@@ -154640,7 +154636,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-05T01:11:34+00:00",
+    "last_checked_at": "2026-12-06T04:03:50+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/claude-fable-5-mythos-5"
@@ -154709,7 +154705,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-05T01:11:34+00:00",
+    "last_checked_at": "2026-12-06T04:03:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/claude-personal-guidance"
@@ -154777,7 +154773,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:22+00:00",
+    "last_checked_at": "2026-12-06T04:04:02+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/disempowerment-patterns"
@@ -154846,7 +154842,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:47+00:00",
+    "last_checked_at": "2026-12-06T04:04:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/introspection-adapters"
@@ -154915,7 +154911,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:30+00:00",
+    "last_checked_at": "2026-12-06T04:04:05+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning"
@@ -154983,7 +154979,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:31+00:00",
+    "last_checked_at": "2026-12-06T04:04:06+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/persona-vectors"
@@ -155052,7 +155048,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:47+00:00",
+    "last_checked_at": "2026-12-06T04:04:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/strengthening-red-teams"
@@ -155121,7 +155117,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:46+00:00",
+    "last_checked_at": "2026-12-06T04:04:16+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/msm"
@@ -155190,7 +155186,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:50+00:00",
+    "last_checked_at": "2026-12-06T04:04:18+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/genebench-pro/case-studies"
@@ -155260,7 +155256,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:53+00:00",
+    "last_checked_at": "2026-12-06T04:04:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/hugging-face-model-evaluation-security-incident",
@@ -155403,7 +155399,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gdpval"
@@ -155474,7 +155470,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:57+00:00",
+    "last_checked_at": "2026-12-06T04:04:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/unlocking-self-improvement-gpt-red"
@@ -155544,7 +155540,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:00+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/consistency-models"
@@ -155613,7 +155609,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:57+00:00",
+    "last_checked_at": "2026-12-06T04:04:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/learning-a-hierarchy"
@@ -155678,7 +155674,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:00+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/variational-lossy-autoencoder"
@@ -155747,7 +155743,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:57+00:00",
+    "last_checked_at": "2026-12-06T04:04:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4"
@@ -155820,7 +155816,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:57+00:00",
+    "last_checked_at": "2026-12-06T04:04:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/solving-math-word-problems"
@@ -155889,7 +155885,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/dota-2-with-large-scale-deep-reinforcement-learning"
@@ -155954,7 +155950,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/point-e"
@@ -156023,7 +156019,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/efficient-training-of-language-models-to-fill-in-the-middle"
@@ -156092,7 +156088,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/deliberative-alignment"
@@ -156161,7 +156157,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:00+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/paperbench"
@@ -156232,7 +156228,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model"
@@ -156297,7 +156293,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/plan-online-learn-offline"
@@ -156362,7 +156358,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:00+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/teacher-student-curriculum-learning"
@@ -156427,7 +156423,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu"
@@ -156492,7 +156488,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/stochastic-neural-networks-for-hierarchical-reinforcement-learning"
@@ -156557,7 +156553,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/rl2"
@@ -156622,7 +156618,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/sparse-transformer"
@@ -156691,7 +156687,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/variance-reduction-for-policy-gradient-with-action-dependent-factorized-baselines"
@@ -156756,7 +156752,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:00+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/mle-bench",
@@ -156828,7 +156824,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/equivalence-between-policy-gradients-and-soft-q-learning"
@@ -156893,7 +156889,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/emergence-of-grounded-compositional-language-in-multi-agent-populations"
@@ -156958,7 +156954,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification"
@@ -157028,7 +157024,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:02+00:00",
+    "last_checked_at": "2026-12-06T04:04:26+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/hindsight-experience-replay"
@@ -157093,7 +157089,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:04+00:00",
+    "last_checked_at": "2026-12-06T04:04:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/transfer-of-adversarial-robustness-between-perturbation-types"
@@ -157158,7 +157154,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:04+00:00",
+    "last_checked_at": "2026-12-06T04:04:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/learning-with-opponent-learning-awareness"
@@ -157223,7 +157219,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:06+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/domain-randomization-and-generative-models-for-robotic-grasping"
@@ -157292,7 +157288,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:04+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/improving-gans-using-optimal-transport"
@@ -157361,7 +157357,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:03+00:00",
+    "last_checked_at": "2026-12-06T04:04:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/adversarial-attacks-on-neural-network-policies"
@@ -157426,7 +157422,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:05+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/neuron-basis-applications",
@@ -157496,7 +157492,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:05+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/sim-to-real-transfer-of-robotic-control-with-dynamics-randomization"
@@ -157561,7 +157557,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:04+00:00",
+    "last_checked_at": "2026-12-06T04:04:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/debate"
@@ -157630,7 +157626,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:06+00:00",
+    "last_checked_at": "2026-12-06T04:04:29+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/on-the-quantitative-analysis-of-decoder-based-generative-models"
@@ -157699,7 +157695,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:06+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/prediction-and-control-with-temporal-segment-models"
@@ -157764,7 +157760,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:05+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/weight-normalization"
@@ -157833,7 +157829,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:06+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence"
@@ -157902,7 +157898,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:06+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/third-person-imitation-learning"
@@ -157967,7 +157963,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:07+00:00",
+    "last_checked_at": "2026-12-06T04:04:28+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/swe-lancer"
@@ -158038,7 +158034,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:06+00:00",
+    "last_checked_at": "2026-12-06T04:04:29+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/evaluating-large-language-models-trained-on-code"
@@ -158109,7 +158105,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:07+00:00",
+    "last_checked_at": "2026-12-06T04:04:29+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/one-shot-imitation-learning"
@@ -158174,7 +158170,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:08+00:00",
+    "last_checked_at": "2026-12-06T04:04:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/protecting-well-being-of-users",
@@ -158244,7 +158240,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:11+00:00",
+    "last_checked_at": "2026-12-06T04:04:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/agents-in-biology"
@@ -158317,7 +158313,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:09+00:00",
+    "last_checked_at": "2026-12-06T04:04:31+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
@@ -158386,7 +158382,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:10+00:00",
+    "last_checked_at": "2026-12-06T04:04:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions"
@@ -158455,7 +158451,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:10+00:00",
+    "last_checked_at": "2026-12-06T04:04:31+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/cyber-toolkits",
@@ -158527,7 +158523,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:14+00:00",
+    "last_checked_at": "2026-12-06T04:04:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models"
@@ -158598,7 +158594,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:15+00:00",
+    "last_checked_at": "2026-12-06T04:04:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models"
@@ -158667,7 +158663,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:15+00:00",
+    "last_checked_at": "2026-12-06T04:04:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned"
@@ -158736,7 +158732,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:15+00:00",
+    "last_checked_at": "2026-12-06T04:04:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/your-thoughts-on-ai"
@@ -158805,7 +158801,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:15+00:00",
+    "last_checked_at": "2026-12-06T04:04:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/shade-arena-sabotage-monitoring"
@@ -158874,7 +158870,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-05T01:12:03+00:00",
+    "last_checked_at": "2026-12-06T04:04:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/ai-organizations"
@@ -158945,7 +158941,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:15+00:00",
+    "last_checked_at": "2026-12-06T04:04:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models"
@@ -159014,7 +159010,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-11-28T15:06:18+00:00",
+    "last_checked_at": "2026-12-06T04:04:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/stress-testing-model-specs"
@@ -159083,7 +159079,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:22:08+00:00",
-    "last_checked_at": "2026-11-28T15:06:03+00:00",
+    "last_checked_at": "2026-12-06T04:04:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/truthfulqa"
@@ -159152,7 +159148,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:22:08+00:00",
-    "last_checked_at": "2026-11-28T15:05:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:24+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/teaching-models-to-express-their-uncertainty-in-words"
@@ -202058,7 +202054,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-12-06T00:32:53+00:00",
+    "last_attempt_at": "2026-12-06T04:02:04+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -202077,7 +202073,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-12-06T00:32:58+00:00",
+    "last_checked_at": "2026-12-06T04:02:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -202594,7 +202590,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-12-06T00:32:53+00:00",
+    "last_attempt_at": "2026-12-06T04:02:04+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -202620,7 +202616,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-12-06T00:32:58+00:00",
+    "last_checked_at": "2026-12-06T04:02:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -219872,7 +219868,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-12-06T00:32:52+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -219891,7 +219887,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-12-06T00:32:54+00:00",
+    "last_checked_at": "2026-12-06T04:02:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -248574,7 +248570,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-12-06T00:32:53+00:00",
+    "last_attempt_at": "2026-12-06T04:02:03+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -248600,7 +248596,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-12-06T00:32:58+00:00",
+    "last_checked_at": "2026-12-06T04:02:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -248639,7 +248635,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-12-06T00:32:53+00:00",
+    "last_attempt_at": "2026-12-06T04:02:03+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -248665,7 +248661,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-12-06T00:32:57+00:00",
+    "last_checked_at": "2026-12-06T04:02:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -249641,7 +249637,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-12-06T00:32:52+00:00",
+    "last_attempt_at": "2026-12-06T04:02:02+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -249660,7 +249656,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-12-06T00:32:56+00:00",
+    "last_checked_at": "2026-12-06T04:02:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -249889,7 +249885,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-12-06T00:32:52+00:00",
+    "last_attempt_at": "2026-12-06T04:02:02+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -249908,7 +249904,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-12-06T00:32:56+00:00",
+    "last_checked_at": "2026-12-06T04:02:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -250232,7 +250228,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-12-06T00:32:52+00:00",
+    "last_attempt_at": "2026-12-06T04:02:02+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -250251,7 +250247,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-12-06T00:32:55+00:00",
+    "last_checked_at": "2026-12-06T04:02:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -479577,7 +479573,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-12-06T00:32:52+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -479596,7 +479592,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-12-06T00:32:54+00:00",
+    "last_checked_at": "2026-12-06T04:02:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -480522,7 +480518,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-06T00:32:51+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -480548,7 +480544,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-12-06T00:32:53+00:00",
+    "last_checked_at": "2026-12-06T04:02:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -480589,7 +480585,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-06T00:32:51+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -480655,7 +480651,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-12-06T00:32:53+00:00",
+    "last_checked_at": "2026-12-06T04:02:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -484854,7 +484850,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-12-06T00:32:53+00:00",
+    "last_attempt_at": "2026-12-06T04:02:03+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -484880,7 +484876,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-12-06T00:32:57+00:00",
+    "last_checked_at": "2026-12-06T04:02:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -485179,7 +485175,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-12-06T00:32:52+00:00",
+    "last_attempt_at": "2026-12-06T04:02:02+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -485198,7 +485194,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-12-06T00:32:55+00:00",
+    "last_checked_at": "2026-12-06T04:02:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -495512,7 +495508,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-12-06T00:32:52+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -495538,7 +495534,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-12-06T00:32:54+00:00",
+    "last_checked_at": "2026-12-06T04:02:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -499713,7 +499709,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:26+00:00",
-    "last_checked_at": "2026-12-05T01:12:29+00:00",
+    "last_checked_at": "2026-12-06T04:04:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
@@ -499851,7 +499847,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-12-05T01:12:29+00:00",
+    "last_checked_at": "2026-12-06T04:04:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
@@ -500208,7 +500204,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-14T03:27:49+00:00",
     "first_archived_at": "2026-11-16T15:20:34+00:00",
-    "last_checked_at": "2026-12-05T01:11:35+00:00",
+    "last_checked_at": "2026-12-06T04:04:39+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/homeopathic-learning"
@@ -503997,7 +503993,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:17+00:00",
-    "last_checked_at": "2026-12-05T01:11:38+00:00",
+    "last_checked_at": "2026-12-06T04:04:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/introducing-alphaproof-code"
@@ -504067,7 +504063,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:18+00:00",
-    "last_checked_at": "2026-12-05T01:12:59+00:00",
+    "last_checked_at": "2026-12-06T04:04:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
@@ -518832,7 +518828,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-16T15:36:55+00:00",
-    "last_checked_at": "2026-12-05T01:12:32+00:00",
+    "last_checked_at": "2026-12-06T04:04:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
@@ -520787,7 +520783,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:52+00:00",
     "first_archived_at": "2026-11-17T05:13:25+00:00",
-    "last_checked_at": "2026-12-05T01:12:36+00:00",
+    "last_checked_at": "2026-12-06T04:04:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -521632,7 +521628,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:12+00:00",
     "first_archived_at": "2026-11-18T04:37:54+00:00",
-    "last_checked_at": "2026-12-05T01:12:39+00:00",
+    "last_checked_at": "2026-12-06T04:04:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -522709,7 +522705,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:15+00:00",
-    "last_checked_at": "2026-12-05T01:12:40+00:00",
+    "last_checked_at": "2026-12-06T04:04:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -522779,7 +522775,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:16+00:00",
-    "last_checked_at": "2026-12-05T01:12:41+00:00",
+    "last_checked_at": "2026-12-06T04:04:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -524526,7 +524522,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:15+00:00",
     "first_archived_at": "2026-11-19T05:28:12+00:00",
-    "last_checked_at": "2026-12-05T01:12:35+00:00",
+    "last_checked_at": "2026-12-06T04:04:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report"
@@ -527920,7 +527916,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-21T03:27:54+00:00",
     "first_archived_at": "2026-11-21T03:35:37+00:00",
-    "last_checked_at": "2026-11-28T15:06:27+00:00",
+    "last_checked_at": "2026-12-06T04:04:42+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/formal-verification"
@@ -527990,7 +527986,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-21T03:27:56+00:00",
     "first_archived_at": "2026-11-21T03:35:43+00:00",
-    "last_checked_at": "2026-12-05T01:13:06+00:00",
+    "last_checked_at": "2026-12-06T04:04:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/introducing-medchembench"
@@ -529409,7 +529405,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-12-05T01:12:58+00:00",
+    "last_checked_at": "2026-12-06T04:04:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -529962,7 +529958,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:15:03+00:00",
     "first_archived_at": "2026-11-24T06:24:35+00:00",
-    "last_checked_at": "2026-12-05T01:12:43+00:00",
+    "last_checked_at": "2026-12-06T04:04:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
@@ -530898,7 +530894,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:22:37+00:00",
-    "last_checked_at": "2026-12-05T01:13:14+00:00",
+    "last_checked_at": "2026-12-06T04:04:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
@@ -531759,13 +531755,13 @@
       "https://openai.com/sitemap.xml/company/",
       "https://openai.com/sitemap.xml/security/"
     ],
-    "sitemap_lastmod": "2026-12-05T19:36:51.583Z",
+    "sitemap_lastmod": "2026-12-06T02:15:05.069Z",
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "published_at": "2026-12-01",
     "aliases": [],
     "feed_published_at": "2026-12-01",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-06T00:32:49+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
     "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
@@ -531786,7 +531782,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "last_checked_at": "2026-12-06T00:32:51+00:00",
+    "last_checked_at": "2026-12-06T04:02:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -532111,7 +532107,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:39+00:00",
-    "last_checked_at": "2026-12-05T01:13:12+00:00",
+    "last_checked_at": "2026-12-06T04:04:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
@@ -532181,7 +532177,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-05T01:12:56+00:00",
+    "last_checked_at": "2026-12-06T04:04:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -532251,7 +532247,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-05T01:12:59+00:00",
+    "last_checked_at": "2026-12-06T04:04:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -532997,7 +532993,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-05T01:13:01+00:00",
+    "last_checked_at": "2026-12-06T04:04:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -533067,7 +533063,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-05T01:13:05+00:00",
+    "last_checked_at": "2026-12-06T04:04:46+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -533154,13 +533150,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-12-05T21:45:27.228Z",
+    "sitemap_lastmod": "2026-12-06T01:55:00.583Z",
     "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
     "published_at": "2026-12-02",
     "aliases": [],
     "feed_published_at": "2026-12-02",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-06T00:32:47+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/godaddy",
     "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
@@ -533181,7 +533177,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/godaddy",
-    "last_checked_at": "2026-12-06T00:32:49+00:00",
+    "last_checked_at": "2026-12-06T04:02:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -533210,13 +533206,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-12-05T23:51:57.077Z",
+    "sitemap_lastmod": "2026-12-06T03:03:46.751Z",
     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
     "published_at": "2026-12-02",
     "aliases": [],
     "feed_published_at": "2026-12-02",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-06T00:32:45+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/leave-a-nest",
     "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
@@ -533237,7 +533233,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/leave-a-nest",
-    "last_checked_at": "2026-12-06T00:32:47+00:00",
+    "last_checked_at": "2026-12-06T04:02:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -533365,13 +533361,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/startup/"
     ],
-    "sitemap_lastmod": "2026-12-05T22:42:04.467Z",
+    "sitemap_lastmod": "2026-12-06T00:45:43.643Z",
     "title": "Momentic builds software tests that adapt as products change",
     "published_at": "2026-12-02",
     "aliases": [],
     "feed_published_at": "2026-12-02",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-06T00:32:46+00:00",
+    "last_attempt_at": "2026-12-06T04:02:01+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/momentic",
     "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
@@ -533392,7 +533388,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/momentic",
-    "last_checked_at": "2026-12-06T00:32:48+00:00",
+    "last_checked_at": "2026-12-06T04:02:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,

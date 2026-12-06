@@ -16,7 +16,7 @@
   "published_at": "2020-06-30",
   "publication_label": null,
   "date_source": "official_report",
-  "path": "articles/openai/undated/dd06445ec8a655e38217",
+  "path": "articles/openai/2020/dd06445ec8a655e38217",
   "content_hash": "d84b9fd8f5a8cb759f588b5a07382cbc6135fd97ce01644d3cdbdeff29a234b5",
   "file_hash": "1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4",
   "file_path": "files/1676e84260824aa623506a975116e064a7867ecd86cc55c2eb9d5ab0066261a4.pdf",
@@ -38,7 +38,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:35+00:00",
-  "last_checked_at": "2026-11-28T15:04:51+00:00",
+  "last_checked_at": "2026-12-06T04:03:42+00:00",
   "resources": [],
   "discovered_via": [
     "https://openai.com/index/energy-based-models"

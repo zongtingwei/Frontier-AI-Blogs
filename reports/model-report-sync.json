@@ -1,9 +1,11 @@
 {
-  "finished_at": "2026-12-05T04:29:36+00:00",
+  "finished_at": "2026-12-06T04:04:49+00:00",
   "candidates": 1398,
   "reports": 712,
-  "pending": 0,
-  "pending_ids": [],
+  "pending": 1,
+  "pending_ids": [
+    "5e213a573c9a59af412f"
+  ],
   "source_errors": 0,
   "new": [],
   "updated": []

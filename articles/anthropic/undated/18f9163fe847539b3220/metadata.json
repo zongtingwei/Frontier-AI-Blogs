@@ -3,7 +3,7 @@
   "publisher": "anthropic",
   "source": "model-reports",
   "kind": "model_report",
-  "report_kind": "technical_report",
+  "report_kind": "system_card",
   "format": "pdf",
   "title": "Responsible Scaling Policy Evaluations Report – Claude 3 Opus",
   "description": null,
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:55+00:00",
-  "last_checked_at": "2026-12-01T12:01:02+00:00",
+  "last_checked_at": "2026-12-06T04:03:53+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy"

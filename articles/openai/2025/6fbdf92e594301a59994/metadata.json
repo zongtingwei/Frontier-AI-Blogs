@@ -17,7 +17,7 @@
   "published_at": "2025-09-15",
   "publication_label": null,
   "date_source": "official_report",
-  "path": "articles/openai/undated/6fbdf92e594301a59994",
+  "path": "articles/openai/2025/6fbdf92e594301a59994",
   "content_hash": "04d2908840147a94f7344380a59e80e37ba8989c22293fd2cc5c29b3c237e7da",
   "file_hash": "0ad81e8b6fd3bd5c32868fd80312d64780cc5b08298af7fc60187bc4b1489c20",
   "file_path": "files/0ad81e8b6fd3bd5c32868fd80312d64780cc5b08298af7fc60187bc4b1489c20.pdf",
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:47+00:00",
   "first_archived_at": "2026-11-13T14:52:02+00:00",
-  "last_checked_at": "2026-11-28T15:04:44+00:00",
+  "last_checked_at": "2026-12-06T04:03:37+00:00",
   "resources": [],
   "discovered_via": [
     "https://deploymentsafety.openai.com/sitemap.xml",

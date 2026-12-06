@@ -18,7 +18,7 @@
   "published_at": "2026-06-09",
   "publication_label": "June 2026",
   "date_source": "official_report",
-  "path": "articles/anthropic/undated/62e81ca8e899a0dd2992",
+  "path": "articles/anthropic/2026/62e81ca8e899a0dd2992",
   "content_hash": "570d64feab7cf290dd3c40b8e772b2bd376878d92fef71bac63373cb803849e7",
   "file_hash": "f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca",
   "file_path": "files/f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca.pdf",
@@ -46,7 +46,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:54:58+00:00",
-  "last_checked_at": "2026-12-01T12:01:05+00:00",
+  "last_checked_at": "2026-12-06T04:03:54+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/improving-alignment-security-efforts",

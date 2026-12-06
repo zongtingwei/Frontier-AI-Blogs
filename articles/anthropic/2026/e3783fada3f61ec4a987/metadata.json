@@ -18,7 +18,7 @@
   "published_at": "2026-05-28",
   "publication_label": "May 2026",
   "date_source": "official_report",
-  "path": "articles/anthropic/undated/e3783fada3f61ec4a987",
+  "path": "articles/anthropic/2026/e3783fada3f61ec4a987",
   "content_hash": "472c2f7725bf9ee6459fd75ca78d4f4aaef40724c73e32d4cdf0833004f91ec1",
   "file_hash": "0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f",
   "file_path": "files/0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f.pdf",
@@ -42,7 +42,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:55:08+00:00",
-  "last_checked_at": "2026-11-28T15:05:47+00:00",
+  "last_checked_at": "2026-12-06T04:04:17+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2026/reward-seeker",

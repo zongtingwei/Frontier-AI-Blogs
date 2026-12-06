@@ -38,7 +38,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:57:41+00:00",
-  "last_checked_at": "2026-11-28T15:04:48+00:00",
+  "last_checked_at": "2026-12-06T04:03:41+00:00",
   "resources": [],
   "discovered_via": [
     "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards"

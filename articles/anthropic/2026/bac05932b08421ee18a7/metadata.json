@@ -19,7 +19,7 @@
   "published_at": "2026-04-16",
   "publication_label": "April 2026",
   "date_source": "official_report",
-  "path": "articles/anthropic/undated/bac05932b08421ee18a7",
+  "path": "articles/anthropic/2026/bac05932b08421ee18a7",
   "content_hash": "d78b176d6ac81cc0beb0dc438301f1411e91868988e30160ab2f646bd1064525",
   "file_hash": "a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2",
   "file_path": "files/a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2.pdf",
@@ -47,7 +47,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:54:18+00:00",
-  "last_checked_at": "2026-11-28T15:05:19+00:00",
+  "last_checked_at": "2026-12-06T04:04:00+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/institute/recursive-self-improvement",

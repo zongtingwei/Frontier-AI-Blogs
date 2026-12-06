@@ -17,7 +17,7 @@
   "published_at": "2025-05-01",
   "publication_label": null,
   "date_source": "official_report",
-  "path": "articles/anthropic/undated/9c03dfa6d00f2c18f25a",
+  "path": "articles/anthropic/2025/9c03dfa6d00f2c18f25a",
   "content_hash": "ab94bb109dfbbe7d01099562f47468eccd634f3b90e4cbf680d000d50aa43360",
   "file_hash": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
   "file_path": "files/df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124.pdf",
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:14+00:00",
-  "last_checked_at": "2026-12-01T12:01:06+00:00",
+  "last_checked_at": "2026-12-06T04:03:57+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/biorisk"

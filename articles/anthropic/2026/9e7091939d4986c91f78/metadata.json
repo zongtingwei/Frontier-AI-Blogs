@@ -17,7 +17,7 @@
   "published_at": "2026-06-30",
   "publication_label": "June 2026",
   "date_source": "official_report",
-  "path": "articles/anthropic/undated/9e7091939d4986c91f78",
+  "path": "articles/anthropic/2026/9e7091939d4986c91f78",
   "content_hash": "2d6da642c68266184df168d92e436f2e93489514b3409021110b2f0d8d9e52e5",
   "file_hash": "33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed",
   "file_path": "files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf",
@@ -41,7 +41,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:52:36+00:00",
-  "last_checked_at": "2026-12-01T12:01:19+00:00",
+  "last_checked_at": "2026-12-06T04:03:14+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/building-strong-safety-evaluations",
