@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,564 篇中文摘要。
+共 1,565 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 686 |
+| [2026](#2026) | 687 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,13 +25,14 @@
 ## 2026
 
 <details>
-<summary>查看 686 篇博客</summary>
+<summary>查看 687 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 17 篇</summary>
+<summary><strong>2026-12</strong> · 18 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;05 | [OpenAI 与 Anthropic 就密码学弱点发现及迁移计划发表联合声明](../../../articles/openai/2026/4f74d0be62886077cb1d/README.md) | [↗](https://openai.com/index/joint-statement-recent-advances-cryptography) |
 | 2026&#8209;12&#8209;04 | [Sierra 用 Codex 搭建内部 AI 平台 Pinecone 的客户案例](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
 | 2026&#8209;12&#8209;04 | [OpenAI 与加州达成全州协议，向公职人员开放 AI 工具](../../../articles/openai/2026/7dd96501f27b5a89d487/README.md) | [↗](https://openai.com/index/expanding-ai-access-california-government) |
 | 2026&#8209;12&#8209;04 | [Leadtech 用 ChatGPT Ads 为 Cosmic PDF 拓展获客渠道](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md) | [↗](https://openai.com/ads/customers/leadtech) |

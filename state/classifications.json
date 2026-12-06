@@ -196581,18 +196581,18 @@
     }
   },
   "5bd1befd09e03063d77c": {
-    "input_hash": "5088fdac85f790081fe5903f156a9732808184e4ffafd04319e17e7c17c9483e",
+    "input_hash": "c533ee698142dba761e0e495d9874dd5e1b0a5f4f83f9046520dabe01659bcdc",
     "source_content_hash": "b3b777f42b54a412643e2a076bf4f660991dd8204c57e597cbec6360215578e3",
-    "model": "glm-5.3-flash",
+    "model": "authorized logged-in Codex CLI",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-04T02:26:38+00:00",
+    "checked_at": "2026-12-06T00:51:31+00:00",
     "result": {
       "article_id": "5bd1befd09e03063d77c",
       "tags": [],
       "evidence": {},
-      "reason": "Very brief joint endorsement of NIST post-quantum cryptography migration guidance; no substantive model, workflow, or life-sciences content."
+      "reason": "Endorses migration to post-quantum cryptography standards without substantive model technology, concrete AI work workflows, or biomedical content."
     }
   },
   "f059aa0bec0fcff542c0": {
@@ -202398,13 +202398,13 @@
     }
   },
   "a01aee818330be8c2154": {
-    "input_hash": "426a1e47b7bf9c0794487bcc4836bf4843b4dc10e7de3c578e54cfb50b2eb021",
-    "source_content_hash": "4b74fdbf8e79238f6e545278c95a1a494d6cae3d79c1f76faceec4b43f62837a",
-    "model": "glm-5.3-flash",
+    "input_hash": "0132057a768a25070f66f87fee38b401e1b72a248fb9977d2390285b4c6d3fc0",
+    "source_content_hash": "e40226ec97fd15511d524ab775b815a620cadf689c3b9e3e1c1d900b6c050fea",
+    "model": "authorized logged-in Codex CLI",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-05T00:48:32+00:00",
+    "checked_at": "2026-12-06T00:51:31+00:00",
     "result": {
       "article_id": "a01aee818330be8c2154",
       "tags": [
@@ -202413,7 +202413,7 @@
       "evidence": {
         "llm": "Pretraining loss (often expressed as “perplexity”) measures the ability of raw pretrained LLMs to compress information in text."
       },
-      "reason": "Deep technical discussion of pretraining loss curves, RL training, capability benchmarking, gaming/Goodharting metrics, and alignment/monitorability of frontier language models; no productivity or life-sciences subject."
+      "reason": "Examines model training, capability measurement, alignment, and monitoring in depth. References to research productivity concern frontier pacing rather than concrete work methods; no biomedical subject is developed."
     }
   },
   "0c0cc3fbc6d8b474cafa": {
@@ -202454,6 +202454,84 @@
         "life-sciences": "Antibody inverse folding and therapeutic antibody redesign likewise\nyielded variants that retained binding despite substantial substitutions in their complementarity-\ndetermining regions."
       },
       "reason": "The report substantively evaluates GPT-6 models' reasoning, coding, prompting, and inference capabilities across protein tasks. Its primary application is biological research and drug design, including protein structure and sequence design, docking, variant prediction, and wet-lab binder and antibody validation. It is not focused on general workplace productivity."
+    }
+  },
+  "586c4134752a72fb83ee": {
+    "input_hash": "ac443ba51c7f43dd24393b7b3337eb5e44f7bcb359fc0d35134635df02b78757",
+    "source_content_hash": "20844158075f62ae9f8b26bac6485af78355806af127d7a990720ff1f0998d40",
+    "model": "authorized logged-in Codex CLI",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-06T00:51:31+00:00",
+    "result": {
+      "article_id": "586c4134752a72fb83ee",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "You can now manage Claude Platform resources as code with the Anthropic Terraform provider, in beta. Changes follow the same review, plan, and apply steps as the rest of your infrastructure."
+      },
+      "reason": "Explains a concrete infrastructure management workflow and provider installation. Listing agent resources does not substantively explain model capabilities or agent engineering; no biomedical content appears."
+    }
+  },
+  "4f74d0be62886077cb1d": {
+    "input_hash": "13a01a1cfe5d7037b4ace69cfec2cedc2c5fea9fd93077b4359824949b3afebd",
+    "source_content_hash": "7c1e1ccdeea38e048e4ae0df60c8755a19992fdabdb8491a852564240be7ede3",
+    "model": "authorized logged-in Codex CLI",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-06T00:51:31+00:00",
+    "result": {
+      "article_id": "4f74d0be62886077cb1d",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
+      },
+      "reason": "Substantively discusses cryptographic capabilities discovered during model testing and associated model security safeguards. Migration commitments do not establish a concrete AI productivity workflow, and there is no biomedical content."
+    }
+  },
+  "4dc1b7a8c0508de0bbda": {
+    "input_hash": "38e57f06cdcbedf4cb52fa86791c6a92debc2ebfcc2688a26117c1e19a58e827",
+    "source_content_hash": "1d81c5a460b101966975ddeab1cda74db225eb862b91e4f3c8c4e6ef63115a07",
+    "model": "authorized logged-in Codex CLI",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-06T00:51:31+00:00",
+    "result": {
+      "article_id": "4dc1b7a8c0508de0bbda",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act."
+      },
+      "reason": "Model capability testing, cryptographic discoveries, and safeguards against model-assisted attacks are substantial subjects. No concrete AI productivity workflow or biomedical application is developed."
+    }
+  },
+  "e83d3bf14c332da02d7f": {
+    "input_hash": "8fa50659e514101f0fa3de2427249dc82308712f504439ec405a9c54c81e21ba",
+    "source_content_hash": "44305f73747d30098cd578d7c476449f83f38e710e6f3b21d991c74d2e8771fb",
+    "model": "authorized logged-in Codex CLI",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-06T00:51:31+00:00",
+    "result": {
+      "article_id": "e83d3bf14c332da02d7f",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "A new Swift package adds Claude as a server-side `LanguageModel`, so an app can keep quick, local tasks on the device",
+        "productivity": "You can now call Claude from Apple's Foundation Models framework through the same `LanguageModelSession` API you use for Apple's on-device model."
+      },
+      "reason": "Explains a concrete software integration method and local-versus-server model routing based on capabilities. This supports both technical model use and developer workflows; no biomedical application is discussed."
     }
   }
 }

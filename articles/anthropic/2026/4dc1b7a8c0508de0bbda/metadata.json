@@ -1,0 +1,56 @@
+{
+  "id": "4dc1b7a8c0508de0bbda",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-06T00:30:32+00:00",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-05T19:47:04.749Z",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "aliases": [],
+  "last_attempt_at": "2026-12-06T00:32:41+00:00",
+  "published_at": "2026-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-05",
+  "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://github.com/anthropics/formal-math/tree/main/lattices"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+      "label": "Anthropic’s recent papers on lattice cryptography"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1d81c5a460b101966975ddeab1cda74db225eb862b91e4f3c8c4e6ef63115a07",
+  "word_count": 383,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "last_checked_at": "2026-12-06T00:32:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-06T00:32:43+00:00",
+  "content_updated_at": "2026-12-06T00:32:43+00:00",
+  "path": "articles/anthropic/2026/4dc1b7a8c0508de0bbda",
+  "classification_input_hash": "38e57f06cdcbedf4cb52fa86791c6a92debc2ebfcc2688a26117c1e19a58e827"
+}

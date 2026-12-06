@@ -1,31 +1,55 @@
 {
-  "checked_at": "2026-12-05T01:22:07+00:00",
-  "scope": "all",
-  "total": 10857,
-  "reviewed": 10857,
+  "checked_at": "2026-12-06T00:51:41+00:00",
+  "scope": "blogs",
+  "total": 10149,
+  "reviewed": 10149,
   "pending": 0,
-  "changed": 2,
+  "changed": 5,
   "topics": {
-    "llm": 3434,
-    "productivity": 6387,
-    "life-sciences": 530
+    "llm": 2912,
+    "productivity": 6287,
+    "life-sciences": 470
   },
   "changes": [
     {
-      "article_id": "a2cadac0f94d0864a5cd",
-      "title": "Gemini Omni Flash Model Card",
+      "article_id": "a01aee818330be8c2154",
+      "title": "Measuring model capabilities for pacing the frontier",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "5e213a573c9a59af412f",
-      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+      "article_id": "586c4134752a72fb83ee",
+      "title": "Manage the Claude Platform with Terraform",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4f74d0be62886077cb1d",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4dc1b7a8c0508de0bbda",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e83d3bf14c332da02d7f",
+      "title": "Call Claude from Apple's Foundation Models framework",
       "before": [],
       "after": [
         "llm",
-        "life-sciences"
+        "productivity"
       ]
     }
   ]

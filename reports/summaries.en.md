@@ -2,12 +2,12 @@
 
 [Home](../README.en.md) · [Chinese page](summaries.md)
 
-**10,146 archived blog posts**.
+**10,149 archived blog posts**.
 
 | Company | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| [OpenAI](../indexes/en/openai/README.md) | 1,564 | 1,564 | 1,564 |
-| [Anthropic](../indexes/en/anthropic/README.md) | 1,547 | 1,546 | 1,546 |
+| [OpenAI](../indexes/en/openai/README.md) | 1,565 | 1,565 | 1,565 |
+| [Anthropic](../indexes/en/anthropic/README.md) | 1,549 | 1,549 | 1,549 |
 | [Google](../indexes/en/google/README.md) | 6,852 | 6,852 | 6,852 |
 | [Alibaba Qwen](../indexes/en/qwen/README.md) | 85 | 85 | 85 |
 | [Tencent Hunyuan](../indexes/en/tencent/README.md) | 29 | 29 | 29 |
@@ -17,8 +17,8 @@ English and Chinese summaries cover the same content: a summary, practical use, 
 
 | Topic | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| 🧠 LLM research & capabilities | 2,909 | 2,909 | 2,909 |
-| 💼 Work & productivity | 6,285 | 6,285 | 6,285 |
+| 🧠 LLM research & capabilities | 2,912 | 2,912 | 2,912 |
+| 💼 Work & productivity | 6,287 | 6,287 | 6,287 |
 | 🧬 Biomedicine & life sciences | 470 | 470 | 470 |
 
 A blog post may appear in more than one topic.

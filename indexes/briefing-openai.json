@@ -1,20 +1,48 @@
 {
-  "generated_at": "2026-12-05T04:30:29+00:00",
+  "generated_at": "2026-12-06T00:53:31+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-05T04:26:57+00:00",
-    "finished_at": "2026-12-05T04:28:44+00:00",
+    "started_at": "2026-12-06T00:29:32+00:00",
+    "finished_at": "2026-12-06T00:33:10+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10858,
-    "archived": 10858,
+    "discovered": 10861,
+    "archived": 10861,
     "pending": 0,
-    "new": 1,
-    "updated": 0,
+    "new": 3,
+    "updated": 1,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "4f74d0be62886077cb1d",
+      "source": "openai",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "published_at": "2026-12-05",
+      "first_seen_at": "2026-12-06T00:30:20+00:00",
+      "content_updated_at": "2026-12-06T00:32:43+00:00",
+      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "content_hash": "7c1e1ccdeea38e048e4ae0df60c8755a19992fdabdb8491a852564240be7ede3",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/4f74d0be62886077cb1d",
+      "word_count": 423,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4f74d0be62886077cb1d/README.md",
+      "summary_en_path": "articles/openai/2026/4f74d0be62886077cb1d/README.en.md"
+    },
     {
       "id": "d5586bff1aad9fb6a4c5",
       "source": "openai",
@@ -565,7 +593,7 @@
       "id": "5bd1befd09e03063d77c",
       "source": "openai",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "published_at": "2026-12-02",
       "first_seen_at": "2026-12-04T02:14:16+00:00",
       "content_updated_at": "2026-12-04T02:16:55+00:00",
@@ -1091,33 +1119,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/8145fefb47ff1ca9fa55/README.md",
       "summary_en_path": "articles/openai/2026/8145fefb47ff1ca9fa55/README.en.md"
-    },
-    {
-      "id": "7ad44f990f0c53ef2e2a",
-      "source": "openai",
-      "title": "Combatting adversarial distillation",
-      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:31+00:00",
-      "content_updated_at": "2026-11-21T03:14:16+00:00",
-      "canonical_url": "https://openai.com/index/combatting-adversarial-distillation",
-      "content_hash": "4ac6d46a15e9fc86b4613b21a96b1769fc1fd13bbfb48dfd2133882f2dd259d0",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/7ad44f990f0c53ef2e2a",
-      "word_count": 2255,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.md",
-      "summary_en_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.en.md"
     }
   ],
   "report_candidates": [

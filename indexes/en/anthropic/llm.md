@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/llm.md)
 
-**965 blog posts** · English summaries and archived originals
+**967 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 449 |
+| [2026](#2026) | 451 |
 | [2025](#2025) | 144 |
 | [2024](#2024) | 52 |
 | [2023](#2023) | 38 |
@@ -19,14 +19,15 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 449 blog posts</summary>
+<summary>View 451 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 7 blog posts</summary>
+<summary><strong>2026-12</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;04 | [Measuring model capabilities for pacing the frontier](../../../articles/anthropic/2026/a01aee818330be8c2154/README.en.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | [Chinese](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) |
+| 2026&#8209;12&#8209;05 | [Anthropic and OpenAI joint statement: Cryptographic weaknesses and post-quantum migration plans](../../../articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.en.md) | [↗](https://www.anthropic.com/news/joint-statement-cryptography) | [Chinese](../../../articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.md) |
+| 2026&#8209;12&#8209;04 | [Combining capability and safety metrics to pace frontier AI development](../../../articles/anthropic/2026/a01aee818330be8c2154/README.en.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | [Chinese](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) |
 | 2026&#8209;12&#8209;04 | [Inference hooks can now check uploaded files](../../../articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.en.md) | [↗](https://claude.com/changelog/inference-hooks-check-uploaded-files) | [Chinese](../../../articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md) |
 | 2026&#8209;12&#8209;03 | [Looking back on the 2026 midterms](../../../articles/anthropic/2026/e54294d7c674b628d992/README.en.md) | [↗](https://www.anthropic.com/research/2026-midterms) | [Chinese](../../../articles/anthropic/2026/e54294d7c674b628d992/README.md) |
 | 2026&#8209;12&#8209;03 | [Containing AI agents with honeytokens](../../../articles/anthropic/2026/642c054c7600c4bdd7bc/README.en.md) | [↗](https://www.anthropic.com/research/honeytokens) | [Chinese](../../../articles/anthropic/2026/642c054c7600c4bdd7bc/README.md) |
@@ -399,7 +400,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-06 (1–25 / 39)</strong> · 25 blog posts</summary>
+<summary><strong>2026-06 (1–25 / 40)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -427,15 +428,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;06&#8209;11 | [Access Transparency Adds Personnel Access Records](../../../articles/anthropic/2026/8b3b031eadd3b4524699/README.en.md) | [↗](https://claude.com/changelog/access-transparency) | [Chinese](../../../articles/anthropic/2026/8b3b031eadd3b4524699/README.md) |
 | 2026&#8209;06&#8209;10 | [The evolution of agentic surfaces: building with Claude Managed Agents](../../../articles/anthropic/2026/11719dc84035b5480ae7/README.en.md) | [↗](https://claude.com/resources/articles/building-with-claude-managed-agents) | [Chinese](../../../articles/anthropic/2026/11719dc84035b5480ae7/README.md) |
 | 2026&#8209;06&#8209;09 | [New in Claude Managed Agents: run agents on a schedule and store environment variables in vaults](../../../articles/anthropic/2026/ecdbe8dbd39277f4022c/README.en.md) | [↗](https://claude.com/resources/articles/whats-new-in-claude-managed-agents) | [Chinese](../../../articles/anthropic/2026/ecdbe8dbd39277f4022c/README.md) |
-| 2026&#8209;06&#8209;09 | [Claude Fable 5 and Claude Mythos 5](../../../articles/anthropic/2026/e11fcea9cd94bb207930/README.en.md) | [↗](https://www.anthropic.com/news/claude-fable-5-mythos-5) | [Chinese](../../../articles/anthropic/2026/e11fcea9cd94bb207930/README.md) |
+| 2026&#8209;06&#8209;09 | [Call Claude from Apple&#x27;s Foundation Models framework](../../../articles/anthropic/2026/e83d3bf14c332da02d7f/README.en.md) | [↗](https://claude.com/changelog/claude-in-apple-foundation-models) | [Chinese](../../../articles/anthropic/2026/e83d3bf14c332da02d7f/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-06 (26–39 / 39)</strong> · 14 blog posts</summary>
+<summary><strong>2026-06 (26–40 / 40)</strong> · 15 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;06&#8209;09 | [Claude Fable 5 and Claude Mythos 5](../../../articles/anthropic/2026/e11fcea9cd94bb207930/README.en.md) | [↗](https://www.anthropic.com/news/claude-fable-5-mythos-5) | [Chinese](../../../articles/anthropic/2026/e11fcea9cd94bb207930/README.md) |
 | 2026&#8209;06&#8209;09 | [Claude Fable 5 and Claude Mythos 5 Introduced](../../../articles/anthropic/2026/b1e2ec8435621666313f/README.en.md) | [↗](https://claude.com/changelog/claude-fable-5-and-mythos-5) | [Chinese](../../../articles/anthropic/2026/b1e2ec8435621666313f/README.md) |
 | 2026&#8209;06&#8209;09 | [Claude Managed Agents Support Scheduled Deployments](../../../articles/anthropic/2026/0e1c66075aa340a57a79/README.en.md) | [↗](https://claude.com/changelog/managed-agents-scheduled-deployments) | [Chinese](../../../articles/anthropic/2026/0e1c66075aa340a57a79/README.md) |
 | 2026&#8209;06&#8209;08 | [Paving the way for agents in biology](../../../articles/anthropic/2026/c9f129f3c5302e32cbc0/README.en.md) | [↗](https://www.anthropic.com/research/agents-in-biology) | [Chinese](../../../articles/anthropic/2026/c9f129f3c5302e32cbc0/README.md) |

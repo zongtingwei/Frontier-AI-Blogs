@@ -10,16 +10,16 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-05T04:23:47.766Z",
+  "sitemap_lastmod": "2026-12-05T18:57:08.342Z",
   "title": "Joint statement on transition to post-quantum cryptography",
   "published_at": "2026-12-02",
   "aliases": [],
   "feed_published_at": "2026-12-02",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-05T04:28:22+00:00",
+  "last_attempt_at": "2026-12-06T00:32:46+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+  "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
   "author": null,
   "resources": [
     "https://github.com/openai"
@@ -37,7 +37,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "last_checked_at": "2026-12-05T04:28:24+00:00",
+  "last_checked_at": "2026-12-06T00:32:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -47,5 +47,5 @@
   "first_archived_at": "2026-12-04T02:16:55+00:00",
   "content_updated_at": "2026-12-04T02:16:55+00:00",
   "path": "articles/openai/2026/5bd1befd09e03063d77c",
-  "classification_input_hash": "5088fdac85f790081fe5903f156a9732808184e4ffafd04319e17e7c17c9483e"
+  "classification_input_hash": "c533ee698142dba761e0e495d9874dd5e1b0a5f4f83f9046520dabe01659bcdc"
 }

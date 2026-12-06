@@ -1,20 +1,47 @@
 {
-  "generated_at": "2026-12-05T04:30:29+00:00",
+  "generated_at": "2026-12-06T00:53:32+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-05T04:26:57+00:00",
-    "finished_at": "2026-12-05T04:28:44+00:00",
+    "started_at": "2026-12-06T00:29:32+00:00",
+    "finished_at": "2026-12-06T00:33:10+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10858,
-    "archived": 10858,
+    "discovered": 10861,
+    "archived": 10861,
     "pending": 0,
-    "new": 1,
-    "updated": 0,
+    "new": 3,
+    "updated": 1,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "4dc1b7a8c0508de0bbda",
+      "source": "anthropic",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "published_at": "2026-12-05",
+      "first_seen_at": "2026-12-06T00:30:32+00:00",
+      "content_updated_at": "2026-12-06T00:32:43+00:00",
+      "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "content_hash": "1d81c5a460b101966975ddeab1cda74db225eb862b91e4f3c8c4e6ef63115a07",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/4dc1b7a8c0508de0bbda",
+      "word_count": 383,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.md",
+      "summary_en_path": "articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.en.md"
+    },
     {
       "id": "a01aee818330be8c2154",
       "source": "anthropic",
@@ -22,9 +49,9 @@
       "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
       "published_at": "2026-12-04",
       "first_seen_at": "2026-12-05T00:35:39+00:00",
-      "content_updated_at": "2026-12-05T00:38:55+00:00",
+      "content_updated_at": "2026-12-06T00:32:43+00:00",
       "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "content_hash": "4b74fdbf8e79238f6e545278c95a1a494d6cae3d79c1f76faceec4b43f62837a",
+      "content_hash": "e40226ec97fd15511d524ab775b815a620cadf689c3b9e3e1c1d900b6c050fea",
       "tags": [
         "llm"
       ],
@@ -121,6 +148,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/642c054c7600c4bdd7bc/README.md",
       "summary_en_path": "articles/anthropic/2026/642c054c7600c4bdd7bc/README.en.md"
+    },
+    {
+      "id": "586c4134752a72fb83ee",
+      "source": "claude",
+      "title": "Manage the Claude Platform with Terraform",
+      "description": "The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-05T04:27:26+00:00",
+      "content_updated_at": "2026-12-05T04:28:23+00:00",
+      "canonical_url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
+      "content_hash": "20844158075f62ae9f8b26bac6485af78355806af127d7a990720ff1f0998d40",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/586c4134752a72fb83ee",
+      "word_count": 110,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/586c4134752a72fb83ee/README.md",
+      "summary_en_path": "articles/anthropic/2026/586c4134752a72fb83ee/README.en.md"
     },
     {
       "id": "0e8ddebd38ae72276bcc",
@@ -1014,61 +1067,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/c21768760a15fed0bd76/README.md",
       "summary_en_path": "articles/anthropic/2026/c21768760a15fed0bd76/README.en.md"
-    },
-    {
-      "id": "b53558d620676ec22ad8",
-      "source": "claude",
-      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "description": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:59:01+00:00",
-      "content_updated_at": "2026-11-24T06:01:18+00:00",
-      "canonical_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-      "content_hash": "ef40376e08259a9cb13348beac518c8b257238c2c353e3343a546dbe4e287388",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/b53558d620676ec22ad8",
-      "word_count": 1174,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/b53558d620676ec22ad8/README.md",
-      "summary_en_path": "articles/anthropic/2026/b53558d620676ec22ad8/README.en.md"
-    },
-    {
-      "id": "b5129d6fc89af52dbb22",
-      "source": "claude",
-      "title": "Introducing Claude Ship",
-      "description": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:59:01+00:00",
-      "content_updated_at": "2026-11-25T00:42:49+00:00",
-      "canonical_url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "content_hash": "a03364ea6aba77c1653e3b812476bd2f8cb5ec2697c3aeb846b821ce9810d7e6",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
-      "word_count": 1451,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/b5129d6fc89af52dbb22/README.md",
-      "summary_en_path": "articles/anthropic/2026/b5129d6fc89af52dbb22/README.en.md"
     }
   ],
   "report_candidates": [

@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-05T04:28:22+00:00",
+  "last_attempt_at": "2026-12-06T00:32:43+00:00",
   "title": "Manage the Claude Platform with Terraform",
   "published_at": "2026-12-03",
   "date_source": "visible_article_header",
@@ -32,14 +32,19 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
-  "last_checked_at": "2026-12-05T04:28:23+00:00",
+  "last_checked_at": "2026-12-06T00:32:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now manage Claude Platform resources as code with the Anthropic Terraform provider, in beta. Changes follow the same review, plan, and apply steps as the rest of your infrastructure."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-05T04:28:23+00:00",
   "content_updated_at": "2026-12-05T04:28:23+00:00",
-  "path": "articles/anthropic/2026/586c4134752a72fb83ee"
+  "path": "articles/anthropic/2026/586c4134752a72fb83ee",
+  "classification_input_hash": "ac443ba51c7f43dd24393b7b3337eb5e44f7bcb359fc0d35134635df02b78757"
 }

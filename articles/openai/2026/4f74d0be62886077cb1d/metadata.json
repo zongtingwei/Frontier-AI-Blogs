@@ -1,0 +1,60 @@
+{
+  "id": "4f74d0be62886077cb1d",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-06T00:30:20+00:00",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-12-05T17:21:16.259Z",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "published_at": "2026-12-05",
+  "aliases": [],
+  "feed_published_at": "2026-12-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-06T00:32:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "author": null,
+  "resources": [
+    "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+      "label": "Anthropic’s recent papers on lattice cryptography ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-05",
+  "content_hash": "7c1e1ccdeea38e048e4ae0df60c8755a19992fdabdb8491a852564240be7ede3",
+  "word_count": 423,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "last_checked_at": "2026-12-06T00:32:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-06T00:32:43+00:00",
+  "content_updated_at": "2026-12-06T00:32:43+00:00",
+  "path": "articles/openai/2026/4f74d0be62886077cb1d",
+  "classification_input_hash": "13a01a1cfe5d7037b4ace69cfec2cedc2c5fea9fd93077b4359824949b3afebd"
+}
