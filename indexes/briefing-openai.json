@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-06T08:54:14+00:00",
+  "generated_at": "2026-12-07T02:00:37+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-06T04:00:37+00:00",
-    "finished_at": "2026-12-06T04:02:18+00:00",
-    "mode": "daily",
+    "started_at": "2026-12-07T01:57:48+00:00",
+    "finished_at": "2026-12-07T01:59:26+00:00",
+    "mode": "reconcile",
     "status": "success",
     "discovered": 10861,
     "archived": 10861,
     "pending": 0,
     "new": 0,
     "updated": 0,
-    "failures": 0
+    "failures": 0,
+    "full_scan": false
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -483,6 +484,56 @@
       "summary_en_path": "articles/openai/2026/0578a492dd719d534746/README.en.md"
     },
     {
+      "id": "f08698fc3859cce2a215",
+      "source": "openai",
+      "title": "Mandarin Oriental drives discoverability in travel planning",
+      "description": "Mandarin Oriental tested ChatGPT Ads to reach travelers earlier in their planning. The ads brought in website traffic with a higher share of new visitors than the group’s average across its other paid channels.",
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-03T01:45:40+00:00",
+      "content_updated_at": "2026-12-03T01:48:02+00:00",
+      "canonical_url": "https://openai.com/ads/customers/mandarinoriental",
+      "content_hash": "119b0efcbd75a3786fc34a7376d32900415857bd223fc8559ad98f85da51aa7f",
+      "tags": [],
+      "path": "articles/openai/2026/f08698fc3859cce2a215",
+      "word_count": 754,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/f08698fc3859cce2a215/README.md",
+      "summary_en_path": "articles/openai/2026/f08698fc3859cce2a215/README.en.md"
+    },
+    {
+      "id": "5bd1befd09e03063d77c",
+      "source": "openai",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-04T02:14:16+00:00",
+      "content_updated_at": "2026-12-04T02:16:55+00:00",
+      "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "content_hash": "b3b777f42b54a412643e2a076bf4f660991dd8204c57e597cbec6360215578e3",
+      "tags": [],
+      "path": "articles/openai/2026/5bd1befd09e03063d77c",
+      "word_count": 94,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/5bd1befd09e03063d77c/README.md",
+      "summary_en_path": "articles/openai/2026/5bd1befd09e03063d77c/README.en.md"
+    },
+    {
       "id": "ed36a6f663ddfbb00cf6",
       "source": "openai",
       "title": "People must remain in control of the future",
@@ -564,56 +615,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/a435f3dde9cf1dba2e55/README.md",
       "summary_en_path": "articles/openai/2026/a435f3dde9cf1dba2e55/README.en.md"
-    },
-    {
-      "id": "f08698fc3859cce2a215",
-      "source": "openai",
-      "title": "Mandarin Oriental drives discoverability in travel planning",
-      "description": "Mandarin Oriental tested ChatGPT Ads to reach travelers earlier in their planning. The ads brought in website traffic with a higher share of new visitors than the group’s average across its other paid channels.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-03T01:45:40+00:00",
-      "content_updated_at": "2026-12-03T01:48:02+00:00",
-      "canonical_url": "https://openai.com/ads/customers/mandarinoriental",
-      "content_hash": "119b0efcbd75a3786fc34a7376d32900415857bd223fc8559ad98f85da51aa7f",
-      "tags": [],
-      "path": "articles/openai/2026/f08698fc3859cce2a215",
-      "word_count": 754,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/f08698fc3859cce2a215/README.md",
-      "summary_en_path": "articles/openai/2026/f08698fc3859cce2a215/README.en.md"
-    },
-    {
-      "id": "5bd1befd09e03063d77c",
-      "source": "openai",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-04T02:14:16+00:00",
-      "content_updated_at": "2026-12-04T02:16:55+00:00",
-      "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "content_hash": "b3b777f42b54a412643e2a076bf4f660991dd8204c57e597cbec6360215578e3",
-      "tags": [],
-      "path": "articles/openai/2026/5bd1befd09e03063d77c",
-      "word_count": 94,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/5bd1befd09e03063d77c/README.md",
-      "summary_en_path": "articles/openai/2026/5bd1befd09e03063d77c/README.en.md"
     },
     {
       "id": "991ad48e8559b2fefa9f",
