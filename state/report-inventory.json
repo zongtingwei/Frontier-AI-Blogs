@@ -2022,9 +2022,10 @@
         61,
         69
       ],
+      "ocr_pages": [],
       "pdf_title": "Claude Haiku 5.5 System Card"
     },
-    "last_checked_at": "2026-11-30T02:09:17+00:00",
+    "last_checked_at": "2026-12-07T02:49:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -7618,7 +7619,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -7662,7 +7663,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -10618,7 +10619,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -10955,7 +10956,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16923,7 +16924,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17607,7 +17608,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19181,7 +19182,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19360,7 +19361,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19927,7 +19928,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20862,7 +20863,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21041,7 +21042,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21079,7 +21080,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21269,7 +21270,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21308,7 +21309,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24273,7 +24274,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25703,7 +25704,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28122,7 +28123,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28218,7 +28219,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28949,7 +28950,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -30397,7 +30398,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -31194,33 +31195,30 @@
       "title": null,
       "published_at": null,
       "format": "pdf",
-      "final_url": "https://www.biorxiv.org/content/10.1101/2025.05.29.656902v1.full.pdf",
+      "final_url": "https://journals.plos.org/ploscompbiol/article/file",
       "landing_url": null,
-      "file_hash": "9e8bc627980f2976b46ea26b0ea73a5a14cb4a43599dc7933472c5b793e3a51f",
-      "content_hash": "1dd0b0bacbd582ebd6213842267f521d043dee1fc982206ad4d94a45c1cf5857",
-      "pages": 27,
+      "file_hash": "70974252ea3c55bdb3da6064c5b2b901973b4ff53311783aa526c52053a13c00",
+      "content_hash": "9e3f7f379a462a7ac52575bcdc9d86a28f4aa9abbd92c923912424593e8dca63",
+      "pages": 17,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "Trainable subnetworks reveal insights into structure knowledge organization in protein language models"
     },
-    "last_checked_at": "2026-11-29T10:55:17+00:00",
-    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.biorxiv.org/content/10.1101/2025.05.29.656902v1.full.pdf",
+    "last_checked_at": "2026-12-07T02:54:24+00:00",
+    "last_error": null,
     "scope": {
       "include": false,
       "kind": null,
       "title": "Trainable subnetworks reveal insights into structure knowledge organization in protein language models",
-      "published_at": "2025-06-01",
-      "reason": "Although this is a technical research paper on protein language model interpretability, its authors are affiliated with Brown University and Microsoft Research, not Anthropic. An Anthropic blog linking to it does not make it an official Anthropic report.",
-      "evidence": "Microsoft Research, Cambridge, MA, USA",
-      "method": "k3.1-pro-highspeed",
-      "reading_scope": "source_sections",
-      "scope_version": 1,
+      "published_at": "2026-02-09",
+      "file_hash": "70974252ea3c55bdb3da6064c5b2b901973b4ff53311783aa526c52053a13c00",
+      "fetch_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1013925&type=printable",
+      "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013925",
+      "evidence": "Microsoft Research, Cambridge, Massachusetts, United States of America",
+      "reason": "Official journal PDF identifies Brown University and Microsoft Research authors; not an official report by the six catalogued publishers. Journal version used for renewed source verification because the preprint endpoint returns HTTP 403. Original preprint and referring Anthropic blog remain recorded.",
       "reviewed": true,
-      "initial_decision": {
-        "include": false,
-        "kind": null,
-        "title": "Trainable subnetworks reveal insights into structure knowledge organization in protein language models",
-        "reason": "This bioRxiv preprint is authored by researchers affiliated with Brown University and Microsoft Research, not Anthropic, so it is not an official Anthropic technical report."
-      }
+      "scope_version": 1,
+      "method": "source_checked_override"
     },
     "discovered_by": [
       "anthropic"
@@ -32040,7 +32038,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -39220,7 +39218,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -40195,7 +40193,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -47355,7 +47353,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-07T01:59:58+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "discovered_by": [
       "anthropic"
     ]
@@ -54974,7 +54972,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55022,7 +55020,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "discovered_by": [
       "google"
     ]
@@ -60604,7 +60602,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62058,7 +62056,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62149,7 +62147,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62389,7 +62387,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62828,7 +62826,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -65229,7 +65227,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68001,7 +67999,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "discovered_by": [
       "google"
     ]
@@ -68024,7 +68022,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -68063,7 +68061,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -68758,7 +68756,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -69693,7 +69691,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70190,7 +70188,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70229,7 +70227,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T01:59:59+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70268,7 +70266,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70313,7 +70311,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70357,7 +70355,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70402,7 +70400,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70967,7 +70965,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -71016,7 +71014,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "discovered_by": [
       "google"
     ]
@@ -71728,7 +71726,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71929,7 +71927,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73258,7 +73256,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73861,7 +73859,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74159,7 +74157,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "discovered_by": [
       "google"
     ]
@@ -74687,7 +74685,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75155,7 +75153,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75246,7 +75244,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75349,7 +75347,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -75709,7 +75707,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -78465,7 +78463,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:00+00:00",
+    "last_checked_at": "2026-12-07T02:54:21+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -80992,7 +80990,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:01+00:00",
+    "last_checked_at": "2026-12-07T02:54:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -81645,7 +81643,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:01+00:00",
+    "last_checked_at": "2026-12-07T02:54:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -81791,7 +81789,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:01+00:00",
+    "last_checked_at": "2026-12-07T02:54:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82093,7 +82091,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:01+00:00",
+    "last_checked_at": "2026-12-07T02:54:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82395,7 +82393,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-07T02:00:01+00:00",
+    "last_checked_at": "2026-12-07T02:54:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,

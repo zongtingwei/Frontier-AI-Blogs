@@ -958,5 +958,16 @@
         "source": "https://arxiv.org/pdf/2411.14257"
       }
     ]
+  },
+  "https://www.biorxiv.org/content/10.1101/2025.05.29.656902v1.full.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Trainable subnetworks reveal insights into structure knowledge organization in protein language models",
+    "published_at": "2026-02-09",
+    "file_hash": "70974252ea3c55bdb3da6064c5b2b901973b4ff53311783aa526c52053a13c00",
+    "fetch_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1013925&type=printable",
+    "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013925",
+    "evidence": "Microsoft Research, Cambridge, Massachusetts, United States of America",
+    "reason": "Official journal PDF identifies Brown University and Microsoft Research authors; not an official report by the six catalogued publishers. Journal version used for renewed source verification because the preprint endpoint returns HTTP 403. Original preprint and referring Anthropic blog remain recorded."
   }
 }
