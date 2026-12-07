@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-06T00:32:43+00:00",
+  "last_attempt_at": "2026-12-07T02:39:56+00:00",
   "title": "Manage the Claude Platform with Terraform",
   "published_at": "2026-12-03",
   "date_source": "visible_article_header",
@@ -32,7 +32,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
-  "last_checked_at": "2026-12-06T00:32:44+00:00",
+  "last_checked_at": "2026-12-07T02:39:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
