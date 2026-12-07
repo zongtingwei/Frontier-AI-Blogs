@@ -27,6 +27,18 @@
       "new": 0,
       "updated": 0,
       "failures": 0
+    },
+    {
+      "started_at": "2026-12-07T04:20:08+00:00",
+      "finished_at": "2026-12-07T04:21:50+00:00",
+      "mode": "daily",
+      "status": "success",
+      "discovered": 10861,
+      "archived": 10861,
+      "pending": 0,
+      "new": 0,
+      "updated": 0,
+      "failures": 0
     }
   ]
 }

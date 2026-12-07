@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T02:58:53+00:00",
+  "generated_at": "2026-12-07T04:23:24+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-07T02:37:24+00:00",
-    "finished_at": "2026-12-07T02:40:20+00:00",
+    "started_at": "2026-12-07T04:20:08+00:00",
+    "finished_at": "2026-12-07T04:21:50+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 10861,
