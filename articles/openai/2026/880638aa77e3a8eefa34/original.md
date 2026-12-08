@@ -12,7 +12,7 @@ Braintrust engineers use Codex with GPT‑5.5 to turn customer feature requests 
 
 of the Braintrust team moved to Codex in one month
 
-**Braintrust is the observability and eval platform for shipping quality AI products.**
+**Braintrust is the observability agent that continuously investigates traces and logs, finds recurring issues, and helps teams test fixes before they ship.**
 
 With Codex, its engineers can now take customer feature requests and create preview branches to show working ideas to customers in minutes.
 

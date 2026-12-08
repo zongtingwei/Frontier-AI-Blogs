@@ -31,7 +31,7 @@
 | 2026&#8209;12&#8209;04 | [Sierra 用 Codex 搭建内部 AI 平台 Pinecone 的客户案例](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
 | 2026&#8209;12&#8209;04 | [OpenAI 与加州达成全州协议，向公职人员开放 AI 工具](../../../articles/openai/2026/7dd96501f27b5a89d487/README.md) | [↗](https://openai.com/index/expanding-ai-access-california-government) |
 | 2026&#8209;12&#8209;04 | [Leadtech 用 ChatGPT Ads 为 Cosmic PDF 拓展获客渠道](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md) | [↗](https://openai.com/ads/customers/leadtech) |
-| 2026&#8209;12&#8209;03 | [Omnilux 早期测试：ChatGPT Ads 带来新客户增长迹象](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) | [↗](https://openai.com/ads/customers/omnilux) |
+| 2026&#8209;12&#8209;03 | [Omnilux 与 ChatGPT Ads：家用红光护肤品牌的新客增长初步结果](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) | [↗](https://openai.com/ads/customers/omnilux) |
 | 2026&#8209;12&#8209;03 | [Intuit 与 OpenAI 联合构建 NightFalcon AI 安审系统](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.md) | [↗](https://openai.com/business/customer-stories/intuit) |
 | 2026&#8209;12&#8209;03 | [Pillsbury 律所用 ChatGPT Enterprise 重构集体法律知识的获取](../../../articles/openai/2026/3e66faa090f5761e701a/README.md) | [↗](https://openai.com/business/customer-stories/pillsbury) |
 | 2026&#8209;12&#8209;02 | [Leave a Nest CIO 用 dot 标记过期幻灯片的管理实践](../../../articles/openai/2026/cb268dfcb2ffdabc133d/README.md) | [↗](https://openai.com/business/customer-stories/leave-a-nest) |
@@ -429,7 +429,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;05&#8209;29 | [波士顿儿童医院借助 AI 推进疑难病例诊断](../../../articles/openai/2026/e62972f402e43362a660/README.md) | [↗](https://openai.com/index/boston-childrens-hospital) |
-| 2026&#8209;05&#8209;29 | [Braintrust 如何借助 Codex 将客户需求转化为代码](../../../articles/openai/2026/880638aa77e3a8eefa34/README.md) | [↗](https://openai.com/index/braintrust) |
+| 2026&#8209;05&#8209;29 | [Braintrust 使用 Codex 将客户功能请求快速转为代码预览分支](../../../articles/openai/2026/880638aa77e3a8eefa34/README.md) | [↗](https://openai.com/index/braintrust) |
 | 2026&#8209;05&#8209;28 | [Endava 如何借助 Codex 构建智能体驱动的组织](../../../articles/openai/2026/2aa7e747964e595a2906/README.md) | [↗](https://openai.com/index/endava) |
 | 2026&#8209;05&#8209;27 | [Warp 借助 GPT‑5.5 探索开源智能体开发](../../../articles/openai/2026/ddd2460e2a3b9981672c/README.md) | [↗](https://openai.com/index/warp) |
 | 2026&#8209;05&#8209;27 | [借助 Codex 构建持续改进的税务智能体](../../../articles/openai/2026/c7affab7451ec44b9067/README.md) | [↗](https://openai.com/index/building-self-improving-tax-agents-with-codex) |
@@ -697,7 +697,7 @@
 | 2025&#8209;10&#8209;23 | [Consensus 借助 GPT‑5 和 Responses API 将数周研究流程缩短至数分钟](../../../articles/openai/2025/0b05d5ebb510f7c5aa40/README.md) | [↗](https://openai.com/index/consensus) |
 | 2025&#8209;10&#8209;22 | [英国主权 AI 的下一篇章](../../../articles/openai/2025/d47fffe1fb51fed8b890/README.md) | [↗](https://openai.com/index/the-next-chapter-for-uk-sovereign-ai) |
 | 2025&#8209;10&#8209;21 | [ChatGPT Atlas 浏览器发布介绍及后续弃用说明](../../../articles/openai/2025/240a05c02f85d4da60dc/README.md) | [↗](https://openai.com/index/introducing-chatgpt-atlas) |
-| 2025&#8209;10&#8209;15 | [Plex Coffee借助ChatGPT提升服务效率与个性化体验](../../../articles/openai/2025/598673c37b3697232e31/README.md) | [↗](https://openai.com/index/plex-coffee) |
+| 2025&#8209;10&#8209;15 | [Plex Coffee 用 ChatGPT Business 优化员工培训与知识共享](../../../articles/openai/2025/598673c37b3697232e31/README.md) | [↗](https://openai.com/index/plex-coffee) |
 | 2025&#8209;10&#8209;10 | [HYGH 借助 ChatGPT Business 加速开发与广告制作](../../../articles/openai/2025/eb9a8702520abacbb995/README.md) | [↗](https://openai.com/index/hygh) |
 | 2025&#8209;10&#8209;10 | [Codex如何助力OpenAI DevDay 2025筹备](../../../articles/openai/2025/ccbd69317472389b321f/README.md) | [↗](https://developers.openai.com/blog/codex-at-devday) |
 | 2025&#8209;10&#8209;08 | [HiBob将2,500多个实验性GPT转化为团队与产品能力](../../../articles/openai/2025/686919f72317bb09e7b4/README.md) | [↗](https://openai.com/index/hibob) |

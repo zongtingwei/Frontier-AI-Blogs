@@ -1,0 +1,47 @@
+{
+  "id": "1c3f73673a567d1ddee9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-08T00:37:45+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Sheets canvas is now available in 28 additional languages",
+  "published_at": "2026-12-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8916484990246465134",
+  "aliases": [],
+  "feed_published_at": "2026-12-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-08T00:38:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-07",
+  "content_hash": "9ba6bc437ed7dbe8db890cdfa8ca529d373a41e53f4084201d46381a78eeaa0c",
+  "word_count": 492,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+  "last_checked_at": "2026-12-08T00:38:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-08T00:38:43+00:00",
+  "content_updated_at": "2026-12-08T00:38:43+00:00",
+  "path": "articles/google/2026/1c3f73673a567d1ddee9",
+  "classification_input_hash": "fb63cb8551dad3d5a4a146a6428913335848fa17e336e3d3db4f4aa6da230291"
+}

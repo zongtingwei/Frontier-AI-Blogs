@@ -1,0 +1,49 @@
+{
+  "id": "cc0676b033594f75df68",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-08T00:35:52+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-07",
+  "aliases": [],
+  "last_attempt_at": "2026-12-08T00:38:43+00:00",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "published_at": "2026-12-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+  "description": "Google and Kaggle launched a free 5-Day AI Evaluation Intensive. Build rigorous evals for your AI agents with hands-on codelabs. Register today.",
+  "author": {
+    "@type": "Person",
+    "name": "Anant Nawalgaria"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "27aba3ef6219cb68653e524123fd0e7459329396f38535d678866a6d512b36fe",
+  "word_count": 239,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+  "last_checked_at": "2026-12-08T00:38:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "developers and AI engineers who have shipped an agent and want to move from vibe checks to rigorous, repeatable evaluation",
+    "productivity": "build an eval for your agent that measures what matters and catches failures before your users do"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-08T00:38:46+00:00",
+  "content_updated_at": "2026-12-08T00:38:46+00:00",
+  "path": "articles/google/2026/cc0676b033594f75df68",
+  "classification_input_hash": "07235813252d4ff7908224720ededf969d865348a53c1ad4a7b00ddec768a6d8"
+}

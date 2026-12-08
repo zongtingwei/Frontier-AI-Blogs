@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 941 篇中文摘要。
+共 942 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 336 |
+| [2026](#2026) | 337 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,14 @@
 ## 2026
 
 <details>
-<summary>查看 336 篇博客</summary>
+<summary>查看 337 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 10 篇</summary>
+<summary><strong>2026-12</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | 2026&#8209;12&#8209;04 | [Google Workspace 周报（2026年12月4日）：Meet、Sheets、Slides、Forms 八项更新](../../../articles/google/2026/23dd1413b3689259fa44/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) |
 | 2026&#8209;12&#8209;03 | [Gemini 假日三大使用趋势与提示词示例](../../../articles/google/2026/f72d1d40936600152823/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) |
 | 2026&#8209;12&#8209;03 | [谷歌 2026 年 11 月 AI 动态汇总](../../../articles/google/2026/b609acd62fea23332e1a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) |

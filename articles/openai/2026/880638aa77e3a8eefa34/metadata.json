@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-04T05:30:13.731Z",
+  "sitemap_lastmod": "2026-12-08T00:05:27.476Z",
   "title": "How Braintrust turns customer requests into code with Codex",
   "published_at": "2026-05-29",
-  "last_attempt_at": "2026-12-05T00:39:49+00:00",
+  "last_attempt_at": "2026-12-08T00:38:57+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/braintrust",
@@ -22,27 +22,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ff758f203c1dfc0c85dd0f6484df932c94d7a1d01c63e5a62deb0e2ceda1fe1e",
-  "word_count": 474,
+  "content_hash": "e7504c1df4f4360e7e917b014b20f7238001ec75ff267ab1cd2e718762bcbdb7",
+  "word_count": 484,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
     "llm": "Codex can literally print more text in the terminal without getting slow, and other models just can’t replicate that",
-    "productivity": "the team can copy and paste requests into Codex, create a preview branch, and show the completed request to the customer in minutes."
+    "productivity": "the team can copy and paste requests into Codex, create a preview branch, and show the completed request to the customer in minutes"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/braintrust",
-  "last_checked_at": "2026-12-05T00:39:55+00:00",
+  "last_checked_at": "2026-12-08T00:39:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:14+00:00",
-  "content_updated_at": "2026-11-13T05:09:14+00:00",
+  "content_updated_at": "2026-12-08T00:39:02+00:00",
   "path": "articles/openai/2026/880638aa77e3a8eefa34",
   "feed_published_at": "2026-05-29",
-  "classification_input_hash": "08cc811f916bb351a9ea991976a1c6daaa64b7a78da4770636441e3c8ededb13",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +51,6 @@
   ],
   "page_published_at": "2026-05-29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3c4c165bf725dfd9438e7b2c23ba72ad8d27a8bf611ece018b7240ec636488ef"
 }

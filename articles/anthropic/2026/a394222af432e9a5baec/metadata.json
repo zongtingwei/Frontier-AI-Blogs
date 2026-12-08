@@ -1,0 +1,87 @@
+{
+  "id": "a394222af432e9a5baec",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-08T00:35:09+00:00",
+  "url": "https://www.anthropic.com/research/social-science-rct",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-07T20:05:22.778Z",
+  "title": "Can coding agents accelerate social science?",
+  "aliases": [],
+  "last_attempt_at": "2026-12-08T00:38:43+00:00",
+  "published_at": "2026-12-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-07",
+  "canonical_url": "https://www.anthropic.com/research/social-science-rct",
+  "description": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Thomas Lyttelton"
+    },
+    {
+      "@type": "Person",
+      "name": "Maxim Massenkoff"
+    },
+    {
+      "@type": "Person",
+      "name": "Nathan Wilmers"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2605.24180",
+    "https://doi.org/10.1073/pnas.2524747123",
+    "https://doi.org/10.1287/orsc.2026.ed.v37.n3",
+    "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+      "label": "PDF"
+    },
+    {
+      "url": "https://doi.org/10.1287/orsc.2026.ed.v37.n3",
+      "label": "study"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2524747123",
+      "label": "https://doi.org/10.1073/pnas.2524747123"
+    },
+    {
+      "url": "https://doi.org/10.1287/orsc.2026.ed.v37.n3",
+      "label": "https://doi.org/10.1287/orsc.2026.ed.v37.n3"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.24180",
+      "label": "https://arxiv.org/abs/2605.24180"
+    }
+  ],
+  "language": "en",
+  "content_hash": "167036a4489ecf98a97c3f69110aff982adc8a2a3c3e2686be17737c8189105a",
+  "word_count": 4812,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/social-science-rct",
+  "last_checked_at": "2026-12-08T00:38:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "By coding agents, we mean LLMs with an agentic harness like Claude Code or OpenAI’s Codex that allows them to run code",
+    "productivity": "randomly assigned 400 to receive Claude Code and 560 to a control group"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-08T00:38:45+00:00",
+  "content_updated_at": "2026-12-08T00:38:45+00:00",
+  "path": "articles/anthropic/2026/a394222af432e9a5baec",
+  "classification_input_hash": "cc202472908bc54e2c723312bff43254186a5c6151fcab464cc551365fc2f1ec"
+}

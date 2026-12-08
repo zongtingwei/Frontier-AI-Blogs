@@ -22,7 +22,7 @@
 | 2026&#8209;12&#8209;01 | [Claude 登陆 Apple Watch](../../../articles/anthropic/2026/ebacfc6d29aafec0a8ea/README.md) | [↗](https://claude.com/changelog/claude-comes-to-apple-watch) |
 | 2026&#8209;12&#8209;01 | [Claude auto-connect 正式开放](../../../articles/anthropic/2026/6e9247b666d37266cf77/README.md) | [↗](https://claude.com/changelog/claude-auto-connect-is-generally-available) |
 | 2026&#8209;12&#8209;01 | [Claude Managed Agents 在 Amazon Bedrock 推出 beta 版](../../../articles/anthropic/2026/27de98054af953bc1680/README.md) | [↗](https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock) |
-| 2026&#8209;12&#8209;01 | [Claude Design 迁入 Claude 及项目迁移要求](../../../articles/anthropic/2026/09a3a5c60e314f2c7ce8/README.md) | [↗](https://claude.com/changelog/claude-design-has-moved-into-claude) |
+| 2026&#8209;12&#8209;01 | [Claude Design 功能并入 Claude，独立站点将于2026年12月14日关闭](../../../articles/anthropic/2026/09a3a5c60e314f2c7ce8/README.md) | [↗](https://claude.com/changelog/claude-design-has-moved-into-claude) |
 
 </details>
 

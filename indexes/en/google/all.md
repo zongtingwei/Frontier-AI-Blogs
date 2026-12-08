@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/all.md)
 
-**6,852 blog posts** · English summaries and archived originals
+**6,856 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 976 |
+| [2026](#2026) | 980 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,13 +33,17 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 976 blog posts</summary>
+<summary>View 980 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 21 blog posts</summary>
+<summary><strong>2026-12</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;07 | [Google and Kaggle Launch a Free 5-Day AI Evaluation Intensive](../../../articles/google/2026/cc0676b033594f75df68/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) | [Chinese](../../../articles/google/2026/cc0676b033594f75df68/README.md) |
+| 2026&#8209;12&#8209;07 | [Pomelli can now turn your photos and video clips into short promo videos.](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update) | [Chinese](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.md) |
+| 2026&#8209;12&#8209;07 | [View Student Information System assignment grades in Google Classroom analytics](../../../articles/google/2026/3fadcd434b2a6df26a42/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html) | [Chinese](../../../articles/google/2026/3fadcd434b2a6df26a42/README.md) |
+| 2026&#8209;12&#8209;07 | [Sheets canvas is now available in 28 additional languages](../../../articles/google/2026/1c3f73673a567d1ddee9/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html) | [Chinese](../../../articles/google/2026/1c3f73673a567d1ddee9/README.md) |
 | 2026&#8209;12&#8209;04 | [Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides](../../../articles/google/2026/281cc853e3533138816d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html) | [Chinese](../../../articles/google/2026/281cc853e3533138816d/README.md) |
 | 2026&#8209;12&#8209;04 | [Google Workspace Weekly Recap - December 4, 2026](../../../articles/google/2026/23dd1413b3689259fa44/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) | [Chinese](../../../articles/google/2026/23dd1413b3689259fa44/README.md) |
 | 2026&#8209;12&#8209;04 | [Use file upload questions in Google Forms stored in shared drives](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html) | [Chinese](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.md) |

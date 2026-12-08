@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/page/"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-07T02:39:56+00:00",
+  "last_attempt_at": "2026-12-08T00:38:45+00:00",
   "title": "Omnilux sees early signs of new-customer lift with ChatGPT Ads",
   "published_at": "2026-12-03",
   "date_source": "visible_article_header",
@@ -27,12 +27,12 @@
     }
   ],
   "language": "en-US",
-  "content_hash": "4fa2e0143819bdd4eca6ff0e48c252c0148e94f0c89f1a3e583f4cb65f67fec0",
-  "word_count": 673,
+  "content_hash": "d2d1a9c73f6b724de90b96d27f2db4220911ab3516e62af4fa23e0dcf69f0b48",
+  "word_count": 630,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/ads/customers/omnilux",
-  "last_checked_at": "2026-12-07T02:39:58+00:00",
+  "last_checked_at": "2026-12-08T00:38:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-04T02:16:56+00:00",
-  "content_updated_at": "2026-12-04T02:16:56+00:00",
+  "content_updated_at": "2026-12-08T00:38:49+00:00",
   "path": "articles/openai/2026/ed2c642b50d26a43fdb5",
-  "classification_input_hash": "23d37f2e30b00af7294a42be12e2fb51cb2feb44bf8d23a56a077af05d9d01e2"
+  "classification_input_hash": "a9a77abdf015b191932c0ff5db609cc62960f084652e92b08f1689177b5cabd3"
 }

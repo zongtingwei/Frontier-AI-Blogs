@@ -350,21 +350,22 @@
     }
   },
   "598673c37b3697232e31": {
-    "input_hash": "85e2055e806cc65353e292e6635e924cf6825345b02232c22242ab8f2ea986e6",
-    "source_content_hash": "4fed1608da89d2fdbde443f4f359f7b5caa5250038d4696243bb6f7feb2331f9",
+    "input_hash": "8c19627c6e6415f3fd514b93392ec80b353cce0c07c678a25631cb1b7edc1531",
+    "source_content_hash": "c1fd94f47757e5433b42cc075cad50424dce416ad7b92c817592dbffc72dc6a8",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:27+00:00",
+    "checked_at": "2026-12-08T00:45:40+00:00",
     "result": {
       "article_id": "598673c37b3697232e31",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Onboarding time has gone from weeks to days."
+        "productivity": "I uploaded this handbook into a custom GPT, which I share in our onboarding mail"
       },
-      "reason": "Concrete small-business operational uses: staff onboarding via custom GPT, knowledge centralization through the Notion connector, demand analysis, and supply-order automation."
+      "reason": "Concrete workplace uses of ChatGPT Business: knowledge centralization via Notion connector, staff onboarding, demand research, and supplier ordering. No technical model discussion, so llm excluded; no life-sciences content."
     }
   },
   "ad89fb510e3c78c26282": {
@@ -41451,12 +41452,13 @@
     }
   },
   "880638aa77e3a8eefa34": {
-    "input_hash": "08cc811f916bb351a9ea991976a1c6daaa64b7a78da4770636441e3c8ededb13",
-    "source_content_hash": "ff758f203c1dfc0c85dd0f6484df932c94d7a1d01c63e5a62deb0e2ceda1fe1e",
+    "input_hash": "3c4c165bf725dfd9438e7b2c23ba72ad8d27a8bf611ece018b7240ec636488ef",
+    "source_content_hash": "e7504c1df4f4360e7e917b014b20f7238001ec75ff267ab1cd2e718762bcbdb7",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:42+00:00",
+    "checked_at": "2026-12-08T00:45:40+00:00",
     "result": {
       "article_id": "880638aa77e3a8eefa34",
       "tags": [
@@ -41465,9 +41467,9 @@
       ],
       "evidence": {
         "llm": "Codex can literally print more text in the terminal without getting slow, and other models just can’t replicate that",
-        "productivity": "the team can copy and paste requests into Codex, create a preview branch, and show the completed request to the customer in minutes."
+        "productivity": "the team can copy and paste requests into Codex, create a preview branch, and show the completed request to the customer in minutes"
       },
-      "reason": "Coding-workflow customer story with concrete engineering use; also discusses model capabilities (inference speed, prompting workflows) substantively, supporting both tags."
+      "reason": "Customer story centrally about engineers' coding workflow using Codex/GPT-5.5, with concrete discussion of model capability (terminal speed, sandboxed test runs) and software development practices."
     }
   },
   "726c6df64865b6917473": {
@@ -197037,13 +197039,13 @@
     }
   },
   "ed2c642b50d26a43fdb5": {
-    "input_hash": "23d37f2e30b00af7294a42be12e2fb51cb2feb44bf8d23a56a077af05d9d01e2",
-    "source_content_hash": "4fa2e0143819bdd4eca6ff0e48c252c0148e94f0c89f1a3e583f4cb65f67fec0",
+    "input_hash": "a9a77abdf015b191932c0ff5db609cc62960f084652e92b08f1689177b5cabd3",
+    "source_content_hash": "d2d1a9c73f6b724de90b96d27f2db4220911ab3516e62af4fa23e0dcf69f0b48",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-04T02:26:56+00:00",
+    "checked_at": "2026-12-08T00:45:40+00:00",
     "result": {
       "article_id": "ed2c642b50d26a43fdb5",
       "tags": [
@@ -197052,7 +197054,7 @@
       "evidence": {
         "productivity": "Omnilux built its ads around the questions people ask as they explore red-light skincare"
       },
-      "reason": "The article's central subject is Omnilux's practical adoption of ChatGPT Ads for customer acquisition, including campaign design and a geo-based incrementality measurement with Haus. The skincare device descriptions are marketing context, not a substantive biomedical subject, so life-sciences is excluded. There is no substantive model or capability discussion, so llm is excluded despite the ChatGPT Ads platform."
+      "reason": "Business adoption story about setting up and measuring ChatGPT Ads campaigns, including targeting and incrementality testing. No substantive model technology, so llm excluded; skincare devices are a product, not biomedical research."
     }
   },
   "e0df34b213a4c2406753": {
@@ -197225,18 +197227,18 @@
     }
   },
   "09a3a5c60e314f2c7ce8": {
-    "input_hash": "58ac5d30f4c4278eee0a18876e29caddebe6b19f09f00aec382a90d9f45c1a5d",
-    "source_content_hash": "0b631593e76a78d25792edf589e4fd73fc88cff3a3cb82ee6911b83cd7ad6233",
+    "input_hash": "e906d999116c43dfd380ea691cea31c4f4650189b939feefd50283d9cd27e13d",
+    "source_content_hash": "5e17aa94605847f58383aa43baa4830343ccb37866363b5e817eeff23cb17deb",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-04T12:26:33+00:00",
+    "checked_at": "2026-12-08T00:45:40+00:00",
     "result": {
       "article_id": "09a3a5c60e314f2c7ce8",
       "tags": [],
       "evidence": {},
-      "reason": "Migration and site-closure logistics; HIPAA/PHI mention is a compliance caveat, not biomedical subject matter."
+      "reason": "Brief administrative changelog about migrating a Claude feature and downloading projects; no substantive technical, productivity, or life-sciences subject."
     }
   },
   "4bb23473cbbabc2bf226": {
@@ -202532,6 +202534,126 @@
         "productivity": "You can now call Claude from Apple's Foundation Models framework through the same `LanguageModelSession` API you use for Apple's on-device model."
       },
       "reason": "Explains a concrete software integration method and local-versus-server model routing based on capabilities. This supports both technical model use and developer workflows; no biomedical application is discussed."
+    }
+  },
+  "71f18e3e2b4ebe38e33a": {
+    "input_hash": "4856d9fac5989347f65699e6d867d9f52fd46eaca01d0f8cba8c678a69aca1bd",
+    "source_content_hash": "7c9caf2c117107add56efeb54fd0ff0d9a14be9505419edbf173d024214ac69b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-08T00:45:33+00:00",
+    "result": {
+      "article_id": "71f18e3e2b4ebe38e33a",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Turn a few shop, job, or product photos into a vertical, multi-scene video with music and text styled in your brand’s colors and fonts."
+      },
+      "reason": "Feature announcement for a business marketing tool generating promo videos from photos; describes concrete workflows but no substantive model technology, so llm excluded."
+    }
+  },
+  "cc0676b033594f75df68": {
+    "input_hash": "07235813252d4ff7908224720ededf969d865348a53c1ad4a7b00ddec768a6d8",
+    "source_content_hash": "27aba3ef6219cb68653e524123fd0e7459329396f38535d678866a6d512b36fe",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-08T00:45:33+00:00",
+    "result": {
+      "article_id": "cc0676b033594f75df68",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "developers and AI engineers who have shipped an agent and want to move from vibe checks to rigorous, repeatable evaluation",
+        "productivity": "build an eval for your agent that measures what matters and catches failures before your users do"
+      },
+      "reason": "Course on rigorous AI agent evaluation methodology with benchmarks, whitepapers, and codelabs (technical evaluation content, llm); it is also hands-on developer training/workflow education (productivity)."
+    }
+  },
+  "1c3f73673a567d1ddee9": {
+    "input_hash": "fb63cb8551dad3d5a4a146a6428913335848fa17e336e3d3db4f4aa6da230291",
+    "source_content_hash": "9ba6bc437ed7dbe8db890cdfa8ca529d373a41e53f4084201d46381a78eeaa0c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-08T00:45:33+00:00",
+    "result": {
+      "article_id": "1c3f73673a567d1ddee9",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts"
+      },
+      "reason": "Workspace feature expansion (language support) for building dashboards and mini-apps from spreadsheet data; concrete data-analysis workflow, not model research."
+    }
+  },
+  "3fadcd434b2a6df26a42": {
+    "input_hash": "040fd646f1752697646e41be545ad95a98c26fa885331ef330e4a184bbf42884",
+    "source_content_hash": "8fd07509f80279a135eafc881de10d20c931ae4f801d0f9aaf7f8b7dd7e7184e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-08T00:45:33+00:00",
+    "result": {
+      "article_id": "3fadcd434b2a6df26a42",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Bringing SIS assignment grades into Classroom saves educators time and reduces the manual work of pulling student performance data together across platforms"
+      },
+      "reason": "Administrative grading and student-data workflow for educators in Google Classroom; no biomedical content and no substantive model capability discussion."
+    }
+  },
+  "a394222af432e9a5baec": {
+    "input_hash": "cc202472908bc54e2c723312bff43254186a5c6151fcab464cc551365fc2f1ec",
+    "source_content_hash": "167036a4489ecf98a97c3f69110aff982adc8a2a3c3e2686be17737c8189105a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-08T00:45:40+00:00",
+    "result": {
+      "article_id": "a394222af432e9a5baec",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "By coding agents, we mean LLMs with an agentic harness like Claude Code or OpenAI’s Codex that allows them to run code",
+        "productivity": "randomly assigned 400 to receive Claude Code and 560 to a control group"
+      },
+      "reason": "Detailed RCT measuring how coding-agent access changes researchers' workflows, output quantity, and quality; substantively covers agent technology/effect evaluation and knowledge-work productivity. Social science here is the study population, not life sciences."
+    }
+  },
+  "ef0258c6c89b6058cc0a": {
+    "input_hash": "a56ed9ac4e3456a81aba550a72a1117f2a546ba65e4ac9492d905b619c24b829",
+    "source_content_hash": "3330ab19db676296179ef29dbb7a92d1214b2513e6bd0c15458e4d063ea6800e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-08T00:45:40+00:00",
+    "result": {
+      "article_id": "ef0258c6c89b6058cc0a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Hillclimb against a frozen version and add new cases to the next one",
+        "productivity": "share the playbook our forward deployed engineering (FDE) team built, so that enterprise teams have a clear set of steps from idea to production"
+      },
+      "reason": "Technical agent-engineering methodology covering evals, hillclimbing, MCP servers, runtimes, and deployment, plus a concrete enterprise adoption/deployment playbook. No life-sciences content despite regulated-industry examples."
     }
   }
 }

@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T04:23:24+00:00",
+  "generated_at": "2026-12-08T00:47:42+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-07T04:20:08+00:00",
-    "finished_at": "2026-12-07T04:21:50+00:00",
+    "started_at": "2026-12-08T00:33:03+00:00",
+    "finished_at": "2026-12-08T00:39:20+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10861,
-    "archived": 10861,
+    "discovered": 10867,
+    "archived": 10867,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 6,
+    "updated": 4,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -131,14 +131,14 @@
       "description": "Omnilux, an at-home red-light skincare brand, is using ChatGPT Ads to reach new shoppers, with early measurement pointing to additional website visits and new-customer orders.",
       "published_at": "2026-12-03",
       "first_seen_at": "2026-12-04T02:14:16+00:00",
-      "content_updated_at": "2026-12-04T02:16:56+00:00",
+      "content_updated_at": "2026-12-08T00:38:49+00:00",
       "canonical_url": "https://openai.com/ads/customers/omnilux",
-      "content_hash": "4fa2e0143819bdd4eca6ff0e48c252c0148e94f0c89f1a3e583f4cb65f67fec0",
+      "content_hash": "d2d1a9c73f6b724de90b96d27f2db4220911ab3516e62af4fa23e0dcf69f0b48",
       "tags": [
         "productivity"
       ],
       "path": "articles/openai/2026/ed2c642b50d26a43fdb5",
-      "word_count": 673,
+      "word_count": 630,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -454,35 +454,6 @@
       "summary_en_path": "articles/openai/2026/02aec8b53abe4b2322f6/README.en.md"
     },
     {
-      "id": "0578a492dd719d534746",
-      "source": "openai",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "published_at": "2026-12-01",
-      "first_seen_at": "2026-12-02T01:30:59+00:00",
-      "content_updated_at": "2026-12-05T00:39:07+00:00",
-      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "content_hash": "1b41bf9dced93276df3f51b6e8b0b813b73384980b08007a93c138271cd560ca",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/0578a492dd719d534746",
-      "word_count": 791,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/0578a492dd719d534746/README.md",
-      "summary_en_path": "articles/openai/2026/0578a492dd719d534746/README.en.md"
-    },
-    {
       "id": "f08698fc3859cce2a215",
       "source": "openai",
       "title": "Mandarin Oriental drives discoverability in travel planning",
@@ -531,6 +502,35 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/5bd1befd09e03063d77c/README.md",
       "summary_en_path": "articles/openai/2026/5bd1befd09e03063d77c/README.en.md"
+    },
+    {
+      "id": "0578a492dd719d534746",
+      "source": "openai",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published_at": "2026-12-01",
+      "first_seen_at": "2026-12-02T01:30:59+00:00",
+      "content_updated_at": "2026-12-05T00:39:07+00:00",
+      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "content_hash": "1b41bf9dced93276df3f51b6e8b0b813b73384980b08007a93c138271cd560ca",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/0578a492dd719d534746",
+      "word_count": 791,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/0578a492dd719d534746/README.md",
+      "summary_en_path": "articles/openai/2026/0578a492dd719d534746/README.en.md"
     },
     {
       "id": "ed36a6f663ddfbb00cf6",

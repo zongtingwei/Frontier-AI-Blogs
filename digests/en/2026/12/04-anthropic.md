@@ -21,7 +21,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;12&#8209;01 | [Claude comes to Apple Watch](../../../../articles/anthropic/2026/ebacfc6d29aafec0a8ea/README.en.md) | [↗](https://claude.com/changelog/claude-comes-to-apple-watch) | [Chinese](../../../../articles/anthropic/2026/ebacfc6d29aafec0a8ea/README.md) |
 | 2026&#8209;12&#8209;01 | [Claude auto-connect becomes generally available](../../../../articles/anthropic/2026/6e9247b666d37266cf77/README.en.md) | [↗](https://claude.com/changelog/claude-auto-connect-is-generally-available) | [Chinese](../../../../articles/anthropic/2026/6e9247b666d37266cf77/README.md) |
 | 2026&#8209;12&#8209;01 | [Claude Managed Agents launches in beta on Amazon Bedrock](../../../../articles/anthropic/2026/27de98054af953bc1680/README.en.md) | [↗](https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock) | [Chinese](../../../../articles/anthropic/2026/27de98054af953bc1680/README.md) |
-| 2026&#8209;12&#8209;01 | [Claude Design moves into Claude, with project migration requirements](../../../../articles/anthropic/2026/09a3a5c60e314f2c7ce8/README.en.md) | [↗](https://claude.com/changelog/claude-design-has-moved-into-claude) | [Chinese](../../../../articles/anthropic/2026/09a3a5c60e314f2c7ce8/README.md) |
+| 2026&#8209;12&#8209;01 | [Claude Design has moved into Claude](../../../../articles/anthropic/2026/09a3a5c60e314f2c7ce8/README.en.md) | [↗](https://claude.com/changelog/claude-design-has-moved-into-claude) | [Chinese](../../../../articles/anthropic/2026/09a3a5c60e314f2c7ce8/README.md) |
 
 </details>
 

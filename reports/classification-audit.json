@@ -1,14 +1,91 @@
 {
-  "checked_at": "2026-12-07T02:57:11+00:00",
-  "scope": "all",
-  "total": 10861,
-  "reviewed": 10861,
+  "checked_at": "2026-12-08T00:45:50+00:00",
+  "scope": "blogs",
+  "total": 10155,
+  "reviewed": 10155,
   "pending": 0,
-  "changed": 0,
+  "changed": 9,
   "topics": {
-    "llm": 3437,
-    "productivity": 6389,
-    "life-sciences": 530
+    "llm": 2915,
+    "productivity": 6293,
+    "life-sciences": 470
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "880638aa77e3a8eefa34",
+      "title": "How Braintrust turns customer requests into code with Codex",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "598673c37b3697232e31",
+      "title": "Plex Coffee delivers fast, personal service with ChatGPT",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ed2c642b50d26a43fdb5",
+      "title": "Omnilux sees early signs of new-customer lift with ChatGPT Ads",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a394222af432e9a5baec",
+      "title": "Can coding agents accelerate social science?",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ef0258c6c89b6058cc0a",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "71f18e3e2b4ebe38e33a",
+      "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "cc0676b033594f75df68",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "1c3f73673a567d1ddee9",
+      "title": "Sheets canvas is now available in 28 additional languages",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3fadcd434b2a6df26a42",
+      "title": "View Student Information System assignment grades in Google Classroom analytics",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    }
+  ]
 }

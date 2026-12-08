@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-07T02:40:00+00:00",
+  "last_attempt_at": "2026-12-08T00:38:55+00:00",
   "title": "Claude Design has moved into Claude",
   "published_at": "2026-12-01",
   "date_source": "visible_article_header",
@@ -20,12 +20,12 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "0b631593e76a78d25792edf589e4fd73fc88cff3a3cb82ee6911b83cd7ad6233",
-  "word_count": 181,
+  "content_hash": "5e17aa94605847f58383aa43baa4830343ccb37866363b5e817eeff23cb17deb",
+  "word_count": 87,
   "extractor_version": 2,
-  "content_quality": "extracted",
+  "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
-  "last_checked_at": "2026-12-07T02:40:02+00:00",
+  "last_checked_at": "2026-12-08T00:38:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -33,7 +33,7 @@
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-04T12:14:02+00:00",
-  "content_updated_at": "2026-12-04T12:14:02+00:00",
+  "content_updated_at": "2026-12-08T00:38:57+00:00",
   "path": "articles/anthropic/2026/09a3a5c60e314f2c7ce8",
-  "classification_input_hash": "58ac5d30f4c4278eee0a18876e29caddebe6b19f09f00aec382a90d9f45c1a5d"
+  "classification_input_hash": "e906d999116c43dfd380ea691cea31c4f4650189b939feefd50283d9cd27e13d"
 }

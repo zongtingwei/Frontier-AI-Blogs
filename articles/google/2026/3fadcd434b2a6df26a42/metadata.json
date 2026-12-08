@@ -1,0 +1,47 @@
+{
+  "id": "3fadcd434b2a6df26a42",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-08T00:37:45+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "View Student Information System assignment grades in Google Classroom analytics",
+  "published_at": "2026-12-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6233378541317973592",
+  "aliases": [],
+  "feed_published_at": "2026-12-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-08T00:38:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-07",
+  "content_hash": "8fd07509f80279a135eafc881de10d20c931ae4f801d0f9aaf7f8b7dd7e7184e",
+  "word_count": 539,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html",
+  "last_checked_at": "2026-12-08T00:38:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Bringing SIS assignment grades into Classroom saves educators time and reduces the manual work of pulling student performance data together across platforms"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-08T00:38:43+00:00",
+  "content_updated_at": "2026-12-08T00:38:43+00:00",
+  "path": "articles/google/2026/3fadcd434b2a6df26a42",
+  "classification_input_hash": "040fd646f1752697646e41be545ad95a98c26fa885331ef330e4a184bbf42884"
+}

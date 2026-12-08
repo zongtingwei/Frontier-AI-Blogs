@@ -4,14 +4,14 @@
 
 Published: 2026-05-29
 
-Braintrust engineers use Codex with GPT-5.5 to quickly turn customer feature requests into preview branches, which they use to discuss and iterate with customers in real time. The company says half the team moved to Codex within a month, with some requests showing working results in minutes. The founder also describes an experimental approach of first writing tests that expose the problem, building sandboxes, then letting Codex run in that controlled environment.
+Braintrust uses Codex with GPT-5.5 to handle customer feature requests: engineers paste a request into Codex to create a preview branch and show customers a working solution within minutes, rather than adding requests to a backlog. According to the company, about half the team adopted Codex within a month. CEO Ankur Goyal says the speed gains enable faster customer feedback loops and a workflow of writing tests and setting up sandbox environments before letting Codex run.
 
 ## Practical use
 
-A practical reference for engineering teams on shortening customer feedback loops, and on defining problems with tests and using sandboxes for autonomous experimentation.
+Shows how a software team integrates an AI coding tool into customer feedback and feature iteration, including live demo preview branches and test-plus-sandbox-driven experimentation, offering a reference for enterprise engineering teams adopting AI tools.
 
 ## Evidence and limitations
 
-Speed gains and adoption figures are company-reported without a unified task comparison; demonstrable results on preview branches do not mean production quality, security or maintainability has been verified.
+The content is Braintrust's self-reported case study and official release; claimed efficiency gains (such as completion 'within minutes') are company-reported and lack independent verification. No specific performance data, code quality metrics, or long-term effects are provided.
 
 [Source](https://openai.com/index/braintrust)

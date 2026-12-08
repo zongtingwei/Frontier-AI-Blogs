@@ -2,6 +2,8 @@
 
 Source: https://openai.com/index/plex-coffee
 
+# Plex Coffee delivers fast, personal service with ChatGPT
+
 ![Foamy surface of black coffee with the white "plex" logo centered over it. The image has a dramatic contrast between the dark liquid and light text.](https://images.ctfassets.net/kftzwdyauwt9/6emCMIQK2mpwFlLPjLK1sg/c63848be53f8b59139c3aeb6e6ac0e76/oai_plex.png?w=3840&q=90&fm=webp)
 
 Results

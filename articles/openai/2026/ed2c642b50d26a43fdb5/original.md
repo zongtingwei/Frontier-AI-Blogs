@@ -32,7 +32,7 @@ For Omnilux, the campaign was an opportunity to learn how a new advertising chan
 
 Omnilux worked with its existing measurement partner, Haus, which helps brands measure the incremental impact of their advertising. Together, they conducted a geo-based incrementality study using a geographic holdout. Ads ran in some regions and were held out in others, allowing Haus to estimate their contribution to website sessions and orders rather than relying only on purchases attributed to an ad click.
 
-Haus estimated a 1.7% lift in new-customer orders and a 2.3% lift in website sessions.<sup>[1](https://openai.com#user-content-fn-1)</sup> That translates to an estimated 83 additional new-customer orders and approximately 11,300 additional sessions, connecting the test to Omnilux’s goal of bringing more people to its website and customer base.[1](https://openai.com#user-content-fn-1)
+Haus estimated a 1.7% lift in new-customer orders and a 2.3% lift in website sessions.[1](https://openai.com#user-content-fn-1)
 
 Beyond measuring additional orders, Omnilux also wanted to understand who its ads were reaching. Its own reporting showed that 97% of customers attributed to ChatGPT Ads were new during September–early November 2026.[2](https://openai.com#user-content-fn-2)
 

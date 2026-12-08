@@ -519,7 +519,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;05&#8209;29 | [波士顿儿童医院借助 AI 推进疑难病例诊断](../../../articles/openai/2026/e62972f402e43362a660/README.md) | [↗](https://openai.com/index/boston-childrens-hospital) |
 | 2026&#8209;05&#8209;29 | [可信第三方评测的共同实践框架](../../../articles/openai/2026/8c84b8422093501f7094/README.md) | [↗](https://openai.com/index/trustworthy-third-party-evaluations-foundations) |
-| 2026&#8209;05&#8209;29 | [Braintrust 如何借助 Codex 将客户需求转化为代码](../../../articles/openai/2026/880638aa77e3a8eefa34/README.md) | [↗](https://openai.com/index/braintrust) |
+| 2026&#8209;05&#8209;29 | [Braintrust 使用 Codex 将客户功能请求快速转为代码预览分支](../../../articles/openai/2026/880638aa77e3a8eefa34/README.md) | [↗](https://openai.com/index/braintrust) |
 | 2026&#8209;05&#8209;29 | [通过 Rosalind Biodefense 增强社会应对生物威胁的韧性](../../../articles/openai/2026/1c9b44953320e0b2e76c/README.md) | [↗](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense) |
 | 2026&#8209;05&#8209;28 | [OpenAI 的前沿 AI 治理框架](../../../articles/openai/2026/ac3d09a478fb443d1a2c/README.md) | [↗](https://openai.com/index/openai-frontier-governance-framework) |
 | 2026&#8209;05&#8209;28 | [Endava 如何借助 Codex 构建智能体驱动的组织](../../../articles/openai/2026/2aa7e747964e595a2906/README.md) | [↗](https://openai.com/index/endava) |
@@ -1001,7 +1001,7 @@
 | 2025&#8209;10&#8209;22 | [日本的 AI 发展：OpenAI 日本经济蓝图](../../../articles/openai/2025/08a920a8718fa0e5ddc9/README.md) | [↗](https://openai.com/index/japan-economic-blueprint) |
 | 2025&#8209;10&#8209;21 | [在 WhatsApp 之外延续你的 ChatGPT 使用体验](../../../articles/openai/2025/b11d4bd5436401db7d0e/README.md) | [↗](https://openai.com/index/chatgpt-whatsapp-transition) |
 | 2025&#8209;10&#8209;21 | [ChatGPT Atlas 浏览器发布介绍及后续弃用说明](../../../articles/openai/2025/240a05c02f85d4da60dc/README.md) | [↗](https://openai.com/index/introducing-chatgpt-atlas) |
-| 2025&#8209;10&#8209;15 | [Plex Coffee借助ChatGPT提升服务效率与个性化体验](../../../articles/openai/2025/598673c37b3697232e31/README.md) | [↗](https://openai.com/index/plex-coffee) |
+| 2025&#8209;10&#8209;15 | [Plex Coffee 用 ChatGPT Business 优化员工培训与知识共享](../../../articles/openai/2025/598673c37b3697232e31/README.md) | [↗](https://openai.com/index/plex-coffee) |
 | 2025&#8209;10&#8209;14 | [OpenAI介绍“福祉与AI专家委员会”成员与职责](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
 | 2025&#8209;10&#8209;14 | [阿根廷的 AI 机遇](../../../articles/openai/2025/242677b16f274495c21a/README.md) | [↗](https://openai.com/global-affairs/argentinas-ai-opportunity) |
 

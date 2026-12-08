@@ -1,0 +1,44 @@
+{
+  "id": "71f18e3e2b4ebe38e33a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-08T00:35:52+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-07",
+  "aliases": [],
+  "last_attempt_at": "2026-12-08T00:38:43+00:00",
+  "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+  "published_at": "2026-12-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update",
+  "description": "Pomelli from Google Labs now turns photos and phone clips into promo videos, highlight reels, and motion images. Get the details and try it.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7c9caf2c117107add56efeb54fd0ff0d9a14be9505419edbf173d024214ac69b",
+  "word_count": 217,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update",
+  "last_checked_at": "2026-12-08T00:38:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Turn a few shop, job, or product photos into a vertical, multi-scene video with music and text styled in your brand’s colors and fonts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-08T00:38:46+00:00",
+  "content_updated_at": "2026-12-08T00:38:46+00:00",
+  "path": "articles/google/2026/71f18e3e2b4ebe38e33a",
+  "classification_input_hash": "4856d9fac5989347f65699e6d867d9f52fd46eaca01d0f8cba8c678a69aca1bd"
+}

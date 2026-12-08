@@ -4,14 +4,14 @@
 
 Published: 2026-12-03
 
-At-home red light therapy brand Omnilux worked with measurement partner Haus on a geo-holdout incrementality study of ChatGPT Ads. Haus estimated a 1.7% lift in new-customer orders and a 2.3% lift in website sessions — roughly 83 additional new-customer orders and about 11,300 additional sessions. Brand-reported data showed that from September to early November 2026, 97% of customers attributed to ChatGPT Ads were new customers.
+The post describes how at-home red light therapy brand Omnilux, with measurement partner Haus, ran a geo-holdout incrementality study of its ChatGPT Ads campaigns. Ads were built around questions users ask when exploring red light skincare and pointed to enhanced product pages. Haus estimated a 1.7% lift in new-customer orders and a 2.3% lift in website sessions; Omnilux's own reported attribution data showed 97% of customers attributed to ChatGPT Ads from early September to November 2026 were new customers.
 
 ## Practical use
 
-Demonstrates how to evaluate ad incrementality using geo-holdout methods rather than relying only on click attribution, and shows ad copy built around real questions users ask when researching red light therapy — a useful reference for testing new ad channels.
+Shows how geo-holdout incrementality measurement can evaluate a new ad channel's true contribution rather than relying only on click-based attribution, and its approach of designing ad creative around customer questions is a useful reference for consumer-brand advertisers.
 
 ## Evidence and limitations
 
-Results come from an early brand- and partner-conducted study with a small sample and modest lift magnitudes. The 97% new-customer share is brand-reported attribution data, not independently verified, and Haus's estimates are model-based inferences that may not generalize to other brands or future campaigns.
+Results come from an early single-case study by the brand and its measurement partner: the lift figures are Haus estimates and the 97% new-customer share comes from Omnilux's self-reported attribution data. Effects may vary by industry, region, and campaign setup and do not support general conclusions about ChatGPT Ads.
 
 [Source](https://openai.com/ads/customers/omnilux)

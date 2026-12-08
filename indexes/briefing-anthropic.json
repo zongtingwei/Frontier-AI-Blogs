@@ -1,20 +1,77 @@
 {
-  "generated_at": "2026-12-07T04:23:24+00:00",
+  "generated_at": "2026-12-08T00:47:42+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-07T04:20:08+00:00",
-    "finished_at": "2026-12-07T04:21:50+00:00",
+    "started_at": "2026-12-08T00:33:03+00:00",
+    "finished_at": "2026-12-08T00:39:20+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10861,
-    "archived": 10861,
+    "discovered": 10867,
+    "archived": 10867,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 6,
+    "updated": 4,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "ef0258c6c89b6058cc0a",
+      "source": "claude",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "description": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "published_at": "2026-12-07",
+      "first_seen_at": "2026-12-08T00:35:17+00:00",
+      "content_updated_at": "2026-12-08T00:38:45+00:00",
+      "canonical_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "content_hash": "3330ab19db676296179ef29dbb7a92d1214b2513e6bd0c15458e4d063ea6800e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ef0258c6c89b6058cc0a",
+      "word_count": 4917,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md",
+      "summary_en_path": "articles/anthropic/2026/ef0258c6c89b6058cc0a/README.en.md"
+    },
+    {
+      "id": "a394222af432e9a5baec",
+      "source": "anthropic",
+      "title": "Can coding agents accelerate social science?",
+      "description": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+      "published_at": "2026-12-07",
+      "first_seen_at": "2026-12-08T00:35:09+00:00",
+      "content_updated_at": "2026-12-08T00:38:45+00:00",
+      "canonical_url": "https://www.anthropic.com/research/social-science-rct",
+      "content_hash": "167036a4489ecf98a97c3f69110aff982adc8a2a3c3e2686be17737c8189105a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/a394222af432e9a5baec",
+      "word_count": 4812,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a394222af432e9a5baec/README.md",
+      "summary_en_path": "articles/anthropic/2026/a394222af432e9a5baec/README.en.md"
+    },
     {
       "id": "4dc1b7a8c0508de0bbda",
       "source": "anthropic",
@@ -311,58 +368,6 @@
       "summary_en_path": "articles/anthropic/2026/306779937977416c22a4/README.en.md"
     },
     {
-      "id": "6e9247b666d37266cf77",
-      "source": "claude",
-      "title": "Claude auto-connect is now generally available",
-      "description": "Once an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.",
-      "published_at": "2026-12-01",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:15+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
-      "content_hash": "c18d43f99acb92b3e75b5bf39d46c512dfd1833a739ed2c94f0c354297bf23a5",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/6e9247b666d37266cf77",
-      "word_count": 118,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6e9247b666d37266cf77/README.md",
-      "summary_en_path": "articles/anthropic/2026/6e9247b666d37266cf77/README.en.md"
-    },
-    {
-      "id": "27de98054af953bc1680",
-      "source": "claude",
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in beta",
-      "description": "Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.",
-      "published_at": "2026-12-01",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:48+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
-      "content_hash": "9df18e51a5b8717a3fa856e3342be0e89301568918a9d7d313825248ec960da9",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/27de98054af953bc1680",
-      "word_count": 40,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/27de98054af953bc1680/README.md",
-      "summary_en_path": "articles/anthropic/2026/27de98054af953bc1680/README.en.md"
-    },
-    {
       "id": "f059aa0bec0fcff542c0",
       "source": "anthropic",
       "title": "Joint statement on transition to post-quantum cryptography",
@@ -488,18 +493,20 @@
       "summary_en_path": "articles/anthropic/2026/486c3b4a4df1226c8407/README.en.md"
     },
     {
-      "id": "ebacfc6d29aafec0a8ea",
+      "id": "6e9247b666d37266cf77",
       "source": "claude",
-      "title": "Claude is now available on Apple Watch",
-      "description": "Talk with Claude from your wrist. Claude for Apple Watch is available on all plans.",
+      "title": "Claude auto-connect is now generally available",
+      "description": "Once an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.",
       "published_at": "2026-12-01",
       "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:13+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-comes-to-apple-watch",
-      "content_hash": "183fd2f1dc7b9560dc6682905707b09b83882b409ee4e3ef6be1048b10232a5d",
-      "tags": [],
-      "path": "articles/anthropic/2026/ebacfc6d29aafec0a8ea",
-      "word_count": 105,
+      "content_updated_at": "2026-12-04T12:13:15+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
+      "content_hash": "c18d43f99acb92b3e75b5bf39d46c512dfd1833a739ed2c94f0c354297bf23a5",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/6e9247b666d37266cf77",
+      "word_count": 118,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -508,22 +515,24 @@
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ebacfc6d29aafec0a8ea/README.md",
-      "summary_en_path": "articles/anthropic/2026/ebacfc6d29aafec0a8ea/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/6e9247b666d37266cf77/README.md",
+      "summary_en_path": "articles/anthropic/2026/6e9247b666d37266cf77/README.en.md"
     },
     {
-      "id": "09a3a5c60e314f2c7ce8",
+      "id": "27de98054af953bc1680",
       "source": "claude",
-      "title": "Claude Design has moved into Claude",
-      "description": "Claude Design now lives in Claude. The standalone site at claude.ai/design will close on December 14, so move or download your projects before then.",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in beta",
+      "description": "Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.",
       "published_at": "2026-12-01",
       "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:14:02+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
-      "content_hash": "0b631593e76a78d25792edf589e4fd73fc88cff3a3cb82ee6911b83cd7ad6233",
-      "tags": [],
-      "path": "articles/anthropic/2026/09a3a5c60e314f2c7ce8",
-      "word_count": 181,
+      "content_updated_at": "2026-12-04T12:13:48+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
+      "content_hash": "9df18e51a5b8717a3fa856e3342be0e89301568918a9d7d313825248ec960da9",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/27de98054af953bc1680",
+      "word_count": 40,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -532,8 +541,8 @@
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/09a3a5c60e314f2c7ce8/README.md",
-      "summary_en_path": "articles/anthropic/2026/09a3a5c60e314f2c7ce8/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/27de98054af953bc1680/README.md",
+      "summary_en_path": "articles/anthropic/2026/27de98054af953bc1680/README.en.md"
     },
     {
       "id": "e88694bff23407673294",
