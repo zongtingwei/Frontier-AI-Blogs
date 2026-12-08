@@ -9,8 +9,8 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-03T14:00:23.183Z",
-  "last_attempt_at": "2026-11-13T05:19:26+00:00",
+  "sitemap_lastmod": "2026-12-08T02:16:56.207Z",
+  "last_attempt_at": "2026-12-08T08:19:30+00:00",
   "title": "Testimony before the U.S. Senate",
   "published_at": "2023-06-22",
   "date_source": "visible_article_header",
@@ -27,7 +27,7 @@
   ],
   "language": "en-US",
   "content_hash": "a19867704e4c890b011bdd9fc54fbf7278cbfdd61313d544e65c249ec0460bb7",
-  "word_count": 4506,
+  "word_count": 4686,
   "tags": [
     "llm",
     "productivity"
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate",
-  "last_checked_at": "2026-11-13T05:19:30+00:00",
+  "last_checked_at": "2026-12-08T08:19:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,5 +48,55 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "14e1b7e11797470f1dfa18385596f0304936308079a220828f3fd4a161950898",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.02155.pdf",
+      "label": "https://arxiv.org/pdf/2203.02155.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2301.04246.pdf",
+      "label": "https://arxiv.org/pdf/2301.04246.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.10130.pdf",
+      "label": "https://arxiv.org/pdf/2303.10130.pdf ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

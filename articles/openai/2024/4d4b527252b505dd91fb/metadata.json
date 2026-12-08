@@ -9,8 +9,8 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-09T12:37:33.538Z",
-  "last_attempt_at": "2026-11-13T05:19:21+00:00",
+  "sitemap_lastmod": "2026-12-08T02:34:09.206Z",
+  "last_attempt_at": "2026-12-08T08:19:26+00:00",
   "title": "Response to NIST Executive Order on AI",
   "published_at": "2024-02-02",
   "date_source": "visible_article_header",
@@ -27,7 +27,7 @@
   ],
   "language": "en-US",
   "content_hash": "1d99fff865530c0032576e67e86b265c19c658d4d3971b77fb827f2981ce63f6",
-  "word_count": 3319,
+  "word_count": 3500,
   "tags": [
     "llm",
     "life-sciences"
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/response-to-nist-executive-order-on-ai",
-  "last_checked_at": "2026-11-13T05:19:24+00:00",
+  "last_checked_at": "2026-12-08T08:19:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,5 +48,27 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "0b6e6f62c7832ad23510395616b322a1ce8cdbf2a192e07127812753b1775939",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/dalle-2-preview/blob/main/system-card.md",
+      "label": "DALL·E 2 System Card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "GPT‑4 System Card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.frontiermodelforum.org/uploads/2023/10/FMF-AI-Red-Teaming.pdf",
+      "label": "definition ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

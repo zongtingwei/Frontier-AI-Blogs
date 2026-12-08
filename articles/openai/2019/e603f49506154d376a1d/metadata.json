@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-10-20T15:44:59.954Z",
+  "sitemap_lastmod": "2026-12-08T02:19:13.142Z",
   "title": "MuseNet",
   "published_at": "2019-04-25",
-  "last_attempt_at": "2026-11-13T05:12:50+00:00",
+  "last_attempt_at": "2026-12-08T08:19:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/musenet",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "9f537766c1ec9f7b19295756ac89c244bf5b8b2b69e27674396a876ad0570ca2",
-  "word_count": 1245,
+  "word_count": 1363,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/musenet",
-  "last_checked_at": "2026-11-13T05:12:53+00:00",
+  "last_checked_at": "2026-12-08T08:19:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,26 @@
   "path": "articles/openai/2019/e603f49506154d376a1d",
   "feed_published_at": "2019-04-25",
   "classification_input_hash": "fe332f5ceed6237cf6649513d6d28807dc83dfbfbf5ca6703de7d4edc290315e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "transformer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.12247",
+      "label": "MAESTRO dataset ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.09412",
+      "label": "mixup ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-04-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-06-12T04:05:14.278Z",
+  "sitemap_lastmod": "2026-12-08T02:10:12.425Z",
   "title": "Frontier Model Forum updates",
   "published_at": "2023-10-25",
-  "last_attempt_at": "2026-11-13T05:08:04+00:00",
+  "last_attempt_at": "2026-12-08T08:19:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/frontier-model-forum-updates",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "bc1717ccb9a0872b79fb57eab5f255b072e9e6e821eeb220b74b66f1077d32de",
-  "word_count": 1141,
+  "word_count": 1202,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/frontier-model-forum-updates",
-  "last_checked_at": "2026-11-13T05:08:07+00:00",
+  "last_checked_at": "2026-12-08T08:19:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2023/6a5bc125dd8f73f3b3f2",
   "feed_published_at": "2023-10-25",
   "classification_input_hash": "cf9503c69f271e8c72c934517f08c65f89e01044a72c8df069f967143cffa749",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.frontiermodelforum.org/uploads/2023/10/FMF-AI-Red-Teaming.pdf",
+      "label": "working group update ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-10-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

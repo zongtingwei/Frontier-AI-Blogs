@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**677 blog posts** · English summaries and archived originals
+**676 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 407 |
+| [2026](#2026) | 406 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
@@ -21,7 +21,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 407 blog posts</summary>
+<summary>View 406 blog posts</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 14 blog posts</summary>
@@ -46,7 +46,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-11 (1–25 / 61)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 60)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -79,7 +79,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-11 (26–50 / 61)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (26–50 / 60)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -97,7 +97,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;11 | [ChatGPT Plus for veterans and servicemembers](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.en.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) | [Chinese](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) |
 | 2026&#8209;11&#8209;11 | [JioStar&#x27;s chief architect on AI discovery at 500M-user scale](../../../articles/openai/2026/55ff14dc4213127df72a/README.en.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) | [Chinese](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) |
 | 2026&#8209;11&#8209;10 | [OpenAI and Upwork Research: AI&#x27;s Effect on Freelance Demand](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.en.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) | [Chinese](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) |
-| 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.en.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) | [Chinese](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) |
 | 2026&#8209;11&#8209;10 | [Singapore Airlines elevates travel &amp; work with OpenAI technology](../../../articles/openai/2026/9092d5eb66f29547408d/README.en.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) | [Chinese](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) |
 | 2026&#8209;11&#8209;10 | [Closing the AI guidance gap in education](../../../articles/openai/2026/69d4d9d74efa01629a6c/README.en.md) | [↗](https://openai.com/index/closing-ai-guidance-gap-education) | [Chinese](../../../articles/openai/2026/69d4d9d74efa01629a6c/README.md) |
 | 2026&#8209;11&#8209;10 | [Cogent and OpenAI models build cyber defense factories for enterprises](../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
@@ -108,15 +107,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;09 | [Kuken Industries searches 70 years of drawings in minutes](../../../articles/openai/2026/2e34e84f0999c607fcd0/README.en.md) | [↗](https://openai.com/index/kuken) | [Chinese](../../../articles/openai/2026/2e34e84f0999c607fcd0/README.md) |
 | 2026&#8209;11&#8209;09 | [CodeRabbit scales agentic software development and ships 20x more](../../../articles/openai/2026/02e9abf47eaf3fa01f98/README.en.md) | [↗](https://openai.com/index/coderabbit-codex-daybreak) | [Chinese](../../../articles/openai/2026/02e9abf47eaf3fa01f98/README.md) |
 | 2026&#8209;11&#8209;05 | [Merge builds product and business tools with OpenAI technology](../../../articles/openai/2026/db9792e954d447010915/README.en.md) | [↗](https://openai.com/index/merge-builds-with-openai) | [Chinese](../../../articles/openai/2026/db9792e954d447010915/README.md) |
+| 2026&#8209;11&#8209;05 | [Cult.fit builds operational muscle with Codex](../../../articles/openai/2026/bbd492caba72ca544b8b/README.en.md) | [↗](https://openai.com/index/cultfit-builds-with-codex) | [Chinese](../../../articles/openai/2026/bbd492caba72ca544b8b/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (51–61 / 61)</strong> · 11 blog posts</summary>
+<summary><strong>2026-11 (51–60 / 60)</strong> · 10 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;05 | [Cult.fit builds operational muscle with Codex](../../../articles/openai/2026/bbd492caba72ca544b8b/README.en.md) | [↗](https://openai.com/index/cultfit-builds-with-codex) | [Chinese](../../../articles/openai/2026/bbd492caba72ca544b8b/README.md) |
 | 2026&#8209;11&#8209;05 | [Franklin Templeton uses OpenAI to support investment research](../../../articles/openai/2026/a8e215d1c3fca63aee0f/README.en.md) | [↗](https://openai.com/index/franklin-templeton) | [Chinese](../../../articles/openai/2026/a8e215d1c3fca63aee0f/README.md) |
 | 2026&#8209;11&#8209;05 | [Australian universities are creating AI-native graduates](../../../articles/openai/2026/616c68177b707eae60eb/README.en.md) | [↗](https://openai.com/index/australian-universities-ai-native-graduates) | [Chinese](../../../articles/openai/2026/616c68177b707eae60eb/README.md) |
 | 2026&#8209;11&#8209;05 | [Flipsnack grows product signups with conversion optimization](../../../articles/openai/2026/2d1d326185a62641bed0/README.en.md) | [↗](https://openai.com/ads/customers/flipsnack) | [Chinese](../../../articles/openai/2026/2d1d326185a62641bed0/README.md) |

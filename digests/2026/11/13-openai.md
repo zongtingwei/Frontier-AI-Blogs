@@ -21,7 +21,7 @@
 | 2026&#8209;11&#8209;11 | [为退伍军人与军人提供 ChatGPT Plus](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) |
 | 2026&#8209;11&#8209;11 | [JioStar 首席架构师谈五亿用户规模下的 AI 内容发现](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) |
 | 2026&#8209;11&#8209;10 | [OpenAI与Upwork研究：AI对自由职业需求的影响](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) |
-| 2026&#8209;11&#8209;10 | [ChatGPT 企业功能介绍：Business Hub 与 Business Agents](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
+| 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](https://openai.com/index/introducing-businesses-chatgpt) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
 | 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
 | 2026&#8209;11&#8209;10 | [弥合教育中的 AI 使用指导缺口](../../../articles/openai/2026/69d4d9d74efa01629a6c/README.md) | [↗](https://openai.com/index/closing-ai-guidance-gap-education) |
 | 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 模型构建企业网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
@@ -1560,7 +1560,7 @@
 | 2024&#8209;05&#8209;14 | [Ilya Sutskever 将离开 OpenAI，Jakub Pachocki 接任首席科学家](../../../articles/openai/2024/3c5bc343da81b006a838/README.md) | [↗](https://openai.com/index/jakub-pachocki-announced-as-chief-scientist) |
 | 2024&#8209;05&#8209;13 | [春季更新：介绍 GPT-4o 与免费用户新能力](../../../articles/openai/2024/8431b973880dedc40f9e/README.md) | [↗](https://openai.com/index/spring-update) |
 | 2024&#8209;05&#8209;13 | [GPT‑4o 发布，并向 ChatGPT 免费用户扩展工具](../../../articles/openai/2024/5c26f4b4fd4d2ff3723b/README.md) | [↗](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free) |
-| 2024&#8209;05&#8209;13 | [你好，GPT‑4o：实时多模态模型发布](../../../articles/openai/2024/2d3a533e91db8cea0f48/README.md) | [↗](https://openai.com/index/hello-gpt-4o) |
+| 2024&#8209;05&#8209;13 | [Hello GPT‑4o](https://openai.com/index/hello-gpt-4o) | [↗](https://openai.com/index/hello-gpt-4o) |
 | 2024&#8209;05&#8209;08 | [介绍 Model Spec：公开模型行为规范草案](../../../articles/openai/2024/d1406200c99ecf17fe68/README.md) | [↗](https://openai.com/index/introducing-the-model-spec) |
 | 2024&#8209;05&#8209;07 | [OpenAI 的数据使用与 AI 发展思路](../../../articles/openai/2024/7447a7f27a11805e57a1/README.md) | [↗](https://openai.com/index/approach-to-data-and-ai) |
 | 2024&#8209;05&#8209;07 | [理解网络视听内容的来源：内容溯源工具与标准](../../../articles/openai/2024/50e210ee028855a1e8e8/README.md) | [↗](https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online) |

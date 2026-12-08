@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/anthropic.svg" width="56" height="56" alt="Anthropic" /></p>
 <h3 align="center">Anthropic</h3>
-<p align="center"><strong data-company="anthropic">1,551 blogs</strong></p>
+<p align="center"><strong data-company="anthropic">1,552 blogs</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=anthropic">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=anthropic">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">

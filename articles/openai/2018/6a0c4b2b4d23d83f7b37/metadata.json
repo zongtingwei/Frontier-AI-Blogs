@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/conclusion/"
   ],
-  "sitemap_lastmod": "2026-07-30T01:22:05.754Z",
+  "sitemap_lastmod": "2026-12-08T02:02:20.679Z",
   "title": "AI and compute",
   "published_at": "2018-05-16",
-  "last_attempt_at": "2026-11-13T05:08:04+00:00",
+  "last_attempt_at": "2026-12-08T08:19:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-and-compute",
@@ -32,7 +32,7 @@
   ],
   "language": "en-US",
   "content_hash": "2e1ebc2df0342de6f3d95c9b00292d1c0451c33c737f36a5d455ddff550a2bf8",
-  "word_count": 1337,
+  "word_count": 1562,
   "tags": [
     "llm"
   ],
@@ -41,7 +41,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-and-compute",
-  "last_checked_at": "2026-11-13T05:08:06+00:00",
+  "last_checked_at": "2026-12-08T08:19:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,50 @@
   "path": "articles/openai/2018/6a0c4b2b4d23d83f7b37",
   "feed_published_at": "2018-05-16",
   "classification_input_hash": "21f67dd1885332be5afed4c1fd4907fcc596439ad248159ad2638f7884392f06",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1712.00409",
+      "label": "predictably to better performance ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://learningsys.org/nips17/assets/slides/dean-nips17.pdf",
+      "label": "limits on parallelism ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.04325",
+      "label": "huge batch sizes ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.01578",
+      "label": "architecture search ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1705.08439.pdf",
+      "label": "expert iteration ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://oversight.house.gov/wp-content/uploads/2018/04/Clark-OpenAI-Statement-AI-III-4-18.pdf",
+      "label": "responsible policymaking ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf",
+      "label": "ensemble models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://science.house.gov/imo/media/doc/Clark%20Testimony.pdf",
+      "label": "testimony in Congress ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.nist.gov/sites/default/files/documents/2019/06/10/nist-ai-rfi-openai-001.pdf",
+      "label": "request for information from NIST ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-05-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

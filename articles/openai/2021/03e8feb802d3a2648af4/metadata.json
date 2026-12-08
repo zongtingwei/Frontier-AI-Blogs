@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-10-24T00:17:46.154Z",
+  "sitemap_lastmod": "2026-12-08T02:13:57.432Z",
   "title": "Introducing Triton: Open-source GPU programming for neural networks",
   "published_at": "2021-07-28",
-  "last_attempt_at": "2026-11-13T05:03:46+00:00",
+  "last_attempt_at": "2026-12-08T08:19:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/triton",
@@ -28,7 +28,7 @@
   ],
   "language": "en-US",
   "content_hash": "bafe7420897ad7ad0f7a2ca61414e0cf7293d7e5978a90f2c05825ccd6c1cc87",
-  "word_count": 1194,
+  "word_count": 1286,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/triton",
-  "last_checked_at": "2026-11-13T05:03:49+00:00",
+  "last_checked_at": "2026-12-08T08:19:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,42 @@
   "path": "articles/openai/2021/03e8feb802d3a2648af4",
   "feed_published_at": "2021-07-28",
   "classification_input_hash": "2fc1a43dcd03ed7b3651df51e009a6ca88876d4c925e77db0d60ec5f17901564",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/triton",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/blocksparse/blob/master/src/matmul_op_gpu.cu",
+      "label": "a lot more effort ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/triton",
+      "label": "GitHub ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/NervanaSystems/maxas/wiki/SGEMM",
+      "label": "SGEMM Walkthrough ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/NervanaSystems/maxas/wiki/SGEMM",
+      "label": "https://github.com/NervanaSystems/maxas/wiki/SGEMM ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/NVIDIA/cutlass",
+      "label": "NVIDIA CUTLASS ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/apache/tvm",
+      "label": "Apache TVM ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2021-07-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

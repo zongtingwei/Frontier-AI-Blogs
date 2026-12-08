@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-05T11:23:51.158Z",
+  "sitemap_lastmod": "2026-12-08T02:35:58.963Z",
   "title": "Image GPT",
   "published_at": "2020-06-17",
-  "last_attempt_at": "2026-11-13T05:12:06+00:00",
+  "last_attempt_at": "2026-12-08T08:19:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/image-gpt",
@@ -53,11 +53,13 @@
     "https://github.com/openai",
     "https://github.com/openai/image-gpt",
     "https://icml.cc/2012/papers/73.pdf",
+    "https://www.biorxiv.org/content/10.1101/589333v1",
+    "https://www.biorxiv.org/content/10.1101/622803v1",
     "https://www.cs.ubc.ca/~amuham01/LING530/papers/radford2018improving.pdf"
   ],
   "language": "en-US",
   "content_hash": "fb5150ecf1ffeae60613c6e33d4bf39dae0fb0dd48d561679f83d9d84d474a63",
-  "word_count": 2623,
+  "word_count": 2679,
   "tags": [
     "llm"
   ],
@@ -66,7 +68,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/image-gpt",
-  "last_checked_at": "2026-11-13T05:12:09+00:00",
+  "last_checked_at": "2026-12-08T08:19:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -75,5 +77,158 @@
   "path": "articles/openai/2020/d46ff01d5c8d30a8b59a",
   "feed_published_at": "2020-06-17",
   "classification_input_hash": "f354f6309dd6c0b7cc803866397118d107d29f49ff3056b1fd098cafc3de4a2d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V2.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/image-gpt",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V1_ICML.pdf",
+      "label": "ICML 2020 Paper (V1) (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.04805",
+      "label": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+      "label": "Language Models are Unsupervised Multitask Learners ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.11692",
+      "label": "RoBERTa: A Robustly Optimized BERT Pretraining Approach ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.10683",
+      "label": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.05365",
+      "label": "Deep Contextualized Word Representations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.06146",
+      "label": "Universal Language Model Fine-tuning for Text Classification ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.cs.ubc.ca/~amuham01/LING530/papers/radford2018improving.pdf",
+      "label": "Improving language understanding by generative pre-training ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.05709",
+      "label": "A Simple Framework for Contrastive Learning of Visual Representations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.11370",
+      "label": "Big Transfer (BiT): General Visual Representation Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.03205",
+      "label": "Non-discriminative data or weak model? On the relative importance of data and model resolution ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v15/larochelle11a/larochelle11a.pdf",
+      "label": "The neural autoregressive distribution estimator ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1308.0850",
+      "label": "Generating sequences with recurrent neural networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.05849",
+      "label": "Contrastive multiview coding ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.05722",
+      "label": "Momentum Contrast for Unsupervised Visual Representation Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.09272",
+      "label": "Data-Efficient Image Recognition with Contrastive Predictive Coding ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1601.06759",
+      "label": "Pixel recurrent neural networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.05751",
+      "label": "Image transformer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.01608",
+      "label": "Generating High Fidelity Images with Subscale Pixel Networks and Multidimensional Upscaling ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v15/coates11a/coates11a.pdf",
+      "label": "An analysis of single-layer networks in unsupervised feature learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://icml.cc/2012/papers/73.pdf",
+      "label": "Building high-level features using large scale unsupervised learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1003.0358.pdf",
+      "label": "Deep Big Simple Neural Nets Excel on Handwritten Digit Recognition ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.02155",
+      "label": "Self-attention with relative position representations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.10509",
+      "label": "Generating long sequences with sparse transformers ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://papers.nips.cc/paper/769-signature-verification-using-a-siamese-time-delay-neural-network.pdf",
+      "label": "Signature verification using a” siamese” time delay neural network ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.03748",
+      "label": "Representation Learning with Contrastive Predictive Coding ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.06670",
+      "label": "Learning deep representations by mutual information estimation and maximization ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/589333v1",
+      "label": "Unified rational protein engineering with sequence-only deep representation learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/622803v1",
+      "label": "Biological Structure and Function Emerge from Scaling Unsupervised Learning to 250 Million Protein Sequences ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.11946",
+      "label": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.07728",
+      "label": "Unsupervised Representation Learning by Predicting Image Rotations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1406.5298.pdf",
+      "label": "Semi-Supervised Learning with Deep Generative Models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.12848",
+      "label": "Unsupervised Data Augmentation for Consistency Training ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.07685",
+      "label": "Fixmatch: Simplifying semi-supervised learning with consistency and confidence ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2020-06-17",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

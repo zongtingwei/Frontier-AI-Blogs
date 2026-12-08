@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-10-20T01:22:12.934Z",
+  "sitemap_lastmod": "2026-12-08T02:27:01.721Z",
   "title": "Solving (some) formal math olympiad problems",
   "published_at": "2022-02-02",
-  "last_attempt_at": "2026-11-13T05:09:16+00:00",
+  "last_attempt_at": "2026-12-08T08:19:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/formal-math",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "d827b4e6659a6958a68f1a4ed82d8fe0b262383f4e00a8fac18b75c0806c35ae",
-  "word_count": 1051,
+  "word_count": 1206,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/formal-math",
-  "last_checked_at": "2026-11-13T05:09:19+00:00",
+  "last_checked_at": "2026-12-08T08:19:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2022/89ed49981586ff9ca7d1",
   "feed_published_at": "2022-02-02",
   "classification_input_hash": "28c7cb97819dffe1d7fe08f13e7ee21b85bd3610039dbb619dbcafc6280e8fc6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2202.01344",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.00110",
+      "label": "miniF2F ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-02-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

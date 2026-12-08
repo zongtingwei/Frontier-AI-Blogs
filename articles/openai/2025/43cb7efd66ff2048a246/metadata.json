@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-04T20:11:00.318Z",
+  "sitemap_lastmod": "2026-12-08T02:36:07.140Z",
   "title": "How evals drive the next chapter in AI for businesses",
   "published_at": "2025-11-19",
-  "last_attempt_at": "2026-11-13T05:06:29+00:00",
+  "last_attempt_at": "2026-12-08T08:19:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/evals-drive-next-chapter-of-ai",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "5999de1206331679e56dc8ed9ae50799e9ea6716fa99a5fddcb106526b5cd6ff",
-  "word_count": 1486,
+  "word_count": 1551,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evals-drive-next-chapter-of-ai",
-  "last_checked_at": "2026-11-13T05:06:31+00:00",
+  "last_checked_at": "2026-12-08T08:19:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2025/43cb7efd66ff2048a246",
   "feed_published_at": "2025-11-19",
   "classification_input_hash": "4d2886f7091b5782aa452a5f3f541e4411e7a66c13d0fe1b0545d3d0a040a640",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-19",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

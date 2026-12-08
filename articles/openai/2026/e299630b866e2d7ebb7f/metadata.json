@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:36:24.004Z",
+  "sitemap_lastmod": "2026-12-08T02:31:59.000Z",
   "title": "Ten advances in mathematics and theoretical computer science",
   "published_at": "2026-08-01",
-  "last_attempt_at": "2026-11-13T05:16:06+00:00",
+  "last_attempt_at": "2026-12-08T08:19:11+00:00",
   "last_error": null,
   "path": "articles/openai/2026/e299630b866e2d7ebb7f",
   "feed_published_at": "2026-08-01",
@@ -35,7 +35,7 @@
   "language": "en-US",
   "page_published_at": "2026-08-01",
   "content_hash": "70601dd75f3e2ba0d16fea38c575cedd748773cb229ab16696a6ce4064c86164",
-  "word_count": 645,
+  "word_count": 703,
   "tags": [
     "llm"
   ],
@@ -46,11 +46,49 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ten-advances-in-mathematics",
-  "last_checked_at": "2026-11-13T05:16:10+00:00",
+  "last_checked_at": "2026-12-08T08:19:14+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:10+00:00",
   "content_updated_at": "2026-11-13T05:16:10+00:00",
   "classification_input_hash": "039b4ca515bb9dc5d0f396b0823c9369d88ff6566a6348c5d07d290cc7f96246",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/reasoning-walkthroughs.pdf",
+      "label": "Read the reasoning walkthroughs (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/ten-proofs",
+      "label": "Lean certificate ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.28781",
+      "label": "The sum-product conjecture is false for real numbers ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.13619v2",
+      "label": "Split primes and the Elekes-Rónyai problem ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.25887",
+      "label": "Furthest Pair Requires Quadratic Time in Superconstant Dimension under SETH ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.25192",
+      "label": "Communication complexity of point-line incidences over the reals ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.05374",
+      "label": "The Minkowski grid has robustly many repeated distances ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

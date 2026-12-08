@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-05T11:24:21.576Z",
+  "sitemap_lastmod": "2026-12-08T02:25:50.949Z",
   "title": "Democratic inputs to AI",
   "published_at": "2023-05-25",
-  "last_attempt_at": "2026-11-13T05:07:50+00:00",
+  "last_attempt_at": "2026-12-08T08:19:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/democratic-inputs-to-ai",
@@ -26,12 +26,12 @@
   ],
   "language": "en-US",
   "content_hash": "19a57b8c0ac9fdfaaf148e60bc3d9a935bb64fc21693c9a1b4efb0b7460e20ad",
-  "word_count": 1582,
+  "word_count": 1771,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/democratic-inputs-to-ai",
-  "last_checked_at": "2026-11-13T05:07:52+00:00",
+  "last_checked_at": "2026-12-08T08:19:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,30 @@
   "path": "articles/openai/2023/64a5438057357330c3f4",
   "feed_published_at": "2023-05-25",
   "classification_input_hash": "4ec46cfeccd3a37db8ffe4d2b72c9e6c70964838d212bc8210c66b14935ba309",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2302.00672.pdf",
+      "label": "Collective Response Systems ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.00672.pdf",
+      "label": "enhance ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.15006",
+      "label": "enable ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2007.02423",
+      "label": "washing ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-05-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

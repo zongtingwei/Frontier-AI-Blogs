@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-10-22T01:49:21.342Z",
+  "sitemap_lastmod": "2026-12-08T02:24:38.579Z",
   "title": "New embedding models and API updates",
   "published_at": "2024-01-25",
-  "last_attempt_at": "2026-11-13T05:12:45+00:00",
+  "last_attempt_at": "2026-12-08T08:19:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/new-embedding-models-and-api-updates",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "df6d724c0b71375008046fd08aed0e22bc4614a39bea880df9f31f106a9cdab5",
-  "word_count": 1143,
+  "word_count": 1391,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-embedding-models-and-api-updates",
-  "last_checked_at": "2026-11-13T05:12:48+00:00",
+  "last_checked_at": "2026-12-08T08:19:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,26 @@
   "path": "articles/openai/2024/e38af086f18a5b521372",
   "feed_published_at": "2024-01-25",
   "classification_input_hash": "884356422bde28ea869d89b441cb0b97df397e2e977caa59777a582dd73699f7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/project-miracl/miracl",
+      "label": "MIRACL ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/embeddings-benchmark/mteb",
+      "label": "MTEB ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.13147",
+      "label": "Matryoshka Representation Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-01-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

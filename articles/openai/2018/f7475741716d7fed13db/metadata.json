@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-10-21T05:23:02.941Z",
+  "sitemap_lastmod": "2026-12-08T01:56:15.849Z",
   "title": "OpenAI Five Benchmark: Results",
   "published_at": "2018-08-06",
-  "last_attempt_at": "2026-11-13T05:13:34+00:00",
+  "last_attempt_at": "2026-12-08T08:19:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-five-benchmark-results",
@@ -24,12 +24,12 @@
   ],
   "language": "en-US",
   "content_hash": "e248c983109c680b224757ca62328beecf030e0b71472cef22b3b5b426ce6dba",
-  "word_count": 804,
+  "word_count": 1072,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-five-benchmark-results",
-  "last_checked_at": "2026-11-13T05:13:35+00:00",
+  "last_checked_at": "2026-12-08T08:19:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,18 @@
   "path": "articles/openai/2018/f7475741716d7fed13db",
   "feed_published_at": "2018-08-06",
   "classification_input_hash": "5627d3e946b4342959c25fb0ab49a26e04709df4aef0ca70e27d8a0447f28616",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/dota_benchmark_results/network_diagram_08_06_2018.pdf",
+      "label": "network architecture ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-08-06",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

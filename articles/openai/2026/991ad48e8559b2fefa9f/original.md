@@ -6,6 +6,8 @@ Source: https://openai.com/index/introducing-businesses-chatgpt
 
 Claim your business, keep your information current, and understand how people engage with you in ChatGPT
 
+*Update on December 7, 2026: Businesses can share a direct link to their Business Agent to help answer customer questions. To find your link, navigate to the Overview section in Business Hub*(opens in a new window) *and click Share your business.*
+
 *Update on November 19, 2026: Ecommerce and online service businesses based outside the U.S. are now eligible to claim their business and publish agents in ChatGPT.*
 
 **Originally published on November 10, 2026**

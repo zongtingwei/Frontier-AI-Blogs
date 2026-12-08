@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-11-04T08:24:32.033Z",
+  "sitemap_lastmod": "2026-12-08T02:35:54.762Z",
   "title": "Solving Rubik’s Cube with a robot hand",
   "published_at": "2019-10-15",
-  "last_attempt_at": "2026-11-13T05:08:03+00:00",
+  "last_attempt_at": "2026-12-08T08:19:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/solving-rubiks-cube",
@@ -27,12 +27,12 @@
   ],
   "language": "en-US",
   "content_hash": "df2c73af2a81f7e6e48ae024b08034828edfaa7766d3318438b5af700dfe101e",
-  "word_count": 1733,
+  "word_count": 1971,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/solving-rubiks-cube",
-  "last_checked_at": "2026-11-13T05:08:05+00:00",
+  "last_checked_at": "2026-12-08T08:19:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,34 @@
   "path": "articles/openai/2019/69dcd4141a73ff97c0fd",
   "feed_published_at": "2019-10-15",
   "classification_input_hash": "e3d5ec716d9160fbd0d1e52c1108de38b396b4279eff352bc1cf7ed0199e31cc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1910.07113",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.06907",
+      "label": "Domain ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.06537",
+      "label": "randomization ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.01753",
+      "label": "POET ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.07113",
+      "label": "paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-10-15",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-10-21T05:54:39.631Z",
+  "sitemap_lastmod": "2026-12-08T02:06:20.235Z",
   "title": "Reinforcement learning with prediction-based rewards",
   "published_at": "2018-10-31",
-  "last_attempt_at": "2026-11-13T05:07:21+00:00",
+  "last_attempt_at": "2026-12-08T08:19:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/reinforcement-learning-with-prediction-based-rewards",
@@ -42,12 +42,12 @@
   ],
   "language": "en-US",
   "content_hash": "030f54911cf09ce28d33d555bdb0ec82507d82a81bff51bf8a957a640132d121",
-  "word_count": 1997,
+  "word_count": 2309,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/reinforcement-learning-with-prediction-based-rewards",
-  "last_checked_at": "2026-11-13T05:07:24+00:00",
+  "last_checked_at": "2026-12-08T08:19:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -56,5 +56,106 @@
   "path": "articles/openai/2018/586f20cf7e17f9d70cac",
   "feed_published_at": "2018-10-31",
   "classification_input_hash": "854151c90f623a54e18a81487a1fa6ea5a02f8e55ed810515ed91e5ed54afd22",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1810.12894",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/random-network-distillation",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.01868",
+      "label": "2016 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.11593",
+      "label": "significant ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.11592",
+      "label": "improvement ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.03447",
+      "label": "experts ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/mgbellemare/Arcade-Learning-Environment",
+      "label": "ALE ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/universe",
+      "label": "Universe ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/Microsoft/malmo",
+      "label": "Malmo ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/gym",
+      "label": "Gym ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/retro/",
+      "label": "Gym Retro ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/Unity-Technologies/ml-agents",
+      "label": "Unity ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/deepmind/lab",
+      "label": "DeepMind Lab ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/facebookresearch/CommAI-env",
+      "label": "CommAI ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.04355",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/large-scale-curiosity",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.04355",
+      "label": "previous paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.01868",
+      "label": "output ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1507.00814",
+      "label": "prior ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.06009",
+      "label": "suggested ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06347",
+      "label": "Proximal Policy Optimization ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.04355",
+      "label": "Large-Scale Study of Curiosity-Driven Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.12894",
+      "label": "Exploration by Random Network Distillation ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-10-31",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

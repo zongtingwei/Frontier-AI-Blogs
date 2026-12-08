@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-03T16:36:49.993Z",
+  "sitemap_lastmod": "2026-12-08T02:02:04.246Z",
   "title": "Why OpenAI’s structure must evolve to advance our mission",
   "published_at": "2024-12-27",
-  "last_attempt_at": "2026-11-13T05:12:16+00:00",
+  "last_attempt_at": "2026-12-08T08:19:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission",
@@ -24,12 +24,12 @@
   ],
   "language": "en-US",
   "content_hash": "5ec813af6a15eea6113ab6e43b0cb5b4109e95a8a6d276f2a7b3786ead40b837",
-  "word_count": 1184,
+  "word_count": 1564,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission",
-  "last_checked_at": "2026-11-13T05:12:19+00:00",
+  "last_checked_at": "2026-12-08T08:19:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,18 @@
   "path": "articles/openai/2024/d9dffeb84f87f327803c",
   "feed_published_at": "2024-12-27",
   "classification_input_hash": "cbb4b17a15937ba43cd1ff0972a9b78c637783a3cc60a82095fb568a0daf3974",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "safety ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-12-27",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

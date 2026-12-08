@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-06-03T18:57:25.052Z",
+  "sitemap_lastmod": "2026-12-08T02:19:51.639Z",
   "title": "DALL·E now available in beta",
   "published_at": "2022-07-20",
-  "last_attempt_at": "2026-11-13T05:04:33+00:00",
+  "last_attempt_at": "2026-12-08T08:19:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/dall-e-now-available-in-beta",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "87a1377db6e5a9cab2dbaeec7bcd366a99bd76c10cd50ac1d3523cdbfe40b81f",
-  "word_count": 700,
+  "word_count": 798,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e-now-available-in-beta",
-  "last_checked_at": "2026-11-13T05:04:35+00:00",
+  "last_checked_at": "2026-12-08T08:19:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2022/16a1a1dc486e496d7896",
   "feed_published_at": "2022-07-20",
   "classification_input_hash": "db1c75a8da82d96ba2926ce2651120f19436c2a66d5388ad12c9dc1e976aa5e6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-07-20",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

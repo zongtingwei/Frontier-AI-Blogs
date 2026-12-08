@@ -2,7 +2,7 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**836 blog posts** · English summaries and archived originals
+**835 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
@@ -10,7 +10,7 @@ Expand a year, then a month to view blog posts.
 | :--- | ---: |
 | [2026](#2026) | 365 |
 | [2025](#2025) | 188 |
-| [2024](#2024) | 113 |
+| [2024](#2024) | 112 |
 | [2023](#2023) | 47 |
 | [2022](#2022) | 34 |
 | [2021](#2021) | 16 |
@@ -865,7 +865,7 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 113 blog posts</summary>
+<summary>View 112 blog posts</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 8 blog posts</summary>
@@ -996,7 +996,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-05</strong> · 17 blog posts</summary>
+<summary><strong>2024-05</strong> · 16 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1007,7 +1007,6 @@ Expand a year, then a month to view blog posts.
 | 2024&#8209;05&#8209;16 | [Canva](../../../articles/openai/2024/dd9544defdb791705751/README.en.md) | [↗](https://openai.com/index/canva) | [Chinese](../../../articles/openai/2024/dd9544defdb791705751/README.md) |
 | 2024&#8209;05&#8209;13 | [Spring Update](../../../articles/openai/2024/8431b973880dedc40f9e/README.en.md) | [↗](https://openai.com/index/spring-update) | [Chinese](../../../articles/openai/2024/8431b973880dedc40f9e/README.md) |
 | 2024&#8209;05&#8209;13 | [Introducing GPT-4o and more tools to ChatGPT free users](../../../articles/openai/2024/5c26f4b4fd4d2ff3723b/README.en.md) | [↗](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free) | [Chinese](../../../articles/openai/2024/5c26f4b4fd4d2ff3723b/README.md) |
-| 2024&#8209;05&#8209;13 | [Hello GPT-4o](../../../articles/openai/2024/2d3a533e91db8cea0f48/README.en.md) | [↗](https://openai.com/index/hello-gpt-4o) | [Chinese](../../../articles/openai/2024/2d3a533e91db8cea0f48/README.md) |
 | 2024&#8209;05&#8209;08 | [Introducing the Model Spec](../../../articles/openai/2024/d1406200c99ecf17fe68/README.en.md) | [↗](https://openai.com/index/introducing-the-model-spec) | [Chinese](../../../articles/openai/2024/d1406200c99ecf17fe68/README.md) |
 | 2024&#8209;05&#8209;07 | [OpenAI&#x27;s Approach to Data and AI](../../../articles/openai/2024/7447a7f27a11805e57a1/README.en.md) | [↗](https://openai.com/index/approach-to-data-and-ai) | [Chinese](../../../articles/openai/2024/7447a7f27a11805e57a1/README.md) |
 | 2024&#8209;05&#8209;07 | [Understanding the source of what we see and hear online](../../../articles/openai/2024/50e210ee028855a1e8e8/README.en.md) | [↗](https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online) | [Chinese](../../../articles/openai/2024/50e210ee028855a1e8e8/README.md) |

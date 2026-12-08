@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-20T16:45:57.721Z",
+  "sitemap_lastmod": "2026-12-08T02:13:08.499Z",
   "title": "Video generation models as world simulators",
   "published_at": "2024-02-15",
-  "last_attempt_at": "2026-11-13T05:04:17+00:00",
+  "last_attempt_at": "2026-12-08T08:19:25+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/video-generation-models-as-world-simulators",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "584b78cbcc44f4d4b12eb5bb5c1a2ab24a4765eb569c8b1fd4467c8f1b227fb5",
-  "word_count": 1642,
+  "word_count": 2023,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/video-generation-models-as-world-simulators",
-  "last_checked_at": "2026-11-13T05:04:19+00:00",
+  "last_checked_at": "2026-12-08T08:19:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2024/0fe3432110402a0f01ed",
   "feed_published_at": "2024-02-15",
   "classification_input_hash": "24236062ff47aeb859df0581d6299e958d49068094f9a5673064b978bb251c4b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-02-15",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

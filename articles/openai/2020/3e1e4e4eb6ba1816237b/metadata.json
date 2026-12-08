@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T06:06:58.358Z",
+  "sitemap_lastmod": "2026-12-08T02:04:44.771Z",
   "title": "AI and efficiency",
   "published_at": "2020-05-05",
-  "last_attempt_at": "2026-11-13T05:06:16+00:00",
+  "last_attempt_at": "2026-12-08T08:19:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-and-efficiency",
@@ -51,7 +51,7 @@
   ],
   "language": "en-US",
   "content_hash": "3fd0dd66c241ab6fad96ca0e2a8e0fb4b0da103f4df1fd098bee2563e937385a",
-  "word_count": 1562,
+  "word_count": 1703,
   "tags": [
     "llm"
   ],
@@ -60,7 +60,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-and-efficiency",
-  "last_checked_at": "2026-11-13T05:06:19+00:00",
+  "last_checked_at": "2026-12-08T08:19:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -69,5 +69,134 @@
   "path": "articles/openai/2020/3e1e4e4eb6ba1816237b",
   "feed_published_at": "2020-05-05",
   "classification_input_hash": "b5b2e05e7895a8de0909f2b3cc6a521df9eb2b4937373fec8e6b4fd668a534c1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2005.04305",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/ai-and-efficiency",
+      "label": "submit them here ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.image-net.org/papers/imagenet_cvpr09.pdf",
+      "label": "ImageNet: A Large-Scale Hierarchical Image Database ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf",
+      "label": "Imagenet classification with deep convolutional neural networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://newsroom.intel.com/wp-content/uploads/sites/11/2018/05/moores-law-electronics.pdf",
+      "label": "Cramming more components onto integrated circuits ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.4842",
+      "label": "Going deeper with convolutions ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.1556",
+      "label": "Very deep convolutional networks for large-scale image recognition ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.03385",
+      "label": "Deep residual learning for image recognition ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.07360",
+      "label": "Squeezenet: Alexnet-level accuracy with 50x fewer parameters and <0.5mb model size ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1605.07146",
+      "label": "Wide residual networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.05431",
+      "label": "Aggregated residual transforma- tions for deep neural networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1608.06993",
+      "label": "Densely connected convolutional networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1704.04861.pdf",
+      "label": "Mobilenets: Efficient convolutional neural networks for mobile vision applications ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.01083",
+      "label": "Shufflenet: An extremely efficient convolutional neural network for mobile devices ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.04381",
+      "label": "Mobilenetv2: Inverted residuals and linear bottlenecks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.11164",
+      "label": "Practical guidelines for efficient cnn architecture design ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.11946",
+      "label": "Efficientnet: Rethinking model scaling for convolutional neural networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/jaxony/shufflenet",
+      "label": "Shufflenet in pytorch ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/marvis/pytorch-mobilenet.",
+      "label": "Pytorch mobilenet implementation of “mobilenets: Efficient convolutional neural networks for mobile vision applications” ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "Attention is all you need. CoRR, abs/1706.03762 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.3215",
+      "label": "Sequence to sequence learning with neural networks. CoRR, abs/1409.3215 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.01815",
+      "label": "A general reinforcement learning algorithm that masters chess, shogi, and go through self-play. Science, 362(6419), 1140–1144 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/dota-2.pdf",
+      "label": "Dota 2 with Large Scale Deep Reinforcement Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://dawn.cs.stanford.edu/benchmark/papers/nips17-dawnbench.pdf",
+      "label": "High Throughput Sequencing and Cost Trends ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://hai.stanford.edu/sites/default/files/ai_index_2019_report.pdf",
+      "label": "The AI Index 2019 Annual Report”. Technical report, AI Index Steering Committee, Human-Centered AI Institute, Stanford University, Stanford, CA ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1812.06162.pdf",
+      "label": "An empirical model of large-batch training” ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.10433",
+      "label": "Parallel wavenet: Fast high-fidelity speech synthesis. ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://science.house.gov/imo/media/doc/Clark%20Testimony.pdf",
+      "label": "Written Testimony of Jack Clark, Policy Director at OpenAI. Hearing on “Artificial Intelligence: Societal and Ethical Implications” before the House Committee on Science, Space, & Technology ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "transformer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.11946",
+      "label": "EfficientNet ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2020-05-05",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

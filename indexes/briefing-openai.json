@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T00:59:37+00:00",
+  "generated_at": "2026-12-08T08:21:13+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-08T00:33:03+00:00",
-    "finished_at": "2026-12-08T00:39:20+00:00",
+    "started_at": "2026-12-08T08:17:31+00:00",
+    "finished_at": "2026-12-08T08:20:02+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10867,
-    "archived": 10867,
+    "discovered": 10868,
+    "archived": 10868,
     "pending": 0,
-    "new": 6,
-    "updated": 4,
+    "new": 1,
+    "updated": 2,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -616,34 +616,6 @@
       "summary_en_path": "articles/openai/2026/a435f3dde9cf1dba2e55/README.en.md"
     },
     {
-      "id": "991ad48e8559b2fefa9f",
-      "source": "openai",
-      "title": "Introducing Businesses in ChatGPT",
-      "description": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-24T06:01:38+00:00",
-      "canonical_url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "content_hash": "30ec23a9cd6be80fde492a4ff327b38a35c48c66f1e5524cc62f8d486ebb30c2",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/991ad48e8559b2fefa9f",
-      "word_count": 956,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
-      "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
-    },
-    {
       "id": "ac2f786b30f6d45772c4",
       "source": "openai",
       "title": "GPT‑6 models demonstrate intrinsic protein-design capabilities",
@@ -1119,6 +1091,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/8145fefb47ff1ca9fa55/README.md",
       "summary_en_path": "articles/openai/2026/8145fefb47ff1ca9fa55/README.en.md"
+    },
+    {
+      "id": "7ad44f990f0c53ef2e2a",
+      "source": "openai",
+      "title": "Combatting adversarial distillation",
+      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+      "published_at": "2026-11-20",
+      "first_seen_at": "2026-11-21T03:12:31+00:00",
+      "content_updated_at": "2026-11-21T03:14:16+00:00",
+      "canonical_url": "https://openai.com/index/combatting-adversarial-distillation",
+      "content_hash": "4ac6d46a15e9fc86b4613b21a96b1769fc1fd13bbfb48dfd2133882f2dd259d0",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/7ad44f990f0c53ef2e2a",
+      "word_count": 2255,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.md",
+      "summary_en_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.en.md"
     }
   ],
   "report_candidates": [

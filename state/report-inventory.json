@@ -3557,6 +3557,36 @@
         "article_id": "a1c8df89a3c96801fc06",
         "title": "Frontier risk and preparedness",
         "label": "Preparedness Framework ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "4d4b527252b505dd91fb",
+        "title": "Response to NIST Executive Order on AI",
+        "label": "Preparedness Framework ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "d9dffeb84f87f327803c",
+        "title": "Why OpenAI’s structure must evolve to advance our mission",
+        "label": "safety ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "65ffab8a128a67b3a12f",
+        "title": "Building an early warning system for LLM-aided biological threat creation",
+        "label": "Preparedness Framework ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "dcf8ab338d73513ff7c8",
+        "title": "OpenAI o1 System Card",
+        "label": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "e0a00b60e0154424fde4",
+        "title": "Introducing deep research",
+        "label": "Medium ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "d1359f03b307a430891a",
+        "title": "Learning to reason with LLMs",
+        "label": "Preparedness Framework ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -5189,6 +5219,21 @@
         "article_id": "770b565132155c1db526",
         "title": "Our approach to AI safety",
         "label": "GPT‑4 is 40% more likely ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "4d4b527252b505dd91fb",
+        "title": "Response to NIST Executive Order on AI",
+        "label": "GPT‑4 System Card ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "8b34baa53d1175e6c35c",
+        "title": "Testimony before the U.S. Senate",
+        "label": "https://cdn.openai.com/papers/gpt-4-system-card.pdf ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "65ffab8a128a67b3a12f",
+        "title": "Building an early warning system for LLM-aided biological threat creation",
+        "label": "GPT‑4 system card ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -5337,6 +5382,11 @@
         "article_id": "087387dbcb427fbcaeda",
         "title": "Strengthening ChatGPT’s responses in sensitive conversations",
         "label": "our prior work ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "55904b2e2ce75c332dfe",
+        "title": "Early methods for studying affective use and emotional well-being on ChatGPT",
+        "label": "here ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -6133,6 +6183,11 @@
         "article_id": "d1359f03b307a430891a",
         "title": "Learning to reason with LLMs",
         "label": "interesting instances of reward hacking(opens in a new window)"
+      },
+      {
+        "article_id": "d1359f03b307a430891a",
+        "title": "Learning to reason with LLMs",
+        "label": "interesting instances of reward hacking ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -6295,6 +6350,11 @@
         "article_id": "3f1dba1af6d2533548b5",
         "title": "Procgen and MineRL Competitions",
         "label": "paper(opens in a new window)"
+      },
+      {
+        "article_id": "3f1dba1af6d2533548b5",
+        "title": "Procgen and MineRL Competitions",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -7619,7 +7679,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -7663,7 +7723,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -10333,6 +10393,11 @@
         "article_id": "bc37d5969edc18ccd84d",
         "title": "CLIP: Connecting text and images",
         "label": "paper(opens in a new window)"
+      },
+      {
+        "article_id": "bc37d5969edc18ccd84d",
+        "title": "CLIP: Connecting text and images",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -10433,6 +10498,26 @@
         "article_id": "c888dd7d0cbcab4f55f4",
         "title": "Challenges in Detoxifying Language Models",
         "label": "fluent text"
+      },
+      {
+        "article_id": "bc37d5969edc18ccd84d",
+        "title": "CLIP: Connecting text and images",
+        "label": "Language Models are Unsupervised Multitask Learners. ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "1b5948ab02410cc11a7e",
+        "title": "Better language models and their implications",
+        "label": "technical paper ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "d46ff01d5c8d30a8b59a",
+        "title": "Image GPT",
+        "label": "Language Models are Unsupervised Multitask Learners ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "aec2fcecd95ebb499e08",
+        "title": "GPT‑2: 6-month follow-up",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -10498,6 +10583,16 @@
         "article_id": "d46ff01d5c8d30a8b59a",
         "title": "Image GPT",
         "label": ""
+      },
+      {
+        "article_id": "bc37d5969edc18ccd84d",
+        "title": "CLIP: Connecting text and images",
+        "label": "Generative pretraining from pixels. ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "d46ff01d5c8d30a8b59a",
+        "title": "Image GPT",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -10556,6 +10651,11 @@
         "article_id": "f14c51ae873c7721b098",
         "title": "DALL·E: Creating images from text",
         "label": "paper(opens in a new window)"
+      },
+      {
+        "article_id": "f14c51ae873c7721b098",
+        "title": "DALL·E: Creating images from text",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -10615,11 +10715,16 @@
         "article_id": "ee157763b4c2695e1f99",
         "title": "OpenAI Five defeats Dota 2 world champions",
         "label": "Planning View Legend(opens in a new window)"
+      },
+      {
+        "article_id": "ee157763b4c2695e1f99",
+        "title": "OpenAI Five defeats Dota 2 world champions",
+        "label": "Planning View Legend ⁠ (opens in a new window)"
       }
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -10654,6 +10759,11 @@
         "article_id": "48d4ba4c85a14cf42167",
         "title": "Simplifying, stabilizing, and scaling continuous-time consistency models",
         "label": "research paper(opens in a new window)"
+      },
+      {
+        "article_id": "48d4ba4c85a14cf42167",
+        "title": "Simplifying, stabilizing, and scaling continuous-time consistency models",
+        "label": "research paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -10900,6 +11010,11 @@
         "article_id": "f7475741716d7fed13db",
         "title": "OpenAI Five Benchmark: Results",
         "label": "network architecture(opens in a new window)"
+      },
+      {
+        "article_id": "f7475741716d7fed13db",
+        "title": "OpenAI Five Benchmark: Results",
+        "label": "network architecture ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -10956,7 +11071,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11170,6 +11285,11 @@
         "article_id": "1b5948ab02410cc11a7e",
         "title": "Better language models and their implications",
         "label": "research(opens in a new window)"
+      },
+      {
+        "article_id": "1b5948ab02410cc11a7e",
+        "title": "Better language models and their implications",
+        "label": "research ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -13654,6 +13774,11 @@
         "article_id": "2c827cba158d2f26e6e9",
         "title": "On the Navier–Stokes Millennium Prize Problem",
         "label": ""
+      },
+      {
+        "article_id": "2c827cba158d2f26e6e9",
+        "title": "On the Navier–Stokes Millennium Prize Problem",
+        "label": "Read the Euler proof paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -13707,6 +13832,11 @@
         "article_id": "2c827cba158d2f26e6e9",
         "title": "On the Navier–Stokes Millennium Prize Problem",
         "label": ""
+      },
+      {
+        "article_id": "2c827cba158d2f26e6e9",
+        "title": "On the Navier–Stokes Millennium Prize Problem",
+        "label": "Read the paper"
       }
     ],
     "fetched": {
@@ -14139,6 +14269,11 @@
         "article_id": "e299630b866e2d7ebb7f",
         "title": "Ten advances in mathematics and theoretical computer science",
         "label": ""
+      },
+      {
+        "article_id": "e299630b866e2d7ebb7f",
+        "title": "Ten advances in mathematics and theoretical computer science",
+        "label": "Read the reasoning walkthroughs (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14191,6 +14326,11 @@
         "article_id": "5fe21d2b4ecab0b0d155",
         "title": "Claude solves two open problems in the physics of black holes",
         "label": "recently proved by an OpenAI model"
+      },
+      {
+        "article_id": "e299630b866e2d7ebb7f",
+        "title": "Ten advances in mathematics and theoretical computer science",
+        "label": "Read the paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14367,6 +14507,11 @@
         "article_id": "d46ff01d5c8d30a8b59a",
         "title": "Image GPT",
         "label": ""
+      },
+      {
+        "article_id": "d46ff01d5c8d30a8b59a",
+        "title": "Image GPT",
+        "label": "ICML 2020 Paper (V1) (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14551,7 +14696,8 @@
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://openai.com/index/measuring-goodharts-law"
+      "https://openai.com/index/measuring-goodharts-law",
+      "https://openai.com/index/webgpt"
     ],
     "contexts": [
       {
@@ -14563,6 +14709,11 @@
         "article_id": "38a77e414481d7ac19db",
         "title": "Measuring Goodhart’s law",
         "label": "WebGPT paper ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "bb1464aabad937f897db",
+        "title": "WebGPT: Improving the factual accuracy of language models through web browsing",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14797,6 +14948,11 @@
         "article_id": "8c8b67d910ad96cd3cec",
         "title": "Quantifying generalization in reinforcement learning",
         "label": "paper(opens in a new window)"
+      },
+      {
+        "article_id": "8c8b67d910ad96cd3cec",
+        "title": "Quantifying generalization in reinforcement learning",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -14973,6 +15129,11 @@
         "article_id": "a93dc3ad8dab98aa6d80",
         "title": "Advancing red teaming with people and AI",
         "label": "*OpenAI’s Approach to External Red Teaming for AI Models and Systems*(opens in a new window)"
+      },
+      {
+        "article_id": "a93dc3ad8dab98aa6d80",
+        "title": "Advancing red teaming with people and AI",
+        "label": "OpenAI’s Approach to External Red Teaming for AI Models and Systems ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -15048,6 +15209,11 @@
         "article_id": "8cd903898ffd3b7977c5",
         "title": "Understanding prompt injections: a frontier security challenge",
         "label": "studying ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "a93dc3ad8dab98aa6d80",
+        "title": "Advancing red teaming with people and AI",
+        "label": "Diverse And Effective Red Teaming With Auto-Generated Rewards And Multi-Step Reinforcement Learning ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -15194,6 +15360,11 @@
         "article_id": "dcf8ab338d73513ff7c8",
         "title": "OpenAI o1 System Card",
         "label": "Read the o1-preview System Card(opens in a new window)"
+      },
+      {
+        "article_id": "dcf8ab338d73513ff7c8",
+        "title": "OpenAI o1 System Card",
+        "label": "Read the o1-preview System Card ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -15258,6 +15429,11 @@
         "article_id": "dcf8ab338d73513ff7c8",
         "title": "OpenAI o1 System Card",
         "label": "reward hacking on our cybersecurity tasks(opens in a new window)"
+      },
+      {
+        "article_id": "dcf8ab338d73513ff7c8",
+        "title": "OpenAI o1 System Card",
+        "label": "reward hacking on our cybersecurity tasks ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -15328,6 +15504,11 @@
         "article_id": "a6c92f94a0af49f7360a",
         "title": "Claude 3.7 Sonnet and Claude Code",
         "label": ""
+      },
+      {
+        "article_id": "dcf8ab338d73513ff7c8",
+        "title": "OpenAI o1 System Card",
+        "label": "Read the System Card (opens in a new window)"
       }
     ],
     "fetched": {
@@ -15393,6 +15574,11 @@
         "article_id": "3e1e4e4eb6ba1816237b",
         "title": "AI and efficiency",
         "label": ""
+      },
+      {
+        "article_id": "3e1e4e4eb6ba1816237b",
+        "title": "AI and efficiency",
+        "label": "Dota 2 with Large Scale Deep Reinforcement Learning ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -15514,6 +15700,11 @@
         "article_id": "aec2fcecd95ebb499e08",
         "title": "GPT‑2: 6-month follow-up",
         "label": "technical report(opens in a new window)"
+      },
+      {
+        "article_id": "aec2fcecd95ebb499e08",
+        "title": "GPT‑2: 6-month follow-up",
+        "label": "technical report ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -15578,6 +15769,11 @@
         "article_id": "aec2fcecd95ebb499e08",
         "title": "GPT‑2: 6-month follow-up",
         "label": "Reducing malicious use of synthetic media research: Considerations and potential release practices for machine learning(opens in a new window)"
+      },
+      {
+        "article_id": "aec2fcecd95ebb499e08",
+        "title": "GPT‑2: 6-month follow-up",
+        "label": "Reducing malicious use of synthetic media research: Considerations and potential release practices for machine learning ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -16447,6 +16643,11 @@
         "article_id": "3039e4df07aab690a6de",
         "title": "Jukebox",
         "label": "intellectual property rights(opens in a new window)"
+      },
+      {
+        "article_id": "3039e4df07aab690a6de",
+        "title": "Jukebox",
+        "label": "intellectual property rights ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -16924,7 +17125,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17608,7 +17809,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:35+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17883,7 +18084,8 @@
     "discovered_via": [
       "https://openai.com/index/chatgpt-plugins",
       "https://openai.com/index/gpts-are-gpts",
-      "https://blog.google/innovation-and-ai/products/a-new-report-explores-the-economic-impact-of-generative-ai"
+      "https://blog.google/innovation-and-ai/products/a-new-report-explores-the-economic-impact-of-generative-ai",
+      "https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate"
     ],
     "contexts": [
       {
@@ -17900,6 +18102,11 @@
         "article_id": "87d2f7fdf5ad120cfc70",
         "title": "A new report explores the economic impact of generative AI",
         "label": "estimate"
+      },
+      {
+        "article_id": "8b34baa53d1175e6c35c",
+        "title": "Testimony before the U.S. Senate",
+        "label": "https://arxiv.org/pdf/2303.10130.pdf ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -19182,7 +19389,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19361,7 +19568,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19928,7 +20135,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20863,7 +21070,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21042,7 +21249,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21080,7 +21287,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21270,7 +21477,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21309,7 +21516,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24274,7 +24481,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25704,7 +25911,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28123,7 +28330,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28219,7 +28426,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28950,7 +29157,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -30398,7 +30605,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -32038,7 +32245,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -32475,7 +32682,8 @@
     "status": "excluded",
     "discovered_via": [
       "https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy",
-      "https://blog.google/innovation-and-ai/technology/research/mahima-pushkarna-interview"
+      "https://blog.google/innovation-and-ai/technology/research/mahima-pushkarna-interview",
+      "https://openai.com/index/gpt-2-1-5b-release"
     ],
     "contexts": [
       {
@@ -32492,6 +32700,11 @@
         "article_id": "4e01ee3cff1bed11ca82",
         "title": "Mahima Pushkarna is making data easier to understand",
         "label": "Model Cards"
+      },
+      {
+        "article_id": "31066a8ed5c3a077637d",
+        "title": "GPT‑2: 1.5B release",
+        "label": "Model Cards for Model Reporting ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -32603,13 +32816,24 @@
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record"
+      "https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record",
+      "https://openai.com/index/jukebox"
     ],
     "contexts": [
       {
         "article_id": "4327627febfab24d4396",
         "title": "Questions for the Record",
         "label": ""
+      },
+      {
+        "article_id": "4327627febfab24d4396",
+        "title": "Questions for the Record",
+        "label": "https://arxiv.org/abs/2005.00341 ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "3039e4df07aab690a6de",
+        "title": "Jukebox",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -33633,6 +33857,11 @@
         "article_id": "e38af086f18a5b521372",
         "title": "New embedding models and API updates",
         "label": ""
+      },
+      {
+        "article_id": "e38af086f18a5b521372",
+        "title": "New embedding models and API updates",
+        "label": "Matryoshka Representation Learning ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -34374,7 +34603,8 @@
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://openai.com/index/instruction-following"
+      "https://openai.com/index/instruction-following",
+      "https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate"
     ],
     "contexts": [
       {
@@ -34386,6 +34616,11 @@
         "article_id": "87477ad8b4769c320a36",
         "title": "Aligning language models to follow instructions",
         "label": "Read paper (opens in a new window)"
+      },
+      {
+        "article_id": "8b34baa53d1175e6c35c",
+        "title": "Testimony before the U.S. Senate",
+        "label": "https://arxiv.org/pdf/2203.02155.pdf ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -35025,7 +35260,8 @@
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://openai.com/index/forecasting-misuse"
+      "https://openai.com/index/forecasting-misuse",
+      "https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate"
     ],
     "contexts": [
       {
@@ -35037,6 +35273,11 @@
         "article_id": "31f4e39670c854122a79",
         "title": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
         "label": "here ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "8b34baa53d1175e6c35c",
+        "title": "Testimony before the U.S. Senate",
+        "label": "https://arxiv.org/pdf/2301.04246.pdf ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -35095,13 +35336,24 @@
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision"
+      "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision",
+      "https://openai.com/index/learning-to-reason-with-llms"
     ],
     "contexts": [
       {
         "article_id": "b6a5fdb87e9fa85c46b6",
         "title": "Improving mathematical reasoning with process supervision",
         "label": ""
+      },
+      {
+        "article_id": "b6a5fdb87e9fa85c46b6",
+        "title": "Improving mathematical reasoning with process supervision",
+        "label": "Read paper (opens in a new window)"
+      },
+      {
+        "article_id": "d1359f03b307a430891a",
+        "title": "Learning to reason with LLMs",
+        "label": "https://arxiv.org/abs/2305.20050 ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -35605,6 +35857,11 @@
         "article_id": "dcf8ab338d73513ff7c8",
         "title": "OpenAI o1 System Card",
         "label": "some experiments(opens in a new window)"
+      },
+      {
+        "article_id": "dcf8ab338d73513ff7c8",
+        "title": "OpenAI o1 System Card",
+        "label": "some experiments ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -36180,13 +36437,19 @@
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://openai.com/index/truthfulqa"
+      "https://openai.com/index/truthfulqa",
+      "https://openai.com/index/webgpt"
     ],
     "contexts": [
       {
         "article_id": "c16f4ae139bfe9058ec3",
         "title": "TruthfulQA: Measuring how models mimic human falsehoods",
         "label": ""
+      },
+      {
+        "article_id": "bb1464aabad937f897db",
+        "title": "WebGPT: Improving the factual accuracy of language models through web browsing",
+        "label": "arXiv:2109.07958 ⁠ (opens in a new window)"
       }
     ],
     "last_error": null,
@@ -37624,6 +37887,11 @@
         "article_id": "3f54a3cc302b74ef7b10",
         "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
         "label": "arXiv:2506.19823"
+      },
+      {
+        "article_id": "cd4bacbccf750e330914",
+        "title": "Toward understanding and preventing misalignment generalization",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -38644,6 +38912,11 @@
         "article_id": "031c86eaad2b766793d4",
         "title": "GPT‑4o mini: advancing cost-efficient intelligence",
         "label": "<u>instruction hierarchy</u>(opens in a new window)"
+      },
+      {
+        "article_id": "031c86eaad2b766793d4",
+        "title": "GPT‑4o mini: advancing cost-efficient intelligence",
+        "label": "instruction hierarchy ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -39218,7 +39491,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -40193,7 +40466,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -47353,7 +47626,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "discovered_by": [
       "anthropic"
     ]
@@ -54972,7 +55245,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55020,7 +55293,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "discovered_by": [
       "google"
     ]
@@ -60602,7 +60875,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62056,7 +62329,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62147,7 +62420,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:29+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62387,7 +62660,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62826,7 +63099,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -65227,7 +65500,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -67999,7 +68272,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "discovered_by": [
       "google"
     ]
@@ -68022,7 +68295,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -68061,7 +68334,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -68756,7 +69029,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -69691,7 +69964,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70188,7 +70461,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70227,7 +70500,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70266,7 +70539,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70311,7 +70584,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70355,7 +70628,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70400,7 +70673,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70965,7 +71238,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -71014,7 +71287,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "discovered_by": [
       "google"
     ]
@@ -71726,7 +71999,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71927,7 +72200,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73256,7 +73529,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73859,7 +74132,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74157,7 +74430,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:36+00:00",
     "discovered_by": [
       "google"
     ]
@@ -74685,7 +74958,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75153,7 +75426,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75244,7 +75517,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75347,7 +75620,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -75707,7 +75980,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -78463,7 +78736,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:30+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -80990,7 +81263,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:37+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -81633,17 +81906,23 @@
     "first_seen_at": "2026-11-24T06:15:03+00:00",
     "status": "excluded",
     "discovered_via": [
-      "https://alignment.anthropic.com/2026/neuron-basis-applications"
+      "https://alignment.anthropic.com/2026/neuron-basis-applications",
+      "https://openai.com/index/emergent-misalignment"
     ],
     "contexts": [
       {
         "article_id": "3f54a3cc302b74ef7b10",
         "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
         "label": "arXiv:2506.11613"
+      },
+      {
+        "article_id": "cd4bacbccf750e330914",
+        "title": "Toward understanding and preventing misalignment generalization",
+        "label": "research ⁠ (opens in a new window)"
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:37+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -81665,7 +81944,8 @@
       "method": "source_checked_override"
     },
     "discovered_by": [
-      "anthropic"
+      "anthropic",
+      "openai"
     ]
   },
   "58e8f76f5568925caf56": {
@@ -81789,7 +82069,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:37+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82091,7 +82371,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:37+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82393,7 +82673,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-08T00:53:37+00:00",
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84199,5 +84479,396 @@
         "reason": "This is an academic social-science study authored by researchers at Northwestern, Stanford, Emory, and Cornell, not an official technical report, system card, or model card by Anthropic; Anthropic is not among the listed affiliations."
       }
     }
+  },
+  "2ef619bdd5bd429418f2": {
+    "id": "2ef619bdd5bd429418f2",
+    "url": "https://arxiv.org/pdf/1910.07113",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/solving-rubiks-cube"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "69dcd4141a73ff97c0fd",
+        "title": "Solving Rubik’s Cube with a robot hand",
+        "label": "paper ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/1910.07113",
+      "landing_url": null,
+      "file_hash": "2a6fe43013ddc8d148b0cdebc8468dfe83d11319ed626a1aeaa79b510e2ed48c",
+      "content_hash": "6ffe8a1126db62b1dcd88a3c8f7bd3bd1e75ad2ae525c68ca34ac83ea7ccabd8",
+      "pages": 51,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "91be6911db9bb49b862a": {
+    "id": "91be6911db9bb49b862a",
+    "url": "https://arxiv.org/pdf/2202.01344",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/formal-math"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "89ed49981586ff9ca7d1",
+        "title": "Solving (some) formal math olympiad problems",
+        "label": "Read paper (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2202.01344",
+      "landing_url": null,
+      "file_hash": "971d3dac36f4e07706b145ff9010e94f9cdeb149774ad90a7951dd15317c1460",
+      "content_hash": "31505c6d456e9cd7496bdd92f788a896bbd3e77516ea76c78726ee194d5a80c2",
+      "pages": 26,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "c8fb4a1a110ebec88e50": {
+    "id": "c8fb4a1a110ebec88e50",
+    "url": "https://arxiv.org/pdf/1605.09304",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/multimodal-neurons"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "93d6498f623347f611c1",
+        "title": "Multimodal neurons in artificial neural networks",
+        "label": "Synthesizing the preferred inputs for neurons in neural networks via deep generator networks ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/1605.09304",
+      "landing_url": null,
+      "file_hash": "114af944b48febd387e7fc7fd44105f5cf411715a7db0bcb62f631a6c708c860",
+      "content_hash": "6d4c02f062eda4d4ddae33e67f32239dd624d57b2ac53937214ad34f972c66b4",
+      "pages": 29,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "57640d70f3fd33d2489d": {
+    "id": "57640d70f3fd33d2489d",
+    "url": "https://arxiv.org/pdf/2104.07567",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/webgpt"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "bb1464aabad937f897db",
+        "title": "WebGPT: Improving the factual accuracy of language models through web browsing",
+        "label": "arXiv:2104.07567 ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2104.07567",
+      "landing_url": null,
+      "file_hash": "1e486cb9d2498132b9d8d0843dee99990e0f599fc2675cf7eed6b18f314c8429",
+      "content_hash": "22e6cba309f7a8758587938e6f73042f3b9761929d03f3620ccb1747eb1d142c",
+      "pages": 21,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "60d7a061f41984e06566": {
+    "id": "60d7a061f41984e06566",
+    "url": "https://arxiv.org/pdf/1907.09190",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/webgpt"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "bb1464aabad937f897db",
+        "title": "WebGPT: Improving the factual accuracy of language models through web browsing",
+        "label": "arXiv:1907.09190 ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/1907.09190",
+      "landing_url": null,
+      "file_hash": "506d439b627a825a7cf37703fab14447c9cbee6cd5e5784e40ffc376b0699020",
+      "content_hash": "28b88fb7c1a64fb3a767fa9aa8267962cb00ed0b0a4c57c61dd34e18348413cc",
+      "pages": 17,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "bb9609126376177706e8": {
+    "id": "bb9609126376177706e8",
+    "url": "https://arxiv.org/pdf/2005.00661",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/webgpt"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "bb1464aabad937f897db",
+        "title": "WebGPT: Improving the factual accuracy of language models through web browsing",
+        "label": "arXiv:2005.00661 ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2005.00661",
+      "landing_url": null,
+      "file_hash": "dc0eff088eaafee3937ee93f4c273995bd17c1c9199034262d4151aac8840f80",
+      "content_hash": "d708027415f5edcab583c01e1131208878a990eb9db1dd4bcdc49fa2cf819a72",
+      "pages": 14,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "46c4d3590b0a4f95a42e": {
+    "id": "46c4d3590b0a4f95a42e",
+    "url": "https://arxiv.org/pdf/2105.02274",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/webgpt"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "bb1464aabad937f897db",
+        "title": "WebGPT: Improving the factual accuracy of language models through web browsing",
+        "label": "arXiv:2105.02274 ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2105.02274",
+      "landing_url": null,
+      "file_hash": "86b64d54c5d25706117b8de4e193fc904d8f4f83ae628c483fdfca269fe59eaa",
+      "content_hash": "98a676c18b3a9398ef41833f6414567cac87ccdee499e66f2423a1a441c7aa35",
+      "pages": 27,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "d57bb25cb0f53d2afe71": {
+    "id": "d57bb25cb0f53d2afe71",
+    "url": "https://arxiv.org/pdf/2110.06674",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/webgpt"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "bb1464aabad937f897db",
+        "title": "WebGPT: Improving the factual accuracy of language models through web browsing",
+        "label": "arXiv:2110.06674 ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2110.06674",
+      "landing_url": null,
+      "file_hash": "fb534b842696898249de2c178fa89d1951d4c593f72d56469550547ff8c42735",
+      "content_hash": "686118589dcebcf8e41e22a1b630b420d47b80d766ec648961820c59ea8f2d1e",
+      "pages": 96,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "2970dbb87b6ccf3061f9": {
+    "id": "2970dbb87b6ccf3061f9",
+    "url": "https://arxiv.org/pdf/2005.04305",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/ai-and-efficiency"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "3e1e4e4eb6ba1816237b",
+        "title": "AI and efficiency",
+        "label": "Read paper (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2005.04305",
+      "landing_url": null,
+      "file_hash": "fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c",
+      "content_hash": "7ae368972070f03cbbae5e38dda8af99a64d69258eb16128f0fc922d5781dcb8",
+      "pages": 20,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Measuring the Algorithmic Efficiency of Neural Networks"
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
+  },
+  "cdc8b8e3e757c9f87c3b": {
+    "id": "cdc8b8e3e757c9f87c3b",
+    "url": "https://hai.stanford.edu/sites/default/files/ai_index_2019_report.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/ai-and-efficiency"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "3e1e4e4eb6ba1816237b",
+        "title": "AI and efficiency",
+        "label": "The AI Index 2019 Annual Report”. Technical report, AI Index Steering Committee, Human-Centered AI Institute, Stanford University, Stanford, CA ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://hai.stanford.edu/assets/files/ai_index_2019_report.pdf",
+      "landing_url": null,
+      "file_hash": "d7a6f5fd575415a2aaf9402f68145d2839424809de789d28a416401aef681f99",
+      "content_hash": "6bdac2d97055b9c6a0e07b91f4c631aa002a6f705defa0b04918ae231a7f4e46",
+      "pages": 291,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "AI Index 2019 Report"
+    },
+    "last_checked_at": "2026-12-08T08:20:38+00:00",
+    "last_error": null
+  },
+  "67c6f35e99fcd01f4659": {
+    "id": "67c6f35e99fcd01f4659",
+    "url": "https://arxiv.org/pdf/1908.09203",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-08T08:20:35+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/gpt-2-6-month-follow-up",
+      "https://openai.com/index/gpt-2-1-5b-release"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "aec2fcecd95ebb499e08",
+        "title": "GPT‑2: 6-month follow-up",
+        "label": "Read paper (opens in a new window)"
+      },
+      {
+        "article_id": "31066a8ed5c3a077637d",
+        "title": "GPT‑2: 1.5B release",
+        "label": "Read paper (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/1908.09203",
+      "landing_url": null,
+      "file_hash": "3d2b985b0cb6ab85275504f592527a428e8322ce3c71ab655ad6eeefd9fef739",
+      "content_hash": "acce31a0eb2b20df73b28e281d93a42f7405c647e9a430fb9f67a70f76457a66",
+      "pages": 71,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-08T08:20:37+00:00",
+    "last_error": null
   }
 }

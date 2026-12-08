@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-07-29T03:13:02.278Z",
+  "sitemap_lastmod": "2026-12-08T02:36:14.153Z",
   "title": "Procgen and MineRL Competitions",
   "published_at": "2020-06-20",
-  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "last_attempt_at": "2026-12-08T08:19:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/procgen-minerl-competitions",
@@ -26,12 +26,12 @@
   ],
   "language": "en-US",
   "content_hash": "86a34a0fe61b60129e73fc0f8488a8364fd44a3e5fe6d7155aab61be16a51790",
-  "word_count": 647,
+  "word_count": 812,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/procgen-minerl-competitions",
-  "last_checked_at": "2026-11-13T05:06:20+00:00",
+  "last_checked_at": "2026-12-08T08:19:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,26 @@
   "path": "articles/openai/2020/3f1dba1af6d2533548b5",
   "feed_published_at": "2020-06-20",
   "classification_input_hash": "f517f808957bf90c9c31f07d4507741781ecff3f9bd55339920bdd1ccf68801c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1912.01588",
+      "label": "Procgen Benchmark ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.13440",
+      "label": "paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1912.08664v2.pdf",
+      "label": "top team’s agent ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2020-06-20",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

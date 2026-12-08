@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-10-21T05:51:47.008Z",
+  "sitemap_lastmod": "2026-12-08T02:16:43.079Z",
   "title": "OpenAI Five defeats Dota 2 world champions",
   "published_at": "2019-04-15",
-  "last_attempt_at": "2026-11-13T05:13:12+00:00",
+  "last_attempt_at": "2026-12-08T08:19:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
@@ -24,12 +24,12 @@
   ],
   "language": "en-US",
   "content_hash": "ccf77779ae029585fa8178e9695bf41d7c0996fb911e492ea0f6ba2816da460a",
-  "word_count": 1395,
+  "word_count": 1746,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
-  "last_checked_at": "2026-11-13T05:13:15+00:00",
+  "last_checked_at": "2026-12-08T08:19:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,18 @@
   "path": "articles/openai/2019/ee157763b4c2695e1f99",
   "feed_published_at": "2019-04-15",
   "classification_input_hash": "c9a3226e978afd317dbc9ee9a855a444dbcd2ebf7752a329978dbd0ab7a7a2f7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/how-to-train-your-openai-five/legend_planning_view.pdf",
+      "label": "Planning View Legend ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-04-15",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

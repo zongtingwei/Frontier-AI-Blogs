@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-11-18T00:08:39.434Z",
+  "sitemap_lastmod": "2026-12-08T02:15:11.281Z",
   "title": "Hello GPT‑4o",
   "published_at": "2024-05-13",
-  "last_attempt_at": "2026-11-18T04:35:51+00:00",
+  "last_attempt_at": "2026-12-08T08:19:25+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hello-gpt-4o",
@@ -22,25 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ceb01ee9d9a8340e5af1e1f335249c80907d298c85478af9daae566817b21f77",
-  "word_count": 1696,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ed37fbeccc750a13a99e3876f8fae4de2c619d4c17d90cf9ae89cd2ffb907f65",
+  "word_count": 1692,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/hello-gpt-4o",
-  "last_checked_at": "2026-11-18T04:35:54+00:00",
+  "last_checked_at": "2026-12-08T08:19:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:32+00:00",
-  "content_updated_at": "2026-11-13T05:05:32+00:00",
+  "content_updated_at": "2026-12-08T08:19:27+00:00",
   "path": "articles/openai/2024/2d3a533e91db8cea0f48",
   "feed_published_at": "2024-05-13",
-  "classification_input_hash": "a30fb259cec013dd50304a6ac2f9d0225b8e6ef6b030480e95820e01ce80049f",
   "aliases": [],
   "resource_links": [
     {

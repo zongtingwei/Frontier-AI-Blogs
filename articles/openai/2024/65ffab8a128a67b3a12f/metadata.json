@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-10-19T07:37:28.860Z",
+  "sitemap_lastmod": "2026-12-08T02:24:49.643Z",
   "title": "Building an early warning system for LLM-aided biological threat creation",
   "published_at": "2024-01-31",
-  "last_attempt_at": "2026-11-13T05:07:54+00:00",
+  "last_attempt_at": "2026-12-08T08:19:26+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
@@ -32,7 +32,7 @@
   ],
   "language": "en-US",
   "content_hash": "fba759ce292b3f38a7169564cae8ca5b592f8ea024eb4b46cc8d27eba13ca0ff",
-  "word_count": 6059,
+  "word_count": 6677,
   "tags": [
     "llm",
     "life-sciences"
@@ -43,7 +43,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-  "last_checked_at": "2026-11-13T05:07:56+00:00",
+  "last_checked_at": "2026-12-08T08:19:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -52,5 +52,54 @@
   "path": "articles/openai/2024/65ffab8a128a67b3a12f",
   "feed_published_at": "2024-01-31",
   "classification_input_hash": "67898da4af1bfbcca97bfc5a98d447a801106b5f327d1079730ca2343042081e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.13952",
+      "label": "Sandbrink, 2023 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2108.00941.pdf",
+      "label": "Wu et al., 2022 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "GPT‑4 system card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.18233.pdf",
+      "label": "Gopal et al., 2023 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.03809",
+      "label": ", ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.03809",
+      "label": "Soice et al, 2023 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.07858",
+      "label": "Ganguli et al., 2023 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.ojp.gov/pdffiles1/nij/grants/248691.pdf",
+      "label": "Hamm and Spaaj, 2015 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.icct.nl/sites/default/files/2023-02/ICCT-Bakker-deGraaf-EM-Paper-Lone-Wolves.pdf",
+      "label": "ICCT 2010 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-01-31",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

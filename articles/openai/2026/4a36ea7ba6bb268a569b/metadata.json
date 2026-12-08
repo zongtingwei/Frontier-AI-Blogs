@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:27.284Z",
+  "sitemap_lastmod": "2026-12-08T02:32:12.813Z",
   "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
   "published_at": "2026-09-08",
-  "last_attempt_at": "2026-11-16T08:40:08+00:00",
+  "last_attempt_at": "2026-12-08T08:19:09+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "84aec1288757e4137ff477f0a62dfdfc0e8e099bc79fe12ac8ac1d42f6098dbf",
-  "word_count": 1269,
+  "word_count": 1330,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
-  "last_checked_at": "2026-11-16T08:40:13+00:00",
+  "last_checked_at": "2026-12-08T08:19:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

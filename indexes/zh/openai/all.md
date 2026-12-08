@@ -2,15 +2,15 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,565 篇中文摘要。
+共 1,563 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 687 |
+| [2026](#2026) | 686 |
 | [2025](#2025) | 367 |
-| [2024](#2024) | 176 |
+| [2024](#2024) | 175 |
 | [2023](#2023) | 70 |
 | [2022](#2022) | 37 |
 | [2021](#2021) | 20 |
@@ -25,7 +25,7 @@
 ## 2026
 
 <details>
-<summary>查看 687 篇博客</summary>
+<summary>查看 686 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 18 篇</summary>
@@ -54,7 +54,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（1–25 / 99）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 98）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -87,7 +87,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 99）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 98）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -120,7 +120,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（51–75 / 99）</strong> · 25 篇</summary>
+<summary><strong>2026-11（51–75 / 98）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -136,7 +136,6 @@
 | 2026&#8209;11&#8209;11 | [为退伍军人与军人提供 ChatGPT Plus](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) |
 | 2026&#8209;11&#8209;11 | [JioStar 首席架构师谈五亿用户规模下的 AI 内容发现](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) |
 | 2026&#8209;11&#8209;10 | [OpenAI与Upwork研究：AI对自由职业需求的影响](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) |
-| 2026&#8209;11&#8209;10 | [ChatGPT 企业功能介绍：Business Hub 与 Business Agents](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
 | 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
 | 2026&#8209;11&#8209;10 | [弥合教育中的 AI 使用指导缺口](../../../articles/openai/2026/69d4d9d74efa01629a6c/README.md) | [↗](https://openai.com/index/closing-ai-guidance-gap-education) |
 | 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 模型构建企业网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
@@ -149,15 +148,15 @@
 | 2026&#8209;11&#8209;09 | [Kuken Industries 将七十年图纸档案检索缩短至数分钟](../../../articles/openai/2026/2e34e84f0999c607fcd0/README.md) | [↗](https://openai.com/index/kuken) |
 | 2026&#8209;11&#8209;09 | [CodeRabbit 扩展代理式软件开发，自报交付量提升至20倍](../../../articles/openai/2026/02e9abf47eaf3fa01f98/README.md) | [↗](https://openai.com/index/coderabbit-codex-daybreak) |
 | 2026&#8209;11&#8209;06 | [OpenAI 与 Hacktron 合作查找系统漏洞](../../../articles/openai/2026/a0a44ed09dc9a1089b4e/README.md) | [↗](https://openai.com/index/partnering-with-hacktron) |
+| 2026&#8209;11&#8209;06 | [AI 能否可靠解读日常湿实验数据？](../../../articles/openai/2026/5f721228af3682c2417b/README.md) | [↗](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（76–99 / 99）</strong> · 24 篇</summary>
+<summary><strong>2026-11（76–98 / 98）</strong> · 23 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;06 | [AI 能否可靠解读日常湿实验数据？](../../../articles/openai/2026/5f721228af3682c2417b/README.md) | [↗](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) |
 | 2026&#8209;11&#8209;05 | [Merge 利用 OpenAI 技术构建产品与业务工具](../../../articles/openai/2026/db9792e954d447010915/README.md) | [↗](https://openai.com/index/merge-builds-with-openai) |
 | 2026&#8209;11&#8209;05 | [Cult.fit 借助 Codex 提升运营能力](../../../articles/openai/2026/bbd492caba72ca544b8b/README.md) | [↗](https://openai.com/index/cultfit-builds-with-codex) |
 | 2026&#8209;11&#8209;05 | [富兰克林邓普顿利用 OpenAI 支持投资研究](../../../articles/openai/2026/a8e215d1c3fca63aee0f/README.md) | [↗](https://openai.com/index/franklin-templeton) |
@@ -1501,7 +1500,7 @@
 ## 2024
 
 <details>
-<summary>查看 176 篇博客</summary>
+<summary>查看 175 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 15 篇</summary>
@@ -1675,7 +1674,7 @@
 </details>
 
 <details>
-<summary><strong>2024-05（1–25 / 27）</strong> · 25 篇</summary>
+<summary><strong>2024-05（1–25 / 26）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1696,7 +1695,6 @@
 | 2024&#8209;05&#8209;14 | [Ilya Sutskever 将离开 OpenAI，Jakub Pachocki 接任首席科学家](../../../articles/openai/2024/3c5bc343da81b006a838/README.md) | [↗](https://openai.com/index/jakub-pachocki-announced-as-chief-scientist) |
 | 2024&#8209;05&#8209;13 | [春季更新：介绍 GPT-4o 与免费用户新能力](../../../articles/openai/2024/8431b973880dedc40f9e/README.md) | [↗](https://openai.com/index/spring-update) |
 | 2024&#8209;05&#8209;13 | [GPT‑4o 发布，并向 ChatGPT 免费用户扩展工具](../../../articles/openai/2024/5c26f4b4fd4d2ff3723b/README.md) | [↗](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free) |
-| 2024&#8209;05&#8209;13 | [你好，GPT‑4o：实时多模态模型发布](../../../articles/openai/2024/2d3a533e91db8cea0f48/README.md) | [↗](https://openai.com/index/hello-gpt-4o) |
 | 2024&#8209;05&#8209;08 | [介绍 Model Spec：公开模型行为规范草案](../../../articles/openai/2024/d1406200c99ecf17fe68/README.md) | [↗](https://openai.com/index/introducing-the-model-spec) |
 | 2024&#8209;05&#8209;07 | [OpenAI 的数据使用与 AI 发展思路](../../../articles/openai/2024/7447a7f27a11805e57a1/README.md) | [↗](https://openai.com/index/approach-to-data-and-ai) |
 | 2024&#8209;05&#8209;07 | [理解网络视听内容的来源：内容溯源工具与标准](../../../articles/openai/2024/50e210ee028855a1e8e8/README.md) | [↗](https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online) |
@@ -1704,15 +1702,15 @@
 | 2024&#8209;05&#8209;01 | [“Bad Grammar”：与俄罗斯相关的 Telegram 评论活动](../../../articles/openai/2024/eafc4a96039ae2fa446c/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar) |
 | 2024&#8209;05&#8209;01 | [“Spamouflage”行动：与中国有关联的影响活动](../../../articles/openai/2024/ea071dd139992c335214/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage) |
 | 2024&#8209;05&#8209;01 | [“Doppelganger”行动：针对乌克兰的俄罗斯影响活动](../../../articles/openai/2024/e5efdb9215df4cb120f9/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-doppelganger) |
+| 2024&#8209;05&#8209;01 | [IUVM：与伊朗有关联的影响内容网络](../../../articles/openai/2024/a215b208b245251fb8a2/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-iuvm) |
 
 </details>
 
 <details>
-<summary><strong>2024-05（26–27 / 27）</strong> · 2 篇</summary>
+<summary><strong>2024-05（26–26 / 26）</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2024&#8209;05&#8209;01 | [IUVM：与伊朗有关联的影响内容网络](../../../articles/openai/2024/a215b208b245251fb8a2/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-iuvm) |
 | 2024&#8209;05&#8209;01 | [“Zero Zeno”行动：与以色列有关的影响力活动](../../../articles/openai/2024/49a3e1794407ba14a3bc/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno) |
 
 </details>

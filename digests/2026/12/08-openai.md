@@ -7,7 +7,7 @@
 新增收录：0 篇。
 
 <details>
-<summary><strong>正文修订</strong> · 3 篇</summary>
+<summary><strong>正文修订</strong> · 5 篇</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 篇</summary>
@@ -15,6 +15,15 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;03 | [Omnilux 与 ChatGPT Ads：家用红光护肤品牌的新客增长初步结果](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) | [↗](https://openai.com/ads/customers/omnilux) |
+
+</details>
+
+<details>
+<summary><strong>2026-11</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](https://openai.com/index/introducing-businesses-chatgpt) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
 
 </details>
 
@@ -33,6 +42,15 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;10&#8209;15 | [Plex Coffee 用 ChatGPT Business 优化员工培训与知识共享](../../../articles/openai/2025/598673c37b3697232e31/README.md) | [↗](https://openai.com/index/plex-coffee) |
+
+</details>
+
+<details>
+<summary><strong>2024-05</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2024&#8209;05&#8209;13 | [Hello GPT‑4o](https://openai.com/index/hello-gpt-4o) | [↗](https://openai.com/index/hello-gpt-4o) |
 
 </details>
 

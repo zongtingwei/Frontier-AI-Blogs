@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-05T10:12:01.077Z",
+  "sitemap_lastmod": "2026-12-08T02:36:39.014Z",
   "title": "GPT‑4o mini: advancing cost-efficient intelligence",
   "published_at": "2024-07-18",
-  "last_attempt_at": "2026-11-13T05:03:43+00:00",
+  "last_attempt_at": "2026-12-08T08:19:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "078c63518918fb8c93dcba4d72125ea075dcc6fbf43e387c94ea2231e850eb0b",
-  "word_count": 1094,
+  "word_count": 1316,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence",
-  "last_checked_at": "2026-11-13T05:03:45+00:00",
+  "last_checked_at": "2026-12-08T08:19:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2024/031c86eaad2b766793d4",
   "feed_published_at": "2024-07-18",
   "classification_input_hash": "404179f4f0c20749ff6ee46ca7b4155f879808015f48d3ea3fe5ccd4e9341f3e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2404.13208",
+      "label": "instruction hierarchy ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/simple-evals",
+      "label": "simple-evals ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-07-18",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

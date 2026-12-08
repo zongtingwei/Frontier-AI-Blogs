@@ -2,7 +2,7 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 836 篇中文摘要。
+共 835 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
@@ -10,7 +10,7 @@
 | :--- | ---: |
 | [2026](#2026) | 365 |
 | [2025](#2025) | 188 |
-| [2024](#2024) | 113 |
+| [2024](#2024) | 112 |
 | [2023](#2023) | 47 |
 | [2022](#2022) | 34 |
 | [2021](#2021) | 16 |
@@ -863,7 +863,7 @@
 ## 2024
 
 <details>
-<summary>查看 113 篇博客</summary>
+<summary>查看 112 篇博客</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 8 篇</summary>
@@ -994,7 +994,7 @@
 </details>
 
 <details>
-<summary><strong>2024-05</strong> · 17 篇</summary>
+<summary><strong>2024-05</strong> · 16 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1005,7 +1005,6 @@
 | 2024&#8209;05&#8209;16 | [Canva：将生成式 AI 融入 Magic Studio 创意套件](../../../articles/openai/2024/dd9544defdb791705751/README.md) | [↗](https://openai.com/index/canva) |
 | 2024&#8209;05&#8209;13 | [春季更新：介绍 GPT-4o 与免费用户新能力](../../../articles/openai/2024/8431b973880dedc40f9e/README.md) | [↗](https://openai.com/index/spring-update) |
 | 2024&#8209;05&#8209;13 | [GPT‑4o 发布，并向 ChatGPT 免费用户扩展工具](../../../articles/openai/2024/5c26f4b4fd4d2ff3723b/README.md) | [↗](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free) |
-| 2024&#8209;05&#8209;13 | [你好，GPT‑4o：实时多模态模型发布](../../../articles/openai/2024/2d3a533e91db8cea0f48/README.md) | [↗](https://openai.com/index/hello-gpt-4o) |
 | 2024&#8209;05&#8209;08 | [介绍 Model Spec：公开模型行为规范草案](../../../articles/openai/2024/d1406200c99ecf17fe68/README.md) | [↗](https://openai.com/index/introducing-the-model-spec) |
 | 2024&#8209;05&#8209;07 | [OpenAI 的数据使用与 AI 发展思路](../../../articles/openai/2024/7447a7f27a11805e57a1/README.md) | [↗](https://openai.com/index/approach-to-data-and-ai) |
 | 2024&#8209;05&#8209;07 | [理解网络视听内容的来源：内容溯源工具与标准](../../../articles/openai/2024/50e210ee028855a1e8e8/README.md) | [↗](https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online) |

@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:45:30.354Z",
-  "last_attempt_at": "2026-12-03T01:50:13+00:00",
+  "sitemap_lastmod": "2026-12-08T02:16:08.065Z",
+  "last_attempt_at": "2026-12-08T08:19:30+00:00",
   "title": "Introducing Superalignment",
   "published_at": "2023-07-05",
   "date_source": "visible_article_header",
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-superalignment",
-  "last_checked_at": "2026-12-03T01:50:19+00:00",
+  "last_checked_at": "2026-12-08T08:19:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

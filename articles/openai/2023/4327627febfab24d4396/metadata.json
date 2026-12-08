@@ -9,8 +9,8 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-03T14:45:31.091Z",
-  "last_attempt_at": "2026-11-13T05:19:19+00:00",
+  "sitemap_lastmod": "2026-12-08T02:16:02.627Z",
+  "last_attempt_at": "2026-12-08T08:19:31+00:00",
   "title": "Questions for the Record",
   "published_at": "2023-06-22",
   "date_source": "visible_article_header",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "123a54de9290f1ad3665f074ca4b5603dbc10f2511edc3147ba3bf128a2956ef",
-  "word_count": 4274,
+  "word_count": 4332,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record",
-  "last_checked_at": "2026-11-13T05:19:23+00:00",
+  "last_checked_at": "2026-12-08T08:19:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "74f09bcdbb2a6ba2d5a5a13e1c44226191dcb59c6dbd7c6edb17d3b7924b921c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2005.00341",
+      "label": "https://arxiv.org/abs/2005.00341 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/jukebox",
+      "label": "https://github.com/openai/jukebox ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

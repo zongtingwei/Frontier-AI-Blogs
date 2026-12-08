@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:46.665Z",
+  "sitemap_lastmod": "2026-12-08T02:33:17.292Z",
   "title": "Introducing ChatGPT Team",
   "published_at": "2024-01-10",
-  "last_attempt_at": "2026-11-16T08:41:48+00:00",
+  "last_attempt_at": "2026-12-08T08:19:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-chatgpt-team",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "cd8095ca06979c0ac6c5b59a9fe9ee7e656d58cb968d9389be9a8114d5b5f99b",
-  "word_count": 584,
+  "word_count": 676,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-team",
-  "last_checked_at": "2026-11-16T08:41:50+00:00",
+  "last_checked_at": "2026-12-08T08:19:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-10-28T23:56:27.516Z",
+  "sitemap_lastmod": "2026-12-08T02:39:47.967Z",
   "title": "DALL·E: Creating images from text",
   "published_at": "2021-01-05",
-  "last_attempt_at": "2026-11-13T05:13:20+00:00",
+  "last_attempt_at": "2026-12-08T08:19:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/dall-e",
@@ -44,7 +44,7 @@
   ],
   "language": "en-US",
   "content_hash": "0b093b7707cc84373cfc79527884caf6aa3f551079188499da3bf3e9036a7e7a",
-  "word_count": 1606,
+  "word_count": 1764,
   "tags": [
     "llm"
   ],
@@ -53,7 +53,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/dall-e",
-  "last_checked_at": "2026-11-13T05:13:22+00:00",
+  "last_checked_at": "2026-12-08T08:19:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -62,5 +62,102 @@
   "path": "articles/openai/2021/f14c51ae873c7721b098",
   "feed_published_at": "2021-01-05",
   "classification_input_hash": "4e1193279eda5e51376150108cb8af088feb3f6a72630a4a69345af5f6c7d216",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "GPT‑3 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.12092",
+      "label": "paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.00446",
+      "label": "VQVAE-2 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1605.05396",
+      "label": "Generative adversarial text to image synthesis ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.02454",
+      "label": "Learning what and where to draw ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.03242",
+      "label": "StackGAN: Text to photo-realistic image synthesis with stacked generative adversarial networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.10916",
+      "label": "StackGAN++: realistic image synthesis with stacked generative adversarial networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.10485",
+      "label": "AttnGAN: Fine-grained text to image generation with attentional generative adversarial networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.10740",
+      "label": "Object-driven text-to-image synthesis via adversarial training ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2011.03775",
+      "label": "Text-to-image generation grounded by fine-grained user attention ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.00005",
+      "label": "Plug & play generative networks: conditional iterative generation of images in latent space ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.11278",
+      "label": "X-LXMERT: Paint, caption, and answer questions with multi-modal transformers ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.6114",
+      "label": "Auto-encoding variational bayes ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1401.4082",
+      "label": "Stochastic backpropagation and approximate inference in deep generative models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.01144",
+      "label": "Categorical reparametrization with Gumbel-softmax ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.00712",
+      "label": "The Concrete distribution: a continuous relaxation of discrete random variables ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.00937",
+      "label": "Neural discrete representation learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.00446",
+      "label": "Generating diverse high-fidelity images with VQ-VAE-2 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.00482",
+      "label": "Learning with Latent Language ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.lscp.net/persons/dupoux/teaching/AT1_2014/papers/Smolensky_1990_TensorProductVariableBinding.AI.pdf",
+      "label": "Tensor product variable binding and the representation of symbolic structures in connectionist systems ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.ijcai.org/Proceedings/91-1/Papers/006.pdf",
+      "label": "Holographic reduced representations: convolution algebra for compositional distributed representations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.cap-lore.com/RWC97-kanerva.pdf",
+      "label": "Fully distributed representations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2021-01-05",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

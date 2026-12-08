@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:52.914Z",
+  "sitemap_lastmod": "2026-12-08T04:19:32.198Z",
   "title": "Introducing deep research",
   "published_at": "2025-02-02",
-  "last_attempt_at": "2026-11-13T05:12:38+00:00",
+  "last_attempt_at": "2026-12-08T08:19:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-deep-research",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "a55c0ac583fdb978f274e8990debbc0a04b307a32c4a4cd32f53e8010975d1bf",
-  "word_count": 2088,
+  "word_count": 2131,
   "tags": [
     "llm",
     "productivity"
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-deep-research",
-  "last_checked_at": "2026-11-13T05:12:41+00:00",
+  "last_checked_at": "2026-12-08T08:19:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,26 @@
   "path": "articles/openai/2025/e0a00b60e0154424fde4",
   "feed_published_at": "2025-02-02",
   "classification_input_hash": "64a24696d0ca8c1364c649d8fd69a1d20d539c3d4a8b8e36a8623bfe06dc237c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
+      "label": "leaderboard ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
+      "label": "Previous SOTA (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "Medium ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-02-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }
