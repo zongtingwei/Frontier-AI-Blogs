@@ -1,6 +1,6 @@
 # CodeGemma Model Card：Gemma 开放模型家族官方概览
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/1f83a3446db243db6418f0e02cd10e7fc98d8c16d9b9a9c7aa0a2ca710e4ff92.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 25 February 2025
 

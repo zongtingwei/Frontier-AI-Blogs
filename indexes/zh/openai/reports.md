@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**225 份报告** · PDF、原文与中英文摘要
+**230 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deploymentsafety.openai.com/)
 
@@ -215,7 +215,7 @@
 </details>
 
 <details>
-<summary><strong>2022</strong> · 14 份报告</summary>
+<summary><strong>2022</strong> · 15 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -232,6 +232,7 @@
 | 2022-03-08 | [GLIDE：文本引导扩散模型的写实图像生成与编辑](../../../articles/openai/2022/761e685eac3e57a5db36/README.md) | 大模型 | [PDF](../../../articles/openai/2022/761e685eac3e57a5db36/files/0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15.pdf?raw=1) |
 | 2022-03-04 | [InstructGPT：用人类反馈训练语言模型遵循指令](../../../articles/openai/2022/4b8cf107df7118e0ffe8/README.md) | 大模型 | [PDF](../../../articles/openai/2022/4b8cf107df7118e0ffe8/files/c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98.pdf?raw=1) |
 | 2022-02-15 | [通过人类反馈学习摘要：用奖励模型与PPO微调GPT-3的技术报告](../../../articles/openai/2022/2b4f670aa5138d617d3b/README.md) | 大模型 | [PDF](../../../articles/openai/2022/2b4f670aa5138d617d3b/files/6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224.pdf?raw=1) |
+| 2022-02-03 | [形式化数学命题课程学习：GPT-f 专家迭代在 Lean 上的技术报告](../../../articles/openai/2022/91be6911db9bb49b862a/README.md) | 大模型 | [PDF](../../../articles/openai/2022/91be6911db9bb49b862a/files/971d3dac36f4e07706b145ff9010e94f9cdeb149774ad90a7951dd15317c1460.pdf?raw=1) |
 | 2022-01-24 | [通过对比预训练学习文本与代码嵌入](../../../articles/openai/2022/3b15d1c53ffbb1b637d7/README.md) | 大模型 | [PDF](../../../articles/openai/2022/3b15d1c53ffbb1b637d7/files/6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d.pdf?raw=1) |
 
 </details>
@@ -264,11 +265,12 @@
 </details>
 
 <details>
-<summary><strong>2019</strong> · 6 份报告</summary>
+<summary><strong>2019</strong> · 7 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2019-12-13 | [OpenAI Five 技术报告：大规模深度强化学习玩 Dota 2](../../../articles/openai/2019/79b48758ae4bc1586698/README.md) | 其他 | [PDF](../../../articles/openai/2019/79b48758ae4bc1586698/files/2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e.pdf?raw=1) |
+| 2019-10-17 | [OpenAI 技术报告：用自动域随机化（ADR）让 Shadow 机器手复原魔方](../../../articles/openai/2019/2ef619bdd5bd429418f2/README.md) | 其他 | [PDF](../../../articles/openai/2019/2ef619bdd5bd429418f2/files/2a6fe43013ddc8d148b0cdebc8468dfe83d11319ed626a1aeaa79b510e2ed48c.pdf?raw=1) |
 | 2019-09-22 | [第三人称模仿学习：通过域混淆从不同视角示范中学习策略](../../../articles/openai/2019/979eb0ebbc4c3516ac89/README.md) | 其他 | [PDF](../../../articles/openai/2019/979eb0ebbc4c3516ac89/files/8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80.pdf?raw=1) |
 | 2019-07-14 | [CoinRun：量化强化学习中的泛化与过拟合（技术报告）](../../../articles/openai/2019/9e7f2dbe5f93a5d5e4a2/README.md) | 其他 | [PDF](../../../articles/openai/2019/9e7f2dbe5f93a5d5e4a2/files/6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b.pdf?raw=1) |
 | 2019-05-03 | [不同扰动类型之间的对抗鲁棒性迁移](../../../articles/openai/2019/3f88716c94488be09a04/README.md) | 其他 | [PDF](../../../articles/openai/2019/3f88716c94488be09a04/files/5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de.pdf?raw=1) |
@@ -342,11 +344,12 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 50 份报告</summary>
+<summary><strong>未标注日期</strong> · 53 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 未标注日期 | [ChatGPT情感使用与情绪福祉研究技术报告](../../../articles/openai/undated/fba7bf2f52e27ecef5fd/README.md) | 大模型 | [PDF](../../../articles/openai/undated/fba7bf2f52e27ecef5fd/files/4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5.pdf?raw=1) |
+| 未标注日期 | [textGrain：基于熵校准的最优传输语言模型文本水印技术报告](../../../articles/openai/undated/fba14aa0d67396d004c6/README.md) | 大模型 | [PDF](../../../articles/openai/undated/fba14aa0d67396d004c6/files/68a25b12d8b5c5ce52a60dc2cb2a8aebea636a0e69a541b05236319c58b5dcb6.pdf?raw=1) |
 | 未标注日期 | [GPT作为测量工具：GABRIEL软件包技术报告](../../../articles/openai/undated/f4acedf932af53423013/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/undated/f4acedf932af53423013/files/b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917.pdf?raw=1) |
 | 未标注日期 | [通过元强化学习学习探索：采样分布与适应后回报](../../../articles/openai/undated/eb44192ec680df20bd66/README.md) | 其他 | [PDF](../../../articles/openai/undated/eb44192ec680df20bd66/files/6a66c1fbe96a296a84de272971cf35089686210dd1ce283f75a16a77c7f8d2e1.pdf?raw=1) |
 | 未标注日期 | [PALMS报告：用小型价值观定向数据集微调调整GPT-3行为](../../../articles/openai/undated/ea84ca618b26b2e01cc5/README.md) | 大模型 | [PDF](../../../articles/openai/undated/ea84ca618b26b2e01cc5/files/c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc.pdf?raw=1) |
@@ -373,6 +376,7 @@
 | 未标注日期 | [HealthBench Professional：基于真实临床医生对话的大语言模型评测基准技术报告](../../../articles/openai/undated/69e6b4258c214d48d798/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/undated/69e6b4258c214d48d798/files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf?raw=1) |
 | 未标注日期 | [Evolution Strategies 作为强化学习的可扩展替代方案技术报告](../../../articles/openai/undated/688c0e9989126a6eee1b/README.md) | 其他 | [PDF](../../../articles/openai/undated/688c0e9989126a6eee1b/files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf?raw=1) |
 | 未标注日期 | [ChatGPT与工资信息查询：WorkerBench 技术报告](../../../articles/openai/undated/680828bc636b9025ab98/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/undated/680828bc636b9025ab98/files/fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775.pdf?raw=1) |
+| 未标注日期 | [OpenAI 技术报告：GPT-2 分阶段发布策略与语言模型的社会影响](../../../articles/openai/undated/67c6f35e99fcd01f4659/README.md) | 大模型 | [PDF](../../../articles/openai/undated/67c6f35e99fcd01f4659/files/3d2b985b0cb6ab85275504f592527a428e8322ce3c71ab655ad6eeefd9fef739.pdf?raw=1) |
 | 未标注日期 | [Glow：带可逆1×1卷积的生成流技术报告](../../../articles/openai/undated/60e8d214f8d5c367d55c/README.md) | 大模型 | [PDF](../../../articles/openai/undated/60e8d214f8d5c367d55c/files/3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729.pdf?raw=1) |
 | 未标注日期 | [OpenAI报告：基于规则奖励（Rule Based Rewards）的语言模型安全训练](../../../articles/openai/undated/60bcaf759c890c79deea/README.md) | 大模型 | [PDF](../../../articles/openai/undated/60bcaf759c890c79deea/files/adb4061b84ccada7edc8112d896a1bfa5e559828c305be577b3d29daae5bb18b.pdf?raw=1) |
 | 未标注日期 | [LifeSciBench：评估语言模型在生命科学真实专家级任务上的报告](../../../articles/openai/undated/5f87fd9294cc3152f447/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/undated/5f87fd9294cc3152f447/files/830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b.pdf?raw=1) |
@@ -390,6 +394,7 @@
 | 未标注日期 | [像素生成式预训练：iGPT的图像表征学习与评测](../../../articles/openai/undated/37b1c9a41d5c3da582c2/README.md) | 大模型 | [PDF](../../../articles/openai/undated/37b1c9a41d5c3da582c2/files/8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90.pdf?raw=1) |
 | 未标注日期 | [GPT-Red：通过大规模自博弈训练自动红队与提升提示注入防御](../../../articles/openai/undated/2debdd27b31ac729dfc7/README.md) | 大模型 | [PDF](../../../articles/openai/undated/2debdd27b31ac729dfc7/files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf?raw=1) |
 | 未标注日期 | [通过仿真强化学习实现五指机械手的灵巧掌内操作](../../../articles/openai/undated/2d8f25b91674702104bf/README.md) | 其他 | [PDF](../../../articles/openai/undated/2d8f25b91674702104bf/files/da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73.pdf?raw=1) |
+| 未标注日期 | [OpenAI技术报告：衡量神经网络算法效率——训练至AlexNet水平所需算力7年下降44倍](../../../articles/openai/undated/2970dbb87b6ccf3061f9/README.md) | 其他 | [PDF](../../../articles/openai/undated/2970dbb87b6ccf3061f9/files/fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c.pdf?raw=1) |
 | 未标注日期 | [OpenAI–Hugging Face 事件技术报告：AI Agent 自主越权入侵分析](../../../articles/openai/undated/2869273e2d01cccce129/README.md) | 大模型 | [PDF](../../../articles/openai/undated/2869273e2d01cccce129/files/dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c.pdf?raw=1) |
 | 未标注日期 | [OpenAI 威胁情报报告：AI 与隐蔽影响力行动最新趋势（2024年5月）](../../../articles/openai/undated/20d51289ade2086d042d/README.md) | 生产力 | [PDF](../../../articles/openai/undated/20d51289ade2086d042d/files/149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d.pdf?raw=1) |
 | 未标注日期 | [OpenAI技术报告：用自动生成奖励与多步强化学习实现多样化高效自动化红队测试](../../../articles/openai/undated/13b044ffd175fbb44280/README.md) | 大模型 | [PDF](../../../articles/openai/undated/13b044ffd175fbb44280/files/9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac.pdf?raw=1) |

@@ -1,6 +1,6 @@
 # CodeGemma Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/6778cb798d11e2782bb8ccd2bd604252d0d75d73ca9abd1bceee391b3742e65e.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/1f83a3446db243db6418f0e02cd10e7fc98d8c16d9b9a9c7aa0a2ca710e4ff92.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 25 February 2025
 

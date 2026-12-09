@@ -1,0 +1,69 @@
+{
+  "id": "ab95a9724d1ed40d9332",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Nano Banana 3 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/nano-banana-3",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/nano-banana-3",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf"
+  ],
+  "published_at": "2026-12-08",
+  "publication_label": "Updated 8 December 2026",
+  "date_source": "official_report",
+  "path": "articles/google/2026/ab95a9724d1ed40d9332",
+  "content_hash": "d8e8204ea481e32f236aeb8a46506e31866706cf5e5acaa92aacaf46649b1380",
+  "file_hash": "9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f",
+  "file_path": "files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f",
+      "content_hash": "d8e8204ea481e32f236aeb8a46506e31866706cf5e5acaa92aacaf46649b1380",
+      "path": "files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf",
+      "archived_at": "2026-12-09T01:05:21+00:00"
+    }
+  ],
+  "word_count": 1601,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-09T01:00:56+00:00",
+  "first_archived_at": "2026-12-09T01:05:21+00:00",
+  "last_checked_at": "2026-12-09T01:05:21+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-09T01:05:21+00:00"
+  },
+  "content_updated_at": "2026-12-09T01:05:21+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Nano Banana 3 is a member of the Gemini 3 series of models, a suite of highly-capable, natively multimodal reasoning models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-09T01:05:21+00:00",
+  "classification_input_hash": "9229d3f7b84a54c3b494d72f6d013583de039a1fb599dfb7837ac5f714536eae"
+}

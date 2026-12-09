@@ -1,6 +1,6 @@
 # Gemma 3 模型卡：多模态开源模型系列规格与评测报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/646323e6be1d7c389a37f930bfd6ef09e1ed782ed74d28500032409999faa1bf.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/981118cf6f07378bae73e89c360c11771ae38feb533776a007415e03ae4818d4.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 14 August 2025
 

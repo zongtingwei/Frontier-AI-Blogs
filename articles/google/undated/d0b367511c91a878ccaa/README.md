@@ -1,6 +1,6 @@
 # Gemma 3n 模型卡：面向低资源设备的多模态开源模型技术报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/e2de49e9842f11fd114a5e031db418860db86b76e54f157e4982dd853108f6c4.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 17 June 2025
 

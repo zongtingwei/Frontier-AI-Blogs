@@ -1,6 +1,6 @@
 # Gemma 2 Model Card: 2B/9B/27B Open-Weight Language Models
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/b39559fd41a80b32b5daa090445b9cef8706d449fc05b1447282c3f047e1eb04.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/da2e5ed8447a0510975d385dd71678b4dc57c32edcf48706a31f66bc4c145a91.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 25 February 2025
 

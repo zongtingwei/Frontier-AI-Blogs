@@ -1,6 +1,6 @@
 # PaliGemma 1 模型报告：30亿参数视觉语言模型
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/24c0c494a28d770806addc8b392691ee05dd0cb1cc652993a4af4f196b62b6d3.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/03843cfcf1bd615a78e247649767a1cae06a437f8024955945246a253063fffb.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 25 February 2025
 

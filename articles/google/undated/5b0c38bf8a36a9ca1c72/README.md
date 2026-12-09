@@ -1,6 +1,6 @@
 # Gemma 2 模型卡：2B/9B/27B 开放权重语言模型技术报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/b39559fd41a80b32b5daa090445b9cef8706d449fc05b1447282c3f047e1eb04.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/da2e5ed8447a0510975d385dd71678b4dc57c32edcf48706a31f66bc4c145a91.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 25 February 2025
 

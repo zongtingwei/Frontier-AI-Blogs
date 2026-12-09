@@ -1,6 +1,6 @@
 # PaliGemma 2 Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/d6e5ab3f9ffb397897050326967382b2cbe10ae36f04efeb40129824ff6276c0.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/ccae096c57836b64dc0bec57f6259ed899a2f0f87d0cdc7f3f49a36708131997.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 25 February 2025
 

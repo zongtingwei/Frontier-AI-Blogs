@@ -3,7 +3,7 @@
   "publisher": "anthropic",
   "source": "model-reports",
   "kind": "model_report",
-  "report_kind": "system_card",
+  "report_kind": "technical_report",
   "format": "pdf",
   "title": "Risk Report: August 2026",
   "description": null,
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:23+00:00",
-  "last_checked_at": "2026-12-06T04:03:48+00:00",
+  "last_checked_at": "2026-12-09T01:01:01+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2026/reward-seeker",

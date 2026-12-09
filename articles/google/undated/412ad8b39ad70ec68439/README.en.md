@@ -1,6 +1,6 @@
 # FunctionGemma Model Card: A 270M Lightweight Open Model Fine-Tuned for Function Calling
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/6ecb2b87f8443d546aa430ab0cd135814559ca04850ff123abdd0438266e1179.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/5bc1b6cf41f53b6253f7a7f2245818e123c8894e7f2d7ca22581710b8b707a83.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 14 January 2026
 

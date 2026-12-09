@@ -1,0 +1,65 @@
+{
+  "id": "2970dbb87b6ccf3061f9",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Measuring the Algorithmic Efficiency of Neural Networks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2005.04305",
+  "canonical_url": "https://arxiv.org/pdf/2005.04305",
+  "final_url": "https://arxiv.org/pdf/2005.04305",
+  "aliases": [
+    "https://arxiv.org/pdf/2005.04305"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/2970dbb87b6ccf3061f9",
+  "content_hash": "7ae368972070f03cbbae5e38dda8af99a64d69258eb16128f0fc922d5781dcb8",
+  "file_hash": "fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c",
+  "file_path": "files/fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c",
+      "content_hash": "7ae368972070f03cbbae5e38dda8af99a64d69258eb16128f0fc922d5781dcb8",
+      "path": "files/fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c.pdf",
+      "archived_at": "2026-12-09T01:05:25+00:00"
+    }
+  ],
+  "word_count": 10208,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-08T08:20:35+00:00",
+  "first_archived_at": "2026-12-09T01:05:25+00:00",
+  "last_checked_at": "2026-12-09T01:05:25+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/ai-and-efficiency"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Danny Hernandez ⇤                               Tom B. Brown\n                               OpenAI                                        OpenAI",
+    "reason": "Author affiliations explicitly list OpenAI for both authors, with openai.com emails.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-09T01:05:25+00:00"
+  },
+  "content_updated_at": "2026-12-09T01:05:25+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-09T01:05:25+00:00",
+  "classification_input_hash": "6d76ef81054851867c98adaf235ad3f43e5ef0e7ec51f11696b648309a0994b7"
+}

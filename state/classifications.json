@@ -203112,5 +203112,111 @@
       },
       "reason": "Central subject is deploying an LLM-based agent in Slack: how it builds channel context, uses connectors and tools, and is governed via sandboxing, service accounts, and permission checks (model/agent engineering). Equally central is concrete workplace work: bug triage, on-call investigation, draft pull requests, data queries, and admin rollout controls. Not life sciences; HIPAA/PHI limits are only eligibility caveats."
     }
+  },
+  "fba14aa0d67396d004c6": {
+    "input_hash": "7099e4b3ccf9d00ba535cbea2d8007a783d0124a8a1237b54284cc0eddc888c6",
+    "source_content_hash": "c51c4911031fc2a023bf1b2b99a986ea441485cc7ac6c0d7c0832b7f3bf8d0f2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-09T01:12:14+00:00",
+    "result": {
+      "article_id": "fba14aa0d67396d004c6",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation."
+      },
+      "reason": "Technical report on watermarking language model text: method, optimal transport formulation, detection statistics, and evaluations on GPT models. Not life-sciences (HealthBench is only one benchmark in a general evaluation); no productivity workflow focus."
+    }
+  },
+  "67c6f35e99fcd01f4659": {
+    "input_hash": "de81fdda6d88d9cb8cae27d4ec22dcfebcd48000b191be8b7781aa5822715205",
+    "source_content_hash": "2b7e96e7b6c8010fa93168321020222175fae84c104634476fb5abd2f03bfbdc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-09T01:12:14+00:00",
+    "result": {
+      "article_id": "67c6f35e99fcd01f4659",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "GPT-2 is a large-scale unsupervised language model that generates coherent paragraphs of text"
+      },
+      "reason": "Report on GPT-2 staged release, misuse threat analysis, synthetic text detection, and bias probes; centrally about language model capabilities, risks, and responsible release. Beneficial-use mentions (e.g., medical QA) are passing examples, not life-sciences or productivity focus."
+    }
+  },
+  "ab95a9724d1ed40d9332": {
+    "input_hash": "9229d3f7b84a54c3b494d72f6d013583de039a1fb599dfb7837ac5f714536eae",
+    "source_content_hash": "d8e8204ea481e32f236aeb8a46506e31866706cf5e5acaa92aacaf46649b1380",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-09T01:12:15+00:00",
+    "result": {
+      "article_id": "ab95a9724d1ed40d9332",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Nano Banana 3 is a member of the Gemini 3 series of models, a suite of highly-capable, natively multimodal reasoning models."
+      },
+      "reason": "Model card for a multimodal image-generation model covering architecture, benchmarks, limitations, red-teaming, and frontier safety assessment. No productivity workflows or biomedical subject; safety sections are technical model evaluation, not life sciences."
+    }
+  },
+  "2ef619bdd5bd429418f2": {
+    "input_hash": "cf05e8a3eda1a69af8ac733de947bab8025fd3081fae83c9db77f0b5f219582b",
+    "source_content_hash": "6ffe8a1126db62b1dcd88a3c8f7bd3bd1e75ad2ae525c68ca34ac83ea7ccabd8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-09T01:12:15+00:00",
+    "result": {
+      "article_id": "2ef619bdd5bd429418f2",
+      "tags": [],
+      "evidence": {},
+      "reason": "Reinforcement-learning robotics paper on dexterous in-hand manipulation with a Shadow Dexterous Hand and automatic domain randomization. Per policy, motor-control/robotics agents without language or foundation models fall outside llm; no productivity or life-sciences subject."
+    }
+  },
+  "2970dbb87b6ccf3061f9": {
+    "input_hash": "6d76ef81054851867c98adaf235ad3f43e5ef0e7ec51f11696b648309a0994b7",
+    "source_content_hash": "7ae368972070f03cbbae5e38dda8af99a64d69258eb16128f0fc922d5781dcb8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-09T01:12:15+00:00",
+    "result": {
+      "article_id": "2970dbb87b6ccf3061f9",
+      "tags": [],
+      "evidence": {},
+      "reason": "Empirical study of algorithmic efficiency in neural network training, mainly image classification on ImageNet, with secondary analyses of Go, Dota, and machine translation. Not focused on language/foundation model technology, workplace productivity, or life sciences; game-agent analyses are historical non-language systems."
+    }
+  },
+  "91be6911db9bb49b862a": {
+    "input_hash": "f35dafc1bde32f931ba246cc298a3402a3de6ae005e2618a67eee26863368ccf",
+    "source_content_hash": "31505c6d456e9cd7496bdd92f788a896bbd3e77516ea76c78726ee194d5a80c2",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-09T01:24:07+00:00",
+    "result": {
+      "article_id": "91be6911db9bb49b862a",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We use decoder-only Transformers similar to GPT-3 (Brown"
+      },
+      "reason": "The paper substantively studies transformer language models for formal theorem proving, including pre-training, training objectives, proof search, expert iteration, and benchmark evaluation. It is model research rather than a workplace productivity article and contains no life-sciences subject."
+    }
   }
 }

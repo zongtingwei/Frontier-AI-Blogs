@@ -1,0 +1,70 @@
+{
+  "id": "67c6f35e99fcd01f4659",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Release Strategies and the Social Impacts of Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1908.09203",
+  "canonical_url": "https://arxiv.org/pdf/1908.09203",
+  "final_url": "https://arxiv.org/pdf/1908.09203",
+  "aliases": [
+    "https://arxiv.org/pdf/1908.09203"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/67c6f35e99fcd01f4659",
+  "content_hash": "2b7e96e7b6c8010fa93168321020222175fae84c104634476fb5abd2f03bfbdc",
+  "file_hash": "3d2b985b0cb6ab85275504f592527a428e8322ce3c71ab655ad6eeefd9fef739",
+  "file_path": "files/3d2b985b0cb6ab85275504f592527a428e8322ce3c71ab655ad6eeefd9fef739.pdf",
+  "pages": 71,
+  "extraction_quality": {
+    "pages": 71,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3d2b985b0cb6ab85275504f592527a428e8322ce3c71ab655ad6eeefd9fef739",
+      "content_hash": "2b7e96e7b6c8010fa93168321020222175fae84c104634476fb5abd2f03bfbdc",
+      "path": "files/3d2b985b0cb6ab85275504f592527a428e8322ce3c71ab655ad6eeefd9fef739.pdf",
+      "archived_at": "2026-12-09T01:05:47+00:00"
+    }
+  ],
+  "word_count": 19889,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-08T08:20:35+00:00",
+  "first_archived_at": "2026-12-09T01:05:47+00:00",
+  "last_checked_at": "2026-12-09T01:05:47+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/gpt-2-1-5b-release",
+    "https://openai.com/index/gpt-2-6-month-follow-up"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "3d2b985b0cb6ab85275504f592527a428e8322ce3c71ab655ad6eeefd9fef739",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "OpenAI Report",
+    "reason": "The report is explicitly labeled as an OpenAI report, and its author list identifies numerous authors as affiliated with OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-09T01:05:47+00:00"
+  },
+  "content_updated_at": "2026-12-09T01:05:47+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT-2 is a large-scale unsupervised language model that generates coherent paragraphs of text"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-09T01:05:47+00:00",
+  "classification_input_hash": "de81fdda6d88d9cb8cae27d4ec22dcfebcd48000b191be8b7781aa5822715205"
+}

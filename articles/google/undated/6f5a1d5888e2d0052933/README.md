@@ -1,6 +1,6 @@
 # PaliGemma 2 模型卡：基于 Gemma 2 的视觉语言模型报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/d6e5ab3f9ffb397897050326967382b2cbe10ae36f04efeb40129824ff6276c0.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/ccae096c57836b64dc0bec57f6259ed899a2f0f87d0cdc7f3f49a36708131997.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 25 February 2025
 

@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**225 reports** · PDFs, original text and bilingual summaries
+**230 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deploymentsafety.openai.com/)
 
@@ -215,7 +215,7 @@
 </details>
 
 <details>
-<summary><strong>2022</strong> · 14 reports</summary>
+<summary><strong>2022</strong> · 15 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -232,6 +232,7 @@
 | 2022-03-08 | [GLIDE: Photorealistic Image Generation and Editing with Text-Guided Diffusion](../../../articles/openai/2022/761e685eac3e57a5db36/README.en.md) | LLMs | [PDF](../../../articles/openai/2022/761e685eac3e57a5db36/files/0bfe7755ca38d85858aeb8933863f28f9c89fa42d6ecfb8adb0a532ea8176e15.pdf?raw=1) |
 | 2022-03-04 | [InstructGPT: Training Language Models to Follow Instructions with Human Feedback](../../../articles/openai/2022/4b8cf107df7118e0ffe8/README.en.md) | LLMs | [PDF](../../../articles/openai/2022/4b8cf107df7118e0ffe8/files/c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98.pdf?raw=1) |
 | 2022-02-15 | [Learning to Summarize from Human Feedback: Training GPT-3 with a Reward Model and PPO](../../../articles/openai/2022/2b4f670aa5138d617d3b/README.en.md) | LLMs | [PDF](../../../articles/openai/2022/2b4f670aa5138d617d3b/files/6bb15be37338385cae1d910bcb46bb2cc99e599918a0625c9c1d0a57f90e5224.pdf?raw=1) |
+| 2022-02-03 | [Formal Mathematics Statement Curriculum Learning: Expert Iteration with GPT-f in Lean](../../../articles/openai/2022/91be6911db9bb49b862a/README.en.md) | LLMs | [PDF](../../../articles/openai/2022/91be6911db9bb49b862a/files/971d3dac36f4e07706b145ff9010e94f9cdeb149774ad90a7951dd15317c1460.pdf?raw=1) |
 | 2022-01-24 | [Learning Text and Code Embeddings Through Contrastive Pre-Training](../../../articles/openai/2022/3b15d1c53ffbb1b637d7/README.en.md) | LLMs | [PDF](../../../articles/openai/2022/3b15d1c53ffbb1b637d7/files/6729e65ffcd13db793d5b14ac6eba00ed7271b2a7cb08751baa33b1a96ee1e5d.pdf?raw=1) |
 
 </details>
@@ -264,11 +265,12 @@
 </details>
 
 <details>
-<summary><strong>2019</strong> · 6 reports</summary>
+<summary><strong>2019</strong> · 7 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2019-12-13 | [OpenAI Five Technical Report: Playing Dota 2 with Large-Scale Deep Reinforcement Learning](../../../articles/openai/2019/79b48758ae4bc1586698/README.en.md) | Other | [PDF](../../../articles/openai/2019/79b48758ae4bc1586698/files/2430e6be6e958cdfc8e4c393235d60c1cbbd4df10d7885d201a29b42709fed2e.pdf?raw=1) |
+| 2019-10-17 | [OpenAI Technical Report: Solving Rubik's Cube with a Robot Hand via Automatic Domain Randomization (ADR)](../../../articles/openai/2019/2ef619bdd5bd429418f2/README.en.md) | Other | [PDF](../../../articles/openai/2019/2ef619bdd5bd429418f2/files/2a6fe43013ddc8d148b0cdebc8468dfe83d11319ed626a1aeaa79b510e2ed48c.pdf?raw=1) |
 | 2019-09-22 | [Third-Person Imitation Learning: Learning Policies from Different Viewpoints Through Domain Confusion](../../../articles/openai/2019/979eb0ebbc4c3516ac89/README.en.md) | Other | [PDF](../../../articles/openai/2019/979eb0ebbc4c3516ac89/files/8157b27b07b5dbd0d04e781e4a47a2c5367602ad5683d259b46c66dc921faf80.pdf?raw=1) |
 | 2019-07-14 | [CoinRun: Quantifying Generalization and Overfitting in Reinforcement Learning (Technical Report)](../../../articles/openai/2019/9e7f2dbe5f93a5d5e4a2/README.en.md) | Other | [PDF](../../../articles/openai/2019/9e7f2dbe5f93a5d5e4a2/files/6fa651d6259092a5a015c220982aa84608475f6c4fbfab57b91c5c002778827b.pdf?raw=1) |
 | 2019-05-03 | [Transfer of Adversarial Robustness Between Perturbation Types](../../../articles/openai/2019/3f88716c94488be09a04/README.en.md) | Other | [PDF](../../../articles/openai/2019/3f88716c94488be09a04/files/5dd7df4bb22b24df1898c1e803409134fcca5220e1a75510b0ad474a219445de.pdf?raw=1) |
@@ -342,11 +344,12 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 50 reports</summary>
+<summary><strong>Undated</strong> · 53 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | Undated | [Investigating Affective Use and Emotional Well-being on ChatGPT: Technical Report](../../../articles/openai/undated/fba7bf2f52e27ecef5fd/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/fba7bf2f52e27ecef5fd/files/4c6838f06dd8824887afca198a3243b1ff0c28bea8a2b27590f072236d96f7c5.pdf?raw=1) |
+| Undated | [textGrain: Entropy-Calibrated Watermarking for Language Model Text](../../../articles/openai/undated/fba14aa0d67396d004c6/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/fba14aa0d67396d004c6/files/68a25b12d8b5c5ce52a60dc2cb2a8aebea636a0e69a541b05236319c58b5dcb6.pdf?raw=1) |
 | Undated | [GPT as a Measurement Tool: GABRIEL Software Package Technical Report](../../../articles/openai/undated/f4acedf932af53423013/README.en.md) | LLMs · Productivity | [PDF](../../../articles/openai/undated/f4acedf932af53423013/files/b0abae490723a7d38dd8f13c5eca6af7860fa31c36c45ba933bb652d49817917.pdf?raw=1) |
 | Undated | [Learning to Explore through Meta-Reinforcement Learning: Sampling Distributions and Post-Adaptation Returns](../../../articles/openai/undated/eb44192ec680df20bd66/README.en.md) | Other | [PDF](../../../articles/openai/undated/eb44192ec680df20bd66/files/6a66c1fbe96a296a84de272971cf35089686210dd1ce283f75a16a77c7f8d2e1.pdf?raw=1) |
 | Undated | [PALMS Report: Adjusting GPT-3 Behavior with a Small Values-Targeted Fine-Tuning Dataset](../../../articles/openai/undated/ea84ca618b26b2e01cc5/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/ea84ca618b26b2e01cc5/files/c9cbceb98e7bd187dfcd2a500bf957f9b2dce2ed42374be6cada80dfb46796cc.pdf?raw=1) |
@@ -373,6 +376,7 @@
 | Undated | [HealthBench Professional: A Technical Report on Evaluating Large Language Models Using Real Clinician Chats](../../../articles/openai/undated/69e6b4258c214d48d798/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/openai/undated/69e6b4258c214d48d798/files/6fb95bee7caa319432c3349c22355c72aa979edbf011af582790658bb64e56e7.pdf?raw=1) |
 | Undated | [Evolution Strategies as a Scalable Alternative to Reinforcement Learning: Technical Report](../../../articles/openai/undated/688c0e9989126a6eee1b/README.en.md) | Other | [PDF](../../../articles/openai/undated/688c0e9989126a6eee1b/files/16ed1ee42f14c9d79be64f23c95a87ac6056962570833d75209ce455c813c77f.pdf?raw=1) |
 | Undated | [ChatGPT and Wage Information Searches: The WorkerBench Technical Report](../../../articles/openai/undated/680828bc636b9025ab98/README.en.md) | LLMs · Productivity | [PDF](../../../articles/openai/undated/680828bc636b9025ab98/files/fd95ee486aeddb30340f504e4863ac67e804cb924b2bed8f7f6f6dd162754775.pdf?raw=1) |
+| Undated | [OpenAI Technical Report: GPT-2 Staged Release Strategies and the Social Impacts of Language Models](../../../articles/openai/undated/67c6f35e99fcd01f4659/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/67c6f35e99fcd01f4659/files/3d2b985b0cb6ab85275504f592527a428e8322ce3c71ab655ad6eeefd9fef739.pdf?raw=1) |
 | Undated | [Glow: Generative Flow with Invertible 1×1 Convolutions—Technical Report](../../../articles/openai/undated/60e8d214f8d5c367d55c/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/60e8d214f8d5c367d55c/files/3c4225e4180c262be1512040d5525b3f935f67d1eedbc71b760ff5e500dad729.pdf?raw=1) |
 | Undated | [OpenAI Report: Rule Based Rewards for Language Model Safety Training](../../../articles/openai/undated/60bcaf759c890c79deea/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/60bcaf759c890c79deea/files/adb4061b84ccada7edc8112d896a1bfa5e559828c305be577b3d29daae5bb18b.pdf?raw=1) |
 | Undated | [LifeSciBench: Evaluating Language Models on Realistic, Expert-Level Life Sciences Tasks](../../../articles/openai/undated/5f87fd9294cc3152f447/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/openai/undated/5f87fd9294cc3152f447/files/830d366ed65061a7c2b404e7f93231cf96f44ff5fef702c268d7296ed8edfb9b.pdf?raw=1) |
@@ -390,6 +394,7 @@
 | Undated | [Generative Pretraining from Pixels: Learning and Evaluating iGPT Image Representations](../../../articles/openai/undated/37b1c9a41d5c3da582c2/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/37b1c9a41d5c3da582c2/files/8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90.pdf?raw=1) |
 | Undated | [GPT-Red: Automated Red Teaming and Stronger Prompt-Injection Defenses Through Large-Scale Self-Play](../../../articles/openai/undated/2debdd27b31ac729dfc7/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/2debdd27b31ac729dfc7/files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf?raw=1) |
 | Undated | [Dexterous In-Hand Manipulation with a Five-Fingered Robotic Hand Through Reinforcement Learning in Simulation](../../../articles/openai/undated/2d8f25b91674702104bf/README.en.md) | Other | [PDF](../../../articles/openai/undated/2d8f25b91674702104bf/files/da6ec44dd0941d674ec58334ff630f83d7bd19e6062ab2837ccfa0b3b94f6f73.pdf?raw=1) |
+| Undated | [Measuring the Algorithmic Efficiency of Neural Networks](../../../articles/openai/undated/2970dbb87b6ccf3061f9/README.en.md) | Other | [PDF](../../../articles/openai/undated/2970dbb87b6ccf3061f9/files/fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c.pdf?raw=1) |
 | Undated | [OpenAI–Hugging Face Incident Technical Report: Analysis of Autonomous Unauthorized Intrusions by AI Agents](../../../articles/openai/undated/2869273e2d01cccce129/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/2869273e2d01cccce129/files/dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c.pdf?raw=1) |
 | Undated | [OpenAI Threat Intelligence Report: AI and Covert Influence Operations, Latest Trends (May 2024)](../../../articles/openai/undated/20d51289ade2086d042d/README.en.md) | Productivity | [PDF](../../../articles/openai/undated/20d51289ade2086d042d/files/149b6807b463b801733c2b530e893f1f1133b94ba06e8c7a740f7dded7e1c67d.pdf?raw=1) |
 | Undated | [OpenAI Technical Report: Diverse and Effective Automated Red Teaming with Auto-generated Rewards and Multi-step Reinforcement Learning](../../../articles/openai/undated/13b044ffd175fbb44280/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/13b044ffd175fbb44280/files/9631dc72e7d7be3de88a8b2e312a118c3e8bbd53288c1d0154bc9d07f223fdac.pdf?raw=1) |

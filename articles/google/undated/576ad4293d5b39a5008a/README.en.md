@@ -1,6 +1,6 @@
 # RecurrentGemma Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/0123dcc485a8272f7d6e5a955688fbe55d93d046ea9400e7de614ff4d5113bd5.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/dbe5225525f1b6706a781afa5518ebdca68a64d1d5eb45d7f5f24bac270aee02.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 25 February 2025
 

@@ -1,6 +1,6 @@
 # Gemma 4 Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/6da7464cb040401ccf80e24412f9ceaf038075f23abfee235f30bf7fd5e7af11.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/c26b53e38d8c0eaf7efb55bdf2e718114c29e4cba2fdde9d702538cf845b3e25.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 2 April 2026
 

@@ -1,0 +1,65 @@
+{
+  "id": "2ef619bdd5bd429418f2",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Solving Rubik's Cube with a Robot Hand",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1910.07113",
+  "canonical_url": "https://arxiv.org/pdf/1910.07113",
+  "final_url": "https://arxiv.org/pdf/1910.07113",
+  "aliases": [
+    "https://arxiv.org/pdf/1910.07113"
+  ],
+  "published_at": "2019-10-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/2ef619bdd5bd429418f2",
+  "content_hash": "6ffe8a1126db62b1dcd88a3c8f7bd3bd1e75ad2ae525c68ca34ac83ea7ccabd8",
+  "file_hash": "2a6fe43013ddc8d148b0cdebc8468dfe83d11319ed626a1aeaa79b510e2ed48c",
+  "file_path": "files/2a6fe43013ddc8d148b0cdebc8468dfe83d11319ed626a1aeaa79b510e2ed48c.pdf",
+  "pages": 51,
+  "extraction_quality": {
+    "pages": 51,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2a6fe43013ddc8d148b0cdebc8468dfe83d11319ed626a1aeaa79b510e2ed48c",
+      "content_hash": "6ffe8a1126db62b1dcd88a3c8f7bd3bd1e75ad2ae525c68ca34ac83ea7ccabd8",
+      "path": "files/2a6fe43013ddc8d148b0cdebc8468dfe83d11319ed626a1aeaa79b510e2ed48c.pdf",
+      "archived_at": "2026-12-09T01:05:22+00:00"
+    }
+  ],
+  "word_count": 26445,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-08T08:20:35+00:00",
+  "first_archived_at": "2026-12-09T01:05:22+00:00",
+  "last_checked_at": "2026-12-09T01:05:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/solving-rubiks-cube"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "2a6fe43013ddc8d148b0cdebc8468dfe83d11319ed626a1aeaa79b510e2ed48c",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "OpenAI",
+    "reason": "The title page explicitly lists OpenAI as the institutional affiliation above the paper's authors.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-09T01:05:22+00:00"
+  },
+  "content_updated_at": "2026-12-09T01:05:22+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-09T01:05:22+00:00",
+  "classification_input_hash": "cf05e8a3eda1a69af8ac733de947bab8025fd3081fae83c9db77f0b5f219582b"
+}

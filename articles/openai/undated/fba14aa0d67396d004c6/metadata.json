@@ -1,0 +1,68 @@
+{
+  "id": "fba14aa0d67396d004c6",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "textGrain: Entropy-Calibrated Watermarking for Language Model Text",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf",
+  "final_url": "https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/fba14aa0d67396d004c6",
+  "content_hash": "c51c4911031fc2a023bf1b2b99a986ea441485cc7ac6c0d7c0832b7f3bf8d0f2",
+  "file_hash": "68a25b12d8b5c5ce52a60dc2cb2a8aebea636a0e69a541b05236319c58b5dcb6",
+  "file_path": "files/68a25b12d8b5c5ce52a60dc2cb2a8aebea636a0e69a541b05236319c58b5dcb6.pdf",
+  "pages": 65,
+  "extraction_quality": {
+    "pages": 65,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "68a25b12d8b5c5ce52a60dc2cb2a8aebea636a0e69a541b05236319c58b5dcb6",
+      "content_hash": "c51c4911031fc2a023bf1b2b99a986ea441485cc7ac6c0d7c0832b7f3bf8d0f2",
+      "path": "files/68a25b12d8b5c5ce52a60dc2cb2a8aebea636a0e69a541b05236319c58b5dcb6.pdf",
+      "archived_at": "2026-12-09T01:05:30+00:00"
+    }
+  ],
+  "word_count": 30964,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-09T01:00:56+00:00",
+  "first_archived_at": "2026-12-09T01:05:30+00:00",
+  "last_checked_at": "2026-12-09T01:05:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/eu-text-provenance"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "68a25b12d8b5c5ce52a60dc2cb2a8aebea636a0e69a541b05236319c58b5dcb6",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-09T01:05:30+00:00"
+  },
+  "content_updated_at": "2026-12-09T01:05:30+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-09T01:05:30+00:00",
+  "classification_input_hash": "7099e4b3ccf9d00ba535cbea2d8007a783d0124a8a1237b54284cc0eddc888c6"
+}

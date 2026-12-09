@@ -1,6 +1,6 @@
 # ShieldGemma 1 模型卡：基于 Gemma 2 的安全内容审核模型系列
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/4370f6be34bbde8f95543db1838b398b13069d6050134e49185c50935b5c2f81.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/7d491a310c0e344dd059c9b1e2caa16717c3f39753d0a722cf0a09757d51c279.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 25 February 2025
 

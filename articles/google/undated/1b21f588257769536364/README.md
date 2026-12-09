@@ -1,6 +1,6 @@
 # ShieldGemma 2 模型卡：基于 Gemma 3 4B 的图像安全分类模型
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/79fee7ae879fdc5bb660955bbdf089369e3bf33a9caa3da37e2bc8306accd00f.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/a516f28444d942e85cb6ec56e04e75eab1146ca4501d03606110ac78bee369cb.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 17 June 2025
 

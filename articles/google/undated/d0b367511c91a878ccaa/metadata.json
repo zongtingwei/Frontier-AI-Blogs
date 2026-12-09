@@ -20,8 +20,8 @@
   "date_source": null,
   "path": "articles/google/undated/d0b367511c91a878ccaa",
   "content_hash": "dea05d43ae7b945cb1668c5f1430c40178bd08e05d3d7e4d125915655c7e6d41",
-  "file_hash": "e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa",
-  "file_path": "files/e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa.html",
+  "file_hash": "e2de49e9842f11fd114a5e031db418860db86b76e54f157e4982dd853108f6c4",
+  "file_path": "files/e2de49e9842f11fd114a5e031db418860db86b76e54f157e4982dd853108f6c4.html",
   "pages": null,
   "extraction_quality": {
     "pages": null
@@ -38,6 +38,12 @@
       "content_hash": "dea05d43ae7b945cb1668c5f1430c40178bd08e05d3d7e4d125915655c7e6d41",
       "path": "files/e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa.html",
       "archived_at": "2026-11-24T06:16:29+00:00"
+    },
+    {
+      "file_hash": "e2de49e9842f11fd114a5e031db418860db86b76e54f157e4982dd853108f6c4",
+      "content_hash": "dea05d43ae7b945cb1668c5f1430c40178bd08e05d3d7e4d125915655c7e6d41",
+      "path": "files/e2de49e9842f11fd114a5e031db418860db86b76e54f157e4982dd853108f6c4.html",
+      "archived_at": "2026-12-09T01:01:51+00:00"
     }
   ],
   "word_count": 2343,
@@ -45,7 +51,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:49+00:00",
-  "last_checked_at": "2026-12-01T12:01:29+00:00",
+  "last_checked_at": "2026-12-09T01:01:51+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
@@ -55,20 +61,21 @@
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-24T06:16:29+00:00",
+  "file_updated_at": "2026-12-09T01:01:51+00:00",
   "tag_evidence": {
     "llm": "Gemma 3n models use selective parameter activation technology to reduce resource requirements."
   },
   "classification_input_hash": "225aa4e0f3dfb620b5fe79580afa87d40eb14db291fe0024867f09b6bfcca03c",
   "ownership": {
     "version": 1,
-    "file_hash": "e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa",
+    "file_hash": "e2de49e9842f11fd114a5e031db418860db86b76e54f157e4982dd853108f6c4",
     "publisher": "google",
     "authors": [
       "google"
     ],
-    "evidence": "https://ai.google.dev/gemma/docs/gemma-3n/model_card",
-    "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
+    "evidence": "**Authors**: Google DeepMind",
+    "reason": "Explicit author attribution to Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-09T01:01:51+00:00"
   }
 }

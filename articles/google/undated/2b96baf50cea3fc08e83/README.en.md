@@ -1,6 +1,6 @@
 # Gemma 1 Model Card: Technical Report for 2B and 7B Open-Weight Text Models
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/af68537900482e545e3bc98397c8b1d6e5123b577728bc9024f2c220ec63f661.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/79b2b75479b245943613105cde0160c76b853dbbc3c0136557f5e4de816e0335.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 25 February 2025
 

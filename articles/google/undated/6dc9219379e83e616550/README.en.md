@@ -1,6 +1,6 @@
 # PaliGemma 1 Model Card: 3B-Parameter Vision-Language Model
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/24c0c494a28d770806addc8b392691ee05dd0cb1cc652993a4af4f196b62b6d3.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/03843cfcf1bd615a78e247649767a1cae06a437f8024955945246a253063fffb.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 25 February 2025
 

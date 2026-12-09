@@ -1,0 +1,69 @@
+{
+  "id": "3f879c37e56a4ee18e67",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini 3.1 Flash Image Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-3-1-flash-image",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Flash-Image-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Flash-Image-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-3-1-flash-image",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Flash-Image-Model-Card.pdf"
+  ],
+  "published_at": "2026-02-26",
+  "publication_label": "Updated 26 February 2026",
+  "date_source": "official_report",
+  "path": "articles/google/2026/3f879c37e56a4ee18e67",
+  "content_hash": "95720ce44e6a2b3c7bbc3c013c746fcd3f4c89d938c7c2b39ecd2f4dc6b9111e",
+  "file_hash": "b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0",
+  "file_path": "files/b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0",
+      "content_hash": "95720ce44e6a2b3c7bbc3c013c746fcd3f4c89d938c7c2b39ecd2f4dc6b9111e",
+      "path": "files/b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0.pdf",
+      "archived_at": "2026-11-16T15:20:40+00:00"
+    }
+  ],
+  "word_count": 1650,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:40+00:00",
+  "last_checked_at": "2026-12-09T01:01:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:40+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:40+00:00",
+  "tag_evidence": {
+    "llm": "Gemini 3.1 Flash Image is a member of the Gemini series of models, a suite of highly-capable, natively multimodal reasoning models."
+  },
+  "classification_input_hash": "6d3c51bc9d53399467909b7454b02f269b896717f67daca0d58751151870ea8f",
+  "ownership": {
+    "version": 1,
+    "file_hash": "b1362bcf91c38dedd16332975c27e619122e95538b065487ed6762d70240a8b0",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Flash-Image-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
+}

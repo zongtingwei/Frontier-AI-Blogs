@@ -1,6 +1,6 @@
 # ShieldGemma 1 Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/4370f6be34bbde8f95543db1838b398b13069d6050134e49185c50935b5c2f81.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/7d491a310c0e344dd059c9b1e2caa16717c3f39753d0a722cf0a09757d51c279.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 25 February 2025
 

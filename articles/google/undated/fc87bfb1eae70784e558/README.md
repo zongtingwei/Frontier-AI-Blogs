@@ -1,6 +1,6 @@
 # Gemma 4 模型卡：开源多模态模型家族的架构、基准与安全说明
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/6da7464cb040401ccf80e24412f9ceaf038075f23abfee235f30bf7fd5e7af11.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/c26b53e38d8c0eaf7efb55bdf2e718114c29e4cba2fdde9d702538cf845b3e25.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 2 April 2026
 

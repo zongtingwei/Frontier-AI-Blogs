@@ -1,6 +1,6 @@
 # DiffusionGemma Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/e44c10988d7064b366524e43d4f2bead60fdf3789c815552d53e4f04eb27f451.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/257d85b8fdf552969a16886324be219cdaf4e7ab05e4099fed5a4b546bae3ac8.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 10 June 2026
 

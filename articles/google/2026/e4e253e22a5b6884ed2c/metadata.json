@@ -1,0 +1,69 @@
+{
+  "id": "e4e253e22a5b6884ed2c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini 3.8 Audio (Live, Live Extended Thinking, Flash TTS, Flash-Lite TTS) Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-3-8-audio",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Audio-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Audio-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-3-8-audio",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Audio-Model-Card.pdf"
+  ],
+  "published_at": "2026-09-15",
+  "publication_label": "Updated 24 September 2026",
+  "date_source": "official_report",
+  "path": "articles/google/2026/e4e253e22a5b6884ed2c",
+  "content_hash": "86bc96cdf66e32278c2f036d43ebee194c7130d608037b471193b066403104cd",
+  "file_hash": "03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5",
+  "file_path": "files/03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5",
+      "content_hash": "86bc96cdf66e32278c2f036d43ebee194c7130d608037b471193b066403104cd",
+      "path": "files/03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5.pdf",
+      "archived_at": "2026-11-16T15:20:33+00:00"
+    }
+  ],
+  "word_count": 1180,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:33+00:00",
+  "last_checked_at": "2026-12-09T01:01:39+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:33+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:33+00:00",
+  "tag_evidence": {
+    "llm": "Gemini 3.8 Audio models process continuous streams of audio, video, and text to deliver spoken responses in real-time to create natural conversational experiences"
+  },
+  "classification_input_hash": "52f63d2f3ae3795ae488c763b53792421878ced2dc0a3776726452f0ae3cf154",
+  "ownership": {
+    "version": 1,
+    "file_hash": "03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Audio-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-04T12:49:26+00:00"
+  }
+}

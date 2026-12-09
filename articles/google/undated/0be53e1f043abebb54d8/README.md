@@ -1,6 +1,6 @@
 # EmbeddingGemma 2 模型卡：740M 参数多模态嵌入模型
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/69f4554b87df2ae7a7a7b6e0ff036e85efb24b409a63daca260d3baa7dd71dd6.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/37964b86d3e4ba04effde6ef1372bf548af5692e777abbbd8dc85a74bb3cb800.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 6 October 2026
 

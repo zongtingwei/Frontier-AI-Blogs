@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-16T15:17:49+00:00",
   "first_archived_at": "2026-11-16T15:20:42+00:00",
-  "last_checked_at": "2026-12-01T12:01:24+00:00",
+  "last_checked_at": "2026-12-09T01:01:44+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"

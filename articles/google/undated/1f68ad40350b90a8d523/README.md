@@ -1,6 +1,6 @@
 # EmbeddingGemma 模型卡：300M 参数多语言文本嵌入模型报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/73108ff850bc8c003c6774718d76360e73e3e25f205e4b0e30ae6cab4e69a5e5.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/b4d77ff4a80c7b83bd6cb4cf93b8e6a16765da73adb29df2447a68a3e9bcc5c9.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 25 September 2025
 

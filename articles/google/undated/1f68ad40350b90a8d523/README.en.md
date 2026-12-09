@@ -1,6 +1,6 @@
 # EmbeddingGemma Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/73108ff850bc8c003c6774718d76360e73e3e25f205e4b0e30ae6cab4e69a5e5.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/b4d77ff4a80c7b83bd6cb4cf93b8e6a16765da73adb29df2447a68a3e9bcc5c9.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 25 September 2025
 

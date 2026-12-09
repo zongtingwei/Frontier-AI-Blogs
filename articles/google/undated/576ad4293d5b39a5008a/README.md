@@ -1,6 +1,6 @@
 # RecurrentGemma 模型卡：基于循环架构的开源语言模型技术报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/0123dcc485a8272f7d6e5a955688fbe55d93d046ea9400e7de614ff4d5113bd5.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/dbe5225525f1b6706a781afa5518ebdca68a64d1d5eb45d7f5f24bac270aee02.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 25 February 2025
 

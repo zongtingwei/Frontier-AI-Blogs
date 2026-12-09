@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-25T01:20:41+00:00",
   "first_archived_at": "2026-12-05T01:14:07+00:00",
-  "last_checked_at": "2026-12-08T00:54:50+00:00",
+  "last_checked_at": "2026-12-09T01:05:53+00:00",
   "resources": [],
   "discovered_via": [
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"

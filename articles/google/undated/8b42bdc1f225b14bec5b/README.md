@@ -1,6 +1,6 @@
 # DiffusionGemma 模型卡：基于离散扩散的多模态开源模型
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/e44c10988d7064b366524e43d4f2bead60fdf3789c815552d53e4f04eb27f451.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/257d85b8fdf552969a16886324be219cdaf4e7ab05e4099fed5a4b546bae3ac8.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 10 June 2026
 

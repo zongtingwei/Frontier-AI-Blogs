@@ -1,6 +1,6 @@
 # Gemma 3n Model Card
 
-[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/e7713ddc15fc2bf4db05d8db8fba17ed5cd08834f8861535e6a562d8a07461aa.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived HTML](files/e2de49e9842f11fd114a5e031db418860db86b76e54f157e4982dd853108f6c4.html?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  Updated 17 June 2025
 

@@ -1,6 +1,6 @@
 # FunctionGemma 模型卡：面向函数调用微调的 270M 轻量开源模型
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/6ecb2b87f8443d546aa430ab0cd135814559ca04850ff123abdd0438266e1179.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/5bc1b6cf41f53b6253f7a7f2245818e123c8894e7f2d7ca22581710b8b707a83.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 14 January 2026
 

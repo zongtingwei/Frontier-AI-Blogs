@@ -1,6 +1,6 @@
 # Gemma 1 模型卡：2B 与 7B 开放权重文本模型技术报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/af68537900482e545e3bc98397c8b1d6e5123b577728bc9024f2c220ec63f661.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 HTML](files/79b2b75479b245943613105cde0160c76b853dbbc3c0136557f5e4de816e0335.html?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：Updated 25 February 2025
 
