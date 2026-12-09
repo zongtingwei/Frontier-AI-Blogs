@@ -11239,13 +11239,13 @@
     }
   },
   "991ad48e8559b2fefa9f": {
-    "input_hash": "b7cdcaeea7f312b97c6d36f9551a43512a28d866015b667190ed8e0edb5a3a79",
-    "source_content_hash": "30ec23a9cd6be80fde492a4ff327b38a35c48c66f1e5524cc62f8d486ebb30c2",
+    "input_hash": "27227d6a93d851d0db8d2d6fcf46efe4833d747b71e045077bf341b4b9adb40f",
+    "source_content_hash": "ecfbfd3e3c2886cf7051122396658c3f8775fce3c367cf60556048a6aac5c52e",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-24T06:09:46+00:00",
+    "checked_at": "2026-12-09T00:37:52+00:00",
     "result": {
       "article_id": "991ad48e8559b2fefa9f",
       "tags": [
@@ -11254,7 +11254,7 @@
       "evidence": {
         "productivity": "businesses can claim their business, manage their information, and see insights on how people engage with them on ChatGPT"
       },
-      "reason": "Product launch focused on concrete business operations: profile claiming, product feeds, engagement insights, and Business Agents for customer conversations. No technical model discussion, so no llm tag."
+      "reason": "Concrete enterprise deployment of AI tools: Business Hub profiles, product feeds, engagement insights, and Business Agents answering customer questions. No technical model development or life-sciences content."
     }
   },
   "73461b3e97af0d93277a": {
@@ -42784,12 +42784,13 @@
     }
   },
   "2d3a533e91db8cea0f48": {
-    "input_hash": "a30fb259cec013dd50304a6ac2f9d0225b8e6ef6b030480e95820e01ce80049f",
-    "source_content_hash": "ceb01ee9d9a8340e5af1e1f335249c80907d298c85478af9daae566817b21f77",
+    "input_hash": "60887bb8a6ebb5486b218fea624167d1842b4dda68b58b1d42e33724cfd9b986",
+    "source_content_hash": "ed37fbeccc750a13a99e3876f8fae4de2c619d4c17d90cf9ae89cd2ffb907f65",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:48+00:00",
+    "checked_at": "2026-12-09T00:37:52+00:00",
     "result": {
       "article_id": "2d3a533e91db8cea0f48",
       "tags": [
@@ -42798,7 +42799,7 @@
       "evidence": {
         "llm": "we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network"
       },
-      "reason": "Model launch announcement centered on GPT-4o's multimodal architecture, benchmarks, tokenizer efficiency, latency, and safety evaluations; capability demonstrations are illustrative, not workflow guidance."
+      "reason": "Substantive model announcement: multimodal end-to-end training, benchmark results, tokenizer compression, latency, and safety evaluations/red teaming. Demo use cases are passing examples, not separate subjects."
     }
   },
   "cd2f9658378f39f3d0e3": {
@@ -202654,6 +202655,25 @@
         "productivity": "share the playbook our forward deployed engineering (FDE) team built, so that enterprise teams have a clear set of steps from idea to production"
       },
       "reason": "Technical agent-engineering methodology covering evals, hillclimbing, MCP servers, runtimes, and deployment, plus a concrete enterprise adoption/deployment playbook. No life-sciences content despite regulated-industry examples."
+    }
+  },
+  "a7c97bff0f23860aa17b": {
+    "input_hash": "16ec41ba6f0229c276fb030a41f7fd16bfdfc9c36625defe398de9fc76aa9885",
+    "source_content_hash": "76385aabd9e5a42e112c47e838d8042b867caf285c3c0c873dbf7e358fb60b6c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-09T00:37:52+00:00",
+    "result": {
+      "article_id": "a7c97bff0f23860aa17b",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "People in a support or sales channel, for example, can ask Claude how the code works, but Claude can't push changes or open pull requests"
+      },
+      "reason": "Changelog about configuring Claude's read-only GitHub access for workplace workflows; concrete deployment/admin setting, not substantive model technology discussion."
     }
   }
 }

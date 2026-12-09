@@ -24,7 +24,7 @@ No blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](../../../../articles/openai/2026/991ad48e8559b2fefa9f/original.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) | — |
+| 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](../../../../articles/openai/2026/991ad48e8559b2fefa9f/README.en.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) | [Chinese](../../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) |
 
 </details>
 
@@ -51,6 +51,6 @@ No blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2024&#8209;05&#8209;13 | [Hello GPT‑4o](../../../../articles/openai/2024/2d3a533e91db8cea0f48/original.md) | [↗](https://openai.com/index/hello-gpt-4o) | — |
+| 2024&#8209;05&#8209;13 | [Hello GPT-4o](../../../../articles/openai/2024/2d3a533e91db8cea0f48/README.en.md) | [↗](https://openai.com/index/hello-gpt-4o) | [Chinese](../../../../articles/openai/2024/2d3a533e91db8cea0f48/README.md) |
 
 </details>

@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/productivity.md)
 
-**885 blog posts** · English summaries and archived originals
+**886 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 451 |
+| [2026](#2026) | 452 |
 | [2025](#2025) | 99 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,14 +17,15 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 451 blog posts</summary>
+<summary>View 452 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 8 blog posts</summary>
+<summary><strong>2026-12</strong> · 9 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;07 | [How Anthropic&#x27;s engineers turn ideas into AI agents](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.en.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) | [Chinese](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) |
+| 2026&#8209;12&#8209;07 | [Claude Tag now supports read-only GitHub access](../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.en.md) | [↗](https://claude.com/changelog/claude-tag-read-only-github-access) | [Chinese](../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.md) |
 | 2026&#8209;12&#8209;07 | [Can Coding Agents Accelerate Social Science? A Randomized Controlled Trial](../../../articles/anthropic/2026/a394222af432e9a5baec/README.en.md) | [↗](https://www.anthropic.com/research/social-science-rct) | [Chinese](../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) |
 | 2026&#8209;12&#8209;03 | [Manage Claude Platform Resources with Terraform](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.en.md) | [↗](https://claude.com/changelog/manage-claude-platform-with-terraform) | [Chinese](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.md) |
 | 2026&#8209;12&#8209;03 | [Understanding the business value of Claude Code](../../../articles/anthropic/2026/0e8ddebd38ae72276bcc/README.en.md) | [↗](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code) | [Chinese](../../../articles/anthropic/2026/0e8ddebd38ae72276bcc/README.md) |

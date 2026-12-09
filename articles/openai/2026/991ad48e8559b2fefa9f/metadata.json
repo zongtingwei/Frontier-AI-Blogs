@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "ecfbfd3e3c2886cf7051122396658c3f8775fce3c367cf60556048a6aac5c52e",
   "word_count": 998,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "businesses can claim their business, manage their information, and see insights on how people engage with them on ChatGPT"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-businesses-chatgpt",
   "last_checked_at": "2026-12-08T08:19:07+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   "page_published_at": "2026-11-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "27227d6a93d851d0db8d2d6fcf46efe4833d747b71e045077bf341b4b9adb40f"
 }

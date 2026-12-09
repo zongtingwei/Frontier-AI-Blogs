@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "People in a support or sales channel, for example, can ask Claude how the code works, but Claude can't push changes or open pull requests"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-08T08:19:04+00:00",
   "content_updated_at": "2026-12-08T08:19:04+00:00",
-  "path": "articles/anthropic/2026/a7c97bff0f23860aa17b"
+  "path": "articles/anthropic/2026/a7c97bff0f23860aa17b",
+  "classification_input_hash": "16ec41ba6f0229c276fb030a41f7fd16bfdfc9c36625defe398de9fc76aa9885"
 }

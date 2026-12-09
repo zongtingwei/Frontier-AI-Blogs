@@ -12,7 +12,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;07 | [How Anthropic&#x27;s engineers turn ideas into AI agents](../../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.en.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) | [Chinese](../../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) |
-| 2026&#8209;12&#8209;07 | [Claude Tag now supports read-only GitHub access](../../../../articles/anthropic/2026/a7c97bff0f23860aa17b/original.md) | [↗](https://claude.com/changelog/claude-tag-read-only-github-access) | — |
+| 2026&#8209;12&#8209;07 | [Claude Tag now supports read-only GitHub access](../../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.en.md) | [↗](https://claude.com/changelog/claude-tag-read-only-github-access) | [Chinese](../../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.md) |
 | 2026&#8209;12&#8209;07 | [Can Coding Agents Accelerate Social Science? A Randomized Controlled Trial](../../../../articles/anthropic/2026/a394222af432e9a5baec/README.en.md) | [↗](https://www.anthropic.com/research/social-science-rct) | [Chinese](../../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) |
 
 </details>

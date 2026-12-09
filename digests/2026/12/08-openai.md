@@ -23,7 +23,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](https://openai.com/index/introducing-businesses-chatgpt) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
+| 2026&#8209;11&#8209;10 | [ChatGPT 推出 Businesses 功能：企业认领、Business Hub 与 Business Agent（beta）](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
 
 </details>
 
@@ -50,7 +50,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2024&#8209;05&#8209;13 | [Hello GPT‑4o](https://openai.com/index/hello-gpt-4o) | [↗](https://openai.com/index/hello-gpt-4o) |
+| 2024&#8209;05&#8209;13 | [OpenAI 发布 GPT-4o：跨文本、音频与视觉的端到端实时模型介绍](../../../articles/openai/2024/2d3a533e91db8cea0f48/README.md) | [↗](https://openai.com/index/hello-gpt-4o) |
 
 </details>
 

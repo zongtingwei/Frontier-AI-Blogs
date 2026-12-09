@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:21:13+00:00",
+  "generated_at": "2026-12-09T00:39:40+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-08T08:17:31+00:00",
@@ -15,6 +15,34 @@
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "991ad48e8559b2fefa9f",
+      "source": "openai",
+      "title": "Introducing Businesses in ChatGPT",
+      "description": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
+      "published_at": "2026-11-10",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-12-08T08:19:07+00:00",
+      "canonical_url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "content_hash": "ecfbfd3e3c2886cf7051122396658c3f8775fce3c367cf60556048a6aac5c52e",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/991ad48e8559b2fefa9f",
+      "word_count": 998,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
+      "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
+    },
     {
       "id": "4f74d0be62886077cb1d",
       "source": "openai",
@@ -452,56 +480,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/02aec8b53abe4b2322f6/README.md",
       "summary_en_path": "articles/openai/2026/02aec8b53abe4b2322f6/README.en.md"
-    },
-    {
-      "id": "f08698fc3859cce2a215",
-      "source": "openai",
-      "title": "Mandarin Oriental drives discoverability in travel planning",
-      "description": "Mandarin Oriental tested ChatGPT Ads to reach travelers earlier in their planning. The ads brought in website traffic with a higher share of new visitors than the group’s average across its other paid channels.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-03T01:45:40+00:00",
-      "content_updated_at": "2026-12-03T01:48:02+00:00",
-      "canonical_url": "https://openai.com/ads/customers/mandarinoriental",
-      "content_hash": "119b0efcbd75a3786fc34a7376d32900415857bd223fc8559ad98f85da51aa7f",
-      "tags": [],
-      "path": "articles/openai/2026/f08698fc3859cce2a215",
-      "word_count": 754,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/f08698fc3859cce2a215/README.md",
-      "summary_en_path": "articles/openai/2026/f08698fc3859cce2a215/README.en.md"
-    },
-    {
-      "id": "5bd1befd09e03063d77c",
-      "source": "openai",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-04T02:14:16+00:00",
-      "content_updated_at": "2026-12-04T02:16:55+00:00",
-      "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "content_hash": "b3b777f42b54a412643e2a076bf4f660991dd8204c57e597cbec6360215578e3",
-      "tags": [],
-      "path": "articles/openai/2026/5bd1befd09e03063d77c",
-      "word_count": 94,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/5bd1befd09e03063d77c/README.md",
-      "summary_en_path": "articles/openai/2026/5bd1befd09e03063d77c/README.en.md"
     },
     {
       "id": "0578a492dd719d534746",
@@ -1118,6 +1096,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.md",
       "summary_en_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.en.md"
+    },
+    {
+      "id": "53667231565195567351",
+      "source": "openai-developers",
+      "title": "Time awareness and async input for personal agents",
+      "description": "How to build agents that consider time constraints and keep working while waiting for user input",
+      "published_at": "2026-11-20",
+      "first_seen_at": "2026-11-21T03:12:37+00:00",
+      "content_updated_at": "2026-11-21T03:14:16+00:00",
+      "canonical_url": "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents",
+      "content_hash": "dad4f5115422866ec28993fbf25c7b4cbd46714bb8fb9e9fc2aa696db2a8310c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/53667231565195567351",
+      "word_count": 4284,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/53667231565195567351/README.md",
+      "summary_en_path": "articles/openai/2026/53667231565195567351/README.en.md"
     }
   ],
   "report_candidates": [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:21:13+00:00",
+  "generated_at": "2026-12-09T00:39:40+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-08T08:17:31+00:00",
@@ -42,6 +42,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md",
       "summary_en_path": "articles/anthropic/2026/ef0258c6c89b6058cc0a/README.en.md"
+    },
+    {
+      "id": "a7c97bff0f23860aa17b",
+      "source": "claude",
+      "title": "Claude Tag now supports read-only GitHub access",
+      "description": "Admins on Team and Enterprise plans can now let people in Slack ask Claude about a GitHub repository without letting Claude change it.",
+      "published_at": "2026-12-07",
+      "first_seen_at": "2026-12-08T08:18:00+00:00",
+      "content_updated_at": "2026-12-08T08:19:04+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-tag-read-only-github-access",
+      "content_hash": "76385aabd9e5a42e112c47e838d8042b867caf285c3c0c873dbf7e358fb60b6c",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/a7c97bff0f23860aa17b",
+      "word_count": 95,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a7c97bff0f23860aa17b/README.md",
+      "summary_en_path": "articles/anthropic/2026/a7c97bff0f23860aa17b/README.en.md"
     },
     {
       "id": "a394222af432e9a5baec",
@@ -366,131 +392,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/306779937977416c22a4/README.md",
       "summary_en_path": "articles/anthropic/2026/306779937977416c22a4/README.en.md"
-    },
-    {
-      "id": "f059aa0bec0fcff542c0",
-      "source": "anthropic",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-04T02:14:28+00:00",
-      "content_updated_at": "2026-12-04T02:16:53+00:00",
-      "canonical_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "content_hash": "4c1cec2c77853b1043916619224551c0427192ef55744f4ea6def3b29ad792a2",
-      "tags": [],
-      "path": "articles/anthropic/2026/f059aa0bec0fcff542c0",
-      "word_count": 85,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/f059aa0bec0fcff542c0/README.md",
-      "summary_en_path": "articles/anthropic/2026/f059aa0bec0fcff542c0/README.en.md"
-    },
-    {
-      "id": "ec5f5e52f3dab25a3a45",
-      "source": "claude",
-      "title": "Run Claude on premises via AWS AI Factories",
-      "description": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-02T18:22:05+00:00",
-      "content_updated_at": "2026-12-02T18:23:00+00:00",
-      "canonical_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
-      "content_hash": "e2fe203499a20c6400018a722f61100f91694e35dc4884af40a16a5f666a1950",
-      "tags": [],
-      "path": "articles/anthropic/2026/ec5f5e52f3dab25a3a45",
-      "word_count": 582,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ec5f5e52f3dab25a3a45/README.md",
-      "summary_en_path": "articles/anthropic/2026/ec5f5e52f3dab25a3a45/README.en.md"
-    },
-    {
-      "id": "d32ecb362fefd8a5f856",
-      "source": "claude",
-      "title": "Control mobile app access for your organization",
-      "description": "Owners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:26+00:00",
-      "canonical_url": "https://claude.com/changelog/control-claude-mobile-access",
-      "content_hash": "fe4618497a0aad281be14acfd71c7a8ccc2da479cb3b58c536a6aa16c03364f5",
-      "tags": [],
-      "path": "articles/anthropic/2026/d32ecb362fefd8a5f856",
-      "word_count": 107,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d32ecb362fefd8a5f856/README.md",
-      "summary_en_path": "articles/anthropic/2026/d32ecb362fefd8a5f856/README.en.md"
-    },
-    {
-      "id": "8010028bca7526e409d8",
-      "source": "anthropic",
-      "title": "Wellbeing and AI use: A study of 2,000 Claude users",
-      "description": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-02T18:22:04+00:00",
-      "content_updated_at": "2026-12-02T18:22:59+00:00",
-      "canonical_url": "https://www.anthropic.com/research/wellbeing-ai-use",
-      "content_hash": "b0dc82d0b06fd679f509a10140206cf87d1974747d781bd0801cdad91aca0967",
-      "tags": [],
-      "path": "articles/anthropic/2026/8010028bca7526e409d8",
-      "word_count": 5892,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8010028bca7526e409d8/README.md",
-      "summary_en_path": "articles/anthropic/2026/8010028bca7526e409d8/README.en.md"
-    },
-    {
-      "id": "486c3b4a4df1226c8407",
-      "source": "claude",
-      "title": "New ways to build with Claude on AWS",
-      "description": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-02T18:22:05+00:00",
-      "content_updated_at": "2026-12-02T18:23:00+00:00",
-      "canonical_url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-      "content_hash": "94b98b97d9976a6a5bb00842eba2c7d25a365b9cfc363c2ec61f1be17e418a2e",
-      "tags": [],
-      "path": "articles/anthropic/2026/486c3b4a4df1226c8407",
-      "word_count": 815,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/486c3b4a4df1226c8407/README.md",
-      "summary_en_path": "articles/anthropic/2026/486c3b4a4df1226c8407/README.en.md"
     },
     {
       "id": "6e9247b666d37266cf77",
@@ -1077,6 +978,114 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/c21768760a15fed0bd76/README.md",
       "summary_en_path": "articles/anthropic/2026/c21768760a15fed0bd76/README.en.md"
+    },
+    {
+      "id": "b53558d620676ec22ad8",
+      "source": "claude",
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "description": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:01+00:00",
+      "content_updated_at": "2026-11-24T06:01:18+00:00",
+      "canonical_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "content_hash": "ef40376e08259a9cb13348beac518c8b257238c2c353e3343a546dbe4e287388",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/b53558d620676ec22ad8",
+      "word_count": 1174,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b53558d620676ec22ad8/README.md",
+      "summary_en_path": "articles/anthropic/2026/b53558d620676ec22ad8/README.en.md"
+    },
+    {
+      "id": "b5129d6fc89af52dbb22",
+      "source": "claude",
+      "title": "Introducing Claude Ship",
+      "description": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:01+00:00",
+      "content_updated_at": "2026-11-25T00:42:49+00:00",
+      "canonical_url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "content_hash": "a03364ea6aba77c1653e3b812476bd2f8cb5ec2697c3aeb846b821ce9810d7e6",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
+      "word_count": 1451,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b5129d6fc89af52dbb22/README.md",
+      "summary_en_path": "articles/anthropic/2026/b5129d6fc89af52dbb22/README.en.md"
+    },
+    {
+      "id": "af840c1ba75ea70e4c43",
+      "source": "alignment",
+      "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
+      "description": null,
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:06+00:00",
+      "content_updated_at": "2026-11-24T06:01:17+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/neuron-basis-theory",
+      "content_hash": "f969c8089c1ba9ed4fc9261fa3c6e24220829410209dc072ec2cb38b80f15651",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/af840c1ba75ea70e4c43",
+      "word_count": 10901,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/af840c1ba75ea70e4c43/README.md",
+      "summary_en_path": "articles/anthropic/2026/af840c1ba75ea70e4c43/README.en.md"
+    },
+    {
+      "id": "a401628e25e3fc9d5990",
+      "source": "claude",
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "description": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
+      "published_at": "2026-11-23",
+      "first_seen_at": "2026-11-24T05:59:01+00:00",
+      "content_updated_at": "2026-11-25T00:42:50+00:00",
+      "canonical_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+      "content_hash": "e9b511a75bc5fc8d125fae356a315e936cfc22dc0b34dc3739fe4e9fbd49c2e8",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/a401628e25e3fc9d5990",
+      "word_count": 1475,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.md",
+      "summary_en_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.en.md"
     }
   ],
   "report_candidates": [

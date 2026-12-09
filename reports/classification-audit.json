@@ -1,14 +1,39 @@
 {
-  "checked_at": "2026-12-08T00:57:49+00:00",
-  "scope": "all",
-  "total": 10867,
-  "reviewed": 10867,
+  "checked_at": "2026-12-09T00:38:03+00:00",
+  "scope": "blogs",
+  "total": 10156,
+  "reviewed": 10156,
   "pending": 0,
-  "changed": 0,
+  "changed": 3,
   "topics": {
-    "llm": 3440,
-    "productivity": 6395,
-    "life-sciences": 530
+    "llm": 2915,
+    "productivity": 6294,
+    "life-sciences": 470
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "2d3a533e91db8cea0f48",
+      "title": "Hello GPT‑4o",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "991ad48e8559b2fefa9f",
+      "title": "Introducing Businesses in ChatGPT",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a7c97bff0f23860aa17b",
+      "title": "Claude Tag now supports read-only GitHub access",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    }
+  ]
 }

@@ -39092,9 +39092,13 @@
     "language": "en-US",
     "content_hash": "ed37fbeccc750a13a99e3876f8fae4de2c619d4c17d90cf9ae89cd2ffb907f65",
     "word_count": 1692,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/hello-gpt-4o",
     "last_checked_at": "2026-12-08T08:19:27+00:00",
     "last_error": null,
@@ -39113,7 +39117,8 @@
     ],
     "page_published_at": "2024-05-13",
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "60887bb8a6ebb5486b218fea624167d1842b4dda68b58b1d42e33724cfd9b986"
   },
   "10b59b402b80208a6b65": {
     "id": "10b59b402b80208a6b65",
@@ -42255,9 +42260,13 @@
     "language": "en-US",
     "content_hash": "ecfbfd3e3c2886cf7051122396658c3f8775fce3c367cf60556048a6aac5c52e",
     "word_count": 998,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "businesses can claim their business, manage their information, and see insights on how people engage with them on ChatGPT"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/introducing-businesses-chatgpt",
     "last_checked_at": "2026-12-08T08:19:07+00:00",
     "last_error": null,
@@ -42276,7 +42285,8 @@
     "page_published_at": "2026-11-10",
     "extractor_version": 2,
     "content_quality": "extracted",
-    "aliases": []
+    "aliases": [],
+    "classification_input_hash": "27227d6a93d851d0db8d2d6fcf46efe4833d747b71e045077bf341b4b9adb40f"
   },
   "73461b3e97af0d93277a": {
     "id": "73461b3e97af0d93277a",
@@ -550672,11 +550682,16 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "People in a support or sales channel, for example, can ask Claude how the code works, but Claude can't push changes or open pull requests"
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-12-08T08:19:04+00:00",
     "content_updated_at": "2026-12-08T08:19:04+00:00",
-    "path": "articles/anthropic/2026/a7c97bff0f23860aa17b"
+    "path": "articles/anthropic/2026/a7c97bff0f23860aa17b",
+    "classification_input_hash": "16ec41ba6f0229c276fb030a41f7fd16bfdfc9c36625defe398de9fc76aa9885"
   }
 }

@@ -6,8 +6,8 @@
 
 | Company | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| [OpenAI](../indexes/en/openai/README.md) | 1,565 | 1,563 | 1,563 |
-| [Anthropic](../indexes/en/anthropic/README.md) | 1,552 | 1,551 | 1,551 |
+| [OpenAI](../indexes/en/openai/README.md) | 1,565 | 1,565 | 1,565 |
+| [Anthropic](../indexes/en/anthropic/README.md) | 1,552 | 1,552 | 1,552 |
 | [Google](../indexes/en/google/README.md) | 6,856 | 6,856 | 6,856 |
 | [Alibaba Qwen](../indexes/en/qwen/README.md) | 85 | 85 | 85 |
 | [Tencent Hunyuan](../indexes/en/tencent/README.md) | 29 | 29 | 29 |
@@ -17,8 +17,8 @@ English and Chinese summaries cover the same content: a summary, practical use, 
 
 | Topic | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| 🧠 LLM research & capabilities | 2,914 | 2,914 | 2,914 |
-| 💼 Work & productivity | 6,292 | 6,292 | 6,292 |
+| 🧠 LLM research & capabilities | 2,915 | 2,915 | 2,915 |
+| 💼 Work & productivity | 6,294 | 6,294 | 6,294 |
 | 🧬 Biomedicine & life sciences | 470 | 470 | 470 |
 
 A blog post may appear in more than one topic.
