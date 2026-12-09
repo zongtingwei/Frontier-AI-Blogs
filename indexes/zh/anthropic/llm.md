@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/llm.md)
 
-共 969 篇中文摘要。
+共 976 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 453 |
+| [2026](#2026) | 460 |
 | [2025](#2025) | 144 |
 | [2024](#2024) | 52 |
 | [2023](#2023) | 38 |
@@ -19,14 +19,20 @@
 ## 2026
 
 <details>
-<summary>查看 453 篇博客</summary>
+<summary>查看 460 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 10 篇</summary>
+<summary><strong>2026-12</strong> · 17 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;07 | [Anthropic 前置部署工程师的企业级 AI Agent 落地流程手册](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) |
+| 2026&#8209;12&#8209;08 | [Unhobbling agent harnesses：解除 agent harness 反模式限制指南](../../../articles/anthropic/2026/f00e832cfc9d97418dc9/README.md) | [↗](https://claude.dev/blog/unhobbling-agent-harnesses) |
+| 2026&#8209;12&#8209;08 | [Claude 更新使用政策与密码分析网络安全防护措施](../../../articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.md) | [↗](https://claude.com/changelog/cyber-safeguards-cryptanalysis) |
+| 2026&#8209;12&#8209;08 | [Anthropic 介绍 Claude Approvals 与 Code Review 如何支撑 PR 数量每45天翻倍](../../../articles/anthropic/2026/6a0d7f925498f5a449e6/README.md) | [↗](https://claude.dev/blog/our-prs-doubled-every-45-days) |
+| 2026&#8209;12&#8209;08 | [Workload Authorization Grant（WAG）：面向代理安全访问的开放标准介绍](../../../articles/anthropic/2026/407ecc61b0307a0a6098/README.md) | [↗](https://claude.com/resources/articles/workload-authorization-grant) |
+| 2026&#8209;12&#8209;08 | [Claude Tag 在 Slack 正式发布](../../../articles/anthropic/2026/3c9cb5abeff969ad31cd/README.md) | [↗](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) |
+| 2026&#8209;12&#8209;08 | [用 Claude 在公开望远镜档案中发现新的矮行星候选体](../../../articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.md) | [↗](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) |
+| 2026&#8209;12&#8209;07 | [Anthropic 工程师如何把想法变成生产级 AI agent：五阶段13步方法](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) |
 | 2026&#8209;12&#8209;07 | [编码代理能否加速社会科学研究：一项随机对照试验](../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) | [↗](https://www.anthropic.com/research/social-science-rct) |
 | 2026&#8209;12&#8209;05 | [Anthropic 与 OpenAI 联合声明：密码学弱点发现与后量子迁移计划](../../../articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.md) | [↗](https://www.anthropic.com/news/joint-statement-cryptography) |
 | 2026&#8209;12&#8209;04 | [结合多项能力与安全指标约束前沿 AI 发展节奏](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
@@ -34,6 +40,7 @@
 | 2026&#8209;12&#8209;03 | [回顾2026年美国中期选举期间Claude的使用情况](../../../articles/anthropic/2026/e54294d7c674b628d992/README.md) | [↗](https://www.anthropic.com/research/2026-midterms) |
 | 2026&#8209;12&#8209;03 | [用 honeytokens 约束 AI 智能体](../../../articles/anthropic/2026/642c054c7600c4bdd7bc/README.md) | [↗](https://www.anthropic.com/research/honeytokens) |
 | 2026&#8209;12&#8209;02 | [用 LLM 发现逻辑漏洞：简单代理式代码审查优于复杂工具链](../../../articles/anthropic/2026/dea91792320c30c971b1/README.md) | [↗](https://www.anthropic.com/research/finding-logic-bugs) |
+| 2026&#8209;12&#8209;02 | [Claude 现可通过 AWS AI Factories 在企业自有数据中心运行](../../../articles/anthropic/2026/d92be2bbc0a22804db70/README.md) | [↗](https://claude.com/changelog/claude-via-aws-ai-factories) |
 | 2026&#8209;12&#8209;02 | [Claude Managed Agents for Amazon Bedrock 公测发布介绍](../../../articles/anthropic/2026/306779937977416c22a4/README.md) | [↗](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock) |
 | 2026&#8209;12&#8209;01 | [Claude Managed Agents 在 Amazon Bedrock 推出 beta 版](../../../articles/anthropic/2026/27de98054af953bc1680/README.md) | [↗](https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock) |
 

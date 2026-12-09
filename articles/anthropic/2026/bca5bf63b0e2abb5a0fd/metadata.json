@@ -1,0 +1,43 @@
+{
+  "id": "bca5bf63b0e2abb5a0fd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:49+00:00",
+  "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:55+00:00",
+  "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "published_at": "2026-12-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+  "description": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "007d888a3ac91e87151f306e01bafb053b7ec162442be2b078c9525361d2dbf7",
+  "word_count": 286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+  "last_checked_at": "2026-12-09T00:44:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and are expected to affect less than 0.006% of sessions on Opus."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:56+00:00",
+  "content_updated_at": "2026-12-09T00:44:56+00:00",
+  "path": "articles/anthropic/2026/bca5bf63b0e2abb5a0fd",
+  "classification_input_hash": "689df04c3f45b902083500342d9f890880cf6ee01f0944621031ad4dc1ca596e"
+}

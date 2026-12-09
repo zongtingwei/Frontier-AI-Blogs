@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;07 | [Anthropic 前置部署工程师的企业级 AI Agent 落地流程手册](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) |
+| 2026&#8209;12&#8209;07 | [Anthropic 工程师如何把想法变成生产级 AI agent：五阶段13步方法](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) |
 | 2026&#8209;12&#8209;07 | [Claude Tag 新增 GitHub 仓库只读访问](../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.md) | [↗](https://claude.com/changelog/claude-tag-read-only-github-access) |
 | 2026&#8209;12&#8209;07 | [编码代理能否加速社会科学研究：一项随机对照试验](../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) | [↗](https://www.anthropic.com/research/social-science-rct) |
 

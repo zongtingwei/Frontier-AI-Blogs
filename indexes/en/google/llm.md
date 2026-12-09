@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**942 blog posts** · English summaries and archived originals
+**946 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 337 |
+| [2026](#2026) | 341 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,17 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 337 blog posts</summary>
+<summary>View 341 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 11 blog posts</summary>
+<summary><strong>2026-12</strong> · 15 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;08 | [Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](../../../articles/google/2026/ace4465975f5bdf0ccca/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) | [Chinese](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 image model: layer separation and precise editing controls](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |
+| 2026&#8209;12&#8209;08 | [Bringing Nano Banana 3 to Google Flow](../../../articles/google/2026/78a590fe7d646955f279/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) | [Chinese](../../../articles/google/2026/78a590fe7d646955f279/README.md) |
+| 2026&#8209;12&#8209;08 | [Introducing Nano Banana 3 and a fresh new image experience in Gemini](../../../articles/google/2026/6d1c9701f922fad143d0/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) | [Chinese](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) |
 | 2026&#8209;12&#8209;07 | [Google and Kaggle Launch a Free 5-Day AI Evaluation Intensive](../../../articles/google/2026/cc0676b033594f75df68/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) | [Chinese](../../../articles/google/2026/cc0676b033594f75df68/README.md) |
 | 2026&#8209;12&#8209;04 | [Google Workspace Weekly Recap - December 4, 2026](../../../articles/google/2026/23dd1413b3689259fa44/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) | [Chinese](../../../articles/google/2026/23dd1413b3689259fa44/README.md) |
 | 2026&#8209;12&#8209;03 | [3 Gemini holiday trends — and prompts to try](../../../articles/google/2026/f72d1d40936600152823/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | [Chinese](../../../articles/google/2026/f72d1d40936600152823/README.md) |

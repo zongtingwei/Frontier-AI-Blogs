@@ -1,17 +1,17 @@
-# Anthropic 前置部署工程师的企业级 AI Agent 落地流程手册
+# Anthropic 工程师如何把想法变成生产级 AI agent：五阶段13步方法
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-12-07
 
-Anthropic 前置部署工程（FDE）团队分享将单个 agent 从想法推进到生产的五阶段、13 步方法：用例优先级筛选、发现与设计（含 ARD 文档、架构与平台设计、验收标准）、构建评估与生产影子模式验证、上线签核、以及持续运维与渐进减负。博客指出企业中构建原型只需数天，主要时间消耗在环境访问、专家评审时间、安全合规签核等 agent 本身之外的工作，建议第一天就并行启动这些事项。文章还强调验收标准应在设计期书面约定并锁定，避免上线前门槛反复移动。
+Anthropic 前向部署工程师团队（FDE）分享了将企业 agent 从想法推进到生产的流程，共五个阶段：用例优先级排序、发现与设计（含 ARD 文档、架构与平台设计、验收标准）、构建与评测（原型、golden dataset、hillclimbing、生产影子模式）、上线决策、持续维护。博客强调构建本身通常不是瓶颈，环境搭建、系统访问、专家时间与合规签字等周边工作才是主要进度风险。
 
 ### 用途
 
-为企业技术团队提供一套可复用的 agent 落地流程：包括判断用例是否适合 agent 的检查清单、用生产数据快照构建 eval 的规则、基于 Claude Code 的 hillclimbing 迭代步骤、以及上线后指定负责人持续测量和同步 SOP 的做法。
+为企业技术团队提供可复用的 agent 落地手册：两个优先级检查点（是否 agent 形态、是否具备构建条件）、验收标准设计、评测集构建规则（冻结输入、保留 held-out 集、按错误代价加权）以及上线与维护步骤，可直接作为项目管理与评测设计参考。
 
 ### 证据与限制
 
-内容为 Anthropic 基于自身客户部署经验的最佳实践总结，属方法论参考；文中未给出具体量化效果数据，落地时长与结果因行业、监管环境和组织准备度而异。
+内容基于 Anthropic FDE 团队与客户合作的经验总结，属方法论叙述，未附具体客户数据或量化结果；文中提到的 Claude Managed Agents 当时处于 public beta；流程细节需结合各企业自身合规与平台约束调整。
 
 [原文](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)

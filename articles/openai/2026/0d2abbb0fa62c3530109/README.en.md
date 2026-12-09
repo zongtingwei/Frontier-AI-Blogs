@@ -4,14 +4,14 @@
 
 Published: 2026-01-28
 
-The article explains that attackers can use prompt injection to make a model write private information into URLs, then exfiltrate it via web requests or image loads; checking domains alone is insufficient against issues like redirects. The described mitigation compares the specific URL to be visited against an independent public web index that does not touch user data. URLs already observed by the index load automatically, while unverified ones require falling back to the source or the user opening them after a warning.
+OpenAI's blog describes the URL-based data exfiltration risk facing ChatGPT agents when automatically fetching web pages: via prompt injection, attackers can trick the model into requesting a URL that embeds users' private information, which is then readable in the attacker's server logs. OpenAI's mitigation uses a separate crawler index of public URLs, so agents only automatically load addresses already seen in the index, and unverified links require user confirmation before opening. The post explains that domain allowlists alone are insufficient, because redirects can bypass checks and overly strict rules cause false positives.
 
 ## Practical use
 
-Helps developers understand that URLs themselves are a data-exfiltration channel, and offers a reference for designing address verification and user confirmation mechanisms in automated browsing tools.
+Readers can learn how URL exfiltration attacks work (e.g., leaking data in the background by loading images or preview links) and the design approach of validating URLs against an independent public index. Researchers can consult the linked paper for technical details, and the company invites responsible disclosure of related vulnerabilities.
 
 ## Evidence and limitations
 
-The mechanism only addresses silent user-data exfiltration via URLs; it does not guarantee webpages are trustworthy or fully defend against prompt injection, and the article gives no block rate or false positive rate.
+The safeguard only prevents leaking user data through URLs themselves; it does not ensure web content is trustworthy, free of misleading instructions, or safe from social engineering. The blog is a vendor's own account, represents one layer of defense-in-depth, and the measures will be adjusted as attack techniques evolve.
 
 [Source](https://openai.com/index/ai-agent-link-safety)

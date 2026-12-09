@@ -1,0 +1,47 @@
+{
+  "id": "c26ce87df1b977c90e09",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:38+00:00",
+  "url": "https://openai.com/business/learn/the-deployment-gap",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-12-09T00:34:26.288Z",
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "title": "The Deployment Gap",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/the-deployment-gap",
+  "description": "Explore the AI deployment gap through OpenAI’s work with enterprise teams. See how technology, governance, and team ownership shape the value AI delivers.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "9e7b2c88464c0be4e9ee0aa6c5926e8f202c999317bd73829f7e529136888407",
+  "word_count": 147,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://openai.com/business/learn/the-deployment-gap",
+  "last_checked_at": "2026-12-09T00:44:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:56+00:00",
+  "content_updated_at": "2026-12-09T00:44:56+00:00",
+  "path": "articles/openai/undated/c26ce87df1b977c90e09",
+  "classification_input_hash": "42975d469dccdcec13aef3fb2facabb789569116ded487717c3ab0ece9757cfb"
+}

@@ -19,7 +19,7 @@ Both models are rolling out in [Google AI Studio](https://aistudio.google.com/li
 
 Voice agents usually force a tradeoff. Fast models struggle with complex requests, while smarter models leave callers waiting in awkward silence — or listening to repetitive fillers — while they look up an order, check a policy, or coordinate a booking.
 
-Gemini 4 Live bridges this gap by pairing speed with strong reasoning and task competition. It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation). Plus, developers can also now adjust their thinking levels to match the situation, keeping responses faster for simple turns and turning up thinking levels for harder tasks. When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel. At high thinking, Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality. It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live), so agents can finish complex tasks reliably without slowing down the conversation.
+Gemini 4 Live bridges this gap by pairing speed with strong reasoning and task completion. It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation). Plus, developers can also now adjust their thinking levels to match the situation, keeping responses faster for simple turns and turning up thinking levels for harder tasks. When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel. At high thinking, Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality. It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live), so agents can finish complex tasks reliably without slowing down the conversation.
 
 ![an evaluation chart showing AA Time to First Audio](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp) 
 
@@ -33,7 +33,7 @@ Gemini 4 Live Translate brings accurate, live speech translation even closer to 
 
 Great live translation is more than just about speed, it's about balancing three things at once: getting the words right, sounding natural, and keeping pace as someone speaks. Achieving this in real time is a difficult technical challenge that usually forces a tradeoff between speed and quality. To see how leading streaming models handle these tradeoffs, we ran automated benchmarks across 1,500 speech segments spanning 12 language pairs from [FLORAS](https://doi.org/10.1109/SLT61566.2024.10832167), [ACL 60/60](https://aclanthology.org/2023.iwslt-1.2/), and [MCIF](https://arxiv.org/abs/2507.19634).
 
-Across these benchmarks, Gemini 4 Live Translate sits on the pareto frontier of translation quality and latency among evaluated models - with the fastest start time, natural voice quality, the highest speaker similarity, and consistent voice output.
+Across these benchmarks, Gemini 4 Live Translate sits on the Pareto frontier of translation quality and latency among evaluated models - with the fastest start time, natural voice quality, the highest speaker similarity, and consistent voice output.
 
 ![a benchmark chart on Translation Quality, Voice Quality, and Latency](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-live-translate__benchma.height-605.format-webp.webp) 
 
@@ -55,7 +55,7 @@ Live translation is also more reliable when you're listening out loud or having 
 
 ## Richer voice libraries with more than 2,000 expressive voices
 
-For developers in Google AI Studio and the Gemini Live API, we're bringing more than 2,000 production-ready voices to both Gemini 4 Live and Gemini 4 Live Translate. Developers can browse and select a preset voice in AI Studio — or specify one directly in the API — to fit the style and tone of their product
+For developers in Google AI Studio and the Gemini Live API, we're bringing more than 2,000 production-ready voices to both Gemini 4 Live and Gemini 4 Live Translate. Developers can browse and select a preset voice in AI Studio — or specify one directly in the API — to fit the style and tone of their product.
 
 For teams building with Gemini 4 Live who have a signature brand voice, custom voice replication is also available to [Tier 3 projects](https://aistudio.google.com/docs/rate-limits) in the Gemini API, backed by verbal consent verification and safety guardrails.
 

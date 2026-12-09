@@ -1,0 +1,43 @@
+{
+  "id": "60bdd1fe4e285681edff",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:49+00:00",
+  "url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:55+00:00",
+  "title": "Intuit QuickBooks in Claude is now available",
+  "published_at": "2026-12-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+  "description": "You can now add Intuit QuickBooks in Claude, a plugin for categorizing transactions, reconciling accounts, and managing bills in QuickBooks.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "828b25c7478e07b613f20a5286f86dcd1a3a6ffbfe31e6a7696ff15779c0b15a",
+  "word_count": 71,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+  "last_checked_at": "2026-12-09T00:44:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "categorize QuickBooks transactions, match them to invoices and bills, reconcile accounts against bank statements"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:58+00:00",
+  "content_updated_at": "2026-12-09T00:44:58+00:00",
+  "path": "articles/anthropic/2026/60bdd1fe4e285681edff",
+  "classification_input_hash": "d61a08829a9edd814ac16ccfbbf2b5c8164c026f6d54693367db3dd55490beca"
+}

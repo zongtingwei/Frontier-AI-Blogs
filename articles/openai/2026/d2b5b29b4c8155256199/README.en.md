@@ -4,14 +4,14 @@
 
 Published: 2026-10-05
 
-OpenAI describes textGrain, a text watermarking scheme introduced in response to the EU AI Act's requirement that generated text be machine-detectable. The technique embeds an invisible statistical signal in the model's word choices, letting a detector judge whether text carries an OpenAI watermark. Eligible text outputs from ChatGPT and Codex within the EU will be watermarked, API customers worldwide can enable watermarking on selected models, and the detector will initially be available only to approved researchers and expert institutions. Official evaluations show minimal impact on benchmark performance, but detection rates drop notably for short texts and tightly constrained content like math; substituting 10% synonyms cut detection of a 400-token passage from about 92% to 66%.
+OpenAI introduces textGrain, a text watermarking scheme to comply with the EU AI Act's requirement for machine-readable marking of generated text. It embeds an invisible statistical signal in the model's word choices, letting a detector judge whether text carries an OpenAI watermark. The rollout is phased: API customers can opt in to enable watermarking, qualifying text outputs from ChatGPT and Codex within the EU are gradually watermarked, and the detector will initially only be available to approved researchers and expert institutions. Evaluations show minimal impact on model capability, but detection reliability is limited.
 
 ## Practical use
 
-Helps readers understand the practical limits of text watermarking: detection rates by text length and topic, how much editing weakens the watermark, and the stated limits that a watermark cannot prove human authorship, user identity, or content accuracy—useful for assessing where AI text provenance schemes apply.
+Shows the practical limits of text watermarking with concrete figures: at a target 1% false positive rate, detection is about 80% for 200-token passages and about 95% for 400 tokens, notably lower for math-heavy text; replacing 10% of synonyms drops detection from roughly 92% to 66%, and 25% drops it to 17%. Useful for assessing the reliability and appropriate use cases of watermark detection.
 
 ## Evidence and limitations
 
-Detection and edit-robustness figures come from OpenAI's own evaluations on the ELI5 dataset. A detected watermark only indicates text was generated or processed by an OpenAI system—it cannot measure human contribution, establish attribution, or verify accuracy—and failure to detect does not mean the text was human-written; a textGrain technical report was planned for later release with open sourcing.
+Text watermarking is an early-stage technology with false positives and false negatives: short texts and vocabulary-constrained content like math are hard to detect, and paraphrasing or translation weakens the signal. Watermarks cannot measure human contribution, establish ownership or liability, identify users, or verify content authenticity, and failure to detect a watermark does not prove human authorship. The detector is not initially open to the public, and evaluation data is based on the ELI5 dataset and self-reported results.
 
 [Source](https://openai.com/index/eu-text-provenance)

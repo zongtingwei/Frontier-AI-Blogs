@@ -1,0 +1,59 @@
+{
+  "id": "f00e832cfc9d97418dc9",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:51+00:00",
+  "url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-08",
+  "title": "Unhobbling agent harnesses",
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "published_at": "2026-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+  "description": "Common anti-patterns to avoid.",
+  "author": {
+    "@type": "Person",
+    "name": "Lance Martin"
+  },
+  "resources": [
+    "https://github.com/anthropics/skills/tree/main/skills/claude-api"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "label": "claude-api skill"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "label": "skill"
+    }
+  ],
+  "language": "en",
+  "content_hash": "5e687cd4bc9a38ad7ba1d5876143e964058092eaea1e27fe170d0a6c6f7d7985",
+  "word_count": 2304,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+  "last_checked_at": "2026-12-09T00:44:55+00:00",
+  "last_error": null,
+  "etag": "W/\"636995f8c0e085e928cb109054c90625\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This article identifies several harness anti-patterns that hobble frontier models. We also share two commands, harness-audit and prompt-audit"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:55+00:00",
+  "content_updated_at": "2026-12-09T00:44:55+00:00",
+  "path": "articles/anthropic/2026/f00e832cfc9d97418dc9",
+  "classification_input_hash": "ad08f4e66fddb933a0ef48308c5443dc100e815b43ca4e8c25924614a755fc11"
+}

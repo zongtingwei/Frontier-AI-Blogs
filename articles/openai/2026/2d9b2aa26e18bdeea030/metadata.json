@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T15:59:56.694Z",
+  "sitemap_lastmod": "2026-12-08T23:55:57.989Z",
   "title": "Netomi’s lessons for scaling agentic systems into the enterprise",
   "published_at": "2026-01-08",
-  "last_attempt_at": "2026-11-13T05:05:30+00:00",
+  "last_attempt_at": "2026-12-09T00:46:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/netomi",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "4dce2d103dfc0d3b4708c573f6f259e45d3240b6c6f2904f1febb795f8e2bc11",
-  "word_count": 1174,
+  "word_count": 1296,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/netomi",
-  "last_checked_at": "2026-11-13T05:05:34+00:00",
+  "last_checked_at": "2026-12-09T00:46:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/2d9b2aa26e18bdeea030",
   "feed_published_at": "2026-01-08",
   "classification_input_hash": "370311cbc6cb51bd9d52fee1478f1aa1f39f1c22f723254d8bf8914a89f1f45c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-08",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

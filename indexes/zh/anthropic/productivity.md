@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 886 篇中文摘要。
+共 894 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 452 |
+| [2026](#2026) | 460 |
 | [2025](#2025) | 99 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,14 +17,21 @@
 ## 2026
 
 <details>
-<summary>查看 452 篇博客</summary>
+<summary>查看 460 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 9 篇</summary>
+<summary><strong>2026-12</strong> · 16 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;07 | [Anthropic 前置部署工程师的企业级 AI Agent 落地流程手册](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) |
+| 2026&#8209;12&#8209;08 | [Slack 中的 Claude Tag 功能正式发布](../../../articles/anthropic/2026/ae7464b52459186138de/README.md) | [↗](https://claude.com/changelog/claude-tag-in-slack-is-generally-available) |
+| 2026&#8209;12&#8209;08 | [QuickBooks 财务平台接入 Claude：插件功能与使用说明](../../../articles/anthropic/2026/ab9cd625da72c11546e9/README.md) | [↗](https://claude.com/resources/articles/intuit-quickbooks-in-claude) |
+| 2026&#8209;12&#8209;08 | [Anthropic 介绍 Claude Approvals 与 Code Review 如何支撑 PR 数量每45天翻倍](../../../articles/anthropic/2026/6a0d7f925498f5a449e6/README.md) | [↗](https://claude.dev/blog/our-prs-doubled-every-45-days) |
+| 2026&#8209;12&#8209;08 | [Claude 接入 Intuit QuickBooks：交易分类、对账与报表查询](../../../articles/anthropic/2026/60bdd1fe4e285681edff/README.md) | [↗](https://claude.com/changelog/intuit-quickbooks-in-claude) |
+| 2026&#8209;12&#8209;08 | [Claude Tag 在 Slack 正式发布](../../../articles/anthropic/2026/3c9cb5abeff969ad31cd/README.md) | [↗](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) |
+| 2026&#8209;12&#8209;08 | [用 Claude 在公开望远镜档案中发现新的矮行星候选体](../../../articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.md) | [↗](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) |
+| 2026&#8209;12&#8209;07 | [Anthropic 工程师如何把想法变成生产级 AI agent：五阶段13步方法](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) |
+| 2026&#8209;12&#8209;07 | [Enterprise 计划上线 Plugins 页面](../../../articles/anthropic/2026/d5930f3162dd25dae2d2/README.md) | [↗](https://claude.com/changelog/plugins-page-on-enterprise-plans) |
 | 2026&#8209;12&#8209;07 | [Claude Tag 新增 GitHub 仓库只读访问](../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.md) | [↗](https://claude.com/changelog/claude-tag-read-only-github-access) |
 | 2026&#8209;12&#8209;07 | [编码代理能否加速社会科学研究：一项随机对照试验](../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) | [↗](https://www.anthropic.com/research/social-science-rct) |
 | 2026&#8209;12&#8209;03 | [使用 Terraform 管理 Claude Platform 资源](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.md) | [↗](https://claude.com/changelog/manage-claude-platform-with-terraform) |
@@ -131,7 +138,7 @@
 </details>
 
 <details>
-<summary><strong>2026-10（1–25 / 67）</strong> · 25 篇</summary>
+<summary><strong>2026-10（1–25 / 68）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -164,7 +171,7 @@
 </details>
 
 <details>
-<summary><strong>2026-10（26–50 / 67）</strong> · 25 篇</summary>
+<summary><strong>2026-10（26–50 / 68）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -197,7 +204,7 @@
 </details>
 
 <details>
-<summary><strong>2026-10（51–67 / 67）</strong> · 17 篇</summary>
+<summary><strong>2026-10（51–68 / 68）</strong> · 18 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -214,6 +221,7 @@
 | 2026&#8209;10&#8209;05 | [本地 Claude Code 和 Cowork 的 HIPAA 覆盖范围](../../../articles/anthropic/2026/76ad03faef3513544778/README.md) | [↗](https://claude.com/changelog/hipaa-claude-code-cowork-local) |
 | 2026&#8209;10&#8209;05 | [Cresta 如何基于 Claude Agent SDK 将客户体验专长转化为智能体构建器](../../../articles/anthropic/2026/1c3eebc30a31c62872e9/README.md) | [↗](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk) |
 | 2026&#8209;10&#8209;02 | [Anthropic 承诺投入一亿美元，培训一万名工程师以缓解企业 AI 人才缺口](../../../articles/anthropic/2026/bfc4355d370530a85bd8/README.md) | [↗](https://www.anthropic.com/news/claude-frontier-academy) |
+| 2026&#8209;10&#8209;02 | [Claude Tag 功能扩展至 Slack 群组私聊](../../../articles/anthropic/2026/4b2560a50cbf9d51e119/README.md) | [↗](https://claude.com/changelog/claude-tag-group-dms) |
 | 2026&#8209;10&#8209;01 | [巴克莱扩大 Claude 应用，升级运营与客户体验](../../../articles/anthropic/2026/c08402b8f22a4b159df3/README.md) | [↗](https://www.anthropic.com/news/barclays-scales-claude) |
 | 2026&#8209;10&#8209;01 | [使用 mods 定制 Claude Code](../../../articles/anthropic/2026/bded8ab9ae7c95b440d5/README.md) | [↗](https://claude.com/resources/articles/claude-code-mods) |
 | 2026&#8209;10&#8209;01 | [Claude Code mods 入门](../../../articles/anthropic/2026/4a6aa459c4c33d53a23a/README.md) | [↗](https://claude.dev/blog/getting-started-with-claude-code-mods) |

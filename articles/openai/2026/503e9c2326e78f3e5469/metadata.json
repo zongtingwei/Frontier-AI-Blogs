@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/applied-ai/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:34:12.084Z",
+  "sitemap_lastmod": "2026-12-08T22:39:50.988Z",
   "title": "How GPT‑5.6 Sol helps run quantum computing experiments",
   "published_at": "2026-09-08",
-  "last_attempt_at": "2026-11-13T05:06:58+00:00",
+  "last_attempt_at": "2026-12-09T00:46:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/codex-quantum-computing-experiments",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "84cab20827032e190721a3cb6232b3e7e1f19582241bc9cda97ad248fba53198",
-  "word_count": 998,
+  "word_count": 1122,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-quantum-computing-experiments",
-  "last_checked_at": "2026-11-13T05:07:01+00:00",
+  "last_checked_at": "2026-12-09T00:46:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,18 @@
   "path": "articles/openai/2026/503e9c2326e78f3e5469",
   "feed_published_at": "2026-09-08",
   "classification_input_hash": "3da5bc932a7eb26fd20fc3df9b3c53628cd3b5bf2eebb699772d0828047b5fa6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/case-study-agentic-calibration-of-superconducting-qubits.pdf",
+      "label": "Read the technical case study (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-08",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -1,37 +1,237 @@
 {
-  "checked_at": "2026-12-09T00:38:03+00:00",
+  "checked_at": "2026-12-09T00:54:41+00:00",
   "scope": "blogs",
-  "total": 10156,
-  "reviewed": 10156,
+  "total": 10179,
+  "reviewed": 10179,
   "pending": 0,
-  "changed": 3,
+  "changed": 27,
   "topics": {
-    "llm": 2915,
-    "productivity": 6294,
+    "llm": 2928,
+    "productivity": 6306,
     "life-sciences": 470
   },
   "changes": [
     {
-      "article_id": "2d3a533e91db8cea0f48",
-      "title": "Hello GPT‑4o",
+      "article_id": "0d2abbb0fa62c3530109",
+      "title": "Keeping your data safe when an AI agent clicks a link",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "991ad48e8559b2fefa9f",
-      "title": "Introducing Businesses in ChatGPT",
+      "article_id": "d2b5b29b4c8155256199",
+      "title": "Our approach to EU text provenance rules",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "17bf9cbe1f8c9d0a417e",
+      "title": "Trusted access for the next era of cyber defense",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "21e886491b30cfff0403",
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "8914fd3ef0b5b92c8744",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4346a676d698d15a2edc",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ef0258c6c89b6058cc0a",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ed1489c8631c87b39cf4",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6e720a665ec56d087e1e",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "0f2d1c782b0ce8d4256e",
+      "title": "A new dwarf planet, hidden in public data",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "4b2560a50cbf9d51e119",
+      "title": "Claude Tag now works in group DMs",
       "before": [],
       "after": [
         "productivity"
       ]
     },
     {
-      "article_id": "a7c97bff0f23860aa17b",
-      "title": "Claude Tag now supports read-only GitHub access",
+      "article_id": "ae7464b52459186138de",
+      "title": "Claude Tag in Slack is now generally available",
       "before": [],
       "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d92be2bbc0a22804db70",
+      "title": "Claude via AWS AI Factories is now available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "bca5bf63b0e2abb5a0fd",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "60bdd1fe4e285681edff",
+      "title": "Intuit QuickBooks in Claude is now available",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d5930f3162dd25dae2d2",
+      "title": "The Plugins page is now available on Enterprise plans",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3c9cb5abeff969ad31cd",
+      "title": "Claude Tag is now generally available in Slack",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ab9cd625da72c11546e9",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "407ecc61b0307a0a6098",
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f00e832cfc9d97418dc9",
+      "title": "Unhobbling agent harnesses",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6a0d7f925498f5a449e6",
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6d1c9701f922fad143d0",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d2d066f73267555cf048",
+      "title": "Create comics with Gemini Notebook.",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7bf182a7c57873d14327",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "78a590fe7d646955f279",
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "15df94166faf339a26b1",
+      "title": "“Take notes for me” and meeting transcripts in Google Meet expand to 25 languages",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ace4465975f5bdf0ccca",
+      "title": "Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration",
+      "before": [],
+      "after": [
+        "llm",
         "productivity"
       ]
     }

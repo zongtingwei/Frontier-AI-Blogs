@@ -1,29 +1,29 @@
 ---
 article_id: ef0258c6c89b6058cc0a
-source_content_hash: 3330ab19db676296179ef29dbb7a92d1214b2513e6bd0c15458e4d063ea6800e
-source_summary_hash: ec36805c0a5e03b5214bd1659ab04463490b7da2ccc4d3b55dfd9d3166b06f48
-generated_at: '2026-12-08T00:41:02+00:00'
+source_content_hash: 28d18098b62d4821376f2bec7c16944442b3dbbd6d4f61736c1c373dd0eacc05
+source_summary_hash: ccc957d742a9f3a9d36fd65d9bd678d5a835808135cbf52525aac6631155aac7
+generated_at: '2026-12-09T00:50:07+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The methodology has five phases and 13 steps
+source_anchor: The methodology has five phases and 13 steps. The phases are
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-08T00:41:48+00:00'
-  input_hash: 1f294b46adc9678d4e773acde75ce3dddf2911711dd66d60c732d2bbe09347a7
+  checked_at: '2026-12-09T00:50:54+00:00'
+  input_hash: d70670285ba89bbe585b2c549ffc12321c607868a4c342518d24e9ffacfc05bc
 ---
 
-# How Anthropic's engineers turn ideas into AI agents
+# How Anthropic's engineers turn ideas into AI agents: a five-phase, 13-step methodology
 
-Anthropic's Forward Deployed Engineer (FDE) team shares a five-phase, 13-step method for taking a single agent from idea to production: use-case prioritization, discovery and design (including an ARD document, architecture and platform design, acceptance criteria), building evals and production shadow-mode validation, launch sign-off, and ongoing operations with gradual handoff. The post notes that building a prototype in enterprises takes only days, while most time goes to work outside the agent itself such as environment access, expert review time, and security/compliance sign-offs, and recommends starting these in parallel from day one. It also stresses that acceptance criteria should be documented and locked at design time to avoid moving the bar before launch.
+Anthropic's forward-deployed engineer (FDE) team shares a five-phase process for taking enterprise agents from idea to production: use-case prioritization; discovery and design (including an ARD document, architecture and platform design, and acceptance criteria); building and evaluation (prototyping, golden datasets, hillclimbing, and production shadow mode); go-live decisions; and ongoing maintenance. The post stresses that building itself is usually not the bottleneck—surrounding work such as environment setup, system access, expert time, and compliance sign-off poses the main schedule risks.
 
 ## Practical use
 
-Gives enterprise technical teams a reusable agent deployment playbook, including a checklist for judging whether a use case suits an agent, rules for building evals from production data snapshots, hillclimbing iteration steps based on Claude Code, and practices for assigning a post-launch owner to keep measuring and syncing SOPs.
+Gives enterprise technical teams a reusable playbook: two prioritization checkpoints (is an agent the right shape, and is the project ready to build), acceptance-criteria design, evaluation-set construction rules (freeze inputs, keep a held-out set, weight by error cost), and go-live and maintenance steps that can be used directly for project management and evaluation design.
 
 ## Evidence and limitations
 
-The content is a best-practices summary based on Anthropic's own customer deployment experience, serving as methodological reference; no specific quantified outcome data is given, and timelines and results vary by industry, regulatory environment, and organizational readiness.
+It is a methodology narrative based on the FDE team's customer engagements, with no specific customer data or quantitative results attached. Claude Managed Agents mentioned in the post was in public beta at the time, and the process details must be adapted to each company's own compliance and platform constraints.
 
 [Source](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)

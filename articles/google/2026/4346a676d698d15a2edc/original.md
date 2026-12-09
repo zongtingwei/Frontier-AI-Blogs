@@ -6,7 +6,7 @@ Source: https://blog.google/innovation-and-ai/technology/developers-tools/gemini
 
 ![Mid-conversation instruction and tool changes preview](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-200.format-webp.webp) 
 
-Today, mid-conversation system instruction and tool changes are available in preview in the [Gemini API](https://aistudio.google.com/docs/mid-conversation-instructions) through the [Interactions API](https://aistudio.google.com/docs/interactions-overview). This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.
+Today, mid-conversation system instruction and tool changes are available in preview in the [Gemini API](https://aistudio.google.com/docs/mid-conversation-instructions) and [Gemini Platform](https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions/developer-guide#mid-conversation-instructions) through the [Interactions API](https://aistudio.google.com/docs/interactions-overview). This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.
 
 Long-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache.
 
@@ -195,6 +195,6 @@ Keep in mind that `system_input`, `added_tools`, and `removed_tools` steer model
 
 Mid-conversation system instructions carry no separate fee. Tokens in system\_input steps are billed at the standard input token rates for the model you call. Earlier turns remain eligible for cached-token rates when rules or tools change.
 
-Mid-conversation system instructions are available in public preview across [all Gemini 4 models](https://aistudio.google.com/docs/latest-model) in the Interactions API (through [v1beta endpoint](https://aistudio.google.com/api-reference/api-versions)), in the [Gemini API](https://aistudio.google.com/docs/mid-conversation-instructions). Support for [Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/capabilities/interactions) to come soon.
+Mid-conversation system instructions are available in public preview across [all Gemini 4 models](https://aistudio.google.com/docs/latest-model) in the Interactions API (through [v1beta endpoint](https://aistudio.google.com/api-reference/api-versions)), in the [Gemini API](https://aistudio.google.com/docs/mid-conversation-instructions) and [Gemini Platform](https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions/developer-guide#mid-conversation-instructions).
 
 Get started today by reading the [documentation](https://aistudio.google.com/docs/mid-conversation-instructions), [comparing Gemini models](https://aistudio.google.com/docs/choosing-a-model) to find the right Gemini 4 model for your workload, and [join the discussion on the AI Developer Forum](https://discuss.ai.google.dev/).

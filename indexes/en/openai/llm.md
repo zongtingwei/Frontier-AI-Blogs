@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**836 blog posts** · English summaries and archived originals
+**838 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 365 |
+| [2026](#2026) | 367 |
 | [2025](#2025) | 188 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,13 +24,15 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 365 blog posts</summary>
+<summary>View 367 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 7 blog posts</summary>
+<summary><strong>2026-12</strong> · 9 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;08 | [Scaling a coordinated response to critical vulnerabilities](../../../articles/openai/2026/ed1489c8631c87b39cf4/README.en.md) | [↗](https://openai.com/index/vulnerability-response-with-ai) | [Chinese](../../../articles/openai/2026/ed1489c8631c87b39cf4/README.md) |
+| 2026&#8209;12&#8209;08 | [Perplexity builds and secures AI search with Codex and Daybreak](../../../articles/openai/2026/6e720a665ec56d087e1e/README.en.md) | [↗](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) | [Chinese](../../../articles/openai/2026/6e720a665ec56d087e1e/README.md) |
 | 2026&#8209;12&#8209;05 | [OpenAI and Anthropic issue joint statement on cryptographic weaknesses and migration plans](../../../articles/openai/2026/4f74d0be62886077cb1d/README.en.md) | [↗](https://openai.com/index/joint-statement-recent-advances-cryptography) | [Chinese](../../../articles/openai/2026/4f74d0be62886077cb1d/README.md) |
 | 2026&#8209;12&#8209;04 | [Sierra completes 3 months of work in 2 days with Codex](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.en.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) | [Chinese](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) |
 | 2026&#8209;12&#8209;03 | [How we measure alignment](../../../articles/openai/2026/945434b71ed25cba0649/README.en.md) | [↗](https://openai.com/index/how-we-measure-alignment) | [Chinese](../../../articles/openai/2026/945434b71ed25cba0649/README.md) |
@@ -423,7 +425,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;04&#8209;16 | [Codex for (almost) everything](../../../articles/openai/2026/20e34cbfb714919ccbb0/README.en.md) | [↗](https://openai.com/index/codex-for-almost-everything) | [Chinese](../../../articles/openai/2026/20e34cbfb714919ccbb0/README.md) |
 | 2026&#8209;04&#8209;16 | [Introducing GPT-Rosalind for life sciences research](../../../articles/openai/2026/078f0d540d88f110b4f1/README.en.md) | [↗](https://openai.com/index/introducing-gpt-rosalind) | [Chinese](../../../articles/openai/2026/078f0d540d88f110b4f1/README.md) |
 | 2026&#8209;04&#8209;15 | [The next evolution of the Agents SDK](../../../articles/openai/2026/1ecdad90bfb46efdc460/README.en.md) | [↗](https://openai.com/index/the-next-evolution-of-the-agents-sdk) | [Chinese](../../../articles/openai/2026/1ecdad90bfb46efdc460/README.md) |
-| 2026&#8209;04&#8209;14 | [Trusted Access for Cyber and GPT-5.4-Cyber: Scaling Trusted Access for Cyber Defense](../../../articles/openai/2026/17bf9cbe1f8c9d0a417e/README.en.md) | [↗](https://openai.com/index/scaling-trusted-access-for-cyber-defense) | [Chinese](../../../articles/openai/2026/17bf9cbe1f8c9d0a417e/README.md) |
+| 2026&#8209;04&#8209;14 | [Trusted access for the next era of cyber defense](../../../articles/openai/2026/17bf9cbe1f8c9d0a417e/README.en.md) | [↗](https://openai.com/index/scaling-trusted-access-for-cyber-defense) | [Chinese](../../../articles/openai/2026/17bf9cbe1f8c9d0a417e/README.md) |
 | 2026&#8209;04&#8209;13 | [Enterprises power agentic workflows in Cloudflare Agent Cloud with OpenAI](../../../articles/openai/2026/4586c5f3db353f7d037e/README.en.md) | [↗](https://openai.com/index/cloudflare-openai-agent-cloud) | [Chinese](../../../articles/openai/2026/4586c5f3db353f7d037e/README.md) |
 | 2026&#8209;04&#8209;10 | [AI Fundamentals: Models, Training Stages, and Tool Choice](../../../articles/openai/2026/fe5fe461dbdbdc9318c8/README.en.md) | [↗](https://openai.com/academy/what-is-ai) | [Chinese](../../../articles/openai/2026/fe5fe461dbdbdc9318c8/README.md) |
 | 2026&#8209;04&#8209;10 | [Prompting](../../../articles/openai/2026/f01dd809dd4b1b5f3e70/README.en.md) | [↗](https://learn.chatgpt.com/docs/prompting) | [Chinese](../../../articles/openai/2026/f01dd809dd4b1b5f3e70/README.md) |

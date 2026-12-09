@@ -1,17 +1,17 @@
-# 扩展网络防御可信访问：TAC 与 GPT‑5.4‑Cyber
+# OpenAI 扩大 Trusted Access for Cyber 网络防御计划并推出 GPT-5.4-Cyber
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-04-14
 
-文章宣布扩大 Trusted Access for Cyber（TAC），通过身份核验与分级访问向更多防御人员和团队开放网络安全能力，并介绍降低合法安全工作拒绝边界的 GPT‑5.4‑Cyber。该变体支持无源码的二进制逆向分析，当时仅向经审核的安全厂商、组织和研究人员有限部署；官方同时报告 Codex Security 已协助修复超过 3,000 个严重和高危漏洞，并主张随模型能力同步扩展防护。
+博客介绍 OpenAI 将 Trusted Access for Cyber（TAC）计划扩展至数千名经验证的个人防御者和数百个团队，并发布经针对性微调的 GPT-5.4-Cyber，降低合法网络安全工作的拒绝边界，新增二进制逆向工程等能力，首先面向经审核的安全厂商、组织和研究者有限部署。文中还说明了民主化访问、迭代部署、生态韧性三项原则，并报告 Codex Security 上线以来已协助修复超过 3,000 个关键和高危漏洞。
 
 ### 用途
 
-为安全团队理解模型访问分级、身份验证和防御工作流提供参考，尤其有助于评估二进制分析需求与受限部署条件。
+了解 OpenAI 当时的网络安全防护体系构成：个人可通过 chatgpt.com/cyber 验证身份申请 TAC，企业可提交申请；同时可参考其对未来更高能力模型在安全防护上逐步扩展部署的思路。
 
 ### 证据与限制
 
-漏洞修复数量属于官方报告，不能据此推断独立贡献比例或总体风险降幅；更宽松模型需额外审核，零数据保留等缺乏使用可见性的场景可能受限，未来防护充分性仍属预期。
+内容为 OpenAI 官方自述，GPT-5.4-Cyber 的实际防御效果与漏洞修复数据为企业自报，未经独立验证；更宽松的访问带来滥用风险，且通过第三方平台或零数据保留（ZDR）使用时 OpenAI 可见性有限。
 
 [原文](https://openai.com/index/scaling-trusted-access-for-cyber-defense)

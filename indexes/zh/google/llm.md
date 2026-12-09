@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 942 篇中文摘要。
+共 946 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 337 |
+| [2026](#2026) | 341 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,22 +28,26 @@
 ## 2026
 
 <details>
-<summary>查看 337 篇博客</summary>
+<summary>查看 341 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 11 篇</summary>
+<summary><strong>2026-12</strong> · 15 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型：图层分离与精确编辑控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 模型上线 Google Flow 平台](../../../articles/google/2026/78a590fe7d646955f279/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) |
+| 2026&#8209;12&#8209;08 | [Gemini 发布 Nano Banana 3 图像模型与新图像编辑体验](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) |
 | 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | 2026&#8209;12&#8209;04 | [Google Workspace 周报（2026年12月4日）：Meet、Sheets、Slides、Forms 八项更新](../../../articles/google/2026/23dd1413b3689259fa44/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) |
 | 2026&#8209;12&#8209;03 | [Gemini 假日三大使用趋势与提示词示例](../../../articles/google/2026/f72d1d40936600152823/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) |
 | 2026&#8209;12&#8209;03 | [谷歌 2026 年 11 月 AI 动态汇总](../../../articles/google/2026/b609acd62fea23332e1a/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) |
 | 2026&#8209;12&#8209;03 | [Google Meet 实时语音翻译升级至 Gemini 4 Live Translate](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) |
-| 2026&#8209;12&#8209;03 | [Gemini API 推出对话中途系统指令与工具更新预览](../../../articles/google/2026/4346a676d698d15a2edc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) |
+| 2026&#8209;12&#8209;03 | [Gemini API 推出会话中途系统指令与工具更新（预览）](../../../articles/google/2026/4346a676d698d15a2edc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) |
 | 2026&#8209;12&#8209;03 | [MedGemma 2 发布：面向医疗 AI 开发者的开源模型](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) |
 | 2026&#8209;12&#8209;02 | [Google 展示 14 个开发者用 Gemini 4 系列模型构建的项目](../../../articles/google/2026/d75d27e44fe63040f902/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) |
-| 2026&#8209;12&#8209;02 | [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 实时语音模型](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) |
+| 2026&#8209;12&#8209;02 | [Gemini 4 Live 与 Gemini 4 Live Translate 发布：更低延迟的实时语音对话与翻译](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) |
 | 2026&#8209;12&#8209;01 | [CellGemma：预测细胞对候选治疗的反应以加速癌症研究](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) |
 | 2026&#8209;12&#8209;01 | [Google Antigravity 新增 Scientific Literature 定制化功能：Dataset Curator 与 Citation Checker](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) |
 

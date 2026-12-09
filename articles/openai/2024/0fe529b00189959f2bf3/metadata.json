@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T17:11:42.462Z",
+  "sitemap_lastmod": "2026-12-08T23:56:11.349Z",
   "title": "Rox goes “all in” on OpenAI",
   "published_at": "2024-11-19",
-  "last_attempt_at": "2026-11-13T05:04:18+00:00",
+  "last_attempt_at": "2026-12-09T00:47:08+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/rox",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "e67b22f6f40fc2b4ea3988c2b514b128ecaea704e91f0fa14bf089b8dbce1d26",
-  "word_count": 886,
+  "word_count": 974,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/rox",
-  "last_checked_at": "2026-11-13T05:04:20+00:00",
+  "last_checked_at": "2026-12-09T00:47:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2024/0fe529b00189959f2bf3",
   "feed_published_at": "2024-11-19",
   "classification_input_hash": "eb8d4d668e6b7bf6727e4455f41ed7d260d18586343778efc9d7b7deae7a9c18",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

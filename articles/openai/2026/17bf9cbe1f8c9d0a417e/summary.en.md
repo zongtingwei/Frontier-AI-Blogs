@@ -1,30 +1,30 @@
 ---
 article_id: 17bf9cbe1f8c9d0a417e
-source_content_hash: 844f56b2a6e1091285ff9fd70ce13c96a776431a4ef5c65e8b5c7c8547b3976f
-source_summary_hash: 3ee26b448e425b98080b642ee68e6d928d47e539bf88bf3bfd696492034c63b3
-generated_at: '2026-11-13T10:56:02+00:00'
+source_content_hash: 2eefa64c985e04535823b3bc02743773e78a459cb8f9cadcaa01873c12a82217
+source_summary_hash: 451f4a24cbd1d16e2a3630f606c095063ec990d111dfa3b31b591574ebcea9b5
+generated_at: '2026-12-09T00:50:12+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Because this model is more permissive, we are starting with a limited,
-  iterative deployment
+source_anchor: scaling up our Trusted Access for Cyber (TAC) program to thousands
+  of verified individual defenders
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:17+00:00'
-  input_hash: 278a471d357678cbfc03de1896f126894f5756997c18b9658ca48ce4cec3b89a
+  checked_at: '2026-12-09T00:50:54+00:00'
+  input_hash: ebf3b9fc25d2891c0c80e0fe2f0fc4e1a204cc8d55092ab2a6f4f00d89a17a34
 ---
 
-# Trusted Access for Cyber and GPT-5.4-Cyber: Scaling Trusted Access for Cyber Defense
+# Trusted access for the next era of cyber defense
 
-The article announces an expansion of Trusted Access for Cyber (TAC), opening cybersecurity capabilities to more defenders and teams through identity verification and tiered access. It also introduces GPT-5.4-Cyber, a variant designed to lower refusal boundaries for legitimate security work, supporting binary reverse engineering without source code; at the time it was deployed in a limited way to vetted security vendors, organizations, and researchers. OpenAI also reported that Codex Security had helped fix more than 3,000 critical and high-severity vulnerabilities, arguing that safeguards should scale alongside model capability.
+OpenAI is expanding its Trusted Access for Cyber (TAC) program to thousands of verified individual defenders and hundreds of teams, and releasing GPT-5.4-Cyber, a targeted fine-tuned model that lowers refusal boundaries for legitimate cybersecurity work and adds capabilities such as binary reverse engineering, with limited initial deployment to vetted security vendors, organizations, and researchers. The post describes three principles—democratized access, iterative deployment, and ecosystem resilience—and reports that Codex Security has helped fix over 3,000 critical and high-severity vulnerabilities since launch.
 
 ## Practical use
 
-Provides a reference for security teams to understand tiered model access, identity verification, and defensive workflows, especially when evaluating binary analysis needs and the conditions of restricted deployment.
+Explains OpenAI's cyber defense framework at the time: individuals can apply for TAC via chatgpt.com/cyber identity verification and organizations can submit applications, and it offers a view into how access to more capable models will be progressively expanded for security purposes.
 
 ## Evidence and limitations
 
-The vulnerability-fix count is a company-reported figure, so independent contribution rates or overall risk reduction cannot be inferred from it. The more permissive model requires additional vetting, and scenarios with limited usage visibility such as zero-data-retention may be constrained; future adequacy of safeguards remains an expectation rather than a demonstrated outcome.
+The content is OpenAI's own account; GPT-5.4-Cyber's real-world defense effectiveness and the vulnerability-fix figures are company-reported and not independently verified. Broader access carries misuse risk, and OpenAI has limited visibility when models are used through third-party platforms or with zero data retention (ZDR).
 
 [Source](https://openai.com/index/scaling-trusted-access-for-cyber-defense)

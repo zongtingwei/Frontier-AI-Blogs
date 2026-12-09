@@ -1,0 +1,55 @@
+{
+  "id": "ed1489c8631c87b39cf4",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:38+00:00",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/security/"
+  ],
+  "sitemap_lastmod": "2026-12-09T00:32:09.832Z",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "published_at": "2026-12-08",
+  "aliases": [],
+  "feed_published_at": "2026-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+  "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-08",
+  "content_hash": "357ab238bd1c8942271b028d51ef4432354a676e47ab64c8733bcbdedc6dad29",
+  "word_count": 878,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/vulnerability-response-with-ai",
+  "last_checked_at": "2026-12-09T00:44:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We used Codex to analyze the binaries for both products and independently verified our findings in controlled research environments"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:55+00:00",
+  "content_updated_at": "2026-12-09T00:44:55+00:00",
+  "path": "articles/openai/2026/ed1489c8631c87b39cf4",
+  "classification_input_hash": "b0407ad9a20cbf8ea8a1768f1836d526b4db93c90bd17cd8e827e33d258f4308"
+}

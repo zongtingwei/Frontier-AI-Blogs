@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T00:39:40+00:00",
+  "generated_at": "2026-12-09T00:56:20+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-08T08:17:31+00:00",
-    "finished_at": "2026-12-08T08:20:02+00:00",
+    "started_at": "2026-12-09T00:42:09+00:00",
+    "finished_at": "2026-12-09T00:47:30+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10868,
-    "archived": 10868,
+    "discovered": 10891,
+    "archived": 10891,
     "pending": 0,
-    "new": 1,
-    "updated": 2,
+    "new": 23,
+    "updated": 7,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -42,6 +42,62 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.md",
       "summary_en_path": "articles/openai/2026/991ad48e8559b2fefa9f/README.en.md"
+    },
+    {
+      "id": "ed1489c8631c87b39cf4",
+      "source": "openai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:38+00:00",
+      "content_updated_at": "2026-12-09T00:44:55+00:00",
+      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "content_hash": "357ab238bd1c8942271b028d51ef4432354a676e47ab64c8733bcbdedc6dad29",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/ed1489c8631c87b39cf4",
+      "word_count": 878,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/ed1489c8631c87b39cf4/README.md",
+      "summary_en_path": "articles/openai/2026/ed1489c8631c87b39cf4/README.en.md"
+    },
+    {
+      "id": "6e720a665ec56d087e1e",
+      "source": "openai",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:38+00:00",
+      "content_updated_at": "2026-12-09T00:44:56+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "content_hash": "0bb376345d172d413018e56c2e695077c008898bc0e5a927713924232ca6ab6d",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/6e720a665ec56d087e1e",
+      "word_count": 517,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/startup/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/6e720a665ec56d087e1e/README.md",
+      "summary_en_path": "articles/openai/2026/6e720a665ec56d087e1e/README.en.md"
     },
     {
       "id": "4f74d0be62886077cb1d",
@@ -260,6 +316,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/3e66faa090f5761e701a/README.md",
       "summary_en_path": "articles/openai/2026/3e66faa090f5761e701a/README.en.md"
+    },
+    {
+      "id": "9d9823e93f22dcd61429",
+      "source": "openai",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:38+00:00",
+      "content_updated_at": "2026-12-09T00:44:56+00:00",
+      "canonical_url": "https://openai.com/index/millennium-expands-openai-access",
+      "content_hash": "5b735c0a2769479353e43ccd93bc916ce69857e89b422157bdde6e094e67e6ad",
+      "tags": [],
+      "path": "articles/openai/2026/9d9823e93f22dcd61429",
+      "word_count": 175,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9d9823e93f22dcd61429/README.md",
+      "summary_en_path": "articles/openai/2026/9d9823e93f22dcd61429/README.en.md"
     },
     {
       "id": "cb268dfcb2ffdabc133d",
@@ -1041,89 +1123,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/a7656926765155cf4a82/README.md",
       "summary_en_path": "articles/openai/2026/a7656926765155cf4a82/README.en.md"
-    },
-    {
-      "id": "8145fefb47ff1ca9fa55",
-      "source": "openai",
-      "title": "Hebbia sees improvements in financial research with GPT‑6 Astra",
-      "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:31+00:00",
-      "content_updated_at": "2026-11-21T03:14:15+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/hebbia",
-      "content_hash": "9d847359d05ab64a3331c10274618b9a4469e920bbcc2dc5c5538e0a209e3f39",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/8145fefb47ff1ca9fa55",
-      "word_count": 990,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/8145fefb47ff1ca9fa55/README.md",
-      "summary_en_path": "articles/openai/2026/8145fefb47ff1ca9fa55/README.en.md"
-    },
-    {
-      "id": "7ad44f990f0c53ef2e2a",
-      "source": "openai",
-      "title": "Combatting adversarial distillation",
-      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:31+00:00",
-      "content_updated_at": "2026-11-21T03:14:16+00:00",
-      "canonical_url": "https://openai.com/index/combatting-adversarial-distillation",
-      "content_hash": "4ac6d46a15e9fc86b4613b21a96b1769fc1fd13bbfb48dfd2133882f2dd259d0",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/7ad44f990f0c53ef2e2a",
-      "word_count": 2255,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.md",
-      "summary_en_path": "articles/openai/2026/7ad44f990f0c53ef2e2a/README.en.md"
-    },
-    {
-      "id": "53667231565195567351",
-      "source": "openai-developers",
-      "title": "Time awareness and async input for personal agents",
-      "description": "How to build agents that consider time constraints and keep working while waiting for user input",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:37+00:00",
-      "content_updated_at": "2026-11-21T03:14:16+00:00",
-      "canonical_url": "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents",
-      "content_hash": "dad4f5115422866ec28993fbf25c7b4cbd46714bb8fb9e9fc2aa696db2a8310c",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/53667231565195567351",
-      "word_count": 4284,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/53667231565195567351/README.md",
-      "summary_en_path": "articles/openai/2026/53667231565195567351/README.en.md"
     }
   ],
   "report_candidates": [

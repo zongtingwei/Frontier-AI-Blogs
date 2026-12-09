@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/all.md)
 
-共 6,856 篇中文摘要。
+共 6,863 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 980 |
+| [2026](#2026) | 987 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,13 +33,20 @@
 ## 2026
 
 <details>
-<summary>查看 980 篇博客</summary>
+<summary>查看 987 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 32）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;08 | [用 Gemini Notebook 将笔记转为漫画](../../../articles/google/2026/d2d066f73267555cf048/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) |
+| 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型：图层分离与精确编辑控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 模型上线 Google Flow 平台](../../../articles/google/2026/78a590fe7d646955f279/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) |
+| 2026&#8209;12&#8209;08 | [Gemini 发布 Nano Banana 3 图像模型与新图像编辑体验](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) |
+| 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; 与会议转录扩展至25种语言](../../../articles/google/2026/15df94166faf339a26b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |
+| 2026&#8209;12&#8209;08 | [Google Meet 支持 Logitech Android 会议室硬件发送 1080p 全高清视频](../../../articles/google/2026/03b7bed98a123224bcfb/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html) |
 | 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | 2026&#8209;12&#8209;07 | [Pomelli 新增三项视频功能：照片和视频片段可生成宣传短片](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update) |
 | 2026&#8209;12&#8209;07 | [Google Classroom 分析功能支持查看 SIS 作业成绩](../../../articles/google/2026/3fadcd434b2a6df26a42/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html) |
@@ -54,12 +61,20 @@
 | 2026&#8209;12&#8209;03 | [Google Meet 实时语音翻译升级至 Gemini 4 Live Translate](../../../articles/google/2026/6b3b9577ed92bf8d14d5/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html) |
 | 2026&#8209;12&#8209;03 | [Google Meet Companion mode 远程房间控制功能及管理员预配置设置介绍](../../../articles/google/2026/46f71ee89f53025a18d8/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html) |
 | 2026&#8209;12&#8209;03 | [Google Labs 推出实验性游戏创作画布 Pillowfort](../../../articles/google/2026/45744e479f0b4392f258/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort) |
-| 2026&#8209;12&#8209;03 | [Gemini API 推出对话中途系统指令与工具更新预览](../../../articles/google/2026/4346a676d698d15a2edc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) |
+| 2026&#8209;12&#8209;03 | [Gemini API 推出会话中途系统指令与工具更新（预览）](../../../articles/google/2026/4346a676d698d15a2edc/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) |
 | 2026&#8209;12&#8209;03 | [MedGemma 2 发布：面向医疗 AI 开发者的开源模型](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) |
 | 2026&#8209;12&#8209;03 | [谷歌等公司支持美国政府后量子密码迁移指引](../../../articles/google/2026/29abd12de52c35a882b2/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement) |
 | 2026&#8209;12&#8209;02 | [谷歌宣布在佐治亚州哥伦比亚县投资170亿美元建设数据中心园区](../../../articles/google/2026/e97a78d5cce1946162fa/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（26–32 / 32）</strong> · 7 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;02 | [Google 展示 14 个开发者用 Gemini 4 系列模型构建的项目](../../../articles/google/2026/d75d27e44fe63040f902/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) |
-| 2026&#8209;12&#8209;02 | [Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 实时语音模型](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) |
+| 2026&#8209;12&#8209;02 | [Gemini 4 Live 与 Gemini 4 Live Translate 发布：更低延迟的实时语音对话与翻译](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) |
 | 2026&#8209;12&#8209;02 | [Google Sheets 散点图新增直线与平滑线类型及 Excel 导入保留](../../../articles/google/2026/4fb77ff40f5807d880ff/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html) |
 | 2026&#8209;12&#8209;02 | [Google Meet 网页版推出合并的 Capturing 会议捕获徽标](../../../articles/google/2026/25f4cda964e0c8988b32/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html) |
 | 2026&#8209;12&#8209;01 | [CellGemma：预测细胞对候选治疗的反应以加速癌症研究](../../../articles/google/2026/aefb1c9234289f7ff7c5/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma) |

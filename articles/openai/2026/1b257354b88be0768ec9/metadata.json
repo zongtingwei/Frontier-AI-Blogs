@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-13T20:19:30.483Z",
+  "sitemap_lastmod": "2026-12-08T22:39:17.079Z",
   "title": "Scaling Codex to enterprises worldwide",
   "published_at": "2026-04-21",
-  "last_attempt_at": "2026-11-16T08:40:43+00:00",
+  "last_attempt_at": "2026-12-09T00:46:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "d15182f4f3d230adf7e8ecfb7194d43ced288347f2357f40b4d236326892515b",
-  "word_count": 528,
+  "word_count": 562,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide",
-  "last_checked_at": "2026-11-16T08:40:46+00:00",
+  "last_checked_at": "2026-12-09T00:46:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -1,0 +1,50 @@
+{
+  "id": "6d1c9701f922fad143d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:43:03+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "sitemap_lastmod": "2026-12-08",
+  "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+  "published_at": "2026-12-08",
+  "aliases": [],
+  "feed_published_at": "2026-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "modified_at": "2026-12-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+  "description": "Google introduces Nano Banana 3 to Gemini with custom styles and precision image editing tools. See what's new.",
+  "author": {
+    "@type": "Person",
+    "name": "Kate Trono"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-12-08",
+  "content_hash": "d5ee016a5e17c8e07ebfbbd558118e0b8ec58abf1f481636c88212d7815fdade",
+  "word_count": 734,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+  "last_checked_at": "2026-12-09T00:44:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the release of our best image model yet, Nano Banana 3, built to help you bring ideas to life and put precision editing right at your fingertips"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:57+00:00",
+  "content_updated_at": "2026-12-09T00:44:57+00:00",
+  "path": "articles/google/2026/6d1c9701f922fad143d0",
+  "classification_input_hash": "4351679001ea5baa8a18b6d9ee20a1b40af02b2a86d1fb196f9e92b6ab9f89e9"
+}

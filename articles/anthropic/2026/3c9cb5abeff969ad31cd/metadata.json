@@ -1,0 +1,46 @@
+{
+  "id": "3c9cb5abeff969ad31cd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:49+00:00",
+  "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Claude Tag is now generally available in Slack",
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:56+00:00",
+  "published_at": "2026-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+  "description": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e766b952b815a687d2b078499349ff9def0b6b6ac87798e06a915d7c8f3ab842",
+  "word_count": 1167,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+  "last_checked_at": "2026-12-09T00:44:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it.",
+    "productivity": "Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:59+00:00",
+  "content_updated_at": "2026-12-09T00:44:59+00:00",
+  "path": "articles/anthropic/2026/3c9cb5abeff969ad31cd",
+  "classification_input_hash": "e832888259c0b3770b53edfc8ff6b98cd8f4e5e060e47bbcff66fb69440883be"
+}

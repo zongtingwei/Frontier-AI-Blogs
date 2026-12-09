@@ -54,7 +54,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;21 | [OpenAI 介绍跨服务商一致安全标准与使用政策更新](../../../articles/openai/2026/3f1a11956436b1673800/README.md) | [↗](https://openai.com/index/broad-access-through-consistent-standards) |
-| 2026&#8209;10&#8209;05 | [OpenAI 应对 EU AI Act 的文本溯源与 textGrain 水印方案](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) | [↗](https://openai.com/index/eu-text-provenance) |
+| 2026&#8209;10&#8209;05 | [OpenAI 应对欧盟 AI 法案的文本水印方案 textGrain](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) | [↗](https://openai.com/index/eu-text-provenance) |
 
 </details>
 

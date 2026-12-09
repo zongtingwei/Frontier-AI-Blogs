@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/engineering/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:34:05.644Z",
+  "sitemap_lastmod": "2026-12-08T22:39:16.398Z",
   "title": "Speeding up agentic workflows with WebSockets in the Responses API",
   "published_at": "2026-04-22",
-  "last_attempt_at": "2026-11-13T05:09:30+00:00",
+  "last_attempt_at": "2026-12-09T00:46:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "cea07e212c6447b1deff71d2929c2ead6687982cb30c0b5baf253f5d3e22abde",
-  "word_count": 1484,
+  "word_count": 1631,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
-  "last_checked_at": "2026-11-13T05:09:32+00:00",
+  "last_checked_at": "2026-12-09T00:46:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/8f555fe918e1ef562b9b",
   "feed_published_at": "2026-04-22",
   "classification_input_hash": "43abca149ae76ec40ac0c1cdecb0e48df41e481e4fa62df8f4aa4076be8cb132",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

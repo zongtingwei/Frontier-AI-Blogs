@@ -1,0 +1,56 @@
+{
+  "id": "407ecc61b0307a0a6098",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:49+00:00",
+  "url": "https://claude.com/resources/articles/workload-authorization-grant",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Workload Authorization Grant: an open standard for secure agent access",
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:56+00:00",
+  "published_at": "2026-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/workload-authorization-grant",
+  "description": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.",
+  "author": null,
+  "resources": [
+    "https://github.com/modelcontextprotocol/ext-auth/blob/main/specification/experimental/workload-identity-federation.mdx",
+    "https://github.com/pcarleton/draft-carleton-workload-authz-grant"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/modelcontextprotocol/ext-auth/blob/main/specification/experimental/workload-identity-federation.mdx",
+      "label": "protocol extension"
+    },
+    {
+      "url": "https://github.com/pcarleton/draft-carleton-workload-authz-grant",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en",
+  "content_hash": "42aca60b8514b4743a5aec29674fa9b5c3a1f1abaeb488a3278beaf00f91b43e",
+  "word_count": 734,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/workload-authorization-grant",
+  "last_checked_at": "2026-12-09T00:44:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:59+00:00",
+  "content_updated_at": "2026-12-09T00:44:59+00:00",
+  "path": "articles/anthropic/2026/407ecc61b0307a0a6098",
+  "classification_input_hash": "1d93c9a33c8993b3778ec1a5b1111b38e93b974a33eda828ccad8ac9338debb7"
+}

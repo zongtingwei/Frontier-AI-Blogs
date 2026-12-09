@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-02",
+  "sitemap_lastmod": "2026-12-08",
   "aliases": [],
-  "last_attempt_at": "2026-12-08T00:38:50+00:00",
+  "last_attempt_at": "2026-12-09T00:45:02+00:00",
   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
   "published_at": "2026-12-02",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-02",
+  "modified_at": "2026-12-08",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
   "description": "Gemini 4 Live and Gemini 4 Live Translate offer faster, natural audio",
   "author": {
@@ -46,12 +46,12 @@
     }
   ],
   "language": "en-us",
-  "content_hash": "1027c2044a170b7999fab3970c9c6c25bb03371ca518bd1fb49f8c3783477faf",
+  "content_hash": "ebccb518d261e436ca08869af28de13d1626d1ed6ab3f1c78ec366c9b654c017",
   "word_count": 2543,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-  "last_checked_at": "2026-12-08T00:38:53+00:00",
+  "last_checked_at": "2026-12-09T00:45:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -59,11 +59,11 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning"
+    "llm": "Gemini 4 Live: Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-02T18:23:00+00:00",
-  "content_updated_at": "2026-12-03T01:48:01+00:00",
+  "content_updated_at": "2026-12-09T00:45:04+00:00",
   "path": "articles/google/2026/8914fd3ef0b5b92c8744",
-  "classification_input_hash": "be2669e522fd8d15ce66624dc329b9f21b0034a70f78a96ba2d467d3be391229"
+  "classification_input_hash": "a81588ea03dceae0071fcdd967aef0ef54b1d14b34b5ddfb404e3817d9153e4d"
 }

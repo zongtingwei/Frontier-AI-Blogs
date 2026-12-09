@@ -1,0 +1,57 @@
+{
+  "id": "6a0d7f925498f5a449e6",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:51+00:00",
+  "url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-08",
+  "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "published_at": "2026-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+  "description": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+  "author": {
+    "@type": "Person",
+    "name": "Mohamed Hegazy"
+  },
+  "resources": [
+    "https://fion.ac/jellyfish.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://fion.ac/jellyfish.pdf",
+      "label": "Harvard study of 655 firms"
+    }
+  ],
+  "language": "en",
+  "content_hash": "d3986576a736d6c7f598c9cf7e55f2c09435d484270013620f4f0ff04970da99",
+  "word_count": 3044,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+  "last_checked_at": "2026-12-09T00:44:55+00:00",
+  "last_error": null,
+  "etag": "W/\"9cfb54dd1fac4da9ac4281158c1f6f69\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "By the end of September, Code Review was catching close to 80% of the real incidents in our eval.",
+    "productivity": "Having humans look at every change was not sustainable. But we also did not feel that we were ready to have no humans look at the code at all."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:55+00:00",
+  "content_updated_at": "2026-12-09T00:44:55+00:00",
+  "path": "articles/anthropic/2026/6a0d7f925498f5a449e6",
+  "classification_input_hash": "e01844f40124faf603e5caacf82bb517a2baf6e67d279a53699a8fdf59da3c77"
+}

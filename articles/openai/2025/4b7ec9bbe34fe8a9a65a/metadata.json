@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:30:30.575Z",
+  "sitemap_lastmod": "2026-12-08T23:55:41.409Z",
   "title": "Doppel’s AI defense system stops attacks before they spread",
   "published_at": "2025-10-28",
-  "last_attempt_at": "2026-11-13T05:06:49+00:00",
+  "last_attempt_at": "2026-12-09T00:46:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/doppel",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "d6d73a0ee5c135b42fb028a563deae825776cbe053f89a875bdadda84015505a",
-  "word_count": 1122,
+  "word_count": 1217,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/doppel",
-  "last_checked_at": "2026-11-13T05:06:51+00:00",
+  "last_checked_at": "2026-12-09T00:47:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2025/4b7ec9bbe34fe8a9a65a",
   "feed_published_at": "2025-10-28",
   "classification_input_hash": "36a10d9e5d7bc60bacc47348b83ff4dce79c3da414dd1bb7c7275278f1c10835",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-10-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -1,0 +1,9 @@
+# Claude Tag in Slack is now generally available
+
+Source: https://claude.com/changelog/claude-tag-in-slack-is-generally-available
+
+Claude Tag in Slack is now generally available after its public beta. Once a Claude organization Owner sets it up, people in a Slack channel Claude has been added to can tag Claude into a problem and hand it work.
+
+Tag `@Claude` on a request in a thread, and Claude posts a checklist there, keeps it updated, and shares the result in the thread.
+
+Available on Team and Enterprise plans.

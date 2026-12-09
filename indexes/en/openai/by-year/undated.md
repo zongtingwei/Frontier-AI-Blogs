@@ -4,14 +4,14 @@
 
 [OpenAI blogs](../README.md) · [Browse by year](README.md) · [Chinese index](../../../zh/openai/by-year/undated.md)
 
-**42 blog posts** · English summaries and archived originals
+**43 blog posts** · English summaries and archived originals
 
 | Topic | Blog posts |
 | :--- | ---: |
 | [🧠 LLM research & capabilities](#llm) | 10 |
 | [💼 Work & productivity](#productivity) | 28 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 2 |
-| [📁 Other blog posts](#other) | 6 |
+| [📁 Other blog posts](#other) | 7 |
 
 Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
@@ -116,10 +116,11 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated</strong> · 6 blog posts</summary>
+<summary><strong>Undated</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| — | [The Deployment Gap](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.en.md) | [↗](https://openai.com/business/learn/the-deployment-gap) | [Chinese](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.md) |
 | — | [Download the ChatGPT Work guide for sales teams](../../../../articles/openai/undated/b298d65b5916bc33a593/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams) | [Chinese](../../../../articles/openai/undated/b298d65b5916bc33a593/README.md) |
 | — | [Download the Gartner ® Magic Quadrant™ for Enterprise AI Assistants](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) | [Chinese](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) |
 | — | [Get access to OpenAI on AWS](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) | [Chinese](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) |

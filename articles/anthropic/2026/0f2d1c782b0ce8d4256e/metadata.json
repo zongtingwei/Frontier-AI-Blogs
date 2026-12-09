@@ -1,0 +1,77 @@
+{
+  "id": "0f2d1c782b0ce8d4256e",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:47+00:00",
+  "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-08T19:53:10.318Z",
+  "title": "A new dwarf planet, hidden in public data",
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "published_at": "2026-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-08",
+  "canonical_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+  "description": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1501.00941",
+    "https://arxiv.org/abs/2610.38693",
+    "https://arxiv.org/abs/2610.40106",
+    "https://arxiv.org/abs/2611.18452"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2610.40106",
+      "label": "Han et al., 2026a"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.40106",
+      "label": "https://arxiv.org/abs/2610.40106"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.18452",
+      "label": "Han et al., 2026b"
+    },
+    {
+      "url": "https://arxiv.org/abs/1501.00941",
+      "label": "Brown et al.’s survey of the outer solar system"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.38693",
+      "label": "Holman et al., 2026"
+    }
+  ],
+  "language": "en",
+  "content_hash": "b88f9900ccffb601419bb1cf173fe8906ee08105e9ef326f850308aa4d22f930",
+  "word_count": 2071,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+  "last_checked_at": "2026-12-09T00:44:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude began by writing its own shift and stack software.",
+    "productivity": "By directing Claude at this data, I recently found a bright new dwarf planet candidate."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:55+00:00",
+  "content_updated_at": "2026-12-09T00:44:55+00:00",
+  "path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e",
+  "classification_input_hash": "76ebb5b46ec5dd8dee281045a7af830c553fd6c090291cb408cfe9901cda8d6e"
+}

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-18T19:25:20.265Z",
+  "sitemap_lastmod": "2026-12-08T23:47:24.365Z",
   "title": "Keeping your data safe when an AI agent clicks a link",
   "published_at": "2026-01-28",
-  "last_attempt_at": "2026-11-19T03:43:07+00:00",
+  "last_attempt_at": "2026-12-09T00:46:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-agent-link-safety",
@@ -24,25 +24,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "4cb0a44cb2252e564c8be0e1936f83100648c563e7db9340d4bac8403306da4c",
-  "word_count": 1083,
+  "content_hash": "1a57a69f11aec6e0872a2d45b66567f20a4a7d8e72a8fa283c31f02f2d05caf0",
+  "word_count": 1094,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "This post explains one specific class of attacks we defend against: URL-based data exfiltration"
+    "llm": "attackers can use **prompt injection** techniques: they place instructions in web content that try to override what the model should do"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-agent-link-safety",
-  "last_checked_at": "2026-11-19T03:43:12+00:00",
+  "last_checked_at": "2026-12-09T00:46:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:13+00:00",
-  "content_updated_at": "2026-11-13T05:04:13+00:00",
+  "content_updated_at": "2026-12-09T00:46:56+00:00",
   "path": "articles/openai/2026/0d2abbb0fa62c3530109",
   "feed_published_at": "2026-01-28",
-  "classification_input_hash": "69967e3f546598612387b50b77a363a492e625efb7e031815ea55554ddcf4261",
   "resource_links": [
     {
       "url": "http://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf",
@@ -56,5 +55,6 @@
   "page_published_at": "2026-01-28",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "0026e0b25b88bcb7784aabaae42cb290599e682036020434ceef895bcbf15eec"
 }

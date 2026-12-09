@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:40:31.085Z",
+  "sitemap_lastmod": "2026-12-08T23:55:40.967Z",
   "title": "Pollo AI turns creative ideas into campaigns with OpenAI",
   "published_at": "2026-10-08",
-  "last_attempt_at": "2026-11-13T05:09:06+00:00",
+  "last_attempt_at": "2026-12-09T00:45:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/pollo-ai",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "07a9854d333e6cd008c0a472959c3b4c55977fe2056b21404297d04588f03e11",
-  "word_count": 958,
+  "word_count": 1069,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/pollo-ai",
-  "last_checked_at": "2026-11-13T05:09:08+00:00",
+  "last_checked_at": "2026-12-09T00:45:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/855092fba1df7e8a668b",
   "feed_published_at": "2026-10-08",
   "classification_input_hash": "193abd93345d2db9d42a9df19d70f29f51eeade62fefa51053c04a166ceb010d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-08",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

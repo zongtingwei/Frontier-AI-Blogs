@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/engineering/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:50.795Z",
+  "sitemap_lastmod": "2026-12-08T22:39:37.140Z",
   "title": "Unrolling the Codex agent loop",
   "published_at": "2026-01-23",
-  "last_attempt_at": "2026-11-13T05:15:51+00:00",
+  "last_attempt_at": "2026-12-09T00:46:51+00:00",
   "last_error": null,
   "path": "articles/openai/2026/ae10eb4597fe2dea3b83",
   "feed_published_at": "2026-01-23",
@@ -53,7 +53,7 @@
   "language": "en-US",
   "page_published_at": "2026-01-23",
   "content_hash": "7fdc985d96457fac3505b2cd1a180adfb154b7e3a04feb5e754496458c43fd81",
-  "word_count": 3017,
+  "word_count": 3746,
   "tags": [
     "llm",
     "productivity"
@@ -66,11 +66,121 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/unrolling-the-codex-agent-loop",
-  "last_checked_at": "2026-11-13T05:15:54+00:00",
+  "last_checked_at": "2026-12-09T00:46:57+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:54+00:00",
   "content_updated_at": "2026-11-13T05:15:54+00:00",
   "classification_input_hash": "3db67be7146fa1613ebede72f6d5a67fe6680be69e1b25aa0ca4ce8835b7bc96",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/codex",
+      "label": "https://github.com/openai/codex ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/d886a8646cb8d3671c3029d08ae8f13fa6536899/codex-rs/core/src/model_provider_info.rs#L141",
+      "label": "When using ChatGPT login ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/d886a8646cb8d3671c3029d08ae8f13fa6536899/codex-rs/core/src/model_provider_info.rs#L143",
+      "label": "When using API-key authentication ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/8798",
+      "label": "ollama 0.13.4+ ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/338f2d634b2360ef3c899cac7e61a22c6b49c94f/codex-rs/core/src/config/mod.rs#L1474-L1483",
+      "label": "model_instructions_file ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/338f2d634b2360ef3c899cac7e61a22c6b49c94f/codex-rs/core/src/codex.rs#L279-L288",
+      "label": "the base_instructions associated with a model ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/e958d0337e98f6398771917867d7de689dab3b7a/codex-rs/core/gpt-5.2-codex_prompt.md",
+      "label": "gpt-5.2-codex_prompt.md ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/tools/spec.rs#L278-L340",
+      "label": "default shell tool"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/tools/handlers/plan.rs#L20-L60",
+      "label": "built-in plan tool"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/codex.rs#L1387-L1415",
+      "label": "inserts the following items ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/1fc72c647fd52e3e73d4309c3b568d4d5fe012b5/codex-rs/protocol/src/prompts/permissions/sandbox_mode/workspace_write.md",
+      "label": "workspace_write.md ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/1fc72c647fd52e3e73d4309c3b568d4d5fe012b5/codex-rs/protocol/src/prompts/permissions/approval_policy/on_request.md",
+      "label": "on_request.md ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/project_doc.rs#L37-L42",
+      "label": "aggregated across multiple sources ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/skills/model.rs#L6-L13",
+      "label": "skill metadata ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/skills/render.rs#L20",
+      "label": "how to use skills ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/environment_context.rs#L51-L71",
+      "label": "specifies the current working directory and the user’s shell ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/2a68b74b9bf16b64e285495c1b149d7d6ac8bdf4/codex-rs/codex-api/src/sse/responses.rs#L334-L342",
+      "label": "consumes the stream of events ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/642",
+      "label": "#642 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/1641",
+      "label": "#1641 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/2611",
+      "label": "bug where we failed to enumerate the tools in a consistent order ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/codex.rs#L1037-L1057",
+      "label": "insert ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/codex.rs#L1017-L1035",
+      "label": "insert ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/1527",
+      "label": "implementation of compaction ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/e2c994e32a31415e87070bef28ed698968d2e549/SUMMARY.md",
+      "label": "summarization ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/e2c994e32a31415e87070bef28ed698968d2e549/codex-rs/core/src/codex.rs#L1424",
+      "label": "as the new input ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/99f47d6e9a3546c14c43af99c7a58fa6bd130548/codex-rs/core/src/codex.rs#L2558-L2560",
+      "label": "auto_compact_limit ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

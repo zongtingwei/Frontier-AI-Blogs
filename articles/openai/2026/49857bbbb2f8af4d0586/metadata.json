@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/learn-openai-on-openai/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:34:13.357Z",
+  "sitemap_lastmod": "2026-12-08T22:39:22.600Z",
   "title": "How Codex became a collaborator for OpenAI’s creative team",
   "published_at": "2026-07-16",
-  "last_attempt_at": "2026-11-13T05:06:43+00:00",
+  "last_attempt_at": "2026-12-09T00:46:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/codex-collaborator-creative-team",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "293d165b7749694925b7eea8cfc0b29f766705cc3a1490bda960c51cc6ccbd03",
-  "word_count": 832,
+  "word_count": 955,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-collaborator-creative-team",
-  "last_checked_at": "2026-11-13T05:06:45+00:00",
+  "last_checked_at": "2026-12-09T00:46:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/49857bbbb2f8af4d0586",
   "feed_published_at": "2026-07-16",
   "classification_input_hash": "5a2f63ce02e0d2c3716012e0bfeb151dcb98e6db98ad08d1ca0efe9d311694f3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-07-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

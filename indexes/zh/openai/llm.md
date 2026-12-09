@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 836 篇中文摘要。
+共 838 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 365 |
+| [2026](#2026) | 367 |
 | [2025](#2025) | 188 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,13 +24,15 @@
 ## 2026
 
 <details>
-<summary>查看 365 篇博客</summary>
+<summary>查看 367 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 7 篇</summary>
+<summary><strong>2026-12</strong> · 9 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;08 | [OpenAI 用 Codex 协助协调严重漏洞响应](../../../articles/openai/2026/ed1489c8631c87b39cf4/README.md) | [↗](https://openai.com/index/vulnerability-response-with-ai) |
+| 2026&#8209;12&#8209;08 | [Perplexity 使用 Codex 与 Daybreak 构建并保障 AI 搜索](../../../articles/openai/2026/6e720a665ec56d087e1e/README.md) | [↗](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) |
 | 2026&#8209;12&#8209;05 | [OpenAI 与 Anthropic 就密码学弱点发现及迁移计划发表联合声明](../../../articles/openai/2026/4f74d0be62886077cb1d/README.md) | [↗](https://openai.com/index/joint-statement-recent-advances-cryptography) |
 | 2026&#8209;12&#8209;04 | [Sierra 用 Codex 搭建内部 AI 平台 Pinecone 的客户案例](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
 | 2026&#8209;12&#8209;03 | [OpenAI 介绍对齐测量的三类方法](../../../articles/openai/2026/945434b71ed25cba0649/README.md) | [↗](https://openai.com/index/how-we-measure-alignment) |
@@ -79,7 +81,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 更新：计算机使用代理、临床搜索与插件生态](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
+| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 更新：计算机使用智能体、临床搜索与医疗插件生态](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
 | 2026&#8209;11&#8209;16 | [OpenAI 介绍面向医疗团队的计算机使用智能体及评测结果](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) |
 | 2026&#8209;11&#8209;15 | [借助 GPT‑6 Astra 探索标准模型的非微扰格点定义](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md) | [↗](https://openai.com/index/step-toward-defining-the-standard-model) |
 | 2026&#8209;11&#8209;13 | [Shield 用 GPT-6 Astra 让 AI 代理接管老旧门户操作](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) | [↗](https://openai.com/business/customer-stories/shield) |
@@ -170,7 +172,7 @@
 | 2026&#8209;10&#8209;06 | [与 Ironclad 合作推进 AI 的计算机操作能力](../../../articles/openai/2026/f57eff9c23a4454b476b/README.md) | [↗](https://openai.com/index/advancing-computer-use-with-ironclad) |
 | 2026&#8209;10&#8209;06 | [Jump Trading 如何用 ChatGPT 扩大量化研究](../../../articles/openai/2026/ebb413cc5359756bf923/README.md) | [↗](https://openai.com/index/jump-trading) |
 | 2026&#8209;10&#8209;06 | [分享 AI 在数学领域的研究进展](../../../articles/openai/2026/00427e47df5ef3064509/README.md) | [↗](https://openai.com/index/sharing-ai-progress-in-mathematics) |
-| 2026&#8209;10&#8209;05 | [OpenAI 应对 EU AI Act 的文本溯源与 textGrain 水印方案](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) | [↗](https://openai.com/index/eu-text-provenance) |
+| 2026&#8209;10&#8209;05 | [OpenAI 应对欧盟 AI 法案的文本水印方案 textGrain](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) | [↗](https://openai.com/index/eu-text-provenance) |
 | 2026&#8209;10&#8209;02 | [GPT‑6 系列模型实用指南](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) |
 | 2026&#8209;10&#8209;02 | [Chatham 借助 OpenAI 扩展资本市场专业服务能力](../../../articles/openai/2026/882596cbc7639eb42bf2/README.md) | [↗](https://openai.com/index/chatham-financial) |
 
@@ -423,7 +425,7 @@
 | 2026&#8209;04&#8209;16 | [Codex 扩展至更多工作：电脑操作、插件、记忆与自动化](../../../articles/openai/2026/20e34cbfb714919ccbb0/README.md) | [↗](https://openai.com/index/codex-for-almost-everything) |
 | 2026&#8209;04&#8209;16 | [面向生命科学研究的 GPT‑Rosalind 发布介绍](../../../articles/openai/2026/078f0d540d88f110b4f1/README.md) | [↗](https://openai.com/index/introducing-gpt-rosalind) |
 | 2026&#8209;04&#8209;15 | [Agents SDK 新进展：原生沙箱与长任务执行基础设施](../../../articles/openai/2026/1ecdad90bfb46efdc460/README.md) | [↗](https://openai.com/index/the-next-evolution-of-the-agents-sdk) |
-| 2026&#8209;04&#8209;14 | [扩展网络防御可信访问：TAC 与 GPT‑5.4‑Cyber](../../../articles/openai/2026/17bf9cbe1f8c9d0a417e/README.md) | [↗](https://openai.com/index/scaling-trusted-access-for-cyber-defense) |
+| 2026&#8209;04&#8209;14 | [OpenAI 扩大 Trusted Access for Cyber 网络防御计划并推出 GPT-5.4-Cyber](../../../articles/openai/2026/17bf9cbe1f8c9d0a417e/README.md) | [↗](https://openai.com/index/scaling-trusted-access-for-cyber-defense) |
 | 2026&#8209;04&#8209;13 | [OpenAI 与 Cloudflare Agent Cloud 支持企业代理工作流](../../../articles/openai/2026/4586c5f3db353f7d037e/README.md) | [↗](https://openai.com/index/cloudflare-openai-agent-cloud) |
 | 2026&#8209;04&#8209;10 | [AI 基础：模型、训练阶段与工具选择](../../../articles/openai/2026/fe5fe461dbdbdc9318c8/README.md) | [↗](https://openai.com/academy/what-is-ai) |
 | 2026&#8209;04&#8209;10 | [提示编写：明确目标、上下文、输出与边界](../../../articles/openai/2026/f01dd809dd4b1b5f3e70/README.md) | [↗](https://learn.chatgpt.com/docs/prompting) |
@@ -545,7 +547,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;01&#8209;29 | [揭秘 OpenAI 自建的内部数据智能体](../../../articles/openai/2026/fa5410010e0ab5accf84/README.md) | [↗](https://openai.com/index/inside-our-in-house-data-agent) |
 | 2026&#8209;01&#8209;29 | [OpenAI 宣布从 ChatGPT 退役 GPT‑4o 等旧模型](../../../articles/openai/2026/54ada6137f6932008291/README.md) | [↗](https://openai.com/index/retiring-gpt-4o-and-older-models) |
-| 2026&#8209;01&#8209;28 | [AI 智能体打开链接时如何防止 URL 泄露数据](../../../articles/openai/2026/0d2abbb0fa62c3530109/README.md) | [↗](https://openai.com/index/ai-agent-link-safety) |
+| 2026&#8209;01&#8209;28 | [OpenAI 介绍防范 AI 代理点击链接导致的 URL 数据外泄](../../../articles/openai/2026/0d2abbb0fa62c3530109/README.md) | [↗](https://openai.com/index/ai-agent-link-safety) |
 | 2026&#8209;01&#8209;27 | [TRUSTBANK 用 AI 智能体个性化推荐故乡纳税回礼](../../../articles/openai/2026/df8617fa40e90e400498/README.md) | [↗](https://openai.com/index/trustbank) |
 | 2026&#8209;01&#8209;27 | [介绍 Prism：AI 科研写作与协作工作区](../../../articles/openai/2026/b3951aad48c9c2d6f497/README.md) | [↗](https://openai.com/index/introducing-prism) |
 | 2026&#8209;01&#8209;23 | [拆解 Codex 的智能体循环](../../../articles/openai/2026/ae10eb4597fe2dea3b83/README.md) | [↗](https://openai.com/index/unrolling-the-codex-agent-loop) |

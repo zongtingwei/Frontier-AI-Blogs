@@ -1,0 +1,47 @@
+{
+  "id": "15df94166faf339a26b1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:44:03+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "“Take notes for me” and meeting transcripts in Google Meet expand to 25 languages",
+  "published_at": "2026-12-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8804981678523778848",
+  "aliases": [],
+  "feed_published_at": "2026-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-08",
+  "content_hash": "579e046e837aff17114ab460a1adc95357153ba5f171f644368643d62b932cc2",
+  "word_count": 866,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+  "last_checked_at": "2026-12-09T00:44:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "participants can stay fully engaged in the discussion instead of taking manual notes, and receive structured summaries, action items, and searchable transcripts afterward"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:54+00:00",
+  "content_updated_at": "2026-12-09T00:44:54+00:00",
+  "path": "articles/google/2026/15df94166faf339a26b1",
+  "classification_input_hash": "a017a30c7529813f63ba38fec587df0e7ad0efd2613c2d2b3d710b151e150026"
+}

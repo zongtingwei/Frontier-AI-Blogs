@@ -1,30 +1,30 @@
 ---
 article_id: 21e886491b30cfff0403
-source_content_hash: eca897a390ff532a2557d11f4d98ddaadff04094e0202b6ea70d6e97fa75610c
-source_summary_hash: 8d52abf4211fa25298f9fba3f673a6ef21b2222524fffec2345bd8104e1fccb1
-generated_at: '2026-11-25T00:48:28+00:00'
+source_content_hash: 5f293a82f54cc765ca9ccbe5d4761863ca8b98dfd012bb90a1542e5afbd9d107
+source_summary_hash: ae2a45844fbefa1268275232500e516aa58eab896721c77bdc9f4e6822f7771e
+generated_at: '2026-12-09T00:50:09+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It earned a length-adjusted score of 74.4%, 6.3 percentage points ahead
-  of the highest-scoring non-OpenAI system
+source_anchor: Astra with the healthcare configuration scored higher than Claude Fable
+  5.2 with web search at less than half the API cost
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-25T00:48:29+00:00'
-  input_hash: 2db61f7eb538f9c9b69a0f258a0da1da35d26e8c500aee92021cc853d767a58a
+  checked_at: '2026-12-09T00:50:54+00:00'
+  input_hash: ac6a4be5b13106c5594df77c88685cc46340e2a06b6678f7114597f42cbf68b5
 ---
 
 # More ways to move care forward with ChatGPT for Healthcare
 
-The blog announces three updates to ChatGPT for Healthcare. A computer-use agent can perform multi-step workflows across existing medical software (e.g., processing referrals and moving documents between systems), with access controls and audit logs. Trusted clinical search improves finding, evaluating, and citing medical evidence, and in over 1,300 blinded physician reviews the updated version scored higher on all eight dimensions including factual correctness and safety. The Responses API adds medical model configurations including GPT-6.2 Astra and GPT-6.2 Sol; Astra ranked first on HealthBench Professional (525 physician-written tasks) with a length-adjusted score of 74.4%, averaging 23-second responses at $1.37 per API response. More than 20 healthcare plugins were also added, with examples covering appointment confirmation, insurance eligibility checks, and post-discharge follow-up.
+OpenAI announced three updates to ChatGPT for Healthcare: computer-use agents that read screens, click, and type across existing medical software to complete multi-step tasks (with partners including Abridge, Ambience, Cigna Healthcare, and CVS Health); improved trusted clinical search and a healthcare model configuration via the Responses API; and over 20 new medical plugins for tasks like record review, insurance eligibility checks, and referral management.
 
 ## Practical use
 
-Helps healthcare teams understand how to integrate EHR, hospital policy, and payer system information on one platform; developers can use the medical model configurations' benchmark scores, response speed, and cost data for selection; sample prompts show concrete multi-plugin combinations for care coordination and referral management.
+Shows how care teams can use agents across EHR, scheduling, and payer systems for referrals, documentation, and administrative workflows; developers can reference HealthBench Professional benchmark data and the Responses API configuration; teams can review workflow examples for specific plugin combinations (appointment confirmation, discharge follow-up, MRI cost comparison). The post reports GPT-6.2 Astra ranked first on HealthBench Professional at 74.4%, with ~23-second average response time and $1.37 per request versus $2.90 for Claude Fable 5.2.
 
 ## Evidence and limitations
 
-Evaluation results come from OpenAI-reported benchmarks and blinded reviews; HealthBench Professional measures question answering and document drafting, which does not equate to improved clinical outcomes. Benchmarks were run at maximum reasoning settings, so real-world deployment results may differ; HIPAA-compliant workflows require a BAA and corresponding security settings, content is not used for model training, and plugin availability is as described in the blog at that time.
+All performance figures and rankings are OpenAI's self-reported benchmark results, not validated clinical outcomes; deployment must meet HIPAA compliance including a signed BAA, security and retention settings, and controls for human-review steps. No independent third-party verification is provided.
 
 [Source](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)

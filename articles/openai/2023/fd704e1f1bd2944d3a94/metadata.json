@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T17:27:00.656Z",
+  "sitemap_lastmod": "2026-12-08T23:55:52.983Z",
   "title": "Viable",
   "published_at": "2023-07-07",
-  "last_attempt_at": "2026-11-13T05:13:45+00:00",
+  "last_attempt_at": "2026-12-09T00:47:14+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/viable",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "98df3fdf3ff94c793321d673c82b6bb6377d139d563b72f3f9e6ce55794235fd",
-  "word_count": 662,
+  "word_count": 813,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/viable",
-  "last_checked_at": "2026-11-13T05:13:48+00:00",
+  "last_checked_at": "2026-12-09T00:47:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2023/fd704e1f1bd2944d3a94",
   "feed_published_at": "2023-07-07",
   "classification_input_hash": "e4c07ac6edd222b648983793ba998adc5fe8e1e8fea9c7c553d3035b497e0659",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

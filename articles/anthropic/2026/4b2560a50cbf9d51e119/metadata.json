@@ -1,0 +1,43 @@
+{
+  "id": "4b2560a50cbf9d51e119",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:49+00:00",
+  "url": "https://claude.com/changelog/claude-tag-group-dms",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:56+00:00",
+  "title": "Claude Tag now works in group DMs",
+  "published_at": "2026-10-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-tag-group-dms",
+  "description": "You can now add Claude to a Slack group DM and share a task with a few people without creating a channel.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "31518f33fe770e81397d58ccbf130c96f415d7c17158b30b19037b10b7497dde",
+  "word_count": 100,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-tag-group-dms",
+  "last_checked_at": "2026-12-09T00:44:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a few people can share a task with Claude without creating a channel"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:58+00:00",
+  "content_updated_at": "2026-12-09T00:44:58+00:00",
+  "path": "articles/anthropic/2026/4b2560a50cbf9d51e119",
+  "classification_input_hash": "a9054a19afe24d3b9ecb645257281e5b7a947026ab1b211a3b20ac804be26476"
+}

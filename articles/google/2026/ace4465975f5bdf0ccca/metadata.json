@@ -1,0 +1,49 @@
+{
+  "id": "ace4465975f5bdf0ccca",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:44:03+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration",
+  "published_at": "2026-12-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1126775149073708228",
+  "aliases": [],
+  "feed_published_at": "2026-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-08",
+  "content_hash": "854046312b3620da425630a1b5b24e3030d2a3b035796cfbccc2e579ef53fa8e",
+  "word_count": 615,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+  "last_checked_at": "2026-12-09T00:44:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "make multi-turn edits that hold up with greater consistency, improved text rendering, and natural lighting across iterations.",
+    "productivity": "Whether teams are building pitch decks in Google Slides, illustrating proposals in Google Docs, working with assets in Google Drive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:54+00:00",
+  "content_updated_at": "2026-12-09T00:44:54+00:00",
+  "path": "articles/google/2026/ace4465975f5bdf0ccca",
+  "classification_input_hash": "795dce960e76c2cb2e327faa850366e90b2c3deeba70d54ada6e7773396dc387"
+}

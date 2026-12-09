@@ -1,0 +1,43 @@
+{
+  "id": "d92be2bbc0a22804db70",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:42:49+00:00",
+  "url": "https://claude.com/changelog/claude-via-aws-ai-factories",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "title": "Claude via AWS AI Factories is now available",
+  "published_at": "2026-12-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-via-aws-ai-factories",
+  "description": "Enterprises in approved geographies can now run Claude in their own data center, so inputs and outputs stay on premises.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "fbcde4ff26bf555d83cf75cadf3a34b7219b7dd836c29450143ab7560105b231",
+  "word_count": 85,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-via-aws-ai-factories",
+  "last_checked_at": "2026-12-09T00:44:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:55+00:00",
+  "content_updated_at": "2026-12-09T00:44:55+00:00",
+  "path": "articles/anthropic/2026/d92be2bbc0a22804db70",
+  "classification_input_hash": "048cb2e633081d6520d63484abcfc9ca9747aee1dcea16e269c54237bc680020"
+}

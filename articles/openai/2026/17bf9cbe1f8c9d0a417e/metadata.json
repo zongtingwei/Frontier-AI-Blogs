@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-18T19:25:22.227Z",
+  "sitemap_lastmod": "2026-12-08T23:47:25.952Z",
   "title": "Trusted access for the next era of cyber defense",
   "published_at": "2026-04-14",
-  "last_attempt_at": "2026-11-19T03:43:02+00:00",
+  "last_attempt_at": "2026-12-09T00:46:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense",
@@ -23,25 +23,24 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "844f56b2a6e1091285ff9fd70ce13c96a776431a4ef5c65e8b5c7c8547b3976f",
-  "word_count": 1728,
+  "content_hash": "2eefa64c985e04535823b3bc02743773e78a459cb8f9cadcaa01873c12a82217",
+  "word_count": 1754,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "GPT‑5.4‑Cyber, a model purposely fine-tuned for additional cyber capabilities and with fewer capability restrictions"
+    "llm": "a variant of GPT‑5.4 trained to be cyber-permissive: GPT‑5.4‑Cyber"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense",
-  "last_checked_at": "2026-11-19T03:43:07+00:00",
+  "last_checked_at": "2026-12-09T00:46:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:37+00:00",
-  "content_updated_at": "2026-11-13T05:04:37+00:00",
+  "content_updated_at": "2026-12-09T00:46:48+00:00",
   "path": "articles/openai/2026/17bf9cbe1f8c9d0a417e",
   "feed_published_at": "2026-04-14",
-  "classification_input_hash": "e5d371c8f2e2644ce26b83aad37a24666b2d8904ba28f21407585cd0e046f661",
   "resource_links": [
     {
       "url": "https://github.com/openai",
@@ -51,5 +50,6 @@
   "page_published_at": "2026-04-14",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "36a51cbea51e46f2d280126ce034c59a60e84509186ae9032db1f4c5107fe592"
 }

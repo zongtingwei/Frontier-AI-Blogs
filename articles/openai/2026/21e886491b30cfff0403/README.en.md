@@ -4,14 +4,14 @@
 
 Published: 2026-11-16
 
-The blog announces three updates to ChatGPT for Healthcare. A computer-use agent can perform multi-step workflows across existing medical software (e.g., processing referrals and moving documents between systems), with access controls and audit logs. Trusted clinical search improves finding, evaluating, and citing medical evidence, and in over 1,300 blinded physician reviews the updated version scored higher on all eight dimensions including factual correctness and safety. The Responses API adds medical model configurations including GPT-6.2 Astra and GPT-6.2 Sol; Astra ranked first on HealthBench Professional (525 physician-written tasks) with a length-adjusted score of 74.4%, averaging 23-second responses at $1.37 per API response. More than 20 healthcare plugins were also added, with examples covering appointment confirmation, insurance eligibility checks, and post-discharge follow-up.
+OpenAI announced three updates to ChatGPT for Healthcare: computer-use agents that read screens, click, and type across existing medical software to complete multi-step tasks (with partners including Abridge, Ambience, Cigna Healthcare, and CVS Health); improved trusted clinical search and a healthcare model configuration via the Responses API; and over 20 new medical plugins for tasks like record review, insurance eligibility checks, and referral management.
 
 ## Practical use
 
-Helps healthcare teams understand how to integrate EHR, hospital policy, and payer system information on one platform; developers can use the medical model configurations' benchmark scores, response speed, and cost data for selection; sample prompts show concrete multi-plugin combinations for care coordination and referral management.
+Shows how care teams can use agents across EHR, scheduling, and payer systems for referrals, documentation, and administrative workflows; developers can reference HealthBench Professional benchmark data and the Responses API configuration; teams can review workflow examples for specific plugin combinations (appointment confirmation, discharge follow-up, MRI cost comparison). The post reports GPT-6.2 Astra ranked first on HealthBench Professional at 74.4%, with ~23-second average response time and $1.37 per request versus $2.90 for Claude Fable 5.2.
 
 ## Evidence and limitations
 
-Evaluation results come from OpenAI-reported benchmarks and blinded reviews; HealthBench Professional measures question answering and document drafting, which does not equate to improved clinical outcomes. Benchmarks were run at maximum reasoning settings, so real-world deployment results may differ; HIPAA-compliant workflows require a BAA and corresponding security settings, content is not used for model training, and plugin availability is as described in the blog at that time.
+All performance figures and rankings are OpenAI's self-reported benchmark results, not validated clinical outcomes; deployment must meet HIPAA compliance including a signed BAA, security and retention settings, and controls for human-review steps. No independent third-party verification is provided.
 
 [Source](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)

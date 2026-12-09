@@ -1,29 +1,30 @@
 ---
 article_id: 8914fd3ef0b5b92c8744
-source_content_hash: 1027c2044a170b7999fab3970c9c6c25bb03371ca518bd1fb49f8c3783477faf
-source_summary_hash: a9949adcfbbc3e2313ee65a311c6a12a81094b93959d6f6c3af72e1ddad6289d
-generated_at: '2026-12-03T01:54:21+00:00'
+source_content_hash: ebccb518d261e436ca08869af28de13d1626d1ed6ab3f1c78ec366c9b654c017
+source_summary_hash: 34005fcbc0cf622571fc6806fe8611bdffc94b4dfff7d66cba7a294175db317e
+generated_at: '2026-12-09T00:50:08+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: cutting initial latency down to 0.39 seconds (from over a second
+source_anchor: cutting initial latency down to 0.39 seconds (from over a second in
+  our previous generation)
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-03T01:55:50+00:00'
-  input_hash: dc53e7dfd9766e1819cce47cecf4ec75a4bc0e25bd9ac62ea25a0007889db9b9
+  checked_at: '2026-12-09T00:50:54+00:00'
+  input_hash: 567d49368a75122d03f87d3119ed50b8e31905b72380889a35b4179d2e96267a
 ---
 
 # Introducing Gemini 4 Live and Gemini 4 Live Translate
 
-Google introduced Gemini 4 Live, which cuts time-to-first-audio to 0.39 seconds—more than 3x faster than Gemini 3.8 Live—and scores 79.6% on Tau Voice v2 at high thinking level versus 65.1% for the previous model, with custom voice cloning and proactive video support. Gemini 4 Live Translate reduces translation start latency from over 3 seconds to under 2, covers 70+ languages, and adds automatic echo cancellation. Both models offer 2,000+ preset voices via AI Studio and the Gemini Live API, and are deployed in Search Live, Google Translate, Google Meet, and smart glasses.
+Google announced two real-time audio models. Gemini 4 Live cuts first-audio latency from over 1 second in the previous generation to 0.39 seconds (more than 3x faster), raises Tau Voice v2 scores from 65.1% to 79.6% at the high thinking tier, and adds custom voice cloning, proactive video, and real-time visual response. Gemini 4 Live Translate reduces time-to-first-translation from over 3 seconds to under 2, covers 70+ languages, and improves echo suppression; both offer 2,000+ preset voices via Google AI Studio and the Gemini Live API, with rollout planned to the Gemini app, Search Live, Antigravity, Google Translate, Google Meet, and Gemini-built-in smart glasses.
 
 ## Practical use
 
-Developers can use the latency and benchmark data (Tau Voice v2, S2S AutoMQM) to evaluate model choices and build voice agents or real-time translation apps using the live API, proactive video, and preset voice library; general users can see how these features land in Google Translate and Meet.
+Developers can see the specific latency, reasoning, and translation improvements plus available channels for building voice agents or real-time translation, including the proactive video toggle in AI Studio and Tier 3 project custom voice cloning APIs and deployment scenarios per surface.
 
 ## Evidence and limitations
 
-Latency and quality figures are Google self-reported benchmark results, and some competitor scores come from those parties' public papers or blogs; evaluation conditions have scope limits (e.g., ProactiveVideoQA uses only WEB and EGO subsets, covering 82.7% of turns), and product availability reflects information at the time of the blog post.
+Performance figures (Tau Voice v2, translation benchmarks) are Google's self-reported automated results; the translation benchmarks use 1,500 segments across 12 language pairs (FLORAS, ACL 60/60, MCIF), and the proactive video benchmark covers only part of the ProactiveVideoQA subset. Enterprise features were not yet live at the time, and real-world performance awaits independent verification.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate)

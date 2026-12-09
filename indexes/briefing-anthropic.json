@@ -1,20 +1,263 @@
 {
-  "generated_at": "2026-12-09T00:39:40+00:00",
+  "generated_at": "2026-12-09T00:56:20+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-08T08:17:31+00:00",
-    "finished_at": "2026-12-08T08:20:02+00:00",
+    "started_at": "2026-12-09T00:42:09+00:00",
+    "finished_at": "2026-12-09T00:47:30+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10868,
-    "archived": 10868,
+    "discovered": 10891,
+    "archived": 10891,
     "pending": 0,
-    "new": 1,
-    "updated": 2,
+    "new": 23,
+    "updated": 7,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "f00e832cfc9d97418dc9",
+      "source": "claude-developers",
+      "title": "Unhobbling agent harnesses",
+      "description": "Common anti-patterns to avoid.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:51+00:00",
+      "content_updated_at": "2026-12-09T00:44:55+00:00",
+      "canonical_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+      "content_hash": "5e687cd4bc9a38ad7ba1d5876143e964058092eaea1e27fe170d0a6c6f7d7985",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/f00e832cfc9d97418dc9",
+      "word_count": 2304,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/f00e832cfc9d97418dc9/README.md",
+      "summary_en_path": "articles/anthropic/2026/f00e832cfc9d97418dc9/README.en.md"
+    },
+    {
+      "id": "bca5bf63b0e2abb5a0fd",
+      "source": "claude",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "description": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:49+00:00",
+      "content_updated_at": "2026-12-09T00:44:56+00:00",
+      "canonical_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "content_hash": "007d888a3ac91e87151f306e01bafb053b7ec162442be2b078c9525361d2dbf7",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/bca5bf63b0e2abb5a0fd",
+      "word_count": 286,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.md",
+      "summary_en_path": "articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.en.md"
+    },
+    {
+      "id": "ae7464b52459186138de",
+      "source": "claude",
+      "title": "Claude Tag in Slack is now generally available",
+      "description": "Claude Tag in Slack is now generally available on Team and Enterprise plans, so people can tag Claude in a channel it's been added to and hand it work.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:49+00:00",
+      "content_updated_at": "2026-12-09T00:44:57+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+      "content_hash": "97dda5fda20df484093094b0042b184a21f451a5c5148ff75f925f67a4bef4bc",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ae7464b52459186138de",
+      "word_count": 70,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ae7464b52459186138de/README.md",
+      "summary_en_path": "articles/anthropic/2026/ae7464b52459186138de/README.en.md"
+    },
+    {
+      "id": "ab9cd625da72c11546e9",
+      "source": "claude",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "description": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:49+00:00",
+      "content_updated_at": "2026-12-09T00:44:57+00:00",
+      "canonical_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "content_hash": "b221beefdb5f41ff7e4ee945cdf7d1a06873960f53c334d795d70fe3426d3867",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ab9cd625da72c11546e9",
+      "word_count": 959,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ab9cd625da72c11546e9/README.md",
+      "summary_en_path": "articles/anthropic/2026/ab9cd625da72c11546e9/README.en.md"
+    },
+    {
+      "id": "6a0d7f925498f5a449e6",
+      "source": "claude-developers",
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "description": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:51+00:00",
+      "content_updated_at": "2026-12-09T00:44:55+00:00",
+      "canonical_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+      "content_hash": "d3986576a736d6c7f598c9cf7e55f2c09435d484270013620f4f0ff04970da99",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/6a0d7f925498f5a449e6",
+      "word_count": 3044,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6a0d7f925498f5a449e6/README.md",
+      "summary_en_path": "articles/anthropic/2026/6a0d7f925498f5a449e6/README.en.md"
+    },
+    {
+      "id": "60bdd1fe4e285681edff",
+      "source": "claude",
+      "title": "Intuit QuickBooks in Claude is now available",
+      "description": "You can now add Intuit QuickBooks in Claude, a plugin for categorizing transactions, reconciling accounts, and managing bills in QuickBooks.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:49+00:00",
+      "content_updated_at": "2026-12-09T00:44:58+00:00",
+      "canonical_url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+      "content_hash": "828b25c7478e07b613f20a5286f86dcd1a3a6ffbfe31e6a7696ff15779c0b15a",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/60bdd1fe4e285681edff",
+      "word_count": 71,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/60bdd1fe4e285681edff/README.md",
+      "summary_en_path": "articles/anthropic/2026/60bdd1fe4e285681edff/README.en.md"
+    },
+    {
+      "id": "407ecc61b0307a0a6098",
+      "source": "claude",
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "description": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:49+00:00",
+      "content_updated_at": "2026-12-09T00:44:59+00:00",
+      "canonical_url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "content_hash": "42aca60b8514b4743a5aec29674fa9b5c3a1f1abaeb488a3278beaf00f91b43e",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/407ecc61b0307a0a6098",
+      "word_count": 734,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/407ecc61b0307a0a6098/README.md",
+      "summary_en_path": "articles/anthropic/2026/407ecc61b0307a0a6098/README.en.md"
+    },
+    {
+      "id": "3c9cb5abeff969ad31cd",
+      "source": "claude",
+      "title": "Claude Tag is now generally available in Slack",
+      "description": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:49+00:00",
+      "content_updated_at": "2026-12-09T00:44:59+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "content_hash": "e766b952b815a687d2b078499349ff9def0b6b6ac87798e06a915d7c8f3ab842",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/3c9cb5abeff969ad31cd",
+      "word_count": 1167,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/3c9cb5abeff969ad31cd/README.md",
+      "summary_en_path": "articles/anthropic/2026/3c9cb5abeff969ad31cd/README.en.md"
+    },
+    {
+      "id": "0f2d1c782b0ce8d4256e",
+      "source": "anthropic",
+      "title": "A new dwarf planet, hidden in public data",
+      "description": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:47+00:00",
+      "content_updated_at": "2026-12-09T00:44:55+00:00",
+      "canonical_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "content_hash": "b88f9900ccffb601419bb1cf173fe8906ee08105e9ef326f850308aa4d22f930",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e",
+      "word_count": 2071,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.md",
+      "summary_en_path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.en.md"
+    },
     {
       "id": "ef0258c6c89b6058cc0a",
       "source": "claude",
@@ -22,15 +265,15 @@
       "description": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
       "published_at": "2026-12-07",
       "first_seen_at": "2026-12-08T00:35:17+00:00",
-      "content_updated_at": "2026-12-08T00:38:45+00:00",
+      "content_updated_at": "2026-12-09T00:44:59+00:00",
       "canonical_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-      "content_hash": "3330ab19db676296179ef29dbb7a92d1214b2513e6bd0c15458e4d063ea6800e",
+      "content_hash": "28d18098b62d4821376f2bec7c16944442b3dbbd6d4f61736c1c373dd0eacc05",
       "tags": [
         "llm",
         "productivity"
       ],
       "path": "articles/anthropic/2026/ef0258c6c89b6058cc0a",
-      "word_count": 4917,
+      "word_count": 4953,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -42,6 +285,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md",
       "summary_en_path": "articles/anthropic/2026/ef0258c6c89b6058cc0a/README.en.md"
+    },
+    {
+      "id": "d5930f3162dd25dae2d2",
+      "source": "claude",
+      "title": "The Plugins page is now available on Enterprise plans",
+      "description": "Enterprise plans now get one Plugins page for everything you add to Claude, with your own plugins listed first.",
+      "published_at": "2026-12-07",
+      "first_seen_at": "2026-12-09T00:42:49+00:00",
+      "content_updated_at": "2026-12-09T00:44:56+00:00",
+      "canonical_url": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
+      "content_hash": "61be3c6ef38540579598e8187166072f9c2dcd8c1d5bb8820cdbb026b45d0d15",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/d5930f3162dd25dae2d2",
+      "word_count": 128,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/d5930f3162dd25dae2d2/README.md",
+      "summary_en_path": "articles/anthropic/2026/d5930f3162dd25dae2d2/README.en.md"
     },
     {
       "id": "a7c97bff0f23860aa17b",
@@ -313,6 +582,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/dea91792320c30c971b1/README.md",
       "summary_en_path": "articles/anthropic/2026/dea91792320c30c971b1/README.en.md"
+    },
+    {
+      "id": "d92be2bbc0a22804db70",
+      "source": "claude",
+      "title": "Claude via AWS AI Factories is now available",
+      "description": "Enterprises in approved geographies can now run Claude in their own data center, so inputs and outputs stay on premises.",
+      "published_at": "2026-12-02",
+      "first_seen_at": "2026-12-09T00:42:49+00:00",
+      "content_updated_at": "2026-12-09T00:44:55+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-via-aws-ai-factories",
+      "content_hash": "fbcde4ff26bf555d83cf75cadf3a34b7219b7dd836c29450143ab7560105b231",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/d92be2bbc0a22804db70",
+      "word_count": 85,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/d92be2bbc0a22804db70/README.md",
+      "summary_en_path": "articles/anthropic/2026/d92be2bbc0a22804db70/README.en.md"
     },
     {
       "id": "d87c2752850002db38c9",
@@ -793,299 +1088,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/8befc30ac765ba8adae6/README.md",
       "summary_en_path": "articles/anthropic/2026/8befc30ac765ba8adae6/README.en.md"
-    },
-    {
-      "id": "648ca35a1e4887c64371",
-      "source": "claude",
-      "title": "Install Claude artifacts as apps",
-      "description": "Install a Claude artifact as a desktop app on Mac or Windows, with its own icon and window, now in beta.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:18+00:00",
-      "canonical_url": "https://claude.com/changelog/install-claude-artifacts-as-apps",
-      "content_hash": "b3c04d7ac81ab6d5bc9e28c36f48cb5503f3e18867e82cc3064d47b6fdf1b16c",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/648ca35a1e4887c64371",
-      "word_count": 105,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/648ca35a1e4887c64371/README.md",
-      "summary_en_path": "articles/anthropic/2026/648ca35a1e4887c64371/README.en.md"
-    },
-    {
-      "id": "4b32dda7fc61f8ff5b20",
-      "source": "claude",
-      "title": "MCP tools start background tasks",
-      "description": "With a connector that supports tasks, an MCP tool call can now start a background task in new chats in the unified Claude experience and in Claude Code on the web, and Claude picks up the result when it's ready.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:31+00:00",
-      "canonical_url": "https://claude.com/changelog/background-mcp-tasks-come-to-claude-code-on-the-web",
-      "content_hash": "4a2392b40c130832dab039d1d4c7c00dbc094b2cbda4431d2a1f9b6f840be294",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/4b32dda7fc61f8ff5b20",
-      "word_count": 87,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/4b32dda7fc61f8ff5b20/README.md",
-      "summary_en_path": "articles/anthropic/2026/4b32dda7fc61f8ff5b20/README.en.md"
-    },
-    {
-      "id": "4b122b71c4ee2b92ac1c",
-      "source": "claude",
-      "title": "Quiz, translation, and link cards on mobile",
-      "description": "The Claude apps for iPhone and Android can now answer with quiz, translation, and link cards, like those on claude.ai.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:31+00:00",
-      "canonical_url": "https://claude.com/changelog/cards-come-to-iphone-and-android",
-      "content_hash": "4b6166e835d8fa073a3f9197f4e38041360e29f070d1fcfc9efd42d56b2e0e15",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/4b122b71c4ee2b92ac1c",
-      "word_count": 105,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/4b122b71c4ee2b92ac1c/README.md",
-      "summary_en_path": "articles/anthropic/2026/4b122b71c4ee2b92ac1c/README.en.md"
-    },
-    {
-      "id": "44c8626624ee5ac8a8fe",
-      "source": "claude-developers",
-      "title": "A practical guide to shipping with Claude Code",
-      "description": "After you open a pull request, hand the follow up to Claude Code using /ship. Here's how to dial in your preferences to stay in flow.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-11-25T00:38:04+00:00",
-      "content_updated_at": "2026-11-25T00:42:47+00:00",
-      "canonical_url": "https://claude.dev/blog/the-work-after-you-open-a-pr",
-      "content_hash": "01824c4e8b58215ec2d987503e1f8f6be656441ae0b042406649674ad8bc6152",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/44c8626624ee5ac8a8fe",
-      "word_count": 4118,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/44c8626624ee5ac8a8fe/README.md",
-      "summary_en_path": "articles/anthropic/2026/44c8626624ee5ac8a8fe/README.en.md"
-    },
-    {
-      "id": "e4edbb4dc4851c4976dc",
-      "source": "claude",
-      "title": "Enterprise Frontier Safeguards (EFS) is now in public beta",
-      "description": "EFS provides detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:18+00:00",
-      "canonical_url": "https://claude.com/changelog/enterprise-frontier-safeguards-is-now-available-in-beta",
-      "content_hash": "b0b04bf5744f5b9f742b3828052c16cccabc191207ebc0f40015db58cbc5e7e8",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/e4edbb4dc4851c4976dc",
-      "word_count": 493,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e4edbb4dc4851c4976dc/README.md",
-      "summary_en_path": "articles/anthropic/2026/e4edbb4dc4851c4976dc/README.en.md"
-    },
-    {
-      "id": "ca260a09aa3144fae2f7",
-      "source": "claude",
-      "title": "Claude Opus 4.5 is now deprecated",
-      "description": "Move apps that call Claude Opus 4.5 to a newer model before it retires: January 22, 2027 on the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), and Microsoft Foundry. AWS lists May 23, 2027 for Amazon Bedrock.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:28+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-opus-4-5-is-deprecated",
-      "content_hash": "9e114729392642d10de6a4daae63a36cfe641034570ea250538033ae31c62b27",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/ca260a09aa3144fae2f7",
-      "word_count": 154,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ca260a09aa3144fae2f7/README.md",
-      "summary_en_path": "articles/anthropic/2026/ca260a09aa3144fae2f7/README.en.md"
-    },
-    {
-      "id": "c21768760a15fed0bd76",
-      "source": "claude",
-      "title": "Claude Ship is now available in beta",
-      "description": "Claude Ship is now available for GitHub repositories on Team and Enterprise plans. It brings together Code Review, which is already generally available, with PR Steward and Claude Approvals, both in public beta.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:32+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-ship-unblocks-pull-requests",
-      "content_hash": "20d9b1ef43564a62cb9c6acc54d8761ece17fb77e62ccbbc7d12b772cc0b0bbb",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/c21768760a15fed0bd76",
-      "word_count": 298,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/c21768760a15fed0bd76/README.md",
-      "summary_en_path": "articles/anthropic/2026/c21768760a15fed0bd76/README.en.md"
-    },
-    {
-      "id": "b53558d620676ec22ad8",
-      "source": "claude",
-      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "description": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:59:01+00:00",
-      "content_updated_at": "2026-11-24T06:01:18+00:00",
-      "canonical_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-      "content_hash": "ef40376e08259a9cb13348beac518c8b257238c2c353e3343a546dbe4e287388",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/b53558d620676ec22ad8",
-      "word_count": 1174,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/b53558d620676ec22ad8/README.md",
-      "summary_en_path": "articles/anthropic/2026/b53558d620676ec22ad8/README.en.md"
-    },
-    {
-      "id": "b5129d6fc89af52dbb22",
-      "source": "claude",
-      "title": "Introducing Claude Ship",
-      "description": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:59:01+00:00",
-      "content_updated_at": "2026-11-25T00:42:49+00:00",
-      "canonical_url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "content_hash": "a03364ea6aba77c1653e3b812476bd2f8cb5ec2697c3aeb846b821ce9810d7e6",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/b5129d6fc89af52dbb22",
-      "word_count": 1451,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/b5129d6fc89af52dbb22/README.md",
-      "summary_en_path": "articles/anthropic/2026/b5129d6fc89af52dbb22/README.en.md"
-    },
-    {
-      "id": "af840c1ba75ea70e4c43",
-      "source": "alignment",
-      "title": "Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections",
-      "description": null,
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:59:06+00:00",
-      "content_updated_at": "2026-11-24T06:01:17+00:00",
-      "canonical_url": "https://alignment.anthropic.com/2026/neuron-basis-theory",
-      "content_hash": "f969c8089c1ba9ed4fc9261fa3c6e24220829410209dc072ec2cb38b80f15651",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/af840c1ba75ea70e4c43",
-      "word_count": 10901,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/af840c1ba75ea70e4c43/README.md",
-      "summary_en_path": "articles/anthropic/2026/af840c1ba75ea70e4c43/README.en.md"
-    },
-    {
-      "id": "a401628e25e3fc9d5990",
-      "source": "claude",
-      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-      "description": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:59:01+00:00",
-      "content_updated_at": "2026-11-25T00:42:50+00:00",
-      "canonical_url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-      "content_hash": "e9b511a75bc5fc8d125fae356a315e936cfc22dc0b34dc3739fe4e9fbd49c2e8",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/a401628e25e3fc9d5990",
-      "word_count": 1475,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.md",
-      "summary_en_path": "articles/anthropic/2026/a401628e25e3fc9d5990/README.en.md"
     }
   ],
   "report_candidates": [

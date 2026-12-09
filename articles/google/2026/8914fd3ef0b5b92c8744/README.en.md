@@ -4,14 +4,14 @@
 
 Published: 2026-12-02
 
-Google introduced Gemini 4 Live, which cuts time-to-first-audio to 0.39 seconds—more than 3x faster than Gemini 3.8 Live—and scores 79.6% on Tau Voice v2 at high thinking level versus 65.1% for the previous model, with custom voice cloning and proactive video support. Gemini 4 Live Translate reduces translation start latency from over 3 seconds to under 2, covers 70+ languages, and adds automatic echo cancellation. Both models offer 2,000+ preset voices via AI Studio and the Gemini Live API, and are deployed in Search Live, Google Translate, Google Meet, and smart glasses.
+Google announced two real-time audio models. Gemini 4 Live cuts first-audio latency from over 1 second in the previous generation to 0.39 seconds (more than 3x faster), raises Tau Voice v2 scores from 65.1% to 79.6% at the high thinking tier, and adds custom voice cloning, proactive video, and real-time visual response. Gemini 4 Live Translate reduces time-to-first-translation from over 3 seconds to under 2, covers 70+ languages, and improves echo suppression; both offer 2,000+ preset voices via Google AI Studio and the Gemini Live API, with rollout planned to the Gemini app, Search Live, Antigravity, Google Translate, Google Meet, and Gemini-built-in smart glasses.
 
 ## Practical use
 
-Developers can use the latency and benchmark data (Tau Voice v2, S2S AutoMQM) to evaluate model choices and build voice agents or real-time translation apps using the live API, proactive video, and preset voice library; general users can see how these features land in Google Translate and Meet.
+Developers can see the specific latency, reasoning, and translation improvements plus available channels for building voice agents or real-time translation, including the proactive video toggle in AI Studio and Tier 3 project custom voice cloning APIs and deployment scenarios per surface.
 
 ## Evidence and limitations
 
-Latency and quality figures are Google self-reported benchmark results, and some competitor scores come from those parties' public papers or blogs; evaluation conditions have scope limits (e.g., ProactiveVideoQA uses only WEB and EGO subsets, covering 82.7% of turns), and product availability reflects information at the time of the blog post.
+Performance figures (Tau Voice v2, translation benchmarks) are Google's self-reported automated results; the translation benchmarks use 1,500 segments across 12 language pairs (FLORAS, ACL 60/60, MCIF), and the proactive video benchmark covers only part of the ProactiveVideoQA subset. Enterprise features were not yet live at the time, and real-world performance awaits independent verification.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate)

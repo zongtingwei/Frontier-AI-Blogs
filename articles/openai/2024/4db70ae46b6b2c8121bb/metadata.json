@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T16:37:52.431Z",
+  "sitemap_lastmod": "2026-12-08T23:55:56.321Z",
   "title": "Paradigm",
   "published_at": "2024-03-06",
-  "last_attempt_at": "2026-11-13T05:06:53+00:00",
+  "last_attempt_at": "2026-12-09T00:47:12+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/paradigm",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "1d0bf97695654833ffdea2cc486f0d6f5be567a80ca1a06f53cc175fbf498e18",
-  "word_count": 878,
+  "word_count": 948,
   "tags": [
     "llm",
     "life-sciences"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/paradigm",
-  "last_checked_at": "2026-11-13T05:06:55+00:00",
+  "last_checked_at": "2026-12-09T00:47:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2024/4db70ae46b6b2c8121bb",
   "feed_published_at": "2024-03-06",
   "classification_input_hash": "2dc6ccb8e623d1287773b827f504dcd8dede6d8e3e8d2a79f9665c64a52d42de",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

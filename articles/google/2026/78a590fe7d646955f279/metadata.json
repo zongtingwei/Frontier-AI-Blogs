@@ -1,0 +1,47 @@
+{
+  "id": "78a590fe7d646955f279",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-09T00:43:03+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-08",
+  "aliases": [],
+  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "title": "Bringing Nano Banana 3 to Google Flow",
+  "published_at": "2026-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+  "description": "Today we're bringing Nano Banana 3 into Google Flow alongside a new image editor and dedicated image editing Flow Tools, helping creators and visual designers refine their creative work with even greater levels of precision and control.Here’s what’s new with Nano Banana 3:Improved precision &amp; consistency: Sharper visual quality, multi-turn consistency, crisp text, and support for up to 14 reference images to align characters, products, and styles across shots.Styling &amp; Style Packs: Control colors and typography directly in your prompt, or apply one of our curated Style Packs for repeatable art direction.Native transparency &amp; upscaling: Generate, download and upscale PNG images with transparent background. Plus, generate natively in either 1K or 2K and upscale up to 8K.Layer extraction: Separate subjects, backgrounds, and text into flexible, easy-to-edit layers.To help you get the most from Nano Banana 3, we created a new interactive image editor giving you hands-on control over your visuals, with precise object selection and manipulation, native color and text controls, object extraction, and batch editing, up to 5 images.Lastly, we’re releasing eight new Flow Tools to help unlock advanced creative workflows like layer decomposition, clean vector SVG extraction, and complex text manipulations using Nano Banana 3’s new, precise editing capabilities.Starting today, Nano Banana 3 is rolling out on web and mobile where Google Flow is available, while our new Image Editor and Flow Tools are web-only, with more advanced capabilities for Google AI Pro and Ultra subscribers.Review language and market availability, and try it out at flow.google.com.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dbcf8bea44110f3121eea9e2a2379886db17f3cb47932b79453596f9823a5d61",
+  "word_count": 296,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+  "last_checked_at": "2026-12-09T00:44:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Improved precision & consistency: Sharper visual quality, multi-turn consistency, crisp text, and support for up to 14 reference images"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-09T00:44:57+00:00",
+  "content_updated_at": "2026-12-09T00:44:57+00:00",
+  "path": "articles/google/2026/78a590fe7d646955f279",
+  "classification_input_hash": "c08e735eeb0dbb1908822065fe62edc9a1b08efbec5beaf7b3291bad7b9d4f4b"
+}
