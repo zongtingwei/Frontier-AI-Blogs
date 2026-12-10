@@ -18881,10 +18881,10 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/company/"
     ],
-    "sitemap_lastmod": "2026-12-10T00:03:47.847Z",
+    "sitemap_lastmod": "2026-12-10T09:50:12.258Z",
     "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
     "published_at": "2026-02-27",
-    "last_attempt_at": "2026-12-10T07:37:50+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
@@ -18904,7 +18904,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
-    "last_checked_at": "2026-12-10T07:37:56+00:00",
+    "last_checked_at": "2026-12-10T11:21:57+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -53565,10 +53565,10 @@
       "https://openai.com/sitemap.xml/publication/",
       "https://openai.com/sitemap.xml/research/"
     ],
-    "sitemap_lastmod": "2026-12-10T06:57:31.029Z",
+    "sitemap_lastmod": "2026-12-10T09:34:46.823Z",
     "title": "Sharing AI progress in mathematics",
     "published_at": "2026-10-06",
-    "last_attempt_at": "2026-12-10T07:37:16+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
@@ -53589,7 +53589,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-    "last_checked_at": "2026-12-10T07:37:21+00:00",
+    "last_checked_at": "2026-12-10T11:21:57+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -204455,7 +204455,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-12-10T07:38:00+00:00",
+    "last_attempt_at": "2026-12-10T11:21:58+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -204474,7 +204474,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-12-10T07:38:03+00:00",
+    "last_checked_at": "2026-12-10T11:22:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -204991,7 +204991,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-12-10T07:38:00+00:00",
+    "last_attempt_at": "2026-12-10T11:21:58+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -205017,7 +205017,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-12-10T07:38:03+00:00",
+    "last_checked_at": "2026-12-10T11:22:00+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -222269,7 +222269,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-12-10T07:37:55+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -222288,7 +222288,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-12-10T07:37:57+00:00",
+    "last_checked_at": "2026-12-10T11:21:56+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -250971,7 +250971,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-12-10T07:38:00+00:00",
+    "last_attempt_at": "2026-12-10T11:21:57+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -250997,7 +250997,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-12-10T07:38:02+00:00",
+    "last_checked_at": "2026-12-10T11:22:00+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -251036,7 +251036,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-12-10T07:38:00+00:00",
+    "last_attempt_at": "2026-12-10T11:21:57+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -251062,7 +251062,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-12-10T07:38:02+00:00",
+    "last_checked_at": "2026-12-10T11:21:59+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -252038,7 +252038,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-12-10T07:37:58+00:00",
+    "last_attempt_at": "2026-12-10T11:21:57+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -252057,7 +252057,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-12-10T07:38:00+00:00",
+    "last_checked_at": "2026-12-10T11:21:59+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -252286,7 +252286,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-12-10T07:37:58+00:00",
+    "last_attempt_at": "2026-12-10T11:21:56+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -252305,7 +252305,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-12-10T07:38:00+00:00",
+    "last_checked_at": "2026-12-10T11:21:58+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -252629,7 +252629,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-12-10T07:37:58+00:00",
+    "last_attempt_at": "2026-12-10T11:21:56+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -252648,7 +252648,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-12-10T07:38:00+00:00",
+    "last_checked_at": "2026-12-10T11:21:58+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -482148,7 +482148,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-12-10T07:37:44+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -482167,7 +482167,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-12-10T07:37:45+00:00",
+    "last_checked_at": "2026-12-10T11:21:56+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -483093,7 +483093,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-10T07:37:18+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -483119,7 +483119,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-12-10T07:37:20+00:00",
+    "last_checked_at": "2026-12-10T11:21:55+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -483160,7 +483160,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-10T07:37:13+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -483226,7 +483226,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-12-10T07:37:15+00:00",
+    "last_checked_at": "2026-12-10T11:21:55+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -487425,7 +487425,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-12-10T07:37:58+00:00",
+    "last_attempt_at": "2026-12-10T11:21:57+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -487451,7 +487451,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-12-10T07:38:01+00:00",
+    "last_checked_at": "2026-12-10T11:21:59+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -487750,7 +487750,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-12-10T07:37:58+00:00",
+    "last_attempt_at": "2026-12-10T11:21:56+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -487769,7 +487769,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-12-10T07:37:59+00:00",
+    "last_checked_at": "2026-12-10T11:21:57+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -498083,7 +498083,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-12-10T07:37:56+00:00",
+    "last_attempt_at": "2026-12-10T11:21:56+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -498109,7 +498109,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-12-10T07:37:58+00:00",
+    "last_checked_at": "2026-12-10T11:21:57+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -535887,13 +535887,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-12-10T05:32:50.684Z",
+    "sitemap_lastmod": "2026-12-10T08:56:00.600Z",
     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
     "published_at": "2026-12-02",
     "aliases": [],
     "feed_published_at": "2026-12-02",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-10T07:36:42+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/leave-a-nest",
     "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
@@ -535914,7 +535914,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/leave-a-nest",
-    "last_checked_at": "2026-12-10T07:36:46+00:00",
+    "last_checked_at": "2026-12-10T11:21:56+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -536661,13 +536661,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/page/"
     ],
-    "sitemap_lastmod": "2026-12-10T07:14:25.059Z",
+    "sitemap_lastmod": "2026-12-10T09:29:31.995Z",
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "published_at": "2026-12-03",
     "aliases": [],
     "feed_published_at": "2026-12-03",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-10T07:36:41+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/customer-stories/intuit",
     "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
@@ -536688,7 +536688,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/business/customer-stories/intuit",
-    "last_checked_at": "2026-12-10T07:36:45+00:00",
+    "last_checked_at": "2026-12-10T11:21:56+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -552890,13 +552890,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/ai-adoption/"
     ],
-    "sitemap_lastmod": "2026-12-10T06:44:32.300Z",
+    "sitemap_lastmod": "2026-12-10T10:59:46.348Z",
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "published_at": "2026-12-09",
     "aliases": [],
     "feed_published_at": "2026-12-09",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-10T07:36:30+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
@@ -552927,7 +552927,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "last_checked_at": "2026-12-10T07:36:33+00:00",
+    "last_checked_at": "2026-12-10T11:21:55+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -553043,13 +553043,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/safety/"
     ],
-    "sitemap_lastmod": "2026-12-10T01:35:57.214Z",
+    "sitemap_lastmod": "2026-12-10T10:55:01.576Z",
     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
     "published_at": "2026-12-09",
     "aliases": [],
     "feed_published_at": "2026-12-09",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-10T07:36:30+00:00",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
     "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
@@ -553070,7 +553070,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "last_checked_at": "2026-12-10T07:36:33+00:00",
+    "last_checked_at": "2026-12-10T11:21:55+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -554442,5 +554442,64 @@
     "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-12-10T07:52:01+00:00",
     "classification_input_hash": "533d03cbcba67d7bfb895d1b7d5f93d3a32e433959c5c04bf6b9288365a76a23"
+  },
+  "697bdb4187ed92c19596": {
+    "id": "697bdb4187ed92c19596",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-12-10T11:21:31+00:00",
+    "url": "https://qwen.ai/blog?id=qwen-svg",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "published_at": "2026-12-10",
+    "source_language": "en-US",
+    "source_identity": "qwen:qwen-svg",
+    "aliases": [],
+    "feed_published_at": "2026-12-10",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-12-10T11:21:55+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=qwen-svg",
+    "description": "Qwen-SVG uses one editable code document to generate visuals, language, and audio.",
+    "author": "Qwen Team",
+    "resources": [
+      "https://github.com/QwenLM/Qwen-SVG",
+      "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+      "https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/github-fda6b51-20261210T065428Z/Qwen-SVG-tech-report.pdf?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828421668&Signature=sIN56qYhGKypOZCq6Jb4%2BCLrk9s%3D"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "label": "GITHUB"
+      },
+      {
+        "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+        "label": "Read on GitHub"
+      },
+      {
+        "url": "https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/github-fda6b51-20261210T065428Z/Qwen-SVG-tech-report.pdf?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828421668&Signature=sIN56qYhGKypOZCq6Jb4%2BCLrk9s%3D",
+        "label": "Download PDF"
+      }
+    ],
+    "language": "en-US",
+    "page_published_at": "2026-12-10",
+    "content_hash": "2b0fd2a6e1e523ac906705717f17d3212a61a45b745c2ed0f1297a4733895b6a",
+    "word_count": 1897,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=qwen-svg",
+    "last_checked_at": "2026-12-10T11:21:55+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "pending_semantic_review",
+    "first_archived_at": "2026-12-10T11:21:55+00:00",
+    "content_updated_at": "2026-12-10T11:21:55+00:00",
+    "path": "articles/qwen/2026/697bdb4187ed92c19596"
   }
 }

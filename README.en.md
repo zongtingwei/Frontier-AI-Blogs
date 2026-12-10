@@ -52,7 +52,7 @@ https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/qwen.svg" width="56" height="56" alt="Alibaba Qwen" /></p>
 <h3 align="center">Alibaba&nbsp;Qwen</h3>
-<p align="center"><strong data-company="qwen">85 blogs</strong></p>
+<p align="center"><strong data-company="qwen">86 blogs</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=qwen">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=qwen">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">

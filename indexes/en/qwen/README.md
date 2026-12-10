@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/qwen/README.md)
 
-**85 blog posts** · **85 English summaries**
+**86 blog posts** · **85 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -18,12 +18,13 @@
 
 ## Browse by year
 
-[2026 (33)](by-year/2026.md) · [2025 (28)](by-year/2025.md) · [2024 (21)](by-year/2024.md) · [2022 (3)](by-year/2022.md)
+[2026 (34)](by-year/2026.md) · [2025 (28)](by-year/2025.md) · [2024 (21)](by-year/2024.md) · [2022 (3)](by-year/2022.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](../../../articles/qwen/2026/697bdb4187ed92c19596/original.md) | [↗](https://qwen.ai/blog?id=qwen-svg) | — |
 | 2026&#8209;11&#8209;16 | [Qwen4-Max: New Architecture, Long-Task Execution, and Scientific Research Case Studies](../../../articles/qwen/2026/756563a4144915c6b62a/README.en.md) | [↗](https://qwen.ai/blog?id=qwen4-max) | [Chinese](../../../articles/qwen/2026/756563a4144915c6b62a/README.md) |
 | 2026&#8209;09&#8209;20 | [Qwen-Image-2.1 Released: A Compact, Efficient Model Unifying Image Generation and Editing](../../../articles/qwen/2026/58292849ad5172bdb3e1/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) | [Chinese](../../../articles/qwen/2026/58292849ad5172bdb3e1/README.md) |
 | 2026&#8209;09&#8209;18 | [Qwen3.8-LiveTranslate: Names the speaker. Carries the meaning.](../../../articles/qwen/2026/f85b577ab6aee0260a32/README.en.md) | [↗](https://qwen.ai/blog?id=qwen3.8-livetranslate) | [Chinese](../../../articles/qwen/2026/f85b577ab6aee0260a32/README.md) |
@@ -35,4 +36,3 @@
 | 2026&#8209;07&#8209;21 | [Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge](../../../articles/qwen/2026/20f3adc106bb4630636a/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-image-3.0) | [Chinese](../../../articles/qwen/2026/20f3adc106bb4630636a/README.md) |
 | 2026&#8209;06&#8209;23 | [Qwen-AgentWorld: Language World Models for General Agents](../../../articles/qwen/2026/c95c66e90efeaf3c7cb1/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-agentworld) | [Chinese](../../../articles/qwen/2026/c95c66e90efeaf3c7cb1/README.md) |
 | 2026&#8209;06&#8209;16 | [Qwen-Robot Suite: A Foundation Model Suite for Physical World Intelligence](../../../articles/qwen/2026/cd4aa99af2bc48545c52/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-robotsuite) | [Chinese](../../../articles/qwen/2026/cd4aa99af2bc48545c52/README.md) |
-| 2026&#8209;06&#8209;16 | [Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System](../../../articles/qwen/2026/c7ead31637f05a18d146/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-robotnav) | [Chinese](../../../articles/qwen/2026/c7ead31637f05a18d146/README.md) |

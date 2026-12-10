@@ -4,9 +4,16 @@
 
 English summaries and archived originals. Chinese summaries are linked separately.
 
-## Newly archived · 0
+## Newly archived · 1
 
-No blog posts.
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](../../../../articles/qwen/2026/697bdb4187ed92c19596/original.md) | [↗](https://qwen.ai/blog?id=qwen-svg) | — |
+
+</details>
 
 ## Revised blog posts · 0
 

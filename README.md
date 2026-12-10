@@ -50,7 +50,7 @@ https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/qwen.svg" width="56" height="56" alt="阿里 Qwen" /></p>
 <h3 align="center">阿里&nbsp;Qwen</h3>
-<p align="center"><strong data-company="qwen">85 篇博客</strong></p>
+<p align="center"><strong data-company="qwen">86 篇博客</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=qwen">开始阅读&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=qwen">按年份</a></p>
 </td>
 <td width="33%" align="center" valign="top">

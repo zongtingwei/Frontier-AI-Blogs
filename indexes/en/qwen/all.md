@@ -2,13 +2,13 @@
 
 [Alibaba Qwen blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/qwen/all.md)
 
-**85 blog posts** · English summaries and archived originals
+**86 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 33 |
+| [2026](#2026) | 34 |
 | [2025](#2025) | 28 |
 | [2024](#2024) | 21 |
 | [2022](#2022) | 3 |
@@ -16,7 +16,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 33 blog posts</summary>
+<summary>View 34 blog posts</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](../../../articles/qwen/2026/697bdb4187ed92c19596/original.md) | [↗](https://qwen.ai/blog?id=qwen-svg) | — |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 1 blog post</summary>

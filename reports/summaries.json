@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T07:58:34+00:00",
-  "catalog_total": 10205,
-  "originals_available": 10205,
+  "updated_at": "2026-12-10T11:23:39+00:00",
+  "catalog_total": 10206,
+  "originals_available": 10206,
   "current_summaries": 10205,
-  "pending_summaries": 0,
+  "pending_summaries": 1,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
@@ -20,7 +20,7 @@
       "summarized": 6874
     },
     "qwen": {
-      "total": 85,
+      "total": 86,
       "summarized": 85
     },
     "tencent": {
