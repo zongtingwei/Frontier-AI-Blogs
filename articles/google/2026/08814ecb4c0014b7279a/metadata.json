@@ -1,0 +1,49 @@
+{
+  "id": "08814ecb4c0014b7279a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:58+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-09",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:32+00:00",
+  "title": "Raising the bar on quality in Gemini Notebook",
+  "published_at": "2026-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook",
+  "description": "Google upgraded Gemini Notebook with Gemini 4 to deliver faster replies, 93% fewer hallucinations, and new source controls. See what's new.",
+  "author": {
+    "@type": "Person",
+    "name": "Anuja Agrawal"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "02417540009e283819895e2813e1336cc568fa116896dc3f5d08e6c1f121cefb",
+  "word_count": 752,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook",
+  "last_checked_at": "2026-12-10T07:36:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "total hallucinations dropped by 93%, while improving overall citation accuracy and increasing citation frequency by 21%",
+    "productivity": "On NotebookBench, an evaluation framework covering everyday work and study scenarios, Gemini 4 outputs were preferred nearly 9 out of 10 times over Gemini 3 responses"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:36+00:00",
+  "content_updated_at": "2026-12-10T07:36:36+00:00",
+  "path": "articles/google/2026/08814ecb4c0014b7279a",
+  "classification_input_hash": "1203cf9f07257ddf8580f2986fbf7b5067447b41993fe339c7bb4a6f97fede2b"
+}

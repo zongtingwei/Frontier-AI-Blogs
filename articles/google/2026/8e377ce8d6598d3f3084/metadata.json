@@ -1,0 +1,56 @@
+{
+  "id": "8e377ce8d6598d3f3084",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:36:30+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:30+00:00",
+  "title": "為所有企業擴展 Gemini 代理",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business",
+  "description": "Google Cloud 正式向全球企業開放 Gemini 代理，專為 Gemini 4 Neon 最佳化並整合於 Google Workspace 中。",
+  "author": {
+    "@type": "Person",
+    "name": "Thomas Kurian"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/securing_your_ai_advantage_a_guide_to_google_clouds_model_armor.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/securing_your_ai_advantage_a_guide_to_google_clouds_model_armor.pdf",
+      "label": "Model Armor"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "03a64eca8e51009cff3460828491255a13796c7a0a4c0f2dfa7b04427bbf8c36",
+  "word_count": 3453,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business",
+  "last_checked_at": "2026-12-10T07:36:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 代理從底層架構便是專為 Gemini 4 Neon 所打造，這是我們為深度推理、複雜知識型工作與多步驟執行提供前沿級智慧的模型",
+    "productivity": "從 Gmail 的 AI 收件匣一鍵委派多步驟任務"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:32+00:00",
+  "content_updated_at": "2026-12-10T07:36:32+00:00",
+  "path": "articles/google/2026/8e377ce8d6598d3f3084",
+  "classification_input_hash": "61e85fe4e9b648916db4614c1b818eefa2fdffac3621ae6dc6051dfec8ab16d6"
+}

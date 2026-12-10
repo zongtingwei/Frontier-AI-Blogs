@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2021/02/improvements-for-locating-new-comments-important-conversations-google-docs.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
   ],
   "title": "Improvements for locating new comments and important conversations in Google Docs",
   "published_at": "2021-02-22",

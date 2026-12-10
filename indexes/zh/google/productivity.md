@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/productivity.md)
 
-共 4,686 篇中文摘要。
+共 4,693 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 690 |
+| [2026](#2026) | 697 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,13 +33,20 @@
 ## 2026
 
 <details>
-<summary>查看 690 篇博客</summary>
+<summary>查看 697 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 20 篇</summary>
+<summary><strong>2026-12（1–25 / 27）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [Gemini 代理面向企业扩展并整合 minis 与治理](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) |
+| 2026&#8209;12&#8209;09 | [Google AI Ultra 试点接入符合条件的第三方编程代理](../../../articles/google/2026/e472e806ce2378d49626/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) |
+| 2026&#8209;12&#8209;09 | [使用 Gemini 减轻婚礼筹备负担的七种方法](../../../articles/google/2026/e0742ed766802478c950/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini) |
+| 2026&#8209;12&#8209;09 | [谷歌与南非共同设计政策研究 AI 助手](../../../articles/google/2026/ab54aee8fed58cfbedbc/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research) |
+| 2026&#8209;12&#8209;09 | [Gemini agent 扩展企业工作流与数据连接](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) |
+| 2026&#8209;12&#8209;09 | [Admin console 增加 Gemini Notebook 使用指标](../../../articles/google/2026/302475857203064ce5df/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) |
+| 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 | 2026&#8209;12&#8209;08 | [用 Gemini Notebook 将笔记转为漫画](../../../articles/google/2026/d2d066f73267555cf048/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; 与会议转录扩展至25种语言](../../../articles/google/2026/15df94166faf339a26b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |
@@ -58,6 +65,14 @@
 | 2026&#8209;12&#8209;03 | [Google Labs 推出实验性游戏创作画布 Pillowfort](../../../articles/google/2026/45744e479f0b4392f258/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort) |
 | 2026&#8209;12&#8209;02 | [Google 展示 14 个开发者用 Gemini 4 系列模型构建的项目](../../../articles/google/2026/d75d27e44fe63040f902/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) |
 | 2026&#8209;12&#8209;02 | [Google Sheets 散点图新增直线与平滑线类型及 Excel 导入保留](../../../articles/google/2026/4fb77ff40f5807d880ff/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（26–27 / 27）</strong> · 2 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;02 | [Google Meet 网页版推出合并的 Capturing 会议捕获徽标](../../../articles/google/2026/25f4cda964e0c8988b32/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html) |
 | 2026&#8209;12&#8209;01 | [Google Antigravity 新增 Scientific Literature 定制化功能：Dataset Curator 与 Citation Checker](../../../articles/google/2026/8a3a6b050a30c2ccbf1c/README.md) | [↗](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity) |
 

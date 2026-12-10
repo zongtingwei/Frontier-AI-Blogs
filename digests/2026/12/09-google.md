@@ -14,7 +14,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;08 | [用 Gemini Notebook 将笔记转为漫画](../../../articles/google/2026/d2d066f73267555cf048/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
-| 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型：图层分离与精确编辑控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型发布：分层编辑与精准创作控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 模型上线 Google Flow 平台](../../../articles/google/2026/78a590fe7d646955f279/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) |
 | 2026&#8209;12&#8209;08 | [Gemini 发布 Nano Banana 3 图像模型与新图像编辑体验](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; 与会议转录扩展至25种语言](../../../articles/google/2026/15df94166faf339a26b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |

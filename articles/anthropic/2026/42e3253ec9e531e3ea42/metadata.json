@@ -1,0 +1,95 @@
+{
+  "id": "42e3253ec9e531e3ea42",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:33+00:00",
+  "url": "https://www.anthropic.com/research/multi-agent-governance",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-09T18:26:33.003Z",
+  "title": "The political economy of multi-agent governance",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:30+00:00",
+  "published_at": "2026-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-09",
+  "canonical_url": "https://www.anthropic.com/research/multi-agent-governance",
+  "description": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2404.16698",
+    "https://arxiv.org/abs/2610.25814",
+    "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+    "https://doi.org/10.1017/CBO9780511807763",
+    "https://doi.org/10.1037/h0025589",
+    "https://doi.org/10.1126/science.162.3859.1243",
+    "https://github.com/anthropics/multi-agent-political-economy"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/multi-agent-political-economy",
+      "label": "sharing our data"
+    },
+    {
+      "url": "https://doi.org/10.1017/CBO9780511807763",
+      "label": "Ostrom"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.16698",
+      "label": "others"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.162.3859.1243",
+      "label": "Hardin 1968"
+    },
+    {
+      "url": "https://doi.org/10.1017/CBO9780511807763",
+      "label": "Ostrom 1990"
+    },
+    {
+      "url": "https://doi.org/10.1037/h0025589",
+      "label": "classic bystander studies"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.25814",
+      "label": "prior research"
+    },
+    {
+      "url": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+      "label": "See Appendices A–D here"
+    },
+    {
+      "url": "https://github.com/anthropics/multi-agent-political-economy",
+      "label": "view the code here"
+    }
+  ],
+  "language": "en",
+  "content_hash": "2975c63c52f88d8fd074637b6462ae578bd5375f12c422e702983c904c9f4343",
+  "word_count": 6025,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/multi-agent-governance",
+  "last_checked_at": "2026-12-10T07:36:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "groups of AI agents work together in teams ranging from a few to thousands"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:32+00:00",
+  "content_updated_at": "2026-12-10T07:36:32+00:00",
+  "path": "articles/anthropic/2026/42e3253ec9e531e3ea42",
+  "classification_input_hash": "28df62fa135e1b4fb40c71be816ea078ae2c36891e0f972e58cce06a99dccdc6"
+}

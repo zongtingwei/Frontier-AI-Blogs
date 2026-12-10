@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:36:35.580Z",
+  "sitemap_lastmod": "2026-12-09T23:37:04.681Z",
   "title": "Understanding neural networks through sparse circuits",
   "published_at": "2025-11-13",
-  "last_attempt_at": "2026-11-13T05:04:24+00:00",
+  "last_attempt_at": "2026-12-10T07:37:56+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "f36174b7e57fc818514e10c9af2d22281152f9132437d54757488e1fbf90c04e",
-  "word_count": 1358,
+  "word_count": 1407,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/understanding-neural-networks-through-sparse-circuits",
-  "last_checked_at": "2026-11-13T05:04:27+00:00",
+  "last_checked_at": "2026-12-10T07:38:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2025/1285c175b36fa001a0f1",
   "feed_published_at": "2025-11-13",
   "classification_input_hash": "45156ac8fa2b5f54aa623127a9451f3db9406e1cd50eab0d2c53af82a3878cc3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2511.13653",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.13653",
+      "label": "paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-13",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

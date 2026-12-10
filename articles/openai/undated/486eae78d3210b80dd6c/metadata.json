@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-11-04T20:11:02.449Z",
-  "last_attempt_at": "2026-11-13T05:19:21+00:00",
+  "sitemap_lastmod": "2026-12-09T23:22:23.893Z",
+  "last_attempt_at": "2026-12-10T07:36:34+00:00",
   "title": "Creating video from text",
   "published_at": null,
   "date_source": null,
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "d50152380aefcda61bc4454eb3e20737efa24e9fb0c81a3b9cf870e46266019a",
-  "word_count": 2997,
+  "word_count": 3071,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora",
-  "last_checked_at": "2026-11-13T05:19:24+00:00",
+  "last_checked_at": "2026-12-10T07:36:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "8031d136c800ca77b6c819f8bb8e4fc3cd09730c3857080025b92f05a0d021d7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf",
+      "label": "existing safety methods ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "2973dea73102431d0757",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:39+00:00",
+  "url": "https://claude.com/resources/articles/explore-artifacts",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Find and build on artifacts your coworkers share",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:34+00:00",
+  "published_at": "2026-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/explore-artifacts",
+  "description": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "bb25d3824fd361c84d08c48502f074ca2a285fefe289291e3815b89d7e845479",
+  "word_count": 997,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/explore-artifacts",
+  "last_checked_at": "2026-12-10T07:36:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Klaviyo’s teams have made more than 7,000 artifacts this year, including dashboards for tracking Black Friday and Cyber Monday metrics, internal calculators, and playbooks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:37+00:00",
+  "content_updated_at": "2026-12-10T07:36:37+00:00",
+  "path": "articles/anthropic/2026/2973dea73102431d0757",
+  "classification_input_hash": "d5b4d6e1834dab4b9b957207208c3f58c4d0cb8dbc668c14e2c599ba14c33afa"
+}

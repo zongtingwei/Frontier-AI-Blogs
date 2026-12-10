@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/all.md)
 
-共 1,564 篇中文摘要。
+共 1,576 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 802 |
+| [2026](#2026) | 814 |
 | [2025](#2025) | 225 |
 | [2024](#2024) | 69 |
 | [2023](#2023) | 46 |
@@ -19,13 +19,24 @@
 ## 2026
 
 <details>
-<summary>查看 802 篇博客</summary>
+<summary>查看 814 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 34）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 46）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;09 | [Claude Enterprise 的 Security Center 正式可用](../../../articles/anthropic/2026/e16ea5af309638e2db88/README.md) | [↗](https://claude.com/changelog/security-center-is-generally-available) |
+| 2026&#8209;12&#8209;09 | [Unified Claude 支持客户管理的加密密钥](../../../articles/anthropic/2026/d54e1f532fb3656df2f2/README.md) | [↗](https://claude.com/changelog/unified-claude-works-with-cmek) |
+| 2026&#8209;12&#8209;09 | [Anthropic：预训练数据在模型错位中扮演重要角色](../../../articles/anthropic/2026/c8d864f0a976d2229823/README.md) | [↗](https://alignment.anthropic.com/2026/pretraining-misalignment) |
+| 2026&#8209;12&#8209;09 | [IP Allowlist API 推出测试版](../../../articles/anthropic/2026/b92e559a0c94ee89172b/README.md) | [↗](https://claude.com/changelog/ip-allowlist-api-beta) |
+| 2026&#8209;12&#8209;09 | [Claude Explore 测试共享 artifacts](../../../articles/anthropic/2026/7cf95d860ddebaa6c8db/README.md) | [↗](https://claude.com/changelog/explore-is-now-in-beta) |
+| 2026&#8209;12&#8209;09 | [Claude Enterprise 支持 Microsoft Purview 敏感度标签（MIP）](../../../articles/anthropic/2026/7c8d3e6a059a50274b6f/README.md) | [↗](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels) |
+| 2026&#8209;12&#8209;09 | [多智能体治理的政治经济学：五类集体失败的实验分析](../../../articles/anthropic/2026/42e3253ec9e531e3ea42/README.md) | [↗](https://www.anthropic.com/research/multi-agent-governance) |
+| 2026&#8209;12&#8209;09 | [Claude Messages API 支持异步工具](../../../articles/anthropic/2026/2f3090a79df6b8bdad14/README.md) | [↗](https://claude.com/changelog/async-tools-keep-claude-working) |
+| 2026&#8209;12&#8209;09 | [Microsoft 365 连接器写入工具将默认开启](../../../articles/anthropic/2026/2e27d6ad349b22c17485/README.md) | [↗](https://claude.com/changelog/microsoft-365-write-tools-turning-on) |
+| 2026&#8209;12&#8209;09 | [Claude Explore 页面：查找并复用同事共享的 Artifacts](../../../articles/anthropic/2026/2973dea73102431d0757/README.md) | [↗](https://claude.com/resources/articles/explore-artifacts) |
+| 2026&#8209;12&#8209;09 | [Claude 异步工具（async tools）发布说明](../../../articles/anthropic/2026/1d9e9ff7a36c0f55144c/README.md) | [↗](https://claude.com/resources/articles/async-tools) |
 | 2026&#8209;12&#8209;08 | [Unhobbling agent harnesses：解除 agent harness 反模式限制指南](../../../articles/anthropic/2026/f00e832cfc9d97418dc9/README.md) | [↗](https://claude.dev/blog/unhobbling-agent-harnesses) |
 | 2026&#8209;12&#8209;08 | [Claude 更新使用政策与密码分析网络安全防护措施](../../../articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.md) | [↗](https://claude.com/changelog/cyber-safeguards-cryptanalysis) |
 | 2026&#8209;12&#8209;08 | [Slack 中的 Claude Tag 功能正式发布](../../../articles/anthropic/2026/ae7464b52459186138de/README.md) | [↗](https://claude.com/changelog/claude-tag-in-slack-is-generally-available) |
@@ -34,11 +45,20 @@
 | 2026&#8209;12&#8209;08 | [Claude 接入 Intuit QuickBooks：交易分类、对账与报表查询](../../../articles/anthropic/2026/60bdd1fe4e285681edff/README.md) | [↗](https://claude.com/changelog/intuit-quickbooks-in-claude) |
 | 2026&#8209;12&#8209;08 | [Workload Authorization Grant（WAG）：面向代理安全访问的开放标准介绍](../../../articles/anthropic/2026/407ecc61b0307a0a6098/README.md) | [↗](https://claude.com/resources/articles/workload-authorization-grant) |
 | 2026&#8209;12&#8209;08 | [Claude Tag 在 Slack 正式发布](../../../articles/anthropic/2026/3c9cb5abeff969ad31cd/README.md) | [↗](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) |
-| 2026&#8209;12&#8209;08 | [用 Claude 在公开望远镜档案中发现新的矮行星候选体](../../../articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.md) | [↗](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) |
+| 2026&#8209;12&#8209;08 | [Claude 集中管理功能正式可用](../../../articles/anthropic/2026/15f5a6162574db0838bb/README.md) | [↗](https://claude.com/changelog/centralized-management-is-generally-available) |
+| 2026&#8209;12&#8209;08 | [Claude 在公开望远镜档案中发现新矮行星候选体](../../../articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.md) | [↗](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) |
 | 2026&#8209;12&#8209;07 | [Anthropic 工程师如何把想法变成生产级 AI agent：五阶段13步方法](../../../articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md) | [↗](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) |
 | 2026&#8209;12&#8209;07 | [Enterprise 计划上线 Plugins 页面](../../../articles/anthropic/2026/d5930f3162dd25dae2d2/README.md) | [↗](https://claude.com/changelog/plugins-page-on-enterprise-plans) |
 | 2026&#8209;12&#8209;07 | [Claude Tag 新增 GitHub 仓库只读访问](../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.md) | [↗](https://claude.com/changelog/claude-tag-read-only-github-access) |
 | 2026&#8209;12&#8209;07 | [编码代理能否加速社会科学研究：一项随机对照试验](../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) | [↗](https://www.anthropic.com/research/social-science-rct) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（26–46 / 46）</strong> · 21 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;05 | [Anthropic 与 OpenAI 联合声明：密码学弱点发现与后量子迁移计划](../../../articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.md) | [↗](https://www.anthropic.com/news/joint-statement-cryptography) |
 | 2026&#8209;12&#8209;04 | [结合多项能力与安全指标约束前沿 AI 发展节奏](../../../articles/anthropic/2026/a01aee818330be8c2154/README.md) | [↗](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
 | 2026&#8209;12&#8209;04 | [Claude 推理钩子新增上传文件检查功能](../../../articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md) | [↗](https://claude.com/changelog/inference-hooks-check-uploaded-files) |
@@ -51,14 +71,6 @@
 | 2026&#8209;12&#8209;02 | [用 LLM 发现逻辑漏洞：简单代理式代码审查优于复杂工具链](../../../articles/anthropic/2026/dea91792320c30c971b1/README.md) | [↗](https://www.anthropic.com/research/finding-logic-bugs) |
 | 2026&#8209;12&#8209;02 | [Claude 现可通过 AWS AI Factories 在企业自有数据中心运行](../../../articles/anthropic/2026/d92be2bbc0a22804db70/README.md) | [↗](https://claude.com/changelog/claude-via-aws-ai-factories) |
 | 2026&#8209;12&#8209;02 | [按敏感度标签阻断文件和邮件功能正式开放](../../../articles/anthropic/2026/d87c2752850002db38c9/README.md) | [↗](https://claude.com/changelog/sensitivity-label-blocking-generally-available) |
-
-</details>
-
-<details>
-<summary><strong>2026-12（26–34 / 34）</strong> · 9 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;02 | [组织可控制 Claude 移动应用访问](../../../articles/anthropic/2026/d32ecb362fefd8a5f856/README.md) | [↗](https://claude.com/changelog/control-claude-mobile-access) |
 | 2026&#8209;12&#8209;02 | [Anthropic 对约2000名 Claude 用户幸福感的观察研究](../../../articles/anthropic/2026/8010028bca7526e409d8/README.md) | [↗](https://www.anthropic.com/research/wellbeing-ai-use) |
 | 2026&#8209;12&#8209;02 | [Claude Science 访问入口迁入 Claude](../../../articles/anthropic/2026/4d94be3261a3723a3240/README.md) | [↗](https://claude.com/changelog/claude-science-moving-into-claude) |

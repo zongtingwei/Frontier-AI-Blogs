@@ -1,30 +1,30 @@
 ---
 article_id: cbc7ccb620e0de280465
-source_content_hash: 56ad90e202fb0b96d7e25c7dd3e6d19333ba1c76fce116ce974023eb91387ce3
-source_summary_hash: e09d4044f1e6b19db051fa1f9d555b95ac2b6d07b023a6f513d372a231f2b7ef
-generated_at: '2026-11-16T11:14:08+00:00'
+source_content_hash: 70c2c3c9b0312c59bcecff8742b7fd89cfc1131a011a4ac63fb30eeea1a354e1
+source_summary_hash: b8fcfd3084949b5663358d29d19d0296038f762edb506c27a5277befd18d7791
+generated_at: '2026-12-10T07:41:01+00:00'
 language: en
 method: faithful_translation
-model: k3.1-pro-highspeed
-source_anchor: helping reduce hallucination by anchoring LLMs in real-world statistical
-  information
+model: glm-5.3-flash
+source_anchor: the first open models designed to connect LLMs with extensive real-world
+  data
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T11:14:08+00:00'
-  input_hash: 28ff0b4e0b80aca917912ca18dd70bd0d51067ff38c0f47267590f14c21bc654
+  checked_at: '2026-12-10T07:41:44+00:00'
+  input_hash: 45a05837e1b5aad32fff81b0bdd90759a6c01d7dbec8f349f3fa85034292497b
 ---
 
-# DataGemma: Grounding LLMs in Real-World Statistical Data
+# DataGemma: Using real-world data to address AI hallucinations
 
-Google introduced DataGemma as the first open models connecting Gemma with Data Commons, a public knowledge graph containing statistical information from organizations including the UN and WHO. RIG enabled Gemma 2 to query Data Commons and fact-check statistical claims during generation, while RAG used Gemini 1.5 Pro's long context window to retrieve relevant material before generation. Google reported encouraging preliminary accuracy gains for numerical facts, while noting that research, rigorous testing, and later integration were still ongoing.
+DataGemma, released in 2024, comprises the first open models designed to connect LLMs with extensive real-world data, linking Gemma 2 to Google's Data Commons knowledge graph, which contains over 240 billion data points from sources including the UN, WHO, and CDC, in order to reduce hallucinations. It uses two methods: RIG (retrieval-interleaved generation, which identifies statistical claims and verifies them against Data Commons) and RAG (retrieving relevant context before generation using Gemini 1.5 Pro's long context). Officially reported preliminary results indicate improved accuracy on numerical facts.
 
 ## Practical use
 
-Researchers and developers could use the released models and RIG and RAG quickstart notebooks to examine retrieval, citation, and fact-checking workflows for statistical question answering.
+Helps researchers and developers understand two concrete approaches to grounding LLM outputs in public statistical data, serving as a reference for building fact-checking applications.
 
 ## Evidence and limitations
 
-The findings were preliminary and Google-reported, and the post supplied no detailed evaluation metrics. They concerned numerical facts grounded in Data Commons rather than all forms of hallucination; subsequent integration was planned as a phased, limited-access rollout.
+The results are preliminary, officially self-reported findings, and the blog provides no specific quantitative metrics. As of December 2026, the hosted endpoint and Colab notebooks have been retired, with Google recommending the Data Commons MCP Server instead.
 
 [Source](https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm)

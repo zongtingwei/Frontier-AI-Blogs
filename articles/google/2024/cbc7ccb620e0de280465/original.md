@@ -6,6 +6,8 @@ Source: https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm
 
 ![DataGemma Logo](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_-_2096x1182_.width-200.format-webp.webp) 
 
+*Editor's note (December 2026): DataGemma was a 2024 research release. The hosted DataGemma endpoint and companion Colab notebooks are being retired. Developers looking to ground Gemini and other AI models in Data Commons today can use the Data Commons MCP Server.*
+
 Large language models (LLMs) powering today’s AI innovations are becoming increasingly sophisticated. These models can comb through vast amounts of text and generate summaries, suggest new creative directions and even draft code. However, as impressive as these capabilities are, LLMs sometimes confidently present information that is inaccurate. This phenomenon, known as "hallucination," is a key challenge in generative AI.
 
 Today we're sharing promising research advancements that tackle this challenge directly, helping reduce hallucination by anchoring LLMs in real-world statistical information. Alongside these research advancements, we are excited to announce DataGemma, the first open models designed to connect LLMs with extensive real-world data drawn from Google's Data Commons.
@@ -22,7 +24,7 @@ As generative AI adoption is increasing, we’re aiming to ground those experien
 
 DataGemma will expand the capabilities of Gemma models by harnessing the knowledge of Data Commons to enhance LLM factuality and reasoning using two distinct approaches:
 
-**1. RIG (Retrieval-Interleaved Generation)** enhances the capabilities of our language model, Gemma 2, by proactively querying trusted sources and fact-checking against information in Data Commons. When DataGemma is prompted to generate a response, the model is programmed to identify instances of statistical data and retrieve the answer from Data Commons. While the RIG methodology is not new, its specific application within the DataGemma framework is unique.
+1. **RIG (Retrieval-Interleaved Generation)** enhances the capabilities of our language model, Gemma 2, by proactively querying trusted sources and fact-checking against information in Data Commons. When DataGemma is prompted to generate a response, the model is programmed to identify instances of statistical data and retrieve the answer from Data Commons. While the RIG methodology is not new, its specific application within the DataGemma framework is unique.
 
 Example query: ''Has the use of renewables increased in the world?'' applying DataGemma RIG methodology leverages Data Commons (DC) for authoritative data.
 

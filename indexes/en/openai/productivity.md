@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**678 blog posts** · English summaries and archived originals
+**679 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 408 |
+| [2026](#2026) | 409 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
@@ -21,13 +21,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 408 blog posts</summary>
+<summary>View 409 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 15 blog posts</summary>
+<summary><strong>2026-12</strong> · 16 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;09 | [How Mazda and OpenAI are rethinking automotive design with Astra](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.en.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) | [Chinese](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) |
 | 2026&#8209;12&#8209;08 | [Perplexity builds and secures AI search with Codex and Daybreak](../../../articles/openai/2026/6e720a665ec56d087e1e/README.en.md) | [↗](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) | [Chinese](../../../articles/openai/2026/6e720a665ec56d087e1e/README.md) |
 | 2026&#8209;12&#8209;04 | [Sierra completes 3 months of work in 2 days with Codex](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.en.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) | [Chinese](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) |
 | 2026&#8209;12&#8209;04 | [Expanding AI access for California&#x27;s public servants](../../../articles/openai/2026/7dd96501f27b5a89d487/README.en.md) | [↗](https://openai.com/index/expanding-ai-access-california-government) | [Chinese](../../../articles/openai/2026/7dd96501f27b5a89d487/README.md) |

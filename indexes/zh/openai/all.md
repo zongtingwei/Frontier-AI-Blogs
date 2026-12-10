@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,569 篇中文摘要。
+共 1,572 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 690 |
+| [2026](#2026) | 693 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,13 +25,16 @@
 ## 2026
 
 <details>
-<summary>查看 690 篇博客</summary>
+<summary>查看 693 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 21 篇</summary>
+<summary><strong>2026-12</strong> · 24 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;09 | [OpenAI 报告：一次 AI 查询消耗多少水和电](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
+| 2026&#8209;12&#8209;09 | [OpenAI 与 Moonshot 合作推出 ChatGPT 暴力风险早期干预措施](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) |
+| 2026&#8209;12&#8209;09 | [马自达与 OpenAI 合作：用 Astra 优化汽车碰撞安全与空气动力学设计](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) |
 | 2026&#8209;12&#8209;08 | [OpenAI 用 Codex 协助协调严重漏洞响应](../../../articles/openai/2026/ed1489c8631c87b39cf4/README.md) | [↗](https://openai.com/index/vulnerability-response-with-ai) |
 | 2026&#8209;12&#8209;08 | [Millennium 与 OpenAI 达成多年协议扩大模型使用](../../../articles/openai/2026/9d9823e93f22dcd61429/README.md) | [↗](https://openai.com/index/millennium-expands-openai-access) |
 | 2026&#8209;12&#8209;08 | [Perplexity 使用 Codex 与 Daybreak 构建并保障 AI 搜索](../../../articles/openai/2026/6e720a665ec56d087e1e/README.md) | [↗](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) |

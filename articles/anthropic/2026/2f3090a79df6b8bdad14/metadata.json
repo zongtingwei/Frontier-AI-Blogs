@@ -1,0 +1,43 @@
+{
+  "id": "2f3090a79df6b8bdad14",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:39+00:00",
+  "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:33+00:00",
+  "title": "Async tools now keep Claude working",
+  "published_at": "2026-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/async-tools-keep-claude-working",
+  "description": "Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4d6fcf8ca4f882825575d15e49dd76a6a15a3e267044eb66a39df11ff8cab093",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/async-tools-keep-claude-working",
+  "last_checked_at": "2026-12-10T07:36:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "your app can reply with a tool result marked `\"status\": \"running\"`, then send the final result in a later message"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:36+00:00",
+  "content_updated_at": "2026-12-10T07:36:36+00:00",
+  "path": "articles/anthropic/2026/2f3090a79df6b8bdad14",
+  "classification_input_hash": "d821dea1c1b3cec1cd23c2446bf56fbfb50bc2df43d8507c1e09d26cbf626e2a"
+}

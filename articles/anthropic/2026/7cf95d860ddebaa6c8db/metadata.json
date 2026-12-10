@@ -1,0 +1,43 @@
+{
+  "id": "7cf95d860ddebaa6c8db",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:39+00:00",
+  "url": "https://claude.com/changelog/explore-is-now-in-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:33+00:00",
+  "title": "Explore is now in beta",
+  "published_at": "2026-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/explore-is-now-in-beta",
+  "description": "Find and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4b719923c126ea663b7157c7a069e5306bfa660109a8e5b037f7974a660b6131",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/explore-is-now-in-beta",
+  "last_checked_at": "2026-12-10T07:36:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "find artifacts your coworkers share, like dashboards and calculators"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:35+00:00",
+  "content_updated_at": "2026-12-10T07:36:35+00:00",
+  "path": "articles/anthropic/2026/7cf95d860ddebaa6c8db",
+  "classification_input_hash": "856ec27dfffa2cd5d7bfd3353e4d7c712aed795b76635914c1c7e7f09627959e"
+}

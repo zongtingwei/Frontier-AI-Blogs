@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/openai/README.md)
 
-共 **1,569 篇中文摘要**。
+共 **1,572 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,21 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 838 |
-| [办公与生产力](productivity.md) | 678 |
+| [大模型技术与能力](llm.md) | 840 |
+| [办公与生产力](productivity.md) | 679 |
 | [生物医药与生命科学](life-sciences.md) | 74 |
 
 ## 按年份浏览
 
-[2026（690）](by-year/2026.md) · [2025（367）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（70）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（43）](by-year/undated.md)
+[2026（693）](by-year/2026.md) · [2025（367）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（70）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（43）](by-year/undated.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;09 | [OpenAI 报告：一次 AI 查询消耗多少水和电](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
+| 2026&#8209;12&#8209;09 | [OpenAI 与 Moonshot 合作推出 ChatGPT 暴力风险早期干预措施](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) |
+| 2026&#8209;12&#8209;09 | [马自达与 OpenAI 合作：用 Astra 优化汽车碰撞安全与空气动力学设计](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) |
 | 2026&#8209;12&#8209;08 | [OpenAI 用 Codex 协助协调严重漏洞响应](../../../articles/openai/2026/ed1489c8631c87b39cf4/README.md) | [↗](https://openai.com/index/vulnerability-response-with-ai) |
 | 2026&#8209;12&#8209;08 | [Millennium 与 OpenAI 达成多年协议扩大模型使用](../../../articles/openai/2026/9d9823e93f22dcd61429/README.md) | [↗](https://openai.com/index/millennium-expands-openai-access) |
 | 2026&#8209;12&#8209;08 | [Perplexity 使用 Codex 与 Daybreak 构建并保障 AI 搜索](../../../articles/openai/2026/6e720a665ec56d087e1e/README.md) | [↗](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) |
@@ -33,6 +36,3 @@
 | 2026&#8209;12&#8209;04 | [Leadtech 用 ChatGPT Ads 为 Cosmic PDF 拓展获客渠道](../../../articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md) | [↗](https://openai.com/ads/customers/leadtech) |
 | 2026&#8209;12&#8209;03 | [Omnilux 与 ChatGPT Ads：家用红光护肤品牌的新客增长初步结果](../../../articles/openai/2026/ed2c642b50d26a43fdb5/README.md) | [↗](https://openai.com/ads/customers/omnilux) |
 | 2026&#8209;12&#8209;03 | [OpenAI 介绍对齐测量的三类方法](../../../articles/openai/2026/945434b71ed25cba0649/README.md) | [↗](https://openai.com/index/how-we-measure-alignment) |
-| 2026&#8209;12&#8209;03 | [Intuit 与 OpenAI 联合构建 NightFalcon AI 安审系统](../../../articles/openai/2026/4cb875fa8c036c79f5f0/README.md) | [↗](https://openai.com/business/customer-stories/intuit) |
-| 2026&#8209;12&#8209;03 | [Pillsbury 律所用 ChatGPT Enterprise 重构集体法律知识的获取](../../../articles/openai/2026/3e66faa090f5761e701a/README.md) | [↗](https://openai.com/business/customer-stories/pillsbury) |
-| 2026&#8209;12&#8209;02 | [Mandarin Oriental 测试 ChatGPT Ads 提升旅行规划阶段的品牌曝光](../../../articles/openai/2026/f08698fc3859cce2a215/README.md) | [↗](https://openai.com/ads/customers/mandarinoriental) |

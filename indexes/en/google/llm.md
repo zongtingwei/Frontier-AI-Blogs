@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**946 blog posts** · English summaries and archived originals
+**950 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 341 |
+| [2026](#2026) | 345 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,15 +28,19 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 341 blog posts</summary>
+<summary>View 345 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 15 blog posts</summary>
+<summary><strong>2026-12</strong> · 19 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Gemini agent expands for enterprises with minis and built-in governance](../../../articles/google/2026/8e377ce8d6598d3f3084/README.en.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) | [Chinese](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) |
+| 2026&#8209;12&#8209;09 | [Google AI Ultra pilot connects to eligible third-party coding agents](../../../articles/google/2026/e472e806ce2378d49626/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) | [Chinese](../../../articles/google/2026/e472e806ce2378d49626/README.md) |
+| 2026&#8209;12&#8209;09 | [Gemini agent expands enterprise workflows and data connections](../../../articles/google/2026/84ad7c5fd317348f41f4/README.en.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) | [Chinese](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) |
+| 2026&#8209;12&#8209;09 | [Raising the bar on quality in Gemini Notebook](../../../articles/google/2026/08814ecb4c0014b7279a/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) | [Chinese](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) |
 | 2026&#8209;12&#8209;08 | [Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](../../../articles/google/2026/ace4465975f5bdf0ccca/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) | [Chinese](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) |
-| 2026&#8209;12&#8209;08 | [Nano Banana 3 image model: layer separation and precise editing controls](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 image model release: layered editing and precise creative control](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |
 | 2026&#8209;12&#8209;08 | [Bringing Nano Banana 3 to Google Flow](../../../articles/google/2026/78a590fe7d646955f279/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) | [Chinese](../../../articles/google/2026/78a590fe7d646955f279/README.md) |
 | 2026&#8209;12&#8209;08 | [Introducing Nano Banana 3 and a fresh new image experience in Gemini](../../../articles/google/2026/6d1c9701f922fad143d0/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) | [Chinese](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) |
 | 2026&#8209;12&#8209;07 | [Google and Kaggle Launch a Free 5-Day AI Evaluation Intensive](../../../articles/google/2026/cc0676b033594f75df68/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) | [Chinese](../../../articles/google/2026/cc0676b033594f75df68/README.md) |
@@ -1084,7 +1088,7 @@ Expand a year, then a month to view blog posts.
 | 2024&#8209;09&#8209;18 | [Bringing Veo and Imagen 3 to YouTube Shorts via Dream Screen](../../../articles/google/2024/b754c1f14a79c458a7d9/README.en.md) | [↗](https://deepmind.google/blog/empowering-youtube-creators-with-generative-ai) | [Chinese](../../../articles/google/2024/b754c1f14a79c458a7d9/README.md) |
 | 2024&#8209;09&#8209;18 | [NotebookLM Officially Available as an Additional Service](../../../articles/google/2024/098f400a173db9d789f1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2024/09/notebooklm-now-available-as-additional-service.html) | [Chinese](../../../articles/google/2024/098f400a173db9d789f1/README.md) |
 | 2024&#8209;09&#8209;17 | [Increasing Transparency for Gen AI Content with C2PA](../../../articles/google/2024/22f16af23a179a54aa63/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/google-gen-ai-content-transparency-c2pa) | [Chinese](../../../articles/google/2024/22f16af23a179a54aa63/README.md) |
-| 2024&#8209;09&#8209;12 | [DataGemma: Grounding LLMs in Real-World Statistical Data](../../../articles/google/2024/cbc7ccb620e0de280465/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm) | [Chinese](../../../articles/google/2024/cbc7ccb620e0de280465/README.md) |
+| 2024&#8209;09&#8209;12 | [DataGemma: Using real-world data to address AI hallucinations](../../../articles/google/2024/cbc7ccb620e0de280465/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm) | [Chinese](../../../articles/google/2024/cbc7ccb620e0de280465/README.md) |
 | 2024&#8209;09&#8209;11 | [NotebookLM introduces Audio Overview to turn sources into two-host audio discussions](../../../articles/google/2024/7103393a830a13cdb224/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews) | [Chinese](../../../articles/google/2024/7103393a830a13cdb224/README.md) |
 | 2024&#8209;09&#8209;05 | [Getting started with custom Gems: five tips for reusable instructions and specific roles](../../../articles/google/2024/2d1ae2f91eecd857df35/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/google-gems-tips) | [Chinese](../../../articles/google/2024/2d1ae2f91eecd857df35/README.md) |
 | 2024&#8209;09&#8209;04 | [Gemini Responses Now Show Related Content Links](../../../articles/google/2024/ee2f86318f4e02685858/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2024/09/related-content-links-in-gemini-responses.html) | [Chinese](../../../articles/google/2024/ee2f86318f4e02685858/README.md) |

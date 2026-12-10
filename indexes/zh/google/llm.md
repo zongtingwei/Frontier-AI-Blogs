@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 946 篇中文摘要。
+共 950 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 341 |
+| [2026](#2026) | 345 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,15 +28,19 @@
 ## 2026
 
 <details>
-<summary>查看 341 篇博客</summary>
+<summary>查看 345 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 15 篇</summary>
+<summary><strong>2026-12</strong> · 19 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [Gemini 代理面向企业扩展并整合 minis 与治理](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) |
+| 2026&#8209;12&#8209;09 | [Google AI Ultra 试点接入符合条件的第三方编程代理](../../../articles/google/2026/e472e806ce2378d49626/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) |
+| 2026&#8209;12&#8209;09 | [Gemini agent 扩展企业工作流与数据连接](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) |
+| 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
-| 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型：图层分离与精确编辑控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 图像模型发布：分层编辑与精准创作控制](../../../articles/google/2026/7bf182a7c57873d14327/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) |
 | 2026&#8209;12&#8209;08 | [Nano Banana 3 模型上线 Google Flow 平台](../../../articles/google/2026/78a590fe7d646955f279/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) |
 | 2026&#8209;12&#8209;08 | [Gemini 发布 Nano Banana 3 图像模型与新图像编辑体验](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) |
 | 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
@@ -1082,7 +1086,7 @@
 | 2024&#8209;09&#8209;18 | [Veo 与 Imagen 3 将通过 Dream Screen 引入 YouTube Shorts](../../../articles/google/2024/b754c1f14a79c458a7d9/README.md) | [↗](https://deepmind.google/blog/empowering-youtube-creators-with-generative-ai) |
 | 2024&#8209;09&#8209;18 | [NotebookLM作为附加服务正式推出](../../../articles/google/2024/098f400a173db9d789f1/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/09/notebooklm-now-available-as-additional-service.html) |
 | 2024&#8209;09&#8209;17 | [Google 通过 C2PA 提升生成式 AI 内容透明度](../../../articles/google/2024/22f16af23a179a54aa63/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-gen-ai-content-transparency-c2pa) |
-| 2024&#8209;09&#8209;12 | [DataGemma：用真实统计数据减少大模型幻觉](../../../articles/google/2024/cbc7ccb620e0de280465/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm) |
+| 2024&#8209;09&#8209;12 | [DataGemma：用 Data Commons 真实数据减少 LLM 幻觉](../../../articles/google/2024/cbc7ccb620e0de280465/README.md) | [↗](https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm) |
 | 2024&#8209;09&#8209;11 | [NotebookLM推出Audio Overview，将来源资料转为双主持音频讨论](../../../articles/google/2024/7103393a830a13cdb224/README.md) | [↗](https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews) |
 | 2024&#8209;09&#8209;05 | [自定义 Gems 入门：复用指令与设置具体角色的五条建议](../../../articles/google/2024/2d1ae2f91eecd857df35/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/google-gems-tips) |
 | 2024&#8209;09&#8209;04 | [Gemini 回复新增相关内容链接](../../../articles/google/2024/ee2f86318f4e02685858/README.md) | [↗](https://workspaceupdates.googleblog.com/2024/09/related-content-links-in-gemini-responses.html) |

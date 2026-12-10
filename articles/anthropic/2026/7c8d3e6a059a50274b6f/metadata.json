@@ -1,0 +1,44 @@
+{
+  "id": "7c8d3e6a059a50274b6f",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:39+00:00",
+  "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:33+00:00",
+  "published_at": "2026-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+  "description": "Apply the classification your company uses for files and email to how your employees use Claude.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5ef61fedb39a3c47a4575826b1376589db801a53e4add63c3d8583f9cf90cfbc",
+  "word_count": 751,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+  "last_checked_at": "2026-12-10T07:36:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Owners can now choose which Microsoft Purview sensitivity labels to block. Connect your Microsoft Entra tenant in Organization settings, pick your labels"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:36+00:00",
+  "content_updated_at": "2026-12-10T07:36:36+00:00",
+  "path": "articles/anthropic/2026/7c8d3e6a059a50274b6f",
+  "classification_input_hash": "e75e6453f9ccecb019d1006408daacf47851b972dfea6281425b1b421d76fa13"
+}

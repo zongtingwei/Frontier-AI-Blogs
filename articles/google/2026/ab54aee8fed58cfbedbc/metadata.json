@@ -1,0 +1,44 @@
+{
+  "id": "ab54aee8fed58cfbedbc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:58+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-09",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:30+00:00",
+  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "published_at": "2026-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+  "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2714c1676454cafc04fc871484ec4ae038dc2f3be7510d501c6a29208afdadf6",
+  "word_count": 230,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+  "last_checked_at": "2026-12-10T07:36:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "policymakers can test draft policies against real-world public data and assess their potential economic impact"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:34+00:00",
+  "content_updated_at": "2026-12-10T07:36:34+00:00",
+  "path": "articles/google/2026/ab54aee8fed58cfbedbc",
+  "classification_input_hash": "f8d9ad94b7f6cc54d0602aab04c5544b528318dd9a96f617941c15ad36624948"
+}

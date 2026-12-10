@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-08",
+  "sitemap_lastmod": "2026-12-09",
   "aliases": [],
-  "last_attempt_at": "2026-12-09T00:44:54+00:00",
+  "last_attempt_at": "2026-12-10T07:36:36+00:00",
   "title": "Nano Banana 3 brings precise creative control to your images",
   "published_at": "2026-12-08",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-08",
+  "modified_at": "2026-12-09",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
   "description": "Google introduces Nano Banana 3, enabling precise image edits with transparent backgrounds and multi-turn consistency. See what’s new.",
   "author": {
@@ -24,12 +24,12 @@
   "resources": [],
   "resource_links": [],
   "language": "en-us",
-  "content_hash": "1a1cb3adfbcf5dcafa3652d0243eeca9be0473ab7c9372a4f45378ac37cfebe7",
-  "word_count": 1378,
+  "content_hash": "523b1602850ba9bce431b8b63ab8d96c53f7db7f1f5f397ef6ea6031f2566c92",
+  "word_count": 1441,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-  "last_checked_at": "2026-12-09T00:44:56+00:00",
+  "last_checked_at": "2026-12-10T07:36:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,11 +37,11 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "It recognizes the individual objects, subjects and details, and can separate them into distinct pieces."
+    "llm": "Nano Banana 3 uses spatial understanding to identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-09T00:44:56+00:00",
-  "content_updated_at": "2026-12-09T00:44:56+00:00",
+  "content_updated_at": "2026-12-10T07:36:38+00:00",
   "path": "articles/google/2026/7bf182a7c57873d14327",
-  "classification_input_hash": "b80dc22acadb92a29635d5f9c48b302f86125c569b1a8ba75ba9445c7b19b04d"
+  "classification_input_hash": "e3898b1f36cc277972ee2026ebb17e08f9f2c387b58b386ca810d51942741224"
 }

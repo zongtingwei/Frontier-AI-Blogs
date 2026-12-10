@@ -72661,22 +72661,22 @@
     }
   },
   "cbc7ccb620e0de280465": {
-    "input_hash": "3166f4b968f3f4c433cd24e2b32df38d375493225a4bde85279951a9b72f2012",
-    "source_content_hash": "56ad90e202fb0b96d7e25c7dd3e6d19333ba1c76fce116ce974023eb91387ce3",
-    "model": "authorized logged-in Codex CLI",
+    "input_hash": "81a61f30047fcc97f72093335e552fe80164045321ad96ddf793609ef3426793",
+    "source_content_hash": "70c2c3c9b0312c59bcecff8742b7fd89cfc1131a011a4ac63fb30eeea1a354e1",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T11:18:20+00:00",
+    "checked_at": "2026-12-10T07:45:20+00:00",
     "result": {
       "article_id": "cbc7ccb620e0de280465",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "DataGemma retrieves relevant contextual information from Data Commons *before* the model initiates response generation, thereby minimizing the risk of hallucinations and enhancing the accuracy of responses."
+        "llm": "anchoring LLMs in real-world statistical information"
       },
-      "reason": "Centers on language-model factuality through RIG, RAG and statistical grounding. General research benefits and notebook links do not establish a substantial productivity workflow; health organizations and example queries are incidental."
+      "reason": "Article substantively covers LLM hallucination mitigation via RIG and RAG applied to Gemma/Gemini models, with methods, results, and developer notebooks. Data examples (health, economics) are generic statistical queries, not a biomedical subject."
     }
   },
   "22f16af23a179a54aa63": {
@@ -202717,22 +202717,22 @@
     }
   },
   "7bf182a7c57873d14327": {
-    "input_hash": "b80dc22acadb92a29635d5f9c48b302f86125c569b1a8ba75ba9445c7b19b04d",
-    "source_content_hash": "1a1cb3adfbcf5dcafa3652d0243eeca9be0473ab7c9372a4f45378ac37cfebe7",
+    "input_hash": "e3898b1f36cc277972ee2026ebb17e08f9f2c387b58b386ca810d51942741224",
+    "source_content_hash": "523b1602850ba9bce431b8b63ab8d96c53f7db7f1f5f397ef6ea6031f2566c92",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-09T00:54:20+00:00",
+    "checked_at": "2026-12-10T07:45:20+00:00",
     "result": {
       "article_id": "7bf182a7c57873d14327",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "It recognizes the individual objects, subjects and details, and can separate them into distinct pieces."
+        "llm": "Nano Banana 3 uses spatial understanding to identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description."
       },
-      "reason": "Core announcement of a new generative image model with detailed capability discussion (spatial understanding, layering, consistency, text rendering, API, SynthID); no biomedical content."
+      "reason": "Detailed capability description of a generative image model: layering, subject/multi-turn consistency, text rendering, upscaling, SynthID/C2PA provenance. Creative-workflow integrations are promotional rollouts, not a substantive standalone productivity subject."
     }
   },
   "78a590fe7d646955f279": {
@@ -202880,24 +202880,22 @@
     }
   },
   "0f2d1c782b0ce8d4256e": {
-    "input_hash": "76ebb5b46ec5dd8dee281045a7af830c553fd6c090291cb408cfe9901cda8d6e",
-    "source_content_hash": "b88f9900ccffb601419bb1cf173fe8906ee08105e9ef326f850308aa4d22f930",
+    "input_hash": "548a463bce9235f35586ea02d161885590d2117b084b822a90cd8b43b88fd0c9",
+    "source_content_hash": "a0be5904ea405da5a9b515dba0e7b9a3dfba8b6f7f32c69f807ce140fd34c1de",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-09T00:54:23+00:00",
+    "checked_at": "2026-12-10T07:45:20+00:00",
     "result": {
       "article_id": "0f2d1c782b0ce8d4256e",
       "tags": [
-        "llm",
         "productivity"
       ],
       "evidence": {
-        "llm": "Claude began by writing its own shift and stack software.",
-        "productivity": "By directing Claude at this data, I recently found a bright new dwarf planet candidate."
+        "productivity": "After I gave it the initial prompt, Claude began by writing its own shift and stack software."
       },
-      "reason": "Detailed account of Claude's agentic capabilities (writing shift-and-stack software, testing approaches, trying 25,000 search paths) and its use as a research-assistance/data-analysis tool. Domain is astronomy, not biomedical science, so life-sciences does not apply."
+      "reason": "Central subject is Claude as a concrete research-assistance workflow: autonomous coding, archive searching, detection validation, and orbit fitting over hours. Astronomy is physical science, so life-sciences does not apply; model capability discussion is framed as usage rather than model research, so llm stays excluded."
     }
   },
   "ab9cd625da72c11546e9": {
@@ -203217,6 +203215,490 @@
         "llm": "We use decoder-only Transformers similar to GPT-3 (Brown"
       },
       "reason": "The paper substantively studies transformer language models for formal theorem proving, including pre-training, training objectives, proof search, expert iteration, and benchmark evaluation. It is model research rather than a workplace productivity article and contains no life-sciences subject."
+    }
+  },
+  "e8d11c27e3805af3083d": {
+    "input_hash": "645435ce0b9e4fbbec1313278e7348ef98b81a55150e484a0f68fc44f5ebf7dc",
+    "source_content_hash": "9b2bf33d9c6d46a51cec76b9eea0d3aa5a294ee62172fc444993a470fb77ca46",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:15+00:00",
+    "result": {
+      "article_id": "e8d11c27e3805af3083d",
+      "tags": [
+        "life-sciences"
+      ],
+      "evidence": {
+        "life-sciences": "Models like Google Research's DeepSomatic identify cancer-related mutations in a tumor's genetic sequence to help pinpoint what's driving the cancer."
+      },
+      "reason": "Central subject is cancer research: genomics (DeepSomatic benchmark), mammography screening, and drug-resistance studies with concrete biomedical detail. AI is the applied tool, not the focus."
+    }
+  },
+  "84ad7c5fd317348f41f4": {
+    "input_hash": "f2d05fc0fce91c4809a604bcc1cd307c7d76445c30a05265d546b915af9fa110",
+    "source_content_hash": "5cd239730b94b563f04012e2ac4384c4b161ddc4d8cdada43577f5e126fcf215",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:15+00:00",
+    "result": {
+      "article_id": "84ad7c5fd317348f41f4",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "We've shipped four Gemini 4 models in rapid succession, giving developers, enterprises, and consumers purpose-built frontier-level intelligence",
+        "productivity": "In October, we introduced the Gemini agent for business: a single, universal agent for work that has all of your business context"
+      },
+      "reason": "Substantive model/agent capability discussion (Gemini 4 Neon metrics, agentic coding results) plus detailed enterprise knowledge-work workflows and Workspace integrations."
+    }
+  },
+  "e0742ed766802478c950": {
+    "input_hash": "b2952ef5996df78c10dda0c03d03e24fd04fd13d47ec79b7cfcd0ed1eee488e4",
+    "source_content_hash": "d92482272cfb1c48aec9bdda44455b2e2a9787ab134b39b1b7bd242ad4f79bba",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:15+00:00",
+    "result": {
+      "article_id": "e0742ed766802478c950",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Upload your RSVP spreadsheet to Gemini, or use Gemini directly in Google Sheets, to tally meal choices for your caterer."
+      },
+      "reason": "Concrete how-to for using Gemini in wedding planning tasks (budgeting, contract review, logistics). No substantive model technology discussion, so llm excluded."
+    }
+  },
+  "302475857203064ce5df": {
+    "input_hash": "0675bc82b937ae209cab0dd186618f8c936fad7878fcc9d1da615370f46bee0c",
+    "source_content_hash": "de461a127dc81e298f95832e0e1eb0af425bed69cee2dd42d731cb126ce8f91b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:15+00:00",
+    "result": {
+      "article_id": "302475857203064ce5df",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Google Workspace administrators can now access usage metrics for Gemini Notebook in the Gemini reports dashboard in the Admin console"
+      },
+      "reason": "Workspace admin feature for tracking adoption/usage of Notebook in organizations; enterprise operations focus, no technical model discussion."
+    }
+  },
+  "8e377ce8d6598d3f3084": {
+    "input_hash": "61e85fe4e9b648916db4614c1b818eefa2fdffac3621ae6dc6051dfec8ab16d6",
+    "source_content_hash": "03a64eca8e51009cff3460828491255a13796c7a0a4c0f2dfa7b04427bbf8c36",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:15+00:00",
+    "result": {
+      "article_id": "8e377ce8d6598d3f3084",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Gemini 代理從底層架構便是專為 Gemini 4 Neon 所打造，這是我們為深度推理、複雜知識型工作與多步驟執行提供前沿級智慧的模型",
+        "productivity": "從 Gmail 的 AI 收件匣一鍵委派多步驟任務"
+      },
+      "reason": "Substantive model discussion (Gemini 4 Neon/Hydrogen, dynamic routing, multi-model orchestration) plus extensive concrete workplace workflows in Workspace, Gmail, and team minis."
+    }
+  },
+  "42e3253ec9e531e3ea42": {
+    "input_hash": "28df62fa135e1b4fb40c71be816ea078ae2c36891e0f972e58cce06a99dccdc6",
+    "source_content_hash": "2975c63c52f88d8fd074637b6462ae578bd5375f12c422e702983c904c9f4343",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "42e3253ec9e531e3ea42",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "groups of AI agents work together in teams ranging from a few to thousands"
+      },
+      "reason": "Technical study of collective failures in multi-agent LLM systems, with controlled experiments on Claude models (Opus/Sonnet/Haiku), agent reasoning traces, and governance/alignment of agent teams. Mentions of drug development and Claude Code are passing examples, not the article's subject."
+    }
+  },
+  "2f3090a79df6b8bdad14": {
+    "input_hash": "d821dea1c1b3cec1cd23c2446bf56fbfb50bc2df43d8507c1e09d26cbf626e2a",
+    "source_content_hash": "4d6fcf8ca4f882825575d15e49dd76a6a15a3e267044eb66a39df11ff8cab093",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "2f3090a79df6b8bdad14",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "your app can reply with a tool result marked `\"status\": \"running\"`, then send the final result in a later message"
+      },
+      "reason": "API/agent engineering changelog about asynchronous tool calls and a wait tool for Claude models; substantive technical development of agentic behavior, not a concrete user workflow."
+    }
+  },
+  "15f5a6162574db0838bb": {
+    "input_hash": "0ccf0e5a0151f88de2da02096a5c8fd747f656e04fd0dcf9de50716172c9c5eb",
+    "source_content_hash": "9f8ad9297881f628d42f36134c7c6550dfe298fcff99968f6bc8807d3d3b2f4a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "15f5a6162574db0838bb",
+      "tags": [],
+      "evidence": {},
+      "reason": "Enterprise administration announcement about parent organizations, SSO/SCIM, and compliance keys; no substantive model technology, concrete work workflow, or biomedical content. The HIPAA mention is an eligibility note."
+    }
+  },
+  "7cf95d860ddebaa6c8db": {
+    "input_hash": "856ec27dfffa2cd5d7bfd3353e4d7c712aed795b76635914c1c7e7f09627959e",
+    "source_content_hash": "4b719923c126ea663b7157c7a069e5306bfa660109a8e5b037f7974a660b6131",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "7cf95d860ddebaa6c8db",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "find artifacts your coworkers share, like dashboards and calculators"
+      },
+      "reason": "Feature for discovering and remixing shared workplace artifacts (dashboards, calculators), a concrete collaboration/productivity workflow; no technical model discussion or biomedical subject."
+    }
+  },
+  "b92e559a0c94ee89172b": {
+    "input_hash": "b55148a3b1211869afa6280ee1263191fc0665bb304ed5d04416bcff41300ca3",
+    "source_content_hash": "10731eaf292f3a936a8a13b941aa93a6cc279660bd1f58d7f3a1573e012cbd59",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "b92e559a0c94ee89172b",
+      "tags": [],
+      "evidence": {},
+      "reason": "Beta announcement of an admin API endpoint for IP allowlist configuration; security plumbing without substantive capability discussion, workflow use, or biomedical content."
+    }
+  },
+  "2e27d6ad349b22c17485": {
+    "input_hash": "5fb1812426c931d18d6dedbd7911466640056a4840f7d98904d48c4cc8a2092d",
+    "source_content_hash": "90328e90f2fcffb646ff58e64015f8a83482570834b9296586aa8c20a46fb80c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "2e27d6ad349b22c17485",
+      "tags": [],
+      "evidence": {},
+      "reason": "Admin-settings rollout changing default permission state for Microsoft 365 connector write tools; corporate product change, not a substantive focus-category subject."
+    }
+  },
+  "e16ea5af309638e2db88": {
+    "input_hash": "b9540c390265efa657f43e3982ec111f9679c1e7b921afb1f0bd93502284053d",
+    "source_content_hash": "5922d0a0282f00287e11e6c51b6f51e3dffc53901436d00ceb9d77f2314c57fb",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "e16ea5af309638e2db88",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Owners, the Primary Owner, and members whose custom role includes **Security posture** access can open it in **Organization settings > Security posture"
+      },
+      "reason": "Enterprise admin feature for reviewing and configuring Claude deployment security settings; practical enterprise operations, no technical model discussion. The security focus is tool configuration, not technical AI security research."
+    }
+  },
+  "d54e1f532fb3656df2f2": {
+    "input_hash": "066681628a35cf96238aad5f93a09bb793dac83cd02b2263d31f88de88a7d9cf",
+    "source_content_hash": "31a436c09e8adf5d91bd66dd0dc783064fce36b974c1fe8b00843ef67c07bbe6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "d54e1f532fb3656df2f2",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "This is for eligible organizations that have set up customer-managed encryption keys (CMEK). What CMEK covers on Claude Enterprise lists the features that are off or changed."
+      },
+      "reason": "Brief enterprise deployment/security configuration announcement for customer-managed encryption keys; no substantive model or capability content."
+    }
+  },
+  "1d9e9ff7a36c0f55144c": {
+    "input_hash": "9ebebd6b54fe8707e554e2acaeb3e2be9a2b9221dbd9facf759a24d648ff5f51",
+    "source_content_hash": "4b1abf28c6cd0a88190b8b0c727cbc28067653da08f7d9dcd038cfe40ebfd964",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "1d9e9ff7a36c0f55144c",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Without async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later"
+      },
+      "reason": "Technical agent-engineering feature describing tool-call orchestration mechanics in the Messages API and Managed Agents, including model availability and subagent behavior."
+    }
+  },
+  "2973dea73102431d0757": {
+    "input_hash": "d5b4d6e1834dab4b9b957207208c3f58c4d0cb8dbc668c14e2c599ba14c33afa",
+    "source_content_hash": "bb25d3824fd361c84d08c48502f074ca2a285fefe289291e3815b89d7e845479",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "2973dea73102431d0757",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Klaviyo’s teams have made more than 7,000 artifacts this year, including dashboards for tracking Black Friday and Cyber Monday metrics, internal calculators, and playbooks"
+      },
+      "reason": "Centers on workplace sharing, discovery, and reuse of Claude artifacts for team collaboration and enterprise adoption; no technical model or research discussion."
+    }
+  },
+  "7c8d3e6a059a50274b6f": {
+    "input_hash": "e75e6453f9ccecb019d1006408daacf47851b972dfea6281425b1b421d76fa13",
+    "source_content_hash": "5ef61fedb39a3c47a4575826b1376589db801a53e4add63c3d8583f9cf90cfbc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "7c8d3e6a059a50274b6f",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Owners can now choose which Microsoft Purview sensitivity labels to block. Connect your Microsoft Entra tenant in Organization settings, pick your labels"
+      },
+      "reason": "Enterprise governance and data-security configuration for Claude in Microsoft 365 workflows; practical adoption/deployment focus, not model research or technical AI security."
+    }
+  },
+  "c8d864f0a976d2229823": {
+    "input_hash": "b8482d1724e355a78b385b9c2c4ce6386b4109549326d03eb9ec62f7045a3ad9",
+    "source_content_hash": "cb1ae1ebd076ed0a2d6e7d7f893810a65ca11957ced86524ebafa8a3077396e1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:16+00:00",
+    "result": {
+      "article_id": "c8d864f0a976d2229823",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this."
+      },
+      "reason": "Substantive alignment research on pretraining data's role in misalignment, with ablations, base-model evaluations, backdoors, situational awareness, and data filtering recommendations for language models."
+    }
+  },
+  "08814ecb4c0014b7279a": {
+    "input_hash": "1203cf9f07257ddf8580f2986fbf7b5067447b41993fe339c7bb4a6f97fede2b",
+    "source_content_hash": "02417540009e283819895e2813e1336cc568fa116896dc3f5d08e6c1f121cefb",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:19+00:00",
+    "result": {
+      "article_id": "08814ecb4c0014b7279a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "total hallucinations dropped by 93%, while improving overall citation accuracy and increasing citation frequency by 21%",
+        "productivity": "On NotebookBench, an evaluation framework covering everyday work and study scenarios, Gemini 4 outputs were preferred nearly 9 out of 10 times over Gemini 3 responses"
+      },
+      "reason": "Substantive model-capability detail (hallucination reduction, retrieval pipelines, routing latency) plus a concrete research/study and work productivity tool upgrade."
+    }
+  },
+  "ab54aee8fed58cfbedbc": {
+    "input_hash": "f8d9ad94b7f6cc54d0602aab04c5544b528318dd9a96f617941c15ad36624948",
+    "source_content_hash": "2714c1676454cafc04fc871484ec4ae038dc2f3be7510d501c6a29208afdadf6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:19+00:00",
+    "result": {
+      "article_id": "ab54aee8fed58cfbedbc",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "policymakers can test draft policies against real-world public data and assess their potential economic impact"
+      },
+      "reason": "Concrete research-assistant workflow for policymaking; no substantive model technology discussion and no biomedical content."
+    }
+  },
+  "33b81cd4895a6a78e3f4": {
+    "input_hash": "3d535a9a760a290525c69d7fa80bfe01c306204cf82d50d0157dd0f989df725d",
+    "source_content_hash": "1fc57bfea041a9208baa8bfb4c77f33089645d32b29a3defc61534b1e2961204",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:19+00:00",
+    "result": {
+      "article_id": "33b81cd4895a6a78e3f4",
+      "tags": [
+        "life-sciences"
+      ],
+      "evidence": {
+        "life-sciences": "Working closely with a Google DeepMind AlphaFold scientist during the accelerator helped them shift from traditional lab biology to AI-assisted discovery to launch a new tree crop in two months"
+      },
+      "reason": "Detailed biological/agricultural applications: protein-model-guided bio-fertilizer design, crop pest diagnosis, bioacoustic biodiversity monitoring. Model names are only cited as tools, not technically discussed, so llm is excluded."
+    }
+  },
+  "12209bdd0e40eb459a22": {
+    "input_hash": "70df24875b7bac0479421da7f4dd4a32797a6314a3e77bf653112c1adc26adce",
+    "source_content_hash": "8c2d6d3db06437ccf6eba90f6feacc94c6097a0d7dbaaa8927c24fa18effa1b2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:19+00:00",
+    "result": {
+      "article_id": "12209bdd0e40eb459a22",
+      "tags": [
+        "life-sciences"
+      ],
+      "evidence": {
+        "life-sciences": "By turning fragmented genomics, imaging, and laboratory data into AI-ready formats, the fellow will help build lasting AI capacity in the community"
+      },
+      "reason": "Fellowship centered on AI tools for cancer research with genomics, imaging, and clinical data; biomedical content is the core subject. No substantive model technology detail, so llm excluded."
+    }
+  },
+  "872d80680884363f441e": {
+    "input_hash": "d200fb5f1793a884dc66d227783eed2ed60d4fbfa74c2b6ef3e18b7a7da42719",
+    "source_content_hash": "d130ae9389125164347bb1c3f6dfd7a970ccf0e9ca589e76aacc46381ef2cd34",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:19+00:00",
+    "result": {
+      "article_id": "872d80680884363f441e",
+      "tags": [],
+      "evidence": {},
+      "reason": "Quantum computing hardware deployment to MIT; life-sciences, chemistry, and biology mentions are aspirational application areas, not substantive subjects; no LLM or productivity content."
+    }
+  },
+  "e472e806ce2378d49626": {
+    "input_hash": "b8dae017d4affb876a293c0e9b003f63d93fad2fb011ca6f66bea4b34fb77c99",
+    "source_content_hash": "81fa20a12b29de8a4414183c4704d395109c14cd755cca6c444bad2f24bfc497",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:19+00:00",
+    "result": {
+      "article_id": "e472e806ce2378d49626",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Connecting your Google AI Ultra plan unlocks four Gemini models tailored to different stages of an agentic workflow",
+        "productivity": "lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents"
+      },
+      "reason": "Model lineup, inference permissions, and connection mechanics for coding agents; the focus is practical AI adoption in software development workflows. No biomedical content."
+    }
+  },
+  "8e6b1c07d0ac437b5810": {
+    "input_hash": "fe16d903fa0776ff7e34b740838d3ad4819d1613824f437b706f59c60716cfe5",
+    "source_content_hash": "6ccf638f6b40f80bed963b43db2ef0438a94d7ff76b6fcfda70081540a11afb1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:20+00:00",
+    "result": {
+      "article_id": "8e6b1c07d0ac437b5810",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "four teams of four agents, each powered by an internal OpenAI model",
+        "productivity": "We first incorporated Mazda’s design and simulation guidelines into Codex skills."
+      },
+      "reason": "Substantive agent technology: multi-agent coordination, surrogate model building with error benchmarks, and a reasoning-time training/evaluation study. Equally substantive concrete engineering workflow: agents autonomously meshing CAD parts, running OpenFOAM crash and drag simulations, and iterating designs within Mazda's toolchain."
+    }
+  },
+  "d07834eb3d561c9210d3": {
+    "input_hash": "66d2c3c80367dac84e7d68e5a30f529887068316f207661162b15ba9fa251900",
+    "source_content_hash": "5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:20+00:00",
+    "result": {
+      "article_id": "d07834eb3d561c9210d3",
+      "tags": [],
+      "evidence": {},
+      "reason": "Environmental measurement study of AI inference infrastructure (electricity, water, emissions per query) with methodology and limitations. No substantive model capability/training discussion, no productivity workflows, no biomedical subject."
+    }
+  },
+  "9aaa3714ce73d7126d38": {
+    "input_hash": "1de54e534efa4fb365bb1d540aa6e0c59be65a39204af3182594db1f7e70638f",
+    "source_content_hash": "70f52c8a1ed3fde9eef0f994fd715c6901b5f0f7262cba0a151e181bd11935a8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-10T07:45:20+00:00",
+    "result": {
+      "article_id": "9aaa3714ce73d7126d38",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We train our models to refuse help that may facilitate harm and, when someone expresses thoughts of harming others, to encourage safer next steps."
+      },
+      "reason": "Safety-focused article detailing model training for refusals, Model Spec guidance, in-chat intervention design, and rollout evaluation results (60% earlier intervention, 43% fewer risky messages). This is product/alignment safety work, not clinical practice or medical education, so life-sciences does not apply."
     }
   }
 }

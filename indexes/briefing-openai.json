@@ -1,20 +1,77 @@
 {
-  "generated_at": "2026-12-09T07:48:54+00:00",
+  "generated_at": "2026-12-10T07:47:09+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-09T07:44:50+00:00",
-    "finished_at": "2026-12-09T07:47:47+00:00",
+    "started_at": "2026-12-10T07:33:18+00:00",
+    "finished_at": "2026-12-10T07:38:16+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10897,
-    "archived": 10897,
+    "discovered": 10923,
+    "archived": 10923,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 26,
+    "updated": 3,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "9aaa3714ce73d7126d38",
+      "source": "openai",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:18+00:00",
+      "content_updated_at": "2026-12-10T07:36:33+00:00",
+      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "content_hash": "70f52c8a1ed3fde9eef0f994fd715c6901b5f0f7262cba0a151e181bd11935a8",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9aaa3714ce73d7126d38",
+      "word_count": 1396,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9aaa3714ce73d7126d38/README.md",
+      "summary_en_path": "articles/openai/2026/9aaa3714ce73d7126d38/README.en.md"
+    },
+    {
+      "id": "8e6b1c07d0ac437b5810",
+      "source": "openai",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:18+00:00",
+      "content_updated_at": "2026-12-10T07:36:33+00:00",
+      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "content_hash": "6ccf638f6b40f80bed963b43db2ef0438a94d7ff76b6fcfda70081540a11afb1",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/8e6b1c07d0ac437b5810",
+      "word_count": 1736,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/ai-adoption/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/8e6b1c07d0ac437b5810/README.md",
+      "summary_en_path": "articles/openai/2026/8e6b1c07d0ac437b5810/README.en.md"
+    },
     {
       "id": "991ad48e8559b2fefa9f",
       "source": "openai",
@@ -209,6 +266,59 @@
       "summary_en_path": "articles/openai/2026/5c1e9b70c7f53e5c1f66/README.en.md"
     },
     {
+      "id": "d07834eb3d561c9210d3",
+      "source": "openai",
+      "title": "How much water and electricity does AI use?",
+      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:18+00:00",
+      "content_updated_at": "2026-12-10T07:36:32+00:00",
+      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "content_hash": "5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b",
+      "tags": [],
+      "path": "articles/openai/2026/d07834eb3d561c9210d3",
+      "word_count": 1470,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/d07834eb3d561c9210d3/README.md",
+      "summary_en_path": "articles/openai/2026/d07834eb3d561c9210d3/README.en.md"
+    },
+    {
+      "id": "9d9823e93f22dcd61429",
+      "source": "openai",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:38+00:00",
+      "content_updated_at": "2026-12-09T00:44:56+00:00",
+      "canonical_url": "https://openai.com/index/millennium-expands-openai-access",
+      "content_hash": "5b735c0a2769479353e43ccd93bc916ce69857e89b422157bdde6e094e67e6ad",
+      "tags": [],
+      "path": "articles/openai/2026/9d9823e93f22dcd61429",
+      "word_count": 175,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9d9823e93f22dcd61429/README.md",
+      "summary_en_path": "articles/openai/2026/9d9823e93f22dcd61429/README.en.md"
+    },
+    {
       "id": "ed2c642b50d26a43fdb5",
       "source": "openai",
       "title": "Omnilux sees early signs of new-customer lift with ChatGPT Ads",
@@ -316,32 +426,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/3e66faa090f5761e701a/README.md",
       "summary_en_path": "articles/openai/2026/3e66faa090f5761e701a/README.en.md"
-    },
-    {
-      "id": "9d9823e93f22dcd61429",
-      "source": "openai",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:38+00:00",
-      "content_updated_at": "2026-12-09T00:44:56+00:00",
-      "canonical_url": "https://openai.com/index/millennium-expands-openai-access",
-      "content_hash": "5b735c0a2769479353e43ccd93bc916ce69857e89b422157bdde6e094e67e6ad",
-      "tags": [],
-      "path": "articles/openai/2026/9d9823e93f22dcd61429",
-      "word_count": 175,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9d9823e93f22dcd61429/README.md",
-      "summary_en_path": "articles/openai/2026/9d9823e93f22dcd61429/README.en.md"
     },
     {
       "id": "cb268dfcb2ffdabc133d",
@@ -1036,93 +1120,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/1a10f1676d46fc01a909/README.md",
       "summary_en_path": "articles/openai/2026/1a10f1676d46fc01a909/README.en.md"
-    },
-    {
-      "id": "f3fc54cd1d78c100d666",
-      "source": "openai",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "description": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-21T03:14:31+00:00",
-      "canonical_url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "content_hash": "71535c76ae02a43e56db32c57ffd8f6255b645974724eb196c4a062e873c0132",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/f3fc54cd1d78c100d666",
-      "word_count": 923,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": true,
-      "summary_zh_path": "articles/openai/2026/f3fc54cd1d78c100d666/README.md",
-      "summary_en_path": "articles/openai/2026/f3fc54cd1d78c100d666/README.en.md"
-    },
-    {
-      "id": "c1a2af93db54bfcf7c21",
-      "source": "openai",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:31+00:00",
-      "content_updated_at": "2026-12-01T04:34:34+00:00",
-      "canonical_url": "https://openai.com/index/introducing-medchembench",
-      "content_hash": "ac72f2a0d3c88f3558c68fc2427d91f05e4e9f9ffe32a4036a2dc9b5c4f73344",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/c1a2af93db54bfcf7c21",
-      "word_count": 1209,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/release/",
-        "https://openai.com/sitemap.xml/research/",
-        "https://openai.com/sitemap.xml/science/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/c1a2af93db54bfcf7c21/README.md",
-      "summary_en_path": "articles/openai/2026/c1a2af93db54bfcf7c21/README.en.md"
-    },
-    {
-      "id": "a7656926765155cf4a82",
-      "source": "openai-developers",
-      "title": "How I stay in the flow with Ultrafast",
-      "description": "How I use Ultrafast in Codex to try small UI changes, give feedback, and stay in the zone, and where I’d try it in the API.",
-      "published_at": "2026-11-20",
-      "first_seen_at": "2026-11-21T03:12:37+00:00",
-      "content_updated_at": "2026-11-21T03:14:15+00:00",
-      "canonical_url": "https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast",
-      "content_hash": "2f570931fa921b142bbb9ccc714cddd71c00c3e9d52f0777921bc31c7bd4914d",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/a7656926765155cf4a82",
-      "word_count": 1373,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a7656926765155cf4a82/README.md",
-      "summary_en_path": "articles/openai/2026/a7656926765155cf4a82/README.en.md"
     }
   ],
   "report_candidates": [

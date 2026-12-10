@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:34:12.985Z",
+  "sitemap_lastmod": "2026-12-09T09:43:28.675Z",
   "title": "Codex for every role, tool, and workflow",
   "published_at": "2026-06-02",
-  "last_attempt_at": "2026-11-13T05:10:42+00:00",
+  "last_attempt_at": "2026-12-10T07:37:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/codex-for-every-role-tool-workflow",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "76fd8217121f539dd4113612d8aec280103217c1a4d67426fff83e891a1035eb",
-  "word_count": 1122,
+  "word_count": 1202,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-for-every-role-tool-workflow",
-  "last_checked_at": "2026-11-13T05:10:45+00:00",
+  "last_checked_at": "2026-12-10T07:37:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/b040c6a9760044cef0af",
   "feed_published_at": "2026-06-02",
   "classification_input_hash": "47bf235b60f8def9883ad05fc9374cbade04184d2569ed263e123f5486248c0e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-06-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

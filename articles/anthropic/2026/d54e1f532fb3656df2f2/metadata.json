@@ -1,0 +1,43 @@
+{
+  "id": "d54e1f532fb3656df2f2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:39+00:00",
+  "url": "https://claude.com/changelog/unified-claude-works-with-cmek",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:33+00:00",
+  "title": "Unified Claude now works with your own encryption keys",
+  "published_at": "2026-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/unified-claude-works-with-cmek",
+  "description": "Unified Claude now works with customer-managed encryption keys (CMEK).",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "31a436c09e8adf5d91bd66dd0dc783064fce36b974c1fe8b00843ef67c07bbe6",
+  "word_count": 28,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/unified-claude-works-with-cmek",
+  "last_checked_at": "2026-12-10T07:36:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This is for eligible organizations that have set up customer-managed encryption keys (CMEK). What CMEK covers on Claude Enterprise lists the features that are off or changed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:34+00:00",
+  "content_updated_at": "2026-12-10T07:36:34+00:00",
+  "path": "articles/anthropic/2026/d54e1f532fb3656df2f2",
+  "classification_input_hash": "066681628a35cf96238aad5f93a09bb793dac83cd02b2263d31f88de88a7d9cf"
+}

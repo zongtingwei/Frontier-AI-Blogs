@@ -1,0 +1,44 @@
+{
+  "id": "1d9e9ff7a36c0f55144c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:39+00:00",
+  "url": "https://claude.com/resources/articles/async-tools",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Keep agents working while they wait for tools",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:34+00:00",
+  "published_at": "2026-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/async-tools",
+  "description": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4b1abf28c6cd0a88190b8b0c727cbc28067653da08f7d9dcd038cfe40ebfd964",
+  "word_count": 341,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/async-tools",
+  "last_checked_at": "2026-12-10T07:36:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Without async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:37+00:00",
+  "content_updated_at": "2026-12-10T07:36:37+00:00",
+  "path": "articles/anthropic/2026/1d9e9ff7a36c0f55144c",
+  "classification_input_hash": "9ebebd6b54fe8707e554e2acaeb3e2be9a2b9221dbd9facf759a24d648ff5f51"
+}

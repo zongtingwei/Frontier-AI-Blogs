@@ -2,7 +2,7 @@
 
 Source: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
 
-Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet.
+Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet. Below, he describes how he found one.
 
 ![Animation of archival Pan-STARRS images showing a faint dwarf planet candidate moving over 50 minutes while a bright star beside it stays still](https://assets.claude.com/a3fe3ab239465365f0dd8896d8385530183aae86.gif)
 

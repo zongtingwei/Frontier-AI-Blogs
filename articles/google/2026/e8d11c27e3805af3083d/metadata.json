@@ -1,0 +1,59 @@
+{
+  "id": "e8d11c27e3805af3083d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:58+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-09",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:30+00:00",
+  "title": "Partnering with scientists and clinicians to advance cancer research",
+  "published_at": "2026-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships",
+  "description": "Researchers use Google AI tools like DeepSomatic to uncover hidden tumor mutations and improve early detection. Find out how.",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Howell"
+  },
+  "resources": [
+    "https://github.com/AISKhalil/diffinvex",
+    "https://www.biorxiv.org/content/10.64898/2026.05.01.722316v3"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.05.01.722316v3",
+      "label": "near-complete pancreatic cancer genome benchmark (HG008)"
+    },
+    {
+      "url": "https://github.com/AISKhalil/diffinvex",
+      "label": "DiffInvex framework"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "9b2bf33d9c6d46a51cec76b9eea0d3aa5a294ee62172fc444993a470fb77ca46",
+  "word_count": 1290,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships",
+  "last_checked_at": "2026-12-10T07:36:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Models like Google Research's DeepSomatic identify cancer-related mutations in a tumor's genetic sequence to help pinpoint what's driving the cancer."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:33+00:00",
+  "content_updated_at": "2026-12-10T07:36:33+00:00",
+  "path": "articles/google/2026/e8d11c27e3805af3083d",
+  "classification_input_hash": "645435ce0b9e4fbbec1313278e7348ef98b81a55150e484a0f68fc44f5ebf7dc"
+}

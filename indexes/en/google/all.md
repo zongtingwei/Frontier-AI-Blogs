@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/all.md)
 
-**6,863 blog posts** · English summaries and archived originals
+**6,874 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 987 |
+| [2026](#2026) | 998 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,16 +33,27 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 987 blog posts</summary>
+<summary>View 998 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 32)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 43)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Gemini agent expands for enterprises with minis and built-in governance](../../../articles/google/2026/8e377ce8d6598d3f3084/README.en.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) | [Chinese](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) |
+| 2026&#8209;12&#8209;10 | [Sixteen Asia-Pacific teams apply AI to climate, agriculture, and conservation](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) | [Chinese](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.md) |
+| 2026&#8209;12&#8209;09 | [AI partnerships advance cancer mutation detection, screening, and drug-resistance research](../../../articles/google/2026/e8d11c27e3805af3083d/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships) | [Chinese](../../../articles/google/2026/e8d11c27e3805af3083d/README.md) |
+| 2026&#8209;12&#8209;09 | [Google AI Ultra pilot connects to eligible third-party coding agents](../../../articles/google/2026/e472e806ce2378d49626/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) | [Chinese](../../../articles/google/2026/e472e806ce2378d49626/README.md) |
+| 2026&#8209;12&#8209;09 | [Seven ways to reduce wedding-planning stress with Gemini](../../../articles/google/2026/e0742ed766802478c950/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini) | [Chinese](../../../articles/google/2026/e0742ed766802478c950/README.md) |
+| 2026&#8209;12&#8209;09 | [Google co-designs an AI research assistant for policymakers in South Africa](../../../articles/google/2026/ab54aee8fed58cfbedbc/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research) | [Chinese](../../../articles/google/2026/ab54aee8fed58cfbedbc/README.md) |
+| 2026&#8209;12&#8209;09 | [Google Quantum AI to deploy a commercial quantum computer at MIT](../../../articles/google/2026/872d80680884363f441e/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit) | [Chinese](../../../articles/google/2026/872d80680884363f441e/README.md) |
+| 2026&#8209;12&#8209;09 | [Gemini agent expands enterprise workflows and data connections](../../../articles/google/2026/84ad7c5fd317348f41f4/README.en.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) | [Chinese](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) |
+| 2026&#8209;12&#8209;09 | [Admin console adds Gemini Notebook usage metrics](../../../articles/google/2026/302475857203064ce5df/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html) | [Chinese](../../../articles/google/2026/302475857203064ce5df/README.md) |
+| 2026&#8209;12&#8209;09 | [Google DeepMind and CRUK launch a data-science postdoctoral fellowship](../../../articles/google/2026/12209bdd0e40eb459a22/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship) | [Chinese](../../../articles/google/2026/12209bdd0e40eb459a22/README.md) |
+| 2026&#8209;12&#8209;09 | [Raising the bar on quality in Gemini Notebook](../../../articles/google/2026/08814ecb4c0014b7279a/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) | [Chinese](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) |
 | 2026&#8209;12&#8209;08 | [Create comics with Gemini Notebook](../../../articles/google/2026/d2d066f73267555cf048/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) | [Chinese](../../../articles/google/2026/d2d066f73267555cf048/README.md) |
 | 2026&#8209;12&#8209;08 | [Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration](../../../articles/google/2026/ace4465975f5bdf0ccca/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) | [Chinese](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) |
-| 2026&#8209;12&#8209;08 | [Nano Banana 3 image model: layer separation and precise editing controls](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |
+| 2026&#8209;12&#8209;08 | [Nano Banana 3 image model release: layered editing and precise creative control](../../../articles/google/2026/7bf182a7c57873d14327/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) | [Chinese](../../../articles/google/2026/7bf182a7c57873d14327/README.md) |
 | 2026&#8209;12&#8209;08 | [Bringing Nano Banana 3 to Google Flow](../../../articles/google/2026/78a590fe7d646955f279/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3) | [Chinese](../../../articles/google/2026/78a590fe7d646955f279/README.md) |
 | 2026&#8209;12&#8209;08 | [Introducing Nano Banana 3 and a fresh new image experience in Gemini](../../../articles/google/2026/6d1c9701f922fad143d0/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app) | [Chinese](../../../articles/google/2026/6d1c9701f922fad143d0/README.md) |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; and meeting transcripts expand to 25 languages](../../../articles/google/2026/15df94166faf339a26b1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) | [Chinese](../../../articles/google/2026/15df94166faf339a26b1/README.md) |
@@ -54,6 +65,14 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;04 | [Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides](../../../articles/google/2026/281cc853e3533138816d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html) | [Chinese](../../../articles/google/2026/281cc853e3533138816d/README.md) |
 | 2026&#8209;12&#8209;04 | [Google Workspace Weekly Recap - December 4, 2026](../../../articles/google/2026/23dd1413b3689259fa44/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) | [Chinese](../../../articles/google/2026/23dd1413b3689259fa44/README.md) |
 | 2026&#8209;12&#8209;04 | [Use file upload questions in Google Forms stored in shared drives](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html) | [Chinese](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-12 (26–43 / 43)</strong> · 18 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;03 | [Redesigned homepage agenda for Google Meet hardware devices](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html) | [Chinese](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.md) |
 | 2026&#8209;12&#8209;03 | [3 Gemini holiday trends — and prompts to try](../../../articles/google/2026/f72d1d40936600152823/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | [Chinese](../../../articles/google/2026/f72d1d40936600152823/README.md) |
 | 2026&#8209;12&#8209;03 | [Catch up on missed meetings with video recaps in Google Meet](../../../articles/google/2026/e23eee3d5ba2848d0044/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/e23eee3d5ba2848d0044/README.md) |
@@ -65,14 +84,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;03 | [Introducing MedGemma 2: our most advanced open model for healthcare](../../../articles/google/2026/2ea956b89775aa4a05c9/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/medgemma-2) | [Chinese](../../../articles/google/2026/2ea956b89775aa4a05c9/README.md) |
 | 2026&#8209;12&#8209;03 | [Google and Others Support U.S. Government Guidance on Post-Quantum Cryptography Migration](../../../articles/google/2026/29abd12de52c35a882b2/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement) | [Chinese](../../../articles/google/2026/29abd12de52c35a882b2/README.md) |
 | 2026&#8209;12&#8209;02 | [Google Announces New Energy, Infrastructure, and Community Investments in Columbia County, Georgia](../../../articles/google/2026/e97a78d5cce1946162fa/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia) | [Chinese](../../../articles/google/2026/e97a78d5cce1946162fa/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-12 (26–32 / 32)</strong> · 7 blog posts</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;02 | [See what 14 builders are making with Gemini 4 models](../../../articles/google/2026/d75d27e44fe63040f902/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects) | [Chinese](../../../articles/google/2026/d75d27e44fe63040f902/README.md) |
 | 2026&#8209;12&#8209;02 | [Introducing Gemini 4 Live and Gemini 4 Live Translate](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) | [Chinese](../../../articles/google/2026/8914fd3ef0b5b92c8744/README.md) |
 | 2026&#8209;12&#8209;02 | [Create and import scatter charts with straight and smooth lines in Google Sheets](../../../articles/google/2026/4fb77ff40f5807d880ff/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html) | [Chinese](../../../articles/google/2026/4fb77ff40f5807d880ff/README.md) |
@@ -2844,7 +2855,7 @@ Expand a year, then a month to view blog posts.
 | 2024&#8209;09&#8209;16 | [Google Drive beta: restrict access to folders in shared drives](../../../articles/google/2024/6bf989acbb0b5b3af58d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2024/09/google-drive-beta-to-restrict-folder-access.html) | [Chinese](../../../articles/google/2024/6bf989acbb0b5b3af58d/README.md) |
 | 2024&#8209;09&#8209;13 | [Google Workspace Updates Weekly Recap -  September 13, 2024](../../../articles/google/2024/5384f16053749b8a3c22/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2024/09/release-notes-09-13-2024.html) | [Chinese](../../../articles/google/2024/5384f16053749b8a3c22/README.md) |
 | 2024&#8209;09&#8209;12 | [Google Workspace Marketplace Adds Drafts to App Publishing](../../../articles/google/2024/fe02438bc1c22bffdc9f/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2024/09/drafts-included-in-marketplace-app-publishing-experience.html) | [Chinese](../../../articles/google/2024/fe02438bc1c22bffdc9f/README.md) |
-| 2024&#8209;09&#8209;12 | [DataGemma: Grounding LLMs in Real-World Statistical Data](../../../articles/google/2024/cbc7ccb620e0de280465/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm) | [Chinese](../../../articles/google/2024/cbc7ccb620e0de280465/README.md) |
+| 2024&#8209;09&#8209;12 | [DataGemma: Using real-world data to address AI hallucinations](../../../articles/google/2024/cbc7ccb620e0de280465/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm) | [Chinese](../../../articles/google/2024/cbc7ccb620e0de280465/README.md) |
 | 2024&#8209;09&#8209;12 | [Advances in Robot Dexterity: ALOHA Unleashed and DemoStart](../../../articles/google/2024/bc5de69d563fe10efa6f/README.en.md) | [↗](https://deepmind.google/blog/advances-in-robot-dexterity) | [Chinese](../../../articles/google/2024/bc5de69d563fe10efa6f/README.md) |
 | 2024&#8209;09&#8209;12 | [How to Use Gemini in Gmail to Manage Your Inbox Like a Pro](../../../articles/google/2024/8f8b2c9bf8f91f949b67/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gmail/how-to-use-gemini-gmail-app) | [Chinese](../../../articles/google/2024/8f8b2c9bf8f91f949b67/README.md) |
 | 2024&#8209;09&#8209;11 | [NotebookLM introduces Audio Overview to turn sources into two-host audio discussions](../../../articles/google/2024/7103393a830a13cdb224/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews) | [Chinese](../../../articles/google/2024/7103393a830a13cdb224/README.md) |

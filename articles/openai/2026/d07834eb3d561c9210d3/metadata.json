@@ -1,0 +1,86 @@
+{
+  "id": "d07834eb3d561c9210d3",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:18+00:00",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-12-10T05:43:36.735Z",
+  "title": "How much water and electricity does AI use?",
+  "published_at": "2026-12-09",
+  "aliases": [],
+  "feed_published_at": "2026-12-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-10T07:36:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/community-compact.pdf",
+    "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+    "https://github.com/openai",
+    "https://pubs.usgs.gov/circ/1441/circ1441.pdf",
+    "https://www.eia.gov/consumption/residential/data/2020/c%26e/pdf/ce5.1b.pdf",
+    "https://www.epa.gov/sites/default/files/2017-02/documents/ws-ourwater-shower-better-learning-resource_0.pdf",
+    "https://www.fhwa.dot.gov/policyinformation/2022Summary_of_Travel_Trends_Report.pdf#page=23"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "label": "Read the report (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "label": "full technical report ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/community-compact.pdf",
+      "label": "National Community Compact ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.epa.gov/sites/default/files/2017-02/documents/ws-ourwater-shower-better-learning-resource_0.pdf",
+      "label": "EPA 2017 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://pubs.usgs.gov/circ/1441/circ1441.pdf",
+      "label": "USGS, Estimated Use of Water in the United States in 2015 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.fhwa.dot.gov/policyinformation/2022Summary_of_Travel_Trends_Report.pdf#page=23",
+      "label": "FHWA, Summary of Travel Trends: 2022 National Household Travel Survey ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.eia.gov/consumption/residential/data/2020/c%26e/pdf/ce5.1b.pdf",
+      "label": "Table CE5.1b, “Detailed household site electricity end-use consumption, part 2: totals, 2020” ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-09",
+  "content_hash": "5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b",
+  "word_count": 1470,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "last_checked_at": "2026-12-10T07:36:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:32+00:00",
+  "content_updated_at": "2026-12-10T07:36:32+00:00",
+  "path": "articles/openai/2026/d07834eb3d561c9210d3",
+  "classification_input_hash": "66d2c3c80367dac84e7d68e5a30f529887068316f207661162b15ba9fa251900"
+}

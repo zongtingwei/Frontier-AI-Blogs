@@ -1,17 +1,17 @@
-# DataGemma: Grounding LLMs in Real-World Statistical Data
+# DataGemma: Using real-world data to address AI hallucinations
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-09-12
 
-Google introduced DataGemma as the first open models connecting Gemma with Data Commons, a public knowledge graph containing statistical information from organizations including the UN and WHO. RIG enabled Gemma 2 to query Data Commons and fact-check statistical claims during generation, while RAG used Gemini 1.5 Pro's long context window to retrieve relevant material before generation. Google reported encouraging preliminary accuracy gains for numerical facts, while noting that research, rigorous testing, and later integration were still ongoing.
+DataGemma, released in 2024, comprises the first open models designed to connect LLMs with extensive real-world data, linking Gemma 2 to Google's Data Commons knowledge graph, which contains over 240 billion data points from sources including the UN, WHO, and CDC, in order to reduce hallucinations. It uses two methods: RIG (retrieval-interleaved generation, which identifies statistical claims and verifies them against Data Commons) and RAG (retrieving relevant context before generation using Gemini 1.5 Pro's long context). Officially reported preliminary results indicate improved accuracy on numerical facts.
 
 ## Practical use
 
-Researchers and developers could use the released models and RIG and RAG quickstart notebooks to examine retrieval, citation, and fact-checking workflows for statistical question answering.
+Helps researchers and developers understand two concrete approaches to grounding LLM outputs in public statistical data, serving as a reference for building fact-checking applications.
 
 ## Evidence and limitations
 
-The findings were preliminary and Google-reported, and the post supplied no detailed evaluation metrics. They concerned numerical facts grounded in Data Commons rather than all forms of hallucination; subsequent integration was planned as a phased, limited-access rollout.
+The results are preliminary, officially self-reported findings, and the blog provides no specific quantitative metrics. As of December 2026, the hosted endpoint and Colab notebooks have been retired, with Google recommending the Data Commons MCP Server instead.
 
 [Source](https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm)

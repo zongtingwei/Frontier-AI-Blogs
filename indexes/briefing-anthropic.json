@@ -1,20 +1,259 @@
 {
-  "generated_at": "2026-12-09T07:48:54+00:00",
+  "generated_at": "2026-12-10T07:47:09+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-09T07:44:50+00:00",
-    "finished_at": "2026-12-09T07:47:47+00:00",
+    "started_at": "2026-12-10T07:33:18+00:00",
+    "finished_at": "2026-12-10T07:38:16+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10897,
-    "archived": 10897,
+    "discovered": 10923,
+    "archived": 10923,
     "pending": 0,
-    "new": 0,
-    "updated": 0,
+    "new": 26,
+    "updated": 3,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "e16ea5af309638e2db88",
+      "source": "claude",
+      "title": "Security Center is now generally available",
+      "description": "Security Center is now generally available, so Claude Enterprise Owners and members they choose can review chat, Cowork, and Claude Code security settings.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:33+00:00",
+      "canonical_url": "https://claude.com/changelog/security-center-is-generally-available",
+      "content_hash": "5922d0a0282f00287e11e6c51b6f51e3dffc53901436d00ceb9d77f2314c57fb",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/e16ea5af309638e2db88",
+      "word_count": 111,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e16ea5af309638e2db88/README.md",
+      "summary_en_path": "articles/anthropic/2026/e16ea5af309638e2db88/README.en.md"
+    },
+    {
+      "id": "d54e1f532fb3656df2f2",
+      "source": "claude",
+      "title": "Unified Claude now works with your own encryption keys",
+      "description": "Unified Claude now works with customer-managed encryption keys (CMEK).",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:34+00:00",
+      "canonical_url": "https://claude.com/changelog/unified-claude-works-with-cmek",
+      "content_hash": "31a436c09e8adf5d91bd66dd0dc783064fce36b974c1fe8b00843ef67c07bbe6",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/d54e1f532fb3656df2f2",
+      "word_count": 28,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/d54e1f532fb3656df2f2/README.md",
+      "summary_en_path": "articles/anthropic/2026/d54e1f532fb3656df2f2/README.en.md"
+    },
+    {
+      "id": "c8d864f0a976d2229823",
+      "source": "alignment",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "description": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:46+00:00",
+      "content_updated_at": "2026-12-10T07:36:34+00:00",
+      "canonical_url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+      "content_hash": "cb1ae1ebd076ed0a2d6e7d7f893810a65ca11957ced86524ebafa8a3077396e1",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/c8d864f0a976d2229823",
+      "word_count": 11106,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/c8d864f0a976d2229823/README.md",
+      "summary_en_path": "articles/anthropic/2026/c8d864f0a976d2229823/README.en.md"
+    },
+    {
+      "id": "7cf95d860ddebaa6c8db",
+      "source": "claude",
+      "title": "Explore is now in beta",
+      "description": "Find and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:35+00:00",
+      "canonical_url": "https://claude.com/changelog/explore-is-now-in-beta",
+      "content_hash": "4b719923c126ea663b7157c7a069e5306bfa660109a8e5b037f7974a660b6131",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/7cf95d860ddebaa6c8db",
+      "word_count": 156,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/7cf95d860ddebaa6c8db/README.md",
+      "summary_en_path": "articles/anthropic/2026/7cf95d860ddebaa6c8db/README.en.md"
+    },
+    {
+      "id": "7c8d3e6a059a50274b6f",
+      "source": "claude",
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "description": "Apply the classification your company uses for files and email to how your employees use Claude.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:36+00:00",
+      "canonical_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "content_hash": "5ef61fedb39a3c47a4575826b1376589db801a53e4add63c3d8583f9cf90cfbc",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/7c8d3e6a059a50274b6f",
+      "word_count": 751,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/7c8d3e6a059a50274b6f/README.md",
+      "summary_en_path": "articles/anthropic/2026/7c8d3e6a059a50274b6f/README.en.md"
+    },
+    {
+      "id": "42e3253ec9e531e3ea42",
+      "source": "anthropic",
+      "title": "The political economy of multi-agent governance",
+      "description": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:33+00:00",
+      "content_updated_at": "2026-12-10T07:36:32+00:00",
+      "canonical_url": "https://www.anthropic.com/research/multi-agent-governance",
+      "content_hash": "2975c63c52f88d8fd074637b6462ae578bd5375f12c422e702983c904c9f4343",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/42e3253ec9e531e3ea42",
+      "word_count": 6025,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/42e3253ec9e531e3ea42/README.md",
+      "summary_en_path": "articles/anthropic/2026/42e3253ec9e531e3ea42/README.en.md"
+    },
+    {
+      "id": "2f3090a79df6b8bdad14",
+      "source": "claude",
+      "title": "Async tools now keep Claude working",
+      "description": "Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:36+00:00",
+      "canonical_url": "https://claude.com/changelog/async-tools-keep-claude-working",
+      "content_hash": "4d6fcf8ca4f882825575d15e49dd76a6a15a3e267044eb66a39df11ff8cab093",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/2f3090a79df6b8bdad14",
+      "word_count": 107,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/2f3090a79df6b8bdad14/README.md",
+      "summary_en_path": "articles/anthropic/2026/2f3090a79df6b8bdad14/README.en.md"
+    },
+    {
+      "id": "2973dea73102431d0757",
+      "source": "claude",
+      "title": "Find and build on artifacts your coworkers share",
+      "description": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:37+00:00",
+      "canonical_url": "https://claude.com/resources/articles/explore-artifacts",
+      "content_hash": "bb25d3824fd361c84d08c48502f074ca2a285fefe289291e3815b89d7e845479",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/2973dea73102431d0757",
+      "word_count": 997,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/2973dea73102431d0757/README.md",
+      "summary_en_path": "articles/anthropic/2026/2973dea73102431d0757/README.en.md"
+    },
+    {
+      "id": "1d9e9ff7a36c0f55144c",
+      "source": "claude",
+      "title": "Keep agents working while they wait for tools",
+      "description": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:37+00:00",
+      "canonical_url": "https://claude.com/resources/articles/async-tools",
+      "content_hash": "4b1abf28c6cd0a88190b8b0c727cbc28067653da08f7d9dcd038cfe40ebfd964",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/1d9e9ff7a36c0f55144c",
+      "word_count": 341,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/1d9e9ff7a36c0f55144c/README.md",
+      "summary_en_path": "articles/anthropic/2026/1d9e9ff7a36c0f55144c/README.en.md"
+    },
     {
       "id": "f00e832cfc9d97418dc9",
       "source": "claude-developers",
@@ -237,15 +476,14 @@
       "description": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
       "published_at": "2026-12-08",
       "first_seen_at": "2026-12-09T00:42:47+00:00",
-      "content_updated_at": "2026-12-09T00:44:55+00:00",
+      "content_updated_at": "2026-12-10T07:36:39+00:00",
       "canonical_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "content_hash": "b88f9900ccffb601419bb1cf173fe8906ee08105e9ef326f850308aa4d22f930",
+      "content_hash": "a0be5904ea405da5a9b515dba0e7b9a3dfba8b6f7f32c69f807ce140fd34c1de",
       "tags": [
-        "llm",
         "productivity"
       ],
       "path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e",
-      "word_count": 2071,
+      "word_count": 2078,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -447,6 +685,78 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md",
       "summary_en_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.en.md"
+    },
+    {
+      "id": "b92e559a0c94ee89172b",
+      "source": "claude",
+      "title": "IP Allowlist API is now available in beta",
+      "description": "Claude Enterprise and Claude Console organizations can now manage their IP allowlist with the Admin API, in beta.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:34+00:00",
+      "canonical_url": "https://claude.com/changelog/ip-allowlist-api-beta",
+      "content_hash": "10731eaf292f3a936a8a13b941aa93a6cc279660bd1f58d7f3a1573e012cbd59",
+      "tags": [],
+      "path": "articles/anthropic/2026/b92e559a0c94ee89172b",
+      "word_count": 97,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b92e559a0c94ee89172b/README.md",
+      "summary_en_path": "articles/anthropic/2026/b92e559a0c94ee89172b/README.en.md"
+    },
+    {
+      "id": "2e27d6ad349b22c17485",
+      "source": "claude",
+      "title": "Microsoft 365 connector write tools turning on by default",
+      "description": "Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:37+00:00",
+      "canonical_url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+      "content_hash": "90328e90f2fcffb646ff58e64015f8a83482570834b9296586aa8c20a46fb80c",
+      "tags": [],
+      "path": "articles/anthropic/2026/2e27d6ad349b22c17485",
+      "word_count": 147,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/2e27d6ad349b22c17485/README.md",
+      "summary_en_path": "articles/anthropic/2026/2e27d6ad349b22c17485/README.en.md"
+    },
+    {
+      "id": "15f5a6162574db0838bb",
+      "source": "claude",
+      "title": "Centralized management is now generally available",
+      "description": "Centralized management is out of beta and now generally available, with support for more than one identity provider per company.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-10T07:34:39+00:00",
+      "content_updated_at": "2026-12-10T07:36:38+00:00",
+      "canonical_url": "https://claude.com/changelog/centralized-management-is-generally-available",
+      "content_hash": "9f8ad9297881f628d42f36134c7c6550dfe298fcff99968f6bc8807d3d3b2f4a",
+      "tags": [],
+      "path": "articles/anthropic/2026/15f5a6162574db0838bb",
+      "word_count": 183,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/15f5a6162574db0838bb/README.md",
+      "summary_en_path": "articles/anthropic/2026/15f5a6162574db0838bb/README.en.md"
     },
     {
       "id": "e54294d7c674b628d992",
@@ -765,329 +1075,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/e88694bff23407673294/README.md",
       "summary_en_path": "articles/anthropic/2026/e88694bff23407673294/README.en.md"
-    },
-    {
-      "id": "8941c2dd086edbdd94ae",
-      "source": "claude",
-      "title": "Plugins page starts rolling out to Team plans",
-      "description": "The Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow.",
-      "published_at": "2026-11-30",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:04+00:00",
-      "canonical_url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise",
-      "content_hash": "c1874a88edf5a664f30cf3dd16f0ba7d1dbb7c3f44a8b89d65c49f2db0dbf358",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/8941c2dd086edbdd94ae",
-      "word_count": 92,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8941c2dd086edbdd94ae/README.md",
-      "summary_en_path": "articles/anthropic/2026/8941c2dd086edbdd94ae/README.en.md"
-    },
-    {
-      "id": "88026d3ebe922f0116c9",
-      "source": "claude",
-      "title": "Claude projects are now in beta on Team and Enterprise plans",
-      "description": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.",
-      "published_at": "2026-11-30",
-      "first_seen_at": "2026-12-01T04:32:39+00:00",
-      "content_updated_at": "2026-12-01T04:34:31+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-      "content_hash": "0795fd5ba9cf637e7b2d4aa56395d8e0dfab923c1184729e976f7a021c47a2fd",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/88026d3ebe922f0116c9",
-      "word_count": 771,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/88026d3ebe922f0116c9/README.md",
-      "summary_en_path": "articles/anthropic/2026/88026d3ebe922f0116c9/README.en.md"
-    },
-    {
-      "id": "6e076465e98516ffa08a",
-      "source": "claude",
-      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-      "description": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
-      "published_at": "2026-11-30",
-      "first_seen_at": "2026-12-01T04:32:39+00:00",
-      "content_updated_at": "2026-12-01T04:34:31+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "content_hash": "49d002848a0d411b9765fe26bc1f0f9284cf876b7036262dd79122f3cfa73bd2",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/6e076465e98516ffa08a",
-      "word_count": 709,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6e076465e98516ffa08a/README.md",
-      "summary_en_path": "articles/anthropic/2026/6e076465e98516ffa08a/README.en.md"
-    },
-    {
-      "id": "41b4e719102ec9d44b65",
-      "source": "claude",
-      "title": "Claude Sonnet 4.5 is now retired",
-      "description": "Requests to Claude Sonnet 4.5 on the Claude API now return an error. Move any app that still calls it to Claude Sonnet 5.5.",
-      "published_at": "2026-11-30",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:35+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-sonnet-4-5-retired",
-      "content_hash": "958b708921a26ab1bcf7f26dafc59ad475c7995009cf4be937429f9aeb45c020",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/41b4e719102ec9d44b65",
-      "word_count": 87,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/41b4e719102ec9d44b65/README.md",
-      "summary_en_path": "articles/anthropic/2026/41b4e719102ec9d44b65/README.en.md"
-    },
-    {
-      "id": "21894885e9a508e5d498",
-      "source": "anthropic",
-      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-      "description": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
-      "published_at": "2026-11-30",
-      "first_seen_at": "2026-12-01T04:32:35+00:00",
-      "content_updated_at": "2026-12-01T04:37:06+00:00",
-      "canonical_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-      "content_hash": "51b7f9f3b2a34efca3ab2d881133306bc36702799cad7cafd1ec33de5015d3bf",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/21894885e9a508e5d498",
-      "word_count": 123,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/21894885e9a508e5d498/README.md",
-      "summary_en_path": "articles/anthropic/2026/21894885e9a508e5d498/README.en.md"
-    },
-    {
-      "id": "69fbec9981f84b435a9d",
-      "source": "anthropic",
-      "title": "Migrating our Messages API to Rust",
-      "description": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
-      "published_at": "2026-11-25",
-      "first_seen_at": "2026-11-26T01:27:10+00:00",
-      "content_updated_at": "2026-12-01T04:34:31+00:00",
-      "canonical_url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "content_hash": "f6994cd450f0543a329a8c9cc43ea53fb496709acec3065999767b68b70d5e5f",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/69fbec9981f84b435a9d",
-      "word_count": 5252,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/engineering",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/69fbec9981f84b435a9d/README.md",
-      "summary_en_path": "articles/anthropic/2026/69fbec9981f84b435a9d/README.en.md"
-    },
-    {
-      "id": "eb588ba26bd8b5dac362",
-      "source": "claude",
-      "title": "Claude Security plugin triages findings",
-      "description": "The Claude Security plugin for Claude Code now triages findings you already have, analyzes a repository's attack surface, and reviews pull requests in GitHub Actions, in beta.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:14+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-security-plugin-triages-findings",
-      "content_hash": "c2518786a6fe9323a2bef4d3034a7e14b93b510716feb5e7a4c39d238e451fb5",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/eb588ba26bd8b5dac362",
-      "word_count": 317,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/eb588ba26bd8b5dac362/README.md",
-      "summary_en_path": "articles/anthropic/2026/eb588ba26bd8b5dac362/README.en.md"
-    },
-    {
-      "id": "d381a8eac67954884ea0",
-      "source": "claude",
-      "title": "Claude Sonnet 4.6 leaves the model selector December 8",
-      "description": "Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:26+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
-      "content_hash": "844e46a74650cad849905c63111db24f1f6dab620d95544e287dbad16f84ae5f",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/d381a8eac67954884ea0",
-      "word_count": 96,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d381a8eac67954884ea0/README.md",
-      "summary_en_path": "articles/anthropic/2026/d381a8eac67954884ea0/README.en.md"
-    },
-    {
-      "id": "b3db646d86cce70fafc8",
-      "source": "claude",
-      "title": "Turn artifacts into Mac and Windows apps",
-      "description": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-11-25T00:38:02+00:00",
-      "content_updated_at": "2026-11-25T00:42:47+00:00",
-      "canonical_url": "https://claude.com/resources/articles/install-as-app",
-      "content_hash": "5cdad2209830056c5ff8fa02ed319ac0770e06a610d8b60208f981bda7bf9bd6",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/b3db646d86cce70fafc8",
-      "word_count": 711,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/b3db646d86cce70fafc8/README.md",
-      "summary_en_path": "articles/anthropic/2026/b3db646d86cce70fafc8/README.en.md"
-    },
-    {
-      "id": "9a3b6bba1e6dfd0dd97b",
-      "source": "claude",
-      "title": "MCP servers now deliver skills",
-      "description": "In beta, an MCP server can now bring its own skills. For Team and Enterprise members who sign in with /login, Skills over MCP is off until an admin turns it on.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:51+00:00",
-      "canonical_url": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
-      "content_hash": "334b5441eb0daefdbf841a1ff6784ab4212eb2470209a3dda9c923ff7656c497",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/9a3b6bba1e6dfd0dd97b",
-      "word_count": 319,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/9a3b6bba1e6dfd0dd97b/README.md",
-      "summary_en_path": "articles/anthropic/2026/9a3b6bba1e6dfd0dd97b/README.en.md"
-    },
-    {
-      "id": "8c26d6e66b85345aa001",
-      "source": "claude",
-      "title": "MCP elicitation is now generally available",
-      "description": "MCP servers can pause a call to ask you for input with a form or a link, now generally available on Pro, Max, and Ultra plans.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:01+00:00",
-      "canonical_url": "https://claude.com/changelog/mcp-elicitation",
-      "content_hash": "2779b6cda00bbeeec3b8a9ec9a37a96325d99c2823fc1e4bb34bfa02480bba70",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/8c26d6e66b85345aa001",
-      "word_count": 110,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8c26d6e66b85345aa001/README.md",
-      "summary_en_path": "articles/anthropic/2026/8c26d6e66b85345aa001/README.en.md"
-    },
-    {
-      "id": "8befc30ac765ba8adae6",
-      "source": "claude",
-      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "description": "Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-11-25T00:38:02+00:00",
-      "content_updated_at": "2026-11-25T00:42:48+00:00",
-      "canonical_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "content_hash": "7a22a03e54e0217bcbebce9f74ad656577d4ea62f8fbaeb8d68c33cbf1128da2",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/8befc30ac765ba8adae6",
-      "word_count": 1147,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8befc30ac765ba8adae6/README.md",
-      "summary_en_path": "articles/anthropic/2026/8befc30ac765ba8adae6/README.en.md"
     }
   ],
   "report_candidates": [

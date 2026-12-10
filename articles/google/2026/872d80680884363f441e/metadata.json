@@ -1,0 +1,43 @@
+{
+  "id": "872d80680884363f441e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-10T07:34:58+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-09",
+  "aliases": [],
+  "last_attempt_at": "2026-12-10T07:36:30+00:00",
+  "title": "Bringing a Google quantum computer to MIT’s campus",
+  "published_at": "2026-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit",
+  "description": "MIT will site Google’s first on-premises commercial quantum computer at the new Quantum Systems Laboratory.",
+  "author": {
+    "@type": "Person",
+    "name": "Hartmut Neven"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d130ae9389125164347bb1c3f6dfd7a970ccf0e9ca589e76aacc46381ef2cd34",
+  "word_count": 1112,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit",
+  "last_checked_at": "2026-12-10T07:36:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-10T07:36:35+00:00",
+  "content_updated_at": "2026-12-10T07:36:35+00:00",
+  "path": "articles/google/2026/872d80680884363f441e",
+  "classification_input_hash": "d200fb5f1793a884dc66d227783eed2ed60d4fbfa74c2b6ef3e18b7a7da42719"
+}
