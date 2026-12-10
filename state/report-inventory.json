@@ -251,9 +251,10 @@
       "content_hash": "4d32710a090ebf1a024fa307bd756fb0a538d727c9181fa5ecdd68964140618e",
       "pages": 36,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra"
     },
-    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_checked_at": "2026-12-10T07:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1967,7 +1968,7 @@
       "ocr_pages": [],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-12-09T01:01:28+00:00",
+    "last_checked_at": "2026-12-10T07:51:52+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -7684,7 +7685,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -7728,7 +7729,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -7951,7 +7952,8 @@
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "status": "excluded",
     "discovered_via": [
-      "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
+      "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+      "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
     ],
     "contexts": [
       {
@@ -7962,6 +7964,11 @@
       {
         "article_id": "25fa4dd18ec78a48a923",
         "title": "Setting a new standard for responsible AI infrastructure",
+        "label": "National Community Compact ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "d07834eb3d561c9210d3",
+        "title": "How much water and electricity does AI use?",
         "label": "National Community Compact ⁠ (opens in a new window)"
       }
     ],
@@ -10334,6 +10341,11 @@
         "article_id": "ba80e5e27a11daf7ad48",
         "title": "DALL·E 3 system card",
         "label": "Read paper (opens in a new window)"
+      },
+      {
+        "article_id": "486eae78d3210b80dd6c",
+        "title": "Creating video from text",
+        "label": "existing safety methods ⁠ (opens in a new window)"
       }
     ],
     "last_error": null,
@@ -10729,7 +10741,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11076,7 +11088,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -13720,6 +13732,11 @@
         "article_id": "1285c175b36fa001a0f1",
         "title": "Understanding neural networks through sparse circuits",
         "label": "paper(opens in a new window)"
+      },
+      {
+        "article_id": "1285c175b36fa001a0f1",
+        "title": "Understanding neural networks through sparse circuits",
+        "label": "paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -17130,7 +17147,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17814,7 +17831,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -18403,7 +18420,8 @@
       "https://www.anthropic.com/news/an-update-on-independent-evaluators",
       "https://www.anthropic.com/news/improving-alignment-security-efforts",
       "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
-      "https://alignment.anthropic.com/2026/reward-seeker"
+      "https://alignment.anthropic.com/2026/reward-seeker",
+      "https://alignment.anthropic.com/2026/pretraining-misalignment"
     ],
     "contexts": [
       {
@@ -18430,6 +18448,11 @@
         "article_id": "9b8561d9322b2262d0fa",
         "title": "Training a Misaligned Reward Seeker",
         "label": "Risk Report Appendix 2.25"
+      },
+      {
+        "article_id": "c8d864f0a976d2229823",
+        "title": "Pretraining Data Can Play a Large Role in Misalignment",
+        "label": "August risk report"
       }
     ],
     "fetched": {
@@ -19394,7 +19417,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19573,7 +19596,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20140,7 +20163,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21075,7 +21098,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21254,7 +21277,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21292,7 +21315,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21482,7 +21505,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21521,7 +21544,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24486,7 +24509,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -24534,9 +24557,10 @@
       "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
       "pages": 38,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_checked_at": "2026-12-10T07:51:39+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -25916,7 +25940,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28335,7 +28359,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28431,7 +28455,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29162,7 +29186,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -30610,7 +30634,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -32250,7 +32274,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -39496,7 +39520,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -40471,7 +40495,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -46661,9 +46685,10 @@
       "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
       "pages": 38,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-12-02T18:25:36+00:00",
+    "last_checked_at": "2026-12-10T07:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -47697,7 +47722,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "discovered_by": [
       "anthropic"
     ]
@@ -48819,7 +48844,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-09T01:01:37+00:00",
+    "last_checked_at": "2026-12-10T07:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -48871,7 +48896,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-09T01:01:39+00:00",
+    "last_checked_at": "2026-12-10T07:51:34+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -52490,7 +52515,7 @@
       "ocr_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-12-09T01:02:35+00:00",
+    "last_checked_at": "2026-12-10T07:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -52714,7 +52739,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-09T01:01:58+00:00",
+    "last_checked_at": "2026-12-10T07:51:31+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -55432,7 +55457,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55480,7 +55505,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "discovered_by": [
       "google"
     ]
@@ -61138,7 +61163,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62607,7 +62632,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62699,7 +62724,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62942,7 +62967,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:18+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -63387,7 +63412,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -65823,7 +65848,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68633,7 +68658,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "discovered_by": [
       "google"
     ]
@@ -68656,7 +68681,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -68695,7 +68720,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -69401,7 +69426,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70348,7 +70373,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70852,7 +70877,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70891,7 +70916,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70930,7 +70955,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70975,7 +71000,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71019,7 +71044,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71064,7 +71089,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71637,7 +71662,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -71686,7 +71711,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "discovered_by": [
       "google"
     ]
@@ -72409,7 +72434,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72613,7 +72638,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73962,7 +73987,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74573,7 +74598,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74875,7 +74900,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "discovered_by": [
       "google"
     ]
@@ -75408,7 +75433,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75884,7 +75909,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75976,7 +76001,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76080,7 +76105,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -76446,7 +76471,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -76765,7 +76790,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Carbon Model Card"
     },
-    "last_checked_at": "2026-12-09T01:04:21+00:00",
+    "last_checked_at": "2026-12-10T07:51:30+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -76830,7 +76855,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-09T01:04:28+00:00",
+    "last_checked_at": "2026-12-10T07:51:31+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -76895,7 +76920,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-09T01:04:20+00:00",
+    "last_checked_at": "2026-12-10T07:51:30+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79071,7 +79096,7 @@
       "ocr_pages": [],
       "pdf_title": "OpenAI CSAM Image Classifier Model Card"
     },
-    "last_checked_at": "2026-12-09T01:04:39+00:00",
+    "last_checked_at": "2026-12-10T07:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79195,7 +79220,7 @@
       "ocr_pages": [],
       "pdf_title": "GPT-6.2 Astra and Sol system card"
     },
-    "last_checked_at": "2026-12-09T01:04:43+00:00",
+    "last_checked_at": "2026-12-10T07:51:36+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79241,7 +79266,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:30+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -79457,7 +79482,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-09T01:04:43+00:00",
+    "last_checked_at": "2026-12-10T07:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79513,7 +79538,7 @@
       "ocr_pages": [],
       "pdf_title": "Genie 4 Model Card "
     },
-    "last_checked_at": "2026-12-09T01:04:44+00:00",
+    "last_checked_at": "2026-12-10T07:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79689,7 +79714,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-09T01:04:42+00:00",
+    "last_checked_at": "2026-12-10T07:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79937,7 +79962,7 @@
       "ocr_pages": [],
       "pdf_title": "GPT-6.2 in ChatGPT System Card"
     },
-    "last_checked_at": "2026-12-09T01:04:47+00:00",
+    "last_checked_at": "2026-12-10T07:51:40+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -81505,7 +81530,7 @@
     "url": "https://arxiv.org/pdf/2403.03218",
     "publisher": "anthropic",
     "first_seen_at": "2026-11-24T06:15:03+00:00",
-    "status": "scope_pending",
+    "status": "excluded",
     "discovered_via": [
       "https://alignment.anthropic.com/2026/neuron-basis-applications",
       "https://alignment.anthropic.com/2026/neuron-basis-theory"
@@ -81528,14 +81553,13 @@
       "format": "pdf",
       "final_url": "https://arxiv.org/pdf/2403.03218",
       "landing_url": null,
-      "file_hash": "0f512d1733d3db2aaa65aa17678d20103b99ef3c7ac28ccff5c60e1d845377bc",
-      "content_hash": "141278ce92a286f242f090f25e640fc31fd5f7da0b002c9c9c8423b979413d3d",
-      "pages": 30,
+      "file_hash": "7eaf67dee3b58b308b6fa65d512e59e1b3d6fba9194c483a92267cd9abeef323",
+      "content_hash": "551c221c93dcf1db6c982acbcec6a4a98e348acfc613e2c2d009d5ae3d114d36",
+      "pages": 31,
       "low_text_pages": [],
-      "ocr_pages": [],
-      "pdf_title": "The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning"
+      "pdf_title": "The WMDP Benchmark: Measuring and Reducing Malicious Use with Unlearning"
     },
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -81801,7 +81825,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82471,7 +82495,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82620,7 +82644,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82927,7 +82951,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -83234,7 +83258,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-09T07:48:19+00:00",
+    "last_checked_at": "2026-12-10T07:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -83288,7 +83312,7 @@
       "ocr_pages": [],
       "pdf_title": "Discovering formally verified quantum programs with AI"
     },
-    "last_checked_at": "2026-12-09T01:05:02+00:00",
+    "last_checked_at": "2026-12-10T07:51:36+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83586,7 +83610,7 @@
       ],
       "pdf_title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models"
     },
-    "last_checked_at": "2026-12-09T01:05:53+00:00",
+    "last_checked_at": "2026-12-10T07:52:26+00:00",
     "scope": {
       "include": true,
       "kind": "technical_report",
@@ -83636,7 +83660,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-09T01:05:15+00:00",
+    "last_checked_at": "2026-12-10T07:51:45+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83701,7 +83725,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-09T01:05:04+00:00",
+    "last_checked_at": "2026-12-10T07:51:40+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83766,7 +83790,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-09T01:05:04+00:00",
+    "last_checked_at": "2026-12-10T07:51:37+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83896,7 +83920,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-09T01:05:16+00:00",
+    "last_checked_at": "2026-12-10T07:51:49+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83960,7 +83984,7 @@
       "ocr_pages": [],
       "pdf_title": "Expanding Dots to ChatGPT Plus System Card"
     },
-    "last_checked_at": "2026-12-09T01:05:07+00:00",
+    "last_checked_at": "2026-12-10T07:51:41+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84015,7 +84039,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Audio Model Card"
     },
-    "last_checked_at": "2026-12-09T01:05:08+00:00",
+    "last_checked_at": "2026-12-10T07:51:39+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84066,21 +84090,22 @@
       "format": "pdf",
       "final_url": "https://cdn.openai.com/pdf/0ce86c0f-ba49-43c1-86b7-ddaeb6ef9b3c/Guide%20Parents%20et%20IA.pdf",
       "landing_url": null,
-      "file_hash": "0fcb0a05f171740da05cd6b596d0155771fbe56fb7c52bb1fa228b5fb8512dab",
-      "content_hash": "5bf69cad9adbbd8557fb71cb993424eb02381d25df5769abc936e4414e1b5f21",
+      "file_hash": "8ef10865aac263758d60a8232ca261951e6b1120ee3a776855749bd84e6b8600",
+      "content_hash": "ee8998a9f0cd1364b7a961ac71260d8dffb07a281fb3f79bc8dff5c7047da4c1",
       "pages": 40,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:49+00:00",
     "last_error": null,
     "scope": {
       "include": false,
       "kind": null,
       "title": "Parentalité et intelligence artificielle : le guide de ChatGPT et Internet Sans Crainte",
       "published_at": null,
-      "reason": "Clearly excluded category: this is a consumer parental-guidance/educational booklet co-produced with Internet Sans Crainte (TRALALERE) explaining how families can use ChatGPT features, not a technical research report, system card, or model card presenting OpenAI's own research, training, methods, or evaluations. Its substance is usage tips, safety settings overviews, and conversation prompts for parents.",
-      "evidence": "Ce guide donne aux parents des clés pour comprendre ce que peut faire un outil comme ChatGPT, ce qu'il ne peut pas faire, les précautions à prendre et les questions à poser.",
+      "reason": "Consumer-facing parental guidance/education guide co-produced with third-party Internet Sans Crainte, not a technical report, system card, or model card.",
+      "evidence": "Ce guide donne aux parents des clés pour comprendre ce que peut faire un outil comme ChatGPT",
       "method": "glm-5.3-flash",
       "reading_scope": "source_sections",
       "scope_version": 1,
@@ -84089,7 +84114,7 @@
         "include": false,
         "kind": null,
         "title": "Parentalité et intelligence artificielle : le guide de ChatGPT et Internet Sans Crainte",
-        "reason": "This is a consumer/parental guidance booklet co-produced with Internet Sans Crainte about using ChatGPT in families, not an official technical research report, system card, or model card presenting OpenAI's own research, methods, or evaluations."
+        "reason": "This is a consumer-facing parental guidance/education guide for families produced with the third-party nonprofit Internet Sans Crainte, not an official OpenAI technical report, system card, or model card."
       }
     },
     "discovered_by": [
@@ -84247,9 +84272,10 @@
       "content_hash": "c0129b62329128c45ae00b5500614dbfb84205247fba0a77abe541bcf7559998",
       "pages": 47,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "Wellbeing and AI use: a study of 2,000 Claude users"
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:43+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84299,9 +84325,10 @@
       "content_hash": "75e6c8659cb619b31b34389ff88d8b7e6f98b5b627dbc7d47eaf3c8aead9a75f",
       "pages": 69,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:41+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84351,9 +84378,10 @@
       "content_hash": "be5ed95078a91237bd2ea51dd02672013433bf644c32d2ab6c209b2717f03e5a",
       "pages": 37,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:41+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84416,9 +84444,10 @@
       "content_hash": "49e3ceb00b42e3de5d3fb8a2b2e84339ead2569ec3244f711872e9a03d349895",
       "pages": 15,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:41+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -84468,9 +84497,10 @@
       "content_hash": "e3fc3bd379323570ebc37aa1b0aac696c3874604e1a72cd62f6146f1f4a86143",
       "pages": 45,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:43+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84533,9 +84563,10 @@
       "content_hash": "eeef9a1e386db620d007f3c45eab3e84ebb6cd6b56f958c4f39cfff2d8526ced",
       "pages": 54,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:43+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84598,9 +84629,10 @@
       "content_hash": "786ff13a14708e969db8a2e7c633c486f8c089e3c9ef4fa91f1cd304a489c44f",
       "pages": 15,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:43+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84663,9 +84695,10 @@
       "content_hash": "d8134f9449ba56f5130885389b2d741e9802ebff598ab0ca1a7eb3f99e338f6f",
       "pages": 26,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "Fine-Tuning Language Models from Human Preferences"
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:43+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84728,9 +84761,10 @@
       "content_hash": "adc1c70b5dcdf48629b91099a4ce0b6388cc0f1378bab0942b68a7923a35d606",
       "pages": 33,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-03T02:46:32+00:00",
+    "last_checked_at": "2026-12-10T07:51:44+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85719,7 +85753,7 @@
       "ocr_pages": [],
       "pdf_title": "Nano Banana 3 Model Card"
     },
-    "last_checked_at": "2026-12-09T01:05:21+00:00",
+    "last_checked_at": "2026-12-10T07:51:46+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85851,5 +85885,322 @@
         "reason": "Astronomy paper by MIT/Harvard-Smithsonian authors, not an official OpenAI/Anthropic/etc. technical report; Anthropic is only mentioned as an AI assistant used for coding."
       }
     }
+  },
+  "669c97b490d40c186243": {
+    "id": "669c97b490d40c186243",
+    "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-10T07:51:29+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "d07834eb3d561c9210d3",
+        "title": "How much water and electricity does AI use?",
+        "label": "full technical report ⁠ (opens in a new window)"
+      }
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-10T07:51:51+00:00"
+    },
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "landing_url": null,
+      "file_hash": "70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb",
+      "content_hash": "4ac0836a7731f0d5099ba171ff03d644585a17eec759e55cec0a1e0ee88609cc",
+      "pages": 18,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Inference Water and Energy Use"
+    },
+    "last_checked_at": "2026-12-10T07:51:51+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Inference Water and Energy Use",
+      "published_at": "2026-12-09",
+      "reason": "Official OpenAI technical report with original measurement methodology and empirical results on per-query inference energy, water, and emissions across the company's own inference fleet.",
+      "evidence": "We estimate the electricity and water required to answer a query in ChatGPT or Codex. In July 2026, median electricity use was 0.33 watt-hours per query",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Inference Water and Energy Use",
+        "reason": "Official OpenAI technical report authored by OpenAI researchers, presenting original measurement methodology and results for per-query energy, water, and emissions of ChatGPT and Codex inference."
+      }
+    },
+    "record_id": "669c97b490d40c186243"
+  },
+  "d9b2053f4891be3f935c": {
+    "id": "d9b2053f4891be3f935c",
+    "url": "https://arxiv.org/pdf/2610.25814",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-10T07:51:29+00:00",
+    "status": "excluded",
+    "discovered_via": [
+      "https://www.anthropic.com/research/multi-agent-governance"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "42e3253ec9e531e3ea42",
+        "title": "The political economy of multi-agent governance",
+        "label": "prior research"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2610.25814",
+      "landing_url": null,
+      "file_hash": "43ab2f352b192b6c2f7bbdeeab9c946f8985d232f68a3412aff495b197044322",
+      "content_hash": "870174e3285aa5b5223a9826d8552554fde5d6a7ba284f66a00798af1765dbf7",
+      "pages": 79,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Balanced Social Learning"
+    },
+    "last_checked_at": "2026-12-10T07:51:58+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "Balanced Social Learning",
+      "published_at": null,
+      "reason": "This is an academic economics theory paper (econ.TH) authored by researchers at Columbia and MIT, not an official technical report, system card, or model card by Anthropic or any listed publisher. It is third-party prior research on social learning and information design, with no publisher affiliation or AI model content of the indicated publishers.",
+      "evidence": "Andrew Koh∗ Ricky Li† Columbia MIT",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": false,
+        "kind": null,
+        "title": "Balanced Social Learning",
+        "reason": "This is an academic economics theory paper by authors at Columbia and MIT, not an official technical report, system card, or model card by Anthropic; it is third-party prior research."
+      }
+    }
+  },
+  "4d622cb154adb8e25203": {
+    "id": "4d622cb154adb8e25203",
+    "url": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-10T07:51:29+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://www.anthropic.com/research/multi-agent-governance"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "42e3253ec9e531e3ea42",
+        "title": "The political economy of multi-agent governance",
+        "label": "See Appendices A–D here"
+      }
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-10T07:52:01+00:00"
+    },
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+      "landing_url": null,
+      "file_hash": "7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b",
+      "content_hash": "70e6fac2464b3ca94bb1539e50d375afffb79f1faac0647e60a7de79a4e2fb33",
+      "pages": 10,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Appendix: The political economy of multi-agent governance"
+    },
+    "last_checked_at": "2026-12-10T07:52:01+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "technical_report",
+      "title": "Appendix: The political economy of multi-agent governance",
+      "published_at": "2026-12-09",
+      "reason": "Official Anthropic appendix presenting its own controlled multi-agent experiments and evaluations across Claude Haiku 5.5, Sonnet 5.5, and Opus 5.5 (coordination, cascades, free riding, interventions), which falls under the publisher's own agent-behavior evaluations; the appendix substance is empirical model experimentation rather than a policy/market report, so the exclusion for governance/economic documents does not clearly apply.",
+      "evidence": "Table A1. Share of urgent fixes merged within 10 minutes / share of reviews done correctly under each condition, for Haiku 5.5, Sonnet 5.5, and Opus 5.5.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "technical_report",
+        "title": "Appendix: The political economy of multi-agent governance",
+        "reason": "Official Anthropic research appendix presenting the authors' own multi-agent experiments and evaluation tables across Claude Haiku/Sonnet/Opus models"
+      }
+    },
+    "record_id": "4d622cb154adb8e25203"
+  },
+  "965012f79ae389cf195f": {
+    "id": "965012f79ae389cf195f",
+    "url": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-10T07:51:29+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://alignment.anthropic.com/2026/pretraining-misalignment"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "c8d864f0a976d2229823",
+        "title": "Pretraining Data Can Play a Large Role in Misalignment",
+        "label": "Claude Opus 5.5 System Card"
+      }
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-10T07:52:06+00:00"
+    },
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+      "landing_url": null,
+      "file_hash": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
+      "content_hash": "00f9cf3d3271ecc16e3708f3bdb5e423c9139949b0f67a5b8020309431513ced",
+      "pages": 230,
+      "low_text_pages": [
+        106
+      ],
+      "ocr_pages": [],
+      "pdf_title": "Claude Opus 5.5 System Card"
+    },
+    "last_checked_at": "2026-12-10T07:52:06+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "System Card: Claude Opus 5.5",
+      "published_at": "2026-09-22",
+      "reason": "Official Anthropic system card with pre-deployment safety, alignment, welfare, and capability evaluations for its own model; matches the publisher and in-scope categories.",
+      "evidence": "This system card describes Claude Opus 5.5, the latest Opus-class large language model from Anthropic.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "system_card",
+        "title": "System Card: Claude Opus 5.5",
+        "reason": "Official Anthropic system card describing pre-deployment evaluations of Claude Opus 5.5 across RSP, cyber, safeguards, alignment, welfare, and capabilities."
+      }
+    },
+    "record_id": "b473df8343ee14147808"
+  },
+  "b34899aec7bbb902be36": {
+    "id": "b34899aec7bbb902be36",
+    "url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+    "publisher": "anthropic",
+    "first_seen_at": "2026-12-10T07:51:29+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://alignment.anthropic.com/2026/pretraining-misalignment"
+    ],
+    "discovered_by": [
+      "anthropic"
+    ],
+    "contexts": [
+      {
+        "article_id": "c8d864f0a976d2229823",
+        "title": "Pretraining Data Can Play a Large Role in Misalignment",
+        "label": "Claude Mythos 5.2 system card"
+      }
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-10T07:52:01+00:00"
+    },
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+      "landing_url": null,
+      "file_hash": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
+      "content_hash": "5307814b3ce5155469b99842fbaf3c16a16aec3f6a11560fd862529503fabfa5",
+      "pages": 264,
+      "low_text_pages": [
+        108
+      ],
+      "ocr_pages": [],
+      "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
+    },
+    "last_checked_at": "2026-12-10T07:52:01+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "System Card: Claude Fable 5.2 & Claude Mythos 5.2",
+      "published_at": "2026-11-09",
+      "reason": "Official Anthropic system card reporting pre-deployment safety, alignment, RSP, and capability evaluations of its own new models; the model names in the document match the document itself, not a third-party citation.",
+      "evidence": "This system card describes Claude Fable 5.2 and Claude Mythos 5.2, two configurations of a new large language model from Anthropic.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": true,
+        "kind": "system_card",
+        "title": "System Card: Claude Fable 5.2 & Claude Mythos 5.2",
+        "reason": "Official Anthropic system card reporting pre-deployment evaluations, safeguards, RSP/FCF assessments, alignment, welfare, and capability results for its own new models."
+      }
+    },
+    "record_id": "3329cb4066045adc924f"
   }
 }

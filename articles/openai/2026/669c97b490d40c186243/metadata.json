@@ -1,0 +1,68 @@
+{
+  "id": "669c97b490d40c186243",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Inference Water and Energy Use",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+  "final_url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+  ],
+  "published_at": "2026-12-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/669c97b490d40c186243",
+  "content_hash": "4ac0836a7731f0d5099ba171ff03d644585a17eec759e55cec0a1e0ee88609cc",
+  "file_hash": "70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb",
+  "file_path": "files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb",
+      "content_hash": "4ac0836a7731f0d5099ba171ff03d644585a17eec759e55cec0a1e0ee88609cc",
+      "path": "files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf",
+      "archived_at": "2026-12-10T07:51:51+00:00"
+    }
+  ],
+  "word_count": 7922,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-10T07:51:29+00:00",
+  "first_archived_at": "2026-12-10T07:51:51+00:00",
+  "last_checked_at": "2026-12-10T07:51:51+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-10T07:51:51+00:00"
+  },
+  "content_updated_at": "2026-12-10T07:51:51+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We estimate the electricity and water required to answer a query in ChatGPT or Codex."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-10T07:51:51+00:00",
+  "classification_input_hash": "6b276e5b916795567544413e383c7601c3d615f7a91a652cc9ed938d64c7c190"
+}

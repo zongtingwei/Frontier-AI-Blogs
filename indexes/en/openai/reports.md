@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**230 reports** · PDFs, original text and bilingual summaries
+**231 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deploymentsafety.openai.com/)
 
@@ -134,10 +134,11 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 19 reports</summary>
+<summary><strong>2026</strong> · 20 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-09 | [Inference Water and Energy Use](../../../articles/openai/2026/669c97b490d40c186243/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/669c97b490d40c186243/files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf?raw=1) |
 | 2026-11-24 | [GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models](../../../articles/openai/2026/5e213a573c9a59af412f/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/5e213a573c9a59af412f/files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf?raw=1) |
 | 2026-11-09 | [MedChemBench: Evaluating complex multimodal reasoning in medicinal chemistry](../../../articles/openai/2026/4d349c1fc276c5288cbb/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/4d349c1fc276c5288cbb/files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf?raw=1) |
 | 2026-11-05 | [LifeVal: Evaluating agent capabilities on personalized everyday tasks](../../../articles/openai/2026/fcd2fb82d694530d891b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/fcd2fb82d694530d891b/files/d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37.pdf?raw=1) |

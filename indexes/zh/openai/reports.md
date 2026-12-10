@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**230 份报告** · PDF、原文与中英文摘要
+**231 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deploymentsafety.openai.com/)
 
@@ -134,10 +134,11 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 19 份报告</summary>
+<summary><strong>2026</strong> · 20 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-09 | [OpenAI技术报告：ChatGPT与Codex单次查询的推理能耗、水耗与排放测算](../../../articles/openai/2026/669c97b490d40c186243/README.md) | 大模型 | [PDF](../../../articles/openai/2026/669c97b490d40c186243/files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf?raw=1) |
 | 2026-11-24 | [GPT-6 通用蛋白质生物模型技术报告：超越专用模型](../../../articles/openai/2026/5e213a573c9a59af412f/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/5e213a573c9a59af412f/files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf?raw=1) |
 | 2026-11-09 | [MedChemBench：评估药物化学中多模态推理能力的基准报告](../../../articles/openai/2026/4d349c1fc276c5288cbb/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/4d349c1fc276c5288cbb/files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf?raw=1) |
 | 2026-11-05 | [LifeVal：评估个性化生活任务中的智能体能力](../../../articles/openai/2026/fcd2fb82d694530d891b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/fcd2fb82d694530d891b/files/d0ad84d60d3738db07c3261856af0fc21114d75efafdeca9cf79837e5df05a37.pdf?raw=1) |

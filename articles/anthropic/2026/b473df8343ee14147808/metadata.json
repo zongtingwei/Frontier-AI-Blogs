@@ -14,10 +14,10 @@
     "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
     "https://www.anthropic.com/claude-opus-5-5-system-card"
   ],
-  "published_at": null,
+  "published_at": "2026-09-22",
   "publication_label": "September 2026",
-  "date_source": null,
-  "path": "articles/anthropic/undated/b473df8343ee14147808",
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/b473df8343ee14147808",
   "content_hash": "00f9cf3d3271ecc16e3708f3bdb5e423c9139949b0f67a5b8020309431513ced",
   "file_hash": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
   "file_path": "files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf",
@@ -41,9 +41,10 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:55:34+00:00",
-  "last_checked_at": "2026-12-06T04:03:15+00:00",
+  "last_checked_at": "2026-12-10T07:52:06+00:00",
   "resources": [],
   "discovered_via": [
+    "https://alignment.anthropic.com/2026/pretraining-misalignment",
     "https://www.anthropic.com/system-cards"
   ],
   "content_updated_at": "2026-11-13T14:55:34+00:00",
@@ -68,6 +69,6 @@
     ],
     "evidence": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
+    "checked_at": "2026-12-10T07:52:06+00:00"
   }
 }

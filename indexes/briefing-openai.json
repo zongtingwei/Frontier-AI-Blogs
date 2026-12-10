@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:47:09+00:00",
+  "generated_at": "2026-12-10T08:00:05+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-10T07:33:18+00:00",
@@ -71,6 +71,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/8e6b1c07d0ac437b5810/README.md",
       "summary_en_path": "articles/openai/2026/8e6b1c07d0ac437b5810/README.en.md"
+    },
+    {
+      "id": "669c97b490d40c186243",
+      "source": "model-reports",
+      "title": "Inference Water and Energy Use",
+      "description": null,
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:51:29+00:00",
+      "content_updated_at": "2026-12-10T07:51:51+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "content_hash": "4ac0836a7731f0d5099ba171ff03d644585a17eec759e55cec0a1e0ee88609cc",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/669c97b490d40c186243",
+      "word_count": 7922,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/669c97b490d40c186243/README.md",
+      "summary_en_path": "articles/openai/2026/669c97b490d40c186243/README.en.md"
     },
     {
       "id": "991ad48e8559b2fefa9f",
@@ -1091,38 +1117,35 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/10878202550bbbf922d1/README.md",
       "summary_en_path": "articles/openai/2026/10878202550bbbf922d1/README.en.md"
-    },
-    {
-      "id": "1a10f1676d46fc01a909",
-      "source": "openai",
-      "title": "Perplexity and Intelligence",
-      "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "published_at": "2026-11-22",
-      "first_seen_at": "2026-11-23T01:01:45+00:00",
-      "content_updated_at": "2026-12-03T01:48:09+00:00",
-      "canonical_url": "https://openai.com/index/perplexity-and-intelligence",
-      "content_hash": "1329f79dab31d4785390c136c86e26f8e321310a100a244dbaa02bab58d9befa",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/1a10f1676d46fc01a909",
-      "word_count": 1623,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/research/",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/1a10f1676d46fc01a909/README.md",
-      "summary_en_path": "articles/openai/2026/1a10f1676d46fc01a909/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "669c97b490d40c186243",
+      "source": "model-reports",
+      "title": "Inference Water and Energy Use",
+      "description": null,
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:51:29+00:00",
+      "content_updated_at": "2026-12-10T07:51:51+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "content_hash": "4ac0836a7731f0d5099ba171ff03d644585a17eec759e55cec0a1e0ee88609cc",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/669c97b490d40c186243",
+      "word_count": 7922,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/669c97b490d40c186243/README.md",
+      "summary_en_path": "articles/openai/2026/669c97b490d40c186243/README.en.md"
+    },
     {
       "id": "2b3d8cfffe0cafcc422b",
       "source": "model-reports",
@@ -2175,33 +2198,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/810156873e44dc3ac30e/README.md",
       "summary_en_path": "articles/openai/2026/810156873e44dc3ac30e/README.en.md"
-    },
-    {
-      "id": "416b959d2fcd3aeedb5f",
-      "source": "model-reports",
-      "title": "ChatGPT Images 2.0 System Card",
-      "description": null,
-      "published_at": "2026-04-21",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:51:51+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-0/chatgpt-images-2-0.pdf",
-      "content_hash": "d1e05cf9f93b1d2dd729905f48dfd4d71dc4cf2779c32bbdb6d92a2516c0f23a",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/416b959d2fcd3aeedb5f",
-      "word_count": 1896,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/416b959d2fcd3aeedb5f/README.md",
-      "summary_en_path": "articles/openai/2026/416b959d2fcd3aeedb5f/README.en.md"
     }
   ]
 }

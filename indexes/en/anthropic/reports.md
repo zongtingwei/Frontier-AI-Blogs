@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/anthropic/reports.md)
 
-**149 reports** · PDFs, original text and bilingual summaries
+**150 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://www.anthropic.com/system-cards)
 
@@ -17,10 +17,10 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-11 | [Claude Fable 5.2 and Claude Mythos 5.2 System Card: Capability, Safety, and Alignment Evaluations](../../../articles/anthropic/undated/3329cb4066045adc924f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/3329cb4066045adc924f/files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf?raw=1) |
+| 2026-11-09 | [Claude Fable 5.2 and Claude Mythos 5.2 System Card: Capability, Safety, and Alignment Evaluations](../../../articles/anthropic/2026/3329cb4066045adc924f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/3329cb4066045adc924f/files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf?raw=1) |
 | 2026-10-07 | [Claude Haiku 5.5 System Card: Model Safety and Capability Evaluations](../../../articles/anthropic/2026/64f682d56dcdee02080e/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/64f682d56dcdee02080e/files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf?raw=1) |
+| 2026-09-22 | [Claude Opus 5.5 System Card: Capability Evaluations and Risk Classification](../../../articles/anthropic/2026/b473df8343ee14147808/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/b473df8343ee14147808/files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf?raw=1) |
 | 2026-09-01 | [Claude Fable 5.1 and Mythos 5.1 System Card: Capability, Risk, and Safeguard Evaluations](../../../articles/anthropic/2026/d01ddd4901865d8d9bef/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/d01ddd4901865d8d9bef/files/b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39.pdf?raw=1) |
-| 2026-09 | [Claude Opus 5.5 System Card: Capability Evaluations and Risk Classification](../../../articles/anthropic/undated/b473df8343ee14147808/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/b473df8343ee14147808/files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf?raw=1) |
 | 2026-09 | [Claude Sonnet 5.5 System Card: Anthropic's Predeployment Safety and Capability Evaluation Report](../../../articles/anthropic/undated/add74e2fa0d003e6420f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/add74e2fa0d003e6420f/files/89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785.pdf?raw=1) |
 | 2026-07-24 | [Claude Opus 5 System Card: Technical Report Summary](../../../articles/anthropic/2026/ca5873aabf29c655e07b/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/ca5873aabf29c655e07b/files/897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472.pdf?raw=1) |
 | 2026-07 | [Claude Opus 5 System Card: Anthropic’s Official Capability and Safety Assessment](../../../articles/anthropic/undated/e961e540833434aff6fc/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/e961e540833434aff6fc/files/0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b.pdf?raw=1) |
@@ -108,10 +108,11 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 33 reports</summary>
+<summary><strong>2026</strong> · 34 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-09 | [Appendix: The political economy of multi-agent governance](../../../articles/anthropic/2026/4d622cb154adb8e25203/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/4d622cb154adb8e25203/files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf?raw=1) |
 | 2026-11-08 | [Multi-agent organizations may improve task performance while reducing adherence to behavioral standards](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |
 | 2026-11-06 | [Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf?raw=1) |
 | 2026-11-04 | [Diffuse AI Control on Fuzzy Tasks: An Adversarial Evaluation of Diffuse AI Threats](../../../articles/anthropic/2026/72b3c12326564b30750b/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/72b3c12326564b30750b/files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf?raw=1) |

@@ -1,0 +1,68 @@
+{
+  "id": "4d622cb154adb8e25203",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Appendix: The political economy of multi-agent governance",
+  "description": null,
+  "url": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+  "canonical_url": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+  "final_url": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+  "aliases": [
+    "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf"
+  ],
+  "published_at": "2026-12-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/4d622cb154adb8e25203",
+  "content_hash": "70e6fac2464b3ca94bb1539e50d375afffb79f1faac0647e60a7de79a4e2fb33",
+  "file_hash": "7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b",
+  "file_path": "files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b",
+      "content_hash": "70e6fac2464b3ca94bb1539e50d375afffb79f1faac0647e60a7de79a4e2fb33",
+      "path": "files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf",
+      "archived_at": "2026-12-10T07:52:01+00:00"
+    }
+  ],
+  "word_count": 2506,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-10T07:51:29+00:00",
+  "first_archived_at": "2026-12-10T07:52:01+00:00",
+  "last_checked_at": "2026-12-10T07:52:01+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/multi-agent-governance"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-10T07:52:01+00:00"
+  },
+  "content_updated_at": "2026-12-10T07:52:01+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Table A1. Share of urgent fixes merged within 10 minutes / share of reviews done correctly under each condition, for Haiku 5.5, Sonnet 5.5, and Opus 5.5."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-10T07:52:01+00:00",
+  "classification_input_hash": "533d03cbcba67d7bfb895d1b7d5f93d3a32e433959c5c04bf6b9288365a76a23"
+}

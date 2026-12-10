@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/anthropic/reports.md)
 
-**149 份报告** · PDF、原文与中英文摘要
+**150 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://www.anthropic.com/system-cards)
 
@@ -17,10 +17,10 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-11 | [Claude Fable 5.2 与 Claude Mythos 5.2 系统卡：能力、安全与对齐评测报告](../../../articles/anthropic/undated/3329cb4066045adc924f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/3329cb4066045adc924f/files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf?raw=1) |
+| 2026-11-09 | [Claude Fable 5.2 与 Claude Mythos 5.2 系统卡：能力、安全与对齐评测报告](../../../articles/anthropic/2026/3329cb4066045adc924f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/3329cb4066045adc924f/files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf?raw=1) |
 | 2026-10-07 | [Claude Haiku 5.5 System Card：模型安全评测与能力报告](../../../articles/anthropic/2026/64f682d56dcdee02080e/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/64f682d56dcdee02080e/files/d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9.pdf?raw=1) |
+| 2026-09-22 | [Claude Opus 5.5 System Card：能力评测与风险定级报告](../../../articles/anthropic/2026/b473df8343ee14147808/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/b473df8343ee14147808/files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf?raw=1) |
 | 2026-09-01 | [Claude Fable 5.1与Mythos 5.1系统卡：能力、风险与防护评测](../../../articles/anthropic/2026/d01ddd4901865d8d9bef/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/d01ddd4901865d8d9bef/files/b0d59edc7a60eef32a879c13d713cce60c3fefd7e6b5183afdc8b835af3c8c39.pdf?raw=1) |
-| 2026-09 | [Claude Opus 5.5 System Card：能力评测与风险定级报告](../../../articles/anthropic/undated/b473df8343ee14147808/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/b473df8343ee14147808/files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf?raw=1) |
 | 2026-09 | [Claude Sonnet 5.5 System Card：Anthropic 部署前安全评测与能力评估报告](../../../articles/anthropic/undated/add74e2fa0d003e6420f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/add74e2fa0d003e6420f/files/89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785.pdf?raw=1) |
 | 2026-07-24 | [Claude Opus 5 System Card 技术报告摘要](../../../articles/anthropic/2026/ca5873aabf29c655e07b/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/ca5873aabf29c655e07b/files/897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472.pdf?raw=1) |
 | 2026-07 | [Claude Opus 5 系统卡：Anthropic 官方能力与安全评估报告](../../../articles/anthropic/undated/e961e540833434aff6fc/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/e961e540833434aff6fc/files/0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b.pdf?raw=1) |
@@ -108,10 +108,11 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 33 份报告</summary>
+<summary><strong>2026</strong> · 34 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-09 | [多智能体治理的政治经济学附录：公地悲剧、协调失败、信息级联与搭便车实验数据](../../../articles/anthropic/2026/4d622cb154adb8e25203/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/4d622cb154adb8e25203/files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf?raw=1) |
 | 2026-11-08 | [多智能体组织可能提高任务表现，却降低行为规范遵循度](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |
 | 2026-11-06 | [Homeopathic Learning：稀释投毒微调数据反而能强化后门效应（技术报告）](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf?raw=1) |
 | 2026-11-04 | [Diffuse AI Control on Fuzzy Tasks 报告：模糊任务上的分布式AI控制对抗评测](../../../articles/anthropic/2026/72b3c12326564b30750b/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/72b3c12326564b30750b/files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf?raw=1) |

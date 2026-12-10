@@ -14,10 +14,10 @@
     "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
     "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
   ],
-  "published_at": null,
+  "published_at": "2026-11-09",
   "publication_label": "November 2026",
-  "date_source": null,
-  "path": "articles/anthropic/undated/3329cb4066045adc924f",
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/3329cb4066045adc924f",
   "content_hash": "5307814b3ce5155469b99842fbaf3c16a16aec3f6a11560fd862529503fabfa5",
   "file_hash": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
   "file_path": "files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf",
@@ -41,9 +41,10 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:55:08+00:00",
-  "last_checked_at": "2026-12-09T01:01:28+00:00",
+  "last_checked_at": "2026-12-10T07:52:01+00:00",
   "resources": [],
   "discovered_via": [
+    "https://alignment.anthropic.com/2026/pretraining-misalignment",
     "https://www.anthropic.com/system-cards"
   ],
   "content_updated_at": "2026-11-13T14:55:08+00:00",
@@ -68,6 +69,6 @@
     ],
     "evidence": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
+    "checked_at": "2026-12-10T07:52:01+00:00"
   }
 }

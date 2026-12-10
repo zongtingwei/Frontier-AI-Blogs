@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:47:09+00:00",
+  "generated_at": "2026-12-10T08:00:05+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-10T07:33:18+00:00",
@@ -145,6 +145,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/7c8d3e6a059a50274b6f/README.md",
       "summary_en_path": "articles/anthropic/2026/7c8d3e6a059a50274b6f/README.en.md"
+    },
+    {
+      "id": "4d622cb154adb8e25203",
+      "source": "model-reports",
+      "title": "Appendix: The political economy of multi-agent governance",
+      "description": null,
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:51:29+00:00",
+      "content_updated_at": "2026-12-10T07:52:01+00:00",
+      "canonical_url": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+      "content_hash": "70e6fac2464b3ca94bb1539e50d375afffb79f1faac0647e60a7de79a4e2fb33",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/4d622cb154adb8e25203",
+      "word_count": 2506,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/multi-agent-governance"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4d622cb154adb8e25203/README.md",
+      "summary_en_path": "articles/anthropic/2026/4d622cb154adb8e25203/README.en.md"
     },
     {
       "id": "42e3253ec9e531e3ea42",
@@ -1049,35 +1075,63 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/27de98054af953bc1680/README.md",
       "summary_en_path": "articles/anthropic/2026/27de98054af953bc1680/README.en.md"
-    },
-    {
-      "id": "e88694bff23407673294",
-      "source": "claude",
-      "title": "Projects is now in beta on Team and Enterprise",
-      "description": "The new Projects, where Claude runs related work as parallel threads, is now in beta on Team and Enterprise plans.",
-      "published_at": "2026-11-30",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:15+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
-      "content_hash": "b4be5e74843f8bedbe29fbca7956bfa248a6e8ce590ffc01ef7ebf499fbd27c3",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/e88694bff23407673294",
-      "word_count": 114,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e88694bff23407673294/README.md",
-      "summary_en_path": "articles/anthropic/2026/e88694bff23407673294/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "4d622cb154adb8e25203",
+      "source": "model-reports",
+      "title": "Appendix: The political economy of multi-agent governance",
+      "description": null,
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:51:29+00:00",
+      "content_updated_at": "2026-12-10T07:52:01+00:00",
+      "canonical_url": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf",
+      "content_hash": "70e6fac2464b3ca94bb1539e50d375afffb79f1faac0647e60a7de79a4e2fb33",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/4d622cb154adb8e25203",
+      "word_count": 2506,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/multi-agent-governance"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4d622cb154adb8e25203/README.md",
+      "summary_en_path": "articles/anthropic/2026/4d622cb154adb8e25203/README.en.md"
+    },
+    {
+      "id": "3329cb4066045adc924f",
+      "source": "model-reports",
+      "title": "Claude Fable 5.2 and Mythos 5.2 System Card",
+      "description": null,
+      "published_at": "2026-11-09",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:55:08+00:00",
+      "canonical_url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+      "content_hash": "5307814b3ce5155469b99842fbaf3c16a16aec3f6a11560fd862529503fabfa5",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/3329cb4066045adc924f",
+      "word_count": 70219,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259.pdf",
+      "publication_label": "November 2026",
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/pretraining-misalignment",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/3329cb4066045adc924f/README.md",
+      "summary_en_path": "articles/anthropic/2026/3329cb4066045adc924f/README.en.md"
+    },
     {
       "id": "2480d0f34bf4850ed842",
       "source": "model-reports",
@@ -1425,6 +1479,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/7b05633a7b37d8159883/README.md",
       "summary_en_path": "articles/anthropic/2026/7b05633a7b37d8159883/README.en.md"
+    },
+    {
+      "id": "b473df8343ee14147808",
+      "source": "model-reports",
+      "title": "Claude Opus 5.5 System Card",
+      "description": null,
+      "published_at": "2026-09-22",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:55:34+00:00",
+      "canonical_url": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+      "content_hash": "00f9cf3d3271ecc16e3708f3bdb5e423c9139949b0f67a5b8020309431513ced",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/b473df8343ee14147808",
+      "word_count": 63180,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378.pdf",
+      "publication_label": "September 2026",
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/pretraining-misalignment",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/b473df8343ee14147808/README.md",
+      "summary_en_path": "articles/anthropic/2026/b473df8343ee14147808/README.en.md"
     },
     {
       "id": "69d2412c29b61efb8765",
@@ -2083,95 +2165,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/0c2202271521231ffbab/README.md",
       "summary_en_path": "articles/anthropic/2026/0c2202271521231ffbab/README.en.md"
-    },
-    {
-      "id": "a34f0eb394495ff7e8a9",
-      "source": "model-reports",
-      "title": "Mythos Preview System Card",
-      "description": null,
-      "published_at": "2026-04-07",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:55:31+00:00",
-      "canonical_url": "https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf",
-      "content_hash": "a0d92df00a87be69a0d45887b30b8170e5add0ecfc060ef4ee45c3da6c35dea7",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/a34f0eb394495ff7e8a9",
-      "word_count": 69252,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/55f6ed1c0735ec1b5b14d99c91794fb759ac4647edc64381123b68be89fd3225.pdf",
-      "publication_label": "April 2026",
-      "related_blogs": [
-        "https://www.anthropic.com/research/natural-language-autoencoders",
-        "https://www.anthropic.com/system-cards"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a34f0eb394495ff7e8a9/README.md",
-      "summary_en_path": "articles/anthropic/2026/a34f0eb394495ff7e8a9/README.en.md"
-    },
-    {
-      "id": "8365daac58ea3a83175b",
-      "source": "model-reports",
-      "title": "System Card: Claude Mythos Preview",
-      "description": null,
-      "published_at": "2026-04-07",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:59:37+00:00",
-      "canonical_url": "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
-      "content_hash": "3c25ef615be75c8090a1071cb26d9c162b50930f48c505ca860de5421cc345cc",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/8365daac58ea3a83175b",
-      "word_count": 69085,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/2b1e0097352dc7cf21a564feab3c92dbf96f004b56329cc3976ceb8febe285cc.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/2026/chive",
-        "https://www.anthropic.com/news/improving-alignment-security-efforts",
-        "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
-        "https://www.anthropic.com/research/investigating-unintended-model-actions",
-        "https://www.anthropic.com/research/natural-language-autoencoders"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/8365daac58ea3a83175b/README.md",
-      "summary_en_path": "articles/anthropic/2026/8365daac58ea3a83175b/README.en.md"
-    },
-    {
-      "id": "55b596ac8af2fe972d14",
-      "source": "model-reports",
-      "title": "System Card: Claude Mythos Preview",
-      "description": null,
-      "published_at": "2026-04-07",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:58:26+00:00",
-      "canonical_url": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
-      "content_hash": "569b9b7da28cc22096d2ffb54a3cdfe61bd56ba31854caff6b5275a6603bc50c",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/55b596ac8af2fe972d14",
-      "word_count": 68842,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/c33232e00848eb41f6f1faa3a72578ab887e74ce9e752aca954167e3645ad005.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute/recursive-self-improvement",
-        "https://www.anthropic.com/news/anthropic-institute-agenda",
-        "https://www.anthropic.com/news/improving-alignment-security-efforts",
-        "https://www.anthropic.com/research/exploit-evals"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/55b596ac8af2fe972d14/README.md",
-      "summary_en_path": "articles/anthropic/2026/55b596ac8af2fe972d14/README.en.md"
     }
   ]
 }

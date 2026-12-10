@@ -1,211 +1,30 @@
 {
-  "checked_at": "2026-12-10T07:45:30+00:00",
-  "scope": "blogs",
-  "total": 10205,
-  "reviewed": 10205,
+  "checked_at": "2026-12-10T07:58:11+00:00",
+  "scope": "all",
+  "total": 10925,
+  "reviewed": 10925,
   "pending": 0,
-  "changed": 24,
+  "changed": 2,
   "topics": {
-    "llm": 2937,
-    "productivity": 6319,
-    "life-sciences": 473
+    "llm": 3468,
+    "productivity": 6421,
+    "life-sciences": 533
   },
   "changes": [
     {
-      "article_id": "cbc7ccb620e0de280465",
-      "title": "DataGemma: Using real-world data to address AI hallucinations",
+      "article_id": "669c97b490d40c186243",
+      "title": "Inference Water and Energy Use",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "0f2d1c782b0ce8d4256e",
-      "title": "A new dwarf planet, hidden in public data",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7bf182a7c57873d14327",
-      "title": "Nano Banana 3 brings precise creative control to your images",
+      "article_id": "4d622cb154adb8e25203",
+      "title": "Appendix: The political economy of multi-agent governance",
       "before": [],
       "after": [
         "llm"
-      ]
-    },
-    {
-      "article_id": "8e6b1c07d0ac437b5810",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "9aaa3714ce73d7126d38",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "42e3253ec9e531e3ea42",
-      "title": "The political economy of multi-agent governance",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "2f3090a79df6b8bdad14",
-      "title": "Async tools now keep Claude working",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "7cf95d860ddebaa6c8db",
-      "title": "Explore is now in beta",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e16ea5af309638e2db88",
-      "title": "Security Center is now generally available",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d54e1f532fb3656df2f2",
-      "title": "Unified Claude now works with your own encryption keys",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "1d9e9ff7a36c0f55144c",
-      "title": "Keep agents working while they wait for tools",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "2973dea73102431d0757",
-      "title": "Find and build on artifacts your coworkers share",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7c8d3e6a059a50274b6f",
-      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c8d864f0a976d2229823",
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "08814ecb4c0014b7279a",
-      "title": "Raising the bar on quality in Gemini Notebook",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "ab54aee8fed58cfbedbc",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "33b81cd4895a6a78e3f4",
-      "title": "These organizations are applying AI to climate and nature solutions",
-      "before": [],
-      "after": [
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "12209bdd0e40eb459a22",
-      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-      "before": [],
-      "after": [
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "e472e806ce2378d49626",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e8d11c27e3805af3083d",
-      "title": "Partnering with scientists and clinicians to advance cancer research",
-      "before": [],
-      "after": [
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "84ad7c5fd317348f41f4",
-      "title": "Bringing the Gemini agent to businesses everywhere",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e0742ed766802478c950",
-      "title": "7 ways to take the stress out of wedding planning with Gemini",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "302475857203064ce5df",
-      "title": "View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "8e377ce8d6598d3f3084",
-      "title": "為所有企業擴展 Gemini 代理",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
       ]
     }
   ]
