@@ -1,27 +1,19 @@
 {
-  "checked_at": "2026-12-10T07:58:11+00:00",
-  "scope": "all",
-  "total": 10925,
-  "reviewed": 10925,
+  "checked_at": "2026-12-11T02:51:42+00:00",
+  "scope": "blogs",
+  "total": 10206,
+  "reviewed": 10206,
   "pending": 0,
-  "changed": 2,
+  "changed": 1,
   "topics": {
-    "llm": 3468,
-    "productivity": 6421,
-    "life-sciences": 533
+    "llm": 2938,
+    "productivity": 6319,
+    "life-sciences": 473
   },
   "changes": [
     {
-      "article_id": "669c97b490d40c186243",
-      "title": "Inference Water and Energy Use",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "4d622cb154adb8e25203",
-      "title": "Appendix: The political economy of multi-agent governance",
+      "article_id": "697bdb4187ed92c19596",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "before": [],
       "after": [
         "llm"

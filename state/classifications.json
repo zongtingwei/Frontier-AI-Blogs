@@ -203738,5 +203738,24 @@
       },
       "reason": "Controlled multi-agent experiments across Claude models measuring coordination failures, free riding, information cascades, and governance interventions—substantive agent behavior evaluation. The tasks involve work scenarios, but the article's subject is agent coordination research, not productivity guidance; no life sciences content."
     }
+  },
+  "697bdb4187ed92c19596": {
+    "input_hash": "e374f00dac1d05cf0d0de126b2248d7d3104f7b107f3faa750032d14c1f60b55",
+    "source_content_hash": "2b0fd2a6e1e523ac906705717f17d3212a61a45b745c2ed0f1297a4733895b6a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T02:51:33+00:00",
+    "result": {
+      "article_id": "697bdb4187ed92c19596",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code."
+      },
+      "reason": "Confirmed on re-read: this is technical multimodal generative model research describing a unified code-based representation for vision, language, and audio, including encoding details (C-DCT, SVG paths, keyframes, waveform windowing). No substantive productivity workflows or life-sciences content; the code/SVG discussion is model technology, not a coding-productivity tool."
+    }
   }
 }

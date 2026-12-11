@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T11:23:39+00:00",
+  "updated_at": "2026-12-11T02:52:05+00:00",
   "catalog_total": 10206,
   "originals_available": 10206,
-  "current_summaries": 10205,
-  "pending_summaries": 1,
+  "current_summaries": 10206,
+  "pending_summaries": 0,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
@@ -21,7 +21,7 @@
     },
     "qwen": {
       "total": 86,
-      "summarized": 85
+      "summarized": 86
     },
     "tencent": {
       "total": 29,
@@ -38,8 +38,8 @@
       "summarized": 473
     },
     "llm": {
-      "total": 2937,
-      "summarized": 2937
+      "total": 2938,
+      "summarized": 2938
     },
     "productivity": {
       "total": 6319,

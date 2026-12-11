@@ -23,7 +23,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;12&#8209;10 | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](../../../articles/qwen/2026/697bdb4187ed92c19596/original.md) | [↗](https://qwen.ai/blog?id=qwen-svg) | — |
+| 2026&#8209;12&#8209;10 | [Qwen-SVG: Unified Vision, Language, and Audio Generation via Pure Code Representation](../../../articles/qwen/2026/697bdb4187ed92c19596/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-svg) | [Chinese](../../../articles/qwen/2026/697bdb4187ed92c19596/README.md) |
 
 </details>
 

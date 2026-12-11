@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;12&#8209;10 | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://qwen.ai/blog?id=qwen-svg) | [↗](https://qwen.ai/blog?id=qwen-svg) |
+| 2026&#8209;12&#8209;10 | [Qwen-SVG：用纯代码统一表示视觉、语言与音频生成](../../../articles/qwen/2026/697bdb4187ed92c19596/README.md) | [↗](https://qwen.ai/blog?id=qwen-svg) |
 
 </details>
 

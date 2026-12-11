@@ -2,13 +2,13 @@
 
 [阿里 Qwen 博客索引](README.md) · [全部博客](all.md) · [English](../../en/qwen/llm.md)
 
-共 79 篇中文摘要。
+共 80 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 27 |
+| [2026](#2026) | 28 |
 | [2025](#2025) | 28 |
 | [2024](#2024) | 21 |
 | [2022](#2022) | 3 |
@@ -16,7 +16,16 @@
 ## 2026
 
 <details>
-<summary>查看 27 篇博客</summary>
+<summary>查看 28 篇博客</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [Qwen-SVG：用纯代码统一表示视觉、语言与音频生成](../../../articles/qwen/2026/697bdb4187ed92c19596/README.md) | [↗](https://qwen.ai/blog?id=qwen-svg) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 1 篇</summary>

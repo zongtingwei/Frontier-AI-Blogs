@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:23:17+00:00",
+  "generated_at": "2026-12-11T02:53:21+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-10T11:20:38+00:00",
@@ -211,6 +211,59 @@
       "summary_en_path": "articles/openai/2026/4f74d0be62886077cb1d/README.en.md"
     },
     {
+      "id": "d07834eb3d561c9210d3",
+      "source": "openai",
+      "title": "How much water and electricity does AI use?",
+      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-10T07:34:18+00:00",
+      "content_updated_at": "2026-12-10T07:36:32+00:00",
+      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "content_hash": "5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b",
+      "tags": [],
+      "path": "articles/openai/2026/d07834eb3d561c9210d3",
+      "word_count": 1470,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/d07834eb3d561c9210d3/README.md",
+      "summary_en_path": "articles/openai/2026/d07834eb3d561c9210d3/README.en.md"
+    },
+    {
+      "id": "9d9823e93f22dcd61429",
+      "source": "openai",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-09T00:42:38+00:00",
+      "content_updated_at": "2026-12-09T00:44:56+00:00",
+      "canonical_url": "https://openai.com/index/millennium-expands-openai-access",
+      "content_hash": "5b735c0a2769479353e43ccd93bc916ce69857e89b422157bdde6e094e67e6ad",
+      "tags": [],
+      "path": "articles/openai/2026/9d9823e93f22dcd61429",
+      "word_count": 175,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/company/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9d9823e93f22dcd61429/README.md",
+      "summary_en_path": "articles/openai/2026/9d9823e93f22dcd61429/README.en.md"
+    },
+    {
       "id": "d5586bff1aad9fb6a4c5",
       "source": "openai",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -290,59 +343,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/5c1e9b70c7f53e5c1f66/README.md",
       "summary_en_path": "articles/openai/2026/5c1e9b70c7f53e5c1f66/README.en.md"
-    },
-    {
-      "id": "d07834eb3d561c9210d3",
-      "source": "openai",
-      "title": "How much water and electricity does AI use?",
-      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "published_at": "2026-12-09",
-      "first_seen_at": "2026-12-10T07:34:18+00:00",
-      "content_updated_at": "2026-12-10T07:36:32+00:00",
-      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "content_hash": "5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b",
-      "tags": [],
-      "path": "articles/openai/2026/d07834eb3d561c9210d3",
-      "word_count": 1470,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d07834eb3d561c9210d3/README.md",
-      "summary_en_path": "articles/openai/2026/d07834eb3d561c9210d3/README.en.md"
-    },
-    {
-      "id": "9d9823e93f22dcd61429",
-      "source": "openai",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:38+00:00",
-      "content_updated_at": "2026-12-09T00:44:56+00:00",
-      "canonical_url": "https://openai.com/index/millennium-expands-openai-access",
-      "content_hash": "5b735c0a2769479353e43ccd93bc916ce69857e89b422157bdde6e094e67e6ad",
-      "tags": [],
-      "path": "articles/openai/2026/9d9823e93f22dcd61429",
-      "word_count": 175,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9d9823e93f22dcd61429/README.md",
-      "summary_en_path": "articles/openai/2026/9d9823e93f22dcd61429/README.en.md"
     },
     {
       "id": "ed2c642b50d26a43fdb5",

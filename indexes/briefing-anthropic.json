@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:23:17+00:00",
+  "generated_at": "2026-12-11T02:53:21+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-10T11:20:38+00:00",
@@ -659,60 +659,6 @@
       "summary_en_path": "articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.en.md"
     },
     {
-      "id": "a01aee818330be8c2154",
-      "source": "anthropic",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-      "published_at": "2026-12-04",
-      "first_seen_at": "2026-12-05T00:35:39+00:00",
-      "content_updated_at": "2026-12-06T00:32:43+00:00",
-      "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "content_hash": "e40226ec97fd15511d524ab775b815a620cadf689c3b9e3e1c1d900b6c050fea",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/a01aee818330be8c2154",
-      "word_count": 3842,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a01aee818330be8c2154/README.md",
-      "summary_en_path": "articles/anthropic/2026/a01aee818330be8c2154/README.en.md"
-    },
-    {
-      "id": "0c0cc3fbc6d8b474cafa",
-      "source": "claude",
-      "title": "Inference hooks can now check uploaded files",
-      "description": "File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.",
-      "published_at": "2026-12-04",
-      "first_seen_at": "2026-12-05T00:35:47+00:00",
-      "content_updated_at": "2026-12-05T00:38:56+00:00",
-      "canonical_url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
-      "content_hash": "27089762f5b579f85816fa52ec7749859b4fb428ecf37db5e2300ae90f6c71c3",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa",
-      "word_count": 99,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md",
-      "summary_en_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.en.md"
-    },
-    {
       "id": "b92e559a0c94ee89172b",
       "source": "claude",
       "title": "IP Allowlist API is now available in beta",
@@ -783,6 +729,60 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/15f5a6162574db0838bb/README.md",
       "summary_en_path": "articles/anthropic/2026/15f5a6162574db0838bb/README.en.md"
+    },
+    {
+      "id": "a01aee818330be8c2154",
+      "source": "anthropic",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "published_at": "2026-12-04",
+      "first_seen_at": "2026-12-05T00:35:39+00:00",
+      "content_updated_at": "2026-12-06T00:32:43+00:00",
+      "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "content_hash": "e40226ec97fd15511d524ab775b815a620cadf689c3b9e3e1c1d900b6c050fea",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/a01aee818330be8c2154",
+      "word_count": 3842,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a01aee818330be8c2154/README.md",
+      "summary_en_path": "articles/anthropic/2026/a01aee818330be8c2154/README.en.md"
+    },
+    {
+      "id": "0c0cc3fbc6d8b474cafa",
+      "source": "claude",
+      "title": "Inference hooks can now check uploaded files",
+      "description": "File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.",
+      "published_at": "2026-12-04",
+      "first_seen_at": "2026-12-05T00:35:47+00:00",
+      "content_updated_at": "2026-12-05T00:38:56+00:00",
+      "canonical_url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+      "content_hash": "27089762f5b579f85816fa52ec7749859b4fb428ecf37db5e2300ae90f6c71c3",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa",
+      "word_count": 99,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md",
+      "summary_en_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.en.md"
     },
     {
       "id": "e54294d7c674b628d992",

@@ -50,10 +50,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-10T11:21:55+00:00",
   "content_updated_at": "2026-12-10T11:21:55+00:00",
-  "path": "articles/qwen/2026/697bdb4187ed92c19596"
+  "path": "articles/qwen/2026/697bdb4187ed92c19596",
+  "classification_input_hash": "e374f00dac1d05cf0d0de126b2248d7d3104f7b107f3faa750032d14c1f60b55"
 }
