@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 950 篇中文摘要。
+共 953 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 345 |
+| [2026](#2026) | 348 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,14 +28,17 @@
 ## 2026
 
 <details>
-<summary>查看 345 篇博客</summary>
+<summary>查看 348 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 19 篇</summary>
+<summary><strong>2026-12</strong> · 22 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [Search Live为语音对话增加实时可视化回答](../../../articles/google/2026/d84a02b6fe9592f353c2/README.md) | [↗](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live) |
+| 2026&#8209;12&#8209;10 | [Chrome中的Gemini技能新增三项能力](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.md) | [↗](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update) |
 | 2026&#8209;12&#8209;10 | [Gemini 代理面向企业扩展并整合 minis 与治理](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) |
+| 2026&#8209;12&#8209;10 | [Gemini Transcribe 1 系列提升实时与批量转写](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) |
 | 2026&#8209;12&#8209;09 | [Google AI Ultra 试点接入符合条件的第三方编程代理](../../../articles/google/2026/e472e806ce2378d49626/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) |
 | 2026&#8209;12&#8209;09 | [Gemini agent 扩展企业工作流与数据连接](../../../articles/google/2026/84ad7c5fd317348f41f4/README.md) | [↗](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion) |
 | 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |

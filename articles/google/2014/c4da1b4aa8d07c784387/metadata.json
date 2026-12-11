@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2014/09/multi-way-video-calls-for-hangouts-on.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
   ],
   "title": "Multi-way video calls for Hangouts on Android and iOS without a G+ profile",
   "published_at": "2014-09-10",

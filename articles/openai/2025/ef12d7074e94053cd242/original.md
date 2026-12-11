@@ -6,16 +6,18 @@ Source: https://openai.com/index/expert-council-on-well-being-and-ai
 
 Introducing the members of the Expert Council on Well-Being and AI and how we’ll work together.
 
+*Update from December 10, 2026: We’re sharing what we learned in our first year working with the Expert Council on Well-Being and AI.* ***Read the first-year report (PDF)***(opens in a new window)*.*
+
 We’ve assembled the **Expert Council on Well-Being and AI** to help guide our ongoing work to [build more helpful ChatGPT and Sora experiences for everyone](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone/). The council brings together leading researchers and experts with decades of experience studying how technology affects our emotions, motivation, and mental health. Their role is to advise us, pose questions and help define what healthy interactions with AI should look like for all ages.
 
 Earlier this year, we began consulting many of these experts informally, such as when we were developing [parental controls(opens in a new window)](https://chatgpt.com/parent-resources?openaicom_referred=true) and the notification language for parents when a teen may be in distress. As we formalized the new council, we broadened our search to include additional experts in psychology, psychiatry, and human-computer interaction, bringing in new perspectives on how people relate to and are affected by technology. Because teens use ChatGPT differently than adults, we’ve also included several council members with backgrounds in understanding how to build technology that supports healthy youth development.
 
 We remain responsible for the decisions we make, but we’ll continue learning from this council, the Global Physician Network, policymakers, and more, as we build advanced AI systems in ways that support people’s well-being.
 
-We’re grateful to this initial group for their deep expertise and shared commitment to making AI supportive and safe.
+We’re grateful to our current council members for their deep expertise and shared commitment to making AI supportive and safe.
 
 - **David Bickham, Ph.D.**—Research Director at the Digital Wellness Lab at Boston Children’s Hospital and Assistant Professor at Harvard Medical School. His work looks at how young people’s social media use affects their mental health and development.
-- **Mathilde Cerioli, Ph.D.**—Chief Scientific Officer at everyone.AI, a nonprofit helping people understand the opportunities and risks of AI for children. With a Ph.D. in Cognitive Neuroscience and a Master’s Degree in Psychology, her research focuses on how AI intersects with child cognitive and emotional development.
+- **Jasmin Brooks Stephens, Ph.D.**—Assistant Professor of Psychology at UC Berkeley and Licensed Clinical Psychologist. She develops evidence-based, culturally responsive tools to prevent suicide and promote mental health among marginalized youth.
 - **Munmun De Choudhury, Ph.D.**—J. Z. Liang Professor of Interactive Computing at Georgia Tech. She harnesses computational approaches to better understand the role of online technologies in shaping and improving mental health.
 - **Tracy Dennis-Tiwary, Ph.D.**—Professor of Psychology at Hunter College and co-founder and CSO at Arcade Therapeutics. She creates digital games for mental health and explores interactions between technology and emotional wellbeing.
 - **David Mohr, Ph.D.**—Professor at Northwestern University and Director of the Center for Behavioral Intervention Technologies. He studies how technology can help prevent and treat common mental health conditions such as depression and anxiety.

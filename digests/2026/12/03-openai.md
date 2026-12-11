@@ -150,7 +150,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;10&#8209;14 | [OpenAI介绍“福祉与AI专家委员会”成员与职责](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
+| 2025&#8209;10&#8209;14 | [OpenAI 成立 AI 与福祉专家委员会并公布成员名单](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
 
 </details>
 

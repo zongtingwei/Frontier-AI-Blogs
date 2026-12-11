@@ -1,0 +1,43 @@
+{
+  "id": "78b989039e770de4a685",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/cyber-verification-program-constrained-product-applications",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:42+00:00",
+  "title": "Cyber Verification Program now takes constrained product applications",
+  "published_at": "2026-11-20",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/cyber-verification-program-constrained-product-applications",
+  "description": "The Cyber Verification Program (CVP) is accepting constrained product applications for Defense Access. Data retention is required.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "073ae45ef53a79169741d06f80db364c17f9dfcec1f6bdb35aa3c87dddb8c9c6",
+  "word_count": 100,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/cyber-verification-program-constrained-product-applications",
+  "last_checked_at": "2026-12-11T02:58:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "organizations can apply to offer certain types of cyber products on Claude through the Cyber Verification Program (CVP)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:46+00:00",
+  "content_updated_at": "2026-12-11T02:58:46+00:00",
+  "path": "articles/anthropic/2026/78b989039e770de4a685",
+  "classification_input_hash": "3e6993aa536ced284b2ce235e3e4c0f7c1cd8ec85681c9a12fbe3f03cd24f2bc"
+}

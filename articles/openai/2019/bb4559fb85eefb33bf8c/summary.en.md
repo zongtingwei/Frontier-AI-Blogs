@@ -1,30 +1,29 @@
 ---
 article_id: bb4559fb85eefb33bf8c
-source_content_hash: 06ddf4a3d3c33b101c549d025dd3b9cd36e80b36abd509f8dc43a8dbd52be66d
-source_summary_hash: a13f56573c035c1866d4a3712dfbfb3d6c2f2979361835319984300a17878c9c
-generated_at: '2026-11-13T10:56:14+00:00'
+source_content_hash: a2371df62a3a0261d15e5f1642da8b2600d64a3828c43259b87c347d7fea40d2
+source_summary_hash: c2b0c0dba631e3892bdcfd480fd6a22c0ed48ce067ca1656b806c75f8c0710d8
+generated_at: '2026-12-11T03:02:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: There are no explicit incentives for agents to interact with objects
-  in the environment;
+source_anchor: as many as six distinct strategies emerge
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: f9a4ab1000368c43c05d4d70602fef2cddce42131ea48e6cef9e884f07cf13bb
+  checked_at: '2026-12-11T03:03:28+00:00'
+  input_hash: 3e7526e36002561f230af0c1a52305a13f54c88a7439abbebd8bce3fcc7c5032
 ---
 
-# Emergent Tool Use from Multi-Agent Interaction
+# Emergent tool use from multi-agent interaction
 
-In a simulated hide-and-seek environment, agents trained only on team goals of hiding and seeking gradually developed up to six strategies and counter-strategies, including using objects to build shelters. The study used self-play with PPO, found that large-scale training was important for advancing through strategy phases, and compared the automatic curriculum arising from competition with count-based exploration. Although hide-and-seek pretraining performed better on several transfer tasks, it did not significantly improve overall performance or convergence time.
+This post describes OpenAI's hide-and-seek research, where hiders and seekers trained via multi-agent self-play receive only team-based rewards with no explicit incentive to use objects, yet six strategies and counter-strategies emerge sequentially, including tool use with boxes and ramps. Training reused infrastructure from OpenAI Five and Dactyl, with entity-centric attention representations, self-play, and Proximal Policy Optimization; large batch sizes were critical to progression. The post reports that 8k and 16k batch sizes failed to reach stage 4 (ramp defense) within a given number of episodes while 32k and above did, and that larger batches mainly shortened wall-clock convergence time with little effect on sample efficiency.
 
 ## Practical use
 
-Offers experimental ideas for studying how multi-agent competition produces skills, and shows that skill reuse should be tested via transfer tasks rather than judging progress by complex behavior in the original environment alone.
+Useful for understanding how multi-agent competition can spontaneously produce tool use via autocurriculum; the comparison with count-based intrinsic motivation, and the discussion of multi-agent evaluation metric limitations and the transfer task suite, are valuable for designing unsupervised skill learning and multi-agent environment evaluations.
 
 ## Evidence and limitations
 
-Results come from a specific physics simulator, and agents may exploit environment or engine quirks; transfer benefits were limited, and whether such training yields general skills in more complex environments remains a research hypothesis.
+Results come from OpenAI's simulated physics environment at the time and are a research report; transfer tests showed hiding skills were hard to generalize to other tasks with few samples, and the post itself acknowledges limited transfer. Conclusions are the authors' views and do not imply the method applies directly to real-world scenarios.
 
 [Source](https://openai.com/index/emergent-tool-use)

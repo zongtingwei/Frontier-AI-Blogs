@@ -4,14 +4,14 @@
 
 Published: 2023-12-14
 
-The article uses small models supervising large models as an experimental analogy for human oversight of superhuman AI, studying whether a strong model can extract task intent from incomplete or incorrect labels. By encouraging the strong model to stay confident and disagree with the weak supervisor when needed, GPT-2-level supervision of GPT-4 on NLP tasks yielded results typically between GPT-3 and GPT-3.5; the study also explores early stopping and stepwise supervision methods.
+OpenAI's Superalignment team introduces its first research direction: using a weak supervisor (analogous to a small model) to supervise a stronger model. In experiments, GPT-2-level models fine-tuned GPT-4 as weak supervisors, with simple methods encouraging the strong model to stay confident and disagree with the weak supervisor when warranted; on NLP tasks the resulting model typically performs somewhere between GPT-3 and GPT-3.5, recovering much of GPT-4's capability. The team concludes that naive human supervision (such as RLHF) may not scale well to superhuman models, but weak-to-strong generalization can substantially improve it.
 
 ## Practical use
 
-Provides an actionable experimental framework for studying capability recovery from weak labels and supervision generalization; the released code offers an entry point for comparing methods.
+Helps ML researchers understand the experimental setup, initial results, and open-sourced code for weak-to-strong generalization, plus a $10 million grants program, enabling replication and improvement work in alignment research.
 
 ## Evidence and limitations
 
-Results are proof-of-concept on specific tasks; the method remains ineffective on ChatGPT preference data. Key differences exist between small-model-supervising-large-model and humans supervising superhuman systems, so future alignment problems cannot be considered solved.
+The method is only a proof of concept and does not yet work on ChatGPT preference data; the setup has important mismatches with truly aligning superhuman models—for example, future models may more easily imitate weak supervisors' mistakes—so the results are preliminary research rather than a solved problem.
 
 [Source](https://openai.com/index/weak-to-strong-generalization)

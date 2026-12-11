@@ -1,20 +1,77 @@
 {
-  "generated_at": "2026-12-11T02:53:21+00:00",
+  "generated_at": "2026-12-11T03:11:23+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-10T11:20:38+00:00",
-    "finished_at": "2026-12-10T11:22:09+00:00",
+    "started_at": "2026-12-11T02:55:52+00:00",
+    "finished_at": "2026-12-11T02:59:58+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10926,
-    "archived": 10926,
+    "discovered": 10965,
+    "archived": 10965,
     "pending": 0,
-    "new": 1,
-    "updated": 0,
+    "new": 39,
+    "updated": 10,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "cf030aa2cfc262793e89",
+      "source": "openai",
+      "title": "Honoring human rights defenders",
+      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T02:56:48+00:00",
+      "content_updated_at": "2026-12-11T02:58:39+00:00",
+      "canonical_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "content_hash": "12800d92e76ef8b4a09d1d4c9bcb5ace9693a2fa4a0363de563606b55adf5e20",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/cf030aa2cfc262793e89",
+      "word_count": 981,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/cf030aa2cfc262793e89/README.md",
+      "summary_en_path": "articles/openai/2026/cf030aa2cfc262793e89/README.en.md"
+    },
+    {
+      "id": "4009cd96dd7293702503",
+      "source": "openai",
+      "title": "Reconstructing molecular structures with AI",
+      "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T02:56:48+00:00",
+      "content_updated_at": "2026-12-11T02:58:41+00:00",
+      "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "content_hash": "9f6cdaf071f409ac266cd58efefda49b3423ae0ebc034c0ac2347470ace9e56e",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/4009cd96dd7293702503",
+      "word_count": 1867,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/publication/",
+        "https://openai.com/sitemap.xml/research/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4009cd96dd7293702503/README.md",
+      "summary_en_path": "articles/openai/2026/4009cd96dd7293702503/README.en.md"
+    },
     {
       "id": "9aaa3714ce73d7126d38",
       "source": "openai",
@@ -209,6 +266,31 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/4f74d0be62886077cb1d/README.md",
       "summary_en_path": "articles/openai/2026/4f74d0be62886077cb1d/README.en.md"
+    },
+    {
+      "id": "41662e5aecd5b067d63c",
+      "source": "openai",
+      "title": "Investing in San Francisco",
+      "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T02:56:48+00:00",
+      "content_updated_at": "2026-12-11T02:58:39+00:00",
+      "canonical_url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "content_hash": "7ded7824fca9edc2886400bd5d6ab3e1f33ce8a6ec1277f644c20a66e905e30d",
+      "tags": [],
+      "path": "articles/openai/2026/41662e5aecd5b067d63c",
+      "word_count": 321,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/41662e5aecd5b067d63c/README.md",
+      "summary_en_path": "articles/openai/2026/41662e5aecd5b067d63c/README.en.md"
     },
     {
       "id": "d07834eb3d561c9210d3",
@@ -1035,88 +1117,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/b0689cf87ab570a441c8/README.md",
       "summary_en_path": "articles/openai/2026/b0689cf87ab570a441c8/README.en.md"
-    },
-    {
-      "id": "96c81d7f4ff6551a2dc6",
-      "source": "model-reports",
-      "title": "GPT-6.2 in ChatGPT System Card",
-      "description": null,
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T06:14:57+00:00",
-      "content_updated_at": "2026-11-24T06:21:03+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf",
-      "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/96c81d7f4ff6551a2dc6",
-      "word_count": 8497,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/96c81d7f4ff6551a2dc6/README.md",
-      "summary_en_path": "articles/openai/2026/96c81d7f4ff6551a2dc6/README.en.md"
-    },
-    {
-      "id": "1259b534687dd8b31711",
-      "source": "openai",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:58:46+00:00",
-      "content_updated_at": "2026-11-24T06:01:18+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "content_hash": "8ac40a2b6c45a4cd1de14e5018f38c57e9eac7b5a0de17b18b9daccfe6e0ac9c",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/1259b534687dd8b31711",
-      "word_count": 480,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/startup/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/1259b534687dd8b31711/README.md",
-      "summary_en_path": "articles/openai/2026/1259b534687dd8b31711/README.en.md"
-    },
-    {
-      "id": "10878202550bbbf922d1",
-      "source": "openai",
-      "title": "Connected intelligence for in-house legal",
-      "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:58:46+00:00",
-      "content_updated_at": "2026-11-24T06:01:18+00:00",
-      "canonical_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "content_hash": "afb5d99fb08d1cf3ab4bd0db623c2e4d239a012e01d83b892605e935ee33825d",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/10878202550bbbf922d1",
-      "word_count": 45,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/learn-webinars/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/10878202550bbbf922d1/README.md",
-      "summary_en_path": "articles/openai/2026/10878202550bbbf922d1/README.en.md"
     }
   ],
   "report_candidates": [

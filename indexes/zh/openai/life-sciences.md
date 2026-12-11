@@ -8,8 +8,8 @@
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 42 |
-| [2025](#2025) | 14 |
+| [2026](#2026) | 43 |
+| [2025](#2025) | 13 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 2 |
@@ -17,7 +17,16 @@
 ## 2026
 
 <details>
-<summary>查看 42 篇博客</summary>
+<summary>查看 43 篇博客</summary>
+
+<details>
+<summary><strong>2026-12</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重建冷冻电镜分子结构：CryoAnalysisBench 基准介绍](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
+
+</details>
 
 <details>
 <summary><strong>2026-11</strong> · 7 篇</summary>
@@ -154,7 +163,7 @@
 ## 2025
 
 <details>
-<summary>查看 14 篇博客</summary>
+<summary>查看 13 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 3 篇</summary>
@@ -168,12 +177,11 @@
 </details>
 
 <details>
-<summary><strong>2025-10</strong> · 2 篇</summary>
+<summary><strong>2025-10</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;10&#8209;27 | [加强 ChatGPT 在敏感对话中的回应表现](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) |
-| 2025&#8209;10&#8209;14 | [OpenAI介绍“福祉与AI专家委员会”成员与职责](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
 
 </details>
 

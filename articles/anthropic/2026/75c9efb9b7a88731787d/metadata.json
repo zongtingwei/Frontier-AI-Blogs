@@ -1,0 +1,43 @@
+{
+  "id": "75c9efb9b7a88731787d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:42+00:00",
+  "title": "Claude Duet is out of research preview",
+  "published_at": "2026-12-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+  "description": "Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ca9c6586d0e9909a134826e557e2daea6d6b9f891612d261e13c633242ebc7f1",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+  "last_checked_at": "2026-12-11T02:58:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "check with you before taking important actions, like sending an email or making a purchase, but it won’t always ask first"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:46+00:00",
+  "content_updated_at": "2026-12-11T02:58:46+00:00",
+  "path": "articles/anthropic/2026/75c9efb9b7a88731787d",
+  "classification_input_hash": "64acb8155402dca81a62a13a2ae7733033f84417bb3ccaa45a6e453f971618a3"
+}

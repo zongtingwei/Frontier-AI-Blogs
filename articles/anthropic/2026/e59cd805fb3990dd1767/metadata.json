@@ -1,0 +1,43 @@
+{
+  "id": "e59cd805fb3990dd1767",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/workload-authorization-grant-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:40+00:00",
+  "title": "Workload Authorization Grant is now available in beta",
+  "published_at": "2026-12-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/workload-authorization-grant-beta",
+  "description": "Give each agent in Claude Tag its own short-lived credential for your systems, in place of a shared API key.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "3c5de03fff585345f86608e8e9b88de9a110478c851da9512a02b17d80a56305",
+  "word_count": 106,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/workload-authorization-grant-beta",
+  "last_checked_at": "2026-12-11T02:58:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "give each agent its own short-lived credential through Workload Authorization Grant (WAG), an open standard built on OAuth, so you can trace each agent across your systems"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:42+00:00",
+  "content_updated_at": "2026-12-11T02:58:42+00:00",
+  "path": "articles/anthropic/2026/e59cd805fb3990dd1767",
+  "classification_input_hash": "ec198768b6e7c6352ab110313bb0e79b27725e194ef1506278e4c8ee9f77cbbb"
+}

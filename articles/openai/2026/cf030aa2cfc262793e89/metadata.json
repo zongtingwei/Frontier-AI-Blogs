@@ -1,0 +1,59 @@
+{
+  "id": "cf030aa2cfc262793e89",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:56:48+00:00",
+  "url": "https://openai.com/index/honoring-human-rights-defenders",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-12-11T01:03:32.690Z",
+  "title": "Honoring human rights defenders",
+  "published_at": "2026-12-10",
+  "aliases": [],
+  "feed_published_at": "2026-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/honoring-human-rights-defenders",
+  "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+  "author": null,
+  "resources": [
+    "https://digitallibrary.un.org/nanna/record/1301903/files/A_72_170-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=5",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://digitallibrary.un.org/nanna/record/1301903/files/A_72_170-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=5",
+      "label": "Human rights defenders ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-10",
+  "content_hash": "12800d92e76ef8b4a09d1d4c9bcb5ace9693a2fa4a0363de563606b55adf5e20",
+  "word_count": 981,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/honoring-human-rights-defenders",
+  "last_checked_at": "2026-12-11T02:58:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:39+00:00",
+  "content_updated_at": "2026-12-11T02:58:39+00:00",
+  "path": "articles/openai/2026/cf030aa2cfc262793e89",
+  "classification_input_hash": "57ebaf34140181e48953cf33b87de489bffe5a0576d0233cb4322885d55e28ef"
+}

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:33:52.749Z",
+  "sitemap_lastmod": "2026-12-10T17:34:06.392Z",
   "title": "Learning to summarize with human feedback",
   "published_at": "2020-09-04",
-  "last_attempt_at": "2026-12-08T08:19:41+00:00",
+  "last_attempt_at": "2026-12-11T02:59:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-to-summarize-with-human-feedback",
@@ -44,25 +44,24 @@
     "https://www.aclweb.org/anthology/W17-4508.pdf"
   ],
   "language": "en-US",
-  "content_hash": "88135c9b69b26aed0007ccc3a6f76a2079716a26c248722cecbcc7a755ea956d",
-  "word_count": 2274,
+  "content_hash": "2be21d02eb0c111b379480b47c39c4fcac41b5da05c408501184e11684072c78",
+  "word_count": 2431,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "We then fine-tune a language model with reinforcement learning (RL) to produce summaries that score highly according to that reward model."
+    "llm": "We then fine-tune a language model with reinforcement learning (RL) to produce summaries that score highly according to that reward model"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-summarize-with-human-feedback",
-  "last_checked_at": "2026-12-08T08:19:44+00:00",
+  "last_checked_at": "2026-12-11T02:59:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:51+00:00",
-  "content_updated_at": "2026-11-13T05:12:51+00:00",
+  "content_updated_at": "2026-12-11T02:59:46+00:00",
   "path": "articles/openai/2020/e5838d162a66e8a61243",
   "feed_published_at": "2020-09-04",
-  "classification_input_hash": "9f6d40d87a1e083ad4c07038306f932d6e8094b5960064e873394c2bb6a029b0",
   "aliases": [],
   "resource_links": [
     {
@@ -176,5 +175,6 @@
   ],
   "page_published_at": "2020-09-04",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "fd31ab07ce6424b3bcf92afe28e0fd90bab24ffe7eb42d48779c5444c546be5d"
 }

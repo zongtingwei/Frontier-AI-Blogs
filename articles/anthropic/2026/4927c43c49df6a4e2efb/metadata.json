@@ -1,0 +1,43 @@
+{
+  "id": "4927c43c49df6a4e2efb",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:42+00:00",
+  "title": "Cowork usage tags are now in beta on third-party clouds",
+  "published_at": "2026-12-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
+  "description": "Admins running Claude Desktop on a third-party cloud can now see usage by Cowork project tag, such as client, in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "f4e9f0a294e193cdb43001ba8f9fa21cba7e6a66ead12c758d55f5e66bf90dca",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
+  "last_checked_at": "2026-12-11T02:58:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now break down usage by tags, such as client, that people fill in on their Cowork projects"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:47+00:00",
+  "content_updated_at": "2026-12-11T02:58:47+00:00",
+  "path": "articles/anthropic/2026/4927c43c49df6a4e2efb",
+  "classification_input_hash": "6172a894396921bf887462ffc42e4026011a74c3709266dc5e0aa66855b78e91"
+}

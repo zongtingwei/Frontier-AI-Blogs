@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-10T07:36:40+00:00",
+  "last_attempt_at": "2026-12-11T02:58:56+00:00",
   "title": "Inference hooks can now check uploaded files",
   "published_at": "2026-12-04",
   "date_source": "visible_article_header",
@@ -25,7 +25,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
-  "last_checked_at": "2026-12-10T07:36:42+00:00",
+  "last_checked_at": "2026-12-11T02:58:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

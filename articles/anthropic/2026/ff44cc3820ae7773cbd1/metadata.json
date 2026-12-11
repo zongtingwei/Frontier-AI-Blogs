@@ -1,0 +1,43 @@
+{
+  "id": "ff44cc3820ae7773cbd1",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:39+00:00",
+  "title": "Compliance API now shows Microsoft Purview sensitivity labels in beta",
+  "published_at": "2026-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
+  "description": "In beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "581c74a38d1138f806c061497ddfbf92a4b113a026a4d7ab8e45eba675782622",
+  "word_count": 102,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
+  "last_checked_at": "2026-12-11T02:58:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Compliance API now shows the Microsoft Purview sensitivity labels of Word, Excel, PowerPoint, and PDF files that members upload to a chat or project."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:41+00:00",
+  "content_updated_at": "2026-12-11T02:58:41+00:00",
+  "path": "articles/anthropic/2026/ff44cc3820ae7773cbd1",
+  "classification_input_hash": "30cf451b7031fd99909e0678ca953c0999c0c3b040363d279387135008f4b964"
+}

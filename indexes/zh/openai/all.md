@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,572 篇中文摘要。
+共 1,575 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 693 |
+| [2026](#2026) | 696 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,13 +25,16 @@
 ## 2026
 
 <details>
-<summary>查看 693 篇博客</summary>
+<summary>查看 696 篇博客</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 24 篇</summary>
+<summary><strong>2026-12（1–25 / 27）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;10 | [AI辅助人权捍卫者的用途与安全资源](../../../articles/openai/2026/cf030aa2cfc262793e89/README.md) | [↗](https://openai.com/index/honoring-human-rights-defenders) |
+| 2026&#8209;12&#8209;10 | [OpenAI 宣布最多 1 亿美元贷款支持旧金山住房建设](../../../articles/openai/2026/41662e5aecd5b067d63c/README.md) | [↗](https://openai.com/index/investing-in-san-francisco-housing) |
+| 2026&#8209;12&#8209;10 | [GPT‑6.2 Astra 用 AI 重建冷冻电镜分子结构：CryoAnalysisBench 基准介绍](../../../articles/openai/2026/4009cd96dd7293702503/README.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) |
 | 2026&#8209;12&#8209;09 | [OpenAI 报告：一次 AI 查询消耗多少水和电](../../../articles/openai/2026/d07834eb3d561c9210d3/README.md) | [↗](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
 | 2026&#8209;12&#8209;09 | [OpenAI 与 Moonshot 合作推出 ChatGPT 暴力风险早期干预措施](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) |
 | 2026&#8209;12&#8209;09 | [马自达与 OpenAI 合作：用 Astra 优化汽车碰撞安全与空气动力学设计](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) |
@@ -54,6 +57,14 @@
 | 2026&#8209;12&#8209;02 | [OpenAI 关于向后量子密码迁移的联合声明](../../../articles/openai/2026/5bd1befd09e03063d77c/README.md) | [↗](https://openai.com/index/joint-statement-post-quantum-cryptography) |
 | 2026&#8209;12&#8209;02 | [GoDaddy 客户案例：用 OpenAI Daybreak 辅助安全测试与代码审查](../../../articles/openai/2026/29451cfad35c65c6713a/README.md) | [↗](https://openai.com/business/customer-stories/godaddy) |
 | 2026&#8209;12&#8209;02 | [OpenAI 与 Salesforce 扩大合作：在 ChatGPT 和 dots 中接入 Salesforce 工作流](../../../articles/openai/2026/1e64b36b869d8d72f4a2/README.md) | [↗](https://openai.com/index/expanding-our-salesforce-partnership) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（26–27 / 27）</strong> · 2 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;02 | [ChatGPT Dots 个人助理扩大全球可用范围](../../../articles/openai/2026/02aec8b53abe4b2322f6/README.md) | [↗](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 | 2026&#8209;12&#8209;01 | [OpenAI 与 AWS 在 re:Invent 扩大合作：Bedrock 上的 Cyber 模型、积分与联合工程支持](../../../articles/openai/2026/0578a492dd719d534746/README.md) | [↗](https://openai.com/index/openai-aws-reinvent-2026) |
 
@@ -1137,7 +1148,7 @@
 | 2025&#8209;10&#8209;21 | [在 WhatsApp 之外延续你的 ChatGPT 使用体验](../../../articles/openai/2025/b11d4bd5436401db7d0e/README.md) | [↗](https://openai.com/index/chatgpt-whatsapp-transition) |
 | 2025&#8209;10&#8209;21 | [ChatGPT Atlas 浏览器发布介绍及后续弃用说明](../../../articles/openai/2025/240a05c02f85d4da60dc/README.md) | [↗](https://openai.com/index/introducing-chatgpt-atlas) |
 | 2025&#8209;10&#8209;15 | [Plex Coffee 用 ChatGPT Business 优化员工培训与知识共享](../../../articles/openai/2025/598673c37b3697232e31/README.md) | [↗](https://openai.com/index/plex-coffee) |
-| 2025&#8209;10&#8209;14 | [OpenAI介绍“福祉与AI专家委员会”成员与职责](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
+| 2025&#8209;10&#8209;14 | [OpenAI 成立 AI 与福祉专家委员会并公布成员名单](../../../articles/openai/2025/ef12d7074e94053cd242/README.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) |
 | 2025&#8209;10&#8209;14 | [阿根廷的 AI 机遇](../../../articles/openai/2025/242677b16f274495c21a/README.md) | [↗](https://openai.com/global-affairs/argentinas-ai-opportunity) |
 
 </details>
@@ -1811,7 +1822,7 @@
 | :--- | :--- | :---: |
 | 2023&#8209;12&#8209;14 | [Summer Health用GPT‑4生成供家长阅读的儿科就诊记录](../../../articles/openai/2023/ec5b44387d7af555d1d5/README.md) | [↗](https://openai.com/index/summer-health) |
 | 2023&#8209;12&#8209;14 | [OpenAI Superalignment Fast Grants：1000万美元资助超人类AI对齐研究](../../../articles/openai/2023/bbc0fc0c1679c458277f/README.md) | [↗](https://openai.com/index/superalignment-fast-grants) |
-| 2023&#8209;12&#8209;14 | [弱到强泛化：用较弱模型监督更强模型](../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) | [↗](https://openai.com/index/weak-to-strong-generalization) |
+| 2023&#8209;12&#8209;14 | [弱监督到强模型泛化：OpenAI superalignment 研究方向介绍](../../../articles/openai/2023/b276b4af9d56c95521c9/README.md) | [↗](https://openai.com/index/weak-to-strong-generalization) |
 | 2023&#8209;12&#8209;14 | [智能体AI系统的治理实践](../../../articles/openai/2023/25adcaa1c831fe23ba3f/README.md) | [↗](https://openai.com/index/practices-for-governing-agentic-ai-systems) |
 | 2023&#8209;12&#8209;13 | [与 Axel Springer 合作，深化 AI 在新闻业中的应用](../../../articles/openai/2023/1a0ef88fc84c239abed2/README.md) | [↗](https://openai.com/index/axel-springer-partnership) |
 
@@ -1869,7 +1880,7 @@
 | 2023&#8209;08&#8209;24 | [OpenAI 与 Scale 合作支持企业模型微调](../../../articles/openai/2023/347cccd7e6347d99863e/README.md) | [↗](https://openai.com/index/openai-partners-with-scale-to-provide-support-for-enterprises-fine-tuning-models) |
 | 2023&#8209;08&#8209;22 | [GPT‑3.5 Turbo 微调与 API 更新](../../../articles/openai/2023/8499c87f8ca9c300d646/README.md) | [↗](https://openai.com/index/gpt-3-5-turbo-fine-tuning-and-api-updates) |
 | 2023&#8209;08&#8209;16 | [OpenAI 收购 Global Illumination 团队](../../../articles/openai/2023/053e58d3855637628361/README.md) | [↗](https://openai.com/index/openai-acquires-global-illumination) |
-| 2023&#8209;08&#8209;15 | [使用 GPT‑4 制定内容政策并辅助审核](../../../articles/openai/2023/08af580a2cf07093ccb1/README.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) |
+| 2023&#8209;08&#8209;15 | [OpenAI 博客介绍用 GPT-4 进行内容审核与政策迭代](../../../articles/openai/2023/08af580a2cf07093ccb1/README.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) |
 | 2023&#8209;08&#8209;01 | [人工智能信任建立措施：研讨会纪要](../../../articles/openai/2023/33ceebccb05482d41c8c/README.md) | [↗](https://openai.com/index/confidence-building-measures-for-artificial-intelligence) |
 
 </details>
@@ -2050,7 +2061,7 @@
 | 2022&#8209;06&#8209;28 | [DALL·E 2 的预训练风险缓解措施](../../../articles/openai/2022/cf1134280999fed071d2/README.md) | [↗](https://openai.com/index/dall-e-2-pre-training-mitigations) |
 | 2022&#8209;06&#8209;23 | [通过视频预训练学习玩 Minecraft](../../../articles/openai/2022/4e33c3e8216e3e5b8a48/README.md) | [↗](https://openai.com/index/vpt) |
 | 2022&#8209;06&#8209;17 | [借助大型模型进行程序进化](../../../articles/openai/2022/b6096c30c708aaa15494/README.md) | [↗](https://openai.com/index/evolution-through-large-models) |
-| 2022&#8209;06&#8209;13 | [AI 撰写的批评帮助人类发现缺陷](../../../articles/openai/2022/6c478793ad50e2d4bb92/README.md) | [↗](https://openai.com/index/critiques) |
+| 2022&#8209;06&#8209;13 | [AI撰写批评意见帮助人类发现摘要缺陷](../../../articles/openai/2022/6c478793ad50e2d4bb92/README.md) | [↗](https://openai.com/index/critiques) |
 | 2022&#8209;06&#8209;09 | [训练大型神经网络的技术](../../../articles/openai/2022/4f4c5c964bceb21118d0/README.md) | [↗](https://openai.com/index/techniques-for-training-large-neural-networks) |
 | 2022&#8209;06&#8209;02 | [语言模型部署最佳实践](../../../articles/openai/2022/f5110c1c36aeeeeb6564/README.md) | [↗](https://openai.com/index/best-practices-for-deploying-language-models) |
 
@@ -2104,7 +2115,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2022&#8209;01&#8209;27 | [对齐语言模型，使其遵循指令](../../../articles/openai/2022/87477ad8b4769c320a36/README.md) | [↗](https://openai.com/index/instruction-following) |
+| 2022&#8209;01&#8209;27 | [InstructGPT：用RLHF使语言模型更好遵循指令](../../../articles/openai/2022/87477ad8b4769c320a36/README.md) | [↗](https://openai.com/index/instruction-following) |
 | 2022&#8209;01&#8209;25 | [推出文本与代码嵌入](../../../articles/openai/2022/ee502169554502dd95e8/README.md) | [↗](https://openai.com/index/introducing-text-and-code-embeddings) |
 | 2022&#8209;01&#8209;24 | [通过对比预训练获得文本与代码嵌入](../../../articles/openai/2022/d3cbea351a466319618c/README.md) | [↗](https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training) |
 
@@ -2171,7 +2182,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2021&#8209;07&#8209;28 | [推出 Triton：面向神经网络的开源 GPU 编程语言](../../../articles/openai/2021/03e8feb802d3a2648af4/README.md) | [↗](https://openai.com/index/triton) |
+| 2021&#8209;07&#8209;28 | [Triton 1.0 发布：面向神经网络的开源类 Python GPU 编程语言](../../../articles/openai/2021/03e8feb802d3a2648af4/README.md) | [↗](https://openai.com/index/triton) |
 | 2021&#8209;07&#8209;07 | [评估使用代码训练的大型语言模型](../../../articles/openai/2021/47d0c87b08f0e1f11715/README.md) | [↗](https://openai.com/index/evaluating-large-language-models-trained-on-code) |
 
 </details>
@@ -2221,7 +2232,7 @@
 | :--- | :--- | :---: |
 | 2021&#8209;01&#8209;25 | [Scaling Kubernetes to 7,500 nodes：OpenAI 大规模集群运维经验](../../../articles/openai/2021/0b8a27d6cb1c43641cbd/README.md) | [↗](https://openai.com/index/scaling-kubernetes-to-7500-nodes) |
 | 2021&#8209;01&#8209;05 | [DALL·E：从文本生成图像](../../../articles/openai/2021/f14c51ae873c7721b098/README.md) | [↗](https://openai.com/index/dall-e) |
-| 2021&#8209;01&#8209;05 | [CLIP：连接文本与图像](../../../articles/openai/2021/bc37d5969edc18ccd84d/README.md) | [↗](https://openai.com/index/clip) |
+| 2021&#8209;01&#8209;05 | [OpenAI 官方博客介绍 CLIP：用自然语言监督连接文本与图像的零样本视觉模型](../../../articles/openai/2021/bc37d5969edc18ccd84d/README.md) | [↗](https://openai.com/index/clip) |
 
 </details>
 
@@ -2248,7 +2259,7 @@
 | :--- | :--- | :---: |
 | 2020&#8209;09&#8209;22 | [OpenAI向微软授权GPT‑3技术](../../../articles/openai/2020/d1937720d23b7c0042d4/README.md) | [↗](https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft) |
 | 2020&#8209;09&#8209;07 | [将生成式语言建模用于自动定理证明](../../../articles/openai/2020/88e99ce4204ef142f132/README.md) | [↗](https://openai.com/index/generative-language-modeling-for-automated-theorem-proving) |
-| 2020&#8209;09&#8209;04 | [利用人类反馈学习生成摘要](../../../articles/openai/2020/e5838d162a66e8a61243/README.md) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) |
+| 2020&#8209;09&#8209;04 | [Learning to summarize with human feedback：用人类反馈强化学习训练文本摘要模型](../../../articles/openai/2020/e5838d162a66e8a61243/README.md) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) |
 
 </details>
 
@@ -2267,7 +2278,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2020&#8209;06&#8209;20 | [Procgen与MineRL强化学习竞赛](../../../articles/openai/2020/3f1dba1af6d2533548b5/README.md) | [↗](https://openai.com/index/procgen-minerl-competitions) |
-| 2020&#8209;06&#8209;17 | [Image GPT：用像素序列学习图像表示](../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) | [↗](https://openai.com/index/image-gpt) |
+| 2020&#8209;06&#8209;17 | [Image GPT（iGPT）：用 GPT‑2 架构直接建模像素序列实现无监督图像特征学习](../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) | [↗](https://openai.com/index/image-gpt) |
 | 2020&#8209;06&#8209;11 | [OpenAI API：通用语言模型接口的早期发布](../../../articles/openai/2020/3b6a4c260e20b9c08d5d/README.md) | [↗](https://openai.com/index/openai-api) |
 
 </details>
@@ -2348,7 +2359,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2019&#8209;09&#8209;19 | [利用人类偏好微调 GPT‑2](../../../articles/openai/2019/dd954fe97ea9426708a1/README.md) | [↗](https://openai.com/index/fine-tuning-gpt-2) |
-| 2019&#8209;09&#8209;17 | [多智能体互动中涌现的工具使用](../../../articles/openai/2019/bb4559fb85eefb33bf8c/README.md) | [↗](https://openai.com/index/emergent-tool-use) |
+| 2019&#8209;09&#8209;17 | [多智能体博弈中的自发工具使用](../../../articles/openai/2019/bb4559fb85eefb33bf8c/README.md) | [↗](https://openai.com/index/emergent-tool-use) |
 
 </details>
 

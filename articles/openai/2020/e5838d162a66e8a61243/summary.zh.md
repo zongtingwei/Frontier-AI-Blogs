@@ -1,21 +1,28 @@
 ---
 article_id: e5838d162a66e8a61243
-source_content_hash: 88135c9b69b26aed0007ccc3a6f76a2079716a26c248722cecbcc7a755ea956d
-generated_at: '2026-11-13T07:47:56+00:00'
+source_content_hash: 2be21d02eb0c111b379480b47c39c4fcac41b5da05c408501184e11684072c78
+generated_at: '2026-12-11T03:02:05+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 650c41e2d875e5
-source_anchor: Eventually optimizing the reward model actually makes things worse.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2be21d02eb0c111b3794
+source_anchor: We then fine-tune a language model with reinforcement learning (RL)
+  to produce summaries that score highly
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-11T03:02:05+00:00'
+  source_content_hash: 2be21d02eb0c111b379480b47c39c4fcac41b5da05c408501184e11684072c78
+  reading_scope: full_text
 ---
 
-# 利用人类反馈学习生成摘要
+# Learning to summarize with human feedback：用人类反馈强化学习训练文本摘要模型
 
-文章介绍先收集人类对摘要的成对偏好、训练奖励模型，再用强化学习优化摘要生成模型的方法。官方报告，在标注者评价中，13亿参数反馈模型优于120亿参数纯监督模型，且在Reddit上训练后，无需进一步微调即可迁移到CNN/DailyMail新闻摘要。研究还发现，过度优化奖励模型会降低实际摘要质量。
+OpenAI 博客介绍用 RLHF 训练英文摘要模型：先在 Reddit TL;DR 数据集上用监督学习微调 GPT 风格模型（主要为1.3B和6.7B参数），再用约6.5万条人类偏好比较训练奖励模型，最后用 PPO 结合 KL 惩罚做强化学习微调。结果显示1.3B 人类反馈模型胜过12B 纯监督模型，1.3B 和6.7B 模型的摘要在标注者偏好中超过原帖 TL;DR；在 CNN/DailyMail 新闻数据集上无需再微调即可迁移，6.7B 模型控制摘要长度后评分高于人工参考摘要。
 
-**阅读价值：**提供人类反馈训练的完整研究范式，并展示标注质量管理、长度控制及奖励过度优化检查的重要性。
+**阅读价值：**了解 RLHF 训练摘要模型的具体四步流程、数据质量管控做法（约80名签约标注者、入职培训与一致性监控），以及奖励模型过度优化会降低摘要质量的实验证据，可供研究人类反馈训练和奖励模型代理问题时参考。
 
-**证据与限制：**结果依赖特定标注者偏好，胜过数据集参考摘要不等于达到人类最高水平；模型仍会失实或产生偏见，也未与同预算高质量示范训练直接比较。
+**证据与限制：**评价基于 OpenAI 雇佣的标注者偏好和 1–7 分人工评分，非独立基准；控制长度后6.7B 偏好率从70%降至65%，说明部分收益来自更长摘要。模型在 7 分制评估中仅 45% 的情况下获得满分 overall，仍会生成不准确摘要；训练数据为审核较少的 Reddit 帖子，可能生成有偏见或冒犯性内容。RL 微调 6.7B 模型约需 320 GPU 天。博客为当时实验报告，不代表当前产品能力。
 
 [原文](https://openai.com/index/learning-to-summarize-with-human-feedback)

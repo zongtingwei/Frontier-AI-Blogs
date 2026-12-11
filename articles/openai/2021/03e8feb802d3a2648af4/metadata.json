@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:13:57.432Z",
+  "sitemap_lastmod": "2026-12-10T18:02:18.369Z",
   "title": "Introducing Triton: Open-source GPU programming for neural networks",
   "published_at": "2021-07-28",
-  "last_attempt_at": "2026-12-08T08:19:39+00:00",
+  "last_attempt_at": "2026-12-11T02:59:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/triton",
@@ -27,25 +27,24 @@
     "https://github.com/openai/triton"
   ],
   "language": "en-US",
-  "content_hash": "bafe7420897ad7ad0f7a2ca61414e0cf7293d7e5978a90f2c05825ccd6c1cc87",
-  "word_count": 1286,
+  "content_hash": "bb2ce994e78f5abe57d4e88ffd6bc01a5de296cd54c1f11eadfaea8dc59d37fb",
+  "word_count": 1294,
   "tags": [
-    "llm"
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "it can be used to write FP16 matrix multiplication kernels that match the performance of cuBLAS—something that many GPU programmers can’t do—in under 25 lines of code"
+    "productivity": "enables researchers with no CUDA experience to write highly efficient GPU code—most of the time on par with what an expert would be able to produce."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/triton",
-  "last_checked_at": "2026-12-08T08:19:42+00:00",
+  "last_checked_at": "2026-12-11T02:59:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:49+00:00",
-  "content_updated_at": "2026-11-13T05:03:49+00:00",
+  "content_updated_at": "2026-12-11T02:59:45+00:00",
   "path": "articles/openai/2021/03e8feb802d3a2648af4",
   "feed_published_at": "2021-07-28",
-  "classification_input_hash": "2fc1a43dcd03ed7b3651df51e009a6ca88876d4c925e77db0d60ec5f17901564",
   "aliases": [],
   "resource_links": [
     {
@@ -83,5 +82,6 @@
   ],
   "page_published_at": "2021-07-28",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "379dbd9112c7f6384ade72a6ba6fd61db5d9b53ecebaee887bf0c54056412178"
 }

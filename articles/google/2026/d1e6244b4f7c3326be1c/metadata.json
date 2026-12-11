@@ -1,0 +1,50 @@
+{
+  "id": "d1e6244b4f7c3326be1c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:19+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "title": "Our latest fraud and scams advisory",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026",
+  "description": "Google outlines emerging fraud trends, from AI deepfakes to payment relays, alongside Be Scam Ready tools to keep you safe. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurie Richardson"
+  },
+  "resources": [
+    "https://www.gstatic.com/marketing-cms/6f/d4/c810efce48f3af1025d9c3c5a6f5/safe-commerce-agentic-ai.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.gstatic.com/marketing-cms/6f/d4/c810efce48f3af1025d9c3c5a6f5/safe-commerce-agentic-ai.pdf",
+      "label": "Safe Commerce in the Era of Agentic AI"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d6e05635d55799bdc771bb4f91e69b70b8861aacdceee1479761d294e6bc5335",
+  "word_count": 1492,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026",
+  "last_checked_at": "2026-12-11T02:58:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:40+00:00",
+  "content_updated_at": "2026-12-11T02:58:40+00:00",
+  "path": "articles/google/2026/d1e6244b4f7c3326be1c",
+  "classification_input_hash": "2d50a15ae33b89d636f752cc7410f19076a99adcf3f73c476582d85c9c7a9a82"
+}

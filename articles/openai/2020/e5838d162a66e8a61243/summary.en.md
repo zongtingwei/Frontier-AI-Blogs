@@ -1,29 +1,30 @@
 ---
 article_id: e5838d162a66e8a61243
-source_content_hash: 88135c9b69b26aed0007ccc3a6f76a2079716a26c248722cecbcc7a755ea956d
-source_summary_hash: ad7961fd5e07c38cfb081fbded80be240a21ab7fb9378fed3c882ca0a3a6a9ac
-generated_at: '2026-11-13T10:50:34+00:00'
+source_content_hash: 2be21d02eb0c111b379480b47c39c4fcac41b5da05c408501184e11684072c78
+source_summary_hash: 42534d8dae13be2c5e07fa71b6db0ffc0c5ed450891358928da8c5af1a57b3ed
+generated_at: '2026-12-11T03:02:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Eventually optimizing the reward model actually makes things worse.
+source_anchor: We then fine-tune a language model with reinforcement learning (RL)
+  to produce summaries that score highly
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:05+00:00'
-  input_hash: 73dec6ed0ad0f816cbf3e13323a78504e4236638ed67124d88e0abfed958d65c
+  checked_at: '2026-12-11T03:03:29+00:00'
+  input_hash: 98881fb97f7a52987705bcecb2506dfd76d416cff4f14ba9fe25f1a485a3c139
 ---
 
-# Learning to summarize with human feedback
+# Learning to Summarize with Human Feedback: Training a Text Summarization Model with RLHF
 
-The article describes collecting pairwise human preference labels on summaries, training a reward model, and then optimizing the summarization model with reinforcement learning. OpenAI reported that its 1.3B-parameter feedback-trained model outperformed a 12B-parameter purely supervised model in labeler evaluations, and, after training on Reddit data, transferred to CNN/DailyMail news summarization without further fine-tuning. The study also found that over-optimizing the reward model degrades actual summary quality.
+OpenAI's blog describes training an English summarization model with RLHF: first supervised fine-tuning of GPT-style models (mainly 1.3B and 6.7B parameters) on the Reddit TL;DR dataset, then training a reward model on about 65,000 human preference comparisons, and finally PPO-based reinforcement learning fine-tuning with a KL penalty. The 1.3B human-feedback model beat a 12B supervised-only model, and summaries from the 1.3B and 6.7B models were preferred over the original post TL;DRs by annotators; the approach transferred to CNN/DailyMail news without further fine-tuning, where the 6.7B model scored above human reference summaries when summary length was controlled.
 
 ## Practical use
 
-Provides a complete research paradigm for human-feedback training and demonstrates the importance of labeler quality management, length control, and checks for reward over-optimization.
+Useful for learning the concrete four-step RLHF training pipeline, data quality controls (roughly 80 contracted labelers with onboarding and consistency monitoring), and experimental evidence that reward model overoptimization degrades summary quality, relevant to research on human-feedback training and reward model proxy problems.
 
 ## Evidence and limitations
 
-Results depend on specific labeler preferences, and beating dataset reference summaries does not equal reaching top human quality; models still fabricate or exhibit bias, and there was no direct comparison against equally-budgeted high-quality demonstration training.
+Evaluations relied on OpenAI-hired labeler preferences and 1-7 human ratings rather than independent benchmarks; with length controlled, the 6.7B preference rate dropped from 70% to 65%, indicating some gains came from longer summaries. Models achieved full overall scores in only 45% of 7-point evaluations and can produce inaccurate summaries; training data came from lightly moderated Reddit posts and may yield biased or offensive content. RL fine-tuning of the 6.7B model took about 320 GPU-days, and the blog reflects experiments at the time, not current product capabilities.
 
 [Source](https://openai.com/index/learning-to-summarize-with-human-feedback)

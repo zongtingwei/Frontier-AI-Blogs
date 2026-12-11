@@ -8,10 +8,10 @@ method: faithful_translation
 model: k3.1-pro-highspeed
 source_anchor: Claude can now keep working while it waits for tools, instead
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-10T07:39:42+00:00'
-  input_hash: ded884f7994a4afbba7c7b5b1e8cf55ea76dbfe6f652466ef71c01e879721558
+  checked_at: '2026-12-11T03:03:28+00:00'
+  input_hash: 7f387b7bdea28637b3eb241e9be9890b3e9daf7c057d130fbe83992680a3d05e
 ---
 
 # Claude Messages API supports asynchronous tools

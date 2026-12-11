@@ -1,0 +1,50 @@
+{
+  "id": "c003f20a5c0256ef1f9d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:19+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "title": "Hand off more to-dos with new connected apps in Gemini.",
+  "published_at": "2026-12-10",
+  "aliases": [],
+  "feed_published_at": "2026-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
+  "description": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…",
+  "author": {
+    "@type": "Person",
+    "name": "Mai Lowe"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-12-10",
+  "content_hash": "bc281eb155b4ef8fa76895966c27676098f31371a9211b6472a170787f6a7d7d",
+  "word_count": 187,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
+  "last_checked_at": "2026-12-11T02:58:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Manage calendars and to-do lists with any.do, and get meeting recaps with ReadAI."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:41+00:00",
+  "content_updated_at": "2026-12-11T02:58:41+00:00",
+  "path": "articles/google/2026/c003f20a5c0256ef1f9d",
+  "classification_input_hash": "b41e956168ae4a3955219d820d9e99445355299209e27f1e74cffce520348f57"
+}

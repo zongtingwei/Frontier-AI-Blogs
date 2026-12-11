@@ -1,0 +1,43 @@
+{
+  "id": "87426ef75c9c62a15d28",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:41+00:00",
+  "title": "Ask Claude from inside an artifact, now in beta",
+  "published_at": "2026-11-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta",
+  "description": "You can now ask Claude for changes without leaving an artifact, in a beta rolling out to some Pro, Max, and Ultra accounts.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4fb5bc9562c34e70061957d7b90bd37525b6ba59990ef52508f5f576351d5073",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta",
+  "last_checked_at": "2026-12-11T02:58:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now ask Claude to [change an artifact from inside it](https://support.claude.com/en/articles/17153992), so small tweaks no longer mean switching back to the chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:44+00:00",
+  "content_updated_at": "2026-12-11T02:58:44+00:00",
+  "path": "articles/anthropic/2026/87426ef75c9c62a15d28",
+  "classification_input_hash": "21941ef2a95f95702cd7eb66a43e55bc2293aabacafc5636b92be7cefa85ab35"
+}

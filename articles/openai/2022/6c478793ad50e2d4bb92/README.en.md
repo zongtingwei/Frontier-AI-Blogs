@@ -4,14 +4,14 @@
 
 Published: 2022-06-13
 
-The study trains models via supervised learning to critique topic-based summaries and shows reviewers eight model critiques per summary. Assisted reviewers found 50% more flaws in model summaries than controls, and the detection rate of designated flaws in deliberately misleading summaries rose from 27% to 45%; larger models are better at self-critique and can improve outputs accordingly, but the gap between recognizing a flawed answer and writing a specific, understandable critique did not clearly narrow with scale.
+OpenAI's official blog describes a 'critique-writing' model trained with supervised learning to point out flaws in topic-based summaries of texts such as short stories and Wikipedia articles. In human evaluation experiments, evaluators shown 8 model-generated critiques found about 50% more summary flaws than an unassisted control group; for deliberately misleading summaries, the rate of finding the target flaw rose from 27% to 45%. Larger models are better at self-critiquing and can use self-critiques to directly improve their outputs, but there remains a gap between models' ability to 'detect flaws' and to 'write understandable critiques' that does not shrink with scale.
 
 ## Practical use
 
-Provides experimental evidence for adding AI critiques to human review processes and suggests separately measuring error detection and the ability to explain errors.
+Illustrates early experimental design and quantified effects of AI-assisted human evaluation, and how critique-writing ability changes with model scale, serving as a reference for human-feedback assistance methods in alignment research.
 
 ## Evidence and limitations
 
-Experiments were limited to topic summaries assessable in about 10 minutes by humans, with harder-to-supervise tasks untested; flaws were still missed after assistance, and scaling did not eliminate the detection-versus-explanation gap.
+Topic-based summarization is not a hard task for humans and evaluations took only about 10 minutes, so results may not extend to complex tasks humans find hard to evaluate; the gap between detection and critique ability did not narrow at the scales tested.
 
 [Source](https://openai.com/index/critiques)

@@ -1,0 +1,43 @@
+{
+  "id": "1a97b11b46b9bf03d9dc",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/github-org-link-limits",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:43+00:00",
+  "title": "Owners can now limit linked GitHub accounts in Claude Code on the web",
+  "published_at": "2026-12-01",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/github-org-link-limits",
+  "description": "In Claude Code on the web, Team and Enterprise Owners can now choose which GitHub organizations and personal accounts can be linked to their Claude organization.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ec50c08c0ee167d1fce562c81641ed08e9883d91b99a3736e34f7c2f93790c24",
+  "word_count": 78,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/github-org-link-limits",
+  "last_checked_at": "2026-12-11T02:58:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Owners on Team and Enterprise plans can now choose which GitHub organizations and personal accounts can be linked to their Claude organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:51+00:00",
+  "content_updated_at": "2026-12-11T02:58:51+00:00",
+  "path": "articles/anthropic/2026/1a97b11b46b9bf03d9dc",
+  "classification_input_hash": "959659044000c3d61924c747725650d41d43693d6bfa3fa646837aa816dc33f9"
+}

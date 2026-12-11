@@ -1,0 +1,43 @@
+{
+  "id": "d9be924d297218fe94bd",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/code-review-follows-review-md",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:40+00:00",
+  "title": "Local code reviews in Claude Code now follow REVIEW.md",
+  "published_at": "2026-11-30",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/code-review-follows-review-md",
+  "description": "Local code reviews in Claude Code now follow the review instructions your team keeps in the root REVIEW.md on your repository's default branch.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "2bee2aff1674812730d9b1362d9d7bd0b25834e3bb2fb63658fe2576596164f5",
+  "word_count": 86,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/code-review-follows-review-md",
+  "last_checked_at": "2026-12-11T02:58:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Local code reviews in Claude Code now follow the severity guidance, skipped paths, and extra checks your team wrote"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:42+00:00",
+  "content_updated_at": "2026-12-11T02:58:42+00:00",
+  "path": "articles/anthropic/2026/d9be924d297218fe94bd",
+  "classification_input_hash": "e59452f70baeef5239f57169c02a2d2bdd47906c0d2d94e87bb13a98b90a888a"
+}

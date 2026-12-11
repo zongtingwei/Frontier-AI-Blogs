@@ -10,38 +10,43 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T20:06:57.229Z",
+  "sitemap_lastmod": "2026-12-10T21:05:20.027Z",
   "title": "Expert Council on Well-Being and AI",
   "published_at": "2025-10-14",
-  "last_attempt_at": "2026-12-03T01:49:39+00:00",
+  "last_attempt_at": "2026-12-11T02:59:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/expert-council-on-well-being-and-ai",
   "description": "OpenAI’s new Expert Council on Well-Being and AI brings together leading psychologists, clinicians, and researchers to guide how ChatGPT supports emotional health, especially for teens. Learn how their insights are shaping safer, more caring AI experiences.",
   "author": null,
   "resources": [
+    "https://cdn.openai.com/pdf/expert-council-on-well-being-and-ai-first-year-report.pdf",
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "21ba8c65ef8630147f3a381d7c8bac5f086e96d227859dde85f95f431418f09b",
-  "word_count": 848,
+  "content_hash": "29e5877d271d2a480a1a1a1e12a9988f0efc8c3c323a78483611e84ad91d003d",
+  "word_count": 868,
   "tags": [
-    "life-sciences"
+    "llm"
   ],
   "tag_evidence": {
-    "life-sciences": "This work spans psychiatry, psychology, pediatrics, and crisis intervention, helping ensure our systems are grounded in clinical understanding and best practices."
+    "llm": "shape our model behavior and policies, and to test how ChatGPT responds in real-world situations"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/expert-council-on-well-being-and-ai",
-  "last_checked_at": "2026-12-03T01:49:45+00:00",
+  "last_checked_at": "2026-12-11T02:59:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:18+00:00",
-  "content_updated_at": "2026-12-03T01:49:45+00:00",
+  "content_updated_at": "2026-12-11T02:59:41+00:00",
   "path": "articles/openai/2025/ef12d7074e94053cd242",
   "feed_published_at": "2025-10-14",
   "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/expert-council-on-well-being-and-ai-first-year-report.pdf",
+      "label": "Read the first-year report (PDF) ⁠ (opens in a new window)"
+    },
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
@@ -51,5 +56,5 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "classification_input_hash": "2a289ce89fe2a1f7fa9766389864e472bc735fca1db702d1cec4352322596790"
+  "classification_input_hash": "37c346dcfd4aba8173fc802ccd43b22cdc2ebf9c072986d5fe66aa43e71dcc5c"
 }

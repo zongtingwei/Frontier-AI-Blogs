@@ -9,8 +9,8 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-10T07:36:33+00:00",
-  "title": "Async tools now keep Claude working",
+  "last_attempt_at": "2026-12-11T02:58:50+00:00",
+  "title": "Async tools let Claude keep working while tools run",
   "published_at": "2026-12-09",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -25,7 +25,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/async-tools-keep-claude-working",
-  "last_checked_at": "2026-12-10T07:36:36+00:00",
+  "last_checked_at": "2026-12-11T02:58:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,5 @@
   "first_archived_at": "2026-12-10T07:36:36+00:00",
   "content_updated_at": "2026-12-10T07:36:36+00:00",
   "path": "articles/anthropic/2026/2f3090a79df6b8bdad14",
-  "classification_input_hash": "d821dea1c1b3cec1cd23c2446bf56fbfb50bc2df43d8507c1e09d26cbf626e2a"
+  "classification_input_hash": "87c85e540b2fd4746e732783eab900e94cf7684ceed18d9258e5327801c2b21e"
 }

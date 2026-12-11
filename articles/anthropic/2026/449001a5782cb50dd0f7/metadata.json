@@ -1,0 +1,46 @@
+{
+  "id": "449001a5782cb50dd0f7",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Work has a new rhythm with Claude Duet",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:43+00:00",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "description": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "da5008c9cf7bb31ebc511e52fdfe073807f5c3b3715f7394b863fd0d6ff5773e",
+  "word_count": 1947,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "last_checked_at": "2026-12-11T02:58:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Before important actions, a separate safety system called a classifier checks that the action Claude Duet is about to take is in line with what you asked for",
+    "productivity": "it will complete more of them itself and hand the work back to you for review"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:48+00:00",
+  "content_updated_at": "2026-12-11T02:58:48+00:00",
+  "path": "articles/anthropic/2026/449001a5782cb50dd0f7",
+  "classification_input_hash": "ca6e3b80f8c65405281f0b18ba60432ef72b5851e7003a207c74ef3a9e620878"
+}

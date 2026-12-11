@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-12-02T19:50:49.723Z",
+  "sitemap_lastmod": "2026-12-10T17:44:09.505Z",
   "title": "Using GPT‑4 for content moderation",
   "published_at": "2023-08-15",
-  "last_attempt_at": "2026-12-03T01:50:12+00:00",
+  "last_attempt_at": "2026-12-11T02:59:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/using-gpt-4-for-content-moderation",
@@ -23,27 +23,26 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "7e69029117c4334812893520d0add31c21702d5f7d777fae31fd8c334c8ff90b",
-  "word_count": 950,
+  "content_hash": "cd0b357d6d5c9a792a4c1e436d9d379717da8c0d388d6de10bb87d0d70e4bf0e",
+  "word_count": 978,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Our large language models like GPT‑4 can understand and generate natural language, making them applicable to content moderation.",
+    "llm": "We’re exploring the use of LLMs to address these challenges. Our large language models like GPT‑4 can understand and generate natural language",
     "productivity": "the process of developing and customizing content policies is trimmed down from months to hours"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/using-gpt-4-for-content-moderation",
-  "last_checked_at": "2026-12-03T01:50:16+00:00",
+  "last_checked_at": "2026-12-11T02:59:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:03+00:00",
-  "content_updated_at": "2026-11-13T05:04:03+00:00",
+  "content_updated_at": "2026-12-11T02:59:42+00:00",
   "path": "articles/openai/2023/08af580a2cf07093ccb1",
   "feed_published_at": "2023-08-15",
-  "classification_input_hash": "5557873514d3bbd1a03208a01f0e89f8083bf03178e4e7b5aa305eefe1e27646",
   "aliases": [],
   "resource_links": [
     {
@@ -57,5 +56,6 @@
   ],
   "page_published_at": "2023-08-15",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f4f9d81448705b05696deed05437a55351238de2b39d14afc4c8b70d98a0f133"
 }

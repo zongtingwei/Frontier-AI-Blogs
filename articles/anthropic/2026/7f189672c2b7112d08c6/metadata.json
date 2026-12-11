@@ -1,0 +1,43 @@
+{
+  "id": "7f189672c2b7112d08c6",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/lock-effort-level",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:41+00:00",
+  "title": "Admins can now lock effort level in Claude Code",
+  "published_at": "2026-12-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/lock-effort-level",
+  "description": "Admins can now lock the effort level for everyone in their organization in Claude Code through managed settings.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a675321d9c2137500c5604d37021d6cd47f28262f3846bf4a134afe632a044c6",
+  "word_count": 57,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/lock-effort-level",
+  "last_checked_at": "2026-12-11T02:58:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now lock one effort level for their whole organization in Claude Code"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:45+00:00",
+  "content_updated_at": "2026-12-11T02:58:45+00:00",
+  "path": "articles/anthropic/2026/7f189672c2b7112d08c6",
+  "classification_input_hash": "b8c24abcca2739a8cbb0d2aab4c2ff41115864dfa8032c4d38b3f781754e828a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "d84a02b6fe9592f353c2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:19+00:00",
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+  "description": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Tejas Mehta"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "73c870946a30a80f8960f9844587c6458642476f61da66c96aed22ff00a41e4b",
+  "word_count": 300,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+  "last_checked_at": "2026-12-11T02:58:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice conversation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:40+00:00",
+  "content_updated_at": "2026-12-11T02:58:40+00:00",
+  "path": "articles/google/2026/d84a02b6fe9592f353c2",
+  "classification_input_hash": "1f3a9136f96f79108821d473d07a0bab41240519349a3922c5c835a20bbe83b0"
+}

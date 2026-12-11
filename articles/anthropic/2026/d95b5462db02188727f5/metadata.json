@@ -1,0 +1,43 @@
+{
+  "id": "d95b5462db02188727f5",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/admins-can-now-audit-connectors",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:40+00:00",
+  "title": "Manage connector requests through the APIs",
+  "published_at": "2026-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/admins-can-now-audit-connectors",
+  "description": "In beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5c349fdf4d3aa52bc4ad2f8413b354deb5411fe334fc1303b8da54c3bb2aea5b",
+  "word_count": 95,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/admins-can-now-audit-connectors",
+  "last_checked_at": "2026-12-11T02:58:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can also approve or deny a request, and choose whether a denial also blocks the connector."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:43+00:00",
+  "content_updated_at": "2026-12-11T02:58:43+00:00",
+  "path": "articles/anthropic/2026/d95b5462db02188727f5",
+  "classification_input_hash": "cc7e5af9cdf03b5c3a9c9783b13f1142d0eeae3e7292f563e6d8aad4a913641d"
+}

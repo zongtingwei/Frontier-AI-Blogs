@@ -4,14 +4,14 @@
 
 Published: 2021-01-05
 
-The article introduces CLIP, which uses contrastive learning on internet image-text pairs to build zero-shot image classifiers from natural-language class descriptions without task-specific retraining. The team evaluated transfer across 30+ datasets, reporting zero-shot ImageNet performance comparable to the original ResNet-50 and robustness gaps reduced by up to 75% on the datasets tested. It also notes that class wording and label sets affect both accuracy and bias.
+OpenAI's blog introduces CLIP (Contrastive Language-Image Pre-training), trained on internet image-text pairs with a contrastive objective: selecting the matching caption from 32,768 randomly sampled texts for a given image. The model applies zero-shot to over 30 datasets (fine-grained classification, geolocation, video action recognition, OCR), matches ResNet-50 performance on ImageNet zero-shot without using its 1.28M labeled samples, and narrows the robustness gap by up to 75%. The blog reports weaknesses in counting, fine-grained classification (car models, flower varieties), and MNIST digits (only 88% accuracy), sensitivity to prompt wording, plus discussion of bias from category design and privacy risks around celebrity recognition.
 
 ## Practical use
 
-Serves as a methodological reference for open-category image classification and cross-dataset evaluation, showing that zero-shot transfer, prompt design, and label-introduced bias should be examined together.
+Readers learn CLIP's training objective, algorithmic efficiency (the contrastive objective is roughly 4-10x more efficient than image-to-caption methods on zero-shot ImageNet, with Vision Transformer adding 3x compute efficiency), zero-shot usage, and known limitations and bias risks - useful for assessing the capability boundaries of image-text pretrained models.
 
 ## Evidence and limitations
 
-Counting, distance judgment, fine-grained classification, and out-of-distribution images remain weaknesses; benchmark results do not guarantee real-world deployment performance and do not eliminate privacy or surveillance risks.
+The content is OpenAI's self-reported model evaluation results, not an independent reproduction; the blog explicitly lists failure cases (abstract tasks, very fine-grained classification, out-of-distribution images), and celebrity recognition performance falls below production-grade models. Data is current as of the blog's publication and does not reflect later versions.
 
 [Source](https://openai.com/index/clip)

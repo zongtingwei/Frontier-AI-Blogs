@@ -1,0 +1,70 @@
+{
+  "id": "f3b98ebd5cc3efb04e7a",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:15+00:00",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+  "discovered_via": [
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+  "description": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "AlphaFold Kinome team"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "label": "Read our preprint"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3afe79ccdb1999a885bc73f8d03b7e4a80f3d38f164c4ebcb5766a45bb695191",
+  "word_count": 1842,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+  "last_checked_at": "2026-12-11T02:58:39+00:00",
+  "last_error": null,
+  "etag": "\"qZ0RSQ\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "AlphaFold Kinome predicts how a cell’s signaling enzymes — called kinases, and collectively known as the kinome — flip the molecular switches that coordinate its responses"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:39+00:00",
+  "content_updated_at": "2026-12-11T02:58:39+00:00",
+  "path": "articles/google/2026/f3b98ebd5cc3efb04e7a",
+  "classification_input_hash": "8116c139ea4144bff6c915391eca94ae4f19ddfe53607bb30b3e4926a2e8b176"
+}

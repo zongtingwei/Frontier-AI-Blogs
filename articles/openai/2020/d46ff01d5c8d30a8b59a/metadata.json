@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:35:58.963Z",
+  "sitemap_lastmod": "2026-12-10T18:54:36.102Z",
   "title": "Image GPT",
   "published_at": "2020-06-17",
-  "last_attempt_at": "2026-12-08T08:19:42+00:00",
+  "last_attempt_at": "2026-12-11T02:59:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/image-gpt",
@@ -58,25 +58,24 @@
     "https://www.cs.ubc.ca/~amuham01/LING530/papers/radford2018improving.pdf"
   ],
   "language": "en-US",
-  "content_hash": "fb5150ecf1ffeae60613c6e33d4bf39dae0fb0dd48d561679f83d9d84d474a63",
-  "word_count": 2679,
+  "content_hash": "ce72ae5a5b6b7f8650ff36ed1dcfa4d312650240bba538797e9649a9fdffd0ae",
+  "word_count": 2766,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "When we train GPT‑2 on images unrolled into long sequences of pixels, which we call iGPT, we find that the model appears to understand 2-D image characteristics such as object appearance and category."
+    "llm": "the same exact model trained on pixel sequences can generate coherent image completions and samples"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/image-gpt",
-  "last_checked_at": "2026-12-08T08:19:45+00:00",
+  "last_checked_at": "2026-12-11T02:59:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:09+00:00",
-  "content_updated_at": "2026-11-13T05:12:09+00:00",
+  "content_updated_at": "2026-12-11T02:59:47+00:00",
   "path": "articles/openai/2020/d46ff01d5c8d30a8b59a",
   "feed_published_at": "2020-06-17",
-  "classification_input_hash": "f354f6309dd6c0b7cc803866397118d107d29f49ff3056b1fd098cafc3de4a2d",
   "aliases": [],
   "resource_links": [
     {
@@ -230,5 +229,6 @@
   ],
   "page_published_at": "2020-06-17",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "63f791a9d22261a58280579b6df553a75f830545bc5cd8fdd435df1ee0fa82f3"
 }

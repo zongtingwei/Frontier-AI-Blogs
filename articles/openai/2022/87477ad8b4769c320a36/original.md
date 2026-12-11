@@ -18,6 +18,8 @@ This is the first time our alignment research, which we’ve been [pursuing](ht
 
 We first evaluate how well outputs from InstructGPT follow user instructions, by having labelers compare its outputs to those from GPT‑3. We find that InstructGPT models are significantly preferred on prompts submitted to both the InstructGPT and GPT‑3 models on the API. This holds true when we add a prefix to the GPT‑3 prompt so that it enters an “instruction-following mode.”
 
+Quality ratings of model outputs on a 1–7 scale (y-axis), for various model sizes (x-axis), on prompts submitted to InstructGPT models on our API. InstructGPT outputs are given much higher scores by our labelers than outputs from GPT‑3 with a few-shot prompt and without, as well as models fine-tuned with supervised learning. We find similar results for prompts submitted to GPT‑3 models on the API.
+
 To measure the safety of our models, we primarily use a suite of existing metrics on publicly available datasets. Compared to GPT‑3, InstructGPT produces fewer imitative falsehoods (according to TruthfulQA<sup>) and are less toxic (according to RealToxicityPrompts</sup><sup>). We also conduct human evaluations on our API prompt distribution, and find that InstructGPT makes up facts (“hallucinates”) less often, and generates more appropriate outputs.</sup>
 
 Finally, we find that InstructGPT outputs are preferred to those from FLAN <sup>and T0</sup> <sup>on our customer distribution. This indicates that the data used to train FLAN and T0, mostly academic NLP tasks, is not fully representative of how deployed language models are used in practice.</sup>

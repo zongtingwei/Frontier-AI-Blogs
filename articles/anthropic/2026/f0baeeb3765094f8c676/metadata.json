@@ -1,0 +1,43 @@
+{
+  "id": "f0baeeb3765094f8c676",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/add-connectors-from-your-terminal",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:39+00:00",
+  "title": "Add connectors from your terminal",
+  "published_at": "2026-12-03",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/add-connectors-from-your-terminal",
+  "description": "On paid plans, you can now add a remote MCP server to your claude.ai account as a connector, right from your terminal in Claude Code.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4aac41e55c9d50cb16a562ba346e6dd183323fb8c8a0fe195dc20bb880f6e7d6",
+  "word_count": 126,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/add-connectors-from-your-terminal",
+  "last_checked_at": "2026-12-11T02:58:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can now add a remote MCP server to your claude.ai account as a connector by running `claude mcp add --web` with a name and the server's `https://` address."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:41+00:00",
+  "content_updated_at": "2026-12-11T02:58:41+00:00",
+  "path": "articles/anthropic/2026/f0baeeb3765094f8c676",
+  "classification_input_hash": "18c0bc973dc1f6f600b7fe22574342a8782e6c4a27b6a5d3a844337ea8ff797f"
+}

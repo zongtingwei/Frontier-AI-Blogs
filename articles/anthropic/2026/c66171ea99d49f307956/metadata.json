@@ -1,0 +1,43 @@
+{
+  "id": "c66171ea99d49f307956",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/claude-duet-pays-with-link",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:41+00:00",
+  "title": "Claude Duet can now pay with Link",
+  "published_at": "2026-10-21",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-duet-pays-with-link",
+  "description": "Claude Duet can pay for purchases you approve with Link, Stripe's digital wallet, which you connect to get started.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "297db23e415652ba9e71784b1feea7ced1246d1a683a6efcde2c4a7fa83c8a48",
+  "word_count": 122,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-duet-pays-with-link",
+  "last_checked_at": "2026-12-11T02:58:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "it finds the item and asks you to approve the purchase. Once you approve the amount in the Link mobile app or at app.link.com, Claude Duet pays with a one-time card"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:43+00:00",
+  "content_updated_at": "2026-12-11T02:58:43+00:00",
+  "path": "articles/anthropic/2026/c66171ea99d49f307956",
+  "classification_input_hash": "38f0fbaeda9e8fe6f7e7050d72ccf0d8a57c3bb11b7fa2dfc684850ee3a0aae6"
+}

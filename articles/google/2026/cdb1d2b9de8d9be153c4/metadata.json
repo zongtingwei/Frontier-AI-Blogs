@@ -1,0 +1,49 @@
+{
+  "id": "cdb1d2b9de8d9be153c4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:19+00:00",
+  "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "title": "Get more done in Chrome with 3 updates to skills",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+  "description": "Google introduces 3 updates to Gemini in Chrome skills: add reference files, chat to build skills, and auto-apply them. See what's new.",
+  "author": {
+    "@type": "Person",
+    "name": "Hafsah Ismail"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7645e0cdebaa90d9fc977e61769352ea729c22677dc3807c5db8f25b1d1c0cfc",
+  "word_count": 531,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+  "last_checked_at": "2026-12-11T02:58:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It will even ask clarifying questions along the way to make sure everything works the way you intended. You can also customize ready-made skills in Chrome's skills library, or import and download skills in the open SKILL.md format",
+    "productivity": "Research: Turning a set of open tabs into a structured brief using your own template."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:40+00:00",
+  "content_updated_at": "2026-12-11T02:58:40+00:00",
+  "path": "articles/google/2026/cdb1d2b9de8d9be153c4",
+  "classification_input_hash": "fe038255342ee4651de00970d25b2c285afca5e3465e81a938b12dc3c6b79b8e"
+}

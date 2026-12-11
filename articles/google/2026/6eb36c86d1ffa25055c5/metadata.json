@@ -1,0 +1,43 @@
+{
+  "id": "6eb36c86d1ffa25055c5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:19+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf",
+  "description": "Google’s new intelligent eyewear is available today. Use Gemini for hands-free live translation, smart navigation, and calls. Find out how.",
+  "author": {
+    "@type": "Person",
+    "name": "Juston Payne"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e6596df9c211d1545c859fb9978be4346468518eebbaec75f821965e8ffd446d",
+  "word_count": 1207,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf",
+  "last_checked_at": "2026-12-11T02:58:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:42+00:00",
+  "content_updated_at": "2026-12-11T02:58:42+00:00",
+  "path": "articles/google/2026/6eb36c86d1ffa25055c5",
+  "classification_input_hash": "598acb83ea2794da1efe5a311b64706d308d188a4e37d30df6735c54996dd6fd"
+}

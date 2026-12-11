@@ -1,0 +1,57 @@
+{
+  "id": "239eb0f2751ab3ac549a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:00+00:00",
+  "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10T22:18:49.200Z",
+  "title": "Understanding the acceleration in AI capabilities",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+  "description": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://web.stanford.edu/~chadj/IdeaPF.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://web.stanford.edu/~chadj/IdeaPF.pdf",
+      "label": "get harder over time"
+    }
+  ],
+  "language": "en",
+  "content_hash": "7382d0f562cb6f6e6c237204897c00495bda56c3c94733f34df71bafcf3564cd",
+  "word_count": 1612,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+  "last_checked_at": "2026-12-11T02:58:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In line with these statements, the evidence indicates that Claude is increasingly speeding up AI research"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:39+00:00",
+  "content_updated_at": "2026-12-11T02:58:39+00:00",
+  "path": "articles/anthropic/2026/239eb0f2751ab3ac549a",
+  "classification_input_hash": "7df15b1c8419d113ad50d94b0d2da0350e520cb2b19ce5dd16ff855211074371"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "5e5811788185be42b4b8",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/auto-mode-for-custom-tools",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:42+00:00",
+  "title": "Auto mode for custom tools in Claude Managed Agents",
+  "published_at": "2026-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/auto-mode-for-custom-tools",
+  "description": "Custom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "faf8e503e67411bfb9e140919a4dc63d288aaeddb0328c70955418299c9504c5",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/auto-mode-for-custom-tools",
+  "last_checked_at": "2026-12-11T02:58:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "set `permission_policy` to `{\"type\": \"auto\"}` in the tool's definition"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:47+00:00",
+  "content_updated_at": "2026-12-11T02:58:47+00:00",
+  "path": "articles/anthropic/2026/5e5811788185be42b4b8",
+  "classification_input_hash": "43e94bd8d04d8eec5f8757d0762599aa41004a2d72bce008b8b71111647088d6"
+}

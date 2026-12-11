@@ -1,0 +1,43 @@
+{
+  "id": "901b212ebb84605a569c",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/changelog/vs-code-new-look",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:41+00:00",
+  "title": "New Look is now available in Claude Code for VS Code",
+  "published_at": "2026-12-07",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/vs-code-new-look",
+  "description": "The Claude Code extension for VS Code now has a redesigned chat panel and sessions list, on by default for new installs.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5c962c015ead50cecdaa07828d10dcee30e150ce8edca6609903a98dc0523c27",
+  "word_count": 135,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/vs-code-new-look",
+  "last_checked_at": "2026-12-11T02:58:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a redesign of its chat panel and sessions list. To try it, check **New Look** (`claudeCode.newLook`) on the **User** tab of VS Code settings"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:44+00:00",
+  "content_updated_at": "2026-12-11T02:58:44+00:00",
+  "path": "articles/anthropic/2026/901b212ebb84605a569c",
+  "classification_input_hash": "808a3dcdb42c3bfa3356ef8142457b8b12a5f74fd3f3f15d02a416840fda3dc8"
+}

@@ -26,6 +26,8 @@ To make progress on this core challenge, we propose an analogy we can empiricall
 
 Naively, we might not expect a strong model to perform better than the weak supervisor that provides its training signal—it may simply learn to imitate all the errors the weak supervisor makes. On the other hand, strong pretrained models have excellent raw capabilities—we don’t need to teach them new tasks from scratch, we just need to elicit their latent knowledge. The critical question is then: will the strong model generalize according to the weak supervisor's underlying intent—leveraging its full capabilities to solve the task even on difficult problems where the weak supervisor can only provide incomplete or flawed training labels?
 
+**Typical weak-to-strong generalization across NLP benchmarks:** We use a GPT‑2‑level model as a weak supervisor to finetune GPT‑4.
+
 We can significantly improve generalization in many settings. We use a simple method that encourages the strong model to be more confident—including confidently disagreeing with the weak supervisor if necessary. **When we supervise GPT‑4 with a GPT‑2‑level model using this method on NLP tasks, the resulting model typically performs somewhere between GPT‑3 and GPT‑3.5.** We are able to recover much of GPT‑4’s capabilities with only much weaker supervision.
 
 This method is a proof of concept with important limitations; for example, it still doesn’t work on ChatGPT preference data. However, we also find signs of life with other approaches, such as optimal early stopping and bootstrapping from small to intermediate to large models.

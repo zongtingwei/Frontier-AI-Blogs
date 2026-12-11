@@ -1,0 +1,7 @@
+# Compliance API now shows Microsoft Purview sensitivity labels in beta
+
+Source: https://claude.com/changelog/compliance-api-sensitivity-labels-beta
+
+The Compliance API now shows the Microsoft Purview sensitivity labels of Word, Excel, PowerPoint, and PDF files that members upload to a chat or project. There's nothing to turn on, and because labels come from each uploaded file itself, there's nothing to set up in Purview.
+
+For example, when someone adds a spreadsheet labeled Confidential to a project, the upload event for that spreadsheet in the [Activity Feed](https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed) can include that label's ID. The file metadata and chat messages endpoints can also return labels for files in chats.

@@ -1,17 +1,17 @@
-# Emergent Tool Use from Multi-Agent Interaction
+# Emergent tool use from multi-agent interaction
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2019.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2019-09-17
 
-In a simulated hide-and-seek environment, agents trained only on team goals of hiding and seeking gradually developed up to six strategies and counter-strategies, including using objects to build shelters. The study used self-play with PPO, found that large-scale training was important for advancing through strategy phases, and compared the automatic curriculum arising from competition with count-based exploration. Although hide-and-seek pretraining performed better on several transfer tasks, it did not significantly improve overall performance or convergence time.
+This post describes OpenAI's hide-and-seek research, where hiders and seekers trained via multi-agent self-play receive only team-based rewards with no explicit incentive to use objects, yet six strategies and counter-strategies emerge sequentially, including tool use with boxes and ramps. Training reused infrastructure from OpenAI Five and Dactyl, with entity-centric attention representations, self-play, and Proximal Policy Optimization; large batch sizes were critical to progression. The post reports that 8k and 16k batch sizes failed to reach stage 4 (ramp defense) within a given number of episodes while 32k and above did, and that larger batches mainly shortened wall-clock convergence time with little effect on sample efficiency.
 
 ## Practical use
 
-Offers experimental ideas for studying how multi-agent competition produces skills, and shows that skill reuse should be tested via transfer tasks rather than judging progress by complex behavior in the original environment alone.
+Useful for understanding how multi-agent competition can spontaneously produce tool use via autocurriculum; the comparison with count-based intrinsic motivation, and the discussion of multi-agent evaluation metric limitations and the transfer task suite, are valuable for designing unsupervised skill learning and multi-agent environment evaluations.
 
 ## Evidence and limitations
 
-Results come from a specific physics simulator, and agents may exploit environment or engine quirks; transfer benefits were limited, and whether such training yields general skills in more complex environments remains a research hypothesis.
+Results come from OpenAI's simulated physics environment at the time and are a research report; transfer tests showed hiding skills were hard to generalize to other tasks with few samples, and the post itself acknowledges limited transfer. Conclusions are the authors' views and do not imply the method applies directly to real-world scenarios.
 
 [Source](https://openai.com/index/emergent-tool-use)

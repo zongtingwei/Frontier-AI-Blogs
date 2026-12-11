@@ -1,4 +1,4 @@
-# Async tools now keep Claude working
+# Async tools let Claude keep working while tools run
 
 Source: https://claude.com/changelog/async-tools-keep-claude-working
 

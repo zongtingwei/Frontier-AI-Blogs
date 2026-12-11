@@ -1,17 +1,17 @@
-# 推出 Triton：面向神经网络的开源 GPU 编程语言
+# Triton 1.0 发布：面向神经网络的开源类 Python GPU 编程语言
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2021.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2021-07-28
 
-文章介绍 Triton 1.0，以类似 Python 的分块编程和编译器优化简化 GPU 内核开发，自动处理内存合并访问、共享内存管理和 SM 内调度。官方报告，约 25 行代码可实现性能匹配 cuBLAS 的 FP16 矩阵乘法，部分自定义内核效率最高达等价 Torch 实现的两倍，并以融合 softmax 展示减少临时内存访问的收益。
+博客介绍 Triton 1.0，一种类 Python 的开源编程语言与编译器，让无 CUDA 经验的研究者也能写出高效 GPU 代码。它基于 Triton-IR（LLVM 中间表示），自动处理内存合并、共享内存管理和 SM 内调度，仅将跨 SM 调度留给开发者。官方称其 FP16 矩阵乘法内核约 25 行代码可媲美 cuBLAS，其融合 softmax 与部分内核比等效 Torch 实现最高快 2 倍。
 
 ### 用途
 
-适合希望编写专用融合内核的研究者，帮助理解分块表示、数据复用与减少中间张量如何改善性能。
+了解 Triton 与 CUDA 的分工差异（自动与手动优化项对照表）、blocked 程序表示的编译原理，以及 fused softmax、矩阵乘法内核的写法示例；适合评估是否用 Triton 编写自定义融合 GPU 内核。
 
 ### 证据与限制
 
-加速结果针对特定内核和比较条件，不代表所有任务均获益；跨 SM 的工作划分仍需开发者设计，当时版本不支持 CPU 和 AMD GPU。
+当时仅支持近期 NVIDIA GPU，不支持 CPU 与 AMD GPU；性能数据为官方在 A100 上的自报结果（fused softmax 测试条件为 M=4096，Torch 为 v1.9），并非独立第三方评测；博客称内核多数情况接近专家水平，属官方表述。
 
 [原文](https://openai.com/index/triton)

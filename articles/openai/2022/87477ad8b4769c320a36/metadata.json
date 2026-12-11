@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:32:37.408Z",
+  "sitemap_lastmod": "2026-12-10T18:00:43.241Z",
   "title": "Aligning language models to follow instructions",
   "published_at": "2022-01-27",
-  "last_attempt_at": "2026-12-08T08:19:38+00:00",
+  "last_attempt_at": "2026-12-11T02:59:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/instruction-following",
@@ -24,25 +24,24 @@
     "https://github.com/openai/following-instructions-human-feedback"
   ],
   "language": "en-US",
-  "content_hash": "251096516a324b4f7b36210058bf7f6182f71cb63984c8bebd7eedc5ede7b86c",
-  "word_count": 1785,
+  "content_hash": "d732d65377531057d63602b18046502ac5697d264721ca1ba04349d34aad52b2",
+  "word_count": 1857,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "our labelers provide demonstrations of the desired model behavior, and rank several outputs from our models. We then use this data to fine-tune GPT‑3."
+    "llm": "fine-tune our GPT‑3 policy to maximize this reward using the PPO algorithm"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/instruction-following",
-  "last_checked_at": "2026-12-08T08:19:41+00:00",
+  "last_checked_at": "2026-12-11T02:59:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:13+00:00",
-  "content_updated_at": "2026-11-13T05:09:13+00:00",
+  "content_updated_at": "2026-12-11T02:59:44+00:00",
   "path": "articles/openai/2022/87477ad8b4769c320a36",
   "feed_published_at": "2022-01-27",
-  "classification_input_hash": "e89ece103db909fd69e76b5fc43b71ca508c90be1bedda870ed32ebdf1c92138",
   "aliases": [],
   "resource_links": [
     {
@@ -60,5 +59,6 @@
   ],
   "page_published_at": "2022-01-27",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "aff423c6e481366630c15bb43cbfd235dda45c1425118795d3132a7e796ba39a"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "745d93d9232a23eb7a87",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:58:11+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Preview HTML files natively in Google Drive",
+  "published_at": "2026-12-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6760408045086768635",
+  "aliases": [],
+  "feed_published_at": "2026-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-10",
+  "content_hash": "3afcc8679e796015fe803262ecb384b20c2adf4d857e872413016dfdfd588565",
+  "word_count": 302,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+  "last_checked_at": "2026-12-11T02:58:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now view a fully rendered, interactive version of HTML files right in the Drive file previewer"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:38+00:00",
+  "content_updated_at": "2026-12-11T02:58:38+00:00",
+  "path": "articles/google/2026/745d93d9232a23eb7a87",
+  "classification_input_hash": "10fae0b5ae8084b616523b5b49fe8ed270d83896db95446bf3d8408a71bd6a39"
+}

@@ -1,17 +1,17 @@
-# OpenAI Introduces the Expert Council on Well-Being and AI
+# OpenAI Establishes Expert Council on Well-Being and AI and Announces Its Members
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-10-14
 
-OpenAI's blog introduces its new Expert Council on Well-Being and AI, with six experts from psychology, psychiatry, and human-computer interaction: David Bickham, Mathilde Cerioli, Munmun De Choudhury, Tracy Dennis-Tiwary, David Mohr, and Robert K. Ross. The council advises on user well-being work for ChatGPT and Sora, including adolescent healthy development; members previously consulted on parental controls and the wording of teen distress notifications. The post also mentions collaboration with clinicians in the Global Physician Network to shape model behavior and policy.
+OpenAI announced the formation of an Expert Council on Well-Being and AI, bringing in six experts from psychology, psychiatry, and human-computer interaction (including David Bickham, Jasmin Brooks Stephens, and Munmun De Choudhury) to advise on healthy ways for users of all ages to interact with AI. Some of these experts had already been consulted informally, and their feedback influenced features such as parental controls and the wording of notifications to parents about teen distress. The council will work alongside the Global Physician Network and meet regularly to discuss AI behavior and guardrail design in sensitive contexts; the update mentions releasing a first-year work report in December 2026.
 
 ## Practical use
 
-Useful for understanding OpenAI's external advisory mechanisms for user well-being, the council's composition, and how expert feedback shapes product features like parental controls—relevant to studying AI companies' safety and well-being governance practices.
+Provides insight into the mechanism and member backgrounds behind OpenAI's use of external expert consultation in product decisions on teen safety and parental controls, useful as a reference point for observing AI companies' well-being governance processes.
 
 ## Evidence and limitations
 
-The content is OpenAI's own account, describing only the council's formation and early work with no research findings or effectiveness data disclosed. The actual impact of expert consultation on product improvements has not been independently verified.
+The content is OpenAI's own announcement describing arrangements and plans at the time of formation; no independent evaluation data is provided on the effect of the experts' advice or on actual improvements in model behavior.
 
 [Source](https://openai.com/index/expert-council-on-well-being-and-ai)

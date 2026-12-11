@@ -1,0 +1,43 @@
+{
+  "id": "edc7832c0326908e2e01",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/customers/netomi",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:40+00:00",
+  "title": "A conversation with Puneet Mehta and Justin Wexler about how Netomi is enabling the agentic web with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/netomi",
+  "description": "Netomi adapts websites in under a second at less than 10% of the cost. Read the Q & A to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "d94df7c04364b4910c0c7ab4d1df613f2f4fe19c679e204332c7d09c242bb81f",
+  "word_count": 1761,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/netomi",
+  "last_checked_at": "2026-12-11T02:58:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluated five frontier models in Cortex, and Claude Fable 5.2 came out ahead on the measures we care about most, which are reliability, accuracy, safety, and quality"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:42+00:00",
+  "content_updated_at": "2026-12-11T02:58:42+00:00",
+  "path": "articles/anthropic/undated/edc7832c0326908e2e01",
+  "classification_input_hash": "cb314a16b4ab06bcdec800e5e187e46e263736d60b75d2efc001cfbf1029c9bf"
+}

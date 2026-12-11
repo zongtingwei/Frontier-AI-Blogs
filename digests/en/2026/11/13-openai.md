@@ -1001,7 +1001,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2025&#8209;10&#8209;21 | [Continuing your ChatGPT experience beyond WhatsApp](../../../../articles/openai/2025/b11d4bd5436401db7d0e/README.en.md) | [↗](https://openai.com/index/chatgpt-whatsapp-transition) | [Chinese](../../../../articles/openai/2025/b11d4bd5436401db7d0e/README.md) |
 | 2025&#8209;10&#8209;21 | [Introducing ChatGPT Atlas](../../../../articles/openai/2025/240a05c02f85d4da60dc/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-atlas) | [Chinese](../../../../articles/openai/2025/240a05c02f85d4da60dc/README.md) |
 | 2025&#8209;10&#8209;15 | [Plex Coffee delivers fast, personal service with ChatGPT](../../../../articles/openai/2025/598673c37b3697232e31/README.en.md) | [↗](https://openai.com/index/plex-coffee) | [Chinese](../../../../articles/openai/2025/598673c37b3697232e31/README.md) |
-| 2025&#8209;10&#8209;14 | [OpenAI Introduces the Expert Council on Well-Being and AI](../../../../articles/openai/2025/ef12d7074e94053cd242/README.en.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) | [Chinese](../../../../articles/openai/2025/ef12d7074e94053cd242/README.md) |
+| 2025&#8209;10&#8209;14 | [OpenAI Establishes Expert Council on Well-Being and AI and Announces Its Members](../../../../articles/openai/2025/ef12d7074e94053cd242/README.en.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) | [Chinese](../../../../articles/openai/2025/ef12d7074e94053cd242/README.md) |
 | 2025&#8209;10&#8209;14 | [Argentina&#x27;s AI opportunity](../../../../articles/openai/2025/242677b16f274495c21a/README.en.md) | [↗](https://openai.com/global-affairs/argentinas-ai-opportunity) | [Chinese](../../../../articles/openai/2025/242677b16f274495c21a/README.md) |
 
 </details>
@@ -1719,7 +1719,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2023&#8209;08&#8209;24 | [OpenAI partners with Scale to support enterprise fine-tuning](../../../../articles/openai/2023/347cccd7e6347d99863e/README.en.md) | [↗](https://openai.com/index/openai-partners-with-scale-to-provide-support-for-enterprises-fine-tuning-models) | [Chinese](../../../../articles/openai/2023/347cccd7e6347d99863e/README.md) |
 | 2023&#8209;08&#8209;22 | [GPT-3.5 Turbo fine-tuning and API updates](../../../../articles/openai/2023/8499c87f8ca9c300d646/README.en.md) | [↗](https://openai.com/index/gpt-3-5-turbo-fine-tuning-and-api-updates) | [Chinese](../../../../articles/openai/2023/8499c87f8ca9c300d646/README.md) |
 | 2023&#8209;08&#8209;16 | [OpenAI acquires Global Illumination](../../../../articles/openai/2023/053e58d3855637628361/README.en.md) | [↗](https://openai.com/index/openai-acquires-global-illumination) | [Chinese](../../../../articles/openai/2023/053e58d3855637628361/README.md) |
-| 2023&#8209;08&#8209;15 | [Using GPT-4 for content moderation](../../../../articles/openai/2023/08af580a2cf07093ccb1/README.en.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) | [Chinese](../../../../articles/openai/2023/08af580a2cf07093ccb1/README.md) |
+| 2023&#8209;08&#8209;15 | [Using GPT-4 for Content Moderation](../../../../articles/openai/2023/08af580a2cf07093ccb1/README.en.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) | [Chinese](../../../../articles/openai/2023/08af580a2cf07093ccb1/README.md) |
 | 2023&#8209;08&#8209;01 | [Confidence-Building Measures for Artificial Intelligence: Workshop Proceedings](../../../../articles/openai/2023/33ceebccb05482d41c8c/README.en.md) | [↗](https://openai.com/index/confidence-building-measures-for-artificial-intelligence) | [Chinese](../../../../articles/openai/2023/33ceebccb05482d41c8c/README.md) |
 
 </details>
@@ -1947,7 +1947,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2022&#8209;01&#8209;27 | [Aligning language models to follow instructions](../../../../articles/openai/2022/87477ad8b4769c320a36/README.en.md) | [↗](https://openai.com/index/instruction-following) | [Chinese](../../../../articles/openai/2022/87477ad8b4769c320a36/README.md) |
+| 2022&#8209;01&#8209;27 | [InstructGPT: aligning language models to follow instructions with RLHF](../../../../articles/openai/2022/87477ad8b4769c320a36/README.en.md) | [↗](https://openai.com/index/instruction-following) | [Chinese](../../../../articles/openai/2022/87477ad8b4769c320a36/README.md) |
 | 2022&#8209;01&#8209;25 | [Introducing text and code embeddings](../../../../articles/openai/2022/ee502169554502dd95e8/README.en.md) | [↗](https://openai.com/index/introducing-text-and-code-embeddings) | [Chinese](../../../../articles/openai/2022/ee502169554502dd95e8/README.md) |
 | 2022&#8209;01&#8209;24 | [Text and Code Embeddings by Contrastive Pre-Training](../../../../articles/openai/2022/d3cbea351a466319618c/README.en.md) | [↗](https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training) | [Chinese](../../../../articles/openai/2022/d3cbea351a466319618c/README.md) |
 
@@ -2077,7 +2077,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | :--- | :--- | :---: | :---: |
 | 2020&#8209;09&#8209;22 | [OpenAI licenses GPT‑3 technology to Microsoft](../../../../articles/openai/2020/d1937720d23b7c0042d4/README.en.md) | [↗](https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft) | [Chinese](../../../../articles/openai/2020/d1937720d23b7c0042d4/README.md) |
 | 2020&#8209;09&#8209;07 | [Generative Language Modeling for Automated Theorem Proving](../../../../articles/openai/2020/88e99ce4204ef142f132/README.en.md) | [↗](https://openai.com/index/generative-language-modeling-for-automated-theorem-proving) | [Chinese](../../../../articles/openai/2020/88e99ce4204ef142f132/README.md) |
-| 2020&#8209;09&#8209;04 | [Learning to summarize with human feedback](../../../../articles/openai/2020/e5838d162a66e8a61243/README.en.md) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) | [Chinese](../../../../articles/openai/2020/e5838d162a66e8a61243/README.md) |
+| 2020&#8209;09&#8209;04 | [Learning to Summarize with Human Feedback: Training a Text Summarization Model with RLHF](../../../../articles/openai/2020/e5838d162a66e8a61243/README.en.md) | [↗](https://openai.com/index/learning-to-summarize-with-human-feedback) | [Chinese](../../../../articles/openai/2020/e5838d162a66e8a61243/README.md) |
 
 </details>
 
@@ -2096,7 +2096,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2020&#8209;06&#8209;20 | [Procgen and MineRL Competitions](../../../../articles/openai/2020/3f1dba1af6d2533548b5/README.en.md) | [↗](https://openai.com/index/procgen-minerl-competitions) | [Chinese](../../../../articles/openai/2020/3f1dba1af6d2533548b5/README.md) |
-| 2020&#8209;06&#8209;17 | [Image GPT](../../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.en.md) | [↗](https://openai.com/index/image-gpt) | [Chinese](../../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) |
+| 2020&#8209;06&#8209;17 | [Image GPT (iGPT): Unsupervised image feature learning with GPT-2 architecture over raw pixel sequences](../../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.en.md) | [↗](https://openai.com/index/image-gpt) | [Chinese](../../../../articles/openai/2020/d46ff01d5c8d30a8b59a/README.md) |
 | 2020&#8209;06&#8209;11 | [OpenAI API](../../../../articles/openai/2020/3b6a4c260e20b9c08d5d/README.en.md) | [↗](https://openai.com/index/openai-api) | [Chinese](../../../../articles/openai/2020/3b6a4c260e20b9c08d5d/README.md) |
 
 </details>
@@ -2170,7 +2170,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2019&#8209;09&#8209;19 | [Fine-Tuning GPT-2 from Human Preferences](../../../../articles/openai/2019/dd954fe97ea9426708a1/README.en.md) | [↗](https://openai.com/index/fine-tuning-gpt-2) | [Chinese](../../../../articles/openai/2019/dd954fe97ea9426708a1/README.md) |
-| 2019&#8209;09&#8209;17 | [Emergent Tool Use from Multi-Agent Interaction](../../../../articles/openai/2019/bb4559fb85eefb33bf8c/README.en.md) | [↗](https://openai.com/index/emergent-tool-use) | [Chinese](../../../../articles/openai/2019/bb4559fb85eefb33bf8c/README.md) |
+| 2019&#8209;09&#8209;17 | [Emergent tool use from multi-agent interaction](../../../../articles/openai/2019/bb4559fb85eefb33bf8c/README.en.md) | [↗](https://openai.com/index/emergent-tool-use) | [Chinese](../../../../articles/openai/2019/bb4559fb85eefb33bf8c/README.md) |
 
 </details>
 

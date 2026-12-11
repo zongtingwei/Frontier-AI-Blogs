@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-12-08",
   "title": "Unhobbling agent harnesses",
   "aliases": [],
-  "last_attempt_at": "2026-12-10T07:36:35+00:00",
+  "last_attempt_at": "2026-12-11T02:58:51+00:00",
   "published_at": "2026-12-08",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -41,9 +41,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
-  "last_checked_at": "2026-12-10T07:36:36+00:00",
+  "last_checked_at": "2026-12-11T02:58:53+00:00",
   "last_error": null,
-  "etag": "W/\"26e4e27177d6cdb8a1db5f6ccb2a83b1\"",
+  "etag": "W/\"95205a2c2c8a04574f729d9eb36d23c7\"",
   "http_last_modified": null,
   "tags": [
     "llm"

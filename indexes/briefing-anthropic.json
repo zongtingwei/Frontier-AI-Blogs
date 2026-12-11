@@ -1,20 +1,155 @@
 {
-  "generated_at": "2026-12-11T02:53:21+00:00",
+  "generated_at": "2026-12-11T03:11:23+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-10T11:20:38+00:00",
-    "finished_at": "2026-12-10T11:22:09+00:00",
+    "started_at": "2026-12-11T02:55:52+00:00",
+    "finished_at": "2026-12-11T02:59:58+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10926,
-    "archived": 10926,
+    "discovered": 10965,
+    "archived": 10965,
     "pending": 0,
-    "new": 1,
-    "updated": 0,
+    "new": 39,
+    "updated": 10,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "88ab0d834e140996004a",
+      "source": "anthropic",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T02:57:00+00:00",
+      "content_updated_at": "2026-12-11T02:58:40+00:00",
+      "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
+      "content_hash": "ceaf366c48eb50395b181d039bd068cd356bed2c3174f2fee61d37688c3b58df",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/88ab0d834e140996004a",
+      "word_count": 877,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/88ab0d834e140996004a/README.md",
+      "summary_en_path": "articles/anthropic/2026/88ab0d834e140996004a/README.en.md"
+    },
+    {
+      "id": "75c9efb9b7a88731787d",
+      "source": "claude",
+      "title": "Claude Duet is out of research preview",
+      "description": "Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:46+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "content_hash": "ca9c6586d0e9909a134826e557e2daea6d6b9f891612d261e13c633242ebc7f1",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/75c9efb9b7a88731787d",
+      "word_count": 250,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/75c9efb9b7a88731787d/README.md",
+      "summary_en_path": "articles/anthropic/2026/75c9efb9b7a88731787d/README.en.md"
+    },
+    {
+      "id": "449001a5782cb50dd0f7",
+      "source": "claude",
+      "title": "Work has a new rhythm with Claude Duet",
+      "description": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:48+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "content_hash": "da5008c9cf7bb31ebc511e52fdfe073807f5c3b3715f7394b863fd0d6ff5773e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/449001a5782cb50dd0f7",
+      "word_count": 1947,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/449001a5782cb50dd0f7/README.md",
+      "summary_en_path": "articles/anthropic/2026/449001a5782cb50dd0f7/README.en.md"
+    },
+    {
+      "id": "239eb0f2751ab3ac549a",
+      "source": "anthropic",
+      "title": "Understanding the acceleration in AI capabilities",
+      "description": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T02:57:00+00:00",
+      "content_updated_at": "2026-12-11T02:58:39+00:00",
+      "canonical_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "content_hash": "7382d0f562cb6f6e6c237204897c00495bda56c3c94733f34df71bafcf3564cd",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/239eb0f2751ab3ac549a",
+      "word_count": 1612,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/239eb0f2751ab3ac549a/README.md",
+      "summary_en_path": "articles/anthropic/2026/239eb0f2751ab3ac549a/README.en.md"
+    },
+    {
+      "id": "ff44cc3820ae7773cbd1",
+      "source": "claude",
+      "title": "Compliance API now shows Microsoft Purview sensitivity labels in beta",
+      "description": "In beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:41+00:00",
+      "canonical_url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
+      "content_hash": "581c74a38d1138f806c061497ddfbf92a4b113a026a4d7ab8e45eba675782622",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ff44cc3820ae7773cbd1",
+      "word_count": 102,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ff44cc3820ae7773cbd1/README.md",
+      "summary_en_path": "articles/anthropic/2026/ff44cc3820ae7773cbd1/README.en.md"
+    },
     {
       "id": "e16ea5af309638e2db88",
       "source": "claude",
@@ -40,6 +175,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/e16ea5af309638e2db88/README.md",
       "summary_en_path": "articles/anthropic/2026/e16ea5af309638e2db88/README.en.md"
+    },
+    {
+      "id": "d95b5462db02188727f5",
+      "source": "claude",
+      "title": "Manage connector requests through the APIs",
+      "description": "In beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:43+00:00",
+      "canonical_url": "https://claude.com/changelog/admins-can-now-audit-connectors",
+      "content_hash": "5c349fdf4d3aa52bc4ad2f8413b354deb5411fe334fc1303b8da54c3bb2aea5b",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/d95b5462db02188727f5",
+      "word_count": 95,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/d95b5462db02188727f5/README.md",
+      "summary_en_path": "articles/anthropic/2026/d95b5462db02188727f5/README.en.md"
     },
     {
       "id": "d54e1f532fb3656df2f2",
@@ -147,6 +308,32 @@
       "summary_en_path": "articles/anthropic/2026/7c8d3e6a059a50274b6f/README.en.md"
     },
     {
+      "id": "5e5811788185be42b4b8",
+      "source": "claude",
+      "title": "Auto mode for custom tools in Claude Managed Agents",
+      "description": "Custom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:47+00:00",
+      "canonical_url": "https://claude.com/changelog/auto-mode-for-custom-tools",
+      "content_hash": "faf8e503e67411bfb9e140919a4dc63d288aaeddb0328c70955418299c9504c5",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/5e5811788185be42b4b8",
+      "word_count": 156,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/5e5811788185be42b4b8/README.md",
+      "summary_en_path": "articles/anthropic/2026/5e5811788185be42b4b8/README.en.md"
+    },
+    {
       "id": "4d622cb154adb8e25203",
       "source": "model-reports",
       "title": "Appendix: The political economy of multi-agent governance",
@@ -203,7 +390,7 @@
     {
       "id": "2f3090a79df6b8bdad14",
       "source": "claude",
-      "title": "Async tools now keep Claude working",
+      "title": "Async tools let Claude keep working while tools run",
       "description": "Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.",
       "published_at": "2026-12-09",
       "first_seen_at": "2026-12-10T07:34:39+00:00",
@@ -308,6 +495,32 @@
       "summary_en_path": "articles/anthropic/2026/f00e832cfc9d97418dc9/README.en.md"
     },
     {
+      "id": "e59cd805fb3990dd1767",
+      "source": "claude",
+      "title": "Workload Authorization Grant is now available in beta",
+      "description": "Give each agent in Claude Tag its own short-lived credential for your systems, in place of a shared API key.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:42+00:00",
+      "canonical_url": "https://claude.com/changelog/workload-authorization-grant-beta",
+      "content_hash": "3c5de03fff585345f86608e8e9b88de9a110478c851da9512a02b17d80a56305",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/e59cd805fb3990dd1767",
+      "word_count": 106,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e59cd805fb3990dd1767/README.md",
+      "summary_en_path": "articles/anthropic/2026/e59cd805fb3990dd1767/README.en.md"
+    },
+    {
       "id": "bca5bf63b0e2abb5a0fd",
       "source": "claude",
       "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
@@ -387,6 +600,32 @@
       "summary_en_path": "articles/anthropic/2026/ab9cd625da72c11546e9/README.en.md"
     },
     {
+      "id": "7f189672c2b7112d08c6",
+      "source": "claude",
+      "title": "Admins can now lock effort level in Claude Code",
+      "description": "Admins can now lock the effort level for everyone in their organization in Claude Code through managed settings.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:45+00:00",
+      "canonical_url": "https://claude.com/changelog/lock-effort-level",
+      "content_hash": "a675321d9c2137500c5604d37021d6cd47f28262f3846bf4a134afe632a044c6",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/7f189672c2b7112d08c6",
+      "word_count": 57,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/7f189672c2b7112d08c6/README.md",
+      "summary_en_path": "articles/anthropic/2026/7f189672c2b7112d08c6/README.en.md"
+    },
+    {
       "id": "6a0d7f925498f5a449e6",
       "source": "claude-developers",
       "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
@@ -439,6 +678,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/60bdd1fe4e285681edff/README.md",
       "summary_en_path": "articles/anthropic/2026/60bdd1fe4e285681edff/README.en.md"
+    },
+    {
+      "id": "4927c43c49df6a4e2efb",
+      "source": "claude",
+      "title": "Cowork usage tags are now in beta on third-party clouds",
+      "description": "Admins running Claude Desktop on a third-party cloud can now see usage by Cowork project tag, such as client, in beta.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:47+00:00",
+      "canonical_url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
+      "content_hash": "f4e9f0a294e193cdb43001ba8f9fa21cba7e6a66ead12c758d55f5e66bf90dca",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/4927c43c49df6a4e2efb",
+      "word_count": 92,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4927c43c49df6a4e2efb/README.md",
+      "summary_en_path": "articles/anthropic/2026/4927c43c49df6a4e2efb/README.en.md"
     },
     {
       "id": "407ecc61b0307a0a6098",
@@ -632,6 +897,32 @@
       "summary_en_path": "articles/anthropic/2026/a394222af432e9a5baec/README.en.md"
     },
     {
+      "id": "901b212ebb84605a569c",
+      "source": "claude",
+      "title": "New Look is now available in Claude Code for VS Code",
+      "description": "The Claude Code extension for VS Code now has a redesigned chat panel and sessions list, on by default for new installs.",
+      "published_at": "2026-12-07",
+      "first_seen_at": "2026-12-11T02:57:04+00:00",
+      "content_updated_at": "2026-12-11T02:58:44+00:00",
+      "canonical_url": "https://claude.com/changelog/vs-code-new-look",
+      "content_hash": "5c962c015ead50cecdaa07828d10dcee30e150ce8edca6609903a98dc0523c27",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/901b212ebb84605a569c",
+      "word_count": 135,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/901b212ebb84605a569c/README.md",
+      "summary_en_path": "articles/anthropic/2026/901b212ebb84605a569c/README.en.md"
+    },
+    {
       "id": "4dc1b7a8c0508de0bbda",
       "source": "anthropic",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -783,298 +1074,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md",
       "summary_en_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.en.md"
-    },
-    {
-      "id": "e54294d7c674b628d992",
-      "source": "anthropic",
-      "title": "Looking back on the 2026 midterms",
-      "description": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
-      "published_at": "2026-12-03",
-      "first_seen_at": "2026-12-04T02:14:28+00:00",
-      "content_updated_at": "2026-12-04T02:16:54+00:00",
-      "canonical_url": "https://www.anthropic.com/research/2026-midterms",
-      "content_hash": "583bf3e7c904e1499a4580c7b5c7f822a40250700e84fd47135354e38bb609b6",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/e54294d7c674b628d992",
-      "word_count": 1838,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e54294d7c674b628d992/README.md",
-      "summary_en_path": "articles/anthropic/2026/e54294d7c674b628d992/README.en.md"
-    },
-    {
-      "id": "642c054c7600c4bdd7bc",
-      "source": "anthropic",
-      "title": "Containing AI agents with honeytokens",
-      "description": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
-      "published_at": "2026-12-03",
-      "first_seen_at": "2026-12-04T02:14:28+00:00",
-      "content_updated_at": "2026-12-04T02:16:54+00:00",
-      "canonical_url": "https://www.anthropic.com/research/honeytokens",
-      "content_hash": "7ab7636f1cf8d8947f5799f3ec1f6a743288ff5f9e8b9ac3fb04f16cc839fc35",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/642c054c7600c4bdd7bc",
-      "word_count": 1637,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/642c054c7600c4bdd7bc/README.md",
-      "summary_en_path": "articles/anthropic/2026/642c054c7600c4bdd7bc/README.en.md"
-    },
-    {
-      "id": "586c4134752a72fb83ee",
-      "source": "claude",
-      "title": "Manage the Claude Platform with Terraform",
-      "description": "The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.",
-      "published_at": "2026-12-03",
-      "first_seen_at": "2026-12-05T04:27:26+00:00",
-      "content_updated_at": "2026-12-05T04:28:23+00:00",
-      "canonical_url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
-      "content_hash": "20844158075f62ae9f8b26bac6485af78355806af127d7a990720ff1f0998d40",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/586c4134752a72fb83ee",
-      "word_count": 110,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/586c4134752a72fb83ee/README.md",
-      "summary_en_path": "articles/anthropic/2026/586c4134752a72fb83ee/README.en.md"
-    },
-    {
-      "id": "0e8ddebd38ae72276bcc",
-      "source": "claude",
-      "title": "Understanding the business value of Claude Code",
-      "description": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
-      "published_at": "2026-12-03",
-      "first_seen_at": "2026-12-04T02:14:33+00:00",
-      "content_updated_at": "2026-12-04T02:16:58+00:00",
-      "canonical_url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-      "content_hash": "53152e03ec9ce329ac77cbedddc6651fe0dc672b82ca50fcf1dbcac2d14c4c82",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/0e8ddebd38ae72276bcc",
-      "word_count": 623,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/0e8ddebd38ae72276bcc/README.md",
-      "summary_en_path": "articles/anthropic/2026/0e8ddebd38ae72276bcc/README.en.md"
-    },
-    {
-      "id": "dea91792320c30c971b1",
-      "source": "anthropic",
-      "title": "Finding logic bugs without general-purpose bug oracles",
-      "description": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-02T18:22:04+00:00",
-      "content_updated_at": "2026-12-02T18:23:00+00:00",
-      "canonical_url": "https://www.anthropic.com/research/finding-logic-bugs",
-      "content_hash": "4f36bb001deed21cdb5e281ff607b5ca210dd0a8427f696f99c056f7fc50c82e",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/dea91792320c30c971b1",
-      "word_count": 4680,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/dea91792320c30c971b1/README.md",
-      "summary_en_path": "articles/anthropic/2026/dea91792320c30c971b1/README.en.md"
-    },
-    {
-      "id": "d92be2bbc0a22804db70",
-      "source": "claude",
-      "title": "Claude via AWS AI Factories is now available",
-      "description": "Enterprises in approved geographies can now run Claude in their own data center, so inputs and outputs stay on premises.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-09T00:42:49+00:00",
-      "content_updated_at": "2026-12-09T00:44:55+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-via-aws-ai-factories",
-      "content_hash": "fbcde4ff26bf555d83cf75cadf3a34b7219b7dd836c29450143ab7560105b231",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/d92be2bbc0a22804db70",
-      "word_count": 85,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d92be2bbc0a22804db70/README.md",
-      "summary_en_path": "articles/anthropic/2026/d92be2bbc0a22804db70/README.en.md"
-    },
-    {
-      "id": "d87c2752850002db38c9",
-      "source": "claude",
-      "title": "Block files and email by sensitivity label, now generally available",
-      "description": "Sensitivity label blocking is now generally available, so Claude won't read content with the Microsoft Purview labels your organization blocks in the Microsoft 365 connector or Claude for Word, Excel, PowerPoint, and Outlook, on a best-effort basis.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:12:22+00:00",
-      "canonical_url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
-      "content_hash": "ea5926408eb782228b729f7921dffede7e4b32aeb0ccb74869de3236bae431b6",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/d87c2752850002db38c9",
-      "word_count": 183,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d87c2752850002db38c9/README.md",
-      "summary_en_path": "articles/anthropic/2026/d87c2752850002db38c9/README.en.md"
-    },
-    {
-      "id": "4d94be3261a3723a3240",
-      "source": "claude",
-      "title": "Access to Claude Science is moving into Claude",
-      "description": "Access to Claude Science (beta) is rolling out inside Claude, on the web and in the Claude desktop app. Access via the standalone Claude Science app will close.",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:30+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-science-moving-into-claude",
-      "content_hash": "05d4c0e19a1469f978a5385b20077ab3f05be6a291aa6b4879fa1e3cb5fdac76",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/4d94be3261a3723a3240",
-      "word_count": 152,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/4d94be3261a3723a3240/README.md",
-      "summary_en_path": "articles/anthropic/2026/4d94be3261a3723a3240/README.en.md"
-    },
-    {
-      "id": "306779937977416c22a4",
-      "source": "claude",
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-      "description": "Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.\n",
-      "published_at": "2026-12-02",
-      "first_seen_at": "2026-12-02T18:22:05+00:00",
-      "content_updated_at": "2026-12-02T18:23:01+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-      "content_hash": "e67bb4364ceaba399cd020325e2f00c549571b6fba1d87c3617298887ad4703b",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/306779937977416c22a4",
-      "word_count": 953,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/306779937977416c22a4/README.md",
-      "summary_en_path": "articles/anthropic/2026/306779937977416c22a4/README.en.md"
-    },
-    {
-      "id": "6e9247b666d37266cf77",
-      "source": "claude",
-      "title": "Claude auto-connect is now generally available",
-      "description": "Once an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.",
-      "published_at": "2026-12-01",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:15+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
-      "content_hash": "c18d43f99acb92b3e75b5bf39d46c512dfd1833a739ed2c94f0c354297bf23a5",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/6e9247b666d37266cf77",
-      "word_count": 118,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6e9247b666d37266cf77/README.md",
-      "summary_en_path": "articles/anthropic/2026/6e9247b666d37266cf77/README.en.md"
-    },
-    {
-      "id": "27de98054af953bc1680",
-      "source": "claude",
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in beta",
-      "description": "Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.",
-      "published_at": "2026-12-01",
-      "first_seen_at": "2026-12-04T12:12:03+00:00",
-      "content_updated_at": "2026-12-04T12:13:48+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock",
-      "content_hash": "9df18e51a5b8717a3fa856e3342be0e89301568918a9d7d313825248ec960da9",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/27de98054af953bc1680",
-      "word_count": 40,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/27de98054af953bc1680/README.md",
-      "summary_en_path": "articles/anthropic/2026/27de98054af953bc1680/README.en.md"
     }
   ],
   "report_candidates": [

@@ -146,7 +146,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;10&#8209;14 | [OpenAI Introduces the Expert Council on Well-Being and AI](../../../../articles/openai/2025/ef12d7074e94053cd242/README.en.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) | [Chinese](../../../../articles/openai/2025/ef12d7074e94053cd242/README.md) |
+| 2025&#8209;10&#8209;14 | [OpenAI Establishes Expert Council on Well-Being and AI and Announces Its Members](../../../../articles/openai/2025/ef12d7074e94053cd242/README.en.md) | [↗](https://openai.com/index/expert-council-on-well-being-and-ai) | [Chinese](../../../../articles/openai/2025/ef12d7074e94053cd242/README.md) |
 
 </details>
 

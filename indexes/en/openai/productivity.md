@@ -2,18 +2,18 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**679 blog posts** · English summaries and archived originals
+**681 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 409 |
+| [2026](#2026) | 410 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
 | [2022](#2022) | 6 |
-| [2021](#2021) | 4 |
+| [2021](#2021) | 5 |
 | [2019](#2019) | 2 |
 | [2018](#2018) | 3 |
 | [Undated](#undated) | 28 |
@@ -21,13 +21,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 409 blog posts</summary>
+<summary>View 410 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 16 blog posts</summary>
+<summary><strong>2026-12</strong> · 17 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Honoring Human Rights Defenders](../../../articles/openai/2026/cf030aa2cfc262793e89/README.en.md) | [↗](https://openai.com/index/honoring-human-rights-defenders) | [Chinese](../../../articles/openai/2026/cf030aa2cfc262793e89/README.md) |
 | 2026&#8209;12&#8209;09 | [How Mazda and OpenAI are rethinking automotive design with Astra](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.en.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) | [Chinese](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) |
 | 2026&#8209;12&#8209;08 | [Perplexity builds and secures AI search with Codex and Daybreak](../../../articles/openai/2026/6e720a665ec56d087e1e/README.en.md) | [↗](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) | [Chinese](../../../articles/openai/2026/6e720a665ec56d087e1e/README.md) |
 | 2026&#8209;12&#8209;04 | [Sierra completes 3 months of work in 2 days with Codex](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.en.md) | [↗](https://openai.com/business/customer-stories/sierra-internal-ai-codex) | [Chinese](../../../articles/openai/2026/d5586bff1aad9fb6a4c5/README.md) |
@@ -1078,7 +1079,7 @@ Expand a year, then a month to view blog posts.
 | :--- | :--- | :---: | :---: |
 | 2023&#8209;08&#8209;31 | [Teaching with AI](../../../articles/openai/2023/8a25b441c338751efe26/README.en.md) | [↗](https://openai.com/index/teaching-with-ai) | [Chinese](../../../articles/openai/2023/8a25b441c338751efe26/README.md) |
 | 2023&#8209;08&#8209;28 | [Introducing ChatGPT Enterprise](../../../articles/openai/2023/9508517bc8f220149e5f/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-enterprise) | [Chinese](../../../articles/openai/2023/9508517bc8f220149e5f/README.md) |
-| 2023&#8209;08&#8209;15 | [Using GPT-4 for content moderation](../../../articles/openai/2023/08af580a2cf07093ccb1/README.en.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) | [Chinese](../../../articles/openai/2023/08af580a2cf07093ccb1/README.md) |
+| 2023&#8209;08&#8209;15 | [Using GPT-4 for Content Moderation](../../../articles/openai/2023/08af580a2cf07093ccb1/README.en.md) | [↗](https://openai.com/index/using-gpt-4-for-content-moderation) | [Chinese](../../../articles/openai/2023/08af580a2cf07093ccb1/README.md) |
 
 </details>
 
@@ -1183,7 +1184,7 @@ Expand a year, then a month to view blog posts.
 ## 2021
 
 <details>
-<summary>View 4 blog posts</summary>
+<summary>View 5 blog posts</summary>
 
 <details>
 <summary><strong>2021-12</strong> · 1 blog post</summary>
@@ -1209,6 +1210,15 @@ Expand a year, then a month to view blog posts.
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2021&#8209;08&#8209;10 | [OpenAI Codex](../../../articles/openai/2021/5a992319f41ed1bcd275/README.en.md) | [↗](https://openai.com/index/openai-codex) | [Chinese](../../../articles/openai/2021/5a992319f41ed1bcd275/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2021-07</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2021&#8209;07&#8209;28 | [Introducing Triton: Open-source GPU programming for neural networks](../../../articles/openai/2021/03e8feb802d3a2648af4/README.en.md) | [↗](https://openai.com/index/triton) | [Chinese](../../../articles/openai/2021/03e8feb802d3a2648af4/README.md) |
 
 </details>
 

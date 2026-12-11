@@ -1,0 +1,49 @@
+{
+  "id": "88ab0d834e140996004a",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:00+00:00",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "discovered_via": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-11T00:24:09.783Z",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-11",
+  "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
+  "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ceaf366c48eb50395b181d039bd068cd356bed2c3174f2fee61d37688c3b58df",
+  "word_count": 877,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/news/risk-report-updates",
+  "last_checked_at": "2026-12-11T02:58:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:40+00:00",
+  "content_updated_at": "2026-12-11T02:58:40+00:00",
+  "path": "articles/anthropic/2026/88ab0d834e140996004a",
+  "classification_input_hash": "d58c97082948a7ceb90945b194f1de189cb042ce78fdf08ab531db55fa7d1d73"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "3ac70b86c0c6f1084b9f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:19+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:39+00:00",
+  "title": "Accurate, robust transcription for real-world audio",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+  "description": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Parisa Haghani"
+  },
+  "resources": [
+    "https://huggingface.co/datasets/google/mseb_svq"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/datasets/google/mseb_svq",
+      "label": "SVQ"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "8a65703e1b91c2e484afb5cf26cc3a2930a9b75f7b800d625a3ec19ea81cb2e7",
+  "word_count": 1279,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+  "last_checked_at": "2026-12-11T02:58:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1 deliver clear accuracy gains over our previous transcription models",
+    "productivity": "Meetings, earnings calls, and podcasts often run for hours. Gemini Transcribe 1 can handle continuous audio up to 8 hours long"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:42+00:00",
+  "content_updated_at": "2026-12-11T02:58:42+00:00",
+  "path": "articles/google/2026/3ac70b86c0c6f1084b9f",
+  "classification_input_hash": "27a5543ffee64d68e68d76fd8dbe04c9addb1fcb295ae398bed889821f17d7d0"
+}

@@ -1,30 +1,30 @@
 ---
 article_id: 87477ad8b4769c320a36
-source_content_hash: 251096516a324b4f7b36210058bf7f6182f71cb63984c8bebd7eedc5ede7b86c
-source_summary_hash: a138f0891f38ad4df4c984556f1c2d3b007ec7042496b0f7e17870f5e80a3e71
-generated_at: '2026-11-13T10:50:36+00:00'
+source_content_hash: d732d65377531057d63602b18046502ac5697d264721ca1ba04349d34aad52b2
+source_summary_hash: 31472f72f2d23084d1c385906c8a76722d38a38bb1338303f7156383dbaf39d6
+generated_at: '2026-12-11T03:02:38+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We then train a reward model (RM) on this dataset to predict which
-  output our labelers would prefer.
+source_anchor: Our labelers prefer outputs from our 1.3B InstructGPT model over outputs
+  from a 175B GPT‑3 model
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:03+00:00'
-  input_hash: 1350077f8e027cbc012ae6be89f28502712c3403e0c24aaf4c76065c9cac93f2
+  checked_at: '2026-12-11T03:03:28+00:00'
+  input_hash: 86f0cd120a6c9266e98f24f633a74bed386848c2b23ebcdf1dfa2e69fa7fdc95
 ---
 
-# Aligning language models to follow instructions
+# InstructGPT: aligning language models to follow instructions with RLHF
 
-The article introduces InstructGPT: supervised fine-tuning on human demonstrations, then training a reward model on ranked outputs, then optimizing the policy with PPO. OpenAI reports that in API-prompt evaluations labelers preferred the 1.3B-parameter InstructGPT over the 175B-parameter GPT-3, with the former fabricating facts less often and showing slightly lower toxicity; mixing pretraining data during training mitigated some performance losses on academic tasks, and these models were then the API's default language models.
+OpenAI trained InstructGPT using RLHF: collecting human demonstrations and output rankings, training a reward model, then fine-tuning GPT-3 with PPO. The 1.3B-parameter InstructGPT produced outputs preferred over those of 175B GPT-3 by labelers, while reducing fabricated facts and toxic outputs, and it became the default API model. The authors mixed some pretraining data into fine-tuning to reduce the 'alignment tax.'
 
 ## Practical use
 
-Systematically demonstrates the training pipeline from demonstration data and preference comparisons to reinforcement learning, and offers concrete approaches to mitigating capability loss from alignment training.
+Useful for understanding the concrete three-step RLHF pipeline (demonstrations, reward model, PPO fine-tuning) and practical methods for evaluating alignment via human preference and mitigating the alignment tax.
 
 ## Evidence and limitations
 
-Preference results are shaped by labelers, customer prompts, and English-language cultural background, and do not represent broad population consensus; the models still produce incorrect or harmful content and may be easier to misuse because they follow instructions better.
+Evaluations rely mainly on OpenAI's own labelers' preferences plus public benchmarks like TruthfulQA and RealToxicityPrompts; the blog admits the model still generates toxic, biased, or fabricated content, alignment reflects labeler and team preferences rather than broader populations, and non-English settings were untested.
 
 [Source](https://openai.com/index/instruction-following)

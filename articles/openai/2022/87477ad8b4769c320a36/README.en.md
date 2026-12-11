@@ -1,17 +1,17 @@
-# Aligning language models to follow instructions
+# InstructGPT: aligning language models to follow instructions with RLHF
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2022.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2022-01-27
 
-The article introduces InstructGPT: supervised fine-tuning on human demonstrations, then training a reward model on ranked outputs, then optimizing the policy with PPO. OpenAI reports that in API-prompt evaluations labelers preferred the 1.3B-parameter InstructGPT over the 175B-parameter GPT-3, with the former fabricating facts less often and showing slightly lower toxicity; mixing pretraining data during training mitigated some performance losses on academic tasks, and these models were then the API's default language models.
+OpenAI trained InstructGPT using RLHF: collecting human demonstrations and output rankings, training a reward model, then fine-tuning GPT-3 with PPO. The 1.3B-parameter InstructGPT produced outputs preferred over those of 175B GPT-3 by labelers, while reducing fabricated facts and toxic outputs, and it became the default API model. The authors mixed some pretraining data into fine-tuning to reduce the 'alignment tax.'
 
 ## Practical use
 
-Systematically demonstrates the training pipeline from demonstration data and preference comparisons to reinforcement learning, and offers concrete approaches to mitigating capability loss from alignment training.
+Useful for understanding the concrete three-step RLHF pipeline (demonstrations, reward model, PPO fine-tuning) and practical methods for evaluating alignment via human preference and mitigating the alignment tax.
 
 ## Evidence and limitations
 
-Preference results are shaped by labelers, customer prompts, and English-language cultural background, and do not represent broad population consensus; the models still produce incorrect or harmful content and may be easier to misuse because they follow instructions better.
+Evaluations rely mainly on OpenAI's own labelers' preferences plus public benchmarks like TruthfulQA and RealToxicityPrompts; the blog admits the model still generates toxic, biased, or fabricated content, alignment reflects labeler and team preferences rather than broader populations, and non-English settings were untested.
 
 [Source](https://openai.com/index/instruction-following)

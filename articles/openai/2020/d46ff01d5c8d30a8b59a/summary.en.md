@@ -1,30 +1,30 @@
 ---
 article_id: d46ff01d5c8d30a8b59a
-source_content_hash: fb5150ecf1ffeae60613c6e33d4bf39dae0fb0dd48d561679f83d9d84d474a63
-source_summary_hash: f69f7613177c8523326c54fbd524b00a15d7022c3f2288f55a0c0a1de14e0483
-generated_at: '2026-11-13T10:50:34+00:00'
+source_content_hash: ce72ae5a5b6b7f8650ff36ed1dcfa4d312650240bba538797e9649a9fdffd0ae
+source_summary_hash: 3fcec696b8b2cbcdec9f2dba76326b0479323a3ffe7faa473af1569904d10707
+generated_at: '2026-12-11T03:02:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our next result establishes the link between generative performance
-  and feature quality.
+source_anchor: the same exact model trained on pixel sequences can generate coherent
+  image
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:04+00:00'
-  input_hash: 163762cc3874d36691d542886503b568d294a57fb3a567599c7a41e7fd950b66
+  checked_at: '2026-12-11T03:03:28+00:00'
+  input_hash: 8d99d0cded755a9764039ca8d5103592a4896b1619b48b53531007c6d24afdcb
 ---
 
-# Image GPT
+# Image GPT (iGPT): Unsupervised image feature learning with GPT-2 architecture over raw pixel sequences
 
-The article applies the GPT-2 architecture directly to pixel sequence prediction, showing that generative training without image labels can learn visual features useful for classification. Findings include a link between generative performance and feature quality, with intermediate-layer features often better for classification than the final layer; OpenAI reported leading results on some small datasets and up to 72% ImageNet linear-probe accuracy. The work mainly demonstrated that a general sequence model can learn across domains.
+OpenAI's blog introduces iGPT, applying the GPT-2 sequence transformer directly to images unrolled into pixel sequences, without convolutions or 2D positional encodings. The model generates coherent image completions and samples, and its features perform strongly on classification benchmarks: iGPT-L linear probing reaches 96.3 on CIFAR-10, 82.8 on CIFAR-100, and 95.5 on STL-10, beating unsupervised methods like SimCLR; on ImageNet, iGPT-XL achieves 72.0% top-1 with 15,360 features, still behind SimCLR's 76.5%. The blog also reports a positive correlation between generation quality and classification accuracy, and discusses semi-supervised low-data CIFAR-10 performance and bias risks.
 
 ## Practical use
 
-Provides an experimental reference for studying generative pre-training, feature-layer selection, and trade-offs between domain-structural priors and compute scale.
+Useful for understanding the generality of sequence transformers in unsupervised/self-supervised representation learning and the evidence linking generation quality to feature quality; a reference for trading handcrafted domain design for compute when prior knowledge in a new domain is lacking.
 
 ## Evidence and limitations
 
-Training used only low-resolution images and was computationally expensive—iGPT-L required roughly 2,500 V100 GPU-days versus about 70 for MoCo—and ImageNet results still trailed SimCLR, so no practical advantage should be claimed on this basis.
+The method is computationally expensive: iGPT-L training requires roughly 2,500 V100-days versus about 70 for similarly performing MoCo; models train only at low resolutions of 32x32, 48x48, and 64x64, convolution-based methods remain more accurate in vision, and the blog explicitly notes these representations were not yet suited for practical vision applications. Generative models may inherit training-data biases, and results are experimental reports from the blog's publication time—accuracy on classification datasets does not equal real-world performance.
 
 [Source](https://openai.com/index/image-gpt)

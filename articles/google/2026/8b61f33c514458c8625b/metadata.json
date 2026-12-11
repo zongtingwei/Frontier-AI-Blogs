@@ -1,0 +1,47 @@
+{
+  "id": "8b61f33c514458c8625b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:19+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "title": "Our work with the Farm Bureau to support U.S. farmers",
+  "published_at": "2026-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+  "description": "Google is partnering with the Farm Bureau to back rural startups and offer no-cost AI training to U.S. farmers. Find out how.",
+  "author": {
+    "@type": "Person",
+    "name": "Daniel Nibarger"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b0e6ec7df601c9a7ddf7d38dc6f79ecbd8ddd9bbf82fff80fe7c0466e42181db",
+  "word_count": 770,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+  "last_checked_at": "2026-12-11T02:58:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We are also offering no-cost access to the Google AI Professional Certificate to AFBF staff and its nationwide network of member families."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:41+00:00",
+  "content_updated_at": "2026-12-11T02:58:41+00:00",
+  "path": "articles/google/2026/8b61f33c514458c8625b",
+  "classification_input_hash": "64b6e68c029816662b1fda3f8f0b9c8f0a71b51a9dbbb3c59ee14ecf5ff96b7e"
+}

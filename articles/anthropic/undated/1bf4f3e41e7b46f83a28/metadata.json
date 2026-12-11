@@ -1,0 +1,45 @@
+{
+  "id": "1bf4f3e41e7b46f83a28",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-11T02:57:04+00:00",
+  "url": "https://claude.com/customers/optiver",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-11T02:58:43+00:00",
+  "title": "Optiver stays at the technology frontier with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/optiver",
+  "description": "Optiver connects to new exchanges in one week instead of four. Read the case study to see how they use Claude Code.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "752f8619b0dedd6f6cea4bc624d3c14386650a080ef286f9997df94c4e551e40",
+  "word_count": 1237,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/optiver",
+  "last_checked_at": "2026-12-11T02:58:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Fable was the clearest step up: it kept going when testing hit infrastructure problems, and it followed the team’s skills without the heavy harness the May pilot needed",
+    "productivity": "Connects to a new exchange in about one week instead of four"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-11T02:58:50+00:00",
+  "content_updated_at": "2026-12-11T02:58:50+00:00",
+  "path": "articles/anthropic/undated/1bf4f3e41e7b46f83a28",
+  "classification_input_hash": "09883e5c3059f8eae37896ada6c154ede8ab3238fc573dd51a5ae7c090b4b2e1"
+}
