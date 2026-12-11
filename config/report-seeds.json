@@ -1,0 +1,152 @@
+[
+  {
+    "publisher": "bytedance",
+    "url": "https://arxiv.org/pdf/2506.10941",
+    "provenance": "https://github.com/ByteDance-Seed/VINCIE/blob/main/README.md"
+  },
+  {
+    "publisher": "bytedance",
+    "url": "https://arxiv.org/pdf/2507.13618",
+    "provenance": "https://github.com/ByteDance-Seed/Seed-X-7B/blob/main/README.md"
+  },
+  {
+    "publisher": "bytedance",
+    "url": "https://arxiv.org/pdf/2508.02317",
+    "provenance": "https://github.com/ByteDance-Seed/VeOmni/blob/main/README.md"
+  },
+  {
+    "publisher": "bytedance",
+    "url": "https://arxiv.org/pdf/2509.02544",
+    "provenance": "https://github.com/ByteDance-Seed/VeOmni/blob/main/README.md"
+  },
+  {
+    "publisher": "bytedance",
+    "url": "https://arxiv.org/pdf/2607.05155",
+    "provenance": "https://github.com/ByteDance-Seed/EdgeBench/blob/main/README.md"
+  },
+  {
+    "publisher": "bytedance",
+    "url": "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/Seed-Coder.pdf",
+    "provenance": "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/README.md"
+  },
+  {
+    "publisher": "bytedance",
+    "url": "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/seed-thinking-v1.5.pdf",
+    "provenance": "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/README.md"
+  },
+  {
+    "publisher": "bytedance",
+    "url": "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/Seed1.5-VL-Technical-Report.pdf",
+    "provenance": "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/README.md"
+  },
+  {
+    "publisher": "bytedance",
+    "url": "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/Stable_DiffCoder.pdf",
+    "provenance": "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/README.md"
+  },
+  {
+    "publisher": "qwen",
+    "url": "https://arxiv.org/pdf/2309.16609",
+    "provenance": "https://github.com/QwenLM/Qwen/blob/main/README.md"
+  },
+  {
+    "publisher": "qwen",
+    "url": "https://arxiv.org/pdf/2502.13923",
+    "provenance": "https://github.com/QwenLM/Qwen3-VL/blob/main/README.md"
+  },
+  {
+    "publisher": "qwen",
+    "url": "https://arxiv.org/pdf/2508.02324",
+    "provenance": "https://github.com/QwenLM/Qwen-Image/blob/main/README.md"
+  },
+  {
+    "publisher": "qwen",
+    "url": "https://arxiv.org/pdf/2509.17765",
+    "provenance": "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md"
+  },
+  {
+    "publisher": "qwen",
+    "url": "https://arxiv.org/pdf/2606.24597",
+    "provenance": "https://github.com/QwenLM/Qwen-AgentWorld/blob/main/README.md"
+  },
+  {
+    "publisher": "qwen",
+    "url": "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/assets/qwen3vlembedding_technical_report.pdf",
+    "provenance": "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/README.md"
+  },
+  {
+    "publisher": "qwen",
+    "url": "https://github.com/QwenLM/Qwen3Guard/blob/main/Qwen3Guard_Technical_Report.pdf",
+    "provenance": "https://github.com/QwenLM/Qwen3Guard/blob/main/README.md"
+  },
+  {
+    "publisher": "qwen",
+    "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/QWEN_TECHNICAL_REPORT.pdf",
+    "provenance": "https://github.com/QwenLM/Qwen/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+    "provenance": "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf",
+    "provenance": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://arxiv.org/pdf/2506.15442",
+    "provenance": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://arxiv.org/pdf/2507.21809",
+    "provenance": "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://arxiv.org/pdf/2509.23951",
+    "provenance": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://arxiv.org/pdf/2610.22196",
+    "provenance": "https://github.com/Tencent-Hunyuan/Hy-Memory/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://arxiv.org/pdf/2612.13810",
+    "provenance": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+    "provenance": "https://hy.tencent.ai/Hy4_system_card.pdf"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/hy_embodied_vlm_1_0_tech_report.pdf",
+    "provenance": "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-A13B/blob/main/report/Hunyuan_A13B_Technical_Report.pdf",
+    "provenance": "https://github.com/Tencent-Hunyuan/ArtifactsBenchmark/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/Hunyuan-Turbos_Report.pdf",
+    "provenance": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/Hunyuan-Turbos_Report.pdf",
+    "provenance": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/README.md"
+  },
+  {
+    "publisher": "tencent",
+    "url": "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/Hy_Nomas_Tech_Report.pdf",
+    "provenance": "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/README.md"
+  }
+]
