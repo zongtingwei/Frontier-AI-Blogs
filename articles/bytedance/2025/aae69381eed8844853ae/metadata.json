@@ -7,6 +7,7 @@
   "url": "https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025",
   "discovered_via": [
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true"
   ],
   "title": "23 papers featured, 2 interactive sessions—ByteDance Seed invites you to ICLR 2025!",

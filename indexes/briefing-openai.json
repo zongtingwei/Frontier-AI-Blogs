@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T03:11:23+00:00",
+  "generated_at": "2026-12-11T12:10:14+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-11T02:55:52+00:00",
-    "finished_at": "2026-12-11T02:59:58+00:00",
+    "started_at": "2026-12-11T12:06:29+00:00",
+    "finished_at": "2026-12-11T12:08:21+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10965,
-    "archived": 10965,
+    "discovered": 10968,
+    "archived": 10968,
     "pending": 0,
-    "new": 39,
-    "updated": 10,
+    "new": 3,
+    "updated": 1,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -1362,33 +1362,6 @@
       "summary_en_path": "articles/openai/2026/eddbb96dadcf8bf2caa1/README.en.md"
     },
     {
-      "id": "908cdd2f363a7c16989b",
-      "source": "model-reports",
-      "title": "ChatGPT Images 2.6 System Card",
-      "description": null,
-      "published_at": "2026-11-04",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:51:52+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
-      "content_hash": "d4d1a2275616ea2b0d55185b80431d31a9339e6deb2229f847b4b5b2f3946ec2",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/908cdd2f363a7c16989b",
-      "word_count": 1961,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/908cdd2f363a7c16989b/README.md",
-      "summary_en_path": "articles/openai/2026/908cdd2f363a7c16989b/README.en.md"
-    },
-    {
       "id": "5192656040346573963c",
       "source": "model-reports",
       "title": "GPT-Rosalind-6 System Card Addendum",
@@ -2198,6 +2171,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/810156873e44dc3ac30e/README.md",
       "summary_en_path": "articles/openai/2026/810156873e44dc3ac30e/README.en.md"
+    },
+    {
+      "id": "416b959d2fcd3aeedb5f",
+      "source": "model-reports",
+      "title": "ChatGPT Images 2.0 System Card",
+      "description": null,
+      "published_at": "2026-04-21",
+      "first_seen_at": "2026-11-13T14:51:44+00:00",
+      "content_updated_at": "2026-11-13T14:51:51+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-0/chatgpt-images-2-0.pdf",
+      "content_hash": "d1e05cf9f93b1d2dd729905f48dfd4d71dc4cf2779c32bbdb6d92a2516c0f23a",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/416b959d2fcd3aeedb5f",
+      "word_count": 1896,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/416b959d2fcd3aeedb5f/README.md",
+      "summary_en_path": "articles/openai/2026/416b959d2fcd3aeedb5f/README.en.md"
     }
   ]
 }

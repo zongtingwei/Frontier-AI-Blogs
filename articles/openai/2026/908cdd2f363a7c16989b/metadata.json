@@ -18,9 +18,9 @@
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/openai/2026/908cdd2f363a7c16989b",
-  "content_hash": "d4d1a2275616ea2b0d55185b80431d31a9339e6deb2229f847b4b5b2f3946ec2",
-  "file_hash": "eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c",
-  "file_path": "files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf",
+  "content_hash": "bb6149c2daca563c8938195bc9ccd6a080b6b292fcdad4916983c1d1ac98b99e",
+  "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
+  "file_path": "files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf",
   "pages": 9,
   "extraction_quality": {
     "pages": 9,
@@ -32,39 +32,40 @@
       "content_hash": "d4d1a2275616ea2b0d55185b80431d31a9339e6deb2229f847b4b5b2f3946ec2",
       "path": "files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf",
       "archived_at": "2026-11-13T14:51:52+00:00"
+    },
+    {
+      "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
+      "content_hash": "bb6149c2daca563c8938195bc9ccd6a080b6b292fcdad4916983c1d1ac98b99e",
+      "path": "files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf",
+      "archived_at": "2026-12-11T12:09:07+00:00"
     }
   ],
-  "word_count": 1961,
+  "word_count": 2124,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:44+00:00",
   "first_archived_at": "2026-11-13T14:51:52+00:00",
-  "last_checked_at": "2026-12-04T02:32:07+00:00",
+  "last_checked_at": "2026-12-11T12:09:07+00:00",
   "resources": [],
   "discovered_via": [
     "https://deploymentsafety.openai.com/",
     "https://deploymentsafety.openai.com/sitemap.xml"
   ],
-  "content_updated_at": "2026-11-13T14:51:52+00:00",
-  "tags": [
-    "llm"
-  ],
-  "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-13T14:51:52+00:00",
+  "content_updated_at": "2026-12-11T12:09:07+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-11T12:09:07+00:00",
   "report_authority": "official_hub",
-  "tag_evidence": {
-    "llm": "This model is a safety-focused multimodal model trained to reason about\nprompt intent and content policies."
-  },
-  "classification_input_hash": "c785f74c1fc0e4c721133ff9da5894447fab7b6570cc795864a884d8e85d321f",
+  "tag_evidence": {},
   "ownership": {
     "version": 1,
-    "file_hash": "eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c",
+    "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
     "publisher": "openai",
     "authors": [
       "openai"
     ],
     "evidence": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
+    "checked_at": "2026-12-11T12:09:07+00:00"
   }
 }

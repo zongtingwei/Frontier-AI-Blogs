@@ -13,7 +13,7 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;12&#8209;10 | [Gemini 代理面向企业扩展并整合 minis 与治理](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) |
-| 2026&#8209;12&#8209;10 | [16个亚太团队将 AI 应用于气候、农业与自然保护](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) |
+| 2026&#8209;12&#8209;10 | [These organizations are applying AI to climate and nature solutions](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) |
 | 2026&#8209;12&#8209;09 | [AI 合作推进癌症突变识别、筛查与耐药研究](../../../articles/google/2026/e8d11c27e3805af3083d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships) |
 | 2026&#8209;12&#8209;09 | [Google AI Ultra 试点接入符合条件的第三方编程代理](../../../articles/google/2026/e472e806ce2378d49626/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) |
 | 2026&#8209;12&#8209;09 | [使用 Gemini 减轻婚礼筹备负担的七种方法](../../../articles/google/2026/e0742ed766802478c950/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini) |

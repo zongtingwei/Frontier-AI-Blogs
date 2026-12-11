@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-10",
+  "sitemap_lastmod": "2026-12-11",
   "aliases": [],
-  "last_attempt_at": "2026-12-11T02:58:46+00:00",
+  "last_attempt_at": "2026-12-11T12:08:00+00:00",
   "title": "These organizations are applying AI to climate and nature solutions",
   "published_at": "2026-12-10",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-10",
+  "modified_at": "2026-12-11",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
   "description": "16 Asia-Pacific teams use Google DeepMind AI to cut fertilizer use, map forests, and protect ecosystems. Find out how.",
   "author": {
@@ -24,24 +24,19 @@
   "resources": [],
   "resource_links": [],
   "language": "en-us",
-  "content_hash": "1fc57bfea041a9208baa8bfb4c77f33089645d32b29a3defc61534b1e2961204",
-  "word_count": 906,
+  "content_hash": "ef7e64cf62eaa97f3c63277eaecfa5ddc4beefe783a2a545f82e507e72e42d83",
+  "word_count": 902,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
-  "last_checked_at": "2026-12-11T02:58:48+00:00",
+  "last_checked_at": "2026-12-11T12:08:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "life-sciences": "Working closely with a Google DeepMind AlphaFold scientist during the accelerator helped them shift from traditional lab biology to AI-assisted discovery to launch a new tree crop in two months"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-12-10T07:36:33+00:00",
-  "content_updated_at": "2026-12-10T07:36:33+00:00",
-  "path": "articles/google/2026/33b81cd4895a6a78e3f4",
-  "classification_input_hash": "3d535a9a760a290525c69d7fa80bfe01c306204cf82d50d0157dd0f989df725d"
+  "content_updated_at": "2026-12-11T12:08:00+00:00",
+  "path": "articles/google/2026/33b81cd4895a6a78e3f4"
 }

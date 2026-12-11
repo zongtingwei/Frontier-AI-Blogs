@@ -1,0 +1,4 @@
+{"id": "33b81cd4895a6a78e3f4", "publisher": "google", "path": "articles/google/2026/33b81cd4895a6a78e3f4", "content_hash": "ef7e64cf62eaa97f3c63277eaecfa5ddc4beefe783a2a545f82e507e72e42d83", "tags": [], "task": "chinese_summary"}
+{"id": "3240bd57fb297d124806", "publisher": "anthropic", "path": "articles/anthropic/2026/3240bd57fb297d124806", "content_hash": "36b2d44ae924f02c1f6c657ea0af23e66580e7441a4bcaf0bd0250f578d62e03", "tags": [], "task": "chinese_summary"}
+{"id": "6db1c11f56c138763467", "publisher": "anthropic", "path": "articles/anthropic/2026/6db1c11f56c138763467", "content_hash": "c05a53812fb293d033a679b240839ecc6d14e67151f476640ca9777a24d88bc6", "tags": [], "task": "chinese_summary"}
+{"id": "394b1e65dd6d01080488", "publisher": "anthropic", "path": "articles/anthropic/2026/394b1e65dd6d01080488", "content_hash": "f8ba0be9996c5cbc1581b1212d9dd881c373042bcab1b7affb34c414c3199746", "tags": [], "task": "chinese_summary"}

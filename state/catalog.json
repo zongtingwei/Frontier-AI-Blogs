@@ -53675,10 +53675,10 @@
       "https://openai.com/sitemap.xml/publication/",
       "https://openai.com/sitemap.xml/research/"
     ],
-    "sitemap_lastmod": "2026-12-10T22:40:21.709Z",
+    "sitemap_lastmod": "2026-12-11T11:34:43.403Z",
     "title": "Sharing AI progress in mathematics",
     "published_at": "2026-10-06",
-    "last_attempt_at": "2026-12-11T02:59:17+00:00",
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
@@ -53699,7 +53699,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-    "last_checked_at": "2026-12-11T02:59:22+00:00",
+    "last_checked_at": "2026-12-11T12:08:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -137426,9 +137426,9 @@
     "publication_label": null,
     "date_source": "official_report",
     "path": "articles/openai/2026/908cdd2f363a7c16989b",
-    "content_hash": "d4d1a2275616ea2b0d55185b80431d31a9339e6deb2229f847b4b5b2f3946ec2",
-    "file_hash": "eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c",
-    "file_path": "files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf",
+    "content_hash": "bb6149c2daca563c8938195bc9ccd6a080b6b292fcdad4916983c1d1ac98b99e",
+    "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
+    "file_path": "files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf",
     "pages": 9,
     "extraction_quality": {
       "pages": 9,
@@ -137440,40 +137440,41 @@
         "content_hash": "d4d1a2275616ea2b0d55185b80431d31a9339e6deb2229f847b4b5b2f3946ec2",
         "path": "files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf",
         "archived_at": "2026-11-13T14:51:52+00:00"
+      },
+      {
+        "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
+        "content_hash": "bb6149c2daca563c8938195bc9ccd6a080b6b292fcdad4916983c1d1ac98b99e",
+        "path": "files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf",
+        "archived_at": "2026-12-11T12:09:07+00:00"
       }
     ],
-    "word_count": 1961,
+    "word_count": 2124,
     "status": "archived",
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:52+00:00",
-    "last_checked_at": "2026-12-04T02:32:07+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
       "https://deploymentsafety.openai.com/sitemap.xml"
     ],
-    "content_updated_at": "2026-11-13T14:51:52+00:00",
-    "tags": [
-      "llm"
-    ],
-    "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T14:51:52+00:00",
+    "content_updated_at": "2026-12-11T12:09:07+00:00",
+    "tags": [],
+    "classification_method": "pending_semantic_review",
+    "file_updated_at": "2026-12-11T12:09:07+00:00",
     "report_authority": "official_hub",
-    "tag_evidence": {
-      "llm": "This model is a safety-focused multimodal model trained to reason about\nprompt intent and content policies."
-    },
-    "classification_input_hash": "c785f74c1fc0e4c721133ff9da5894447fab7b6570cc795864a884d8e85d321f",
+    "tag_evidence": {},
     "ownership": {
       "version": 1,
-      "file_hash": "eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c",
+      "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
       "evidence": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-11T12:09:07+00:00"
     }
   },
   "af5e2061c747318e8d42": {
@@ -150530,7 +150531,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:17+00:00",
-    "last_checked_at": "2026-12-04T02:32:28+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design"
@@ -152487,7 +152488,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:45+00:00",
-    "last_checked_at": "2026-12-04T02:32:09+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/diffuse-ai-control"
@@ -165977,6 +165978,7 @@
     "published_at": "2026-02-12",
     "discovered_via": [
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=12&order_desc=true",
+      "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=20&order_desc=true",
       "https://seed.bytedance.com/en/blog_list/visual"
     ],
@@ -169463,6 +169465,7 @@
     "published_at": "2025-10-23",
     "discovered_via": [
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
+      "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=20&order_desc=true",
       "https://seed.bytedance.com/en/blog_list/visual"
     ],
@@ -204565,7 +204568,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-12-11T02:59:40+00:00",
+    "last_attempt_at": "2026-12-11T12:08:04+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -204584,7 +204587,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-12-11T02:59:42+00:00",
+    "last_checked_at": "2026-12-11T12:08:07+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -205101,7 +205104,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-12-11T02:59:40+00:00",
+    "last_attempt_at": "2026-12-11T12:08:03+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -205127,7 +205130,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-12-11T02:59:42+00:00",
+    "last_checked_at": "2026-12-11T12:08:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -222379,7 +222382,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-12-11T02:59:36+00:00",
+    "last_attempt_at": "2026-12-11T12:08:01+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -222398,7 +222401,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-12-11T02:59:38+00:00",
+    "last_checked_at": "2026-12-11T12:08:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -251081,7 +251084,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-12-11T02:59:39+00:00",
+    "last_attempt_at": "2026-12-11T12:08:03+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -251107,7 +251110,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-12-11T02:59:41+00:00",
+    "last_checked_at": "2026-12-11T12:08:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -251146,7 +251149,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-12-11T02:59:38+00:00",
+    "last_attempt_at": "2026-12-11T12:08:03+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -251172,7 +251175,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-12-11T02:59:41+00:00",
+    "last_checked_at": "2026-12-11T12:08:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -252148,7 +252151,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-12-11T02:59:38+00:00",
+    "last_attempt_at": "2026-12-11T12:08:02+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -252167,7 +252170,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-12-11T02:59:40+00:00",
+    "last_checked_at": "2026-12-11T12:08:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -252396,7 +252399,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-12-11T02:59:38+00:00",
+    "last_attempt_at": "2026-12-11T12:08:02+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -252415,7 +252418,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-12-11T02:59:40+00:00",
+    "last_checked_at": "2026-12-11T12:08:04+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -252739,7 +252742,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-12-11T02:59:38+00:00",
+    "last_attempt_at": "2026-12-11T12:08:02+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -252758,7 +252761,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-12-11T02:59:39+00:00",
+    "last_checked_at": "2026-12-11T12:08:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -482374,7 +482377,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-12-11T02:59:33+00:00",
+    "last_attempt_at": "2026-12-11T12:08:01+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -482393,7 +482396,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-12-11T02:59:34+00:00",
+    "last_checked_at": "2026-12-11T12:08:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -483319,7 +483322,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-11T02:59:18+00:00",
+    "last_attempt_at": "2026-12-11T12:08:01+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -483345,7 +483348,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-12-11T02:59:20+00:00",
+    "last_checked_at": "2026-12-11T12:08:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -483386,7 +483389,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-12-11T02:59:15+00:00",
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -483452,7 +483455,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-12-11T02:59:17+00:00",
+    "last_checked_at": "2026-12-11T12:08:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -487651,7 +487654,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-12-11T02:59:38+00:00",
+    "last_attempt_at": "2026-12-11T12:08:02+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -487677,7 +487680,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-12-11T02:59:40+00:00",
+    "last_checked_at": "2026-12-11T12:08:05+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -487976,7 +487979,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-12-11T02:59:37+00:00",
+    "last_attempt_at": "2026-12-11T12:08:01+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -487995,7 +487998,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-12-11T02:59:39+00:00",
+    "last_checked_at": "2026-12-11T12:08:03+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -490638,6 +490641,7 @@
     "url": "https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted",
     "discovered_via": [
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+      "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true"
     ],
     "title": "Meet Seed at ICML 2025: 25 Papers Accepted",
@@ -490929,6 +490933,7 @@
     "url": "https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025",
     "discovered_via": [
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+      "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true"
     ],
     "title": "23 papers featured, 2 interactive sessions—ByteDance Seed invites you to ICLR 2025!",
@@ -491425,6 +491430,7 @@
     "url": "https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source",
     "discovered_via": [
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+      "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=72&order_desc=true",
       "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
     ],
     "title": "Seed Research | Latest Breakthrough in Video Generation: Learning to Understand the World Through Vision Alone! Now Open Source",
@@ -498309,7 +498315,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-12-11T02:59:36+00:00",
+    "last_attempt_at": "2026-12-11T12:08:01+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -498335,7 +498341,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-12-11T02:59:38+00:00",
+    "last_checked_at": "2026-12-11T12:08:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -502510,7 +502516,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:26+00:00",
-    "last_checked_at": "2026-12-10T07:51:33+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
@@ -506969,7 +506975,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:21:18+00:00",
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
@@ -521114,7 +521120,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:35:50+00:00",
-    "last_checked_at": "2026-12-04T02:32:13+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/health/google-earth-ai"
@@ -523690,7 +523696,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:52+00:00",
     "first_archived_at": "2026-11-17T05:13:25+00:00",
-    "last_checked_at": "2026-12-10T07:51:33+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -524535,7 +524541,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:12+00:00",
     "first_archived_at": "2026-11-18T04:37:54+00:00",
-    "last_checked_at": "2026-12-10T07:51:36+00:00",
+    "last_checked_at": "2026-12-11T12:09:13+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -525612,7 +525618,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:15+00:00",
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -525682,7 +525688,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:16+00:00",
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-11T12:09:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -532312,7 +532318,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-12-10T07:51:40+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -532865,7 +532871,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:15:03+00:00",
     "first_archived_at": "2026-11-24T06:24:35+00:00",
-    "last_checked_at": "2026-12-10T07:51:36+00:00",
+    "last_checked_at": "2026-12-11T12:09:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
@@ -533801,7 +533807,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:22:37+00:00",
-    "last_checked_at": "2026-12-10T07:51:45+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
@@ -535014,7 +535020,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:39+00:00",
-    "last_checked_at": "2026-12-10T07:51:49+00:00",
+    "last_checked_at": "2026-12-11T12:09:15+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
@@ -535084,7 +535090,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-10T07:51:37+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -535154,7 +535160,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-10T07:51:40+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -535900,7 +535906,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-10T07:51:41+00:00",
+    "last_checked_at": "2026-12-11T12:09:13+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -535970,7 +535976,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-10T07:51:39+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -552740,7 +552746,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-09T01:00:56+00:00",
     "first_archived_at": "2026-12-09T01:05:21+00:00",
-    "last_checked_at": "2026-12-10T07:51:46+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -553116,13 +553122,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/ai-adoption/"
     ],
-    "sitemap_lastmod": "2026-12-10T20:35:18.317Z",
+    "sitemap_lastmod": "2026-12-11T07:27:48.590Z",
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "published_at": "2026-12-09",
     "aliases": [],
     "feed_published_at": "2026-12-09",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-11T02:58:49+00:00",
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
@@ -553153,7 +553159,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "last_checked_at": "2026-12-11T02:58:50+00:00",
+    "last_checked_at": "2026-12-11T12:08:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -553269,13 +553275,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/safety/"
     ],
-    "sitemap_lastmod": "2026-12-10T22:30:59.732Z",
+    "sitemap_lastmod": "2026-12-11T11:58:38.178Z",
     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
     "published_at": "2026-12-09",
     "aliases": [],
     "feed_published_at": "2026-12-09",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-11T02:58:48+00:00",
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
     "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
@@ -553296,7 +553302,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "last_checked_at": "2026-12-11T02:58:50+00:00",
+    "last_checked_at": "2026-12-11T12:08:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -554102,13 +554108,13 @@
     "discovered_via": [
       "https://blog.google/en-us/sitemap.xml"
     ],
-    "sitemap_lastmod": "2026-12-10",
+    "sitemap_lastmod": "2026-12-11",
     "aliases": [],
-    "last_attempt_at": "2026-12-11T02:58:46+00:00",
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
     "title": "These organizations are applying AI to climate and nature solutions",
     "published_at": "2026-12-10",
     "date_source": "structured_metadata",
-    "modified_at": "2026-12-10",
+    "modified_at": "2026-12-11",
     "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
     "description": "16 Asia-Pacific teams use Google DeepMind AI to cut fertilizer use, map forests, and protect ecosystems. Find out how.",
     "author": {
@@ -554118,26 +554124,21 @@
     "resources": [],
     "resource_links": [],
     "language": "en-us",
-    "content_hash": "1fc57bfea041a9208baa8bfb4c77f33089645d32b29a3defc61534b1e2961204",
-    "word_count": 906,
+    "content_hash": "ef7e64cf62eaa97f3c63277eaecfa5ddc4beefe783a2a545f82e507e72e42d83",
+    "word_count": 902,
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
-    "last_checked_at": "2026-12-11T02:58:48+00:00",
+    "last_checked_at": "2026-12-11T12:08:00+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [
-      "life-sciences"
-    ],
-    "tag_evidence": {
-      "life-sciences": "Working closely with a Google DeepMind AlphaFold scientist during the accelerator helped them shift from traditional lab biology to AI-assisted discovery to launch a new tree crop in two months"
-    },
-    "classification_method": "semantic_topics_v2",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "pending_semantic_review",
     "first_archived_at": "2026-12-10T07:36:33+00:00",
-    "content_updated_at": "2026-12-10T07:36:33+00:00",
-    "path": "articles/google/2026/33b81cd4895a6a78e3f4",
-    "classification_input_hash": "3d535a9a760a290525c69d7fa80bfe01c306204cf82d50d0157dd0f989df725d"
+    "content_updated_at": "2026-12-11T12:08:00+00:00",
+    "path": "articles/google/2026/33b81cd4895a6a78e3f4"
   },
   "12209bdd0e40eb459a22": {
     "id": "12209bdd0e40eb459a22",
@@ -554574,7 +554575,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "first_archived_at": "2026-12-10T07:51:51+00:00",
-    "last_checked_at": "2026-12-10T07:51:51+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
@@ -554642,7 +554643,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "first_archived_at": "2026-12-10T07:52:01+00:00",
-    "last_checked_at": "2026-12-10T07:52:01+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/multi-agent-governance"
@@ -554744,13 +554745,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/global-affairs/"
     ],
-    "sitemap_lastmod": "2026-12-11T01:03:32.690Z",
+    "sitemap_lastmod": "2026-12-11T11:10:45.002Z",
     "title": "Honoring human rights defenders",
     "published_at": "2026-12-10",
     "aliases": [],
     "feed_published_at": "2026-12-10",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-11T02:58:38+00:00",
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/honoring-human-rights-defenders",
     "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
@@ -554776,7 +554777,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/honoring-human-rights-defenders",
-    "last_checked_at": "2026-12-11T02:58:39+00:00",
+    "last_checked_at": "2026-12-11T12:08:00+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -554803,13 +554804,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/global-affairs/"
     ],
-    "sitemap_lastmod": "2026-12-10T21:38:49.816Z",
+    "sitemap_lastmod": "2026-12-11T07:28:46.680Z",
     "title": "Investing in San Francisco",
     "published_at": "2026-12-10",
     "aliases": [],
     "feed_published_at": "2026-12-10",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-11T02:58:38+00:00",
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/investing-in-san-francisco-housing",
     "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
@@ -554830,7 +554831,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "last_checked_at": "2026-12-11T02:58:39+00:00",
+    "last_checked_at": "2026-12-11T12:08:00+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -554855,13 +554856,13 @@
       "https://openai.com/sitemap.xml/publication/",
       "https://openai.com/sitemap.xml/research/"
     ],
-    "sitemap_lastmod": "2026-12-11T02:55:54.074Z",
+    "sitemap_lastmod": "2026-12-11T10:35:35.207Z",
     "title": "Reconstructing molecular structures with AI",
     "published_at": "2026-12-10",
     "aliases": [],
     "feed_published_at": "2026-12-10",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-12-11T02:58:39+00:00",
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
@@ -554887,7 +554888,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "last_checked_at": "2026-12-11T02:58:41+00:00",
+    "last_checked_at": "2026-12-11T12:08:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -556543,5 +556544,185 @@
     "content_updated_at": "2026-12-11T02:58:39+00:00",
     "path": "articles/google/2026/1d90a99ba11b1bfd24c5",
     "classification_input_hash": "1f109fc7f41f29191398a9f09d3d7a2e431458adca11979e43afeb6bb3fd2085"
+  },
+  "3240bd57fb297d124806": {
+    "id": "3240bd57fb297d124806",
+    "source": "claude",
+    "publisher": "anthropic",
+    "status": "archived",
+    "first_seen_at": "2026-12-11T12:06:58+00:00",
+    "url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+    "discovered_via": [
+      "https://claude.com/sitemap.xml"
+    ],
+    "aliases": [],
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
+    "title": "Accept artifact invites with your existing Claude account",
+    "published_at": "2026-12-10",
+    "date_source": "visible_article_header",
+    "modified_at": null,
+    "canonical_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+    "description": "You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "content_hash": "36b2d44ae924f02c1f6c657ea0af23e66580e7441a4bcaf0bd0250f578d62e03",
+    "word_count": 67,
+    "extractor_version": 2,
+    "content_quality": "short_page",
+    "final_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+    "last_checked_at": "2026-12-11T12:08:01+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "pending_semantic_review",
+    "first_archived_at": "2026-12-11T12:08:01+00:00",
+    "content_updated_at": "2026-12-11T12:08:01+00:00",
+    "path": "articles/anthropic/2026/3240bd57fb297d124806"
+  },
+  "6db1c11f56c138763467": {
+    "id": "6db1c11f56c138763467",
+    "source": "claude",
+    "publisher": "anthropic",
+    "status": "archived",
+    "first_seen_at": "2026-12-11T12:06:58+00:00",
+    "url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
+    "discovered_via": [
+      "https://claude.com/sitemap.xml"
+    ],
+    "aliases": [],
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
+    "title": "Bringing QuickBooks Financial Platform into Claude",
+    "published_at": "2026-12-07",
+    "date_source": "visible_article_header",
+    "modified_at": null,
+    "canonical_url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
+    "description": "Switch to the new Intuit QuickBooks plugin to catch up on your books in Claude, since the older QuickBooks connector stops working in January 2027.",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "content_hash": "c05a53812fb293d033a679b240839ecc6d14e67151f476640ca9777a24d88bc6",
+    "word_count": 200,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
+    "last_checked_at": "2026-12-11T12:08:00+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "pending_semantic_review",
+    "first_archived_at": "2026-12-11T12:08:00+00:00",
+    "content_updated_at": "2026-12-11T12:08:00+00:00",
+    "path": "articles/anthropic/2026/6db1c11f56c138763467"
+  },
+  "394b1e65dd6d01080488": {
+    "id": "394b1e65dd6d01080488",
+    "source": "claude",
+    "publisher": "anthropic",
+    "status": "archived",
+    "first_seen_at": "2026-12-11T12:06:58+00:00",
+    "url": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster",
+    "discovered_via": [
+      "https://claude.com/sitemap.xml"
+    ],
+    "aliases": [],
+    "last_attempt_at": "2026-12-11T12:08:00+00:00",
+    "title": "Claude now saves files to SharePoint and OneDrive faster",
+    "published_at": "2026-12-02",
+    "date_source": "visible_article_header",
+    "modified_at": null,
+    "canonical_url": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster",
+    "description": "When Claude saves to SharePoint or OneDrive, the Claude app can now supply the file's contents instead of Claude typing them out, so saves finish sooner.",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "content_hash": "f8ba0be9996c5cbc1581b1212d9dd881c373042bcab1b7affb34c414c3199746",
+    "word_count": 63,
+    "extractor_version": 2,
+    "content_quality": "short_page",
+    "final_url": "https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster",
+    "last_checked_at": "2026-12-11T12:08:00+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "pending_semantic_review",
+    "first_archived_at": "2026-12-11T12:08:00+00:00",
+    "content_updated_at": "2026-12-11T12:08:00+00:00",
+    "path": "articles/anthropic/2026/394b1e65dd6d01080488"
+  },
+  "8fa46e4d48e95360b343": {
+    "id": "8fa46e4d48e95360b343",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "model_card",
+    "report_authority": "official_hub",
+    "format": "pdf",
+    "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card",
+    "description": null,
+    "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1",
+    "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf",
+    "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf",
+    "aliases": [
+      "https://deepmind.google/models/model-cards/gemini-transcribe-1",
+      "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf"
+    ],
+    "published_at": "2026-12-10",
+    "publication_label": "Updated 10 December 2026",
+    "date_source": "official_report",
+    "path": "articles/google/2026/8fa46e4d48e95360b343",
+    "content_hash": "6f6de33462f4220c7d3edba3cabeb4a33aa63e05d3aeee29869c5b6f2dbd8777",
+    "file_hash": "182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3",
+    "file_path": "files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf",
+    "pages": 8,
+    "extraction_quality": {
+      "pages": 8,
+      "low_text_pages": [
+        8
+      ]
+    },
+    "revisions": [
+      {
+        "file_hash": "182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3",
+        "content_hash": "6f6de33462f4220c7d3edba3cabeb4a33aa63e05d3aeee29869c5b6f2dbd8777",
+        "path": "files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf",
+        "archived_at": "2026-12-11T12:09:15+00:00"
+      }
+    ],
+    "word_count": 1148,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:05+00:00",
+    "first_archived_at": "2026-12-11T12:09:15+00:00",
+    "last_checked_at": "2026-12-11T12:09:15+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deepmind.google/models/model-cards/"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3",
+      "publisher": "google",
+      "authors": [
+        "google"
+      ],
+      "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T12:09:15+00:00"
+    },
+    "content_updated_at": "2026-12-11T12:09:15+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "pending_semantic_review",
+    "file_updated_at": "2026-12-11T12:09:15+00:00"
   }
 }

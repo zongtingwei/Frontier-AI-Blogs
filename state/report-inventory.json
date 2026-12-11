@@ -77,13 +77,14 @@
       "format": "pdf",
       "final_url": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
       "landing_url": "https://deploymentsafety.openai.com/chatgpt-images-2-6",
-      "file_hash": "eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c",
-      "content_hash": "3a06f8700be7c73d6cf465913ff96d40c0beb4f75eb0d799bb0da907c70475a2",
+      "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
+      "content_hash": "bb6149c2daca563c8938195bc9ccd6a080b6b292fcdad4916983c1d1ac98b99e",
       "pages": 9,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "ChatGPT Images 2.6 System Card"
     },
-    "last_checked_at": "2026-12-04T02:32:07+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -99,14 +100,14 @@
     "record_id": "908cdd2f363a7c16989b",
     "ownership": {
       "version": 1,
-      "file_hash": "eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c",
+      "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
       "evidence": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-11T12:09:07+00:00"
     },
     "discovered_by": [
       "openai"
@@ -6724,6 +6725,11 @@
         "article_id": "4e33c3e8216e3e5b8a48",
         "title": "Learning to play Minecraft with Video PreTraining",
         "label": "our paper(opens in a new window)"
+      },
+      {
+        "article_id": "4e33c3e8216e3e5b8a48",
+        "title": "Learning to play Minecraft with Video PreTraining",
+        "label": "our paper ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -7685,7 +7691,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:41+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -7729,7 +7735,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:41+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -10741,7 +10747,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:41+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -11088,7 +11094,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:41+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17147,7 +17153,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:41+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17831,7 +17837,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:41+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19417,7 +19423,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19596,7 +19602,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20163,7 +20169,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21098,7 +21104,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21277,7 +21283,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21315,7 +21321,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -21505,7 +21511,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -21544,7 +21550,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23455,9 +23461,10 @@
       "content_hash": "a2c30e3b009a0d46783a1babd93c0d3ab66db902b2bef86c982501393f6e9793",
       "pages": 69,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
     },
-    "last_checked_at": "2026-12-04T02:32:27+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -24509,7 +24516,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25940,7 +25947,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28359,7 +28366,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -28455,7 +28462,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -29186,7 +29193,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -30634,7 +30641,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -30747,9 +30754,10 @@
       "content_hash": "875c4dbdb9c8873598f0ee8ea1b1ff6b864f310f3215ca320fa1333d5f314b6d",
       "pages": 84,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "Diffuse AI Control on Fuzzy Tasks"
     },
-    "last_checked_at": "2026-12-04T02:32:09+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -32274,7 +32282,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33669,7 +33677,8 @@
     "status": "archived",
     "discovered_via": [
       "https://openai.com/index/new-and-improved-embedding-model",
-      "https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training"
+      "https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training",
+      "https://openai.com/index/introducing-text-and-code-embeddings"
     ],
     "contexts": [
       {
@@ -33686,6 +33695,11 @@
         "article_id": "aa0466963d7a78244dec",
         "title": "New and improved embedding model",
         "label": "old embeddings ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "ee502169554502dd95e8",
+        "title": "Introducing text and code embeddings",
+        "label": "Read paper (opens in a new window)"
       }
     ],
     "fetched": {
@@ -39520,7 +39534,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -40495,7 +40509,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -46367,9 +46381,10 @@
       "content_hash": "a2c30e3b009a0d46783a1babd93c0d3ab66db902b2bef86c982501393f6e9793",
       "pages": 69,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
     },
-    "last_checked_at": "2026-12-04T02:32:28+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -47722,7 +47737,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:06+00:00",
     "discovered_by": [
       "anthropic"
     ]
@@ -48844,7 +48859,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:33+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -52515,7 +52530,7 @@
       "ocr_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -53779,7 +53794,8 @@
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://qwen.ai/blog?id=qwen-agentworld"
+      "https://qwen.ai/blog?id=qwen-agentworld",
+      "https://github.com/QwenLM/Qwen-AgentWorld/blob/main/README.md"
     ],
     "contexts": [
       {
@@ -55457,7 +55473,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55505,7 +55521,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "discovered_by": [
       "google"
     ]
@@ -61163,7 +61179,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62632,7 +62648,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62724,7 +62740,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62967,7 +62983,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -63412,7 +63428,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -65848,7 +65864,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -68658,7 +68674,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "discovered_by": [
       "google"
     ]
@@ -68681,7 +68697,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -68720,7 +68736,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -69426,7 +69442,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70373,7 +70389,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70877,7 +70893,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70916,7 +70932,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -70955,7 +70971,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71000,7 +71016,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71044,7 +71060,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71089,7 +71105,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -71662,7 +71678,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -71711,7 +71727,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "discovered_by": [
       "google"
     ]
@@ -72434,7 +72450,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -72638,7 +72654,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -73987,7 +74003,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74598,7 +74614,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -74900,7 +74916,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:07+00:00",
     "discovered_by": [
       "google"
     ]
@@ -74984,9 +75000,10 @@
       "content_hash": "4d7e2bf1889fdb8cab6128f6a26f3993f463e28ab4f370330097ee83857e75b5",
       "pages": 41,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": "Planetary Geospatial Foundation Models: A New Paradigm for Global Public Health"
     },
-    "last_checked_at": "2026-12-04T02:32:13+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -75292,7 +75309,8 @@
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://qwenlm.github.io/blog/qwen3guard"
+      "https://qwenlm.github.io/blog/qwen3guard",
+      "https://github.com/QwenLM/Qwen3Guard/blob/main/README.md"
     ],
     "contexts": [
       {
@@ -75433,7 +75451,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -75620,7 +75638,8 @@
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "status": "excluded",
     "discovered_via": [
-      "https://qwenlm.github.io/blog/qwen"
+      "https://qwenlm.github.io/blog/qwen",
+      "https://github.com/QwenLM/Qwen/blob/main/README.md"
     ],
     "contexts": [
       {
@@ -75909,7 +75928,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76001,7 +76020,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:42+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -76105,7 +76124,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -76471,7 +76490,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -76920,7 +76939,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Hydrogen Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:30+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -77540,7 +77559,8 @@
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "status": "archived",
     "discovered_via": [
-      "https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training"
+      "https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training",
+      "https://github.com/ByteDance-Seed/VeOmni/blob/main/README.md"
     ],
     "contexts": [
       {
@@ -79096,7 +79116,7 @@
       "ocr_pages": [],
       "pdf_title": "OpenAI CSAM Image Classifier Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:33+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79220,7 +79240,7 @@
       "ocr_pages": [],
       "pdf_title": "GPT-6.2 Astra and Sol system card"
     },
-    "last_checked_at": "2026-12-10T07:51:36+00:00",
+    "last_checked_at": "2026-12-11T12:09:13+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79266,7 +79286,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:08+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -79482,7 +79502,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-11T12:09:09+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79538,7 +79558,7 @@
       "ocr_pages": [],
       "pdf_title": "Genie 4 Model Card "
     },
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-11T12:09:11+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79714,7 +79734,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Neon Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:35+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -79962,7 +79982,7 @@
       "ocr_pages": [],
       "pdf_title": "GPT-6.2 in ChatGPT System Card"
     },
-    "last_checked_at": "2026-12-10T07:51:40+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -81825,7 +81845,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82495,7 +82515,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82644,7 +82664,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -82951,7 +82971,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -83258,7 +83278,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:10+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -83312,7 +83332,7 @@
       "ocr_pages": [],
       "pdf_title": "Discovering formally verified quantum programs with AI"
     },
-    "last_checked_at": "2026-12-10T07:51:36+00:00",
+    "last_checked_at": "2026-12-11T12:09:11+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83483,7 +83503,7 @@
         "label": "Read the paper (opens in a new window)"
       }
     ],
-    "last_error": null,
+    "last_error": "ValueError: PDF text extraction incomplete; OCR or source review required",
     "discovered_by": [
       "openai"
     ],
@@ -83660,7 +83680,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:45+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83725,7 +83745,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:40+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83790,7 +83810,7 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:37+00:00",
+    "last_checked_at": "2026-12-11T12:09:12+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83914,13 +83934,13 @@
       "final_url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
       "landing_url": null,
       "file_hash": "2f2e085527f7a0a925aa0cc0222b9aecd1cfa3628cf0afda2b332fe3b2c801ff",
-      "content_hash": "cca950071dea36e32d02d64a650c7e59103e6beff32cee92180b1b9be54589e2",
+      "content_hash": "e9c7af0fc18482cfca26cb56d5d3cc9f71bf94bdbde47aac64b2095c07a7d89c",
       "pages": 92,
       "low_text_pages": [],
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T07:51:49+00:00",
+    "last_checked_at": "2026-12-11T12:09:15+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -83984,7 +84004,7 @@
       "ocr_pages": [],
       "pdf_title": "Expanding Dots to ChatGPT Plus System Card"
     },
-    "last_checked_at": "2026-12-10T07:51:41+00:00",
+    "last_checked_at": "2026-12-11T12:09:13+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84039,7 +84059,7 @@
       "ocr_pages": [],
       "pdf_title": "Gemini 4 Audio Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:39+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -84827,9 +84847,10 @@
       "content_hash": "89c44251433246c2260402a1a29b5313f9d806ae33974367299502c9ed1d0718",
       "pages": 63,
       "low_text_pages": [],
+      "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-04T02:32:55+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -85753,7 +85774,7 @@
       "ocr_pages": [],
       "pdf_title": "Nano Banana 3 Model Card"
     },
-    "last_checked_at": "2026-12-10T07:51:46+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -85929,7 +85950,7 @@
       "ocr_pages": [],
       "pdf_title": "Inference Water and Energy Use"
     },
-    "last_checked_at": "2026-12-10T07:51:51+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86047,7 +86068,7 @@
       "ocr_pages": [],
       "pdf_title": "Appendix: The political economy of multi-agent governance"
     },
-    "last_checked_at": "2026-12-10T07:52:01+00:00",
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -86235,7 +86256,967 @@
       "ocr_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-12-10T11:22:43+00:00",
+    "last_checked_at": "2026-12-11T12:09:15+00:00",
+    "last_error": null
+  },
+  "8fa46e4d48e95360b343": {
+    "id": "8fa46e4d48e95360b343",
+    "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1",
+    "publisher": "google",
+    "first_seen_at": "2026-12-11T12:09:05+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deepmind.google/models/model-cards/"
+    ],
+    "discovered_by": [
+      "google"
+    ],
+    "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card",
+    "publication_label": "Updated 10 December 2026",
+    "report_kind": "model_card",
+    "trusted_report": true,
+    "ownership": {
+      "version": 1,
+      "file_hash": "182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3",
+      "publisher": "google",
+      "authors": [
+        "google"
+      ],
+      "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T12:09:15+00:00"
+    },
+    "fetched": {
+      "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card",
+      "published_at": "2026-12-10",
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf",
+      "landing_url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+      "file_hash": "182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3",
+      "content_hash": "6f6de33462f4220c7d3edba3cabeb4a33aa63e05d3aeee29869c5b6f2dbd8777",
+      "pages": 8,
+      "low_text_pages": [
+        8
+      ],
+      "ocr_pages": [],
+      "pdf_title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model card"
+    },
+    "last_checked_at": "2026-12-11T12:09:15+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "model_card",
+      "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card",
+      "published_at": "2026-12-10",
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://deepmind.google/models/model-cards/",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "8fa46e4d48e95360b343"
+  },
+  "2e567d4b0639f58cee86": {
+    "id": "2e567d4b0639f58cee86",
+    "url": "https://cdn.openai.com/pdf/expert-council-on-well-being-and-ai-first-year-report.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-11T12:09:05+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/expert-council-on-well-being-and-ai"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "ef12d7074e94053cd242",
+        "title": "Expert Council on Well-Being and AI",
+        "label": "Read the first-year report (PDF) ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/expert-council-on-well-being-and-ai-first-year-report.pdf",
+      "landing_url": null,
+      "file_hash": "e45f2943b3546f9f798ff74cbbe88b52549a45421fa26e0314797d3d6266081c",
+      "content_hash": "9bb42cd1b986be6a5c3a33e67ea1b504aaea8d5d0c18467b4d4515dd0ad85d34",
+      "pages": 3,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "What We’re Learning from OpenAI’s Expert Council on Well-Being and AI a Year In"
+    },
+    "last_checked_at": "2026-12-11T12:09:14+00:00",
+    "last_error": null
+  },
+  "50899fd57abfc4e9d18f": {
+    "id": "50899fd57abfc4e9d18f",
+    "url": "https://arxiv.org/pdf/1909.07528",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-11T12:09:05+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/emergent-tool-use"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "bb4559fb85eefb33bf8c",
+        "title": "Emergent tool use from multi-agent interaction",
+        "label": "Read paper (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/1909.07528",
+      "landing_url": null,
+      "file_hash": "7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e",
+      "content_hash": "2c2c33e048a8089708653b215522cb091a69f2599786d6226e1c316f6af2e90a",
+      "pages": 28,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:15+00:00",
+    "last_error": null
+  },
+  "99536e0299a0ffd764fb": {
+    "id": "99536e0299a0ffd764fb",
+    "url": "https://digitallibrary.un.org/nanna/record/1301903/files/A_72_170-EN.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/honoring-human-rights-defenders"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "cf030aa2cfc262793e89",
+        "title": "Honoring human rights defenders",
+        "label": "Human rights defenders ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://digitallibrary.un.org/nanna/record/1301903/files/A_72_170-EN.pdf",
+      "landing_url": null,
+      "file_hash": "926cf20e1cc803985bcb8cff9407c27471f95a74862d3ea9d87a33bfa897229d",
+      "content_hash": "3812206a6f7c72a7cdf590db32b06c12341189c01c59e2b73a22c605787bd29e",
+      "pages": 22,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:16+00:00",
+    "last_error": null
+  },
+  "4f1e76d04dfc68cdcb7b": {
+    "id": "4f1e76d04dfc68cdcb7b",
+    "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    ],
+    "discovered_by": [
+      "openai"
+    ],
+    "contexts": [
+      {
+        "article_id": "4009cd96dd7293702503",
+        "title": "Reconstructing molecular structures with AI",
+        "label": "Read the preprint (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+      "landing_url": null,
+      "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+      "content_hash": "cdb81811601b9864dfdba1c9f7f41afe8dbe938cfdeab82a88e800bdb7daeb0a",
+      "pages": 43,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "CryoAnalysisBench"
+    },
+    "last_checked_at": "2026-12-11T12:09:20+00:00",
+    "last_error": null
+  },
+  "ce104c167692f209a0d3": {
+    "id": "ce104c167692f209a0d3",
+    "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "publisher": "google",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+    ],
+    "discovered_by": [
+      "google"
+    ],
+    "contexts": [
+      {
+        "article_id": "f3b98ebd5cc3efb04e7a",
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "label": "Read the paper"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "landing_url": null,
+      "file_hash": "4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab",
+      "content_hash": "63e22df5fd39767a797b32f125d28b5064c62c7051a504b740ca5a8c6008e318",
+      "pages": 28,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Structure-based prediction of kinase signalling across evolution"
+    },
+    "last_checked_at": "2026-12-11T12:09:15+00:00",
+    "last_error": null
+  },
+  "17c46316335ba6d3166a": {
+    "id": "17c46316335ba6d3166a",
+    "url": "https://arxiv.org/pdf/2506.10941",
+    "publisher": "bytedance",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/VINCIE/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "bytedance"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2506.10941",
+      "landing_url": null,
+      "file_hash": "ad7a382e905151b286cf0aadd15b20282c17ff9259941bd706384514c19eaa39",
+      "content_hash": "8f0324c66e1dccd21f15d8cfe7290facc13778bc5466a70efdcf891eaa615cf4",
+      "pages": 46,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "VINCIE: Unlocking In-context Image Editing from Video"
+    },
+    "last_checked_at": "2026-12-11T12:09:22+00:00",
+    "last_error": null
+  },
+  "cbf3bc00ed3069198ff6": {
+    "id": "cbf3bc00ed3069198ff6",
+    "url": "https://arxiv.org/pdf/2507.13618",
+    "publisher": "bytedance",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Seed-X-7B/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "bytedance"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2507.13618",
+      "landing_url": null,
+      "file_hash": "d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181",
+      "content_hash": "7aa51694eedfbb43639e063d5521f6e39ad32c41e9e2ac4f3de0b513315c5fa6",
+      "pages": 23,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Seed-X: Building Strong Multilingual Translation LLM with 7B Parameters"
+    },
+    "last_checked_at": "2026-12-11T12:09:16+00:00",
+    "last_error": null
+  },
+  "df3a2fb63c3e425bcc87": {
+    "id": "df3a2fb63c3e425bcc87",
+    "url": "https://arxiv.org/pdf/2509.02544",
+    "publisher": "bytedance",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/VeOmni/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "bytedance"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2509.02544",
+      "landing_url": null,
+      "file_hash": "6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603",
+      "content_hash": "ae1dc61d64c3aacb84861e1439696dc6959c465b615f37e827e180186bbc9501",
+      "pages": 30,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning"
+    },
+    "last_checked_at": "2026-12-11T12:09:16+00:00",
+    "last_error": null
+  },
+  "37a55b3351fb3fdf9f5a": {
+    "id": "37a55b3351fb3fdf9f5a",
+    "url": "https://arxiv.org/pdf/2607.05155",
+    "publisher": "bytedance",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/EdgeBench/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "bytedance"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2607.05155",
+      "landing_url": null,
+      "file_hash": "cd210b1d5409b77b397e1866146a9acafc6b505acabcee1fb4c034ffdbf5db54",
+      "content_hash": "98443c530b1c814f469e266b9c05ac8fd73f4bef711601cd4df660727996cbb8",
+      "pages": 79,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments"
+    },
+    "last_checked_at": "2026-12-11T12:09:16+00:00",
+    "last_error": null
+  },
+  "c8b39c10a43f4cc27f0c": {
+    "id": "c8b39c10a43f4cc27f0c",
+    "url": "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/Seed-Coder.pdf",
+    "publisher": "bytedance",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/README.md"
+    ],
+    "discovered_by": [
+      "bytedance"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Coder/master/Seed-Coder.pdf",
+      "landing_url": null,
+      "file_hash": "42dbb8935efd3023a3968871556adedac75379bdb7198aa3feb3863d1f006299",
+      "content_hash": "498d4194bb0e7d601952a8b7d1e7ef7ea5711fe8f70e318bf52f448a8385c182",
+      "pages": 46,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:17+00:00",
+    "last_error": null
+  },
+  "27e9c2e640bd6d1e8314": {
+    "id": "27e9c2e640bd6d1e8314",
+    "url": "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/seed-thinking-v1.5.pdf",
+    "publisher": "bytedance",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "bytedance"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf",
+      "landing_url": null,
+      "file_hash": "45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd",
+      "content_hash": "29938b87820b29ab6247977913fcca0c5405b5b123a00768f363a2129e3bc49a",
+      "pages": 19,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:17+00:00",
+    "last_error": null
+  },
+  "cf0a0d8b78f5695a36a4": {
+    "id": "cf0a0d8b78f5695a36a4",
+    "url": "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/Seed1.5-VL-Technical-Report.pdf",
+    "publisher": "bytedance",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "bytedance"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed1.5-VL/main/Seed1.5-VL-Technical-Report.pdf",
+      "landing_url": null,
+      "file_hash": "275f416ee61c9012e135021ddd691bcf4a92f528000a55017874dbc475ed02a5",
+      "content_hash": "6288faa856bb10527e7d8efc78bec5dfdaf2b9a9a8986c73f6dcb5910ec1fba5",
+      "pages": 77,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:19+00:00",
+    "last_error": null
+  },
+  "b5d73f91c4757f622996": {
+    "id": "b5d73f91c4757f622996",
+    "url": "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/Stable_DiffCoder.pdf",
+    "publisher": "bytedance",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/README.md"
+    ],
+    "discovered_by": [
+      "bytedance"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf",
+      "landing_url": null,
+      "file_hash": "bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770",
+      "content_hash": "304a1f1cf4e6a5d7b6a632f3e13cc68a7d9cf0142844a9f19c4a2d7a8f65e3c6",
+      "pages": 22,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:17+00:00",
+    "last_error": null
+  },
+  "7a171ab94f95cbf96657": {
+    "id": "7a171ab94f95cbf96657",
+    "url": "https://arxiv.org/pdf/2502.13923",
+    "publisher": "qwen",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen3-VL/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "qwen"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2502.13923",
+      "landing_url": null,
+      "file_hash": "399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5",
+      "content_hash": "9f5a8e6cca580cbfe7edcfd2a86fbaebcd0b9a7138f52377dd290826d1da8c81",
+      "pages": 23,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:17+00:00",
+    "last_error": null
+  },
+  "7aca3d600e3a8bd1e6e2": {
+    "id": "7aca3d600e3a8bd1e6e2",
+    "url": "https://arxiv.org/pdf/2508.02324",
+    "publisher": "qwen",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen-Image/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "qwen"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2508.02324",
+      "landing_url": null,
+      "file_hash": "16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf",
+      "content_hash": "20ed6d67b6f1861dad06b708c23e71c7cc0ea4b5b16d4a5b84c8725eed1d8eb5",
+      "pages": 46,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Qwen-Image Technical Report"
+    },
+    "last_checked_at": "2026-12-11T12:09:20+00:00",
+    "last_error": null
+  },
+  "4f8ac050c532aeab7fda": {
+    "id": "4f8ac050c532aeab7fda",
+    "url": "https://arxiv.org/pdf/2509.17765",
+    "publisher": "qwen",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "qwen"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2509.17765",
+      "landing_url": null,
+      "file_hash": "4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928",
+      "content_hash": "ded6b4f201559ec037911cc0590741fed0e0508f3aae2074584de41d33e20de9",
+      "pages": 25,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Qwen3-Omni Technical Report"
+    },
+    "last_checked_at": "2026-12-11T12:09:18+00:00",
+    "last_error": null
+  },
+  "e406883ab1442733f548": {
+    "id": "e406883ab1442733f548",
+    "url": "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/assets/qwen3vlembedding_technical_report.pdf",
+    "publisher": "qwen",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "qwen"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf",
+      "landing_url": null,
+      "file_hash": "6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e",
+      "content_hash": "1b201293d01cd177155d67792457a93afbf07e7f88c5f2de945193e8ea9eaaa9",
+      "pages": 23,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:18+00:00",
+    "last_error": null
+  },
+  "16cf1751e404a6fbc8ad": {
+    "id": "16cf1751e404a6fbc8ad",
+    "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/QWEN_TECHNICAL_REPORT.pdf",
+    "publisher": "qwen",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "qwen"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/QWEN_TECHNICAL_REPORT.pdf",
+      "landing_url": null,
+      "file_hash": "8941f17de0809c81648126798483d8b79648986a044690d14f8573f0a1969c1f",
+      "content_hash": "5c67292a1e06cbc1e1dfb8e284abf11adef8f49248532998903d272b8f25d52a",
+      "pages": 59,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:23+00:00",
+    "last_error": null
+  },
+  "a82705d32c605f940a4f": {
+    "id": "a82705d32c605f940a4f",
+    "url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+      "landing_url": null,
+      "file_hash": "1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d",
+      "content_hash": "39fad07b9689ebf4bc9b2081eeb5afe71513a6695d9afaea21393657b64b250e",
+      "pages": 20,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:21+00:00",
+    "last_error": null
+  },
+  "b57eb5cf39732f43fa01": {
+    "id": "b57eb5cf39732f43fa01",
+    "url": "https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf",
+      "landing_url": null,
+      "file_hash": "fdaa4e7bdfb96c32f0fd4d849ba4fd233e592e0435255788ea953ec6b00d5929",
+      "content_hash": "722cb6034f501fba9b01b954b6d42bfb46e11b467cff2a3b4f87af4da5a14163",
+      "pages": 19,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:21+00:00",
+    "last_error": null
+  },
+  "c66424114f15e0206d73": {
+    "id": "c66424114f15e0206d73",
+    "url": "https://arxiv.org/pdf/2506.15442",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2506.15442",
+      "landing_url": null,
+      "file_hash": "f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93",
+      "content_hash": "94737293ab2c16860f8ee7bce80a1cc5f0df9ea88f16f78cbede9a387ad07079",
+      "pages": 14,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material"
+    },
+    "last_checked_at": "2026-12-11T12:09:23+00:00",
+    "last_error": null
+  },
+  "1c6c208e77e87fa6a954": {
+    "id": "1c6c208e77e87fa6a954",
+    "url": "https://arxiv.org/pdf/2507.21809",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2507.21809",
+      "landing_url": null,
+      "file_hash": "f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9",
+      "content_hash": "b80819a3793fd342cfbeb8e1e2b94260ad1df1cc35318a6acc0231f44e38ab1a",
+      "pages": 22,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels"
+    },
+    "last_checked_at": "2026-12-11T12:09:22+00:00",
+    "last_error": null
+  },
+  "69e1497843e097065ce7": {
+    "id": "69e1497843e097065ce7",
+    "url": "https://arxiv.org/pdf/2509.23951",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2509.23951",
+      "landing_url": null,
+      "file_hash": "76bff23c08cfa4b86beb19ae89b9d81bb57590915c41744111194b79c506e4d8",
+      "content_hash": "a4336c854cffc2bdcbd52c45dd4e43e596c582f9e55536b30ee748d8afeee1e6",
+      "pages": 17,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "HunyuanImage 3.0 Technical Report"
+    },
+    "last_checked_at": "2026-12-11T12:09:23+00:00",
+    "last_error": null
+  },
+  "5621652fa3b8c3c8a4da": {
+    "id": "5621652fa3b8c3c8a4da",
+    "url": "https://arxiv.org/pdf/2610.22196",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hy-Memory/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2610.22196",
+      "landing_url": null,
+      "file_hash": "ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23",
+      "content_hash": "c45c5f276267beaa080a933c1adfc485804a2168a459bdc066a5e570d3174d72",
+      "pages": 15,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing"
+    },
+    "last_checked_at": "2026-12-11T12:09:21+00:00",
+    "last_error": null
+  },
+  "a9b0164f5709f7e7a846": {
+    "id": "a9b0164f5709f7e7a846",
+    "url": "https://arxiv.org/pdf/2612.13810",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2612.13810",
+      "landing_url": null,
+      "file_hash": "aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851",
+      "content_hash": "0af8524da2f96c7886c9d370aa95412554c9d1de63a377a32fc719923c78653f",
+      "pages": 37,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations"
+    },
+    "last_checked_at": "2026-12-11T12:09:23+00:00",
+    "last_error": null
+  },
+  "cfda011a9dee24c11c64": {
+    "id": "cfda011a9dee24c11c64",
+    "url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://hy.tencent.ai/Hy4_system_card.pdf"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+      "landing_url": null,
+      "file_hash": "5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664",
+      "content_hash": "88abd35572fc19f45dfa011e0d28a18ef4e217abc834c582ee78e11196385f06",
+      "pages": 82,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:24+00:00",
+    "last_error": null
+  },
+  "7c84c91b189d41d6a874": {
+    "id": "7c84c91b189d41d6a874",
+    "url": "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/hy_embodied_vlm_1_0_tech_report.pdf",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf",
+      "landing_url": null,
+      "file_hash": "ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b",
+      "content_hash": "608de70d77e8702a18d6626be1cd6a93706eaf3cb5b65180961ba95b6162c65d",
+      "pages": 50,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:24+00:00",
+    "last_error": null
+  },
+  "d7391a913dca44a4eaa1": {
+    "id": "d7391a913dca44a4eaa1",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-A13B/blob/main/report/Hunyuan_A13B_Technical_Report.pdf",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/ArtifactsBenchmark/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/report/Hunyuan_A13B_Technical_Report.pdf",
+      "landing_url": null,
+      "file_hash": "fb65faa6ead1de01ee59c9cdc1545dc04c3057f0ffcb32fdc10844b0fc02fac0",
+      "content_hash": "80bd74c165b77b20d49ee0b8c1055d85959de08064cf6827af5bd97a36f71e81",
+      "pages": 14,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:23+00:00",
+    "last_error": null
+  },
+  "4725b012f8bbb8e55340": {
+    "id": "4725b012f8bbb8e55340",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/Hunyuan-Turbos_Report.pdf",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+      "landing_url": null,
+      "file_hash": "2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3",
+      "content_hash": "e7918c3fc6360361c8c4639a12aaa3a913b951d38ed6391d39e6820b86b2cc2c",
+      "pages": 26,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:24+00:00",
+    "last_error": null
+  },
+  "d012e4bd88959838c4e4": {
+    "id": "d012e4bd88959838c4e4",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/Hunyuan-Turbos_Report.pdf",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS3/main/Hunyuan-Turbos_Report.pdf",
+      "landing_url": null,
+      "file_hash": "3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d",
+      "content_hash": "bc5925292c1ad237814e58b55082449a09a8f6cee448d9e70651b9820f307f0d",
+      "pages": 25,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:24+00:00",
+    "last_error": null
+  },
+  "d936d4bc66f1e1a03ade": {
+    "id": "d936d4bc66f1e1a03ade",
+    "url": "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/Hy_Nomas_Tech_Report.pdf",
+    "publisher": "tencent",
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/README.md"
+    ],
+    "discovered_by": [
+      "tencent"
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf",
+      "landing_url": null,
+      "file_hash": "6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4",
+      "content_hash": "99578384b85ef8491eb77c2ddec07db276e48c67b280fbc1e652448f271aac09",
+      "pages": 39,
+      "low_text_pages": [],
+      "ocr_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-12-11T12:09:24+00:00",
     "last_error": null
   }
 }

@@ -1,0 +1,66 @@
+{
+  "id": "8fa46e4d48e95360b343",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-transcribe-1",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf"
+  ],
+  "published_at": "2026-12-10",
+  "publication_label": "Updated 10 December 2026",
+  "date_source": "official_report",
+  "path": "articles/google/2026/8fa46e4d48e95360b343",
+  "content_hash": "6f6de33462f4220c7d3edba3cabeb4a33aa63e05d3aeee29869c5b6f2dbd8777",
+  "file_hash": "182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3",
+  "file_path": "files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": [
+      8
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3",
+      "content_hash": "6f6de33462f4220c7d3edba3cabeb4a33aa63e05d3aeee29869c5b6f2dbd8777",
+      "path": "files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf",
+      "archived_at": "2026-12-11T12:09:15+00:00"
+    }
+  ],
+  "word_count": 1148,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:05+00:00",
+  "first_archived_at": "2026-12-11T12:09:15+00:00",
+  "last_checked_at": "2026-12-11T12:09:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T12:09:15+00:00"
+  },
+  "content_updated_at": "2026-12-11T12:09:15+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-12-11T12:09:15+00:00"
+}

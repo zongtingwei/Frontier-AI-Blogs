@@ -28,6 +28,13 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 0
+## Revised blog posts · 1
 
-No blog posts.
+<details>
+<summary><strong>2026-12</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [These organizations are applying AI to climate and nature solutions](../../../../articles/google/2026/33b81cd4895a6a78e3f4/original.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) | — |
+
+</details>

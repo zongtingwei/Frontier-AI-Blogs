@@ -6,7 +6,7 @@ Source: https://blog.google/innovation-and-ai/models-and-research/google-deepmin
 
 ![A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign "Google Singapore"](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Climate_Nature_hero.width-200.format-webp.webp) 
 
-Over the past 12 weeks, 16 startups, nonprofits, and research teams across Asia-Pacific have put frontier AI to work on urgent climate, agriculture, and conservation challenges. Today at Demo Day in Singapore, which is [streaming live online](https://rsvp.withgoogle.com/events/google-deepmind-accelerator-demo-day), they’re sharing the results.
+Over the past 12 weeks, 16 startups, nonprofits, and research teams across Asia-Pacific have put frontier AI to work on urgent climate, agriculture, and conservation challenges. Today at Demo Day in Singapore, which is [streaming live online](https://goo.gle/GDMA2026-DD-live), they’re sharing the results.
 
 Through our inaugural [Google DeepMind Accelerator: AI for the Planet](https://g.co/accelerator/gdm-planet), these teams paired hands-on mentorship from Google DeepMind researchers with our latest models — including [AlphaFold](https://alphafold.ebi.ac.uk/), [AlphaEarth Foundations](https://ai.google/earth-ai/), [WeatherNext 3](https://deepmind.google/science/weathernext/), [AnthroKrishi](https://deepmind.google/science/agricultural-understanding/), [Perch](https://research.google/pubs/perch-20-the-bittern-lesson-for-bioacoustics/), and Gemini. Today, all of these organizations already have solutions running live in field testing or production. Here’s a closer look at how six of them are putting these tools to work — and the results they’ve seen so far.
 
