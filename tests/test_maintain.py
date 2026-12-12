@@ -1,0 +1,108 @@
+from datetime import datetime, timezone
+from types import SimpleNamespace
+
+import pytest
+
+from archive import daily, maintain as job, model_reports as reports, pages_sync, report_repositories
+from archive.pipeline import write_json, now
+
+
+def test_yesterday_is_not_a_daily_scan(tmp_path):
+    write_json(tmp_path / 'reports/latest-run.json', {'finished_at': '2026-12-11T15:55:00+00:00'})
+    assert daily.stale_archive(tmp_path, datetime(2026, 12, 11, 16, 5, tzinfo=timezone.utc))
+
+
+def test_require_all_six_current_report_sources(tmp_path):
+    summary = dict(finished_at=now(), pending=0, pending_ids=[], source_errors=0)
+    write_json(tmp_path / 'reports/model-report-sync.json', summary)
+    saved = dict(scope='all', report_pending=0, report_source_errors=0)
+    sources = {name: dict(checked_at=now(), discovered=1, errors=[]) for name in job.REPORTS}
+    path = tmp_path / 'state/report-sources.json'
+    write_json(path, sources)
+    assert job.reports_ready(tmp_path, saved)
+    sources['tencent']['errors'].append('timeout')
+    write_json(path, sources)
+    assert not job.reports_ready(tmp_path, saved)
+    sources.pop('tencent')
+    write_json(path, sources)
+    assert not job.reports_ready(tmp_path, saved)
+
+
+def test_repository_links_ignore_comments_foreign_hosts_and_correct_hy4():
+    md = ('<!-- [Report](https://hy.tencent.ai/Hy4_system_card.pdf) -->'
+          '[Model card](https://other.test/model.pdf) [System card](https://hy.tencent.ai/Hy4_system_card.pdf)')
+    assert list(report_repositories.links(md, 'https://github.com/', {'cdn-front.hy.tencent.ai'})) == [
+        'https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf']
+
+
+def test_unchanged_ocr_only_when_file_and_text_match(tmp_path, monkeypatch):
+    content = b'%PDF-test'
+    url = 'https://example.org/report.pdf'
+    response = SimpleNamespace(url=url, content=content)
+    monkeypatch.setattr(reports, 'request', lambda url: response)
+    previous = dict(file_hash=reports.sha(content), content_hash=reports.sha('text'), ocr_pages=[2], format='pdf')
+    entry = dict(id='id', record_id='id', status='archived', url=url, fetched=previous)
+    write_json(tmp_path / 'state/catalog.json', {'id':dict(previous, path='article')})
+    folder = tmp_path / 'article'
+    folder.mkdir()
+    (folder / 'original.md').write_text('header\n\ntitle\n\ntext\n')
+    monkeypatch.setattr(reports, 'extract_pdf', lambda data: ('changed', {}))
+    assert reports.fetch(entry, tmp_path, force=True)['content_hash'] == previous['content_hash']
+    response.content += b'2'
+    assert reports.fetch(entry, tmp_path, force=True)['content_hash'] == reports.sha('changed')
+    response.content = content
+    (folder / 'original.md').write_text('header\n\ntitle\n\nwrong')
+    assert reports.fetch(entry, tmp_path, force=True)['content_hash'] == reports.sha('changed')
+
+
+def test_recent_error_must_retry_even_if_reviewed(tmp_path, monkeypatch):
+    entry = dict(id='x', url='https://example.com/test.pdf', status='excluded', fetched={'file_hash':'x'},
+                 scope=dict(reviewed=True, scope_version=reports.SCOPE_VERSION), last_checked_at=now(), last_error='timeout')
+    write_json(tmp_path / 'state/report-inventory.json', {'x':entry})
+    calls = []
+    def fetch(entry, root, force):
+        calls.append(force)
+        return entry['fetched']
+    monkeypatch.setattr(reports, 'fetch', fetch)
+    monkeypatch.setattr(reports, 'render', lambda *args: None)
+    entry['scope'].update(include=False, reason='out of scope')
+    write_json(tmp_path / 'state/report-inventory.json', {'x':entry})
+    result = reports.sync(root=tmp_path, discover_sources=False, inventory_only=True)
+    assert calls == [True] and result['pending'] == 0
+
+
+def test_recover_failures_then_skip_completed_day(tmp_path, monkeypatch):
+    args = SimpleNamespace(verify_only=False, confirm_browser=None)
+    calls = []
+    path = tmp_path / 'status.json'
+    def stage(args, blogs):
+        calls.append('blog' if blogs else 'report')
+        if calls.count('report') == 1:
+            write_json(path, {'status':'failed'})
+            raise TimeoutError
+        value = dict(commit='archive', status='success', worktree=str(tmp_path), articles=7, scope='blogs' if blogs else 'all')
+        write_json(path, value)
+        return value
+    def release(saved, runtime, final):
+        calls.append('final' if final else 'preview')
+        if not final or calls.count('final') == 1:
+            raise TimeoutError
+        return dict(site_verified=True, site_count=7, site_revision='rev', site_deployment_commit='pages')
+    monkeypatch.setattr(job, 'up_to_date', lambda rt, state, **kwargs: state.get('status') == 'success')
+    monkeypatch.setattr(job, 'blogs_ready', lambda work: True)
+    monkeypatch.setattr(job, 'reports_ready', lambda work, state: state['scope'] == 'all')
+    monkeypatch.setattr(daily, 'git', lambda *a: SimpleNamespace(stdout='pages'))
+    monkeypatch.setattr(job, 'stage', stage)
+    monkeypatch.setattr(pages_sync, 'sync', release)
+    for _ in range(2):
+        with pytest.raises(TimeoutError):
+            job.cycle(tmp_path, args)
+    assert job.cycle(tmp_path, args)['status'] == 'check_browser'
+    args.confirm_browser = 'old'
+    with pytest.raises(ValueError):
+        job.cycle(tmp_path, args)
+    args.confirm_browser = 'rev'
+    assert job.cycle(tmp_path, args)['status'] == 'complete'
+    args.confirm_browser = None
+    assert job.cycle(tmp_path, args)['status'] == 'complete'
+    assert calls == ['blog','preview','report','report','final','final']

@@ -42,13 +42,16 @@ def stale_archive(root, at=None):
     at = at or datetime.now(timezone.utc)
     result = read_json(root / 'reports/latest-run.json', {})
     try:
-        return (result.get('status') == 'partial' or result.get('full_scan') is False or
-                at - datetime.fromisoformat(result['finished_at']) > timedelta(hours=18))
+        finished = datetime.fromisoformat(result['finished_at'])
+        zone = ZoneInfo('Asia/Shanghai')
+        return (result.get('status', 'success') != 'success' or result.get('full_scan') is False
+                or finished.astimezone(zone).date() != at.astimezone(zone).date()
+                or at - finished > timedelta(hours=18))
     except (KeyError, TypeError, ValueError):
         return True
 
 
-def restore_completed(previous, work):
+def restore_completed(previous, work, *, copy_cache=True):
     """Reuse results only when their source versions still match the new main."""
     if not previous or not previous.is_dir():
         return
@@ -74,8 +77,10 @@ def restore_completed(previous, work):
                     shutil.copy2(source / 'summary.en.md', target / 'summary.en.md')
         except (OSError, ValueError, KeyError, yaml.YAMLError):
             continue
+    if not copy_cache:
+        return
     # Preserve unresolved findings across retries; stale fingerprints are ignored.
-    for name in ('english-review', 'classification', 'model-reports', 'report-cli'):
+    for name in ('english-review', 'classification', 'model-reports', 'report-ownership', 'report-cli'):
         cache = previous / '.cache' / name
         if cache.is_dir():
             shutil.copytree(cache, work / '.cache' / name, dirs_exist_ok=True)
@@ -202,13 +207,13 @@ def execute(args):
                     if args.credentials_docx:
                         options += ['--credentials-docx', str(args.credentials_docx)]
                     if not getattr(args, 'reports_only', False):
-                        if stale_archive(work):
+                        if getattr(args, 'force_scan', False) or stale_archive(work):
                             run_module(work, 'pipeline', '--mode', 'daily', '--workers', str(args.workers))
                         # New URLs from a failed run do not exist in the remote
                         # catalog until discovery finishes; reuse their reviewed
                         # summaries now that matching originals are available.
                         if previous != work:
-                            restore_completed(previous, work)
+                            restore_completed(previous, work, copy_cache=False)
                         run_module(work, 'enrich', *options, '--allow-pending-reports')
                         if not publish(work, 'archive: refresh bilingual blog reading'):
                             previous = work
@@ -217,13 +222,13 @@ def execute(args):
                         run_module(work, 'site_export', '--output', str(runtime / 'site-catalog.json'))
                         if getattr(args, 'blogs_only', False):
                             failed_sources = failed_blog_sources(work)
-                            if failed_sources:
+                            if failed_sources and not getattr(args, 'publish_partial', False):
                                 raise RuntimeError('Blog discovery coverage lost: ' + ', '.join(failed_sources))
                             missing = recent_blog_gaps(work)
-                            if missing:
+                            if missing and not getattr(args, 'publish_partial', False):
                                 raise RuntimeError(f'{len(missing)} blogs still need archival or review, including historical backlog')
                             result = read_json(work / 'reports/bilingual-sync.json', {})
-                            result.update(status='success', phase='blogs', worktree=str(work), commit=git(work,'rev-parse','HEAD').stdout.strip(),site_catalog=str(runtime / 'site-catalog.json'))
+                            result.update(status='partial' if failed_sources or missing else 'success', phase='blogs', worktree=str(work), commit=git(work,'rev-parse','HEAD').stdout.strip(),site_catalog=str(runtime / 'site-catalog.json'))
                             write_json(state_path, result)
                             print(json.dumps(result, ensure_ascii=False), flush=True)
                             return result
@@ -231,7 +236,7 @@ def execute(args):
                         blog_commit=git(work, 'rev-parse', 'HEAD').stdout.strip(), updated_at=now()))
                     run_module(work, 'model_reports', *options)
                     if previous != work:
-                        restore_completed(previous, work)
+                        restore_completed(previous, work, copy_cache=False)
                     run_module(work, 'enrich', *options)
                     result = read_json(work / 'reports/bilingual-sync.json', {})
                 else:

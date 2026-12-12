@@ -13,6 +13,7 @@ import hashlib
 import io
 import json
 from pathlib import Path
+import os
 import posixpath
 import re
 import shutil
@@ -226,9 +227,22 @@ def discover(records, inventory, root=ROOT):
             context = dict(article_id=rec['id'], title=rec['title'], label=label)
             if context not in entry.setdefault('contexts', []):
                 entry['contexts'].append(context)
-    for item in read_json(root / 'config/report-seeds.json', []):
+    seeds = read_json(root / 'config/report-seeds.json', [])
+    if os.environ.get('ARCHIVE_SCAN_REPOSITORIES') == '1':
+        from archive import report_repositories
+        for publisher, state in report_repositories.discover(add, seeds).items():
+            baseline = previous_states.get(publisher, {}).get('last_healthy_count', 0)
+            if state['discovered'] < baseline * 0.7:
+                state['errors'].append('Official repository report inventory unexpectedly shrank')
+            state['last_healthy_count'] = baseline if state['errors'] else state['discovered']
+            statuses[publisher] = state
+    for item in seeds:
         details = {k:v for k,v in item.items() if k not in ('url', 'publisher', 'provenance')}
         add(item['url'], item['publisher'], item['provenance'], **details)
+    # Inventory-only Actions runs do not rescan GitHub. Retain the dated baseline for the local pass.
+    for publisher, state in previous_states.items():
+        if publisher not in HUBS:
+            statuses.setdefault(publisher, state)
     write_json(root / 'state/report-sources.json', statuses)
     return statuses
 
@@ -328,8 +342,22 @@ def fetch(entry, root=ROOT, force=False):
             (cache / 'body.md').write_text(body)
             write_json(cache / 'fetch.json', result)
             return result
-    (cache / 'original.pdf').write_bytes(response.content)
+    # A Linux inventory run can reuse an identical PDF already verified with macOS OCR.
+    previous = entry.get('fetched', {})
+    if (previous.get('ocr_pages') and previous.get('file_hash') == sha(response.content)
+            and entry.get('status') == 'archived' and entry.get('record_id')):
+        record = read_json(root / 'state/catalog.json', {}).get(entry['record_id'], {})
+        if record.get('file_hash') == previous['file_hash']:
+            archived = root / record['path'] / 'original.md'
+            body = archived.read_text().split('\n\n', 2)[2].removesuffix('\n')
+            if sha(body) == previous.get('content_hash') == record.get('content_hash'):
+                (cache / 'original.pdf').write_bytes(response.content)
+                (cache / 'body.md').write_text(body)
+                result = dict(previous, final_url=normalize(response.url))
+                write_json(cache / 'fetch.json', result)
+                return result
     body, stats = extract_pdf(response.content)
+    (cache / 'original.pdf').write_bytes(response.content)
     (cache / 'body.md').write_text(body)
     result = dict(title=title, published_at=published, format='pdf', final_url=normalize(response.url),
                   landing_url=landing, file_hash=sha(response.content), content_hash=sha(body), **stats)
@@ -514,12 +542,12 @@ def sync(docx=None, workers=12, root=ROOT, discover_sources=True, inventory_only
                 return {}, decision
         recent = recently_published(entry, records)
         recent_cutoff = (datetime.now(timezone.utc)-timedelta(hours=20)).isoformat()
-        due=refresh or entry.get('last_checked_at','') < (recent_cutoff if recent else cutoff)
+        due=refresh or bool(entry.get('last_error')) or entry.get('last_checked_at','') < (recent_cutoff if recent else cutoff)
         old=entry.get('fetched',{})
         if old and (entry.get('status') == 'excluded' or entry.get('ownership', {}).get('file_hash') == old.get('file_hash')) and not due and entry.get('scope',{}).get('scope_version')==SCOPE_VERSION and entry.get('scope',{}).get('reviewed') and entry.get('status') in ('archived','excluded'):
             return None,None
         fetch_entry = dict(entry, fetch_url=override['fetch_url']) if override and override.get('fetch_url') else entry
-        fetched=fetch(fetch_entry,root,force=due and bool(old))
+        fetched=fetch(fetch_entry,root,force=bool(entry.get('last_error')) or (due and bool(old)))
         if override and override.get('file_hash'):
             if override['file_hash'] == fetched['file_hash']:
                 return fetched, dict(override, reviewed=True, scope_version=SCOPE_VERSION, method='source_checked_override')
