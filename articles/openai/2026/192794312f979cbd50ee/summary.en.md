@@ -1,30 +1,30 @@
 ---
 article_id: 192794312f979cbd50ee
-source_content_hash: 5cf906b99f0c186c8b771748f8243302f69e0be87ba1d0ba6bbb2f36fc0ff283
-source_summary_hash: 6b21481f807ed1ed6c0d78297063e857bfe7298da8c35cd546294339c2c7d1a8
-generated_at: '2026-11-20T00:37:32+00:00'
+source_content_hash: 68b8ba9e5c05c7cfda354973a9878229dfae4a177a9a0779358e784a5c775850
+source_summary_hash: aa5054d24906a838b1137aa1e2be8f1f47e09d1cc4f3c3b35971a08b5baaee6b
+generated_at: '2026-12-12T02:42:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: Astra for Law passed the evaluation’s overall correctness check on
-  54.0% of questions
+  54.0% of questions, compared with 38.7% for GPT‑6 Astra
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-20T00:38:14+00:00'
-  input_hash: 307ac74e6481e3def7e9a8f8ab7197360dd07592c175ad25ce1dbb8987e650d6
+  checked_at: '2026-12-12T02:43:32+00:00'
+  input_hash: a59e2939a3b117b4a2314ae3d79f8342cc1b603a79139b5a1ad7644f96202823
 ---
 
 # Introducing Astra for Law
 
-OpenAI launched Astra for Law, combining the GPT-6 Astra model with a legal search index and custom instructions for legal analysis and writing, aimed at law firms and legal tech companies building AI products and workflows. The company reports 54.0% overall correctness on 200 US legal research questions in the private validation set of the Vals AI Legal Research Bench, a 40% relative improvement over GPT-6 Astra with web search alone (38.7%); on case-law questions it found 24% more relevant cases and retrieved up to 54% more relevant passages. The offering includes a Trusted Access program, API zero data retention (ZDR), 26 ecosystem plugins, and ChatGPT for Word.
+OpenAI announced Astra for Law, an AI configuration for law firms and legal tech companies built on the GPT-6 Astra model plus a legal research index and custom legal analysis and writing instructions. The index covers over 230 million URLs of US case law, statutes, regulations, court rules, and administrative decisions, in partnership with Free Law Project's CourtListener. On 200 US legal research questions from the Vals AI Legal Research Bench private validation set, Astra for Law at the highest reasoning effort passed the overall correctness check on 54.0% of questions versus 38.7% for GPT-6 Astra with web search only. The post also mentions a Trusted Access program for eligible firms (with zero data retention on the API), 26 partner plugins, and workflow tools built on ChatGPT Enterprise by firms including Sullivan & Cromwell, Ropes & Gray, and Cooley.
 
 ## Practical use
 
-Useful for understanding how legal AI products were configured at the time, benchmark results, privacy governance measures (such as ZDR and information-permission design), and concrete application examples from law firms and partners, enabling comparison of legal AI tooling options.
+Shows how legal AI products are configured (retrieval index, custom instructions, plugin ecosystem), how a legal research benchmark is evaluated, and deployment considerations around confidentiality and governance (ZDR, information permissions); firms can reference its workflow customization examples.
 
 ## Evidence and limitations
 
-The figures come from OpenAI's self-reported benchmark, limited to a private validation set of US legal research questions, with performance comparisons made at the same highest reasoning effort setting. Availability depends on Trusted Access and an upcoming API as of the blog's publication, and quoted law firm feedback reflects early testing rather than independent audit.
+Performance figures are OpenAI's self-reported results on a single benchmark (Vals AI validation set), limited to US legal research tasks; the evaluation involved no wet-lab or clinical outcomes, and early user feedback is firm-reported. Launch is via Trusted Access to selected firms, with an API version listed as upcoming, so availability should be confirmed against official updates.
 
 [Source](https://openai.com/index/astra-for-law)

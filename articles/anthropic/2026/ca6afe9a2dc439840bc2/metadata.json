@@ -1,0 +1,43 @@
+{
+  "id": "ca6afe9a2dc439840bc2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:51+00:00",
+  "url": "https://claude.com/changelog/desktop-3p-built-in-browser",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "title": "Built-in browser now available in Claude Desktop on third-party (3P)",
+  "published_at": "2026-09-17",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/desktop-3p-built-in-browser",
+  "description": "Admins can now turn on a built-in browser for Cowork and Code sessions in Claude Desktop on third-party (3P).",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "61cbf0e94ae06c8145ef8589ee7ca6b8eb1028a5ae582a85cc3ba71c1172e3c1",
+  "word_count": 164,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/desktop-3p-built-in-browser",
+  "last_checked_at": "2026-12-12T02:39:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "people can direct Claude to read pages, click, type, and fill in forms on the sites they work in"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:04+00:00",
+  "content_updated_at": "2026-12-12T02:39:04+00:00",
+  "path": "articles/anthropic/2026/ca6afe9a2dc439840bc2",
+  "classification_input_hash": "75400a6657db3d4076a59098eca15826a6e8b8587b3d666054a6ba261a9e5d99"
+}

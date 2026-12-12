@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/milestone/"
   ],
-  "sitemap_lastmod": "2026-12-09T23:37:07.049Z",
+  "sitemap_lastmod": "2026-12-11T19:28:56.289Z",
   "title": "Hello GPT‑4o",
   "published_at": "2024-05-13",
-  "last_attempt_at": "2026-12-10T07:38:00+00:00",
+  "last_attempt_at": "2026-12-12T02:39:58+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hello-gpt-4o",
@@ -22,22 +22,22 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "ed37fbeccc750a13a99e3876f8fae4de2c619d4c17d90cf9ae89cd2ffb907f65",
-  "word_count": 1692,
+  "content_hash": "db75ad4272c0a4458f911d2c9048f42d55a803972f36f9bc1488171003d35918",
+  "word_count": 1698,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network"
+    "llm": "With GPT‑4o, we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hello-gpt-4o",
-  "last_checked_at": "2026-12-10T07:38:02+00:00",
+  "last_checked_at": "2026-12-12T02:40:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:32+00:00",
-  "content_updated_at": "2026-12-08T08:19:27+00:00",
+  "content_updated_at": "2026-12-12T02:40:02+00:00",
   "path": "articles/openai/2024/2d3a533e91db8cea0f48",
   "feed_published_at": "2024-05-13",
   "aliases": [],
@@ -50,5 +50,5 @@
   "page_published_at": "2024-05-13",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "60887bb8a6ebb5486b218fea624167d1842b4dda68b58b1d42e33724cfd9b986"
+  "classification_input_hash": "d7f634840153ebb2733e762e3353e2b52bcdc4287e79616ec835df405e2a00b4"
 }

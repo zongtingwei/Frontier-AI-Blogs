@@ -1,0 +1,43 @@
+{
+  "id": "86ce8697fdda4d3b67da",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:51+00:00",
+  "url": "https://claude.com/changelog/code-mode-on-cloud-providers",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:04+00:00",
+  "title": "Code Mode is now available on cloud providers",
+  "published_at": "2026-11-23",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/code-mode-on-cloud-providers",
+  "description": "You can now try Code Mode, an experimental feature, in Claude Code terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry, and Claude Platform on AWS.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e336adee7ee29696eeff807ee961958942d377753ca5260a03571e8fc2c0244f",
+  "word_count": 121,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/code-mode-on-cloud-providers",
+  "last_checked_at": "2026-12-12T02:39:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude combines related tool calls into one piece of JavaScript, which suits jobs that need many of them, like an edit repeated across files."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:05+00:00",
+  "content_updated_at": "2026-12-12T02:39:05+00:00",
+  "path": "articles/anthropic/2026/86ce8697fdda4d3b67da",
+  "classification_input_hash": "f06c50908768eda22de903dce0e5264784ef0682fe0bfbb4638f458093ef0ece"
+}

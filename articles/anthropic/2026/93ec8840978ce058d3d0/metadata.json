@@ -1,0 +1,43 @@
+{
+  "id": "93ec8840978ce058d3d0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:51+00:00",
+  "url": "https://claude.com/changelog/project-tags-admin-api-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:03+00:00",
+  "title": "Admin API for project tags is now available",
+  "published_at": "2026-12-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/project-tags-admin-api-beta",
+  "description": "Claude Enterprise organizations can now set project tags from their own systems, in beta, so usage and cost reports group by the codes they already track.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "c0604aa479ad71b0c46d2268ff021b9984a821b1eecc2401c084cbe7eaf32bc4",
+  "word_count": 112,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/project-tags-admin-api-beta",
+  "last_checked_at": "2026-12-12T02:39:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "if you charge Claude spend back to cost centers or client-matter numbers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:05+00:00",
+  "content_updated_at": "2026-12-12T02:39:05+00:00",
+  "path": "articles/anthropic/2026/93ec8840978ce058d3d0",
+  "classification_input_hash": "a8144aa4ed1592be10999bd2fef6f0c52c2a6fe566a23f9ad05a364f1bdc9134"
+}

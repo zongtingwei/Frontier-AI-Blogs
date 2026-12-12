@@ -1,0 +1,155 @@
+{
+  "id": "5543a982f0de6d2a70ce",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:37:06+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "title": "10 years of showing our work in health and AI",
+  "published_at": "2026-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+  "description": "Google highlights a decade of peer-reviewed health AI research, from retinal screening to AlphaFold and Med-PaLM. Read the full report.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Michael Howell"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2605.04012",
+    "https://arxiv.org/abs/2605.18937",
+    "https://arxiv.org/abs/2610.41437v1",
+    "https://doi.org/10.1038/nbt.4235",
+    "https://doi.org/10.1038/s41551-018-0195-0",
+    "https://doi.org/10.1038/s41586-019-1390-1",
+    "https://doi.org/10.1038/s41586-019-1799-6",
+    "https://doi.org/10.1038/s41586-021-03819-2",
+    "https://doi.org/10.1038/s41586-023-05896-x",
+    "https://doi.org/10.1038/s41586-023-06291-2",
+    "https://doi.org/10.1038/s41586-024-07487-w",
+    "https://doi.org/10.1038/s41591-018-0107-6",
+    "https://doi.org/10.1038/s41591-019-0447-x",
+    "https://doi.org/10.1038/s41591-020-0842-3",
+    "https://doi.org/10.1038/s41591-024-03423-7",
+    "https://doi.org/10.1038/s41746-018-0029-1",
+    "https://doi.org/10.1038/s43018-026-01128-z",
+    "https://doi.org/10.1093/nar/gkab1061",
+    "https://doi.org/10.1126/science.adg7492",
+    "https://doi.org/10.1186/s12916-019-1426-2"
+  ],
+  "resource_links": [
+    {
+      "url": "https://doi.org/10.1038/s41591-018-0107-6",
+      "label": "3D retinal scans with Moorfields Eye Hospital"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41591-019-0447-x",
+      "label": "low-dose CT lung cancer screening"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41591-020-0842-3",
+      "label": "dermatology"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-019-1799-6",
+      "label": "breast cancer screening"
+    },
+    {
+      "url": "https://doi.org/10.1038/s43018-026-01128-z",
+      "label": "U.K. NHS screening arbitration workflows"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41746-018-0029-1",
+      "label": "predictive modeling on electronic health records"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-019-1390-1",
+      "label": "acute kidney injury"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41551-018-0195-0",
+      "label": "uncovered biological signals"
+    },
+    {
+      "url": "https://doi.org/10.1038/nbt.4235",
+      "label": "DeepVariant"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-023-05896-x",
+      "label": "draft human pangenome reference"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.adg7492",
+      "label": "AlphaMissense"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-021-03819-2",
+      "label": "AlphaFold 2"
+    },
+    {
+      "url": "https://doi.org/10.1093/nar/gkab1061",
+      "label": "AlphaFold Database"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-024-07487-w",
+      "label": "AlphaFold 3"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-023-06291-2",
+      "label": "Med-PaLM"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41591-024-03423-7",
+      "label": "Med-PaLM 2"
+    },
+    {
+      "url": "https://doi.org/10.1186/s12916-019-1426-2",
+      "label": "BMC Medicine"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.18937",
+      "label": "personal health records"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.04012",
+      "label": "symptom understanding"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.41437v1",
+      "label": "visit preparation"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-023-06291-2",
+      "label": "Med-PaLM"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "66b58d7ed886a6aaa89d58542a4a334032e355a02b1ecd7ffc05d041d62069b7",
+  "word_count": 1438,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+  "last_checked_at": "2026-12-12T02:39:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Med-PaLM defined the frontier by being the first model to do a convincingly good job on medical-licensing-exam-style questions",
+    "life-sciences": "using deep learning to detect diabetic retinopathy — a leading cause of preventable blindness"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:04+00:00",
+  "content_updated_at": "2026-12-12T02:39:04+00:00",
+  "path": "articles/google/2026/5543a982f0de6d2a70ce",
+  "classification_input_hash": "bc9d1058dffa72dcbbe2b40c507be36e0cd0c583c128524fb08f04312cee2a2c"
+}

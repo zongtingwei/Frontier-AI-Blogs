@@ -9,21 +9,26 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-12-08T02:35:43.430Z",
+  "sitemap_lastmod": "2026-12-11T19:39:21.080Z",
   "title": "Combatting adversarial distillation",
   "published_at": "2026-11-20",
   "aliases": [],
   "feed_published_at": "2026-11-20",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-08T08:19:04+00:00",
+  "last_attempt_at": "2026-12-12T02:39:21+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/combatting-adversarial-distillation",
   "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
   "author": null,
   "resources": [
+    "https://arxiv.org/abs/2609.35699",
     "https://github.com/openai"
   ],
   "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2609.35699",
+      "label": "Javaheri et al. ⁠ (opens in a new window)"
+    },
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
@@ -36,7 +41,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/combatting-adversarial-distillation",
-  "last_checked_at": "2026-12-08T08:19:06+00:00",
+  "last_checked_at": "2026-12-12T02:39:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -50,7 +50,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2024&#8209;05&#8209;13 | [OpenAI 发布 GPT-4o：跨文本、音频与视觉的端到端实时模型介绍](../../../articles/openai/2024/2d3a533e91db8cea0f48/README.md) | [↗](https://openai.com/index/hello-gpt-4o) |
+| 2024&#8209;05&#8209;13 | [GPT-4o 发布介绍：端到端跨文本、音频与视觉的旗舰模型](../../../articles/openai/2024/2d3a533e91db8cea0f48/README.md) | [↗](https://openai.com/index/hello-gpt-4o) |
 
 </details>
 

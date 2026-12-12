@@ -1,0 +1,43 @@
+{
+  "id": "7fade4a6512d35738ff0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:51+00:00",
+  "url": "https://claude.com/changelog/docs-export-any-access",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:04+00:00",
+  "title": "People you share Claude Docs with can now export them",
+  "published_at": "2026-12-02",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/docs-export-any-access",
+  "description": "People can now export most Claude Docs you share with them at any access level, including people outside your organization.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4572c47d0661af84ed75ddcbe35ae86f59e9d3d4c3ffc9cd3b109b16de8a3f45",
+  "word_count": 82,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/docs-export-any-access",
+  "last_checked_at": "2026-12-12T02:39:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "click **Export** and pick Word, PDF, Markdown, HTML, plain text, or Google Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:06+00:00",
+  "content_updated_at": "2026-12-12T02:39:06+00:00",
+  "path": "articles/anthropic/2026/7fade4a6512d35738ff0",
+  "classification_input_hash": "7c11543d38ee9f91717985927e5dc2d79587ff05d54d75a73677aa7315a44d9b"
+}

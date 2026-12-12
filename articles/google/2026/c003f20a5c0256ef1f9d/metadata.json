@@ -9,14 +9,14 @@
     "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
-  "sitemap_lastmod": "2026-12-10",
+  "sitemap_lastmod": "2026-12-11",
   "title": "Hand off more to-dos with new connected apps in Gemini.",
   "published_at": "2026-12-10",
   "aliases": [],
   "feed_published_at": "2026-12-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-11T02:58:38+00:00",
-  "modified_at": "2026-12-10",
+  "last_attempt_at": "2026-12-12T02:39:06+00:00",
+  "modified_at": "2026-12-11",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
   "description": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…",
   "author": {
@@ -27,12 +27,12 @@
   "resource_links": [],
   "language": "en-us",
   "page_published_at": "2026-12-10",
-  "content_hash": "bc281eb155b4ef8fa76895966c27676098f31371a9211b6472a170787f6a7d7d",
+  "content_hash": "6b6303d6ff5d29b8eb98e4802cf1d51b9a51977ba86f4a4fa549736f465b1e62",
   "word_count": 187,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
-  "last_checked_at": "2026-12-11T02:58:41+00:00",
+  "last_checked_at": "2026-12-12T02:39:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,11 +40,11 @@
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Manage calendars and to-do lists with any.do, and get meeting recaps with ReadAI."
+    "productivity": "Manage calendars and to-do lists with Any.do, and get meeting recaps with ReadAI."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T02:58:41+00:00",
-  "content_updated_at": "2026-12-11T02:58:41+00:00",
+  "content_updated_at": "2026-12-12T02:39:08+00:00",
   "path": "articles/google/2026/c003f20a5c0256ef1f9d",
-  "classification_input_hash": "b41e956168ae4a3955219d820d9e99445355299209e27f1e74cffce520348f57"
+  "classification_input_hash": "cc4f0b4eaeb59448f94ec53d9a929286ed4dbc0aeaa9e2908f2defe1428bd9d6"
 }

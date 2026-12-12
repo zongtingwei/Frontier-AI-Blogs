@@ -1,0 +1,67 @@
+{
+  "id": "94c587d502ac6dc57170",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:51+00:00",
+  "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Giving defenders the advantage in the AI transition",
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "published_at": "2026-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+  "description": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Michael Moore",
+      "jobTitle": "Head of Cyber Products @ Anthropic"
+    }
+  ],
+  "resources": [
+    "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-security/README.md",
+    "https://www.ic3.gov/CSA/2026/261113.pdf",
+    "https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+      "label": "FBI advisory"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-security/README.md",
+      "label": "Claude Security plugin for Claude Code"
+    },
+    {
+      "url": "https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf",
+      "label": "Data Breach Investigation Report"
+    }
+  ],
+  "language": "en",
+  "content_hash": "41e41eb4b4dc79117fee0dfbbee420d01d45e4a22efd8f9cbe08851071bf3b81",
+  "word_count": 2587,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+  "last_checked_at": "2026-12-12T02:39:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Mythos Preview built working exploits in 72.4% of trials, compared with less than 1% for Claude Opus 4.6."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:04+00:00",
+  "content_updated_at": "2026-12-12T02:39:04+00:00",
+  "path": "articles/anthropic/2026/94c587d502ac6dc57170",
+  "classification_input_hash": "21ecf6e4179d169d64b7e0df70b3e7b509edc6597155c6b5bc98a12a52d9dbea"
+}

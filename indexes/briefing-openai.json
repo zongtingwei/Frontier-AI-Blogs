@@ -1,20 +1,104 @@
 {
-  "generated_at": "2026-12-11T12:10:14+00:00",
+  "generated_at": "2026-12-12T02:49:37+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-11T12:06:29+00:00",
-    "finished_at": "2026-12-11T12:08:21+00:00",
+    "started_at": "2026-12-12T02:35:39+00:00",
+    "finished_at": "2026-12-12T02:40:16+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10968,
-    "archived": 10968,
+    "discovered": 10991,
+    "archived": 10991,
     "pending": 0,
-    "new": 3,
-    "updated": 1,
+    "new": 22,
+    "updated": 11,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "e81222d1930030d56abf",
+      "source": "openai",
+      "title": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:36:33+00:00",
+      "content_updated_at": "2026-12-12T02:39:05+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "content_hash": "7826ba1851c08fb632c22c666b3c90bd9ad1f25614ebed0120d6a292525bbbf1",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/e81222d1930030d56abf",
+      "word_count": 814,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/e81222d1930030d56abf/README.md",
+      "summary_en_path": "articles/openai/2026/e81222d1930030d56abf/README.en.md"
+    },
+    {
+      "id": "c530ccf1893932c2fbed",
+      "source": "openai",
+      "title": "GPT-6.3 Astra",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:36:33+00:00",
+      "content_updated_at": "2026-12-12T02:39:06+00:00",
+      "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "content_hash": "abc5ce9450c2fa40d5cfeb20674710d37e8cf45afc9ea353cf5fd5286887c49e",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/c530ccf1893932c2fbed",
+      "word_count": 1967,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/",
+        "https://openai.com/sitemap.xml/release/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/c530ccf1893932c2fbed/README.md",
+      "summary_en_path": "articles/openai/2026/c530ccf1893932c2fbed/README.en.md"
+    },
+    {
+      "id": "4e6348debdc5c0112f79",
+      "source": "openai-developers",
+      "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
+      "description": "How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:36:37+00:00",
+      "content_updated_at": "2026-12-12T02:39:05+00:00",
+      "canonical_url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+      "content_hash": "0d008e7cb662a4d1a28992d1de41de9dfb2debc34f5e47321ed77052e61dccf5",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/4e6348debdc5c0112f79",
+      "word_count": 1939,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4e6348debdc5c0112f79/README.md",
+      "summary_en_path": "articles/openai/2026/4e6348debdc5c0112f79/README.en.md"
+    },
     {
       "id": "cf030aa2cfc262793e89",
       "source": "openai",
@@ -240,34 +324,6 @@
       "summary_en_path": "articles/openai/2026/6e720a665ec56d087e1e/README.en.md"
     },
     {
-      "id": "4f74d0be62886077cb1d",
-      "source": "openai",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "published_at": "2026-12-05",
-      "first_seen_at": "2026-12-06T00:30:20+00:00",
-      "content_updated_at": "2026-12-06T00:32:43+00:00",
-      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "content_hash": "7c1e1ccdeea38e048e4ae0df60c8755a19992fdabdb8491a852564240be7ede3",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/4f74d0be62886077cb1d",
-      "word_count": 423,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4f74d0be62886077cb1d/README.md",
-      "summary_en_path": "articles/openai/2026/4f74d0be62886077cb1d/README.en.md"
-    },
-    {
       "id": "41662e5aecd5b067d63c",
       "source": "openai",
       "title": "Investing in San Francisco",
@@ -344,6 +400,34 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/9d9823e93f22dcd61429/README.md",
       "summary_en_path": "articles/openai/2026/9d9823e93f22dcd61429/README.en.md"
+    },
+    {
+      "id": "4f74d0be62886077cb1d",
+      "source": "openai",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "published_at": "2026-12-05",
+      "first_seen_at": "2026-12-06T00:30:20+00:00",
+      "content_updated_at": "2026-12-06T00:32:43+00:00",
+      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "content_hash": "7c1e1ccdeea38e048e4ae0df60c8755a19992fdabdb8491a852564240be7ede3",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/4f74d0be62886077cb1d",
+      "word_count": 423,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/security/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4f74d0be62886077cb1d/README.md",
+      "summary_en_path": "articles/openai/2026/4f74d0be62886077cb1d/README.en.md"
     },
     {
       "id": "d5586bff1aad9fb6a4c5",
@@ -1034,89 +1118,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/7758c04a629331bf9638/README.md",
       "summary_en_path": "articles/openai/2026/7758c04a629331bf9638/README.en.md"
-    },
-    {
-      "id": "5e213a573c9a59af412f",
-      "source": "model-reports",
-      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
-      "description": null,
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-11-25T01:20:41+00:00",
-      "content_updated_at": "2026-12-05T01:14:07+00:00",
-      "canonical_url": "https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf",
-      "content_hash": "0fba7366a68b8b6a5f139f9481182e286430c2ebe3e919ac8fb6ad26a2479682",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/5e213a573c9a59af412f",
-      "word_count": 42213,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/5e213a573c9a59af412f/README.md",
-      "summary_en_path": "articles/openai/2026/5e213a573c9a59af412f/README.en.md"
-    },
-    {
-      "id": "e8c73626679201e23c0e",
-      "source": "openai-developers",
-      "title": "Building security review into your SDLC with Codex Security",
-      "description": "Four principles for integrating security reviews into development with Codex Security and the CLI.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:58:50+00:00",
-      "content_updated_at": "2026-11-24T06:01:17+00:00",
-      "canonical_url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
-      "content_hash": "d046e72a4a31b8f7695807571e898533a33566ce80cc7c5fe5c3a7029926e763",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/e8c73626679201e23c0e",
-      "word_count": 4725,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/e8c73626679201e23c0e/README.md",
-      "summary_en_path": "articles/openai/2026/e8c73626679201e23c0e/README.en.md"
-    },
-    {
-      "id": "b0689cf87ab570a441c8",
-      "source": "openai",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "published_at": "2026-11-23",
-      "first_seen_at": "2026-11-24T05:58:46+00:00",
-      "content_updated_at": "2026-11-24T06:01:18+00:00",
-      "canonical_url": "https://openai.com/index/introducing-shirudo",
-      "content_hash": "54eb3789af64bc45df644ca51ee21473b8a7f0fce0e31896156f1e3df5dd7261",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/b0689cf87ab570a441c8",
-      "word_count": 1026,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/b0689cf87ab570a441c8/README.md",
-      "summary_en_path": "articles/openai/2026/b0689cf87ab570a441c8/README.en.md"
     }
   ],
   "report_candidates": [

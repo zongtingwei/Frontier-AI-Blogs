@@ -1,30 +1,30 @@
 ---
 article_id: 05738f6c55b714788050
-source_content_hash: 115cbef902d305ed878e62ca3f27aa99650e25a85a3bd19d3f08d3471aa296a4
-source_summary_hash: 69b353dc5875ad14b6b4515d0b92c00131eb12b75f63b599b110f5cde971d065
-generated_at: '2026-11-13T10:56:13+00:00'
+source_content_hash: 8e3678bcea7e12d0484c0600ce21911d613dc0991d3ce1103f346e430563e49b
+source_summary_hash: 3b28bc3956629037e748d93776a7d43f9efef176be6fbbc1480576ebb62410f5
+generated_at: '2026-12-12T02:42:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We’ve made significant advances in reducing hallucinations, improving
-  instruction following, and minimizing sycophancy,
+source_anchor: a real‑time router that quickly decides which to use based on conversation
+  type
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:56:15+00:00'
-  input_hash: 73cac3112633a48812e6894caf7bec7190c10ede324e93bd8fbfdf8f355a3491
+  checked_at: '2026-12-12T02:43:34+00:00'
+  input_hash: 8886cd6e5d6ca839de98bd9b078fccab7dd4668e781c5cd3bfe2f8dd1133fc98
 ---
 
 # Introducing GPT-5
 
-The article introduces GPT-5, which unifies fast answers and deep reasoning via real-time routing, and offers a pro version using more parallel test-time computation. Key improvements focus on coding, writing, health question answering, and multimodal understanding, with OpenAI reporting benchmark gains and reductions in factual errors, sycophancy, and falsely claiming task completion in designated evaluations. On safety, it adopts safe-completions and proactively manages thinking under High capability for biology and chemistry; the rollout began progressively to ChatGPT user tiers at the time.
+OpenAI introduces GPT-5 as a unified system consisting of an efficient model, the GPT-5 thinking deep-reasoning model, and a real-time router that selects the model based on conversation type, complexity, and user intent. The company reports benchmark results: 94.6% on AIME 2025 without tools, 74.9% on SWE-bench Verified, 84.2% on MMMU, 46.2% on HealthBench Hard, with GPT-5 pro scoring 88.4% on GPQA without tools. The blog also claims hallucination rates dropped about 45% versus GPT-4o in web-search scenarios, sycophantic responses fell from 14.5% to under 6%, and a new 'safe completions' safety training method was introduced.
 
 ## Practical use
 
-Useful for an overall picture of GPT-5's launch-time system architecture, capability claims, and safety policy, and for choosing which specialized evaluations and use cases to verify further.
+Useful for understanding GPT-5's system architecture (router and thinking mode), the official benchmark figures, and availability tiers (free, Plus, Pro, Team, with Enterprise/Edu to follow), which can serve as a reference for choosing models and writing evaluation comparisons.
 
 ## Evidence and limitations
 
-Reported results depend on reasoning tier, tool access, and test subsets, so they do not generalize to all real-world tasks; health QA scores are not clinical efficacy and do not substitute for medical professionals, and the precautionary High classification for thinking does not mean severe bio/chemical capability has been demonstrated.
+The data are OpenAI's self-reported evaluations; details of benchmark subsets and scoring methods require checking the system card. Health-related performance is not medical advice—the blog explicitly states it cannot substitute for medical professionals—and the model was released in 2025, so availability and default settings should be confirmed against current official information.
 
 [Source](https://openai.com/index/introducing-gpt-5)

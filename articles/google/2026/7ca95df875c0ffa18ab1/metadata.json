@@ -1,0 +1,99 @@
+{
+  "id": "7ca95df875c0ffa18ab1",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:37:02+00:00",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+  "discovered_via": [
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-11",
+  "title": "Easing power grid congestion",
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "published_at": "2026-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-11",
+  "canonical_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+  "description": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "The Energy Grids Team"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2403.17660",
+    "https://arxiv.org/abs/2612.08029",
+    "https://arxiv.org/abs/2612.11860",
+    "https://arxiv.org/pdf/2612.08029",
+    "https://cms-production.auroraer.com/wp-content/uploads/2025/12/The-State-of-European-Power-Grids%E2%80%94A-Meta-Analysis-.pdf",
+    "https://doi.org/10.48550/arXiv.2612.11860",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2612.08029",
+      "label": "Read the CANOS-PST paper"
+    },
+    {
+      "url": "https://doi.org/10.48550/arXiv.2612.11860",
+      "label": "Read the CANOS-Switch paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.08029",
+      "label": "CANOS-PST"
+    },
+    {
+      "url": "https://doi.org/10.48550/arXiv.2612.11860",
+      "label": "CANOS-Switch"
+    },
+    {
+      "url": "https://cms-production.auroraer.com/wp-content/uploads/2025/12/The-State-of-European-Power-Grids%E2%80%94A-Meta-Analysis-.pdf",
+      "label": "€8.9 billion"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08029",
+      "label": "CANOS-PST"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11860",
+      "label": "CANOS-Switch"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.17660",
+      "label": "CANOS model"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.08029",
+      "label": "Read the CANOS-PST paper"
+    },
+    {
+      "url": "https://doi.org/10.48550/arXiv.2612.11860",
+      "label": "Read the CANOS-Switch paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "9d7c568c587220577b0c07a16455e500e85927d73282225f186a95bba9b28f38",
+  "word_count": 1017,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+  "last_checked_at": "2026-12-12T02:39:04+00:00",
+  "last_error": null,
+  "etag": "\"AIl3PA\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:04+00:00",
+  "content_updated_at": "2026-12-12T02:39:04+00:00",
+  "path": "articles/google/2026/7ca95df875c0ffa18ab1",
+  "classification_input_hash": "7a3b58a5254c2049570e1db77d661360b8965f74da24d20cc2d1f23bb1674549"
+}

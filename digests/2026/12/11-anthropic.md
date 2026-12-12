@@ -15,7 +15,7 @@
 | 2026&#8209;12&#8209;10 | [Anthropic 发布 8 月风险报告更新：对齐与自动化 AI 研发风险重估](../../../articles/anthropic/2026/88ab0d834e140996004a/README.md) | [↗](https://www.anthropic.com/news/risk-report-updates) |
 | 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览并取消候补名单](../../../articles/anthropic/2026/75c9efb9b7a88731787d/README.md) | [↗](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026&#8209;12&#8209;10 | [Claude Duet 结束研究预览正式向 Pro、Max、Ultra 和 Team 用户开放](../../../articles/anthropic/2026/449001a5782cb50dd0f7/README.md) | [↗](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
-| 2026&#8209;12&#8209;10 | [Accept artifact invites with your existing Claude account](https://claude.com/changelog/accept-artifact-invites-existing-account) | [↗](https://claude.com/changelog/accept-artifact-invites-existing-account) |
+| 2026&#8209;12&#8209;10 | [可用现有 Claude 账户接受 Artifact 邀请](../../../articles/anthropic/2026/3240bd57fb297d124806/README.md) | [↗](https://claude.com/changelog/accept-artifact-invites-existing-account) |
 | 2026&#8209;12&#8209;10 | [用 AI 与研发经济模型分析 AI 能力加速的条件与情景](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
 | 2026&#8209;12&#8209;09 | [Compliance API 测试版显示 Microsoft Purview 敏感度标签](../../../articles/anthropic/2026/ff44cc3820ae7773cbd1/README.md) | [↗](https://claude.com/changelog/compliance-api-sensitivity-labels-beta) |
 | 2026&#8209;12&#8209;09 | [通过 Admin API 审核连接器请求](../../../articles/anthropic/2026/d95b5462db02188727f5/README.md) | [↗](https://claude.com/changelog/admins-can-now-audit-connectors) |
@@ -24,9 +24,9 @@
 | 2026&#8209;12&#8209;08 | [管理员可锁定 Claude Code 努力级别](../../../articles/anthropic/2026/7f189672c2b7112d08c6/README.md) | [↗](https://claude.com/changelog/lock-effort-level) |
 | 2026&#8209;12&#8209;08 | [第三方云端 Cowork 用量标签进入 beta](../../../articles/anthropic/2026/4927c43c49df6a4e2efb/README.md) | [↗](https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta) |
 | 2026&#8209;12&#8209;07 | [Claude Code for VS Code 推出 New Look 界面](../../../articles/anthropic/2026/901b212ebb84605a569c/README.md) | [↗](https://claude.com/changelog/vs-code-new-look) |
-| 2026&#8209;12&#8209;07 | [Bringing QuickBooks Financial Platform into Claude](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude) | [↗](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude) |
+| 2026&#8209;12&#8209;07 | [Claude 改用新版 Intuit QuickBooks 插件](../../../articles/anthropic/2026/6db1c11f56c138763467/README.md) | [↗](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude) |
 | 2026&#8209;12&#8209;03 | [从终端为账户添加远程 MCP 连接器](../../../articles/anthropic/2026/f0baeeb3765094f8c676/README.md) | [↗](https://claude.com/changelog/add-connectors-from-your-terminal) |
-| 2026&#8209;12&#8209;02 | [Claude now saves files to SharePoint and OneDrive faster](https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster) | [↗](https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster) |
+| 2026&#8209;12&#8209;02 | [Claude 加快保存文件至 SharePoint 和 OneDrive](../../../articles/anthropic/2026/394b1e65dd6d01080488/README.md) | [↗](https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster) |
 | 2026&#8209;12&#8209;01 | [Owner 可限制 Claude Code 网页版关联的 GitHub 账户](../../../articles/anthropic/2026/1a97b11b46b9bf03d9dc/README.md) | [↗](https://claude.com/changelog/github-org-link-limits) |
 
 </details>

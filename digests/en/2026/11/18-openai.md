@@ -40,6 +40,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;09&#8209;03 | [GPT-6 Astra: A new generation of intelligence](../../../../articles/openai/2026/039a4975e102cb538c36/README.en.md) | [↗](https://openai.com/index/gpt-6-astra) | [Chinese](../../../../articles/openai/2026/039a4975e102cb538c36/README.md) |
+| 2026&#8209;09&#8209;03 | [GPT-6 Astra: A New Generation of Intelligence](../../../../articles/openai/2026/039a4975e102cb538c36/README.en.md) | [↗](https://openai.com/index/gpt-6-astra) | [Chinese](../../../../articles/openai/2026/039a4975e102cb538c36/README.md) |
 
 </details>

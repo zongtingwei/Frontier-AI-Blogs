@@ -4,14 +4,14 @@
 
 Published: 2026-07-09
 
-The article introduces GPT-5.6's Sol, Terra, and Luna model tiers, emphasizing performance and cost tradeoffs across coding, knowledge work, computer use, and research tasks. OpenAI reports gains on multiple benchmarks and introduces programmatic tool calling, a max setting that increases reasoning effort, and an ultra setting that by default coordinates four agents working in parallel. It also covers the tiered safety measures and trusted cybersecurity access arrangements at the time, along with product access, cache billing, and subsequent price reductions.
+OpenAI's 2026 GPT-5.6 family includes flagship Sol, balanced Terra, and low-cost Luna, with new max and ultra reasoning settings (ultra runs four agents in parallel by default), plus Programmatic Tool Calling and a multi-agent beta in the Responses API. OpenAI reports Sol scoring 53.6 on Agents' Last Exam, 92.2% on BrowseComp, 62.6% on OSWorld 2.0, and 73.5% on ExploitBench, surpassing prior models with fewer tokens and lower estimated cost. API pricing is $5/$30 per million tokens for Sol, $2.50/$15 for Terra, and $1/$6 for Luna, alongside tiered safety measures and a Trusted Access mechanism for web access.
 
 ## Practical use
 
-Useful as a historical reference for comparing model tiers, reasoning budgets, tool orchestration, and parallel agent setups, and for deciding which quality, latency, and cost metrics to validate on real tasks.
+Useful for model selection and cost planning: it lays out capability differences across tiers, benchmark scores (coding, cybersecurity, science, long context), pricing, and new API features in tabular form.
 
 ## Evidence and limitations
 
-Benchmark results depend on specific configurations and estimated costs, and some figures are inconsistent between the article text and its tables. Research benchmarks and internal usage figures are not evidence of research progress, wet-lab work, or clinical validation, and the historical pricing and access terms do not reflect current status.
+All figures are OpenAI self-reported benchmark results and estimated costs, not third-party reproduced; efficiency and cost comparisons rest on estimates, and safety evaluations are internal tests that do not guarantee real-world attack-defense performance.
 
 [Source](https://openai.com/index/gpt-5-6)

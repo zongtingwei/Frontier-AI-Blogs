@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-02T04:08:44.595Z",
+  "sitemap_lastmod": "2026-12-11T19:39:55.419Z",
   "title": "Introducing GPT‑5",
   "published_at": "2025-08-07",
-  "last_attempt_at": "2026-12-02T18:24:05+00:00",
+  "last_attempt_at": "2026-12-12T02:39:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpt-5",
@@ -27,25 +27,26 @@
     "https://github.com/openai/codex"
   ],
   "language": "en-US",
-  "content_hash": "115cbef902d305ed878e62ca3f27aa99650e25a85a3bd19d3f08d3471aa296a4",
-  "word_count": 3793,
+  "content_hash": "8e3678bcea7e12d0484c0600ce21911d613dc0991d3ce1103f346e430563e49b",
+  "word_count": 3799,
   "tags": [
-    "llm"
+    "llm",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "GPT‑5 is a unified system with a **smart, efficient model** that answers most questions, a **deeper reasoning model** (GPT‑5 thinking) for harder problems, and a **real‑time router**"
+    "llm": "GPT‑5 is a unified system with a **smart, efficient model** that answers most questions, a **deeper reasoning model** (GPT‑5 thinking) for harder problems, and a **real‑time router**",
+    "life-sciences": "The model scores significantly higher than any previous model on [**<u>HealthBench</u>**](https://openai.com/index/healthbench/), an evaluation we published earlier this year based on realistic scenarios and physician-defined criteria."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5",
-  "last_checked_at": "2026-12-02T18:24:08+00:00",
+  "last_checked_at": "2026-12-12T02:40:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:53+00:00",
-  "content_updated_at": "2026-11-13T05:03:53+00:00",
+  "content_updated_at": "2026-12-12T02:40:00+00:00",
   "path": "articles/openai/2025/05738f6c55b714788050",
   "feed_published_at": "2025-08-07",
-  "classification_input_hash": "9c520eae75026568416edd26b57682c695be840eb1aa6812d558a7fb8fa22fa0",
   "aliases": [],
   "resource_links": [
     {
@@ -71,5 +72,6 @@
   ],
   "page_published_at": "2025-08-07",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6eb5f4fc313ff5a4e06823535d79e1e36881404808f44f8c882b1fc432cc43a1"
 }

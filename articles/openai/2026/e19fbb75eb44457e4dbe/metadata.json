@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-12-10T22:09:11.100Z",
+  "sitemap_lastmod": "2026-12-11T19:29:29.166Z",
   "title": "GPT‑5.6: Frontier intelligence that scales with your ambition",
   "published_at": "2026-07-09",
-  "last_attempt_at": "2026-12-11T02:59:29+00:00",
+  "last_attempt_at": "2026-12-12T02:39:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-6",
@@ -24,27 +24,28 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "e6853d22db3b32d92146d9b9395873fc87640c5b2bcac01da98f86a5f4662264",
-  "word_count": 3952,
+  "content_hash": "3fd58bb2412b1899208fc04f3cfaefc66af718de3e8b296254ed3db3acd4c530",
+  "word_count": 3958,
   "tags": [
     "llm",
-    "productivity"
+    "productivity",
+    "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "achieving state-of-the-art results across coding, knowledge work, cybersecurity, and science while outperforming previous and competing frontier models with fewer tokens",
-    "productivity": "It takes messy context from your documents and everyday workflows like Slack, Notion, Microsoft 365, and Google Drive, and converts it into expert-level, shareable artifacts."
+    "llm": "On the Artificial Analysis Coding Agent Index, GPT‑5.6 Sol with max reasoning sets a new state of the art at 80",
+    "productivity": "GPT‑5.6 Sol improves quality in presentations, documents, and spreadsheets, producing outputs that are more polished and accurate",
+    "life-sciences": "On life sciences evaluations, GPT‑5.6 demonstrates Pareto improvements over GPT‑5.5 on real-world biology, life science research workflows, and chemistry"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6",
-  "last_checked_at": "2026-12-11T02:59:36+00:00",
+  "last_checked_at": "2026-12-12T02:39:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:44+00:00",
-  "content_updated_at": "2026-11-13T05:12:44+00:00",
+  "content_updated_at": "2026-12-12T02:39:53+00:00",
   "path": "articles/openai/2026/e19fbb75eb44457e4dbe",
   "feed_published_at": "2026-07-09",
-  "classification_input_hash": "915fddd9dac79dee3fe493021fbd98134d6c96e1006fb897a0502b4f37d18c59",
   "aliases": [],
   "resource_links": [
     {
@@ -54,5 +55,6 @@
   ],
   "page_published_at": "2026-07-09",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dc9501be9c440aaa69081e124229f53914c43fcb570ec3a89a5e063b11d7dd33"
 }

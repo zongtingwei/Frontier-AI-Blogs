@@ -4,14 +4,14 @@
 
 Published: 2025-08-07
 
-The article introduces GPT-5, which unifies fast answers and deep reasoning via real-time routing, and offers a pro version using more parallel test-time computation. Key improvements focus on coding, writing, health question answering, and multimodal understanding, with OpenAI reporting benchmark gains and reductions in factual errors, sycophancy, and falsely claiming task completion in designated evaluations. On safety, it adopts safe-completions and proactively manages thinking under High capability for biology and chemistry; the rollout began progressively to ChatGPT user tiers at the time.
+OpenAI introduces GPT-5 as a unified system consisting of an efficient model, the GPT-5 thinking deep-reasoning model, and a real-time router that selects the model based on conversation type, complexity, and user intent. The company reports benchmark results: 94.6% on AIME 2025 without tools, 74.9% on SWE-bench Verified, 84.2% on MMMU, 46.2% on HealthBench Hard, with GPT-5 pro scoring 88.4% on GPQA without tools. The blog also claims hallucination rates dropped about 45% versus GPT-4o in web-search scenarios, sycophantic responses fell from 14.5% to under 6%, and a new 'safe completions' safety training method was introduced.
 
 ## Practical use
 
-Useful for an overall picture of GPT-5's launch-time system architecture, capability claims, and safety policy, and for choosing which specialized evaluations and use cases to verify further.
+Useful for understanding GPT-5's system architecture (router and thinking mode), the official benchmark figures, and availability tiers (free, Plus, Pro, Team, with Enterprise/Edu to follow), which can serve as a reference for choosing models and writing evaluation comparisons.
 
 ## Evidence and limitations
 
-Reported results depend on reasoning tier, tool access, and test subsets, so they do not generalize to all real-world tasks; health QA scores are not clinical efficacy and do not substitute for medical professionals, and the precautionary High classification for thinking does not mean severe bio/chemical capability has been demonstrated.
+The data are OpenAI's self-reported evaluations; details of benchmark subsets and scoring methods require checking the system card. Health-related performance is not medical advice—the blog explicitly states it cannot substitute for medical professionals—and the model was released in 2025, so availability and default settings should be confirmed against current official information.
 
 [Source](https://openai.com/index/introducing-gpt-5)

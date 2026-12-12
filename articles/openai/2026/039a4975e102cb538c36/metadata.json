@@ -12,10 +12,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-10T20:47:15.943Z",
+  "sitemap_lastmod": "2026-12-11T19:38:47.326Z",
   "title": "GPT-6 Astra: A new generation of intelligence",
   "published_at": "2026-09-03",
-  "last_attempt_at": "2026-12-11T02:59:24+00:00",
+  "last_attempt_at": "2026-12-12T02:39:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-6-astra",
@@ -33,22 +33,24 @@
     "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
   ],
   "language": "en-US",
-  "content_hash": "f5fc023544dbc51fe765080b90457a1bef25a26ee2c7df0d60629e9ed020c995",
-  "word_count": 4153,
+  "content_hash": "1e172b72a34e464075b8ee2af0b9df957b212b33b70ae721a1716deb240bc79f",
+  "word_count": 4173,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "GPT‑6 Astra brings together years of research and big bets across pre-training, reinforcement learning, and alignment. Astra is state-of-the-art on computer use, browsing, software engineering, cybersecurity, science, and professional work."
+    "llm": "On ExploitBench, Astra achieved a perfect score of 100%, compared with 78.5% for GPT‑5.6 Sol, our previous frontier cyber-capable model.",
+    "productivity": "It combines the intelligence required for complex problems with the ability to carry out multistep workflows and produce polished documents, spreadsheets, and presentations."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-astra",
-  "last_checked_at": "2026-12-11T02:59:29+00:00",
+  "last_checked_at": "2026-12-12T02:39:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:48+00:00",
-  "content_updated_at": "2026-11-18T03:05:41+00:00",
+  "content_updated_at": "2026-12-12T02:39:48+00:00",
   "path": "articles/openai/2026/039a4975e102cb538c36",
   "feed_published_at": "2026-09-03",
   "resource_links": [
@@ -93,5 +95,5 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "classification_input_hash": "a3d6f5cc0e7265d8e8d544bfaf2e14cb501737ca51810361e34585ae8f689fe1"
+  "classification_input_hash": "6981acffec72c3bd193c36de301e4bf603798c8aa5a58be0574c28a7dcb86ce0"
 }

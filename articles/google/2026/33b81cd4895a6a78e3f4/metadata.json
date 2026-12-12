@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2026-12-11",
   "aliases": [],
-  "last_attempt_at": "2026-12-11T12:08:00+00:00",
+  "last_attempt_at": "2026-12-12T02:39:07+00:00",
   "title": "These organizations are applying AI to climate and nature solutions",
   "published_at": "2026-12-10",
   "date_source": "structured_metadata",
@@ -29,14 +29,21 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
-  "last_checked_at": "2026-12-11T12:08:00+00:00",
+  "last_checked_at": "2026-12-12T02:39:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Farmers can send voice notes or crop photos for instant pest diagnosis and get seven-day weather warnings and recommendations",
+    "life-sciences": "Working closely with a Google DeepMind AlphaFold scientist during the accelerator helped them shift from traditional lab biology to AI-assisted discovery to launch a new tree crop in two months instead of eight"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-10T07:36:33+00:00",
   "content_updated_at": "2026-12-11T12:08:00+00:00",
-  "path": "articles/google/2026/33b81cd4895a6a78e3f4"
+  "path": "articles/google/2026/33b81cd4895a6a78e3f4",
+  "classification_input_hash": "5d27c8ceb31b90458045cf06929303139c841d8e7eb897b726019c9ab6b83b62"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-12-10",
   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
   "aliases": [],
-  "last_attempt_at": "2026-12-11T02:58:38+00:00",
+  "last_attempt_at": "2026-12-12T02:39:05+00:00",
   "published_at": "2026-12-10",
   "date_source": "structured_metadata",
   "modified_at": "2026-12-10",
@@ -52,9 +52,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-  "last_checked_at": "2026-12-11T02:58:39+00:00",
+  "last_checked_at": "2026-12-12T02:39:06+00:00",
   "last_error": null,
-  "etag": "\"qZ0RSQ\"",
+  "etag": "\"AIl3PA\"",
   "http_last_modified": null,
   "tags": [
     "life-sciences"

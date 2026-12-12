@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-12-10T22:31:04.367Z",
+  "sitemap_lastmod": "2026-12-11T19:25:01.170Z",
   "title": "Introducing GPT‑6 Sol and Luna",
   "published_at": "2026-09-22",
-  "last_attempt_at": "2026-12-11T02:59:20+00:00",
+  "last_attempt_at": "2026-12-12T02:39:38+00:00",
   "last_error": null,
   "path": "articles/openai/2026/73461b3e97af0d93277a",
   "feed_published_at": "2026-09-22",
@@ -28,23 +28,23 @@
   ],
   "language": "en-US",
   "page_published_at": null,
-  "content_hash": "7727b811361de0a3d4cc6812c9534a6fb7ff79e026f14fef839b94a83d8ff6fb",
-  "word_count": 1860,
+  "content_hash": "73bc94b26bac2880efb97448408c98009cffa9af582d42703e1f53b306655540",
+  "word_count": 1880,
   "tags": [
     "llm"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "llm": "We trained GPT‑6 Sol and Luna with similar methods as GPT‑6 Astra, bringing the advances behind Astra’s state-of-the-art performance in professional work, factuality, coding, computer use, and alignment"
+    "llm": "On **DeepSWE v1.1,** which tests performance on complex software-engineering tasks in real codebases, GPT‑6 Sol at max effort scores 68.8%"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-  "last_checked_at": "2026-12-11T02:59:25+00:00",
+  "last_checked_at": "2026-12-12T02:39:43+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:33+00:00",
-  "content_updated_at": "2026-11-19T03:42:46+00:00",
+  "content_updated_at": "2026-12-12T02:39:43+00:00",
   "aliases": [],
   "resource_links": [
     {
@@ -52,5 +52,5 @@
       "label": "(opens in a new window)"
     }
   ],
-  "classification_input_hash": "b54b6b108c004df7029bb3fc459ad55d6812e5391178f6b5bceb0d884d6a301c"
+  "classification_input_hash": "21b38dbe1147308156f58614c1c2f9b71bf694038feb6ca648ab016c25bf95de"
 }

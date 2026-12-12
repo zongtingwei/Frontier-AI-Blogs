@@ -1,17 +1,17 @@
-# Sixteen Asia-Pacific teams apply AI to climate, agriculture, and conservation
+# Sixteen Teams Apply AI to Climate, Agriculture, and Conservation
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-12-10
 
-The inaugural 12-week Google DeepMind Accelerator: AI for the Planet brought together 16 Asia-Pacific teams using tools including AlphaFold, AlphaEarth Foundations, WeatherNext, Perch, and Gemini; the blog said every solution was already in field testing or production. Living Roots reported 30% less nitrogen use and 20–30% yield gains across more than 1,000 acres, Edufarmers sent over 30,000 daily advisory messages, and Kumi reduced national land-cover mapping to seconds. Climitra reported locking away more than 1,250 tons of CO2, TelePIX achieved over 90% shoreline accuracy at five pilots, and 800 Trust deployed 50 real-time acoustic sensors.
+After 12 weeks, Google DeepMind's inaugural AI for the Planet accelerator presented 16 Asia-Pacific teams in Singapore, with the official blog stating that all had solutions in field testing or production. Living Roots reported 30% less nitrogen use and 20–30% higher yields across more than 1,000 acres; Edufarmers' agronomy assistant sent over 30,000 daily advisories and reached more than 90,000 smallholder farms; Kumi Analytics reduced national land-cover mapping from weeks to seconds; and Climitra Carbon reported nearly 50-fold monthly biochar output growth and over 1,250 tons of CO2 locked away. TelePIX reported over 90% shoreline accuracy at five pilot sites, while 800 Trust used Perch and solar-powered sensors for real-time detection of endangered birds and invasive predators.
 
 ## Practical use
 
-The cases offer practical references for selecting model combinations and designing field workflows for agricultural advice, satellite mapping, biochar, mangrove monitoring, and bioacoustics.
+The cases offer implementation references for protein design and farm advice, satellite mapping and vegetation verification, mangrove monitoring, and bioacoustic conservation, together with reported deployment scales and outcomes.
 
 ## Evidence and limitations
 
-Yield, pollution, carbon-storage, accuracy, and deployment figures were reported by the projects or official blog, without a common study design, baseline, or independent audit. Field testing or production deployment does not itself establish long-term environmental benefits.
+The figures come from the accelerator's official presentation and participating teams, without independent verification, common measurement methods, or controlled experiments. Yield, emissions, and other changes cannot be directly attributed to AI; only six of the 16 teams were detailed, and the results should not be generalized.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026)

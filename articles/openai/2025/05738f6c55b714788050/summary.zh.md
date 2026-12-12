@@ -1,22 +1,28 @@
 ---
 article_id: 05738f6c55b714788050
-source_content_hash: 115cbef902d305ed878e62ca3f27aa99650e25a85a3bd19d3f08d3471aa296a4
-generated_at: '2026-11-13T07:25:51+00:00'
+source_content_hash: 8e3678bcea7e12d0484c0600ce21911d613dc0991d3ce1103f346e430563e49b
+generated_at: '2026-12-12T02:42:18+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 0d7fae93dfdeea
-source_anchor: We’ve made significant advances in reducing hallucinations, improving
-  instruction following, and minimizing sycophancy,
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8e3678bcea7e12d0484c
+source_anchor: a real‑time router that quickly decides which to use based on conversation
+  type
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-12T02:42:18+00:00'
+  source_content_hash: 8e3678bcea7e12d0484c0600ce21911d613dc0991d3ce1103f346e430563e49b
+  reading_scope: full_text
 ---
 
-# GPT‑5 发布：统一快速回答与深度推理
+# OpenAI 发布 GPT-5：统一系统与基准表现介绍
 
-文章介绍 GPT‑5 通过实时路由整合快速回答和深度推理，并推出使用更多并行测试时计算的 pro 版本，重点改善编程、写作、健康问答和多模态理解。官方报告多项基准提升，以及在指定评估中减少事实错误、过度迎合和虚报完成任务的行为。安全方面采用 safe-completions，并预防性地将 thinking 按生物与化学 High 能力管理；产品当时开始分批向各类 ChatGPT 用户推出。
+博客介绍 GPT-5 为统一系统，由高效模型、GPT-5 thinking 深度推理模型和实时路由器组成，路由器根据对话类型、复杂度和用户意图选择模型。官方报告基准成绩：AIME 2025 无工具 94.6%、SWE-bench Verified 74.9%、MMMU 84.2%、HealthBench Hard 46.2%，GPT-5 pro 在 GPQA 无工具得分 88.4%。博客还称幻觉率较 GPT-4o 下降约 45%（联网搜索场景）、谄媚回复从 14.5% 降至 6% 以下，并引入 safe completions 安全训练方法。
 
-**阅读价值：**可用于整体了解 GPT‑5 发布时的系统架构、能力主张与安全策略，并据此选择需要进一步核查的专项评测和应用场景。
+**阅读价值：**了解 GPT-5 的系统架构（路由器与 thinking 模式）、官方基准数据和可用性安排（免费、Plus、Pro、Team 用户分层及 Enterprise/Edu 后续推出），可作为选择模型与撰写评测对照的参考。
 
-**证据与限制：**结果依赖推理档位、工具访问及测试子集，不能概括所有真实任务；健康问答成绩不是临床疗效，也不替代医务人员，预防性 High 管理不等于已证实严重危害能力。
+**证据与限制：**数据为 OpenAI 自报评测结果，基准子集与评分方法细节需查系统卡；健康相关表现不构成医疗建议，博客明确说明不能替代医疗专业人员；模型发布于 2025 年，其可用性与默认设置以官方当前信息为准。
 
 [原文](https://openai.com/index/introducing-gpt-5)

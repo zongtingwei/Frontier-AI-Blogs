@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**953 blog posts** · English summaries and archived originals
+**955 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 348 |
+| [2026](#2026) | 350 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,15 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 348 blog posts</summary>
+<summary>View 350 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 22 blog posts</summary>
+<summary><strong>2026-12</strong> · 24 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;11 | [Fourteen Popular Nano Banana Image-Creation Trends of 2026](../../../articles/google/2026/81712396f7219f4ef0e2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026) | [Chinese](../../../articles/google/2026/81712396f7219f4ef0e2/README.md) |
+| 2026&#8209;12&#8209;11 | [Google Reviews a Decade of Public Evidence in Health and AI Research](../../../articles/google/2026/5543a982f0de6d2a70ce/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) | [Chinese](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) |
 | 2026&#8209;12&#8209;10 | [Search Live adds real-time visual responses to voice conversations](../../../articles/google/2026/d84a02b6fe9592f353c2/README.en.md) | [↗](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live) | [Chinese](../../../articles/google/2026/d84a02b6fe9592f353c2/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini skills in Chrome gain three new capabilities](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.en.md) | [↗](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update) | [Chinese](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini agent expands for enterprises with minis and built-in governance](../../../articles/google/2026/8e377ce8d6598d3f3084/README.en.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) | [Chinese](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) |

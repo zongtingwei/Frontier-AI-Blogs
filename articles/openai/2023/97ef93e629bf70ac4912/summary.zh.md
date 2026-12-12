@@ -1,21 +1,28 @@
 ---
 article_id: 97ef93e629bf70ac4912
-source_content_hash: f9893f27cd36487480685c6f0ac0df1f1c2511994d4cdca5587a0eedb867ccca
-generated_at: '2026-11-13T07:45:38+00:00'
+source_content_hash: a629d3c33efdc9f4ccab51a0cee5c5db418d502a49aab4ed1498063a95602ec0
+generated_at: '2026-12-12T02:42:19+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: faec2119e898da
-source_anchor: We spent 6 months making GPT‑4 safer and more aligned.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: a629d3c33efdc9f4ccab
+source_anchor: 82% less likely to respond to requests for disallowed content and 40%
+  more likely to produce factual responses
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-12T02:42:18+00:00'
+  source_content_hash: a629d3c33efdc9f4ccab51a0cee5c5db418d502a49aab4ed1498063a95602ec0
+  reading_scope: full_text
 ---
 
-# GPT‑4 发布介绍：更安全、更有用的回答
+# GPT-4 发布介绍：OpenAI 当时的最新语言模型
 
-这篇发布介绍概述 GPT‑4 当时在安全和行为改进方面的工作，包括六个月的对齐优化、更多人类反馈，以及超过 50 名专家提供的早期意见。官方报告，在内部评测中，相较 GPT‑3.5，回应违规内容请求的可能性降低 82%，产生事实性回答的可能性提高 40%。文章还介绍用 GPT‑4 辅助生成微调数据和改进分类器，并承认偏见、幻觉与对抗提示等限制。
+该页面是 OpenAI 于2023年发布 GPT-4 时的介绍。官方报告称经过6个月的安全对齐工作，GPT-4 在内部评估中响应违禁内容请求的可能性比 GPT-3.5 低82%，产出事实性回答的可能性高40%。方法包括引入更多人类反馈（含 ChatGPT 用户反馈及50余位专家意见）、利用 GPT-4 辅助生成微调数据和迭代分类器，并在 Microsoft Azure AI 超算上训练。
 
-**阅读价值：**适合快速了解 GPT‑4 发布时的安全改进主张，以及模型参与安全研发的具体方式。
+**阅读价值：**了解 GPT-4 发布当时官方给出的安全改进幅度、对齐方法和产品可用渠道（当时通过 ChatGPT Plus 和 API 提供），可作为对比后续模型版本的基准资料。
 
-**证据与限制：**两个百分比来自官方内部评测，不代表所有任务的准确率或安全保证；页面所述 ChatGPT Plus 与 API 可用性属于当时信息。
+**证据与限制：**82%和40%等数字来自 OpenAI 自报的内部评估，非独立第三方验证；该文为产品介绍页，未包含技术细节。文中所述功能与可用性反映2023年发布时的情况，不代表当前状态。
 
 [原文](https://openai.com/index/gpt-4)

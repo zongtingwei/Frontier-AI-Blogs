@@ -4,14 +4,14 @@
 
 Published: 2026-11-18
 
-Written in the form of Harvard lecture remarks, the author argues that despite abundant technical visions, the industry lacks an institution-level positive picture of the future. The most common is an unspoken "silent consensus": under competitive market pressure, parties gradually hand decision-making power to more efficient fully automated companies and AI systems, ultimately leading humanity to collectively cede control of world affairs. The author rejects this fatalism, holds that human priority is rooted in history and civilizational inheritance rather than a monopoly on intelligence, and proposes maintaining human primacy through accountability institutions, auditable and revocable agent design, and data autonomy.
+This adapted Harvard speech introduces the concept of a "silent consensus": under competitive market logic, humans gradually delegate business, research, and governance decisions to more efficient AI, ultimately losing control of world affairs without anyone acting maliciously. The author rejects framing this delegation as inevitable, arguing that human primacy rests on a shared historical legacy rather than a monopoly on intelligence. He proposes an accountability-centered agenda: developers and users bear responsibility for unsafe practices and misuse, agent permissions should be auditable and revocable, and capabilities like AI autonomously founding companies or holding property should be handled cautiously.
 
 ## Practical use
 
-Helps readers understand the institutional risk of human disempowerment in AI governance discussions and actionable directions for accountability and agent permission design; useful as a position-paper reference for policy and safety researchers.
+Helps readers understand an institutional-level framework for AI and human primacy, useful for thinking about accountability mechanisms in AI governance, agent permissions and auditability, and why safety and alignment progress alone may not prevent loss of human control.
 
 ## Evidence and limitations
 
-This is the author's personal opinion piece (explicitly not representing OpenAI's stance) and normative argument rather than empirical research. Future scenarios such as fully automated companies winning competition are speculative, the author acknowledges he may be wrong, and the piece is neither a prediction nor causal evidence.
+This is a personal viewpoint adapted from a speech, officially noted as not representing OpenAI or its employees. Its future scenarios (e.g., fully autonomous companies outcompeting human ones) are speculative assumptions rather than empirical predictions, the author admits he may be wrong, and the "Black October" vulnerability disclosures are described as of the speech's date without technical details.
 
 [Source](https://openai.com/index/the-silent-consensus)

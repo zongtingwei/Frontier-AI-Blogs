@@ -8,6 +8,8 @@ We’re announcing GPT‑4o, our new flagship model that can reason across audio
 
 ## This post introduced GPT-4o in 2024.
 
+Learn about OpenAI’s latest model:
+
 Guessing May 13th’s announcement.
 
 GPT‑4o (“o” for “omni”) is a step towards much more natural human-computer interaction—it accepts as input any combination of text, audio, image, and video and generates any combination of text, audio, and image outputs. It can respond to audio inputs in as little as 232 milliseconds, with an average of 320 milliseconds, which is similar to [human response time(opens in a new window)](https://www.pnas.org/doi/10.1073/pnas.0903616106) in a conversation. It matches GPT‑4 Turbo performance on text in English and code, with significant improvement on text in non-English languages, while also being much faster and 50% cheaper in the API. GPT‑4o is especially better at vision and audio understanding compared to existing models.

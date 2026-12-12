@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/life-sciences.md)
 
-**320 blog posts** · English summaries and archived originals
+**322 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 61 |
+| [2026](#2026) | 63 |
 | [2025](#2025) | 38 |
 | [2024](#2024) | 26 |
 | [2023](#2023) | 24 |
@@ -23,14 +23,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 61 blog posts</summary>
+<summary>View 63 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 6 blog posts</summary>
+<summary><strong>2026-12</strong> · 8 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;11 | [Google Reviews a Decade of Public Evidence in Health and AI Research](../../../articles/google/2026/5543a982f0de6d2a70ce/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research) | [Chinese](../../../articles/google/2026/5543a982f0de6d2a70ce/README.md) |
 | 2026&#8209;12&#8209;10 | [AlphaFold Kinome predicts kinase signaling networks](../../../articles/google/2026/f3b98ebd5cc3efb04e7a/README.en.md) | [↗](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell) | [Chinese](../../../articles/google/2026/f3b98ebd5cc3efb04e7a/README.md) |
+| 2026&#8209;12&#8209;10 | [Sixteen Teams Apply AI to Climate, Agriculture, and Conservation](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) | [Chinese](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.md) |
 | 2026&#8209;12&#8209;09 | [AI partnerships advance cancer mutation detection, screening, and drug-resistance research](../../../articles/google/2026/e8d11c27e3805af3083d/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships) | [Chinese](../../../articles/google/2026/e8d11c27e3805af3083d/README.md) |
 | 2026&#8209;12&#8209;09 | [Google DeepMind and CRUK launch a data-science postdoctoral fellowship](../../../articles/google/2026/12209bdd0e40eb459a22/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship) | [Chinese](../../../articles/google/2026/12209bdd0e40eb459a22/README.md) |
 | 2026&#8209;12&#8209;03 | [The latest AI news we announced in November 2026](../../../articles/google/2026/b609acd62fea23332e1a/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) | [Chinese](../../../articles/google/2026/b609acd62fea23332e1a/README.md) |

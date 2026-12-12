@@ -8,7 +8,7 @@ We’ve launched more than 70 connected apps in Gemini to date, making it easier
 
 Rolling out today, you can connect new tools to Gemini across a variety of categories:
 
-- **Productivity and work:** Manage calendars and to-do lists with any.do, and get meeting recaps with ReadAI.
+- **Productivity and work:** Manage calendars and to-do lists with Any.do, and get meeting recaps with ReadAI.
 - **Business and creativity:** Check domain availability with GoDaddy and view storefront insights with Hublocal.
 - **Home:** Search for homes with Realtor.com.
 - **Health and wellness:** Wind down with Calm, and check medication prices and compare local pharmacy options with Cost Plus Drugs. Coming soon to Gemini app (and Search), you’ll be able to get fitness insights by connecting Apple Health and other health apps.

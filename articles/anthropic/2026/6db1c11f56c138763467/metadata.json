@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-11T12:08:00+00:00",
+  "last_attempt_at": "2026-12-12T02:39:18+00:00",
   "title": "Bringing QuickBooks Financial Platform into Claude",
   "published_at": "2026-12-07",
   "date_source": "visible_article_header",
@@ -25,14 +25,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
-  "last_checked_at": "2026-12-11T12:08:00+00:00",
+  "last_checked_at": "2026-12-12T02:39:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "catch up on your books by categorizing transactions, matching them with invoices and bills, and reconciling your accounts with your bank statements"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T12:08:00+00:00",
   "content_updated_at": "2026-12-11T12:08:00+00:00",
-  "path": "articles/anthropic/2026/6db1c11f56c138763467"
+  "path": "articles/anthropic/2026/6db1c11f56c138763467",
+  "classification_input_hash": "09882eefe03eadb96a83d86520c8495d06b758c0e306134a40e35edd9cca252f"
 }

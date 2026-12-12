@@ -1,29 +1,30 @@
 ---
 article_id: 97ef93e629bf70ac4912
-source_content_hash: f9893f27cd36487480685c6f0ac0df1f1c2511994d4cdca5587a0eedb867ccca
-source_summary_hash: ee4f0595a559b61525f71d796f836f723ec7ee406016643f3cf6697cad4297e9
-generated_at: '2026-11-13T10:51:02+00:00'
+source_content_hash: a629d3c33efdc9f4ccab51a0cee5c5db418d502a49aab4ed1498063a95602ec0
+source_summary_hash: 15cf8d550a99581466f0b232bfd649b04bef94452e849c9b13e88448fab8e1ec
+generated_at: '2026-12-12T02:42:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We spent 6 months making GPT‑4 safer and more aligned.
+source_anchor: 82% less likely to respond to requests for disallowed content and 40%
+  more likely to produce factual responses
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:08+00:00'
-  input_hash: a02cf0674d46ed65db1105eaa905bb0c2b6fd289d1b43afd2c948dfa9f776807
+  checked_at: '2026-12-12T02:43:32+00:00'
+  input_hash: 4badbb9c0299c14462f52ca469b17cc9ee91f3580495b046684ad3aad9f491bc
 ---
 
-# GPT-4 is OpenAI's most advanced system, producing safer and more useful responses
+# GPT-4 launch page: OpenAI's then-latest language model
 
-This launch overview covers GPT-4's safety and behavior work at release: six months of alignment refinement, more human feedback, and early input from over 50 experts. OpenAI reports that in internal evaluations, compared with GPT-3.5, GPT-4 was 82% less likely to respond to disallowed-content requests and 40% more likely to produce factual responses. The article also describes using GPT-4 to help generate fine-tuning data and improve classifiers, and acknowledges limits such as bias, hallucination, and adversarial prompts.
+This is OpenAI's 2023 introduction page for GPT-4. The company reported that after six months of safety alignment work, GPT-4 was 82% less likely than GPT-3.5 to respond to requests for disallowed content and 40% more likely to produce factual responses in internal evaluations. Methods included more human feedback (ChatGPT user feedback and input from over 50 experts), using GPT-4 to help generate fine-tuning data and iterative classifiers, and training on Microsoft Azure AI supercomputing infrastructure.
 
 ## Practical use
 
-A quick way to understand GPT-4's safety-improvement claims at launch and how the model itself participated in safety R&D.
+Documents the officially reported safety improvements, alignment methods, and availability channels at launch (ChatGPT Plus and API at the time), useful as a baseline for comparing later model versions.
 
 ## Evidence and limitations
 
-The two percentages come from official internal evaluations and do not represent accuracy or safety guarantees across all tasks; ChatGPT Plus and API availability described reflect that point in time.
+The 82% and 40% figures are OpenAI self-reported internal evaluations, not independently verified; the page is a product introduction without technical detail, and reflects availability as of 2023, not current status.
 
 [Source](https://openai.com/index/gpt-4)

@@ -4,14 +4,14 @@
 
 Published: 2026-09-22
 
-OpenAI released GPT-6 Sol and Luna, trained with methods similar to GPT-6 Astra, with API prices 50% lower than GPT-5.6 promotional pricing (Sol input $2 per million tokens, Luna input $0.10). Official evaluations show Sol scoring 33.2% on AutomationBench and 68.8% on DeepSWE v1.1 at significantly lower cost than the compared Claude models; Luna at higher effort has roughly one-hundredth the cost level of GPT-5.6 Sol for factual errors. Both models are available to Plus, Pro, Business, Enterprise, and Edu users, with improved prompt caching.
+OpenAI's blog introduces GPT-6 Sol and GPT-6 Luna, two new models trained with methods similar to GPT-6 Astra and focused on cost efficiency, with API prices 50% lower than the corresponding GPT-5.6 models. Officially reported results: Sol scores 33.2% on AutomationBench at roughly 9% of Claude Opus 5's cost, and 68.8% on DeepSWE v1.1, close to Claude Fable 5's 69.9% with about 80% lower per-task cost. The post also covers prompt caching improvements (90% discount on cached reads), a factual error rate about half that of the previous generation, and how Sol/Luna are available in ChatGPT Work, Codex, and the API.
 
 ## Practical use
 
-Provides the pricing, benchmark scores, and eligibility tiers for two new models at the time, helping users choose Sol, Luna, or Astra by budget and task complexity; developers can use the caching discount and optimization tools to reduce API costs.
+Useful for understanding Sol/Luna's positioning, pricing, and benchmark results at the time, plus concrete API prompt-caching tools and configuration options (cache diagnostics tool, explicit breakpoints, and adjusting reasoning effort without breaking the cache).
 
 ## Evidence and limitations
 
-All evaluation data is OpenAI self-reported, with competitor scores taken from public reports; evaluations ran in research environments or APIs and may differ from production ChatGPT output. Factual evaluations were based on user-flagged erroneous conversations and do not reflect typical usage; difficulty benchmarks do not represent everyday failure rates.
+All benchmark figures are OpenAI self-reported, with some competitor scores taken from public reports under differing methodologies (e.g., Claude Fable 5.1's cost excludes Opus 5 fallback costs on roughly 40% of tasks). Factuality evaluation is based on user-flagged errors from atypical conversations, alignment tests use deliberately difficult scenarios that don't reflect typical failure rates, and evaluation conditions may differ from production ChatGPT.
 
 [Source](https://openai.com/index/introducing-gpt-6-sol-and-luna)

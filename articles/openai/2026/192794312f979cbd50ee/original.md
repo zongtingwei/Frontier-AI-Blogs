@@ -8,7 +8,7 @@ Our most powerful model, configured into a new AI foundation for law.
 
 ## Astra for Law update
 
-For the latest availability and benchmarks, read the [November Astra for Law update](https://openai.com/index/astra-law-6-2/).
+Astra for Law is now powered by [GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), and [leads on several legal benchmarks](https://openai.com/index/astra-law-6-2/).
 
 Today, we’re introducing Astra for Law: a new foundation for law firms and legal technology companies to build AI products and workflows around their expertise. It combines GPT‑6 Astra, our latest and most powerful model, with settings, tools, and context tailored for professional legal work.
 

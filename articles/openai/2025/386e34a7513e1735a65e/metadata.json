@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-05-22T19:07:09.232Z",
+  "sitemap_lastmod": "2026-12-11T23:03:11.649Z",
   "title": "Deep research System Card",
   "published_at": "2025-02-25",
-  "last_attempt_at": "2026-11-13T05:06:01+00:00",
+  "last_attempt_at": "2026-12-12T02:39:57+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/deep-research-system-card",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "a4c58fadadfd4b7165e1a45d2765819527dbe1d2f35275cfe980cb1aab065f6d",
-  "word_count": 368,
+  "word_count": 356,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/deep-research-system-card",
-  "last_checked_at": "2026-11-13T05:06:03+00:00",
+  "last_checked_at": "2026-12-12T02:40:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,14 @@
   "path": "articles/openai/2025/386e34a7513e1735a65e",
   "feed_published_at": "2025-02-25",
   "classification_input_hash": "e482cac4bd32c415ad5a2219e90e9f18fc67d04283a9907a0006f27766e41eda",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-02-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

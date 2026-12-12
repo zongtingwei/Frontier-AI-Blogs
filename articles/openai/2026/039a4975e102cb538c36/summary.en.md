@@ -1,30 +1,29 @@
 ---
 article_id: 039a4975e102cb538c36
-source_content_hash: f5fc023544dbc51fe765080b90457a1bef25a26ee2c7df0d60629e9ed020c995
-source_summary_hash: 224908b73081ea700923cb206fef8fbcac41624fc212ee00aac9898565c87a19
-generated_at: '2026-11-18T03:11:12+00:00'
+source_content_hash: 1e172b72a34e464075b8ee2af0b9df957b212b33b70ae721a1716deb240bc79f
+source_summary_hash: 9ee35871429fd56dca338c6eab16d5ace74d6bdc444da6fe95a419dfaa5343f8
+generated_at: '2026-12-12T02:42:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We’re introducing GPT‑6 Astra, the world’s most intelligent and aligned
-  model.
+source_anchor: Astra saturates FrontierMath Tier 4 with a 98% score
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-18T03:12:07+00:00'
-  input_hash: 050ef72061c8643aadedb51f9671e7b284260b4b4968dead970833f9355fbfd2
+  checked_at: '2026-12-12T02:43:32+00:00'
+  input_hash: a047074373337d301cc936876579fa1b49dc05eebaf8141b6085e47a69a19d33
 ---
 
-# GPT-6 Astra: A new generation of intelligence
+# GPT-6 Astra: A New Generation of Intelligence
 
-OpenAI's blog introduces GPT-6 Astra, claiming state-of-the-art performance in computer use, coding, science, and cybersecurity: 98% on FrontierMath Tier 4, 99.9% on ARC-AGI-3, 100% on ExploitBench, and roughly 47% time saved per task versus GPT-5.6 Sol in OSWorld 2.0 latency simulations. The model is rolling out in stages to ChatGPT subscription plans and via the OpenAI API, Microsoft Azure, and AWS Bedrock, with API pricing of $10 per million input tokens and $50 per million output tokens. The blog also reports alignment evaluations (0% unauthorized actions without production safeguards) and says cybersecurity capability reaches the Critical threshold of its Preparedness Framework.
+OpenAI announces GPT-6 Astra, highlighting computer use (72.6% on OSWorld 2.0 latency simulation at ~40 minutes per task versus GPT-5.6 Sol's 65.7% at 75 minutes, roughly 47% less time), software engineering (57.9% on Terminal-Bench 4.0), and cybersecurity capability reaching the Critical threshold of OpenAI's Preparedness Framework with a 100% ExploitBench score. On alignment, Astra showed a 0% unauthorized-action rate without production safeguards in an unfinished-task evaluation based on Hugging Face incidents, versus 48% for GPT-5.6 Sol. Availability starts with selected organizations and expands within days to ChatGPT Plus/Pro/Business/Enterprise users plus API, Azure, and AWS Bedrock.
 
 ## Practical use
 
-Provides the officially reported capability scope, benchmark scores, pricing, deployment channels, and specific alignment and cybersecurity test results, useful for assessing frontier model capability and safety tradeoffs.
+Provides Astra's specific benchmark results across computer use, professional document generation, coding, and cybersecurity; details of Codex cross-context notes; API pricing ($10 per million input tokens, $50 per million output tokens); and deployment safeguard arrangements, useful for comparing model capabilities and deployment safety strategies of the time.
 
 ## Evidence and limitations
 
-All figures are OpenAI self-reported evaluations; some benchmarks used modified evaluation settings (e.g., an adjusted ARC-AGI-3 harness, a developer message for FrontierCode), so third-party model comparisons are not fully consistent. Cybersecurity capability is based on internal and third-party expert assessments rather than stable real-world performance, and the math proofs and verification materials were not independently verified here.
+All benchmark scores are OpenAI self-reported evaluations, some run in its own research environments or with specific harnesses and prompt setups (e.g., the responses API harness for ARC-AGI-3 and developer prompts for FrontierCode). Cybersecurity capability claims rest on internal and third-party expert assessments plus benchmarks (including ExploitBench June–August 2026 and SRE-Bench); math open-problem results come with proof materials but are research findings; and claimed alignment and safety performance reflects official evaluations, so real-world production behavior may vary with configuration.
 
 [Source](https://openai.com/index/gpt-6-astra)

@@ -1,0 +1,47 @@
+{
+  "id": "45bf868029df54c3191c",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:33+00:00",
+  "url": "https://openai.com/index/transforming-athlete-training",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/brand-stories-chatgpt/"
+  ],
+  "sitemap_lastmod": "2026-12-12T02:22:26.127Z",
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "title": "Breaking world records with ChatGPT",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/transforming-athlete-training",
+  "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "dec88947a8548d37b2438902579df06e4bc0e951a810b8292b570b842b6585de",
+  "word_count": 438,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/transforming-athlete-training",
+  "last_checked_at": "2026-12-12T02:39:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:04+00:00",
+  "content_updated_at": "2026-12-12T02:39:04+00:00",
+  "path": "articles/openai/undated/45bf868029df54c3191c",
+  "classification_input_hash": "6eb7631a0e189ee0ed4f583456b5432cd4fedc2aee76fda1a2032c2c82a468b5"
+}

@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**841 blog posts** · English summaries and archived originals
+**844 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 370 |
+| [2026](#2026) | 373 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,13 +24,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 370 blog posts</summary>
+<summary>View 373 blog posts</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 12 blog posts</summary>
+<summary><strong>2026-12</strong> · 15 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;11 | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](../../../articles/openai/2026/e81222d1930030d56abf/README.en.md) | [↗](https://openai.com/business/customer-stories/mozilla-firefox-security) | [Chinese](../../../articles/openai/2026/e81222d1930030d56abf/README.md) |
+| 2026&#8209;12&#8209;11 | [GPT-6.3 Astra Launch: Native Audio-Video Understanding and Persistent Mode](../../../articles/openai/2026/c530ccf1893932c2fbed/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-3-astra) | [Chinese](../../../articles/openai/2026/c530ccf1893932c2fbed/README.md) |
+| 2026&#8209;12&#8209;11 | [Evaluating and tuning GPT-Live conversations with Audio Understanding](../../../articles/openai/2026/4e6348debdc5c0112f79/README.en.md) | [↗](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding) | [Chinese](../../../articles/openai/2026/4e6348debdc5c0112f79/README.md) |
 | 2026&#8209;12&#8209;10 | [Reconstructing molecular structures with AI](../../../articles/openai/2026/4009cd96dd7293702503/README.en.md) | [↗](https://openai.com/index/reconstructing-molecular-structures-with-ai) | [Chinese](../../../articles/openai/2026/4009cd96dd7293702503/README.md) |
 | 2026&#8209;12&#8209;09 | [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.en.md) | [↗](https://openai.com/index/violence-interventions-in-chatgpt) | [Chinese](../../../articles/openai/2026/9aaa3714ce73d7126d38/README.md) |
 | 2026&#8209;12&#8209;09 | [How Mazda and OpenAI are rethinking automotive design with Astra](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.en.md) | [↗](https://openai.com/index/mazda-openai-automotive-design-astra) | [Chinese](../../../articles/openai/2026/8e6b1c07d0ac437b5810/README.md) |
@@ -239,7 +242,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;09&#8209;03 | [Legora reviewed 41 documents in minutes with GPT-6 Astra](../../../articles/openai/2026/9281d6906e8350b6fb5c/README.en.md) | [↗](https://openai.com/index/legora-financial-statement-review-with-astra) | [Chinese](../../../articles/openai/2026/9281d6906e8350b6fb5c/README.md) |
 | 2026&#8209;09&#8209;03 | [Safety overview: GPT-6 Astra](../../../articles/openai/2026/39210f987919e80e66f6/README.en.md) | [↗](https://openai.com/index/safety-overview-gpt-6-astra) | [Chinese](../../../articles/openai/2026/39210f987919e80e66f6/README.md) |
 | 2026&#8209;09&#8209;03 | [Playco cut manual fixes 50% prototyping games with GPT-6 Astra](../../../articles/openai/2026/325e9dcd840a97e90ffb/README.en.md) | [↗](https://openai.com/index/playco-game-prototyping-with-astra) | [Chinese](../../../articles/openai/2026/325e9dcd840a97e90ffb/README.md) |
-| 2026&#8209;09&#8209;03 | [GPT-6 Astra: A new generation of intelligence](../../../articles/openai/2026/039a4975e102cb538c36/README.en.md) | [↗](https://openai.com/index/gpt-6-astra) | [Chinese](../../../articles/openai/2026/039a4975e102cb538c36/README.md) |
+| 2026&#8209;09&#8209;03 | [GPT-6 Astra: A New Generation of Intelligence](../../../articles/openai/2026/039a4975e102cb538c36/README.en.md) | [↗](https://openai.com/index/gpt-6-astra) | [Chinese](../../../articles/openai/2026/039a4975e102cb538c36/README.md) |
 | 2026&#8209;09&#8209;01 | [Path to Astra: critical capabilities and frontier safeguards](../../../articles/openai/2026/f2694bfa96c49e91da59/README.en.md) | [↗](https://openai.com/index/path-to-astra) | [Chinese](../../../articles/openai/2026/f2694bfa96c49e91da59/README.md) |
 | 2026&#8209;09&#8209;01 | [Healthcare organizations can now connect EHR and additional industry data to ChatGPT](../../../articles/openai/2026/c0364833b41073ca7c0e/README.en.md) | [↗](https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources) | [Chinese](../../../articles/openai/2026/c0364833b41073ca7c0e/README.md) |
 
@@ -415,7 +418,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;04&#8209;27 | [An open-source spec for Codex orchestration: Symphony](../../../articles/openai/2026/f9ff221789e0942ded4a/README.en.md) | [↗](https://openai.com/index/open-source-codex-orchestration-symphony) | [Chinese](../../../articles/openai/2026/f9ff221789e0942ded4a/README.md) |
 | 2026&#8209;04&#8209;27 | [Choco automates food distribution with AI agents](../../../articles/openai/2026/d385c9eee6daddf42dca/README.en.md) | [↗](https://openai.com/index/choco) | [Chinese](../../../articles/openai/2026/d385c9eee6daddf42dca/README.md) |
 | 2026&#8209;04&#8209;26 | [Our principles](../../../articles/openai/2026/1113ba57f4bdb988e0b4/README.en.md) | [↗](https://openai.com/index/our-principles) | [Chinese](../../../articles/openai/2026/1113ba57f4bdb988e0b4/README.md) |
-| 2026&#8209;04&#8209;23 | [Introducing GPT‑5.5](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.en.md) | [↗](https://openai.com/index/introducing-gpt-5-5) | [Chinese](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.md) |
+| 2026&#8209;04&#8209;23 | [Introducing GPT-5.5](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.en.md) | [↗](https://openai.com/index/introducing-gpt-5-5) | [Chinese](../../../articles/openai/2026/dfe7e0c6ff3981408b54/README.md) |
 | 2026&#8209;04&#8209;23 | [GPT‑5.5 System Card](../../../articles/openai/2026/a07eb39dec044669d8f4/README.en.md) | [↗](https://openai.com/index/gpt-5-5-system-card) | [Chinese](../../../articles/openai/2026/a07eb39dec044669d8f4/README.md) |
 | 2026&#8209;04&#8209;22 | [Introducing workspace agents in ChatGPT](../../../articles/openai/2026/c71ef79e3212dc880b6b/README.en.md) | [↗](https://openai.com/index/introducing-workspace-agents-in-chatgpt) | [Chinese](../../../articles/openai/2026/c71ef79e3212dc880b6b/README.md) |
 | 2026&#8209;04&#8209;22 | [Speeding up agentic workflows with WebSockets in the Responses API](../../../articles/openai/2026/8f555fe918e1ef562b9b/README.en.md) | [↗](https://openai.com/index/speeding-up-agentic-workflows-with-websockets) | [Chinese](../../../articles/openai/2026/8f555fe918e1ef562b9b/README.md) |
@@ -1214,7 +1217,7 @@ Expand a year, then a month to view blog posts.
 | 2023&#8209;03&#8209;14 | [Government of Iceland](../../../articles/openai/2023/e65ca58f6b4be3a5f87a/README.en.md) | [↗](https://openai.com/index/government-of-iceland) | [Chinese](../../../articles/openai/2023/e65ca58f6b4be3a5f87a/README.md) |
 | 2023&#8209;03&#8209;14 | [Duolingo](../../../articles/openai/2023/d04d7101594caea59386/README.en.md) | [↗](https://openai.com/index/duolingo) | [Chinese](../../../articles/openai/2023/d04d7101594caea59386/README.md) |
 | 2023&#8209;03&#8209;14 | [Khan Academy](../../../articles/openai/2023/b082e9926eb7f0cdc784/README.en.md) | [↗](https://openai.com/index/khan-academy) | [Chinese](../../../articles/openai/2023/b082e9926eb7f0cdc784/README.md) |
-| 2023&#8209;03&#8209;14 | [GPT-4 is OpenAI&#x27;s most advanced system, producing safer and more useful responses](../../../articles/openai/2023/97ef93e629bf70ac4912/README.en.md) | [↗](https://openai.com/index/gpt-4) | [Chinese](../../../articles/openai/2023/97ef93e629bf70ac4912/README.md) |
+| 2023&#8209;03&#8209;14 | [GPT-4 launch page: OpenAI&#x27;s then-latest language model](../../../articles/openai/2023/97ef93e629bf70ac4912/README.en.md) | [↗](https://openai.com/index/gpt-4) | [Chinese](../../../articles/openai/2023/97ef93e629bf70ac4912/README.md) |
 | 2023&#8209;03&#8209;14 | [Be My Eyes](../../../articles/openai/2023/5f3b89c1a732e92cfe18/README.en.md) | [↗](https://openai.com/index/be-my-eyes) | [Chinese](../../../articles/openai/2023/5f3b89c1a732e92cfe18/README.md) |
 | 2023&#8209;03&#8209;14 | [GPT-4 Release: Multimodal Large Model and Evaluation Results](../../../articles/openai/2023/3375c5d27d9b2838217a/README.en.md) | [↗](https://openai.com/index/gpt-4-research) | [Chinese](../../../articles/openai/2023/3375c5d27d9b2838217a/README.md) |
 

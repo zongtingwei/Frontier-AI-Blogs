@@ -1,0 +1,43 @@
+{
+  "id": "3410963ab5c6a7ce9514",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:51+00:00",
+  "url": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:04+00:00",
+  "title": "Custom data retention now covers most Cowork scheduled task runs",
+  "published_at": "2026-12-08",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
+  "description": "Most Claude Cowork scheduled task runs now follow your chat retention period, or your retention period for all data if that's shorter.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "035f77aa62d78d44417d1a6b1ee10dbe7dd44adc4038c0c7c31b7da7e7041203",
+  "word_count": 106,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
+  "last_checked_at": "2026-12-12T02:39:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "custom data retention periods now cover most Claude Cowork scheduled task runs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:07+00:00",
+  "content_updated_at": "2026-12-12T02:39:07+00:00",
+  "path": "articles/anthropic/2026/3410963ab5c6a7ce9514",
+  "classification_input_hash": "81b918d9b08c7b53aad963cc660061f95af01c4277252abf0f157958bccadc03"
+}

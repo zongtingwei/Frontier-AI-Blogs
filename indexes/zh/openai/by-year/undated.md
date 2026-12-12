@@ -4,14 +4,14 @@
 
 [OpenAI 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/openai/by-year/undated.md)
 
-**43 篇博客** · 中文摘要与原文链接
+**47 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
 | [🧠 大模型技术与能力](#llm) | 10 |
-| [💼 办公与生产力](#productivity) | 28 |
+| [💼 办公与生产力](#productivity) | 31 |
 | [🧬 生物医药与生命科学](#life-sciences) | 2 |
-| [📁 其他博客](#other) | 7 |
+| [📁 其他博客](#other) | 8 |
 
 点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。
 
@@ -46,7 +46,7 @@
 ## 💼 办公与生产力
 
 <details>
-<summary><strong>未标注日期（1–25 / 28）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 31）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -69,22 +69,25 @@
 | — | [下载面向财务团队的 ChatGPT Work 指南](../../../../articles/openai/undated/5f779041761db7b32844/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) |
 | — | [Codex 编程与工作流学习入口](../../../../articles/openai/undated/4660833db3faf95d225b/README.md) | [↗](https://openai.com/academy/codex) |
 | — | [借助 ChatGPT 推动小型巡演企业成长](../../../../articles/openai/undated/434207c710f1d9d0e583/README.md) | [↗](https://openai.com/index/growing-atv-big-air-tour) |
+| — | [OpenAI 网络安全入门指南介绍页](../../../../articles/openai/undated/32e79859d711ca1a529c/README.md) | [↗](https://openai.com/business/learn/getting-started-with-openai-for-cybersecurity) |
 | — | [OpenAI 财务团队如何使用 ChatGPT Work](../../../../articles/openai/undated/2ce41b2ac8a59e6fb7d3/README.md) | [↗](https://openai.com/business/learn/how-our-finance-team-uses-chatgpt-work) |
 | — | [OpenAI Academy 的 AI 构建学习导航](../../../../articles/openai/undated/2a7ced57531a3157bfac/README.md) | [↗](https://openai.com/academy/building-with-ai) |
 | — | [营销团队 ChatGPT Work 指南下载](../../../../articles/openai/undated/263bb20ab847d00a475d/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) |
 | — | [前沿构建者：基于 OpenAI 模型打造企业应用](../../../../articles/openai/undated/258410d92c940e824782/README.md) | [↗](https://openai.com/index/frontier-builders) |
 | — | [工作中的智能：金融服务专题演讲](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.md) | [↗](https://openai.com/business/learn/intelligence-at-work-financial-services) |
-| — | [OpenAI 销售团队如何使用 ChatGPT Work](../../../../articles/openai/undated/132e9f773b8af8ba34d8/README.md) | [↗](https://openai.com/business/learn/how-our-sales-team-uses-chatgpt-work) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（26–28 / 28）</strong> · 3 篇</summary>
+<summary><strong>未标注日期（26–31 / 31）</strong> · 6 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Nubank 银行业 AI 应用经验网络研讨会报名页](../../../../articles/openai/undated/194978d529b0cab0f95c/README.md) | [↗](https://openai.com/business/learn/ai-in-banking-nubank-webinar) |
+| — | [OpenAI 销售团队如何使用 ChatGPT Work](../../../../articles/openai/undated/132e9f773b8af8ba34d8/README.md) | [↗](https://openai.com/business/learn/how-our-sales-team-uses-chatgpt-work) |
 | — | [与 Cognition 探索 GPT‑Live‑1 应用开发](../../../../articles/openai/undated/0c5a5a7224ec3b73f96e/README.md) | [↗](https://openai.com/business/learn/gpt-live-1-webinar) |
 | — | [如何识别并规模化推广 AI 用例](../../../../articles/openai/undated/0be6b8400cc4b72097c8/README.md) | [↗](https://openai.com/business/learn/identifying-and-scaling-ai-use-cases) |
+| — | [CIO 新职责：将 AI 转化为业务价值](../../../../articles/openai/undated/09e451bbd52d3f4b2111/README.md) | [↗](https://openai.com/business/learn/cio-ai-business-value) |
 | — | [借助 ChatGPT 将野火传感数据转化为预警](../../../../articles/openai/undated/040418985c59b1ef62b4/README.md) | [↗](https://openai.com/index/detecting-wildfires-early) |
 
 </details>
@@ -116,7 +119,7 @@
 ## 📁 其他博客
 
 <details>
-<summary><strong>未标注日期</strong> · 7 篇</summary>
+<summary><strong>未标注日期</strong> · 8 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -126,6 +129,7 @@
 | — | [Codex 获评 Gartner 企业 AI 编码智能体领导者](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) |
 | — | [识别与阻断 AI 恶意使用](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
 | — | [下载董事会网络安全与 AI 指南](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |
+| — | [用 ChatGPT 辅助训练并打破速度拳击世界纪录的案例介绍](../../../../articles/openai/undated/45bf868029df54c3191c/README.md) | [↗](https://openai.com/index/transforming-athlete-training) |
 | — | [OpenAI DevDay 2026 活动预告](../../../../articles/openai/undated/310a679aab34e351a6d5/README.md) | [↗](https://openai.com/index/devday-2026) |
 
 </details>

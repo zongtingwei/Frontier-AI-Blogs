@@ -1,0 +1,67 @@
+{
+  "id": "f15dd60b157bad56b46c",
+  "source": "transformer-circuits",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:59+00:00",
+  "url": "https://transformer-circuits.pub/2026/december-update/index.html",
+  "discovered_via": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/feed.xml"
+  ],
+  "title": "Circuits Updates – December 2026",
+  "feed_updated_at": "2026-12-11T00:00:00+00:00",
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://transformer-circuits.pub/2026/december-update/index.html",
+  "description": "A short update on new evals and improvements for natural language autoencoders.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2611.19507",
+    "https://github.com/safety-research/nla-release",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2026/nla/index.html"
+  ],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/index.html",
+      "label": "natural language autoencoders"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.19507",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/safety-research/nla-release",
+      "label": "code"
+    }
+  ],
+  "language": "en",
+  "content_hash": "c901ff5f1505a72fa2fc76f0497eb8e105c1fbac4721e9c5a5db2eeccad724d3",
+  "word_count": 395,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://transformer-circuits.pub/2026/december-update/index.html",
+  "last_checked_at": "2026-12-12T02:39:03+00:00",
+  "last_error": null,
+  "etag": "W/\"615711866de9c8bff1aff0fe56bb8cb0\"",
+  "http_last_modified": "Fri, 11 Dec 2026 22:03:00 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "natural language autoencoders (NLAs), a method for generating natural language explanations of a model's activations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:03+00:00",
+  "content_updated_at": "2026-12-12T02:39:03+00:00",
+  "path": "articles/anthropic/undated/f15dd60b157bad56b46c",
+  "classification_input_hash": "9b59e2bb2caae82295358fb57b31ac9be0fecf8ac4a9ae241373ac9acce1bc82"
+}

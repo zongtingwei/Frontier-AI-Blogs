@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When Claude saves to SharePoint and OneDrive, the Claude app can now supply the file's contents, so Claude doesn't have to write them all out and saves finish sooner."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T12:08:00+00:00",
   "content_updated_at": "2026-12-11T12:08:00+00:00",
-  "path": "articles/anthropic/2026/394b1e65dd6d01080488"
+  "path": "articles/anthropic/2026/394b1e65dd6d01080488",
+  "classification_input_hash": "8fad9d9c85705af30881999bbcdecd14447e83c3d64ca115a55d612138423053"
 }

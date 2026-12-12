@@ -1,0 +1,47 @@
+{
+  "id": "8e757d93d6fa967ab171",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:38:00+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Google Workspace Weekly Recap - December 11, 2026",
+  "published_at": "2026-12-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1527247369576361278",
+  "aliases": [],
+  "feed_published_at": "2026-12-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-11",
+  "content_hash": "419db0e0dae31b6e5bcfe1a91d40439f5b352d21b46186bc8a89dae7e0d17c71",
+  "word_count": 770,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html",
+  "last_checked_at": "2026-12-12T02:39:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a Gemini-powered capability that turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:02+00:00",
+  "content_updated_at": "2026-12-12T02:39:02+00:00",
+  "path": "articles/google/2026/8e757d93d6fa967ab171",
+  "classification_input_hash": "22b54e892656403fa0748c2ed9f9a67d6ed9551d3e63223fd4f2073dfd1e8979"
+}

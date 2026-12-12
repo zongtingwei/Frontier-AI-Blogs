@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-27T08:59:13.337Z",
+  "sitemap_lastmod": "2026-12-11T19:33:02.726Z",
   "title": "Introducing GPT‑5.5",
   "published_at": "2026-04-23",
-  "last_attempt_at": "2026-11-28T15:02:28+00:00",
+  "last_attempt_at": "2026-12-12T02:39:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpt-5-5",
@@ -28,29 +28,28 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "e2c3cb9e65dc4497333c0e1c2cc6c3f847df0750476103fda84ad003355077db",
-  "word_count": 4577,
+  "content_hash": "85ed4834e30003afb8b7ec7f5ee825f1f2371d3d494ab8f60198db1db639fa00",
+  "word_count": 4583,
   "tags": [
     "llm",
     "productivity",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "GPT‑5.5, our smartest and most intuitive to use model yet, and the next step toward a new way of getting work done on a computer.",
-    "productivity": "In Finance, the team used Codex to review 24,771 K-1 tax forms totaling 71,637 pages",
-    "life-sciences": "a new eval focusing on multi-stage scientific data analysis in genetics and quantitative biology"
+    "llm": "We’re releasing GPT‑5.5, our smartest and most intuitive to use model yet",
+    "productivity": "It excels at writing and debugging code, researching online, analyzing data, creating documents and spreadsheets, operating software",
+    "life-sciences": "GeneBench, a new eval focusing on multi-stage scientific data analysis in genetics and quantitative biology"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-5-5",
-  "last_checked_at": "2026-11-28T15:02:31+00:00",
+  "last_checked_at": "2026-12-12T02:39:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:38+00:00",
-  "content_updated_at": "2026-11-13T05:12:38+00:00",
+  "content_updated_at": "2026-12-12T02:39:56+00:00",
   "path": "articles/openai/2026/dfe7e0c6ff3981408b54",
   "feed_published_at": "2026-04-23",
-  "classification_input_hash": "c1d34c9cc384d1a3ec2110098f49bf361911ceb1b4e904ec0598341c6f0b7671",
   "aliases": [],
   "resource_links": [
     {
@@ -80,5 +79,6 @@
   ],
   "page_published_at": "2026-04-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "78241e3785248f37ba691210068d9f2af9ca0a3141b5d821c4660980323b1df4"
 }

@@ -1,17 +1,17 @@
-# Introducing GPT‑5.5
+# Introducing GPT-5.5
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-23
 
-The article presents GPT‑5.5's capabilities in agentic coding, computer use, knowledge work, and research tasks, emphasizing sustained execution across tools and higher token efficiency. OpenAI reports a Terminal-Bench 2.0 score of 82.7% and claims per-token latency in real serving comparable to GPT‑5.4, citing enterprise workflow and mathematics research cases. The article also describes cybersecurity and biology-related safeguards, and later updates note GPT‑5.5 and its Pro version were available via API at that time.
+OpenAI's blog announces GPT-5.5 and GPT-5.5 Pro, focused on agentic coding, computer use, knowledge work, and research workflows. Officially reported scores include 82.7% on Terminal-Bench 2.0, 58.6% on SWE-Bench Pro, 84.9% on GDPval, and 78.7% on OSWorld-Verified, with improvements over GPT-5.4 on GeneBench, BixBench, and FrontierMath, while serving at GPT-5.4's per-token latency and using fewer tokens for the same Codex tasks. On safety, cyber and bio-chemical capabilities are rated High, stricter cyber risk classifiers were deployed, and Trusted Access for Cyber opens access to vetted defenders.
 
 ## Practical use
 
-Useful for comparing model performance across coding, office work, tool use, and research benchmarks, and for understanding deployment channels, cost structure, and safety access arrangements at the time.
+Provides official benchmark data on coding, long context, tool use, and cybersecurity, plus API pricing ($5 per million input tokens, $30 output) and availability, and OpenAI's deployment and trusted-access policy for high cyber capability, useful for deciding whether to adopt the model in engineering and research workflows.
 
 ## Evidence and limitations
 
-GPT evaluations used research environments with xhigh reasoning settings and did not lead on every item; some benchmarks carry memorization-contamination concerns. User efficiency feedback and biology data analysis cases are not controlled production validation or clinical outcomes.
+The content is officially self-reported benchmark results and early tester feedback; evaluations ran in research settings at xhigh reasoning effort and may differ from production outputs. Some labs have pointed to evidence of memorization in SWE-Bench Pro, and scientific cases (such as a Ramsey number proof and gene expression analysis) are individual examples, not general or causal conclusions.
 
 [Source](https://openai.com/index/introducing-gpt-5-5)

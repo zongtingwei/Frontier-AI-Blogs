@@ -1,0 +1,43 @@
+{
+  "id": "19ccfa41d6beaa0aeb59",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:51+00:00",
+  "url": "https://claude.com/changelog/dispatch-is-now-retired",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:04+00:00",
+  "title": "Dispatch in Claude Cowork is now retired",
+  "published_at": "2026-12-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/dispatch-is-now-retired",
+  "description": "Dispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "92dd4a502fbdfb4cdd15f53854f926301b78114d7021df7a672285fec75c4a7f",
+  "word_count": 163,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/dispatch-is-now-retired",
+  "last_checked_at": "2026-12-12T02:39:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Cowork can now run in the cloud, so you can start and check on tasks from web, desktop, or mobile"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:08+00:00",
+  "content_updated_at": "2026-12-12T02:39:08+00:00",
+  "path": "articles/anthropic/2026/19ccfa41d6beaa0aeb59",
+  "classification_input_hash": "de5937c5144219b52fb1b93cddb2d65ee1a2dd22953766e0852efac3593be985"
+}

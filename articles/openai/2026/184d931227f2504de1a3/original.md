@@ -1,8 +1,8 @@
-# The Silent Consensus
+# The silent consensus
 
 Source: https://openai.com/index/the-silent-consensus
 
-# The Silent Consensus
+# The silent consensus
 
 *Author’s note: Today’s essay is adapted from a lecture the author gave recently as part of the Vik-Bailey Lecture series at Harvard. This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees.* 
 

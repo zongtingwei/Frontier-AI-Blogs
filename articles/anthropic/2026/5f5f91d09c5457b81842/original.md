@@ -1,0 +1,9 @@
+# Claude status page uptime now measured by successful requests
+
+Source: https://claude.com/changelog/status-page-uptime-from-requests
+
+We're rolling out a new way to display how uptime is measured on the [Claude status page](https://status.claude.com). Uptime is now calculated from the share of requests that succeed in each five-minute window, instead of from posted incidents.
+
+It's reported separately for each Claude API model class, claude.ai, and Claude Code. Server errors count as failures, including `529`. Client errors (`4xx`) are excluded, including `429`.
+
+Incident-based uptime is still available on the page, and you can download the [daily ranges and monthly numbers](https://assets.claude.ai/statuspage/availability.json). Customer service level agreements (SLAs) don't change.

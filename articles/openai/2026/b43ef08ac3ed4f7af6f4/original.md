@@ -6,6 +6,10 @@ Source: https://openai.com/index/astra-law-6-2
 
 Our latest model configuration earned leading marks on multiple benchmarks. Every ChatGPT Enterprise customer can now request access.
 
+## Astra for Law update
+
+Astra for Law is now powered by [GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), our most powerful model yet.
+
 Today, we're releasing an updated Astra for Law that is state-of-the-art on Harvey LAB-AA and a top performer on Vals AI’s Legal Research Bench. We are also enabling all ChatGPT Enterprise customers to request access through the Trusted Access Program, including through the API.
 
 Astra for Law is a model configuration of [<u>GPT‑6.2 Astra</u>](https://openai.com/index/introducing-gpt-6-2-astra-sol), our latest, most powerful frontier model. It pairs GPT‑6.2 Astra with an expanded legal search index and instructions for researching a question, weighing the authorities, and writing the answer. Today’s configuration earned full credit on the LAB-AA tests nearly 40% more often than did the runner-up, GPT‑6.2 Astra.

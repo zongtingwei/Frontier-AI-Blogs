@@ -1,0 +1,47 @@
+{
+  "id": "81712396f7219f4ef0e2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:37:06+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "title": "14 of the top Nano Banana trends of 2026",
+  "published_at": "2026-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-11",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
+  "description": "Look back at 14 top Nano Banana trends of 2026 in Google Gemini, from miniature worlds to travel posters. Check out the list.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7823708881331ddcb91783be6a887f80bc9b0abedb89774a67e9152fced2ad03",
+  "word_count": 1421,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
+  "last_checked_at": "2026-12-12T02:39:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can pick out and edit individual objects or text, split images into layers, make transparent backgrounds, and keep characters consistent across edits."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:04+00:00",
+  "content_updated_at": "2026-12-12T02:39:04+00:00",
+  "path": "articles/google/2026/81712396f7219f4ef0e2",
+  "classification_input_hash": "ef32927f9ae2a277d14657bc1732e30ba9f3f1a0db0b7bc90c9e728ce8533a58"
+}

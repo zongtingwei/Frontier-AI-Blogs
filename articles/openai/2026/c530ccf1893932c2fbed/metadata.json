@@ -1,0 +1,55 @@
+{
+  "id": "c530ccf1893932c2fbed",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-12T02:36:33+00:00",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/",
+    "https://openai.com/sitemap.xml/release/"
+  ],
+  "title": "GPT-6.3 Astra",
+  "published_at": "2026-12-11",
+  "aliases": [],
+  "feed_published_at": "2026-12-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-12T02:39:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "abc5ce9450c2fa40d5cfeb20674710d37e8cf45afc9ea353cf5fd5286887c49e",
+  "word_count": 1967,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "last_checked_at": "2026-12-12T02:39:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-12T02:39:06+00:00",
+  "content_updated_at": "2026-12-12T02:39:06+00:00",
+  "path": "articles/openai/2026/c530ccf1893932c2fbed",
+  "classification_input_hash": "38512d102a3e96d9d43505423b5348b3f922496f76f5ca9403dc3826d73f666f"
+}

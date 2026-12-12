@@ -9,7 +9,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "aliases": [],
-  "last_attempt_at": "2026-12-11T12:08:00+00:00",
+  "last_attempt_at": "2026-12-12T02:39:08+00:00",
   "title": "Accept artifact invites with your existing Claude account",
   "published_at": "2026-12-10",
   "date_source": "visible_article_header",
@@ -25,14 +25,15 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
-  "last_checked_at": "2026-12-11T12:08:01+00:00",
+  "last_checked_at": "2026-12-12T02:39:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T12:08:01+00:00",
   "content_updated_at": "2026-12-11T12:08:01+00:00",
-  "path": "articles/anthropic/2026/3240bd57fb297d124806"
+  "path": "articles/anthropic/2026/3240bd57fb297d124806",
+  "classification_input_hash": "e9d159848436735a6334a296e80dc69581c77c47bc66140d274052c8d7c12dc5"
 }

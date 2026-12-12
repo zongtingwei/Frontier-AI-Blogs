@@ -1,20 +1,99 @@
 {
-  "generated_at": "2026-12-11T12:10:14+00:00",
+  "generated_at": "2026-12-12T02:49:37+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-11T12:06:29+00:00",
-    "finished_at": "2026-12-11T12:08:21+00:00",
+    "started_at": "2026-12-12T02:35:39+00:00",
+    "finished_at": "2026-12-12T02:40:16+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 10968,
-    "archived": 10968,
+    "discovered": 10991,
+    "archived": 10991,
     "pending": 0,
-    "new": 3,
-    "updated": 1,
+    "new": 22,
+    "updated": 11,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "94c587d502ac6dc57170",
+      "source": "claude",
+      "title": "Giving defenders the advantage in the AI transition",
+      "description": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:36:51+00:00",
+      "content_updated_at": "2026-12-12T02:39:04+00:00",
+      "canonical_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "content_hash": "41e41eb4b4dc79117fee0dfbbee420d01d45e4a22efd8f9cbe08851071bf3b81",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/94c587d502ac6dc57170",
+      "word_count": 2587,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/94c587d502ac6dc57170/README.md",
+      "summary_en_path": "articles/anthropic/2026/94c587d502ac6dc57170/README.en.md"
+    },
+    {
+      "id": "19ccfa41d6beaa0aeb59",
+      "source": "claude",
+      "title": "Dispatch in Claude Cowork is now retired",
+      "description": "Dispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:36:51+00:00",
+      "content_updated_at": "2026-12-12T02:39:08+00:00",
+      "canonical_url": "https://claude.com/changelog/dispatch-is-now-retired",
+      "content_hash": "92dd4a502fbdfb4cdd15f53854f926301b78114d7021df7a672285fec75c4a7f",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/19ccfa41d6beaa0aeb59",
+      "word_count": 163,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.md",
+      "summary_en_path": "articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.en.md"
+    },
+    {
+      "id": "93ec8840978ce058d3d0",
+      "source": "claude",
+      "title": "Admin API for project tags is now available",
+      "description": "Claude Enterprise organizations can now set project tags from their own systems, in beta, so usage and cost reports group by the codes they already track.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-12T02:36:51+00:00",
+      "content_updated_at": "2026-12-12T02:39:05+00:00",
+      "canonical_url": "https://claude.com/changelog/project-tags-admin-api-beta",
+      "content_hash": "c0604aa479ad71b0c46d2268ff021b9984a821b1eecc2401c084cbe7eaf32bc4",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/93ec8840978ce058d3d0",
+      "word_count": 112,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/93ec8840978ce058d3d0/README.md",
+      "summary_en_path": "articles/anthropic/2026/93ec8840978ce058d3d0/README.en.md"
+    },
     {
       "id": "88ab0d834e140996004a",
       "source": "anthropic",
@@ -761,6 +840,32 @@
       "summary_en_path": "articles/anthropic/2026/3c9cb5abeff969ad31cd/README.en.md"
     },
     {
+      "id": "3410963ab5c6a7ce9514",
+      "source": "claude",
+      "title": "Custom data retention now covers most Cowork scheduled task runs",
+      "description": "Most Claude Cowork scheduled task runs now follow your chat retention period, or your retention period for all data if that's shorter.",
+      "published_at": "2026-12-08",
+      "first_seen_at": "2026-12-12T02:36:51+00:00",
+      "content_updated_at": "2026-12-12T02:39:07+00:00",
+      "canonical_url": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
+      "content_hash": "035f77aa62d78d44417d1a6b1ee10dbe7dd44adc4038c0c7c31b7da7e7041203",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/3410963ab5c6a7ce9514",
+      "word_count": 106,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/3410963ab5c6a7ce9514/README.md",
+      "summary_en_path": "articles/anthropic/2026/3410963ab5c6a7ce9514/README.en.md"
+    },
+    {
       "id": "0f2d1c782b0ce8d4256e",
       "source": "anthropic",
       "title": "A new dwarf planet, hidden in public data",
@@ -923,45 +1028,44 @@
       "summary_en_path": "articles/anthropic/2026/901b212ebb84605a569c/README.en.md"
     },
     {
-      "id": "4dc1b7a8c0508de0bbda",
-      "source": "anthropic",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-      "published_at": "2026-12-05",
-      "first_seen_at": "2026-12-06T00:30:32+00:00",
-      "content_updated_at": "2026-12-06T00:32:43+00:00",
-      "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "content_hash": "1d81c5a460b101966975ddeab1cda74db225eb862b91e4f3c8c4e6ef63115a07",
+      "id": "6db1c11f56c138763467",
+      "source": "claude",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "description": "Switch to the new Intuit QuickBooks plugin to catch up on your books in Claude, since the older QuickBooks connector stops working in January 2027.",
+      "published_at": "2026-12-07",
+      "first_seen_at": "2026-12-11T12:06:58+00:00",
+      "content_updated_at": "2026-12-11T12:08:00+00:00",
+      "canonical_url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
+      "content_hash": "c05a53812fb293d033a679b240839ecc6d14e67151f476640ca9777a24d88bc6",
       "tags": [
-        "llm"
+        "productivity"
       ],
-      "path": "articles/anthropic/2026/4dc1b7a8c0508de0bbda",
-      "word_count": 383,
+      "path": "articles/anthropic/2026/6db1c11f56c138763467",
+      "word_count": 200,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
+        "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.md",
-      "summary_en_path": "articles/anthropic/2026/4dc1b7a8c0508de0bbda/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/6db1c11f56c138763467/README.md",
+      "summary_en_path": "articles/anthropic/2026/6db1c11f56c138763467/README.en.md"
     },
     {
-      "id": "b92e559a0c94ee89172b",
+      "id": "5f5f91d09c5457b81842",
       "source": "claude",
-      "title": "IP Allowlist API is now available in beta",
-      "description": "Claude Enterprise and Claude Console organizations can now manage their IP allowlist with the Admin API, in beta.",
-      "published_at": "2026-12-09",
-      "first_seen_at": "2026-12-10T07:34:39+00:00",
-      "content_updated_at": "2026-12-10T07:36:34+00:00",
-      "canonical_url": "https://claude.com/changelog/ip-allowlist-api-beta",
-      "content_hash": "10731eaf292f3a936a8a13b941aa93a6cc279660bd1f58d7f3a1573e012cbd59",
+      "title": "Claude status page uptime now measured by successful requests",
+      "description": "Uptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:36:51+00:00",
+      "content_updated_at": "2026-12-12T02:39:06+00:00",
+      "canonical_url": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "content_hash": "01286b726f6a8fdb354a3b93119abcd766df6b2d988ec08ab7bf0c4be46e33a0",
       "tags": [],
-      "path": "articles/anthropic/2026/b92e559a0c94ee89172b",
-      "word_count": 97,
+      "path": "articles/anthropic/2026/5f5f91d09c5457b81842",
+      "word_count": 106,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -970,110 +1074,8 @@
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/b92e559a0c94ee89172b/README.md",
-      "summary_en_path": "articles/anthropic/2026/b92e559a0c94ee89172b/README.en.md"
-    },
-    {
-      "id": "2e27d6ad349b22c17485",
-      "source": "claude",
-      "title": "Microsoft 365 connector write tools turning on by default",
-      "description": "Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.",
-      "published_at": "2026-12-09",
-      "first_seen_at": "2026-12-10T07:34:39+00:00",
-      "content_updated_at": "2026-12-10T07:36:37+00:00",
-      "canonical_url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
-      "content_hash": "90328e90f2fcffb646ff58e64015f8a83482570834b9296586aa8c20a46fb80c",
-      "tags": [],
-      "path": "articles/anthropic/2026/2e27d6ad349b22c17485",
-      "word_count": 147,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/2e27d6ad349b22c17485/README.md",
-      "summary_en_path": "articles/anthropic/2026/2e27d6ad349b22c17485/README.en.md"
-    },
-    {
-      "id": "15f5a6162574db0838bb",
-      "source": "claude",
-      "title": "Centralized management is now generally available",
-      "description": "Centralized management is out of beta and now generally available, with support for more than one identity provider per company.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-10T07:34:39+00:00",
-      "content_updated_at": "2026-12-10T07:36:38+00:00",
-      "canonical_url": "https://claude.com/changelog/centralized-management-is-generally-available",
-      "content_hash": "9f8ad9297881f628d42f36134c7c6550dfe298fcff99968f6bc8807d3d3b2f4a",
-      "tags": [],
-      "path": "articles/anthropic/2026/15f5a6162574db0838bb",
-      "word_count": 183,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/15f5a6162574db0838bb/README.md",
-      "summary_en_path": "articles/anthropic/2026/15f5a6162574db0838bb/README.en.md"
-    },
-    {
-      "id": "a01aee818330be8c2154",
-      "source": "anthropic",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-      "published_at": "2026-12-04",
-      "first_seen_at": "2026-12-05T00:35:39+00:00",
-      "content_updated_at": "2026-12-06T00:32:43+00:00",
-      "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "content_hash": "e40226ec97fd15511d524ab775b815a620cadf689c3b9e3e1c1d900b6c050fea",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/a01aee818330be8c2154",
-      "word_count": 3842,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a01aee818330be8c2154/README.md",
-      "summary_en_path": "articles/anthropic/2026/a01aee818330be8c2154/README.en.md"
-    },
-    {
-      "id": "0c0cc3fbc6d8b474cafa",
-      "source": "claude",
-      "title": "Inference hooks can now check uploaded files",
-      "description": "File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.",
-      "published_at": "2026-12-04",
-      "first_seen_at": "2026-12-05T00:35:47+00:00",
-      "content_updated_at": "2026-12-05T00:38:56+00:00",
-      "canonical_url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
-      "content_hash": "27089762f5b579f85816fa52ec7749859b4fb428ecf37db5e2300ae90f6c71c3",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa",
-      "word_count": 99,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.md",
-      "summary_en_path": "articles/anthropic/2026/0c0cc3fbc6d8b474cafa/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.md",
+      "summary_en_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.en.md"
     }
   ],
   "report_candidates": [

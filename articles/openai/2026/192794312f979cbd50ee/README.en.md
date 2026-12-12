@@ -4,14 +4,14 @@
 
 Published: 2026-09-17
 
-OpenAI launched Astra for Law, combining the GPT-6 Astra model with a legal search index and custom instructions for legal analysis and writing, aimed at law firms and legal tech companies building AI products and workflows. The company reports 54.0% overall correctness on 200 US legal research questions in the private validation set of the Vals AI Legal Research Bench, a 40% relative improvement over GPT-6 Astra with web search alone (38.7%); on case-law questions it found 24% more relevant cases and retrieved up to 54% more relevant passages. The offering includes a Trusted Access program, API zero data retention (ZDR), 26 ecosystem plugins, and ChatGPT for Word.
+OpenAI announced Astra for Law, an AI configuration for law firms and legal tech companies built on the GPT-6 Astra model plus a legal research index and custom legal analysis and writing instructions. The index covers over 230 million URLs of US case law, statutes, regulations, court rules, and administrative decisions, in partnership with Free Law Project's CourtListener. On 200 US legal research questions from the Vals AI Legal Research Bench private validation set, Astra for Law at the highest reasoning effort passed the overall correctness check on 54.0% of questions versus 38.7% for GPT-6 Astra with web search only. The post also mentions a Trusted Access program for eligible firms (with zero data retention on the API), 26 partner plugins, and workflow tools built on ChatGPT Enterprise by firms including Sullivan & Cromwell, Ropes & Gray, and Cooley.
 
 ## Practical use
 
-Useful for understanding how legal AI products were configured at the time, benchmark results, privacy governance measures (such as ZDR and information-permission design), and concrete application examples from law firms and partners, enabling comparison of legal AI tooling options.
+Shows how legal AI products are configured (retrieval index, custom instructions, plugin ecosystem), how a legal research benchmark is evaluated, and deployment considerations around confidentiality and governance (ZDR, information permissions); firms can reference its workflow customization examples.
 
 ## Evidence and limitations
 
-The figures come from OpenAI's self-reported benchmark, limited to a private validation set of US legal research questions, with performance comparisons made at the same highest reasoning effort setting. Availability depends on Trusted Access and an upcoming API as of the blog's publication, and quoted law firm feedback reflects early testing rather than independent audit.
+Performance figures are OpenAI's self-reported results on a single benchmark (Vals AI validation set), limited to US legal research tasks; the evaluation involved no wet-lab or clinical outcomes, and early user feedback is firm-reported. Launch is via Trusted Access to selected firms, with an API version listed as upcoming, so availability should be confirmed against official updates.
 
 [Source](https://openai.com/index/astra-for-law)
