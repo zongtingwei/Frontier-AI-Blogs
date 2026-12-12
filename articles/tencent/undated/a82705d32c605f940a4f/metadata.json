@@ -1,0 +1,68 @@
+{
+  "id": "a82705d32c605f940a4f",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency",
+  "description": null,
+  "url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+  "canonical_url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+  "final_url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+  "aliases": [
+    "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/tencent/undated/a82705d32c605f940a4f",
+  "content_hash": "39fad07b9689ebf4bc9b2081eeb5afe71513a6695d9afaea21393657b64b250e",
+  "file_hash": "1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d",
+  "file_path": "files/1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d",
+      "content_hash": "39fad07b9689ebf4bc9b2081eeb5afe71513a6695d9afaea21393657b64b250e",
+      "path": "files/1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 7796,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:16:51+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "HY-World 1.5 bridges this gap with WorldPlay, a streaming video diffusion model that enables real-time, interactive world modeling with long-term geometric consistency"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "f7a63f7630893897c6d27c95306f7ac39ee279780f685612fc6be761d6e9054e"
+}

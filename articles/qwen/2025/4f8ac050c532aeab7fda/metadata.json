@@ -1,0 +1,69 @@
+{
+  "id": "4f8ac050c532aeab7fda",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen3-Omni Technical Report",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2509.17765",
+  "canonical_url": "https://arxiv.org/pdf/2509.17765",
+  "final_url": "https://arxiv.org/pdf/2509.17765",
+  "aliases": [
+    "https://arxiv.org/pdf/2509.17765"
+  ],
+  "published_at": "2025-09-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2025/4f8ac050c532aeab7fda",
+  "content_hash": "ded6b4f201559ec037911cc0590741fed0e0508f3aae2074584de41d33e20de9",
+  "file_hash": "4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928",
+  "file_path": "files/4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928",
+      "content_hash": "ded6b4f201559ec037911cc0590741fed0e0508f3aae2074584de41d33e20de9",
+      "path": "files/4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 12991,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "Qwen3-Omni Technical Report\n                                                                                             Qwen Team",
+    "reason": "Authored by Qwen Team (Alibaba)",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-11T03:16:51+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The system can process audio recordings up to 40 minutes per instance for ASR and spoken-language understanding"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "ae3567e7619e5321dba9e5c7a0426852a6206c81347a86a84395aa399dddf02b"
+}

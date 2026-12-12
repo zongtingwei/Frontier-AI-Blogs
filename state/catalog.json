@@ -137499,11 +137499,15 @@
       "https://deploymentsafety.openai.com/sitemap.xml"
     ],
     "content_updated_at": "2026-12-11T12:09:07+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-12-11T12:09:07+00:00",
     "report_authority": "official_hub",
-    "tag_evidence": {},
+    "tag_evidence": {
+      "llm": "ChatGPT Images 2.6 introduces new ways to create and refine visual content. The updated Sunburst and Flare models improve editing consistency"
+    },
     "ownership": {
       "version": 1,
       "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
@@ -137514,7 +137518,8 @@
       "evidence": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
       "method": "official_publication_url",
       "checked_at": "2026-12-11T12:09:07+00:00"
-    }
+    },
+    "classification_input_hash": "fa5fb3669a8b91ac96f26550219c3714e16ae55dd767a8e50a261d512772a0b3"
   },
   "af5e2061c747318e8d42": {
     "id": "af5e2061c747318e8d42",
@@ -138838,7 +138843,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:52:06+00:00",
-    "last_checked_at": "2026-12-05T01:11:35+00:00",
+    "last_checked_at": "2026-12-12T02:53:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -139128,7 +139133,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:52:24+00:00",
-    "last_checked_at": "2026-12-07T02:49:23+00:00",
+    "last_checked_at": "2026-12-12T02:53:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/hhh-robots",
@@ -139156,7 +139161,7 @@
       ],
       "evidence": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
+      "checked_at": "2026-12-05T01:12:58+00:00"
     }
   },
   "926f8b730f7cf3f8eba6": {
@@ -157187,7 +157192,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-06T04:03:50+00:00",
+    "last_checked_at": "2026-12-12T02:53:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/news/claude-fable-5-mythos-5"
@@ -157256,7 +157261,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-06T04:03:59+00:00",
+    "last_checked_at": "2026-12-12T02:53:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/claude-personal-guidance"
@@ -157881,7 +157886,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-05T01:11:50+00:00",
+    "last_checked_at": "2026-12-12T02:53:09+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/lifeval"
@@ -502829,7 +502834,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-16T15:20:30+00:00",
-    "last_checked_at": "2026-12-05T01:11:35+00:00",
+    "last_checked_at": "2026-12-12T02:53:11+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -507669,6 +507674,7 @@
     "canonical_url": "https://edge-bench.org/paper.pdf",
     "final_url": "https://edge-bench.org/paper.pdf",
     "aliases": [
+      "https://arxiv.org/pdf/2607.05155",
       "https://edge-bench.org/paper.pdf"
     ],
     "published_at": "2026-07-02",
@@ -507689,6 +507695,26 @@
         "content_hash": "4967bc8fef38b64285f62517ec5287ae233153f6313d8eb94e98fdb46768536a",
         "path": "files/b1089ca94b391dda45a7bbcdc6a7a024161107043828aded5c72c10e5a39172b.pdf",
         "archived_at": "2026-11-16T15:21:56+00:00"
+      },
+      {
+        "file_hash": "cd210b1d5409b77b397e1866146a9acafc6b505acabcee1fb4c034ffdbf5db54",
+        "content_hash": "9ec7f59cb85ae2f3894e157eb69137812cbcc1a3736153fa87955440bec8a680",
+        "path": "files/cd210b1d5409b77b397e1866146a9acafc6b505acabcee1fb4c034ffdbf5db54.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00",
+        "source_url": "https://arxiv.org/pdf/2607.05155",
+        "published_at": "2026-07-07",
+        "ownership": {
+          "version": 1,
+          "file_hash": "cd210b1d5409b77b397e1866146a9acafc6b505acabcee1fb4c034ffdbf5db54",
+          "publisher": "bytedance",
+          "authors": [
+            "bytedance"
+          ],
+          "evidence": "ByteDance Seed",
+          "reason": "Institution shown as author affiliation on title page; corresponding email zhongshu@bytedance.com corroborates.",
+          "method": "author_affiliation_review",
+          "checked_at": "2026-12-11T03:16:49+00:00"
+        }
       }
     ],
     "word_count": 34710,
@@ -507699,6 +507725,7 @@
     "last_checked_at": "2026-12-09T01:02:03+00:00",
     "resources": [],
     "discovered_via": [
+      "https://github.com/ByteDance-Seed/EdgeBench/blob/main/README.md",
       "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law"
     ],
     "content_updated_at": "2026-11-16T15:21:56+00:00",
@@ -507944,7 +507971,9 @@
     "canonical_url": "https://arxiv.org/pdf/2505.07062",
     "final_url": "https://arxiv.org/pdf/2505.07062",
     "aliases": [
-      "https://arxiv.org/pdf/2505.07062"
+      "https://arxiv.org/pdf/2505.07062",
+      "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/Seed1.5-VL-Technical-Report.pdf",
+      "https://raw.githubusercontent.com/ByteDance-Seed/Seed1.5-VL/main/Seed1.5-VL-Technical-Report.pdf"
     ],
     "published_at": "2025-06-13",
     "publication_label": null,
@@ -507964,6 +507993,25 @@
         "content_hash": "19562d47957f44f4a1f6684a2eae016a93ddca5b4f1b96e32585c9fcb4efe8be",
         "path": "files/31f4a473f3653102aa2db5c13c9cfad6e667fe0a5440d2916a02e086b9f1d5e4.pdf",
         "archived_at": "2026-11-16T15:22:04+00:00"
+      },
+      {
+        "file_hash": "275f416ee61c9012e135021ddd691bcf4a92f528000a55017874dbc475ed02a5",
+        "content_hash": "74b7d16ca226659e311ce9671672ee91b5be439ffcec4bf71483fccd3a714677",
+        "path": "files/275f416ee61c9012e135021ddd691bcf4a92f528000a55017874dbc475ed02a5.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00",
+        "source_url": "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/Seed1.5-VL-Technical-Report.pdf",
+        "published_at": "2025-05-12",
+        "ownership": {
+          "version": 1,
+          "file_hash": "275f416ee61c9012e135021ddd691bcf4a92f528000a55017874dbc475ed02a5",
+          "publisher": "bytedance",
+          "authors": [
+            "bytedance"
+          ],
+          "evidence": "https://raw.githubusercontent.com/ByteDance-Seed/Seed1.5-VL/main/Seed1.5-VL-Technical-Report.pdf",
+          "method": "official_publication_url",
+          "checked_at": "2026-12-11T03:16:48+00:00"
+        }
       }
     ],
     "word_count": 33969,
@@ -507974,6 +508022,7 @@
     "last_checked_at": "2026-12-09T01:02:46+00:00",
     "resources": [],
     "discovered_via": [
+      "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/README.md",
       "https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game"
     ],
     "content_updated_at": "2026-11-16T15:22:04+00:00",
@@ -525853,7 +525902,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:12:25+00:00",
+    "last_checked_at": "2026-12-12T02:53:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/shaping-the-future-of-advanced-robotics"
@@ -525922,7 +525971,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:12:25+00:00",
+    "last_checked_at": "2026-12-12T02:53:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model"
@@ -525991,7 +526040,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:11:47+00:00",
+    "last_checked_at": "2026-12-12T02:53:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/understanding-agent-cooperation"
@@ -526055,7 +526104,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:12:23+00:00",
+    "last_checked_at": "2026-12-12T02:53:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models"
@@ -526123,7 +526172,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:11:50+00:00",
+    "last_checked_at": "2026-12-12T02:53:14+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-nips-part-2"
@@ -526188,7 +526237,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:11:54+00:00",
+    "last_checked_at": "2026-12-12T02:53:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
@@ -526257,7 +526306,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:11:58+00:00",
+    "last_checked_at": "2026-12-12T02:53:19+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/understanding-deep-learning-through-neuron-deletion"
@@ -526322,7 +526371,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:12:00+00:00",
+    "last_checked_at": "2026-12-12T02:53:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment"
@@ -526386,7 +526435,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:15+00:00",
-    "last_checked_at": "2026-12-05T01:12:02+00:00",
+    "last_checked_at": "2026-12-12T02:53:21+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three"
@@ -526452,7 +526501,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:22+00:00",
-    "last_checked_at": "2026-12-05T01:11:52+00:00",
+    "last_checked_at": "2026-12-12T02:53:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/products/alphago-machine-learning-game-go",
@@ -526518,7 +526567,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:37+00:00",
-    "last_checked_at": "2026-12-05T01:11:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwen.ai/blog?id=qwen3asr"
@@ -526586,7 +526635,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:37+00:00",
-    "last_checked_at": "2026-12-05T01:12:50+00:00",
+    "last_checked_at": "2026-12-12T02:53:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one"
@@ -526656,7 +526705,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:40+00:00",
-    "last_checked_at": "2026-12-05T01:12:04+00:00",
+    "last_checked_at": "2026-12-12T02:53:19+00:00",
     "resources": [],
     "discovered_via": [
       "https://hunyuan.tencent.com/blog/100039"
@@ -526724,7 +526773,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:42+00:00",
-    "last_checked_at": "2026-12-05T01:12:14+00:00",
+    "last_checked_at": "2026-12-12T02:53:25+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/is-curiosity-all-you-need-on-the-utility-of-emergent-behaviours-from-curious-exploration"
@@ -526789,7 +526838,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:46+00:00",
-    "last_checked_at": "2026-12-05T01:12:03+00:00",
+    "last_checked_at": "2026-12-12T02:53:23+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three"
@@ -526854,7 +526903,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:46+00:00",
-    "last_checked_at": "2026-12-05T01:11:56+00:00",
+    "last_checked_at": "2026-12-12T02:53:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scaling-up-learning-across-many-different-robot-types"
@@ -526919,7 +526968,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:47+00:00",
-    "last_checked_at": "2026-12-05T01:12:23+00:00",
+    "last_checked_at": "2026-12-12T02:53:56+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions"
@@ -526986,7 +527035,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:47+00:00",
-    "last_checked_at": "2026-12-05T01:11:50+00:00",
+    "last_checked_at": "2026-12-12T02:53:17+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwen.ai/blog?id=qwen3.8-flash-next"
@@ -527054,7 +527103,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:49+00:00",
-    "last_checked_at": "2026-12-05T01:12:17+00:00",
+    "last_checked_at": "2026-12-12T02:53:31+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/products/2024-ai-extraordinary-progress-advancement"
@@ -527124,7 +527173,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:56+00:00",
-    "last_checked_at": "2026-12-05T01:12:54+00:00",
+    "last_checked_at": "2026-12-12T02:53:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/safety-security/tool-of-first-resort-israel-hamas-war-in-cyber"
@@ -527188,7 +527237,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:56+00:00",
-    "last_checked_at": "2026-12-05T01:12:30+00:00",
+    "last_checked_at": "2026-12-12T02:53:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/health/ask-a-techspert-what-does-ai-do-when-it-doesnt-know"
@@ -527258,7 +527307,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:27:56+00:00",
-    "last_checked_at": "2026-12-05T01:11:43+00:00",
+    "last_checked_at": "2026-12-12T02:53:12+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwen.ai/blog?id=qwen3-coder-next"
@@ -527328,7 +527377,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:28:07+00:00",
-    "last_checked_at": "2026-12-05T01:12:25+00:00",
+    "last_checked_at": "2026-12-12T02:53:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/developers-tools/t5gemma-2"
@@ -527397,7 +527446,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:28:08+00:00",
-    "last_checked_at": "2026-12-05T01:12:31+00:00",
+    "last_checked_at": "2026-12-12T02:53:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/safety-security/cybersecurity-updates-summer-2025"
@@ -527464,7 +527513,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:55+00:00",
     "first_archived_at": "2026-11-19T05:28:10+00:00",
-    "last_checked_at": "2026-12-05T01:12:35+00:00",
+    "last_checked_at": "2026-12-12T02:53:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen"
@@ -527601,7 +527650,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:36+00:00",
     "first_archived_at": "2026-11-19T05:28:12+00:00",
-    "last_checked_at": "2026-12-05T01:12:39+00:00",
+    "last_checked_at": "2026-12-12T02:53:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/managing-frontier-ai-risk"
@@ -527670,7 +527719,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:28:16+00:00",
-    "last_checked_at": "2026-12-05T01:12:20+00:00",
+    "last_checked_at": "2026-12-12T02:53:35+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/products/google-responsible-generative-ai-best-practices"
@@ -527740,7 +527789,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-19T05:28:21+00:00",
-    "last_checked_at": "2026-12-05T01:12:36+00:00",
+    "last_checked_at": "2026-12-12T02:53:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://qwenlm.github.io/blog/qwen2.5-omni"
@@ -527809,9 +527858,10 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-19T05:28:27+00:00",
-    "last_checked_at": "2026-12-05T01:12:30+00:00",
+    "last_checked_at": "2026-12-12T02:53:39+00:00",
     "resources": [],
     "discovered_via": [
+      "https://github.com/QwenLM/Qwen3Guard/blob/main/README.md",
       "https://qwenlm.github.io/blog/qwen3guard"
     ],
     "content_updated_at": "2026-11-19T05:28:27+00:00",
@@ -527877,7 +527927,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:00+00:00",
-    "last_checked_at": "2026-12-05T01:12:08+00:00",
+    "last_checked_at": "2026-12-12T02:53:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
@@ -527942,7 +527992,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:00+00:00",
-    "last_checked_at": "2026-12-05T01:12:14+00:00",
+    "last_checked_at": "2026-12-12T02:53:40+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/perceiver-ar-general-purpose-long-context-autoregressive-generation"
@@ -528011,7 +528061,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:00+00:00",
-    "last_checked_at": "2026-12-05T01:12:07+00:00",
+    "last_checked_at": "2026-12-12T02:53:32+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
@@ -528076,7 +528126,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:01+00:00",
-    "last_checked_at": "2026-12-05T01:12:05+00:00",
+    "last_checked_at": "2026-12-12T02:53:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/learning-to-write-programs-that-generate-images"
@@ -528140,7 +528190,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:01+00:00",
-    "last_checked_at": "2026-12-05T01:11:58+00:00",
+    "last_checked_at": "2026-12-12T02:53:22+00:00",
     "resources": [],
     "discovered_via": [
       "https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source"
@@ -528211,7 +528261,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-12-05T01:12:11+00:00",
+    "last_checked_at": "2026-12-12T02:53:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data"
@@ -528280,7 +528330,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-12-05T01:12:08+00:00",
+    "last_checked_at": "2026-12-12T02:53:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
@@ -528346,7 +528396,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-12-05T01:12:26+00:00",
+    "last_checked_at": "2026-12-12T02:53:31+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/products/using-large-scale-brain-simulations-for"
@@ -528411,7 +528461,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:50+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-12-05T01:12:29+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025"
@@ -528480,7 +528530,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:02+00:00",
-    "last_checked_at": "2026-12-05T01:12:16+00:00",
+    "last_checked_at": "2026-12-12T02:53:30+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond"
@@ -528551,7 +528601,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:25+00:00",
-    "last_checked_at": "2026-12-05T01:13:05+00:00",
+    "last_checked_at": "2026-12-12T02:53:59+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/neural-scene-representation-and-rendering"
@@ -528615,7 +528665,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-16T15:17:49+00:00",
     "first_archived_at": "2026-11-19T05:49:26+00:00",
-    "last_checked_at": "2026-12-05T01:12:14+00:00",
+    "last_checked_at": "2026-12-12T02:53:27+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/protecting-people-from-harmful-manipulation"
@@ -556840,10 +556890,15 @@
       "checked_at": "2026-12-11T12:09:15+00:00"
     },
     "content_updated_at": "2026-12-11T12:09:15+00:00",
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
-    "file_updated_at": "2026-12-11T12:09:15+00:00"
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Gemini Transcribe 1 and Gemini Transcribe Live 1 (referred to collectively as Gemini Transcribe models) bring speech-to-text automatic speech recognition (ASR) and audio transcription capabilities to the Gemini model family."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-11T12:09:15+00:00",
+    "classification_input_hash": "404d32a768626ed3a4d5c27a629b470bbb05d2ae0753c226c7560ad732bd6573"
   },
   "e81222d1930030d56abf": {
     "id": "e81222d1930030d56abf",
@@ -558075,5 +558130,2086 @@
     "content_updated_at": "2026-12-12T02:39:02+00:00",
     "path": "articles/google/2026/1e10e10c313e79d0c3dd",
     "classification_input_hash": "ad1bfcfcb673649e9e23498906c2aa2deb7b5ef45f97354695d9853477ccdb18"
+  },
+  "e704824b7d50f6d4360f": {
+    "id": "e704824b7d50f6d4360f",
+    "publisher": "qwen",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "description": null,
+    "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/Qwen-SVG-tech-report.pdf",
+    "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/Qwen-SVG-tech-report.pdf",
+    "aliases": [
+      "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+      "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/Qwen-SVG-tech-report.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/qwen/undated/e704824b7d50f6d4360f",
+    "content_hash": "cfbb4ef4d6355dce09f3c156612a7414e2c81bdbecf96b00a23c16b44d83acbd",
+    "file_hash": "6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954",
+    "file_path": "files/6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954.pdf",
+    "pages": 23,
+    "extraction_quality": {
+      "pages": 23,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954",
+        "content_hash": "cfbb4ef4d6355dce09f3c156612a7414e2c81bdbecf96b00a23c16b44d83acbd",
+        "path": "files/6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 11828,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-10T11:22:41+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://qwen.ai/blog?id=qwen-svg"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954",
+      "publisher": "qwen",
+      "authors": [
+        "qwen"
+      ],
+      "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/Qwen-SVG-tech-report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:17:17+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "daa6f41ea67a3001060f6a27f86e8e7b1aaafb0b442859004242b8e5c0809fd4"
+  },
+  "50899fd57abfc4e9d18f": {
+    "id": "50899fd57abfc4e9d18f",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Emergent Tool Use from Multi-Agent Autocurricula",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1909.07528",
+    "canonical_url": "https://arxiv.org/pdf/1909.07528",
+    "final_url": "https://arxiv.org/pdf/1909.07528",
+    "aliases": [
+      "https://arxiv.org/pdf/1909.07528"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/openai/undated/50899fd57abfc4e9d18f",
+    "content_hash": "2c2c33e048a8089708653b215522cb091a69f2599786d6226e1c316f6af2e90a",
+    "file_hash": "7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e",
+    "file_path": "files/7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e.pdf",
+    "pages": 28,
+    "extraction_quality": {
+      "pages": 28,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e",
+        "content_hash": "2c2c33e048a8089708653b215522cb091a69f2599786d6226e1c316f6af2e90a",
+        "path": "files/7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 15567,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:05+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/emergent-tool-use"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "Bowen Baker∗ Ingmar Kanitscheider∗ Todor Markov∗ Yi Wu∗ OpenAI OpenAI OpenAI OpenAI",
+      "reason": "All authors affiliated with OpenAI; Igor Mordatch's Google Brain affiliation is noted as work performed while at OpenAI, so work was conducted at OpenAI.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:58+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "90f974181a3e6cb65f0e74ce2bedd7892e71205868379a803bd83266dd9394bc"
+  },
+  "4f1e76d04dfc68cdcb7b": {
+    "id": "4f1e76d04dfc68cdcb7b",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "CryoAnalysisBench",
+    "description": null,
+    "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+    "canonical_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+    "final_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+    "aliases": [
+      "https://cdn.openai.com/pdf/cryoanalysisbench.pdf"
+    ],
+    "published_at": "2026-12-10",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
+    "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
+    "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+    "file_path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
+    "pages": 43,
+    "extraction_quality": {
+      "pages": 43,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+        "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
+        "path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 15929,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:17:33+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "We find that GPT-6.2 Astra repeatedly matches or approaches expert performance when reconstructing density maps from raw movies, using only a simple Python environment, with no cryo-EM software or network access.",
+      "life-sciences": "Agents are tested on samples spanning every class of symmetry, ranging from membrane proteins and amyloid fibrils to viruses and ribosomes, with masses varying between 40 kDa to 8 MDa assemblies."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "8fb1fa6d35a0af7bc6ea5a1253859eac1ebd8ff75016645035f350303c07d123"
+  },
+  "ce104c167692f209a0d3": {
+    "id": "ce104c167692f209a0d3",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Structure-based prediction of kinase signalling across evolution",
+    "description": null,
+    "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "aliases": [
+      "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/google/undated/ce104c167692f209a0d3",
+    "content_hash": "531ef23eeb09887d49731b89720624f5550f05a8768994ebff7b836d25607352",
+    "file_hash": "4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab",
+    "file_path": "files/4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab.pdf",
+    "pages": 28,
+    "extraction_quality": {
+      "pages": 28,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab",
+        "content_hash": "531ef23eeb09887d49731b89720624f5550f05a8768994ebff7b836d25607352",
+        "path": "files/4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 19107,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab",
+      "publisher": "google",
+      "authors": [
+        "google"
+      ],
+      "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:55+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "life-sciences": "Here we present AlphaFold Kinome (AFK), an AlphaFold 3-derived architecture 3 that predicts KSIs from 3D structural representations."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "bf2919edbe245ffb21c37908bece1a99671c4197a65b719513ccd58124d03133"
+  },
+  "17c46316335ba6d3166a": {
+    "id": "17c46316335ba6d3166a",
+    "publisher": "bytedance",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "VINCIE: Unlocking In-Context Image Editing from Video",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2506.10941",
+    "canonical_url": "https://arxiv.org/pdf/2506.10941",
+    "final_url": "https://arxiv.org/pdf/2506.10941",
+    "aliases": [
+      "https://arxiv.org/pdf/2506.10941"
+    ],
+    "published_at": "2026-02-28",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/bytedance/2026/17c46316335ba6d3166a",
+    "content_hash": "8f0324c66e1dccd21f15d8cfe7290facc13778bc5466a70efdcf891eaa615cf4",
+    "file_hash": "ad7a382e905151b286cf0aadd15b20282c17ff9259941bd706384514c19eaa39",
+    "file_path": "files/ad7a382e905151b286cf0aadd15b20282c17ff9259941bd706384514c19eaa39.pdf",
+    "pages": 46,
+    "extraction_quality": {
+      "pages": 46,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "ad7a382e905151b286cf0aadd15b20282c17ff9259941bd706384514c19eaa39",
+        "content_hash": "8f0324c66e1dccd21f15d8cfe7290facc13778bc5466a70efdcf891eaa615cf4",
+        "path": "files/ad7a382e905151b286cf0aadd15b20282c17ff9259941bd706384514c19eaa39.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 19141,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/VINCIE/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "ad7a382e905151b286cf0aadd15b20282c17ff9259941bd706384514c19eaa39",
+      "publisher": "bytedance",
+      "authors": [
+        "bytedance"
+      ],
+      "evidence": "ByteDance Seed",
+      "reason": "ByteDance Seed is listed as an author affiliation for the paper.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:51+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we train a Diffusion Transformer (Peebles & Xie, 2023) with full attention as our primary implementation and additionally design a variant with block-wise causal attention"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "501d800554c537add9635c845a997881616e463acd48357413942b1cfa8e69cd"
+  },
+  "cbf3bc00ed3069198ff6": {
+    "id": "cbf3bc00ed3069198ff6",
+    "publisher": "bytedance",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Seed-X: Building Strong Multilingual Translation LLM with 7B Parameters",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2507.13618",
+    "canonical_url": "https://arxiv.org/pdf/2507.13618",
+    "final_url": "https://arxiv.org/pdf/2507.13618",
+    "aliases": [
+      "https://arxiv.org/pdf/2507.13618"
+    ],
+    "published_at": "2025-08-22",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/bytedance/2025/cbf3bc00ed3069198ff6",
+    "content_hash": "add9267bd838e6414febd8d27473990517d11dad9813ac9a74f201ef7ec65d0a",
+    "file_hash": "d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181",
+    "file_path": "files/d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181.pdf",
+    "pages": 23,
+    "extraction_quality": {
+      "pages": 23,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181",
+        "content_hash": "add9267bd838e6414febd8d27473990517d11dad9813ac9a74f201ef7ec65d0a",
+        "path": "files/d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 10760,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Seed-X-7B/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181",
+      "publisher": "bytedance",
+      "authors": [
+        "bytedance"
+      ],
+      "evidence": "ByteDance Seed",
+      "reason": "Affiliation 'ByteDance Seed' at top of paper; correspondence email at bytedance.com.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:48+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we introduce Seed-X, a family of open-source LLMs comprising instruct and reasoning models, pushing the limits of translation capability with 7B parameter size."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "7943919d25739e359d2ec92d3ecaf75967f35d14913c9e549d9bdfcba87a0e5f"
+  },
+  "df3a2fb63c3e425bcc87": {
+    "id": "df3a2fb63c3e425bcc87",
+    "publisher": "bytedance",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2509.02544",
+    "canonical_url": "https://arxiv.org/pdf/2509.02544",
+    "final_url": "https://arxiv.org/pdf/2509.02544",
+    "aliases": [
+      "https://arxiv.org/pdf/2509.02544"
+    ],
+    "published_at": "2025-09-05",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/bytedance/2025/df3a2fb63c3e425bcc87",
+    "content_hash": "ae1dc61d64c3aacb84861e1439696dc6959c465b615f37e827e180186bbc9501",
+    "file_hash": "6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603",
+    "file_path": "files/6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603.pdf",
+    "pages": 30,
+    "extraction_quality": {
+      "pages": 30,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603",
+        "content_hash": "ae1dc61d64c3aacb84861e1439696dc6959c465b615f37e827e180186bbc9501",
+        "path": "files/6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 14799,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/VeOmni/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "6a2df5206955e0eab044e1bc4e0ed9239439e0377f79d179044da41a0bd5c603",
+      "publisher": "bytedance",
+      "authors": [
+        "bytedance"
+      ],
+      "evidence": "ByteDance Seed",
+      "reason": "The report is authored by ByteDance Seed, with corresponding author emails at bytedance.com; Claude/OpenAI models are only evaluation baselines.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:49+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we present UI-TARS-2, a native GUI-centered agent model that addresses these challenges through a systematic training methodology"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "e8e079d0facf830ea976887d7afbf9fa62c959b01692b00c4d7a4152624c39cc"
+  },
+  "c8b39c10a43f4cc27f0c": {
+    "id": "c8b39c10a43f4cc27f0c",
+    "publisher": "bytedance",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Seed-Coder: Let the Code Model Curate Data for Itself",
+    "description": null,
+    "url": "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/Seed-Coder.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Coder/master/Seed-Coder.pdf",
+    "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Coder/master/Seed-Coder.pdf",
+    "aliases": [
+      "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/Seed-Coder.pdf",
+      "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Coder/master/Seed-Coder.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/bytedance/undated/c8b39c10a43f4cc27f0c",
+    "content_hash": "498d4194bb0e7d601952a8b7d1e7ef7ea5711fe8f70e318bf52f448a8385c182",
+    "file_hash": "42dbb8935efd3023a3968871556adedac75379bdb7198aa3feb3863d1f006299",
+    "file_path": "files/42dbb8935efd3023a3968871556adedac75379bdb7198aa3feb3863d1f006299.pdf",
+    "pages": 46,
+    "extraction_quality": {
+      "pages": 46,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "42dbb8935efd3023a3968871556adedac75379bdb7198aa3feb3863d1f006299",
+        "content_hash": "498d4194bb0e7d601952a8b7d1e7ef7ea5711fe8f70e318bf52f448a8385c182",
+        "path": "files/42dbb8935efd3023a3968871556adedac75379bdb7198aa3feb3863d1f006299.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 20567,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "42dbb8935efd3023a3968871556adedac75379bdb7198aa3feb3863d1f006299",
+      "publisher": "bytedance",
+      "authors": [
+        "bytedance"
+      ],
+      "evidence": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Coder/master/Seed-Coder.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:48+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we introduce Seed-Coder, a series of open-source LLMs comprising base, instruct and reasoning models of 8B size, minimizing human involvement in data construction."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "e330b792b56a338b82df484a3c7491a00c39373028cfa6621b55d44bf80f6daf"
+  },
+  "27e9c2e640bd6d1e8314": {
+    "id": "27e9c2e640bd6d1e8314",
+    "publisher": "bytedance",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Seed1.5-Thinking: Advancing Superb Reasoning Models with Reinforcement Learning",
+    "description": null,
+    "url": "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/seed-thinking-v1.5.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf",
+    "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf",
+    "aliases": [
+      "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/seed-thinking-v1.5.pdf",
+      "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf"
+    ],
+    "published_at": "2025-04-10",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/bytedance/2025/27e9c2e640bd6d1e8314",
+    "content_hash": "29938b87820b29ab6247977913fcca0c5405b5b123a00768f363a2129e3bc49a",
+    "file_hash": "45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd",
+    "file_path": "files/45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd.pdf",
+    "pages": 19,
+    "extraction_quality": {
+      "pages": 19,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd",
+        "content_hash": "29938b87820b29ab6247977913fcca0c5405b5b123a00768f363a2129e3bc49a",
+        "path": "files/45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd.pdf",
+        "archived_at": "2026-12-12T02:53:41+00:00"
+      }
+    ],
+    "word_count": 7786,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:41+00:00",
+    "last_checked_at": "2026-12-12T02:53:41+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd",
+      "publisher": "bytedance",
+      "authors": [
+        "bytedance"
+      ],
+      "evidence": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:48+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We introduce Seed1.5-Thinking, capable of reasoning through thinking before responding, resulting in improved performance on a wide range of benchmarks."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:41+00:00",
+    "classification_input_hash": "e71c115b943b36421ac75effa1f8af42c3790b752d1b69d157245eb5eefd9296"
+  },
+  "b5d73f91c4757f622996": {
+    "id": "b5d73f91c4757f622996",
+    "publisher": "bytedance",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Stable-DiffCoder: Pushing the Frontier of Code Diffusion Large Language Model",
+    "description": null,
+    "url": "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/Stable_DiffCoder.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf",
+    "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf",
+    "aliases": [
+      "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/Stable_DiffCoder.pdf",
+      "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf"
+    ],
+    "published_at": "2026-01-23",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/bytedance/2026/b5d73f91c4757f622996",
+    "content_hash": "304a1f1cf4e6a5d7b6a632f3e13cc68a7d9cf0142844a9f19c4a2d7a8f65e3c6",
+    "file_hash": "bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770",
+    "file_path": "files/bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770.pdf",
+    "pages": 22,
+    "extraction_quality": {
+      "pages": 22,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770",
+        "content_hash": "304a1f1cf4e6a5d7b6a632f3e13cc68a7d9cf0142844a9f19c4a2d7a8f65e3c6",
+        "path": "files/bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 10682,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770",
+      "publisher": "bytedance",
+      "authors": [
+        "bytedance"
+      ],
+      "evidence": "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:48+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Stable-DiffCoder, a block diffusion code model that reuses the Seed-Coder architecture, data, and training pipeline."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "2cb80222fdc7d35db4fde2e9d5841dfda6b708429e517fe553d0c32250704802"
+  },
+  "7a171ab94f95cbf96657": {
+    "id": "7a171ab94f95cbf96657",
+    "publisher": "qwen",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Qwen2.5-VL Technical Report",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2502.13923",
+    "canonical_url": "https://arxiv.org/pdf/2502.13923",
+    "final_url": "https://arxiv.org/pdf/2502.13923",
+    "aliases": [
+      "https://arxiv.org/pdf/2502.13923"
+    ],
+    "published_at": "2025-03-05",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/qwen/2025/7a171ab94f95cbf96657",
+    "content_hash": "9f5a8e6cca580cbfe7edcfd2a86fbaebcd0b9a7138f52377dd290826d1da8c81",
+    "file_hash": "399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5",
+    "file_path": "files/399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5.pdf",
+    "pages": 23,
+    "extraction_quality": {
+      "pages": 23,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5",
+        "content_hash": "9f5a8e6cca580cbfe7edcfd2a86fbaebcd0b9a7138f52377dd290826d1da8c81",
+        "path": "files/399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 12960,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen3-VL/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5",
+      "publisher": "qwen",
+      "authors": [
+        "qwen"
+      ],
+      "evidence": "Qwen Team, Alibaba Group",
+      "reason": "The corporate author line explicitly identifies the Qwen Team at Alibaba Group as the report's author.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:56+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "We introduce Qwen2.5-VL, the latest flagship model of Qwen vision-language series, which demonstrates significant advancements in both foundational capabilities and innovative functionalities.",
+      "productivity": "It provides robust structured data extraction from invoices, forms, and tables, as well as detailed analysis of charts, diagrams, and layouts."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "d83220592a777a603568824af245c4b514809b85f0bf3d561b6cf921746fcc2b"
+  },
+  "7aca3d600e3a8bd1e6e2": {
+    "id": "7aca3d600e3a8bd1e6e2",
+    "publisher": "qwen",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Qwen-Image Technical Report",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2508.02324",
+    "canonical_url": "https://arxiv.org/pdf/2508.02324",
+    "final_url": "https://arxiv.org/pdf/2508.02324",
+    "aliases": [
+      "https://arxiv.org/pdf/2508.02324"
+    ],
+    "published_at": "2025-08-05",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/qwen/2025/7aca3d600e3a8bd1e6e2",
+    "content_hash": "f4c47740cbe5c3e3939bb7af90e539d34e38101e33034948610380f9b1453be7",
+    "file_hash": "16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf",
+    "file_path": "files/16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf.pdf",
+    "pages": 46,
+    "extraction_quality": {
+      "pages": 46,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf",
+        "content_hash": "f4c47740cbe5c3e3939bb7af90e539d34e38101e33034948610380f9b1453be7",
+        "path": "files/16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 19350,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen-Image/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf",
+      "publisher": "qwen",
+      "authors": [
+        "qwen"
+      ],
+      "evidence": "Qwen-Image Technical Report\n Qwen Team",
+      "reason": "Authored by the Qwen Team (Alibaba's Qwen).",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:51+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We present Qwen-Image, an image generation foundation model in the Qwen series that achieves significant advances in complex text rendering and precise image editing."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "e95a57e1194a1c8852eef47b8506be4ce8915c9d4720055b93d8d4924995372a"
+  },
+  "4f8ac050c532aeab7fda": {
+    "id": "4f8ac050c532aeab7fda",
+    "publisher": "qwen",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Qwen3-Omni Technical Report",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2509.17765",
+    "canonical_url": "https://arxiv.org/pdf/2509.17765",
+    "final_url": "https://arxiv.org/pdf/2509.17765",
+    "aliases": [
+      "https://arxiv.org/pdf/2509.17765"
+    ],
+    "published_at": "2025-09-23",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/qwen/2025/4f8ac050c532aeab7fda",
+    "content_hash": "ded6b4f201559ec037911cc0590741fed0e0508f3aae2074584de41d33e20de9",
+    "file_hash": "4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928",
+    "file_path": "files/4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928.pdf",
+    "pages": 25,
+    "extraction_quality": {
+      "pages": 25,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928",
+        "content_hash": "ded6b4f201559ec037911cc0590741fed0e0508f3aae2074584de41d33e20de9",
+        "path": "files/4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 12991,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen3-Omni/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928",
+      "publisher": "qwen",
+      "authors": [
+        "qwen"
+      ],
+      "evidence": "Qwen3-Omni Technical Report\n                                                                                             Qwen Team",
+      "reason": "Authored by Qwen Team (Alibaba)",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:51+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "The system can process audio recordings up to 40 minutes per instance for ASR and spoken-language understanding"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "ae3567e7619e5321dba9e5c7a0426852a6206c81347a86a84395aa399dddf02b"
+  },
+  "e406883ab1442733f548": {
+    "id": "e406883ab1442733f548",
+    "publisher": "qwen",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: A Unified Framework for State-of-the-Art Multimodal Retrieval and Ranking",
+    "description": null,
+    "url": "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/assets/qwen3vlembedding_technical_report.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf",
+    "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf",
+    "aliases": [
+      "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/assets/qwen3vlembedding_technical_report.pdf",
+      "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf"
+    ],
+    "published_at": "2026-01-08",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/qwen/2026/e406883ab1442733f548",
+    "content_hash": "bb053d620030c4dc06635d41f13cb6cd757e2ba08afa79d38ce4ac25a51fc88f",
+    "file_hash": "6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e",
+    "file_path": "files/6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e.pdf",
+    "pages": 23,
+    "extraction_quality": {
+      "pages": 23,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e",
+        "content_hash": "bb053d620030c4dc06635d41f13cb6cd757e2ba08afa79d38ce4ac25a51fc88f",
+        "path": "files/6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 10343,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e",
+      "publisher": "qwen",
+      "authors": [
+        "qwen"
+      ],
+      "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:51+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "The Qwen3-VL-Embedding model employs a multi-stage training paradigm, progressing from large-scale contrastive pre-training to reranking model distillation"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "d9dfe69d866d27f159b193a9244ae5f762dd95e3fcb76104699be00c8b28018f"
+  },
+  "16cf1751e404a6fbc8ad": {
+    "id": "16cf1751e404a6fbc8ad",
+    "publisher": "qwen",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Qwen Technical Report",
+    "description": null,
+    "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/QWEN_TECHNICAL_REPORT.pdf",
+    "canonical_url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/QWEN_TECHNICAL_REPORT.pdf",
+    "final_url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/QWEN_TECHNICAL_REPORT.pdf",
+    "aliases": [
+      "https://qianwen-res.oss-cn-beijing.aliyuncs.com/QWEN_TECHNICAL_REPORT.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/qwen/undated/16cf1751e404a6fbc8ad",
+    "content_hash": "5c67292a1e06cbc1e1dfb8e284abf11adef8f49248532998903d272b8f25d52a",
+    "file_hash": "8941f17de0809c81648126798483d8b79648986a044690d14f8573f0a1969c1f",
+    "file_path": "files/8941f17de0809c81648126798483d8b79648986a044690d14f8573f0a1969c1f.pdf",
+    "pages": 59,
+    "extraction_quality": {
+      "pages": 59,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "8941f17de0809c81648126798483d8b79648986a044690d14f8573f0a1969c1f",
+        "content_hash": "5c67292a1e06cbc1e1dfb8e284abf11adef8f49248532998903d272b8f25d52a",
+        "path": "files/8941f17de0809c81648126798483d8b79648986a044690d14f8573f0a1969c1f.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 25839,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/QwenLM/Qwen/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "8941f17de0809c81648126798483d8b79648986a044690d14f8573f0a1969c1f",
+      "publisher": "qwen",
+      "authors": [
+        "qwen"
+      ],
+      "evidence": "Qwen Team, Alibaba Group∗",
+      "reason": "Affiliation line identifies authors as the Qwen Team at Alibaba Group.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:52+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Q WEN is a comprehensive language model series that encompasses distinct models with varying parameter counts."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "6aac4c76b815f4382f98a4d15d1301a026f362d8f28fe0ed58db9263539b8780"
+  },
+  "a82705d32c605f940a4f": {
+    "id": "a82705d32c605f940a4f",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency",
+    "description": null,
+    "url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+    "canonical_url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+    "final_url": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+    "aliases": [
+      "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/tencent/undated/a82705d32c605f940a4f",
+    "content_hash": "39fad07b9689ebf4bc9b2081eeb5afe71513a6695d9afaea21393657b64b250e",
+    "file_hash": "1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d",
+    "file_path": "files/1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d.pdf",
+    "pages": 20,
+    "extraction_quality": {
+      "pages": 20,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d",
+        "content_hash": "39fad07b9689ebf4bc9b2081eeb5afe71513a6695d9afaea21393657b64b250e",
+        "path": "files/1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 7796,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "1016a6bdb5c6b0e0f049bac187241ba037f1abfd2106f6156cca59c1cf15106d",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:51+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "HY-World 1.5 bridges this gap with WorldPlay, a streaming video diffusion model that enables real-time, interactive world modeling with long-term geometric consistency"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "f7a63f7630893897c6d27c95306f7ac39ee279780f685612fc6be761d6e9054e"
+  },
+  "b57eb5cf39732f43fa01": {
+    "id": "b57eb5cf39732f43fa01",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "HunyuanWorld-Mirror: Technical Report",
+    "description": null,
+    "url": "https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf",
+    "canonical_url": "https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf",
+    "final_url": "https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf",
+    "aliases": [
+      "https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/tencent/undated/b57eb5cf39732f43fa01",
+    "content_hash": "722cb6034f501fba9b01b954b6d42bfb46e11b467cff2a3b4f87af4da5a14163",
+    "file_hash": "fdaa4e7bdfb96c32f0fd4d849ba4fd233e592e0435255788ea953ec6b00d5929",
+    "file_path": "files/fdaa4e7bdfb96c32f0fd4d849ba4fd233e592e0435255788ea953ec6b00d5929.pdf",
+    "pages": 19,
+    "extraction_quality": {
+      "pages": 19,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "fdaa4e7bdfb96c32f0fd4d849ba4fd233e592e0435255788ea953ec6b00d5929",
+        "content_hash": "722cb6034f501fba9b01b954b6d42bfb46e11b467cff2a3b4f87af4da5a14163",
+        "path": "files/fdaa4e7bdfb96c32f0fd4d849ba4fd233e592e0435255788ea953ec6b00d5929.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 9135,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "fdaa4e7bdfb96c32f0fd4d849ba4fd233e592e0435255788ea953ec6b00d5929",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:51+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "67cca9b46d632e5c7fd15749e3135f6130d6d7980a665960b9940d1448a85f87"
+  },
+  "c66424114f15e0206d73": {
+    "id": "c66424114f15e0206d73",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2506.15442",
+    "canonical_url": "https://arxiv.org/pdf/2506.15442",
+    "final_url": "https://arxiv.org/pdf/2506.15442",
+    "aliases": [
+      "https://arxiv.org/pdf/2506.15442"
+    ],
+    "published_at": "2025-06-18",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/tencent/2025/c66424114f15e0206d73",
+    "content_hash": "94737293ab2c16860f8ee7bce80a1cc5f0df9ea88f16f78cbede9a387ad07079",
+    "file_hash": "f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93",
+    "file_path": "files/f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93.pdf",
+    "pages": 14,
+    "extraction_quality": {
+      "pages": 14,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93",
+        "content_hash": "94737293ab2c16860f8ee7bce80a1cc5f0df9ea88f16f78cbede9a387ad07079",
+        "path": "files/f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 6044,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "f6142fe646f9ff22bacac95118ac952d382088a4c3fb7ccd0f1f8a5f8afd8a93",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "Tencent Hunyuan",
+      "reason": "The title page lists Tencent Hunyuan as the corporate author.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:57+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Hunyuan3D-DiT: A shape-generation model combining a flow-based diffusion architecture with a high-fidelity mesh autoencoder (Hunyuan3D-ShapeVAE)"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "c31fced493420cf665f936228d374ed821c9d5834744688e155abe5d949f2f1f"
+  },
+  "1c6c208e77e87fa6a954": {
+    "id": "1c6c208e77e87fa6a954",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2507.21809",
+    "canonical_url": "https://arxiv.org/pdf/2507.21809",
+    "final_url": "https://arxiv.org/pdf/2507.21809",
+    "aliases": [
+      "https://arxiv.org/pdf/2507.21809"
+    ],
+    "published_at": "2025-08-13",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/tencent/2025/1c6c208e77e87fa6a954",
+    "content_hash": "b80819a3793fd342cfbeb8e1e2b94260ad1df1cc35318a6acc0231f44e38ab1a",
+    "file_hash": "f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9",
+    "file_path": "files/f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9.pdf",
+    "pages": 22,
+    "extraction_quality": {
+      "pages": 22,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9",
+        "content_hash": "b80819a3793fd342cfbeb8e1e2b94260ad1df1cc35318a6acc0231f44e38ab1a",
+        "path": "files/f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 9069,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "Tencent Hunyuan*",
+      "reason": "Corporate author statement 'Tencent Hunyuan' appears as the author affiliation at the top of the paper.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:53+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "HunyuanWorld 1.0 is a staged generative framework, where we first utilize a diffusion model to generate a panorama as the world initialization, followed by world layering and reconstruction"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "cb5439a2412b3134233403de40a881463bdaa4757fbde2de738f8314d052b1dd"
+  },
+  "69e1497843e097065ce7": {
+    "id": "69e1497843e097065ce7",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "HunyuanImage 3.0 Technical Report",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2509.23951",
+    "canonical_url": "https://arxiv.org/pdf/2509.23951",
+    "final_url": "https://arxiv.org/pdf/2509.23951",
+    "aliases": [
+      "https://arxiv.org/pdf/2509.23951"
+    ],
+    "published_at": "2026-06-26",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/tencent/2026/69e1497843e097065ce7",
+    "content_hash": "a4336c854cffc2bdcbd52c45dd4e43e596c582f9e55536b30ee748d8afeee1e6",
+    "file_hash": "76bff23c08cfa4b86beb19ae89b9d81bb57590915c41744111194b79c506e4d8",
+    "file_path": "files/76bff23c08cfa4b86beb19ae89b9d81bb57590915c41744111194b79c506e4d8.pdf",
+    "pages": 17,
+    "extraction_quality": {
+      "pages": 17,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "76bff23c08cfa4b86beb19ae89b9d81bb57590915c41744111194b79c506e4d8",
+        "content_hash": "a4336c854cffc2bdcbd52c45dd4e43e596c582f9e55536b30ee748d8afeee1e6",
+        "path": "files/76bff23c08cfa4b86beb19ae89b9d81bb57590915c41744111194b79c506e4d8.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 7463,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "76bff23c08cfa4b86beb19ae89b9d81bb57590915c41744111194b79c506e4d8",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "Tencent Hunyuan Foundation Model Team",
+      "reason": "Corporate author statement on the HunyuanImage 3.0 Technical Report title block.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:53+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We present HunyuanImage 3.0, a native multimodal model that unifies multimodal understanding and generation within an autoregressive framework"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "a058bcdeae8d9feed36670a037a64d97377e23ec2d38d20cfb2df1aed8903162"
+  },
+  "5621652fa3b8c3c8a4da": {
+    "id": "5621652fa3b8c3c8a4da",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2610.22196",
+    "canonical_url": "https://arxiv.org/pdf/2610.22196",
+    "final_url": "https://arxiv.org/pdf/2610.22196",
+    "aliases": [
+      "https://arxiv.org/pdf/2610.22196"
+    ],
+    "published_at": "2026-10-15",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/tencent/2026/5621652fa3b8c3c8a4da",
+    "content_hash": "c45c5f276267beaa080a933c1adfc485804a2168a459bdc066a5e570d3174d72",
+    "file_hash": "ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23",
+    "file_path": "files/ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23.pdf",
+    "pages": 15,
+    "extraction_quality": {
+      "pages": 15,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23",
+        "content_hash": "c45c5f276267beaa080a933c1adfc485804a2168a459bdc066a5e570d3174d72",
+        "path": "files/ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 7608,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hy-Memory/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "ccb3b8c00f8544b0ce371b261969e73a6ba5cc4c9a68424ac417ce496e4a6d23",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "Tianxiang Fei    Jiazheng Kang      Mao Zheng\n                                                                               Xingyan He      Xiang Yu\n                                                                                     Tencent Hunyuan",
+      "reason": "Author affiliation block lists Tencent Hunyuan as the institution for all authors.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:18:57+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "External-memory systems extend language-model applications beyond a context window"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "b4902ec73f9a077038871373fc08e4a7e581c88c883a6ad3495bcc5471aa9f46"
+  },
+  "a9b0164f5709f7e7a846": {
+    "id": "a9b0164f5709f7e7a846",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2612.13810",
+    "canonical_url": "https://arxiv.org/pdf/2612.13810",
+    "final_url": "https://arxiv.org/pdf/2612.13810",
+    "aliases": [
+      "https://arxiv.org/pdf/2612.13810"
+    ],
+    "published_at": "2026-12-08",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/tencent/2026/a9b0164f5709f7e7a846",
+    "content_hash": "0af8524da2f96c7886c9d370aa95412554c9d1de63a377a32fc719923c78653f",
+    "file_hash": "aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851",
+    "file_path": "files/aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851.pdf",
+    "pages": 37,
+    "extraction_quality": {
+      "pages": 37,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851",
+        "content_hash": "0af8524da2f96c7886c9d370aa95412554c9d1de63a377a32fc719923c78653f",
+        "path": "files/aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 25157,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "Tencent Robotics X        Futian Laboratory                  Tencent Hy Team",
+      "reason": "Affiliations list Tencent Robotics X and Tencent Hy Team; Hunyuan links confirm Tencent authorship.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:17:16+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "PerAction unifies three experts in one latent Mixture-of-Transformers (MoT) backbone"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "5a1aa0a5d0415b12be8f485a5a0bd7c5a80c2be3971a3241c3c0378f80d16a1f"
+  },
+  "cfda011a9dee24c11c64": {
+    "id": "cfda011a9dee24c11c64",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "system_card",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Hy4 System Card",
+    "description": null,
+    "url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+    "canonical_url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+    "final_url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+    "aliases": [
+      "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/tencent/undated/cfda011a9dee24c11c64",
+    "content_hash": "88abd35572fc19f45dfa011e0d28a18ef4e217abc834c582ee78e11196385f06",
+    "file_hash": "5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664",
+    "file_path": "files/5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664.pdf",
+    "pages": 82,
+    "extraction_quality": {
+      "pages": 82,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664",
+        "content_hash": "88abd35572fc19f45dfa011e0d28a18ef4e217abc834c582ee78e11196385f06",
+        "path": "files/5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 34486,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://hy.tencent.ai/Hy4_system_card.pdf"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "Hy4 System Card | Tencent Hy",
+      "reason": "System card is authored by Tencent Hy team about its own model, branded throughout with Tencent Hy.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-11T03:16:54+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "This report documents the safety, security and alignment evaluation of Hy4"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "77725e30cec565b898f9f5202e3dfd738c5140220072eb1deee374e854e4b68f"
+  },
+  "7c84c91b189d41d6a874": {
+    "id": "7c84c91b189d41d6a874",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Hy-Embodied-VLM-1.0: Efficient Physical-World Agents",
+    "description": null,
+    "url": "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/hy_embodied_vlm_1_0_tech_report.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf",
+    "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf",
+    "aliases": [
+      "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/hy_embodied_vlm_1_0_tech_report.pdf",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/tencent/undated/7c84c91b189d41d6a874",
+    "content_hash": "608de70d77e8702a18d6626be1cd6a93706eaf3cb5b65180961ba95b6162c65d",
+    "file_hash": "ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b",
+    "file_path": "files/ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b.pdf",
+    "pages": 50,
+    "extraction_quality": {
+      "pages": 50,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b",
+        "content_hash": "608de70d77e8702a18d6626be1cd6a93706eaf3cb5b65180961ba95b6162c65d",
+        "path": "files/ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 21238,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:53+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we introduce Hy-Embodied-VLM-1.0, an efficient and powerful embodied foundation model specifically designed for embodied agents operating in the physical world"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "4fd76342ff7722dfffe33e52691b7573b366c7129eee730199cef218acd81740"
+  },
+  "d7391a913dca44a4eaa1": {
+    "id": "d7391a913dca44a4eaa1",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Hunyuan-A13B Technical Report",
+    "description": null,
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-A13B/blob/main/report/Hunyuan_A13B_Technical_Report.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/report/Hunyuan_A13B_Technical_Report.pdf",
+    "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/report/Hunyuan_A13B_Technical_Report.pdf",
+    "aliases": [
+      "https://github.com/Tencent-Hunyuan/Hunyuan-A13B/blob/main/report/Hunyuan_A13B_Technical_Report.pdf",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/report/Hunyuan_A13B_Technical_Report.pdf"
+    ],
+    "published_at": "2025-06-26",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/tencent/2025/d7391a913dca44a4eaa1",
+    "content_hash": "80bd74c165b77b20d49ee0b8c1055d85959de08064cf6827af5bd97a36f71e81",
+    "file_hash": "fb65faa6ead1de01ee59c9cdc1545dc04c3057f0ffcb32fdc10844b0fc02fac0",
+    "file_path": "files/fb65faa6ead1de01ee59c9cdc1545dc04c3057f0ffcb32fdc10844b0fc02fac0.pdf",
+    "pages": 14,
+    "extraction_quality": {
+      "pages": 14,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "fb65faa6ead1de01ee59c9cdc1545dc04c3057f0ffcb32fdc10844b0fc02fac0",
+        "content_hash": "80bd74c165b77b20d49ee0b8c1055d85959de08064cf6827af5bd97a36f71e81",
+        "path": "files/fb65faa6ead1de01ee59c9cdc1545dc04c3057f0ffcb32fdc10844b0fc02fac0.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 7853,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/ArtifactsBenchmark/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "fb65faa6ead1de01ee59c9cdc1545dc04c3057f0ffcb32fdc10844b0fc02fac0",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/report/Hunyuan_A13B_Technical_Report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:17:48+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "This paper presents Hunyuan-A13B, an efficient and open-source large language model built upon the MoE architecture."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "a99a6758c9e62941f2738951508b322b4f902807e8cbfc4da3d8aea7a1520a76"
+  },
+  "4725b012f8bbb8e55340": {
+    "id": "4725b012f8bbb8e55340",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought",
+    "description": null,
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/Hunyuan-Turbos_Report.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+    "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+    "aliases": [
+      "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/Hunyuan-Turbos_Report.pdf",
+      "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/Hunyuan-Turbos_Report.pdf",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS3/main/Hunyuan-Turbos_Report.pdf"
+    ],
+    "published_at": "2025-05-22",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/tencent/2025/4725b012f8bbb8e55340",
+    "content_hash": "e7918c3fc6360361c8c4639a12aaa3a913b951d38ed6391d39e6820b86b2cc2c",
+    "file_hash": "2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3",
+    "file_path": "files/2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3.pdf",
+    "pages": 26,
+    "extraction_quality": {
+      "pages": 26,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3",
+        "content_hash": "e7918c3fc6360361c8c4639a12aaa3a913b951d38ed6391d39e6820b86b2cc2c",
+        "path": "files/2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      },
+      {
+        "file_hash": "3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d",
+        "content_hash": "bc5925292c1ad237814e58b55082449a09a8f6cee448d9e70651b9820f307f0d",
+        "path": "files/3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00",
+        "source_url": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/Hunyuan-Turbos_Report.pdf",
+        "published_at": "2025-05-20",
+        "ownership": {
+          "version": 1,
+          "file_hash": "3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d",
+          "publisher": "tencent",
+          "authors": [
+            "tencent"
+          ],
+          "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS3/main/Hunyuan-Turbos_Report.pdf",
+          "method": "official_publication_url",
+          "checked_at": "2026-12-11T03:16:53+00:00"
+        }
+      }
+    ],
+    "word_count": 12071,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/README.md",
+      "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:53+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we introduce Hunyuan-TurboS, a novel large hybrid Transformer-Mamba Mixture of Experts (MoE) model"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "34d54dda756bb847d89d1bff88a92e64902027e3a1361d80e9dbda59c2b8a84a"
+  },
+  "d936d4bc66f1e1a03ade": {
+    "id": "d936d4bc66f1e1a03ade",
+    "publisher": "tencent",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Hy-Nomas: Towards Free-form Interactive World Generation",
+    "description": null,
+    "url": "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/Hy_Nomas_Tech_Report.pdf",
+    "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf",
+    "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf",
+    "aliases": [
+      "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/Hy_Nomas_Tech_Report.pdf",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf"
+    ],
+    "published_at": null,
+    "publication_label": null,
+    "date_source": null,
+    "path": "articles/tencent/undated/d936d4bc66f1e1a03ade",
+    "content_hash": "503ed868ad53b15c20dabbf6e05265c5a2e879d781c56c338334627a89a400df",
+    "file_hash": "6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4",
+    "file_path": "files/6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4.pdf",
+    "pages": 39,
+    "extraction_quality": {
+      "pages": 39,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4",
+        "content_hash": "503ed868ad53b15c20dabbf6e05265c5a2e879d781c56c338334627a89a400df",
+        "path": "files/6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4.pdf",
+        "archived_at": "2026-12-12T02:53:42+00:00"
+      }
+    ],
+    "word_count": 20615,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-11T12:09:06+00:00",
+    "first_archived_at": "2026-12-12T02:53:42+00:00",
+    "last_checked_at": "2026-12-12T02:53:42+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/README.md"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4",
+      "publisher": "tencent",
+      "authors": [
+        "tencent"
+      ],
+      "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-11T03:16:53+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:42+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We present Hy-Nomas, a video world model with an 8B diffusion backbone that supports free-form text instructions and continuous camera control across multiple interaction turns."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:42+00:00",
+    "classification_input_hash": "12a254cc30b05f8d015b47d50c74d35f22628ea22703300b2ae548d08bd0b076"
+  },
+  "9ce313f63a874a90af20": {
+    "id": "9ce313f63a874a90af20",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "system_card",
+    "report_authority": "official_hub",
+    "format": "pdf",
+    "title": "GPT-6.3 Astra System Card",
+    "description": null,
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "canonical_url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+    "final_url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+    "aliases": [
+      "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf"
+    ],
+    "published_at": "2026-12-11",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2026/9ce313f63a874a90af20",
+    "content_hash": "7e3c31bada1ff7fb18a0ca184f1d4d03ceae677b97e2459d697834d658d7f9f4",
+    "file_hash": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136",
+    "file_path": "files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf",
+    "pages": 111,
+    "extraction_quality": {
+      "pages": 111,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136",
+        "content_hash": "7e3c31bada1ff7fb18a0ca184f1d4d03ceae677b97e2459d697834d658d7f9f4",
+        "path": "files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf",
+        "archived_at": "2026-12-12T02:53:57+00:00"
+      }
+    ],
+    "word_count": 28683,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-12T02:53:01+00:00",
+    "first_archived_at": "2026-12-12T02:53:57+00:00",
+    "last_checked_at": "2026-12-12T02:53:57+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deploymentsafety.openai.com/",
+      "https://deploymentsafety.openai.com/sitemap.xml"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-12T02:53:57+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:53:57+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "GPT-6.3 Astra, our latest frontier reasoning model."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:53:57+00:00",
+    "classification_input_hash": "f32358f262ca56a5e874ab5014c82467317f9e7fa8f5797ce269b87203d595ca"
+  },
+  "f77cad6a746f54dd9578": {
+    "id": "f77cad6a746f54dd9578",
+    "publisher": "google",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Fast, Data-driven Congestion Management using Phase-shifting Transformers",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2612.08029",
+    "canonical_url": "https://arxiv.org/pdf/2612.08029",
+    "final_url": "https://arxiv.org/pdf/2612.08029",
+    "aliases": [
+      "https://arxiv.org/pdf/2612.08029"
+    ],
+    "published_at": "2026-10-15",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/google/2026/f77cad6a746f54dd9578",
+    "content_hash": "cafd76acb719bab8ba49082f88417cd880f0066256cb32ecc20a93d8d2c6c20f",
+    "file_hash": "3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7",
+    "file_path": "files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf",
+    "pages": 10,
+    "extraction_quality": {
+      "pages": 10,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7",
+        "content_hash": "cafd76acb719bab8ba49082f88417cd880f0066256cb32ecc20a93d8d2c6c20f",
+        "path": "files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf",
+        "archived_at": "2026-12-12T02:54:08+00:00"
+      }
+    ],
+    "word_count": 8710,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-12T02:53:07+00:00",
+    "first_archived_at": "2026-12-12T02:54:08+00:00",
+    "last_checked_at": "2026-12-12T02:54:08+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7",
+      "publisher": "google",
+      "authors": [
+        "google"
+      ],
+      "evidence": "All authors are with Google DeepMind.",
+      "reason": "Explicit affiliation footnote stating all authors are with Google DeepMind.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-12T02:54:08+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:54:08+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:54:08+00:00",
+    "classification_input_hash": "2a2b244030566eed695cc2ec3c181e916b36f5d6a0765147e226b82bcd3f9a31"
+  },
+  "71ce06f7754d39f2f653": {
+    "id": "71ce06f7754d39f2f653",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Evaluating and Improving Natural Language Autoencoders",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2611.19507",
+    "canonical_url": "https://arxiv.org/pdf/2611.19507",
+    "final_url": "https://arxiv.org/pdf/2611.19507",
+    "aliases": [
+      "https://arxiv.org/pdf/2611.19507"
+    ],
+    "published_at": "2026-11-14",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2026/71ce06f7754d39f2f653",
+    "content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
+    "file_hash": "a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3",
+    "file_path": "files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf",
+    "pages": 23,
+    "extraction_quality": {
+      "pages": 23,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3",
+        "content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
+        "path": "files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf",
+        "archived_at": "2026-12-12T02:54:20+00:00"
+      }
+    ],
+    "word_count": 7760,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-12T02:53:07+00:00",
+    "first_archived_at": "2026-12-12T02:54:20+00:00",
+    "last_checked_at": "2026-12-12T02:54:20+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://transformer-circuits.pub/2026/december-update/index.html"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "∗ Work done as part of the Anthropic Fellows Program. † Anthropic.",
+      "reason": "Author affiliation footnote explicitly lists Anthropic; one author completed work via the Anthropic Fellows Program.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-12T02:54:20+00:00"
+    },
+    "content_updated_at": "2026-12-12T02:54:20+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Natural language autoencoders (NLAs) are a method for generating natural language explanations of LLM activations."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-12T02:54:20+00:00",
+    "classification_input_hash": "a4fefeba233169cf1b3aeedaea76f5b78813dc7ba1d9fb105fad1525316028d9"
   }
 }

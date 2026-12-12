@@ -1,0 +1,70 @@
+{
+  "id": "9ce313f63a874a90af20",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "GPT-6.3 Astra System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf"
+  ],
+  "published_at": "2026-12-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/9ce313f63a874a90af20",
+  "content_hash": "7e3c31bada1ff7fb18a0ca184f1d4d03ceae677b97e2459d697834d658d7f9f4",
+  "file_hash": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136",
+  "file_path": "files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf",
+  "pages": 111,
+  "extraction_quality": {
+    "pages": 111,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136",
+      "content_hash": "7e3c31bada1ff7fb18a0ca184f1d4d03ceae677b97e2459d697834d658d7f9f4",
+      "path": "files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf",
+      "archived_at": "2026-12-12T02:53:57+00:00"
+    }
+  ],
+  "word_count": 28683,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-12T02:53:01+00:00",
+  "first_archived_at": "2026-12-12T02:53:57+00:00",
+  "last_checked_at": "2026-12-12T02:53:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-12T02:53:57+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:57+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT-6.3 Astra, our latest frontier reasoning model."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:57+00:00",
+  "classification_input_hash": "f32358f262ca56a5e874ab5014c82467317f9e7fa8f5797ce269b87203d595ca"
+}

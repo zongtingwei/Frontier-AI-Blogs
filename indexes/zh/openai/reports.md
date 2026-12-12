@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**231 份报告** · PDF、原文与中英文摘要
+**234 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deploymentsafety.openai.com/)
 
@@ -13,15 +13,16 @@
 ## System Card
 
 <details open>
-<summary><strong>2026</strong> · 24 份报告</summary>
+<summary><strong>2026</strong> · 25 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-11 | [GPT-6.3 Astra System Card：OpenAI前沿推理模型安全评估报告](../../../articles/openai/2026/9ce313f63a874a90af20/README.md) | 大模型 | [PDF](../../../articles/openai/2026/9ce313f63a874a90af20/files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf?raw=1) |
 | 2026-12-02 | [Expanding Dots to ChatGPT Plus 系统卡：dots 智能体扩展的安全评估](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
 | 2026-11-23 | [GPT-6.2 ChatGPT 版系统卡：Preparedness 评估、安全防护与行为评测](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf?raw=1) |
 | 2026-11-17 | [GPT-6.2 Astra 与 Sol 系统卡：Preparedness 评估与安全防护报告](../../../articles/openai/2026/7ebd05a029938b05305c/README.md) | 大模型 | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card：网络安全特化模型的安全评测报告](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
-| 2026-11-04 | [ChatGPT Images 2.6 System Card：Sunburst 与 Flare 图像模型安全评估报告](../../../articles/openai/2026/908cdd2f363a7c16989b/README.md) | 其他 | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf?raw=1) |
+| 2026-11-04 | [ChatGPT Images 2.6 System Card：Sunburst 与 Flare 图像模型安全评估报告](../../../articles/openai/2026/908cdd2f363a7c16989b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf?raw=1) |
 | 2026-10-30 | [GPT-Rosalind-6 System Card Addendum：生命科学前沿推理模型的生物能力评估与部署防护报告](../../../articles/openai/2026/5192656040346573963c/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/5192656040346573963c/files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) |
 | 2026-10-29 | [GPT-6 Luna（10月29日更新）系统卡附录：更新版模型安全评测与 Preparedness 评估](../../../articles/openai/2026/73e5969d23ae23be63c0/README.md) | 大模型 | [PDF](../../../articles/openai/2026/73e5969d23ae23be63c0/files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf?raw=1) |
 | 2026-10-26 | [GPT-6.1 Terra 系统 Card 增补：安全评测与 Preparedness 分级报告](../../../articles/openai/2026/45e40aaafa12cf5799a6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/45e40aaafa12cf5799a6/files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf?raw=1) |
@@ -134,10 +135,11 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 20 份报告</summary>
+<summary><strong>2026</strong> · 21 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-12-10 | [CryoAnalysisBench 报告：GPT-6.2 Astra 自主完成冷冻电镜数据分析](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf?raw=1) |
 | 2026-12-09 | [OpenAI技术报告：ChatGPT与Codex单次查询的推理能耗、水耗与排放测算](../../../articles/openai/2026/669c97b490d40c186243/README.md) | 大模型 | [PDF](../../../articles/openai/2026/669c97b490d40c186243/files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf?raw=1) |
 | 2026-11-24 | [GPT-6 通用蛋白质生物模型技术报告：超越专用模型](../../../articles/openai/2026/5e213a573c9a59af412f/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/5e213a573c9a59af412f/files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf?raw=1) |
 | 2026-11-09 | [MedChemBench：评估药物化学中多模态推理能力的基准报告](../../../articles/openai/2026/4d349c1fc276c5288cbb/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/4d349c1fc276c5288cbb/files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf?raw=1) |
@@ -345,7 +347,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 53 份报告</summary>
+<summary><strong>未标注日期</strong> · 54 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -385,6 +387,7 @@
 | 未标注日期 | [DALL-E 3 技术报告：用更高质量的合成图像描述提升文生图的提示跟随能力](../../../articles/openai/undated/59f33a7592ea074b14a5/README.md) | 大模型 | [PDF](../../../articles/openai/undated/59f33a7592ea074b14a5/files/dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f.pdf?raw=1) |
 | 未标注日期 | [Safety Gym：面向深度强化学习安全探索的约束式基准评测报告](../../../articles/openai/undated/585dc2f254f33577bc24/README.md) | 其他 | [PDF](../../../articles/openai/undated/585dc2f254f33577bc24/files/08dae8a4fd032874021c98d12dfc7e61eed148dcaff0e222aed30e81bed1f8c1.pdf?raw=1) |
 | 未标注日期 | [MRC 与 SRv6：大规模 AI 训练网络的多路径容错设计](../../../articles/openai/undated/572018fa571958940016/README.md) | 大模型 | [PDF](../../../articles/openai/undated/572018fa571958940016/files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf?raw=1) |
+| 未标注日期 | [多智能体自博弈自课程中的涌现工具使用（ICLR 2020 论文）](../../../articles/openai/undated/50899fd57abfc4e9d18f/README.md) | 其他 | [PDF](../../../articles/openai/undated/50899fd57abfc4e9d18f/files/7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e.pdf?raw=1) |
 | 未标注日期 | [HealthBench 技术报告：面向医疗健康的大语言模型开放式评测基准](../../../articles/openai/undated/4c7117fdbe92a84a8f00/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/undated/4c7117fdbe92a84a8f00/files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf?raw=1) |
 | 未标注日期 | [用自我批评模型辅助人类评估：基于主题式摘要的批评任务技术报告](../../../articles/openai/undated/47fc1072e849c2a93c86/README.md) | 大模型 | [PDF](../../../articles/openai/undated/47fc1072e849c2a93c86/files/8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d.pdf?raw=1) |
 | 未标注日期 | [利用示范缓解强化学习中的稀疏奖励探索难题](../../../articles/openai/undated/46490f478447a99f8aad/README.md) | 其他 | [PDF](../../../articles/openai/undated/46490f478447a99f8aad/files/d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1.pdf?raw=1) |

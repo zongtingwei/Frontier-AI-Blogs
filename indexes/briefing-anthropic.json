@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:49:37+00:00",
+  "generated_at": "2026-12-12T03:03:09+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-12T02:35:39+00:00",
@@ -1106,6 +1106,32 @@
       "summary_en_path": "articles/anthropic/2026/4d622cb154adb8e25203/README.en.md"
     },
     {
+      "id": "71ce06f7754d39f2f653",
+      "source": "model-reports",
+      "title": "Evaluating and Improving Natural Language Autoencoders",
+      "description": null,
+      "published_at": "2026-11-14",
+      "first_seen_at": "2026-12-12T02:53:07+00:00",
+      "content_updated_at": "2026-12-12T02:54:20+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2611.19507",
+      "content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/71ce06f7754d39f2f653",
+      "word_count": 7760,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://transformer-circuits.pub/2026/december-update/index.html"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/71ce06f7754d39f2f653/README.md",
+      "summary_en_path": "articles/anthropic/2026/71ce06f7754d39f2f653/README.en.md"
+    },
+    {
       "id": "3329cb4066045adc924f",
       "source": "model-reports",
       "title": "Claude Fable 5.2 and Mythos 5.2 System Card",
@@ -2140,32 +2166,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/bac05932b08421ee18a7/README.md",
       "summary_en_path": "articles/anthropic/2026/bac05932b08421ee18a7/README.en.md"
-    },
-    {
-      "id": "0c2202271521231ffbab",
-      "source": "model-reports",
-      "title": "The Hot Mess of AI: How Does Misalignment Scale with Model Intelligence and Task Complexity?",
-      "description": null,
-      "published_at": "2026-04-10",
-      "first_seen_at": "2026-11-13T15:05:15+00:00",
-      "content_updated_at": "2026-11-13T15:09:43+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2601.23045",
-      "content_hash": "99f20b4b567bd7981a99ec816809dbfed8b2e95efb67fc1b8c398f758e43776a",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/0c2202271521231ffbab",
-      "word_count": 24396,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/d3f5ac3eaf880d8d75f70f27e1800f2021cba9875c4cddc41dbd7978fb42cd8f.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/2026/hot-mess-of-ai"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/0c2202271521231ffbab/README.md",
-      "summary_en_path": "articles/anthropic/2026/0c2202271521231ffbab/README.en.md"
     }
   ]
 }

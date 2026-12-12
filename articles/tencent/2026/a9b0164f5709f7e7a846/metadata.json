@@ -1,0 +1,69 @@
+{
+  "id": "a9b0164f5709f7e7a846",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2612.13810",
+  "canonical_url": "https://arxiv.org/pdf/2612.13810",
+  "final_url": "https://arxiv.org/pdf/2612.13810",
+  "aliases": [
+    "https://arxiv.org/pdf/2612.13810"
+  ],
+  "published_at": "2026-12-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/tencent/2026/a9b0164f5709f7e7a846",
+  "content_hash": "0af8524da2f96c7886c9d370aa95412554c9d1de63a377a32fc719923c78653f",
+  "file_hash": "aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851",
+  "file_path": "files/aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851.pdf",
+  "pages": 37,
+  "extraction_quality": {
+    "pages": 37,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851",
+      "content_hash": "0af8524da2f96c7886c9d370aa95412554c9d1de63a377a32fc719923c78653f",
+      "path": "files/aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 25157,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "aca6b78a046650738b8b9836b56db55d463c8a02ff400e74e09c0bf17357d851",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "Tencent Robotics X        Futian Laboratory                  Tencent Hy Team",
+    "reason": "Affiliations list Tencent Robotics X and Tencent Hy Team; Hunyuan links confirm Tencent authorship.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-11T03:17:16+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "PerAction unifies three experts in one latent Mixture-of-Transformers (MoT) backbone"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "5a1aa0a5d0415b12be8f485a5a0bd7c5a80c2be3971a3241c3c0378f80d16a1f"
+}

@@ -1,53 +1,51 @@
 {
-  "checked_at": "2026-12-12T02:47:53+00:00",
-  "scope": "blogs",
-  "total": 10270,
-  "reviewed": 10270,
+  "checked_at": "2026-12-12T03:01:16+00:00",
+  "scope": "all",
+  "total": 11021,
+  "reviewed": 11021,
   "pending": 0,
-  "changed": 32,
+  "changed": 30,
   "topics": {
-    "llm": 2959,
-    "productivity": 6357,
-    "life-sciences": 477
+    "llm": 3517,
+    "productivity": 6460,
+    "life-sciences": 539
   },
   "changes": [
     {
-      "article_id": "192794312f979cbd50ee",
-      "title": "Introducing Astra for Law",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "2d3a533e91db8cea0f48",
-      "title": "Hello GPT‑4o",
+      "article_id": "908cdd2f363a7c16989b",
+      "title": "ChatGPT Images 2.6 System Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "039a4975e102cb538c36",
-      "title": "GPT-6 Astra: A new generation of intelligence",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "73461b3e97af0d93277a",
-      "title": "Introducing GPT‑6 Sol and Luna",
+      "article_id": "a2cadac0f94d0864a5cd",
+      "title": "Gemini Omni Flash Model Card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "05738f6c55b714788050",
-      "title": "Introducing GPT‑5",
+      "article_id": "8fa46e4d48e95360b343",
+      "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e704824b7d50f6d4360f",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4f1e76d04dfc68cdcb7b",
+      "title": "CryoAnalysisBench",
       "before": [],
       "after": [
         "llm",
@@ -55,78 +53,64 @@
       ]
     },
     {
-      "article_id": "dfe7e0c6ff3981408b54",
-      "title": "Introducing GPT‑5.5",
+      "article_id": "ce104c167692f209a0d3",
+      "title": "Structure-based prediction of kinase signalling across evolution",
       "before": [],
       "after": [
-        "llm",
-        "productivity",
         "life-sciences"
       ]
     },
     {
-      "article_id": "e19fbb75eb44457e4dbe",
-      "title": "GPT‑5.6: Frontier intelligence that scales with your ambition",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "97ef93e629bf70ac4912",
-      "title": "GPT‑4 is OpenAI’s most advanced system, producing safer and more useful responses",
+      "article_id": "17c46316335ba6d3166a",
+      "title": "VINCIE: Unlocking In-Context Image Editing from Video",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "b43ef08ac3ed4f7af6f4",
-      "title": "Astra for Law leads in legal intelligence",
+      "article_id": "cbf3bc00ed3069198ff6",
+      "title": "Seed-X: Building Strong Multilingual Translation LLM with 7B Parameters",
       "before": [],
       "after": [
-        "llm",
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "33b81cd4895a6a78e3f4",
-      "title": "These organizations are applying AI to climate and nature solutions",
+      "article_id": "df3a2fb63c3e425bcc87",
+      "title": "UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning",
       "before": [],
       "after": [
-        "productivity",
-        "life-sciences"
+        "llm"
       ]
     },
     {
-      "article_id": "c003f20a5c0256ef1f9d",
-      "title": "Hand off more to-dos with new connected apps in Gemini.",
+      "article_id": "c8b39c10a43f4cc27f0c",
+      "title": "Seed-Coder: Let the Code Model Curate Data for Itself",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "6db1c11f56c138763467",
-      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "article_id": "27e9c2e640bd6d1e8314",
+      "title": "Seed1.5-Thinking: Advancing Superb Reasoning Models with Reinforcement Learning",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "394b1e65dd6d01080488",
-      "title": "Claude now saves files to SharePoint and OneDrive faster",
+      "article_id": "b5d73f91c4757f622996",
+      "title": "Stable-DiffCoder: Pushing the Frontier of Code Diffusion Large Language Model",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "e81222d1930030d56abf",
-      "title": "How Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
+      "article_id": "7a171ab94f95cbf96657",
+      "title": "Qwen2.5-VL Technical Report",
       "before": [],
       "after": [
         "llm",
@@ -134,148 +118,139 @@
       ]
     },
     {
-      "article_id": "32e79859d711ca1a529c",
-      "title": "Getting started with OpenAI for cybersecurity",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "09e451bbd52d3f4b2111",
-      "title": "The CIO’s new mandate: Turning AI into business value",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "194978d529b0cab0f95c",
-      "title": "Lessons from Nubank and what’s next in banking",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c530ccf1893932c2fbed",
-      "title": "GPT-6.3 Astra",
+      "article_id": "7aca3d600e3a8bd1e6e2",
+      "title": "Qwen-Image Technical Report",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "4e6348debdc5c0112f79",
-      "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
+      "article_id": "4f8ac050c532aeab7fda",
+      "title": "Qwen3-Omni Technical Report",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "86ce8697fdda4d3b67da",
-      "title": "Code Mode is now available on cloud providers",
+      "article_id": "e406883ab1442733f548",
+      "title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: A Unified Framework for State-of-the-Art Multimodal Retrieval and Ranking",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "ca6afe9a2dc439840bc2",
-      "title": "Built-in browser now available in Claude Desktop on third-party (3P)",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3cb8aa9f890a1279b6f3",
-      "title": "Auto-delete idle sessions in Claude Desktop on third-party (3P)",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "19ccfa41d6beaa0aeb59",
-      "title": "Dispatch in Claude Cowork is now retired",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7fade4a6512d35738ff0",
-      "title": "People you share Claude Docs with can now export them",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "93ec8840978ce058d3d0",
-      "title": "Admin API for project tags is now available",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3410963ab5c6a7ce9514",
-      "title": "Custom data retention now covers most Cowork scheduled task runs",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "94c587d502ac6dc57170",
-      "title": "Giving defenders the advantage in the AI transition",
+      "article_id": "16cf1751e404a6fbc8ad",
+      "title": "Qwen Technical Report",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "f15dd60b157bad56b46c",
-      "title": "Circuits Updates – December 2026",
+      "article_id": "a82705d32c605f940a4f",
+      "title": "HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "5543a982f0de6d2a70ce",
-      "title": "10 years of showing our work in health and AI",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "81712396f7219f4ef0e2",
-      "title": "14 of the top Nano Banana trends of 2026",
+      "article_id": "c66424114f15e0206d73",
+      "title": "Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "8e757d93d6fa967ab171",
-      "title": "Google Workspace Weekly Recap - December 11, 2026",
+      "article_id": "1c6c208e77e87fa6a954",
+      "title": "HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
       ]
     },
     {
-      "article_id": "1e10e10c313e79d0c3dd",
-      "title": "More filter and search options for meeting rooms in Google Calendar",
+      "article_id": "69e1497843e097065ce7",
+      "title": "HunyuanImage 3.0 Technical Report",
       "before": [],
       "after": [
-        "productivity"
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5621652fa3b8c3c8a4da",
+      "title": "Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a9b0164f5709f7e7a846",
+      "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "cfda011a9dee24c11c64",
+      "title": "Hy4 System Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7c84c91b189d41d6a874",
+      "title": "Hy-Embodied-VLM-1.0: Efficient Physical-World Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d7391a913dca44a4eaa1",
+      "title": "Hunyuan-A13B Technical Report",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "4725b012f8bbb8e55340",
+      "title": "Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d936d4bc66f1e1a03ade",
+      "title": "Hy-Nomas: Towards Free-form Interactive World Generation",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9ce313f63a874a90af20",
+      "title": "GPT-6.3 Astra System Card",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "71ce06f7754d39f2f653",
+      "title": "Evaluating and Improving Natural Language Autoencoders",
+      "before": [],
+      "after": [
+        "llm"
       ]
     }
   ]

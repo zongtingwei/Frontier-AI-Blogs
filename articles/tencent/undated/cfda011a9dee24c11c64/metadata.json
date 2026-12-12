@@ -1,0 +1,69 @@
+{
+  "id": "cfda011a9dee24c11c64",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Hy4 System Card",
+  "description": null,
+  "url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+  "canonical_url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+  "final_url": "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf",
+  "aliases": [
+    "https://cdn-front.hy.tencent.ai/common-files/Hy4_system_card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/tencent/undated/cfda011a9dee24c11c64",
+  "content_hash": "88abd35572fc19f45dfa011e0d28a18ef4e217abc834c582ee78e11196385f06",
+  "file_hash": "5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664",
+  "file_path": "files/5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664.pdf",
+  "pages": 82,
+  "extraction_quality": {
+    "pages": 82,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664",
+      "content_hash": "88abd35572fc19f45dfa011e0d28a18ef4e217abc834c582ee78e11196385f06",
+      "path": "files/5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 34486,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://hy.tencent.ai/Hy4_system_card.pdf"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "5ce359ccd5b47f296ffd5015dd4bdcaf1d566395f7856e7d44a99fa662b77664",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "Hy4 System Card | Tencent Hy",
+    "reason": "System card is authored by Tencent Hy team about its own model, branded throughout with Tencent Hy.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-11T03:16:54+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This report documents the safety, security and alignment evaluation of Hy4"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "77725e30cec565b898f9f5202e3dfd738c5140220072eb1deee374e854e4b68f"
+}

@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/anthropic/reports.md)
 
-**150 reports** · PDFs, original text and bilingual summaries
+**151 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://www.anthropic.com/system-cards)
 
@@ -108,11 +108,12 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 34 reports</summary>
+<summary><strong>2026</strong> · 35 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2026-12-09 | [Appendix: The political economy of multi-agent governance](../../../articles/anthropic/2026/4d622cb154adb8e25203/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/4d622cb154adb8e25203/files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf?raw=1) |
+| 2026-11-14 | [Evaluating and Improving Natural Language Autoencoders](../../../articles/anthropic/2026/71ce06f7754d39f2f653/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/71ce06f7754d39f2f653/files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf?raw=1) |
 | 2026-11-08 | [Multi-agent organizations may improve task performance while reducing adherence to behavioral standards](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |
 | 2026-11-06 | [Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf?raw=1) |
 | 2026-11-04 | [Diffuse AI Control on Fuzzy Tasks: An Adversarial Evaluation of Diffuse AI Threats](../../../articles/anthropic/2026/72b3c12326564b30750b/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/72b3c12326564b30750b/files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf?raw=1) |

@@ -1,0 +1,69 @@
+{
+  "id": "b5d73f91c4757f622996",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Stable-DiffCoder: Pushing the Frontier of Code Diffusion Large Language Model",
+  "description": null,
+  "url": "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/Stable_DiffCoder.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf",
+  "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf",
+  "aliases": [
+    "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/Stable_DiffCoder.pdf",
+    "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf"
+  ],
+  "published_at": "2026-01-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2026/b5d73f91c4757f622996",
+  "content_hash": "304a1f1cf4e6a5d7b6a632f3e13cc68a7d9cf0142844a9f19c4a2d7a8f65e3c6",
+  "file_hash": "bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770",
+  "file_path": "files/bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770",
+      "content_hash": "304a1f1cf4e6a5d7b6a632f3e13cc68a7d9cf0142844a9f19c4a2d7a8f65e3c6",
+      "path": "files/bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 10682,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/ByteDance-Seed/Stable-DiffCoder/blob/master/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "bd62dd537dbaa2bfb9c208d386c28865ad2148ca1143f43d268e66f519de3770",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "https://raw.githubusercontent.com/ByteDance-Seed/Stable-DiffCoder/master/Stable_DiffCoder.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:16:48+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Stable-DiffCoder, a block diffusion code model that reuses the Seed-Coder architecture, data, and training pipeline."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "2cb80222fdc7d35db4fde2e9d5841dfda6b708429e517fe553d0c32250704802"
+}

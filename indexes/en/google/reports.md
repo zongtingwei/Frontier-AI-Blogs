@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/google/reports.md)
 
-**314 reports** · PDFs, original text and bilingual summaries
+**316 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deepmind.google/models/model-cards/)
 
@@ -35,7 +35,7 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-12-10 | [Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card](../../../articles/google/2026/8fa46e4d48e95360b343/original.md) | Other | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
+| 2026-12-10 | [Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card](../../../articles/google/2026/8fa46e4d48e95360b343/README.en.md) | LLMs | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
 | 2026-12-08 | [Nano Banana 3 Model Card](../../../articles/google/2026/ab95a9724d1ed40d9332/README.en.md) | LLMs | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf?raw=1) |
 | 2026-12-02 | [Gemini 4 Audio (Live, Live Translate) Model Card](../../../articles/google/2026/b8d0060e95154b54be1a/README.en.md) | LLMs | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
 | 2026-11-18 | [Genie 4 Model Card](../../../articles/google/2026/e07c09c3302d28e71abc/README.en.md) | LLMs | [PDF](../../../articles/google/2026/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
@@ -131,7 +131,7 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 28 reports</summary>
+<summary><strong>2026</strong> · 29 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -146,6 +146,7 @@
 | 2026-11-09 | [EmbeddingGemma 2: Unified and Efficient Multimodal Representations](../../../articles/google/2026/d58f6be6010bd430a8ba/README.en.md) | LLMs | [PDF](../../../articles/google/2026/d58f6be6010bd430a8ba/files/4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20.pdf?raw=1) |
 | 2026-10-20 | [Planetary Geospatial Foundation Models: A New Paradigm for Global Public Health](../../../articles/google/2026/398173dd9112703c6703/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/google/2026/398173dd9112703c6703/files/d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81.pdf?raw=1) |
 | 2026-10-16 | [ERA: Autonomous multi-pathogen disease forecasting using LLM-guided tree search — technical report](../../../articles/google/2026/527d12684a34af5d5cf4/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/google/2026/527d12684a34af5d5cf4/files/aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df.pdf?raw=1) |
+| 2026-10-15 | [Fast, Data-driven Congestion Management using Phase-shifting Transformers](../../../articles/google/2026/f77cad6a746f54dd9578/README.en.md) | Other | [PDF](../../../articles/google/2026/f77cad6a746f54dd9578/files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf?raw=1) |
 | 2026-09-04 | [WeatherNext 3: Increasing resolution and performance of global weather models with raw observations](../../../articles/google/2026/52447a2c498a8f79bc11/README.en.md) | LLMs | [PDF](../../../articles/google/2026/52447a2c498a8f79bc11/files/111cd32ff40ca75dcb2a765d70865b8d74fecb22defe7b2f018860383e978c89.pdf?raw=1) |
 | 2026-07-29 | [Gemini Robotics 2: Safety Evaluations](../../../articles/google/2026/5fb0d5296b93f6fe5c68/README.en.md) | LLMs | [PDF](../../../articles/google/2026/5fb0d5296b93f6fe5c68/files/0ce23ac5909394696970fcc9fc7777cb20033b5234b7777d3d5b1d38919baf7d.pdf?raw=1) |
 | 2026-07-09 | [TORAX: A Fast and Differentiable Tokamak Transport Simulator in JAX](../../../articles/google/2026/a5712b59fc8b143e0103/README.en.md) | Other | [PDF](../../../articles/google/2026/a5712b59fc8b143e0103/files/ac201b2828df128b5a139398dc176801e2133b70e6d62bd2fca1169100667d88.pdf?raw=1) |
@@ -406,7 +407,7 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 67 reports</summary>
+<summary><strong>Undated</strong> · 68 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -424,6 +425,7 @@
 | Undated | [Clinically applicable deep learning for diagnosis and referral in retinal disease](../../../articles/google/undated/dc2cba51a1b9d71ad2e2/README.en.md) | Life sciences | [PDF](../../../articles/google/undated/dc2cba51a1b9d71ad2e2/files/6a621ac2cbc41e0499ed2c18d657709a8c3b67388ce7b3a8a56c9512960378ae.pdf?raw=1) |
 | Undated | [A7D CASP13 Technical Report: De Novo Protein Structure Prediction with Deep-Learning-Based Scoring](../../../articles/google/undated/d09a6ef1878c0afbd95c/README.en.md) | Life sciences | [PDF](../../../articles/google/undated/d09a6ef1878c0afbd95c/files/c67b8663c34adc8409b09a27e7e4026afa921ee4518393ca501495b44c943049.pdf?raw=1) |
 | Undated | [TrailBlazer: Sample-Efficient Monte-Carlo Planning (NIPS 2016)](../../../articles/google/undated/cf231dd93240e4ecbe98/README.en.md) | Other | [PDF](../../../articles/google/undated/cf231dd93240e4ecbe98/files/45c1bd6ffe27075f91b387d8c9b3b39da96da6cc40af49d3386481206ab3221e.pdf?raw=1) |
+| Undated | [AlphaFold Kinome (AFK) technical report: structure-based prediction of Ser/Thr kinase signalling across evolution](../../../articles/google/undated/ce104c167692f209a0d3/README.en.md) | Life sciences | [PDF](../../../articles/google/undated/ce104c167692f209a0d3/files/4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab.pdf?raw=1) |
 | Undated | [A general reinforcement learning algorithm that masters chess, shogi and Go through self-play](../../../articles/google/undated/cd22832107c67361bfeb/README.en.md) | Other | [PDF](../../../articles/google/undated/cd22832107c67361bfeb/files/9e298fbfbcfbb50c46379707cc77a9eaec303e9d310dbbb85a31d04896da4b5f.pdf?raw=1) |
 | Undated | [Google’s “Fog of War” Report: How the Russia–Ukraine Conflict Reshaped the Cyber Threat Landscape](../../../articles/google/undated/ca9b93a5d8ab8aaaed01/README.en.md) | Other | [PDF](../../../articles/google/undated/ca9b93a5d8ab8aaaed01/files/9d5686230a1d60271888ee57411c49253bda3e94075d867ae62e70a4979f3d4c.pdf?raw=1) |
 | Undated | [Deep learning for detecting pulmonary tuberculosis via chest radiography: an international study across 10 countries](../../../articles/google/undated/c9753f8510c021d17168/README.en.md) | Life sciences | [PDF](../../../articles/google/undated/c9753f8510c021d17168/files/39360aa10309d4b8317c9735725f1d3c290981051c81539c9479e2ffeeb0ac63.pdf?raw=1) |

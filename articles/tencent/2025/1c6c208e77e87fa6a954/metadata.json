@@ -1,0 +1,69 @@
+{
+  "id": "1c6c208e77e87fa6a954",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2507.21809",
+  "canonical_url": "https://arxiv.org/pdf/2507.21809",
+  "final_url": "https://arxiv.org/pdf/2507.21809",
+  "aliases": [
+    "https://arxiv.org/pdf/2507.21809"
+  ],
+  "published_at": "2025-08-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/tencent/2025/1c6c208e77e87fa6a954",
+  "content_hash": "b80819a3793fd342cfbeb8e1e2b94260ad1df1cc35318a6acc0231f44e38ab1a",
+  "file_hash": "f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9",
+  "file_path": "files/f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9",
+      "content_hash": "b80819a3793fd342cfbeb8e1e2b94260ad1df1cc35318a6acc0231f44e38ab1a",
+      "path": "files/f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 9069,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "f93ed723fa57e45e5455a1746099ca215f8ff5b548decd345f2b77cf251252e9",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "Tencent Hunyuan*",
+    "reason": "Corporate author statement 'Tencent Hunyuan' appears as the author affiliation at the top of the paper.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-11T03:16:53+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "HunyuanWorld 1.0 is a staged generative framework, where we first utilize a diffusion model to generate a panorama as the world initialization, followed by world layering and reconstruction"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "cb5439a2412b3134233403de40a881463bdaa4757fbde2de738f8314d052b1dd"
+}

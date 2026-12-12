@@ -12,7 +12,9 @@
   "canonical_url": "https://arxiv.org/pdf/2505.07062",
   "final_url": "https://arxiv.org/pdf/2505.07062",
   "aliases": [
-    "https://arxiv.org/pdf/2505.07062"
+    "https://arxiv.org/pdf/2505.07062",
+    "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/Seed1.5-VL-Technical-Report.pdf",
+    "https://raw.githubusercontent.com/ByteDance-Seed/Seed1.5-VL/main/Seed1.5-VL-Technical-Report.pdf"
   ],
   "published_at": "2025-06-13",
   "publication_label": null,
@@ -32,6 +34,25 @@
       "content_hash": "19562d47957f44f4a1f6684a2eae016a93ddca5b4f1b96e32585c9fcb4efe8be",
       "path": "files/31f4a473f3653102aa2db5c13c9cfad6e667fe0a5440d2916a02e086b9f1d5e4.pdf",
       "archived_at": "2026-11-16T15:22:04+00:00"
+    },
+    {
+      "file_hash": "275f416ee61c9012e135021ddd691bcf4a92f528000a55017874dbc475ed02a5",
+      "content_hash": "74b7d16ca226659e311ce9671672ee91b5be439ffcec4bf71483fccd3a714677",
+      "path": "files/275f416ee61c9012e135021ddd691bcf4a92f528000a55017874dbc475ed02a5.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00",
+      "source_url": "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/Seed1.5-VL-Technical-Report.pdf",
+      "published_at": "2025-05-12",
+      "ownership": {
+        "version": 1,
+        "file_hash": "275f416ee61c9012e135021ddd691bcf4a92f528000a55017874dbc475ed02a5",
+        "publisher": "bytedance",
+        "authors": [
+          "bytedance"
+        ],
+        "evidence": "https://raw.githubusercontent.com/ByteDance-Seed/Seed1.5-VL/main/Seed1.5-VL-Technical-Report.pdf",
+        "method": "official_publication_url",
+        "checked_at": "2026-12-11T03:16:48+00:00"
+      }
     }
   ],
   "word_count": 33969,
@@ -42,6 +63,7 @@
   "last_checked_at": "2026-12-09T01:02:46+00:00",
   "resources": [],
   "discovered_via": [
+    "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/README.md",
     "https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game"
   ],
   "content_updated_at": "2026-11-16T15:22:04+00:00",

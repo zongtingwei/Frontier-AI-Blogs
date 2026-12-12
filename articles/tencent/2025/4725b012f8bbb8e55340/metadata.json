@@ -1,0 +1,91 @@
+{
+  "id": "4725b012f8bbb8e55340",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought",
+  "description": null,
+  "url": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/Hunyuan-Turbos_Report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+  "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+  "aliases": [
+    "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/Hunyuan-Turbos_Report.pdf",
+    "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/Hunyuan-Turbos_Report.pdf",
+    "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+    "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS3/main/Hunyuan-Turbos_Report.pdf"
+  ],
+  "published_at": "2025-05-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/tencent/2025/4725b012f8bbb8e55340",
+  "content_hash": "e7918c3fc6360361c8c4639a12aaa3a913b951d38ed6391d39e6820b86b2cc2c",
+  "file_hash": "2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3",
+  "file_path": "files/2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3",
+      "content_hash": "e7918c3fc6360361c8c4639a12aaa3a913b951d38ed6391d39e6820b86b2cc2c",
+      "path": "files/2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    },
+    {
+      "file_hash": "3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d",
+      "content_hash": "bc5925292c1ad237814e58b55082449a09a8f6cee448d9e70651b9820f307f0d",
+      "path": "files/3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00",
+      "source_url": "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/Hunyuan-Turbos_Report.pdf",
+      "published_at": "2025-05-20",
+      "ownership": {
+        "version": 1,
+        "file_hash": "3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d",
+        "publisher": "tencent",
+        "authors": [
+          "tencent"
+        ],
+        "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS3/main/Hunyuan-Turbos_Report.pdf",
+        "method": "official_publication_url",
+        "checked_at": "2026-12-11T03:16:53+00:00"
+      }
+    }
+  ],
+  "word_count": 12071,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS/blob/main/README.md",
+    "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "2193a6b9c8386018468bb3dde9e4ec05b6801f6eec8854520de71363651fbde3",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-TurboS/main/Hunyuan-Turbos_Report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:16:53+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we introduce Hunyuan-TurboS, a novel large hybrid Transformer-Mamba Mixture of Experts (MoE) model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "34d54dda756bb847d89d1bff88a92e64902027e3a1361d80e9dbda59c2b8a84a"
+}

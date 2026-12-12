@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:49:37+00:00",
+  "generated_at": "2026-12-12T03:03:09+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-12T02:35:39+00:00",
@@ -73,6 +73,33 @@
       "summary_en_path": "articles/openai/2026/c530ccf1893932c2fbed/README.en.md"
     },
     {
+      "id": "9ce313f63a874a90af20",
+      "source": "model-reports",
+      "title": "GPT-6.3 Astra System Card",
+      "description": null,
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:53:01+00:00",
+      "content_updated_at": "2026-12-12T02:53:57+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+      "content_hash": "7e3c31bada1ff7fb18a0ca184f1d4d03ceae677b97e2459d697834d658d7f9f4",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9ce313f63a874a90af20",
+      "word_count": 28683,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9ce313f63a874a90af20/README.md",
+      "summary_en_path": "articles/openai/2026/9ce313f63a874a90af20/README.en.md"
+    },
+    {
       "id": "4e6348debdc5c0112f79",
       "source": "openai-developers",
       "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
@@ -125,6 +152,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/cf030aa2cfc262793e89/README.md",
       "summary_en_path": "articles/openai/2026/cf030aa2cfc262793e89/README.en.md"
+    },
+    {
+      "id": "4f1e76d04dfc68cdcb7b",
+      "source": "model-reports",
+      "title": "CryoAnalysisBench",
+      "description": null,
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T12:09:06+00:00",
+      "content_updated_at": "2026-12-12T02:53:41+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+      "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
+      "word_count": 15929,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.md",
+      "summary_en_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.en.md"
     },
     {
       "id": "4009cd96dd7293702503",
@@ -1063,64 +1117,63 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/89a905d5eae9fa3ef5a8/README.md",
       "summary_en_path": "articles/openai/2026/89a905d5eae9fa3ef5a8/README.en.md"
-    },
-    {
-      "id": "7e14b56be67443085907",
-      "source": "openai",
-      "title": "How Intentful uses dots to make more time for growth",
-      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-11-25T00:37:51+00:00",
-      "content_updated_at": "2026-11-25T00:42:48+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/intentful-dots",
-      "content_hash": "414bccf18f0a410fe5d121a657fd73383abe62f4369be107421fd3b638959d24",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/7e14b56be67443085907",
-      "word_count": 961,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/7e14b56be67443085907/README.md",
-      "summary_en_path": "articles/openai/2026/7e14b56be67443085907/README.en.md"
-    },
-    {
-      "id": "7758c04a629331bf9638",
-      "source": "openai",
-      "title": "Searching for distant planets with Astra",
-      "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "published_at": "2026-11-24",
-      "first_seen_at": "2026-11-25T00:37:51+00:00",
-      "content_updated_at": "2026-12-03T01:48:08+00:00",
-      "canonical_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "content_hash": "7cbf0f26aa5433e8619350c187135a6267c1fc2063a0893d4786e11737f6f1b8",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/7758c04a629331bf9638",
-      "word_count": 1916,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/science/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/7758c04a629331bf9638/README.md",
-      "summary_en_path": "articles/openai/2026/7758c04a629331bf9638/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "9ce313f63a874a90af20",
+      "source": "model-reports",
+      "title": "GPT-6.3 Astra System Card",
+      "description": null,
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:53:01+00:00",
+      "content_updated_at": "2026-12-12T02:53:57+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+      "content_hash": "7e3c31bada1ff7fb18a0ca184f1d4d03ceae677b97e2459d697834d658d7f9f4",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9ce313f63a874a90af20",
+      "word_count": 28683,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9ce313f63a874a90af20/README.md",
+      "summary_en_path": "articles/openai/2026/9ce313f63a874a90af20/README.en.md"
+    },
+    {
+      "id": "4f1e76d04dfc68cdcb7b",
+      "source": "model-reports",
+      "title": "CryoAnalysisBench",
+      "description": null,
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T12:09:06+00:00",
+      "content_updated_at": "2026-12-12T02:53:41+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+      "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
+      "word_count": 15929,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.md",
+      "summary_en_path": "articles/openai/2026/4f1e76d04dfc68cdcb7b/README.en.md"
+    },
     {
       "id": "669c97b490d40c186243",
       "source": "model-reports",
@@ -1361,6 +1414,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/eddbb96dadcf8bf2caa1/README.md",
       "summary_en_path": "articles/openai/2026/eddbb96dadcf8bf2caa1/README.en.md"
+    },
+    {
+      "id": "908cdd2f363a7c16989b",
+      "source": "model-reports",
+      "title": "ChatGPT Images 2.6 System Card",
+      "description": null,
+      "published_at": "2026-11-04",
+      "first_seen_at": "2026-11-13T14:51:44+00:00",
+      "content_updated_at": "2026-12-11T12:09:07+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
+      "content_hash": "bb6149c2daca563c8938195bc9ccd6a080b6b292fcdad4916983c1d1ac98b99e",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/908cdd2f363a7c16989b",
+      "word_count": 2124,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/908cdd2f363a7c16989b/README.md",
+      "summary_en_path": "articles/openai/2026/908cdd2f363a7c16989b/README.en.md"
     },
     {
       "id": "5192656040346573963c",
@@ -2117,88 +2197,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/eb0251aebc8901effed6/README.md",
       "summary_en_path": "articles/openai/2026/eb0251aebc8901effed6/README.en.md"
-    },
-    {
-      "id": "76f06c4ec53655180f9d",
-      "source": "model-reports",
-      "title": "GeneBench: Assessing AI Agents for Multi-Stage Inference Problems in Genomics and Quantitative Biology",
-      "description": null,
-      "published_at": "2026-04-23",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:56:44+00:00",
-      "canonical_url": "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf",
-      "content_hash": "64275f151bd48b2941114c76c13a24d52e7b478b32c102143335e93d1b18c115",
-      "tags": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/76f06c4ec53655180f9d",
-      "word_count": 15519,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/introducing-gpt-5-5"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/76f06c4ec53655180f9d/README.md",
-      "summary_en_path": "articles/openai/2026/76f06c4ec53655180f9d/README.en.md"
-    },
-    {
-      "id": "810156873e44dc3ac30e",
-      "source": "model-reports",
-      "title": "Model Card for OpenAI Privacy Filter",
-      "description": null,
-      "published_at": "2026-04-22",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:58:02+00:00",
-      "canonical_url": "https://cdn.openai.com/pdf/c66281ed-b638-456a-8ce1-97e9f5264a90/OpenAI-Privacy-Filter-Model-Card.pdf",
-      "content_hash": "6bff9350b039bcfc971cd11aa0712c2ca2b8890c9ea7f4ca793efe5c3861443c",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/810156873e44dc3ac30e",
-      "word_count": 6794,
-      "kind": "model_report",
-      "report_kind": "model_card",
-      "file_path": "files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/introducing-openai-privacy-filter"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/810156873e44dc3ac30e/README.md",
-      "summary_en_path": "articles/openai/2026/810156873e44dc3ac30e/README.en.md"
-    },
-    {
-      "id": "416b959d2fcd3aeedb5f",
-      "source": "model-reports",
-      "title": "ChatGPT Images 2.0 System Card",
-      "description": null,
-      "published_at": "2026-04-21",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:51:51+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-0/chatgpt-images-2-0.pdf",
-      "content_hash": "d1e05cf9f93b1d2dd729905f48dfd4d71dc4cf2779c32bbdb6d92a2516c0f23a",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/416b959d2fcd3aeedb5f",
-      "word_count": 1896,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/416b959d2fcd3aeedb5f/README.md",
-      "summary_en_path": "articles/openai/2026/416b959d2fcd3aeedb5f/README.en.md"
     }
   ]
 }

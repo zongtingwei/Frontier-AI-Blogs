@@ -1,0 +1,70 @@
+{
+  "id": "4f1e76d04dfc68cdcb7b",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "CryoAnalysisBench",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+  "final_url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/cryoanalysisbench.pdf"
+  ],
+  "published_at": "2026-12-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
+  "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
+  "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+  "file_path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+      "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
+      "path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
+      "archived_at": "2026-12-12T02:53:41+00:00"
+    }
+  ],
+  "word_count": 15929,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:41+00:00",
+  "last_checked_at": "2026-12-12T02:53:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:17:33+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:41+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We find that GPT-6.2 Astra repeatedly matches or approaches expert performance when reconstructing density maps from raw movies, using only a simple Python environment, with no cryo-EM software or network access.",
+    "life-sciences": "Agents are tested on samples spanning every class of symmetry, ranging from membrane proteins and amyloid fibrils to viruses and ribosomes, with masses varying between 40 kDa to 8 MDa assemblies."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:41+00:00",
+  "classification_input_hash": "8fb1fa6d35a0af7bc6ea5a1253859eac1ebd8ff75016645035f350303c07d123"
+}

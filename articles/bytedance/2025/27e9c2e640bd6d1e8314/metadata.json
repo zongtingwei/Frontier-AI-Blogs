@@ -1,0 +1,69 @@
+{
+  "id": "27e9c2e640bd6d1e8314",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Seed1.5-Thinking: Advancing Superb Reasoning Models with Reinforcement Learning",
+  "description": null,
+  "url": "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/seed-thinking-v1.5.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf",
+  "final_url": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf",
+  "aliases": [
+    "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/seed-thinking-v1.5.pdf",
+    "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf"
+  ],
+  "published_at": "2025-04-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/27e9c2e640bd6d1e8314",
+  "content_hash": "29938b87820b29ab6247977913fcca0c5405b5b123a00768f363a2129e3bc49a",
+  "file_hash": "45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd",
+  "file_path": "files/45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd",
+      "content_hash": "29938b87820b29ab6247977913fcca0c5405b5b123a00768f363a2129e3bc49a",
+      "path": "files/45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd.pdf",
+      "archived_at": "2026-12-12T02:53:41+00:00"
+    }
+  ],
+  "word_count": 7786,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:41+00:00",
+  "last_checked_at": "2026-12-12T02:53:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "45268f2d1d0f3983f403debd056f306aea2cee76c43c77bfa34bc47b9bd55fdd",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "https://raw.githubusercontent.com/ByteDance-Seed/Seed-Thinking-v1.5/main/seed-thinking-v1.5.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:16:48+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:41+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We introduce Seed1.5-Thinking, capable of reasoning through thinking before responding, resulting in improved performance on a wide range of benchmarks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:41+00:00",
+  "classification_input_hash": "e71c115b943b36421ac75effa1f8af42c3790b752d1b69d157245eb5eefd9296"
+}

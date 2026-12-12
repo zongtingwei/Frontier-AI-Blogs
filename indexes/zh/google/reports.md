@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**314 份报告** · PDF、原文与中英文摘要
+**316 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://deepmind.google/models/model-cards/)
 
@@ -35,7 +35,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-10 | [Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card](../../../articles/google/2026/8fa46e4d48e95360b343/original.md) | 其他 | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
+| 2026-12-10 | [Gemini Transcribe 1 与 Gemini Transcribe Live 1 模型卡：语音转文本能力报告](../../../articles/google/2026/8fa46e4d48e95360b343/README.md) | 大模型 | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
 | 2026-12-08 | [Nano Banana 3 模型卡：Gemini 3 系列图像生成与编辑模型报告](../../../articles/google/2026/ab95a9724d1ed40d9332/README.md) | 大模型 | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf?raw=1) |
 | 2026-12-02 | [Gemini 4 Audio（Live 与 Live Translate）模型卡中文摘要](../../../articles/google/2026/b8d0060e95154b54be1a/README.md) | 大模型 | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
 | 2026-11-18 | [Genie 4 模型卡：实时交互式世界生成系统技术报告](../../../articles/google/2026/e07c09c3302d28e71abc/README.md) | 大模型 | [PDF](../../../articles/google/2026/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
@@ -131,7 +131,7 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 28 份报告</summary>
+<summary><strong>2026</strong> · 29 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -146,6 +146,7 @@
 | 2026-11-09 | [EmbeddingGemma 2 技术报告：统一高效的多模态嵌入模型](../../../articles/google/2026/d58f6be6010bd430a8ba/README.md) | 大模型 | [PDF](../../../articles/google/2026/d58f6be6010bd430a8ba/files/4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20.pdf?raw=1) |
 | 2026-10-20 | [报告：行星尺度地理空间基础模型 PDFM 用于全球公共卫生监测的五项案例评估](../../../articles/google/2026/398173dd9112703c6703/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/398173dd9112703c6703/files/d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81.pdf?raw=1) |
 | 2026-10-16 | [ERA：基于LLM树搜索的自主多病原体疾病预测技术报告](../../../articles/google/2026/527d12684a34af5d5cf4/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/google/2026/527d12684a34af5d5cf4/files/aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df.pdf?raw=1) |
+| 2026-10-15 | [CANOS-PST：用图神经网络快速优化移相变压器档位缓解电网拥塞](../../../articles/google/2026/f77cad6a746f54dd9578/README.md) | 其他 | [PDF](../../../articles/google/2026/f77cad6a746f54dd9578/files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf?raw=1) |
 | 2026-09-04 | [WeatherNext 3 技术报告：基于原始观测提升全球天气模型分辨率与性能](../../../articles/google/2026/52447a2c498a8f79bc11/README.md) | 大模型 | [PDF](../../../articles/google/2026/52447a2c498a8f79bc11/files/111cd32ff40ca75dcb2a765d70865b8d74fecb22defe7b2f018860383e978c89.pdf?raw=1) |
 | 2026-07-29 | [Gemini Robotics 2 安全评估报告：ASIMOV-Agentic 基准与具身安全评测](../../../articles/google/2026/5fb0d5296b93f6fe5c68/README.md) | 大模型 | [PDF](../../../articles/google/2026/5fb0d5296b93f6fe5c68/files/0ce23ac5909394696970fcc9fc7777cb20033b5234b7777d3d5b1d38919baf7d.pdf?raw=1) |
 | 2026-07-09 | [TORAX：基于 JAX 的快速可微托卡马克输运模拟器技术报告](../../../articles/google/2026/a5712b59fc8b143e0103/README.md) | 其他 | [PDF](../../../articles/google/2026/a5712b59fc8b143e0103/files/ac201b2828df128b5a139398dc176801e2133b70e6d62bd2fca1169100667d88.pdf?raw=1) |
@@ -406,7 +407,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 67 份报告</summary>
+<summary><strong>未标注日期</strong> · 68 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -424,6 +425,7 @@
 | 未标注日期 | [De Fauw 等视网膜疾病 OCT 深度学习诊断与转诊报告](../../../articles/google/undated/dc2cba51a1b9d71ad2e2/README.md) | 生命科学 | [PDF](../../../articles/google/undated/dc2cba51a1b9d71ad2e2/files/6a621ac2cbc41e0499ed2c18d657709a8c3b67388ce7b3a8a56c9512960378ae.pdf?raw=1) |
 | 未标注日期 | [A7D CASP13 技术报告：基于深度学习打分的从头蛋白质结构预测](../../../articles/google/undated/d09a6ef1878c0afbd95c/README.md) | 生命科学 | [PDF](../../../articles/google/undated/d09a6ef1878c0afbd95c/files/c67b8663c34adc8409b09a27e7e4026afa921ee4518393ca501495b44c943049.pdf?raw=1) |
 | 未标注日期 | [TrailBlazer：样本高效的蒙特卡洛规划算法（NIPS 2016 技术报告）](../../../articles/google/undated/cf231dd93240e4ecbe98/README.md) | 其他 | [PDF](../../../articles/google/undated/cf231dd93240e4ecbe98/files/45c1bd6ffe27075f91b387d8c9b3b39da96da6cc40af49d3386481206ab3221e.pdf?raw=1) |
+| 未标注日期 | [AlphaFold Kinome（AFK）技术报告：基于结构预测跨物种丝氨酸/苏氨酸激酶信号](../../../articles/google/undated/ce104c167692f209a0d3/README.md) | 生命科学 | [PDF](../../../articles/google/undated/ce104c167692f209a0d3/files/4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab.pdf?raw=1) |
 | 未标注日期 | [AlphaZero 技术报告：单一算法通过自我对弈掌握国际象棋、将棋与围棋](../../../articles/google/undated/cd22832107c67361bfeb/README.md) | 其他 | [PDF](../../../articles/google/undated/cd22832107c67361bfeb/files/9e298fbfbcfbb50c46379707cc77a9eaec303e9d310dbbb85a31d04896da4b5f.pdf?raw=1) |
 | 未标注日期 | [Google《战争迷雾》报告：俄乌冲突如何重塑网络威胁格局](../../../articles/google/undated/ca9b93a5d8ab8aaaed01/README.md) | 其他 | [PDF](../../../articles/google/undated/ca9b93a5d8ab8aaaed01/files/9d5686230a1d60271888ee57411c49253bda3e94075d867ae62e70a4979f3d4c.pdf?raw=1) |
 | 未标注日期 | [基于胸片的肺结核检测深度学习系统：覆盖10个国家的国际研究报告](../../../articles/google/undated/c9753f8510c021d17168/README.md) | 生命科学 | [PDF](../../../articles/google/undated/c9753f8510c021d17168/files/39360aa10309d4b8317c9735725f1d3c290981051c81539c9479e2ffeeb0ac63.pdf?raw=1) |

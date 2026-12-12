@@ -1,0 +1,69 @@
+{
+  "id": "7c84c91b189d41d6a874",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Hy-Embodied-VLM-1.0: Efficient Physical-World Agents",
+  "description": null,
+  "url": "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/hy_embodied_vlm_1_0_tech_report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf",
+  "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf",
+  "aliases": [
+    "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/hy_embodied_vlm_1_0_tech_report.pdf",
+    "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/tencent/undated/7c84c91b189d41d6a874",
+  "content_hash": "608de70d77e8702a18d6626be1cd6a93706eaf3cb5b65180961ba95b6162c65d",
+  "file_hash": "ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b",
+  "file_path": "files/ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b.pdf",
+  "pages": 50,
+  "extraction_quality": {
+    "pages": 50,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b",
+      "content_hash": "608de70d77e8702a18d6626be1cd6a93706eaf3cb5b65180961ba95b6162c65d",
+      "path": "files/ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 21238,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/Tencent-Hunyuan/HY-Embodied/blob/master/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "ce3d58e9384859543260a285032172037d909be5d5c0667513f06877a4c9ec4b",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/hy_embodied_vlm_1_0_tech_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:16:53+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we introduce Hy-Embodied-VLM-1.0, an efficient and powerful embodied foundation model specifically designed for embodied agents operating in the physical world"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "4fd76342ff7722dfffe33e52691b7573b366c7129eee730199cef218acd81740"
+}

@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**231 reports** · PDFs, original text and bilingual summaries
+**234 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://deploymentsafety.openai.com/)
 
@@ -13,15 +13,16 @@
 ## System Card
 
 <details open>
-<summary><strong>2026</strong> · 24 reports</summary>
+<summary><strong>2026</strong> · 25 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-11 | [GPT-6.3 Astra System Card](../../../articles/openai/2026/9ce313f63a874a90af20/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/9ce313f63a874a90af20/files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf?raw=1) |
 | 2026-12-02 | [Expanding Dots to ChatGPT Plus System Card: Safety Evaluation of the Dots Agent Rollout](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
 | 2026-11-23 | [GPT-6.2 in ChatGPT System Card: Preparedness Assessments, Safeguards, and Behavior Evaluations](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf?raw=1) |
 | 2026-11-17 | [GPT-6.2 System Card](../../../articles/openai/2026/7ebd05a029938b05305c/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card: Safety Evaluation Report for a Cybersecurity-Specialized Model](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
-| 2026-11-04 | [ChatGPT Images 2.6 System Card](../../../articles/openai/2026/908cdd2f363a7c16989b/README.en.md) | Other | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf?raw=1) |
+| 2026-11-04 | [ChatGPT Images 2.6 System Card](../../../articles/openai/2026/908cdd2f363a7c16989b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf?raw=1) |
 | 2026-10-30 | [GPT-Rosalind-6 System Card Addendum: Biological Capability Evaluations and Deployment Safeguards for a Frontier Life Sciences Reasoning Model](../../../articles/openai/2026/5192656040346573963c/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/5192656040346573963c/files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) |
 | 2026-10-29 | [Addendum to the GPT-6 Luna System Card: October 29, 2026 Update—Safety Evaluations and Preparedness Assessment](../../../articles/openai/2026/73e5969d23ae23be63c0/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/73e5969d23ae23be63c0/files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf?raw=1) |
 | 2026-10-26 | [GPT-6.1 Terra System Card Addendum: Safety Evaluations and Preparedness Classifications](../../../articles/openai/2026/45e40aaafa12cf5799a6/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/45e40aaafa12cf5799a6/files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf?raw=1) |
@@ -134,10 +135,11 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 20 reports</summary>
+<summary><strong>2026</strong> · 21 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-12-10 | [CryoAnalysisBench Report: GPT-6.2 Astra Autonomously Completes Cryo-EM Data Analysis](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf?raw=1) |
 | 2026-12-09 | [Inference Water and Energy Use](../../../articles/openai/2026/669c97b490d40c186243/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/669c97b490d40c186243/files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf?raw=1) |
 | 2026-11-24 | [GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models](../../../articles/openai/2026/5e213a573c9a59af412f/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/5e213a573c9a59af412f/files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf?raw=1) |
 | 2026-11-09 | [MedChemBench: Evaluating complex multimodal reasoning in medicinal chemistry](../../../articles/openai/2026/4d349c1fc276c5288cbb/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/4d349c1fc276c5288cbb/files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf?raw=1) |
@@ -345,7 +347,7 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 53 reports</summary>
+<summary><strong>Undated</strong> · 54 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -385,6 +387,7 @@
 | Undated | [DALL-E 3 Technical Report: Improving Text-to-Image Prompt Following with Better Synthetic Captions](../../../articles/openai/undated/59f33a7592ea074b14a5/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/59f33a7592ea074b14a5/files/dfe68ac1edfbafa443c5a9567c9338478e0f15126b5ca5d1d63c49d87393a62f.pdf?raw=1) |
 | Undated | [Safety Gym: A Constrained Benchmark for Safe Exploration in Deep Reinforcement Learning](../../../articles/openai/undated/585dc2f254f33577bc24/README.en.md) | Other | [PDF](../../../articles/openai/undated/585dc2f254f33577bc24/files/08dae8a4fd032874021c98d12dfc7e61eed148dcaff0e222aed30e81bed1f8c1.pdf?raw=1) |
 | Undated | [MRC and SRv6: Multipath Fault Tolerance for Large-Scale AI Training Networks](../../../articles/openai/undated/572018fa571958940016/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/572018fa571958940016/files/7713e039cb2ad859471547658937d239c28766b51dfb967af679f0afa64b5aae.pdf?raw=1) |
+| Undated | [Emergent Tool Use from Multi-Agent Autocurricula](../../../articles/openai/undated/50899fd57abfc4e9d18f/README.en.md) | Other | [PDF](../../../articles/openai/undated/50899fd57abfc4e9d18f/files/7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e.pdf?raw=1) |
 | Undated | [HealthBench Technical Report: An Open-Ended Benchmark for Large Language Models in Healthcare](../../../articles/openai/undated/4c7117fdbe92a84a8f00/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/undated/4c7117fdbe92a84a8f00/files/d4897673fef79ae2e13b64228b221b3f6d062798ef9e8d5189c5908b7a9a8f8c.pdf?raw=1) |
 | Undated | [Self-critiquing models for assisting human evaluators](../../../articles/openai/undated/47fc1072e849c2a93c86/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/47fc1072e849c2a93c86/files/8c63b209f0e1b4c7f5b53ef652b7112dec4a80d9423bd417261d789155dac64d.pdf?raw=1) |
 | Undated | [Using Demonstrations to Ease Sparse-Reward Exploration in Reinforcement Learning](../../../articles/openai/undated/46490f478447a99f8aad/README.en.md) | Other | [PDF](../../../articles/openai/undated/46490f478447a99f8aad/files/d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1.pdf?raw=1) |

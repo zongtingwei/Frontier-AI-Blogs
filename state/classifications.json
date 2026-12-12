@@ -48932,34 +48932,22 @@
     }
   },
   "908cdd2f363a7c16989b": {
-    "input_hash": "c785f74c1fc0e4c721133ff9da5894447fab7b6570cc795864a884d8e85d321f",
-    "source_content_hash": "d4d1a2275616ea2b0d55185b80431d31a9339e6deb2229f847b4b5b2f3946ec2",
-    "model": "authorized logged-in Codex CLI",
+    "input_hash": "fa5fb3669a8b91ac96f26550219c3714e16ae55dd767a8e50a261d512772a0b3",
+    "source_content_hash": "bb6149c2daca563c8938195bc9ccd6a080b6b292fcdad4916983c1d1ac98b99e",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T06:16:53+00:00",
+    "checked_at": "2026-12-11T03:25:58+00:00",
     "result": {
       "article_id": "908cdd2f363a7c16989b",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "This model is a safety-focused multimodal model trained to reason about\nprompt intent and content policies."
+        "llm": "ChatGPT Images 2.6 introduces new ways to create and refine visual content. The updated Sunburst and Flare models improve editing consistency"
       },
-      "reason": "Life-sciences scope review: 主旨是图像生成、编辑与GIF功能的安全评估；生物能力阈值及预防性防护不构成独立生命科学研究。 Other topic decisions retain their prior source review."
-    },
-    "topic_scope_review": {
-      "checked_at": "2026-11-16T06:16:29+00:00",
-      "policy_hash": "9243e92c9d0fcebc986066f60aa5573acc26bb87dd208fdf738e8a610422300d",
-      "reading_scope": "reviewed_summary_and_introductory_sections",
-      "method": "authorized logged-in Codex CLI decision and independent review",
-      "life_sciences": false,
-      "reason": "主旨是图像生成、编辑与GIF功能的安全评估；生物能力阈值及预防性防护不构成独立生命科学研究。",
-      "previous_tags": [
-        "llm",
-        "life-sciences"
-      ]
+      "reason": "System card for an image-generation model family covering training data, layered safety stack, moderation evaluations, GIF safeguards, Preparedness capability testing, and provenance. The biological-risk sections are misuse-safety enforcement for a general-purpose model, which per the topic policy remains llm rather than life-sciences; no productivity workflows are discussed."
     }
   },
   "af5e2061c747318e8d42": {
@@ -204959,6 +204947,587 @@
       "tags": [],
       "evidence": {},
       "reason": "Personal athletic-training story; the proposed productivity tag rested on passing mentions of business tasks (planning product drops, scripting videos) rather than a substantive work/study focus. Sports training is not life-sciences."
+    }
+  },
+  "e704824b7d50f6d4360f": {
+    "input_hash": "daa6f41ea67a3001060f6a27f86e8e7b1aaafb0b442859004242b8e5c0809fd4",
+    "source_content_hash": "cfbb4ef4d6355dce09f3c156612a7414e2c81bdbecf96b00a23c16b44d83acbd",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:25:53+00:00",
+    "result": {
+      "article_id": "e704824b7d50f6d4360f",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem"
+      },
+      "reason": "Technical report on a multimodal generative model formulating vision, language, and audio generation as unified code generation, with detailed representation design and generation tasks. No productivity or biomedical focus."
+    }
+  },
+  "50899fd57abfc4e9d18f": {
+    "input_hash": "90f974181a3e6cb65f0e74ce2bedd7892e71205868379a803bd83266dd9394bc",
+    "source_content_hash": "2c2c33e048a8089708653b215522cb091a69f2599786d6226e1c316f6af2e90a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:25:59+00:00",
+    "result": {
+      "article_id": "50899fd57abfc4e9d18f",
+      "tags": [],
+      "evidence": {},
+      "reason": "A reinforcement learning study of multi-agent hide-and-seek in a physics simulator; agents are embodied non-language RL policies, so it falls outside language/foundation-model, productivity, and life-science topics."
+    }
+  },
+  "4f1e76d04dfc68cdcb7b": {
+    "input_hash": "8fb1fa6d35a0af7bc6ea5a1253859eac1ebd8ff75016645035f350303c07d123",
+    "source_content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:27:10+00:00",
+    "result": {
+      "article_id": "4f1e76d04dfc68cdcb7b",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "We find that GPT-6.2 Astra repeatedly matches or approaches expert performance when reconstructing density maps from raw movies, using only a simple Python environment, with no cryo-EM software or network access.",
+        "life-sciences": "Agents are tested on samples spanning every class of symmetry, ranging from membrane proteins and amyloid fibrils to viruses and ribosomes, with masses varying between 40 kDa to 8 MDa assemblies."
+      },
+      "reason": "The report evaluates autonomous language-model agents on cryo-EM reconstruction and atomic protein-model building, with detailed agent trajectories, grading methods, and biological complexes. Its primary application is structural-biology research, so both llm and life-sciences apply; it is not a general workplace-productivity article."
+    }
+  },
+  "ce104c167692f209a0d3": {
+    "input_hash": "bf2919edbe245ffb21c37908bece1a99671c4197a65b719513ccd58124d03133",
+    "source_content_hash": "531ef23eeb09887d49731b89720624f5550f05a8768994ebff7b836d25607352",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:14+00:00",
+    "result": {
+      "article_id": "ce104c167692f209a0d3",
+      "tags": [
+        "life-sciences"
+      ],
+      "evidence": {
+        "life-sciences": "Here we present AlphaFold Kinome (AFK), an AlphaFold 3-derived architecture 3 that predicts KSIs from 3D structural representations."
+      },
+      "reason": "The paper's primary purpose is molecular/cellular biology research: predicting kinase–substrate interactions across species, validated with in vivo phosphoproteomics in fission yeast and released as a kinome-wide atlas. The agentic LLM reranking and curation are auxiliary tools within a biological research report, not a central standalone subject, so llm is excluded."
+    }
+  },
+  "17c46316335ba6d3166a": {
+    "input_hash": "501d800554c537add9635c845a997881616e463acd48357413942b1cfa8e69cd",
+    "source_content_hash": "8f0324c66e1dccd21f15d8cfe7290facc13778bc5466a70efdcf891eaa615cf4",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:01+00:00",
+    "result": {
+      "article_id": "17c46316335ba6d3166a",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we train a Diffusion Transformer (Peebles & Xie, 2023) with full attention as our primary implementation and additionally design a variant with block-wise causal attention"
+      },
+      "reason": "Research paper on training a multimodal generative model (VINCIE) for in-context image editing from video data, covering interleaved sequence construction, model architecture, training tasks, benchmarks, and evaluations of a diffusion transformer with text and image modalities. No productivity workflows or life-sciences content."
+    }
+  },
+  "cbf3bc00ed3069198ff6": {
+    "input_hash": "7943919d25739e359d2ec92d3ecaf75967f35d14913c9e549d9bdfcba87a0e5f",
+    "source_content_hash": "add9267bd838e6414febd8d27473990517d11dad9813ac9a74f201ef7ec65d0a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:18+00:00",
+    "result": {
+      "article_id": "cbf3bc00ed3069198ff6",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we introduce Seed-X, a family of open-source LLMs comprising instruct and reasoning models, pushing the limits of translation capability with 7B parameter size."
+      },
+      "reason": "Full research paper on training a multilingual translation LLM: pre-training data curation, SFT, PPO reinforcement learning, benchmarks (FLORES, WMT), ablations, and human evaluation. Central subject is model development and evaluation technology. Translation is the research task rather than a workplace productivity workflow, and there is no life-sciences content (only incidental domain mentions like healthcare in testset descriptions)."
+    }
+  },
+  "df3a2fb63c3e425bcc87": {
+    "input_hash": "e8e079d0facf830ea976887d7afbf9fa62c959b01692b00c4d7a4152624c39cc",
+    "source_content_hash": "ae1dc61d64c3aacb84861e1439696dc6959c465b615f37e827e180186bbc9501",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:25:55+00:00",
+    "result": {
+      "article_id": "df3a2fb63c3e425bcc87",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we present UI-TARS-2, a native GUI-centered agent model that addresses these challenges through a systematic training methodology"
+      },
+      "reason": "Technical report on training and evaluating a GUI-centered agent model with multi-turn RL, data pipelines, PPO variants, and benchmark results. Computer-use workflows appear as agent capabilities rather than concrete end-user productivity methods, so productivity is excluded; no life-sciences content."
+    }
+  },
+  "c8b39c10a43f4cc27f0c": {
+    "input_hash": "e330b792b56a338b82df484a3c7491a00c39373028cfa6621b55d44bf80f6daf",
+    "source_content_hash": "498d4194bb0e7d601952a8b7d1e7ef7ea5711fe8f70e318bf52f448a8385c182",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:19+00:00",
+    "result": {
+      "article_id": "c8b39c10a43f4cc27f0c",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we introduce Seed-Coder, a series of open-source LLMs comprising base, instruct and reasoning models of 8B size, minimizing human involvement in data construction."
+      },
+      "reason": "Technical report on building and evaluating a code LLM: model-centric pretraining data pipeline, SFT/DPO, LongCoT RL, and extensive benchmark evaluations. The coding focus is a model capability domain, not a concrete deployment or customer workflow, so productivity does not apply; no biomedical content."
+    }
+  },
+  "27e9c2e640bd6d1e8314": {
+    "input_hash": "e71c115b943b36421ac75effa1f8af42c3790b752d1b69d157245eb5eefd9296",
+    "source_content_hash": "29938b87820b29ab6247977913fcca0c5405b5b123a00768f363a2129e3bc49a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:17+00:00",
+    "result": {
+      "article_id": "27e9c2e640bd6d1e8314",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We introduce Seed1.5-Thinking, capable of reasoning through thinking before responding, resulting in improved performance on a wide range of benchmarks."
+      },
+      "reason": "Technical report detailing training of a reasoning LLM via SFT and large-scale RL, including RL data, reward modeling/verifiers, RL infrastructure, and benchmark evaluations. No life-sciences subject and no concrete productivity workflow; coding appears as evaluation benchmarks, not as a deployment story."
+    }
+  },
+  "b5d73f91c4757f622996": {
+    "input_hash": "2cb80222fdc7d35db4fde2e9d5841dfda6b708429e517fe553d0c32250704802",
+    "source_content_hash": "304a1f1cf4e6a5d7b6a632f3e13cc68a7d9cf0142844a9f19c4a2d7a8f65e3c6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:17+00:00",
+    "result": {
+      "article_id": "b5d73f91c4757f622996",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Stable-DiffCoder, a block diffusion code model that reuses the Seed-Coder architecture, data, and training pipeline."
+      },
+      "reason": "Technical study of diffusion language models for code: continual pretraining, warmup and noise-schedule design, and evaluation on coding benchmarks. Model training/capability research, not a concrete productivity workflow or life-science content."
+    }
+  },
+  "7a171ab94f95cbf96657": {
+    "input_hash": "d83220592a777a603568824af245c4b514809b85f0bf3d561b6cf921746fcc2b",
+    "source_content_hash": "9f5a8e6cca580cbfe7edcfd2a86fbaebcd0b9a7138f52377dd290826d1da8c81",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:14+00:00",
+    "result": {
+      "article_id": "7a171ab94f95cbf96657",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "We introduce Qwen2.5-VL, the latest flagship model of Qwen vision-language series, which demonstrates significant advancements in both foundational capabilities and innovative functionalities.",
+        "productivity": "It provides robust structured data extraction from invoices, forms, and tables, as well as detailed analysis of charts, diagrams, and layouts."
+      },
+      "reason": "A full technical report on a multimodal vision-language model: architecture (ViT, MRoPE), pre-training data, SFT/DPO, and extensive benchmark evaluations, which supports llm. It also substantively covers practical work applications — document parsing/OCR, chart and table analysis, and GUI agent operation on computers and mobile devices — supporting productivity. No life-sciences content."
+    }
+  },
+  "7aca3d600e3a8bd1e6e2": {
+    "input_hash": "e95a57e1194a1c8852eef47b8506be4ce8915c9d4720055b93d8d4924995372a",
+    "source_content_hash": "f4c47740cbe5c3e3939bb7af90e539d34e38101e33034948610380f9b1453be7",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:00+00:00",
+    "result": {
+      "article_id": "7aca3d600e3a8bd1e6e2",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We present Qwen-Image, an image generation foundation model in the Qwen series that achieves significant advances in complex text rendering and precise image editing."
+      },
+      "reason": "Full technical report on a generative multimodal image foundation model: MMDiT architecture built on Qwen2.5-VL, VAE design, MSRoPE positional encoding, data pipeline, DPO/GRPO post-training, and extensive benchmark evaluation. No productivity or life-sciences content."
+    }
+  },
+  "4f8ac050c532aeab7fda": {
+    "input_hash": "ae3567e7619e5321dba9e5c7a0426852a6206c81347a86a84395aa399dddf02b",
+    "source_content_hash": "ded6b4f201559ec037911cc0590741fed0e0508f3aae2074584de41d33e20de9",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:01+00:00",
+    "result": {
+      "article_id": "4f8ac050c532aeab7fda",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "The system can process audio recordings up to 40 minutes per instance for ASR and spoken-language understanding"
+      },
+      "reason": "Technical report on a multimodal LLM covering architecture (Thinker–Talker MoE, AuT audio encoder, multi-codebook speech generation), pretraining, post-training (SFT, distillation, GSPO), and extensive benchmark evaluations across text, audio, vision, and speech. No productivity workflows or life-sciences content."
+    }
+  },
+  "e406883ab1442733f548": {
+    "input_hash": "d9dfe69d866d27f159b193a9244ae5f762dd95e3fcb76104699be00c8b28018f",
+    "source_content_hash": "bb053d620030c4dc06635d41f13cb6cd757e2ba08afa79d38ce4ac25a51fc88f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:17+00:00",
+    "result": {
+      "article_id": "e406883ab1442733f548",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "The Qwen3-VL-Embedding model employs a multi-stage training paradigm, progressing from large-scale contrastive pre-training to reranking model distillation"
+      },
+      "reason": "Technical report on multimodal embedding and reranking models: architecture, training objectives, data synthesis, and benchmark evaluation. Purely model technology; no biomedical content and no concrete workplace workflow focus beyond generic retrieval applications."
+    }
+  },
+  "16cf1751e404a6fbc8ad": {
+    "input_hash": "6aac4c76b815f4382f98a4d15d1301a026f362d8f28fe0ed58db9263539b8780",
+    "source_content_hash": "5c67292a1e06cbc1e1dfb8e284abf11adef8f49248532998903d272b8f25d52a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:25:58+00:00",
+    "result": {
+      "article_id": "16cf1751e404a6fbc8ad",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Q WEN is a comprehensive language model series that encompasses distinct models with varying parameter counts."
+      },
+      "reason": "Technical report on the Qwen LLM series covering pretraining, tokenization, architecture, SFT/RLHF alignment, tool use/agents, and specialized code and math models. No substantive productivity workflows or biomedical content."
+    }
+  },
+  "a82705d32c605f940a4f": {
+    "input_hash": "f7a63f7630893897c6d27c95306f7ac39ee279780f685612fc6be761d6e9054e",
+    "source_content_hash": "39fad07b9689ebf4bc9b2081eeb5afe71513a6695d9afaea21393657b64b250e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:00+00:00",
+    "result": {
+      "article_id": "a82705d32c605f940a4f",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "HY-World 1.5 bridges this gap with WorldPlay, a streaming video diffusion model that enables real-time, interactive world modeling with long-term geometric consistency"
+      },
+      "reason": "Technical report on a generative streaming video diffusion world model, covering autoregressive training, RL post-training (WorldCompass), context-forcing distillation, and inference optimization. Pure model technology; no productivity or life-sciences subjects."
+    }
+  },
+  "b57eb5cf39732f43fa01": {
+    "input_hash": "67cca9b46d632e5c7fd15749e3135f6130d6d7980a665960b9940d1448a85f87",
+    "source_content_hash": "722cb6034f501fba9b01b954b6d42bfb46e11b467cff2a3b4f87af4da5a14163",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:00+00:00",
+    "result": {
+      "article_id": "b57eb5cf39732f43fa01",
+      "tags": [],
+      "evidence": {},
+      "reason": "WorldMirror is a feed-forward discriminative 3D geometric reconstruction model (point maps, camera pose, depth, normals, 3DGS), not a generative language/foundation model or LLM-based agent. No provided tag applies."
+    }
+  },
+  "c66424114f15e0206d73": {
+    "input_hash": "c31fced493420cf665f936228d374ed821c9d5834744688e155abe5d949f2f1f",
+    "source_content_hash": "94737293ab2c16860f8ee7bce80a1cc5f0df9ea88f16f78cbede9a387ad07079",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:14+00:00",
+    "result": {
+      "article_id": "c66424114f15e0206d73",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Hunyuan3D-DiT: A shape-generation model combining a flow-based diffusion architecture with a high-fidelity mesh autoencoder (Hunyuan3D-ShapeVAE)"
+      },
+      "reason": "A technical report on developing, training, and evaluating a generative model system (image-to-3D shape diffusion and PBR texture synthesis), including data preprocessing and benchmarks. It is not language-model-based or agent-focused, has no concrete workplace workflow or customer story, and contains no life-sciences content."
+    }
+  },
+  "1c6c208e77e87fa6a954": {
+    "input_hash": "cb5439a2412b3134233403de40a881463bdaa4757fbde2de738f8314d052b1dd",
+    "source_content_hash": "b80819a3793fd342cfbeb8e1e2b94260ad1df1cc35318a6acc0231f44e38ab1a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:19+00:00",
+    "result": {
+      "article_id": "1c6c208e77e87fa6a954",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "HunyuanWorld 1.0 is a staged generative framework, where we first utilize a diffusion model to generate a panorama as the world initialization, followed by world layering and reconstruction"
+      },
+      "reason": "Technical research paper on a text/image-conditioned generative world model using diffusion transformers, VLM-guided layering, and video diffusion for 3D scene generation, with quantitative evaluations. This is substantive generative multimodal model development; no productivity workflows or life-sciences content is present."
+    }
+  },
+  "69e1497843e097065ce7": {
+    "input_hash": "a058bcdeae8d9feed36670a037a64d97377e23ec2d38d20cfb2df1aed8903162",
+    "source_content_hash": "a4336c854cffc2bdcbd52c45dd4e43e596c582f9e55536b30ee748d8afeee1e6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:25:58+00:00",
+    "result": {
+      "article_id": "69e1497843e097065ce7",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We present HunyuanImage 3.0, a native multimodal model that unifies multimodal understanding and generation within an autoregressive framework"
+      },
+      "reason": "Technical report on HunyuanImage 3.0, an 80B MoE multimodal generative model built on an LLM backbone, with detailed coverage of architecture, attention/position encoding, pretraining, post-training (DPO/MixGRPO), distillation, pruning, and evaluation. Qualifies under multimodality/technical model development; no productivity or life-sciences subjects."
+    }
+  },
+  "a9b0164f5709f7e7a846": {
+    "input_hash": "5a1aa0a5d0415b12be8f485a5a0bd7c5a80c2be3971a3241c3c0378f80d16a1f",
+    "source_content_hash": "0af8524da2f96c7886c9d370aa95412554c9d1de63a377a32fc719923c78653f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:25:59+00:00",
+    "result": {
+      "article_id": "a9b0164f5709f7e7a846",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "PerAction unifies three experts in one latent Mixture-of-Transformers (MoT) backbone"
+      },
+      "reason": "A technical report on a multimodal foundation-model architecture (MoT transformer backbone, VLM co-training, flow matching, block-attention masking, pre-training and evaluation) for embodied agents; the model technology is substantive and central, not merely motor control. No productivity workflows or life-science content."
+    }
+  },
+  "cfda011a9dee24c11c64": {
+    "input_hash": "77725e30cec565b898f9f5202e3dfd738c5140220072eb1deee374e854e4b68f",
+    "source_content_hash": "88abd35572fc19f45dfa011e0d28a18ef4e217abc834c582ee78e11196385f06",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:25:58+00:00",
+    "result": {
+      "article_id": "cfda011a9dee24c11c64",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "This report documents the safety, security and alignment evaluation of Hy4"
+      },
+      "reason": "The report is a system card for a language model: it covers MoE architecture, pre/post-training, multimodal capabilities, and extensive capability, safety, alignment, and agentic evaluations — squarely technical model research (llm). The biological-risk chapter (WMDP, BioMysteryBench, wet-lab benchmarks) is biosecurity misuse-risk/safety evaluation of the general model, which per report policy is technical AI safety, not life-sciences. Productivity-related benchmarks measure the model's own agentic capabilities rather than describing concrete workplace adoption workflows, so productivity is not a primary subject."
+    }
+  },
+  "7c84c91b189d41d6a874": {
+    "input_hash": "4fd76342ff7722dfffe33e52691b7573b366c7129eee730199cef218acd81740",
+    "source_content_hash": "608de70d77e8702a18d6626be1cd6a93706eaf3cb5b65180961ba95b6162c65d",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:25:58+00:00",
+    "result": {
+      "article_id": "7c84c91b189d41d6a874",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we introduce Hy-Embodied-VLM-1.0, an efficient and powerful embodied foundation model specifically designed for embodied agents operating in the physical world"
+      },
+      "reason": "Technical report on an embodied vision-language foundation model: MoE architecture, data pipeline, GRPO RL and rejection-sampling training, and 38-benchmark evaluation plus closed-loop navigation. Although its domain is robotics/physical-world action rather than language tasks alone, it is an LLM-based multimodal agent with substantial model capability discussion, so llm applies. No biomedical or concrete productivity workflow content."
+    }
+  },
+  "d7391a913dca44a4eaa1": {
+    "input_hash": "a99a6758c9e62941f2738951508b322b4f902807e8cbfc4da3d8aea7a1520a76",
+    "source_content_hash": "80bd74c165b77b20d49ee0b8c1055d85959de08064cf6827af5bd97a36f71e81",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:27:10+00:00",
+    "result": {
+      "article_id": "d7391a913dca44a4eaa1",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "This paper presents Hunyuan-A13B, an efficient and open-source large language model built upon the MoE architecture."
+      },
+      "reason": "The report substantively details an LLM’s architecture, pretraining and post-training, dual-mode reasoning, agent capabilities, evaluations, and inference efficiency. Coding and domain-specific benchmarks support model evaluation rather than making workplace productivity or life sciences central subjects."
+    }
+  },
+  "4725b012f8bbb8e55340": {
+    "input_hash": "34d54dda756bb847d89d1bff88a92e64902027e3a1361d80e9dbda59c2b8a84a",
+    "source_content_hash": "e7918c3fc6360361c8c4639a12aaa3a913b951d38ed6391d39e6820b86b2cc2c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:18+00:00",
+    "result": {
+      "article_id": "4725b012f8bbb8e55340",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we introduce Hunyuan-TurboS, a novel large hybrid Transformer-Mamba Mixture of Experts (MoE) model"
+      },
+      "reason": "Technical LLM report: hybrid Mamba-Transformer-MoE architecture, adaptive long-short chain-of-thought, SFT/GRPO post-training, RL infrastructure, and benchmark evaluations. Medical/legal mentions are only data-labeling categories, and no concrete productivity workflow is a subject, so those tags are excluded."
+    }
+  },
+  "d936d4bc66f1e1a03ade": {
+    "input_hash": "12a254cc30b05f8d015b47d50c74d35f22628ea22703300b2ae548d08bd0b076",
+    "source_content_hash": "503ed868ad53b15c20dabbf6e05265c5a2e879d781c56c338334627a89a400df",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:18+00:00",
+    "result": {
+      "article_id": "d936d4bc66f1e1a03ade",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We present Hy-Nomas, a video world model with an 8B diffusion backbone that supports free-form text instructions and continuous camera control across multiple interaction turns."
+      },
+      "reason": "Technical report on a generative video world model covering architecture (DiT, causal attention, VLM prompt enhancer), training, distillation, inference optimization, and benchmark evaluation—substantive multimodal model development. No productivity workflows or life-sciences content; robotics is only a potential future application."
+    }
+  },
+  "8fa46e4d48e95360b343": {
+    "input_hash": "404d32a768626ed3a4d5c27a629b470bbb05d2ae0753c226c7560ad732bd6573",
+    "source_content_hash": "6f6de33462f4220c7d3edba3cabeb4a33aa63e05d3aeee29869c5b6f2dbd8777",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-11T03:26:16+00:00",
+    "result": {
+      "article_id": "8fa46e4d48e95360b343",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Gemini Transcribe 1 and Gemini Transcribe Live 1 (referred to collectively as Gemini Transcribe models) bring speech-to-text automatic speech recognition (ASR) and audio transcription capabilities to the Gemini model family."
+      },
+      "reason": "A model card for audio-to-text speech models describing architecture, training data, evaluations, safety policies, and frontier safety assessment — substantive multimodal model technology. No biomedical or productivity workflow content beyond generic mention of enterprise distribution."
+    }
+  },
+  "71ce06f7754d39f2f653": {
+    "input_hash": "a4fefeba233169cf1b3aeedaea76f5b78813dc7ba1d9fb105fad1525316028d9",
+    "source_content_hash": "39dfdd614b5a71cebbaaff1786bc193c9c141012919d3df8ea1702a54f71d010",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-12T03:00:47+00:00",
+    "result": {
+      "article_id": "71ce06f7754d39f2f653",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Natural language autoencoders (NLAs) are a method for generating natural language explanations of LLM activations."
+      },
+      "reason": "Interpretability research on training and evaluating NLAs that verbalize LLM activations, with auditing evaluations, GRPO training, and steering experiments. This is central technical AI safety/model research; no productivity or life-sciences content is present."
+    }
+  },
+  "5621652fa3b8c3c8a4da": {
+    "input_hash": "b4902ec73f9a077038871373fc08e4a7e581c88c883a6ad3495bcc5471aa9f46",
+    "source_content_hash": "c45c5f276267beaa080a933c1adfc485804a2168a459bdc066a5e570d3174d72",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-12T03:00:52+00:00",
+    "result": {
+      "article_id": "5621652fa3b8c3c8a4da",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "External-memory systems extend language-model applications beyond a context window"
+      },
+      "reason": "Trains a specialized LLM memory writer using on-policy distillation and chunk-level GRPO reinforcement learning, evaluated against other language models across memory harnesses; central subject is LLM memory capability, not productivity workflows or biology."
+    }
+  },
+  "f77cad6a746f54dd9578": {
+    "input_hash": "2a2b244030566eed695cc2ec3c181e916b36f5d6a0765147e226b82bcd3f9a31",
+    "source_content_hash": "cafd76acb719bab8ba49082f88417cd880f0066256cb32ecc20a93d8d2c6c20f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-12T03:00:56+00:00",
+    "result": {
+      "article_id": "f77cad6a746f54dd9578",
+      "tags": [],
+      "evidence": {},
+      "reason": "A graph neural network applied to power grid congestion management via phase-shifting transformer tap optimization. This is machine learning for power systems, not a language/foundation model or LLM agent, and there is no productivity-workflow or biomedical subject matter; tags are correctly omitted."
+    }
+  },
+  "9ce313f63a874a90af20": {
+    "input_hash": "f32358f262ca56a5e874ab5014c82467317f9e7fa8f5797ce269b87203d595ca",
+    "source_content_hash": "7e3c31bada1ff7fb18a0ca184f1d4d03ceae677b97e2459d697834d658d7f9f4",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-12T03:00:58+00:00",
+    "result": {
+      "article_id": "9ce313f63a874a90af20",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "GPT-6.3 Astra, our latest frontier reasoning model."
+      },
+      "reason": "System card for a frontier reasoning model: capability evaluations (cybersecurity, bio/chem, self-improvement), safety training, jailbreak robustness, alignment, monitorability, and audio/video safety. Bio/chem and HealthBench sections assess general-model capabilities and safety thresholds, not a dedicated biomedical research purpose, so life-sciences does not apply. No productivity workflow focus."
     }
   }
 }

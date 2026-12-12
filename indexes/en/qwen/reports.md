@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/qwen/reports.md)
 
-**12 reports** · PDFs, original text and bilingual summaries
+**18 reports** · PDFs, original text and bilingual summaries
 
 [Official source](https://qwen.ai/)
 
@@ -23,7 +23,7 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 8 reports</summary>
+<summary><strong>2026</strong> · 9 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -35,25 +35,31 @@
 | 2026-04-30 | [Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models](../../../articles/qwen/2026/6e2ed369e6496bb05919/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/6e2ed369e6496bb05919/files/7c6b649be63cc27566297be11b6bd3dfbd616cc8240e343a2ebe91886655f5ad.pdf?raw=1) |
 | 2026-02-03 | [Qwen3-Coder-Next Technical Report](../../../articles/qwen/2026/82f9ea5d2cbc5245897a/README.en.md) | LLMs · Productivity | [PDF](../../../articles/qwen/2026/82f9ea5d2cbc5245897a/files/a0a957439a2f069556b8f50b2e48630368014b507a6a8f9f8b6f233461efd252.pdf?raw=1) |
 | 2026-01-29 | [Qwen3-ASR Technical Report](../../../articles/qwen/2026/3ea6d60cd43b1c2471ae/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/3ea6d60cd43b1c2471ae/files/492996412f932d854ac928d55e0dabe0c7740c030ade79659ae6088b0e278661.pdf?raw=1) |
+| 2026-01-08 | [Qwen3-VL-Embedding and Qwen3-VL-Reranker: A Unified Framework for State-of-the-Art Multimodal Retrieval and Ranking](../../../articles/qwen/2026/e406883ab1442733f548/README.en.md) | LLMs | [PDF](../../../articles/qwen/2026/e406883ab1442733f548/files/6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e.pdf?raw=1) |
 
 </details>
 
 <details>
-<summary><strong>2025</strong> · 3 reports</summary>
+<summary><strong>2025</strong> · 6 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2025-12-02 | [SAPO: Soft Adaptive Policy Optimization — replacing hard clipping with temperature-controlled soft gating](../../../articles/qwen/2025/ac41a8a37367d2a1f294/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/ac41a8a37367d2a1f294/files/a413610718e93f3519de9ce3cf31511ec07a283784d8fb68b3d61b9891efdd0f.pdf?raw=1) |
 | 2025-10-17 | [Qwen3Guard Technical Report: Three-Tier Classification and Streaming Real-Time Content Safety Moderation Models](../../../articles/qwen/2025/9756910ded9dd7ae5aa5/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/9756910ded9dd7ae5aa5/files/902e79a6fd6537bb6b1bb727917ed0c02c9bf31fdce20e17a2d4eacacf822af3.pdf?raw=1) |
+| 2025-09-23 | [Qwen3-Omni Technical Report](../../../articles/qwen/2025/4f8ac050c532aeab7fda/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/4f8ac050c532aeab7fda/files/4608d7f5d0694dd09a66144dac921797e161331d92b5eef133615bec392ec928.pdf?raw=1) |
+| 2025-08-05 | [Qwen-Image Technical Report](../../../articles/qwen/2025/7aca3d600e3a8bd1e6e2/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/7aca3d600e3a8bd1e6e2/files/16538964f7c446ec1fe422d0c7293b7ff7d7f009bc3788a116b20456607779bf.pdf?raw=1) |
 | 2025-03-26 | [Qwen2.5-Omni Technical Report: End-to-End Multimodal Model with Thinker-Talker Architecture](../../../articles/qwen/2025/296a6f0f5f6046f208ac/README.en.md) | LLMs | [PDF](../../../articles/qwen/2025/296a6f0f5f6046f208ac/files/e0c9e0042ad20bc0c95cbbfc96f63f4ff1f28727c5b32973e7fd597557b6b15f.pdf?raw=1) |
+| 2025-03-05 | [Qwen2.5-VL Technical Report](../../../articles/qwen/2025/7a171ab94f95cbf96657/README.en.md) | LLMs · Productivity | [PDF](../../../articles/qwen/2025/7a171ab94f95cbf96657/files/399a28f6ed79f4ece29cca93993fceb56fc304b1d779e49392aec05aff45aba5.pdf?raw=1) |
 
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 1 reports</summary>
+<summary><strong>Undated</strong> · 3 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| Undated | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](../../../articles/qwen/undated/e704824b7d50f6d4360f/README.en.md) | LLMs | [PDF](../../../articles/qwen/undated/e704824b7d50f6d4360f/files/6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954.pdf?raw=1) |
 | Undated | [OFA: Unifying Architectures, Tasks, and Modalities Through a Simple Sequence-to-Sequence Learning Framework](../../../articles/qwen/undated/2d6c2ccc958f211c199e/README.en.md) | LLMs | [PDF](../../../articles/qwen/undated/2d6c2ccc958f211c199e/files/d06504e087798fe26d48b231a9054c961500d307bc74265937998daf7396d52e.pdf?raw=1) |
+| Undated | [Qwen Technical Report](../../../articles/qwen/undated/16cf1751e404a6fbc8ad/README.en.md) | LLMs | [PDF](../../../articles/qwen/undated/16cf1751e404a6fbc8ad/files/8941f17de0809c81648126798483d8b79648986a044690d14f8573f0a1969c1f.pdf?raw=1) |
 
 </details>

@@ -1,0 +1,69 @@
+{
+  "id": "d936d4bc66f1e1a03ade",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Hy-Nomas: Towards Free-form Interactive World Generation",
+  "description": null,
+  "url": "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/Hy_Nomas_Tech_Report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf",
+  "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf",
+  "aliases": [
+    "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/Hy_Nomas_Tech_Report.pdf",
+    "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/tencent/undated/d936d4bc66f1e1a03ade",
+  "content_hash": "503ed868ad53b15c20dabbf6e05265c5a2e879d781c56c338334627a89a400df",
+  "file_hash": "6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4",
+  "file_path": "files/6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4.pdf",
+  "pages": 39,
+  "extraction_quality": {
+    "pages": 39,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4",
+      "content_hash": "503ed868ad53b15c20dabbf6e05265c5a2e879d781c56c338334627a89a400df",
+      "path": "files/6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 20615,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "6f23e40e17a5dd56853743789104c634675526ec15a0121014ad3c75cf5d67d4",
+    "publisher": "tencent",
+    "authors": [
+      "tencent"
+    ],
+    "evidence": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-Nomas/main/Hy_Nomas_Tech_Report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:16:53+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We present Hy-Nomas, a video world model with an 8B diffusion backbone that supports free-form text instructions and continuous camera control across multiple interaction turns."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "12a254cc30b05f8d015b47d50c74d35f22628ea22703300b2ae548d08bd0b076"
+}

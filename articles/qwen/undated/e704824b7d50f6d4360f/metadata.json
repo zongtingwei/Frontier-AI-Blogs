@@ -1,0 +1,69 @@
+{
+  "id": "e704824b7d50f6d4360f",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "description": null,
+  "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/Qwen-SVG-tech-report.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/Qwen-SVG-tech-report.pdf",
+  "aliases": [
+    "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/Qwen-SVG-tech-report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/qwen/undated/e704824b7d50f6d4360f",
+  "content_hash": "cfbb4ef4d6355dce09f3c156612a7414e2c81bdbecf96b00a23c16b44d83acbd",
+  "file_hash": "6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954",
+  "file_path": "files/6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954",
+      "content_hash": "cfbb4ef4d6355dce09f3c156612a7414e2c81bdbecf96b00a23c16b44d83acbd",
+      "path": "files/6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954.pdf",
+      "archived_at": "2026-12-12T02:53:41+00:00"
+    }
+  ],
+  "word_count": 11828,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-10T11:22:41+00:00",
+  "first_archived_at": "2026-12-12T02:53:41+00:00",
+  "last_checked_at": "2026-12-12T02:53:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen-svg"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "6989fea1add97b62d8567b27a0394ba3e0fbffb7c48cdbdfc12ed410c1d7f954",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/Qwen-SVG-tech-report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:17:17+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:41+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:41+00:00",
+  "classification_input_hash": "daa6f41ea67a3001060f6a27f86e8e7b1aaafb0b442859004242b8e5c0809fd4"
+}

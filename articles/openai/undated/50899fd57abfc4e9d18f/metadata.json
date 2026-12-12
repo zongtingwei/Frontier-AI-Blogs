@@ -1,0 +1,65 @@
+{
+  "id": "50899fd57abfc4e9d18f",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Emergent Tool Use from Multi-Agent Autocurricula",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1909.07528",
+  "canonical_url": "https://arxiv.org/pdf/1909.07528",
+  "final_url": "https://arxiv.org/pdf/1909.07528",
+  "aliases": [
+    "https://arxiv.org/pdf/1909.07528"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/50899fd57abfc4e9d18f",
+  "content_hash": "2c2c33e048a8089708653b215522cb091a69f2599786d6226e1c316f6af2e90a",
+  "file_hash": "7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e",
+  "file_path": "files/7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e",
+      "content_hash": "2c2c33e048a8089708653b215522cb091a69f2599786d6226e1c316f6af2e90a",
+      "path": "files/7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e.pdf",
+      "archived_at": "2026-12-12T02:53:41+00:00"
+    }
+  ],
+  "word_count": 15567,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:05+00:00",
+  "first_archived_at": "2026-12-12T02:53:41+00:00",
+  "last_checked_at": "2026-12-12T02:53:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/emergent-tool-use"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "7eb65d9f1a43b89d22c89aff79c8efc2d24eef906a16e9bba8b9826722460f7e",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Bowen Baker∗ Ingmar Kanitscheider∗ Todor Markov∗ Yi Wu∗ OpenAI OpenAI OpenAI OpenAI",
+    "reason": "All authors affiliated with OpenAI; Igor Mordatch's Google Brain affiliation is noted as work performed while at OpenAI, so work was conducted at OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-11T03:16:58+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:41+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:41+00:00",
+  "classification_input_hash": "90f974181a3e6cb65f0e74ce2bedd7892e71205868379a803bd83266dd9394bc"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "cbf3bc00ed3069198ff6",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Seed-X: Building Strong Multilingual Translation LLM with 7B Parameters",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2507.13618",
+  "canonical_url": "https://arxiv.org/pdf/2507.13618",
+  "final_url": "https://arxiv.org/pdf/2507.13618",
+  "aliases": [
+    "https://arxiv.org/pdf/2507.13618"
+  ],
+  "published_at": "2025-08-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/cbf3bc00ed3069198ff6",
+  "content_hash": "add9267bd838e6414febd8d27473990517d11dad9813ac9a74f201ef7ec65d0a",
+  "file_hash": "d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181",
+  "file_path": "files/d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181",
+      "content_hash": "add9267bd838e6414febd8d27473990517d11dad9813ac9a74f201ef7ec65d0a",
+      "path": "files/d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181.pdf",
+      "archived_at": "2026-12-12T02:53:41+00:00"
+    }
+  ],
+  "word_count": 10760,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:41+00:00",
+  "last_checked_at": "2026-12-12T02:53:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/ByteDance-Seed/Seed-X-7B/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "d9805b48f233530423a1d9a3c4ac35b53e94835004a94aea8ac5ccb3d0a34181",
+    "publisher": "bytedance",
+    "authors": [
+      "bytedance"
+    ],
+    "evidence": "ByteDance Seed",
+    "reason": "Affiliation 'ByteDance Seed' at top of paper; correspondence email at bytedance.com.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-11T03:16:48+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:41+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we introduce Seed-X, a family of open-source LLMs comprising instruct and reasoning models, pushing the limits of translation capability with 7B parameter size."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:41+00:00",
+  "classification_input_hash": "7943919d25739e359d2ec92d3ecaf75967f35d14913c9e549d9bdfcba87a0e5f"
+}

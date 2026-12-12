@@ -59,8 +59,13 @@
     "checked_at": "2026-12-11T12:09:15+00:00"
   },
   "content_updated_at": "2026-12-11T12:09:15+00:00",
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-12-11T12:09:15+00:00"
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Transcribe 1 and Gemini Transcribe Live 1 (referred to collectively as Gemini Transcribe models) bring speech-to-text automatic speech recognition (ASR) and audio transcription capabilities to the Gemini model family."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-11T12:09:15+00:00",
+  "classification_input_hash": "404d32a768626ed3a4d5c27a629b470bbb05d2ae0753c226c7560ad732bd6573"
 }

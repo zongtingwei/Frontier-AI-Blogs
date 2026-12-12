@@ -969,5 +969,29 @@
     "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013925",
     "evidence": "Microsoft Research, Cambridge, Massachusetts, United States of America",
     "reason": "Official journal PDF identifies Brown University and Microsoft Research authors; not an official report by the six catalogued publishers. Journal version used for renewed source verification because the preprint endpoint returns HTTP 403. Original preprint and referring Anthropic blog remain recorded."
+  },
+  "https://arxiv.org/pdf/2607.05155": {
+    "include": false,
+    "kind": null,
+    "title": "EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments",
+    "file_hash": "cd210b1d5409b77b397e1866146a9acafc6b505acabcee1fb4c034ffdbf5db54",
+    "reason": "Verified alternate PDF edition of the same report. Its original file and publication provenance are retained under canonical record b58bdbd9fa117bbf1423.",
+    "evidence": "EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments"
+  },
+  "https://github.com/ByteDance-Seed/Seed1.5-VL/blob/main/Seed1.5-VL-Technical-Report.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Seed1.5-VL Technical Report",
+    "file_hash": "275f416ee61c9012e135021ddd691bcf4a92f528000a55017874dbc475ed02a5",
+    "reason": "Verified alternate PDF edition of the same report. Its original file and publication provenance are retained under canonical record 773d192eaa4994363ae3.",
+    "evidence": "Seed1.5-VL Technical Report"
+  },
+  "https://github.com/Tencent-Hunyuan/Hunyuan-TurboS3/blob/main/Hunyuan-Turbos_Report.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought",
+    "file_hash": "3d4ceb129b218cc09a11e4b5411cac580b471855cdb787fcded18572b5df9c3d",
+    "reason": "Verified alternate PDF edition of the same report. Its original file and publication provenance are retained under canonical record 4725b012f8bbb8e55340.",
+    "evidence": "Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought"
   }
 }

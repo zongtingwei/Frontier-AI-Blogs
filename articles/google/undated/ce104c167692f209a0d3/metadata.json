@@ -1,0 +1,68 @@
+{
+  "id": "ce104c167692f209a0d3",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Structure-based prediction of kinase signalling across evolution",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/ce104c167692f209a0d3",
+  "content_hash": "531ef23eeb09887d49731b89720624f5550f05a8768994ebff7b836d25607352",
+  "file_hash": "4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab",
+  "file_path": "files/4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab",
+      "content_hash": "531ef23eeb09887d49731b89720624f5550f05a8768994ebff7b836d25607352",
+      "path": "files/4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab.pdf",
+      "archived_at": "2026-12-12T02:53:41+00:00"
+    }
+  ],
+  "word_count": 19107,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:41+00:00",
+  "last_checked_at": "2026-12-12T02:53:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "4799be8620259c2a59425d8ba997f53004e7070b18a9055c9d029caf6efe8bab",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:16:55+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:41+00:00",
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Here we present AlphaFold Kinome (AFK), an AlphaFold 3-derived architecture 3 that predicts KSIs from 3D structural representations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:41+00:00",
+  "classification_input_hash": "bf2919edbe245ffb21c37908bece1a99671c4197a65b719513ccd58124d03133"
+}

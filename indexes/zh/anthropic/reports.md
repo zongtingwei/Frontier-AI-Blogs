@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/anthropic/reports.md)
 
-**150 份报告** · PDF、原文与中英文摘要
+**151 份报告** · PDF、原文与中英文摘要
 
 [官方来源](https://www.anthropic.com/system-cards)
 
@@ -108,11 +108,12 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 34 份报告</summary>
+<summary><strong>2026</strong> · 35 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-12-09 | [多智能体治理的政治经济学附录：公地悲剧、协调失败、信息级联与搭便车实验数据](../../../articles/anthropic/2026/4d622cb154adb8e25203/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/4d622cb154adb8e25203/files/7411c201133c7b95bcafbb3fcf3e9398dfab05d7430743a8d0583944de78fa7b.pdf?raw=1) |
+| 2026-11-14 | [自然语言自编码器（NLA）的审计评测与训练改进报告](../../../articles/anthropic/2026/71ce06f7754d39f2f653/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/71ce06f7754d39f2f653/files/a02f77c576e3cf2df15affc3550e0e90650a138a11bc7f1ff153c0cd03deb6e3.pdf?raw=1) |
 | 2026-11-08 | [多智能体组织可能提高任务表现，却降低行为规范遵循度](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |
 | 2026-11-06 | [Homeopathic Learning：稀释投毒微调数据反而能强化后门效应（技术报告）](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf?raw=1) |
 | 2026-11-04 | [Diffuse AI Control on Fuzzy Tasks 报告：模糊任务上的分布式AI控制对抗评测](../../../articles/anthropic/2026/72b3c12326564b30750b/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/72b3c12326564b30750b/files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf?raw=1) |

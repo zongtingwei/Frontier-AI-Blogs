@@ -52,11 +52,15 @@
     "https://deploymentsafety.openai.com/sitemap.xml"
   ],
   "content_updated_at": "2026-12-11T12:09:07+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-12-11T12:09:07+00:00",
   "report_authority": "official_hub",
-  "tag_evidence": {},
+  "tag_evidence": {
+    "llm": "ChatGPT Images 2.6 introduces new ways to create and refine visual content. The updated Sunburst and Flare models improve editing consistency"
+  },
   "ownership": {
     "version": 1,
     "file_hash": "d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db",
@@ -67,5 +71,6 @@
     "evidence": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
     "method": "official_publication_url",
     "checked_at": "2026-12-11T12:09:07+00:00"
-  }
+  },
+  "classification_input_hash": "fa5fb3669a8b91ac96f26550219c3714e16ae55dd767a8e50a261d512772a0b3"
 }

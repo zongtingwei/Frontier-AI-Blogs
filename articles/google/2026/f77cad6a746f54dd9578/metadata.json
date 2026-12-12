@@ -1,0 +1,65 @@
+{
+  "id": "f77cad6a746f54dd9578",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Fast, Data-driven Congestion Management using Phase-shifting Transformers",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2612.08029",
+  "canonical_url": "https://arxiv.org/pdf/2612.08029",
+  "final_url": "https://arxiv.org/pdf/2612.08029",
+  "aliases": [
+    "https://arxiv.org/pdf/2612.08029"
+  ],
+  "published_at": "2026-10-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/f77cad6a746f54dd9578",
+  "content_hash": "cafd76acb719bab8ba49082f88417cd880f0066256cb32ecc20a93d8d2c6c20f",
+  "file_hash": "3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7",
+  "file_path": "files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7",
+      "content_hash": "cafd76acb719bab8ba49082f88417cd880f0066256cb32ecc20a93d8d2c6c20f",
+      "path": "files/3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7.pdf",
+      "archived_at": "2026-12-12T02:54:08+00:00"
+    }
+  ],
+  "word_count": 8710,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-12T02:53:07+00:00",
+  "first_archived_at": "2026-12-12T02:54:08+00:00",
+  "last_checked_at": "2026-12-12T02:54:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "3e80cbec84cf9552e5e8452f8ff2be184d078ade49d34d44c188cf1a6b69a3b7",
+    "publisher": "google",
+    "authors": [
+      "google"
+    ],
+    "evidence": "All authors are with Google DeepMind.",
+    "reason": "Explicit affiliation footnote stating all authors are with Google DeepMind.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-12T02:54:08+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:54:08+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:54:08+00:00",
+  "classification_input_hash": "2a2b244030566eed695cc2ec3c181e916b36f5d6a0765147e226b82bcd3f9a31"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "e406883ab1442733f548",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: A Unified Framework for State-of-the-Art Multimodal Retrieval and Ranking",
+  "description": null,
+  "url": "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/assets/qwen3vlembedding_technical_report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf",
+  "aliases": [
+    "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/assets/qwen3vlembedding_technical_report.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf"
+  ],
+  "published_at": "2026-01-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/e406883ab1442733f548",
+  "content_hash": "bb053d620030c4dc06635d41f13cb6cd757e2ba08afa79d38ce4ac25a51fc88f",
+  "file_hash": "6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e",
+  "file_path": "files/6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e",
+      "content_hash": "bb053d620030c4dc06635d41f13cb6cd757e2ba08afa79d38ce4ac25a51fc88f",
+      "path": "files/6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e.pdf",
+      "archived_at": "2026-12-12T02:53:42+00:00"
+    }
+  ],
+  "word_count": 10343,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-11T12:09:06+00:00",
+  "first_archived_at": "2026-12-12T02:53:42+00:00",
+  "last_checked_at": "2026-12-12T02:53:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://github.com/QwenLM/Qwen3-VL-Embedding/blob/main/README.md"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "6e3ae8b1302fb31618c2db19d89791fced1c55c85cb0871eb01f0d8081b56c0e",
+    "publisher": "qwen",
+    "authors": [
+      "qwen"
+    ],
+    "evidence": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL-Embedding/main/assets/qwen3vlembedding_technical_report.pdf",
+    "method": "official_publication_url",
+    "checked_at": "2026-12-11T03:16:51+00:00"
+  },
+  "content_updated_at": "2026-12-12T02:53:42+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The Qwen3-VL-Embedding model employs a multi-stage training paradigm, progressing from large-scale contrastive pre-training to reranking model distillation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-12T02:53:42+00:00",
+  "classification_input_hash": "d9dfe69d866d27f159b193a9244ae5f762dd95e3fcb76104699be00c8b28018f"
+}
