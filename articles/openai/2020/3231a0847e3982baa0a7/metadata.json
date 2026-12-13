@@ -1,0 +1,65 @@
+{
+  "id": "3231a0847e3982baa0a7",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Leveraging Procedural Generation to Benchmark Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1912.01588",
+  "canonical_url": "https://arxiv.org/pdf/1912.01588",
+  "final_url": "https://arxiv.org/pdf/1912.01588",
+  "aliases": [
+    "https://arxiv.org/pdf/1912.01588"
+  ],
+  "published_at": "2020-07-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2020/3231a0847e3982baa0a7",
+  "content_hash": "c83c6138d4c97a46cd2a8d5ccaba090bfd05ac6635afbbd7db962270de4be8e6",
+  "file_hash": "f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521",
+  "file_path": "files/f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521",
+      "content_hash": "c83c6138d4c97a46cd2a8d5ccaba090bfd05ac6635afbbd7db962270de4be8e6",
+      "path": "files/f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 9272,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/procgen-benchmark"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "method": "source_affiliation_review",
+    "evidence": "OpenAI, San Francisco, CA, USA. Correspondence to: Karl",
+    "reason": "The OpenAI author affiliation and abstract identify this as the Procgen Benchmark paper.",
+    "checked_at": "2026-12-13T13:14:01+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "b6f2f587ff041b1bc20a54d2fe84972c869fc968a8bb82bb0f9b04e4ae243de6"
+}

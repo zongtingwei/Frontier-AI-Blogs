@@ -1,0 +1,69 @@
+{
+  "id": "31151df084214d888270",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Abstractive Red-Teaming of Language Model Character",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2602.12318",
+  "canonical_url": "https://arxiv.org/pdf/2602.12318",
+  "final_url": "https://arxiv.org/pdf/2602.12318",
+  "aliases": [
+    "https://arxiv.org/pdf/2602.12318"
+  ],
+  "published_at": "2026-02-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/31151df084214d888270",
+  "content_hash": "46b150db1c996c7f50792e92887c526cef86de9ddcf9532870681fd43025d007",
+  "file_hash": "272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3",
+  "file_path": "files/272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3.pdf",
+  "pages": 35,
+  "extraction_quality": {
+    "pages": 35,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3",
+      "content_hash": "46b150db1c996c7f50792e92887c526cef86de9ddcf9532870681fd43025d007",
+      "path": "files/272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 18772,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/abstractive-red-teaming"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "∗ Equal contribution, 1 Anthropic Fellows Program, 2 McGill University, 3 Mila – Quebec AI Institute, 4 MATS Program, 5 Anthropic. Correspondence to Nate Rahn <nate@anthropic.com>.",
+    "reason": "Affiliation footnote lists Anthropic Fellows Program and Anthropic; correspondence email at anthropic.com.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:04:05+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We introduce abstractive red-teaming, in which we search for categories of user queries that cause language models to misbehave relative to some character specification."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "55fb5b17ddaa9a23a0521f0df1f3ec925b116156190925af170963a261bcce16"
+}

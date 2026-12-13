@@ -1,0 +1,65 @@
+{
+  "id": "cb17270212838c0f4634",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "OpenAI Gym",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.01540",
+  "canonical_url": "https://arxiv.org/pdf/1606.01540",
+  "final_url": "https://arxiv.org/pdf/1606.01540",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.01540"
+  ],
+  "published_at": "2016-06-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2016/cb17270212838c0f4634",
+  "content_hash": "2d9ac7d5d3c200d0cbec622ce5fe1868c62814ca57e10564a7d16d1fe1f91b33",
+  "file_hash": "3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5",
+  "file_path": "files/3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5.pdf",
+  "pages": 4,
+  "extraction_quality": {
+    "pages": 4,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5",
+      "content_hash": "2d9ac7d5d3c200d0cbec622ce5fe1868c62814ca57e10564a7d16d1fe1f91b33",
+      "path": "files/3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 1958,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/openai-gym-beta"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Greg Brockman, Vicki Cheung, Ludwig Pettersson, Jonas Schneider, John Schulman, Jie Tang, Wojciech Zaremba OpenAI",
+    "reason": "Authors listed with OpenAI affiliation; paper is the OpenAI Gym whitepaper.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:29+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "2235707c2dcb7f097061f5a6a1c1e6cf6e3e9b2389c54970eb2deccd9ae09855"
+}

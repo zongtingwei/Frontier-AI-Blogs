@@ -1,0 +1,65 @@
+{
+  "id": "bb6afd739d79b03f4030",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Evolved Policy Gradients",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1802.04821",
+  "canonical_url": "https://arxiv.org/pdf/1802.04821",
+  "final_url": "https://arxiv.org/pdf/1802.04821",
+  "aliases": [
+    "https://arxiv.org/pdf/1802.04821"
+  ],
+  "published_at": "2018-04-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/bb6afd739d79b03f4030",
+  "content_hash": "704a580048fa4ea95cd9feeb469938c721bd496630c6a587c895d5c04072e2c0",
+  "file_hash": "4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018",
+  "file_path": "files/4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018",
+      "content_hash": "704a580048fa4ea95cd9feeb469938c721bd496630c6a587c895d5c04072e2c0",
+      "path": "files/4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 11089,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/evolved-policy-gradients"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "1 OpenAI 2 UC Berkeley 3 MIT. Correspondence to: Rein Houthooft <rein.houthooft@openai.com>.",
+    "reason": "Author affiliation footnote lists OpenAI; UC Berkeley and MIT are not valid company IDs, so only openai is included.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:02:44+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "3e0165940764a22cf410d79d745d096c0e621b344c3bfe9e3b19fe9931115e77"
+}

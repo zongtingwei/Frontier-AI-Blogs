@@ -1,0 +1,69 @@
+{
+  "id": "c34e3d069dde0bf6be54",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Engineering Monosemanticity in Toy Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2211.09169",
+  "canonical_url": "https://arxiv.org/pdf/2211.09169",
+  "final_url": "https://arxiv.org/pdf/2211.09169",
+  "aliases": [
+    "https://arxiv.org/pdf/2211.09169"
+  ],
+  "published_at": "2022-11-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2022/c34e3d069dde0bf6be54",
+  "content_hash": "560bb9e1071cc41089e91c7c0eb451da59c441d29f8571fe106a2bb7346d8b3d",
+  "file_hash": "86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543",
+  "file_path": "files/86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543.pdf",
+  "pages": 31,
+  "extraction_quality": {
+    "pages": 31,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543",
+      "content_hash": "560bb9e1071cc41089e91c7c0eb451da59c441d29f8571fe106a2bb7346d8b3d",
+      "path": "files/86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543.pdf",
+      "archived_at": "2026-12-13T13:37:31+00:00"
+    }
+  ],
+  "word_count": 11756,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:31+00:00",
+  "last_checked_at": "2026-12-13T13:37:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://transformer-circuits.pub/2022/toy_model/index.html"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Adam S. Jermyn, Nicholas Schiefer, Evan Hubinger",
+    "reason": "Authors Jermyn, Schiefer, and Hubinger were Anthropic interpretability researchers; this arXiv paper on engineering monosemanticity in toy models is an Anthropic interpretability team work.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:54+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:31+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In this work we report preliminary attempts to engineer monosemanticity in toy models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:31+00:00",
+  "classification_input_hash": "817466914ce5ccd724ee94ed88849d263a5a32da8de21dc12932516b13ef076e"
+}

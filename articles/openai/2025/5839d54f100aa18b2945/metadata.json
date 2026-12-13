@@ -1,0 +1,69 @@
+{
+  "id": "5839d54f100aa18b2945",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Monitoring Monitorability",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2512.18311",
+  "canonical_url": "https://arxiv.org/pdf/2512.18311",
+  "final_url": "https://arxiv.org/pdf/2512.18311",
+  "aliases": [
+    "https://arxiv.org/pdf/2512.18311"
+  ],
+  "published_at": "2025-12-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2025/5839d54f100aa18b2945",
+  "content_hash": "4ee9007849103e66d2a984bf13f338d9f7039142127be2fe15281b180032de85",
+  "file_hash": "ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8",
+  "file_path": "files/ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8.pdf",
+  "pages": 90,
+  "extraction_quality": {
+    "pages": 90,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8",
+      "content_hash": "4ee9007849103e66d2a984bf13f338d9f7039142127be2fe15281b180032de85",
+      "path": "files/ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 31930,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/evaluating-chain-of-thought-monitorability"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "OpenAI",
+    "reason": "OpenAI is explicitly listed as the authors' affiliation on the title page.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:33+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Monitoring the chain-of-thought (CoT) of today’s reasoning models has proven effective for detecting misbehavior."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "dd80ebbc1751c2bd8d85aa44027d608874f466994f15988e98c717ed4602bc0c"
+}

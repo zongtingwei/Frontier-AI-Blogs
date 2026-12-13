@@ -1,0 +1,65 @@
+{
+  "id": "27906a6f2ea9bf1d7927",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Deep Double Descent: Where Bigger Models and More Data Hurt",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1912.02292",
+  "canonical_url": "https://arxiv.org/pdf/1912.02292",
+  "final_url": "https://arxiv.org/pdf/1912.02292",
+  "aliases": [
+    "https://arxiv.org/pdf/1912.02292"
+  ],
+  "published_at": "2019-12-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/27906a6f2ea9bf1d7927",
+  "content_hash": "205d33efae5990407be754108e89e13e1e016237aaa076cc4a29b52dbd758bf0",
+  "file_hash": "9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f",
+  "file_path": "files/9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f",
+      "content_hash": "205d33efae5990407be754108e89e13e1e016237aaa076cc4a29b52dbd758bf0",
+      "path": "files/9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 8366,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/deep-double-descent"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Boaz Barak                   Ilya Sutskever\nHarvard University           OpenAI",
+    "reason": "Affiliation list shows Ilya Sutskever affiliated with OpenAI; other authors are Harvard, which is not a valid company ID.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:27+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "b71271531c3c5c8992ca1c07eaeffe56e6ff710175c1b12df3e5d184f53fea6a"
+}

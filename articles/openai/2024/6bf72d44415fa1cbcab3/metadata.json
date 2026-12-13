@@ -1,0 +1,69 @@
+{
+  "id": "6bf72d44415fa1cbcab3",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Prover-Verifier Games Improve Legibility of LLM Outputs",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2407.13692",
+  "canonical_url": "https://arxiv.org/pdf/2407.13692",
+  "final_url": "https://arxiv.org/pdf/2407.13692",
+  "aliases": [
+    "https://arxiv.org/pdf/2407.13692"
+  ],
+  "published_at": "2024-08-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2024/6bf72d44415fa1cbcab3",
+  "content_hash": "b0381277c90023bbc8599630095c0c9932fc063574ff02f337004e25f8679d93",
+  "file_hash": "05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42",
+  "file_path": "files/05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42",
+      "content_hash": "b0381277c90023bbc8599630095c0c9932fc063574ff02f337004e25f8679d93",
+      "path": "files/05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 17421,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/prover-verifier-games-improve-legibility"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Nat McAleese      Yuri Burda †                                                                                            OpenAI",
+    "reason": "Affiliation line 'OpenAI' for the author list; footnote confirms work done at OpenAI.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:02:59+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our algorithm iteratively trains small verifiers to predict solution correctness, “helpful” provers to produce correct solutions that the verifier accepts, and “sneaky” provers to produce incorrect solutions that fool the verifier."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "f7a1d2d017a2378cba750612231a7c2c00752dce256de5af307a405dda2deaed"
+}

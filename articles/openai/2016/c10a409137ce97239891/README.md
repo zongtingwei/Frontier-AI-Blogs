@@ -1,6 +1,6 @@
 # 通过深度逆动力学模型实现仿真到真实机器人的动作迁移
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/e06161a50769506846934d80dfd561ba5b3cc3f1b79cd63de3d32304036fba19.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2016-10-11
 

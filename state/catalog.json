@@ -162149,8 +162149,8 @@
     "date_source": "official_report",
     "path": "articles/openai/2025/845aa92a82ef7a647663",
     "content_hash": "25be3a72a880a3870c83e8a9f66031da358bacc61ce0fd46a813ba331339d3f5",
-    "file_hash": "8839e1efdf835be08ad1d60bfa99c8c4fdde15c7ef49eda6a8b910575fb699a0",
-    "file_path": "files/8839e1efdf835be08ad1d60bfa99c8c4fdde15c7ef49eda6a8b910575fb699a0.pdf",
+    "file_hash": "bd335083c4713911ecdf35608623ee0d407a918a54e98f10a8a4c91908e072bf",
+    "file_path": "files/bd335083c4713911ecdf35608623ee0d407a918a54e98f10a8a4c91908e072bf.pdf",
     "pages": 35,
     "extraction_quality": {
       "pages": 35,
@@ -162162,6 +162162,12 @@
         "content_hash": "9a67f240ec5fa18ef15fc0bca7b6f958cf0af09e59ef1f23617f5571fa3da941",
         "path": "files/8839e1efdf835be08ad1d60bfa99c8c4fdde15c7ef49eda6a8b910575fb699a0.pdf",
         "archived_at": "2026-11-13T14:51:59+00:00"
+      },
+      {
+        "file_hash": "bd335083c4713911ecdf35608623ee0d407a918a54e98f10a8a4c91908e072bf",
+        "content_hash": "25be3a72a880a3870c83e8a9f66031da358bacc61ce0fd46a813ba331339d3f5",
+        "path": "files/bd335083c4713911ecdf35608623ee0d407a918a54e98f10a8a4c91908e072bf.pdf",
+        "archived_at": "2026-12-13T13:37:32+00:00"
       }
     ],
     "word_count": 12151,
@@ -162169,7 +162175,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:44+00:00",
     "first_archived_at": "2026-11-13T14:51:59+00:00",
-    "last_checked_at": "2026-12-06T04:03:35+00:00",
+    "last_checked_at": "2026-12-13T13:37:36+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -162182,7 +162188,7 @@
       "llm"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T14:51:59+00:00",
+    "file_updated_at": "2026-12-13T13:37:32+00:00",
     "report_authority": "official_hub",
     "tag_evidence": {
       "llm": "The gpt-oss models are autoregressive Mixture-of-Experts (MoE) transformers [1, 2, 3, 4] that\nbuild upon the GPT-2 and GPT-3 architectures."
@@ -162190,15 +162196,15 @@
     "classification_input_hash": "8fc447146a7465608a392df6d9c873d6a612a5e081edab07c038507f139a369d",
     "ownership": {
       "version": 1,
-      "file_hash": "8839e1efdf835be08ad1d60bfa99c8c4fdde15c7ef49eda6a8b910575fb699a0",
+      "file_hash": "bd335083c4713911ecdf35608623ee0d407a918a54e98f10a8a4c91908e072bf",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
       "evidence": "gpt-oss-120b & gpt-oss-20b Model Card\n\n                                                        OpenAI",
-      "reason": "Corporate authorship stated as OpenAI on title page.",
+      "reason": "Corporate author OpenAI appears as the document author byline.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:49:38+00:00"
+      "checked_at": "2026-12-13T13:37:36+00:00"
     }
   },
   "9132f50381d1e71efd5a": {
@@ -164048,11 +164054,15 @@
       "https://www.anthropic.com/system-cards"
     ],
     "content_updated_at": "2026-11-13T14:58:30+00:00",
-    "tags": [],
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-11-13T14:53:08+00:00",
     "report_authority": "official_hub",
-    "tag_evidence": {},
+    "tag_evidence": {
+      "llm": "This report includes the model card [1] for Claude models, focusing on Claude 2, along with the results of a range of safety, alignment, and capabilities evaluations."
+    },
     "ownership": {
       "version": 1,
       "file_hash": "48cda59721bd7dbda8a5de1c8e498253ebad52214bb3661f68dbef3f490eb66b",
@@ -164063,7 +164073,8 @@
       "evidence": "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf",
       "method": "official_publication_url",
       "checked_at": "2026-12-04T12:49:26+00:00"
-    }
+    },
+    "classification_input_hash": "9f6ae77344f630b99c24446f568777a94e245e1b835634acd8974d9621f0ce63"
   },
   "cbe31d3a0cee38f570a8": {
     "id": "cbe31d3a0cee38f570a8",
@@ -167985,8 +167996,8 @@
     "date_source": "official_report",
     "path": "articles/openai/2025/de2a57effa579ed50111",
     "content_hash": "f11c245f7d0357b9b1571172fe58fd6b0917adb3e5377f50b19e0c7b0fe01ccc",
-    "file_hash": "b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950",
-    "file_path": "files/b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950.pdf",
+    "file_hash": "595ff3cc11f7c9d97224bda846d06fb700356e0fc992714c1825b47d9f7b4af6",
+    "file_path": "files/595ff3cc11f7c9d97224bda846d06fb700356e0fc992714c1825b47d9f7b4af6.pdf",
     "pages": 36,
     "extraction_quality": {
       "pages": 36,
@@ -167998,6 +168009,12 @@
         "content_hash": "f11c245f7d0357b9b1571172fe58fd6b0917adb3e5377f50b19e0c7b0fe01ccc",
         "path": "files/b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950.pdf",
         "archived_at": "2026-11-13T14:57:23+00:00"
+      },
+      {
+        "file_hash": "595ff3cc11f7c9d97224bda846d06fb700356e0fc992714c1825b47d9f7b4af6",
+        "content_hash": "f11c245f7d0357b9b1571172fe58fd6b0917adb3e5377f50b19e0c7b0fe01ccc",
+        "path": "files/595ff3cc11f7c9d97224bda846d06fb700356e0fc992714c1825b47d9f7b4af6.pdf",
+        "archived_at": "2026-12-13T13:37:33+00:00"
       }
     ],
     "word_count": 16184,
@@ -168005,7 +168022,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T14:57:23+00:00",
-    "last_checked_at": "2026-12-06T04:03:40+00:00",
+    "last_checked_at": "2026-12-13T13:37:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/why-language-models-hallucinate"
@@ -168015,7 +168032,7 @@
       "llm"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T14:57:23+00:00",
+    "file_updated_at": "2026-12-13T13:37:33+00:00",
     "report_authority": "official_reference",
     "tag_evidence": {
       "llm": "This paper demystifies hallucinations in modern language models, from their origin during pretraining\nto their persistence through post-training."
@@ -168023,15 +168040,15 @@
     "classification_input_hash": "3eb7ffe50cbb9ee05715143810c7891f16406634ee2347171a5a9a5ddd36e7bf",
     "ownership": {
       "version": 1,
-      "file_hash": "b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950",
+      "file_hash": "595ff3cc11f7c9d97224bda846d06fb700356e0fc992714c1825b47d9f7b4af6",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
-      "evidence": "Adam Tauman Kalai∗ Ofir Nachum Santosh S. Vempala† Edwin Zhang OpenAI OpenAI Georgia Tech OpenAI",
-      "reason": "Three of four authors affiliated with OpenAI; Vempala is Georgia Tech.",
+      "evidence": "Adam Tauman Kalai∗            Ofir Nachum           Santosh S. Vempala†           Edwin Zhang\n                                                     OpenAI                     OpenAI                 Georgia Tech                 OpenAI",
+      "reason": "Three of four authors are affiliated with OpenAI (Vempala is Georgia Tech, not a valid company ID), so the report includes OpenAI authorship.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:49:34+00:00"
+      "checked_at": "2026-12-13T13:37:33+00:00"
     }
   },
   "7db0b9244bb1fd42ae98": {
@@ -175291,8 +175308,8 @@
     "date_source": "official_report",
     "path": "articles/anthropic/2025/a4ba59d9dac50f70c85b",
     "content_hash": "3bdab51bfd23d4bdf070c5a3b6f95fcc1ef1893d5c1916d2697cd79372f058e4",
-    "file_hash": "2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88",
-    "file_path": "files/2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88.pdf",
+    "file_hash": "a83c8f1919196350d1eb2f5a43f3d9f873b7784325fba0a93309af8db0163a9b",
+    "file_path": "files/a83c8f1919196350d1eb2f5a43f3d9f873b7784325fba0a93309af8db0163a9b.pdf",
     "pages": 63,
     "extraction_quality": {
       "pages": 63,
@@ -175304,6 +175321,12 @@
         "content_hash": "3bdab51bfd23d4bdf070c5a3b6f95fcc1ef1893d5c1916d2697cd79372f058e4",
         "path": "files/2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88.pdf",
         "archived_at": "2026-11-13T15:00:59+00:00"
+      },
+      {
+        "file_hash": "a83c8f1919196350d1eb2f5a43f3d9f873b7784325fba0a93309af8db0163a9b",
+        "content_hash": "3bdab51bfd23d4bdf070c5a3b6f95fcc1ef1893d5c1916d2697cd79372f058e4",
+        "path": "files/a83c8f1919196350d1eb2f5a43f3d9f873b7784325fba0a93309af8db0163a9b.pdf",
+        "archived_at": "2026-12-13T13:37:38+00:00"
       }
     ],
     "word_count": 31744,
@@ -175311,7 +175334,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:00:59+00:00",
-    "last_checked_at": "2026-12-06T04:04:07+00:00",
+    "last_checked_at": "2026-12-13T13:37:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/persona-vectors"
@@ -175321,7 +175344,7 @@
       "llm"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T15:00:59+00:00",
+    "file_updated_at": "2026-12-13T13:37:38+00:00",
     "report_authority": "official_reference",
     "tag_evidence": {
       "llm": "persona vectors can be a useful tool for monitoring and controlling personality shifts in LLMs"
@@ -175329,15 +175352,15 @@
     "classification_input_hash": "857ef6cbf80bdd4ed50090b4b7f9fba3ea7a68a191b182848d18fe3426af5776",
     "ownership": {
       "version": 1,
-      "file_hash": "2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88",
+      "file_hash": "a83c8f1919196350d1eb2f5a43f3d9f873b7784325fba0a93309af8db0163a9b",
       "publisher": "anthropic",
       "authors": [
         "anthropic"
       ],
-      "evidence": "Anthropic Fellows Program                UT Austin\n                                         3\n                                             Constellation 4 Truthful AI          5\n                                                                                      UC Berkeley   6\n                                                                                                        Anthropic",
-      "reason": "The author affiliations include the Anthropic Fellows Program and Anthropic.",
+      "evidence": "Anthropic Fellows Program",
+      "reason": "The author affiliations include the Anthropic Fellows Program and Jack Lindsey is affiliated with Anthropic.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:50:47+00:00"
+      "checked_at": "2026-12-13T13:37:38+00:00"
     }
   },
   "14d066a36af9ec76025e": {
@@ -175429,8 +175452,8 @@
     "date_source": "official_report",
     "path": "articles/anthropic/2025/db922364375fafb4e725",
     "content_hash": "7fa981b2de56d6cdb22787f883be0990778a3ac0e365591a83fde74d5a85ffc9",
-    "file_hash": "fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5",
-    "file_path": "files/fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5.pdf",
+    "file_hash": "08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff",
+    "file_path": "files/08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff.pdf",
     "pages": 34,
     "extraction_quality": {
       "pages": 34,
@@ -175442,6 +175465,12 @@
         "content_hash": "7fa981b2de56d6cdb22787f883be0990778a3ac0e365591a83fde74d5a85ffc9",
         "path": "files/fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5.pdf",
         "archived_at": "2026-11-13T15:01:09+00:00"
+      },
+      {
+        "file_hash": "08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff",
+        "content_hash": "7fa981b2de56d6cdb22787f883be0990778a3ac0e365591a83fde74d5a85ffc9",
+        "path": "files/08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff.pdf",
+        "archived_at": "2026-12-13T13:37:37+00:00"
       }
     ],
     "word_count": 16165,
@@ -175449,7 +175478,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:01:09+00:00",
-    "last_checked_at": "2026-12-06T04:04:16+00:00",
+    "last_checked_at": "2026-12-13T13:37:37+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2025/subliminal-learning",
@@ -175460,7 +175489,7 @@
       "llm"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T15:01:09+00:00",
+    "file_updated_at": "2026-12-13T13:37:37+00:00",
     "report_authority": "official_reference",
     "tag_evidence": {
       "llm": "Models can transmit behavioral traits\nthrough generated data that is unrelated to those traits, a phenomenon we call subliminal learning."
@@ -175468,15 +175497,15 @@
     "classification_input_hash": "32b9d34c344a30d6bc9481ecc169a6ed48f33b016c34afe1df1f4f8ed68274a5",
     "ownership": {
       "version": 1,
-      "file_hash": "fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5",
+      "file_hash": "08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff",
       "publisher": "anthropic",
       "authors": [
         "anthropic"
       ],
       "evidence": "Anthropic Fellows Program, 2 Truthful AI, 3 Warsaw University of Technology, 4 Alignment Re-\n                                         search Center, 5 Anthropic, 6 UC Berkeley",
-      "reason": "The numbered affiliations assign authors to the Anthropic Fellows Program and Anthropic.",
+      "reason": "The author affiliations explicitly include both the Anthropic Fellows Program and Anthropic.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:50:47+00:00"
+      "checked_at": "2026-12-13T13:37:37+00:00"
     }
   },
   "eef8e12303a551d3bbee": {
@@ -181349,8 +181378,8 @@
     "date_source": "official_report",
     "path": "articles/anthropic/2026/d46a82f0c65f00ec121b",
     "content_hash": "0e70eb8697ee54a645f8fa5c504353668b0719ed93cbfea7f308f9851e7b430d",
-    "file_hash": "0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b",
-    "file_path": "files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf",
+    "file_hash": "d4dbc236e4b236b1cad93f081955fc45c2cb1b50880f8cd08e097e8f9af18522",
+    "file_path": "files/d4dbc236e4b236b1cad93f081955fc45c2cb1b50880f8cd08e097e8f9af18522.pdf",
     "pages": 73,
     "extraction_quality": {
       "pages": 73,
@@ -181362,6 +181391,12 @@
         "content_hash": "0e70eb8697ee54a645f8fa5c504353668b0719ed93cbfea7f308f9851e7b430d",
         "path": "files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf",
         "archived_at": "2026-11-13T15:18:24+00:00"
+      },
+      {
+        "file_hash": "d4dbc236e4b236b1cad93f081955fc45c2cb1b50880f8cd08e097e8f9af18522",
+        "content_hash": "0e70eb8697ee54a645f8fa5c504353668b0719ed93cbfea7f308f9851e7b430d",
+        "path": "files/d4dbc236e4b236b1cad93f081955fc45c2cb1b50880f8cd08e097e8f9af18522.pdf",
+        "archived_at": "2026-12-13T13:37:38+00:00"
       }
     ],
     "word_count": 53975,
@@ -181369,7 +181404,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T14:51:48+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-06T04:04:02+00:00",
+    "last_checked_at": "2026-12-13T13:37:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/disempowerment-patterns"
@@ -181379,22 +181414,22 @@
       "llm"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T15:18:24+00:00",
+    "file_updated_at": "2026-12-13T13:37:38+00:00",
     "tag_evidence": {
       "llm": "We validate our classification schemas by comparing model predictions against human labels on a held-out evaluation set."
     },
     "classification_input_hash": "2c0ee9b4b3b12b01b1e86420d4fa5c389b9328bc409b9bf0bf18d6f5a159153c",
     "ownership": {
       "version": 1,
-      "file_hash": "0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b",
+      "file_hash": "d4dbc236e4b236b1cad93f081955fc45c2cb1b50880f8cd08e097e8f9af18522",
       "publisher": "anthropic",
       "authors": [
         "anthropic"
       ],
-      "evidence": "1\n                                             Anthropic 2 ACS Research Group 3 University of Toronto. Cor-",
-      "reason": "Mrinank Sharma and Miles McCain are affiliated with Anthropic (footnote 1); the study analyzes Claude.ai conversations by Anthropic authors.",
+      "evidence": "Anthropic 2 ACS Research Group 3 University of Toronto. Cor-",
+      "reason": "Authors Mrinank Sharma and Miles McCain carry affiliation marker 1, which corresponds to Anthropic; the other listed affiliations are not eligible companies.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:49:45+00:00"
+      "checked_at": "2026-12-13T13:37:38+00:00"
     }
   },
   "fcad9796b559747fea2b": {
@@ -182804,8 +182839,8 @@
     "date_source": "official_report",
     "path": "articles/openai/2016/c10a409137ce97239891",
     "content_hash": "5274dabca893771a481f6142203f51c329a4581b3f8b19badccb7033c4a36d81",
-    "file_hash": "a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25",
-    "file_path": "files/a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25.pdf",
+    "file_hash": "e06161a50769506846934d80dfd561ba5b3cc3f1b79cd63de3d32304036fba19",
+    "file_path": "files/e06161a50769506846934d80dfd561ba5b3cc3f1b79cd63de3d32304036fba19.pdf",
     "pages": 8,
     "extraction_quality": {
       "pages": 8,
@@ -182817,6 +182852,12 @@
         "content_hash": "5274dabca893771a481f6142203f51c329a4581b3f8b19badccb7033c4a36d81",
         "path": "files/a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25.pdf",
         "archived_at": "2026-11-13T15:18:24+00:00"
+      },
+      {
+        "file_hash": "e06161a50769506846934d80dfd561ba5b3cc3f1b79cd63de3d32304036fba19",
+        "content_hash": "5274dabca893771a481f6142203f51c329a4581b3f8b19badccb7033c4a36d81",
+        "path": "files/e06161a50769506846934d80dfd561ba5b3cc3f1b79cd63de3d32304036fba19.pdf",
+        "archived_at": "2026-12-13T13:37:38+00:00"
       }
     ],
     "word_count": 6347,
@@ -182824,7 +182865,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-06T04:04:25+00:00",
+    "last_checked_at": "2026-12-13T13:37:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model"
@@ -182832,20 +182873,20 @@
     "content_updated_at": "2026-11-13T15:18:24+00:00",
     "tags": [],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T15:18:24+00:00",
+    "file_updated_at": "2026-12-13T13:37:38+00:00",
     "tag_evidence": {},
     "classification_input_hash": "c882fb431ad42e68da5918c34ee486907f74001f22bad892f84d8a2bb913c308",
     "ownership": {
       "version": 1,
-      "file_hash": "a9a8f59b4c90702f222e1c5db3510ad431a2affbf8db41277f6617449b4a5f25",
+      "file_hash": "e06161a50769506846934d80dfd561ba5b3cc3f1b79cd63de3d32304036fba19",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
-      "evidence": "Paul Christiano, Zain Shah, Igor Mordatch, Jonas Schneider,\n                                                                 Trevor Blackwell, Joshua Tobin, Pieter Abbeel, and Wojciech Zaremba\n                                                                                   OpenAI, San Francisco, CA, USA",
-      "reason": "All listed authors are directly affiliated with OpenAI in the title-page author block.",
+      "evidence": "OpenAI, San Francisco, CA, USA",
+      "reason": "The listed authors share an explicit OpenAI affiliation.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:50:57+00:00"
+      "checked_at": "2026-12-13T13:37:38+00:00"
     }
   },
   "651269d672dc617c6b43": {
@@ -184069,8 +184110,8 @@
     "date_source": "official_report",
     "path": "articles/openai/2018/6324fd866141c7ac81b8",
     "content_hash": "af825950b08924ddda828c3bc09e629df48d73976fbd864e6bef84ba8ce68ed8",
-    "file_hash": "a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8",
-    "file_path": "files/a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8.pdf",
+    "file_hash": "ac11d4cdebd63f0ba0f9ca40009ae04666344c8a7f818f891ed30eba78cd300f",
+    "file_path": "files/ac11d4cdebd63f0ba0f9ca40009ae04666344c8a7f818f891ed30eba78cd300f.pdf",
     "pages": 8,
     "extraction_quality": {
       "pages": 8,
@@ -184082,6 +184123,12 @@
         "content_hash": "af825950b08924ddda828c3bc09e629df48d73976fbd864e6bef84ba8ce68ed8",
         "path": "files/a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8.pdf",
         "archived_at": "2026-11-13T15:18:24+00:00"
+      },
+      {
+        "file_hash": "ac11d4cdebd63f0ba0f9ca40009ae04666344c8a7f818f891ed30eba78cd300f",
+        "content_hash": "af825950b08924ddda828c3bc09e629df48d73976fbd864e6bef84ba8ce68ed8",
+        "path": "files/ac11d4cdebd63f0ba0f9ca40009ae04666344c8a7f818f891ed30eba78cd300f.pdf",
+        "archived_at": "2026-12-13T13:37:33+00:00"
       }
     ],
     "word_count": 7074,
@@ -184089,7 +184136,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-06T04:04:28+00:00",
+    "last_checked_at": "2026-12-13T13:37:33+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/sim-to-real-transfer-of-robotic-control-with-dynamics-randomization"
@@ -184097,20 +184144,20 @@
     "content_updated_at": "2026-11-13T15:18:24+00:00",
     "tags": [],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T15:18:24+00:00",
+    "file_updated_at": "2026-12-13T13:37:33+00:00",
     "tag_evidence": {},
     "classification_input_hash": "0c89b47df527385e72e23ea070e63fc10e135c4479ee0d4d259b6ea76508fbd2",
     "ownership": {
       "version": 1,
-      "file_hash": "a15cb24630a11218865027024ae2353f80f46d40371b42dccb2b24e9d00d62d8",
+      "file_hash": "ac11d4cdebd63f0ba0f9ca40009ae04666344c8a7f818f891ed30eba78cd300f",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
-      "evidence": "Xue Bin Peng1,2 , Marcin Andrychowicz1 , Wojciech Zaremba1 , and Pieter Abbeel1,2",
-      "reason": "All authors carry affiliation 1, which the paper's affiliation footnote identifies as OpenAI.",
+      "evidence": "1 OpenAI",
+      "reason": "Affiliation footnote lists OpenAI (and UC Berkeley, which is not a valid company ID); authors Peng, Andrychowicz, Zaremba were OpenAI-affiliated.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:50:56+00:00"
+      "checked_at": "2026-12-13T13:37:33+00:00"
     }
   },
   "860e42cfd6d14408e6ea": {
@@ -184541,8 +184588,8 @@
     "date_source": "official_report",
     "path": "articles/openai/2025/045ef5cf3e7868a858c3",
     "content_hash": "f78cb78caac8214d157c6c9045d81426c1fddca734ed19207f65dfca31478388",
-    "file_hash": "5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8",
-    "file_path": "files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf",
+    "file_hash": "47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce",
+    "file_path": "files/47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce.pdf",
     "pages": 39,
     "extraction_quality": {
       "pages": 39,
@@ -184554,6 +184601,12 @@
         "content_hash": "f78cb78caac8214d157c6c9045d81426c1fddca734ed19207f65dfca31478388",
         "path": "files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf",
         "archived_at": "2026-11-13T15:18:24+00:00"
+      },
+      {
+        "file_hash": "47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce",
+        "content_hash": "f78cb78caac8214d157c6c9045d81426c1fddca734ed19207f65dfca31478388",
+        "path": "files/47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce.pdf",
+        "archived_at": "2026-12-13T13:37:38+00:00"
       }
     ],
     "word_count": 15550,
@@ -184561,7 +184614,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-06T04:04:28+00:00",
+    "last_checked_at": "2026-12-13T13:37:38+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/swe-lancer"
@@ -184572,7 +184625,7 @@
       "productivity"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T15:18:24+00:00",
+    "file_updated_at": "2026-12-13T13:37:38+00:00",
     "tag_evidence": {
       "llm": "As language models grow more capable, it is increasingly important to publish challenging, un-hackable software engineering\nbenchmarks.",
       "productivity": "Attempting tasks with o1 before passing failed tasks to freelancers could reduce costs by 1/3 on Diamond IC SWE tasks."
@@ -184580,15 +184633,15 @@
     "classification_input_hash": "2260e8f99ecefc02b3cde34fefc07f33fafc7b81d50ee459741f12567941eb8e",
     "ownership": {
       "version": 1,
-      "file_hash": "5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8",
+      "file_hash": "47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
-      "evidence": "Equal contribution 1 OpenAI. Correspondence to: Samuel",
-      "reason": "All listed authors have affiliation marker 1, which the footnote identifies as OpenAI.",
+      "evidence": "Equal contribution 1 OpenAI.",
+      "reason": "The author footnote explicitly identifies OpenAI as the authors' affiliation.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:50:54+00:00"
+      "checked_at": "2026-12-13T13:37:38+00:00"
     }
   },
   "c41850b212e88f282029": {
@@ -185379,8 +185432,8 @@
     "date_source": "official_report",
     "path": "articles/anthropic/2025/c1f5a642789004d032f2",
     "content_hash": "f42f2f40409050fbaf44fc5d1989a75cfeb6820a8b26488f705577ae50fb16cc",
-    "file_hash": "f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4",
-    "file_path": "files/f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4.pdf",
+    "file_hash": "3ae8727217a66ae021f9f5c505cc8bc1d726492204cb8bec1dd07aebf109856a",
+    "file_path": "files/3ae8727217a66ae021f9f5c505cc8bc1d726492204cb8bec1dd07aebf109856a.pdf",
     "pages": 44,
     "extraction_quality": {
       "pages": 44,
@@ -185392,6 +185445,12 @@
         "content_hash": "f42f2f40409050fbaf44fc5d1989a75cfeb6820a8b26488f705577ae50fb16cc",
         "path": "files/f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4.pdf",
         "archived_at": "2026-11-13T15:18:24+00:00"
+      },
+      {
+        "file_hash": "3ae8727217a66ae021f9f5c505cc8bc1d726492204cb8bec1dd07aebf109856a",
+        "content_hash": "f42f2f40409050fbaf44fc5d1989a75cfeb6820a8b26488f705577ae50fb16cc",
+        "path": "files/3ae8727217a66ae021f9f5c505cc8bc1d726492204cb8bec1dd07aebf109856a.pdf",
+        "archived_at": "2026-12-13T13:37:34+00:00"
       }
     ],
     "word_count": 24276,
@@ -185399,7 +185458,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-06T04:04:34+00:00",
+    "last_checked_at": "2026-12-13T13:37:34+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/shade-arena-sabotage-monitoring"
@@ -185409,22 +185468,22 @@
       "llm"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-13T15:18:24+00:00",
+    "file_updated_at": "2026-12-13T13:37:34+00:00",
     "tag_evidence": {
       "llm": "We can also use SHADE-Arena to measure the capability of current frontier LLMs to identify attacks."
     },
     "classification_input_hash": "cebfa61fabfd350b7f00a58bfdb0f317120e981de12170e95d9275316852b662",
     "ownership": {
       "version": 1,
-      "file_hash": "f9c1656907b7387faad5099d405d048a0346071bea8dbffc0b68962a278330f4",
+      "file_hash": "3ae8727217a66ae021f9f5c505cc8bc1d726492204cb8bec1dd07aebf109856a",
       "publisher": "anthropic",
       "authors": [
         "anthropic"
       ],
-      "evidence": "Jonathan Kutasov∗ Yuqi Sun                   Paul Colognese       Teun van der Weij        Linda Petrini\n                                                Anthropic     Reduct Video                Independent            Independent            Independent",
-      "reason": "Jonathan Kutasov is explicitly affiliated with Anthropic; Joe Benton is also listed under Anthropic elsewhere in the author block.",
+      "evidence": "Jonathan Kutasov∗ Yuqi Sun Paul Colognese Teun van der Weij Linda Petrini Anthropic Reduct Video Independent Independent Independent",
+      "reason": "Author affiliations include Anthropic (Kutasov, Benton, contact jonk@anthropic.com); other affiliations (Reduct Video, Scale AI, Redwood Research, Constellation, Independent) are not in the valid company ID list, so only Anthropic is included.",
       "method": "author_affiliation_review",
-      "checked_at": "2026-12-04T12:50:58+00:00"
+      "checked_at": "2026-12-13T13:37:34+00:00"
     }
   },
   "2480d0f34bf4850ed842": {
@@ -556832,7 +556891,8 @@
     "canonical_url": "https://arxiv.org/pdf/2602.22755",
     "final_url": "https://arxiv.org/pdf/2602.22755",
     "aliases": [
-      "https://arxiv.org/pdf/2602.22755"
+      "https://arxiv.org/pdf/2602.22755",
+      "https://arxiv.org/pdf/2602.22755v3"
     ],
     "published_at": null,
     "publication_label": null,
@@ -556852,6 +556912,26 @@
         "content_hash": "667a292f6f810ca57c15ec0290928331f1c7503945ea5b621ac4b3541041c840",
         "path": "files/1d123f568cb93028d9af6d3829ba8403836c678d07aa0d2e80dfdc8e3b28a80d.pdf",
         "archived_at": "2026-11-24T06:22:59+00:00"
+      },
+      {
+        "file_hash": "389cfe7970096f85eccf77583e98912450ae914afe159eb5f8182d31de9ce440",
+        "content_hash": "a92931ae6ed66dbc278c4b3e7cb8e1dbd4fa65a3aa74e6d2fd1417903b0ba5b6",
+        "path": "files/389cfe7970096f85eccf77583e98912450ae914afe159eb5f8182d31de9ce440.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00",
+        "source_url": "https://arxiv.org/pdf/2602.22755v3",
+        "ownership": {
+          "version": 1,
+          "file_hash": "389cfe7970096f85eccf77583e98912450ae914afe159eb5f8182d31de9ce440",
+          "publisher": "anthropic",
+          "authors": [
+            "anthropic"
+          ],
+          "evidence": "Anthropic Fellows Program 2 Anthropic. Correspondence to:",
+          "reason": "The author affiliation line identifies both the Anthropic Fellows Program and Anthropic.",
+          "method": "author_affiliation_review",
+          "checked_at": "2026-12-13T13:04:01+00:00"
+        },
+        "published_at": "2026-03-11"
       }
     ],
     "word_count": 21797,
@@ -556862,6 +556942,7 @@
     "last_checked_at": "2026-12-09T01:04:58+00:00",
     "resources": [],
     "discovered_via": [
+      "https://alignment.anthropic.com/2026/auditbench",
       "https://alignment.anthropic.com/2026/neuron-basis-applications"
     ],
     "content_updated_at": "2026-11-24T06:22:59+00:00",
@@ -584256,5 +584337,1685 @@
     "classification_method": "semantic_topics_v2",
     "file_updated_at": "2026-12-12T02:54:20+00:00",
     "classification_input_hash": "a4fefeba233169cf1b3aeedaea76f5b78813dc7ba1d9fb105fad1525316028d9"
+  },
+  "6bf72d44415fa1cbcab3": {
+    "id": "6bf72d44415fa1cbcab3",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Prover-Verifier Games Improve Legibility of LLM Outputs",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2407.13692",
+    "canonical_url": "https://arxiv.org/pdf/2407.13692",
+    "final_url": "https://arxiv.org/pdf/2407.13692",
+    "aliases": [
+      "https://arxiv.org/pdf/2407.13692"
+    ],
+    "published_at": "2024-08-01",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2024/6bf72d44415fa1cbcab3",
+    "content_hash": "b0381277c90023bbc8599630095c0c9932fc063574ff02f337004e25f8679d93",
+    "file_hash": "05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42",
+    "file_path": "files/05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42.pdf",
+    "pages": 34,
+    "extraction_quality": {
+      "pages": 34,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42",
+        "content_hash": "b0381277c90023bbc8599630095c0c9932fc063574ff02f337004e25f8679d93",
+        "path": "files/05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 17421,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/prover-verifier-games-improve-legibility"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "05229f6be6b3d91da8927585558174215adc6589c8a5978bb1d71ff89e925b42",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "Nat McAleese      Yuri Burda †                                                                                            OpenAI",
+      "reason": "Affiliation line 'OpenAI' for the author list; footnote confirms work done at OpenAI.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:02:59+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Our algorithm iteratively trains small verifiers to predict solution correctness, “helpful” provers to produce correct solutions that the verifier accepts, and “sneaky” provers to produce incorrect solutions that fool the verifier."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "f7a1d2d017a2378cba750612231a7c2c00752dce256de5af307a405dda2deaed"
+  },
+  "bb6afd739d79b03f4030": {
+    "id": "bb6afd739d79b03f4030",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Evolved Policy Gradients",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1802.04821",
+    "canonical_url": "https://arxiv.org/pdf/1802.04821",
+    "final_url": "https://arxiv.org/pdf/1802.04821",
+    "aliases": [
+      "https://arxiv.org/pdf/1802.04821"
+    ],
+    "published_at": "2018-04-29",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2018/bb6afd739d79b03f4030",
+    "content_hash": "704a580048fa4ea95cd9feeb469938c721bd496630c6a587c895d5c04072e2c0",
+    "file_hash": "4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018",
+    "file_path": "files/4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018.pdf",
+    "pages": 18,
+    "extraction_quality": {
+      "pages": 18,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018",
+        "content_hash": "704a580048fa4ea95cd9feeb469938c721bd496630c6a587c895d5c04072e2c0",
+        "path": "files/4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 11089,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/evolved-policy-gradients"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "4cd39c0dea34be4771024b78a7765ff4a6796273878092e85fcf4bb1ffad0018",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "1 OpenAI 2 UC Berkeley 3 MIT. Correspondence to: Rein Houthooft <rein.houthooft@openai.com>.",
+      "reason": "Author affiliation footnote lists OpenAI; UC Berkeley and MIT are not valid company IDs, so only openai is included.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:02:44+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "3e0165940764a22cf410d79d745d096c0e621b344c3bfe9e3b19fe9931115e77"
+  },
+  "ae7a9ffd8a6b5a80ba72": {
+    "id": "ae7a9ffd8a6b5a80ba72",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Emergent Complexity via Multi-Agent Competition",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1710.03748",
+    "canonical_url": "https://arxiv.org/pdf/1710.03748",
+    "final_url": "https://arxiv.org/pdf/1710.03748",
+    "aliases": [
+      "https://arxiv.org/pdf/1710.03748"
+    ],
+    "published_at": "2018-03-14",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2018/ae7a9ffd8a6b5a80ba72",
+    "content_hash": "a6dcaeddf7fc032508419c10807c8c077936ded899602309a06be64a37271832",
+    "file_hash": "61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299",
+    "file_path": "files/61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299.pdf",
+    "pages": 12,
+    "extraction_quality": {
+      "pages": 12,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299",
+        "content_hash": "a6dcaeddf7fc032508419c10807c8c077936ded899602309a06be64a37271832",
+        "path": "files/61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 7823,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/competitive-self-play"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "Jakub Pachocki       Szymon Sidor        Ilya Sutskever      Igor Mordatch\n                                          UMass Amherst           OpenAI               OpenAI              OpenAI              OpenAI",
+      "reason": "Four authors with OpenAI affiliation; first author's footnote notes internship at OpenAI as well.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:28+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "9c1962ec3ebba9e3df6d7181859f8a2d1d84105677be5c607bfdffb538d73214"
+  },
+  "b5309351758d68267085": {
+    "id": "b5309351758d68267085",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Neural MMO: A Massively Multiagent Game Environment for Training and Evaluating Intelligent Agents",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1903.00784",
+    "canonical_url": "https://arxiv.org/pdf/1903.00784",
+    "final_url": "https://arxiv.org/pdf/1903.00784",
+    "aliases": [
+      "https://arxiv.org/pdf/1903.00784"
+    ],
+    "published_at": "2019-03-02",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2019/b5309351758d68267085",
+    "content_hash": "71bf20deef1fad36f56fd43fd7c19414641298dbf9b1ec4d885e2f65421c0e78",
+    "file_hash": "9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5",
+    "file_path": "files/9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5.pdf",
+    "pages": 13,
+    "extraction_quality": {
+      "pages": 13,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5",
+        "content_hash": "71bf20deef1fad36f56fd43fd7c19414641298dbf9b1ec4d885e2f65421c0e78",
+        "path": "files/9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 6598,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/neural-mmo"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "method": "source_affiliation_review",
+      "evidence": "This research was undertaken in fulfillment of an intern-\nspecies have smaller effective batch size: larger populations     ship at OpenAI.",
+      "reason": "The article presents a multiagent environment and training experiments. The acknowledgements explicitly identify the work as conducted during an OpenAI internship.",
+      "checked_at": "2026-12-13T13:14:01+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "d891436eadd3c5f4c0639a92264c745413e58047c2004cc87771bb4b1c9e47a7"
+  },
+  "13b9ad20108a9652aa81": {
+    "id": "13b9ad20108a9652aa81",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2603.10521",
+    "canonical_url": "https://arxiv.org/pdf/2603.10521",
+    "final_url": "https://arxiv.org/pdf/2603.10521",
+    "aliases": [
+      "https://arxiv.org/pdf/2603.10521"
+    ],
+    "published_at": "2026-03-11",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2026/13b9ad20108a9652aa81",
+    "content_hash": "3e5954edcd7584353685ff520eb8f1fc5f34696a0d79ef28ae5b215664ed15de",
+    "file_hash": "ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a",
+    "file_path": "files/ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a.pdf",
+    "pages": 25,
+    "extraction_quality": {
+      "pages": 25,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a",
+        "content_hash": "3e5954edcd7584353685ff520eb8f1fc5f34696a0d79ef28ae5b215664ed15de",
+        "path": "files/ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 9666,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/instruction-hierarchy-challenge"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "Miles Wang             Yaodong Yu               Alex Beutel             Kai Xiao\n\n                                                                                            OpenAI",
+      "reason": "Author affiliation line explicitly lists OpenAI as the institution for all listed authors.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:01+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Fine-tuning GPT-5-Mini on IH-Challenge with online adversarial example generation improves IH robustness by +10.0% on average"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "cf3d4cfd794e4563ad109440403027b15c4aa18751e2277be7a059309bfbb52f"
+  },
+  "5839d54f100aa18b2945": {
+    "id": "5839d54f100aa18b2945",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Monitoring Monitorability",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2512.18311",
+    "canonical_url": "https://arxiv.org/pdf/2512.18311",
+    "final_url": "https://arxiv.org/pdf/2512.18311",
+    "aliases": [
+      "https://arxiv.org/pdf/2512.18311"
+    ],
+    "published_at": "2025-12-20",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2025/5839d54f100aa18b2945",
+    "content_hash": "4ee9007849103e66d2a984bf13f338d9f7039142127be2fe15281b180032de85",
+    "file_hash": "ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8",
+    "file_path": "files/ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8.pdf",
+    "pages": 90,
+    "extraction_quality": {
+      "pages": 90,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8",
+        "content_hash": "4ee9007849103e66d2a984bf13f338d9f7039142127be2fe15281b180032de85",
+        "path": "files/ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 31930,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/evaluating-chain-of-thought-monitorability"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "ecb8076f08298956cc535d8ae516653808ade0d1fb62a7c06ac465392b88ada8",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "OpenAI",
+      "reason": "OpenAI is explicitly listed as the authors' affiliation on the title page.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:33+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Monitoring the chain-of-thought (CoT) of today’s reasoning models has proven effective for detecting misbehavior."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "dd80ebbc1751c2bd8d85aa44027d608874f466994f15988e98c717ed4602bc0c"
+  },
+  "47fe625d54fc700b9a5f": {
+    "id": "47fe625d54fc700b9a5f",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Trading Inference-Time Compute for Adversarial Robustness",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2501.18841",
+    "canonical_url": "https://arxiv.org/pdf/2501.18841",
+    "final_url": "https://arxiv.org/pdf/2501.18841",
+    "aliases": [
+      "https://arxiv.org/pdf/2501.18841"
+    ],
+    "published_at": "2025-01-31",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2025/47fe625d54fc700b9a5f",
+    "content_hash": "3cd1bb90762baaf643e56ed80a254ee9012645eeb0fbb5a0b54dedb2a8acd21e",
+    "file_hash": "ee267e89f796dc5092b4dfb88ec5f2e7a73a4e85667f896a520a4300ab9b4a5c",
+    "file_path": "files/ee267e89f796dc5092b4dfb88ec5f2e7a73a4e85667f896a520a4300ab9b4a5c.pdf",
+    "pages": 30,
+    "extraction_quality": {
+      "pages": 30,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "ee267e89f796dc5092b4dfb88ec5f2e7a73a4e85667f896a520a4300ab9b4a5c",
+        "content_hash": "3cd1bb90762baaf643e56ed80a254ee9012645eeb0fbb5a0b54dedb2a8acd21e",
+        "path": "files/ee267e89f796dc5092b4dfb88ec5f2e7a73a4e85667f896a520a4300ab9b4a5c.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 12021,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/trading-inference-time-compute-for-adversarial-robustness"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "ee267e89f796dc5092b4dfb88ec5f2e7a73a4e85667f896a520a4300ab9b4a5c",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "* Equal contribution. Address correspondence to jenny@openai.com",
+      "reason": "Authors Zaremba et al. list an OpenAI correspondence email, indicating OpenAI affiliation.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:02:54+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We conduct experiments on the impact of increasing inference-time compute in reasoning models (specifically OpenAI o1-preview and o1-mini) on their robustness to adversarial attacks."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "a5605b8daa1d1969e7a3c0cf7a5ba58c2839dc495401b5743701dbcb210ddca9"
+  },
+  "dc0f09fcd81792aca048": {
+    "id": "dc0f09fcd81792aca048",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Parameter Space Noise for Exploration",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1706.01905",
+    "canonical_url": "https://arxiv.org/pdf/1706.01905",
+    "final_url": "https://arxiv.org/pdf/1706.01905",
+    "aliases": [
+      "https://arxiv.org/pdf/1706.01905"
+    ],
+    "published_at": "2018-01-31",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2018/dc0f09fcd81792aca048",
+    "content_hash": "ccc01847b73bcbe78129ea9067d97e0edb9b8b817e3cd4df83931f5064095587",
+    "file_hash": "60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1",
+    "file_path": "files/60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1.pdf",
+    "pages": 18,
+    "extraction_quality": {
+      "pages": 18,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1",
+        "content_hash": "ccc01847b73bcbe78129ea9067d97e0edb9b8b817e3cd4df83931f5064095587",
+        "path": "files/60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 9795,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/better-exploration-with-parameter-noise"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "OpenAI",
+      "reason": "OpenAI is explicitly listed as the affiliation of the dagger-marked authors. The other affiliations, KIT and UC Berkeley, are academic institutions.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:26+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "b38fd401a8587c85033ae2b30740f73e502eab1940848ff7d00d3a0b5a81dc36"
+  },
+  "31a0b10dd75e3ee743fe": {
+    "id": "31a0b10dd75e3ee743fe",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "DeepType: Multilingual Entity Linking by Neural Type System Evolution",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1802.01021",
+    "canonical_url": "https://arxiv.org/pdf/1802.01021",
+    "final_url": "https://arxiv.org/pdf/1802.01021",
+    "aliases": [
+      "https://arxiv.org/pdf/1802.01021"
+    ],
+    "published_at": "2018-02-03",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2018/31a0b10dd75e3ee743fe",
+    "content_hash": "393ba22787f02ed66151a0418023d3c3215329e6971727a7b2e1bbf706df8a65",
+    "file_hash": "c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e",
+    "file_path": "files/c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e.pdf",
+    "pages": 17,
+    "extraction_quality": {
+      "pages": 17,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e",
+        "content_hash": "393ba22787f02ed66151a0418023d3c3215329e6971727a7b2e1bbf706df8a65",
+        "path": "files/c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 9480,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/discovering-types-for-entity-disambiguation"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "Jonathan Raiman                                            Olivier Raiman\n                                                                         OpenAI                                                  Agilience",
+      "reason": "First author affiliated with OpenAI; co-author is at Agilience (not a valid company ID), so only OpenAI is included.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:17+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "4d4b76e12e2ea7d4c221280cebae867c5d5683976e2043083b31741225103e13"
+  },
+  "e94e489fe1c8b3bd05e7": {
+    "id": "e94e489fe1c8b3bd05e7",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Concept Learning with Energy-Based Models",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1811.02486",
+    "canonical_url": "https://arxiv.org/pdf/1811.02486",
+    "final_url": "https://arxiv.org/pdf/1811.02486",
+    "aliases": [
+      "https://arxiv.org/pdf/1811.02486"
+    ],
+    "published_at": "2018-11-06",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2018/e94e489fe1c8b3bd05e7",
+    "content_hash": "ab42d3b7c35001c6f4336a2c4f1339ebb45956d5752a3af59c5daa37f4717142",
+    "file_hash": "e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5",
+    "file_path": "files/e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5.pdf",
+    "pages": 12,
+    "extraction_quality": {
+      "pages": 12,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5",
+        "content_hash": "ab42d3b7c35001c6f4336a2c4f1339ebb45956d5752a3af59c5daa37f4717142",
+        "path": "files/e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 6584,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/learning-concepts-with-energy-functions"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "Igor Mordatch\nOpenAI\nSan Francisco, CA\nmordatch@openai.com",
+      "reason": "Single author with OpenAI affiliation and OpenAI email on the paper.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:02:44+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "6fd043f6a4f4f20f57b7168622a427d2afd37c55dd8b506dc2c9eb72c365ad0f"
+  },
+  "f201fd36f89d3f6b7e1e": {
+    "id": "f201fd36f89d3f6b7e1e",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Continuous Adaptation via Meta-Learning in Nonstationary and Competitive Environments",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1710.03641",
+    "canonical_url": "https://arxiv.org/pdf/1710.03641",
+    "final_url": "https://arxiv.org/pdf/1710.03641",
+    "aliases": [
+      "https://arxiv.org/pdf/1710.03641"
+    ],
+    "published_at": "2018-02-23",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2018/f201fd36f89d3f6b7e1e",
+    "content_hash": "c0d7d7b6073a180837efc6fda33e98081c8097de4ffe0e95531a6a3f57cff144",
+    "file_hash": "f26b0f43c7de395ae36fab191ed0c709aa32fb7edf6417c4447ac0fa50fc392c",
+    "file_path": "files/f26b0f43c7de395ae36fab191ed0c709aa32fb7edf6417c4447ac0fa50fc392c.pdf",
+    "pages": 21,
+    "extraction_quality": {
+      "pages": 21,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "f26b0f43c7de395ae36fab191ed0c709aa32fb7edf6417c4447ac0fa50fc392c",
+        "content_hash": "c0d7d7b6073a180837efc6fda33e98081c8097de4ffe0e95531a6a3f57cff144",
+        "path": "files/f26b0f43c7de395ae36fab191ed0c709aa32fb7edf6417c4447ac0fa50fc392c.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 12316,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/meta-learning-for-wrestling"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "f26b0f43c7de395ae36fab191ed0c709aa32fb7edf6417c4447ac0fa50fc392c",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "OpenAI",
+      "reason": "Several authors, including Yura Burda, Ilya Sutskever, and Igor Mordatch, are explicitly affiliated with OpenAI.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:36+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "4223fe814e094b5a5019e8b7cc4db83bedfa5798f1539c8b9f51086e7c21a8db"
+  },
+  "27158186836d17a418f4": {
+    "id": "27158186836d17a418f4",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Measuring short-form factuality in large language models",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2411.04368",
+    "canonical_url": "https://arxiv.org/pdf/2411.04368",
+    "final_url": "https://arxiv.org/pdf/2411.04368",
+    "aliases": [
+      "https://arxiv.org/pdf/2411.04368"
+    ],
+    "published_at": "2024-11-07",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2024/27158186836d17a418f4",
+    "content_hash": "81d8e0913fef320d753e4f4cccd4786bb0bb04b30f0415dc058660ca1b2d9565",
+    "file_hash": "cca3809270242e8f280a4edf2141800d2580c95a0772b654b805a7152f7227ff",
+    "file_path": "files/cca3809270242e8f280a4edf2141800d2580c95a0772b654b805a7152f7227ff.pdf",
+    "pages": 13,
+    "extraction_quality": {
+      "pages": 13,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "cca3809270242e8f280a4edf2141800d2580c95a0772b654b805a7152f7227ff",
+        "content_hash": "81d8e0913fef320d753e4f4cccd4786bb0bb04b30f0415dc058660ca1b2d9565",
+        "path": "files/cca3809270242e8f280a4edf2141800d2580c95a0772b654b805a7152f7227ff.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 5249,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/introducing-simpleqa"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "cca3809270242e8f280a4edf2141800d2580c95a0772b654b805a7152f7227ff",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "OpenAI",
+      "reason": "OpenAI is listed as the authors’ affiliation on the title page, with an OpenAI correspondence email also provided.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:02:59+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We present SimpleQA, a benchmark that evaluates the ability of language models to answer short, fact-seeking questions."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "955c90408e4f6ec525d17438224a680c036e931d9c186c6550eae0f8c54754b5"
+  },
+  "27906a6f2ea9bf1d7927": {
+    "id": "27906a6f2ea9bf1d7927",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Deep Double Descent: Where Bigger Models and More Data Hurt",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1912.02292",
+    "canonical_url": "https://arxiv.org/pdf/1912.02292",
+    "final_url": "https://arxiv.org/pdf/1912.02292",
+    "aliases": [
+      "https://arxiv.org/pdf/1912.02292"
+    ],
+    "published_at": "2019-12-04",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2019/27906a6f2ea9bf1d7927",
+    "content_hash": "205d33efae5990407be754108e89e13e1e016237aaa076cc4a29b52dbd758bf0",
+    "file_hash": "9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f",
+    "file_path": "files/9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f.pdf",
+    "pages": 24,
+    "extraction_quality": {
+      "pages": 24,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f",
+        "content_hash": "205d33efae5990407be754108e89e13e1e016237aaa076cc4a29b52dbd758bf0",
+        "path": "files/9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 8366,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/deep-double-descent"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "Boaz Barak                   Ilya Sutskever\nHarvard University           OpenAI",
+      "reason": "Affiliation list shows Ilya Sutskever affiliated with OpenAI; other authors are Harvard, which is not a valid company ID.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:27+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "b71271531c3c5c8992ca1c07eaeffe56e6ff710175c1b12df3e5d184f53fea6a"
+  },
+  "3231a0847e3982baa0a7": {
+    "id": "3231a0847e3982baa0a7",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Leveraging Procedural Generation to Benchmark Reinforcement Learning",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1912.01588",
+    "canonical_url": "https://arxiv.org/pdf/1912.01588",
+    "final_url": "https://arxiv.org/pdf/1912.01588",
+    "aliases": [
+      "https://arxiv.org/pdf/1912.01588"
+    ],
+    "published_at": "2020-07-26",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2020/3231a0847e3982baa0a7",
+    "content_hash": "c83c6138d4c97a46cd2a8d5ccaba090bfd05ac6635afbbd7db962270de4be8e6",
+    "file_hash": "f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521",
+    "file_path": "files/f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521.pdf",
+    "pages": 19,
+    "extraction_quality": {
+      "pages": 19,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521",
+        "content_hash": "c83c6138d4c97a46cd2a8d5ccaba090bfd05ac6635afbbd7db962270de4be8e6",
+        "path": "files/f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 9272,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/procgen-benchmark"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "f69f8a1e657fcf2afbe7b2e6fed121f1a3f067660044dda1c2a7f03a4bbaf521",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "method": "source_affiliation_review",
+      "evidence": "OpenAI, San Francisco, CA, USA. Correspondence to: Karl",
+      "reason": "The OpenAI author affiliation and abstract identify this as the Procgen Benchmark paper.",
+      "checked_at": "2026-12-13T13:14:01+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "b6f2f587ff041b1bc20a54d2fe84972c869fc968a8bb82bb0f9b04e4ae243de6"
+  },
+  "5c73fa759d96331836bf": {
+    "id": "5c73fa759d96331836bf",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Proximal Policy Optimization Algorithms",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1707.06347",
+    "canonical_url": "https://arxiv.org/pdf/1707.06347",
+    "final_url": "https://arxiv.org/pdf/1707.06347",
+    "aliases": [
+      "https://arxiv.org/pdf/1707.06347"
+    ],
+    "published_at": "2017-08-28",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2017/5c73fa759d96331836bf",
+    "content_hash": "7aa81fbe91c41b99dc567ff286611ad268f4c0b6b09173db8788643703bad821",
+    "file_hash": "e78feadadbdbb0b601b3c2bcc81404722cd431a489b307545f9b7bea1e8c4f5b",
+    "file_path": "files/e78feadadbdbb0b601b3c2bcc81404722cd431a489b307545f9b7bea1e8c4f5b.pdf",
+    "pages": 12,
+    "extraction_quality": {
+      "pages": 12,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "e78feadadbdbb0b601b3c2bcc81404722cd431a489b307545f9b7bea1e8c4f5b",
+        "content_hash": "7aa81fbe91c41b99dc567ff286611ad268f4c0b6b09173db8788643703bad821",
+        "path": "files/e78feadadbdbb0b601b3c2bcc81404722cd431a489b307545f9b7bea1e8c4f5b.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 4552,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/openai-baselines-ppo"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "e78feadadbdbb0b601b3c2bcc81404722cd431a489b307545f9b7bea1e8c4f5b",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov\nOpenAI",
+      "reason": "Authors are affiliated with OpenAI on the title page.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:13+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "b968799805f9b1a174dcba50746ad6a7090f4a662ad66eb778813672a0a78c68"
+  },
+  "cb17270212838c0f4634": {
+    "id": "cb17270212838c0f4634",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "OpenAI Gym",
+    "description": null,
+    "url": "https://arxiv.org/pdf/1606.01540",
+    "canonical_url": "https://arxiv.org/pdf/1606.01540",
+    "final_url": "https://arxiv.org/pdf/1606.01540",
+    "aliases": [
+      "https://arxiv.org/pdf/1606.01540"
+    ],
+    "published_at": "2016-06-05",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2016/cb17270212838c0f4634",
+    "content_hash": "2d9ac7d5d3c200d0cbec622ce5fe1868c62814ca57e10564a7d16d1fe1f91b33",
+    "file_hash": "3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5",
+    "file_path": "files/3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5.pdf",
+    "pages": 4,
+    "extraction_quality": {
+      "pages": 4,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5",
+        "content_hash": "2d9ac7d5d3c200d0cbec622ce5fe1868c62814ca57e10564a7d16d1fe1f91b33",
+        "path": "files/3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 1958,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/openai-gym-beta"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "3ffbfaea3ef30527b3f8f9e0f9090eea2116e827bff8576671b9e9cf8addd1b5",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "evidence": "Greg Brockman, Vicki Cheung, Ludwig Pettersson, Jonas Schneider, John Schulman, Jie Tang, Wojciech Zaremba OpenAI",
+      "reason": "Authors listed with OpenAI affiliation; paper is the OpenAI Gym whitepaper.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:29+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "2235707c2dcb7f097061f5a6a1c1e6cf6e3e9b2389c54970eb2deccd9ae09855"
+  },
+  "22337b5b17bd87da3a5c": {
+    "id": "22337b5b17bd87da3a5c",
+    "publisher": "openai",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Predicting LLM Safety Before Release by Simulating Deployment",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2607.07184",
+    "canonical_url": "https://arxiv.org/pdf/2607.07184",
+    "final_url": "https://arxiv.org/pdf/2607.07184",
+    "aliases": [
+      "https://arxiv.org/pdf/2607.07184"
+    ],
+    "published_at": "2026-07-08",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/openai/2026/22337b5b17bd87da3a5c",
+    "content_hash": "6d81fb2a3021b6611494de6405797c785084391a9db2493fbb176e53c9dad60d",
+    "file_hash": "ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13",
+    "file_path": "files/ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13.pdf",
+    "pages": 31,
+    "extraction_quality": {
+      "pages": 31,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13",
+        "content_hash": "6d81fb2a3021b6611494de6405797c785084391a9db2493fbb176e53c9dad60d",
+        "path": "files/ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 11598,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://openai.com/index/deployment-simulation"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13",
+      "publisher": "openai",
+      "authors": [
+        "openai"
+      ],
+      "method": "source_affiliation_review",
+      "evidence": "Corresponding author: mdc@openai.com",
+      "reason": "The authors list OpenAI and report a technical evaluation of pre-release simulations.",
+      "checked_at": "2026-12-13T13:14:01+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "simulate a model deployment: starting from de-identified conversations from a previous model deployment, we hold fixed the initial conversation prefix and regenerate the next response using a candidate model"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "75a91b7ac79c017705718d71e3a5986b57158f3631fc8ee16c6b63626d04b748"
+  },
+  "7079b45c75c54f236e86": {
+    "id": "7079b45c75c54f236e86",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Discovering state-of-the-art quantum circuits with large language models",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2610.22367",
+    "canonical_url": "https://arxiv.org/pdf/2610.22367",
+    "final_url": "https://arxiv.org/pdf/2610.22367",
+    "aliases": [
+      "https://arxiv.org/pdf/2610.22367"
+    ],
+    "published_at": "2026-10-15",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2026/7079b45c75c54f236e86",
+    "content_hash": "7e5ef088ccb4c8f69e2d88f45e52a4b4cc488cb88c29e9e81466011c1cf9a7e2",
+    "file_hash": "3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9",
+    "file_path": "files/3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9.pdf",
+    "pages": 46,
+    "extraction_quality": {
+      "pages": 46,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9",
+        "content_hash": "7e5ef088ccb4c8f69e2d88f45e52a4b4cc488cb88c29e9e81466011c1cf9a7e2",
+        "path": "files/3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 33273,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://www.anthropic.com/research/designing-efficient-quantum-circuits"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "method": "source_affiliation_review",
+      "evidence": "Anthropic STEM Fellows Program\n                                                                                                    4\n                                                                                                      Anthropic",
+      "reason": "Harvard and Anthropic collaborators report an LLM-based circuit search and independent evaluation. Affiliation 4 is Anthropic.",
+      "checked_at": "2026-12-13T13:14:01+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Here we introduce an evolutionary framework in which large language models (LLMs)"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "f743679dfd207e75956fc214d929a539db5d9c5ea57d0d5bd5b436d0832a90e4"
+  },
+  "a18225645a6bebf1137d": {
+    "id": "a18225645a6bebf1137d",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Welfare Regard in Multi-Agent Systems",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2611.10017",
+    "canonical_url": "https://arxiv.org/pdf/2611.10017",
+    "final_url": "https://arxiv.org/pdf/2611.10017",
+    "aliases": [
+      "https://arxiv.org/pdf/2611.10017"
+    ],
+    "published_at": "2026-11-04",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2026/a18225645a6bebf1137d",
+    "content_hash": "90c8bbacaf366c068a840abe09edc5899a35343aaab7a891816f4d756a429ac9",
+    "file_hash": "9e858d81e01f62222854fc23bd1af6c78c62d2127912a78f379d5a80c61faedd",
+    "file_path": "files/9e858d81e01f62222854fc23bd1af6c78c62d2127912a78f379d5a80c61faedd.pdf",
+    "pages": 61,
+    "extraction_quality": {
+      "pages": 61,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "9e858d81e01f62222854fc23bd1af6c78c62d2127912a78f379d5a80c61faedd",
+        "content_hash": "90c8bbacaf366c068a840abe09edc5899a35343aaab7a891816f4d756a429ac9",
+        "path": "files/9e858d81e01f62222854fc23bd1af6c78c62d2127912a78f379d5a80c61faedd.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 34223,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://alignment.anthropic.com/2026/welfare-regard"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "9e858d81e01f62222854fc23bd1af6c78c62d2127912a78f379d5a80c61faedd",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "Anthropic Fellows Program Anthropic",
+      "reason": "Authors affiliated with Anthropic Fellows Program and Anthropic; correspondence darion@anthropic.com.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:32+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We measure the behaviors of five models (Claude Opus 4.8, GPT-5.5, Gemini 3.1 Pro, Grok 4.3, and Kimi K3) across seven multi-agent environments"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "eb7023ea12f1dd8dc9c281ed1d3ccaef16b069a30deca11f564bfd1323f0f725"
+  },
+  "31151df084214d888270": {
+    "id": "31151df084214d888270",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Abstractive Red-Teaming of Language Model Character",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2602.12318",
+    "canonical_url": "https://arxiv.org/pdf/2602.12318",
+    "final_url": "https://arxiv.org/pdf/2602.12318",
+    "aliases": [
+      "https://arxiv.org/pdf/2602.12318"
+    ],
+    "published_at": "2026-02-12",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2026/31151df084214d888270",
+    "content_hash": "46b150db1c996c7f50792e92887c526cef86de9ddcf9532870681fd43025d007",
+    "file_hash": "272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3",
+    "file_path": "files/272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3.pdf",
+    "pages": 35,
+    "extraction_quality": {
+      "pages": 35,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3",
+        "content_hash": "46b150db1c996c7f50792e92887c526cef86de9ddcf9532870681fd43025d007",
+        "path": "files/272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3.pdf",
+        "archived_at": "2026-12-13T13:37:30+00:00"
+      }
+    ],
+    "word_count": 18772,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:30+00:00",
+    "last_checked_at": "2026-12-13T13:37:30+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://alignment.anthropic.com/2026/abstractive-red-teaming"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "272a676d0f97264e8cf9dc917aeee3dab7081d44934f7e280f4d85692eef1ba3",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "∗ Equal contribution, 1 Anthropic Fellows Program, 2 McGill University, 3 Mila – Quebec AI Institute, 4 MATS Program, 5 Anthropic. Correspondence to Nate Rahn <nate@anthropic.com>.",
+      "reason": "Affiliation footnote lists Anthropic Fellows Program and Anthropic; correspondence email at anthropic.com.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:04:05+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:30+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We introduce abstractive red-teaming, in which we search for categories of user queries that cause language models to misbehave relative to some character specification."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:30+00:00",
+    "classification_input_hash": "55fb5b17ddaa9a23a0521f0df1f3ec925b116156190925af170963a261bcce16"
+  },
+  "ada76ea4493e0ff7d7ab": {
+    "id": "ada76ea4493e0ff7d7ab",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Three Concrete Challenges and Two Hopes for the Safety of Unsupervised Elicitation",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2602.20400",
+    "canonical_url": "https://arxiv.org/pdf/2602.20400",
+    "final_url": "https://arxiv.org/pdf/2602.20400",
+    "aliases": [
+      "https://arxiv.org/pdf/2602.20400"
+    ],
+    "published_at": "2026-02-23",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2026/ada76ea4493e0ff7d7ab",
+    "content_hash": "b10ac4773976843c2950fc8c9d72567da898d8b7a846de86efc05e99bb47737b",
+    "file_hash": "f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821",
+    "file_path": "files/f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821.pdf",
+    "pages": 19,
+    "extraction_quality": {
+      "pages": 19,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821",
+        "content_hash": "b10ac4773976843c2950fc8c9d72567da898d8b7a846de86efc05e99bb47737b",
+        "path": "files/f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821.pdf",
+        "archived_at": "2026-12-13T13:37:31+00:00"
+      }
+    ],
+    "word_count": 10727,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:31+00:00",
+    "last_checked_at": "2026-12-13T13:37:31+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://alignment.anthropic.com/2026/challenges-hopes"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "Anthropic Fellows Program",
+      "reason": "The author affiliation line explicitly identifies the Anthropic Fellows Program, and another listed affiliation is Anthropic.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:52+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:31+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Steering LLMs on tasks beyond human capabilities."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:31+00:00",
+    "classification_input_hash": "a06a5d192152d13157d14df1da1cf4043c0db2daf4ef887abd67f0766e9d991a"
+  },
+  "86df5226d1299a9c877e": {
+    "id": "86df5226d1299a9c877e",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Anthropic's Summer 2025 Pilot Sabotage Risk Report",
+    "description": null,
+    "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf",
+    "canonical_url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf",
+    "final_url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf",
+    "aliases": [
+      "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf"
+    ],
+    "published_at": "2025-10-26",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2025/86df5226d1299a9c877e",
+    "content_hash": "f951f100b6efa25aa6ebb61d98d57d00d2725e29292e2cb07b205cb5452313f6",
+    "file_hash": "e88a248bd0686544a7bf5a1439110bef87c1bff65c5e4a66d2da1ac8d19ea529",
+    "file_path": "files/e88a248bd0686544a7bf5a1439110bef87c1bff65c5e4a66d2da1ac8d19ea529.pdf",
+    "pages": 67,
+    "extraction_quality": {
+      "pages": 67,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "e88a248bd0686544a7bf5a1439110bef87c1bff65c5e4a66d2da1ac8d19ea529",
+        "content_hash": "f951f100b6efa25aa6ebb61d98d57d00d2725e29292e2cb07b205cb5452313f6",
+        "path": "files/e88a248bd0686544a7bf5a1439110bef87c1bff65c5e4a66d2da1ac8d19ea529.pdf",
+        "archived_at": "2026-12-13T13:37:31+00:00"
+      }
+    ],
+    "word_count": 22430,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:31+00:00",
+    "last_checked_at": "2026-12-13T13:37:31+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://alignment.anthropic.com/2025/sabotage-risk-report"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "e88a248bd0686544a7bf5a1439110bef87c1bff65c5e4a66d2da1ac8d19ea529",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf",
+      "method": "official_publication_url",
+      "checked_at": "2026-12-13T13:03:54+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:31+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "It assesses the level of catastrophic risk originating from misaligned actions by Claude Opus 4."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:31+00:00",
+    "classification_input_hash": "aee93aeb6ab8f2114e1d1ff1f46dbe3de9484b59bee1d7b05b0356a371438dd2"
+  },
+  "0ad1bbb2343274a24704": {
+    "id": "0ad1bbb2343274a24704",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Inverse Scaling in Test-Time Compute",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2507.14417",
+    "canonical_url": "https://arxiv.org/pdf/2507.14417",
+    "final_url": "https://arxiv.org/pdf/2507.14417",
+    "aliases": [
+      "https://arxiv.org/pdf/2507.14417"
+    ],
+    "published_at": "2025-12-15",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2025/0ad1bbb2343274a24704",
+    "content_hash": "3913e39849104ff73151fa446ecffcd57e196354ba5dbbba656b1fe1ea95e0be",
+    "file_hash": "d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6",
+    "file_path": "files/d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6.pdf",
+    "pages": 78,
+    "extraction_quality": {
+      "pages": 78,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6",
+        "content_hash": "3913e39849104ff73151fa446ecffcd57e196354ba5dbbba656b1fe1ea95e0be",
+        "path": "files/d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6.pdf",
+        "archived_at": "2026-12-13T13:37:31+00:00"
+      }
+    ],
+    "word_count": 31987,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:31+00:00",
+    "last_checked_at": "2026-12-13T13:37:31+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://alignment.anthropic.com/2025/inverse-scaling"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "Anthropic Fellows Program, University of Edinburgh",
+      "reason": "Authors are affiliated with the Anthropic Fellows Program and Anthropic itself (e.g., Yanda Chen, Joe Benton, Ethan Perez at Anthropic, ethan@anthropic.com); other affiliations are universities or unrelated organizations, not listed company IDs.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:49+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:31+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We construct evaluation tasks where extending the reasoning length of Large Reasoning Models (LRMs) deteriorates performance, exhibiting an inverse scaling relationship between test-time compute and accuracy."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:31+00:00",
+    "classification_input_hash": "494bc1c860de773c49a01ed0f06698a9a13fc918d17df62a034ee8e06842a161"
+  },
+  "f2bca6f32d31489ba6a1": {
+    "id": "f2bca6f32d31489ba6a1",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Unsupervised Elicitation of Language Models",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2506.10139",
+    "canonical_url": "https://arxiv.org/pdf/2506.10139",
+    "final_url": "https://arxiv.org/pdf/2506.10139",
+    "aliases": [
+      "https://arxiv.org/pdf/2506.10139"
+    ],
+    "published_at": "2026-01-26",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2026/f2bca6f32d31489ba6a1",
+    "content_hash": "33fe49ee960361a2f208531852a746b0e4dcf682c61c908bec69445c67ef3656",
+    "file_hash": "a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0",
+    "file_path": "files/a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0.pdf",
+    "pages": 18,
+    "extraction_quality": {
+      "pages": 18,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0",
+        "content_hash": "33fe49ee960361a2f208531852a746b0e4dcf682c61c908bec69445c67ef3656",
+        "path": "files/a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0.pdf",
+        "archived_at": "2026-12-13T13:37:31+00:00"
+      }
+    ],
+    "word_count": 8871,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:31+00:00",
+    "last_checked_at": "2026-12-13T13:37:31+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://alignment.anthropic.com/2025/unsupervised-elicitation"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "Anthropic",
+      "reason": "The author affiliation line identifies Anthropic as the affiliation of the authors marked with superscript 1.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:04:12+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:31+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we use our method to train an unsupervised reward model and use reinforcement learning to train a Claude 4 Sonnet-based assistant"
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:31+00:00",
+    "classification_input_hash": "b749702e0a7ad4464a6a1e6f6f9019c45691d557a5afaf87c32c1ed173e23ac5"
+  },
+  "c34e3d069dde0bf6be54": {
+    "id": "c34e3d069dde0bf6be54",
+    "publisher": "anthropic",
+    "source": "model-reports",
+    "kind": "model_report",
+    "report_kind": "technical_report",
+    "report_authority": "official_reference",
+    "format": "pdf",
+    "title": "Engineering Monosemanticity in Toy Models",
+    "description": null,
+    "url": "https://arxiv.org/pdf/2211.09169",
+    "canonical_url": "https://arxiv.org/pdf/2211.09169",
+    "final_url": "https://arxiv.org/pdf/2211.09169",
+    "aliases": [
+      "https://arxiv.org/pdf/2211.09169"
+    ],
+    "published_at": "2022-11-16",
+    "publication_label": null,
+    "date_source": "official_report",
+    "path": "articles/anthropic/2022/c34e3d069dde0bf6be54",
+    "content_hash": "560bb9e1071cc41089e91c7c0eb451da59c441d29f8571fe106a2bb7346d8b3d",
+    "file_hash": "86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543",
+    "file_path": "files/86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543.pdf",
+    "pages": 31,
+    "extraction_quality": {
+      "pages": 31,
+      "low_text_pages": []
+    },
+    "revisions": [
+      {
+        "file_hash": "86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543",
+        "content_hash": "560bb9e1071cc41089e91c7c0eb451da59c441d29f8571fe106a2bb7346d8b3d",
+        "path": "files/86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543.pdf",
+        "archived_at": "2026-12-13T13:37:31+00:00"
+      }
+    ],
+    "word_count": 11756,
+    "status": "archived",
+    "last_error": null,
+    "first_seen_at": "2026-12-13T10:12:39+00:00",
+    "first_archived_at": "2026-12-13T13:37:31+00:00",
+    "last_checked_at": "2026-12-13T13:37:31+00:00",
+    "resources": [],
+    "discovered_via": [
+      "https://transformer-circuits.pub/2022/toy_model/index.html"
+    ],
+    "ownership": {
+      "version": 1,
+      "file_hash": "86e3d0ea5d38a828999c97c7efb6e07f5ca1fd07a7725ee8a9279fa9eb4c3543",
+      "publisher": "anthropic",
+      "authors": [
+        "anthropic"
+      ],
+      "evidence": "Adam S. Jermyn, Nicholas Schiefer, Evan Hubinger",
+      "reason": "Authors Jermyn, Schiefer, and Hubinger were Anthropic interpretability researchers; this arXiv paper on engineering monosemanticity in toy models is an Anthropic interpretability team work.",
+      "method": "author_affiliation_review",
+      "checked_at": "2026-12-13T13:03:54+00:00"
+    },
+    "content_updated_at": "2026-12-13T13:37:31+00:00",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "In this work we report preliminary attempts to engineer monosemanticity in toy models."
+    },
+    "classification_method": "semantic_topics_v2",
+    "file_updated_at": "2026-12-13T13:37:31+00:00",
+    "classification_input_hash": "817466914ce5ccd724ee94ed88849d263a5a32da8de21dc12932516b13ef076e"
   }
 }

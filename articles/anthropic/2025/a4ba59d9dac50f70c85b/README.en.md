@@ -1,6 +1,6 @@
 # Persona Vectors: Monitoring and Controlling Language Model Character Traits Through Activation-Space Vectors—Technical Report
 
-[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/2879ae0f9592d6b961ba13da7cfe43c6102774346b4fa60f22eb848e729c7b88.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+[Anthropic reports](../../../../indexes/en/anthropic/reports.md) · [Archived PDF](files/a83c8f1919196350d1eb2f5a43f3d9f873b7784325fba0a93309af8db0163a9b.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
 Report date:  2025-09-05
 

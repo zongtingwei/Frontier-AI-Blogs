@@ -1,0 +1,69 @@
+{
+  "id": "22337b5b17bd87da3a5c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Predicting LLM Safety Before Release by Simulating Deployment",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2607.07184",
+  "canonical_url": "https://arxiv.org/pdf/2607.07184",
+  "final_url": "https://arxiv.org/pdf/2607.07184",
+  "aliases": [
+    "https://arxiv.org/pdf/2607.07184"
+  ],
+  "published_at": "2026-07-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/22337b5b17bd87da3a5c",
+  "content_hash": "6d81fb2a3021b6611494de6405797c785084391a9db2493fbb176e53c9dad60d",
+  "file_hash": "ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13",
+  "file_path": "files/ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13.pdf",
+  "pages": 31,
+  "extraction_quality": {
+    "pages": 31,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13",
+      "content_hash": "6d81fb2a3021b6611494de6405797c785084391a9db2493fbb176e53c9dad60d",
+      "path": "files/ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 11598,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/deployment-simulation"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "method": "source_affiliation_review",
+    "evidence": "Corresponding author: mdc@openai.com",
+    "reason": "The authors list OpenAI and report a technical evaluation of pre-release simulations.",
+    "checked_at": "2026-12-13T13:14:01+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "simulate a model deployment: starting from de-identified conversations from a previous model deployment, we hold fixed the initial conversation prefix and regenerate the next response using a candidate model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "75a91b7ac79c017705718d71e3a5986b57158f3631fc8ee16c6b63626d04b748"
+}

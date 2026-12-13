@@ -1,0 +1,65 @@
+{
+  "id": "e94e489fe1c8b3bd05e7",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Concept Learning with Energy-Based Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1811.02486",
+  "canonical_url": "https://arxiv.org/pdf/1811.02486",
+  "final_url": "https://arxiv.org/pdf/1811.02486",
+  "aliases": [
+    "https://arxiv.org/pdf/1811.02486"
+  ],
+  "published_at": "2018-11-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/e94e489fe1c8b3bd05e7",
+  "content_hash": "ab42d3b7c35001c6f4336a2c4f1339ebb45956d5752a3af59c5daa37f4717142",
+  "file_hash": "e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5",
+  "file_path": "files/e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5",
+      "content_hash": "ab42d3b7c35001c6f4336a2c4f1339ebb45956d5752a3af59c5daa37f4717142",
+      "path": "files/e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 6584,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/learning-concepts-with-energy-functions"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "e9a4f82e9cc98b698adf152cfb83a460175d6272aed7e461abd93e2129bfd0f5",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Igor Mordatch\nOpenAI\nSan Francisco, CA\nmordatch@openai.com",
+    "reason": "Single author with OpenAI affiliation and OpenAI email on the paper.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:02:44+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "6fd043f6a4f4f20f57b7168622a427d2afd37c55dd8b506dc2c9eb72c365ad0f"
+}

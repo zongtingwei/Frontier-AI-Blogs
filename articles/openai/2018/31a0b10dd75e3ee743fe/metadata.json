@@ -1,0 +1,65 @@
+{
+  "id": "31a0b10dd75e3ee743fe",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "DeepType: Multilingual Entity Linking by Neural Type System Evolution",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1802.01021",
+  "canonical_url": "https://arxiv.org/pdf/1802.01021",
+  "final_url": "https://arxiv.org/pdf/1802.01021",
+  "aliases": [
+    "https://arxiv.org/pdf/1802.01021"
+  ],
+  "published_at": "2018-02-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/31a0b10dd75e3ee743fe",
+  "content_hash": "393ba22787f02ed66151a0418023d3c3215329e6971727a7b2e1bbf706df8a65",
+  "file_hash": "c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e",
+  "file_path": "files/c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e",
+      "content_hash": "393ba22787f02ed66151a0418023d3c3215329e6971727a7b2e1bbf706df8a65",
+      "path": "files/c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 9480,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/discovering-types-for-entity-disambiguation"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "c9536189af978812d114f96921e2f4bc17829481aa8a89f07d45aebf99e0db5e",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Jonathan Raiman                                            Olivier Raiman\n                                                                         OpenAI                                                  Agilience",
+    "reason": "First author affiliated with OpenAI; co-author is at Agilience (not a valid company ID), so only OpenAI is included.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:17+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "4d4b76e12e2ea7d4c221280cebae867c5d5683976e2043083b31741225103e13"
+}

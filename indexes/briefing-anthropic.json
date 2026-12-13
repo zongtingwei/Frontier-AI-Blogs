@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:57:37+00:00",
+  "generated_at": "2026-12-13T13:42:55+00:00",
   "publisher": "anthropic",
   "archive_status": {
     "started_at": "2026-12-13T12:28:15+00:00",
@@ -1221,6 +1221,32 @@
       "summary_en_path": "articles/anthropic/2026/ad4b1ba64b78c076596d/README.en.md"
     },
     {
+      "id": "a18225645a6bebf1137d",
+      "source": "model-reports",
+      "title": "Welfare Regard in Multi-Agent Systems",
+      "description": null,
+      "published_at": "2026-11-04",
+      "first_seen_at": "2026-12-13T10:12:39+00:00",
+      "content_updated_at": "2026-12-13T13:37:30+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2611.10017",
+      "content_hash": "90c8bbacaf366c068a840abe09edc5899a35343aaab7a891816f4d756a429ac9",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/a18225645a6bebf1137d",
+      "word_count": 34223,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/9e858d81e01f62222854fc23bd1af6c78c62d2127912a78f379d5a80c61faedd.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/welfare-regard"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/a18225645a6bebf1137d/README.md",
+      "summary_en_path": "articles/anthropic/2026/a18225645a6bebf1137d/README.en.md"
+    },
+    {
       "id": "72b3c12326564b30750b",
       "source": "model-reports",
       "title": "Diffuse AI Control on Fuzzy Tasks",
@@ -1355,6 +1381,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/76b298fcbda2dde93a3b/README.md",
       "summary_en_path": "articles/anthropic/2026/76b298fcbda2dde93a3b/README.en.md"
+    },
+    {
+      "id": "7079b45c75c54f236e86",
+      "source": "model-reports",
+      "title": "Discovering state-of-the-art quantum circuits with large language models",
+      "description": null,
+      "published_at": "2026-10-15",
+      "first_seen_at": "2026-12-13T10:12:39+00:00",
+      "content_updated_at": "2026-12-13T13:37:30+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2610.22367",
+      "content_hash": "7e5ef088ccb4c8f69e2d88f45e52a4b4cc488cb88c29e9e81466011c1cf9a7e2",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/7079b45c75c54f236e86",
+      "word_count": 33273,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/designing-efficient-quantum-circuits"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/7079b45c75c54f236e86/README.md",
+      "summary_en_path": "articles/anthropic/2026/7079b45c75c54f236e86/README.en.md"
     },
     {
       "id": "f1b421eabbce060d3366",
@@ -2117,63 +2169,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/d8518e1959f54324352b/README.md",
       "summary_en_path": "articles/anthropic/2026/d8518e1959f54324352b/README.en.md"
-    },
-    {
-      "id": "fcad9796b559747fea2b",
-      "source": "model-reports",
-      "title": "Introspection Adapters: Training LLMs to Report Their Learned Behaviors",
-      "description": null,
-      "published_at": "2026-04-28",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T15:18:24+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2604.16812",
-      "content_hash": "fead425934e48c50f13dba1e4330954d4a51da3273bd77da7212e2991fb9f132",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/fcad9796b559747fea2b",
-      "word_count": 12513,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/133b6399d6481f3def6c3f40dc09e059becf907e41c738fbb71f561a7105519a.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/2026/introspection-adapters"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/fcad9796b559747fea2b/README.md",
-      "summary_en_path": "articles/anthropic/2026/fcad9796b559747fea2b/README.en.md"
-    },
-    {
-      "id": "bac05932b08421ee18a7",
-      "source": "model-reports",
-      "title": "Claude Opus 4.7 System Card",
-      "description": null,
-      "published_at": "2026-04-16",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:58:23+00:00",
-      "canonical_url": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
-      "content_hash": "d78b176d6ac81cc0beb0dc438301f1411e91868988e30160ab2f646bd1064525",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/bac05932b08421ee18a7",
-      "word_count": 62409,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2.pdf",
-      "publication_label": "April 2026",
-      "related_blogs": [
-        "https://www.anthropic.com/institute/recursive-self-improvement",
-        "https://www.anthropic.com/news/election-safeguards-update",
-        "https://www.anthropic.com/research/claude-values-models-languages",
-        "https://www.anthropic.com/research/how-we-contain-claude",
-        "https://www.anthropic.com/system-cards"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/bac05932b08421ee18a7/README.md",
-      "summary_en_path": "articles/anthropic/2026/bac05932b08421ee18a7/README.en.md"
     }
   ]
 }

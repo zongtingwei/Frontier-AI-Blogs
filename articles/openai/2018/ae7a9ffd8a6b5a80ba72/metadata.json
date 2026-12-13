@@ -1,0 +1,65 @@
+{
+  "id": "ae7a9ffd8a6b5a80ba72",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Emergent Complexity via Multi-Agent Competition",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1710.03748",
+  "canonical_url": "https://arxiv.org/pdf/1710.03748",
+  "final_url": "https://arxiv.org/pdf/1710.03748",
+  "aliases": [
+    "https://arxiv.org/pdf/1710.03748"
+  ],
+  "published_at": "2018-03-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/ae7a9ffd8a6b5a80ba72",
+  "content_hash": "a6dcaeddf7fc032508419c10807c8c077936ded899602309a06be64a37271832",
+  "file_hash": "61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299",
+  "file_path": "files/61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299",
+      "content_hash": "a6dcaeddf7fc032508419c10807c8c077936ded899602309a06be64a37271832",
+      "path": "files/61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 7823,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/competitive-self-play"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "61868bb30e900cd0b72d7ec34202a05d1bd3f2272b6d549d8d28213397c2f299",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Jakub Pachocki       Szymon Sidor        Ilya Sutskever      Igor Mordatch\n                                          UMass Amherst           OpenAI               OpenAI              OpenAI              OpenAI",
+    "reason": "Four authors with OpenAI affiliation; first author's footnote notes internship at OpenAI as well.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:28+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "9c1962ec3ebba9e3df6d7181859f8a2d1d84105677be5c607bfdffb538d73214"
+}

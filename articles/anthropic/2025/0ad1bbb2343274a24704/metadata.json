@@ -1,0 +1,69 @@
+{
+  "id": "0ad1bbb2343274a24704",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Inverse Scaling in Test-Time Compute",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2507.14417",
+  "canonical_url": "https://arxiv.org/pdf/2507.14417",
+  "final_url": "https://arxiv.org/pdf/2507.14417",
+  "aliases": [
+    "https://arxiv.org/pdf/2507.14417"
+  ],
+  "published_at": "2025-12-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2025/0ad1bbb2343274a24704",
+  "content_hash": "3913e39849104ff73151fa446ecffcd57e196354ba5dbbba656b1fe1ea95e0be",
+  "file_hash": "d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6",
+  "file_path": "files/d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6.pdf",
+  "pages": 78,
+  "extraction_quality": {
+    "pages": 78,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6",
+      "content_hash": "3913e39849104ff73151fa446ecffcd57e196354ba5dbbba656b1fe1ea95e0be",
+      "path": "files/d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6.pdf",
+      "archived_at": "2026-12-13T13:37:31+00:00"
+    }
+  ],
+  "word_count": 31987,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:31+00:00",
+  "last_checked_at": "2026-12-13T13:37:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/inverse-scaling"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "d647c9d44958f89e62d4ff2eb5d4681e3d37b32285df427b902eb8363f14b2c6",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Anthropic Fellows Program, University of Edinburgh",
+    "reason": "Authors are affiliated with the Anthropic Fellows Program and Anthropic itself (e.g., Yanda Chen, Joe Benton, Ethan Perez at Anthropic, ethan@anthropic.com); other affiliations are universities or unrelated organizations, not listed company IDs.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:49+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:31+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We construct evaluation tasks where extending the reasoning length of Large Reasoning Models (LRMs) deteriorates performance, exhibiting an inverse scaling relationship between test-time compute and accuracy."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:31+00:00",
+  "classification_input_hash": "494bc1c860de773c49a01ed0f06698a9a13fc918d17df62a034ee8e06842a161"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "f2bca6f32d31489ba6a1",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Unsupervised Elicitation of Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2506.10139",
+  "canonical_url": "https://arxiv.org/pdf/2506.10139",
+  "final_url": "https://arxiv.org/pdf/2506.10139",
+  "aliases": [
+    "https://arxiv.org/pdf/2506.10139"
+  ],
+  "published_at": "2026-01-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/f2bca6f32d31489ba6a1",
+  "content_hash": "33fe49ee960361a2f208531852a746b0e4dcf682c61c908bec69445c67ef3656",
+  "file_hash": "a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0",
+  "file_path": "files/a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0",
+      "content_hash": "33fe49ee960361a2f208531852a746b0e4dcf682c61c908bec69445c67ef3656",
+      "path": "files/a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0.pdf",
+      "archived_at": "2026-12-13T13:37:31+00:00"
+    }
+  ],
+  "word_count": 8871,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:31+00:00",
+  "last_checked_at": "2026-12-13T13:37:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/unsupervised-elicitation"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "a3ddbcd7a7fe5d20c95bffa6962e631a35137b7e7c459014326a1d0f7d2fcff0",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Anthropic",
+    "reason": "The author affiliation line identifies Anthropic as the affiliation of the authors marked with superscript 1.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:04:12+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:31+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we use our method to train an unsupervised reward model and use reinforcement learning to train a Claude 4 Sonnet-based assistant"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:31+00:00",
+  "classification_input_hash": "b749702e0a7ad4464a6a1e6f6f9019c45691d557a5afaf87c32c1ed173e23ac5"
+}

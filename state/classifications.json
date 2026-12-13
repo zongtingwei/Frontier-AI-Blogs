@@ -205915,5 +205915,436 @@
       },
       "reason": "System card for a frontier reasoning model: capability evaluations (cybersecurity, bio/chem, self-improvement), safety training, jailbreak robustness, alignment, monitorability, and audio/video safety. Bio/chem and HealthBench sections assess general-model capabilities and safety thresholds, not a dedicated biomedical research purpose, so life-sciences does not apply. No productivity workflow focus."
     }
+  },
+  "6bf72d44415fa1cbcab3": {
+    "input_hash": "f7a1d2d017a2378cba750612231a7c2c00752dce256de5af307a405dda2deaed",
+    "source_content_hash": "b0381277c90023bbc8599630095c0c9932fc063574ff02f337004e25f8679d93",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:56+00:00",
+    "result": {
+      "article_id": "6bf72d44415fa1cbcab3",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Our algorithm iteratively trains small verifiers to predict solution correctness, “helpful” provers to produce correct solutions that the verifier accepts, and “sneaky” provers to produce incorrect solutions that fool the verifier."
+      },
+      "reason": "Training algorithm for GPT-4-family LLM provers/verifiers to improve legibility and verifier robustness, framed as scalable oversight/alignment; grade-school math is the test domain, not a productivity or biomedical subject."
+    }
+  },
+  "bb6afd739d79b03f4030": {
+    "input_hash": "3e0165940764a22cf410d79d745d096c0e621b344c3bfe9e3b19fe9931115e77",
+    "source_content_hash": "704a580048fa4ea95cd9feeb469938c721bd496630c6a587c895d5c04072e2c0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:56+00:00",
+    "result": {
+      "article_id": "bb6afd739d79b03f4030",
+      "tags": [],
+      "evidence": {},
+      "reason": "Metalearning of differentiable RL loss functions via evolution strategies on MuJoCo continuous control tasks; reinforcement learning and motor control, not language models, productivity, or life sciences."
+    }
+  },
+  "ae7a9ffd8a6b5a80ba72": {
+    "input_hash": "9c1962ec3ebba9e3df6d7181859f8a2d1d84105677be5c607bfdffb538d73214",
+    "source_content_hash": "a6dcaeddf7fc032508419c10807c8c077936ded899602309a06be64a37271832",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:59+00:00",
+    "result": {
+      "article_id": "ae7a9ffd8a6b5a80ba72",
+      "tags": [],
+      "evidence": {},
+      "reason": "Multi-agent competitive RL in physically simulated 3D worlds (sumo, kick-and-defend, running); historical motor-control/game agents fall outside llm, productivity, and life-sciences."
+    }
+  },
+  "b5309351758d68267085": {
+    "input_hash": "d891436eadd3c5f4c0639a92264c745413e58047c2004cc87771bb4b1c9e47a7",
+    "source_content_hash": "71bf20deef1fad36f56fd43fd7c19414641298dbf9b1ec4d885e2f65421c0e78",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:26:27+00:00",
+    "result": {
+      "article_id": "b5309351758d68267085",
+      "tags": [],
+      "evidence": {},
+      "reason": "Re-checked: this is multiagent reinforcement learning research on a persistent MMO-style game environment for training neural RL agents, with emergent niche formation and exploration studies. It involves no language/generative/foundation models, no productivity workflows, and no biomedical subject, so none of the available tags apply."
+    }
+  },
+  "13b9ad20108a9652aa81": {
+    "input_hash": "cf3d4cfd794e4563ad109440403027b15c4aa18751e2277be7a059309bfbb52f",
+    "source_content_hash": "3e5954edcd7584353685ff520eb8f1fc5f34696a0d79ef28ae5b215664ed15de",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:59+00:00",
+    "result": {
+      "article_id": "13b9ad20108a9652aa81",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Fine-tuning GPT-5-Mini on IH-Challenge with online adversarial example generation improves IH robustness by +10.0% on average"
+      },
+      "reason": "Technical AI safety/alignment paper: reinforcement learning training dataset to make frontier LLMs robustly follow the instruction hierarchy, with jailbreak, prompt-injection, and red-teaming evaluations. Bio mentions are only generic safety benchmark categories."
+    }
+  },
+  "5839d54f100aa18b2945": {
+    "input_hash": "dd80ebbc1751c2bd8d85aa44027d608874f466994f15988e98c717ed4602bc0c",
+    "source_content_hash": "4ee9007849103e66d2a984bf13f338d9f7039142127be2fe15281b180032de85",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:54+00:00",
+    "result": {
+      "article_id": "5839d54f100aa18b2945",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Monitoring the chain-of-thought (CoT) of today’s reasoning models has proven effective for detecting misbehavior."
+      },
+      "reason": "OpenAI research report on chain-of-thought monitorability: evaluation suites, metrics, frontier reasoning model comparisons, RL/pretraining scaling effects, and CoT obfuscation detection. This is technical AI safety and evaluation for language models. The Health Queries dataset is used only as an intervention eval to probe monitorability, not as a medical application, so life-sciences does not apply; no productivity workflow focus."
+    }
+  },
+  "47fe625d54fc700b9a5f": {
+    "input_hash": "a5605b8daa1d1969e7a3c0cf7a5ba58c2839dc495401b5743701dbcb210ddca9",
+    "source_content_hash": "3cd1bb90762baaf643e56ed80a254ee9012645eeb0fbb5a0b54dedb2a8acd21e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:56+00:00",
+    "result": {
+      "article_id": "47fe625d54fc700b9a5f",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We conduct experiments on the impact of increasing inference-time compute in reasoning models (specifically OpenAI o1-preview and o1-mini) on their robustness to adversarial attacks."
+      },
+      "reason": "Central subject is adversarial robustness of o1 reasoning LLMs: many-shot jailbreaking, soft-token and prompt-injection attacks, human red-teaming, and new attack methods; technical AI safety. No biomedical or productivity focus."
+    }
+  },
+  "dc0f09fcd81792aca048": {
+    "input_hash": "b38fd401a8587c85033ae2b30740f73e502eab1940848ff7d00d3a0b5a81dc36",
+    "source_content_hash": "ccc01847b73bcbe78129ea9067d97e0edb9b8b817e3cd4df83931f5064095587",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:59+00:00",
+    "result": {
+      "article_id": "dc0f09fcd81792aca048",
+      "tags": [],
+      "evidence": {},
+      "reason": "Deep RL exploration method (parameter space noise) tested on DQN/DDPG/TRPO in Atari and continuous-control robotics; historical non-language agent research, outside all three tags."
+    }
+  },
+  "31a0b10dd75e3ee743fe": {
+    "input_hash": "4d4b76e12e2ea7d4c221280cebae867c5d5683976e2043083b31741225103e13",
+    "source_content_hash": "393ba22787f02ed66151a0418023d3c3215329e6971727a7b2e1bbf706df8a65",
+    "model": "codex",
+    "reading_scope": "overview",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:28:03+00:00",
+    "result": {
+      "article_id": "31a0b10dd75e3ee743fe",
+      "tags": [],
+      "evidence": {},
+      "reason": "DeepType jointly designs ontology types and trains a neural classifier for multilingual entity linking and named entity recognition. This is task-specific NLP. It does not study a generative or foundation model, workplace use, or a biomedical application."
+    }
+  },
+  "e94e489fe1c8b3bd05e7": {
+    "input_hash": "6fd043f6a4f4f20f57b7168622a427d2afd37c55dd8b506dc2c9eb72c365ad0f",
+    "source_content_hash": "ab42d3b7c35001c6f4336a2c4f1339ebb45956d5752a3af59c5daa37f4717142",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:56+00:00",
+    "result": {
+      "article_id": "e94e489fe1c8b3bd05e7",
+      "tags": [],
+      "evidence": {},
+      "reason": "Research on learning concepts via energy-based models over entity trajectories in simulated environments; representation/RL research with a robot transfer experiment, not language-model technology, productivity, or life sciences."
+    }
+  },
+  "f201fd36f89d3f6b7e1e": {
+    "input_hash": "4223fe814e094b5a5019e8b7cc4db83bedfa5798f1539c8b9f51086e7c21a8db",
+    "source_content_hash": "c0d7d7b6073a180837efc6fda33e98081c8097de4ffe0e95531a6a3f57cff144",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:12:06+00:00",
+    "result": {
+      "article_id": "f201fd36f89d3f6b7e1e",
+      "tags": [],
+      "evidence": {},
+      "reason": "The paper develops gradient-based meta-learning for RL agents adapting in nonstationary, competitive environments (locomotion and RoboSumo robotics/multi-agent games). This is historical reinforcement learning with motor control and game agents, not language/foundation models, productivity, or life sciences, so no tags apply."
+    }
+  },
+  "27158186836d17a418f4": {
+    "input_hash": "955c90408e4f6ec525d17438224a680c036e931d9c186c6550eae0f8c54754b5",
+    "source_content_hash": "81d8e0913fef320d753e4f4cccd4786bb0bb04b30f0415dc058660ca1b2d9565",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:59+00:00",
+    "result": {
+      "article_id": "27158186836d17a418f4",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We present SimpleQA, a benchmark that evaluates the ability of language models to answer short, fact-seeking questions."
+      },
+      "reason": "Research paper introducing a factuality benchmark for frontier language models, evaluating GPT and Claude models and measuring calibration ('know what they know'). No productivity or biomedical content."
+    }
+  },
+  "27906a6f2ea9bf1d7927": {
+    "input_hash": "b71271531c3c5c8992ca1c07eaeffe56e6ff710175c1b12df3e5d184f53fea6a",
+    "source_content_hash": "205d33efae5990407be754108e89e13e1e016237aaa076cc4a29b52dbd758bf0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:59+00:00",
+    "result": {
+      "article_id": "27906a6f2ea9bf1d7927",
+      "tags": [],
+      "evidence": {},
+      "reason": "General deep learning study of the double-descent phenomenon on CNNs, ResNets, and Transformers; general ML/statistical learning research, not substantive language-model, productivity, or life-sciences work."
+    }
+  },
+  "3231a0847e3982baa0a7": {
+    "input_hash": "b6f2f587ff041b1bc20a54d2fe84972c869fc968a8bb82bb0f9b04e4ae243de6",
+    "source_content_hash": "c83c6138d4c97a46cd2a8d5ccaba090bfd05ac6635afbbd7db962270de4be8e6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:26:27+00:00",
+    "result": {
+      "article_id": "3231a0847e3982baa0a7",
+      "tags": [],
+      "evidence": {},
+      "reason": "Re-checked: Procgen Benchmark is a suite of 16 procedurally generated game environments for measuring generalization and sample efficiency in deep RL, with model-size scaling and PPO/Rainbow comparisons. This is game-agent RL research, not language-model work per the tag policy, and no productivity or life-sciences subject is present."
+    }
+  },
+  "5c73fa759d96331836bf": {
+    "input_hash": "b968799805f9b1a174dcba50746ad6a7090f4a662ad66eb778813672a0a78c68",
+    "source_content_hash": "7aa81fbe91c41b99dc567ff286611ad268f4c0b6b09173db8788643703bad821",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:59+00:00",
+    "result": {
+      "article_id": "5c73fa759d96331836bf",
+      "tags": [],
+      "evidence": {},
+      "reason": "Original PPO paper on reinforcement learning, evaluated on simulated robotic locomotion (MuJoCo) and Atari games; per topic policy, historical non-language game/motor-control agents do not qualify for llm."
+    }
+  },
+  "cb17270212838c0f4634": {
+    "input_hash": "2235707c2dcb7f097061f5a6a1c1e6cf6e3e9b2389c54970eb2deccd9ae09855",
+    "source_content_hash": "2d9ac7d5d3c200d0cbec622ce5fe1868c62814ca57e10564a7d16d1fe1f91b33",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:53+00:00",
+    "result": {
+      "article_id": "cb17270212838c0f4634",
+      "tags": [],
+      "evidence": {},
+      "reason": "Software toolkit and benchmark environments for reinforcement learning research (Atari, robotics, board games); no language models, workplace productivity workflows, or biomedical content."
+    }
+  },
+  "22337b5b17bd87da3a5c": {
+    "input_hash": "75a91b7ac79c017705718d71e3a5986b57158f3631fc8ee16c6b63626d04b748",
+    "source_content_hash": "6d81fb2a3021b6611494de6405797c785084391a9db2493fbb176e53c9dad60d",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:26:27+00:00",
+    "result": {
+      "article_id": "22337b5b17bd87da3a5c",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "simulate a model deployment: starting from de-identified conversations from a previous model deployment, we hold fixed the initial conversation prefix and regenerate the next response using a candidate model"
+      },
+      "reason": "Confirmed llm: a technical pre-deployment safety-evaluation method for GPT-5-series language models, forecasting misbehavior prevalence, auditing novel misalignment (calculator hacking), measuring evaluation awareness, and simulating tool use in agentic coding. No productivity or biomedical subject is substantive here; mental-health categories appear only as tracked labels within the safety taxonomy."
+    }
+  },
+  "7079b45c75c54f236e86": {
+    "input_hash": "f743679dfd207e75956fc214d929a539db5d9c5ea57d0d5bd5b436d0832a90e4",
+    "source_content_hash": "7e5ef088ccb4c8f69e2d88f45e52a4b4cc488cb88c29e9e81466011c1cf9a7e2",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:27:47+00:00",
+    "result": {
+      "article_id": "7079b45c75c54f236e86",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Here we introduce an evolutionary framework in which large language models (LLMs)"
+      },
+      "reason": "The paper substantively develops an evaluator-guided LLM agent framework for discovering quantum circuits, including architecture ideation, program revision, feedback, search, and independent verification. Quantum chemistry and physics are application benchmarks rather than biomedical research, and the paper is a research study rather than a general productivity workflow."
+    }
+  },
+  "a18225645a6bebf1137d": {
+    "input_hash": "eb7023ea12f1dd8dc9c281ed1d3ccaef16b069a30deca11f564bfd1323f0f725",
+    "source_content_hash": "90c8bbacaf366c068a840abe09edc5899a35343aaab7a891816f4d756a429ac9",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:53+00:00",
+    "result": {
+      "article_id": "a18225645a6bebf1137d",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We measure the behaviors of five models (Claude Opus 4.8, GPT-5.5, Gemini 3.1 Pro, Grok 4.3, and Kimi K3) across seven multi-agent environments"
+      },
+      "reason": "Empirical technical AI-safety evaluation of LLM agents' welfare regard across multi-agent settings, measuring model behavior, biases, refusals, and safety implications; not about productivity workflows or biomedical topics."
+    }
+  },
+  "31151df084214d888270": {
+    "input_hash": "55fb5b17ddaa9a23a0521f0df1f3ec925b116156190925af170963a261bcce16",
+    "source_content_hash": "46b150db1c996c7f50792e92887c526cef86de9ddcf9532870681fd43025d007",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:13:47+00:00",
+    "result": {
+      "article_id": "31151df084214d888270",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We introduce abstractive red-teaming, in which we search for categories of user queries that cause language models to misbehave relative to some character specification."
+      },
+      "reason": "The report develops and evaluates two algorithms for discovering query categories that elicit language-model character violations, with detailed reward-model training, reinforcement learning, and pre-deployment safety auditing. It does not substantively address workplace productivity or life-sciences research and applications."
+    }
+  },
+  "ada76ea4493e0ff7d7ab": {
+    "input_hash": "a06a5d192152d13157d14df1da1cf4043c0db2daf4ef887abd67f0766e9d991a",
+    "source_content_hash": "b10ac4773976843c2950fc8c9d72567da898d8b7a846de86efc05e99bb47737b",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:13:53+00:00",
+    "result": {
+      "article_id": "ada76ea4493e0ff7d7ab",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Steering LLMs on tasks beyond human capabilities."
+      },
+      "reason": "The paper substantively studies language-model training and alignment through unsupervised elicitation, easy-to-hard generalization, prompting, truth probes, activation analysis, and robustness evaluations. Its math, political, toxicity, and malicious-command datasets serve the technical safety study; neither workplace productivity nor life sciences is a substantive subject."
+    }
+  },
+  "86df5226d1299a9c877e": {
+    "input_hash": "aee93aeb6ab8f2114e1d1ff1f46dbe3de9484b59bee1d7b05b0356a371438dd2",
+    "source_content_hash": "f951f100b6efa25aa6ebb61d98d57d00d2725e29292e2cb07b205cb5452313f6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:55+00:00",
+    "result": {
+      "article_id": "86df5226d1299a9c877e",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "It assesses the level of catastrophic risk originating from misaligned actions by Claude Opus 4."
+      },
+      "reason": "Sabotage risk assessment of Claude Opus 4 covering capability evaluations (SHADE-Arena, sandbagging, subversion), alignment audits, reasoning faithfulness, monitoring safeguards, and catastrophic-risk pathway analysis. Central subject is technical AI safety/evaluation of a frontier language model. Biosecurity filters are mentioned only in passing and do not constitute life-sciences content; monitoring of Claude Code use is a safeguard discussion, not a productivity workflow focus."
+    }
+  },
+  "0ad1bbb2343274a24704": {
+    "input_hash": "494bc1c860de773c49a01ed0f06698a9a13fc918d17df62a034ee8e06842a161",
+    "source_content_hash": "3913e39849104ff73151fa446ecffcd57e196354ba5dbbba656b1fe1ea95e0be",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:53+00:00",
+    "result": {
+      "article_id": "0ad1bbb2343274a24704",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We construct evaluation tasks where extending the reasoning length of Large Reasoning Models (LRMs) deteriorates performance, exhibiting an inverse scaling relationship between test-time compute and accuracy."
+      },
+      "reason": "A research paper evaluating large reasoning models: extended reasoning degrades accuracy and amplifies alignment-relevant behaviors across Claude, OpenAI o-series, and open-weight models. The full text is model capability and safety evaluation throughout; no productivity workflows or life-sciences subject appears."
+    }
+  },
+  "f2bca6f32d31489ba6a1": {
+    "input_hash": "b749702e0a7ad4464a6a1e6f6f9019c45691d557a5afaf87c32c1ed173e23ac5",
+    "source_content_hash": "33fe49ee960361a2f208531852a746b0e4dcf682c61c908bec69445c67ef3656",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:12:02+00:00",
+    "result": {
+      "article_id": "f2bca6f32d31489ba6a1",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we use our method to train an unsupervised reward model and use reinforcement learning to train a Claude 4 Sonnet-based assistant"
+      },
+      "reason": "Research on unsupervised elicitation (ICM) for fine-tuning and aligning language models, with benchmark evaluations (GSM8K, TruthfulQA, Alpaca) and frontier reward model training. No productivity workflow or biomedical subject."
+    }
+  },
+  "c34e3d069dde0bf6be54": {
+    "input_hash": "817466914ce5ccd724ee94ed88849d263a5a32da8de21dc12932516b13ef076e",
+    "source_content_hash": "560bb9e1071cc41089e91c7c0eb451da59c441d29f8571fe106a2bb7346d8b3d",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-13T13:11:55+00:00",
+    "result": {
+      "article_id": "c34e3d069dde0bf6be54",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "In this work we report preliminary attempts to engineer monosemanticity in toy models."
+      },
+      "reason": "Mechanistic interpretability study of monosemantic vs polysemantic neurons in toy neural networks, motivated by feature superposition in language models, including training interventions (negative bias, weight decay) and mechanistic analysis. Purely technical AI/interpretability content; no productivity or life-sciences subjects."
+    }
   }
 }

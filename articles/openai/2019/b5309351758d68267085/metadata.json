@@ -1,0 +1,65 @@
+{
+  "id": "b5309351758d68267085",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Neural MMO: A Massively Multiagent Game Environment for Training and Evaluating Intelligent Agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1903.00784",
+  "canonical_url": "https://arxiv.org/pdf/1903.00784",
+  "final_url": "https://arxiv.org/pdf/1903.00784",
+  "aliases": [
+    "https://arxiv.org/pdf/1903.00784"
+  ],
+  "published_at": "2019-03-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2019/b5309351758d68267085",
+  "content_hash": "71bf20deef1fad36f56fd43fd7c19414641298dbf9b1ec4d885e2f65421c0e78",
+  "file_hash": "9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5",
+  "file_path": "files/9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5",
+      "content_hash": "71bf20deef1fad36f56fd43fd7c19414641298dbf9b1ec4d885e2f65421c0e78",
+      "path": "files/9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 6598,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/neural-mmo"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "9ac93133b58f3d21b3644fff75894bd2692b4318a973df79b488b1dff556bcb5",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "method": "source_affiliation_review",
+    "evidence": "This research was undertaken in fulfillment of an intern-\nspecies have smaller effective batch size: larger populations     ship at OpenAI.",
+    "reason": "The article presents a multiagent environment and training experiments. The acknowledgements explicitly identify the work as conducted during an OpenAI internship.",
+    "checked_at": "2026-12-13T13:14:01+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "d891436eadd3c5f4c0639a92264c745413e58047c2004cc87771bb4b1c9e47a7"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "7079b45c75c54f236e86",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Discovering state-of-the-art quantum circuits with large language models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2610.22367",
+  "canonical_url": "https://arxiv.org/pdf/2610.22367",
+  "final_url": "https://arxiv.org/pdf/2610.22367",
+  "aliases": [
+    "https://arxiv.org/pdf/2610.22367"
+  ],
+  "published_at": "2026-10-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/7079b45c75c54f236e86",
+  "content_hash": "7e5ef088ccb4c8f69e2d88f45e52a4b4cc488cb88c29e9e81466011c1cf9a7e2",
+  "file_hash": "3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9",
+  "file_path": "files/3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9.pdf",
+  "pages": 46,
+  "extraction_quality": {
+    "pages": 46,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9",
+      "content_hash": "7e5ef088ccb4c8f69e2d88f45e52a4b4cc488cb88c29e9e81466011c1cf9a7e2",
+      "path": "files/3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 33273,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/designing-efficient-quantum-circuits"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "3607f457c3349db74e10b131abadef23a4a2dea0fefa0cf6ac6d0ed9f37fdfd9",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "method": "source_affiliation_review",
+    "evidence": "Anthropic STEM Fellows Program\n                                                                                                    4\n                                                                                                      Anthropic",
+    "reason": "Harvard and Anthropic collaborators report an LLM-based circuit search and independent evaluation. Affiliation 4 is Anthropic.",
+    "checked_at": "2026-12-13T13:14:01+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Here we introduce an evolutionary framework in which large language models (LLMs)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "f743679dfd207e75956fc214d929a539db5d9c5ea57d0d5bd5b436d0832a90e4"
+}

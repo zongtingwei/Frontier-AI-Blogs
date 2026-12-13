@@ -1,0 +1,69 @@
+{
+  "id": "13b9ad20108a9652aa81",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2603.10521",
+  "canonical_url": "https://arxiv.org/pdf/2603.10521",
+  "final_url": "https://arxiv.org/pdf/2603.10521",
+  "aliases": [
+    "https://arxiv.org/pdf/2603.10521"
+  ],
+  "published_at": "2026-03-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/13b9ad20108a9652aa81",
+  "content_hash": "3e5954edcd7584353685ff520eb8f1fc5f34696a0d79ef28ae5b215664ed15de",
+  "file_hash": "ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a",
+  "file_path": "files/ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a",
+      "content_hash": "3e5954edcd7584353685ff520eb8f1fc5f34696a0d79ef28ae5b215664ed15de",
+      "path": "files/ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 9666,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/instruction-hierarchy-challenge"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "ab0c010dd842ba0ae15919f23291a7fd76609629fdc4597ffe6321f21d64a57a",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "Miles Wang             Yaodong Yu               Alex Beutel             Kai Xiao\n\n                                                                                            OpenAI",
+    "reason": "Author affiliation line explicitly lists OpenAI as the institution for all listed authors.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:01+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Fine-tuning GPT-5-Mini on IH-Challenge with online adversarial example generation improves IH robustness by +10.0% on average"
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "cf3d4cfd794e4563ad109440403027b15c4aa18751e2277be7a059309bfbb52f"
+}

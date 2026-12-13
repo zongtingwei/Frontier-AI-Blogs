@@ -1,0 +1,69 @@
+{
+  "id": "ada76ea4493e0ff7d7ab",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Three Concrete Challenges and Two Hopes for the Safety of Unsupervised Elicitation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2602.20400",
+  "canonical_url": "https://arxiv.org/pdf/2602.20400",
+  "final_url": "https://arxiv.org/pdf/2602.20400",
+  "aliases": [
+    "https://arxiv.org/pdf/2602.20400"
+  ],
+  "published_at": "2026-02-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/ada76ea4493e0ff7d7ab",
+  "content_hash": "b10ac4773976843c2950fc8c9d72567da898d8b7a846de86efc05e99bb47737b",
+  "file_hash": "f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821",
+  "file_path": "files/f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821",
+      "content_hash": "b10ac4773976843c2950fc8c9d72567da898d8b7a846de86efc05e99bb47737b",
+      "path": "files/f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821.pdf",
+      "archived_at": "2026-12-13T13:37:31+00:00"
+    }
+  ],
+  "word_count": 10727,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:31+00:00",
+  "last_checked_at": "2026-12-13T13:37:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/challenges-hopes"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "f50bf837c9ff7189a7005ca32e5e4e7a8ebd92d305c0f70b688ecd77933e9821",
+    "publisher": "anthropic",
+    "authors": [
+      "anthropic"
+    ],
+    "evidence": "Anthropic Fellows Program",
+    "reason": "The author affiliation line explicitly identifies the Anthropic Fellows Program, and another listed affiliation is Anthropic.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:52+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:31+00:00",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Steering LLMs on tasks beyond human capabilities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:31+00:00",
+  "classification_input_hash": "a06a5d192152d13157d14df1da1cf4043c0db2daf4ef887abd67f0766e9d991a"
+}

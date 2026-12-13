@@ -1,0 +1,17 @@
+# Trading Inference-Time Compute for Adversarial Robustness
+
+[OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/ee267e89f796dc5092b4dfb88ec5f2e7a73a4e85667f896a520a4300ab9b4a5c.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+
+Report date:  2025-01-31
+
+This report experimentally examines how increasing inference-time compute affects the adversarial robustness of OpenAI's o1-preview and o1-mini reasoning models, with no adversarial training and no hints to the models about attack nature—only higher reasoning effort. Tasks included math (two-digit addition, multiplication, MATH, with attack goals of making the model output 42, the correct answer plus 1, or times 7), StrongREJECT and Misuse Prompts jailbreaks, internal rule-following (RF), the AdvSimpleQA web prompt-injection task adapted from SimpleQA, and adversarial image classification such as ImageNet-A and Attack-Bard. Attacks included many-shot jailbreaking, adaptive language model programming (LMP) attacks, soft-token white-box attacks, human red-teaming, and adversarial multimodal inputs. Key findings: on well-defined "unambiguous" tasks, attack success rates trend toward zero as inference compute grows—for example, many-shot attack success on math tasks drops near zero, AdvSimpleQA prompt injection succeeds at zero rate in most settings, and StrongREJECT's goodness@0.1 improves nearly monotonically; red-team testing by 40 people showed the lowest compute tier needed an average of 11 attempts to succeed versus 22.6 at the highest tier. The report also introduces new attacks on reasoning models: a "Think Less" attack that induces less reasoning (effective on o1-mini but less so on o1-preview) and "nerd sniping" that traps models in inefficient thinking loops—samples in the top 5% of actual compute used showed higher attack success rates. On ambiguous tasks like Misuse Prompts, attackers exploited policy wording gaps and success did not decline with more compute, which the authors attribute to misalignment between the StrongREJECT grader and the defender's policies.
+
+## Practical use
+
+Useful for understanding the empirical role and limits of inference-time compute in LLM security: which tasks (unambiguous rules, math, prompt injection, adversarial images) benefit from more reasoning compute and which (ambiguous misuse prompts) do not. The proposed Think Less and nerd sniping attacks and observable monitoring ideas (e.g., flagging unusually little reasoning compute) inform reasoning-model defenses, and the soft-token attack pipeline and red-team design (blind testing, randomization, rotation) are reusable in security evaluation.
+
+## Evidence and limitations
+
+Conclusions rest on only two models (o1-preview and o1-mini) and a limited compute range; the authors call the work preliminary and not a foolproof solution. Unambiguous tasks were largely artificial while real ambiguous tasks gave mixed results; soft tokens are an unrealistic attack model (API users cannot control embeddings), and fully unconstrained soft tokens can push success rates near 1; the report does not cover the first three conditions of model context parsing, safety spec definition, and application spec; attack success rates are sampling estimates with some low-compute tiers undersampled (gray areas in figures); "nerd sniping" is only a preliminary observation and hypothesis.
+
+[Source](https://arxiv.org/pdf/2501.18841)

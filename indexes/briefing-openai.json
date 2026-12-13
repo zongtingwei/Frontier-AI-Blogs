@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:57:37+00:00",
+  "generated_at": "2026-12-13T13:42:55+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-12-13T12:28:15+00:00",
@@ -1794,6 +1794,32 @@
       "summary_en_path": "articles/openai/2026/99915871e55a72cb438f/README.en.md"
     },
     {
+      "id": "22337b5b17bd87da3a5c",
+      "source": "model-reports",
+      "title": "Predicting LLM Safety Before Release by Simulating Deployment",
+      "description": null,
+      "published_at": "2026-07-08",
+      "first_seen_at": "2026-12-13T10:12:39+00:00",
+      "content_updated_at": "2026-12-13T13:37:30+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2607.07184",
+      "content_hash": "6d81fb2a3021b6611494de6405797c785084391a9db2493fbb176e53c9dad60d",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/22337b5b17bd87da3a5c",
+      "word_count": 11598,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/ad680e0efa667902a029836ee0bc67b2d5a82e45482d96e905220dd15670cf13.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/deployment-simulation"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/22337b5b17bd87da3a5c/README.md",
+      "summary_en_path": "articles/openai/2026/22337b5b17bd87da3a5c/README.en.md"
+    },
+    {
       "id": "fbde5a42df75bab83f07",
       "source": "model-reports",
       "title": "GeneBench-Pro Case Study: Wright–Fisher Selection under Ancient-DNA Error",
@@ -2170,33 +2196,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/9e8fa1a69e9ead62f7d3/README.md",
       "summary_en_path": "articles/openai/2026/9e8fa1a69e9ead62f7d3/README.en.md"
-    },
-    {
-      "id": "eb0251aebc8901effed6",
-      "source": "model-reports",
-      "title": "GPT-5.5 System Card",
-      "description": null,
-      "published_at": "2026-04-23",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:52:44+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-5-5/gpt-5-5.pdf",
-      "content_hash": "4dbbed936a36f8d3b91f7474e7a664f7c5fd612c7b35ff557f2d2ef4f2227296",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/eb0251aebc8901effed6",
-      "word_count": 14724,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/eb0251aebc8901effed6/README.md",
-      "summary_en_path": "articles/openai/2026/eb0251aebc8901effed6/README.en.md"
     }
   ]
 }

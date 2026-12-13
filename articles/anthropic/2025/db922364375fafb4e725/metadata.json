@@ -18,8 +18,8 @@
   "date_source": "official_report",
   "path": "articles/anthropic/2025/db922364375fafb4e725",
   "content_hash": "7fa981b2de56d6cdb22787f883be0990778a3ac0e365591a83fde74d5a85ffc9",
-  "file_hash": "fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5",
-  "file_path": "files/fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5.pdf",
+  "file_hash": "08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff",
+  "file_path": "files/08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff.pdf",
   "pages": 34,
   "extraction_quality": {
     "pages": 34,
@@ -31,6 +31,12 @@
       "content_hash": "7fa981b2de56d6cdb22787f883be0990778a3ac0e365591a83fde74d5a85ffc9",
       "path": "files/fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5.pdf",
       "archived_at": "2026-11-13T15:01:09+00:00"
+    },
+    {
+      "file_hash": "08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff",
+      "content_hash": "7fa981b2de56d6cdb22787f883be0990778a3ac0e365591a83fde74d5a85ffc9",
+      "path": "files/08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff.pdf",
+      "archived_at": "2026-12-13T13:37:37+00:00"
     }
   ],
   "word_count": 16165,
@@ -38,7 +44,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:01:09+00:00",
-  "last_checked_at": "2026-12-06T04:04:16+00:00",
+  "last_checked_at": "2026-12-13T13:37:37+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2025/subliminal-learning",
@@ -49,7 +55,7 @@
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-13T15:01:09+00:00",
+  "file_updated_at": "2026-12-13T13:37:37+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "Models can transmit behavioral traits\nthrough generated data that is unrelated to those traits, a phenomenon we call subliminal learning."
@@ -57,14 +63,14 @@
   "classification_input_hash": "32b9d34c344a30d6bc9481ecc169a6ed48f33b016c34afe1df1f4f8ed68274a5",
   "ownership": {
     "version": 1,
-    "file_hash": "fd75379cef4e9dfcf3478779e07ae3214e1d2ee1a726eae807b9dc428006caa5",
+    "file_hash": "08ba00a84492fb29b4cefc92c925b6b96b1b7593ffb053ed08576ba830483eff",
     "publisher": "anthropic",
     "authors": [
       "anthropic"
     ],
     "evidence": "Anthropic Fellows Program, 2 Truthful AI, 3 Warsaw University of Technology, 4 Alignment Re-\n                                         search Center, 5 Anthropic, 6 UC Berkeley",
-    "reason": "The numbered affiliations assign authors to the Anthropic Fellows Program and Anthropic.",
+    "reason": "The author affiliations explicitly include both the Anthropic Fellows Program and Anthropic.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-04T12:50:47+00:00"
+    "checked_at": "2026-12-13T13:37:37+00:00"
   }
 }

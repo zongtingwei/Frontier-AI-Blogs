@@ -19,8 +19,8 @@
   "date_source": "official_report",
   "path": "articles/openai/2025/045ef5cf3e7868a858c3",
   "content_hash": "f78cb78caac8214d157c6c9045d81426c1fddca734ed19207f65dfca31478388",
-  "file_hash": "5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8",
-  "file_path": "files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf",
+  "file_hash": "47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce",
+  "file_path": "files/47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce.pdf",
   "pages": 39,
   "extraction_quality": {
     "pages": 39,
@@ -32,6 +32,12 @@
       "content_hash": "f78cb78caac8214d157c6c9045d81426c1fddca734ed19207f65dfca31478388",
       "path": "files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf",
       "archived_at": "2026-11-13T15:18:24+00:00"
+    },
+    {
+      "file_hash": "47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce",
+      "content_hash": "f78cb78caac8214d157c6c9045d81426c1fddca734ed19207f65dfca31478388",
+      "path": "files/47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce.pdf",
+      "archived_at": "2026-12-13T13:37:38+00:00"
     }
   ],
   "word_count": 15550,
@@ -39,7 +45,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T15:05:15+00:00",
   "first_archived_at": "2026-11-13T15:18:24+00:00",
-  "last_checked_at": "2026-12-06T04:04:28+00:00",
+  "last_checked_at": "2026-12-13T13:37:38+00:00",
   "resources": [],
   "discovered_via": [
     "https://openai.com/index/swe-lancer"
@@ -50,7 +56,7 @@
     "productivity"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-13T15:18:24+00:00",
+  "file_updated_at": "2026-12-13T13:37:38+00:00",
   "tag_evidence": {
     "llm": "As language models grow more capable, it is increasingly important to publish challenging, un-hackable software engineering\nbenchmarks.",
     "productivity": "Attempting tasks with o1 before passing failed tasks to freelancers could reduce costs by 1/3 on Diamond IC SWE tasks."
@@ -58,14 +64,14 @@
   "classification_input_hash": "2260e8f99ecefc02b3cde34fefc07f33fafc7b81d50ee459741f12567941eb8e",
   "ownership": {
     "version": 1,
-    "file_hash": "5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8",
+    "file_hash": "47ea7e0e7a35326d1036a549767352a54cd9c784983c63d1a98f913614d336ce",
     "publisher": "openai",
     "authors": [
       "openai"
     ],
-    "evidence": "Equal contribution 1 OpenAI. Correspondence to: Samuel",
-    "reason": "All listed authors have affiliation marker 1, which the footnote identifies as OpenAI.",
+    "evidence": "Equal contribution 1 OpenAI.",
+    "reason": "The author footnote explicitly identifies OpenAI as the authors' affiliation.",
     "method": "author_affiliation_review",
-    "checked_at": "2026-12-04T12:50:54+00:00"
+    "checked_at": "2026-12-13T13:37:38+00:00"
   }
 }

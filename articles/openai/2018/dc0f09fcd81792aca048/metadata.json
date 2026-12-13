@@ -1,0 +1,65 @@
+{
+  "id": "dc0f09fcd81792aca048",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Parameter Space Noise for Exploration",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1706.01905",
+  "canonical_url": "https://arxiv.org/pdf/1706.01905",
+  "final_url": "https://arxiv.org/pdf/1706.01905",
+  "aliases": [
+    "https://arxiv.org/pdf/1706.01905"
+  ],
+  "published_at": "2018-01-31",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2018/dc0f09fcd81792aca048",
+  "content_hash": "ccc01847b73bcbe78129ea9067d97e0edb9b8b817e3cd4df83931f5064095587",
+  "file_hash": "60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1",
+  "file_path": "files/60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1",
+      "content_hash": "ccc01847b73bcbe78129ea9067d97e0edb9b8b817e3cd4df83931f5064095587",
+      "path": "files/60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1.pdf",
+      "archived_at": "2026-12-13T13:37:30+00:00"
+    }
+  ],
+  "word_count": 9795,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-12-13T10:12:39+00:00",
+  "first_archived_at": "2026-12-13T13:37:30+00:00",
+  "last_checked_at": "2026-12-13T13:37:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/better-exploration-with-parameter-noise"
+  ],
+  "ownership": {
+    "version": 1,
+    "file_hash": "60eed24d7b4ec88b86f99b3dee4dfae7f0b731354d3b0cf9c6d07e939c1df8d1",
+    "publisher": "openai",
+    "authors": [
+      "openai"
+    ],
+    "evidence": "OpenAI",
+    "reason": "OpenAI is explicitly listed as the affiliation of the dagger-marked authors. The other affiliations, KIT and UC Berkeley, are academic institutions.",
+    "method": "author_affiliation_review",
+    "checked_at": "2026-12-13T13:03:26+00:00"
+  },
+  "content_updated_at": "2026-12-13T13:37:30+00:00",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-12-13T13:37:30+00:00",
+  "classification_input_hash": "b38fd401a8587c85033ae2b30740f73e502eab1940848ff7d00d3a0b5a81dc36"
+}
