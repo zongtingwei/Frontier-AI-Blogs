@@ -429,10 +429,49 @@ def report_publisher(entry, fetched, existing=None):
     raise ValueError('Report publisher requires current ownership evidence')
 
 
+def preserve_older_arxiv(entry, fetched, decision, records, root):
+    """Keep a cited earlier PDF without downgrading the current unversioned record."""
+    link = re.fullmatch(r'(https://arxiv\.org/pdf/(\d{4}\.\d{4,5}))v(\d+)', fetched['final_url'])
+    if not link or fetched['format'] != 'pdf':
+        return False
+    base, number, version = link.groups()
+    existing = next((r for r in records.values() if r.get('kind') == 'model_report'
+                     and r.get('canonical_url') == base), None)
+    if not existing or existing['publisher'] != entry['ownership']['publisher']:
+        return False
+    folder = root / existing['path']
+    cache = root / '.cache/model-reports' / entry['id']
+    stamp = re.compile(r'arXiv:' + re.escape(number) + r'v(\d+)\b')
+    current = stamp.search((folder / 'original.md').read_text().split('## Page 2', 1)[0])
+    text = (cache / 'body.md').read_text()
+    older = stamp.search(text.split('## Page 2', 1)[0])
+    if not current or not older or older[1] != version or int(current[1]) <= int(version):
+        return False
+    from archive.classification import quote_present
+    data = (cache / 'original.pdf').read_bytes()
+    digest = fetched['file_hash']
+    if (sha(data) != digest or sha(text) != fetched['content_hash'] or
+            not quote_present(entry['ownership']['evidence'], text)):
+        raise ValueError('Unverified arXiv edition: ' + entry['id'])
+    if not any(v['file_hash'] == digest for v in existing['revisions']):
+        path = 'files/' + digest + ('.large.pdf' if len(data) > 95 * 1024 * 1024 else '.pdf')
+        (folder / path).write_bytes(data)
+        existing['revisions'].append(dict(file_hash=digest, content_hash=fetched['content_hash'],
+            path=path, archived_at=now(), source_url=fetched['final_url'], ownership=entry['ownership'],
+            published_at=fetched.get('published_at') or decision.get('published_at')))
+    existing['aliases'] = sorted(set(existing.get('aliases', []) + [entry['url'], fetched['final_url']]))
+    existing['discovered_via'] = sorted(set(existing.get('discovered_via', []) + entry['discovered_via']))
+    entry.update(record_id=existing['id'], status='archived', publisher=existing['publisher'])
+    write_json(folder / 'metadata.json', existing)
+    return True
+
+
 def persist(entry, fetched, decision, records, root=ROOT):
     from archive.report_ownership import resolve
     entry['ownership'] = resolve(dict(id=entry['id'], file_hash=fetched['file_hash'],
                                      url=fetched['final_url'], ownership=entry.get('ownership')), {}, root)
+    if preserve_older_arxiv(entry, fetched, decision, records, root):
+        return 'unchanged'
     # Deduplicate identical files and redirects, while retaining every source URL.
     existing = next((r for r in records.values() if r.get('kind')=='model_report' and
                     (r.get('file_hash')==fetched['file_hash'] or fetched['final_url'] in r.get('aliases',[]) or
