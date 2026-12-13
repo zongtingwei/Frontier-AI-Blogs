@@ -2,15 +2,15 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**661 blog posts** · English summaries and archived originals
+**684 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 409 |
-| [2025](#2025) | 141 |
-| [2024](#2024) | 46 |
+| [2026](#2026) | 412 |
+| [2025](#2025) | 160 |
+| [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
 | [2022](#2022) | 6 |
 | [2021](#2021) | 5 |
@@ -21,7 +21,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 409 blog posts</summary>
+<summary>View 412 blog posts</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 18 blog posts</summary>
@@ -482,7 +482,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-04 (1–25 / 37)</strong> · 25 blog posts</summary>
+<summary><strong>2026-04 (1–25 / 38)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -503,6 +503,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;04&#8209;10 | [ChatGPT for customer success teams](../../../articles/openai/2026/f6f80e4d7509555eb8b6/README.en.md) | [↗](https://openai.com/academy/customer-success) | [Chinese](../../../articles/openai/2026/f6f80e4d7509555eb8b6/README.md) |
 | 2026&#8209;04&#8209;10 | [Using Skills](../../../articles/openai/2026/f56c542f57bec4122afe/README.en.md) | [↗](https://openai.com/academy/skills) | [Chinese](../../../articles/openai/2026/f56c542f57bec4122afe/README.md) |
 | 2026&#8209;04&#8209;10 | [How Operations Teams Can Use ChatGPT](../../../articles/openai/2026/f27e81386276dea887e6/README.en.md) | [↗](https://openai.com/academy/operations) | [Chinese](../../../articles/openai/2026/f27e81386276dea887e6/README.md) |
+| 2026&#8209;04&#8209;10 | [Prompting: A Guide to Writing Prompts for ChatGPT and Codex](../../../articles/openai/2026/f01dd809dd4b1b5f3e70/README.en.md) | [↗](https://learn.chatgpt.com/docs/prompting) | [Chinese](../../../articles/openai/2026/f01dd809dd4b1b5f3e70/README.md) |
 | 2026&#8209;04&#8209;10 | [Personalizing ChatGPT](../../../articles/openai/2026/978a353b1d065a4cdc31/README.en.md) | [↗](https://openai.com/academy/personalization) | [Chinese](../../../articles/openai/2026/978a353b1d065a4cdc31/README.md) |
 | 2026&#8209;04&#8209;10 | [Research with ChatGPT](../../../articles/openai/2026/884aaaa8e6ec21985243/README.en.md) | [↗](https://openai.com/academy/search-and-deep-research) | [Chinese](../../../articles/openai/2026/884aaaa8e6ec21985243/README.md) |
 | 2026&#8209;04&#8209;10 | [Responsible and safe use of AI](../../../articles/openai/2026/75b9ed387c100e634788/README.en.md) | [↗](https://openai.com/academy/responsible-and-safe-use) | [Chinese](../../../articles/openai/2026/75b9ed387c100e634788/README.md) |
@@ -510,15 +511,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;04&#8209;10 | [Practical ChatGPT Workflows for Finance Teams](../../../articles/openai/2026/6f26f347e1a5123a0646/README.en.md) | [↗](https://openai.com/academy/finance) | [Chinese](../../../articles/openai/2026/6f26f347e1a5123a0646/README.md) |
 | 2026&#8209;04&#8209;10 | [AI resources for healthcare workflows](../../../articles/openai/2026/66439e0ac0aedcb0a787/README.en.md) | [↗](https://openai.com/academy/healthcare) | [Chinese](../../../articles/openai/2026/66439e0ac0aedcb0a787/README.md) |
 | 2026&#8209;04&#8209;10 | [Analyzing data with ChatGPT](../../../articles/openai/2026/6628cd67b75bc6b70ebd/README.en.md) | [↗](https://openai.com/academy/data-analysis) | [Chinese](../../../articles/openai/2026/6628cd67b75bc6b70ebd/README.md) |
-| 2026&#8209;04&#8209;10 | [ChatGPT for research](../../../articles/openai/2026/62379661ee74ac358b96/README.en.md) | [↗](https://openai.com/academy/research) | [Chinese](../../../articles/openai/2026/62379661ee74ac358b96/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-04 (26–37 / 37)</strong> · 12 blog posts</summary>
+<summary><strong>2026-04 (26–38 / 38)</strong> · 13 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;04&#8209;10 | [ChatGPT for research](../../../articles/openai/2026/62379661ee74ac358b96/README.en.md) | [↗](https://openai.com/academy/research) | [Chinese](../../../articles/openai/2026/62379661ee74ac358b96/README.md) |
 | 2026&#8209;04&#8209;10 | [Using projects in ChatGPT](../../../articles/openai/2026/6148aa28b40edbcce6af/README.en.md) | [↗](https://openai.com/academy/projects) | [Chinese](../../../articles/openai/2026/6148aa28b40edbcce6af/README.md) |
 | 2026&#8209;04&#8209;10 | [Financial services](../../../articles/openai/2026/4f322e0f26962a2f6360/README.en.md) | [↗](https://openai.com/academy/financial-services) | [Chinese](../../../articles/openai/2026/4f322e0f26962a2f6360/README.md) |
 | 2026&#8209;04&#8209;10 | [Creating images with ChatGPT](../../../articles/openai/2026/4c04529d4e0b4d640b1f/README.en.md) | [↗](https://openai.com/academy/image-generation) | [Chinese](../../../articles/openai/2026/4c04529d4e0b4d640b1f/README.md) |
@@ -563,7 +564,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-02</strong> · 16 blog posts</summary>
+<summary><strong>2026-02</strong> · 17 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -581,13 +582,14 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;02&#8209;05 | [Introducing OpenAI Frontier: a platform to build, deploy, and manage enterprise agents](../../../articles/openai/2026/1ae41af387a9ae9436bf/README.en.md) | [↗](https://openai.com/index/introducing-openai-frontier) | [Chinese](../../../articles/openai/2026/1ae41af387a9ae9436bf/README.md) |
 | 2026&#8209;02&#8209;04 | [Unlocking the Codex harness: how we built the App Server](../../../articles/openai/2026/e205ffac9d9f156d0028/README.en.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) | [Chinese](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) |
 | 2026&#8209;02&#8209;04 | [Small businesses are getting more done with ChatGPT](../../../articles/openai/2026/a1c1e3e53ef5a1418eca/README.en.md) | [↗](https://openai.com/index/small-business-stories) | [Chinese](../../../articles/openai/2026/a1c1e3e53ef5a1418eca/README.md) |
+| 2026&#8209;02&#8209;04 | [15 Lessons Learned Building ChatGPT Apps](../../../articles/openai/2026/82fac8160534e1469a8a/README.en.md) | [↗](https://developers.openai.com/blog/15-lessons-building-chatgpt-apps) | [Chinese](../../../articles/openai/2026/82fac8160534e1469a8a/README.md) |
 | 2026&#8209;02&#8209;02 | [Snowflake and OpenAI partner to bring frontier intelligence to enterprise data](../../../articles/openai/2026/f4bbf1c3572c46ac2aa8/README.en.md) | [↗](https://openai.com/index/snowflake-partnership) | [Chinese](../../../articles/openai/2026/f4bbf1c3572c46ac2aa8/README.md) |
 | 2026&#8209;02&#8209;02 | [Introducing the Codex app](../../../articles/openai/2026/15823ae5556ea01d28f4/README.en.md) | [↗](https://openai.com/index/introducing-the-codex-app) | [Chinese](../../../articles/openai/2026/15823ae5556ea01d28f4/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-01</strong> · 22 blog posts</summary>
+<summary><strong>2026-01</strong> · 23 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -602,6 +604,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;01&#8209;22 | [Think Bigger: How Small Teams Win with ChatGPT](../../../articles/openai/2026/d98e79f87911521c1f87/README.en.md) | [↗](https://openai.com/business/guides-and-resources/chatgpt-business-smb-guide) | [Chinese](../../../articles/openai/2026/d98e79f87911521c1f87/README.md) |
 | 2026&#8209;01&#8209;22 | [Inside Praktika&#x27;s conversational approach to language learning](../../../articles/openai/2026/b447a90ef28095434607/README.en.md) | [↗](https://openai.com/index/praktika) | [Chinese](../../../articles/openai/2026/b447a90ef28095434607/README.md) |
 | 2026&#8209;01&#8209;22 | [ChatGPT usage and adoption patterns at work](../../../articles/openai/2026/3cfde46429d5cbfeda4b/README.en.md) | [↗](https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work) | [Chinese](../../../articles/openai/2026/3cfde46429d5cbfeda4b/README.md) |
+| 2026&#8209;01&#8209;22 | [Testing Agent Skills Systematically with Evals](../../../articles/openai/2026/22b0273a7c1efebd1635/README.en.md) | [↗](https://developers.openai.com/blog/eval-skills) | [Chinese](../../../articles/openai/2026/22b0273a7c1efebd1635/README.md) |
 | 2026&#8209;01&#8209;21 | [Introducing OpenAI&#x27;s Education for Countries](../../../articles/openai/2026/cf4ec1d6c75215f16de6/README.en.md) | [↗](https://openai.com/index/edu-for-countries) | [Chinese](../../../articles/openai/2026/cf4ec1d6c75215f16de6/README.md) |
 | 2026&#8209;01&#8209;21 | [How countries can end the capability overhang](../../../articles/openai/2026/5e4fb8bc5ba7d5283e6b/README.en.md) | [↗](https://openai.com/index/how-countries-can-end-the-capability-overhang) | [Chinese](../../../articles/openai/2026/5e4fb8bc5ba7d5283e6b/README.md) |
 | 2026&#8209;01&#8209;20 | [ServiceNow powers actionable enterprise AI with OpenAI](../../../articles/openai/2026/38d75be717126eb5d1ed/README.en.md) | [↗](https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai) | [Chinese](../../../articles/openai/2026/38d75be717126eb5d1ed/README.md) |
@@ -622,7 +625,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 141 blog posts</summary>
+<summary>View 160 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 22 blog posts</summary>
@@ -655,7 +658,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-11</strong> · 21 blog posts</summary>
+<summary><strong>2025-11</strong> · 23 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -665,12 +668,14 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;11&#8209;24 | [How GPT-5 helped mathematician Ernest Ryu solve a 40-year-old open problem](../../../articles/openai/2025/2cae3df5b44652a8d773/README.en.md) | [↗](https://openai.com/index/gpt-5-mathematical-discovery) | [Chinese](../../../articles/openai/2025/2cae3df5b44652a8d773/README.md) |
 | 2025&#8209;11&#8209;20 | [Early experiments in accelerating science with GPT-5](../../../articles/openai/2025/f484173e297645d80805/README.en.md) | [↗](https://openai.com/index/accelerating-science-gpt-5) | [Chinese](../../../articles/openai/2025/f484173e297645d80805/README.md) |
 | 2025&#8209;11&#8209;20 | [Helping 1,000 small businesses build with AI](../../../articles/openai/2025/0d6323266542f19d56c3/README.en.md) | [↗](https://openai.com/index/small-business-ai-jam) | [Chinese](../../../articles/openai/2025/0d6323266542f19d56c3/README.md) |
+| 2025&#8209;11&#8209;20 | [Using Codex across the software development lifecycle](../../../articles/openai/2025/086eb057df4745d84c70/README.en.md) | [↗](https://openai.com/business/learn/using-codex-across-the-software-development-lifecycle) | [Chinese](../../../articles/openai/2025/086eb057df4745d84c70/README.md) |
 | 2025&#8209;11&#8209;19 | [A free version of ChatGPT built for teachers](../../../articles/openai/2025/b68785e0ad8b53a8b766/README.en.md) | [↗](https://openai.com/index/chatgpt-for-teachers) | [Chinese](../../../articles/openai/2025/b68785e0ad8b53a8b766/README.md) |
 | 2025&#8209;11&#8209;19 | [How Scania accelerates work with AI across its global workforce](../../../articles/openai/2025/817be1b64aeefb03765c/README.en.md) | [↗](https://openai.com/index/scania) | [Chinese](../../../articles/openai/2025/817be1b64aeefb03765c/README.md) |
 | 2025&#8209;11&#8209;19 | [Building more with GPT-5.1-Codex-Max](../../../articles/openai/2025/55da04f42e321f995dad/README.en.md) | [↗](https://openai.com/index/gpt-5-1-codex-max) | [Chinese](../../../articles/openai/2025/55da04f42e321f995dad/README.md) |
 | 2025&#8209;11&#8209;19 | [OpenAI and Target partner to bring new AI-powered experiences across retail](../../../articles/openai/2025/446f0739d5574fe927f6/README.en.md) | [↗](https://openai.com/index/target-partnership) | [Chinese](../../../articles/openai/2025/446f0739d5574fe927f6/README.md) |
 | 2025&#8209;11&#8209;19 | [How evals drive the next chapter in AI for businesses](../../../articles/openai/2025/43cb7efd66ff2048a246/README.en.md) | [↗](https://openai.com/index/evals-drive-next-chapter-of-ai) | [Chinese](../../../articles/openai/2025/43cb7efd66ff2048a246/README.md) |
 | 2025&#8209;11&#8209;18 | [Intuit and OpenAI join forces on new AI-powered experiences](../../../articles/openai/2025/7020586b596b14ca636b/README.en.md) | [↗](https://openai.com/index/intuit-partnership) | [Chinese](../../../articles/openai/2025/7020586b596b14ca636b/README.md) |
+| 2025&#8209;11&#8209;18 | [How OpenAI uses ChatGPT Atlas at work](../../../articles/openai/2025/10495d0e64701fb31178/README.en.md) | [↗](https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work) | [Chinese](../../../articles/openai/2025/10495d0e64701fb31178/README.md) |
 | 2025&#8209;11&#8209;14 | [Introducing OpenAI for Ireland](../../../articles/openai/2025/29f37c1598117e08bf60/README.en.md) | [↗](https://openai.com/index/openai-for-ireland) | [Chinese](../../../articles/openai/2025/29f37c1598117e08bf60/README.md) |
 | 2025&#8209;11&#8209;13 | [Introducing GPT‑5.1 for developers](../../../articles/openai/2025/83f0c6367485d4139a56/README.en.md) | [↗](https://openai.com/index/gpt-5-1-for-developers) | [Chinese](../../../articles/openai/2025/83f0c6367485d4139a56/README.md) |
 | 2025&#8209;11&#8209;13 | [How Philips is scaling AI literacy across 70,000 employees](../../../articles/openai/2025/574161e956a980149577/README.en.md) | [↗](https://openai.com/index/philips) | [Chinese](../../../articles/openai/2025/574161e956a980149577/README.md) |
@@ -738,7 +743,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-08</strong> · 9 blog posts</summary>
+<summary><strong>2025-08</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -748,7 +753,9 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;08&#8209;18 | [How DoorDash is scaling AI to empower employees to build, learn, and innovate faster](../../../articles/openai/2025/73fc8904e3c813fd86e8/README.en.md) | [↗](https://openai.com/index/doordash-mariana-garavaglia) | [Chinese](../../../articles/openai/2025/73fc8904e3c813fd86e8/README.md) |
 | 2025&#8209;08&#8209;12 | [Basis Scales Accounting by Turning OpenAI Model Progress into Trusted Agents](../../../articles/openai/2025/761bac32927265d3e73c/README.en.md) | [↗](https://openai.com/index/basis) | [Chinese](../../../articles/openai/2025/761bac32927265d3e73c/README.md) |
 | 2025&#8209;08&#8209;07 | [Introducing GPT-5 for developers](../../../articles/openai/2025/964121647555be2df9ea/README.en.md) | [↗](https://openai.com/index/introducing-gpt-5-for-developers) | [Chinese](../../../articles/openai/2025/964121647555be2df9ea/README.md) |
+| 2025&#8209;08&#8209;07 | [GPT-5: Our best model for work](../../../articles/openai/2025/799c58d6b4cf518b7be0/README.en.md) | [↗](https://openai.com/business/learn/gpt-5-our-best-model-for-work) | [Chinese](../../../articles/openai/2025/799c58d6b4cf518b7be0/README.md) |
 | 2025&#8209;08&#8209;07 | [GPT-5 and the new era of work](../../../articles/openai/2025/0eca97729d1072475fd8/README.en.md) | [↗](https://openai.com/index/gpt-5-new-era-of-work) | [Chinese](../../../articles/openai/2025/0eca97729d1072475fd8/README.md) |
+| 2025&#8209;08&#8209;06 | [Delegate work to ChatGPT agent](../../../articles/openai/2025/b5b36394e50a1ce9f5b4/README.en.md) | [↗](https://openai.com/business/learn/delegate-work-to-chatgpt-agent) | [Chinese](../../../articles/openai/2025/b5b36394e50a1ce9f5b4/README.md) |
 | 2025&#8209;08&#8209;06 | [Providing ChatGPT to the entire U.S. federal workforce](../../../articles/openai/2025/032e9a0593ca381c381d/README.en.md) | [↗](https://openai.com/index/providing-chatgpt-to-the-entire-us-federal-workforce) | [Chinese](../../../articles/openai/2025/032e9a0593ca381c381d/README.md) |
 | 2025&#8209;08&#8209;01 | [How Figma integrates AI to transform design and empower creatives](../../../articles/openai/2025/6dfb82d446db7e0b0685/README.en.md) | [↗](https://openai.com/index/figma-david-kossnick) | [Chinese](../../../articles/openai/2025/6dfb82d446db7e0b0685/README.md) |
 
@@ -776,17 +783,18 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-06</strong> · 2 blog posts</summary>
+<summary><strong>2025-06</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2025&#8209;06&#8209;26 | [Retell AI Uses OpenAI Models to Power 100M+ Monthly Voice Calls](../../../articles/openai/2025/1e3ebf94e41ebe19793b/README.en.md) | [↗](https://openai.com/index/retell-ai) | [Chinese](../../../articles/openai/2025/1e3ebf94e41ebe19793b/README.md) |
 | 2025&#8209;06&#8209;24 | [Unify engineers growth by using the right model for every task](../../../articles/openai/2025/1dbdd72894e598d97f53/README.en.md) | [↗](https://openai.com/index/unify) | [Chinese](../../../articles/openai/2025/1dbdd72894e598d97f53/README.md) |
 | 2025&#8209;06&#8209;16 | [Introducing OpenAI for Government](../../../articles/openai/2025/655d8f3e43d4ec0403f8/README.en.md) | [↗](https://openai.com/global-affairs/introducing-openai-for-government) | [Chinese](../../../articles/openai/2025/655d8f3e43d4ec0403f8/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2025-05</strong> · 8 blog posts</summary>
+<summary><strong>2025-05</strong> · 13 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -795,6 +803,11 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;05&#8209;21 | [New tools and features in the Responses API](../../../articles/openai/2025/204b6e144823e80d92b9/README.en.md) | [↗](https://openai.com/index/new-tools-and-features-in-the-responses-api) | [Chinese](../../../articles/openai/2025/204b6e144823e80d92b9/README.md) |
 | 2025&#8209;05&#8209;16 | [Introducing Codex](../../../articles/openai/2025/abb942f337e217d5ca58/README.en.md) | [↗](https://openai.com/index/introducing-codex) | [Chinese](../../../articles/openai/2025/abb942f337e217d5ca58/README.md) |
 | 2025&#8209;05&#8209;14 | [AI powers Expedia&#x27;s marketing evolution](../../../articles/openai/2025/ff19993f03e86fcae819/README.en.md) | [↗](https://openai.com/index/expedia-jochen-koedijk) | [Chinese](../../../articles/openai/2025/ff19993f03e86fcae819/README.md) |
+| 2025&#8209;05&#8209;12 | [Personalize ChatGPT with Custom Instructions](../../../articles/openai/2025/31ac460c075a1fd1fc14/README.en.md) | [↗](https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions) | [Chinese](../../../articles/openai/2025/31ac460c075a1fd1fc14/README.md) |
+| 2025&#8209;05&#8209;08 | [Connect internal knowledge from Google Drive](../../../articles/openai/2025/82f91c53d861c9ac0ac6/README.en.md) | [↗](https://openai.com/business/learn/connect-internal-knowledge-from-google-drive) | [Chinese](../../../articles/openai/2025/82f91c53d861c9ac0ac6/README.md) |
+| 2025&#8209;05&#8209;08 | [Automate complex workflows with OpenAI o3](../../../articles/openai/2025/75b8249853afbebac0c7/README.en.md) | [↗](https://openai.com/business/learn/automate-complex-workflows-with-openai-o3) | [Chinese](../../../articles/openai/2025/75b8249853afbebac0c7/README.md) |
+| 2025&#8209;05&#8209;08 | [Collaborate and write with GPT-4o](../../../articles/openai/2025/6883843c228001e0fc62/README.en.md) | [↗](https://openai.com/business/learn/collaborate-and-write-with-gpt-4o) | [Chinese](../../../articles/openai/2025/6883843c228001e0fc62/README.md) |
+| 2025&#8209;05&#8209;08 | [Create on-brand visuals with image generation](../../../articles/openai/2025/5e08b55168f5b9e06d92/README.en.md) | [↗](https://openai.com/business/learn/create-on-brand-visuals-with-image-generation) | [Chinese](../../../articles/openai/2025/5e08b55168f5b9e06d92/README.md) |
 | 2025&#8209;05&#8209;07 | [The San Antonio Spurs use ChatGPT to scale impact on and off the court](../../../articles/openai/2025/6e8e33679c1148e06016/README.en.md) | [↗](https://openai.com/index/san-antonio-spurs) | [Chinese](../../../articles/openai/2025/6e8e33679c1148e06016/README.md) |
 | 2025&#8209;05&#8209;06 | [AI helps John Deere transform agriculture](../../../articles/openai/2025/89f66b312043d7ab9369/README.en.md) | [↗](https://openai.com/index/john-deere-justin-rose) | [Chinese](../../../articles/openai/2025/89f66b312043d7ab9369/README.md) |
 | 2025&#8209;05&#8209;05 | [Lowe&#x27;s leverages AI to power home improvement retail](../../../articles/openai/2025/5bd15a16d3d28604f93c/README.en.md) | [↗](https://openai.com/index/lowes-chandhu-nair) | [Chinese](../../../articles/openai/2025/5bd15a16d3d28604f93c/README.md) |
@@ -802,13 +815,21 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-04</strong> · 4 blog posts</summary>
+<summary><strong>2025-04</strong> · 12 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2025&#8209;04&#8209;24 | [New in ChatGPT for Business: April 2025](../../../articles/openai/2025/9d0f08594276bc74e4f5/README.en.md) | [↗](https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025) | [Chinese](../../../articles/openai/2025/9d0f08594276bc74e4f5/README.md) |
 | 2025&#8209;04&#8209;23 | [Introducing our latest image generation model in the API](../../../articles/openai/2025/1017f7b9eef2f56d1ece/README.en.md) | [↗](https://openai.com/index/image-generation-api) | [Chinese](../../../articles/openai/2025/1017f7b9eef2f56d1ece/README.md) |
 | 2025&#8209;04&#8209;14 | [Introducing GPT-4.1 in the API](../../../articles/openai/2025/1cb94724584b23b1a330/README.en.md) | [↗](https://openai.com/index/gpt-4-1) | [Chinese](../../../articles/openai/2025/1cb94724584b23b1a330/README.md) |
+| 2025&#8209;04&#8209;13 | [Creating a contextual workspace in ChatGPT](../../../articles/openai/2025/eed116caed0195cd0325/README.en.md) | [↗](https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt) | [Chinese](../../../articles/openai/2025/eed116caed0195cd0325/README.md) |
+| 2025&#8209;04&#8209;13 | [Prototyping with canvas in ChatGPT](../../../articles/openai/2025/466447842229de9e16d1/README.en.md) | [↗](https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt) | [Chinese](../../../articles/openai/2025/466447842229de9e16d1/README.md) |
+| 2025&#8209;04&#8209;13 | [Market research with ChatGPT](../../../articles/openai/2025/25b33fecf05b4e543a47/README.en.md) | [↗](https://openai.com/business/learn/market-research-with-chatgpt) | [Chinese](../../../articles/openai/2025/25b33fecf05b4e543a47/README.md) |
 | 2025&#8209;04&#8209;09 | [Announcing OpenAI Pioneers Program](../../../articles/openai/2025/85cdf0194016f23c8c8e/README.en.md) | [↗](https://openai.com/index/openai-pioneers-program) | [Chinese](../../../articles/openai/2025/85cdf0194016f23c8c8e/README.md) |
+| 2025&#8209;04&#8209;08 | [Vision and Voice in ChatGPT](../../../articles/openai/2025/ee9f77bc7cfbdb9716b0/README.en.md) | [↗](https://openai.com/business/learn/vision-and-voice-in-chatgpt) | [Chinese](../../../articles/openai/2025/ee9f77bc7cfbdb9716b0/README.md) |
+| 2025&#8209;04&#8209;08 | [Strategic planning with ChatGPT](../../../articles/openai/2025/afbf3bfda829c0175e53/README.en.md) | [↗](https://openai.com/business/learn/strategic-planning-with-chatgpt) | [Chinese](../../../articles/openai/2025/afbf3bfda829c0175e53/README.md) |
+| 2025&#8209;04&#8209;08 | [Shipping code to your IDE with ChatGPT](../../../articles/openai/2025/af71f35d86eeb9d84515/README.en.md) | [↗](https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt) | [Chinese](../../../articles/openai/2025/af71f35d86eeb9d84515/README.md) |
+| 2025&#8209;04&#8209;08 | [Writing with canvas in ChatGPT](../../../articles/openai/2025/10fe9d0c673254a4bd77/README.en.md) | [↗](https://openai.com/business/learn/writing-with-canvas-in-chatgpt) | [Chinese](../../../articles/openai/2025/10fe9d0c673254a4bd77/README.md) |
 | 2025&#8209;04&#8209;07 | [Canva enables creativity with AI](../../../articles/openai/2025/9ba5e3e1aaf30466f44c/README.en.md) | [↗](https://openai.com/index/canva-cam-adams) | [Chinese](../../../articles/openai/2025/9ba5e3e1aaf30466f44c/README.md) |
 
 </details>
@@ -831,7 +852,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-02</strong> · 12 blog posts</summary>
+<summary><strong>2025-02</strong> · 13 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -847,6 +868,7 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;02&#8209;04 | [My dog, the maths tutor](../../../articles/openai/2025/8f3818540eb6f52ee4d9/README.en.md) | [↗](https://openai.com/index/my-dog-the-math-tutor) | [Chinese](../../../articles/openai/2025/8f3818540eb6f52ee4d9/README.md) |
 | 2025&#8209;02&#8209;04 | [OpenAI and the California State University system bring AI to 500,000 students and faculty](../../../articles/openai/2025/3c295fdffd0454ca255d/README.en.md) | [↗](https://openai.com/index/openai-and-the-csu-system) | [Chinese](../../../articles/openai/2025/3c295fdffd0454ca255d/README.md) |
 | 2025&#8209;02&#8209;02 | [Introducing deep research](../../../articles/openai/2025/e0a00b60e0154424fde4/README.en.md) | [↗](https://openai.com/index/introducing-deep-research) | [Chinese](../../../articles/openai/2025/e0a00b60e0154424fde4/README.md) |
+| 2025&#8209;02&#8209;02 | [OpenAI deep research](../../../articles/openai/2025/a30b39b771ccfce5099d/README.en.md) | [↗](https://openai.com/index/deep-research) | [Chinese](../../../articles/openai/2025/a30b39b771ccfce5099d/README.md) |
 
 </details>
 
@@ -867,7 +889,7 @@ Expand a year, then a month to view blog posts.
 ## 2024
 
 <details>
-<summary>View 46 blog posts</summary>
+<summary>View 47 blog posts</summary>
 
 <details>
 <summary><strong>2024-12</strong> · 2 blog posts</summary>
@@ -917,13 +939,14 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2024-08</strong> · 4 blog posts</summary>
+<summary><strong>2024-08</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2024&#8209;08&#8209;26 | [Arizona State University personalizes learning and advances research with ChatGPT](../../../articles/openai/2024/6169e1317387fa82f4f6/README.en.md) | [↗](https://openai.com/index/asu) | [Chinese](../../../articles/openai/2024/6169e1317387fa82f4f6/README.md) |
 | 2024&#8209;08&#8209;20 | [Fine-tuning now available for GPT-4o](../../../articles/openai/2024/cc68ebb190f383ab8861/README.en.md) | [↗](https://openai.com/index/gpt-4o-fine-tuning) | [Chinese](../../../articles/openai/2024/cc68ebb190f383ab8861/README.md) |
 | 2024&#8209;08&#8209;20 | [Upwork puts AI to work, uniting team members, operations and product development](../../../articles/openai/2024/5bfe0314ea2ed0ae1b29/README.en.md) | [↗](https://openai.com/index/upwork) | [Chinese](../../../articles/openai/2024/5bfe0314ea2ed0ae1b29/README.md) |
+| 2024&#8209;08&#8209;08 | [Enabling a data-driven workforce](../../../articles/openai/2024/603c329b8a0ca22dfdc7/README.en.md) | [↗](https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar) | [Chinese](../../../articles/openai/2024/603c329b8a0ca22dfdc7/README.md) |
 | 2024&#8209;08&#8209;07 | [Rakuten pairs data with AI to unlock customer insights and value](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.en.md) | [↗](https://openai.com/index/rakuten-2024) | [Chinese](../../../articles/openai/2024/fe7d9297b77265aa3ea8/README.md) |
 
 </details>

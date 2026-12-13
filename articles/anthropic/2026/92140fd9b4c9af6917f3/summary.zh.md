@@ -1,22 +1,28 @@
 ---
 article_id: 92140fd9b4c9af6917f3
-source_content_hash: ec5c3c2c2d4b0407d819c71a646e093d47677da3d602d9d1367ab06d92a79bff
-generated_at: '2026-11-13T07:00:27+00:00'
+source_content_hash: 0d6d043d17d319d4c795db1e3a75f1f0f09c0826395f6639537c3f70855e002c
+generated_at: '2026-12-13T12:35:32+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b58e1abb0518e7
-source_anchor: group tools around intent, so the agent can accomplish a task in a
-  couple of calls
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0d6d043d17d319d4c795
+source_anchor: Teams tend to converge on three approaches for connecting them to external
+  systems
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:32+00:00'
+  source_content_hash: 0d6d043d17d319d4c795db1e3a75f1f0f09c0826395f6639537c3f70855e002c
+  reading_scope: full_text
 ---
 
-# 使用 MCP 将代理接入生产系统
+# 构建通过 MCP 接入生产系统的 Agent：三种连接方式与设计模式
 
-文章比较直接 API、CLI 和 MCP 的集成取舍，主张远程 MCP 适合需要跨客户端、认证与云端运行的生产代理。工程建议包括按任务意图组织工具、大规模接口采用沙箱代码编排、按需加载工具定义，以及用程序处理工具结果；文章还讨论交互界面、标准化授权和技能配套，并报告内部测试中的上下文与令牌节省。
+博客介绍连接 Agent 与外部系统的三种方式：直接 API 调用、CLI 和 MCP，并说明为何生产级云端 Agent 倾向采用 MCP 作为公共协议层。官方给出 MCP 服务器设计模式（远程服务器、按意图而非端点分组工具、大规模接口用代码编排、MCP Apps 交互界面、Elicitation、基于 CIMD 的标准化认证与 Vaults 凭据管理），以及客户端上下文优化模式如 tool search 和 programmatic tool calling，还介绍将 MCP 服务器与 skills 打包为 plugin 的组合方式。
 
-**阅读价值：**为服务提供方设计 MCP 接口、为客户端控制上下文开销提供具体参考，也帮助判断何时保留 API 或 CLI 更合适。
+**阅读价值：**为需要将自有系统接入 AI Agent 的开发者提供集成方式选型依据和具体服务器、客户端设计模式，可作为构建生产级 MCP 集成的参考清单。
 
-**证据与限制：**这是基于厂商实践的架构建议；工具定义令牌减少85%以上、复杂流程令牌减少约37%均来自特定测试，不代表所有工作负载的收益，部分扩展当时仍在推进。
+**证据与限制：**内容为 Anthropic 官方基于自身生态（Claude 产品、Claude 目录、SDK 数据）的经验总结，下载量与 token 节省数字为官方自报；MCP Apps、URL mode elicitation、skills 交付扩展等部分为正在推进的新特性，客户端支持范围以文中当时说明为准。
 
 [原文](https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp)

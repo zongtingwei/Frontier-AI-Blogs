@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "7e2595b896ce5cf0d38d15f69707eb722938c06747d34d28ace85ae34c7ca580",
   "word_count": 313,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude automatically gathers context from your project and supports conversation history and file attachments to help you debug, refactor, and build features"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-in-xcode",
   "last_checked_at": "2026-12-13T10:06:09+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9d6c82922f28a852112fa31894bd9216fc57d20ab69c63b9a89dbe24470460b4"
 }

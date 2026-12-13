@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "cc4bca53e2bfc0a0bb1cc6cc6d18fec678213f3eeac60dac1b9bad8fde94a41c",
   "word_count": 1451,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Fable 5 changes the calculus for days-long agentic runs because it checks its own work as it goes",
+    "productivity": "Rakuten has used Claude to speed up software development with Claude Code, stand up agents across its business functions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
   "last_checked_at": "2026-12-13T10:04:23+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9c6f6defd1697d2140162bed102630a921ef65fefc8fdd37544fcbe7f78f5bac"
 }

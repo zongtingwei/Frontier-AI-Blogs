@@ -4,14 +4,14 @@
 
 Published: 2025-10-09
 
-Anthropic and collaborators studied pretraining data poisoning on models from 600M to 13B parameters, using fixed trigger words to induce gibberish outputs and varying amounts of clean data and malicious documents. Across 72 trained models, the study reports that 250 malicious documents sufficed to implant a backdoor in this setting, while 100 were not enough to reliably succeed. The findings suggest poisoning effectiveness depends more on the absolute number of malicious samples than their proportion in the training set.
+Anthropic's alignment science team, with UK AISI and The Alan Turing Institute, trained 72 models from 600M to 13B parameters to test a denial-of-service backdoor triggered by the keyword <SUDO>. Regardless of model scale or training data size, injecting about 250 malicious documents (roughly 420,000 tokens) was enough to implant the backdoor; attack success depended on the absolute number of poisoned documents, not their proportion, and 100 documents were not consistently sufficient.
 
 ## Practical use
 
-Signals that security research and data governance should attend to small numbers of malicious samples; risk cannot be judged as reduced merely because training corpora grow or contamination ratios fall.
+Useful for understanding the feasible scale of pretraining-data poisoning in LLMs and the experimental design involved, including measuring backdoor effectiveness via perplexity gaps and controlling poisoned-document counts against training data size—relevant to safety defenses and data screening research.
 
 ## Evidence and limitations
 
-Evidence is limited to models up to 13B parameters and a simple gibberish backdoor, measured via output perplexity; generalization to larger models, complex harmful behaviors, or post-trained systems remains unclear.
+The findings come from a specific setup: a denial-of-service backdoor triggering low-risk behavior, with models capped at 13B parameters. It remains unclear whether the pattern extends to larger models, code backdoors, or bypassing safety guardrails—behaviors prior research found harder to achieve.
 
 [Source](https://www.anthropic.com/research/small-samples-poison)

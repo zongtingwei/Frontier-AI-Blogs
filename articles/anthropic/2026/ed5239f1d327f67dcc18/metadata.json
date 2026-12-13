@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "6b202b363f1be8009a7adb9795dbbdfee91b25d48c6b9ebd31f1b0f119a785cd",
   "word_count": 1959,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Most agentic coding sessions follow a loop: you ask for a change, Claude gathers context, takes action, verifies the results, and if needed, loops back",
+    "productivity": "The check you wrote down to save yourself two minutes a week is now saving everyone two minutes a week, on every change."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills",
   "last_checked_at": "2026-12-13T10:04:21+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "aa3e26b527821ff9f6163283f7f5893afea040315da3a9b10019e37fe350ea46"
 }

@@ -1,29 +1,30 @@
 ---
 article_id: a7fd5d27ba6df472e95e
-source_content_hash: 2f45f0df54ea47c6e247baed9e0c39a2b484506ede7aa1584df0dc1581ada248
-source_summary_hash: 464dca79c32604f64e3f1591edf2ec6f9821a0e61ffdd0980c90215c9a722aed
-generated_at: '2026-11-13T10:55:51+00:00'
+source_content_hash: f735b85d1bf9aae881144b157618d58d02864fe6a2f9b33db66146292d879266
+source_summary_hash: 927f473d8ec567d88025a07de08ac45435f0df23c4c0e33c986ebe2d28f5747f
+generated_at: '2026-12-13T12:40:55+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: A single agent now has access to hundreds of company tools — simultaneously.
+source_anchor: Research that "would take dozens of hours," Hron says, now arrives
+  "in a matter of minutes"
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:17+00:00'
-  input_hash: fa6b9866d95d4e223f236c5035990977506a5d202b4a9f6d181da648402b6c11
+  checked_at: '2026-12-13T12:45:11+00:00'
+  input_hash: 9382c93afa13dac9f84a7bbb0ab578299214dfefba893233dcd0887275c7d262
 ---
 
-# Working at the frontier: How Thomson Reuters builds AI for high-stakes professional work
+# How Thomson Reuters Builds AI for High-Stakes Professional Work with Claude
 
-The article describes how Thomson Reuters combines Claude with authoritative content, domain experts, workflows, and evaluation systems to build verifiable AI for high-stakes professional work such as law. CoCounsel Legal, rebuilt on the Claude Agent SDK, can plan, delegate, and coordinate tools, with emphasis on citation verification, long tool-use chains, and human oversight. The company shares cases of faster legal research and troubleshooting, and is exploring Claude Fable 5 for complex legal drafting.
+The blog describes how Thomson Reuters CTO Joel Hron integrates Claude models into legal and accounting products such as Westlaw and CoCounsel Legal. The team evaluates models against lawyer-level professional review standards and rebuilt CoCounsel Legal on the Claude Agent SDK, enabling it to plan, delegate, and coordinate hundreds of internal tools; legal research tasks that took dozens of hours now take minutes. The post outlines four trust criteria (citation self-verification, long tool-call chains, human-AI collaboration, etc.) and cites an internal bug-fixing tool that compressed a three-hour root-cause analysis into a four-minute fix.
 
 ## Practical use
 
-Offers concrete design reference for professional-domain agents: incorporate citation verification, tool-use reliability, and human review into evaluations rather than focusing only on answer fluency.
+Offers enterprise standards for selecting and evaluating legal AI, including citation verification and agentic product architecture design, plus an ROI view that prioritizes mindset change over cost accounting—directly useful for building AI products for professional workflows.
 
 ## Evidence and limitations
 
-Efficiency gains come mainly from executive interviews and customer feedback, without independent controlled evaluation; complex legal drafting remains exploratory, and professionals retain final responsibility.
+The content is company self-reporting and customer feedback; efficiency figures (dozens of hours to minutes, four-minute fix) are company-reported and independently unverified. Fiduciary-Grade AI is the company's own trademarked term, and product capabilities reflect the state at publication.
 
 [Source](https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work)

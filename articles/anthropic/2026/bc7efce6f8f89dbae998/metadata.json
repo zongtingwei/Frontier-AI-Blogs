@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "57b731532752b8d8ee12aad0f62e9ba63f844d20f8e1215cd7d87d59e49e7435",
   "word_count": 2625,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Agent Skills are organized folders of instructions, scripts, and resources, built around a SKILL.md file, that agents discover and load on demand"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work",
   "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
@@ -66,5 +70,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1e4b5b92716a4c3f9432e1ab0bf2c35a94d47be4b02697e5bd88e3bc94d636cc"
 }

@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "42449674a972c4719f3ad259fa8ae7aeb89edb453e5c0718013d776ba748d6f4",
   "word_count": 510,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "preview running apps, auto-review code, auto-fix and merge PRs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/preview-review-and-merge-with-claude-code",
   "last_checked_at": "2026-12-13T10:05:21+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "fcf51b035ef8a830f26989d7f7463b58b8fbe7ae4208d8ed7841469c1159b6b1"
 }

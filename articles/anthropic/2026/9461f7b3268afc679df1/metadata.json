@@ -24,9 +24,15 @@
   "language": "en",
   "content_hash": "4c18520fe2797e3459b3cce560b0607d72d530c95e0c480bed9a56e32711f0f9",
   "word_count": 2308,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Opus 5.5 keeps going on long, multi-part work better than Opus 5 did.",
+    "productivity": "This guide covers how to work with Opus 5.5 in Claude apps and Claude Code, including how to prompt the model, steer a long run, and check your results."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
   "last_checked_at": "2026-12-13T10:03:57+00:00",
   "last_error": null,
@@ -38,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9368dd2f3315aa972b88dbb18a3fd5630da1bb784967d52596b4a34db05b4f4a"
 }

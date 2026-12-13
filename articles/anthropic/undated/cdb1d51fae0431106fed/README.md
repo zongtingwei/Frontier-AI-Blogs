@@ -1,15 +1,15 @@
-# Claude Haiku 5.5：面向高频低成本任务的小模型
+# Claude Haiku 5.5 发布：低价高速的小模型与配套降价
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-文章介绍 Claude Haiku 5.5，定位于摘要、上下文压缩、数据库查询、分类及编码子代理等高频、成本敏感任务，并首次为 Haiku 系列加入可调推理投入设置。官方报告其多项基准与对齐评估较 Haiku 4.5 改善，结合历史请求分布和分词变化估算，平均运行成本降低约75%。公告同时介绍 Sonnet 5.5 缓存读取降价、订阅用户 API 额度及 SDK 更新。
+博客介绍 Claude Haiku 5.5，定位为高吞吐、成本敏感任务（摘要、压缩、数据库查询、分类）及编码子代理，官方称其运行成本平均比 Haiku 4.5 约低 75%。基准显示 GDPval-AA v2.1 得 1620 分（前代 735）、OSWorld 2.1 为 72.4%、Terminal-Bench 4.0 为 39.2%，是首个带可调 effort 设置的 Haiku 级模型。同时官方下调 Sonnet 5.5 缓存读取价格 50%（至每百万 token $0.10），并向 Max/Ultra/Team 订阅者提供每月 API 额度。
 
 ### 用途
 
-为拆分代理工作流、选择低成本子任务模型及估算迁移成本提供参考，并明确复杂代理编码仍更适合较大模型。
+帮助开发者评估在快节奏、大批量任务中用 Haiku 5.5 替代更大模型的成本与能力权衡；迁移指南和平台 ID（claude-haiku-5-5）可直接用于接入，SDK 新增的 computer use/browser use 支持可用于搭建轻量代理。
 
 ### 证据与限制
 
-成绩属于官方模型评测，输入未含完整评估方法或客户测试细节；75%是基于特定请求分布的估算。“最快”限标准速度，脚注明确其慢于 Fast Mode 下的 Opus；价格与供应情况均为当时公告。
+基准分数、客户延迟与成本数据均为厂商自报或早期测试结果（如 HubSpot 92.8%、Ask in Document 0.84 vs 0.76），非独立复现；90% 降价仅适用于 100,000 token 以内的请求；网络安全防护允许范围比 Sonnet 5.5 更宽但禁止渗透测试类任务。
 
 [原文](https://www.anthropic.com/claude-haiku-5-5)

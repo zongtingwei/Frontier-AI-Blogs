@@ -1,30 +1,30 @@
 ---
 article_id: a990be618dbd39457d53
-source_content_hash: 1fd3606a86216edc91017fc876ec0ae4f177f77bd4ae13af13a4887cc63ff0d7
-source_summary_hash: 78117816ff606764b2958204194b8fe89c1782decbd9472f06dd63038f0168d6
-generated_at: '2026-11-13T10:42:57+00:00'
+source_content_hash: 42fcbd8b373f1d7a0e5015dccd62c0bef9ba020ead8ce5c5d3aaf485a793b89b
+source_summary_hash: 935aa79ecdc2022294054847e58b0a78363831019596d61dce73866beb481582
+generated_at: '2026-12-13T12:40:32+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: By default, Claude asks the seller to approve each proposed change
-  before it’s written.
+source_anchor: Sellers can now research companies, prep for calls, review pipeline,
+  and draft CRM updates
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:08+00:00'
-  input_hash: 812e2cc080f1699de963e911d802eef16fc55f7942f046082502109b3e09d9a6
+  checked_at: '2026-12-13T12:45:06+00:00'
+  input_hash: 1f404a9e9c3ebf562e429d8f035b3f8fb123915ab7762cb295d572d1e20bb4d5
 ---
 
 # Bringing Salesforce into Claude
 
-The article introduces a beta plugin launched jointly with Salesforce, including 37 sales skills plus Salesforce and Slack connectors, for customer research, meeting preparation, opportunity analysis, and CRM updates. It can consolidate information from multiple sources, generate daily briefings and pipeline dashboards, and draft post-meeting follow-ups and record changes. The design at the time follows Salesforce permissions as the system of record and, by default, asks the seller to approve each proposed change before it is written.
+Anthropic and Salesforce released a beta integration that connects sellers' accounts, opportunities, and pipeline data into Claude under users' existing Salesforce permissions. The integration includes 37 skills covering daily work such as account research, call preparation, pipeline review, and CRM updates, and Claude requires seller approval before writing any changes to Salesforce by default. The post cites customers including GitLab, Siemens, and Legora, with about 14,000 Salesforce sellers reportedly using it.
 
 ## Practical use
 
-A reference for sales operations teams on linking pre-meeting preparation, post-meeting follow-up, and forecast reporting while keeping existing permissions and change-approval mechanisms.
+Helps admins understand the integration's features, permission model (Salesforce remains the system of record and is not used for model training by default), and installation paths—requesting access via AgentExchange or installing the Salesforce MCP directly from the marketplace. Sales teams can reference concrete use cases such as daily briefings, call prep, deal plans, post-meeting updates, and pipeline dashboards.
 
 ## Evidence and limitations
 
-The article describes the beta and its integration conditions as they stood, and customer time-saving comments are self-reported. No independent evaluation of sales conversion rates, forecast accuracy, or data update error rates is provided.
+The content is official product marketing with customer-supplied quotes; efficiency claims (e.g., hours reduced to seconds) come from customer feedback, not independent evaluation. The integration is in beta, so actual functionality and availability are subject to official documentation.
 
 [Source](https://claude.com/resources/articles/salesforce-in-claude)

@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "55171b959652b9235b5c54af03386487ebc21f3cd48bafa51ea668241fbf61fd",
   "word_count": 1919,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "There are really four things that make up an agent: tools, the initial system instructions, skills, and channels",
+    "productivity": "How do you do this migration? How do you debug this on-call issue? How do you match the design system? All of that became skills we built internally"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/vercel-qa",
   "last_checked_at": "2026-12-13T10:10:58+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5b73a9c0dc044a7c94ed064a9e4f19b4f3bd7262d84492531ca12ea1f77e70fe"
 }

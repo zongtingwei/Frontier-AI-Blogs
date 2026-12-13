@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-The interview covers Vercel's skills.sh, built on the open Skills specification, letting developers discover, install, and modify local skills, plus deployable skills that shorten the path from work in Claude to shareable apps. Andrew Qu shares how internal processes for migrations, debugging, design standards, and data analysis were encoded as skills, with a data science agent using about 100 skills. It also discusses clear naming, composition with MCP and subagents, and letting non-developers contribute domain knowledge.
+In an interview, Vercel software lead Andrew Qu describes the Deploy to Vercel skill for Claude Code and Claude Desktop, which lets users deploy work from Claude with one click and get a shareable link. He recounts the origin of the team's first internal skill (a React best-practices skill) and explains that their data science agent d0 relies on roughly 100 skills covering coding aggregations, metrics, and time-series scenarios. The interview also covers skill selection mechanics (which depend on descriptive titles, with Opus 4.8 reportedly matching intent well), the design of the skills.sh registry, how skills complement MCP and memory, and the phenomenon of non-developer authors contributing popular skills.
 
 ## Practical use
 
-Gives teams a concrete starting point for accumulating reusable processes: pick tasks that recur and are already verified, use clear titles and descriptions for matching, then adjust installed skills to the local codebase.
+Helps teams understand how to encode internal experience with migration, debugging, and design-system workflows as skills, and how descriptive naming lets agents match the right skill; useful for developers deciding how to write or install custom Claude skills.
 
 ## Evidence and limitations
 
-Efficiency gains are the interviewee's experiential judgment with no quantitative controls; the roughly 100 skills without obvious selection conflicts reflect a single team's practice, and the ecosystem and framework's future direction was outlook at the time.
+The content is a self-reported account from Vercel's side; claims of internal efficiency gains are individual experience rather than systematic evaluation. Skill installation methods, skills.sh features, and the eve framework reflect their state as described in the blog at the time, not guaranteed long-term availability.
 
 [Source](https://claude.com/customers/vercel-qa)

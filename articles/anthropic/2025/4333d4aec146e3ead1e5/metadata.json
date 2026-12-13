@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "04de3d1d82a1c6decaf96a11d1d397deb111eae1b8d374b00c58d273a50f2916",
   "word_count": 3010,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve developed a new automated evaluation method to test for even-handedness and report results from testing six models with this measure"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/political-even-handedness",
   "last_checked_at": "2026-12-13T10:05:50+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "09dbd99741cbea9f15e346afebdd6cdf04b880b7dbb5051df59ff1a485ad31ab"
 }

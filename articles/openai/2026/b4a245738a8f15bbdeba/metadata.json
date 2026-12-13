@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "e22e60e2f57e9dc84fcedc0b92f85d6e952fed3bdc9ec47adb10e9ff20b23220",
   "word_count": 130,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GPT‑5.3 Instant responds faster, delivers richer and better-contextualized answers when searching the web"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-3-instant-system-card",
   "last_checked_at": "2026-12-13T10:05:18+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   ],
   "page_published_at": "2026-03-03",
   "extractor_version": 2,
-  "content_quality": "short_page"
+  "content_quality": "short_page",
+  "classification_input_hash": "62e57fdf44946d3abe81f8f3e27743c20e6c98915ac703b7927a297d33dd87e7"
 }

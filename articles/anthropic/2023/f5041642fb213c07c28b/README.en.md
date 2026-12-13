@@ -4,14 +4,14 @@
 
 Published: 2023-03-14
 
-Anthropic announces the public introduction of Claude after a closed beta with partners, offering summarization, search, writing, Q&A, and coding through a chat interface and a developer console API, with adjustable tone and behavior. The launch includes the higher-performance Claude and a lighter, cheaper, faster Claude Instant. Anthropic cites partner uses and feedback in education tutoring, Notion writing, search answers, contract analysis, and audio understanding platforms.
+Anthropic announced broader availability of its AI assistant Claude after a closed beta with partners including Notion, Quora, and DuckDuckGo. Two versions were offered at launch: the higher-performance Claude and the lighter, cheaper, faster Claude Instant, accessible via a chat interface and API for tasks like summarization, search, writing, Q&A, and coding. The post lists partner use cases, including Quora's Poe, Notion AI, DuckDuckGo's DuckAssist, a Juni Learning tutoring bot, Robin AI contract processing, and AssemblyAI's audio platform.
 
 ## Practical use
 
-Useful for understanding Claude's original product positioning, the choice of two versions, and early integration directions, providing material for tracing historical use cases of assistant products.
+Useful for understanding Claude's original product positioning, the Claude vs. Claude Instant version split, and early customer use cases at launch, and for studying the historical evolution of AI assistant products.
 
 ## Evidence and limitations
 
-Claims about reliability, safety, and superiority over other models come mainly from official positioning and selected partner testimonials, with no unified benchmarks or independent verification; partner feedback does not directly prove teaching effectiveness or legal analysis accuracy.
+The content is official launch material plus partner self-reported evaluations, i.e., company-reported results without independent benchmarking; the features and versions described reflect the launch period and not the current product.
 
 [Source](https://www.anthropic.com/news/introducing-claude)

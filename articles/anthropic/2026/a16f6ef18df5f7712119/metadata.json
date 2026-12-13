@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "62aed4ada28f5800ee1be981700580c146ff57cf020dfe3e0ac36f1a9888132f",
   "word_count": 2211,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Fable is the first model where I find the quality of the work is bottlenecked by my ability to clarify its unknowns.",
+    "productivity": "I ask Claude Code to keep a temporary ‘implementation-notes.md’ (or .html) file where it keeps track of decisions it makes so we can learn for our next attempt."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns",
   "last_checked_at": "2026-12-13T10:04:29+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1ac49852e81f30e4afe675e6a1ed98054803ee43920d78324cd460aa9cd5e583"
 }

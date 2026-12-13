@@ -1,30 +1,29 @@
 ---
 article_id: f377704d6f1d2d269f43
-source_content_hash: 5c676d48925e249f211084d057bb3addc7c7da7f39464c413384f44c55dcf645
-source_summary_hash: 22a99dc38309ea59b20dfedafd02fe7964e354be0eff9d2e82ff297f0452e9f7
-generated_at: '2026-11-13T10:47:44+00:00'
+source_content_hash: e1d0f72081b558718832de3a09c02eb60bdda875b9dac1a22d54ca18e51e82c3
+source_summary_hash: 72b60608de90b5318e6588d2d60207d04bb2a6bfeb221333b6af346cc845854f
+generated_at: '2026-12-13T12:41:03+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: On the Claude Code team, writing code, writing tests, and refactoring
-  rarely slows us down anymore.
+source_anchor: writing code, writing tests, and refactoring rarely slows us down anymore
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:13+00:00'
-  input_hash: 791c484bd37cecd4f6066f99026a0fed37b74da22acc2662e7bd4939ff16ed88
+  checked_at: '2026-12-13T12:45:06+00:00'
+  input_hash: 4cb43e5efc0a0330b2e454303c9478da72dc70b8fc5fbbddc627b5be14071270
 ---
 
 # Running an AI-native engineering org
 
-Written by the engineering leads of Claude Code and Cowork, the article describes process changes after adopting agentic coding: writing code is no longer the main bottleneck, so verification, review, and security become the focus. The team shifted to just-in-time planning and prototype feedback, letting Claude handle routine reviews while retaining human experts for legal, security, and product judgment. It recommends flat organizations, continuous dogfooding, tracking metrics like new-hire ramp-up time, PR cycle time, and assisted-commit share, while avoiding equating code throughput with success.
+The Claude Code team describes how it restructured its processes after agentic coding became the default way of working. Planning became just-in-time, driven by prototypes and internal user feedback; context gathering starts by asking Claude with an eye toward automation; in code review Claude handles style, bugs, and tests while humans keep legal, safety, and product judgment. Team roles have blurred, hiring emphasizes product sense and systems expertise over output volume, and the team tracks three metrics: shorter onboarding ramp time, shorter PR cycle time, and a rising share of Claude-assisted commits (the team reports that for nearly four months all commits have been Claude-assisted by default).
 
 ## Practical use
 
-Helps engineering managers adjust planning, review ownership, and hiring priorities, and offers observable metrics for checking whether processes still work.
+Gives engineering managers a reference checklist for AI-native process changes, three trackable metrics, and a starting method: pick the noisiest processes and examine whether they can be automated or dropped.
 
 ## Evidence and limitations
 
-It reflects one internal team's experience, lacking cross-organizational comparison or quantified quality and security outcomes; an assisted-commit share alone does not prove business impact.
+The content is the Claude Code team lead's experience shared at Code w/ Claude SF 2026—Anthropic's self-reported practice reflecting that team's way of working at the time. Metrics like onboarding acceleration and Claude-assisted commit share are self-reported without independent verification, and some links point to related resources rather than full experimental data.
 
 [Source](https://claude.com/resources/articles/running-an-ai-native-engineering-org)

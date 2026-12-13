@@ -1,15 +1,15 @@
-# Notion 如何借助 Claude Managed Agents 构建并扩展协作式智能体
+# Notion 基于 Claude Managed Agents 部署外部代理的案例分析
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-访谈介绍 Notion 基于 Claude Managed Agents 推出 External Agents，上线三周后客户创建约一万八千个智能体，九成活动通过自动化触发。托管层承担长任务运行、记忆管理和代码沙箱，Notion 则提供任务板、共享上下文及审批协作。团队按调查、规划、构建拆分智能体，并以默认私有和分级权限控制使用范围，利用技能沉淀工作规范。
+Anthropic 与 Notion 产品经理 Eric Liu 的问答案例。Notion 在 Claude Managed Agents 上推出 External Agents，三周内用户创建了约 18,000 个 Claude 代理、执行约 140,000 步，90% 的对话轮次是页面、Slack 消息或定时任务触发的自动化而非直接聊天。官方报告还提到 Notion 借助 Managed Agents 的基础设施、沙箱和 GitHub 端点省去自建工作，并用技能市场让代理自动维护技能库，产品还提到通过 prompt caching 降低约 90% 成本。
 
 ### 用途
 
-为企业智能体平台提供具体分工参考：基础设施托管，业务平台负责知识、触发条件、权限和人工审阅。
+了解企业协作平台如何以 Claude 品牌代理集成第三方模型能力，包括代理权限管理、触发式自动化和人类审批工作流的具体做法，可为设计多代理协作与技能维护机制提供参考。
 
 ### 证据与限制
 
-使用量与原型开发提速来自早期上线数据和个人体验，未提供对照评测；文首提示缓存降本九成属于另一案例的导读信息。
+内容来自 Anthropic 官方客户案例问答，属于企业自报数据与经验分享（如 18,000 个代理、90% 成本降幅均由 Notion 方面自述），无独立验证；主要反映发布初期的使用情况，不构成效果保证。
 
 [原文](https://claude.com/customers/notion-qa)

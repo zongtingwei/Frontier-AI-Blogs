@@ -4,14 +4,14 @@
 
 Published: 2025-03-20
 
-The article examines adding a "think" tool to Claude 3.7 Sonnet so it can, during multi-step tool use, analyze new information, check rules, and decide next actions. In Anthropic's official τ-bench evaluation, the airline domain's single-attempt success metric rose from 0.370 to 0.570 when the tool was combined with an optimized prompt, while the retail domain rose from 0.783 to 0.812 with just the tool added. A later update to the page notes that extended thinking has since improved, and recommends using that feature for most scenarios.
+Anthropic's blog introduces the "think" tool for Claude, which inserts a dedicated thinking step during response generation to check whether needed information is complete in long tool-call chains and policy-heavy environments. On τ-bench's airline domain, the tool with an optimized prompt achieved pass^1 of 0.570 versus a 0.370 baseline (a 54% relative improvement); in the retail domain it was 0.812 versus 0.783. In SWE-bench experiments it delivered an average 1.6% improvement (Welch's t-test p < .001), and at the time the blog recommended preferring extended thinking for most use cases.
 
 ## Practical use
 
-Offers a design reference for giving agents a way to check information and rules between actions, and explains that consistency should be measured with pass^k (all trials succeeding) rather than pass@k (at least one success).
+Developers can learn the tool's appropriate use cases (analyzing tool outputs, policy compliance, sequential decision-making) versus unsuitable ones (non-sequential calls, simple instruction following), plus implementation practices such as putting complex instructions in the system prompt with domain-specific examples.
 
 ## Evidence and limitations
 
-Gains depend on model, domain, and prompt setup, and the tool adds prompt and output tokens; the original text found no benefit from simple instructions or non-sequential calls, and the page's updated guidance means the historical "think" approach should not be taken at face value.
+The data come from τ-bench and SWE-bench evaluations and the company's self-reported experiments, and apply to complex sequential tool calling; the SWE-bench experiments had asymmetric sample sizes (n=30 vs n=144). Conclusions are based on Claude 3.7 Sonnet, and the blog already recommended using extended thinking instead for most situations.
 
 [Source](https://www.anthropic.com/research/claude-think-tool)

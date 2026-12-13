@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "ebd6b9de695424b5b7b6ea633c736866b6bb002ccac132cd2575075f3b6b51c7",
   "word_count": 3604,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "it’s quite a triumph, in my opinion, for a large language model to execute all of the steps in the complicated recipe we laid out, and to organize the computational horsepower",
+    "productivity": "Claude Science is what folks in the biz call a “harness,” a program that uses the Claude LLM with structured rules and prompts in order to get more robust and scientifically useful behavior"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
   "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
@@ -56,5 +62,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b67ae8f7c462b654aeeecad3e2e3cde0526596565fb61c4b8d4b4ae290eb776a"
 }

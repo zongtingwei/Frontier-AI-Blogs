@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "e4fa714a9adf3851f5301b6fc6a9115962a7859c1991b7a05fd5afed96cd70fb",
   "word_count": 650,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When there isn't a connector, Claude can directly control your browser, mouse, keyboard, and screen to complete tasks.",
+    "productivity": "assign Claude a task on your phone, turn your attention to something else, then open up the finished work on your computer"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/dispatch-and-computer-use",
   "last_checked_at": "2026-12-13T10:05:10+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "97b3c7c25cf7c6ec9923c7ca3a6bc228c1dfbcf768458a11abc35876f593ede3"
 }

@@ -24,9 +24,13 @@
   "language": "en",
   "content_hash": "5fc3cf2728ff68fbd300cd5adbfdba3e3068a9e76ed8dfa833f8023ed68de899",
   "word_count": 1520,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Prompt caching works by prefix matching—the API caches everything from the start of the request up to each `cache_control` breakpoint."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything",
   "last_checked_at": "2026-12-13T10:04:51+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e6c03c013174781d4478ddc1f3209a2efd8d1e9c984bd5c6aa3835da9f47523c"
 }

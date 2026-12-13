@@ -1,30 +1,30 @@
 ---
 article_id: 823aee61729ce1299fec
-source_content_hash: 7bcb62f0f370aff563c1e92a4f9e9bd4dff8dd1d4dd56a12f8f501acf17aa7a1
-source_summary_hash: 775f94a55d00c77e5232b8b25b8b1722025ee63703b1f2adf7d836ec73f0005c
-generated_at: '2026-11-13T10:47:42+00:00'
+source_content_hash: 181daf401237697b57e1412140d5238a9e6ba136f5b14191148df01fac148109
+source_summary_hash: 59075d990af2dd8c810a2c81b6fbcb51ae2007f8c67678fa9021d08078cd6fdf
+generated_at: '2026-12-13T12:41:03+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: Across 18 recent Firefox security patches, Claude Mythos Preview, our
-  most capable model
+  most capable model, built 8 working code-execution exploits autonomously.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:20+00:00'
-  input_hash: 42a34342b25ee4113afc1952930a81995c15f58cf4708368d34d887aad1a5eb2
+  checked_at: '2026-12-13T12:44:25+00:00'
+  input_hash: ccfefc408f8f93b666cd7da1f69c11acf3524f9dc72d58bc86ef39d783161526
 ---
 
 # Measuring LLMs' impact on N-day exploits
 
-The study evaluates whether models can develop exploits for disclosed vulnerabilities based on public patches, distinguishing crash-triggering proofs of concept from actual code execution or privilege escalation. Officially reported, Claude Mythos Preview completed code-execution exploits for 8 of 18 Firefox engine patches and full chains to SYSTEM privileges for 8 of 21 Windows kernel vulnerabilities; the authors conclude the patch deployment window faces greater pressure and recommend faster updates and reducing vulnerability sources.
+Anthropic tested whether large language models can rapidly develop N-day exploits from public patches. On 18 Firefox SpiderMonkey security patches, Claude Mythos Preview autonomously built 8 working code-execution exploits, with the first PoC appearing in about 12 minutes. On 21 Windows kernel local privilege escalation vulnerabilities (binary-only), it produced 18 PoCs and 8 complete escalation chains from low-privilege user to SYSTEM, at an average of about $2,000 in API costs per escalation; the blog notes patch weaponization has shrunk from weeks to hours and urges defenders to speed up patch deployment.
 
 ## Practical use
 
-Gives defense teams an experimental reference for rethinking patch prioritization and deployment delays, and demonstrates a method using pre/post-patch comparisons and independent execution verification to distinguish crashes from valid exploits.
+Useful for understanding quantitative methods for assessing LLM-driven patch-gap threats, including the Firefox jsshell and Windows kernel evaluation frameworks, criteria for PoCs versus full exploit chains, and supply-side mitigations such as memory-safe languages and Control Flow Guard.
 
 ## Evidence and limitations
 
-This is a controlled evaluation: Firefox used standalone jsshell and Windows a designated VM, with safety guards disabled for public model tests. Results do not cover target discovery, delivery, or detection evasion, and cannot be equated to real attack activity or success rates across all software.
+Results come from Anthropic's own evaluation environments (jsshell and controlled VMs with no network access, verified via crashes and whoami escalation) and cover only specific patch samples; the blog states turning exploits into real attack operations still requires target discovery, delivery, and evasion work. Firefox bugs were limited to those publicly patched for at least 90 days, and the Windows tests covered only local privilege escalation, not remote exploitation.
 
 [Source](https://www.anthropic.com/research/n-days)

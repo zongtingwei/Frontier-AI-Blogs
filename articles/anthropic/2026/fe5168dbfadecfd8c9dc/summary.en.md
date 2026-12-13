@@ -1,30 +1,30 @@
 ---
 article_id: fe5168dbfadecfd8c9dc
-source_content_hash: 348ec60ca56fbe0379e42f0617f3b442ccb5275801694c34a21af19c027ca314
-source_summary_hash: 5f271aa0e97f84d3b4cf6f6f845086137f5424d577e77ba0f30e42f86dcccafb
-generated_at: '2026-11-13T10:56:02+00:00'
+source_content_hash: b31e4cf9796b324edc836fc6979b83c225a8f7ea30b79798c37e05ee0baf2463
+source_summary_hash: ecf2fb744817e951d31d30bfd8cb9af558635f50137ac9901070e8b405de619f
+generated_at: '2026-12-13T12:41:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Every finding goes through a multi-stage verification process before
-  it reaches an analyst.
+source_anchor: It scans codebases for security vulnerabilities and suggests targeted
+  software patches for human review
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:14+00:00'
-  input_hash: 8896f3bf378e97a0c078f4025272cb54a6f8fe7ce2a70791a83025e4f77669c3
+  checked_at: '2026-12-13T12:44:07+00:00'
+  input_hash: a6f20dc500fb52cac25d0249be5f68aa80a3f06b30b737bdba728681bdbf20d1
 ---
 
 # Making frontier cybersecurity capabilities available to defenders
 
-Anthropic introduced Claude Code Security, available in limited research preview for Enterprise and Team customers, with a free priority application path for open-source maintainers. The tool analyzes component relationships and data flows to find vulnerabilities, runs each finding through multi-stage verification, and reports severity, confidence, and patch suggestions, with all fixes requiring human approval. Anthropic also reported that its research team used Claude Opus 4.6 to find over 500 vulnerabilities in production open-source repositories.
+Anthropic introduces Claude Code Security, a security scanning feature integrated into web-based Claude Code, now available in limited research preview to Enterprise and Team customers, with open-source maintainers able to apply for accelerated access. Unlike static analysis based on known patterns, it mimics how a security researcher works, understanding code interactions and data flows to find complex vulnerabilities such as business logic flaws and access control issues. Each finding passes multi-stage self-verification to filter false positives and comes with severity and confidence scores plus suggested patches, which require manual developer approval before fixes are applied.
 
 ## Practical use
 
-Shows the workflow of AI-assisted code security review, helping teams evaluate how to integrate vulnerability discovery, result verification, prioritization, and human patch approval into development processes.
+Readers can learn how the tool differs from traditional rule-based static analysis, its multi-stage verification process, and its human approval mechanism; security teams can use this to assess its ability to find complex vulnerabilities, and open-source maintainers can apply for free accelerated access.
 
 ## Evidence and limitations
 
-The 500+ vulnerabilities are a company-reported result still undergoing triage and responsible disclosure at the time. The article provides no full recall, false-positive rate, or controlled comparison, so it cannot guarantee scan coverage or fix correctness.
+The feature is in limited research preview and restricted to Enterprise and Team customers. Anthropic reports that a team using Claude Opus 4.6 found over 500 vulnerabilities in production open-source codebases, but those vulnerabilities are still being triaged and responsibly disclosed; the tool's self-reported false-positive filtering has not been independently verified.
 
 [Source](https://www.anthropic.com/news/claude-code-security)

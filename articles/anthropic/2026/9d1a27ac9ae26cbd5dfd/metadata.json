@@ -31,9 +31,15 @@
   "language": "en",
   "content_hash": "5f927557e45cdfefc0fa46e0cf8a7d8b0c94602dec9a6975989fb8676ec105c2",
   "word_count": 3320,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Build and refine the agentic workflow: the custom Claude Code dynamic workflow that distributes the modernization across many smaller parallel subagent workstreams",
+    "productivity": "This article covers the work enterprises must do before the modernization takes place: defining what done means, what evidence a change must carry, how certified changes will reach production"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects",
   "last_checked_at": "2026-12-13T10:03:58+00:00",
   "last_error": null,
@@ -58,5 +64,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "91cff7c60efd0dae42e7c5ffbf6f729679609ae92aa8a8f2e31a9c18840ae8bb"
 }

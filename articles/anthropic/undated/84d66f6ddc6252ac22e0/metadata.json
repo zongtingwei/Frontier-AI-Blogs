@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "4ccb3961006d93106df7de7b106939704bda7cce3ab5468b855ca3deac6b41ab",
   "word_count": 1034,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Resolution times dropped by over 87%. What once required a 5-to-10-minute wait followed by extended back-and-forth now happens in seconds."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lyft",
   "last_checked_at": "2026-12-13T10:10:30+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1b43b0975de49dd77b76700abeaae01d29170d824496dcc1fb030f7dfc070974"
 }

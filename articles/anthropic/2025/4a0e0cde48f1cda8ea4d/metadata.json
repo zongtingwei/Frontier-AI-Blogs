@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "2129af040d83f46ce802d09efaaf8ccb1bc995a27dcc91ebf49661046024bbba",
   "word_count": 2149,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "An issue caused by a runtime performance optimization occasionally assigned a high probability to tokens that should rarely be produced"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
   "last_checked_at": "2026-12-13T10:06:09+00:00",
   "last_error": null,
@@ -52,5 +56,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7d11ce25c62bb0691de4ab81c09b873ee4603ab0d381ac9a43b4ada5b52bd272"
 }

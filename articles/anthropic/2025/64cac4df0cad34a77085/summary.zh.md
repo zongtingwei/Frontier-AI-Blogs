@@ -1,22 +1,27 @@
 ---
 article_id: 64cac4df0cad34a77085
-source_content_hash: 8dc57837b70112935824e009b38c3f690decf2f16e99d1d185a2939b0c631514
-generated_at: '2026-11-13T06:33:39+00:00'
+source_content_hash: b97ed9e1bc70b5825825f0ca89ff0b9930157bca814dfccc0ff6fbad75a20b0a
+generated_at: '2026-12-13T12:37:19+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: fafc6f2b09b62a
-source_anchor: A central tension in agent design is balancing agent autonomy with
-  human oversight.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b97ed9e1bc70b5825825
+source_anchor: Today, we're sharing an early framework for responsible agent development
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:19+00:00'
+  source_content_hash: b97ed9e1bc70b5825825f0ca89ff0b9930157bca814dfccc0ff6fbad75a20b0a
+  reading_scope: full_text
 ---
 
-# 开发安全可信智能体的框架
+# Anthropic 发布安全可信 AI 智能体开发框架
 
-文章提出负责任智能体开发的早期框架，围绕人类控制、行为透明、价值对齐、跨任务隐私和交互安全五项原则展开。文中以当时 Claude Code 的只读默认权限、可中断操作和实时任务清单，以及 MCP 的访问控制为例，说明如何兼顾自主执行与监督。文章也指出，智能体可能误解目标、泄露跨场景信息或遭受提示注入，相关控制需要随应用情境持续改进。
+Anthropic 介绍其负责任开发 AI 智能体的早期框架，提出五项原则：保持人类控制下的自主、行为透明、与人类价值观对齐、跨交互隐私保护、以及交互安全（如防提示注入）。博客以 Claude Code 的只读默认权限、实时任务清单和分类器防护为例说明原则的落地方式。
 
-**阅读价值：**可作为智能体设计评审的参考，重点检查高风险动作授权、进度可见性、数据隔离、连接器权限及外部输入防护。
+**阅读价值：**为开发者和企业提供构建智能体时的安全设计参考，如权限分级、透明化计划展示、MCP 连接器访问控制和数据隔离措施。
 
-**证据与限制：**框架仍属早期原则性指导，未证明这些机制足以解决价值对齐或提示注入；示例和历史产品行为也不能直接当作当前功能保证。
+**证据与限制：**这是 Anthropic 的早期框架，官方说明将随认知演进而修订；原则多基于自身产品和初步测试经验，尚非行业标准，对齐性评估方法仍在探索中。
 
 [原文](https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents)

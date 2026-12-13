@@ -20,9 +20,17 @@
   "language": "en",
   "content_hash": "ce5430a7924ffe1099df98974863a6363096470081e09ee70c2c6e7d52f26d95",
   "word_count": 2075,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Agentic systems can understand clinical context, ingest information from multiple unrelated sources, process multiple kinds of data (images, text, audio, etc.)",
+    "productivity": "Novo Nordisk automated clinical study report generation using Claude, reducing documentation production from 10+ weeks to 10 minutes",
+    "life-sciences": "Pfizer reduced annual research time by 16,000 hours using Claude to handle literature review, data synthesis, and documentation"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences",
   "last_checked_at": "2026-12-13T10:05:55+00:00",
   "last_error": null,
@@ -34,5 +42,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3cf8b292792a01cea29b8dbcca7d5225f679b55f94bb16f0f73978f5ef1229e3"
 }

@@ -4,14 +4,14 @@
 
 Published: 2025-06-13
 
-The article describes the multi-agent architecture behind Claude Research's move from prototype to production: a lead agent decomposes questions, parallel subagents search and compress information, and results are synthesized with citations. Anthropic reports a 90.2% improvement over single-agent performance on internal research evaluations, but multi-agent token consumption is about 15x that of normal chat. It also shares engineering lessons on task delegation, tool design, result evaluation, checkpoint recovery, and deployment coordination, stressing fit for high-value, parallelizable information research.
+Anthropic describes the multi-agent system behind its Claude Research feature: a LeadResearcher analyzes queries and decomposes tasks, spawns parallel subagents that each search independently, and a CitationAgent handles source attribution. In internal evaluations, a multi-agent system using Claude Opus 4 as the lead agent and Claude Sonnet 4 as subagents outperformed single-agent Claude Opus 4 by 90.2%; on the BrowseComp benchmark, token usage explained about 80% of performance variance. The post covers prompt engineering principles (teaching the orchestrator to delegate, scaling effort to query complexity, parallel tool calls) and production reliability engineering practices.
 
 ## Practical use
 
-An actionable reference for building research agents, including clear subtask boundaries, budget allocation by complexity, combining automatic and human evaluation, and saving intermediate state to resume long tasks.
+Offers concrete, reusable architecture patterns, prompt engineering techniques, and evaluation methods for multi-agent systems, including LLM-as-judge rubrics, small-sample rapid-start evaluation, error recovery, and rainbow deployment.
 
 ## Evidence and limitations
 
-The performance gain comes from Anthropic's internal evaluation and is not a universal gain across all tasks. High token cost, synchronous waiting, and coordination requirements limit applicability to tasks with strong dependencies and shared context.
+Performance figures come from Anthropic's internal evaluations and the BrowseComp benchmark, i.e., company-reported results. The system ran subagents synchronously at the time, a bottleneck, and the authors note that low-parallelism tasks such as coding are not a good fit for this architecture.
 
 [Source](https://www.anthropic.com/research/multi-agent-research-system)

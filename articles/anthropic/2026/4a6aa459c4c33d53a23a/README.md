@@ -1,17 +1,17 @@
-# Claude Code mods 入门
+# Claude Code mods 入门教程
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-10-01
 
-文章以显示上下文用量的 Token Weather 为例，讲解当时 Claude Code mods 的插件结构、事件钩子、界面绘制、热重载、状态保存与测试发布流程。Mod 是会话内常驻的 JavaScript 或 TypeScript 模块，可通过钩子链观察、改写或直接响应事件，并用宿主状态在重载后保留数据。教程另以 Blast Radius 展示危险命令复核，以 Replay Theater 展示逐步回看文件修改。
+博客介绍 Claude Code mods：运行在会话内的 JavaScript/TypeScript 插件模块，通过 register(on) 注册钩子，可观察、改写或拦截事件并绘制自定义 UI。教程从空文件夹构建约 80 行的 Token Weather（在提示符上方显示上下文窗口用量预报），并演示 Blast Radius（高危 Bash 命令确认面板）和 Replay Theater（逐 diff 回放本轮文件编辑）两个示例，覆盖验证、测试与通过 marketplace 分享。需要 Claude Code 2.1.287 或更高版本，mods 默认开启。
 
 ### 用途
 
-提供可复用的插件开发步骤，适合参考构建上下文仪表、团队工作流提示和修改审阅界面，尤其解释了状态持久化与事件链协作。
+可作为编写首个 Claude Code mod 的实操指南：了解 hooks 链式结构（observe/rewrite/answer 三种操作）、$.state 持久化、热重载注意事项，以及 claude plugin validate/test 等工具的用法；示例代码在 anthropics/claude-code-playground 仓库可对照。
 
 ### 证据与限制
 
-教程针对当时的 Claude Code 2.1.287 及以后版本，API 可能变化，所给文本部分符号乱码；命令复核示例可被别名或脚本绕过，不能替代权限规则，第三方 mod 具有 Claude Code 的访问能力。
+内容为官方教程，基于特定版本（2.1.287+）的 API，接口细节可能随版本变化。Blast Radius 作者自述只是安全网而非权限系统，读命令文本无法拦截 $() 包装、别名或脚本调用。博客发布时 Anthropic 官方 Claude Code 仓库 mods/ 目录含带测试的官方 mod 源码供参考。
 
 [原文](https://claude.dev/blog/getting-started-with-claude-code-mods)

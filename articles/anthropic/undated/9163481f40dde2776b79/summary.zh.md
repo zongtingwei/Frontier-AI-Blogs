@@ -1,22 +1,27 @@
 ---
 article_id: 9163481f40dde2776b79
-source_content_hash: b36b180b091199efea7eb6d838dab414af3741fdd83ad8a16819cf58bc504be0
-generated_at: '2026-11-13T08:05:19+00:00'
+source_content_hash: 40a193e8cccd6c0f20834560ce7cfe50f408d41b018d4c3c360e012e2f211c41
+generated_at: '2026-12-13T12:39:05+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ea2ec57ee9999b
-source_anchor: The Super Agent that launched in early 2025 is model-agnostic by design,
-  with different frontier models doing different jobs.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 40a193e8cccd6c0f2083
+source_anchor: uses Claude to coordinate more than 150 specialized tools in response
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:39:05+00:00'
+  source_content_hash: 40a193e8cccd6c0f20834560ce7cfe50f408d41b018d4c3c360e012e2f211c41
+  reading_scope: full_text
 ---
 
-# Genspark 的 Super Agent 借助 Claude 编排超过150种工具
+# Genspark 基于 Claude 的 Super Agent 编排150+工具并实现2.5亿美元ARR
 
-文章介绍 Genspark 从预定义搜索工作流转向 Super Agent，让 Claude 动态选择工具、处理错误、判断停止时机，并在复杂任务中整合多个模型的计划。Claude 还负责生成制作幻灯片、表格和文档所需的代码，系统可协调超过150种工具。团队称内部代码全部通过 AI 工具编写，并正在探索更长任务周期、上下文扩展及并行子智能体。
+博客介绍 Genspark 从预设节点工作流转向 ReAct 式代理循环：由 Claude 在每一步决定调用150+工具中的哪个、何时回溯或返回结果，并在出错时自行尝试替代方案；Claude 还负责生成 AI 幻灯片、表格和文档背后的代码。公司报告2025年初转向 Super Agent 后年度经常性收入超过2.5亿美元，约50名工程师的代码全部由 AI 编写，约每两个月发布一个大版本。
 
-**阅读价值：**有助于理解通用办公智能体的架构分工，尤其是动态规划、失败恢复、多模型计划整合，以及通过代码生成最终交付物的实现路径。
+**阅读价值：**了解用模型驱动的代理循环替代固定工作流架构的设计思路，以及多模型并行规划、AI 全代码工程实践的具体做法，可作构建工具编排型 Agent 产品的参考。
 
-**证据与限制：**收入表述存在差异：概览称 ARR 超过2.5亿美元，正文称年化收入超过2亿美元。用户节时案例和全量 AI 编码均为企业叙述，未提供受控评测；三天工作周是愿景。
+**证据与限制：**内容来自 Anthropic 客户案例页，收入、效率等数据为企业自报，未经独立核实；用户案例为个别轶事，效果因任务而异；对未来模型能力的展望属于公司判断。
 
 [原文](https://claude.com/customers/genspark)

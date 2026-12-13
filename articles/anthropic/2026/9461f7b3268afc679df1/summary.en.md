@@ -1,29 +1,30 @@
 ---
 article_id: 9461f7b3268afc679df1
-source_content_hash: b9e8b8be39519deff29f4d0ad757a13f864b6decf23377882da7dfe4e019e408
-source_summary_hash: 6d7fd8c9a8bc776f238a6f72c629d28278190718d72449f9cf4db9ff52516ece
-generated_at: '2026-11-13T10:45:33+00:00'
+source_content_hash: 4c18520fe2797e3459b3cce560b0607d72d530c95e0c480bed9a56e32711f0f9
+source_summary_hash: bb330c88c70768a6d71cbaeb4c47968a172fab5bb9b5335fd7a6a92d42e58512
+generated_at: '2026-12-13T12:40:31+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: This guide covers how to work with Opus 5.5 in Claude apps and
+source_anchor: it works for longer on its own, it tells you plainly what it did, and
+  it thinks before every reply
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:12+00:00'
-  input_hash: b932dfadaee831717332baf53fccd0f37cae6f568b386c2bb112ac082e3b15ee
+  checked_at: '2026-12-13T12:45:13+00:00'
+  input_hash: b44c66788bc208a34bc60592c01553eba906c1f212d90547ba18783c4768715c
 ---
 
 # Getting the most out of Opus 5.5 in Claude and Claude Code
 
-The article gives usage guidance for Opus 5.5 at the time: state the full task, completion criteria, and boundaries for questions upfront; steer long tasks via appended messages; and track progress with file checklists. For audits, research, and artifact creation, it recommends verifying subagent evidence, flagging information the model cannot confirm, and directly requesting deliverable files. It also covers how safety-flag triggers cause fallback to older models, and the more expensive Fast Mode research preview.
+The guide covers using Opus 5.5 in the Claude app and Claude Code: state the full task and completion criteria in one message, drop prompts like "think carefully" (the model thinks before every reply), and send supplementary instructions while long tasks run. It also recommends writing in CLAUDE.md when the model should stop and ask, splitting large tasks like audits across parallel subagents, saving task lists to files, and having the model review diffs before human review.
 
 ## Practical use
 
-A reference for writing task requirements and project briefs, particularly for specifying acceptance criteria, tracking long tasks, requesting verifiable review evidence, and documenting research gaps.
+Works as a practical prompt handbook for Opus 5.5, with example prompts to apply directly for code migration, code audits, diff review, image understanding, and speeding up long conversations; includes steps for switching models after a safety block and a pre-flight checklist for long tasks.
 
 ## Evidence and limitations
 
-Capability comparisons rely mainly on official tests and early-user feedback without a systematic evaluation design; the advice reflects product behavior at the time and does not guarantee error-free long tasks, and Fast Mode and model-switch settings should not be taken as current availability commitments.
+Content is official usage guidance; some claims (faster reply start, hours-long coding runs, fewer false positives than Opus 5 at low effort) come from vendor-reported tests and early user feedback rather than independent evaluation. Fast mode is a research preview billed at higher token rates, and bio/cyber safety blocks may misflag legitimate work.
 
 [Source](https://claude.dev/blog/getting-the-most-out-of-opus-5-5)

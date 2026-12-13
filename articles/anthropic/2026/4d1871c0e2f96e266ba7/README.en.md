@@ -4,14 +4,14 @@
 
 Published: 2026-10-08
 
-The author describes using Claude Science to integrate ultraviolet survey data, performing internal calibration and cross-instrument alignment and predicting UV-blank regions covering roughly a third of the sky from visible, infrared, and radio observations. In a test that masked existing observations, the model after iteration kept prediction errors within about 10% of real measurements, and the map adds the UV contribution of over 100 million stars inferred from Gaia data. The map went through more than a dozen revisions and provides observed and predicted markers along with uncertainty information.
+Astrophysicists worked with Claude Science to compile public UV survey data from GALEX, Swift, and FIMS/SPEAR, applying internal calibration, cross-calibration, and coordinate merging. Using an inpainting method based on visible-light, infrared, and radio data, they predicted about one third of the sky never observed in UV, and overlaid UV brightness for over 100 million stars inferred from Gaia data. In hidden-data tests, the predictions differed from real UV measurements by about 10%.
 
 ## Practical use
 
-Offers a reference process for multi-source science data integration, masked validation, and uncertainty display, and the map can support teaching by showing galactic structures revealed across different bands.
+The complete all-sky UV map has been publicly released and can be used for teaching to show structures such as interstellar dust, gas bubbles, and the Magellanic Clouds. It also demonstrates a workable approach to using AI agents to orchestrate multi-step astronomical data processing, including correction of airglow residuals.
 
 ## Evidence and limitations
 
-The filled-in regions are computational predictions, not new UV observations, and the roughly 10% result comes from masking tests over areas with existing observations. Agent review missed atmospheric airglow residuals, which still required expert visual inspection to find and correct.
+The results are self-reported by the authors and Anthropic. The predicted regions rely on cross-wavelength statistical relationships rather than direct observations, the ~10% accuracy figure applies only to the tested conditions, and the calibration and synthesis have not undergone independent peer review.
 
 [Source](https://www.anthropic.com/research/the-missing-map-of-the-sky)

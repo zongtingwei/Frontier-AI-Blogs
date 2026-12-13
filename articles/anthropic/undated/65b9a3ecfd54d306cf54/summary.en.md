@@ -1,29 +1,29 @@
 ---
 article_id: 65b9a3ecfd54d306cf54
-source_content_hash: bf3b3abbbb50b9f9a0d7674e379bddb1577ca71367dc3027e158bdfd79b192d5
-source_summary_hash: 4f6080f38f1bc29803421fd3aa199464b6530a3246f6933cf53bdbfae07b88b2
-generated_at: '2026-11-13T10:47:23+00:00'
+source_content_hash: 14377248ab3775b759f2a0ed1195ada65602c49bcec219899393f89996da9025
+source_summary_hash: 4b567d32b6fe173538b4f8a485978148616aa5698c61f8740212d79e69d05100
+generated_at: '2026-12-13T12:43:00+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Gambit had a working prototype within days of integrating Claude.
+source_anchor: Achieves \~97%+ successful recipe parses across their pipeline
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:24+00:00'
-  input_hash: 585caeeae8ca0a091ce15ab5f33634c0bec9e5d69999ac61fbd79e71a2d8d301
+  checked_at: '2026-12-13T12:44:36+00:00'
+  input_hash: a43d88d225cd37852ab1678f0fb25263c7f0f2628bcdeb7b9132119edc46f3ab
 ---
 
-# Gambit Robotics builds a real-time sous-chef with Claude
+# Gambit Robotics Builds a Real-Time Sous-Chef Device with Claude
 
-Gambit Robotics combines Claude with RGB cameras, thermal imaging, and voice hardware to turn recipes into action timelines across stoves, adjusting guidance based on live state, ingredient substitutions, and user progress. The company self-reports a recipe parsing success rate above 97% and says 90% of the code was written by Claude Code, with a working prototype completed days after integration. Its near-term positioning is assisting human cooks; fully automated cooking remains a long-term vision.
+Gambit Robotics (founded January 2025) built a kitchen assistant device on Claude that combines an RGB camera, thermal imaging camera, and voice to parse recipes from any source in real time and guide cooking step by step based on the user's actual progress. The company reports recipe parse success rates above ~97%, Claude Code writing roughly 90% of the code, and a working prototype within days of integrating Claude. It chose Claude for its reasoning ability, long context, natural tone, and adherence to 10–15% more prompt rules than other models they tested.
 
 ## Practical use
 
-Offers a reference for designing real-time hardware assistants, including maintaining whole-task context, fusing sensor information, dynamically revising plans, and pausing or asking when uncertain.
+Shows how to apply a multimodal model to a real-time physical setting: recipe parsing, visual and thermal monitoring, dynamically adjusting step plans, and using Claude Code's multi-context windows and Plan mode to speed up development of stateful, complex logic.
 
 ## Evidence and limitations
 
-Parsing rates, code share, and development speed are company-reported, with no test samples or full evaluation criteria disclosed. Prototype feedback does not prove applicability to arbitrary recipes and does not constitute kitchen safety assurance.
+The figures come from Gambit's self-reported results in an Anthropic customer case study; the success rate and code proportion are not independently verified. Feedback is based on ~six months of testing across multiple prototypes, as stated by the company rather than a third-party evaluation.
 
 [Source](https://claude.com/customers/gambit)

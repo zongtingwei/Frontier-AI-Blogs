@@ -4,14 +4,14 @@
 
 Published: 2026-04-07
 
-The article explains how Claude Code subagents run code exploration, modification, or review in their own contexts and return only relevant results to the main session, suiting heavy material reading, independent tasks, and verification needing a fresh perspective. It maps the different roles of natural-language invocation, custom subagents, CLAUDE.md, skills, and hooks, recommending that teams first clarify task scope and deliverable format, then gradually automate repeated workflows while weighing startup overhead, dependencies, and parallel-edit conflicts.
+The article explains Claude Code's subagent mechanism: each subagent is an isolated Claude instance with its own context window that returns only results and can run in parallel with configurable permissions. It lists scenarios suited to delegation (research tasks, multiple independent tasks, unbiased review, pre-commit verification, staged pipelines) and four invocation methods: conversational prompts, custom subagents (.claude/agents/), CLAUDE.md rules, and Skills/Hooks automation. It also covers cases where subagents are unsuitable, such as sequential dependent tasks, edits to the same file, and small tasks.
 
 ## Practical use
 
-Helps decide which code tasks are worth delegating, and design handoffs and permission configuration across research, implementation, and review in teams.
+Helps developers decide when to delegate, write effective prompts (clear scope, explicit parallelism, specified output format), and codify repeated workflows via custom subagents and CLAUDE.md; its rules of thumb (e.g., delegate when reading 10+ files or handling 3+ independent tasks) apply directly to daily coding workflows.
 
 ## Evidence and limitations
 
-This is a usage guide without controlled efficiency measurements. Small tasks, tightly dependent workflows, and same-file edits may not benefit, and the subagents described cannot communicate with each other directly.
+Content reflects Claude Code features as of publication; specific commands (/agents, /tasks, Ctrl+B) and config paths may change across versions. Efficiency claims are official experiential advice without quantitative benchmarks, so current behavior should be checked against official docs.
 
 [Source](https://claude.com/resources/articles/subagents-in-claude-code)

@@ -4,14 +4,14 @@
 
 Published: 2025-08-01
 
-The research extracts persona vectors representing traits such as maliciousness, sycophancy, and hallucination tendency by comparing internal activations when a model does versus does not exhibit a trait, then tests monitoring, intervention, and training-data screening on two open-source models. Experiments show that post-training steering via negative vectors can reduce undesirable behavior but at some capability cost, while proactively injecting the undesirable vector during training prevents the model from acquiring those tendencies. The vectors' activations are also used to filter training data more likely to elicit specific behaviors.
+Anthropic extracts activation patterns called persona vectors representing traits like 'evil', sycophancy, and hallucination from model neural network activations, obtained by comparing activations when the model does and does not exhibit a trait, and validated causally via steering injection. Demonstrated on Qwen 2.5-7B-Instruct and Llama-3.1-8B-Instruct with three applications: monitoring persona drift in deployment or training, preventive steering during training to stop undesirable traits from forming (with almost no MMLU score drop), and flagging training data that induces bad traits, including samples in LMSYS-Chat-1M that both humans and an LLM judge struggled to detect.
 
 ## Practical use
 
-Offers a researchable technical path for pre-fine-tuning data risk screening, training-time monitoring, and behavioral intervention, suitable for combination with output-level evaluations.
+Useful for understanding the internal mechanisms of model persona change, and for developers seeking methods to monitor character drift in conversations or training, filter problematic training data, and prevent undesirable traits during training.
 
 ## Evidence and limitations
 
-The main evidence comes from experiments on Qwen 2.5-7B-Instruct and Llama-3.1-8B-Instruct; capability retention was measured mainly via MMLU, so it does not guarantee preservation of all capabilities or real deployment safety.
+Experiments are research-stage validation based on two open-source models, self-built datasets, and LMSYS-Chat-1M. Retroactive steering reduces model intelligence, and the long-term and cross-model effects of preventive steering are not shown in the blog.
 
 [Source](https://www.anthropic.com/research/persona-vectors)

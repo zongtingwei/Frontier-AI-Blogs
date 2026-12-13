@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "edc9bc98e3c65335d454c85dda13af19f2033bc94f52ae0e8cb804427726a79c",
   "word_count": 1190,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Plugins are simple, portable file systems that you own. They work across Cowork and anything built on the Claude Agent SDK",
+    "productivity": "HR: Support people operations across the employee lifecycle, from drafting offer letters and building onboarding plans"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/cowork-plugins-across-enterprise",
   "last_checked_at": "2026-12-13T10:05:20+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a9b808c020d89694ef4e13d41886a97bf7f688c88befe373880d65e38c801127"
 }

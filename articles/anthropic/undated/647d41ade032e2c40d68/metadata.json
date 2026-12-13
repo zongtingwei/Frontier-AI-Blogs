@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "43f2a9f8956c4d3cb8f95837fdfaf39e629ff50ea63ade2c8f09b6a3e87a1364",
   "word_count": 1202,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Bubble built an internal evaluation suite to benchmark each model upgrade.",
+    "productivity": "Using Claude Code to move the frontend from jQuery to SolidJS and implement new designs lowered the bar enough that the team actually shipped it"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/bubble",
   "last_checked_at": "2026-12-13T10:10:48+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "47eb4b23530ac1f2f0805710563413c48a821fb30823475ede598321a12f6c6f"
 }

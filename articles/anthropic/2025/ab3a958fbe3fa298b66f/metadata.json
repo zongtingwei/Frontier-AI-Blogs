@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "7081e9397e7a6adf2fd31d960fbdd78aae0fb470a06a7da5f11c332d0ab2129b",
   "word_count": 1038,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "During model training, we expose Claude to prompt injections embedded in simulated web content, and “reward” it when it correctly identifies and refuses to comply"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/prompt-injection-defenses",
   "last_checked_at": "2026-12-13T10:05:46+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "26de7f6047da6b01f984a57c74e0e14e61c88c19e17765753697398e4a402ff9"
 }

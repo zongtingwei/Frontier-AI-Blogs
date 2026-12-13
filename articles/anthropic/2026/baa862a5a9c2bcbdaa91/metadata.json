@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "b63656a75cbdc6942081a48780f015284cd4c43993a326aa428763ce32af7e9c",
   "word_count": 2204,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Fable 5.1 and Opus 5.5's effort curves are our best yet: at each level, there is an uptick in benchmark scores and tokens consumed.",
+    "productivity": "A particularly fruitful loop for feature development I've been using is: - Give Claude a spec and ask it to interview me about any details I'm missing"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/spending-your-effort",
   "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0e6b4d09351bcda846c563b026ca1b87cd6652896a71563082a65239a4474fd2"
 }

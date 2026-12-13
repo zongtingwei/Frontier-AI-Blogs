@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "52ae926c9b5436b8e82a3ed4a8a27bc6ef5da533a8b24d8cf914a988e4a58763",
   "word_count": 1758,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we define loops as agents repeating cycles of work until a stop condition is met",
+    "productivity": "Pick one task where you’re the bottleneck and ask which piece you could hand off"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/getting-started-with-loops",
   "last_checked_at": "2026-12-13T10:04:30+00:00",
   "last_error": null,
@@ -43,5 +49,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "259c284159ee115c53e3c9f9f8aa1568dff3d72a6e772dfa0a135684456c67d9"
 }

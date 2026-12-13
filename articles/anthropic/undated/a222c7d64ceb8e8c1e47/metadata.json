@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "a736c9f3d557481bf0013a8ebe3c4bffdfa3c4d56562af352e06fdb5868d363a",
   "word_count": 1021,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Sonnet 4.5 powers code generation, producing clean, production-ready HTML, CSS, and JavaScript",
+    "productivity": "generates websites and web applications from a single natural language prompt—multi-page sites with working forms, navigation, and design decisions built in"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/rocket",
   "last_checked_at": "2026-12-13T10:10:14+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ac7f716d5d4531bac0d5b7a30b2222227ffebec59089c4713769b446e9229589"
 }

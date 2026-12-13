@@ -4,14 +4,14 @@
 
 Published: 2026-07-09
 
-Addressing AI's effects on jobs, creativity, relationships, autonomy, and misuse risks, the article says Anthropic wants to understand the public's expectations and concerns more systematically. The company lists prior work including public surveys, Claude user interviews, focus groups, and anonymous usage data research, and invites the public to submit hard questions, committing to publicly track its responses and where it falls short, alongside descriptions of its research institution and public benefit mission oversight mechanisms.
+Anthropic introduces its "hard questions" initiative, inviting the public to submit the sharpest questions about AI's effects on jobs, society, families, and science and medicine, and committing to publicly track and report concrete actions taken in response, including acknowledging where it may fall short. The page also lists earlier public-survey work, including the Anthropic Public Record covering 52,000 Americans, interviews with 81,000 Claude users across 159 countries, in-person focus groups, and institutional arrangements such as the Anthropic Institute and the Long-Term Benefit Trust.
 
 ## Practical use
 
-Helps readers understand how a company organizes public AI discussion and offers a framework for assessing whether its follow-up responses are concrete, transparent, and trackable.
+Readers can learn about Anthropic's channels for gathering public input at the time (such as the Public Record and Interviewer surveys) and its approach to public accountability, and can submit questions or browse others' questions via the hard questions website.
 
 ## Evidence and limitations
 
-This is a public communication initiative, not a report of survey findings. The article provides no opinion distributions, representativeness analysis, or outcomes after the commitments are implemented, and participation numbers should not be read as social consensus.
+This is an initiative introduction page that only describes plans and the scale of prior surveys; it contains no survey findings or outcomes of actions. The specific content of linked projects must be consulted separately.
 
 [Source](https://www.anthropic.com/news/hard-questions)

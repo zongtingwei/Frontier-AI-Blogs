@@ -1,17 +1,17 @@
-# 通过 Skills 与 MCP 服务器扩展 Claude 能力
+# Skills 与 MCP 如何配合扩展 Claude 能力的官方说明
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-12-19
 
-文章解释 Skills 与 MCP 的职责分工：MCP 提供外部工具和数据连接，Skills 则编码团队的方法、执行顺序及交付标准。它以可比公司估值和 Notion 会议准备为例，说明如何组合数据检索、多步骤处理、格式化与结果保存。文章建议让服务器保留通用工具使用说明，将跨工具流程和呈现规则交给 Skills，并避免两者指令冲突；同时注明 Agent Skills 当时已作为开放标准发布。
+博客介绍 Claude Skills 与 Model Context Protocol (MCP) 的分工：MCP 提供对外部工具和数据的安全连接，Skills 提供流程知识，教会 Claude 如何按团队工作流使用这些连接。文章以 Notion 会议准备和金融可比公司分析为例说明组合用法，指出一个 Skill 可协调多个 MCP 服务器，并提醒注意两者指令冲突（如 JSON 与 markdown 格式不一致）时应让 MCP 管连接、Skills 管流程和展示。
 
 ### 用途
 
-帮助团队判断需求属于工具连接还是流程知识，并据此拆分可复用的服务器与技能，减少重复解释工作规范的成本。
+帮助开发者判断何时用 Skills（多步骤工作流、一致性要求、沉淀团队知识）、何时用 MCP（实时数据访问、外部系统操作、文件与 API 集成），并可参照文中的对比表和两个示例工作流设计自己的 agent 架构。
 
 ### 证据与限制
 
-属于概念说明与工作流示例，没有提供可靠性、效率或合规效果的量化验证；一致执行是设计目标，不能仅凭配置 Skills 与 MCP 就视为已有保证。
+内容为官方产品文档，示例（Notion 会议准备、金融分析技能）为博客当时介绍的用法，实际功能与可用技能可能随版本更新变化；文中未提供独立评测数据。
 
 [原文](https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers)

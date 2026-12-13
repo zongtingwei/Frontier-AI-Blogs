@@ -1,22 +1,28 @@
 ---
 article_id: ea7cfd31aaf21dbe86ca
-source_content_hash: 7d271284dceaffb5cf1f5e2c3eaf74dceec6aa50e91a39b693575f5ca73ef6dc
-generated_at: '2026-11-13T07:28:24+00:00'
+source_content_hash: c13aee49b5d3bc8cfea8493cafee29f0b9a498d9f4deb60092d28611fd2d7125
+generated_at: '2026-12-13T12:37:31+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 384e15a485e2cb
-source_anchor: Our Research system uses a multi-agent architecture with an orchestrator-worker
-  pattern, where a lead agent coordinates
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c13aee49b5d3bc8cfea8
+source_anchor: multi-agent system with Claude Opus 4 as the lead agent and Claude
+  Sonnet 4 subagents outperformed single-agent Claude Opus 4 by 90.2%
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:31+00:00'
+  source_content_hash: c13aee49b5d3bc8cfea8493cafee29f0b9a498d9f4deb60092d28611fd2d7125
+  reading_scope: full_text
 ---
 
-# 我们如何构建多智能体研究系统
+# Anthropic 介绍构建多智能体研究系统的经验
 
-文章介绍 Claude Research 从原型走向生产的多智能体架构：主智能体拆解问题，并行子智能体搜索并压缩信息，再汇总结果、补充引用。官方报告，该系统在内部研究评测中较单智能体表现提升90.2%，但多智能体的 token 消耗约为普通聊天的15倍。文章同时总结任务委派、工具设计、结果评估、检查点恢复和部署协调的工程经验，强调其适合高价值、可并行的信息研究。
+博客介绍 Anthropic 构建 Claude Research 功能的多智能体系统：LeadResearcher 分析查询并拆解任务，并行生成子智能体各自搜索，CitationAgent 负责标注引用来源。内部评测显示，以 Claude Opus 4 为主智能体、Claude Sonnet 4 为子智能体的多智能体系统在内部研究评测中比单智能体 Opus 4 高 90.2%；在 BrowseComp 评测中 token 用量解释了约 80% 的性能差异。文中总结了提示工程原则（教会协调者委派、按查询复杂度分配资源、并行工具调用等）与生产可靠性工程实践。
 
-**阅读价值：**为搭建研究型智能体提供可操作参考，包括明确子任务边界、按复杂度分配预算、结合自动与人工评估，以及保存中间状态以恢复长任务。
+**阅读价值：**为构建多智能体系统提供具体可借鉴的架构模式、提示工程与评测方法，如 LLM-as-judge 评分准则、小样本快速起步评测、错误恢复与彩虹部署等实践。
 
-**证据与限制：**性能提升来自官方内部评测，不能视为所有任务的通用增益；高 token 成本、同步等待和智能体协调能力限制了其在强依赖、共享上下文任务中的适用性。
+**证据与限制：**性能数据来自 Anthropic 内部评测和 BrowseComp 基准，属于企业自报结果；系统当时同步执行子智能体存在瓶颈；作者指出编码等低并行化任务并不适合该架构。
 
 [原文](https://www.anthropic.com/research/multi-agent-research-system)

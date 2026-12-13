@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "e5340d438557fec52fe36ad32ee54c434df75a313e0ff1f8e464f8b8f6fd7a3a",
   "word_count": 630,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This feature was developed primarily as part of our exploratory work on potential AI welfare, though it has broader relevance to model alignment and safeguards."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/end-subset-conversations",
   "last_checked_at": "2026-12-13T10:06:15+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d5749de1faf9fc6c9fb95470ada8ab86b99aad6e03e642e98f032d4f8ad87893"
 }

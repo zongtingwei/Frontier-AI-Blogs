@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "a638f94f9b7179ab7000adcb15e811c56b430d37d5595b2bfdebb363d2498bd8",
   "word_count": 2777,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude skills—reusable instructions that encode a team's playbooks and standards—handle drafting, redlining, and clause-by-clause comparisons against those playbooks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-the-legal-industry",
   "last_checked_at": "2026-12-13T10:04:48+00:00",
   "last_error": null,
@@ -49,5 +53,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6e02f6862f2fb1210f43ece36bacbf30c58635748667527ef20b6753f6414f69"
 }

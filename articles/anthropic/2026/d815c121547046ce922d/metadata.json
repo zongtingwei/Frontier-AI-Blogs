@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "814d71d5aecb6d937d1fc05cb1bc459e985cc4aeda1a98b9598e534c3fc01c8c",
   "word_count": 1226,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It coordinates multiple Claude models to analyze requirements and surface assumptions before producing a structured execution plan",
+    "productivity": "The team developed a library of LLM judges that scored specific dimensions of plan quality."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
   "last_checked_at": "2026-12-13T10:04:41+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f1a5ebeb5ceb540960365eb217a65a89ac6b4c6395f21bf26775d67df95fa77a"
 }

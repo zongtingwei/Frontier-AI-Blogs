@@ -1,17 +1,17 @@
-# How Anthropic employees use Claude Tag
+# Claude Tag Use Cases: Three Workflows from Anthropic Employees
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-08-28
 
-Internal employee cases show Claude Tag generating client documents and summarizing requirements and issues from authorized Slack conversations and materials, plus assisting legal review of marketing materials. Cases include reviewing a pending document in about 45 minutes, organizing client feature requests in about 26 minutes, and cutting legal-review turnaround on a single piece to about 30 minutes. The workflow depends on explicit search scopes, output examples, source verification, and human approval, with added context and re-checks correcting errors and omissions.
+The post describes three Anthropic employees using @Claude in Slack. A product marketer turned Slack threads into reviewable documents (about 45 minutes of work; Claude produced a draft within two minutes). A product strategist aggregated feature requests scattered across Slack (about 26 minutes, covering roughly 24 accounts) and organized about 120 product issue reports from one week into 23 unresolved and 14 resolved items. A legal reviewer set Claude to pre-screen marketing materials, cutting per-asset review time from over a day to about 30 minutes.
 
 ## Practical use
 
-Offers transferable team collaboration practices: clearly define search scope, matching criteria, and output formats; embed fact-checking into tasks; and have responsible people approve key content and long-term instruction updates.
+Provides three directly reusable prompts and workflows (Slack threads to documents, cross-channel information aggregation, legal pre-review), plus the practice of continuously updating Claude instructions via channel feedback—useful for teams deploying similar workflows in Slack.
 
 ## Evidence and limitations
 
-Time savings reflect individual employees' experiences on specific tasks and depend on tool connections and configuration. Cases included context truncation and missed items, and legal review still requires professional sign-off. The product was in public beta at the time, and images are illustrative.
+The reported time savings come from individual employees on specific tasks; Anthropic notes results vary by task, connected tools, and configuration. Illustrative images contain no real information, and Claude Tag was a Team and Enterprise plan feature at publication time.
 
 [Source](https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag)

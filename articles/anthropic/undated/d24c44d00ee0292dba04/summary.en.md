@@ -1,30 +1,30 @@
 ---
 article_id: d24c44d00ee0292dba04
-source_content_hash: ec297bde0dc212acc7ca8b181e4cca5d4398487421790519920acfdeb3ae7fd1
-source_summary_hash: cf76f863ed9d53aafc7d9a1d1d8603fd1de9cebab4e7d004b4c4aa197e22ce04
-generated_at: '2026-11-13T10:51:12+00:00'
+source_content_hash: aab56baebc3de76f53c6c60b56eb83f6eefa8332653d8b212de3da065e706187
+source_summary_hash: f94e94e13e3fd9ff9d1efebee442cad691ce1c9df18c99d0b6699b686d5b1965
+generated_at: '2026-12-13T12:42:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Sub-agents from the SDK handle specific subtasks like research, drafting,
-  and evaluation with isolated context windows.
+source_anchor: 5x’d its revenue and doubled internal productivity, with engineering
+  moving from prototype to production in weeks
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:27+00:00'
-  input_hash: b143578f19d9e1d50a10ef5ec2f252c03ff6047159c9c65c02bf729d3124fda9
+  checked_at: '2026-12-13T12:44:31+00:00'
+  input_hash: 832cc2a3fb612978933c08e409ad29d3a1bbc13e5094f2b30a236f50175a77af
 ---
 
 # AirOps doubles team productivity and ships agents in weeks with Claude
 
-AirOps uses Claude to generate and evaluate marketing content and, built on the Agent SDK, extended fixed workflows into an agent runtime managed via playbooks, sub-agents with isolated contexts, and Hooks. The company says team productivity doubled, prototype-to-production cycles shrank from months to weeks, and customers like Chime saw improvements in content citation and production efficiency. At the time, the agent runtime was in customer alpha, with full availability planned for May 2026.
+AirOps used Claude and the Claude Agent SDK to transform its content platform from a workflow tool into an agent runtime that helps marketing teams improve brand visibility in AI search. The company reports overall team productivity doubled, prototype-to-production cycles shortened from months to weeks, and time to meet quality standards fell from 60 hours to 5 hours; customer results cited include Chime tripling its citation rate and Carta growing quarterly content output from 5 to 20 pieces. Technically, AirOps uses playbook instructions with SDK subagents to isolate context windows and hooks to add deterministic checks at key points.
 
 ## Practical use
 
-Offers a content-agent architecture reference, particularly context isolation for research, drafting, and evaluation, plus deterministic checks and human checkpoints in autonomous execution flows.
+Shows concrete engineering practice for how an enterprise content-generation platform organizes subagents, context management, and governance environments with the Agent SDK, useful as an architectural reference for building similar content-workflow agents.
 
 ## Evidence and limitations
 
-Productivity and time savings come from internal surveys, and customer metrics lack full measurement and attribution details; early platform results cannot all be attributed to the new runtime, which was still in alpha.
+This is a company self-reported case study; efficiency gains, revenue growth, and customer results are AirOps's own figures with no independent verification. The product runtime is in alpha, with general availability planned for May 2026.
 
 [Source](https://claude.com/customers/airops)

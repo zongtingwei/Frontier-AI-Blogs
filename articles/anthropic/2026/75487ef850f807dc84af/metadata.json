@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "c6feef743b6f326aafccf8d363125246bfcbf3b5e77ce40e90548b5a637bdbde",
   "word_count": 724,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Memory for Claude Managed Agents is a built-in, intelligence-optimized memory layer that lets agents learn from every session.",
+    "productivity": "Wisedocs built their document verification pipeline on Managed Agents, using cross-session memory to spot and remember recurring document issues, speeding up verification by 30%."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-managed-agents-memory",
   "last_checked_at": "2026-12-13T10:04:54+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a0e888730fe5261c251a39d27d986860a134bac03c1b4518c3b4e40edc7f414c"
 }

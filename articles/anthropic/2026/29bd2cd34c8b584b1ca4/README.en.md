@@ -4,14 +4,14 @@
 
 Published: 2026-04-09
 
-Claude Cowork was, at the time, generally available to all paid plans with new admin features for enterprise rollout, including role-based permissions, team budgets, usage analytics, and expanded OpenTelemetry events. Admins can track tool calls, file operations, and approval methods, and restrict specific connector actions; a new Zoom connector brings meeting materials into workflows. The article also lists enterprise cases using Cowork for analytics dashboards, self-assessments, and board material preparation.
+Anthropic announced that Claude Cowork is now generally available on all paid plans, adding organization-level controls for enterprises: role-based access control for Enterprise with SCIM support, group spend limits, expanded OpenTelemetry observability, an admin dashboard and Analytics API for usage analysis, and per-MCP-connector permission limits plus a Zoom MCP connector. The company says most usage comes from teams outside engineering, citing deployments at Zapier, Jamf, and Airtree.
 
 ## Practical use
 
-A governance reference for deploying office agents in enterprises, combining grouped permissions, budgets, audit events, and adoption analytics to advance pilots.
+Helps enterprise admins plan org-wide Claude Cowork rollouts: configuring access, budgets, and monitoring/compliance pipelines (e.g., Splunk, Cribl), and tracking per-team adoption via the Analytics API.
 
 ## Evidence and limitations
 
-Feature availability varies by plan: role permissions are Enterprise-only, while OpenTelemetry covers Team and Enterprise. Case studies and early usage observations do not constitute a uniform productivity assessment.
+Usage patterns and customer examples are Anthropic's own claims, without independent verification; some features are limited to Team or Enterprise plans, and feature status reflects the official documentation at announcement time.
 
 [Source](https://claude.com/resources/articles/cowork-for-enterprise)

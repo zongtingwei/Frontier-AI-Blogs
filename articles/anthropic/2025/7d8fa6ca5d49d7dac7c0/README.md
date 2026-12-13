@@ -1,17 +1,17 @@
-# 三家 YC 初创企业如何借助 Claude Code 构建业务
+# 三家 YC 创业公司用 Claude Code 构建公司的实践案例
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-11-17
 
-文章访谈三家 YC 企业：HumanLayer 将内部编程经验发展为支持并行代理协作的 CodeLayer；Ambral 用 Claude Code 开发，并用 Agent SDK 的专门子代理汇总客户信息；Vulcan 则从 Claude 辅助原型起步，后来采用 Claude Code 开发监管分析产品。共同经验是分开研究、规划和实现，审慎管理上下文，并及时检查和纠正代理方向。
+博客介绍三家 YC 创业公司使用 Claude Code 的案例：HumanLayer 全部用 Claude Code 开发并沉淀出上下文工程实践与 CodeLayer 产品；Ambral 以 Opus 4.1 做研究与规划、Sonnet 4.5 做实现，并用 Claude Agent SDK 构建多子代理的研究引擎；Vulcan 两位非工程背景创始人在 2025 年用 Claude 构建法规分析原型并赢得弗吉尼亚州政府合同。文末总结了分阶段会话、上下文管理、监控思维链等实践建议。
 
 ### 用途
 
-为小型团队提供代理编程的工作组织参考，包括阶段性交接、按数据类型划分子代理，以及多实例运行时的人工检查。
+了解创业团队如何将 Claude Code 与 Agent SDK 用于产品开发和团队工作流的具体做法，包括分阶段开发流程与子代理架构设计，可直接借鉴到自己的 AI 辅助开发实践中。
 
 ### 证据与限制
 
-案例来自厂商访谈和创始人自述，缺乏独立对照；开发提速、合同与融资不能归因于单一工具，住房降价及年度节省的说法也未提供可核验的因果评估。
+内容为 Anthropic 官方发布、基于三家创业公司自述，属于厂商案例宣传，效率与商业成果（如节省金额、融资额）均为企业自报，未经独立验证；工具版本与功能以博客发布时为准。
 
 [原文](https://claude.com/resources/articles/building-companies-with-claude-code)

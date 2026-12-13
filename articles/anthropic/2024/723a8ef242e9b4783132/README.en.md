@@ -4,14 +4,14 @@
 
 Published: 2024-06-25
 
-The article introduces Projects, then available to Pro and Team users, which centralizes chats, documents, code, and custom instructions within a project, using a 200K context window to reduce repeated background provision. Artifacts display generated content alongside the conversation with editing and frontend preview support, and Team users can share conversation snapshots in project activity feeds. The article cites consulting firms' self-reported efficiency gains and states that project data and chats are not used to train generative models without explicit user consent.
+Anthropic announced Projects on Claude.ai for Pro and Team users, letting them organize chats into projects, add internal knowledge such as style guides and codebases, and set custom instructions per project. Each project includes a 200K context window (about a 500-page book) and is powered by Claude 3.5 Sonnet; Team users can share conversation snapshots in a project activity feed. The companion Artifacts feature generates and previews code, documents, and designs in a side window and was in preview at the time.
 
 ## Practical use
 
-Offers concrete ideas for organizing team AI workflows around shared materials, project instructions, content previews, and reuse of conversation experience.
+Explains the concrete uses and setup of Projects, custom instructions, Artifacts, and team sharing, useful for evaluating Claude's collaboration and knowledge management offering at the time.
 
 ## Evidence and limitations
 
-The customers' reported up to fivefold speedups are company-reported, lacking independent controls and measurement details; native app integrations were only planned at the time, and feature and privacy statements should be read in their historical context.
+This is Anthropic's official product announcement, i.e., self-reported. Reported customer efficiency gains (e.g., content creation up to 5x faster, from North Highland) are unverified, Artifacts was a preview feature, and future integration plans are only company outlook.
 
 [Source](https://www.anthropic.com/news/projects)

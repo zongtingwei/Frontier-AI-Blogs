@@ -1,17 +1,17 @@
-# 什么是 MCP：让 AI 连接外部工具与数据
+# Model Context Protocol（MCP）介绍：连接 AI 与外部工具的开放标准
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-10-31
 
-文章将 Model Context Protocol（MCP）解释为连接大模型与外部系统的开放标准：AI 应用实现客户端，工具和数据提供方实现服务器，以减少逐一编写集成的重复工作。文中介绍其起源和客户端／服务器机制，并以当时 Claude 中的 Canva、Notion、Linear 和 Figma 连接器说明设计生成、工单更新及原型开发等用途，同时区分使用现成连接器与开发自定义服务器。
+博客介绍 Model Context Protocol（MCP），一个定义 LLM 与外部系统通信方式的开放标准，类比 USB-C 的通用接口。MCP 由 Anthropic 的 David Soria Parra 和 Justin Spahr-Summers 设计，基于 Language Server Protocol，于 2024 年 11 月开源。它采用客户端—服务器双向架构：AI 应用实现 MCP Client，应用和数据库提供 MCP Server，从而免去每个应用所需的定制集成。文中还列出 Claude 中的 Connectors 实例，如 Canva、Notion、Linear、Figma、Stripe、Sentry 等。
 
 ### 用途
 
-适合产品和工程团队建立 MCP 基本概念，判断应接入现有服务器还是为内部系统提供标准接口。
+可用于快速理解 MCP 的定位、工作方式与适用人群；开发者可据此了解用 TypeScript 或 Python 构建自定义 MCP Server 的路径，普通用户可了解如何在 Claude 中配置 Connectors 连接常用工具。
 
 ### 证据与限制
 
-属于概念与产品入门介绍，示例不构成可靠性或安全性实测；连接能力取决于兼容客户端、服务器实现和授权，文中连接器及配置描述具有历史时点限制。
+本文为 Anthropic 官方介绍页，属于概念与生态说明，不含技术规范细节或性能评测；所列 Connectors 和生态描述反映博客发布时情况，具体可用集成以官方文档为准。
 
 [原文](https://claude.com/resources/articles/what-is-model-context-protocol)

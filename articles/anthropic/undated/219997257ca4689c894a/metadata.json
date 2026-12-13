@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "25d31d647a8bdbb7dd9cf208baef65c7120ddc7079fc4a60feb979d9e74e4320",
   "word_count": 1293,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "\"Claude's function-calling behavior under the kinds of agentic workloads Composer runs is meaningfully more reliable than alternatives we have tested.\""
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/vapi",
   "last_checked_at": "2026-12-13T10:11:24+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "38a37a9515b88f5c2b587ad243c2a6300a4f7dcd6b5d11b4918be1e6cbaa7122"
 }

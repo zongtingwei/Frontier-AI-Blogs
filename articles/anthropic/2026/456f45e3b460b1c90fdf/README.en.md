@@ -4,14 +4,14 @@
 
 Published: 2026-05-22
 
-Anthropic reports that Glasswing, with about 50 partners using Claude Mythos Preview, has found over 10,000 high or critical severity vulnerabilities, with the bottleneck shifting to verification, disclosure, and remediation. Across 1,000+ open source projects, 1,752 model-rated high or critical findings were reviewed, of which 90.6% were confirmed as real vulnerabilities and 62.4% retained their severity rating; the article extrapolates from this to potential scale. Of an estimated 530 reported high or critical vulnerabilities, 75 fixes were confirmed at the time of writing.
+One month into Project Glasswing, roughly 50 partners using Claude Mythos Preview found over 10,000 high- or critical-severity vulnerabilities in systemically important software, with several partners reporting 10x-plus faster vulnerability discovery; Cloudflare alone reported 2,000 vulnerabilities (400 high or critical). Anthropic also scanned 1,000+ open-source projects, where Mythos Preview estimated 6,202 high- or critical-severity findings, of which 1,752 were assessed by six independent security research firms—90.6% were confirmed real and 62.4% confirmed high or critical. The blog says the bottleneck has shifted from finding vulnerabilities to human validation, disclosure, and patching, and offers hardening advice for developers and network defenders.
 
 ## Practical use
 
-Helps distinguish between model discoveries, human confirmation, severity re-review, and actual remediation, and supports security teams planning triage capacity, disclosure, and patch deployment.
+Provides real-world scale and validated-accuracy figures for AI-assisted vulnerability discovery, details on coordinated disclosure, and concrete official recommendations (shorter patch cycles, stronger defaults, MFA), plus the status of the Claude Security beta, Cyber Verification Program, and open-source scanning tools.
 
 ## Evidence and limitations
 
-Many findings remain undisclosed or unreviewed; the near-3,900 figure for open source high/critical vulnerabilities is an extrapolation from current review ratios. Some disclosures are unverified, fix counts may be undercounted, and partner results plus model benchmark scores do not mean overall risk is eliminated.
+All data is self-reported by Anthropic and partners (Cloudflare, Mozilla, Oracle, etc.), with some counts relying on Claude's own severity assessments; most findings are still within the 90-day disclosure window with few patches (only 75 of 530 high/critical patched). Mythos Preview is not publicly released, so third-party benchmark results cannot be independently verified, and the defensive advice is general guidance, not a guarantee of security for specific systems.
 
 [Source](https://www.anthropic.com/news/glasswing-initial-update)

@@ -4,14 +4,14 @@
 
 Published: 2025-04-13
 
-A short demo landing page saying ChatGPT Projects can organize files, save context, and keep conversations consistent across workstreams. The provided text contains no steps or demo details.
+This is a brief OpenAI introduction page describing how the ChatGPT Projects feature can organize files, save context, and keep conversations consistent across different workflows. The page also previews a new work-oriented model called GPT-6.3 Astra.
 
 ## Practical use
 
-Serves as an entry point to a demo of how Projects supports organizing work materials and conversations.
+Offers a quick overview of ChatGPT Projects' positioning: organizing files and context by project, useful for users who need continuous conversations across multiple workflows.
 
 ## Evidence and limitations
 
-The page contains very little information, so specifics of the context mechanism, sharing permissions, capacity limits, or real-world effectiveness cannot be confirmed.
+It is only a short promotional page with no concrete steps, feature details, or tested results; GPT-6.3 Astra gets just a one-line mention with no technical explanation.
 
 [Source](https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt)

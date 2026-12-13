@@ -4,14 +4,14 @@
 
 Published: 2025-03-06
 
-The article describes the then-upgraded Anthropic Console, which centralizes prompt writing, auto-generation, evaluation, and refinement in one environment and adds team sharing of prompts. Developers can generate test cases, compare outputs side by side, score them, and export API call code, while the shared prompt library supports cross-role collaboration. The console also adds Claude 3.7 Sonnet support, enabling prompt optimization for extended thinking and setting thinking token budgets.
+The upgraded Anthropic Console integrates Workbench prompt writing with automatic prompt generation and refinement, automatic test case generation, and side-by-side comparison evaluations. A new shareable prompt library lets teams collaborate centrally and standardize best practices, replacing copy-paste version management. It also supports Claude 3.7 Sonnet with extended thinking, including a configurable thinking token budget, plus a Get Code feature that generates deployable API call code.
 
 ## Practical use
 
-Serves as a product-level reference for team workflows covering prompt development, testing, sharing, and deployment, and illustrates how thinking budgets trade off resource spend.
+Developers can learn the specific entry points for prompt development, team collaboration, and extended thinking budget control in the Console, useful for planning team-based Claude application workflows.
 
 ## Evidence and limitations
 
-This is a historical feature announcement with no quantitative comparisons of prompt quality or deployment efficiency; the ability to export call code does not itself demonstrate production reliability.
+This is an official Anthropic product announcement reflecting release-time information, with no third-party evaluations or real-world usage data; actual features and interfaces are subject to subsequent official documentation.
 
 [Source](https://claude.com/resources/articles/upgraded-anthropic-console)

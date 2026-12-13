@@ -1,15 +1,15 @@
-# 诺和诺德借助 Claude 加快临床文档制作与研发工作
+# Claude 客户案例页面简介
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-案例介绍诺和诺德借助 Claude Code 开发 NovoScribe，在 Amazon Bedrock 和 MongoDB Atlas 上结合检索增强生成、专家批准文本及个案变量，制作临床研究报告、器械协议和患者材料。企业报告临床研究报告写作时间减少90%、审核周期减半，部分研究手册和患者指南可在一分钟内生成，再交由人工审核批准。Claude Code 也帮助非技术人员制作原型，团队计划进一步扩展至完整监管申报材料。
+博客介绍 Claude 官方客户案例页面，展示使用 Claude 的组织示例，提及每年约1.9万亿美元交易依赖的 Stripe 以及超过75,000个组织使用的 Palo Alto Networks。页面支持按行业、产品、公司规模或地区筛选更多客户故事，并收录选择 Claude 的团队访谈。
 
 ### 用途
 
-为受监管文档自动化提供参考架构，具体展示了专家文本复用、检索配置、人工审批，以及业务专家参与原型开发的方式。
+了解官方展示的客户名单与案例入口方式，可用于查找特定行业或规模的 Claude 使用案例来源。
 
 ### 证据与限制
 
-效率和监管反馈均为企业案例自报，未提供独立比较；分钟级生成不等于完成审核或获批，也不能证明药物疗效改善或上市时间因果性缩短。
+仅为导航和宣传性介绍页，无具体案例细节或实施方法；Stripe、Palo Alto Networks 数据为官方自述，未提供验证细节。
 
-[原文](https://claude.com/customers/novo-nordisk)
+[原文](https://claude.com/customers)

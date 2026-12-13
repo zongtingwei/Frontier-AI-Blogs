@@ -36,9 +36,15 @@
   "language": "en",
   "content_hash": "73961691095fdb6f81ab17490ecb38d65e2c7aa7e58403d2a0a9a803f82dfacf",
   "word_count": 2031,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a single agent working sequentially, spawning subagents as needed, and using the reference implementation to bisect discrepancies",
+    "productivity": "how to apply multi-day agentic coding workflows—test oracles, persistent memory, and orchestration patterns—to scientific computing tasks even outside of one’s domain"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/long-running-claude",
   "last_checked_at": "2026-12-13T10:05:10+00:00",
   "last_error": null,
@@ -95,5 +101,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3ff428beea284401e2c1fa5417ae72a6c30db112dd728a5ad9a327cbefd4ad3b"
 }

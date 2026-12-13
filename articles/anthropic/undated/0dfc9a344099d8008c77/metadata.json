@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "1709fdf6030e375ad0aa6c872a94b6d8f9f3c373a8a385001915672a2e7129ae",
   "word_count": 1360,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We're very impressed so far with how much it can plan ahead, and also how much it can reason about complex codebases",
+    "productivity": "Designers, developers, and product managers create working prototypes or apps in minutes—without writing code"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/figma",
   "last_checked_at": "2026-12-13T10:11:36+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "84fc348bddd7ab676dd7a4565addf27987576085ff07e22782b56b09d6b09152"
 }

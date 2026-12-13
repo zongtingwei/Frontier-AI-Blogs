@@ -27,7 +27,7 @@
   "word_count": 308,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/partnering-with-scale",
   "last_checked_at": "2026-12-13T10:08:15+00:00",
   "last_error": null,
@@ -39,5 +39,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2203d1677fdd508bc3ab0c84b0e9b0adf82f6de1b879aa42ceb7d84335ba0196"
 }

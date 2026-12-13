@@ -4,14 +4,14 @@
 
 Published: 2024-10-22
 
-Anthropic released an upgraded Claude 3.5 Sonnet and previewed Claude 3.5 Haiku: the former's SWE-bench Verified score rose from 33.4% to 49.0%, and the latter reached 40.6%, per official reports. Computer use entered public beta, letting the model operate software via screenshots and mouse/keyboard commands; Sonnet scored 14.9% on OSWorld's screenshot-only category and 22.0% when given more steps, but the capability remained experimental at the time.
+Anthropic released an upgraded Claude 3.5 Sonnet with improved coding and tool-use performance at unchanged price and speed: SWE-bench Verified rose from 33.4% to 49.0%, TAU-bench retail from 62.6% to 69.2%, and airline from 36.0% to 46.0%. It also launched Claude 3.5 Haiku, which outperforms the previous largest model Claude 3 Opus on multiple benchmarks with a 40.6% SWE-bench Verified score, and opened a public beta of computer use, letting Claude operate a computer by looking at a screen, moving a cursor, clicking, and typing; it scored 14.9% on OSWorld's screenshot-only category versus 7.8% for the next-best system.
 
 ## Practical use
 
-Useful for understanding this model update's positioning in coding, tool use, and interface operation, and for seeing how benchmark settings affect reported results.
+Readers can compare benchmark results across the Claude 3.5 series, learn how to access the computer use API and its intended uses (automating repetitive processes, building and testing software, open-ended research tasks), and see early use cases from companies like Asana and Replit.
 
 ## Evidence and limitations
 
-Numbers come from official benchmark reports, and customer feedback reflects individual use cases; computer use was still error-prone, and Haiku's release and image input support were described as upcoming plans in the article.
+Benchmark scores are company-reported, and computer use was in public beta with acknowledged error-proneness: it struggled with scrolling, dragging, zooming, and other actions, and scored only 22.0% on OSWorld with a multi-step cap. Anthropic recommended using it only for low-risk tasks.
 
 [Source](https://www.anthropic.com/news/3-5-models-and-computer-use)

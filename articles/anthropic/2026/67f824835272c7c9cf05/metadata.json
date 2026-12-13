@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "4956504b34a873bd5ef93a895521545489cb9f061f1072316b63d59026238827",
   "word_count": 1446,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the largest category of use is for “business process and operations”—things like pulling scattered updates into a single report, building onboarding checklists, and reconciling spreadsheets—at 33.4%"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-people-are-using-claude-cowork",
   "last_checked_at": "2026-12-13T10:04:28+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c081f7757c797ddd149407890c4ed72a3880e87e2a6d8673cdfd4c2e6e954a93"
 }

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Chilean startup Vambe integrates Claude into WhatsApp and Instagram commerce workflows, using function calling for lead qualification, inventory queries, bookings, CRM updates, and payments. The official case reports over 95% reliability for multi-agent collaboration, 40-60% higher customer conversion versus prior workflows, and no-show rates at some clinics falling by up to 60%. Engineering debugging time reportedly fell from 40% to 10%, and client onboarding time dropped from seven days to three.
+Chilean startup Vambe provides conversational AI on WhatsApp and Instagram for Latin American SMBs, automating sales conversations, lead qualification, and deals. According to the blog, multi-agent handoff reliability rose from 30% to over 95%, customer conversion improved 40-60% versus its previous sales process, no-show rates at medical clinics dropped 60%, and engineering debugging time fell from 40% to 10%. The company chose Claude mainly for function calling reliability and its ability to maintain context across Spanish variations.
 
 ## Practical use
 
-Provides a reference for transactional agents in messaging apps, highlighting how function-calling reliability, cross-region language understanding, and agent handoffs affect business workflows.
+Shows how a conversational commerce platform evaluates model function calling stability, multilingual adaptability, and multi-agent architecture, plus typical enterprise onboarding flow and business metric changes—useful reference for building similar sales automation.
 
 ## Evidence and limitations
 
-Results are company-reported without evaluation samples or comparison details; the source conflicts on pre-migration reliability, stating 30% at the start and a 30% handoff failure rate in the body. Clinic no-show reduction is an operational outcome, not evidence of clinical efficacy.
+Data is self-reported by Vambe and its customers in a single customer case, not independently verified; the causal link between conversion/no-show improvements and Claude rests on company claims; results depend on specific industries and use cases and may not generalize.
 
 [Source](https://claude.com/customers/vambe)

@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "254d202c59ff10db247a973073ad35e6e23ba29c57e9d908945ffa3afe0055ac",
   "word_count": 1171,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Custom sub-agents handle parallel tasks while keeping the main agent’s context clean.",
+    "productivity": "a PM builds something to communicate an idea, but an engineer rewrites it entirely before it can ship"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/bolt",
   "last_checked_at": "2026-12-13T10:10:50+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3f2090d9be36116a2aab186d02cf11b636f92183705fb95f033c242ca9108e9e"
 }

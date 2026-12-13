@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "0fe42a9b184afde9ebbbac3c55bbee58e3802caeb7257baa486b160491046f38",
   "word_count": 2374,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The Claude Agent SDK is a collection of tools that helps developers build powerful agents on top of Claude Code."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk",
   "last_checked_at": "2026-12-13T10:06:04+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8f4bf5a606cd87fc207277160345d20bc16d2d6a79ea58ea49b2e40073d2c32f"
 }

@@ -28,11 +28,15 @@
   "page_published_at": "2025-02-02",
   "content_hash": "02fec54677b8f0ec5e2dc7b1322e258bc1d6adf07dcb82204668144bbcf6f3e7",
   "word_count": 70,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "productivity": "uses OpenAI deep research to understand complex industry trends"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/deep-research",
   "last_checked_at": "2026-12-13T10:07:10+00:00",
   "etag": null,
@@ -45,5 +49,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "29527ea1b8aa007db067b55f5752eefb1a3b592c0413c6241067b83691271c72"
 }

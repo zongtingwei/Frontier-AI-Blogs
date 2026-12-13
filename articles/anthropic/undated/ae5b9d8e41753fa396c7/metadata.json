@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "713da6489ef9e2321fb463800c596097720f9ac59e3ed78ebbae91a4f948cfe8",
   "word_count": 1714,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The sub-agent architecture lets us define agents in plain language. We tried other frameworks where you have to write a ton of code",
+    "productivity": "Our finance and people analytics teams use it for everyday work. They're querying financial data, building board memos, creating dashboards"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pendo-qa",
   "last_checked_at": "2026-12-13T10:10:04+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f5faee682a21e6a9017505516504b3d9abb4f46536754374990e531132cf5411"
 }

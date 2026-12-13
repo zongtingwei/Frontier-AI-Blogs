@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "df185977fc9c3e45025b7a46a5c8d501bc6fb57ca49cb1e4e372e03af43e8bb0",
   "word_count": 8993,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We gave several language models control over a range of robot bodies—including classic control toys, a simulated quadruped and humanoid, a robotic arm, and a real Unitree Go2"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-plays-robotics",
   "last_checked_at": "2026-12-13T10:04:26+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "35886ef174b0214a238adaac65a8160accca19e909fbe96899bd3d52ba14cf8c"
 }

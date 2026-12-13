@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "af8ae19be8d7bdfd00baa7544926140ef594658d8eb8d35e2103318bde68bcdd",
   "word_count": 3727,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude reconciles your books against every place money moves: sales settlements, card spend, and payroll. It flags mismatches down to the transaction, writes a plain-English P&L"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
   "last_checked_at": "2026-12-13T10:04:00+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e4bef5c07c64d24288e840fba7c407fac690e287abf29c298f178db140baf4bc"
 }

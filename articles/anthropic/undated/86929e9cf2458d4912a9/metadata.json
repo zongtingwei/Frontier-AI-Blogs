@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "7b1087764fb2a3624dff98ac6a905e063f93f5f583663375bd968bb82a9f96c4",
   "word_count": 1224,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Dust worked with Anthropic's Applied AI team to optimize prompt caching, landing on a three-tier structure: globally shared instructions cached for an hour",
+    "productivity": "Claude Code is one of the tools driving that: a day-to-day coding partner, a GitHub Action reviewing pull requests"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/dust",
   "last_checked_at": "2026-12-13T10:10:28+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b8670d10a6b344946cd60b16c22f484bda81f61e19680ced091636df726696b6"
 }

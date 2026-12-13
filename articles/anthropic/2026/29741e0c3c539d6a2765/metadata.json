@@ -34,9 +34,15 @@
   "language": "en",
   "content_hash": "af1a7f5cd1583e3d40cc609de70c2a9d3aa7780c29bb8cbc244bcfb7d22d8cdd",
   "word_count": 1692,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "MagicDocs reads inbound patient documents (faxes, referrals, prior-authorization requests, labs, and medical records), extracts the clinical details, matches each document to the right patient, and writes structured data into the EHR",
+    "productivity": "for the past three months, the company has run Claude Tag in its PHI-free engineering and support channels, where it investigates production alerts, files and de-duplicates tickets, reviews PRs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag",
   "last_checked_at": "2026-12-13T10:04:03+00:00",
   "last_error": null,
@@ -48,5 +54,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "eafaa4e0d3d1a929a17dffb05d91a83a3726a413e48dee110f8e685f22da3142"
 }

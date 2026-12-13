@@ -1,29 +1,30 @@
 ---
 article_id: f5220dab8f55b741ff6e
-source_content_hash: 871d793ab392d9de137821d4668d59ace25b82369a182005a91178bd12a3211c
-source_summary_hash: 1e747ef5c9a479d25b38dc8112753384301aaf25e06a243b2fd3a566d00db810
-generated_at: '2026-11-13T10:44:08+00:00'
+source_content_hash: 23a5f07d98001f7b228c6707c5e5b993907ade0d5a2491559e06e58d57b14145
+source_summary_hash: 91a6b5822a8b5bcae8a35c759838ff8c5b611c3ae540787bc9bf466b6bcb3418
+generated_at: '2026-12-13T12:40:13+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude Duet reads, drafts, and prepares work on its own.
+source_anchor: Claude Duet is now available on Pro, Max, Ultra, and Team plans in
+  supported countries
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:11+00:00'
-  input_hash: 2f78ccd9fc49db7a0fda28364e5a7978584a04704e74468dd79da085b01bb850
+  checked_at: '2026-12-13T12:44:51+00:00'
+  input_hash: b72210ef4f6f05234a507c5b923500597681bd8d57f7de9b96c0e9781520211e
 ---
 
 # Introducing Claude Duet
 
-The article introduces Claude Duet, a research preview built on Claude Opus 5.5, initially available through a waitlist to US Pro, Max, and Ultra users. It inherits account memory, skills, and connected apps, works continuously in an isolated virtual machine, and sends morning summaries and necessary reminders. It can autonomously read, draft, and prepare tasks, but before sending messages, making payments, signing, or deleting, it must show the specific action and wait for approval; background checks and task execution share the original plan's usage quota.
+The blog introduces Claude Duet, an app that lets Claude run as a proactive agent: each morning it sends cross-app highlights, and it continuously runs delegated tasks in the background such as scheduling meetings, financial forecasting, and building dashboards, notifying users when work is done or needs review. Built on Claude Opus 5.5, it is available on iOS, Android, and claude.ai, and connects to over 6,000 connectors from Claude Marketplace (Gmail, Slack, QuickBooks, Gusto, Shopify, and more). Security measures include a trusted-agent framework, credential custody design, an automatic mode classifier, prompt-injection defenses, and a new dedicated classifier that blocks outbound transmission of the most strictly classified sensitive information.
 
 ## Practical use
 
-Helps professionals and small businesses assess where proactive reminders, cross-app work preparation, and background execution fit, and understand the approval arrangement for key actions and the usage quota setup.
+Helps readers understand the app's functional boundaries and how it works: tasks run in the background in a virtual machine with its own browser, confirmation is required before important actions, and activities like securities trading and money transfers are prohibited. Useful for evaluating whether to use it to consolidate workflows such as daily email, invoicing, and recruiting, and for understanding its security design (inaccessible credentials, red-team testing, bug bounty program).
 
 ## Evidence and limitations
 
-At the time it was an early research preview that may misread conversations or misjudge urgency, is weaker at personal matters, and cannot show a browser. User cases and safety-mechanism descriptions do not constitute reliability guarantees, and some integrations were still pending.
+Claude plan usage limits apply, and background checks and large tasks consume quota differently. It may misread conversations or misjudge urgency, is weaker at personal tasks like booking travel, was unavailable at launch in the EEA, UK, and Switzerland, and Link virtual cards and Shop Pay purchases work only within the US. The small-business-owner testimonials are official anecdotes, not systematic evaluations.
 
 [Source](https://claude.com/resources/articles/claude-duet)

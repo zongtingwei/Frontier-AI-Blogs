@@ -1,30 +1,30 @@
 ---
 article_id: 6418997d2f37f29f2c98
-source_content_hash: a9cb15a3fe7afff38ecb6dad17d6204b9f8fce0a5f954bc2ce2d43064c6d2777
-source_summary_hash: 13a80af26784799ea59cce1da3808a6146dfcf2fa317d3adc2bc257f0063ab21
-generated_at: '2026-11-13T10:55:44+00:00'
+source_content_hash: 60e914bb7fcda32c3aa374f4ab762dfc6d14b456e13c0f7f0b614c3c2000dbe7
+source_summary_hash: 25941279f50743ce916283261f48006d9df3096c2176bb346b73007186d54010
+generated_at: '2026-12-13T12:40:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: our default recommendation is to start with the most intelligent generally
-  available model
+source_anchor: on SWE-bench Pro Sonnet 5 with a Fable 5 advisor is within 10% of Fable
+  5
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:17+00:00'
-  input_hash: d04b8916ccd2738b8ed217f2660bfd7ab5add946b605e8c11cabf752fe9c4165
+  checked_at: '2026-12-13T12:44:54+00:00'
+  input_hash: 7a22272f36645754bff21038d100dbaf73c34661abcaf8e599101e06a33faf52
 ---
 
-# Claude models explained: choosing the best model for your use case
+# Claude Models Explained: Choosing the Best Model for Your Use Case
 
-The article introduces the Mythos/Fable, Opus, Sonnet, and Haiku models by capability, speed, and cost, and recommends generally starting with the most intelligent generally available model to establish a quality baseline, then adjusting reasoning effort or testing smaller models. Model selection should consider task difficulty, latency, access restrictions, and per-task cost rather than comparing token prices alone. It also describes a consultant strategy where a cheap execution model consults a stronger model on demand, and stresses using custom evaluations on real production tasks as the final arbiter.
+The article explains the Claude model family (Mythos/Fable, Opus, Sonnet, Haiku), their positioning, and suitable use cases, recommending starting by default with the smartest model and adjusting the effort level, since a stronger model may cost less per task. It offers four questions for model selection—task difficulty, latency needs, access restrictions, and unit economics—and introduces the advisor strategy, where a cheaper model calls a stronger model to check its plans when needed: on SWE-bench Pro, Sonnet 5 with a Fable 5 advisor reaches about 90% of Fable 5's score at 63% of the price.
 
 ## Practical use
 
-Provides a selection workflow from quality baseline to cost optimization, useful for designing model routing experiments, comparing reasoning-effort settings, and evaluating multi-model collaboration.
+Helps developers match models across intelligence, speed, and cost: use the four-question framework for per-task selection, apply the advisor strategy to cut multi-agent costs, and follow the article's approach of deciding with real workloads or custom evaluations instead of saturated benchmarks.
 
 ## Evidence and limitations
 
-This is vendor selection guidance; lower per-task cost with larger models is not universally guaranteed. Quantified examples of the consultant strategy are limited to the stated SWE-bench Pro configuration and cannot be directly extrapolated to other workloads.
+The content is Anthropic's official selection guidance, with capability descriptions based on self-reported benchmarks (e.g., GDPval-AA, Terminal-Bench 2.1) and example data. Mythos is available only to organizations under Project Glasswing, and pricing and availability change over time, so official documentation should be consulted.
 
 [Source](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)

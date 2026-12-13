@@ -1,30 +1,30 @@
 ---
 article_id: a6a8ae1d6a867177052c
-source_content_hash: 435486f59ff0e5bce1c81912646516b7ebe183e1892e187c87bee279fb5d153a
-source_summary_hash: a521da3eced1cde2da48a9e6982877bddd32341d847e3ce0d39f300821287056
-generated_at: '2026-11-13T10:51:27+00:00'
+source_content_hash: 4aeefcd9ed95aa4774f7f4d8055eec8117aae84ada7ddb775ece1c062f2fc72c
+source_summary_hash: 36347320aefcc6e4b2e67e1014f7143c0c51cb602d2790c2c23b18029368ea31
+generated_at: '2026-12-13T12:42:51+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: While the team hasn’t isolated metrics attributable to any single AI
-  assistant, the signals are positive
+source_anchor: migrate 10,000 lines of Scala to Java in four days, a project estimated
+  at ten engineering weeks
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:02+00:00'
-  input_hash: 999f81be9f6004f8f2e20da287cb2fa60fba20737b3d60c643cdd09186e6935a
+  checked_at: '2026-12-13T12:44:42+00:00'
+  input_hash: 75e514f6cd3f1fe5d178dc804038f6737bb4dc3b8c4d1f06e174e3eda9bb2d4e
 ---
 
 # Stripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout
 
-Working with Anthropic, Stripe developed signed enterprise binaries preinstalled via internal mechanisms with configured rules, credentials, and authentication, deploying Claude Code to 1,370 engineers alongside training that treats the model like onboarding a new engineer lacking business context—providing docs, examples, and architecture information. The case reports one team completed a 10,000-line Scala-to-Java migration in four days using Claude models, versus an estimated ten engineering-weeks of manual work.
+Stripe's developer infrastructure team worked with Anthropic over two to three months to build signed enterprise binaries, bypassing the npm dependency chain for security, and preinstalled Claude Code with zero configuration on all 1,370 engineers' devices. One team used Claude models to migrate 10,000 lines of Scala to Java in four days, previously estimated at ten engineering weeks. The team also positioned AI in training as a 'new engineer' needing context rather than a replacement, and added prompt buttons in internal tools to encourage sharing of experiences.
 
 ## Practical use
 
-Offers a concrete reference for enterprise coding-assistant rollouts, including signed software distribution, centralized configuration, tooling matched to developer work habits, and spreading effective context-organization practices within teams.
+Shows how a large enterprise rolls out AI coding tools in practice: signed binaries address supply-chain security concerns, zero-configuration distribution lowers adoption barriers, and training centers on providing context—directly useful for planning enterprise AI tool deployment.
 
 ## Evidence and limitations
 
-Stripe enabled six coding assistants simultaneously, so no single tool's efficiency contribution has been isolated; the migration case's manual-time figure is an estimate. Agents for fault detection and remediation remain exploratory, and the article does not show improved system reliability.
+The content is a customer case study co-published by Stripe and Anthropic, i.e., company-reported results; the team did not attribute any metrics to a specific AI assistant, and satisfaction is described only via sentiment signals. The four-day migration is a single-team example, agentic reliability goals remain exploratory, and no final outcome data is provided.
 
 [Source](https://claude.com/customers/stripe)

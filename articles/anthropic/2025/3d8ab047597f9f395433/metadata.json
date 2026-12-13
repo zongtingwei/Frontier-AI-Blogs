@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "4278fcc363e5b3a87a5dec29c1431f9478948a51cb32a5b4f56aed5deba69442",
   "word_count": 646,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "LLMs using Incalmo succeeded in fully compromising 5 out of 10 test networks and partially compromising 4 others, compared to almost complete failure without the Incalmo cyber toolkit."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/cyber-toolkits",
   "last_checked_at": "2026-12-13T10:06:33+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5caa29cc752d1c7c20050adcd64d79da1813bbe3f3fb03d36a1549193216b03c"
 }

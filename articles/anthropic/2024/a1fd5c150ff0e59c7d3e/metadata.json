@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "055ae9bcd0761ea2b2af61e92355448343c1e7498eb08bc2d6e16b1cd80ff479",
   "word_count": 372,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude 3 Haiku, the fastest and most affordable model in its intelligence class. With state-of-the-art vision capabilities and strong performance on industry benchmarks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-3-haiku",
   "last_checked_at": "2026-12-13T10:07:56+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "70119df90a789244a73bb66e1cd4889b8518faa573b1fd772a967f70d8a28825"
 }

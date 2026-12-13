@@ -1,22 +1,28 @@
 ---
 article_id: 237d666bc7c50e88e729
-source_content_hash: bcce3c05eede6ffe425b5c141467e481fbcf3e6b46045bf2af81bb0f2558e912
-generated_at: '2026-11-13T08:14:39+00:00'
+source_content_hash: e6c0d9f3f9ed7fa12ebcf78de8149d2fbfefcc0c2c18182a05675a7a3400237c
+generated_at: '2026-12-13T12:39:40+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: aee37b451bc411
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e6c0d9f3f9ed7fa12ebc
 source_anchor: Saved the average user 97 minutes per week through summarization and
   recap features
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:39:40+00:00'
+  source_content_hash: e6c0d9f3f9ed7fa12ebcf78de8149d2fbfefcc0c2c18182a05675a7a3400237c
+  reading_scope: full_text
 ---
 
-# Salesforce 旗下 Slack 如何借助 Claude 释放组织知识价值
+# Slack 与 Anthropic 合作案例：用 Claude 解锁组织知识
 
-文章介绍 Slack 当时将 Claude 用于自然语言搜索、频道与讨论串摘要、重点消息回顾，以及工作流构建和 huddle 会议记录，使分散在对话与文件中的信息更易获取。官方案例报告，摘要和回顾功能为平均用户每周节省97分钟，并强调长上下文处理、个性化表达及内容和频道权限保护。Slack 团队还称合作加快了产品原型开发与模型测试。
+博客介绍 Slack（当时属 Salesforce）与 Anthropic 合作，基于 Claude 模型构建 AI 功能，包括自然语言搜索频道、会话与文件，以及频道/线程摘要、未读消息优先级 recap、会议纪要等。官方报告称平均每位用户每周通过摘要与 recap 功能节省 97 分钟，且遵守内容与频道权限以满足企业安全需求。
 
-**阅读价值：**适合参考企业协作产品如何将搜索、摘要和消息优先级整理融入日常工作，并把访问权限作为知识检索的设计约束。
+**阅读价值：**了解 Slack 当时如何借助 Claude 的长上下文能力处理大规模消息，以及企业 AI 功能（搜索、摘要、recap、权限控制）的设计思路与工程团队的协作模式。
 
-**证据与限制：**节省时间及研发提速来自官方客户案例，未提供样本规模、测量方法或独立对照；安全与合规描述未附详细验证，不能据此推定所有部署均有相同效果。
+**证据与限制：**数据来自 Anthropic 官方案例页，97 分钟/周为企业自报效率数据，未经独立验证；功能描述反映发布时状态，不代表当前产品形态。
 
 [原文](https://claude.com/customers/slack)

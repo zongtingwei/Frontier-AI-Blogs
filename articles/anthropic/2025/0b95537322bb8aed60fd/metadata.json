@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "aa717b20e8dd13dd996333512dd8efcd87f735e7983d596c029c76c462ad452d",
   "word_count": 1243,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "All large language models, like Claude, are trained using large amounts of data. Data from real-world interactions provide valuable insights on which responses are most useful and accurate for users."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
   "last_checked_at": "2026-12-13T10:06:13+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "341b85e339cc843ae22689330a0b6eddff448fdeb63b10fee5f4f6579c331f3e"
 }

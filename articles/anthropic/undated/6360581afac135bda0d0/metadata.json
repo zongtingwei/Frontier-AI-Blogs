@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "81f3f25cc14580d692f7427cd852ea36d8a885e4d945ad5b32789cc76baade4e",
   "word_count": 1199,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "\"The main difference was function calling reliability,\" says Diego Chahuán, Co-founder of Vambe.",
+    "productivity": "Engineering debugging time dropped from 40% to 10%, freeing 120 hours per month"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/vambe",
   "last_checked_at": "2026-12-13T10:10:50+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "aa4db94840c251b49e8e55660587c0735023c11daec85082ff26706e089db7bb"
 }

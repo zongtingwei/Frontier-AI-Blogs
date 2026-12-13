@@ -1,21 +1,28 @@
 ---
 article_id: ae5b9d8e41753fa396c7
-source_content_hash: 4c6358147f066659f3bdcbac189737c6cbdfffc3d8c8685227627e57d7fb17ee
-generated_at: '2026-11-13T08:01:38+00:00'
+source_content_hash: 713da6489ef9e2321fb463800c596097720f9ac59e3ed78ebbae91a4f948cfe8
+generated_at: '2026-12-13T12:38:50+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: a74ca3fcc6dcdf
-source_anchor: The agent had a 90%+ success rate against that standard.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 713da6489ef9e2321fb4
+source_anchor: About three days. We'd been asking for the things Managed Agents provide.
+  Session management, shared memory, sandboxing.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:50+00:00'
+  source_content_hash: 713da6489ef9e2321fb463800c596097720f9ac59e3ed78ebbae91a4f948cfe8
+  reading_scope: full_text
 ---
 
-# Pendo 借助 Claude Managed Agents 衔接快速开发与产品质量反馈
+# Pendo 客户案例：基于 Claude Managed Agents 构建产品 Novus
 
-访谈介绍 Pendo 的 Novus 如何结合点击、会话回放和漏斗数据检查客户代码，并由 Claude Managed Agents 生成修复建议及拉取请求，缩短上线后的用户反馈循环。受访者称，自建基础设施尝试约三个月后，采用托管会话、共享记忆和沙箱使其约三天进入生产；系统还处理逾150种工具的选择与调用，并在产品经理逐项审核的内部评估中取得超过90%的成功率。
+Pendo 首席 AI 官 Zain Lakhani 介绍其产品 Novus：通过检测应用可用性问题（如漏斗流失、页面元素问题）并交叉比对代码库生成修复 PR。此前团队自建方案耗时约三个月未果，改用 Claude Managed Agents 后约三天上线，其会话管理、共享内存和沙箱能力替代了自建基础设施。官方报告称代理在由产品经理逐条评审的评测中成功率达 90% 以上，超过 90% 使用其 MCP 的客户在 Claude Code 内使用。
 
-**阅读价值：**展示将产品分析、代码上下文和修复代理连接起来的实现方式，以及托管基础设施如何减少会话与工具路由的自建负担。
+**阅读价值：**了解企业如何用托管代理平台将产品分析数据与代码修复结合，以及子代理架构、150+ 工具路由和 MCP+skills 组合在实际产品中的落地方式；对评估托管代理方案的团队有参考价值。
 
-**证据与限制：**部署速度与成功率均为受访者自报，缺少样本量、任务分布及独立对照；漏斗数字属于示例，不能据此认定修复已经提高客户转化率或留存率。
+**证据与限制：**内容为 Anthropic 发布的客户问答，属于企业自述与营销性质；90% 成功率、三天上线等数据为 Pendo 自报，评测方法与规模未披露，未经独立验证。
 
 [原文](https://claude.com/customers/pendo-qa)

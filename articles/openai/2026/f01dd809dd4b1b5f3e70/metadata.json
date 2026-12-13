@@ -26,11 +26,17 @@
   "page_published_at": null,
   "content_hash": "1614d143419c81aba74a07be3a28590ec2153639a5cd5f6ce1cd567935448e57",
   "word_count": 3402,
-  "tags": [],
+  "tags": [
+    "llm",
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "llm": "A useful Codex prompt names the behavior you want, points to the relevant code or reproduction steps, preserves important constraints, and says how to verify the change.",
+    "productivity": "Use the attached quarterly reports to create a leadership brief and a six-slide presentation."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://learn.chatgpt.com/docs/prompting",
   "last_checked_at": "2026-12-13T10:05:00+00:00",
   "etag": "W/\"e646c35fbc2b42af4a9f807b5df58b68\"",
@@ -43,5 +49,6 @@
       "url": "https://github.com/openai/openai-cookbook",
       "label": "Cookbook on GitHub"
     }
-  ]
+  ],
+  "classification_input_hash": "5d65e6ee1eef79b392ca7c9ae3451f0110e936d79f9dec3533bea19b4c5960cf"
 }

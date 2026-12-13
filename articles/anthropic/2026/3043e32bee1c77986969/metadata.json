@@ -23,9 +23,13 @@
   "language": "en",
   "content_hash": "8a7e29cd3c9629f267d1b5c5a61121f906a7c5b0577c99d07b1312f616656ab7",
   "word_count": 2819,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Best practices for managing costs and measuring return on investment for Claude Code on Google Cloud."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
   "last_checked_at": "2026-12-13T10:03:44+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "990454520b34de470062c827767efb1b5cab35b5ac5716626eef9861884139f8"
 }

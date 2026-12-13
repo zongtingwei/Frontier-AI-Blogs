@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "e9d3d94a7747d23edddb6bfe0eabcf250c9d3b5c70eaf01d1dd96157d36b9e67",
   "word_count": 2261,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "46% of Claude conversations are for work"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-australia-uses-claude",
   "last_checked_at": "2026-12-13T10:05:08+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "25dd7e0fe89f3a755e7d79270c7162639dbffaf7e8cf42adca3c1141caadb111"
 }

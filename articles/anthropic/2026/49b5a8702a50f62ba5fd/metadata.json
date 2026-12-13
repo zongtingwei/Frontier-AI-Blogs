@@ -39,9 +39,15 @@
   "language": "en",
   "content_hash": "7d45abf66e114aeaca2b1280ebaf52ed872b56eea12a5d5252a7f85516f6a16a",
   "word_count": 2872,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude searched protein databases, designed the DNA constructs, optimized the isolation method, and processed the microscopy data",
+    "life-sciences": "the first 3D structure of a vault particle found in prokaryotic cells"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
   "last_checked_at": "2026-12-13T10:03:41+00:00",
   "last_error": null,
@@ -122,5 +128,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a01a8ae24d960132308c9b8572941cde54cd7cf57404b519951552b91ac3604e"
 }

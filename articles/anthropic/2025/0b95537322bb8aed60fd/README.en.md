@@ -4,14 +4,14 @@
 
 Published: 2025-08-28
 
-The article covers policy updates for Claude Free, Pro, Max, and associated Claude Code accounts letting users choose whether new or resumed conversations are used for model training; commercial-terms services are excluded. For opting-in users, data retention extends to five years, while those who decline keep the stated 30-day period; feedback is also subject to five-year retention. Turning off the setting or deleting conversations prevents future training use but cannot withdraw training already underway or uses in already-trained models.
+Anthropic announced updates to its consumer terms and privacy policy: Claude Free, Pro, and Max users (including related accounts using Claude Code) can choose whether their conversation data may be used for model training and safety improvements. Users who opt in have their data retained for five years, while those who opt out keep the original 30-day retention period; existing users must make a choice by October 8, 2025. The update does not apply to commercial-terms services (Claude for Work, API, Amazon Bedrock, Vertex AI, Claude Gov, and Claude for Education).
 
 ## Practical use
 
-Helps clarify the boundary between consumer and commercial services, and the distinctions among training authorization, data retention, and withdrawal choices.
+Helps consumer Claude users understand the data-use options, the difference between the five-year and 30-day retention periods, and how to change settings anytime in Privacy Settings or delete conversations to exclude them from future training.
 
 ## Evidence and limitations
 
-This is a historical policy statement and does not represent current terms. The 30-day and five-year terms should be read against their applicable scenarios in the original; stopping future training use does not mean immediate deletion of all data or removal of influence from already-trained models.
+The content is an official policy statement covering only consumer plans. If a user enables the setting and later turns it off, data already used in started or completed model training is still retained; it is only excluded from future training.
 
 [Source](https://www.anthropic.com/news/updates-to-our-consumer-terms)

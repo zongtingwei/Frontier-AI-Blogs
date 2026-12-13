@@ -1,22 +1,27 @@
 ---
 article_id: a2b3030804b1c7644555
-source_content_hash: f7920a3f0bd3b2b8ff63db703981fc7a614e9d8a6cea1c5e0be25d5aedfa0b08
-generated_at: '2026-11-13T08:02:32+00:00'
+source_content_hash: c0d535090e1eaf5e84a3defa35ed047e096ac4efd525bb4f70d6bc2e49bf5408
+generated_at: '2026-12-13T12:38:57+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 836b697025bc4b
-source_anchor: The implementation achieved 99.9% numerical accuracy compared to the
-  reference method
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c0d535090e1eaf5e84a3
+source_anchor: Reduced time to market for new features by 79% (from 24 days to 5 days)
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:57+00:00'
+  source_content_hash: c0d535090e1eaf5e84a3defa35ed047e096ac4efd525bb4f70d6bc2e49bf5408
+  reading_scope: full_text
 ---
 
-# 乐天借助 Claude Code 加速软件开发
+# Rakuten 使用 Claude Code 加速软件开发：功能上线时间缩短79%
 
-文章介绍乐天将 Claude Code 用于测试、开发、审查、重构和文档，并通过并行会话扩展工程工作量。一个 vLLM 案例在七小时运行及偶尔人工指导下完成特定激活向量提取方法，相对参考方法达到99.9%的数值准确度；团队另自报新功能平均上市时间由24个工作日缩至五天。文章还介绍其借助 Claude Managed Agents，为产品、销售、营销和财务部署专用智能体。
+博客介绍 Rakuten 通过 Claude Code 和 Claude Managed Agents 改造软件开发流程。官方报告的关键数据包括：新功能上线时间从24个工作日降至5天（缩短79%）；机器学习工程师 Kenta Naruse 让 Claude Code 在1250万行代码的开源库 vLLM 中自主完成激活向量提取方法实现，单次运行持续7小时，与参考方法数值一致率达99.9%。公司还在一周内向产品、销售、市场、财务部门部署了接入 Slack 和 Teams 的 Managed Agents。
 
-**阅读价值：**为企业改造开发流程提供参考，尤其是并行任务分配、测试辅助开发、代码库上下文指导，以及将多小时任务交给编码助手执行。
+**阅读价值：**了解企业级 AI 编码工具在大型多语言代码库中的实际应用场景、部署方式和可量化的效率提升数据，可作为评估类似工具引入流程的参考。
 
-**证据与限制：**99.9%指单项实现相对参考方法的数值准确度，不是所有代码修改的正确率；七小时任务仍有偶尔人工指导。效率指标为企业自报，24会话智能体项目当时仍在构建。
+**证据与限制：**数据来自 Rakuten 与 Anthropic 联合发布的客户案例，属于企业自报结果，未附独立审计或第三方验证；99.9% 准确率仅针对该次 vLLM 实现任务的数值对比，不代表所有代码任务的质量。
 
 [原文](https://claude.com/customers/rakuten)

@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "36e02aa2ba17572449b0aa8cced12126a2767cbe3f8bc1112b006e7682b0b6be",
   "word_count": 4554,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "teams of four Claude agents worked through long missions in the live game. This required the most capable model at the time of testing (Fable 5) to write code"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
   "last_checked_at": "2026-12-13T10:03:40+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "081f71e5cfe11cbd73d7c3a6a16a1b1bf4b7261d981dd883d8809a023f7bd420"
 }

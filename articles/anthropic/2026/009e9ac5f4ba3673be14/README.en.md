@@ -4,14 +4,14 @@
 
 Published: 2026-07-16
 
-The article explains how to use Fable 5 in Claude Cowork for long-running, multi-step knowledge work, recommending that goals, context, and acceptance criteria be defined before delegating whole tasks. It covers choosing models and effort levels by complexity, connecting files and tools, reusing skills, and reviewing results via the plan panel and final files. It also notes higher usage and long-conversation costs, and the mechanism of switching to Opus 4.8 when safety classifiers are triggered.
+This official guide explains how to use Claude Fable 5 in Claude Cowork for long, complex multi-step tasks: delegate work by providing goals and context rather than step-by-step instructions, adjust planning depth with the effort setting, and use the sidebar to view the model's plans for early course correction. It also recommends connecting frequently used tools, adjusting writing preferences for the new model, and cleaning up Skills and memory files written for older models.
 
 ## Practical use
 
-Serves as a reference for delegating and accepting complex knowledge tasks, helping distinguish fixed procedures from model-chosen methods and using existing document examples to convey quality standards.
+Serves as a practical reference for choosing models, delegating complex tasks, and reviewing outputs in Claude Cowork, with concrete prompt examples and model selection advice.
 
 ## Evidence and limitations
 
-This is official usage guidance; long-term task capability and low-effort performance lack detailed evaluation data, and autonomous checks cannot replace human acceptance. Model selection, defaults, and safety switching reflect the product state at publication time.
+The content is Anthropic's official usage guidance; some capability claims, such as outperforming other models on long tasks, are based on its own reported tests, and examples and features reflect only the state at publication.
 
 [Source](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork)

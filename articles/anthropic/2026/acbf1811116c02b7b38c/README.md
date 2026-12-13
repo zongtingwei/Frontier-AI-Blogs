@@ -1,17 +1,17 @@
-# Anthropic 销售团队如何用 Claude Managed Agents 重构客户咨询流程
+# Anthropic 销售团队用 Claude Managed Agents 重建销售线索流程
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-09-30
 
-文章介绍 Anthropic 用当时处于测试阶段的 Claude Managed Agents 构建购买助手，回答价格、安全和套餐问题，并将客户引向结账、人工交接或即时答疑。官方自报，该助手每天处理数千次对话，转交人工的线索成为销售机会的比例超过旧表单线索的两倍，成交约快五天。团队通过托管会话与工具编排、销售人员参与提示词修改、预发布测试和版本回退持续优化，并保留客户自愿选择人工的入口。
+Anthropic 销售开发负责人 Carl Johnson 介绍团队基于 Claude Managed Agents（beta）构建了一个购买代理，部署在 Contact Sales、Pricing 页面和产品内，回答定价、席位、安全合规等问题并引导客户完成购买。该代理每天处理数千次对话，升级给销售的线索转化为商机比例是旧表单的两倍以上，成交快约五天；一位销售代表成交邮件往来从约10封降至约6封，closed-won 产出提升约2.5倍。文章还总结开发经验：给目标而非规则清单、精简提示词、让领域专家参与迭代、把代理转人工的理由作为改进反馈（需人工介入的对话占比下降约一半）。
 
 ### 用途
 
-提供销售代理落地的具体流程参考，包括知识库建设、业务专家参与、携带上下文的人工交接，以及利用转接原因发现自助服务缺口。
+了解用 Claude Managed Agents 快速搭建销售场景代理的具体做法（一位工程师数周上线、销售团队可直接在 Console 编辑提示词、版本化管理便于回滚），以及提示词设计与开发流程上的实操经验，可作为企业自建客服或购买类代理的参考。
 
 ### 证据与限制
 
-结果来自 Anthropic 自身业务案例，未提供随机对照、完整样本口径或成本数据；客户自愿选择及线索成熟度差异可能影响转化结果，不能直接推断其他企业会获得同等收益。
+数据来自 Anthropic 自报的内部销售结果，未提供第三方验证；代理为 opt-in 设计，效果基于其自身产品和销售流程，场景移植价值有限；Managed Agents 为 beta 产品，博客发表时的功能与结果不代表当前状态。
 
 [原文](https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents)

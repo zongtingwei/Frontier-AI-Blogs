@@ -1,30 +1,29 @@
 ---
 article_id: f01dd809dd4b1b5f3e70
-source_content_hash: afd4f3994320c4a6a6c5eda0da9f45c40f24fcea5f1d10fd6fb504f49744d798
-source_summary_hash: e8414fc74780e98dc8115202f12953996e6a39cb685a34911e32ccb4ec732f93
-generated_at: '2026-11-13T10:56:02+00:00'
+source_content_hash: 1614d143419c81aba74a07be3a28590ec2153639a5cd5f6ce1cd567935448e57
+source_summary_hash: 320341abe733074e511ae1baaee3386ef904d7cc75923294add35743db906257
+generated_at: '2026-12-13T12:41:19+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Start in your own words, review the response, and use follow-up messages
-  to shape the result.
+source_anchor: A prompt can be a question, an instruction, or a goal
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:19+00:00'
-  input_hash: 58e39cbbc16925a6e5f18bdd38562dd523a038bca064307ad6805f0d2935be28
+  checked_at: '2026-12-13T12:45:18+00:00'
+  input_hash: 32da615d04603035805cd4b4c8cab65caa9bfd281c7241ea6ea13191465dbab0
 ---
 
-# Prompting
+# Prompting: A Guide to Writing Prompts for ChatGPT and Codex
 
-Using a framework of goal, context, output, and boundaries, the article advises describing the desired result first, then adding materials, format, and key constraints that affect the answer, refining via follow-up messages. It distinguishes ordinary chat, multi-source ChatGPT Work tasks, and Codex development work, with examples covering code understanding, bug fixing, testing, UI prototyping, and code review. It also describes the then-current ways to steer tasks mid-flight and queue them, emphasizing that important outputs should be checked and actions like sending or publishing should have explicit approval requirements.
+The blog explains how to write prompts for ChatGPT: a prompt can be a question, an instruction, or a goal with no fixed format, and it recommends structuring information across four parts—goal, context, output, and boundaries. It also covers iterating on results through follow-up messages, Codex's steer and queue message mechanisms, voice dictation, and concrete example workflows for chat, ChatGPT Work, and Codex (IDE, CLI, cloud, and GitHub PR review).
 
 ## Practical use
 
-Readers can use it to write acceptance-ready task specifications: specify sources and deliverables, keep important constraints, and provide reproduction steps and verification criteria for code changes.
+Serves as an operational manual for effective prompting: how to describe desired outcomes, attach documents/images/web search as context, set key boundaries, ask for a final self-check, and use specific Codex workflows such as /plan, /review, screenshot-based prototypes, and cloud refactoring.
 
 ## Evidence and limitations
 
-The examples are operational guidance and do not prove that any prompting framework guarantees correct results; plugins, shortcuts, work modes, and context access all depend on product interfaces and permissions.
+This is an official usage guide; the example results are not backed by quantitative evaluations. Availability of features like plugins, connected sources, and Goal mode depends on plan and workspace settings, and Codex runs in a sandbox with networking off by default for cloud tasks.
 
 [Source](https://learn.chatgpt.com/docs/prompting)

@@ -1,30 +1,30 @@
 ---
 article_id: 3f112375e9075e0c6270
-source_content_hash: e2a82d0386528aa7fab3af36fa0827f18c523d2d023038743897b1b000374797
-source_summary_hash: dbbe685f93f29232463357d683df024a4c5b86882552023ab7c2356df71fa1c4
-generated_at: '2026-11-13T10:46:19+00:00'
+source_content_hash: ff3bef189488b74be5f1cae1f6f458361811f8b1546c01d3b5d60e8b472fd150
+source_summary_hash: 8e5c6f5b1d9167c0f036ae285e1c3f1756ebf351dbf1a651fbd166e76127a5dc
+generated_at: '2026-12-13T12:42:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: In preliminary testing with synthetic data, we achieved a 94.8% detection
-  rate for nuclear weapons queries
+source_anchor: that distinguishes between concerning and benign nuclear-related conversations
+  with 96% accuracy
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: 759a538c4ce2d38f290f11789fa06c4d2ba1d1abd65ca3ccfacdf88061dfec56
+  checked_at: '2026-12-13T12:44:26+00:00'
+  input_hash: 79a27ded4ffce670ad923dcc3f632b0cc154e7b915ad9509b299aff3687a3b98
 ---
 
 # Developing nuclear safeguards for AI
 
-Anthropic, working with the US National Nuclear Security Administration and DOE national laboratories, built classifiers using expert-provided risk indicators to distinguish nuclear-weapons-related risk conversations from normal nuclear energy, medical, and policy discussions. Officially reported figures from preliminary synthetic-data testing show a 94.8% detection rate, 96.2% overall accuracy, and no false positives. At the time the system was experimentally monitoring some Claude traffic; false positives still occurred on real conversations, and layered summaries providing cross-conversation context could correct some judgments.
+Anthropic partnered with the US Department of Energy's National Nuclear Security Administration (NNSA) to build a classifier, based on an NNSA-provided list of nuclear risk indicators, that distinguishes suspicious conversations about nuclear weapons development from benign discussions of nuclear energy, medicine, and policy. In preliminary tests on synthetic data, it detected 94.8% of nuclear weapons queries with zero false positives and roughly 96.2% overall label accuracy. It has been deployed as an experimental component in misuse monitoring for some Claude traffic, with tools like hierarchical summarization used to reduce false positives on current-events discussions.
 
 ## Practical use
 
-A reference for safety monitoring in sensitive domains: jointly validate using shareable expert indicators and synthetic data, then refine judgments with cross-conversation context.
+Shows how governments and private AI companies collaborate on misuse monitoring in sensitive domains, including synthetic-data validation under information-sharing constraints, classifier design, and post-deployment fixes for distribution gaps between synthetic and real traffic — useful reference for designing AI safety monitoring and cross-sector collaboration.
 
 ## Evidence and limitations
 
-The quantitative figures come from preliminary synthetic testing and do not represent real-traffic performance. Deployed effectiveness is mainly illustrated by examples; detected risk content included internal red-teaming and does not mean real proliferation has been prevented.
+The 94.8% detection and 96.2% accuracy figures come from synthetic test data, not formal evaluation on real user traffic; deployed performance is self-reported without quantitative metrics, and some false positives required auxiliary tools like hierarchical summarization to resolve. The classifier monitors only a subset of traffic and is an experimental deployment, so reported effectiveness rests on official claims.
 
 [Source](https://www.anthropic.com/research/nuclear-safeguards-for-ai)

@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "9f0fb2dffd874dfef7d9b4583604b7d5f035eab5f7a1780705d1c67389463f05",
   "word_count": 99,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "developing feature-based classifiers, which might be of interest to researchers working actively in this space"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/features-as-classifiers",
   "last_checked_at": "2026-12-13T10:07:24+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "short_page"
+  "content_quality": "short_page",
+  "classification_input_hash": "3f030bb8ec2116753f3f26760f71e0a28bdde29a811f9b20a396599194ca64ab"
 }

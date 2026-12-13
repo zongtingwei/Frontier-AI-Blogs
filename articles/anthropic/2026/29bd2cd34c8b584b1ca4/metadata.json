@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "e4215590142aa58153c67532eac3b39458c26b9beae4ea77904fc3ba9d067ab6",
   "word_count": 980,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Cowork has become a key part of how teams operate: handling tasks, drafting project deliverables, and keeping teams up to date."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/cowork-for-enterprise",
   "last_checked_at": "2026-12-13T10:05:06+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "01beecad30ae4904840f5bb32f59c5bc53c146a42f7d8e48bc3988183c06b014"
 }

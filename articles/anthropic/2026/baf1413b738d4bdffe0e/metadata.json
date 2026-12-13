@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "41c7822419cc921b0a1e6b8276cc9488c4fa0462f6deb54bc3d99bbcd2189c73",
   "word_count": 2747,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AI’s productivity gains are currently accruing in tasks that require relatively high human capital"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-primitives",
   "last_checked_at": "2026-12-13T10:05:33+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "02b5169bf2a9b3b74b54a54df68fb55096cf1f9cf7b3f562149e11918e94f698"
 }

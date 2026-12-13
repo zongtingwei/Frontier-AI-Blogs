@@ -1,30 +1,29 @@
 ---
 article_id: afd2d1340446eeb32619
-source_content_hash: 5df99b0bc833b219e89adaf410a351a31376df2ad46b6a63a2592c01bb56020e
-source_summary_hash: 00b3a4437900ec3dc01b346fc0208b13490151304bc1aee888429e97ea30edb3
-generated_at: '2026-11-13T10:56:02+00:00'
+source_content_hash: 161988878e38897dd23262dfce492b33155f6e77fa51b4ab7f2beab319513e73
+source_summary_hash: 6393eb5d3e3c32915b02f01aa79f8cc4e91ddb86a60540855373921421bb798f
+generated_at: '2026-12-13T12:41:20+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: although attackers can use AI to move faster, so can defenders who
-  adopt AI tools
+source_anchor: models are rapidly reducing the required resources, time, and skill
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:18+00:00'
-  input_hash: 65e30036e9925d44c427e288c53c1bf5f18079634ea950810c3af8a91ea446e7
+  checked_at: '2026-12-13T12:45:05+00:00'
+  input_hash: f8eacddb2b5301486a3b098473d178141e58f0649bf07662fbf75c32aedb8858
 ---
 
-# Preparing your security program for AI-accelerated offense
+# Preparing Your Security Program for AI-Accelerated Offense
 
-Based on the Anthropic security team's observations and practice, the article outlines seven priorities for defending against AI-accelerated vulnerability discovery and exploitation: shortening patch latency, expanding vulnerability handling capacity, strengthening pre-release testing, scanning existing code, limiting blast radius, reducing exposure surface, and speeding incident response. It recommends using models for scanning, triage, patch drafting, and incident documentation while keeping human verification and key response decisions with humans. It also lists vulnerability report quality requirements and measures for small organizations, and predicts that vulnerability discovery volume will increase significantly over the next two years.
+Anthropic's security team, drawing on Project Glasswing experience, offers seven defensive recommendations: shorten patch windows using the CISA KEV catalog and EPSS prioritization, prepare for an order-of-magnitude increase in vulnerability reports, add static analysis and AI-assisted code review in CI, proactively scan your own codebases for existing vulnerabilities, adopt 'assume breach' designs such as zero trust and hardware-bound credentials, maintain an exposure inventory and use AI for external red teaming, and shorten incident response times. The post also provides quality standards for submitting vulnerability reports to open source maintainers, plus a simplified action checklist for small organizations without security teams.
 
 ## Practical use
 
-Serves as a checklist for prioritizing security investments; teams can start with a single exposed-service scan or alert-rule pilot, using human verification and operational metrics to decide whether to expand automation.
+Security teams can audit themselves directly against the seven recommendations; the post includes reference framework tables for KEV, EPSS, SLSA, OpenSSF Scorecard, and MITRE ATT&CK, useful for patch prioritization processes, AI vulnerability scanning pilots, and emergency change authorization workflows.
 
 ## Evidence and limitations
 
-The scale of risk over the next two years is the authors' prediction, and recommendations draw mainly on internal experience without a unified comparative evaluation; model-generated vulnerability reports and patches still require human verification.
+The claim that vulnerability discovery volume will rise sharply within 24 months is an official prediction, not measured data. Descriptions of AI-assisted scenarios (automated triage, patch generation, autonomous red teaming) are based on Anthropic's own observations without specific quantitative results, so adopters should verify independently; the model name Claude Mythos Preview reflects release information at the time.
 
 [Source](https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense)

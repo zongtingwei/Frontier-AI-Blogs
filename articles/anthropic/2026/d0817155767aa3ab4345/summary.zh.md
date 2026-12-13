@@ -1,22 +1,29 @@
 ---
 article_id: d0817155767aa3ab4345
-source_content_hash: 79a742ccb5b64816416ca2c3eb05c361e7f1239d011567c6624bc49cfc158ad0
-generated_at: '2026-11-13T06:14:36+00:00'
+source_content_hash: 12074d8a92bffdd4c7967462ac73e715501814ae2aa9cb1713a3cf76a60eaef9
+generated_at: '2026-12-13T12:33:23+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 90122f69468f53
-source_anchor: Together, these optimizations reduced the number of gates in the decoder
-  by a factor of 12
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 12074d8a92bffdd4c796
+source_anchor: Across eight computational primitives—the basic routines that larger
+  quantum algorithms are built from—for chemistry, optimization, quantum simulation,
+  number theory, and numerical computing
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:33:23+00:00'
+  source_content_hash: 12074d8a92bffdd4c7967462ac73e715501814ae2aa9cb1713a3cf76a60eaef9
+  reading_scope: full_text
 ---
 
-# 用 Claude 设计更高效的量子电路
+# 用 Claude 优化量子电路设计：可逆模逆元与 DQI 译码器提速
 
-研究让 Claude Mythos 5 在电路生成、正确性检查和资源评分构成的反馈循环中优化八类量子计算基础模块。模型推导出无需保存分支历史的可逆 divsteps 方法，并用数值测试及 Lean 验证关键结论，形成不同量子比特与门数权衡的设计。它还改用 Berlekamp–Massey 解码、重建临时信息并按允许错误率配置存储，将 DQI 解码器门数降至此前方案的约十二分之一。
+博客介绍 Anthropic 让 Claude Mythos 5 在闭环流程中（提出电路、由外部评估程序验证并按 qubit 数×门数打分）自主优化量子电路。在模逆元任务中，Claude 用 53 小时推导出无需存储分支历史的可逆 divsteps 实现，并用 Lean 证明与大规模数值模拟验证；相比之前最小设计，一组新电路多用 12% qubit 但减少 17 倍门数。对 DQI 的 Reed-Solomon 译码，Claude 改用 Berlekamp-Massey 方法并重构临时值，将门数较 Google 此前构造减少约 12 倍。
 
-**阅读价值：**展示适用于可编码、可验证且成本明确的科研优化流程，并为可逆计算中的中间状态重建和时空资源权衡提供算法参考。
+**阅读价值：**了解量子电路设计的可逆性与空间-时间权衡约束，以及 AI 在算法、电路架构和资源预算三个层面联合优化的具体做法与验证流程，可作为量子算法实现优化的方法参考。
 
-**证据与限制：**结果主要是电路设计与资源估算，不是实际量子硬件上的运行加速；部分设计允许约万分之一失败率。研究包含初始任务设计和偶尔的人工拓展提示，联合优化整机仍属设想。
+**证据与限制：**结果来自外部评估程序验证、数值模拟与 Lean 形式化证明，属于理论设计与仿真层面，尚未在实际量子硬件上运行；博客自报的效率提升未经独立第三方复现；量子计算机本身仍处于数百到数千 qubit 的早期阶段，所述应用（如催化设计）依赖未来容错量子计算机。
 
 [原文](https://www.anthropic.com/research/designing-efficient-quantum-circuits)

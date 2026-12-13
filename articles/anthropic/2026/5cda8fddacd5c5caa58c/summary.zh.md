@@ -1,21 +1,28 @@
 ---
 article_id: 5cda8fddacd5c5caa58c
-source_content_hash: ab9f903075b8ba3d1025f380d56138805e319d6ca29d1ff69f04b2901ee7a20c
-generated_at: '2026-11-13T07:08:12+00:00'
+source_content_hash: 8615e1386d32d7dc024d7b90e04fafcf56faaee600e70f21530aa8992e08b191
+generated_at: '2026-12-13T12:36:32+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1fa5fbb5a3a498
-source_anchor: Of the 984 bug reports, we manually selected 50 to review.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8615e1386d32d7dc024d
+source_anchor: we developed an agent that can efficiently identify bugs in large software
+  projects
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:31+00:00'
+  source_content_hash: 8615e1386d32d7dc024d7b90e04fafcf56faaee600e70f21530aa8992e08b191
+  reading_scope: full_text
 ---
 
-# 结合 Claude 与基于性质的测试发现 Python 生态中的缺陷
+# 用 Claude 与属性测试在 Python 生态中自动找 bug
 
-研究团队构建 Claude Code 智能体，从代码和文档推导应成立的性质，生成 Hypothesis 测试并通过执行与反思筛选潜在缺陷。首阶段产生 984 份报告，人工选取的 50 份中有 56% 被判为有效缺陷、32% 值得报告；评分筛选后的高分报告分别达到 86% 和 81%。部分缺陷修复已获维护者合并，但也有报告因误解日历语义而被否定。
+博客介绍一个基于 Claude Code 的 agent，通过阅读类型标注、docstring、函数名和注释推断代码应满足的一般性质，并用 Hypothesis 写属性测试来发现 bug。在 100 多个热门 PyPI 包上运行，984 份报告中人工抽检 50 份，56% 为有效 bug，32% 值得上报；按 15 分制评分排序后，最高分报告中 86% 有效、81% 可上报。已在 NumPy、aws-lambda-powertools、tokenizers 等库报告多个 bug，部分补丁已被合并。
 
-**阅读价值：**展示将语义推断、自动生成测试、反例搜索和人工复核结合的缺陷发现流程，可为开源项目补充边界条件测试提供参考。
+**阅读价值：**可用于了解如何让 LLM 自动生成属性测试来发现开源库逻辑 bug，其五步 agent 流程（读代码、提性质、写测试、自反思、出报告）和降低误报的审核方法可直接借鉴到自己的测试工具链中。
 
-**证据与限制：**人工审查与高分样本经过筛选，比例不能直接外推全部报告；隐含语义可能造成误报，自动修复并非研究重点，示例中模型最初提出的修复也不正确。
+**证据与限制：**56%/32%/86% 等数字基于小规模人工抽检，非全量验证；python-dateutil 案例显示对语义微妙的代码 agent 可能误判性质；作者指出该工作针对一般 bug 而非安全漏洞，自动生成补丁属未来方向。
 
 [原文](https://www.anthropic.com/research/property-based-testing)

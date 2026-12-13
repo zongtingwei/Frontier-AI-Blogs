@@ -1,22 +1,28 @@
 ---
 article_id: 5e08b55168f5b9e06d92
-source_content_hash: eafe0a3e94942c1fe25f7254180a47b56a162eb9b0c47825287d1cd70872c7f6
-generated_at: '2026-11-13T08:27:36+00:00'
+source_content_hash: 0c6e69eb24c31fadbf3ea710d870f5af478f0c0a62045b1813df3741747f8306
+generated_at: '2026-12-13T12:37:36+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 730ffb00ab9808
-source_anchor: ChatGPT image generation helps create branded visuals and product mockups
-  from prompts, sketches, or uploaded images.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0c6e69eb24c31fadbf3e
+source_anchor: See how ChatGPT image generation helps create branded visuals and product
+  mockups from prompts
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:36+00:00'
+  source_content_hash: 0c6e69eb24c31fadbf3ea710d870f5af478f0c0a62045b1813df3741747f8306
+  reading_scope: full_text
 ---
 
-# 使用图像生成创建符合品牌风格的视觉素材
+# 用图像生成创建符合品牌风格的视觉内容（介绍页）
 
-该演示介绍使用ChatGPT图像生成，根据提示词、草图或上传图片创建品牌视觉素材及产品效果图。所给页面没有展示具体案例或制作流程。
+这是一篇简短的介绍页，说明 ChatGPT 的图像生成功能可根据提示词、草图或上传的图片来创建品牌风格的视觉内容和产品原型图。页面未提供具体操作步骤、示例或效果数据。
 
-**阅读价值：**为品牌素材构思和产品视觉草案提供应用方向，并说明可采用的输入形式。
+**阅读价值：**可用于快速了解 ChatGPT 图像生成在品牌视觉设计和产品原型制作中的入口性用途；具体操作需参考完整教程。
 
-**证据与限制：**未提供品牌一致性、细节准确性或成品可用性的评估，不能据此判断实际制作质量。
+**证据与限制：**仅为简短介绍页，缺少操作方法、示例和结果验证信息，不能据此评估实际生成效果。
 
 [原文](https://openai.com/business/learn/create-on-brand-visuals-with-image-generation)

@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "b31e4cf9796b324edc836fc6979b83c225a8f7ea30b79798c37e05ee0baf2463",
   "word_count": 813,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Using Claude Opus 4.6, released earlier this month, our team found over 500 vulnerabilities in production open-source codebases",
+    "productivity": "It scans codebases for security vulnerabilities and suggests targeted software patches for human review, allowing teams to find and fix security issues"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-code-security",
   "last_checked_at": "2026-12-13T10:05:20+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "afb7eeb99b14578a2d11d7613eaa42453ae185c8347f8c81a06509b767f6c3a9"
 }

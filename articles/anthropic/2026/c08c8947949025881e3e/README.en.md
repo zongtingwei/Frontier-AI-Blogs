@@ -4,14 +4,14 @@
 
 Published: 2026-08-24
 
-Anthropic field marketing team member Adam Ward describes using Claude Code to turn manually compiled weekly reports into personalized Slack briefs for each sales rep, connecting to BigQuery via MCP and matching campaigns and content using CRM account ownership and Slack activity. The team piloted with ten people, gathered feedback, and gradually added rules such as forbidding fabricated links, verifying audience and industry, and reading table headers to confirm fields, before rolling out to more teams. Every send is fully archived, managers receive a team-level digest, and the process later runs without waiting for author approval.
+Anthropic marketer Adam Ward uses Claude Code to turn weekly marketing information into personalized Slack briefs for each sales rep, connecting via MCP to BigQuery to pull HubSpot, Clay, and Salesforce data and match campaigns and content by sales territory and account. Each reminder rule came from sales feedback, such as bans on fabricating URLs and filtering campaigns by audience title; the system was piloted with a 10-person group before expanding to the full sales team and to BDR and customer service teams.
 
 ## Practical use
 
-Provides a reusable business automation method: write example outputs first and connect trusted data, then turn pilot user feedback into explicit rules, supported by version records and send archives.
+Offers a practical path for non-technical marketers to build automation with Claude Code: start from a repetitive manual task, specify requirements via natural language and transcribed recordings, pilot on a small group, turn every piece of feedback into a prompt rule, and use column validation to handle changes in table schemas.
 
 ## Evidence and limitations
 
-This is a single self-reported internal case by an employee. The doubling of dinner event sign-ups within a week lacked a control analysis and cannot be attributed to the briefs alone; the process previously produced fabricated links and field-change issues, so results depend on data maintenance and ongoing checks.
+The post reflects the author's personal experience and Anthropic's internal setup, relying on their own BigQuery data architecture. The doubled registrations (executive dinner registrations doubled in a week) is a company-reported result with no independent verification, and outcomes will vary by organization and data conditions.
 
 [Source](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)

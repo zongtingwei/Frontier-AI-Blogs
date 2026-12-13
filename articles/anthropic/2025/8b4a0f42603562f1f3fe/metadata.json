@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "acd4c24b27cb18e5a56ea9aa11f39ea060b7863929b36efb7a5c77d4d562c3f8",
   "word_count": 947,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a new paper from Anthropic’s Alignment Science team"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/forecasting-rare-behaviors",
   "last_checked_at": "2026-12-13T10:07:02+00:00",
   "last_error": null,
@@ -59,5 +63,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a44f41e3caa7df27bc05080c6c90fc6d83c8ec6f93af6cf0ffa2ffeebce67ec6"
 }

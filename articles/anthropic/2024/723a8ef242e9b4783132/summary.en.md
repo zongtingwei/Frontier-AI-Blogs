@@ -1,30 +1,30 @@
 ---
 article_id: 723a8ef242e9b4783132
-source_content_hash: c363a29c5efa209788391ef1f45627f3445ccc53273b7c27f7e4fa4e8da4f1fa
-source_summary_hash: 441ead014a2556117f45ac8e3d936361f35de6f3524950804bcccd3d33ac1f87
-generated_at: '2026-11-13T10:56:07+00:00'
+source_content_hash: eac096136c42fa34519f73e802dbb0af5558fedaf68c069e0ebaa73a274adb62
+source_summary_hash: 5ab7c4e0fb7e4e1eb424c771a4a9b90e62ff83635619b9dc6658ffe53714fee0
+generated_at: '2026-12-13T12:42:31+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: In addition, you can define custom instructions for each Project to
-  further tailor Claude’s responses
+source_anchor: Each project includes a 200K context window, the equivalent of a 500-page
+  book
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:15+00:00'
-  input_hash: 5d2434fb380dba32e946c37f6fa92b1c44879139316dead7af46eca771c7b6b8
+  checked_at: '2026-12-13T12:44:11+00:00'
+  input_hash: e6f7884ce937780f925c213da70e192ba0bc88e82448f8ddc4451b39ad0735c1
 ---
 
 # Collaborate with Claude on Projects
 
-The article introduces Projects, then available to Pro and Team users, which centralizes chats, documents, code, and custom instructions within a project, using a 200K context window to reduce repeated background provision. Artifacts display generated content alongside the conversation with editing and frontend preview support, and Team users can share conversation snapshots in project activity feeds. The article cites consulting firms' self-reported efficiency gains and states that project data and chats are not used to train generative models without explicit user consent.
+Anthropic announced Projects on Claude.ai for Pro and Team users, letting them organize chats into projects, add internal knowledge such as style guides and codebases, and set custom instructions per project. Each project includes a 200K context window (about a 500-page book) and is powered by Claude 3.5 Sonnet; Team users can share conversation snapshots in a project activity feed. The companion Artifacts feature generates and previews code, documents, and designs in a side window and was in preview at the time.
 
 ## Practical use
 
-Offers concrete ideas for organizing team AI workflows around shared materials, project instructions, content previews, and reuse of conversation experience.
+Explains the concrete uses and setup of Projects, custom instructions, Artifacts, and team sharing, useful for evaluating Claude's collaboration and knowledge management offering at the time.
 
 ## Evidence and limitations
 
-The customers' reported up to fivefold speedups are company-reported, lacking independent controls and measurement details; native app integrations were only planned at the time, and feature and privacy statements should be read in their historical context.
+This is Anthropic's official product announcement, i.e., self-reported. Reported customer efficiency gains (e.g., content creation up to 5x faster, from North Highland) are unverified, Artifacts was a preview feature, and future integration plans are only company outlook.
 
 [Source](https://www.anthropic.com/news/projects)

@@ -28,7 +28,7 @@
   "word_count": 2852,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/institute/econ-scenarios",
   "last_checked_at": "2026-12-13T10:03:51+00:00",
   "last_error": null,
@@ -49,5 +49,6 @@
       "url": "https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf",
       "label": "policy ideas we propose"
     }
-  ]
+  ],
+  "classification_input_hash": "b6c67d439174f82f4ae99a0076868ea0095af378695fcf55f3b99e4fd4c50d12"
 }

@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "acba5757d3813e45f9e8653f0327a74406757811f6845df4bc97382dd761ef60",
   "word_count": 28830,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "current Claude models can now succeed at multistage attacks on networks with dozens of hosts using only standard, open-source tools"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/cyber-toolkits-update",
   "last_checked_at": "2026-12-13T10:05:33+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "abcd488dc3310484e840af5b767c8b24032fd3d3495f541f1289a5f2b4059be2"
 }

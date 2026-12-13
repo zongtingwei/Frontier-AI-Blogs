@@ -1,17 +1,17 @@
-# 普信扩大 Claude 在投资流程中的应用
+# T. Rowe Price 将 Claude 扩展应用于投资流程
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-09-10
 
-文章介绍普信将 Claude 扩展至投资组织：分析师和基金经理使用 Claude 与 Cowork 综合研究信息、处理需要一致性和监督的多步骤任务，开发者则用 Claude Code 构建投资及运营工具。其目标是增加基本面研究的覆盖与深度，为分析和讨论留出时间。各应用由业务部门负责，遵循公司的负责任使用标准，并由内部 AI 领导体系及实验室支持评估和推广，保留人的判断与问责。
+全球投资管理公司 T. Rowe Price 与 Anthropic 宣布扩大 Claude 在其投资组织中的使用。投资组合经理和分析师使用 Claude 与 Claude Cowork 做基本面研究综合与多步骤知识型任务，开发人员用 Claude Code 构建投资工具。博客介绍，该部署由 T. Rowe Price Labs 统一评估与推广，强调人类判断和问责保持在客户结果的核心。
 
 ### 用途
 
-为资管机构设计研究助手、开发工具和业务治理分工提供案例，尤其适合参考如何将信息整理接入既有研究流程。
+了解一家主动型资产管理公司如何在研究综合、多步骤流程和内部工具开发三类场景中落地 Claude，以及其 AI 治理组织（Investments 与 Global Distribution 内设 AI 负责人、T. Rowe Price Labs）的安排，可作为金融机构 AI 部署的参考案例。
 
 ### 证据与限制
 
-属于企业应用介绍与管理层陈述，未提供效率提升的量化对照、投资收益或风险改善数据，不能据此认定 AI 提高了投资表现。
+内容为企业自述的合作宣传，无第三方评测或量化效果数据；博客介绍当时的部署计划与应用方向，未报告具体投资业绩或效率指标，实际效果无法据此验证。
 
 [原文](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)

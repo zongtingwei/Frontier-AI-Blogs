@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "4ea9ca4725389dbaeeb9e42eff800fae793e2776f6cc90b32a2518c1ee43cda5",
   "word_count": 5915,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "it actually pays off to do some upfront investment to setting up your code base to be agent friendly",
+    "productivity": "try to get projects done in 3 to 5x less time. So, like, if a project last year would have taken you 12 weeks, try to get it done in at max four weeks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/doordash-boris-office-hours",
   "last_checked_at": "2026-12-13T10:10:42+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7571ea4be25f9743d34bc3483f4dab6d6bac38d670a205c5e25592ed7bfbc913"
 }

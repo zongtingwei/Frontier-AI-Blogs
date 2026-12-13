@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "a5a4adeb8d3f670e625f10a41d7bb50cf5ba9d0ced04e00651c99fdc8248ba42",
   "word_count": 1483,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The attackers used AI’s “agentic” capabilities to an unprecedented degree—using AI not just as an advisor, but to execute the cyberattacks themselves"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/disrupting-AI-espionage",
   "last_checked_at": "2026-12-13T10:05:50+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ba780f4d080f98f183b411855945e7d27f883e4f6bac2f3718c372a87208ac6d"
 }

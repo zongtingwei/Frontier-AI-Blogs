@@ -1,30 +1,30 @@
 ---
 article_id: 3690547d3dfd3d80e37f
-source_content_hash: c97d84d07e3721570a301fcd74b5ad02c13cb340dd4c8617b7b7e8e487eafb50
-source_summary_hash: f4f7921d550e7bbe754a1c745401c99ca5fc05a5a75c6ccaef6bb4f9c4423fff
-generated_at: '2026-11-13T10:52:38+00:00'
+source_content_hash: 3687768d42999a4089eb934d40b6322675c882401f6a779293489b297d67846a
+source_summary_hash: e1e9662698f40e86cb033e5becb8fd819cb673a70c3e301848ef184501aeb25d
+generated_at: '2026-12-13T12:43:09+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: That agent plans a solution, implements the code change, and creates
-  a pull request.
+source_anchor: Ability to efficiently process over 1 million RCAs (Root Cause Analysis)
+  a year
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:02+00:00'
-  input_hash: 9eab816a32e470b06f32dd4810c018fcde19dd3b84911e76bab291251bc774c2
+  checked_at: '2026-12-13T12:44:42+00:00'
+  input_hash: ead6d7cfa180dc6efa011616cf45fff41698cf615d654aacda32762a1a0d2bf1
 ---
 
 # How Sentry built end-to-end bug fixing with Claude Managed Agents
 
-Sentry integrated Seer's root-cause analysis with Claude Managed Agents: diagnosis first combines source code, errors, logs, and metrics, then a coding agent plans changes, implements code, and creates a pull request for developer review and testing. The company says the managed runtime handled sandboxing and lifecycle management, letting one engineer complete the initial integration in weeks and reducing the burden of maintaining custom agent infrastructure.
+This blog describes how Sentry extended its debugging agent Seer using Claude Managed Agents: Seer uses Claude to analyze telemetry for root cause analysis (RCA), then hands off to a Claude agent running on Managed Agents to plan a fix, modify code, and submit a PR. Anthropic reports it processes over 1 million RCAs per year and provides near-instant review for over 600,000 PRs monthly; one engineer completed the initial integration within weeks, avoiding the operational burden of building their own agent runtime and sandbox. For security, Sentry calls Claude through Vertex AI to meet data residency requirements.
 
 ## Practical use
 
-Provides an architecture reference for extending monitoring platforms toward automated fixes: explicitly handing diagnostic context to a coding agent while keeping developers in charge of review, testing, and merging.
+Shows how an enterprise used a managed agent runtime to extend automated bug diagnosis all the way to mergeable pull requests, and how Vertex AI was used for data residency, as a reference for building similar debugging-to-fix workflows.
 
 ## Evidence and limitations
 
-Integration speed and operational benefits are company-reported, with no fix accuracy, actual merge rates, or controlled experiments given. Creating a reviewable PR does not mean the bug is solved; the earlier Vertex AI data-residency statement does not directly cover the new managed flow.
+This is an Anthropic-published customer case; the figures (1M RCAs/year, 600K PRs/month, weeks to launch) come from Sentry's own reporting or official statements without independent verification. The post does not provide quality metrics such as PR merge rates or code correctness.
 
 [Source](https://claude.com/customers/sentry)

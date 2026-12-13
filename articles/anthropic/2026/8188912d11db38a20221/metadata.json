@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "177ffb67ed1ffc5426b82da0137b2addf3149d380b076c28fbf3798a3c171b27",
   "word_count": 1252,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Admins can now provision MCP connectors for their whole organization through their identity provider, starting with Okta.",
+    "productivity": "Connectors make Claude more useful at work — they give Claude the context it needs from the tools that your teams already use."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/enterprise-managed-auth",
   "last_checked_at": "2026-12-13T10:04:34+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e43705ff38c72e8d9aff0b5fe15075ad4893629fc997d309315c3bae45c45103"
 }

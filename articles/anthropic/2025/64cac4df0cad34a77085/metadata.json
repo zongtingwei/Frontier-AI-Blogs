@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "b97ed9e1bc70b5825825f0ca89ff0b9930157bca814dfccc0ff6fbad75a20b0a",
   "word_count": 1515,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The rapid implementation of agents means it's crucial that developers like Anthropic build agents that are safe, reliable and trustworthy."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents",
   "last_checked_at": "2026-12-13T10:06:20+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ba895b87dfb688bcaa5583c66718a5b997a6cf27b4f4b11906244f287444af60"
 }

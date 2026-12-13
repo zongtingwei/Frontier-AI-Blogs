@@ -1,17 +1,17 @@
-# How Blank Metal, a lean professional services firm, runs on Claude Cowork
+# How Blank Metal, an AI-native engineering company, runs on Claude Cowork
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-This interview describes how Blank Metal, a 30-person firm, uses Claude Cowork for business development, scheduling, proposals, and internal processes, packaging brand guidelines and repetitive operations into shared skills. The interviewee describes a lead plugin that auto-scores customer fit, creates HubSpot deals, and summarizes to Slack; three iterations of initial development took about an hour total, and the team self-reports saving at least several hours of lead-handling work daily, with Claude Code supporting engineering.
+The blog describes how Blank Metal, an AI-native engineering company founded in 2025 with a 30-person team, uses Claude Cowork and Claude Code to run its own operations. CRO Elli Rader built a lead processor plugin that handles 3–10 daily leads with automatic scoring, creating deals in HubSpot and pushing to Slack; the flow took about 20 minutes to first build and roughly 1 hour cumulative development, saving each of four people hours per day on a process that previously took days. The team also automates scheduling across Microsoft and Google calendars, generates proposals and SOWs, and built an internal training tool, Lectern, which had trained about 710 people on Claude Code and Cowork as of June 1.
 
 ## Practical use
 
-A worked example of building plugins, connectors, and shared skills from concrete business pain points, including lead handling, cross-calendar scheduling, and statement-of-work first drafts.
+Shows how a small team uses Cowork's plugins, skills, and connectors (Salesforce, Slack, M365) to build operational automation for lead processing, scheduling, and proposal generation, plus first-hand iteration experience from tasks to projects—a reference for similarly sized teams deploying agentic workflows.
 
 ## Evidence and limitations
 
-Development time and hours saved come from a single interviewee's estimates, excluding ongoing maintenance, trial-and-improvement, and review effort. Calendar tasks have produced errors, so the workflow cannot be assumed maintenance-free long term.
+The content is the company's own account in an official customer Q&A; efficiency and time-savings figures are reported solely by Blank Metal with no third-party verification. Descriptions reflect product usage at the time of publication and may change as the product evolves.
 
 [Source](https://claude.com/customers/blank-metal-qa)

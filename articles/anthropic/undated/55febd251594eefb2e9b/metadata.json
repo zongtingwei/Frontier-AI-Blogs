@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "63f7e3612f5ea5dc907ef7f0f0a7b9e84f960f6e3fb2940b113168aaf970bbd9",
   "word_count": 1414,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The team rebuilt Accelerate on the Claude Agent SDK, adopting the same agent loop and tool infrastructure that powers Claude Code.",
+    "productivity": "Cut engineering hours by 90% on a 2,500-procedure database migration"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/caylent",
   "last_checked_at": "2026-12-13T10:11:00+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6d9b991d625b18b9ef41b66b038e42a118c4925b0cbcc56b34cf00e8083c3217"
 }

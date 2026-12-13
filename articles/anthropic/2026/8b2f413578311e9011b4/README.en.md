@@ -4,14 +4,14 @@
 
 Published: 2026-08-19
 
-In an interview with Slack Chief Product Officer Jaime DeLanghe, the article describes using retrievable work conversations as agent context and organizing briefings, summaries, monitoring, and human review through shared channels. It recommends giving agents clear responsibilities, spreading practices through colleague demonstrations and reusable documentation, and making daily work visible while protecting sensitive information. It stresses that usage metrics only reflect adoption and cannot alone prove business value.
+This is an interview with Slack Chief Product Officer Jaime DeLanghe, the second installment in a series on human-agent collaboration. She describes practices for turning workplace conversations into organizational knowledge: defaulting to public channels, having Claude agents generate daily briefings and meeting preparation from visible context with humans reviewing decisions, and advising on setting clear agent roles, delegating repetitive tasks to general-purpose agents, and driving adoption by showcasing usage in shared company channels.
 
 ## Practical use
 
-Serves as a reference for teams piloting agent collaboration: start with concrete tasks in shared channels, clarify human decision points, accumulate operational templates, and focus evaluation on actual outcomes.
+Offers concrete practices for companies introducing Claude agents in Slack: organizing channel visibility, arranging human-agent task handoffs, defining agent responsibilities, designing adoption channels, and why outcomes should be measured rather than activity metrics like message volume or token usage.
 
 ## Evidence and limitations
 
-The content is mainly drawn from a manager interview and observations of internal practices, with no controlled experiments or quantified causal evidence; the public-channel recommendation presumes appropriate permissions and isolation of sensitive information.
+The content is based on DeLanghe's personal experience and internal observations at Slack and Salesforce (e.g., the membership size of the How I Slackbot channel is her estimate), and is practical advice rather than a system evaluation. The article notes that no metrics exist to prove a causal link between agent usage and business results, relying instead on subjective judgment.
 
 [Source](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams)

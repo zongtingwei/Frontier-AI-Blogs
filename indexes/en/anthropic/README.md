@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,610 blog posts** · **1,250 English summaries**
+**1,610 blog posts** · **1,610 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,9 +12,9 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 717 |
-| [💼 Work & productivity](productivity.md) | 677 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 55 |
+| [🧠 LLM research & capabilities](llm.md) | 998 |
+| [💼 Work & productivity](productivity.md) | 915 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 69 |
 
 ## Browse by year
 

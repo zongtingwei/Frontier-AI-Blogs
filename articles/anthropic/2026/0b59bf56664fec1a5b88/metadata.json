@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "f729c81c88675bce9179648ba24b3c9c77786ab81c0e2059350deb77f8942c4c",
   "word_count": 2860,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Prompt caching saves that state (the key–value, or KV, cache): when a request starts with the same prefix, Claude reads it back instead of recomputing it",
+    "productivity": "To run a holistic cost audit of application code that uses the Claude API, we've added `/claude-api cost-optimize`"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",
   "last_checked_at": "2026-12-13T10:04:04+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b98a5cc4ec407977148931df5548661229a22c2a3ab4780e4176545c2a829495"
 }

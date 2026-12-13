@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "30a360f4d8f61a81e7ee0ca47967aa87b90cae5a662ae69ffb14bd03a16e39cf",
   "word_count": 1704,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Every Monday morning, account executives across several Anthropic sales segments open Slack to a direct message that lists three priority actions for the week"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep",
   "last_checked_at": "2026-12-13T10:04:09+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "87c787ccf1b5d22c643fc8d077211d7d047fde708e00bec0933e4d3484e6e2ed"
 }

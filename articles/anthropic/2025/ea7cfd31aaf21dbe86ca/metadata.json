@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "c13aee49b5d3bc8cfea8493cafee29f0b9a498d9f4deb60092d28611fd2d7125",
   "word_count": 3816,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A multi-agent system consists of multiple agents (LLMs autonomously using tools in a loop) working together."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/multi-agent-research-system",
   "last_checked_at": "2026-12-13T10:06:32+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9d8e16b2f3d21040023a97f177e87dfde49ad06d06216c2f79715816c30e6164"
 }

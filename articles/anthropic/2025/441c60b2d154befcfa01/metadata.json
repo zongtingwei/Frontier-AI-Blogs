@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "daa2a5f8ad0f6fac503de3c638b5785fdd0fb71bd459e7324b3fda58181cf273",
   "word_count": 4398,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude evaluates skill descriptions against your request to determine relevance. This isn't keyword matching—Claude understands semantic relationships.",
+    "productivity": "Learn how to create skills that transform Claude from general-purpose assistant into specialized expert for your specific workflows"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples",
   "last_checked_at": "2026-12-13T10:05:48+00:00",
   "last_error": null,
@@ -60,5 +66,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "504467bfe929b9e92af06a0513dcd99334298cf0777d1e49eaaf19a2798edb55"
 }

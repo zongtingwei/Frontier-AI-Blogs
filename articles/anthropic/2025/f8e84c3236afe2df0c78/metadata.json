@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "ff4b2c4a826d6741dfd9a7c76c5febe8d171752a4eb21f81300d276b2fd06318",
   "word_count": 672,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the November 25th spec release introduced many new features, including asynchronous operations, statelessness, server identity, and official extensions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
   "last_checked_at": "2026-12-13T10:05:40+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4ba3d3c0c930c84c83bb2e87c1070b662c6de8354dc226beb069ff1b8d7f9eb0"
 }

@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "39bc16c9db156ac69c7392ed61645427d82e4d6940684a5ab636349967b5741d",
   "word_count": 893,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The value tab summarizes usage and cost data to help admins understand the value of Claude Code at a glance, estimating productivity lift"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
   "last_checked_at": "2026-12-13T10:04:30+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d4309cd71828e39aaa509f9c170dcf670765afa07787d1ff8a474315059a8ad1"
 }

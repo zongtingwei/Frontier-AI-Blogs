@@ -1,30 +1,30 @@
 ---
 article_id: 58720da884bd6c549425
-source_content_hash: 3c66e22f995f43ace1c542b2576b0841802c5331b419efb3ab34e9a8d46273bf
-source_summary_hash: 8feb426da55c7bc6440b6bfa80c56a126b8d5e6808122fca0a84364004c08b69
-generated_at: '2026-11-13T10:50:56+00:00'
+source_content_hash: 82829aa51379583f1b2e3a01abb67d952632ac1ff3aa4120574a56db08fba964
+source_summary_hash: aba71fda9350d70bc68237cb3b620208944f751f45d7e2fd6677b899ca24899f
+generated_at: '2026-12-13T12:42:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Second, we test frequently for these dangerous capabilities at regular
-  intervals along the compute scaling curve.
+source_anchor: 'Each ASL level has an *if-then* structure: *if* an AI system exhibits
+  certain dangerous capabilities'
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:16+00:00'
-  input_hash: 2a69c15c7be8131087e6348b381705098414f7b7e41a67e9e66c62e88df655c2
+  checked_at: '2026-12-13T12:44:12+00:00'
+  input_hash: df5deea7dae84a3d945417a19fe0d64d54c1e6e5af7d7550e54a738034860a2d
 ---
 
 # Dario Amodei's prepared remarks from the AI Safety Summit on Anthropic's Responsible Scaling Policy
 
-These prepared remarks describe Anthropic's then-current Responsible Scaling Policy, which ties dangerous capabilities to AI Safety Levels with corresponding safeguards and mandates regular testing along the compute scaling curve. The article states that when models reach specific risk thresholds, deployment or training of stronger models should pause until safeguards are in place, emphasizing executive involvement, embedding safety requirements in R&D planning, and accountability mechanisms; the author positions such policies as prototypes for regulation design.
+This post presents Anthropic's remarks at the UK AI Safety Summit explaining its Responsible Scaling Policy (RSP), which consists of AI safety levels (ASL) and periodic dangerous capability evaluations. ASL-2 corresponds to current models; ASL-3 requires strong security against weight theft and ensuring deployed models do not produce CBRN risk information; ASL-4 covers autonomy-related loss-of-control risks. The speaker also summarized implementation lessons, including deep executive involvement, embedding the protocol into product and research requirements, and accountability via the board and Long Term Benefit Trust.
 
 ## Practical use
 
-A reference for capability-threshold-driven AI governance, showing how evaluation results can connect to model training, release, weight security, and organizational responsibility.
+Helps readers understand the trigger conditions and safety requirements of the ASL framework, plus operational advice for companies designing similar RSP frameworks; it also serves as a record of the shape of frontier AI companies' voluntary safety commitments around 2023.
 
 ## Evidence and limitations
 
-The content is a policy statement and future commitment, not proof that the safeguards are all implemented. ASL-4 requires further definition, some ASL-3 safeguards depend on research breakthroughs, and the article's judgments about capability growth and risk emergence carry uncertainty.
+The content is Anthropic's own policy statement and summit remarks—a corporate self-account—with the real-world effectiveness of the safety measures and the ASL-3 capability trigger standards unverified. Predictions such as compute growing 8x per year reflect judgments made at the time.
 
 [Source](https://www.anthropic.com/news/uk-ai-safety-summit)

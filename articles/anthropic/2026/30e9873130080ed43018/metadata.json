@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "08756bf75bdb35e71668a4622b7f499827706046b821d6cb431bca7a3f750773",
   "word_count": 1727,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "he opened Claude Code and described his problem through a prompt",
+    "productivity": "a Figma plugin that generates ad creative variations with a single click, and a Google Ads copy workflow"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing",
   "last_checked_at": "2026-12-13T10:05:29+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5175be761d9284a47be741a5eafe730c197384a1d85250e46245c077b3c08bbc"
 }

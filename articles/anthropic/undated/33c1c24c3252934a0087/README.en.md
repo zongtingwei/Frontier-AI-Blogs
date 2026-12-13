@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-At the time described, Box added PowerPoint, Excel, Word, and PDF generation to its agent via the Anthropic Skills API, adding file upload/download on its existing LLM gateway while retaining versioning and ownership mechanisms. Teams typically used Sonnet to understand requirements and retrieve materials, then Opus to generate files; the company says the customer-facing feature shipped in about a month, demonstrated by an internal test marking contract revisions in two minutes.
+Box describes how its Box Agent uses Anthropic's Skills API for document generation, avoiding building its own distributed code execution environment. The team added only two new data paths (file upload and download) to its existing LLM production gateway, routing requests by difficulty: Sonnet handles request parsing and Box content retrieval, while Opus is mostly used for file generation. Box says it shipped a customer-facing feature in about a month, with internal tests showing a contract's governing jurisdiction changed from New York to California with full text output in roughly 2 minutes, and the same source material can produce slides, spreadsheets, or briefs.
 
 ## Practical use
 
-Offers integration guidance for enterprise content platforms: reuse generic document skills, assign models by task difficulty, route file flows through existing governance paths, and generate deliverables in different formats from the same source materials.
+Shows an enterprise AI integration pattern: reusing generic document-generation capability via prebuilt Skills, minimizing new data paths to simplify security review, and distributing work across Claude models by task difficulty—useful when adding document generation to enterprise content platforms.
 
 ## Evidence and limitations
 
-The development timeline and contract-processing speed come from a company case, with no systematic quality or reliability evaluation. A single contract-revision test does not establish legal validity, and finance slides were described as drafts for teams to refine.
+The case study is a joint official release from Box and Anthropic; efficiency and timing figures (e.g., 2-minute contract edit, ~1-month launch) are vendor-reported from limited internal tests, not independently verified. Capability descriptions reflect the situation at blog publication time.
 
 [Source](https://claude.com/customers/box)

@@ -4,14 +4,14 @@
 
 Published: 2025-08-07
 
-This short demo introduction shows how GPT-5 is presented as helping turn customer feedback into a product plan, prototype, and executive summary. It positions the model for work scenarios but does not detail specific operations or show results.
+This is OpenAI's official business page for GPT-5, titled "GPT-5: Our best model for work." The page states its demo shows how GPT-5 turns customer feedback into product plans, prototypes, and executive summaries. A banner at the top announces a new model, GPT-6.3 Astra, described as a model for work scenarios.
 
 ## Practical use
 
-Offers product teams a workflow reference from organizing customer feedback to plans, prototypes, and reporting materials.
+Shows OpenAI's official positioning of GPT-5 for work use cases at the time, plus the specific task types covered by the page demo (customer feedback analysis, product plans, prototypes, and summaries).
 
 ## Evidence and limitations
 
-Only a demo blurb is provided; 'our best model for work' is an official positioning claim without comparative benchmarks or efficiency data.
+It is only a short introductory page with no technical details, benchmarks, or usage instructions. The demo results and banner claims reflect official marketing and cannot be used to verify actual capability.
 
 [Source](https://openai.com/business/learn/gpt-5-our-best-model-for-work)

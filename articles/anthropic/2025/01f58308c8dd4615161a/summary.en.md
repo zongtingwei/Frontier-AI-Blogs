@@ -1,30 +1,30 @@
 ---
 article_id: 01f58308c8dd4615161a
-source_content_hash: 090941984c6f56de94c74c4ef6a30549dd33b98ecfb1a6d8f6fa046a1bdcf51a
-source_summary_hash: e936e057e91d5a0c5e136953cc859eaf7b33c760e15970ddcdebf5cf4534f58a
-generated_at: '2026-11-13T10:49:24+00:00'
+source_content_hash: 23bb13e2d82e0e435dd5ef4eacf65c35dbe8383350c4543fb38f3ddf53b1e265
+source_summary_hash: 7b128e6f10f4304d93b65788759c0ba9b0641f742b006e312c781edef4f986df
+generated_at: '2026-12-13T12:41:52+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: MCP provides a single, standardized format for connecting these tools
-  to Claude and other AI applications.
+source_anchor: is an open standard that defines how LLMs communicate with external
+  systems
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:10+00:00'
-  input_hash: 89c35c699c385fa92bd3ef8fb2b1d5eae6104569af5ca13b1faea28d49f680d5
+  checked_at: '2026-12-13T12:45:10+00:00'
+  input_hash: e06735226d7cffb4cd96b45b40552645e57dc7c8e89ef2b3bc607cb839911e45
 ---
 
 # What is Model Context Protocol? Connect AI to your world
 
-The article explains the Model Context Protocol (MCP) as an open standard connecting large models to external systems: AI apps implement clients and tool or data providers implement servers, reducing the repeated work of writing one-off integrations. It covers MCP's origins and client/server mechanics, illustrates use cases such as design generation, ticket updates, and prototyping via then-current Claude connectors for Canva, Notion, Linear, and Figma, and distinguishes using ready-made connectors from developing custom servers.
+This blog introduces Model Context Protocol (MCP), an open standard defining how LLMs communicate with external systems, likened to a universal interface like USB-C. MCP was designed by Anthropic's David Soria Parra and Justin Spahr-Summers, based on the Language Server Protocol, and open-sourced in November 2024. It uses a client-server bidirectional architecture where AI applications implement MCP Clients and applications/databases provide MCP Servers, eliminating the need for custom integrations per app; the post lists examples of Connectors in Claude such as Canva, Notion, Linear, Figma, Stripe, and Sentry.
 
 ## Practical use
 
-Helps product and engineering teams grasp MCP fundamentals and decide whether to connect existing servers or provide standard interfaces for internal systems.
+Readers can quickly understand MCP's positioning, how it works, and who it suits; developers can learn how to build custom MCP Servers in TypeScript or Python, while general users can learn how to configure Connectors in Claude to link common tools.
 
 ## Evidence and limitations
 
-It is a conceptual and product introduction; examples are not reliability or security tests. Connectivity depends on compatible clients, server implementations, and authorization, and the connector and configuration descriptions are tied to a historical point in time.
+This is an official Anthropic introduction page focused on concepts and ecosystem description, with no technical specification details or performance benchmarks. The listed Connectors and ecosystem descriptions reflect the state at publication time; actual available integrations should be checked against official documentation.
 
 [Source](https://claude.com/resources/articles/what-is-model-context-protocol)

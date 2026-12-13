@@ -1,30 +1,30 @@
 ---
 article_id: 4333d4aec146e3ead1e5
-source_content_hash: c7ff1c2a5b76b2352e800b1e2c598c73d4518d1e3547f9445e7c2fa574cee63a
-source_summary_hash: 9d16b071fb6befe2aefc477598777ad8c388302d336979e177489cfa8bfbd037
-generated_at: '2026-11-13T10:45:49+00:00'
+source_content_hash: 04de3d1d82a1c6decaf96a11d1d397deb111eae1b8d374b00c58d273a50f2916
+source_summary_hash: 31daff56220bd44b6a7c5fe1526793ddd2bb95cd0f3ee55648725bb1fe78a1f1
+generated_at: '2026-12-13T12:41:50+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We tested the models using 1,350 pairs of prompts across 9 task types
-  and 150 topics.
+source_anchor: Claude Opus 4.1 and Claude Sonnet 4.5 had scores of 95% and 94%, respectively,
+  on the even-handedness measure.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:20+00:00'
-  input_hash: 08c0a1e0f9bb2fb9ae14d0d25fcdc4ad9dbe1506abc07e468bfc8fea8c70ee54
+  checked_at: '2026-12-13T12:44:27+00:00'
+  input_hash: 8cb59ad6dd46deb91a03456c038214156e6c5838413ff43b2c06749c972bf469
 ---
 
 # Measuring political bias in Claude
 
-Anthropic describes promoting even-handed treatment of political views via system prompts and character-trait training, and released an automated paired-prompt evaluation comparing responses on opposite sides of the same topic for depth, counterargument presentation, and refusals. The evaluation covered six models, 150 topics, and 1,350 prompt pairs, with reported even-handedness scores of 95% for Opus 4.1 and 94% for Sonnet 4.5. Most grading was done by Sonnet 4.5, with spot checks of other models' grading showing broadly consistent results.
+Anthropic describes its training and evaluation approach to political even-handedness in Claude, shaping behavior via system prompts and reinforcement-learning-based character training, and automating its earlier Paired Prompts human evaluation. The automated benchmark uses 1,350 prompt pairs spanning 150 topics and 9 task types to test six models, with Claude Sonnet 4.5 as the automated grader. Claude Opus 4.1 (95%) and Sonnet 4.5 (94%) scored close to Gemini 2.5 Pro (97%) and Grok 4 (96%), above GPT-5 (89%) and Llama 4 (66%); the evaluation is open-sourced.
 
 ## Practical use
 
-The public dataset and grading prompts allow researchers to reproduce the work, breaking political bias into checkable dimensions such as answer asymmetry, counterargument presentation, and refusals.
+Shows the concrete methodology for evaluating political bias in LLMs (Paired Prompts' three criteria: even-handedness, presentation of opposing views, refusal rates), cross-model comparison data, and real examples of character training. The evaluation code and dataset are open-sourced for reproduction or improvement.
 
 ## Evidence and limitations
 
-Results mainly apply to single-turn interactions on US political topics; model configurations and system prompts were not fully consistent, and automated grading and metric choices may affect rankings, so the results do not establish bias-free behavior across all political contexts.
+Findings are based on Anthropic's own methodology and self-reported results, cover mainly current US political discourse, and test only single-turn interactions. Differences in model configurations and system prompts may affect comparability, other grader models could yield different scores, and since political bias has no agreed definition, alternative measurement approaches may produce different results.
 
 [Source](https://www.anthropic.com/research/political-even-handedness)

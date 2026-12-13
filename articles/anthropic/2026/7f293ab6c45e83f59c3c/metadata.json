@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "f142ed7c518c391e35ebb410af857069381758615584ffd12558e801de81cea9",
   "word_count": 2466,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Skills are folders of instructions, scripts, and resources that agents can discover and use to do things more accurately and efficiently.",
+    "productivity": "These are skills that take a symptom (such as a Slack thread, alert, or error signature), walk through a multi-tool investigation, and produce a structured report."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills",
   "last_checked_at": "2026-12-13T10:04:38+00:00",
   "last_error": null,
@@ -55,5 +61,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dc742daadb080d3b2ffba70596e017e4a269ae8ccc5ddd7ac5ac4479728d7172"
 }

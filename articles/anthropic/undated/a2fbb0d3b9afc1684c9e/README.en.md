@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Athena Intelligence combines an AI workspace with autonomous agents, using Claude to handle cross-system data integration, legal research, and financial analysis, with tasks configured in natural language. By vendor and customer self-reports, customers collectively run over 10,000 autonomous workflows weekly, production deployments typically take four to eight weeks, and a law firm turned 400 monthly compensation memos from two to three days of manual processing into overnight automated completion. The team says model upgrades are done via test-set validation and configuration switching, without custom training.
+Athena Intelligence, a startup offering autonomous AI workflows for enterprises, uses Claude as the core intelligence layer of its platform, serving Fortune 500 companies, law firms, financial services, and government agencies. The company reports building on the Claude API without fine-tuning, so model upgrades are just configuration updates—for example, switching to Sonnet 4.6 within 30 minutes of release. Company-reported figures include running over 10,000 autonomous workflows weekly, creating or editing over 100,000 files monthly, automating an AmLaw 100 firm's 400 monthly compensation memos (previously a 2-3 day manual process) to run overnight, and cutting production deployment cycles to 4-8 weeks.
 
 ## Practical use
 
-Offers a case for identifying automatable multi-step knowledge work, and shows implementation patterns for natural-language configuration, cross-system access, and pre-upgrade testing.
+Shows how an enterprise agent platform uses Claude for complex multi-step workflows (legal memos, KPI dashboards, executive briefings) and how natural-language configuration instead of fine-tuning lowers the cost of model upgrades.
 
 ## Evidence and limitations
 
-Efficiency, scale, and quality claims come from vendor and customer statements, with no independent audit, error-rate, or total cost data; the cited industry deployment timelines are not a verified baseline and do not guarantee compliance in other regulated settings.
+This is an official Anthropic customer story; figures and quotes come from Athena and its customers and have not been independently audited. The specific scope and conditions of the efficiency gains are not disclosed in detail and cannot be taken as a general guarantee for other organizations.
 
 [Source](https://claude.com/customers/athena)

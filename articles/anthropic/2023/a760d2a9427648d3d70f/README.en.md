@@ -4,14 +4,14 @@
 
 Published: 2023-04-20
 
-Anthropic argues for increased funding of NIST's AI measurement and standards work, saying accurate assessment of capabilities and risks is a prerequisite for effective regulation and would support testbeds, independent evaluations, and certification mechanisms. It proposes a $15 million increase over FY2023 levels, including the $5 million NIST itself has requested, and stresses measurement standards should complement internal governance, independent auditing, and legislation.
+Anthropic proposes an immediately actionable policy recommendation: Congress should substantially increase federal appropriations to NIST to support its AI measurement technology and standards development. The post argues that reliable evaluation of AI systems is a prerequisite for effective regulation, notes that NIST's AI-related programs have been underfunded, and recommends an increase of $15 million over FY 2023 funding (including the $5 million increase NIST itself requested), along with building testbeds and other community resources. The recommendation builds on NIST's prior work such as face recognition testing and the AI Risk Management Framework, and is accompanied by a policy memo.
 
 ## Practical use
 
-Offers a concrete policy proposal for public measurement infrastructure in AI governance, useful for analyzing how budget support links risk assessment to technical standards.
+Readers get the arguments, funding figures, and accompanying policy memo behind a specific proposal — funding NIST for AI measurement and standards — from the AI governance policy debate of the time, useful for studying AI policy positions and regulatory tool design in the FY 2024 budget cycle.
 
 ## Evidence and limitations
 
-The funding figures are Anthropic's policy recommendation, not appropriated amounts; the security, trust, and innovation benefits are projected effects, and the piece itself notes measurement standards are not a panacea.
+This is a policy position advocated by Anthropic as an AI company during FY 2024 appropriations deliberations — an advocacy proposal, not an implemented policy. The funding amount was a recommendation at the time, and whether it was adopted requires separate verification; officials also note that measurement and standards are not a cure-all for all AI risks.
 
 [Source](https://www.anthropic.com/news/an-ai-policy-tool-for-today-ambitiously-invest-in-nist)

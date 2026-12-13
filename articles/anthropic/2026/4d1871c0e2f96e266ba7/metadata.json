@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "98442d5672e0243eb3864629095a2e1401cca844e0af299b822d3fabbfb3eb66",
   "word_count": 1633,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude orchestrated a team of AI agents. First, the agents searched the web for publicly available astronomical UV surveys"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
   "last_checked_at": "2026-12-13T10:03:53+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c9c7d1e262ca923ab359e0c7438583e44f4948ded13a7889e2154ee20d779474"
 }

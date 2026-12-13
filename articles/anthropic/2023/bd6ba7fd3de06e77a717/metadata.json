@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "c75498c0fc9632a32a2c829b32cdbd78c735420e9b646985a39454539e3bac6f",
   "word_count": 1253,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we demonstrate efficient approaches to both of these problems, letting us scale up influence functions to large language models with up to 52 billion parameters"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/influence-functions",
   "last_checked_at": "2026-12-13T10:08:08+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4c4bbc5deddba672706f3355b0910427b5eb0a5ebdbc4254333282b12d955a4d"
 }

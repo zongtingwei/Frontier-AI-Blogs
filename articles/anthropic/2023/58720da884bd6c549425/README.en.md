@@ -4,14 +4,14 @@
 
 Published: 2023-11-01
 
-These prepared remarks describe Anthropic's then-current Responsible Scaling Policy, which ties dangerous capabilities to AI Safety Levels with corresponding safeguards and mandates regular testing along the compute scaling curve. The article states that when models reach specific risk thresholds, deployment or training of stronger models should pause until safeguards are in place, emphasizing executive involvement, embedding safety requirements in R&D planning, and accountability mechanisms; the author positions such policies as prototypes for regulation design.
+This post presents Anthropic's remarks at the UK AI Safety Summit explaining its Responsible Scaling Policy (RSP), which consists of AI safety levels (ASL) and periodic dangerous capability evaluations. ASL-2 corresponds to current models; ASL-3 requires strong security against weight theft and ensuring deployed models do not produce CBRN risk information; ASL-4 covers autonomy-related loss-of-control risks. The speaker also summarized implementation lessons, including deep executive involvement, embedding the protocol into product and research requirements, and accountability via the board and Long Term Benefit Trust.
 
 ## Practical use
 
-A reference for capability-threshold-driven AI governance, showing how evaluation results can connect to model training, release, weight security, and organizational responsibility.
+Helps readers understand the trigger conditions and safety requirements of the ASL framework, plus operational advice for companies designing similar RSP frameworks; it also serves as a record of the shape of frontier AI companies' voluntary safety commitments around 2023.
 
 ## Evidence and limitations
 
-The content is a policy statement and future commitment, not proof that the safeguards are all implemented. ASL-4 requires further definition, some ASL-3 safeguards depend on research breakthroughs, and the article's judgments about capability growth and risk emergence carry uncertainty.
+The content is Anthropic's own policy statement and summit remarks—a corporate self-account—with the real-world effectiveness of the safety measures and the ASL-3 capability trigger standards unverified. Predictions such as compute growing 8x per year reflect judgments made at the time.
 
 [Source](https://www.anthropic.com/news/uk-ai-safety-summit)

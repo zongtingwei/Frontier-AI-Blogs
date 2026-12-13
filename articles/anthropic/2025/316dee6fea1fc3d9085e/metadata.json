@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "6e5e5e7ba9c1bd19adbb83cc51de136983b7b808b8d6fdec47b97cbf0a416274",
   "word_count": 563,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude will use prompt engineering techniques such as chain-of-thought reasoning to create an effective, precise, and reliable prompt.",
+    "productivity": "Developers, domain experts, product managers, and QA specialists often need to collaborate on prompts to achieve optimal results."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/upgraded-anthropic-console",
   "last_checked_at": "2026-12-13T10:07:00+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "158f39b8a354daa15edc859acf260e5e295bc2c04d382604abed5bd31c07f18f"
 }

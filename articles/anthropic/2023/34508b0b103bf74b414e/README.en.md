@@ -4,14 +4,14 @@
 
 Published: 2023-09-23
 
-Anthropic tested long-context multiple-choice questions built from randomly concatenated government documents, comparing answering after first extracting relevant quotes against adding QA examples drawn from other passages within the document. The evaluation focused mainly on Claude Instant 1.2, with Claude 2 as a comparison. Per official reports, quote extraction and context-relevant examples generally improved recall, general-knowledge examples helped little, but answers positioned at the end could perform worse; across the compared strategies, Claude 2's accuracy rose from 0.939 to 0.961, roughly a 36% reduction in errors.
+The blog describes quantitative experiments on two prompting techniques to improve recall in long-document Q&A with Claude's 100K token context window: having the model first extract relevant quotes into a scratchpad before answering, and adding correct Q&A examples drawn from other parts of the document. Experiments used government gazettes dated July 13, 2023 (after the training cutoff) stitched into 75K/95K token documents, with Claude Instant 1.2 generating multiple-choice tests from them. The scratchpad quoting helped in all comparisons, more in-context document-specific examples was better (generic knowledge examples were ineffective), and Claude 2's baseline accuracy rose from 0.939 to 0.961, a 36% reduction in errors.
 
 ## Practical use
 
-Provides a reproducible prompting reference for long-document QA: locate evidence first, use examples from the same context, and check how answer position and prompt layout affect performance.
+Offers directly applicable prompt engineering practices for long-document Q&A: scratchpad quoting, dynamically selecting examples from the same document, and placing instructions at the end of the prompt; the experiment code is reproducible via the Anthropic Cookbook.
 
 ## Evidence and limitations
 
-Questions were model-generated and items answered incorrectly on short contexts were removed, and a 34% accuracy rate when no relevant material was present indicates guessing cues. The experiments are synthetic multiple-choice tasks with inconsistent statements about context length in the text, so results do not directly generalize to all long-document tasks.
+Conclusions rest on Anthropic's own 'randomized collage' multiple-choice evaluation using one government gazette and then-current Claude Instant 1.2 and Claude 2 models; test documents were stitched fragments rather than real full documents, performance may drop when examples are added at the end of the document, and results may not generalize to other document types or later model versions.
 
 [Source](https://www.anthropic.com/news/prompting-long-context)

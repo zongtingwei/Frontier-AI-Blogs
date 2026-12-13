@@ -1,22 +1,28 @@
 ---
 article_id: 25b33fecf05b4e543a47
-source_content_hash: d33915338f1cfe91bdc269e76325eb0af9e277ec6c90e2dcfa05637c69cf86f3
-generated_at: '2026-11-13T08:27:36+00:00'
+source_content_hash: 880491b26a1e0be51fb2273a54012557c5a7502ff339ff2ef6bfc1325ccf53ef
+generated_at: '2026-12-13T12:37:39+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 730ffb00ab9808
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 880491b26a1e0be51fb2
 source_anchor: See how ChatGPT can plan, search, read sources, and compile a detailed
   research report
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:39+00:00'
+  source_content_hash: 880491b26a1e0be51fb2273a54012557c5a7502ff339ff2ef6bfc1325ccf53ef
+  reading_scope: full_text
 ---
 
-# 使用ChatGPT开展市场研究
+# 用 ChatGPT 做市场调研
 
-该演示介绍ChatGPT如何通过制定计划、搜索信息、阅读来源和编写详细研究报告来支持市场分析。页面未展示实际研究问题、数据或报告样例。
+博客介绍一个 ChatGPT 市场调研演示页面，展示其如何规划任务、搜索、阅读资料来源，并汇总生成详细的研究报告以支持市场分析。
 
-**阅读价值：**提供市场研究任务从规划到资料整合、报告产出的流程参考。
+**阅读价值：**了解 ChatGPT 在市场分析任务中的操作流程示例，作为企业应用参考。
 
-**证据与限制：**未提供来源质量、研究覆盖度或分析准确性的证据，不能据此认定报告足以支持商业决策。
+**证据与限制：**原文为很短的介绍页，仅有功能描述，不含具体案例数据、评测结果或报告质量证据。
 
 [原文](https://openai.com/business/learn/market-research-with-chatgpt)

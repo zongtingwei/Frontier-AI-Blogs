@@ -4,14 +4,14 @@
 
 Published: 2025-04-18
 
-The post compiles practices from Anthropic internal and external engineers: using CLAUDE.md for project context, configuring tool permissions, integrating with the CLI and MCP, and reusing workflows via custom commands. The core advice is to explore and plan first, then iterate against tests or visual targets while managing context and course-correcting; it also covers headless automation, independent review, and parallel worktrees.
+The blog covers usage patterns for Claude Code, Anthropic's command-line agentic coding tool: customizing context via CLAUDE.md files, configuring tool allowlists, custom slash commands and MCP extensions. It describes common workflows such as explore-plan-code-commit, test-driven development, and screenshot-based iteration, plus advanced uses like headless mode for CI automation and running multiple Claude instances in parallel (git worktrees, separate coding/review roles). The patterns are drawn from the practices of Anthropic internal teams and external engineers.
 
 ## Practical use
 
-Works as a reference checklist for building coding agent workflows: provide clear context, verifiable targets, and repeatable steps for generating, checking, and fixing code.
+Serves as an operational reference for Claude Code: how to write and iterate on CLAUDE.md, manage permission allowlists, design TDD and multi-instance parallel workflows, and use headless mode in CI for issue triage and code review.
 
 ## Evidence and limitations
 
-The page is explicitly marked unmaintained and moved to official docs, so commands and configurations reflect a historical version. The tips are not controlled-experiment findings, and skipping permission checks carries risks the original page itself notes.
+The blog is no longer maintained; the latest best practices are in the official documentation. Its recommendations are experiential, and Anthropic explicitly states nothing in the list is set in stone or universally applicable—results vary by codebase, language, and environment.
 
 [Source](https://www.anthropic.com/research/claude-code-best-practices)

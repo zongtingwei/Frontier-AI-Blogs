@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "e00dea566de44585f50023047e36f3073e250983b953714ec2f2d22efdc3fa1e",
   "word_count": 1192,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The team evaluated multiple models. Claude stood out in particular for instruction following. Other models either over-relied on function calls or ignored them entirely.",
+    "productivity": "The AI Workflow Builder delivers roughly 80% of a target workflow without manual assembly, so engineers can focus on refinement rather than construction."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/n8n",
   "last_checked_at": "2026-12-13T10:10:08+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "401bc1acf41cdfffb9615a37ca58f292e81cdc861eadb0f455efd9b9397fb80c"
 }

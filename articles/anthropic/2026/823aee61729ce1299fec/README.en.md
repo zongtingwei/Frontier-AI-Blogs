@@ -4,14 +4,14 @@
 
 Published: 2026-06-08
 
-The study evaluates whether models can develop exploits for disclosed vulnerabilities based on public patches, distinguishing crash-triggering proofs of concept from actual code execution or privilege escalation. Officially reported, Claude Mythos Preview completed code-execution exploits for 8 of 18 Firefox engine patches and full chains to SYSTEM privileges for 8 of 21 Windows kernel vulnerabilities; the authors conclude the patch deployment window faces greater pressure and recommend faster updates and reducing vulnerability sources.
+Anthropic tested whether large language models can rapidly develop N-day exploits from public patches. On 18 Firefox SpiderMonkey security patches, Claude Mythos Preview autonomously built 8 working code-execution exploits, with the first PoC appearing in about 12 minutes. On 21 Windows kernel local privilege escalation vulnerabilities (binary-only), it produced 18 PoCs and 8 complete escalation chains from low-privilege user to SYSTEM, at an average of about $2,000 in API costs per escalation; the blog notes patch weaponization has shrunk from weeks to hours and urges defenders to speed up patch deployment.
 
 ## Practical use
 
-Gives defense teams an experimental reference for rethinking patch prioritization and deployment delays, and demonstrates a method using pre/post-patch comparisons and independent execution verification to distinguish crashes from valid exploits.
+Useful for understanding quantitative methods for assessing LLM-driven patch-gap threats, including the Firefox jsshell and Windows kernel evaluation frameworks, criteria for PoCs versus full exploit chains, and supply-side mitigations such as memory-safe languages and Control Flow Guard.
 
 ## Evidence and limitations
 
-This is a controlled evaluation: Firefox used standalone jsshell and Windows a designated VM, with safety guards disabled for public model tests. Results do not cover target discovery, delivery, or detection evasion, and cannot be equated to real attack activity or success rates across all software.
+Results come from Anthropic's own evaluation environments (jsshell and controlled VMs with no network access, verified via crashes and whoami escalation) and cover only specific patch samples; the blog states turning exploits into real attack operations still requires target discovery, delivery, and evasion work. Firefox bugs were limited to those publicly patched for at least 90 days, and the Windows tests covered only local privilege escalation, not remote exploitation.
 
 [Source](https://www.anthropic.com/research/n-days)

@@ -1,30 +1,30 @@
 ---
 article_id: 013fa77665db256fcebb
-source_content_hash: 9589b694e9f597f55e1b51997a2f37cf2ad39f3bd64fb5689ac40ab0cd3f95dd
-source_summary_hash: f7bc018d739c2c1cec16c2d81130cb91a92d603e1caac902768609b4735a8b91
-generated_at: '2026-11-13T10:50:56+00:00'
+source_content_hash: eb06c534916b700510448e7a7cfa0d546fe23b567eade23ae5a94c3d4ba10466
+source_summary_hash: d260a1f64e7c259f1eea5d56e8f555d384010985c9cfada631457407cd6ea728
+generated_at: '2026-12-13T12:42:32+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: In our evaluations, Claude 2.1 demonstrated a 30% reduction in incorrect
-  answers
+source_anchor: an industry-leading 200K token context window, significant reductions
+  in rates of model hallucination
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: 1d9facef22507f5fd14e07ed06e6a8f037e587a561808e0b2f0d097236f0ba5a
+  checked_at: '2026-12-13T12:44:07+00:00'
+  input_hash: 502e99241e8aa955378d0a047521cdc3fc298352b3ec1e9dbadbb2f9cb64e884
 ---
 
 # Introducing Claude 2.1
 
-The article introduces Claude 2.1's then-available 200K-token context, system prompts, tool use beta, and Workbench prompting environment, aimed at long-document analysis and enterprise application integration. Official evaluations claim roughly half as many factual errors as Claude 2.0, a 30% reduction in incorrect answers on complex document tasks, and greater willingness to express uncertainty; tool use supports connecting developer-defined functions, search APIs, and private knowledge bases.
+Anthropic announced Claude 2.1 with a 200K token context window (about 150,000 words), and reported that hallucination rates dropped 2x versus Claude 2.0, incorrect answers in long-document comprehension fell 30%, and rates of wrongly judging that a document supports a conclusion fell 3-4x. The release also added a beta tool use feature, system prompts, and updated API pricing.
 
 ## Practical use
 
-Useful for understanding the historical design of long-document handling, error control, and external tool integration, and for how officials distinguish wrong answers from acknowledging uncertainty.
+Shows the capability boundaries of Claude 2.1 at the time: tool use enabled connecting to calculators, APIs, and database retrieval; developers could iterate prompts in Workbench; the 200K token context was limited to Claude Pro users.
 
 ## Evidence and limitations
 
-Improvement figures come from officially selected evaluations and do not guarantee accuracy or task completion in specific businesses. Tool use was in early beta, long inputs could take minutes, and product access and availability reflect only the release date.
+Hallucination and accuracy figures come from Anthropic's own evaluation sets, i.e., vendor-reported results; tool use was in early beta, with features as stated at the time of the blog post.
 
 [Source](https://www.anthropic.com/news/claude-2-1)

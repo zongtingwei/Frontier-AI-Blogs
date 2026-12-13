@@ -1,30 +1,29 @@
 ---
 article_id: 5232879038119e5daf1c
-source_content_hash: a9ccb24eaee8035a857561361fc33d511a5b4b6059d32fc1815531f10ae39d83
-source_summary_hash: d8e3966a3e7ba2f0d2342deca0895120004a319a4b1ad8cc701d4be77cc5b3f7
-generated_at: '2026-11-13T10:55:58+00:00'
+source_content_hash: cb57f6c03f1afd944563f4f5524a37f8a83d39221ea972fcc29e21deb49b8f95
+source_summary_hash: 5ef47366912e595b294f69f7525efa70128b1e8aa901119d3c1a489ab41a10c7
+generated_at: '2026-12-13T12:43:04+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: He brings to the Trust decades of scientific expertise across observational
-  cosmology and precision measurement.
+source_anchor: Anthropic, PBC announced the closing of its initial public offering
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:13+00:00'
-  input_hash: 60008ec45527c267ff6f656c90c0df188312b67cabe4776d730aea63260af521
+  checked_at: '2026-12-13T12:44:05+00:00'
+  input_hash: c7908794585181f86492d57adff39bf88b913ea70cede197ab202a4b7d1392a5
 ---
 
 # Announcements
 
-This is an index of Anthropic announcements, with the page showing 79 articles. The listed excerpts cover items such as new personnel joining the Long-Term Benefit Trust, engineer training investment, scientist usage support, and research funding for rare genetic diseases. The page also provides press contact, support access, and media asset download links.
+This is Anthropic's index page for company announcements, listing 83 articles with recent entries including: a joint statement with OpenAI on cryptography advances in December 2026; the closing of its IPO in November, issuing 1,127,000,000 Class A common shares at $83.00 per share; physicist Christopher Stubbs joining the Long-Term Benefit Trust in October; a $100 million commitment to train 10,000 engineers in October; and free Claude access for 10,000 scientists announced in August.
 
 ## Practical use
 
-Useful as an entry point for locating announcements on governance, talent training, and research support, which can be filtered by topic and date before reading the full texts.
+Provides a quick overview of the categories and timeline of Anthropic's announcements, letting readers jump to detailed posts on topics of interest.
 
 ## Evidence and limitations
 
-The input is only a directory with brief descriptions, lacking full application conditions, implementation progress, or research results; quotas, slots, and offers shown should not be assumed still valid.
+The page is only a headline-style index and does not include the details of each announcement; specifics should be verified against the original posts.
 
 [Source](https://www.anthropic.com/news/announcements)

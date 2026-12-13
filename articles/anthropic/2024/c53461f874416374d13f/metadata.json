@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "91ff13125ea8dbaab9927838b2d2a02960cb9c7b64a30dacb4916944caa511a0",
   "word_count": 623,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The Batches API is available today in public beta with support for Claude 3.5 Sonnet, Claude 3 Opus, and Claude 3 Haiku on the Anthropic API.",
+    "productivity": "Handle large-scale tasks such as dataset analysis, classification of large datasets, or extensive model evaluations without infrastructure concerns."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/message-batches-api",
   "last_checked_at": "2026-12-13T10:07:25+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3ac65344cf3df951526ebabf17c64c3b7e427223b2b6ca60f6b07c63c772ea5e"
 }

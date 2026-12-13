@@ -4,14 +4,14 @@
 
 Published: 2026-05-21
 
-The article describes partners using Claude Opus for continuous penetration testing, vulnerability remediation, and governed production deployments, showing how the model combines with security platforms and expert services. Partners report Wiz tests over 150,000 production assets weekly, Palo Alto Networks' internal beta completed a year's worth of penetration testing work in three weeks, and Accenture raised its own infrastructure test coverage from about 10% to over 80%. Other cases cover virtual patching, continuous threat exposure management, and agentic workflows with audit trails and autonomous permission boundaries.
+The blog describes Anthropic partner products built on Claude Opus for cybersecurity and their early results. Wiz's Red Agent continuously pentests over 150,000 production assets weekly, finding thousands of confirmed high- and critical-severity vulnerabilities per week; Palo Alto Networks' internal testing reportedly completed a year's worth of pentesting work in three weeks; Accenture's Cyber.AI raised security test coverage from about 10% to over 80% and cut scan time from 3–5 days to under 1 hour. The article also mentions TrendAI, Deloitte, and PwC applying the model to vulnerability remediation and governed AI deployment.
 
 ## Practical use
 
-Useful for comparing three adoption paths — using the model directly, integrating with existing security platforms, and adopting expert services — and for examining the pipeline from discovery, verification, and triage to remediation.
+Shows concrete product forms and partner-reported performance figures for AI-driven security across penetration testing, vulnerability prioritization and remediation, and governed AI deployment, useful for evaluating AI security tooling options.
 
 ## Evidence and limitations
 
-Results are partner self-reported, and customer production environments differ in scope from internal enterprise tests. Claims like 'zero false positives' lack independent verification and statistical detail and cannot be generalized as universal security guarantees.
+All figures are self-reported early results from Anthropic and its partners, not independently verified; some come from internal testing (e.g., Palo Alto Networks, Accenture) and may not generalize to all environments. Products were in beta or early launch at the time, so availability may change.
 
 [Source](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity)

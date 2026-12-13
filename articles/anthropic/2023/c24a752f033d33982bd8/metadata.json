@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "b1cb97e531effb9de36159fa37275bd67bf7054f089a5a0e8280ab6769922ce1",
   "word_count": 246,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "level up your productivity across a range of tasks, including summarizing research papers, querying contracts, and iterating further on coding projects"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-pro",
   "last_checked_at": "2026-12-13T10:08:07+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7545655ea45204fd38ee5e65b461b530eedf68851db175d0b9b0901650fdac11"
 }

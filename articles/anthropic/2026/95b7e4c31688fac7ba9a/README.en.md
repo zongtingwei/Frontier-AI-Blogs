@@ -4,14 +4,14 @@
 
 Published: 2026-04-07
 
-Anthropic reports internal testing of Mythos Preview in vulnerability discovery, exploit development, and reverse engineering of closed-source software, combining benchmarks with real zero-day cases to show capability changes. Anthropic reports the model found long-standing OpenBSD and FFmpeg vulnerabilities and produced working exploits in FreeBSD and Linux cases, while noting some findings could not be exploited. The article describes isolated testing, human verification, and coordinated disclosure, and advises defenders to shorten patch cycles and expand automated triage and response.
+Anthropic's official report claims Claude Mythos Preview can find and exploit zero-day vulnerabilities in major operating systems and browsers, autonomously completing the full workflow from vulnerability discovery to exploit construction in cases like OpenBSD, FFmpeg, and FreeBSD. The report includes comparisons with Opus 4.6 (e.g., a Firefox JS engine exploit experiment), OSS-Fuzz internal benchmark results, and detailed writeups of two autonomous privilege-escalation exploits against patched Linux kernel N-day vulnerabilities. Since over 99% of findings are unpatched, the blog uses SHA-3 commitment schemes to vouch for undisclosed vulnerabilities and includes advice for defenders.
 
 ## Practical use
 
-Provides a methodological reference for security teams evaluating model-assisted vulnerability research, especially for distinguishing finding a flaw, verifying severity, and completing actual exploitation.
+Security researchers can learn about the agentic scaffolding design for vulnerability discovery (file prioritization, parallel multi-instance runs, a final bug-confirmation agent), technical details of notable cases (such as the OpenBSD SACK null-pointer crash and FreeBSD NFS ROP privilege escalation), and concrete defensive recommendations on patch cycles, disclosure processes, and incident-response automation.
 
 ## Evidence and limitations
 
-The evidence is mainly from Anthropic's own testing; over 99% of findings were unpatched at the time and most details cannot be publicly verified. Known-vulnerability experiments cannot fully rule out training-data memorization, and some demonstrations relied on specific permission configurations.
+The data are Anthropic's self-reported internal evaluation results; most vulnerabilities remain undisclosed due to coordinated disclosure, so details cannot be independently verified. Memory-safety bugs can be confirmed with tools like Address Sanitizer, but logic bugs lack perfect verification; the N-day exploits target vulnerabilities patched over a year ago and require NET_ADMIN privileges, and the zero-day findings are backed only by SHA-3 hash commitments rather than public evidence.
 
 [Source](https://www.anthropic.com/research/mythos-preview)

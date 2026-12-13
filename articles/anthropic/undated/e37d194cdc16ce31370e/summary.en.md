@@ -1,30 +1,30 @@
 ---
 article_id: e37d194cdc16ce31370e
-source_content_hash: 260441f799297caa72089c14e893ee2b356161b4312559589f8b91ac151ac6b6
-source_summary_hash: 09405bcb1fe6205905e9d0dd0a50d15ebbf2420befa510ab7e62912e0133bf68
-generated_at: '2026-11-13T10:51:12+00:00'
+source_content_hash: 646f9c4bd28b2a4dd140fce09b08a021f576355670ac821889b4ee45820ee245
+source_summary_hash: cd06c572737cc68fc72b5046dbdf5766162b930b190435485c5f93ecee0cdadc
+generated_at: '2026-12-13T12:42:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: as measured by generation completion rates, agent self-reports, and
-  in-product user feedback.
+source_anchor: users have built more than 800,000 apps, with the agent maintaining
+  a 91-96% success rate
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: b3c5967d64026e4b2fe06fbb111d7f7ca45b88e28ca778c416397fab2ad55660
+  checked_at: '2026-12-13T12:44:31+00:00'
+  input_hash: 455d57546c11146b7e1d350431ecc907208ac8ddc0f0d19f32b97c433a7319ef
 ---
 
-# Anything builds coding agent for 1.5 million users with Claude Agent SDK
+# Anything builds a coding agent for 1.5 million users with the Claude Agent SDK
 
-Anything uses Claude and the Agent SDK to let non-technical users complete product-building flows—databases, backends, mobile deployment, app store submission, and payments—through an agent. The team selected models based on instruction following, complex app development, long-conversation tool calling, and error correction, and says integration took one day. The company reports over 800,000 apps built by users in five months, with success rates of 91%–96% measured by generation completion, agent self-reports, and in-product feedback.
+No-code platform Anything uses Claude and the Agent SDK to let non-technical users turn ideas into complete products, covering databases, backends, mobile deployment, App Store submission, and payments. The company reports that over the past five months users built more than 800,000 apps, with the agent maintaining a 91-96% success rate, measured via completion rates, agent self-reporting, and in-product user feedback. The team says it integrated the Agent SDK in one day and selected the Claude model using structured evaluations.
 
 ## Practical use
 
-A reference for end-to-end coding agents aimed at non-technical users, especially having the agent observe both code and runtime behavior, and for model evaluation centered on long-process error correction.
+Offers an architecture reference for building an end-to-end product-building agent with the Agent SDK: making the agent see runtime behavior, relying on strong tool calling and long-session error correction. The non-technical user cases (a hiring platform, a streaming app, etc.) serve as references for no-code product forms.
 
 ## Evidence and limitations
 
-Success rates mix completion rates, self-reports, and user feedback, and cannot be equated to independently verified software correctness, security, or production readiness; app counts don't mean all were published, and automated continuous improvement remains a future plan.
+The data is company-reported, and the success rate combines completion rates, agent self-reporting, and user feedback rather than independent audits. The cases are individual user stories, and model performance changes with versions, so results may not be reproducible in all scenarios.
 
 [Source](https://claude.com/customers/anything)

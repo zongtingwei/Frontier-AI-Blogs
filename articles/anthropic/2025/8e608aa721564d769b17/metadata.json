@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "d4e6a911565cca07420c5fd6bae79f4fa98daa14f95ffa394f98e370a52e6144",
   "word_count": 1738,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we describe a practical way we’ve developed to observe Claude’s values—and provide the first large-scale results on how Claude expresses those values during real-world conversations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/values-wild",
   "last_checked_at": "2026-12-13T10:06:46+00:00",
   "last_error": null,
@@ -73,5 +77,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c4aeebb88bbc4916923a698ce532c97bb744bd45b9e94aee07b538f2e816175b"
 }

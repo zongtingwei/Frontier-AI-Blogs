@@ -1,30 +1,30 @@
 ---
 article_id: 22b0273a7c1efebd1635
-source_content_hash: bac4756e15248d50158a7f9fc629f73ce7c375fa1d68f59587fc76bcd666fefa
-source_summary_hash: a569dbfb25db56c5c9142abc6e4a6f7f09d4d9ebf12e0086aeb7dae1959837ab
-generated_at: '2026-11-13T10:48:53+00:00'
+source_content_hash: df499021e596c939b0e22bafdd48b24c78ec0d7577b7ee52eb207e2bc618ddc0
+source_summary_hash: f91e10a25531faba336ca9d03ccd2a95421f3f2bc004df27568c54b01f7dd2c8
+generated_at: '2026-12-13T12:41:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: In practice, evals for agent skills look a lot like lightweight end-to-end
-  tests
+source_anchor: For a single skill, a small set of 10–20 prompts is enough to surface
+  regressions
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:10+00:00'
-  input_hash: e61ff0b5c87ae91d2f47804abdfd4f356a009c035f87d3c6dcbf6b96393e8cc1
+  checked_at: '2026-12-13T12:44:03+00:00'
+  input_hash: c472f4acdd14cb96ddef29ca419dfcf9359bba229ffa7490d0ee1206ef207520
 ---
 
 # Testing Agent Skills Systematically with Evals
 
-Using a skill for building React demo apps as an example, the article shows how to turn skill iteration into repeatable evals: define outcome, process, style, and efficiency goals, then build a small prompt set covering explicit invocations, implicit triggers, and negative cases. Run traces are captured via codex exec as JSONL, checked with deterministic rules for commands and files, supplemented by structured rubrics for style review, with build, run, and permission checks added incrementally.
+The blog describes an eval-driven approach to iterating on Codex skills: first define behaviors with quantifiable success criteria (outcomes, process, style, efficiency), then demonstrate the full workflow with an example skill that scaffolds a Vite + React + Tailwind demo app. The workflow includes manually triggering the skill via /skills or a $ prefix to expose hidden assumptions, maintaining a CSV of 10–20 prompts with positive and negative cases, recording JSONL traces with codex exec --json and writing deterministic checks (e.g., whether npm install ran, whether package.json was generated), and finally using --output-schema to produce structured rubric JSON for read-only model-based style checks.
 
 ## Practical use
 
-Enables a regression-testing workflow for skills that separately localizes trigger errors, missing execution steps, non-compliant outputs, and rising resource consumption, rather than judging improvement only by final answers.
+Readers can directly reuse the blog's patterns to build an eval pipeline for their own skills: the CSV prompt set, JSONL trace check scripts, and rubric schema are provided as reusable code, suitable for catching skill trigger failures, step deviations, and regressions in CI.
 
 ## Evidence and limitations
 
-This is a hands-on tutorial for a single example skill with no cross-skill effectiveness experiments; file-existence or command-matching checks cover only limited behaviors, and model-based scoring is not equivalent to objective correctness verification.
+The content targets Codex's skill mechanism and codex exec command behavior, with a minimal demo skill for teaching purposes. The reported effectiveness reflects the blog author's experience without quantitative cross-scenario eval results, and the 10–20 prompt recommendation is the author's practical suggestion rather than a hard rule.
 
 [Source](https://developers.openai.com/blog/eval-skills)

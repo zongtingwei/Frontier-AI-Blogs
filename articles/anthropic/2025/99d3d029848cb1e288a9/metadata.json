@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "4d1275154c78d23256794e5e5d5bf6ac0a9c7dd57370c3ae093ff33ff10274ff",
   "word_count": 14103,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "One interpretation is that this is a result of increasing model capabilities. As models improve at anticipating user needs and producing high-quality outputs on first attempts, users may need fewer follow-up refinements.",
+    "productivity": "1P API usage is higher for coding and office/admin tasks, while Claude.ai usage is higher for educational and writing tasks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
   "last_checked_at": "2026-12-13T10:06:09+00:00",
   "last_error": null,
@@ -56,5 +62,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8acdaec06c8e40df531a97f23b89064a2729608c2b830c8073fbf87f99337b1d"
 }

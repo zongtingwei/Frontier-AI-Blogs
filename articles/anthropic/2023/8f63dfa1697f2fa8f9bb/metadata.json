@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "e1e010154b6af7b2d9ff32fbfe84dce106833efa0e319811a68cde03338cf420",
   "word_count": 3345,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "During the first phase, the model is trained to critique and revise its own responses using the set of principles"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claudes-constitution",
   "last_checked_at": "2026-12-13T10:08:14+00:00",
   "last_error": null,
@@ -59,5 +63,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "889fb8656816b5143066302d4ff00f20f97995f677c551f3a25ea4864a98b15e"
 }

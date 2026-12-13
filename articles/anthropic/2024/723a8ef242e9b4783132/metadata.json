@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "eac096136c42fa34519f73e802dbb0af5558fedaf68c069e0ebaa73a274adb62",
   "word_count": 796,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "From writing proposals to analyzing complex documents like 10-Ks, teams use Claude to enhance and scale their expert services."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/projects",
   "last_checked_at": "2026-12-13T10:07:40+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "03e6d5304df1a0578a8e72ceb729711e7405331192fe1bec3ff057377ca53a0a"
 }

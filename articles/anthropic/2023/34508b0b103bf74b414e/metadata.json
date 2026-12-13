@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "77499d91703de18f2b8a7882c5a40ca05e2d2c82f32ec1116e50cb312177bde5",
   "word_count": 1655,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a quantitative case study on two techniques that can improve Claude’s recall over long contexts",
+    "productivity": "we’re seeing increased demand for prompting guidance on how to maximize Claude’s potential"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/prompting-long-context",
   "last_checked_at": "2026-12-13T10:08:05+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ea44a1be182d34bebd3c1f759d6c7960d53fc3f1dc710bd47403b883ad4ce147"
 }

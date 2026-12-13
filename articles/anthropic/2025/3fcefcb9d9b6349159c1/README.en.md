@@ -4,14 +4,14 @@
 
 Published: 2025-12-19
 
-The article explains how Bloom automatically generates many test scenarios around a single behavior, complementing Petri's focus on exploring unknown issues. Its four-stage pipeline converts a behavior description and seed configuration into interaction transcripts and aggregate metrics, supporting experiment management, transcript export, and static single-turn evaluation. Official validation shows it distinguishes nine of ten artificially induced behaviors from baselines and reproduces model rankings from self-preference evaluations; Sonnet 4's preferences dropped after extended thinking was added, mainly reflecting recognition of conflicts of interest and refusal to evaluate its own options.
+Anthropic released Bloom, an open source tool that generates targeted evaluation suites from a single behavioral description, quantifying how often a behavior occurs through four stages: understanding, ideation, rollout, and judgment. The company reports using Bloom to produce benchmark results across 16 frontier models in a few days for four behaviors: delusional sycophancy, instruction-following long-horizon sabotage, self-preservation, and self-preference. In validation, Bloom distinguished models from baselines in nine of ten human-designed quirk behaviors, and in a comparison of 40 human-annotated transcripts, Claude Opus 4.1 as judge showed the highest Spearman correlation with human ratings (0.86).
 
 ## Practical use
 
-Gives first-time users a pipeline overview to judge when to use open-ended auditing versus targeted measurement, and how to organize sample iteration and cross-model experiments.
+It lets you quickly build a reproducible evaluation pipeline for any behavioral trait without building evaluation infrastructure yourself; seed file configuration, Inspect-compatible export, and Weights & Biases integration support large-scale experiments and citable results.
 
 ## Evidence and limitations
 
-Human-score comparisons covered only 40 transcripts, and users and tool responses in interactions are simulated by models. Configuration changes absolute metrics, so cited results need seed configurations. The page does not expand full limitations; the detailed report is only linked.
+The metrics rely on judge-model scores, and correlation with human judgment depends on the chosen judge (Opus 4.1 was highest at the time of the research); absolute scores vary with configuration, so only relative model rankings are stable. The benchmark results are company-reported, and each model's elicitation rates should be read alongside its corresponding seed file.
 
 [Source](https://www.anthropic.com/research/bloom)

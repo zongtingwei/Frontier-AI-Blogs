@@ -27,7 +27,7 @@
   "word_count": 584,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/higher-limits-spacex",
   "last_checked_at": "2026-12-13T10:04:48+00:00",
   "last_error": null,
@@ -39,5 +39,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "18953d0ce4fa7e55807701944dac21ce38ce8954c9391accead65f6e037b3044"
 }

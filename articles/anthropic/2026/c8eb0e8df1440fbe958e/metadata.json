@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "e4e1cc78018e6444e1ef5091e42118924dc44d08166f97889f9199f58184ef97",
   "word_count": 3232,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "it routes each tool call through a classifier targeted at blocking actions that are irreversible, destructive, or aimed outside your environment.",
+    "productivity": "Among Teams & Enterprise adopters, auto mode users ship about 25% more PRs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
   "last_checked_at": "2026-12-13T10:04:16+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d55af59cbf0ceed7e3353b8e61336fd56ba6ac275248c5045977f8529e9122a9"
 }

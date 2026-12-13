@@ -1,30 +1,30 @@
 ---
 article_id: 19a2c41ea49bcbe95d11
-source_content_hash: d5dd6eedf3f578bb0c8b97ed1f9ee77aac936e3e90625dd8590cb55fdcb39da2
-source_summary_hash: 4c8e8ac11e30f854df78e16e3c8e4991290f1da3df9a67424353e9153f4971e9
-generated_at: '2026-11-13T10:46:46+00:00'
+source_content_hash: 1e63c0da45d1026f3a3ecfdb33503d7109b1f49c9acab9399b6c9904aedd4dd1
+source_summary_hash: 7448a4b2bdbe0b4739bfa6e898f911ad48b1b0c692cf21df7a83f21dc8069c3e
+generated_at: '2026-12-13T12:40:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Reading from the cache costs 0.1x the input price, because the server
-  loads the state
+source_anchor: This prevents prior irrelevant context from being sent back to the
+  model
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:09+00:00'
-  input_hash: 2478d91a75f55351c52c666d4aeb5acbcb951dd0c43ab2b5e334e516f838cac8
+  checked_at: '2026-12-13T12:45:04+00:00'
+  input_hash: 0bf8fa8c34734617ca859a8ca159b673a0516abdc2ef85bdac24d89921323350
 ---
 
 # Maximizing the value of your Claude Code sessions
 
-The article explains Claude Code session costs through model selection, input and output billing, and prompt caching, noting that file and command outputs are repeatedly resent as historical context. It recommends choosing a model and reasoning effort at the start, using file references to reduce lookup calls, and controlling context size via quiet output, cleaning up irrelevant startup content, and clearing sessions between tasks. For long tasks and high-noise work, it discusses compacting and subagent isolation at the right moments, while warning that cache invalidation and repeated reads add cost.
+The blog explains Claude Code session cost drivers: token pricing depends on model, input/output type, and prompt cache hits, with output tokens about 5x input price and cache reads 0.1x. Session cost depends on tokens entering context, number of turns, and parallel contexts. Recommended practices: run /clear between tasks, avoid switching /model or /effort mid-session (which breaks the cached prefix), use @-mentions to attach files instead of Read calls, silence noisy commands or delegate them to subagents, run /context in a new session to check preloaded content, and /compact before leaving while cache is still valid.
 
 ## Practical use
 
-Helps developers diagnose overhead by context size, retained turns, and parallel context count, and distinguishes when to use clearing, compacting, rewinding, or subagents.
+Directly actionable steps to reduce Claude Code usage and subscription limit consumption. Also clarifies that /rewind beats /compact, cache expiry (1 hour for subscriptions, 5 minutes API default), command outputs over 30000 characters are written to files, MAX_THINKING_TOKENS=0 disables thinking, and /autocompact 200k restores auto-compaction.
 
 ## Evidence and limitations
 
-Cache durations, price ratios, and command and version requirements reflect the product as described at the time of writing; the article includes no measured savings under unified tasks, and subagents may also increase cost through repeated reads.
+Based on Claude Code pricing and caching as described at publication; cache durations and version-specific features (like /autocompact in v2.1.221+) may change. The price multipliers (5x, 0.1x, 2x) are official figures, but actual billing follows current official pricing.
 
 [Source](https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions)

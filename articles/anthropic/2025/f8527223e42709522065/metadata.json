@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "b24ff70eeb02ccaf808e3b3b285b0c6e471f9b83fc2b82a6c9dbcbb3ef189ea2",
   "word_count": 1084,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude accelerates critical investment and analysis workflows including due diligence and market research, competitive benchmarking and portfolio deep dives, financial modeling with full audit trails"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-financial-services",
   "last_checked_at": "2026-12-13T10:06:27+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "25a72ae47838380aee65c3cb17b724f42227d3f0f8b2c7fb6234165a0a74fa33"
 }

@@ -1,17 +1,17 @@
-# Advancing Claude for Education
+# Advancing Claude for Education: New Integrations, Institutions, and Student Programs
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-07-09
 
-The article previews MCP integrations with Panopto lecture transcriptions and Wiley academic content, and notes existing Canvas LTI support allowing students to use Claude within course platforms. It also announces new university partnerships, a free AI Fluency course, and student community programs, and states conversations are private by default and not used for training, with institutional data access requiring formal approval and self-serve export limited by default.
+Anthropic announces upcoming Claude for Education integrations with Canvas, Panopto, and Wiley: prebuilt MCP servers let users cite Panopto lecture transcripts and Wiley peer-reviewed content in conversations, while Canvas LTI support enables using Claude directly within courses. The company is also expanding its student ambassador program, launching global Claude Builder Clubs, releasing a free AI Fluency course, and adding partner institutions including the University of San Francisco School of Law and Northumbria University. Conversations are private by default and not used for AI training by default.
 
 ## Practical use
 
-Useful for universities planning integration with course platforms and learning materials, and as a reference for privacy arrangements and for advancing AI adoption through coursework, training, and student communities.
+Explains Claude for Education's integration approach at the time (MCP servers, Canvas LTI), its privacy defaults, and how students can join programs like ambassadorships and Builder Clubs.
 
 ## Evidence and limitations
 
-Some integrations were still announcements or gradual rollouts at the time; university quotes and envisioned uses do not constitute evidence of improved learning outcomes, educational equity, or academic quality.
+The content is an official product announcement with partner-quoted statements; integrations are labeled as previews rolling out in coming weeks, and institutional partnership outcomes are self-reported by partners without independent evaluation data.
 
 [Source](https://www.anthropic.com/news/advancing-claude-for-education)

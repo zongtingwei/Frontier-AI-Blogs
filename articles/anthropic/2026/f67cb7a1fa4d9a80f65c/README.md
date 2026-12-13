@@ -1,17 +1,17 @@
-# Inference hooks：Claude Enterprise 的内联数据防泄漏机制
+# Inference hooks：Claude Enterprise 的内联数据防泄漏功能
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-08-05
 
-文章介绍当时面向 Claude Enterprise 客户测试开放的 inference hooks，可在提示词及工具返回内容进入模型前，由企业安全服务器决定放行或阻断。请求通过签名 WebSocket 连接送检，组织级配置覆盖聊天、Claude Code、Cowork，以及经 MCP、skills 和插件返回的工具内容。部署选项包括仅观察的影子模式、角色排除、按比例启用，以及超时和失败策略设置。
+博客介绍 Claude Enterprise 推出的 beta 功能 inference hooks：组织合规团队可在提示词和工具调用响应到达 Claude 前进行检查，由自建 DLP 服务器返回允许或阻止的决定，Claude 实时执行。每次推理请求经签名的 WebSocket 连接路由到安全服务器，覆盖聊天、Claude Code、Claude Cowork 等界面，包括 MCP 连接器、skills 和插件的工具调用响应。协议基于 webhook 并有公开 schema，支持 Netskope、Palo Alto Networks、Proofpoint、Zscaler 等现有 DLP 平台，并提供 shadow mode、基于角色的排除、百分比灰度发布等配置。
 
 ### 用途
 
-为企业把现有 DLP 检查接入模型调用流程提供架构参考，并说明如何通过分阶段启用与失败策略控制部署过程。
+企业安全与合规团队可据此了解如何在组织层面配置单一执行层，将现有 DLP 程序扩展到 Claude 各产品界面，在敏感数据到达模型前拦截；安全厂商可按公开 schema 构建集成。
 
 ### 证据与限制
 
-文章描述的是当时的测试版功能，未提供拦截准确率、漏检率或延迟数据；实际策略判断由企业安全服务器承担，不能据此认定敏感信息泄漏已被完全消除。
+该功能为 Claude Enterprise 客户的 beta 版本，文中引用 Bandwidth 安全副总裁的评价属于厂商与客户自述；实际拦截效果、性能开销和配置细节需查阅官方文档确认。
 
 [原文](https://claude.com/resources/articles/claude-enterprise-inference-hooks)

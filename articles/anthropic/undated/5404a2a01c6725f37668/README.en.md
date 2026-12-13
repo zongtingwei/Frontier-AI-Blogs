@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-The article describes how CircleCI used the Claude Agent SDK to build Chunk, an agent that reads build logs and historical test results and fixes maintenance issues in sandboxes created per customer configuration. Changes are validated by CI pipelines, with the agent iterating on failures before submitting pull requests that pass checks. The company reports that over 80% of tasks are automatically triggered by failures and that the rate of tasks converting to completed pull requests has more than doubled since launch; predictive test selection also reduces test time.
+This case study describes how CircleCI used the Claude Agent SDK to build Chunk, an autonomous AI agent that identifies and fixes CI/CD maintenance issues. Chunk operates in a closed loop: it takes a natural-language task, generates a fix, validates it via CircleCI pipelines, retries on failure, and outputs a pull request that has passed CI verification. The blog reports Smarter Testing cuts average test time by 75% (up to 97%), 90% of engineering teams use Claude Code with daily usage growing 9x, over 80% of tasks are auto-triggered, and one large enterprise customer's analysis time dropped from 14 hours to 18 minutes.
 
 ## Practical use
 
-Offers a reusable engineering pattern: use an existing CI environment as the basis for execution and validation, connecting fix generation, test feedback, and human code review.
+Shows how to build a sandbox using build environment information already present in CI config, treat pipeline validation as trust for automated fixes, and quickly integrate dev tools with the Claude Agent SDK and MCP; the metrics serve as a reference baseline for evaluating autonomous maintenance agents.
 
 ## Evidence and limitations
 
-Passing pipelines only means configured checks were satisfied, not that the code is fully correct; the 75% average test-time reduction corresponds to Smarter Testing and cannot be fully attributed to Claude's fix capability.
+The data comes from a single customer case self-reported by CircleCI, with no independent evaluation or third-party verification; company-reported efficiency gains reflect their specific context and adoption pattern and may not generalize to other teams.
 
 [Source](https://claude.com/customers/circleci)

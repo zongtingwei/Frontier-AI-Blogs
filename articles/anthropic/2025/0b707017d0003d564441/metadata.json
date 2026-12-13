@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "dac3784adaede5141fa558dab2cffa0e08d585134041ff5acdcdef75951ca69b",
   "word_count": 2786,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Deliberately train an AI model with a hidden misaligned objective to serve as a testbed for alignment auditing"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/auditing-hidden-objectives",
   "last_checked_at": "2026-12-13T10:06:58+00:00",
   "last_error": null,
@@ -67,5 +71,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "af4e97f7d07dbcf25584b5294c982a5da3a038cfe174aa0fcafccf08952af198"
 }

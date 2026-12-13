@@ -36,9 +36,13 @@
   "language": "en",
   "content_hash": "badf943c53d6bab79fd84a7453bd58f2d15a1e7871dd209b1c32b14f83bc7b3f",
   "word_count": 3322,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we extend our prior work locating interpretable concepts (\"features\") inside a model to link those concepts together into computational \"circuits\""
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
   "last_checked_at": "2026-12-13T10:06:55+00:00",
   "last_error": null,
@@ -115,5 +119,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5002f61f7d7e8e59dae136f78aaa8ba5c4ec60e6efc0a42b57052fad7fb53d74"
 }

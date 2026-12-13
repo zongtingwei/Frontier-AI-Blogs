@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "1ca52fd82abbcd10dcbdba016616e74ff8d6cccea518f547f8465eb811289b75",
   "word_count": 3345,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Prefilling lets you start the AI's response for it, guiding format, tone, or structure."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/best-practices-for-prompt-engineering",
   "last_checked_at": "2026-12-13T10:05:51+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cdeceab367830e25378c0826d21ebb2ef298b9e2db545393a8720ef5cffe55e9"
 }

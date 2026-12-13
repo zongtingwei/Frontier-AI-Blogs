@@ -4,14 +4,14 @@
 
 Published: 2025-08-12
 
-The article describes the Anthropic Safeguards team's protections across the model lifecycle: usage policy, training feedback, pre-release evaluations, real-time enforcement, and ongoing investigations. The team assesses risk using a combination of domain experts, model scoring, and human review, adjusting responses via classifiers and investigating violating accounts; post-deployment it uses topic clustering, layered summaries, and threat intelligence to identify cross-conversation abuse. The article emphasizes balancing compute overhead against false positives on benign content at large scale.
+Anthropic's blog describes the work of its Safeguards team: policy development (including the Unified Harm Framework and Policy Vulnerability Testing with external experts), participation in model training, pre-release safety/risk/bias evaluations, post-deployment real-time classifier detection and response, plus traffic monitoring and threat intelligence. Examples include partnering with the Institute for Strategic Dialogue to add information banners during the 2024 US election and spam-abuse protections before the computer use tool's release.
 
 ## Practical use
 
-Useful for safety teams organizing responsibilities and feedback loops, checking whether policy, training, detection, account handling, and incident investigation are properly connected.
+Helps readers understand the full lifecycle of AI product safeguards—from policy, training, and evaluation to real-time enforcement—and how an enterprise safety team divides roles and executes concretely.
 
 ## Evidence and limitations
 
-The article mainly describes official processes and examples, without overall detection rates, false-positive rates, or independent effectiveness evaluations. Having multiple layers of safeguards does not mean all attacks or abuses can be identified.
+The content is Anthropic's own account of its safety systems, so it is self-reported and the effectiveness of the safeguards lacks independent verification; some examples are limited to specific periods and scenarios.
 
 [Source](https://www.anthropic.com/news/building-safeguards-for-claude)

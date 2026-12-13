@@ -1,29 +1,30 @@
 ---
 article_id: aadbf4bd77543cf196c2
-source_content_hash: 84d7db9cd01e57990599f74041814e832b484cd7046f56987044f7500118cf23
-source_summary_hash: fd690f41e41da7b891687b24981672502cb55736a3e1f7bb38feae947f7bbd7f
-generated_at: '2026-11-13T10:48:44+00:00'
+source_content_hash: 81aa35c03a47c26c5174723e75de6b324415201efb1d28f4f0d4dbb067f57c2f
+source_summary_hash: 1d0feb694410648b0e1d69d31bd40d418593ddc47fc19032993dcb2b8ca131a4
+generated_at: '2026-12-13T12:41:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude can now move between Excel and PowerPoint without losing context
+source_anchor: carrying context between apps to complete multi-step finance tasks
+  end to end
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:05+00:00'
-  input_hash: 0f6ae8d2fc9873ae25074a9c36f6b8a9839047659a93aaa2867399498a155a4a
+  checked_at: '2026-12-13T12:44:56+00:00'
+  input_hash: 5b393e9b48ff83a13d39bf969f7b5d12ecba0adeaa64be57a2bc212425c4fe68
 ---
 
 # Cowork and plugins for finance
 
-The article describes Cowork updates for financial services, including five categories of official plugins (financial analysis, investment banking, equity research, private equity, and wealth management), plus FactSet and MSCI connectors and partner plugins. At the time, Excel and PowerPoint cross-app research previews supported passing context, chaining market research, financial model updates, and presentation creation into continuous tasks, with plugins customizable to an institution's own terminology and workflows.
+Anthropic announces finance-focused updates to Cowork: Claude can now carry context between Excel and PowerPoint to complete multi-step tasks end to end (analyzing financial reports, updating models, generating slides), available as a research preview to all paid plans on Mac and Windows. Anthropic also released five first-party plugins (financial analysis, investment banking, equity research, private equity, wealth management) in a public financial-services-plugins repository, plus MCP connectors for FactSet and MSCI and plugins built by partners LSEG and S&P Global.
 
 ## Practical use
 
-Helps map the automation chain from financial research to deliverable materials and distinguish between generic workflow plugins, institutional data connectors, and proprietary data licensing requirements.
+Finance professionals can use the plugins to build end-to-end workflows from data retrieval through model updates to presentations; the source code is public and customizable, and connectors let Claude access institutional data sources like FactSet and MSCI, with admins able to authorize and roll these out to teams in settings.
 
 ## Evidence and limitations
 
-The article provides no empirical evaluation of financial analysis accuracy, investment returns, or hours saved. Cross-app functionality was a research preview at the time, and LSEG data use explicitly depends on a valid license.
+The Excel/PowerPoint cross-app functionality was in research preview at the time; the LSEG plugin requires a valid data license. This is a product announcement with no third-party evaluation or effectiveness data, and real-world results depend on each team's data sources and workflow configuration.
 
 [Source](https://claude.com/resources/articles/cowork-plugins-finance)

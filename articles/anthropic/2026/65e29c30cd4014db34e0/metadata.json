@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "07e2607884bd1c0d7fd72b3fd54569fbbb733a06f931b2255fdc36d29ff341ca",
   "word_count": 1817,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "an Agent Skills-based framework to create self-improving agents where feedback compounds over time to continually refine and enhance agent output.",
+    "productivity": "The team ran into this “noisy experience” problem with their internal code review agent. Engineers complained that their agent made unhelpful comments and produced low-quality output."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude",
   "last_checked_at": "2026-12-13T10:04:07+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1b6aff3602455bf3091d3a59da3ccfc037fb514c3930fff6b70102d709e4a440"
 }

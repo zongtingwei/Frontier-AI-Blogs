@@ -38,9 +38,13 @@
   "language": "en",
   "content_hash": "24989430dfeb434c339f9aa3af91424c26c0d534bbbddff55ab7cd5127d80e2e",
   "word_count": 2251,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Cross-architecture model diffing provides a new way to audit these systems by automatically flagging behavioral differences."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/diff-tool",
   "last_checked_at": "2026-12-13T10:05:11+00:00",
   "last_error": null,
@@ -113,5 +117,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "fd0c10419132b513a27da22b11aebb0cc37cc7c23ab2a5b4e4dbfcbf201dcce2"
 }

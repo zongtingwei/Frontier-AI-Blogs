@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Through interviews with nine HubSpot leaders, the article describes how teams use Cowork, connectors, shared knowledge bases, and reusable Skills for strategy memos, business requirement documents, a training hub, and tool dashboards. Interviewees self-reported that reviewable memo drafts now take 20 minutes instead of two hours, and the first version of the training hub took about three hours. The team emphasizes continuously accumulating context, sharing workflows, and iterating on outputs to spend more time on judgment and creativity.
+A Q&A post features nine HubSpot product and marketing leaders describing how their teams use Claude Cowork: marketing uses scheduled offline task runs to cut administrative work, while product teams treat skills as team assets, build shared context repositories, and run agents in parallel. Respondents report self-described efficiency gains, such as an internal AI enablement hub built in about 3 hours, strategy memo first drafts cut from two hours to twenty minutes, and BRD drafts generated before kickoff meetings. The post offers three recommendations: build skills rather than repeatedly write prompts, prioritize connectors like Slack/calendar/tickets, and invest in knowledge-base architecture for individuals and teams.
 
 ## Practical use
 
-Offers implementation methods for turning personal workflows into team Skills, maintaining context centrally, and generating drafts from raw materials with explicit constraints.
+Provides concrete enterprise workflows for adopting Claude Cowork (skills assets, connector integration, local file access, parallel sub-agents), self-reported time comparisons, and getting-started advice useful for teams planning AI collaboration or deployment plans.
 
 ## Evidence and limitations
 
-Time figures and draft-usability proportions are self-reported by interviewees, without standardized measurement or controls; outputs still require human verification of claims, resource constraints, and decisions.
+Content is HubSpot interviewees' personal experience and company self-reporting; efficiency figures (e.g., 3 hours, 20 minutes, 60–90% usability) are unverified self-reports, and results depend on their enterprise configuration and existing habits, so they may not transfer to other organizations. It is a customer case study, not a third-party evaluation.
 
 [Source](https://claude.com/customers/hubspot-qa)

@@ -27,7 +27,7 @@
   "word_count": 772,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/reflect-with-claude",
   "last_checked_at": "2026-12-13T10:04:24+00:00",
   "last_error": null,
@@ -39,5 +39,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c7ea3ff0b50eef37b969bf74980da9bcbb5ce357ebdc55f9faa70fe5b98f5414"
 }

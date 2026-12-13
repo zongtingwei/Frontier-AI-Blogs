@@ -1,30 +1,30 @@
 ---
 article_id: 6360581afac135bda0d0
-source_content_hash: 661280cfcdd8fc1e053599b0dda54dd94f9ca8acad52257f20d2b1307d5773cc
-source_summary_hash: aeaaa01853e9cd85cc21c94178c731c0eafc2d8d3ff674fc3f58a0063265b94c
-generated_at: '2026-11-13T10:47:23+00:00'
+source_content_hash: 81f3f25cc14580d692f7427cd852ea36d8a885e4d945ad5b32789cc76baade4e
+source_summary_hash: 5d119f39f0cb8de1b9e1351873a5e9ef67cc2943c8481eb2996d0e7464ddc0ec
+generated_at: '2026-12-13T12:43:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The most significant improvement with Claude was reliable AI-to-AI
-  handoffs.
+source_anchor: handoffs between agents failed 30% of the time. With Claude, reliability
+  improved to over 95%
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:05+00:00'
-  input_hash: 774b4cd45a166c4027272e73c6b14889c4247a98e2cb5b9e2a59918ccad49def
+  checked_at: '2026-12-13T12:44:43+00:00'
+  input_hash: 7b402718fcc44fe0ea65d630bf7ce9fa84cbc24d313a497f4ff0bb6ccfaf0787
 ---
 
 # Vambe powers conversational commerce across Latin America with Claude
 
-Chilean startup Vambe integrates Claude into WhatsApp and Instagram commerce workflows, using function calling for lead qualification, inventory queries, bookings, CRM updates, and payments. The official case reports over 95% reliability for multi-agent collaboration, 40-60% higher customer conversion versus prior workflows, and no-show rates at some clinics falling by up to 60%. Engineering debugging time reportedly fell from 40% to 10%, and client onboarding time dropped from seven days to three.
+Chilean startup Vambe provides conversational AI on WhatsApp and Instagram for Latin American SMBs, automating sales conversations, lead qualification, and deals. According to the blog, multi-agent handoff reliability rose from 30% to over 95%, customer conversion improved 40-60% versus its previous sales process, no-show rates at medical clinics dropped 60%, and engineering debugging time fell from 40% to 10%. The company chose Claude mainly for function calling reliability and its ability to maintain context across Spanish variations.
 
 ## Practical use
 
-Provides a reference for transactional agents in messaging apps, highlighting how function-calling reliability, cross-region language understanding, and agent handoffs affect business workflows.
+Shows how a conversational commerce platform evaluates model function calling stability, multilingual adaptability, and multi-agent architecture, plus typical enterprise onboarding flow and business metric changes—useful reference for building similar sales automation.
 
 ## Evidence and limitations
 
-Results are company-reported without evaluation samples or comparison details; the source conflicts on pre-migration reliability, stating 30% at the start and a 30% handoff failure rate in the body. Clinic no-show reduction is an operational outcome, not evidence of clinical efficacy.
+Data is self-reported by Vambe and its customers in a single customer case, not independently verified; the causal link between conversion/no-show improvements and Claude rests on company claims; results depend on specific industries and use cases and may not generalize.
 
 [Source](https://claude.com/customers/vambe)

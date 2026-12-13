@@ -1,22 +1,28 @@
 ---
 article_id: 74e183422d8370a7c1d7
-source_content_hash: bbe7b3010fb1b256a89361fbfac79bd4384ae38fe41452dafd6b3cd9075a4076
-generated_at: '2026-11-13T06:46:27+00:00'
+source_content_hash: 0efcc89055d68e6f0f941c8ad1d9871bb7b4d0bf8a46c7db5b13e228d3eb96fe
+generated_at: '2026-12-13T12:34:34+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 4b21b1cac7ef0c
-source_anchor: Each stage was about understanding what a good investigation looked
-  like
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0efcc89055d68e6f0f94
+source_anchor: Agent sessions run a median of 16 minutes, but routinely stretch to
+  an hour and beyond
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:34+00:00'
+  source_content_hash: 0efcc89055d68e6f0f941c8ad1d9871bb7b4d0bf8a46c7db5b13e228d3eb96fe
+  reading_scope: full_text
 ---
 
-# Outtake 如何用 Claude 构建长时间运行的网络调查智能体
+# Outtake 基于 Claude 构建自主网络调查代理 Recon Agent 的实践
 
-文章介绍 Outtake 基于 Claude Code 和 Agent SDK 构建 Recon Agent，从仿冒事件收集证据、追踪关联基础设施，生成攻击网络图和调查报告；企业称会话时长中位数为16分钟，最长达两小时。团队先人工调查建立质量标准，再制作原型、迁移生产运行框架，并以评测驱动工具迭代。其经验强调将必做步骤固化为护栏，同时保留判断空间，并通过隔离环境限制提示注入后的损害。
+博客介绍网络安全公司 Outtake 如何用 Claude Code 和 Agent SDK 构建自主调查攻击网络的 Recon Agent。团队分四阶段开发：先亲自执行真实调查定义质量标准，在 Claude Code 中原型验证，再迁移到 Agent SDK 获得对内存、上下文和会话的底层控制，并从早期就建立自动化 eval 迭代。代理会话中位数时长 16 分钟，最长约 2 小时；官方称 2025 年扫描了超过 2000 万次潜在网络攻击，ARR 增长 6 倍。
 
-**阅读价值：**为长任务智能体提供可操作的开发路径，尤其适合参考其质量标准定义、持久化记忆、自动评测与权限隔离设计。
+**阅读价值：**为构建长时间自主运行的 agent 提供具体工程经验：用文件系统和 bash 赋予代理应对故障的 improvised 能力、将必须执行的规则从提示词移入 harness、把人工复盘转成可自动评分的 eval 以加快开发循环，以及通过沙箱和出口处信任评估防护 prompt injection。
 
-**证据与限制：**这是企业案例及团队经验，未披露调查准确率、误报率或独立对照评测；运行时长和营收增长不能直接证明安全效果，也不能建立模型与增长的因果关系。
+**证据与限制：**数据（会话时长、扫描量、收入增长）为 Outtake 自报，博客未提供独立验证。案例针对其特定网络调查场景，做法不必然适用于其他类型 agent。文中产品链接和评估入口为官方自述，效果需实际验证。
 
 [原文](https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude)

@@ -1,17 +1,17 @@
-# Using Claude Code: session management and 1M context
+# Using Claude Code: Session Management and 1M Context
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-15
 
-Centered on Claude Code's then-current 1M-token context window, the article explains performance degradation as context grows and why compaction summaries can lose information. It compares continuing sessions, rewinding, clearing, compacting, and subagents by task state: new tasks usually warrant a fresh session, wrong directions can be rewound and retried, long tasks can be compacted proactively with clear focus, and exploratory work needing only final conclusions can be delegated to subagents with independent contexts.
+The article explains how Claude Code's context window, context rot, and compaction work, and presents five branching options: continue, /rewind, /clear for a new session, /compact, and subagents. Practical tips include starting a new session for new tasks, using rewind instead of corrective retries, and using subagents to isolate tasks that only produce intermediate noise, along with a decision table matching situations to tools.
 
 ## Practical use
 
-Offers a directly applicable session-decision framework for daily coding, helping preserve useful file information, reduce interference from failed attempts, and plan compaction and task handoffs.
+Directly applicable to optimizing daily Claude Code session management: knowing when to compact, clear, or spawn a subagent reduces quality loss from context rot and bad compactions, and the /usage command shows consumption.
 
 ## Evidence and limitations
 
-The 1M context does not eliminate performance degradation and compaction still loses information; the advice comes mainly from official usage experience, with no quantified quality or cost comparison of the management options.
+Based on the Anthropic team's experience with Claude Code's 1M context version and customer feedback; it is official practice advice with no quantitative benchmark data, and results vary by task type and usage style.
 
 [Source](https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context)

@@ -22,7 +22,7 @@
   "word_count": 1202,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/four-role-based-claude-certifications",
   "last_checked_at": "2026-12-13T10:04:21+00:00",
   "last_error": null,
@@ -34,5 +34,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f79626d6a76cd6369ad61bb5b07e4f17ee8b95d076623601b08451a40fed84a8"
 }

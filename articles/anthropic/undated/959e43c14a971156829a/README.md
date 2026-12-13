@@ -1,15 +1,15 @@
-# Spotify 报告借助 Claude Agent SDK 将代码迁移工程耗时最多减少90%
+# 博客介绍：Spotify 用 Claude Agent SDK 将代码迁移时间缩短90%
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-文章介绍 Spotify 将 Claude Agent SDK 接入 Fleet Management，以自然语言驱动跨仓库代码迁移，覆盖 Java 类型转换、框架升级及依赖上下文的配置修改。智能体提交拉取请求前执行格式化、静态检查、构建和测试，工程师可通过版本化提示词或 Slack 发起任务。企业报告每月超过650个智能体生成的拉取请求合入生产，迁移工程耗时最多减少90%。
+该博客介绍 Spotify 于2025年7月将 Claude Agent SDK 集成到其 Fleet Management 框架中，作为后台编码代理，从自然语言指令自动生成合并的 pull request。代理在提交前运行格式化、lint、构建和测试验证。官方报告称每月有650多个代理生成的 PR 合入生产环境，复杂代码迁移节省最多90%的工程时间，数百名工程师可通过 Slack 触发自动代码变更。
 
 ### 用途
 
-适合大型代码库平台团队参考，尤其是如何依托组件标准化、明确所有权、版本化提示词和自动验证，把语义迁移接入既有工程流程。
+了解用后台编码代理替代 AST/正则脚本实现大规模语义级代码迁移的具体架构（版本化 prompt、Git 编排、Slack 触发、hooks 定制）及企业自报的效率数据，可参考其验证流程设计。
 
 ### 证据与限制
 
-效率和合入数量为企业自报，未给出统一任务样本、完整统计方法或缺陷率；最多90%不代表所有迁移。更深入的 CI 集成及 macOS、iOS 扩展属于后续计划。
+数据为 Spotify 与 Anthropic 自报的案例结果，非独立评测；适用于 Spotify 基于 Backstage 和 Fleet Management 的特定基础设施，迁移效果因代码库和任务类型而异。
 
 [原文](https://claude.com/customers/spotify)

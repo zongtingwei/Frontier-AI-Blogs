@@ -4,14 +4,14 @@
 
 Published: 2026-06-23
 
-Claude Tag is a beta feature for Enterprise and Team customers in Slack that lets channel members jointly delegate tasks, continue conversations, and work asynchronously using granted context and memory. With ambient behavior enabled, Claude can proactively surface relevant information and follow-up tasks. Admins can configure channel access, spending limits, and action logs; Anthropic says an internal version generated 65% of a product team's code, though this is internal adoption data.
+Anthropic announced Claude Tag, a way for teams to delegate tasks in Slack by @-mentioning Claude, now available in beta to Claude Enterprise and Team customers. Everyone in a channel shares one Claude that accumulates channel context, works asynchronously and schedules its own tasks, while admins can control its tool and data access, set spend limits, and view audit logs. Anthropic reports that its internal version handles 65% of its product team's code output, and is used to track product metrics, handle support tickets, and debug issues.
 
 ## Practical use
 
-Gives teams concrete examples of how shared agents differ from personal assistants, plus implementation steps for tool permissions, budget controls, and private-channel trials.
+Shows how to configure @Claude in Slack: admins can assign Claude identities and permissions by use case, set org- and channel-level token spend caps, and teams can delegate tasks asynchronously via @-mentions. It also covers migration from the Claude in Slack app and launch credit policies.
 
 ## Evidence and limitations
 
-The beta scope, migration arrangements, and model support reflect the status at the time. The code-generation figure lacks independent verification and cannot be translated directly into development efficiency, code quality, or labor savings.
+The 65% code output figure is Anthropic's self-reported internal usage, not an independent evaluation. The feature is beta-only for Claude Enterprise and Team customers, supports Opus 4.8, and availability may change.
 
 [Source](https://www.anthropic.com/news/introducing-claude-tag)

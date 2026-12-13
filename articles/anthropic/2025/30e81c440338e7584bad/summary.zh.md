@@ -1,22 +1,28 @@
 ---
 article_id: 30e81c440338e7584bad
-source_content_hash: b8b49501c6a3cc41ef73686b9eaa679cbdb6306db133eaab217841cdbe778f4d
-generated_at: '2026-11-13T07:28:24+00:00'
+source_content_hash: 2677b6ea4a3571344ce60ef4072b304962b9c054690c59f88637c0d28c8910fb
+generated_at: '2026-12-13T12:37:39+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 384e15a485e2cb
-source_anchor: reveal the steps a model took internally to decide on a particular
-  output.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2677b6ea4a3571344ce6
+source_anchor: generate attribution graphs, which (partially) reveal the steps a model
+  took internally
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:39+00:00'
+  source_content_hash: 2677b6ea4a3571344ce60ef4072b304962b9c054690c59f88637c0d28c8910fb
+  reading_scope: full_text
 ---
 
-# 开源电路追踪工具
+# 开源电路追踪工具：生成归因图解析语言模型内部机制
 
-文章介绍 Anthropic 开源的 circuit-tracer 工具，通过生成归因图，部分揭示语言模型形成特定输出的内部步骤，并提供 Neuronpedia 交互界面。研究者可生成、标注和分享图谱，也可修改特征值观察输出变化以检验假设。团队已用这些工具研究 Gemma-2-2b 与 Llama-3.2-1b 的多步推理和多语言表示，并邀请社区分析更多尚未解释的电路。
+Anthropic 开源其可解释性研究中用于生成归因图的电路追踪方法，归因图可部分揭示模型为得出特定输出所经历的内部步骤。发布的开源库支持在流行开源权重模型上生成归因图，Neuronpedia 前端支持交互式浏览、标注、分享，以及修改特征值测试假设。项目由 Anthropic Fellows 项目参与者主导，与 Decode Research 合作，团队已用它研究 Gemma-2-2b 与 Llama-3.2-1b 的多步推理和多语言表征。
 
-**阅读价值：**为机制可解释性研究提供可复用工具，支持从观察归因关系进一步开展特征干预实验与协作分析。
+**阅读价值：**研究者可在支持的模型上自行生成归因图追踪电路，通过交互前端可视化与共享结果，并用特征值修改检验关于模型内部行为的假设；也可参考 demo notebook 学习具体用法。
 
-**证据与限制：**归因图仅部分揭示模型内部过程，不能等同于完整思维记录；工具适用于受支持模型，文中示例不证明结论可直接推广至所有语言模型。
+**证据与限制：**归因图只能部分揭示模型内部步骤，并非完整解释；博客介绍的工具及其在 Gemma-2-2b、Llama-3.2-1b 上的示例均基于发布时的状态，适用范围以开源库支持为准。
 
 [原文](https://www.anthropic.com/research/open-source-circuit-tracing)

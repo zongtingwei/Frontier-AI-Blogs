@@ -1,17 +1,17 @@
-# 升级版 Anthropic Console：协作开发提示词并控制思考预算
+# 升级版 Anthropic Console：提示词编写、协作与 Claude 3.7 Sonnet 支持
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-03-06
 
-文章介绍当时升级的 Anthropic Console，将提示词编写、自动生成、评估和优化集中在同一环境，并新增团队共享提示词的能力。开发者可生成测试案例、并排比较输出、评分，再导出 API 调用代码；共享提示词库则支持跨角色协作。控制台同时加入 Claude 3.7 Sonnet 支持，可针对延长思考优化提示词并设置思考 token 上限。
+博客介绍升级后的 Anthropic Console，集成 Workbench 提示词编写、自动生成与优化提示词、测试用例自动生成和并排对比评估等功能。新增可分享提示词库，供团队成员集中协作、统一最佳实践，替代此前复制粘贴导致的版本管理问题。同时支持 Claude 3.7 Sonnet 及其扩展思考功能，可设置思考 token 上限，并可通过 Get Code 生成可直接部署的 API 调用代码。
 
 ### 用途
 
-为团队建立提示词开发、测试、共享和部署流程提供产品层面的参考，也说明了如何通过思考预算权衡资源投入。
+开发者可据此了解 Console 的提示词开发、团队协作和扩展思考预算控制等具体功能入口，用于规划和组织团队基于 Claude 的应用开发流程。
 
 ### 证据与限制
 
-这是历史功能介绍，未提供提示词质量或部署效率的量化对照；导出调用代码本身不能证明应用已具备生产可靠性。
+内容为 Anthropic 官方产品介绍，属当时发布信息，无第三方评测或实际使用效果数据；具体功能与界面以后续官方文档为准。
 
 [原文](https://claude.com/resources/articles/upgraded-anthropic-console)

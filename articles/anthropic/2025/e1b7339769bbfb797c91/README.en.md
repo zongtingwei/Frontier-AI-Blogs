@@ -4,14 +4,14 @@
 
 Published: 2025-12-19
 
-The article explains the division of responsibilities between Skills and MCP: MCP provides external tool and data connections, while Skills encode a team's methods, execution order, and delivery standards. Using comparable-company valuation and Notion meeting preparation as examples, it shows how to combine data retrieval, multi-step processing, formatting, and saving results. It recommends keeping generic tool-usage instructions in servers, assigning cross-tool workflows and presentation rules to Skills, and avoiding conflicting instructions between the two; it also notes Agent Skills had been released as an open standard at the time.
+This official post explains how Claude Skills and the Model Context Protocol (MCP) divide responsibilities: MCP provides secure, standardized connections to external tools and data, while Skills supply procedural knowledge teaching Claude how to use those connections within team workflows. It illustrates the combination with Notion meeting preparation and financial comparable-company analysis examples, noting that one Skill can orchestrate multiple MCP servers. It also warns about instruction conflicts between the two (e.g., JSON vs. markdown format mismatches), advising that MCP handle connectivity while Skills manage process and presentation.
 
 ## Practical use
 
-Helps teams judge whether a need is tool connectivity or process knowledge, and split reusable servers and skills accordingly, reducing the cost of repeatedly explaining work conventions.
+Helps developers decide when to use Skills (multi-step workflows, consistency needs, capturing team knowledge) versus MCP (real-time data access, external system operations, file and API integration), with a comparison table and two example workflows to reference when designing agent architectures.
 
 ## Evidence and limitations
 
-It is a conceptual explanation with workflow examples, with no quantitative validation of reliability, efficiency, or compliance effects. Consistent execution is a design goal and cannot be assumed merely from configuring Skills and MCP.
+The content is official product documentation, and the examples reflect usage as described at the time of the blog; actual functionality and available skills may change with version updates. No independent evaluation data is provided.
 
 [Source](https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers)

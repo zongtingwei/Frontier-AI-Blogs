@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-An interview describes how Airtree, a venture fund managing $2 billion, built Claude Cowork into firm-wide shared infrastructure through role-based training, cross-tool connections, and shared Skills, using it for board preparation, meeting notes, market research, and internal operations. The interviewee reports some market research shrinking from two days to minutes and board summaries from 30 minutes to two minutes. Governance requirements include an initial security assessment, usage logging, and employee training, with all generated content verified by humans before use in decisions or publication.
+Australian venture firm Airtree (~$2 billion under management, 130+ portfolio companies) describes its rollout of Claude Cowork across the fund: its data lead ran a one-hour internal course, connected tools like Google Drive, Slack, Notion, and Affinity, and had teams build their own Skills. Results include a board-meeting-prep Skill that reads materials, searches Slack and the web, and generates ~250-word Slack summaries and meeting notes; market and competitive research by the investment team shrank from two days to minutes, board summaries from 30 minutes to 2, and the marketing team saves about two hours per monthly report. All AI-generated content must pass human review before being used in decisions or published.
 
 ## Practical use
 
-Provides concrete examples of turning scattered information into reusable workflows, especially for research and meeting preparation, tracking historical commitments, and team knowledge sharing.
+Offers a replicable path for non-technical teams: connect existing tools first, codify shared workflows as Skills, and let each function build its own. Their internal Cowork onboarding course has been downloaded 700+ times from the Open Source VC library and can be directly reused for team training and meeting-prep workflow design.
 
 ## Evidence and limitations
 
-Time savings come from a single institutional interview, without matched controls for task difficulty or quality. The results do not demonstrate improved investment judgments or returns, and cross-tool use still depends on permission management and human review.
+The content is self-reported by an Airtree partner and edited; efficiency gains are the firm's own figures, not independently verified. Results depend on its specific tool stack and existing Skills, so other teams may not replicate them.
 
 [Source](https://claude.com/customers/airtree)

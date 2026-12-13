@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "6bd7c8b0c2edbd8d373d1c16b49b62a9f924d3cd3567ab9aa821b8e7ed56cd5c",
   "word_count": 2556,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The Tuner runs weekly, looks across everything at once, and proposes a change to the prompt or config rather than the model's weights.",
+    "productivity": "~310 employees across every department using Claude for daily work"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents",
   "last_checked_at": "2026-12-13T10:04:13+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f39eac1e397b2e273aa81292a1998cb6a89c06bc4efdd812ab594fa680030d88"
 }

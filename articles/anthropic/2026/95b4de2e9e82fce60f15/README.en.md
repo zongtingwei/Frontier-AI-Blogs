@@ -4,14 +4,14 @@
 
 Published: 2026-03-06
 
-Anthropic and Mozilla report that Claude Opus 4.6 found 22 Firefox vulnerabilities in two weeks, 14 rated high severity by Mozilla; the team scanned nearly 6,000 C++ files and filed 112 distinct reports, with most issues already fixed in Firefox 148. Separately, hundreds of exploit attempts yielded only two successes, both in environments with weakened defenses. The article recommends submitting minimal test cases, detailed proofs of concept, and candidate patches, and separately verifying vulnerability removal and functionality retention.
+Anthropic describes its partnership with Mozilla, in which Claude Opus 4.6 found 22 Firefox vulnerabilities over two weeks; Mozilla rated 14 as high severity, which the companies say represents nearly one-fifth of Firefox's fixed high-severity vulnerabilities in 2025. The team first had the model reproduce historical CVEs, then hunted new bugs in the current codebase, expanding from the JavaScript engine to other modules, scanning nearly 6,000 C++ files and filing 112 reports; most fixes shipped with Firefox 148. The post also reports exploitation experiments: at roughly $4,000 in API costs over hundreds of runs, the model succeeded in writing working exploits in only two cases, and only in test environments with security mechanisms like sandboxes removed.
 
 ## Practical use
 
-Provides a reference reporting standard for AI-assisted vulnerability research and maintainer collaboration, emphasizing reproducible evidence, patch regression checks, and coordinated disclosure.
+It explains a workflow for LLM-driven vulnerability discovery in a real, large codebase: task-verifier self-checking, bulk submissions with minimal test cases, proof-of-concept and candidate-patch reporting, and defender–maintainer triage collaboration—useful for designing AI-assisted security audits and patch validation for one's own projects.
 
 ## Evidence and limitations
 
-112 reports don't equal 112 security vulnerabilities, and some crash cases weren't individually verified by humans; exploit success didn't cover sandbox escape, and verifier-passing patches don't remove the need for maintainer review.
+The data is self-reported by Anthropic and Mozilla; exploits worked only in test environments with sandboxes removed, so they do not demonstrate attack capability against real browsers. Historical CVE reproduction may be affected by training-data contamination, and the timeframes and severity ratings reflect the official reports from this collaboration period.
 
 [Source](https://www.anthropic.com/news/mozilla-firefox-security)

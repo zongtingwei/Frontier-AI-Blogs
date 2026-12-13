@@ -1,22 +1,28 @@
 ---
 article_id: 0dfc9a344099d8008c77
-source_content_hash: 2c7742e769b879949e17f233ff868bfde6cd198f2208eec464129122b79849bc
-generated_at: '2026-11-13T08:16:50+00:00'
+source_content_hash: 1709fdf6030e375ad0aa6c872a94b6d8f9f3c373a8a385001915672a2e7129ae
+generated_at: '2026-12-13T12:39:44+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 5879855f85d9b3
-source_anchor: Claude quickly generates high-quality code while preserving the details
-  of the original design.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 1709fdf6030e375ad0aa
+source_anchor: Teams explore more design and product ideas by automating time consuming
+  tasks
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:39:44+00:00'
+  source_content_hash: 1709fdf6030e375ad0aa6c872a94b6d8f9f3c373a8a385001915672a2e7129ae
+  reading_scope: full_text
 ---
 
-# Figma 借助 Claude 将设计想法转为交互软件
+# Figma 借助 Claude 将设计想法转化为可交互软件的客户案例
 
-文章介绍 Figma 将 Claude 用于 Sites 和 Make：前者依据自然语言为已有网页设计加入交互，后者从描述或设计稿生成带逻辑、动画与响应式行为的原型或应用。团队强调保留设计细节，并报告 Sonnet 更新改善了代码质量、复杂任务规划及设计与原型之间的往返迭代。文中还介绍当时供用户尝试 Opus 4.6 等新模型的实验设置，以及产品经理快速制作原型的案例。
+该案例博客介绍 Figma 将 Claude 集成到 Figma Sites 和 Figma Make 两款产品中：设计人员用自然语言为网站设计添加悬停等交互效果，或将静态设计稿和文字描述转化为具备复杂逻辑、动画和响应式行为的可交互原型。团队称 Claude Sonnet 在代码质量、设计还原度和速度上表现稳定，Claude Opus 4.6 可一次生成复杂交互应用，产品经理可在几分钟内完成产品流程原型。
 
-**阅读价值：**为设计、产品和工程团队提供协作参考，可借助自然语言交互和设计稿复用更快验证产品流程与不同方案。
+**阅读价值：**了解设计平台如何集成 Claude 做代码生成与设计还原的具体做法，包括模型评估标准、Figma Design 与 Make 之间的往返迭代工作流，以及对非设计人员参与原型制作的应用场景。
 
-**证据与限制：**速度和设计质量主要依据团队评价与用户个案，没有统一对照基准；生成可交互原型不等于已验证生产可靠性，实验模型及功能描述仅对应文章当时状态。
+**证据与限制：**内容为 Figma 与 Anthropic 的客户案例自述，结果引用双方员工个人经验和早期用户轶事，无独立评测数据；博客同时包含与案例无关的 Claude Opus 4.6 和 Claude Code 宣传信息。
 
 [原文](https://claude.com/customers/figma)

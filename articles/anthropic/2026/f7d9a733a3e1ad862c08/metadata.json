@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "effda4832425c9c73fb93f7e24b64b73656179cf77986d9da1ce1d31e8bdaccc",
   "word_count": 1254,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Harvey's BigLaw Bench results came back at 90.2%—the first Anthropic model to break 90% on that benchmark, with 40% of tasks receiving perfect scores."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/behind-model-launch-what-customers-discovered-testing-claude-opus-4-6-early",
   "last_checked_at": "2026-12-13T10:05:24+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d596368a08d779306ee4939c98c2e34e4235114fd9ff7828aad793b0e8b34d32"
 }

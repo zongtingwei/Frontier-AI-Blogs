@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-This is an index of Anthropic announcements, with the page showing 79 articles. The listed excerpts cover items such as new personnel joining the Long-Term Benefit Trust, engineer training investment, scientist usage support, and research funding for rare genetic diseases. The page also provides press contact, support access, and media asset download links.
+This is Anthropic's index page for company announcements, listing 83 articles with recent entries including: a joint statement with OpenAI on cryptography advances in December 2026; the closing of its IPO in November, issuing 1,127,000,000 Class A common shares at $83.00 per share; physicist Christopher Stubbs joining the Long-Term Benefit Trust in October; a $100 million commitment to train 10,000 engineers in October; and free Claude access for 10,000 scientists announced in August.
 
 ## Practical use
 
-Useful as an entry point for locating announcements on governance, talent training, and research support, which can be filtered by topic and date before reading the full texts.
+Provides a quick overview of the categories and timeline of Anthropic's announcements, letting readers jump to detailed posts on topics of interest.
 
 ## Evidence and limitations
 
-The input is only a directory with brief descriptions, lacking full application conditions, implementation progress, or research results; quotas, slots, and offers shown should not be assumed still valid.
+The page is only a headline-style index and does not include the details of each announcement; specifics should be verified against the original posts.
 
 [Source](https://www.anthropic.com/news/announcements)

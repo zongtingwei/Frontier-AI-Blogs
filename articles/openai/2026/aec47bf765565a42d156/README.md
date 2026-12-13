@@ -1,17 +1,17 @@
-# 协助建立先进 AI 的共同标准
+# OpenAI 参与建设先进 AI 共享标准：介绍 Appia Foundation
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-06-23
 
-文章介绍 OpenAI 参与创立由 Linux Foundation 托管的 Appia Foundation，拟以开放、模块化规范将国际标准转化为 AI 价值链上的实际评估准则。其目标是让第三方符合性检查产生更清晰、可复用的证据，支持不同组织和司法辖区互信。文章同时主张披露评估系统、工具权限、测试框架、资源及验证方法，并将这些实践与国家评估能力和国际合作衔接。
+OpenAI 宣布参与创立由 Linux Foundation 托管的 Appia Foundation，该基金会将开发开放、模块化的规范，把国际标准和既有框架转化为覆盖 AI 价值链的实际评估标准，供第三方核查合规性。博客还梳理了 OpenAI 的相关治理工作，包括民主治理蓝图、可信第三方评估手册、与美国 CAISI 和英国 AISI 的测试合作，以及 Preparedness Framework 和 Frontier Governance Framework 等内部文件。
 
 ### 用途
 
-为企业和评估机构规划审计材料提供参考，重点是记录测试条件、验证过程和可复用证据，而非只报告单一分数或安全承诺。
+了解 Appia Foundation 的定位与目标，以及 OpenAI 在 ISO/IEC JTC 1/SC 42、NIST AI 联盟、Frontier Model Forum、C2PA、IETF 等标准组织中的参与版图，可用于跟踪 AI 标准化与第三方评估制度的建设方向。
 
 ### 证据与限制
 
-文章主要陈述组织目标和治理主张，未展示 Appia 已完成的规范、认证结果或跨境互认效果；参与标准组织不等于产品已通过相关认证。
+这是 OpenAI 单方面发布的介绍性文章，Appia 尚处于起步阶段，无具体规范文本或实施效果可查；其中关于合作带来系统改进的表述为博客自述，未经独立验证。
 
 [原文](https://openai.com/index/helping-build-shared-standards-for-advanced-ai)

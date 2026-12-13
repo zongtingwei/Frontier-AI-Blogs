@@ -1,15 +1,15 @@
-# Office Hours：与 Spotify 探讨异步编程及告别 IDE 的工作方式
+# Spotify 的异步编码实践与 Honk 代理架构
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-访谈介绍 Spotify 如何从跨仓库维护自动化发展出 Honk，使用 Claude Agent SDK、后台代理和 CI 验证支持异步开发，并向非工程人员开放应用原型制作。受访者自报，当时 73% 的 PR 由 AI 编写，PR 频率提升超过 75%；他强调测试自动化、代码标准化和明确归属是提速基础，连接工程产出与用户价值的衡量体系仍在建设。
+这篇访谈记录 Spotify 将 Claude Code 与内部 Honk 用于异步编码的实践：Honk 以 Claude Agent SDK 在 Kubernetes 中运行，可调用内部工具并执行 Linux、macOS 构建及模拟器测试。博客称，Spotify 当时 73% 的 PR 由 AI 撰写、PR 频率提升逾 75%，并通过测试自动化、代码所有权和标准化支撑自动合并与多代理开发；非工程师也能在一两小时内制作原型。
 
 ### 用途
 
-为大型代码库引入后台代理提供架构与组织参考，尤其适合评估验证基础设施、统一开发规范和内部原型平台的投入。
+为大型多仓库团队设计代理编码平台提供参考，涵盖工具权限、CI 与设备验证、自动合并前的测试建设，以及将 PR、部署和工作项连接到用户价值的 ROI 度量思路。
 
 ### 证据与限制
 
-效率数字来自企业访谈，未展示独立评估或完整归因方法；PR 数量不等同于用户价值，个人弃用 IDE 的经历也不代表所有工程场景。
+数据与效果均为 Spotify 高管在访谈中的企业自报，未提供对照实验、完整统计口径或独立审计；PR 数量和原型速度不等于代码质量、用户价值或收入提升，且成效依赖其既有测试、标准化和基础设施，不能直接外推。
 
 [原文](https://claude.com/customers/spotify-boris-office-hours)

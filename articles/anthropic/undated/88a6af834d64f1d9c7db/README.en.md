@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-An interview with three Zapier employees on their Claude Cowork workflows: analyzing bottlenecks across engineering systems, building an influencer marketing dashboard, and generating homepage positioning concepts. Teams supply data via a data warehouse, Zapier MCP, and local Skills, plus reusable guidelines, iterating with human feedback; one interviewee said a homepage concept task produced a shareable draft in about 15 minutes. The article stresses defining output use cases and retaining review based on task familiarity and risk.
+A Q&A blog post describes how three Zapier teams use Claude Cowork in their actual workflows. Product marketing lead Joe Stych connected his homepage ideation process to a custom skill and Zapier MCP, generating shareable HTML homepage drafts in about 15 minutes. Influencer marketing manager Matt Brown used it to develop a live influencer marketing dashboard on GitHub Pages end to end, and AI automation engineer Larisa Cavallaro had Claude run 15 SQL queries synthesizing data from six engineering systems (including GitLab and Jira) to build an interactive dashboard of operational bottlenecks.
 
 ## Practical use
 
-Provides concrete examples of combining business context, tool connections, and reusable instructions into workflows, including data pipelines, draft iteration, and pre-deployment confirmation.
+Shows concrete Cowork usage across local file access, multi-system integration, and the skills and MCP architecture, including reusable skill design, review loops, and capturing session learnings—a useful reference for teams planning agentic workflows.
 
 ## Evidence and limitations
 
-Content is an edited employee interview; time savings and capability impressions lack independent controlled validation. The cases depend on existing data infrastructure, and concept drafts don't equal production deployment or business gains.
+The content consists of Zapier employees' self-reported use cases from official customer interviews, dependent on their internal data stack (Databricks, Zapier MCP) and early-adopter conditions, with no third-party validation. The specific outcomes reflect only those individual teams' practices at the time.
 
 [Source](https://claude.com/customers/zapier-cowork-qa)

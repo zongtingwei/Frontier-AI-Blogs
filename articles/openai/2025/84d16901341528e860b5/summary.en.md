@@ -1,8 +1,8 @@
 ---
 article_id: 84d16901341528e860b5
-source_content_hash: d8452c83dec001ab617836cb20a13dc4b82bb815582169c7c53793524d09b04f
-source_summary_hash: de2d334a7b4d1ff90e9333141a267e00fecd8c0d48dae6deffbd2e0300d41773
-generated_at: '2026-11-13T10:53:55+00:00'
+source_content_hash: 8867163a105e4d97d566a0ab7e19ad62c1a88febfae9a492d744d867982cfcba
+source_summary_hash: fb88d5975942158c0752d326351b5b493aa60b688176d3ec224502b715deee0c
+generated_at: '2026-12-13T12:42:20+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -10,20 +10,20 @@ source_anchor: Canvas, work with apps, deep research and OpenAI o1 pro mode.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:15+00:00'
-  input_hash: 513c3e311e09e0cfa459de19bdd8395d1cbc307a314a5aa7e68834b253c159de
+  checked_at: '2026-12-13T12:45:18+00:00'
+  input_hash: cd3ae351e331bd9205d10fd05cc05ec3e2e9379c65230ef18580011be161252c
 ---
 
 # New in ChatGPT for Business: March 2025
 
-This is a landing page for a business webinars recorded on March 18, 2025. Topics listed include Canvas, working with apps, deep research, and OpenAI o1 pro mode.
+This is an OpenAI webinar introduction page recorded March 18, 2025, covering new monthly features in ChatGPT for Business. The updates involve Canvas, work with apps, deep research, and OpenAI o1 pro mode, with a link to contact the official team.
 
 ## Practical use
 
-Useful for locating product-update talks aimed at business users at the time and their topics.
+Business users can learn about the workflow features added to ChatGPT for Business as of March 2025 and view official demos to decide whether to adopt them for their teams.
 
 ## Evidence and limitations
 
-The page contains only an event description, with no feature demonstrations, usage requirements, performance data, or business adoption results.
+The page is a brief introduction without specific feature details, usage restrictions, or version requirements; one model announcement referenced in the text appears questionable and does not match the page's topic, so it should not be relied upon.
 
 [Source](https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025)

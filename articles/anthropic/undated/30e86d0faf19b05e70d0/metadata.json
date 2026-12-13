@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "84295a7b82da914741c2fa48c7f8670b145ce804fa1a64a5aba806924a8c69e9",
   "word_count": 1268,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "cycle times from idea through pull request have fallen by half, and the share of code that is AI-authored has climbed from roughly 70% to 98%"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/league",
   "last_checked_at": "2026-12-13T10:11:17+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ff81ef0f21554d5119771350e7ed9ecdd2ce466b6f7d67804250c9c9d9736736"
 }

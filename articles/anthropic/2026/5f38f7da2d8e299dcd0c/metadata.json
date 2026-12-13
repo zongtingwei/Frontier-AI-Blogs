@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "539dba7cebb59fd270fb80bbcbe5d363f82270d9328f58d86d69a7af5ca4c400",
   "word_count": 2946,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Evaluations provide a signal on how your app or skill is performing on specific tasks.",
+    "productivity": "run `/claude-api build-eval` to build an evaluation inside your codebase, and run `/claude-api hillclimb` to improve your application"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing",
   "last_checked_at": "2026-12-13T10:03:54+00:00",
   "last_error": null,
@@ -54,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d0e035fd32780c481d10e546a3bf3f7aa557d0c9f1a42416d7c027883cddcdf6"
 }

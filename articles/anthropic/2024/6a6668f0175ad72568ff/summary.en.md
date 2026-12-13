@@ -1,29 +1,30 @@
 ---
 article_id: 6a6668f0175ad72568ff
-source_content_hash: 9df01f86a4379a42ddff6eae9cd62ae933430a2b467cd234004e5b4c8bee2ac7
-source_summary_hash: e56e496d2d287cf17a4ab4dc48a89e19c6d5564db2932968b6e73cd360b6a389
-generated_at: '2026-11-13T10:46:45+00:00'
+source_content_hash: 977e7b019111a32b6f06355ffec285f07148010848286337b8304192c2f8c5b4
+source_summary_hash: b8610a570aef64c686093ce969ea6fb0df2cfd8fff5b6f4804a4d650726073e3
+generated_at: '2026-12-13T12:42:28+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Connect Claude models via existing AWS Bedrock environments
+source_anchor: Claude is designed for enterprise-grade security and accuracy, with
+  industry-leading skills
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: 48086757f2312c3363fa1c2eb179ab03d4b2e0a04d7df46b7872500890b9671c
+  checked_at: '2026-12-13T12:44:11+00:00'
+  input_hash: 21edbb80fc970abf584ce5b08518a5cec8f53a394209f64922e3a67715a8dbb3
 ---
 
-# Salesforce teams up with Anthropic to enhance Einstein capabilities with Claude
+# Salesforce Partners with Anthropic to Bring Claude Models to Salesforce via Amazon Bedrock
 
-The article describes how Salesforce connected Claude 3.5 Sonnet, Claude 3 Opus, and Claude 3 Haiku via Amazon Bedrock at the time, letting customers choose models in custom prompt templates and Agentforce agent actions. Access uses a BYO LLM mechanism with interactions passing through Einstein Trust Layer security measures; the article lists use cases such as sales content generation, customer service summaries, and document analysis, and gives an operational flow from connecting models, testing, to building prompt templates.
+The blog describes a Salesforce–Anthropic partnership letting customers access Claude 3.5 Sonnet, Claude 3 Opus, and Claude 3 Haiku on the Salesforce platform through Amazon Bedrock. Users can add the models via the BYO LLM feature in Einstein Studio, build prompt templates with Prompt Builder, and configure custom actions for Agentforce Agents. Salesforce states all interactions pass through the Einstein Trust Layer, which includes safety mechanisms such as dynamic grounding and toxicity detection.
 
 ## Practical use
 
-Provides teams with existing Salesforce and AWS Bedrock environments a historical reference for the integration path, and clarifies how model selection, prompt templates, and platform security layers relate.
+Provides Salesforce admins and developers concrete steps for integrating and configuring Claude models in Salesforce, with example use cases like sales and marketing content generation, customer service case summarization, and contract analysis.
 
 ## Evidence and limitations
 
-Features and model versions reflect the state at publication; claims about accuracy, reduced hallucinations, and security compliance lack accompanying quantitative evaluations, and medical and investment uses are only illustrative scenarios, not validation of professional effectiveness.
+Content is based on official product announcements at the time; availability depends on Salesforce's current product state. The industry use cases are officially listed example scenarios, and the post includes no real deployment results or efficiency data.
 
 [Source](https://www.anthropic.com/news/salesforce-partnership)

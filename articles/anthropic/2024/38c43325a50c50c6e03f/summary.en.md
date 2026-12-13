@@ -1,30 +1,30 @@
 ---
 article_id: 38c43325a50c50c6e03f
-source_content_hash: 8d7fc61ce832758003c2cae99e9129d9c18f0dd86c5a4f409b682f984bc60e7c
-source_summary_hash: 4325d3036b29b26a1709f92928d9d08f091ceb59983b75fd33bff69c7909e0c2
-generated_at: '2026-11-13T10:50:09+00:00'
+source_content_hash: 8bfa99b7ae8e19ac9d2c8fdd4f47e5f9e0f4efff9da44826bc79073dbb847d79
+source_summary_hash: 7da2de4edb8d8c1a1b660989b527e95194c03dc65610db49b5451bef30736e4e
+generated_at: '2026-12-13T12:42:26+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: When building applications with LLMs, we recommend finding the simplest
-  solution possible
+source_anchor: we've worked with dozens of teams building large language model (LLM)
+  agents across industries
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:17+00:00'
-  input_hash: 75bc605489fd2743ce12c5aa718eb87a597bcf7cae501c985323bd75e44ef250
+  checked_at: '2026-12-13T12:44:16+00:00'
+  input_hash: ffc5a6191a1fe32f14a4df12768743dbd8f27c3b14aa8b7d90386d86de9fb45e
 ---
 
 # Building Effective Agents
 
-Drawing on its experience building agents with customers, Anthropic distinguishes workflows with predefined code paths from agents where the model dynamically decides steps and tool use, and recommends starting with the simplest solution. It describes patterns such as prompt chaining, routing, parallelization, orchestrator-workers, and evaluator-optimizer loops, and emphasizes environmental feedback, clear tool interfaces, stop conditions, and human oversight. Autonomy should be added incrementally only when evaluations show that added complexity brings benefits.
+Drawing on Anthropic's experience with dozens of teams building LLM agents, the post distinguishes workflows (predefined code paths) from agents (LLM-driven dynamic decisions). It describes the augmented LLM as a building block, five workflow patterns (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer), and when autonomous agents fit, advising to start simple and add complexity only when beneficial. An appendix covers customer support and coding agents, plus designing an agent-computer interface (ACI) through careful tool documentation, formats, and parameters.
 
 ## Practical use
 
-Provides a practical framework for choosing an architecture based on task decomposability, openness, and evaluation criteria, plus advice on tool parameters, error prevention, and interface testing.
+Developers can match patterns to tasks: prompt chaining for fixed subtasks, routing for diverse inputs, parallelization (sectioning and voting) for multiple perspectives, orchestrator-workers for unpredictable subtasks, and evaluator-optimizer loops with clear evaluation criteria. Three tool-design tips (give the model room to think, use common internet text formats, avoid format burden) and a SWE-bench case where switching to absolute paths fixed model errors directly inform tool interface design and debugging.
 
 ## Evidence and limitations
 
-The recommendations come mainly from engineering experience and case studies, not controlled comparisons of the patterns. Autonomous agents can increase cost and compounding errors, and the page notes some tool ecosystem descriptions have since changed.
+The tool ecosystem description reflects December 2024 and has since changed; Anthropic points readers to its Claude Managed Agents materials. The patterns come from Anthropic's own and customer experience, offering engineering guidance rather than controlled-experiment findings, and results such as in customer support are vendor-reported.
 
 [Source](https://www.anthropic.com/research/building-effective-agents)

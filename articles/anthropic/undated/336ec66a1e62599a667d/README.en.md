@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-LG CNS used Claude Code with an engineering orchestration layer to modernize legacy systems, breaking analysis, business-logic extraction, generation, testing, and validation into explicit tasks with context passed through files. The company reports that a construction project management system was rebuilt and launched in seven months at roughly half the cost of a traditional approach, converting 2,888 of 2,913 APIs and 1,340 front-end pages; the team emphasizes task boundaries, context organization, and quality checks.
+The blog describes LG CNS's Build Factory, a software factory service built around Claude Code: YAML task decomposition, file-based chained context passing, and multi-layer lightweight harnesses coordinate legacy analysis, code generation, and testing, with Amazon Bedrock meeting enterprise security requirements. In a rebuild of a Korean construction company's project management system, 2,888 of 2,913 APIs were converted (99.1%), 1,340 screens migrated from MiPlatform to React, with frontend and backend work running in parallel 24/7, going live in about 7 months at roughly 50% of the cost of a traditional rebuild.
 
 ## Practical use
 
-Provides engineering practices for large-scale legacy migration: small task decomposition, file-based context handoff, parallel front-end/back-end work, and senior engineers owning direction and acceptance strategies.
+Shows how to organize task decomposition, chained context management, and harness design in enterprise-scale legacy modernization, with concrete reference points on process, team setup (5-7 person pods), and quality control for AI-assisted large-scale code migration.
 
 ## Evidence and limitations
 
-Results come from a single customer project and vendor statements; the traditional-rebuild cost is a comparative estimate. The 99.1% figure refers to API mapping completion, not correctness, and no defect rates, long-term stability, or independent audit data are provided.
+Data comes from a single customer case self-reported by LG CNS (project period November 2025 to June 2026); cost and completion figures are company-reported and not independently verified. Results depend on their specific harness and team organization and may not generalize to other settings.
 
 [Source](https://claude.com/customers/lg-cns)

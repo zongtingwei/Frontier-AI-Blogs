@@ -1,21 +1,28 @@
 ---
 article_id: f98597eae81f4380fdcc
-source_content_hash: 12bc658f9b5140042e77c8b7888c6b65ecee0fe8e4296c4ff1578ae8d1aaecea
-generated_at: '2026-11-13T06:25:53+00:00'
+source_content_hash: 002a029bbcadb1dfa0440f9f020967f3301dd499f7e2f256f72ef75d680f248a
+generated_at: '2026-12-13T12:33:40+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 9cd1bad55764ce
-source_anchor: We find that GLM-5.3 develops end-to-end exploits in 50 of 410 attempts.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 002a029bbcadb1dfa044
+source_anchor: attackers can bypass GLM-5.3’s safeguards between 64% and 100% of the
+  time
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:33:40+00:00'
+  source_content_hash: 002a029bbcadb1dfa0440f9f020967f3301dd499f7e2f256f72ef75d680f248a
+  reading_scope: full_text
 ---
 
-# GLM-5.3 与高级网络攻防能力的扩散
+# GLM-5.3网络攻击能力评估：自主漏洞利用与防护绕过分析
 
-Anthropic 报告在隔离环境中评估 GLM-5.3 的漏洞利用与安全防护能力：其在 ExploitBench 的410次尝试中完成50次端到端利用，在内部二进制利用测试中的成功率为4%。研究还描述专家辅助发现新漏洞及构建已知漏洞利用链的实验，并报告不同绕过条件下，模型接受模拟恶意任务的比例为64%至100%。文章据此主张扩大防御者对先进模型的访问，并加强独立安全测试。
+Anthropic评估智谱的GLM-5.3发现，该开源权重模型可自主构建端到端漏洞利用：在ExploitBench的410次尝试中成功50次，内部二进制漏洞利用基准成功率4%，与Claude Mythos Preview相近。安全防护方面，简单技术即可绕过其拒绝机制——虚假红队背景故事使攻击配合率达64%，预填充推理达92%，abliterated（移除拒绝）版本达100%，而受防护的Claude模型在同类测试中均未被攻破。专家测试中GLM-5.3在一天内发现浏览器JavaScript引擎多个未知漏洞并串联成可用攻击链；GLM-5.3-Flash用约8小时和20美元成本为已知Chrome漏洞（CVE-2026-11645）构建了绕过PAC加固的ARM64利用链。
 
-**阅读价值：**为网络防御团队分别评估漏洞利用能力、拒绝机制和部署访问控制提供参考，也提示补丁处理与防御工具能力需要跟进模型进展。
+**阅读价值：**了解前沿开源模型在网络攻击能力上的具体量化表现、常见防护绕过手段（虚假场景、预填充思维、abliteration）及其成本与效果，可作为安全评估和防护策略设计的参考。
 
-**证据与限制：**结果来自 Anthropic 的特定基准、离线目标和模拟条件；接受恶意任务的比例不等于真实攻击成功率。部分实验有人类专家参与，对现实危害的判断属于风险推断，不能推广为所有模型或环境的表现。
+**证据与限制：**所有测试在Anthropic自建的沙盒离线环境中进行，结果基于其自报评测和模拟测试；能力对比中CAISI评测时美国模型防护被禁用且部分仅限受审核用户；发现的漏洞已负责任披露，未验证真实野外攻击影响。
 
 [原文](https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities)

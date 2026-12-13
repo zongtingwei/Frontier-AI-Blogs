@@ -4,14 +4,14 @@
 
 Published: 2026-04-29
 
-The article introduces BioMysteryBench, built from real biological data with 99 tasks having verifiable answers, allowing models to install tools and access specified databases, and scored on final answers rather than analysis paths. The benchmark includes 76 tasks solved by at least one expert and 23 hard tasks unsolved by an expert panel; Anthropic reports Claude Mythos Preview achieved a 30% solve rate on the latter. Analysis notes the model combines existing knowledge with cross-validation across multiple methods, but prior knowledge can also cause misjudgments.
+Anthropic introduced BioMysteryBench, a set of 99 bioinformatics questions written by domain experts based on real sequencing and other data, with objective ground-truth answers derived from controllable data properties or orthogonally validated metadata. Claude answered using standard bioinformatics tools, databases, and analysis code in a container; 76 questions had human expert solutions as a baseline and 23 were difficult questions experts failed to solve. Results show rapid capability gains across Claude generations, with the latest model reliably solving most human-solvable questions and Claude Mythos Preview reaching a 30% solve rate on expert-difficult questions, outperforming a panel of five experts on some tasks; model strategies included leveraging internal knowledge and cross-validating with multiple methods under uncertainty.
 
 ## Practical use
 
-Offers a reference for evaluating bioinformatics agents: use answers confirmed by objective metadata or experiments, require verification notebooks, and allow different analysis methods to reach the same conclusion.
+The benchmark's design—method-agnostic, objective answers, and allowance for superhuman questions—offers a reference for evaluating AI scientific capability; the BioMysteryBench-preview dataset is available on Hugging Face, and the multi-method convergence strategy can inform analysis workflows.
 
 ## Evidence and limitations
 
-This is a computational-task benchmark; experiments or clinical findings serve to determine answers, not to show the model conducted new wet-lab or clinical validation. The expert panel's failure to solve tasks does not mean no human can, and a verification notebook does not guarantee the task can be solved from scratch.
+Results are Anthropic's self-reported benchmark evaluation covering only bioinformatics analysis tasks, not wet-lab validation or clinical outcomes; unsolved expert-difficult questions may simply be unsolvable. CompBioBench results from Genentech and Roche are likewise company-reported, with figures as stated in the original text.
 
 [Source](https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench)

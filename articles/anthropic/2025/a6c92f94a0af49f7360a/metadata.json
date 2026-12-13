@@ -30,9 +30,15 @@
   "language": "en",
   "content_hash": "7a4d39db24bd84e9eaf75326355303dfec71b403020814a7eb4ae382aa3f7a72",
   "word_count": 1985,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude 3.7 Sonnet can produce near-instant responses or extended, step-by-step thinking that is made visible to the user.",
+    "productivity": "Claude Code is an active collaborator that can search and read code, edit files, write and run tests, commit and push code to GitHub"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-3-7-sonnet",
   "last_checked_at": "2026-12-13T10:07:03+00:00",
   "last_error": null,
@@ -61,5 +67,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "525707bac05a6e187662f8dd8746d446d9b5ee90b22276bfd3b26db5edfbc398"
 }

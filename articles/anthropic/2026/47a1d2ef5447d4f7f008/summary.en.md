@@ -1,30 +1,30 @@
 ---
 article_id: 47a1d2ef5447d4f7f008
-source_content_hash: 408e98793b9e9ee0752b0fbb57288781a1a3a66ed4ae51c49678649e96e80059
-source_summary_hash: a51a1240c12bcacc761fd0a1c6a82a4a6956c3aba268744d18754d86945a6f09
-generated_at: '2026-11-13T10:46:47+00:00'
+source_content_hash: 760b373040fc19bb9231a8b34b0c87585c8ee18c61386b62cac3030ee2c22f1f
+source_summary_hash: 817efdcbf1ed557eb713bd218ec7dba360030433dc12a1353101ced3455a884d
+generated_at: '2026-12-13T12:41:21+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Every data point Lighthouse extracts needs different source documents,
-  a different time window
+source_anchor: processed over 22,000 surgical cases annually across 14 hospitals,
+  with inter-rater reliability reaching 98-99%
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:04+00:00'
-  input_hash: 11b1e0ff21052520d6d47edf88da5018c9d126e874befbdd6d1bb53ef7af352b
+  checked_at: '2026-12-13T12:44:50+00:00'
+  input_hash: 28094d72431000bd63a25a738b5348dd721bc927e1e683791ae25976e8506ec6
 ---
 
 # How Carta Healthcare gets AI to reason like a clinical abstractor
 
-The article describes how Carta Healthcare's Lighthouse platform uses Claude to convert medical records into registry data, focusing on organizing documents per field, time boundaries and evidence priority, with expert abstractors reviewing evidence and giving prompt feedback. The company reported that in a health system covering 14 hospitals, the platform processes over 22,000 surgical cases per year with 98–99 percent inter-rater agreement.
+Carta Healthcare's Lighthouse platform uses Claude (via Amazon Bedrock) to convert medical records into registry data. Its key lesson is context engineering: assembling the right documents, time windows, and priorities for each data point at runtime, such as anchoring a pre-surgical glucose reading to the surgery start time. After early NLP approaches failed to reproduce clinical judgment, the switch to LLMs enabled processing of over 22,000 surgical cases per year at a large health system, with 98-99% inter-rater reliability.
 
 ## Practical use
 
-An engineering reference for medical data extraction: build context around the question, design fine-grained per-field evaluations, and keep evidence display and professional correction loops.
+Offers a reference for teams building medical document extraction or similar production AI systems: designing context construction, building fine-grained evaluations that localize errors, and letting clinical experts iterate by editing prompts, cutting per-registry rollout time from months to about a week.
 
 ## Evidence and limitations
 
-The 98–99 percent refers to company-reported inter-rater agreement, not independent ground-truth accuracy across all fields, and certainly not diagnostic accuracy or clinical efficacy. Results come from one specific deployment with limited evaluation methodology and no comparison data.
+The data are vendor-reported and from an official customer case; the 98-99% figure is inter-rater reliability in a specific surgical case scenario and does not generalize to other clinical tasks or hospitals. As a vendor-published use case, it lacks independent verification.
 
 [Source](https://claude.com/resources/articles/carta-healthcare-clinical-abstractor)

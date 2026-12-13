@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "f0d43d320bb3df8398683b129bb646a8a95cc516018b3ab553c74df9ff1569c0",
   "word_count": 2849,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "software engineering is still by far in the lead in almost every state and country in the world"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-geography",
   "last_checked_at": "2026-12-13T10:06:10+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "59722bc632370db6d5a8bd95e3f20cb09f685d4aa1b2784262fd3d215c829947"
 }

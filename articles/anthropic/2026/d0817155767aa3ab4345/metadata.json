@@ -38,9 +38,13 @@
   "language": "en",
   "content_hash": "12074d8a92bffdd4c7967462ac73e715501814ae2aa9cb1713a3cf76a60eaef9",
   "word_count": 3561,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Mythos 5 could successfully work in a closed loop, proposing a circuit design, receiving feedback and a score from the evaluator program, and using that feedback to improve its next attempt"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
   "last_checked_at": "2026-12-13T10:03:48+00:00",
   "last_error": null,
@@ -101,5 +105,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1aa0cceaa62f9795db404ac404e358696d4eae968ab19d1e9d1eee6d9522c8b8"
 }

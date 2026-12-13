@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "351c0555da64b4cf56268af9bfe344f2294bfd84aec958225436cbf3d5c69723",
   "word_count": 1991,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Design became a tool for producing any kind of visual communication: slide decks, landing pages, one-pagers you print as a PDF, emails, animations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
   "last_checked_at": "2026-12-13T10:04:20+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ada263d1177e266e68760c7f63b8e34c0b3f8e10f1575be0767e53002ec5b77a"
 }

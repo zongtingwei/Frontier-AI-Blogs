@@ -4,14 +4,14 @@
 
 Published: 2026-06-08
 
-Using NCBI Virus sequence retrieval, the article shows how biological data infrastructure affects agent reliability: VirBench contains 120 queries covering 40 pathogens, tested systems averaged 16.9% to 91.3% accuracy, and repeated runs produced different results. Adding gget virus, a deterministic tool that coordinates multiple interfaces and handles pagination and filtering, lifted all systems above 90% accuracy, up to 99.7%, and greatly reduced run-to-run variation. Case studies further show that missed sequences can change estimates of outbreak origin timing and analyses of antibody target region variation.
+The blog describes using the VirBench benchmark (120 virus sequence queries, 40 pathogens, human-verified true counts) to test how reliably agents such as Claude, Biomni OSS, Edison Analysis, and GPT retrieve sequences from NCBI Virus. Mean accuracy ranged from 16.9% to 91.3%, with high run-to-run variance within the same model, affecting downstream conclusions such as phylogenetic tree TMRCA estimates and therapeutic antibody epitope analysis. Working with NCBI researchers, the team built a deterministic retrieval tool, gget virus, after which all agents exceeded 90% accuracy (peaking at 99.7%) and run-to-run variability was largely eliminated; the authors argue biological databases should design infrastructure treating agents as users at scale.
 
 ## Practical use
 
-Offers a research reference for building biological data agents: wrap query semantics, complete pagination, metadata handling, and auditable logs into deterministic tools, and separately validate how retrieval results affect downstream analyses.
+Helps readers understand the specific failure modes of AI agents in biological data retrieval (missed results, filtering errors, metadata ambiguity, mid-run truncation on large result sets) and the approach of replacing model self-navigation with deterministic tool layers in scientific workflows, with direct relevance to building research agent pipelines and database interface design.
 
 ## Evidence and limitations
 
-The results come from a specific virus database, query set, and model configurations, and cannot be generalized to all biological tasks. The antibody target analysis was not a therapeutic experiment, and near-100% retrieval accuracy does not make the full research workflow reliable.
+The conclusions rest on the VirBench evaluation of 120 queries and example analyses such as Ebolavirus, not wet-lab or clinical validation. The blog notes that gains from tools like gget virus may approach zero as models improve, so their long-term necessity is author speculation; the 2026 outbreak data cited reflects official reports available at the time of writing.
 
 [Source](https://www.anthropic.com/research/agents-in-biology)

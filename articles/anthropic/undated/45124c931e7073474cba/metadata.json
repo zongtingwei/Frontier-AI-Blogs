@@ -20,9 +20,17 @@
   "language": "en",
   "content_hash": "a76d1b28836469d506ed1393c361960adb88c77ef7ee91111401c23cef935e07",
   "word_count": 1647,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Users upload their medical history, records, diagnoses, and medications directly into Juno, and the app pulls in data from connected devices and wearables",
+    "llm": "they shifted to a system prompt, refining it to roughly 4,000 lines over three to four months to consistently perform well for their users.",
+    "productivity": "for heavier work the team kicks off large batches of agents, sometimes around 100 at once, to work a complex build in parallel."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/juno",
   "last_checked_at": "2026-12-13T10:11:09+00:00",
   "last_error": null,
@@ -34,5 +42,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bc342f428f8616cec890dc2bb88108ea0346ac90ece65316ea16430a08d51a20"
 }

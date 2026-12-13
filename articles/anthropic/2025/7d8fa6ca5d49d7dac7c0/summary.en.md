@@ -1,30 +1,30 @@
 ---
 article_id: 7d8fa6ca5d49d7dac7c0
-source_content_hash: d878d9cc527b091e993e1f1a0933c6a2adbe2b4e3c7a875d7b09a7158837e9c3
-source_summary_hash: 14b00b69ac710baa21c522243e2077cd1dd9287f97f4de378f60bb7bf95eabf5
-generated_at: '2026-11-13T10:49:09+00:00'
+source_content_hash: eae2a0d304f278b72b075e06e2e6a42bf1175ef7d88c9c892835bcbb20723a72
+source_summary_hash: d8981a70ca027e491cc545a3940ca89fba70333cfd78cf38c6f7d3e99dec86b5
+generated_at: '2026-12-13T12:41:50+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Stettner built Ambral's core research engine using the Claude Agent
-  SDK with dedicated sub-agents
+source_anchor: built their entire platform and pioneered context engineering practices
+  with Claude Code
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:05+00:00'
-  input_hash: 3eed4b0ecfabe18ee9ce7714ff6c12e7eb0769e532fce2be118676e88cfc2d29
+  checked_at: '2026-12-13T12:44:49+00:00'
+  input_hash: 55de61de2f99928ca0e7642c6378faa6c587077208ac6dd984dd7c31ec8666cd
 ---
 
 # How three YC startups built their companies with Claude Code
 
-The article interviews three YC startups: HumanLayer turned its internal coding experience into CodeLayer, which supports parallel agent collaboration; Ambral developed with Claude Code and used dedicated Agent SDK sub-agents to aggregate customer information; Vulcan started from Claude-assisted prototyping and later adopted Claude Code to build a regulatory-analysis product. Common lessons are separating research, planning, and implementation, managing context carefully, and checking and correcting agent direction promptly.
+The post presents case studies of three YC startups using Claude Code: HumanLayer built its entire platform with Claude Code, developed context engineering practices, and created the CodeLayer product; Ambral uses Opus 4.1 for research and planning and Sonnet 4.5 for implementation, building a multi-subagent research engine with the Claude Agent SDK; Vulcan, founded by two non-engineers, used Claude in 2025 to build a regulatory analysis prototype and won a Virginia state government contract. It closes with practical advice such as staged sessions, context management, and monitoring chains of thought.
 
 ## Practical use
 
-Offers small teams a reference for organizing agentic programming work, including staged handoffs, splitting sub-agents by data type, and human checkpoints when running multiple instances.
+Shows concrete ways startups applied Claude Code and the Agent SDK to product development and workflows, including phased development processes and subagent architecture design that readers can adapt to their own AI-assisted development.
 
 ## Evidence and limitations
 
-The cases come from vendor interviews and founder self-reports without independent controls; development speedups, contracts, and funding cannot be attributed to a single tool, and claims of housing price reductions and annual savings lack verifiable causal assessment.
+The content is Anthropic's official publication based on the startups' own accounts, making it vendor case-study promotion; efficiency and business results (such as savings and funding) are self-reported and independently unverified. Tool versions and features reflect the blog's publication time.
 
 [Source](https://claude.com/resources/articles/building-companies-with-claude-code)

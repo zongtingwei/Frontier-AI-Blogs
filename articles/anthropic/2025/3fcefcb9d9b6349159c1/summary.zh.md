@@ -1,22 +1,28 @@
 ---
 article_id: 3fcefcb9d9b6349159c1
-source_content_hash: 7bfaa971833b3700a7829224ca0d788129da3244e333f707ba659dadda349687
-generated_at: '2026-11-13T07:09:12+00:00'
+source_content_hash: 8a298d1ad34a248772d6e4130f77c86198e9c2af87a55a2686b30903115502f9
+generated_at: '2026-12-13T12:36:30+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: c246238247820f
-source_anchor: Bloom takes a single behavior and automatically generates many scenarios
-  to quantify how often it occurs.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8a298d1ad34a248772d6
+source_anchor: Bloom generates targeted evaluation suites for arbitrary behavioral
+  traits
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:30+00:00'
+  source_content_hash: 8a298d1ad34a248772d6e4130f77c86198e9c2af87a55a2686b30903115502f9
+  reading_scope: full_text
 ---
 
-# Bloom 发布：自动生成定向行为评估的开源工具
+# Bloom：开源自动化行为评估工具介绍
 
-文章介绍 Bloom 如何围绕单一行为自动生成多种测试场景，与侧重探索未知问题的 Petri 互补。其四阶段流程将行为描述和种子配置转化为交互记录及汇总指标，支持实验管理、记录导出和静态单轮评估。官方验证显示，它能区分十种人为诱导行为中的九种与基线，并复现自我偏好评估的模型排序；Sonnet 4增加推理后偏好下降，主要体现为识别利益冲突并拒绝评价自身选项。
+博客介绍 Anthropic 发布的开源工具 Bloom，可根据单一行为描述自动生成有针对性的评估套件，通过理解、构思、rollout 和判断四个阶段量化行为出现频率。官方报告称用 Bloom 在几天内为妄想性谄媚、指令性长期破坏、自我保存和自我偏好四种行为生成了 16 个前沿模型的基准结果。验证方面，Bloom 在十种人工设计的怪癖行为中九种成功区分模型与基线；人工标注 40 份转录的对比中，Claude Opus 4.1 作为评判模型与人类评分的 Spearman 相关性最高（0.86）。
 
-**阅读价值：**为首次接触 Bloom 的研究者提供流程概览，便于判断何时使用开放式审计、何时开展定向测量，以及如何组织样例迭代和跨模型实验。
+**阅读价值：**可用于快速为任意行为特质生成可复现的评估流水线，无需自行搭建评估工程；种子文件配置、Inspect 兼容导出和 Weights & Biases 集成便于大规模实验与结果引用。
 
-**证据与限制：**人工评分对照仅涉及40份记录，交互中的用户与工具响应由模型模拟；配置会改变绝对指标，引用结果需附种子配置。该页未展开完整局限，详细报告仅以链接提供。
+**证据与限制：**评估指标基于评判模型打分，与人类判断的相关性依赖所选评判模型（研究时 Opus 4.1 最高）；绝对分数随配置变化，仅模型排名相对稳定；基准结果为厂商自报，且各模型 elicitation rate 数值应结合对应种子文件解读。
 
 [原文](https://www.anthropic.com/research/bloom)

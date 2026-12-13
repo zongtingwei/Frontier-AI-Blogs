@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Freedom Forever uses the Claude Agent SDK to unify third-party website permit submissions, email classification, data extraction, and CRM operations, keeping human handoffs in place. The team reports a 97.5% success rate across 40 tests (five per site) on eight internal simulated websites; in the first production month it processed about 19,000 permit emails, roughly 71% without human intervention, at $0.20–0.35 per execution and about two minutes each.
+US residential solar installer Freedom Forever built a permit automation system on the Claude Agent SDK. Benchmarking multiple frameworks on 8 self-built mock websites, the Claude Agent SDK achieved a 97.5% success rate versus 20–60% for others. In its first production month, the permit email agent processed roughly 19,000 emails with about 71% needing no human intervention, at $0.20–0.35 per run and around two minutes each, and backfilling revealed a backlog of roughly three weeks of unprocessed emails.
 
 ## Practical use
 
-Offers an evaluation design for complex web automation plus a working example of integrating email, business systems, and human handoffs—useful for multi-agency processes like permit applications.
+Shows an enterprise framework-selection benchmarking methodology (mock sites, multi-round verification, video review) plus deployment details and cost data for third-party website automation, email triage, and file validation, including building internal tools and an agent console with Claude Code.
 
 ## Evidence and limitations
 
-The 97.5% figure comes from 40 internal simulated tests and may not reflect all real websites. Production efficiency is company-reported, and installation-cycle improvements lack control data isolating the model's contribution.
+The data are company-reported results from an Anthropic customer story, with benchmarks designed by the company and not independently verifiable; success rates, costs, and email volumes reflect that production environment at the time and may not generalize. The single failure being attributed to rate limits from parallel runs is the company's own account.
 
 [Source](https://claude.com/customers/freedom-forever)

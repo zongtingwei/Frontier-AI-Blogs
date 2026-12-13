@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "870857e8510c92d1aa58422fcc32bcdcbadda26e7575c08eeb7611899ce87ff2",
   "word_count": 2478,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Red teams further tested whether Claude Duet would leak information, act without approval, or follow malicious prompts. We built a threat model of the whole system",
+    "productivity": "It can read your inbox, draft replies, book things, and run routines while you are away."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
   "last_checked_at": "2026-12-13T10:03:45+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c9a2fcd28fe79d8c0c80254dcbffa18012a9d6eb2cfb4a0f8581dc8e1cfa03a0"
 }

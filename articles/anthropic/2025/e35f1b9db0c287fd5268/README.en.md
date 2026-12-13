@@ -4,14 +4,14 @@
 
 Published: 2025-12-04
 
-The article introduces Anthropic Interviewer, a Claude-driven tool using planning, adaptive interviews, and human-AI collaborative analysis to survey 1,000 general professionals, 125 creatives, and 125 scientists, with interview data released with consent. Respondents broadly wanted routine tasks offloaded to AI while retaining work tied to professional identity; creatives reported both efficiency gains and peer pressure plus economic anxiety. Scientists mainly used AI for literature review, coding, and writing, with 79% of scientist interviews citing trust and reliability barriers.
+Anthropic introduces Anthropic Interviewer, a Claude-driven tool that runs large-scale qualitative interviews in three stages—planning, interviewing, and analysis—with results analyzed by human researchers. In its first use, it interviewed 1,250 professionals: 1,000 general workforce, 125 creatives, and 125 scientists. Among the general workforce, 86% said AI saves them time and 65% described AI's role as augmentation; creatives were 97% time-savers but broadly worried about peer judgment and economic displacement; scientists mainly used AI for literature review, coding, and writing, with 79% of interviews citing trust and reliability as key barriers while 91% still wanted more AI research assistance. The interview data (with participant consent) is publicly available on Hugging Face.
 
 ## Practical use
 
-A reference for large-scale qualitative interview methodology and studying workplace AI needs; the released corpus enables verification of thematic analysis and comparison of occupational differences and self-reported usage.
+Shows the methodology and workflow of large-scale AI-assisted qualitative interviewing; documents self-reported differences in AI use, attitudes, and concerns across workforce, creative, and scientific groups; the open dataset enables secondary analysis.
 
 ## Evidence and limitations
 
-Participants were recruited via crowdsourcing platforms and are mostly Western, introducing selection bias and AI-interview context effects; results are cross-sectional analysis of text interviews and self-reports, cannot establish causal productivity effects, and do not validate scientific research capability.
+Participants were recruited via crowdsourcing (selection bias) and knew they were talking to an AI (possible demand effects); findings are self-reported and may diverge from actual Claude usage data, skew Western, and cannot establish causality between AI use and productivity. Sentiment analysis relied on text alone, and results should be read as early signals rather than conclusions about long-term effects.
 
 [Source](https://www.anthropic.com/research/anthropic-interviewer)

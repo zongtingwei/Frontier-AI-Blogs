@@ -1,17 +1,17 @@
-# :Claude: Fable 5.1 and Mythos 5.1
+# Announcing Claude Fable 5.1 and Mythos 5.1
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-The article introduces Claude Fable 5.1 and Mythos 5.1, which share the same underlying model but differ in safety restrictions and access scope, and reports gains on coding, knowledge-work, and scientific benchmarks. Science cases include protein binder designs verified by external lab experiments, Venus elevation reconstruction, and GPU acceleration for seven biological models. It also notes cache-read price reductions, an EFS option for enterprise self-managed data, and a professional trusted-access plan; the company estimates typical token-billed workloads cost about 25% less than Fable 5.
+Anthropic released Claude Fable 5.1 and Mythos 5.1, a strongly safeguarded version of the same model. The company reports Fable 5.1 scores above Fable 5 on Terminal-Bench 4.0 (55.8%) and CursorBench 3.2.0 (73.4%), and a 75% price cut on cache reads reduces typical workload costs by about 25%; the release also adds an enterprise privacy scheme (EFS), more precise bio and cybersecurity safeguards, and anti-distillation mechanisms. On the scientific side, Mythos 5.1 designed high-affinity protein binders validated in wet-lab experiments by two external institutions, and Fable 5.1 generated a high-resolution elevation map covering roughly one third of Venus's surface from Magellan radar data, released as open source.
 
 ## Practical use
 
-Useful for comparing model capabilities, caching costs, and access constraints, and for design references on scientific tool use, compute optimization, and enterprise data governance.
+Readers get the official benchmark figures for coding, agentic, and scientific tasks, pricing and cache-read cost changes, and application paths for EFS and the Mythos 5.1 trusted access programs (CVP/LSVP). The Venus map and GPU kernel optimization results can be directly referenced or reused by researchers.
 
 ## Evidence and limitations
 
-Benchmarks include safety-mechanism interventions and model handoffs, and some task versions are not directly comparable to older scores. The protein binder experiments do not equate to drug efficacy, GPU cost savings are estimates, safety audits cover limited scenarios such as long context and multi-agent settings, and access and rollout details reflect the time of writing.
+Benchmarks and customer feedback are vendor-reported or partner evaluations, with some evaluations lacking competitor comparisons; OSWorld 2.0 results are not directly comparable to historical ones due to task-set updates. The protein binder results were validated externally on only three targets (EGFR, Nipah G, 15-PGDH) with limited samples; Mythos 5.1 is currently open only to certain US institutions, and safety evaluations under-cover very long contexts and multi-agent scenarios.
 
 [Source](https://www.anthropic.com/claude-fable-and-mythos-5-1)

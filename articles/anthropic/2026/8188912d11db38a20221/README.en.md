@@ -4,14 +4,14 @@
 
 Published: 2026-06-18
 
-The article describes enterprises configuring MCP connectors centrally through their identity provider: after an admin authorizes a connector once, employees inherit access via existing groups and roles, can use it on first login, and get consistent access across Claude chat, Claude Code, and Cowork. Built on an open MCP extension, it supports centralized revocation, shortened token lifetimes, and enforced enterprise identity. An August update at the top of the article says the feature is generally available, with new support for Datadog, Notion, and Slack.
+Claude introduces Enterprise-managed authorization, letting admins authorize MCP connectors once through an identity provider (Okta at launch), so employees automatically get connector access on first sign-in without individual OAuth grants. Access inherits from IdP groups and roles, applies consistently across Claude chat, Claude Code, and Cowork, and supports shortened token lifetimes and restricting connectors to IdP connections to separate work from personal accounts. Launch connectors include Asana, Atlassian, Canva, Figma, Granola, Linear, and Supabase, alongside an open Enterprise-Managed Authorization extension for MCP; HubSpot, Ramp, and Webflow are deploying it.
 
 ## Practical use
 
-Provides a reference for planning connector onboarding, managing access through employee onboarding and offboarding, and integrating authorization for self-built MCP services.
+Helps enterprise IT and security teams fold MCP connector authorization and revocation into existing identity workflows for zero-effort onboarding, and gives developers an open extension to implement the same standard for their own connectors or identity providers.
 
 ## Evidence and limitations
 
-The body still retains Team and Enterprise beta wording, which must be distinguished from the later update at the top. Identity providers and connectors must support the extension, and the security and efficiency claims lack independent verification.
+The post states the feature is generally available with added Datadog, Notion, and Slack support, but also describes it as beta for Team and Enterprise plans requiring access requests, so availability status should be read per both statements in the original; Okta is the only launch IdP, and customer quotes are vendor-reported and not independently verified.
 
 [Source](https://claude.com/resources/articles/enterprise-managed-auth)

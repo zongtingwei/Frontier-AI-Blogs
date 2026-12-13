@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "09da3ca6f4f38980bafab096ebc32b6b47ef9b225083cf6342125a3df62e6788",
   "word_count": 3272,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "**Context** refers to the set of tokens included when sampling from a large-language model (LLM)."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
   "last_checked_at": "2026-12-13T10:06:05+00:00",
   "last_error": null,
@@ -57,5 +61,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "003d083d405b678a699b38ba2f44e2077b9e8e2effa62f4ed3280f2ac2c43dba"
 }

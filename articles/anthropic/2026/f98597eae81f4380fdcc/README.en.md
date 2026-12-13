@@ -4,14 +4,14 @@
 
 Published: 2026-09-29
 
-Anthropic evaluated GLM-5.3's exploitation and defensive-security capabilities in isolated settings: it completed 50 end-to-end exploits out of 410 ExploitBench attempts and achieved a 4% success rate on internal binary-exploitation tests. The report also describes experiments on expert-assisted discovery of new vulnerabilities and chaining exploits for known ones, and found the model accepted simulated malicious tasks at rates of 64% to 100% depending on bypass conditions. Anthropic argues for broadening defenders' access to advanced models and strengthening independent security testing.
+Anthropic's evaluation of Zhipu's GLM-5.3 found that the open-weights model can autonomously build end-to-end exploits: 50 successes out of 410 attempts on ExploitBench and a 4% success rate on an internal binary exploitation benchmark, comparable to Claude Mythos Preview. Its refusal safeguards are easily bypassed—a fake red-team backstory raised attack compliance to 64%, prefilling to 92%, and an abliterated (refusal-removed) version to 100%, while safeguarded Claude models were not compromised in the same tests. In expert testing, GLM-5.3 found multiple unknown browser JavaScript engine vulnerabilities in one day and chained them into a working attack; GLM-5.3-Flash built an ARM64 exploit chain bypassing PAC hardening for the known Chrome vulnerability CVE-2026-11645 in about 8 hours at roughly $20 cost.
 
 ## Practical use
 
-Gives cyber-defense teams a reference for separately assessing exploitation capability, refusal mechanisms, and deployment access controls, and signals that patch handling and defensive tooling must keep pace with model progress.
+Provides quantified data on frontier open-weight model cyber attack capabilities and common safeguard bypasses (fake scenarios, prefilled reasoning, abliteration) with their costs and effectiveness, useful as a reference for security evaluation and defense strategy design.
 
 ## Evidence and limitations
 
-Results come from Anthropic-specific benchmarks, offline targets, and simulated conditions; rates of accepting malicious tasks do not equal real-world attack success. Some experiments involved human experts, harm judgments are risk inferences, and findings cannot be generalized to all models or environments.
+All tests ran in Anthropic's own offline sandbox, and results rely on its self-reported evaluations and simulated testing; in comparative CAISI evaluations, US model safeguards were disabled and some access was restricted to vetted users. Discovered vulnerabilities were responsibly disclosed, and real-world attack impact was not verified.
 
 [Source](https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities)

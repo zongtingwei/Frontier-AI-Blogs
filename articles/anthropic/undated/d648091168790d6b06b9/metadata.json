@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "7e8d8df845c8cb59e6892ed2a7eb0ced536d1c2102c45b85ce449df2826530a4",
   "word_count": 1556,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "building agents natively on hyperscaler platforms like Amazon Bedrock and Google Agent Platform, where we hit a model garden and deploy Claude models",
+    "productivity": "I use Cowork myself for research summaries, automated data flows, and to run a pass across my inbox to flag what I'm missing"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/quantium-qa",
   "last_checked_at": "2026-12-13T10:09:44+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "150862e8ceb33302cfc02711afcccf13cc67cbd1f9c573fabaa048e12dc8471b"
 }

@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "4d5d79966ec921f07a1500d092c79cb948db73a92e45d7c9b45765b6351eeb93",
   "word_count": 1253,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Filesystem isolation, which ensures that Claude can only access or modify specific directories."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous",
   "last_checked_at": "2026-12-13T10:06:01+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6d8bfce8c2471a031942c9133407e88bc829798795361d3accdc6bcab54a68eb"
 }

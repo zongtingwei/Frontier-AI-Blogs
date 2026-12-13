@@ -4,14 +4,14 @@
 
 Published: 2026-10-15
 
-The Claude Code team shifts review earlier, offloading much code reading to agent self-checks, independent review, security checks, and CI, then configures human approval by change risk, using staged releases and fast rollbacks to limit impact. The team reports that from June to September the number of merged PRs more than doubled and the proportion requiring rollback fell by over 40%. Historical incidents are converted into daily evaluations, and false-positive feedback, review-round caps, and incremental re-review curb repetitive agent edits, while humans retain architectural judgment and accountability for outcomes.
+This post describes how the Claude Code team handles code review when agents generate much of the code. Review is shifted into continuous, multi-layered automated checks, including Claude-based code review, multi-agent voting to validate findings, security review, CI, and risk-tiered human approval. From June to September, merged PRs more than doubled while revert share fell over 40%; the team also addresses non-convergent reviews and noise by turning past incidents into evals, capping review rounds, and limiting duplicate findings.
 
 ## Practical use
 
-A reference review process for high-output coding-agent teams, especially for designing risk-tiered approvals, review-convergence mechanisms, and quality metrics that track both human effort and rollback rates.
+Shows concrete design of an AI-heavy code review workflow: risk-tiering rules, how to write CLAUDE.md and REVIEW.md, convergence controls, and a copyable step-by-step rollout checklist useful for teams letting agents open PRs.
 
 ## Evidence and limitations
 
-The data come from internal practice and do not prove the process changes alone caused the quality improvements. At the time there was no mechanism to automatically tighten approvals based on incident metrics, and no formal team knowledge-transfer process had been established.
+The data are self-reported statistics from Anthropic's internal repos (PR counts, revert rate, 59% duplicate findings share), and the workflow depends on Claude Code's own toolchain and high-coverage automation infrastructure, making equivalent results hard for ordinary teams to replicate. Product availability is as of blog publication.
 
 [Source](https://claude.dev/blog/solving-code-review-at-anthropic)

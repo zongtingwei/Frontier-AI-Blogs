@@ -4,14 +4,14 @@
 
 Published: 2025-12-12
 
-The article describes Anthropic's collaboration with Diode to improve Claude's ability to generate Zener reference circuit designs from chip documentation, targeting datasheet detail omissions, schematic misreads, and language usage errors. The team used a custom testbench expressing electrical requirements to provide training feedback and folded the improvements into models like Sonnet 4.5; in blind comparisons against Opus 4.1 and Sonnet 4, Diode engineers preferred Sonnet 4.5's designs 80% of the time.
+Anthropic partnered with circuit board maker Diode Computers to have Claude automatically generate PCB reference designs from chip documentation, using Diode's Starlark-based domain-specific language Zener. Training improvements targeted common failure modes such as omitting datasheet configuration details, misreading reference schematics, and misusing Zener. Evaluation used a custom testbench that scores high-level requirements, and in blind comparisons Diode's electrical engineers preferred Claude Sonnet 4.5's reference designs 8 out of 10 times.
 
 ## Practical use
 
-Shows how to convert specialized tasks into evaluable training objectives, particularly the approach of judging designs by electrical constraints rather than fixed component lists.
+Shows how explicit success criteria and expert-scored testbenches can define and improve model performance on domain-specific agentic tasks, and provides a template for how enterprises can partner with Anthropic to improve Claude; also useful for engineers using Claude Code to generate hardware design documentation.
 
 ## Evidence and limitations
 
-Results reflect expert preference on a specific toolchain and reference design task; the article does not state the test set size and reports no fabrication, measured performance, or reliability validation of circuits.
+Evaluation samples came from Diode's test set and preference judgments were made by Diode engineers, making this a company-reported result without disclosed sample size or statistical details. Improvements are reflected in Sonnet 4.5 and later models, and conclusions are limited to this reference design task, not other electrical engineering tasks.
 
 [Source](https://claude.com/resources/articles/making-claude-a-better-electrical-engineer)

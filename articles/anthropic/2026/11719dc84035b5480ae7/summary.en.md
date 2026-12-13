@@ -1,30 +1,30 @@
 ---
 article_id: 11719dc84035b5480ae7
-source_content_hash: 4f46039b0bf7b68492cc8fdf6c688766ba4b5077f49cfcb38057142af1c207f3
-source_summary_hash: b82c28430e11e2e2713cd8a767c7e61c34d2f72b2d158531d1b73d850a4dc7f6
-generated_at: '2026-11-13T10:47:31+00:00'
+source_content_hash: 9ac8ae6c627e932313862768bd55216f19bf24736604fc0998fd30757e615899
+source_summary_hash: 48823066fffef426d87cf2ce7b49b4f6f94008a68e2876c9a45078f9ac53e4e7
+generated_at: '2026-12-13T12:41:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: The harness that calls Claude runs separately from the sandbox where
-  code executes,
+  code executes
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:04+00:00'
-  input_hash: 2c66f8295477029f02c12cb26a060ca357d564a03e9d2f1c0062f64e380dac93
+  checked_at: '2026-12-13T12:44:49+00:00'
+  input_hash: 27dea973cb8e9c0ea66504ff02bb5fd845309865b4528f56e19192f80135d50f
 ---
 
 # The evolution of agentic surfaces: building with Claude Managed Agents
 
-The article traces the evolution from single-turn APIs and self-built execution loops to the Agent SDK and Claude Managed Agents, focusing on production concerns of state, scaling, credentials, and observability. Managed Agents separate agent control logic from the code-execution sandbox, connected by a persistent event log, and add credential vaulting, session recovery, and self-hosted sandbox capabilities. Official internal testing claims first-token latency dropped about 60% at p50 and over 90% at p95, with customer launch cases cited.
+The blog introduces Anthropic's Claude Managed Agents, a set of composable APIs for building and deploying production-grade agents. Its core architecture decouples the agent harness that calls Claude from the sandbox where code executes, connecting the two via an append-only session event log, with supporting features including Vaults credential management, session persistence, and observability. Anthropic reports that this architecture cuts first-token latency by about 60% at the median (p50) and over 90% in the slowest cases (p95); cited customers include Notion, Rakuten, Sentry, Asana, and Atlassian.
 
 ## Practical use
 
-Helps compare the engineering trade-offs of self-built loops, SDKs, and managed services, and understand designs for credential isolation, resumable sessions, and private-network tool access.
+Helps developer teams understand the architectural evolution from API to Agent SDK to Managed Agents, and the operational concerns of deploying agents in production: harness hosting, session management, execution isolation, credential security, and observability. Readers can use it to evaluate whether to outsource harness maintenance to a managed service and to learn about configuration options such as self-hosted sandboxes, MCP tunnels, and Vaults.
 
 ## Evidence and limitations
 
-Latency figures are official internal tests without full benchmark configurations, and customer time savings and launch speed are case anecdotes. Self-hosted sandboxes control where code executes but do not mean model inference runs in the customer's environment, and credential isolation does not eliminate all security risks.
+Latency figures come from Anthropic's own testing, and customer efficiency claims (e.g., Notion reducing roughly twelve hours of work to twenty minutes) are company-reported and independently unverified. The blog is a product introduction with no third-party benchmarks or cross-model comparison details.
 
 [Source](https://claude.com/resources/articles/building-with-claude-managed-agents)

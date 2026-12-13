@@ -1,17 +1,17 @@
-# Gambit Robotics builds a real-time sous-chef with Claude
+# Gambit Robotics Builds a Real-Time Sous-Chef Device with Claude
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-Gambit Robotics combines Claude with RGB cameras, thermal imaging, and voice hardware to turn recipes into action timelines across stoves, adjusting guidance based on live state, ingredient substitutions, and user progress. The company self-reports a recipe parsing success rate above 97% and says 90% of the code was written by Claude Code, with a working prototype completed days after integration. Its near-term positioning is assisting human cooks; fully automated cooking remains a long-term vision.
+Gambit Robotics (founded January 2025) built a kitchen assistant device on Claude that combines an RGB camera, thermal imaging camera, and voice to parse recipes from any source in real time and guide cooking step by step based on the user's actual progress. The company reports recipe parse success rates above ~97%, Claude Code writing roughly 90% of the code, and a working prototype within days of integrating Claude. It chose Claude for its reasoning ability, long context, natural tone, and adherence to 10–15% more prompt rules than other models they tested.
 
 ## Practical use
 
-Offers a reference for designing real-time hardware assistants, including maintaining whole-task context, fusing sensor information, dynamically revising plans, and pausing or asking when uncertain.
+Shows how to apply a multimodal model to a real-time physical setting: recipe parsing, visual and thermal monitoring, dynamically adjusting step plans, and using Claude Code's multi-context windows and Plan mode to speed up development of stateful, complex logic.
 
 ## Evidence and limitations
 
-Parsing rates, code share, and development speed are company-reported, with no test samples or full evaluation criteria disclosed. Prototype feedback does not prove applicability to arbitrary recipes and does not constitute kitchen safety assurance.
+The figures come from Gambit's self-reported results in an Anthropic customer case study; the success rate and code proportion are not independently verified. Feedback is based on ~six months of testing across multiple prototypes, as stated by the company rather than a third-party evaluation.
 
 [Source](https://claude.com/customers/gambit)

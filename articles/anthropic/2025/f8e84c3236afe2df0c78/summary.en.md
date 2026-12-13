@@ -1,30 +1,30 @@
 ---
 article_id: f8e84c3236afe2df0c78
-source_content_hash: 96ea49bebcf1141debe7d5cf5e5d6e0f6dfa744ef2330579e117b462f7427ac7
-source_summary_hash: aac594ae2517445730f89bd6fb28115d6c8af962a990790288d82e911f33172d
-generated_at: '2026-11-13T10:49:12+00:00'
+source_content_hash: ff4b2c4a826d6741dfd9a7c76c5febe8d171752a4eb21f81300d276b2fd06318
+source_summary_hash: 3c83fe52a1eba12c47dfb69f3b28a33c4db47dcb7b18eeb9f871fee06d1afbc0
+generated_at: '2026-12-13T12:41:44+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Anthropic is donating the Model Context Protocol to the Linux Foundation's
-  new Agentic AI Foundation
+source_anchor: donating the Model Context Protocol to the Linux Foundation's new Agentic
+  AI Foundation
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:14+00:00'
-  input_hash: 1d28c28c36e879df2e53db7a7372d937c4aafb912eb52870873fe4a2e350ba79
+  checked_at: '2026-12-13T12:44:09+00:00'
+  input_hash: 71b2b228789323081e0c5ea2ee9bf5b6c61a5279637123478b7b768fd5630a95
 ---
 
-# Donating the Model Context Protocol and establishing the Agentic AI Foundation
+# Anthropic donates the Model Context Protocol and establishes the Agentic AI Foundation
 
-Anthropic announces donating the Model Context Protocol to the Linux Foundation's Agentic AI Foundation, alongside founding projects Block's goose and OpenAI's AGENTS.md. Officially, MCP had over 10,000 active public servers at the time, with ecosystem progress including registries and async operations. The donation aims to keep the protocol open and vendor-neutral, with the existing governance model unchanged.
+Anthropic has donated the Model Context Protocol (MCP) to the Linux Foundation's new Agentic AI Foundation (AAIF), co-founded by Anthropic, Block, and OpenAI with support from Google, Microsoft, AWS, Cloudflare, and Bloomberg. MCP joins Block's goose and OpenAI's AGENTS.md as founding projects. The post also reviews a year of MCP adoption: over 10,000 active public MCP servers, adoption in ChatGPT, Cursor, Gemini, Microsoft Copilot, and Visual Studio Code, and more than 97M monthly downloads of the Python and TypeScript SDKs.
 
 ## Practical use
 
-Gives teams relying on MCP to connect external systems context on the ecosystem and governance, clarifying directions for protocol maintenance, server discovery, and cross-platform adoption.
+Explains MCP's new governance home and ecosystem-scale figures, useful for assessing community neutrality and long-term maintenance when adopting the open standard. Developers can note that the governance model is unchanged, plus a community-driven Registry and new spec features such as async operations, statelessness, and server identity.
 
 ## Evidence and limitations
 
-Server counts, downloads, and platform adoption are official statistics at the time and do not directly indicate security, compatibility, or quality of use; the announcement provides no independent assessment of deployment outcomes.
+Adoption figures and feature descriptions are official, donor-reported claims as of the blog's publication, with no independent third-party verification, and may not reflect the current state of the products or features.
 
 [Source](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)

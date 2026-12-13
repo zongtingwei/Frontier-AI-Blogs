@@ -25,9 +25,17 @@
   "language": "en",
   "content_hash": "9636ee55505e09ac7417e0a10b5f6a52b4222a8a32efcafb922a673a42014cad",
   "word_count": 2814,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "that single file lifted his eval seven points (74% to 81% against a human master's judgment)",
+    "productivity": "Claude Code wrote \\~80% of the raw lines while they made domain logic and design decisions by hand.",
+    "life-sciences": "medical students practice diagnosing and treating simulated patients, using the tool to take medical history, order labs, read imaging, diagnose, and prescribe treatment."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon",
   "last_checked_at": "2026-12-13T10:04:36+00:00",
   "last_error": null,
@@ -56,5 +64,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "877ef6e505e34a7a5b9f01e144a2eceb775c66117aa70e10009437dade8b0162"
 }

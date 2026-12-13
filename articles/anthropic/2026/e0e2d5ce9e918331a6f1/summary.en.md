@@ -1,30 +1,30 @@
 ---
 article_id: e0e2d5ce9e918331a6f1
-source_content_hash: 8a29f483503afb493b270355a09c3a989aa6055d84ee2e8d46e03f5569462894
-source_summary_hash: 030d1cc4770a481526b3e4e074fde72f24b041953dbaf233517a7ad3cff98fd6
-generated_at: '2026-11-13T10:46:45+00:00'
+source_content_hash: af8ae19be8d7bdfd00baa7544926140ef594658d8eb8d35e2103318bde68bcdd
+source_summary_hash: 37a610def316e442a3f18351d71de6d6adc092807556eb8810a242762d4d39b9
+generated_at: '2026-12-13T12:40:31+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Every workflow starts in approval mode. Claude drafts the work and
-  stages it
+source_anchor: now includes 43 workflows and 27 new integrations with tools small
+  businesses already use
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:05+00:00'
-  input_hash: b9b48ab07b604bb68fe8514915bb6ac051c3b8e0fda919649fb38123d0bee232
+  checked_at: '2026-12-13T12:44:52+00:00'
+  input_hash: 1c5c015eb9bcc743768cb60c8f45ba13427dabed00c3d408379159a6f42b08ab
 ---
 
 # Claude for Small Business launches new workflows, integrations, and training programs
 
-The article describes Claude for Small Business expanding at the time to 43 workflows with 27 new tool integrations in Claude Cowork, covering lead acquisition, proposals, marketing, financial reconciliation, and routine reporting, with scheduled runs also supported. Workflows default to waiting for approval, some steps still require user completion, and original software permissions apply; accompanying programs include workshops in ten US cities, community training, and partner webinars to help business owners adopt these processes.
+The blog announces 43 workflows and 27 new integrations for Claude for Small Business, covering tools like Shopify, Salesforce, Stripe, and Gusto; the product has surpassed 900,000 installs since launching in May. It showcases typical workflows such as Monday briefings, lead replies, quote writing, marketing content, and month-end close, alongside user-reported efficiency and revenue cases. It also announces free in-person workshops in 10 US cities this fall, webinars from 14 partners, and collaborations with organizations like Goldman Sachs 10,000 Small Businesses.
 
 ## Practical use
 
-Helps small businesses map repetitive tasks across CRM, e-commerce, finance, and collaboration software, with a deployment approach based on per-step authorization, human review, and tiered training.
+Readers can learn the specific workflow commands of the time (e.g., /monday-brief, /close-month), the list of 37 partner connectors, default approval mode and other safety control design, plus entry points for installation and training resources.
 
 ## Evidence and limitations
 
-Install counts do not equal active businesses, customer time-saved and revenue claims are individually self-reported, and the example weekly workflow is not a controlled validation. The statement that business data is not used for training by default specifically applies to Team and Enterprise plans.
+The time-savings and revenue figures come from individual user self-reports, are company-reported outcomes, and are not independently verified; features and pricing reflect the time of the blog post.
 
 [Source](https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs)

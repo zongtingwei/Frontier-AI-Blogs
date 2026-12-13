@@ -1,29 +1,29 @@
 ---
 article_id: 1f702420e06e4896c150
-source_content_hash: f1effed53946497c2fe8faf70581a5472e0adb1f6a47999aee0cb29ed0b3d073
-source_summary_hash: 52fd1aa3d7421c1dd0c42b22d5c1e88a87b3fffd294300a047aae6598ea2f307
-generated_at: '2026-11-13T10:52:08+00:00'
+source_content_hash: d5e6973a429ccc1e3496463e719d4b97ef03c907e5b251fd51968de1b9ba0ad3
+source_summary_hash: 74c2e5d669266d1ca0f5dc5936732a39817169422b3132bee26f09713faf8f9b
+generated_at: '2026-12-13T12:43:13+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The Claude API integration for the chatbot was implemented in 2 days
+source_anchor: 50–200% productivity gains across engineering teams with Claude Code
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:27+00:00'
-  input_hash: 5101c3ca708919ab6a2cada9913aed9f076db963e3480f73309a49fd6a09084a
+  checked_at: '2026-12-13T12:44:32+00:00'
+  input_hash: 2e1c4f43a5a94c1f1b7a05e13910e2b6e7b399f48e4ba55cafe9b9b77ad53b89
 ---
 
 # Adalat AI makes India's court system accessible to millions with Claude
 
-The article describes legal-tech nonprofit Adalat AI at the time using the Claude API to build a national WhatsApp case information helpline that answers queries on case status, hearing dates, and order downloads, and summarizes and translates legal documents into English, Hindi, Kannada, and Malayalam. The team also used Claude Code to assist with architecture, development, debugging, and code review. The official case study reports 50–200% engineering productivity gains, a two-day helpline API integration, and a first working prototype within one week.
+This official case study covers legal-tech nonprofit Adalat AI, which used Claude Code to accelerate engineering and the Claude API to build India's first WhatsApp-based national case information hotline. The hotline lets users check case status and hearing dates and translates court order summaries into English, Hindi, Kannada, and Malayalam. The blog reports 50–200% engineering productivity gains, bug resolution time cut from half a day to under two hours, a two-day Claude API integration, and a prototype within a week.
 
 ## Practical use
 
-Shows a product path for delivering multilingual case information to non-expert users, and how a small nonprofit team used coding tools to accelerate prototype delivery.
+Shows a concrete LLM application for judicial information access: summarization plus translation plus a WhatsApp bot architecture, and how a small nonprofit uses coding tools to boost a single engineer's output. The recorded timelines (2-day integration, 30-day delivery) can serve as scheduling references for similar projects.
 
 ## Evidence and limitations
 
-The productivity gains are team self-reported and user feedback is early-stage; no evidence shows faster case processing or improved judicial outcomes. Court transcription and translation use Adalat's own models, and the helpline's document summaries are not legal advice.
+The productivity percentages and user feedback are self-reported by Adalat AI, with no independent verification in the blog. India's backlog figures (over 50 million cases, average over 12 years) are company-cited, and the language support and multi-country expansion were plans at the time, not necessarily available today.
 
 [Source](https://claude.com/customers/adalat-ai)

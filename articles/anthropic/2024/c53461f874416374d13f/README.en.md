@@ -4,14 +4,14 @@
 
 Published: 2024-10-08
 
-The article introduces the Message Batches API, which at the time supported up to 10,000 requests per batch, completed asynchronously within 24 hours, with input and output token costs 50% lower than standard calls, targeting non-realtime tasks such as summarization, classification, and large-scale evaluation. It was in public beta at launch; a later note says it became generally available in December 2024, with updated batch-processing support status for Amazon Bedrock and Vertex AI.
+Anthropic's Message Batches API allows asynchronous submission of up to 10,000 queries per batch, processed within 24 hours, with a 50% discount on both input and output tokens. At launch, it was in public beta supporting Claude 3.5 Sonnet, Claude 3 Opus, and Claude 3 Haiku, with higher rate limits. The post includes a batch pricing table and cites Quora's use of the API for summarization and highlight extraction.
 
 ## Practical use
 
-Offers a reference for cost-versus-wait-time tradeoffs in historical batch summarization, offline data analysis, and model evaluation, and shows a way to reduce the burden of managing parallel realtime requests.
+Helps developers evaluate cost and throughput for non-realtime workloads such as dataset analysis, document processing, and translation; the pricing table supports cost estimation.
 
 ## Evidence and limitations
 
-Batch size, pricing, model support, and processing times are as described at the time of writing and do not reflect current API conditions; Quora's feedback on engineering convenience is a customer's own account.
+Prices, supported models, and platform availability reflect December 2024 blog information; beta features may change, so users should check the latest official documentation.
 
 [Source](https://claude.com/resources/articles/message-batches-api)

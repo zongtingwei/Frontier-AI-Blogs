@@ -4,14 +4,14 @@
 
 Published: 2026-07-02
 
-Claude Enterprise added admin analytics, model permissions, and spend alerts, allowing usage, cost, and output views by user and organization grouping, with API access to existing finance systems. The Claude Code value page estimates productivity gains, cost per commit, and annual value using public formulas with adjustable inputs. Admins can also set default models, access permissions, and spend caps, handling quota requests via threshold alerts and scripted management.
+Anthropic is adding new admin features to Claude Enterprise: analytics dashboards show usage and cost by SCIM group and user, and the Claude Code admin console gains Usage and Value tabs that estimate efficiency gains, cost per commit, and annualized value. The release also adds default and authorized model settings, spend alerts at 75% and 90% thresholds, plus an Analytics API and Admin API for finance and IT integrations.
 
 ## Practical use
 
-Useful for enterprise IT and finance teams seeking to bring model selection, team costs, usage output, and quota management into a single set of operational reporting and processes.
+Enterprise admins can see team- and user-level Claude usage, control model access, set spend alerts, and pipe usage data via API into existing cost-management tools like Datadog and CloudZero.
 
 ## Evidence and limitations
 
-The value page offers formula-based estimates, not measured productivity or causal validation. Revenue gains quoted in testimonials are customer self-reports and cannot be generalized, and the feature scope reflects the release-time description only.
+Customer quotes (e.g., a 4% revenue increase) are self-reported and not independently verified; the Value-tab estimates of productivity gains and cost per commit rely on adjustable formula inputs and are reference figures only. Feature descriptions reflect official reporting as of publication.
 
 [Source](https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend)

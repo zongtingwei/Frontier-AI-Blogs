@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "6e327efe7c3df92e154f2d219349599f2e085f5f5e296772c16bafa94e5abd22",
   "word_count": 946,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We see Claude Tag as the beginning of an evolution of Claude Code: it makes the model even more proactive, and it works better with a full team.",
+    "productivity": "Today, 65% of our product team’s code is created by our internal version of Claude Tag"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-claude-tag",
   "last_checked_at": "2026-12-13T10:04:30+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1d8d0336452b5fb57eb21632fdd7d93794a8c74ca20088724170ab85e97c25ea"
 }

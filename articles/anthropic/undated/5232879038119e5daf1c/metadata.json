@@ -23,7 +23,7 @@
   "word_count": 353,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/announcements",
   "last_checked_at": "2026-12-13T10:11:00+00:00",
   "last_error": null,
@@ -35,5 +35,6 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "resource_links": []
+  "resource_links": [],
+  "classification_input_hash": "00b9a811acb2038339b7f603811d51ce01ae0e5e7b0d751d216c166621158f5c"
 }

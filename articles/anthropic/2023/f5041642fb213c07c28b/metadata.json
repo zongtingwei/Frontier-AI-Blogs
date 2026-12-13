@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "67693202c3f49f8a657f60942b70ee85e9d27e9462c0011b6e1dd3f22e860df3",
   "word_count": 1078,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude is a next-generation AI assistant based on Anthropic’s research into training helpful, honest, and harmless AI systems.",
+    "productivity": "Claude is also boosting the productivity of people at work and school via its integration with [Notion](http://www.notion.com)"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-claude",
   "last_checked_at": "2026-12-13T10:08:16+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d604e9b5f7286304e277b4ed5b2f6c2e20cea6e8e39bd0c882fa26d4b2269e33"
 }

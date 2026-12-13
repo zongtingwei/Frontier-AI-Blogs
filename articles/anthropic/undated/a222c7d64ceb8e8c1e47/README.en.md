@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Rocket uses a seven-layer decision-making architecture to turn brief natural-language requests into multi-page websites with navigation, forms, and visual design. At the time, Opus 4.6 handled research and architecture decisions, Sonnet 4.5 generated code, and Haiku 4.5 took lighter tasks, with extensive experimentation to tune prompts, context, and model settings. The team claimed some comparable projects could be generated in about 15 minutes for roughly $200, versus a traditional agency potentially taking a month and about $20,000.
+Rocket.new generates multi-page websites with forms, navigation, and design decisions from a single natural-language prompt. Its seven-layer decision architecture routes tasks across Claude models: Opus 4.6 handles deep research on site architecture and user flows, Sonnet 4.5 generates HTML/CSS/JavaScript code, and Haiku 4.5 handles speed- and cost-sensitive lightweight tasks. The team says they tuned system prompts and context through hundreds of experiments so Sonnet 4.5 can produce animation- and media-rich modern designs without iteration.
 
 ## Practical use
 
-Provides an architecture reference for website-generation platforms: making design and content decisions before code generation, allocating models by task using internal evaluations, and balancing completeness, visual quality, cost, and speed.
+Shows engineering practice for multi-model routing and internal evaluation tools, with reference points on how to allocate tasks across Claude models by quality, cost, and speed, and how to improve generative design quality without switching models.
 
 ## Evidence and limitations
 
-The time, price, and design-quality comparisons come from a company case study without stated uniform acceptance criteria, and it is not shown that all sites need no iteration. 'Production-ready' lacks independent verification; URL-based conversion of existing sites and Agent SDK applications were still in development or exploration.
+This is a company self-reported case (officially published by Anthropic); cost and time comparisons (roughly $200 and 15 minutes versus about $20,000 and a month for a traditional agency) and user counts come from Rocket and are not independently verified. Design quality judgments are subjective, and the website redesign feature and Agent SDK experiments are at an early stage.
 
 [Source](https://claude.com/customers/rocket)

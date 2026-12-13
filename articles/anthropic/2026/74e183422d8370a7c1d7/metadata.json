@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "0efcc89055d68e6f0f941c8ad1d9871bb7b4d0bf8a46c7db5b13e228d3eb96fe",
   "word_count": 2268,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Using the Claude [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) was a natural next step for taking the Recon Agent into production.",
+    "productivity": "The team integrated agent evals from the very beginning, and arrived at a strong eval suite that runs many scenarios at once."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
   "last_checked_at": "2026-12-13T10:04:22+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "60b5a0a0c217933b15b24133e1e7a9fecc541219d61e7e6abca037e0a8134428"
 }

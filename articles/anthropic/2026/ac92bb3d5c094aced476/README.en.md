@@ -4,14 +4,14 @@
 
 Published: 2026-10-16
 
-Drawing on internal hiring, AI usage, output, calendar, and recruiting records plus 17 interviews, the report analyzes changing work at Anthropic: junior technical hires fell from 27% to 9% of new hires, even as absolute technical hiring grew. After adopting coding agents, employees saw multiple output metrics rise, but human attention became the bottleneck, with work shifting toward agent supervision, tool-building, and cross-team coordination. Hiring evaluations now weigh autonomy and judgment more heavily, and the company proposes job-change warnings, internal transfers, and gain-sharing as responses.
+Based on Anthropic's internal hiring data, AI-usage telemetry, output metrics, employee surveys, calendar and recruiting records, plus 17 employee interviews, the report examines AI's impact on the company's own workforce. The share of junior technical roles fell from 21% to 14% (new-hire share from 27% to 9%), and by August 2026 interactive AI agent hours reached six times employees' hours. Tracking 192 engineers showed code output rose after adopting coding agents, with AI-generated code's deletion or revert rates not significantly different from human code; employees shifted toward "meta-work" like building monitoring tools (from 10% to 22% of sessions), and hiring managers now emphasize autonomy and judgment over domain expertise.
 
 ## Practical use
 
-Provides an inside-of-firm observation and metric-design reference for research on AI and labor demand, and suggests employers monitor hiring levels, supervision burdens, and employee redeployment rather than only output volume.
+Provides concrete quantified changes in hiring structure, productivity measurement, workflow reorganization, and recruiting standards at a deeply AI-adopting company, useful as empirical reference for studying AI's labor effects, internal role reallocation, and early-warning system design.
 
 ## Evidence and limitations
 
-One fast-growing AI company is hard to generalize to the broader economy; tool adoption was non-random, so selection bias means output growth cannot be directly attributed to AI. Agent hours and reading burden include estimates, and code counts and limited quality proxies do not equal business value.
+Data come from a single fast-growing company where business growth and AI effects are hard to fully disentangle, tool adoption was not randomly assigned, and selection bias is possible. Increased code output does not equal improved code quality or business value; findings are observational and cannot establish causality or generalize to other firms.
 
 [Source](https://www.anthropic.com/research/employment-at-anthropic)

@@ -1,17 +1,17 @@
-# Working at the frontier: How Thomson Reuters builds AI for high-stakes professional work
+# How Thomson Reuters Builds AI for High-Stakes Professional Work with Claude
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-07-08
 
-The article describes how Thomson Reuters combines Claude with authoritative content, domain experts, workflows, and evaluation systems to build verifiable AI for high-stakes professional work such as law. CoCounsel Legal, rebuilt on the Claude Agent SDK, can plan, delegate, and coordinate tools, with emphasis on citation verification, long tool-use chains, and human oversight. The company shares cases of faster legal research and troubleshooting, and is exploring Claude Fable 5 for complex legal drafting.
+The blog describes how Thomson Reuters CTO Joel Hron integrates Claude models into legal and accounting products such as Westlaw and CoCounsel Legal. The team evaluates models against lawyer-level professional review standards and rebuilt CoCounsel Legal on the Claude Agent SDK, enabling it to plan, delegate, and coordinate hundreds of internal tools; legal research tasks that took dozens of hours now take minutes. The post outlines four trust criteria (citation self-verification, long tool-call chains, human-AI collaboration, etc.) and cites an internal bug-fixing tool that compressed a three-hour root-cause analysis into a four-minute fix.
 
 ## Practical use
 
-Offers concrete design reference for professional-domain agents: incorporate citation verification, tool-use reliability, and human review into evaluations rather than focusing only on answer fluency.
+Offers enterprise standards for selecting and evaluating legal AI, including citation verification and agentic product architecture design, plus an ROI view that prioritizes mindset change over cost accounting—directly useful for building AI products for professional workflows.
 
 ## Evidence and limitations
 
-Efficiency gains come mainly from executive interviews and customer feedback, without independent controlled evaluation; complex legal drafting remains exploratory, and professionals retain final responsibility.
+The content is company self-reporting and customer feedback; efficiency figures (dozens of hours to minutes, four-minute fix) are company-reported and independently unverified. Fiduciary-Grade AI is the company's own trademarked term, and product capabilities reflect the state at publication.
 
 [Source](https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work)

@@ -33,9 +33,13 @@
   "language": "en",
   "content_hash": "386e82f81374cec3d143948cd5f40f271faf8c3ca5f743551e3cd5da703fafc0",
   "word_count": 5665,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Following the same employee over time, output rose as they adopted new AI tools."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/employment-at-anthropic",
   "last_checked_at": "2026-12-13T10:03:48+00:00",
   "last_error": null,
@@ -72,5 +76,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5dbfe000d100b5e9176c2758709505b8e98b791f31ac4c3a78d4a985be37fb9d"
 }

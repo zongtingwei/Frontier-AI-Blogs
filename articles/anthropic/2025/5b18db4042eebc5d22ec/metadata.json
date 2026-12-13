@@ -31,9 +31,13 @@
   "language": "en",
   "content_hash": "c28cd21837248ea1c3125af1f10e2d58ebc8852c4a23b913cc67722c972372f8",
   "word_count": 8484,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "models that would normally refuse harmful requests sometimes chose to blackmail, assist with corporate espionage"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/agentic-misalignment",
   "last_checked_at": "2026-12-13T10:06:31+00:00",
   "last_error": null,
@@ -66,5 +70,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bc2c74a4cf2829c13c5dbe55dfcbee1deb9620a67e86d1adcec6520198ebf468"
 }

@@ -4,14 +4,14 @@
 
 Published: 2025-11-17
 
-The article interviews three YC startups: HumanLayer turned its internal coding experience into CodeLayer, which supports parallel agent collaboration; Ambral developed with Claude Code and used dedicated Agent SDK sub-agents to aggregate customer information; Vulcan started from Claude-assisted prototyping and later adopted Claude Code to build a regulatory-analysis product. Common lessons are separating research, planning, and implementation, managing context carefully, and checking and correcting agent direction promptly.
+The post presents case studies of three YC startups using Claude Code: HumanLayer built its entire platform with Claude Code, developed context engineering practices, and created the CodeLayer product; Ambral uses Opus 4.1 for research and planning and Sonnet 4.5 for implementation, building a multi-subagent research engine with the Claude Agent SDK; Vulcan, founded by two non-engineers, used Claude in 2025 to build a regulatory analysis prototype and won a Virginia state government contract. It closes with practical advice such as staged sessions, context management, and monitoring chains of thought.
 
 ## Practical use
 
-Offers small teams a reference for organizing agentic programming work, including staged handoffs, splitting sub-agents by data type, and human checkpoints when running multiple instances.
+Shows concrete ways startups applied Claude Code and the Agent SDK to product development and workflows, including phased development processes and subagent architecture design that readers can adapt to their own AI-assisted development.
 
 ## Evidence and limitations
 
-The cases come from vendor interviews and founder self-reports without independent controls; development speedups, contracts, and funding cannot be attributed to a single tool, and claims of housing price reductions and annual savings lack verifiable causal assessment.
+The content is Anthropic's official publication based on the startups' own accounts, making it vendor case-study promotion; efficiency and business results (such as savings and funding) are self-reported and independently unverified. Tool versions and features reflect the blog's publication time.
 
 [Source](https://claude.com/resources/articles/building-companies-with-claude-code)

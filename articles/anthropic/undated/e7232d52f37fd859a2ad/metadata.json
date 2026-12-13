@@ -21,9 +21,17 @@
   "language": "en",
   "content_hash": "bc87e1dcbfa3ba9fd24dcc14e5f545a2c10f6628aa45fbe7d25a1a282342ed6e",
   "word_count": 5621,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Fable 5.1 and Claude Mythos 5.1 are the same model, but with different levels of safeguards",
+    "productivity": "Fable 5.1 sets a new standard for coding, knowledge work, and long-running problem-solving tasks",
+    "life-sciences": "Mythos 5.1 proved able to design very high-affinity binders"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
   "last_checked_at": "2026-12-13T10:03:39+00:00",
   "last_error": null,
@@ -35,5 +43,6 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "resource_links": []
+  "resource_links": [],
+  "classification_input_hash": "d83adb0f59077c2336a3db3495164d2c1bdf4806ea9e4a65323cd028520091ea"
 }

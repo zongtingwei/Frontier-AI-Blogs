@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "23a5f07d98001f7b228c6707c5e5b993907ade0d5a2491559e06e58d57b14145",
   "word_count": 1797,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’re also releasing Claude Duet with a new dedicated classifier and safety system prompt that checks each message and guards against leaks of sensitive information.",
+    "productivity": "Check Intuit QuickBooks or Stripe for unpaid invoices and draft reminders."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-duet",
   "last_checked_at": "2026-12-13T10:03:47+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9a5015dab53f2bf834d5099ffc4b75c937bce871b6624a1079dc7b162e03a09e"
 }

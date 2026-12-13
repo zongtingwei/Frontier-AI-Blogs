@@ -1,30 +1,30 @@
 ---
 article_id: bb6ac706c8cdd78f80c8
-source_content_hash: ec9c27dcc039d49ec9ad0e21b728de06ef3692442cf7637a71feb134a9145588
-source_summary_hash: c150f04265f6abff07dda724caedba25c3e221a808f836d3fc3233e189eb0821
-generated_at: '2026-11-13T10:52:47+00:00'
+source_content_hash: daf0b8db217e2c06011d41ae318cf9d64333c71877cffd50ee3d29715b021f6e
+source_summary_hash: 9733d2fb0be04e9c7ece6dfa6c23d436635db07f76beb75a0fed2edfddd39b11
+generated_at: '2026-12-13T12:42:23+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: the jailbreak success rate was reduced to 4.4%, meaning that over 95%
-  of jailbreak attempts were refused.
+  of jailbreak attempts were refused
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:03+00:00'
-  input_hash: d11b5dacef7b9b35a2ce8ff5d20e7449a9a8313a0bea80fc96493250ed6ddeaa
+  checked_at: '2026-12-13T12:44:18+00:00'
+  input_hash: 2e7c09520640070b2cee87af4cca15f90516a915c445d90a917d531f872e5b8a
 ---
 
 # Constitutional Classifiers: Defending against universal jailbreaks
 
-Anthropic describes generating synthetic data from content rules to train input and output classifiers that block jailbreak attacks. In an evaluation on 10,000 synthetic attacks, the protected model's attack success rate fell from 86% to 4.4%, at a 23.7% increase in compute cost. Early prototype red-teaming found no universal jailbreak meeting the ten-question standard, but in a later public demonstration four participants cleared eight gates and one method was judged a universal jailbreak, showing remaining gaps in the defense.
+Anthropic describes input/output classifiers trained on constitutional principles using synthetic data to filter jailbreak prompts. In automated evaluation, unprotected Claude 3.5 Sonnet had an 86% success rate against 10,000 synthetic jailbreak prompts, dropping to 4.4% with the protection; over-refusal increased by only 0.38% (not statistically significant) and compute overhead rose 23.7%. In human red-teaming, 183 participants spent over 3,000 hours over two months without finding a universal jailbreak; in a February 2025 public demo, after 339 participants made over 300,000 conversations, one person found a universal jailbreak and four passed all eight levels.
 
 ## Practical use
 
-Provides a methodological reference for layered model defenses and illustrates how to separately evaluate attack success rate, refusals of benign requests, compute overhead, and public red-team findings.
+Shows the design, measured results, and exposed attack techniques (cipher encoding, role-play, keyword substitution, prompt injection) of constitutionally trained classifier-based jailbreak defense, useful for designing LLM safety defenses and red-team evaluation plans.
 
 ## Evidence and limitations
 
-The prototype red-team, automated evaluation, and public demonstration used different models or test conditions and cannot be interpreted as a combined result. The public demonstration focused on chemical weapons questions; results do not prove the system blocks all attacks, and automated scoring has errors.
+Results are based on a specific Claude model version and a self-selected set of jailbreak prompts; the demo environment differed from real attack scenarios (automated graders gave tighter feedback loops and no live protection updates). Anthropic also acknowledges the system cannot block all jailbreaks and must be combined with other defenses.
 
 [Source](https://www.anthropic.com/research/constitutional-classifiers)

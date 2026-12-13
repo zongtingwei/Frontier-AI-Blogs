@@ -22,9 +22,15 @@
   "language": "en",
   "content_hash": "eae2a0d304f278b72b075e06e2e6a42bf1175ef7d88c9c892835bcbb20723a72",
   "word_count": 2494,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When the Claude Agent SDK launched with Opus 4 and Sonnet 4, enabling headless agent execution, we knew this was going to be a big deal.",
+    "productivity": "His development process follows three discrete phases: 1. **Research phase (Opus 4.1)**: Perform deep research on whatever background is needed for a feature implementation."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-companies-with-claude-code",
   "last_checked_at": "2026-12-13T10:05:49+00:00",
   "last_error": null,
@@ -41,5 +47,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0ab1a5915437481a056b2d90f061953cc4241c9cd86375ad1c660a3121a6817d"
 }

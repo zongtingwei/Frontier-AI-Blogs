@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "12d1426579db33881bb9f9cdf71d57f26647a49cb3a6491bf8f88765247f0cbc",
   "word_count": 704,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Code Review sends a team of agents to every pull request to find, verify, and rank bugs before they reach production."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/code-review",
   "last_checked_at": "2026-12-13T10:05:13+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bcafa4b4d12b0ad9dc050930643e4cc9d54813ffd723d93e3b135ce96a29ab7c"
 }

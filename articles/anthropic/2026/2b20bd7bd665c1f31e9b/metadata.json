@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "55e8a8e8034f97161502f35642b3ecf20b7b7c52a803227c335f7b36c6fd9577",
   "word_count": 9331,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "When you send a screenshot to Claude’s Computer Use API, the model sees it and returns click coordinates in the display\\_width\\_px / display\\_height\\_px coordinate space you specified."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/best-practices-for-computer-and-browser-use-with-claude",
   "last_checked_at": "2026-12-13T10:04:46+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "256927e2dcb33e0c6e0b566c0eb6b3853a130f90a6a0b8ad348841304f8bf29f"
 }

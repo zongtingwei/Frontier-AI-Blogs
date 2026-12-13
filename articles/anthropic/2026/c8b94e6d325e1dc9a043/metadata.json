@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "2ef8533a1a2bc849a3c15115988ec3c325cf6118233002524bd49bf0dac4bf03",
   "word_count": 1091,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "There are three changes that make long-running, context-heavy sessions more cost effective: changes to pricing, model behavior, and the Claude Code harness.",
+    "productivity": "Run /usage in Claude Code to see how much of your usage is cached reads. Then protect that number"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context",
   "last_checked_at": "2026-12-13T10:03:57+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ad621435f4a41b2106f3f13050ae60d38a820e58a5e535f5492008b800eb0d06"
 }

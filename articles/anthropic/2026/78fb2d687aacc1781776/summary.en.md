@@ -1,30 +1,29 @@
 ---
 article_id: 78fb2d687aacc1781776
-source_content_hash: 822da07e9b9e836178d96a5700880ff3304cc0361732086f9022254c2844ad41
-source_summary_hash: 82787bf9dfdbe1c81ee91a754304c8cf2195dd4750e38e6cb028b1b560d10dda
-generated_at: '2026-11-13T10:46:24+00:00'
+source_content_hash: f6f6913648b148d8ecd8e66a97047d452c8be0204f78f7b27650d5752cab8f58
+source_summary_hash: c373bfa0b482446ceb52317491b6595f58ce3d26b93ff3f12b818912296f8152
+generated_at: '2026-12-13T12:40:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: A classifier reviews actions Claude is about to take, such as navigating
-  to a new website
+source_anchor: Claude in Chrome is now generally available on every paid Claude plan
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:05+00:00'
-  input_hash: b900afaaa3faed7b322f1f42f339a8c546386975a47e41114a050e1254b2c18f
+  checked_at: '2026-12-13T12:44:53+00:00'
+  input_hash: 3f1ddb8f600f1cd4a78a89cc57ac7524925c41cccebf65b3ce490cd8cac3d934
 ---
 
-# Claude in Chrome is generally available
+# Claude in Chrome Is Generally Available: In-Browser Automation and Prompt Injection Defenses
 
-The article announces that Claude in Chrome was then open to all paid plans, using existing logins to read pages, fill forms, and carry out tasks across pages, with a safety classifier checking actions against the user's request before execution. Protections combine model training, tool-result probes, and action review; in stronger attack evaluations, the company reports that with full protections some models saw no successful attacks, and Fable 5's success rate was 0.3%.
+The blog announces that Claude in Chrome has moved from pilot to general availability for all paid Claude plans. The extension can view pages across tabs, read and write text, click links, fill in forms, and perform autonomous actions. Safety measures include adversarial training against prompt injection attacks, a probes classifier that scans tool results, and a safety classifier that checks whether actions match the user's request before execution. Official evaluations report that with probes and the safety classifier in place, attack success rates dropped to 0% for Sonnet 5, Opus 5, and Mythos 5, 0.3% for Fable 5, and 16.7% for Opus 4.5.
 
 ## Practical use
 
-Helps understand the layered protection design for browser agents, and how enterprises can constrain automated actions through allowed domains and human approval.
+Explains the extension's feature scope, autonomous operation mode, and enterprise domain-control configuration, along with Anthropic's specific descriptions of its prompt injection defenses and attack success rate evaluation data.
 
 ## Evidence and limitations
 
-Zero success rate in evaluations does not guarantee real-world safety, and attack methods will evolve; some statistics apply to attacks that actually reached the model. It supported only Chrome at the time, and local files and other apps still require the desktop version.
+The evaluation figures are Anthropic's self-reported results from its internal harness and red-team attack library; attack success rates are based on model versions current as of November 2025. The blog acknowledges that prompt injection remains an evolving threat, and all successful attacks were manually confirmed low-severity scenarios. At the time, the tool did not support other Chromium browsers or mobile devices.
 
 [Source](https://claude.com/resources/articles/claude-in-chrome-generally-available)

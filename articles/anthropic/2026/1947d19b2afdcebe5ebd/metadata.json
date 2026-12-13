@@ -22,9 +22,15 @@
   "language": "en",
   "content_hash": "cbeeceb126e9e669dc7f24c3f309c6f732c9cb709d2c3ef13d6d6388e223bb77",
   "word_count": 517,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "let you bundle any skills, connectors, slash commands, and sub-agents together to turn Claude into a specialist",
+    "productivity": "Research prospects, prep deals, and follow your sales process"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/cowork-plugins",
   "last_checked_at": "2026-12-13T10:05:27+00:00",
   "last_error": null,
@@ -41,5 +47,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5cc4e605a21e296cffb981e88b6232a916e016043cfa69bd432950ee61a8c95b"
 }

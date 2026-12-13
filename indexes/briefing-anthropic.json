@@ -1,20 +1,133 @@
 {
-  "generated_at": "2026-12-13T10:15:49+00:00",
+  "generated_at": "2026-12-13T12:57:37+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-13T10:01:59+00:00",
-    "finished_at": "2026-12-13T10:11:54+00:00",
+    "started_at": "2026-12-13T12:28:15+00:00",
+    "finished_at": "2026-12-13T12:32:00+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 11020,
     "archived": 11020,
     "pending": 0,
     "new": 0,
-    "updated": 392,
+    "updated": 0,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "49b5a8702a50f62ba5fd",
+      "source": "anthropic",
+      "title": "Investigating vault particles with Claude",
+      "description": "We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells.",
+      "published_at": "2026-11-04",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-13T10:03:41+00:00",
+      "canonical_url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+      "content_hash": "7d45abf66e114aeaca2b1280ebaf52ed872b56eea12a5d5252a7f85516f6a16a",
+      "tags": [
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/49b5a8702a50f62ba5fd",
+      "word_count": 2872,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md",
+      "summary_en_path": "articles/anthropic/2026/49b5a8702a50f62ba5fd/README.en.md"
+    },
+    {
+      "id": "8a424d75a52656da5062",
+      "source": "anthropic",
+      "title": "Teaching AI to build scientific models",
+      "description": "AI for Science grantees Jakob Macke, Daniel Gedon, and Stefan Wahl on how AI is starting to change how scientific models are built and interpreted.",
+      "published_at": "2026-11-06",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-13T10:03:40+00:00",
+      "canonical_url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+      "content_hash": "3d9e4c38f86f4c9f0785900d73968d7bdabd40a2d5f4a64aecf633ae8b43b610",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/8a424d75a52656da5062",
+      "word_count": 3655,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/8a424d75a52656da5062/README.md",
+      "summary_en_path": "articles/anthropic/2026/8a424d75a52656da5062/README.en.md"
+    },
+    {
+      "id": "f0247d2be6d23fda2798",
+      "source": "anthropic",
+      "title": "The components of agent memory",
+      "description": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
+      "published_at": "2026-11-06",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-13T10:03:39+00:00",
+      "canonical_url": "https://www.anthropic.com/research/components-of-agent-memory",
+      "content_hash": "e55da1febb13c9c701a143ab56823ba436999da75f35b769d359d35782beac68",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/f0247d2be6d23fda2798",
+      "word_count": 4925,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/engineering",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/f0247d2be6d23fda2798/README.md",
+      "summary_en_path": "articles/anthropic/2026/f0247d2be6d23fda2798/README.en.md"
+    },
+    {
+      "id": "a989f1582084d0cf153c",
+      "source": "anthropic",
+      "title": "Claude Fable 5.2 and Mythos 5.2",
+      "description": "Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.",
+      "published_at": null,
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-13T10:03:38+00:00",
+      "canonical_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "content_hash": "21b3d7ae32a1585f28f44a7095b2876c0904231812448f7e6698bd6d6a8ea88a",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/undated/a989f1582084d0cf153c",
+      "word_count": 6748,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/undated/a989f1582084d0cf153c/README.md",
+      "summary_en_path": "articles/anthropic/undated/a989f1582084d0cf153c/README.en.md"
+    },
     {
       "id": "94c587d502ac6dc57170",
       "source": "claude",
@@ -971,111 +1084,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/a7c97bff0f23860aa17b/README.md",
       "summary_en_path": "articles/anthropic/2026/a7c97bff0f23860aa17b/README.en.md"
-    },
-    {
-      "id": "a394222af432e9a5baec",
-      "source": "anthropic",
-      "title": "Can coding agents accelerate social science?",
-      "description": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
-      "published_at": "2026-12-07",
-      "first_seen_at": "2026-12-08T00:35:09+00:00",
-      "content_updated_at": "2026-12-08T00:38:45+00:00",
-      "canonical_url": "https://www.anthropic.com/research/social-science-rct",
-      "content_hash": "167036a4489ecf98a97c3f69110aff982adc8a2a3c3e2686be17737c8189105a",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/a394222af432e9a5baec",
-      "word_count": 4812,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a394222af432e9a5baec/README.md",
-      "summary_en_path": "articles/anthropic/2026/a394222af432e9a5baec/README.en.md"
-    },
-    {
-      "id": "901b212ebb84605a569c",
-      "source": "claude",
-      "title": "New Look is now available in Claude Code for VS Code",
-      "description": "The Claude Code extension for VS Code now has a redesigned chat panel and sessions list, on by default for new installs.",
-      "published_at": "2026-12-07",
-      "first_seen_at": "2026-12-11T02:57:04+00:00",
-      "content_updated_at": "2026-12-11T02:58:44+00:00",
-      "canonical_url": "https://claude.com/changelog/vs-code-new-look",
-      "content_hash": "5c962c015ead50cecdaa07828d10dcee30e150ce8edca6609903a98dc0523c27",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/901b212ebb84605a569c",
-      "word_count": 135,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/901b212ebb84605a569c/README.md",
-      "summary_en_path": "articles/anthropic/2026/901b212ebb84605a569c/README.en.md"
-    },
-    {
-      "id": "6db1c11f56c138763467",
-      "source": "claude",
-      "title": "Bringing QuickBooks Financial Platform into Claude",
-      "description": "Switch to the new Intuit QuickBooks plugin to catch up on your books in Claude, since the older QuickBooks connector stops working in January 2027.",
-      "published_at": "2026-12-07",
-      "first_seen_at": "2026-12-11T12:06:58+00:00",
-      "content_updated_at": "2026-12-11T12:08:00+00:00",
-      "canonical_url": "https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude",
-      "content_hash": "c05a53812fb293d033a679b240839ecc6d14e67151f476640ca9777a24d88bc6",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/6db1c11f56c138763467",
-      "word_count": 200,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6db1c11f56c138763467/README.md",
-      "summary_en_path": "articles/anthropic/2026/6db1c11f56c138763467/README.en.md"
-    },
-    {
-      "id": "5f5f91d09c5457b81842",
-      "source": "claude",
-      "title": "Claude status page uptime now measured by successful requests",
-      "description": "Uptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.",
-      "published_at": "2026-12-11",
-      "first_seen_at": "2026-12-12T02:36:51+00:00",
-      "content_updated_at": "2026-12-12T02:39:06+00:00",
-      "canonical_url": "https://claude.com/changelog/status-page-uptime-from-requests",
-      "content_hash": "01286b726f6a8fdb354a3b93119abcd766df6b2d988ec08ab7bf0c4be46e33a0",
-      "tags": [],
-      "path": "articles/anthropic/2026/5f5f91d09c5457b81842",
-      "word_count": 106,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.md",
-      "summary_en_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.en.md"
     }
   ],
   "report_candidates": [

@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "0c8f80933018378838bb5840a51507f1457fbb4a0883c1023d6d5033dc16302a",
   "word_count": 2813,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This post examines the mechanics and limitations of five patterns"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
   "last_checked_at": "2026-12-13T10:04:58+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "25f4e8cef77ab09e6e2a32e74e3938145ce986f78fe7a921eb6a475af44f7896"
 }

@@ -20,9 +20,17 @@
   "language": "en",
   "content_hash": "760b373040fc19bb9231a8b34b0c87585c8ee18c61386b62cac3030ee2c22f1f",
   "word_count": 1385,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "What an AI system needs to understand is what a trained clinical abstractor understands: how to read clinical language in context, weigh conflicting evidence across documents, apply temporal logic",
+    "productivity": "A perfectly written prompt with bad context gives bad answers. A straightforward prompt with the right context delivers the results you need",
+    "life-sciences": "Turning patient records into registry-ready data is called clinical data abstraction. Trained abstractors read through charts, interpret physician notes, reconcile conflicting documentation"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/carta-healthcare-clinical-abstractor",
   "last_checked_at": "2026-12-13T10:05:07+00:00",
   "last_error": null,
@@ -34,5 +42,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a2e209737552a6f8f70d772243d581ba21fdd41bdc556a55d8011c49d5bd01a8"
 }

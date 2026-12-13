@@ -1,22 +1,27 @@
 ---
 article_id: e1329d0c05f9370456dd
-source_content_hash: a5dffbb4683b6d2b10ad4ab48ae80d4cee8ea6ca035aa9233cb3db219f2b40f1
-generated_at: '2026-11-13T06:31:14+00:00'
+source_content_hash: d3ccbb85e70e520cb9dde4bdebe260e736363a387bd6851ea1c943ccaa53ea83
+generated_at: '2026-12-13T12:33:56+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1a27731b7ab429
-source_anchor: A small separate consumer process rolls the journal up into per-test
-  history every few seconds
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d3ccbb85e70e520cb9dd
+source_anchor: This all led to a 25x increase in CI jobs over a six month period
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:33:56+00:00'
+  source_content_hash: d3ccbb85e70e520cb9dde4bdebe260e736363a387bd6851ea1c943ccaa53ea83
+  reading_scope: full_text
 ---
 
-# 智能体编程加重 CI 负担：Anthropic 如何扩展测试影响分析
+# Agentic coding 压力下的 CI：Anthropic 扩展测试影响分析服务的经验
 
-Anthropic 报告其 CI 作业量在六个月内增至原来的 25 倍，使依赖历史测试结果的测试选择服务持续积压；扩容、按包分片和每日重启只能短暂缓解。最终团队把状态移入内存数据存储，让无状态监听工作进程追加结果日志，再由独立消费者汇总测试历史，实现横向扩展。作者称一名工程师用三周完成重构，服务此后保持稳定，并建议提前设计可观测性和扩展路径。
+博客介绍 Anthropic 在 6 个月内 CI 任务量增长 25 倍、代码库测试数增长 10 倍后，测试影响分析服务（listener 记录结果、selector 决定 PR 运行哪些测试）多次过载的应对过程。团队先后尝试三 次 快速修补——加倍机器核数（维持约 70 天）、按包分片（29 天）、每日重启（不足一天）——最终按 Claude 的建议重新设计为无状态的分布式架构：listener worker 将结果追加到内存存储的 journal，独立消费者进程每隔几秒汇总为每测试历史，可水平扩展。重设计由一名工程师三周完成，此后服务保持稳定。
 
-**阅读价值：**为高增长 CI 系统提供具体设计参考：分离事件接收与历史汇总、将状态移出进程，并监测输入输出数量和处理延迟。
+**阅读价值：**为面临 agent 加速代码生成导致 CI 负载指数增长的工程团队提供架构演进参考：避免把关键服务做成单实例、尽早将状态移出进程、为服务添加可观测性（如监控 listener 滞后并用 Claude 长会话监控告警），以及按 25 倍负载做容量规划。
 
-**证据与限制：**这是单一组织的工程经验，分布式方案运行成本更高；负载增长和开发周期不能直接外推。历史结果漏记导致选择数据过时，不等于相关代码未运行 CI。
+**证据与限制：**数据来自 Anthropic 内部工程实践，团队规模、代码库特征和负载曲线与他人不同；文中效率对比（如重设计从约一个季度缩短到三周）为作者自述，未提供独立验证；修补方案的存活天数（70 天、29 天、不足一天）是当时特定负载下的经验值。
 
 [原文](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic)

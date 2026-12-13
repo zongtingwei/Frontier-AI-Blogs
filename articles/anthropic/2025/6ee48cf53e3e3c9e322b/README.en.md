@@ -1,17 +1,17 @@
-# Progress from our Frontier Red Team
+# Progress from our Frontier Red Team: Early-Warning Evaluations of AI National Security Risk
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-03-19
 
-Summarizing evaluations across four model releases, the Frontier Red Team reports Claude improving rapidly on cybersecurity challenges and some biology knowledge tasks, but not yet reaching thresholds Anthropic considers to significantly raise national security risk. Models could not independently complete complex cyber range tasks, though with expert-developed tools they could complete simulated attacks; biosafety research showed some novices received help, but top-scoring protocols still contained key errors that would cause real-world failure. The team emphasizes ongoing evaluation, government cooperation, and preparing higher-tier safeguards in advance.
+Anthropic's Frontier Red Team reports 'early warning' signals of rapid progress in AI cybersecurity and biology capabilities, based on evaluations across four model releases in one year. CTF performance rose from high-school to undergraduate level in a year, with Claude 3.7 Sonnet solving about a third of Cybench challenges, and biology results approaching or exceeding human expert baselines on VCT and LabBench. However, controlled experiments showed models could not autonomously complete multi-stage attacks in a simulated ~50-host network environment or reliably guide novices through actual bioweapon acquisition steps, so the threshold for officially recognized significant uplift in national security risk was not met.
 
 ## Practical use
 
-Provides a reference for risk assessment design: distinguish knowledge tests, tool-assisted capabilities, ability to autonomously complete complex tasks, and real-world implementation barriers.
+Provides concrete methods and results for evaluating frontier dual-use capabilities (Cybench, VCT, LabBench, Incalmo tool-chain experiments), plus government collaboration mechanisms including US and UK AI Security Institute pre-deployment testing and NNSA nuclear-risk cooperation, with reference to an ASL capability-threshold early-warning and safe deployment framework.
 
 ## Evidence and limitations
 
-Evidence mainly comes from benchmarks, controlled cyber ranges, text tasks, and small studies; biology quiz or protocol scores are not wet-lab validation and cannot directly predict real-world attack success rates. Some tests used preview models or models with fewer refusals of harmful requests.
+Conclusions rest on Anthropic's self-reported benchmarks and small-sample controlled experiments; real cyber and bio risk is further constrained by physical equipment, expertise, and implementation conditions. Model uplift for novices was limited and top-scoring plans still contained lethal errors; some results (e.g., bio uplift experiments, NNSA classified-environment assessments) are preliminary or non-public in detail.
 
 [Source](https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team)

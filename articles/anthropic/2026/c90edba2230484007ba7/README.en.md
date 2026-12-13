@@ -1,17 +1,17 @@
-# Bringing Claude Code and Claude Cowork to government
+# Bringing Claude Code and Claude Cowork to Government
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-07-07
 
-Claude Code and Claude Cowork entered public beta on Claude for Government desktop, running inference in a FedRAMP High-authorized environment with conversation history stored locally on agency-managed devices. The products target software modernization, memos, and bid document review, and offer tiered administration, seat and budget caps, usage alerts, and tamper-proof audit logs. Security configuration guidance and materials supporting agency authorization processes are available, with some security documents gated behind NDAs.
+Claude Code and Claude Cowork are now available in public beta in Claude for Government Desktop, running in a FedRAMP High authorized environment with conversation history stored on agency-managed local devices. New features include grant-budget-friendly billing (fixed incremental purchases and spending caps), department-level admin hierarchical configuration, and tamper-resistant audit logs plus dual-approval mechanisms supporting ATO processes. Security teams can access a FedRAMP security configuration guide and a penetration testing summary under NDA.
 
 ## Practical use
 
-Gives public-sector evaluators concrete checklist items for AI desktop deployments, including data storage, inference environment, budget allocation, sub-agency management, and audit materials.
+Helps government IT, procurement, and security teams understand beta-stage deployment methods, billing structure, governance controls, and where to obtain compliance documentation, as a reference for evaluating adoption paths.
 
 ## Evidence and limitations
 
-The announcement describes beta features and an authorized environment, not completed ATO processes for every agency. No deployment effectiveness data is provided, and penetration testing materials are not detailed in the article.
+The product is in public beta; features and availability are subject to official follow-up releases. Penetration testing summaries and change notifications require an NDA, and the post provides no specific test result details.
 
 [Source](https://claude.com/resources/articles/bringing-claude-code-and-claude-cowork-to-government)

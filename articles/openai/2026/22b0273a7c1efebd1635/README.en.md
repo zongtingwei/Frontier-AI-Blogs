@@ -4,14 +4,14 @@
 
 Published: 2026-01-22
 
-Using a skill for building React demo apps as an example, the article shows how to turn skill iteration into repeatable evals: define outcome, process, style, and efficiency goals, then build a small prompt set covering explicit invocations, implicit triggers, and negative cases. Run traces are captured via codex exec as JSONL, checked with deterministic rules for commands and files, supplemented by structured rubrics for style review, with build, run, and permission checks added incrementally.
+The blog describes an eval-driven approach to iterating on Codex skills: first define behaviors with quantifiable success criteria (outcomes, process, style, efficiency), then demonstrate the full workflow with an example skill that scaffolds a Vite + React + Tailwind demo app. The workflow includes manually triggering the skill via /skills or a $ prefix to expose hidden assumptions, maintaining a CSV of 10–20 prompts with positive and negative cases, recording JSONL traces with codex exec --json and writing deterministic checks (e.g., whether npm install ran, whether package.json was generated), and finally using --output-schema to produce structured rubric JSON for read-only model-based style checks.
 
 ## Practical use
 
-Enables a regression-testing workflow for skills that separately localizes trigger errors, missing execution steps, non-compliant outputs, and rising resource consumption, rather than judging improvement only by final answers.
+Readers can directly reuse the blog's patterns to build an eval pipeline for their own skills: the CSV prompt set, JSONL trace check scripts, and rubric schema are provided as reusable code, suitable for catching skill trigger failures, step deviations, and regressions in CI.
 
 ## Evidence and limitations
 
-This is a hands-on tutorial for a single example skill with no cross-skill effectiveness experiments; file-existence or command-matching checks cover only limited behaviors, and model-based scoring is not equivalent to objective correctness verification.
+The content targets Codex's skill mechanism and codex exec command behavior, with a minimal demo skill for teaching purposes. The reported effectiveness reflects the blog author's experience without quantitative cross-scenario eval results, and the 10–20 prompt recommendation is the author's practical suggestion rather than a hard rule.
 
 [Source](https://developers.openai.com/blog/eval-skills)

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Smartsheet adopted Claude in early 2026 for customer-facing conversational actions, engineering development, and employee work, running it through Amazon Bedrock to retain existing governance controls. The company reports its MCP connectors generated 1.76 million tool calls in their first month across more than 1,400 organizations, with 48% of usage involving actions like creating or modifying content. Claude Code users shipped three times more code and merged 31% more pull requests than other team members, and API prompt caching cut operational costs by 60%.
+This case study describes how Smartsheet deployed Claude via Amazon Bedrock in early 2026 across three layers: a customer-facing MCP Connector (1.76 million tool calls in 30 days, used by 1,400+ organizations, with 48% using it for actions like creating sheets and updating rows rather than just queries), Claude Code for the engineering team (500+ engineers shipping 3x code, 31% more merged PRs, 28% shorter cycle times), and Claude Enterprise for all staff (49% of employees actively using it within 2.5 weeks). Additionally, prompt caching cut API operating costs by 60% and improved latency by 20%, and Claude-powered agents automatically handle 30% of IT tickets.
 
 ## Practical use
 
-Offers work-management platforms a reference for extending from conversational queries to actual actions, and shows how to link token usage, engineering output, and cache-cost metrics.
+Shows the concrete practices and quantified results of multi-scenario enterprise Claude deployment, including governance via Bedrock, MCP connector design, a 9-agent SDLC template, and evaluation methods tying token usage to engineering output — a useful reference for enterprises adopting AI.
 
 ## Evidence and limitations
 
-The engineering figures are internal observational comparisons without controls for user differences, and code volume or merged PRs do not equal quality or causal benefit; the cost tool's annual savings figure is only a projection.
+The data is self-reported by Smartsheet and Anthropic from a customer case study, dated early 2026, and is not independently audited. Internal metrics like code output and cost savings may vary by organization and do not guarantee results for other companies.
 
 [Source](https://claude.com/customers/smartsheet)

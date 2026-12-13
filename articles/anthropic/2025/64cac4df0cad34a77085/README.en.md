@@ -1,17 +1,17 @@
-# Our framework for developing safe and trustworthy agents
+# Anthropic Releases Framework for Developing Safe and Trustworthy AI Agents
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-08-04
 
-The article presents an early framework for responsible agent development built on five principles: human control, behavioral transparency, value alignment, cross-task privacy, and interaction safety. It illustrates the principles with examples from Claude Code at the time (read-only default permissions, interruptible operations, real-time task lists) and MCP access controls. It also notes that agents may misunderstand goals, leak cross-context information, or fall to prompt injection, and that controls need continuous improvement per application context.
+Anthropic has shared an early framework for responsibly developing AI agents, built on five principles: autonomy under human control, transparency of agent behavior, alignment with human values, privacy protections across interactions, and interaction security (such as defending against prompt injection). The blog illustrates how these principles are applied using examples from Claude Code, including read-only default permissions, real-time task lists, and classifier safeguards.
 
 ## Practical use
 
-Useful as a reference for agent design reviews, focusing checks on authorization of high-risk actions, progress visibility, data isolation, connector permissions, and defenses against external input.
+Offers developers and enterprises a security design reference for building agents, covering permission tiering, transparent display of plans, MCP connector access controls, and data isolation measures.
 
 ## Evidence and limitations
 
-The framework remains early-stage principle guidance and does not demonstrate these mechanisms suffice for value alignment or prompt injection. The examples and historical product behaviors cannot be taken as guarantees of current functionality.
+This is an early framework that Anthropic states will be revised as its understanding evolves; the principles are largely based on its own products and preliminary testing, are not yet an industry standard, and alignment evaluation methods remain under exploration.
 
 [Source](https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents)

@@ -1,22 +1,28 @@
 ---
 article_id: 603c329b8a0ca22dfdc7
-source_content_hash: 3ccd4b9e1a5bca991faf22ff531bacb8fa547e6224778bbcb381b98b008b7b4c
-generated_at: '2026-11-13T06:47:59+00:00'
+source_content_hash: 3ddb0bee023576662260febbc56ad1cbb998c56434b26260a5c9019f01c67730
+generated_at: '2026-12-13T12:38:09+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 21147addbc55e4
-source_anchor: we share practical examples of how employees can use ChatGPT Enterprise
-  to efficiently analyze data and uncover insights.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 3ddb0bee023576662260
+source_anchor: practical examples of how employees can use ChatGPT Enterprise to efficiently
+  analyze data
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:09+00:00'
+  source_content_hash: 3ddb0bee023576662260febbc56ad1cbb998c56434b26260a5c9019f01c67730
+  reading_scope: full_text
 ---
 
-# 帮助员工以数据驱动工作
+# 数据驱动团队：ChatGPT Enterprise 数据分析应用网络研讨会介绍页
 
-这是标注于2024年8月8日录制的网络研讨会介绍页。页面说明，视频通过实际例子展示员工如何使用 ChatGPT Enterprise 高效分析数据并发现洞察。
+该页面是 OpenAI 于 2024 年 8 月 8 日录制的网络研讨会简介，主题为让员工利用数据提升工作效率。博客介绍视频中将通过实际示例，展示员工如何使用 ChatGPT Enterprise 高效分析数据并发现洞察。
 
-**阅读价值：**可作为了解 ChatGPT Enterprise 员工数据分析应用的入门视频线索。
+**阅读价值：**帮助关注企业级 ChatGPT 应用的用户了解该研讨会的主题与内容范围，判断是否需要观看完整视频。
 
-**证据与限制：**输入仅包含简短视频介绍，没有具体案例、操作步骤、评测或效果数据，无法进一步判断方法与适用范围。
+**证据与限制：**仅为研讨会介绍页，未包含具体案例、数据分析方法或实际结果，需观看原视频才能获得详细内容。页面附带的模型宣传信息与研讨会主题无关。
 
 [原文](https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar)

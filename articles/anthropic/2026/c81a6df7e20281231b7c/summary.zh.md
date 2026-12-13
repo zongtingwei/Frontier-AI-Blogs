@@ -1,22 +1,28 @@
 ---
 article_id: c81a6df7e20281231b7c
-source_content_hash: d74b8003f3c254c35ed3b3f5940344f076c48f51347dc67a0a79022b06c31dc7
-generated_at: '2026-11-13T07:02:51+00:00'
+source_content_hash: 73961691095fdb6f81ab17490ecb38d65e2c7aa7e58403d2a0a9a803f82dfacf
+generated_at: '2026-12-13T12:36:00+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: e07aa2bc168dae
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 73961691095fdb6f81ab
 source_anchor: reaching sub-percent agreement with the reference CLASS implementation
-  across its various outputs.
+  across its various outputs
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:59+00:00'
+  source_content_hash: 73961691095fdb6f81ab17490ecb38d65e2c7aa7e58403d2a0a9a803f82dfacf
+  reading_scope: full_text
 ---
 
-# 让 Claude 持续运行以完成科学计算开发
+# 用 Claude Code 多日自主运行实现可微分宇宙学 Boltzmann 求解器
 
-文章以使用 Opus 4.6 开发 JAX 宇宙学玻尔兹曼求解器为例，介绍跨多日科学编程流程：明确目标、维护进度与失败记录、对照参考实现测试，并通过 Git 和持续执行循环衔接工作。作者报告，项目数日内在多项输出上达到与 CLASS 小于 1% 的差异。开发仍曾因只测试单一参数点而漏掉问题，结果也未在所有适用区间达到要求。
+博客介绍 Discovery 团队研究员 Siddharth Mishra-Sharma 用 Claude Code 在 HPC 集群上以多日自主代理工作流（CLAUDE.md 计划文件、CHANGELOG.md 进度记忆、基于 CLASS 参考实现的测试 oracle、Git 协调、Ralph loop 防提前停止）实现 JAX 可微分宇宙学 Boltzmann 求解器 clax。该任务超出作者核心领域，代理几天内达到与 CLASS 参考实现亚百分比精度的吻合。
 
-**阅读价值：**为有明确成功标准和参考实现的数值软件重写、迁移与调试提供流程参考，尤其强调可验证目标和跨会话保留失败经验。
+**阅读价值：**提供了一套可在学术实验室复用的长时间自主代理编码工作流模板，包括进度文件、测试 oracle、SLURM/tmux 执行循环和编排模式的具体做法；对想用代理完成目标明确、可量化的科学计算任务（如数值求解器重写、遗留代码迁移）的读者有直接操作参考。
 
-**证据与限制：**属于单个开发案例与作者报告，求解器尚非生产级；最初设定的全面功能对齐和 0.1% 精度目标不能视为全部完成，也不能据此量化普遍科研提速。
+**证据与限制：**结果由博客作者自报：求解器并非生产级，并非在所有参数区间都达到与 CLASS 的可接受精度；开发过程中测试覆盖曾有明显缺口，代理也会犯领域内初学者错误。达到亚百分比精度属单一项目的经验展示，能否推广到其他科学任务需自行验证。
 
 [原文](https://www.anthropic.com/research/long-running-claude)

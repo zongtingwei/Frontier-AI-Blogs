@@ -4,14 +4,14 @@
 
 Published: 2026-09-23
 
-Drawing on Anthropic deployment engineers' client experience, the article argues that as AI speeds up code changes, the bottleneck for modernizing critical systems shifts to organizational coordination, verification, and release approval. It proposes a six-step process: clarify goals, define automatically checkable acceptance criteria, agree on tiered rollout policies, prepare environments and resources, refine agent workflows, then scale via a small end-to-end pilot. It also recommends choosing verification evidence by migration type and estimating a cost floor from pilot token consumption.
+A frontline Anthropic engineer outlines a six-step process for organizing AI-driven code modernization projects in critical systems and regulated enterprises: define goals (distinguishing uplift, transform, and reimagine types of modernization), create change certificates (automatically checkable pass criteria), set up tiered promotion strategies, prepare environments and compliance prerequisites, use Claude Code to build custom agentic workflows, and pilot in small partitions before scaling. The article stresses that once agents accelerate change production, the bottleneck shifts from writing code to organizational mobilization, and it provides a cost estimation method.
 
 ## Practical use
 
-Serves as a project-preparation checklist for critical-system migrations, helping engineering, business, compliance, and approval teams agree in advance on correctness standards, review responsibilities, and pilot scope.
+Offers teams planning to modernize legacy systems with Claude Code an actionable organizational and process checklist, including example certificate criteria, promotion strategy design rules, coordination items for upstream dependency teams, and token cost estimation and optimization advice.
 
 ## Evidence and limitations
 
-It is deployment experience and process advice without unified controlled evaluation; timelines and costs depend on the codebase, verification rigor, and parallel development, and automated acceptance relies on the completeness of tests and behavioral specifications.
+The content is a best-practices summary based on Anthropic's customer deployment experience; costs and timelines vary by project. No specific customer data validates the process's effectiveness, so it should be adapted to each organization's own risk appetite and regulatory requirements.
 
 [Source](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)

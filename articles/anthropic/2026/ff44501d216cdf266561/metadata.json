@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "91307e4d195d3b27ce6b6c50c2111acbb04be36bb929228d6b5ddd85e561dc88",
   "word_count": 3839,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we built Scion, an in-house version control system, and fully migrated our monorepo from git in five months"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/redesigning-source-control",
   "last_checked_at": "2026-12-13T10:03:50+00:00",
   "last_error": null,
@@ -53,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bc0f8f060a812eac388692905a553a68f00ddccf349fb25d111443f5675ef9c0"
 }

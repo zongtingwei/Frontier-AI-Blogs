@@ -1,22 +1,28 @@
 ---
 article_id: 8c3ca9134d52c3df6634
-source_content_hash: 3420564d2ab43b4d8831d454ac2b64225513efcab937d59002a4e9959b9bdbd4
-generated_at: '2026-11-13T08:22:51+00:00'
+source_content_hash: e4fa714a9adf3851f5301b6fc6a9115962a7859c1991b7a05fd5afed96cd70fb
+generated_at: '2026-12-13T12:35:48+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d1405e514382a9
-source_anchor: When there isn’t a connector, Claude can directly control your browser,
-  mouse, keyboard, and screen
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e4fa714a9adf3851f530
+source_anchor: It will scroll, click to open, and explore as needed, always asking
+  for your explicit permission first.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:48+00:00'
+  source_content_hash: e4fa714a9adf3851f5301b6fc6a9115962a7859c1991b7a05fd5afed96cd70fb
+  reading_scope: full_text
 ---
 
-# 让 Claude 在电脑上执行任务
+# Claude Cowork 与 Claude Code 推出计算机操作能力及 Dispatch 手机派任务功能
 
-文章介绍 Claude Cowork 与 Claude Code 当时的电脑操作研究预览：优先使用连接器，缺少合适工具时通过浏览器、鼠标和键盘完成任务，并在访问新应用前请求许可。配合 Dispatch，用户可从手机分配任务并在电脑查看成果；当时支持 macOS 和 Windows，面向 Pro、Max、Ultra 订阅者，需在桌面设置中启用并保持应用唤醒运行。
+博客介绍 Claude 在 Claude Cowork 和 Claude Code 中可操作用户的电脑完成任务：优先调用 Slack、Google Calendar 等连接器，无连接器时通过控制浏览器、鼠标、键盘和屏幕执行操作，并在访问新应用前请求用户许可。系统会自动扫描模型激活以检测提示注入风险，用户可随时中止。配套的 Dispatch 功能允许用户从手机分配任务并跨设备续接对话。
 
-**阅读价值：**帮助判断远程任务交办的使用条件，以及直接集成与屏幕操作之间的能力和效率差异。
+**阅读价值：**帮助 Pro、Max、Ultra 订阅用户了解如何启用计算机操作功能（macOS 与 Windows 桌面应用设置中开启）、搭配手机派发任务，以及官方给出的安全建议：从信任的应用入手，避免处理敏感数据。
 
-**证据与限制：**功能仍处研究预览，复杂任务可能需要重试，屏幕操作慢于直接集成；原文承认误操作与提示注入风险，建议避免敏感数据。
+**证据与限制：**该功能当时处于 research preview 阶段，复杂任务可能需重试，屏幕操作比直接集成慢；官方明确表示计算机操作能力仍属早期，可能出错，部分应用默认禁用，安全威胁持续演变。
 
 [原文](https://claude.com/resources/articles/dispatch-and-computer-use)

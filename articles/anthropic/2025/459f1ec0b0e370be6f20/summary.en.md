@@ -1,30 +1,29 @@
 ---
 article_id: 459f1ec0b0e370be6f20
-source_content_hash: b1faf7d57875cdf40635699c70dc4c04fb36975593994f3fd8ad7c24de3f06f9
-source_summary_hash: 8c960ed7035825c617a852453cdd66b76c2146da8ae1e671ba442b05d3ef0790
-generated_at: '2026-11-13T10:49:22+00:00'
+source_content_hash: 84f98487850e4e2ddd31a6ed05701b119aee0026f956a314517acbdf0de091c7
+source_summary_hash: 5d741f766bf0c18f538a65f49d5d6fbb657e46ce40a5e3e88c75897df470765b
+generated_at: '2026-12-13T12:41:53+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude Code generates and runs tests verifying the bug is resolved
-  and surrounding behavior remains stable
+source_anchor: Ramp uses Claude Code to accelerate delivery across hundreds of services.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:06+00:00'
-  input_hash: d6d47cfe3d361da442c460f618aabb9921aa35ddbf786e5c741e18198967e01f
+  checked_at: '2026-12-13T12:44:57+00:00'
+  input_hash: 02e286f54287b41d1fe17ad09cfe85e0a33bcff2e3a4fab26fc03d0fd930ab02
 ---
 
 # Fix software bugs faster with Claude
 
-The article outlines a debugging workflow using Claude.ai to analyze error logs and propose root-cause hypotheses, then the then-current Claude Code to investigate dependencies and call paths across files, modify code, generate tests, and prepare commits and PRs. It stresses understanding failure conditions first, then verifying the fix and surrounding behavior, and cites a Ramp case reporting an 80% reduction in initial incident triage time, plus practices for integrating the tool into engineering workflows.
+The blog outlines two ways to debug with Claude: pasting stack traces and logs into Claude.ai for quick error analysis and hypothesis generation, or using the Claude Code command-line tool to autonomously explore codebases, trace issues across files, propose fixes, generate and run tests, then commit changes and open PRs. It provides example prompts and installation commands, and reports that Ramp generated over 1 million lines of AI-suggested code in 30 days with Claude Code, cut incident triage time by 80%, and achieved 50% weekly active usage among engineering teams.
 
 ## Practical use
 
-Helps organize debugging steps from log analysis and hypothesis ranking to reproduction tests and fix verification, and to distinguish quick consultations from deeper codebase investigations.
+Developers can get started directly from the article's example prompts: use Claude.ai for first-pass error pattern analysis and log interpretation, and Claude Code for multi-file investigations, test verification, and release workflows. The listed install and startup commands can be copied and used as-is.
 
 ## Evidence and limitations
 
-It is a product guide with a customer case, not a controlled debugging evaluation; Ramp's efficiency figures cannot be directly extrapolated to other teams. Installation, permission, and subscription details reflect the state at the time.
+This is an official Anthropic product article; the efficiency gains (such as the 80% reduction in incident triage time) are self-reported by the Ramp team and not independently verified. Claims like 'debugging time reduced from hours to minutes' are the blog's characterization, and actual results depend on project and issue complexity; Claude Code requires npm installation plus a Claude API key or subscription.
 
 [Source](https://claude.com/resources/articles/fix-software-bugs-faster-with-claude)

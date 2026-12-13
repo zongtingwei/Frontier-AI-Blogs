@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "3bc6e5b395ca1e3427b5d5b7f0c12aff792301582cf3226e957377d979de2dab",
   "word_count": 4648,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This is where Claude has a bunch of subagents that it orchestrates, and using algebra in the sandbox.",
+    "productivity": "everything from coming up with ideas, figuring out where the bugs are, getting notified when there’s problems in our logs and our systems, to writing the code"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/ramp-boris-office-hours",
   "last_checked_at": "2026-12-13T10:10:53+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "221b77ac1eacfa45175d495a893ef76529f9683228c1a233ddfd864d3e8e03d1"
 }

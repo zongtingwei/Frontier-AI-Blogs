@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "175fa70195f1241042e660a81f6bee7c2ca85c77975dcecbbdb6586701e41f0b",
   "word_count": 1765,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "People are automating the busy work: experiment flag cleanup, a lot of different mini tasks around triage."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/notion-qa",
   "last_checked_at": "2026-12-13T10:11:00+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dd237ef6b07da3d211d35ed0de410c549b12de9a976ee950115b57917e2da5ad"
 }

@@ -1,30 +1,30 @@
 ---
 article_id: bfe69ae9f1411da18abd
-source_content_hash: 890741f02ec4366d7ad1035196823f9f34b663a89565db3b9a6009b1e63720f8
-source_summary_hash: 7323d1ee0c8ae3e5dedbb784b6550345111114fde4911e22acb5eebe90928577
-generated_at: '2026-11-13T10:51:02+00:00'
+source_content_hash: 0b7be6e4d1377bd31ee5dbc3857d4bae01e83027963471948f9d55da5bfa6d62
+source_summary_hash: 097c930e9db354a8a676d793fd4b1f81edc5ba24e1302cd1094b771e34736e0f
+generated_at: '2026-12-13T12:42:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The funding will support our continued work developing helpful, harmless,
-  and honest AI systems
+source_anchor: raised $450 million in Series C funding led by Spark Capital with participation
+  from Google
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:13+00:00'
-  input_hash: 47e17c85aa93b9fdff2913517c047c94fd6b65ed4de9348dc5692ca942cbd24d
+  checked_at: '2026-12-13T12:44:05+00:00'
+  input_hash: 7415a0ec21da48e9a47a4b767e5d4e5cafce30190e3fc46ab58a1a352dcc13bf
 ---
 
 # Anthropic raises $450 million in Series C funding to scale reliable AI products
 
-Anthropic completed a $450 million Series C led by Spark Capital, with participation from Google, Salesforce Ventures and others. The funds are earmarked for expanding the Claude product line, supporting enterprise deployments, advancing alignment and safety research, and growing the product and research teams; the company also noted a 100K context feature under development at the time. Spark Capital partner Yasmin Razavi joined the board with this round, and the company said it was refining a public-benefit-oriented governance structure.
+Anthropic announced completion of a $450 million Series C round led by Spark Capital, with participation from Google, Salesforce Ventures, Sound Ventures, Zoom Ventures, and others. The funds will support development of the Claude AI system, expansion of its product line, enterprise deployment, and AI alignment research covering adversarial dialogue handling, precise instruction following, and transparency; a 100K context window feature was in development at the time. Spark Capital general partner Yasmin Razavi joined the board.
 
 ## Practical use
 
-Useful for understanding Anthropic's funding and board changes at the time, and the direction of investment in product expansion and safety research.
+Useful for understanding Anthropic's funding scale, investor composition, and company priorities (product expansion and safety research) at that time, suitable for studying AI industry investment history.
 
 ## Evidence and limitations
 
-The funding announcement expresses intended use of funds and company goals; it offers no independent evidence on product reliability, commercial returns, or the effectiveness of the governance mechanisms.
+This is an official funding announcement containing investor and company self-reported statements. The valuation and specific fund allocation were not disclosed, and feature and governance plans reflect information only as of the announcement date.
 
 [Source](https://www.anthropic.com/news/anthropic-series-c)

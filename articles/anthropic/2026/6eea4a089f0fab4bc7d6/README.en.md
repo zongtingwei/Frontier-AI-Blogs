@@ -4,14 +4,14 @@
 
 Published: 2026-08-18
 
-The article describes how Anthropic's CI team uses Claude Tag to connect Slack, monitoring tools, and code repositories, combining versioned skills, incident records, and scheduled tasks to triage alerts, investigate in parallel, verify fixes, and produce handoff reports. The team self-reports a median of 14 minutes to first evidence-grounded analysis; a general setup kit provides read-only diagnostics with escalation, actual fixes can become PRs for human review, and a separate agent with engineer permissions manages feature-flag rollouts.
+Anthropic's CI team engineers built an on-call agent using Claude Tag, combining a Slack channel, MCP connectors (Grafana, PagerDuty, GitHub, Kubernetes, etc.), and markdown skill files to detect, triage, fix, and hand off CI/CD failures. The company reports Claude typically publishes a first situation report within 15 minutes, gives its first evidence-based analysis a median of 14 minutes after an incident opens, and has identified root causes as fast as 4 minutes. The system logs lessons in a lessons.md file to form a self-improvement loop, and an oncall-kit is available for teams to reuse.
 
 ## Practical use
 
-Gives operations teams a reference for distilling troubleshooting playbooks from past incidents, continuously recording experience, and organizing handoffs, while showing different arrangements for diagnostic agents versus execution permissions.
+Shows how to build a CI/CD on-call agent with Claude Tag, MCP connectors, and skill files, covering detection, triage, repair, verification, and handoff. The GitHub oncall-kit can turn a team's incident history into triage playbooks, useful for engineering teams implementing their own AI on-call process.
 
 ## Evidence and limitations
 
-Data comes from a single internal team, with no sample size or controlled comparison, so general incident-recovery benefits cannot be inferred; the authors acknowledge initial judgments may be wrong and merged fixes still require human approval.
+Metrics (such as first analysis within 15 minutes and 8x code volume) are Anthropic's internal self-reported figures and are not independently verified; results depend on its internal toolchain and permission setup, so other teams must adapt accordingly. The blog itself notes the report format needed multiple iterations to reach readable standards.
 
 [Source](https://claude.com/resources/articles/ai-ci-cd-on-call)

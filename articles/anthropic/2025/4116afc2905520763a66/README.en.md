@@ -4,14 +4,14 @@
 
 Published: 2025-07-14
 
-The article introduces Claude's connectors directory, which surfaces remote services and local desktop tools that can be connected so conversations can draw on real project materials and collaborate within relevant tools. Examples include writing release notes from Linear tickets, organizing Notion roadmaps, and reading Stripe data; at the time the directory served web and desktop users, with remote connectors limited to paid plans and local extensions used via the desktop app.
+This blog introduces a connectors directory that lets Claude connect to external tools, allowing users to browse and connect with one click. New connectors at the time included partner-built remote services (Notion, Canva, Stripe) and local desktop extensions (Figma, Socket, Prisma), such as pulling tickets from Linear to generate release notes. The directory is available to all Claude users on web and desktop; local desktop extensions come via Claude Desktop, while remote service connectors are limited to paid-plan users.
 
 ## Practical use
 
-Useful for assessing which repetitive context-pasting workflows could be replaced with connector flows and for understanding the difference between remote services and local extensions.
+Useful for understanding the connector types Claude supported at the time, typical use cases (Notion roadmaps, Canva designs, Figma-to-code, Stripe payment data queries), and access points and user-scope restrictions.
 
 ## Evidence and limitations
 
-This is a directory launch announcement; the examples include no task success rates or output quality validation, and access rights, plans, and tool availability reflect only the time of publication.
+This is a product introduction page with no evaluation data or effect verification; features and availability reflect the time of publication, and details like paid-plan restrictions may have changed.
 
 [Source](https://claude.com/resources/articles/connectors-directory)

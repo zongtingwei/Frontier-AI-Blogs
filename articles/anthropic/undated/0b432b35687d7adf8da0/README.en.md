@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Nevis uses Claude Opus 4.5 and Haiku 4.5 for wealth management administrative workflows, including meeting notes, task generation, email drafting, and document retrieval and analysis, and says it integrated the models into production within days. The company reports strong performance on internal synthetic task evaluations and expects the platform to save advisors more than five hours per week, potentially raising clients served from about 100 to over 200.
+This customer story describes how wealth management AI platform Nevis uses Claude Opus 4.5 and Haiku 4.5 to automate financial advisors' administrative work, including AI meeting notes, task generation, context-aware email drafting, and document retrieval and analysis. The company reports advisors can save 5+ hours per week and, over time, aim to grow clients served from about 100 to over 200. Nevis deployed to production within days, integrating via Pydantic AI and the Anthropic API.
 
 ## Practical use
 
-Offers wealth management firms an implementation reference starting with back-office automation, including selecting models via task evaluations that mirror daily workflows and integrating meeting and document pipelines with Pydantic AI and APIs.
+Shows a concrete path for AI-driven back- and middle-office automation in wealth management, including model selection rationale, internal evaluation methods, and use of tools like Claude Code and n8n in development and operations—useful for financial institutions designing similar workflows.
 
 ## Evidence and limitations
 
-This is an official vendor case study; model comparison relies on the company's internal synthetic benchmarks with no metrics or independent verification. Time savings and client capacity growth are projections, not proven general outcomes, and direct client-facing AI remains planned.
+The figures come from an Anthropic official customer story and statements by Nevis and client executives; the time savings and client capacity increase are expected rather than audited results. Effectiveness is based on Nevis's own synthetic evaluation set, with no third-party validation.
 
 [Source](https://claude.com/customers/nevis)

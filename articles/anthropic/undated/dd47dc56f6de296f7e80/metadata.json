@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "6580b9b916dff5524f2ce49277b3b56f6ce637e8d931115c7b322e6050c0a61e",
   "word_count": 1507,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We use frontier models like Opus 5 and Fable 5.1 where stronger reasoning matters most: designing new agents, navigating messy context",
+    "productivity": "Ramp time on new products, which used to run 3 to 6 months, now averages 1 month of structured roleplay and certification"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/impel",
   "last_checked_at": "2026-12-13T10:09:41+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "52a992228d1769f95d822f636597303df740b4e92db81552f06609f9c93a0b25"
 }

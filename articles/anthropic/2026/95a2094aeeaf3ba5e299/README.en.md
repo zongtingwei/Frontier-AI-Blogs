@@ -4,14 +4,14 @@
 
 Published: 2026-08-21
 
-The article proposes restructuring the six SDLC stages—planning, design, build, test, deploy, and maintain—around AI, linking them through intents, specs, plans, and code recorded in version control so people focus on reviewing key decisions. Practices include storing team conventions in CLAUDE.md and skills, enforcing controls via hooks, tests, continuous evaluation, and branch protection, and routing production incidents back into the development loop. The core advice is to keep human approvals, permission isolation, and auditable records while automating handoffs and execution.
+The post explains how to restructure the six stages of the software development lifecycle (planning, design, build, test, deploy, maintain) using Claude tools. The core practice is making version-controlled artifacts at each stage (intent.md, spec.md, plan.md, PRs) serve as handoff and audit trails, combined with CLAUDE.md, skills, hooks, parallel sessions, CI evaluations, security scans, and Claude Tag to focus human review on key gates.
 
 ## Practical use
 
-Provides engineering teams an implementation template for transforming each stage, including artifact handoffs, verification loops, separation of duties, and incident regression review.
+It gives engineering and platform teams concrete stage-by-stage steps for AI-assisted development, with example configurations (hooks, REVIEW.md, bands.yaml, CI workflows) and governance considerations that can be adapted for internal development processes and approval gates.
 
 ## Evidence and limitations
 
-The content reflects official team experience and operational advice, with no controlled studies demonstrating overall efficiency or safety gains. Skills are advisory controls, and automation effectiveness depends on actual configuration, test quality, and human review capacity.
+The content is based on the Anthropic Applied AI team's customer collaboration experience, so it is method guidance rather than empirical research. Some referenced products (such as Claude Security, Claude Tag, Claude Design) are described as of publication and may have changed, and example configs need adjusting to each organization's compliance requirements.
 
 [Source](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)

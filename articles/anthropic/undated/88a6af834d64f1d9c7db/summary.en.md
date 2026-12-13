@@ -1,30 +1,30 @@
 ---
 article_id: 88a6af834d64f1d9c7db
-source_content_hash: 7950a827cd4bfe5f94af61d635d961e1c1fec1ae835471ebf772f798badd7da4
-source_summary_hash: c72cf06acbf226444aba37ec94b07c2f8f5403abd353925803d3a87266c2a120
-generated_at: '2026-11-13T10:52:17+00:00'
+source_content_hash: a2464284d8e90a4f328e63d20771510b59bacdcd5cae57093553b0cc3069effd
+source_summary_hash: 45c3da6e53f98410379ef2e9fdec89abaeeeae2428b34baad0818ce699891adf
+generated_at: '2026-12-13T12:42:57+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We worked inside a tight Cowork loop where I’d review outputs, request
-  changes, and confirm each iteration
+source_anchor: Claude ran 15 SQL queries synthesizing live data from six engineering
+  systems
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:03+00:00'
-  input_hash: 2dec93da7560384c60172d1af1adb054a21e3896994c24b184d99f3b5f977a70
+  checked_at: '2026-12-13T12:44:45+00:00'
+  input_hash: 98bd15a706b685b27d3e5a737dba9dcb785e9d4b847450fbd859851048c6d8a2
 ---
 
 # How Zapier's marketing and engineering teams use Claude Cowork to delegate real work
 
-An interview with three Zapier employees on their Claude Cowork workflows: analyzing bottlenecks across engineering systems, building an influencer marketing dashboard, and generating homepage positioning concepts. Teams supply data via a data warehouse, Zapier MCP, and local Skills, plus reusable guidelines, iterating with human feedback; one interviewee said a homepage concept task produced a shareable draft in about 15 minutes. The article stresses defining output use cases and retaining review based on task familiarity and risk.
+A Q&A blog post describes how three Zapier teams use Claude Cowork in their actual workflows. Product marketing lead Joe Stych connected his homepage ideation process to a custom skill and Zapier MCP, generating shareable HTML homepage drafts in about 15 minutes. Influencer marketing manager Matt Brown used it to develop a live influencer marketing dashboard on GitHub Pages end to end, and AI automation engineer Larisa Cavallaro had Claude run 15 SQL queries synthesizing data from six engineering systems (including GitLab and Jira) to build an interactive dashboard of operational bottlenecks.
 
 ## Practical use
 
-Provides concrete examples of combining business context, tool connections, and reusable instructions into workflows, including data pipelines, draft iteration, and pre-deployment confirmation.
+Shows concrete Cowork usage across local file access, multi-system integration, and the skills and MCP architecture, including reusable skill design, review loops, and capturing session learnings—a useful reference for teams planning agentic workflows.
 
 ## Evidence and limitations
 
-Content is an edited employee interview; time savings and capability impressions lack independent controlled validation. The cases depend on existing data infrastructure, and concept drafts don't equal production deployment or business gains.
+The content consists of Zapier employees' self-reported use cases from official customer interviews, dependent on their internal data stack (Databricks, Zapier MCP) and early-adopter conditions, with no third-party validation. The specific outcomes reflect only those individual teams' practices at the time.
 
 [Source](https://claude.com/customers/zapier-cowork-qa)

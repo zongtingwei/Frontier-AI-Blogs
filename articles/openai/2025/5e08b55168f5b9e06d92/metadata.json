@@ -26,11 +26,15 @@
   "page_published_at": null,
   "content_hash": "0c6e69eb24c31fadbf3ea710d870f5af478f0c0a62045b1813df3741747f8306",
   "word_count": 43,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "productivity": "helps create branded visuals and product mockups from prompts, sketches, or uploaded images"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/create-on-brand-visuals-with-image-generation",
   "last_checked_at": "2026-12-13T10:06:43+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "25cc46f6109a9bf486b1eec2d2a8a5b015186372aa29847fd91351b58642a142"
 }

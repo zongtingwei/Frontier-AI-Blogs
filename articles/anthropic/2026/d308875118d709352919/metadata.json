@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "7eae8ea93e50c742280f1d7a32aa60e207258c4999bc9ddbb8b0f8cf867f8918",
   "word_count": 2947,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Hooks are user-defined commands, HTTP endpoints, or LLM prompts that provide more deterministic control over Claude’s behavior by firing on specific events in Claude’s lifecycle like file edits, tool calls, or session start.",
+    "productivity": "There are seven ways to customize Claude Code's behavior: CLAUDE.md files for always-on project context, rules for hard constraints, skills for reusable procedures"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
   "last_checked_at": "2026-12-13T10:04:33+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bb7cfc82d5c07c86c775bdc13bf81a276f4496bf77b161d8f4346e614b3c3f5d"
 }

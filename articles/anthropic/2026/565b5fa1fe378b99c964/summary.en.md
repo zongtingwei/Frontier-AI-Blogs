@@ -1,30 +1,30 @@
 ---
 article_id: 565b5fa1fe378b99c964
-source_content_hash: 6fe5309b30fbc000ad6970e45af14930bc7a24307d6fff487410a29bf788803e
-source_summary_hash: 9995cd6477646768576eb8a45d7fb53dc68f305be7438ca0f9ed6934abc6b62e
-generated_at: '2026-11-13T10:55:33+00:00'
+source_content_hash: 9778a3103fe27a6298fe265e6e386cc8823a506dba50561ba510cee37304dbe8
+source_summary_hash: ebacb7013935d7ffb4c19ad87f23fbd5be9c4d0582b679ad1bb65465074f8f19
+generated_at: '2026-12-13T12:40:23+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our current cohort is now full, and we’re not accepting new applications
-  right now.
+source_anchor: Member benefits include a year of the Claude Team plan, API credits,
+  special offers on tools that help with running an AI-native company
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:18+00:00'
-  input_hash: f0b0813429c6cb12503987a93107a8889c65f5f62ea15ac3ce8a1af9e1999972
+  checked_at: '2026-12-13T12:45:09+00:00'
+  input_hash: d454c519f7422fc1af4575170d81ef907489cd430e069dae8434dde7f249bb19
 ---
 
 # We're expanding the Claude Startups program to help founders build
 
-The article describes the expanded Claude Startups program: members can receive up to $7,000 in value of Claude products and credits, including a year of five Premium seats for eligible companies and a one-time $1,000 API credit. The program also offers up to $45,000 in partner tool discounts, technical Q&A, marketplace listing support, and a founder community. Startups founded within five years or funded in the last two years can apply, but an update at the top of the article notes the current cohort is full and applications are paused.
+Anthropic is expanding the Claude Startups program for founders building on Claude. Members receive a year of the Claude Team plan with up to five Premium seats (free for new users), a one-time $1,000 API credit, and partner tool discounts and credits totaling up to about $45,000. Members also get office hours with Anthropic's Applied AI team, assistance listing on the Claude Marketplace, and access to events like Founder House and hackathons. Eligibility requires a company founded within the last five years or funded within the last two years.
 
 ## Practical use
 
-Helps startup teams understand the product resources, technical support, and ecosystem channels that were available at the time, and distinguishes between Claude's own benefits and third-party tool discounts.
+Helps founders understand the program's eligibility criteria, the concrete composition and upper bound of benefits, and the current status that this cohort is full and not accepting new applications.
 
 ## Evidence and limitations
 
-The amounts are maximum benefit values, not cash grants, and not all members receive the full amounts. An update dated October 13, 2026 notes applications are paused, so current availability cannot be inferred from this.
+The stated value is based on Anthropic's listed seat pricing and September 2026 partner pricing; actual value depends on the number of seats and which offers are redeemed. Offers come from partners and may not all be obtainable or stackable. As of the October 13, 2026 update, the current cohort is full and new applications are not being accepted.
 
 [Source](https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build)

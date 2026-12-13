@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "04531a3bf80bf9b9b9f2112da162ad3b648a27d098dce1ba195940b737071e94",
   "word_count": 2221,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We virtualized the components of an agent: a session (the append-only log of everything that happened), a harness (the loop that calls Claude and routes Claude’s tool calls to the relevant infrastructure), and a sandbox"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/managed-agents",
   "last_checked_at": "2026-12-13T10:05:06+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ff9a6830e13506c65ef2aeda1caee7b893cd474579ebda8ff1b69e7188ec6535"
 }

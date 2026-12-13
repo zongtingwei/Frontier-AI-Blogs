@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-The interview covers how Ramp embeds agents into code development, review, incident investigation, and launch monitoring, reporting that at the time more Inspect sessions were triggered by automations than by humans. The participants distinguish loops handling repetitive work from dynamic workflows exploring unknown steps, discussing background execution, team collaboration, and entry points for non-technical staff. Ramp emphasizes improving tools and context through concrete execution traces, supporting autonomy with least privilege and layered guardrails, and designing systems for model capabilities expected in the coming months.
+This is a transcript of Anthropic's Office Hours interview, in which Boris Cherny speaks with Ramp's CTO Rahul Sengottuvelu and Staff Software Engineer Austin Ray. Ramp describes its agent practices: the Inspect agent can connect to tools like GitHub, Linear, Slack, and Datadog to handle support tickets and fix issues, and more sessions are now triggered by automations than by humans; the blog covers their On-call Assistant, which has run on every incident since late February or March and produces root-cause analyses. Boris shares how dynamic workflows cut CI time from an 18-minute P50 to a 6-minute P50, and the group discusses the difference between loops and dynamic workflows, least-privilege guardrails, and the philosophy of building for models three to six months out rather than for current models.
 
 ## Practical use
 
-Gives engineering teams practical reference for planning background agents, including starting with verifiable, low-blast-radius tasks, inspecting failure traces, and codifying team experience into skills and review rules.
+Offers concrete reference points for enterprises adopting coding agents: declarative prompts, read-only service keys with multi-layer guardrails, analyzing single correct traces instead of aggregate benchmarks, no personal token budgets to encourage experimentation, and a decentralized agent-building culture.
 
 ## Evidence and limitations
 
-The content is a participant interview and self-described internal practice without unified controlled evaluation. The CI speedup case was described by Boris and cannot be attributed to Ramp, and future model capabilities and ROI are expectations.
+The content is company-reported experience and interview conversation; efficiency gains such as the CI time reduction are self-reported and independently unverified. Test results for the Fable model reflect personal usage experience rather than formal evaluation, and Ramp's internal tools (Inspect, Glass, etc.) may not generalize.
 
 [Source](https://claude.com/customers/ramp-boris-office-hours)

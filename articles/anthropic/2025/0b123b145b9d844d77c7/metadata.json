@@ -23,9 +23,15 @@
   "language": "en",
   "content_hash": "aa6f65b2c55e16de8ba1bc7c915a9fea94b7dabac0712f8c0eeac784614ab288",
   "word_count": 706,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Subagents: Install purpose-built agents for specialized development tasks",
+    "productivity": "Sharing workflows: Developers who build productivity-boosting workflows—like debugging setups, deployment pipelines, or testing harnesses—can easily share them"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-plugins",
   "last_checked_at": "2026-12-13T10:06:00+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4188d5c76ecc492d5fabe5e3a789481cab9b799738219133e03be6b8027592f6"
 }

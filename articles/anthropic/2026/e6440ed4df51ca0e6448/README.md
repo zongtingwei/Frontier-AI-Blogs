@@ -1,17 +1,17 @@
-# Claude Code 在大型代码库中的工作方式与部署实践
+# Claude Code 大型代码库实践指南：配置模式与落地建议
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-05-14
 
-文章总结 Claude Code 在大型单体仓库、遗留系统和多仓库环境中的部署经验：通过读取文件、文本搜索和追踪引用获取现场上下文，无需预建代码索引。建议以精简分层的 CLAUDE.md 为基础，结合 hooks、skills、插件、LSP、MCP 和子代理，并按目录限定任务及测试范围。组织层面应指定配置负责人、建立治理流程，并随模型演进定期清理过时规则。
+官方介绍 Claude Code 在百万行级 monorepo、遗留系统等大型代码库中的工作方式：它像工程师一样本地遍历文件、grep 并跟随引用，不依赖集中式索引，因而在索引易过时的场景下更稳定。文章总结了五个扩展点（CLAUDE.md、hooks、skills、plugins、MCP servers）及 LSP 集成与子代理的作用，并给出配置模式：分层精简的 CLAUDE.md、按子目录初始化和限定测试命令、用 ignore 文件排除生成物、按需维护配置，以及指定负责人或团队推动落地。
 
 ### 用途
 
-可作为大型研发组织的部署检查清单，帮助区分项目上下文、自动检查、按需知识、符号导航与组织分发各自的职责。
+为企业工程团队规划 Claude Code 大规模部署提供分步参考：了解各组件的加载时机、常见误用，以及 monorepo、多语言（C/C++、Java 等）代码库的具体配置做法，可直接用于制定引入路线图和治理方案。
 
 ### 证据与限制
 
-建议主要来自官方观察的客户部署，未提供对照评测；默认常规 Git 与目录结构，超大规模目录、特殊版本控制及大型二进制资产需要额外适配。
+内容来自 Anthropic 基于客户部署的观察，属最佳实践总结而非对照实验结果；适用于 Git 与常规目录结构的代码库，游戏引擎、非 Git 版本控制等场景需额外配置；建议每三到六个月复审配置，效果随模型版本变化，不保证在所有环境下取得相同结果。
 
 [原文](https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start)

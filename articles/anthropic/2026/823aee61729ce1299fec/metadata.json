@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "181daf401237697b57e1412140d5238a9e6ba136f5b14191148df01fac148109",
   "word_count": 2899,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we evaluate how much large language models can accelerate and automate the process of developing N-day exploits"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/n-days",
   "last_checked_at": "2026-12-13T10:04:37+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f4809c6f957637d1d4cfefcfb9cb6dae76911cac893220b34d60150664b69e50"
 }

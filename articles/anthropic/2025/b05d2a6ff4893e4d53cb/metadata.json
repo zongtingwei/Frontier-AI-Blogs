@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "c1df3403797052ee6ac62b8c9fe81cf4656c5799f6ef99a737b54a7520f93726",
   "word_count": 7163,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Employees self-report using Claude in 60% of their work and achieving a 50% productivity boost"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
   "last_checked_at": "2026-12-13T10:05:43+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a2cf97e394e8f83ca0aeb43c04e0bfdf69f37acee1d232b8571667adde13bc70"
 }

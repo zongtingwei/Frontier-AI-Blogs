@@ -4,14 +4,14 @@
 
 Published: 2026-04-08
 
-The article describes how Carta Healthcare's Lighthouse platform uses Claude to convert medical records into registry data, focusing on organizing documents per field, time boundaries and evidence priority, with expert abstractors reviewing evidence and giving prompt feedback. The company reported that in a health system covering 14 hospitals, the platform processes over 22,000 surgical cases per year with 98–99 percent inter-rater agreement.
+Carta Healthcare's Lighthouse platform uses Claude (via Amazon Bedrock) to convert medical records into registry data. Its key lesson is context engineering: assembling the right documents, time windows, and priorities for each data point at runtime, such as anchoring a pre-surgical glucose reading to the surgery start time. After early NLP approaches failed to reproduce clinical judgment, the switch to LLMs enabled processing of over 22,000 surgical cases per year at a large health system, with 98-99% inter-rater reliability.
 
 ## Practical use
 
-An engineering reference for medical data extraction: build context around the question, design fine-grained per-field evaluations, and keep evidence display and professional correction loops.
+Offers a reference for teams building medical document extraction or similar production AI systems: designing context construction, building fine-grained evaluations that localize errors, and letting clinical experts iterate by editing prompts, cutting per-registry rollout time from months to about a week.
 
 ## Evidence and limitations
 
-The 98–99 percent refers to company-reported inter-rater agreement, not independent ground-truth accuracy across all fields, and certainly not diagnostic accuracy or clinical efficacy. Results come from one specific deployment with limited evaluation methodology and no comparison data.
+The data are vendor-reported and from an official customer case; the 98-99% figure is inter-rater reliability in a specific surgical case scenario and does not generalize to other clinical tasks or hospitals. As a vendor-published use case, it lacks independent verification.
 
 [Source](https://claude.com/resources/articles/carta-healthcare-clinical-abstractor)

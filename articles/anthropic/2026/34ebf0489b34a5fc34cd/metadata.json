@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "d2c5ba7145e567949f99f124cfb9532f8b0d591a9506c403353572c2fdad5836",
   "word_count": 1413,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Learning to use AI will help individuals and organizations take advantage of the potential benefits of AI while mitigating some of the risk. This includes things like reducing manual work, unlocking new ways of working, and upskilling"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai",
   "last_checked_at": "2026-12-13T10:04:11+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5ebc37f055bd73a3d33605d21ad460eeb6b37315eb919efa16d5586a39e25bf6"
 }

@@ -1,22 +1,28 @@
 ---
 article_id: bd6ba7fd3de06e77a717
-source_content_hash: 483954d3d7eb3c97ec4989752715afe03e484c5610d12b7d3095a20316116339
-generated_at: '2026-11-13T07:43:18+00:00'
+source_content_hash: c75498c0fc9632a32a2c829b32cdbd78c735420e9b646985a39454539e3bac6f
+generated_at: '2026-12-13T12:38:22+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d545084ce42c7a
-source_anchor: Perhaps the most striking trend is that the patterns of generalization
-  become more abstract with model scale.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c75498c0fc9632a32a2c
+source_anchor: letting us scale up influence functions to large language models with
+  up to 52 billion parameters
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:22+00:00'
+  source_content_hash: c75498c0fc9632a32a2c829b32cdbd78c735420e9b646985a39454539e3bac6f
+  reading_scope: full_text
 ---
 
-# 将模型输出追溯到训练数据
+# 用影响函数追踪大语言模型输出与训练数据的关系
 
-文章介绍用影响函数从模型输出反向寻找重要训练样本，并将方法扩展至 520 亿参数模型。对不同规模预训练模型的比较显示，较大模型的影响样本更偏向抽象主题关联，跨语言影响也更强；影响通常呈幂律分布，但并非只由少数样本决定。研究还分析影响在网络层间的分布，发现具体查询中底层和顶层更关注措辞，中间层更倾向抽象主题。
+博客介绍了 Anthropic 论文《Studying Large Language Model Generalization with Influence Functions》，该工作将统计学的 influence functions 技术扩展到最大 52 billion 参数的语言模型，用于识别对给定模型输出影响最大的训练序列。研究发现泛化模式随模型规模变得更抽象：8.1 亿参数模型的影响序列多为共享 token 的表面相似文本，52 billion 参数模型则呈现主题层面（如 AI 生存本能、跨语言影响）的关联；影响整体呈幂律分布但仍较分散，表明输出并非逐 token 背诵训练样例；影响在层间大致均匀，但具体查询常定位于底层（措辞）与中层（抽象主题）。
 
-**阅读价值：**为区分表面文本重合与概念层面的泛化提供分析思路，也为连接训练数据归因和网络内部机制研究提供参考。
+**阅读价值：**可用于理解模型输出的训练数据来源、判断泛化是记忆还是抽象表征，并为将 top-down 影响分析与机制可解释性（定位神经元和电路）结合提供方法参考。
 
-**证据与限制：**研究聚焦预训练模型，扩展到微调仍是后续方向；影响分数属于近似估计，所观察的分布不能证明所有输出都不存在记忆，也不能据角色扮演文本推断模型具有真实意图。
+**证据与限制：**该论文针对预训练模型，博客指出扩展到微调场景（如监督学习和 RLHF）尚待研究；影响函数是反事实近似而非精确度量；结论基于 8.1 亿至 52 billion 参数的特定模型与少量查询示例，跨语言实验仅覆盖韩语和土耳其语翻译案例。
 
 [原文](https://www.anthropic.com/research/influence-functions)

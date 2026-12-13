@@ -31,9 +31,13 @@
   "language": "en",
   "content_hash": "117d173735ee0a7da268fa0048b63b59d3d9c24244c6f66aee2aff1e1c78164b",
   "word_count": 2380,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we used a realistic setup to study the unintended consequences that could arise from reward hacking"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
   "last_checked_at": "2026-12-13T10:05:46+00:00",
   "last_error": null,
@@ -74,5 +78,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "145bc5c5e6c63f4d5f3e8c5c26faf3ce3c09600207c5092d3afe418e51210bc7"
 }

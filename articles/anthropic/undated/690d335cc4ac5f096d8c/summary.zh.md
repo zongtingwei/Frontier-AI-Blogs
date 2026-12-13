@@ -1,21 +1,28 @@
 ---
 article_id: 690d335cc4ac5f096d8c
-source_content_hash: 92ac13a417e96baaf070cfb41bd26035eba6ba3166a28299c15bf7749b45757b
-generated_at: '2026-11-13T08:09:45+00:00'
+source_content_hash: 9ca193a01bbf5a94026548ce77a43f379ec45dc5d4f31fce0fa2ef4766835e8d
+generated_at: '2026-12-13T12:39:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 166abda55496cc
-source_anchor: About 71% of emails are fully processed without human intervention
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 9ca193a01bbf5a940265
+source_anchor: processed approximately 19,000 permit emails in the first month of
+  production
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:39:11+00:00'
+  source_content_hash: 9ca193a01bbf5a94026548ce77a43f379ec45dc5d4f31fce0fa2ef4766835e8d
+  reading_scope: full_text
 ---
 
-# Freedom Forever 借助 Claude 自动化太阳能安装许可流程
+# Freedom Forever 用 Claude Agent SDK 自动化太阳能许可流程
 
-文章介绍 Freedom Forever 使用 Claude Agent SDK，统一第三方网站许可提交、邮件分类、数据提取和 CRM 操作，并保留人工交接。团队在八个内部模拟网站、每站五次测试中报告97.5%的成功率；生产首月处理约1.9万封许可邮件，其中约71%无需人工介入，每次执行成本为0.20至0.35美元，耗时约两分钟。
+博客介绍 Freedom Forever（美国住宅太阳能安装商）基于 Claude Agent SDK 构建许可自动化系统。公司在8个自建模拟网站上对多家框架做基准测试，Claude Agent SDK 达到97.5%成功率，其他框架为20–60%。上线首月许可邮件处理代理处理约19,000封邮件，约71%无需人工介入，单次执行成本0.20–0.35美元、耗时约两分钟，并通过回补发现积压约三周未处理的邮件。
 
-**阅读价值：**提供复杂网页自动化的评测设计，以及邮件、业务系统和人工交接整合的落地实例，适合参考许可申请等多机构流程。
+**阅读价值：**了解企业级代理系统的选型基准测试方法（模拟站点、多轮验证、录像核对），以及在第三方网站自动化、邮件分类处理和文件校验等场景的落地细节与成本数据，可参考其用 Claude Code 构建内部工具和代理控制台的做法。
 
-**证据与限制：**97.5%来自40次内部模拟测试，不能直接代表所有真实网站表现。生产效率为企业自报，安装周期改善未提供可分离模型贡献的对照数据。
+**证据与限制：**数据为 Anthropic 客户案例中企业自报结果，基准测试由公司自行设计，无法独立验证；成功率、成本和邮件处理量反映当时生产环境，不代表普遍适用效果；单一失败案例归因于并行运行的速率限制，属企业方说法。
 
 [原文](https://claude.com/customers/freedom-forever)

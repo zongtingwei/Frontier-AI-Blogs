@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "04566ad11af8a02fc2abdeb3ac0c594e3bc45cf6552f5a2c154c4500d08a1b5d",
   "word_count": 2565,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "On our automated behavioral audit, Sonnet 5.5 improves on or matches Sonnet 5 on most measures of alignment and honesty.",
+    "productivity": "This guide is about building with the model. To try it, run this request as written"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/building-with-claude-sonnet-5-5",
   "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f70f2aea2ce48df61b2290e68dd93188cdb473e1dbe37a4eb1eba8cacebf9197"
 }

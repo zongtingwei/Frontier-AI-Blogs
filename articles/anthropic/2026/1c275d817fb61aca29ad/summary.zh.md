@@ -1,21 +1,27 @@
 ---
 article_id: 1c275d817fb61aca29ad
-source_content_hash: 53878feae1dc8b2ba13eef2a2b067505f1c8510c587ac8cd7561abfc78a0d65c
-generated_at: '2026-11-13T06:59:47+00:00'
+source_content_hash: f27ae9cd734f8a81b0d0bba4f45a03935103335bdf8a83d5c08597c2b99a9ec5
+generated_at: '2026-12-13T12:35:39+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 0952a2a203c274
-source_anchor: Managed Agents sessions run in the cloud, so I can walk away
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f27ae9cd734f8a81b0d0
+source_anchor: Within an afternoon be running a real prototype end-to-end
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:38+00:00'
+  source_content_hash: f27ae9cd734f8a81b0d0bba4f45a03935103335bdf8a83d5c08597c2b99a9ec5
+  reading_scope: full_text
 ---
 
-# 智能体时代的产品开发工作方式
+# Claude Managed Agents 产品经理分享智能体时代的产品开发工作流
 
-Claude Managed Agents 产品经理 Jess Yan 分享了工作流程：先用 Claude 与 Cowork 探索问题，再用 Claude Code 基于当时处于测试阶段的 Managed Agents 构建云端智能体，并通过原型检验 API 设计。她列举采用情况分析、开发者反馈监测和定制演示制作等应用，认为这些自动化实践减少了运营杂务，让自己能投入更多时间理解用户、与团队打磨产品。
+Claude Managed Agents 产品经理 Jess Yan 介绍她如何用 Claude、Claude Cowork 和 Claude Code 改变工作方式：用 Claude Code 针对预发布 API 规格快速搭建端到端原型，据此多次调整 API 抽象和 Console 交互。她为每项任务构建定制智能体，包括访问内部数据库并利用记忆持续迭代的采用分析、用网络搜索工具并行分派多个智能体扫描开发者反馈的情绪监控，以及结合 GitHub 仓库、品牌素材和活动幻灯片将模板转化为定制演示的演示构建。
 
-**阅读价值：**为产品经理提供从开放探索到原型验证、再到可重复自动化的实践参考，也展示了利用自家 API 开发原型来发现设计问题的方法。
+**阅读价值：**产品经理可借鉴其工作流：用 Managed Agents 技能和 Claude Code 快速搭建采用分析、开发者反馈监控、演示生成等智能体，把原来依赖跨部门协调或积压清单的运营工作自动化；开发者可通过内置 claude-api skill 提示词开始入门。
 
-**证据与限制：**内容是产品负责人的个人实践与主观体验，没有对照实验或统一效率指标；原型开发速度和任务自动化效果不宜推广为所有团队的预期收益。
+**证据与限制：**内容为官方团队成员个人经验分享与产品宣传性质文章，用例效果均为自述，未经独立验证；Managed Agents 当时处于 beta 阶段，具体功能以官方文档为准。
 
 [原文](https://claude.com/resources/articles/product-development-in-the-agentic-era)

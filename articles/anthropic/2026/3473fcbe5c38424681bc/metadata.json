@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "0862249791697efef5cf78d6c77db37452e0775f42e26ed6226967bebdf9b232",
   "word_count": 762,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Explain once in chat how your team defines its metrics, and every quarterly business review deck Cowork builds after that uses them, with no rebriefing."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claudes-memory-works-everywhere-and-you-decide-whats-in-it",
   "last_checked_at": "2026-12-13T10:04:08+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "224cc63f215cbd6e99f242ce93fc97c2e644cf7f45fe9420554a6f8a65dc5fa7"
 }

@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "8a92e34f2a24d4e7fd120b67040bda14f3e0bf3dba9a45586a9c2592bd3469e6",
   "word_count": 433,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a research program to investigate, and prepare to navigate, model welfare"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/exploring-model-welfare",
   "last_checked_at": "2026-12-13T10:06:45+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d80293b22b567395d9ba8415a8c7d09158ac8f7705ba68d0d97bbe9d4521c0c6"
 }

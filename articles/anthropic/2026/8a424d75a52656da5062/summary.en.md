@@ -1,30 +1,30 @@
 ---
 article_id: 8a424d75a52656da5062
-source_content_hash: d5aeaa84401d38c3e30f9c96c0711c5637636a25040c0ee95aa5826c48d5a7fb
-source_summary_hash: 1ab7bf7b4d71292af0e6e2ecb11812feb029cae62532ba565a7a7fb77a71b81a
-generated_at: '2026-11-13T10:42:29+00:00'
+source_content_hash: 3d9e4c38f86f4c9f0785900d73968d7bdabd40a2d5f4a64aecf633ae8b43b610
+source_summary_hash: 46e733121f5325108c186f7be05472102b0f81c8b9377e0c5afafb807070a8d1
+generated_at: '2026-12-13T12:40:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: AI agents can thus provide a distribution of plausible models, rather
-  than a single best fit
+source_anchor: what mattered was knowing that a simpler version of the model did not
+  work
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:22+00:00'
-  input_hash: fc51ff5bb5a6813498df5610538c1db3cc9a129dca1e192c837a7f0b8c762347
+  checked_at: '2026-12-13T12:44:29+00:00'
+  input_hash: 8d408ab2424d71b24a44f5b2d23b6a6f245ba2a4bb2a71c251ae36adf628ce6b
 ---
 
-# Teaching AI to build scientific models
+# Teaching AI to Build Scientific Models
 
-Using the Hodgkin–Huxley neuron model as an example, the article breaks scientific modeling into building, constraining parameters, and explaining, stressing that fitting data is not the same as understanding mechanisms. It describes using simulation-based inference to obtain parameter distributions and an approach where LLM agents generate, test, and revise candidate models, advocating keeping a set of models compatible with the data. Comparing these models' shared features, disagreements, and rejected alternatives helps identify evidence-supported mechanisms, express uncertainty, and point to follow-up experiments.
+Using the Hodgkin-Huxley neuron model as an example, the blog divides scientific modeling into three steps: construction, constraint, and interpretation, and discusses AI's role in each. The constraint step can use simulation-based inference (SBI) to return parameter distributions rather than a single fit; the construction step can use LLM agents to generate multiple candidate models and a model distribution; the interpretation step is hardest to delegate to AI, relying on model distributions to judge which features are constrained by data and which remain contested.
 
 ## Practical use
 
-Provides a reference for scientific modeling workflows: simultaneously recording parameter uncertainty, alternative models, and exclusion rationale, and using disagreements between model predictions to design more discriminating experiments.
+Helps readers understand why a single best-fit model is insufficient for scientific insight, and the appropriate uses and limits of SBI and LLM-driven modeling agents; useful for designing AI-assisted scientific modeling workflows.
 
 ## Evidence and limitations
 
-The article mainly discusses methods and research directions; automatic model-building systems have mostly been used to rediscover known models, evidence on problems with unknown answers remains thin, and there is no clear unified metric for scientific understanding.
+The methods presented are largely conceptual reviews with literature citations. The author acknowledges that existing systems have mostly been tested only on rediscovering known models, with little evidence of effectiveness on problems without known answers, and there is no agreed metric for the 'understanding' goal of the interpretation step.
 
 [Source](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models)

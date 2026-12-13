@@ -32,9 +32,13 @@
   "language": "en",
   "content_hash": "daf0b8db217e2c06011d41ae318cf9d64333c71877cffd50ee3d29715b021f6e",
   "word_count": 2767,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Constitutional Classifiers are input and output classifiers trained on synthetically generated data that filter the overwhelming majority of jailbreaks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/constitutional-classifiers",
   "last_checked_at": "2026-12-13T10:07:08+00:00",
   "last_error": null,
@@ -79,5 +83,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1d9a024e2b510df2e1405d94cad2214d5ff5bac93432ebc0b2981b73866fd175"
 }

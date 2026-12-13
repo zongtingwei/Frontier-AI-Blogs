@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "8d0e84451e064466b3b9e67ab5421852a2e9379d5a56bb4c8de08993cd5db24b",
   "word_count": 2665,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Specifically, we ran Claude over 25 projects (in a variety of languages), and it discovered 493 issues."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/attack-surface-reduction",
   "last_checked_at": "2026-12-13T10:03:47+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d8aa6cfde12714e20813a911769e9864eb28bd46b63113d60c1d049e22ecc21e"
 }

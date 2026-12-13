@@ -22,7 +22,7 @@
   "word_count": 557,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/bringing-claude-code-and-claude-cowork-to-government",
   "last_checked_at": "2026-12-13T10:04:28+00:00",
   "last_error": null,
@@ -34,5 +34,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "718b64da8ec5df1ef32fbd2404a56504ebe1519a1ab6970aa39e4f88fa0a1e67"
 }

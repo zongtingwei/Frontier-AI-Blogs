@@ -1,30 +1,30 @@
 ---
 article_id: ea7cfd31aaf21dbe86ca
-source_content_hash: 7d271284dceaffb5cf1f5e2c3eaf74dceec6aa50e91a39b693575f5ca73ef6dc
-source_summary_hash: 40dd31d3d4e9df5f075714b4fb2b52d22344151b3db52b3d2a8c0797d9fa0ba4
-generated_at: '2026-11-13T10:53:55+00:00'
+source_content_hash: c13aee49b5d3bc8cfea8493cafee29f0b9a498d9f4deb60092d28611fd2d7125
+source_summary_hash: ef61cd1ace00a9eabacde9283f217d54f95879d9c5daf206f81578b6ec9ba795
+generated_at: '2026-12-13T12:42:10+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our Research system uses a multi-agent architecture with an orchestrator-worker
-  pattern, where a lead agent coordinates
+source_anchor: multi-agent system with Claude Opus 4 as the lead agent and Claude
+  Sonnet 4 subagents outperformed single-agent Claude Opus 4 by 90.2%
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:54:59+00:00'
-  input_hash: 501ffc0e971b01531618f62a06a11e3e9c0157a7620a16bae50ff0c887da7064
+  checked_at: '2026-12-13T12:44:25+00:00'
+  input_hash: b9f7f47fd7df5709bca6cf7fbc6a9fadfb8497a2c19b00bb5cdd0e2abc745fad
 ---
 
 # How we built our multi-agent research system
 
-The article describes the multi-agent architecture behind Claude Research's move from prototype to production: a lead agent decomposes questions, parallel subagents search and compress information, and results are synthesized with citations. Anthropic reports a 90.2% improvement over single-agent performance on internal research evaluations, but multi-agent token consumption is about 15x that of normal chat. It also shares engineering lessons on task delegation, tool design, result evaluation, checkpoint recovery, and deployment coordination, stressing fit for high-value, parallelizable information research.
+Anthropic describes the multi-agent system behind its Claude Research feature: a LeadResearcher analyzes queries and decomposes tasks, spawns parallel subagents that each search independently, and a CitationAgent handles source attribution. In internal evaluations, a multi-agent system using Claude Opus 4 as the lead agent and Claude Sonnet 4 as subagents outperformed single-agent Claude Opus 4 by 90.2%; on the BrowseComp benchmark, token usage explained about 80% of performance variance. The post covers prompt engineering principles (teaching the orchestrator to delegate, scaling effort to query complexity, parallel tool calls) and production reliability engineering practices.
 
 ## Practical use
 
-An actionable reference for building research agents, including clear subtask boundaries, budget allocation by complexity, combining automatic and human evaluation, and saving intermediate state to resume long tasks.
+Offers concrete, reusable architecture patterns, prompt engineering techniques, and evaluation methods for multi-agent systems, including LLM-as-judge rubrics, small-sample rapid-start evaluation, error recovery, and rainbow deployment.
 
 ## Evidence and limitations
 
-The performance gain comes from Anthropic's internal evaluation and is not a universal gain across all tasks. High token cost, synchronous waiting, and coordination requirements limit applicability to tasks with strong dependencies and shared context.
+Performance figures come from Anthropic's internal evaluations and the BrowseComp benchmark, i.e., company-reported results. The system ran subagents synchronously at the time, a bottleneck, and the authors note that low-parallelism tasks such as coding are not a good fit for this architecture.
 
 [Source](https://www.anthropic.com/research/multi-agent-research-system)

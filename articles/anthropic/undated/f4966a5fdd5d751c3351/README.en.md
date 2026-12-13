@@ -1,17 +1,17 @@
-# Gradial scales enterprise marketing execution with Claude Opus 4.7
+# Gradial Case Study: Scaling Enterprise Marketing Execution with Claude Opus 4.7
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-Gradial incorporates Claude into a multi-model orchestration platform that combines customer knowledge graphs, system connectors, and governance checks to handle content writing, component updates, and marketing page production. The team evaluated models on 25 real content tasks and found long context and page-structure understanding helped compliance with complex brand and design guidelines. The case self-reports batch component updates shortened from over 300 hours to under 10 hours, campaign launch speed improved by over 90%, and all outputs verified before going live.
+The blog describes how Gradial uses Claude Opus 4.7 to handle operational steps between marketing briefs and launch, including content writing, component nesting, brand compliance checks, and WCAG 2.2 accessibility validation. The company's official report says an evaluation based on 25 real content tasks showed Claude's advantages in million-token context and design-system structure awareness, cutting batch component updates from 300+ hours to under 10 hours and speeding campaign launches by more than 90%.
 
 ## Practical use
 
-An architecture reference for enterprise marketing automation: combining task decomposition with model routing, brand rule extraction, CMS component operations, and pre-launch validation, tested against real client tasks for structural accuracy.
+Shows how an enterprise marketing automation platform designs multi-model orchestration and evaluation frameworks, and how long-context and structured-output capabilities apply to CMS component execution and QA governance.
 
 ## Evidence and limitations
 
-Efficiency and accuracy figures are company-reported without independent verification or full evaluation data; results depend on Gradial's orchestration and governance systems and cannot be attributed to the model alone. Proactive continuous optimization is a stated future direction.
+The data comes from a self-reported customer case by Gradial and Anthropic, based on their own evaluation and customer workloads, without independent verification; enterprise-reported efficiency gains do not imply general performance guarantees.
 
 [Source](https://claude.com/customers/gradial)

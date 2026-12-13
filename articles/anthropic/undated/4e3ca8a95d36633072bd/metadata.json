@@ -22,9 +22,15 @@
   "language": "en",
   "content_hash": "c58017750e0e573607d2510290da810ddbb34899878acffe19660b7cbe460fea",
   "word_count": 3080,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0, an agentic coding evaluation, compared to Sonnet 5’s 10.3%.",
+    "productivity": "We fed Claude Sonnet 5.5 hundreds of real support use cases across replies and escalation requests."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/claude-sonnet-5-5",
   "last_checked_at": "2026-12-13T10:03:50+00:00",
   "last_error": null,
@@ -36,5 +42,6 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "resource_links": []
+  "resource_links": [],
+  "classification_input_hash": "79bd4d90b9eef30ace2868bce89fa79e35ce33b684566308f1c3e870c0073261"
 }

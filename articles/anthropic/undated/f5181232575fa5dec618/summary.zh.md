@@ -1,22 +1,28 @@
 ---
 article_id: f5181232575fa5dec618
-source_content_hash: db2ce4c76b0fa80d8baf4cd102c2b165a48e6bf2830e327789146e2efce93746
-generated_at: '2026-11-13T08:36:49+00:00'
+source_content_hash: f71dd4f4e0264b729a84508bee19e74ca8c08b59407744bc63f6e88146b9932d
+generated_at: '2026-12-13T12:38:27+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 002ae0adcacf6e
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f71dd4f4e0264b729a84
 source_anchor: our Threat Intelligence team identified and disrupted operations in
-  which threat actors tried to use Claude
+  which threat actors tried to use Claude for malicious activity
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:27+00:00'
+  source_content_hash: f71dd4f4e0264b729a84508bee19e74ca8c08b59407744bc63f6e88146b9932d
+  reading_scope: full_text
 ---
 
-# Anthropic 安全文章目录
+# Anthropic Security 栏目页简介
 
-这是 Anthropic 的安全专题目录页，标示包含15篇文章，所给文本仅展示一条2026年9月的威胁报告简介。该简介称，威胁情报团队在此前八个月发现并阻断了试图恶意使用 Claude 的行动，报告将介绍相关案例及滥用方式的变化。
+该页面是 Anthropic 官网 Security 栏目的索引页，列出 16 篇相关文章。其中简介了 2026 年 9 月 10 日发布的威胁情报报告：其 Threat Intelligence 团队在八个月内识别并阻止了威胁行为者利用 Claude 进行恶意活动的操作，并分享了案例研究及与 2025 年报告相比的恶意使用演变情况。页面另附联系邮箱、支持渠道和新闻资料包下载链接。
 
-**阅读价值：**可用于定位官方威胁情报报告，识别后续需要查阅的安全研究材料。
+**阅读价值：**用于快速了解该栏目收录的安全类文章数量及最新威胁情报报告的主题，并获取官方联系方式和支持入口。
 
-**证据与限制：**输入是目录摘要，没有具体攻击案例、检测方法或阻断效果数据，也没有展示其余文章内容。
+**证据与限制：**该页仅为栏目索引与单篇文章简介，未包含案例细节、报告数据或具体分析内容，需阅读原报告才能获得完整信息。
 
 [原文](https://www.anthropic.com/news/security)

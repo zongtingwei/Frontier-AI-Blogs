@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "f735b85d1bf9aae881144b157618d58d02864fe6a2f9b33db66146292d879266",
   "word_count": 1482,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Rebuilt on the [Claude Agent SDK](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk), it now plans, delegates, and orchestrates across tools and content sources in real time",
+    "productivity": "Research that \"would take dozens of hours,\" Hron says, now arrives \"in a matter of minutes,\" giving professionals a high-quality starting point"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work",
   "last_checked_at": "2026-12-13T10:04:27+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7646fb30d4f8ca6e897a462a1d4696ce254081127dc2483979b7d66adbb90378"
 }

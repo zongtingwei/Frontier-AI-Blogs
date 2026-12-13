@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "7df89d0dfd62ec5d18510c9dde2f1f911187fa95f220f26ccfd51cd60eb143d8",
   "word_count": 34555,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "we present five case studies of actors using our models in ways that could support biological weapons development",
+    "life-sciences": "we have launched recent models (most notably Claude Fable 5) with stronger safeguards that restrict access to a wide range of dual-use biological research queries"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
   "last_checked_at": "2026-12-13T10:04:01+00:00",
   "last_error": null,
@@ -76,5 +82,6 @@
       "url": "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
       "label": "2025 case"
     }
-  ]
+  ],
+  "classification_input_hash": "5152a1f5fd73a711687b748f1ce31d7c28e3de07accb9ee21e036167813f89cf"
 }

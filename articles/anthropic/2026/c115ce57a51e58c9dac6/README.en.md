@@ -4,14 +4,14 @@
 
 Published: 2026-10-06
 
-The article describes a Google Workspace integration opened in public beta to all paid plans at the time, plus a beta connector for creating and editing Google files from Claude. A sidebar can read the current file and selection, edit text and formatting in Docs, write formulas and build pivot tables and charts in Sheets, and generate Slides pages that follow theme layouts while checking for display issues. Users can approve changes one by one or apply them automatically, and existing connectors, skills, and some enterprise controls carry over with account access, with file access following existing Google sharing permissions.
+The post announces the public beta of Claude for Google Workspace, a sidebar add-on that lets Claude read and directly edit the currently open Google Docs, Sheets, and Slides files—including rewriting sentences, writing formulas, building pivot tables, and generating new slides. It also releases beta Docs, Sheets, and Slides connectors that support creating and editing Google files from within Claude conversations. Edit modes are divided into "Ask before edits," which requires per-item approval, and "Accept all edits," which applies changes automatically.
 
 ## Practical use
 
-Helps teams choose between the in-file sidebar and the chat connector depending on their starting point, and evaluate how document editing, spreadsheet analysis, and presentation building fit into existing approval workflows.
+Google Workspace users can learn how to install the add-on and connectors on paid Claude plans, the feature scope within each app, and compliance controls for Enterprise plans (Compliance API, CMEK, OpenTelemetry audit export).
 
 ## Evidence and limitations
 
-The features were in beta at the time of publication; the file panel next to chat depends on supported configurations, and Team and Enterprise connectors must be enabled by owners. No benchmarks on editing accuracy were provided.
+The features are in public beta and limited to paid Claude plans; on Team and Enterprise plans, connectors require owner enablement first, and Claude's file access is restricted by existing Google sharing permissions.
 
 [Source](https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides)

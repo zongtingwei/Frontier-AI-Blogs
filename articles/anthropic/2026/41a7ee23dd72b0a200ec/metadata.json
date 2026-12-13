@@ -31,9 +31,15 @@
   "language": "en",
   "content_hash": "2d8ee145405f925059663801ecce9b62854d98ea3a924cdcc8756a802f65deb6",
   "word_count": 4954,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Frontier models are increasingly good at security tasks and being overly prescriptive can narrow what they try.",
+    "productivity": "This guide walks through how you can work with Claude Opus to build a threat model, discover vulnerabilities in your codebase, then verify, triage, and patch them."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/using-llms-to-secure-source-code",
   "last_checked_at": "2026-12-13T10:04:42+00:00",
   "last_error": null,
@@ -94,5 +100,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1404e0e6fdcf070c416cbb818e27298ed4a7bbb416c28371cd672c47bf7ac71e"
 }

@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "d762f710491e3b29959b404ab5500487c901f129ff2a0f501fd8e4abf77ecac5",
   "word_count": 685,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Check for understanding: Build short standards-aligned checks for understanding that surface what students are thinking, so you know what to teach next."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts",
   "last_checked_at": "2026-12-13T10:04:06+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "96716c50e8a017bbc259fd429397ae7bbfafe262ad35e14c65b6e68e27013aa9"
 }

@@ -4,14 +4,14 @@
 
 Published: 2026-07-06
 
-The author treats prompts, skills, and context as a working map, and the codebase plus real-world constraints as the actual territory, arguing that unclarified gaps between the two affect agent execution. Organized around four types of knowns and unknowns, the article recommends checking for blind spots, prototyping, interviewing, and citing source code before implementation; recording decisions that deviate from the plan during implementation; and producing explanatory material plus quizzes to confirm understanding afterward. The author uses the experience of editing a launch video with Claude Code to show how these practices run through exploration and delivery.
+The author describes a workflow for using the Claude Fable model in Claude Code, arguing that output quality depends on the user's ability to clarify unknowns. They categorize unknowns into four types (known knowns, known unknowns, unknown knowns, unknown unknowns) and give patterns with example prompts for three phases: before implementation (blind-spot scans, brainstorming and prototypes, interviews, reference code, implementation plans), during implementation (implementation notes recording deviations from decisions), and after implementation (pitch documents, quizzes). An example walks through using Claude Code to edit the Fable launch video end to end.
 
 ## Practical use
 
-The prompting paradigms can be used to surface implicit requirements, validate designs early, and document implementation decisions, helping developers understand agent-made changes and organize reviews.
+Provides a set of prompt patterns and examples that can be directly applied to agentic coding, for surfacing blind spots before writing code, clarifying preferences through prototypes, substituting reference code for hard-to-articulate requirements, and tracking model changes via implementation notes and quizzes.
 
 ## Evidence and limitations
 
-It is based on the author's personal work experience without controlled experiments or quantified results; judgments about Fable's capabilities and failure causes may not generalize to all tasks, and passing quizzes does not mean code is correct or safe.
+The content is the author's personal workflow and experience, published on Anthropic's official blog; results vary by project, codebase, and user experience. It contains no controlled experiments or quantitative benchmarks.
 
 [Source](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns)

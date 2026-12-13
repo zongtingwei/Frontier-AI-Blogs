@@ -1,17 +1,17 @@
-# Claude for Education 的集成与校园计划进展
+# Claude for Education 教育、新院校合作与学生项目
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-07-09
 
-文章预告通过 MCP 接入 Panopto 讲座转录和 Wiley 学术内容，并介绍当时已支持的 Canvas LTI，让学生在课程平台内使用 Claude。官方还公布新增高校合作、免费 AI Fluency 课程及学生社区计划，并说明对话默认私密且不用于训练，机构获取数据需正式批准，默认限制自助导出。
+博客介绍 Claude for Education 即将与 Canvas、Panopto 和 Wiley 集成：用户可通过预构建的 MCP 服务器在对话中引用 Panopto 讲座转录和 Wiley 同行评审内容，并支持 Canvas LTI 直接在课程内使用 Claude。同时官方宣布扩大学生大使项目、推出全球 Claude Builder Clubs、发布免费 AI Fluency 课程，并新增旧金山大学法学院和诺森比亚大学等合作院校。对话默认私有且默认不用于 AI 训练。
 
 ### 用途
 
-可供高校规划课程平台与学习资料的接入方式，参考隐私安排及结合课程、培训和学生社区推进 AI 使用的路径。
+了解 Claude for Education 当时的教育工具集成方式（MCP 服务器、Canvas LTI）、隐私默认设置，以及学生大使和 Builder Club 等校园项目的参与途径。
 
 ### 证据与限制
 
-部分集成当时仍在预告或逐步推出阶段；高校引述和应用设想不构成学习成效、教育公平改善或学术质量提升的实证。
+内容为官方产品介绍与合作方引用表述，集成标注为未来几周推出的初步预告，院校合作效果为合作方自述，未附独立评估数据。
 
 [原文](https://www.anthropic.com/news/advancing-claude-for-education)

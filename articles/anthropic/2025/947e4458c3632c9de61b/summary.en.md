@@ -1,30 +1,30 @@
 ---
 article_id: 947e4458c3632c9de61b
-source_content_hash: 23de5a4470450f7349392cd68b1e9874c98627a506fb19f7f008042fb4d2d33e
-source_summary_hash: 719605dc1eae31a57d9f1ba9effeba9f8ce416a464efdc598d6954c298b4efd9
-generated_at: '2026-11-13T10:49:36+00:00'
+source_content_hash: a0180f4595a2eeaf3f625c1b2c782dfc3c2cf1d57bf1caa0f4482d3b14f753a7
+source_summary_hash: 59283d17f71288c89a9724d8761ebc7efb2d8e96dfe61e33644bca5ffdbf5a8d
+generated_at: '2026-12-13T12:41:56+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: When you ask Claude to help in a public thread, it drafts responses
-  privately first.
+source_anchor: connect your Slack workspace to Claude for searching conversations
+  and pulling context
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:03+00:00'
-  input_hash: aa181feaaa3620f55374d2fa2095a9ed491f80486341d3cd2cd566f4276c7f13
+  checked_at: '2026-12-13T12:44:50+00:00'
+  input_hash: 9f187901366c452a58cb63ac88a71bda1f868f77c39697bd9d32a5b87ec966d3
 ---
 
 # Claude and Slack
 
-The article describes two integration paths: invoking Claude in Slack via direct messages, an assistant panel, or threads, and connecting Slack in the Claude app to search messages and related material. It emphasizes using users' existing access permissions, with replies in public threads drafted privately first for review, applicable to meeting prep, project summaries, and onboarding; a January 2026 update notes the connector expanded to Pro and Max subscribers.
+The article describes two ways to use Claude with Slack: adding the Claude app to a workspace or mentioning @Claude in channels, DMs, and threads, or connecting Slack inside the Claude app so it can search channels, DMs, and shared files for context. Claude only accesses public and private channels the user has permission to view, and thread replies are drafted privately for review. The Slack connector was available to Claude Pro, Max, Team, and Enterprise subscribers.
 
 ## Practical use
 
-Helps teams distinguish two needs—invoking an assistant within work chat versus cross-channel context retrieval—and understand controls such as admin approval, individual authentication, and reply review.
+Explains how to invoke Claude in Slack for meeting prep, project coordination, onboarding, and document organization, plus admin approval and user authentication setup steps.
 
 ## Evidence and limitations
 
-The main text retains plan requirements as of launch, with later expansions and plan-name changes that should be distinguished by time; no independent testing of retrieval accuracy, time savings, or permission controls is provided.
+This is a product feature page; availability depends on the listed paid plans and admin configuration, and no hands-on testing or performance data is provided.
 
 [Source](https://claude.com/resources/articles/claude-and-slack)

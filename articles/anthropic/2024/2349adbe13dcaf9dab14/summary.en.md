@@ -1,30 +1,29 @@
 ---
 article_id: 2349adbe13dcaf9dab14
-source_content_hash: bc216b7afb32c930a093ab29fa690f2d012823c769da4bc3560081508b98e4b5
-source_summary_hash: 8e700f897a5a6c87a4d6c507e88b7a26f7d79f6ccad82778d5707dfa0dfc5b33
-generated_at: '2026-11-13T10:50:10+00:00'
+source_content_hash: c838fc423cf2f0119ecb01431ff1ef6e708ef4383c3557093f3d28bd125170e0
+source_summary_hash: 3f7aae311e290c6843e35aa427b516d203572af040d059c9e6074202cf1308d3
+generated_at: '2026-12-13T12:42:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: These evaluations complement PVT by allowing us to efficiently test
-  model behavior more comprehensively
+source_anchor: we see a 47.2% improvement in one of our priority mitigations
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:16+00:00'
-  input_hash: b7ae90c246f21883da6dfe3e67516e5472617ac6768d65bb25586fd5740ca770
+  checked_at: '2026-12-13T12:44:12+00:00'
+  input_hash: 2b0edcdba4619483b00daa69a4dba7753075474836ed563c7da7bce3e3624ae1
 ---
 
-# Testing and Mitigating Elections-Related Risks
+# Testing and mitigating elections-related risks
 
-Anthropic combined external experts' policy gap testing with large-scale automated evaluations to check election information accuracy, political fairness, and refusal of harmful requests. To address issues like outdated voting information, the team adjusted system prompts, fine-tuned reward models, and used policy- and query-guided interfaces, then re-ran evaluations; the company reports improved knowledge-cutoff disclosures and recommendations of authoritative sources, and released some evaluation sets.
+Anthropic describes its process for testing models' election-related risks ahead of 2024 elections in multiple countries. External experts first ran deep qualitative Policy Vulnerability Testing (PVT), then coverage was expanded with automated large-scale evaluations; mitigations included system prompt updates, fine-tuning, usage policy revisions, platform auditing, and query redirection, with effectiveness retested using the same protocol. Two case studies: adding a knowledge cutoff date to system prompts yielded a 47.2% improvement on one priority mitigation metric, and fine-tuning increased the model's citation of authoritative sources by 10.4% in appropriate scenarios.
 
 ## Practical use
 
-Offers a workflow for time-sensitive domains—experts find issues, scaled testing follows, interventions are applied, and behavior is re-tested—useful for evaluation set construction and layered safeguards.
+Offers a reusable iterate framework for AI safety teams: expert testing, automated evaluation, mitigation, retesting—plus how to expand test question sets with few-shot prompting and sample human validation of automated eval quality (64 of 700+ EU election questions sampled, 89% relevant). The election questions evaluation dataset is released on Hugging Face for similar testing.
 
 ## Evidence and limitations
 
-Automatically generated questions contain noise; in EU election question sampling, 89% were judged relevant extensions. Improved behavioral metrics do not mean factual accuracy improved by the same degree, and cross-model comparisons cannot fully isolate the effect of individual interventions.
+Improvement percentages come from Anthropic's own automated evaluations and self-reported data; the question set includes model-generated questions (about 11% of the sample was irrelevant) and some results are noisy. Testing focused on EU election administration and does not represent all regions or risk scenarios; the blog describes measures as of that time and does not claim risks were fully eliminated.
 
 [Source](https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks)

@@ -1,30 +1,30 @@
 ---
 article_id: b05d2a6ff4893e4d53cb
-source_content_hash: 6e226deef03ac720aed142ab48f8a3f3473d0e6b7c170134657f626fd6e133c5
-source_summary_hash: 4187ab96711e6ae1f028e94c4dbb6fe141064063e608bd2f13051c3f19645f8d
-generated_at: '2026-11-13T10:49:16+00:00'
+source_content_hash: c1df3403797052ee6ac62b8c9fe81cf4656c5799f6ef99a737b54a7520f93726
+source_summary_hash: dea5bb2be0f27b49095d7fd88ab5a089da465e4d1aa67475a03f470ec08dd620
+generated_at: '2026-12-13T12:41:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: they use Claude in 59% of their work and achieve +50% productivity
-  gains
+source_anchor: Employees self-report using Claude in 60% of their work and achieving
+  a 50% productivity boost
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:19+00:00'
-  input_hash: 7be870b9d7dd59b3bbae336d93735c8eff2c4306fc239efd1257fe1ed3247833
+  checked_at: '2026-12-13T12:44:22+00:00'
+  input_hash: 6839c9eeb56c71288abb18f20e9daeba3f84d00996831d01a4b97bd0f8b6780f
 ---
 
 # How AI is transforming work at Anthropic
 
-Combining an August 2025 survey of 132 engineers and researchers, 53 interviews, and 200,000 internal Claude Code logs from February and August, the study analyzes AI's impact on work. Respondents self-reported using Claude in roughly 60% of their work with an average 50% productivity gain, but most believed only 0–20% of work could be fully delegated. Interviews and logs show expanded task scope and increased autonomous execution, alongside reduced skill practice, changed colleague interactions, and career uncertainty.
+In August 2025, Anthropic surveyed 132 internal engineers and researchers, conducted 53 in-depth interviews, and used a privacy-preserving analysis tool to study 200,000 internal Claude Code conversations. Employees self-report using Claude for about 59% of their work, with roughly 50% average productivity gains, and 27% of Claude-assisted work was work they otherwise would not have done. Claude Code tasks have grown in complexity and consecutive tool calls with less human intervention; engineers actively supervise and verify outputs but worry about skill atrophy, reduced collaboration, and career prospects.
 
 ## Practical use
 
-Offers reference points for organizations designing AI delegation boundaries, human verification processes, skill development, and mentoring, and demonstrates combining self-reported surveys with actual usage logs to study work changes.
+Offers a ground-level view of how heavy early AI adopters work, including delegation strategies (favoring easily verifiable, low-risk tasks) and tradeoffs around skills and collaboration, useful for companies studying AI-augmented work.
 
 ## Evidence and limitations
 
-The sample comes from inside an AI company with selection, social desirability, and recall bias; the productivity gain is not a causal measurement, and task-share changes in logs do not prove absolute workload increased.
+The sample is internal early adopters at an AI company, with selection bias, social desirability bias, and self-reported productivity gains that are hard to measure precisely (the article cites METR research suggesting developers may overestimate AI efficiency benefits). The Claude Code analysis compares relative distributions rather than absolute workload, and data reflect August 2025 and then-current model capabilities, so findings may not generalize to other organizations or later periods.
 
 [Source](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)

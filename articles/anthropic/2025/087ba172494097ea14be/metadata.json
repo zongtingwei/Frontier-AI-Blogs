@@ -31,9 +31,13 @@
   "language": "en",
   "content_hash": "ce600211ef6e385fd71b853371f4b6d50f20af7960bc023b7b6f3811c19c80ff",
   "word_count": 1656,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Desktop Extensions—a new packaging format that makes installing MCP servers as simple as clicking a button"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/desktop-extensions",
   "last_checked_at": "2026-12-13T10:06:30+00:00",
   "last_error": null,
@@ -66,5 +70,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8eacf5eb8d9165e369c99368b4dd1519dd23cc51146253adc030759c5fa0b4bc"
 }

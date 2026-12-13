@@ -1,17 +1,17 @@
-# Novo Nordisk accelerates clinical documentation and drug development with Claude
+# Customer stories
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-A case study on Novo Nordisk using Claude Code to build NovoScribe, which runs on Amazon Bedrock and MongoDB Atlas and combines retrieval-augmented generation, expert-approved text, and study-specific variables to produce clinical study reports, device protocols, and patient materials. The company reports 90% shorter clinical study report writing time and halved review cycles, with some study manuals and patient guides generated in under a minute before human review and approval. Claude Code also enables non-technical staff to build prototypes, and teams plan to extend use to full regulatory submission documents.
+This blog introduces Claude's official customer stories page, which showcases organizations using Claude, citing Stripe—on which roughly $1.9 trillion in transactions reportedly flow annually—and Palo Alto Networks, used by over 75,000 organizations. The page lets visitors filter more customer stories by industry, product, company size, or region, and includes interviews with teams that chose Claude.
 
 ## Practical use
 
-Provides a reference architecture for automating regulated documentation, concretely showing expert-text reuse, retrieval configuration, human approval, and how business experts participate in prototyping.
+Useful for learning the officially showcased customer list and how to navigate the case study page, making it a starting point to find Claude usage examples for specific industries or company sizes.
 
 ## Evidence and limitations
 
-Efficiency and regulatory feedback are company self-reported with no independent comparison; minute-level generation does not mean completed review or approval, nor does it demonstrate improved drug efficacy or causally shortened time to market.
+The page is only a navigational and promotional introduction with no case details or implementation methods; the Stripe and Palo Alto Networks figures are company-reported and unverified.
 
-[Source](https://claude.com/customers/novo-nordisk)
+[Source](https://claude.com/customers)

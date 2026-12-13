@@ -1,30 +1,30 @@
 ---
 article_id: 9023d5a56ff8771fa74a
-source_content_hash: 4f69cb1af0817cb4d61296d8788fd9ac5f4d52990e02ab41b41a265317363162
-source_summary_hash: 910a03959651063a1eba92a616789afd2cdf829139f6faba4bd35367d52d0808
-generated_at: '2026-11-13T10:50:25+00:00'
+source_content_hash: 76cab8ebbd5e92246bf629925e6c2985863cad8c180f6011c09e36bcccdb04a4
+source_summary_hash: b57f13a1a1bedad692c89cf6ece4b5991dc7c1cec1e49ff9b5989d9888a366e5
+generated_at: '2026-12-13T12:42:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It generates longer, more structured responses and follows formatting
-  instructions better.
+source_anchor: achieving 58.7% on the Codex evaluation compared to 52.8% in our previous
+  model
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: 5e45ed7da8a09de65cc0fd71930d3eab079ae840abd358612e976a9f5fde105d
+  checked_at: '2026-12-13T12:44:11+00:00'
+  input_hash: 5a74637ca374693bc2636f6e478be1225571c33950680e060ea0c01f17df5908
 ---
 
-# Releasing Claude Instant 1.2
+# Releasing Claude Instant 1.2: Math, Coding, and Safety Upgrades to the Fast, Low-Cost Model
 
-The article introduces Claude Instant 1.2, then available via API, positioned as a faster and cheaper model supporting conversation, text analysis, summarization, and document understanding. Anthropic says the new version improves structured responses, formatting adherence, citation extraction, multilingual ability, and Q&A; Codex scores rose from 52.8% to 58.7% and GSM8K from 80.9% to 86.7%. It also reports reduced hallucinations and stronger resistance to jailbreaks in automated red-team testing.
+Anthropic released Claude Instant 1.2 via its API, positioned as a faster, lower-priced model suited to everyday conversation, text analysis, summarization, and document understanding. The company says it incorporates improvements from Claude 2 in math, coding, reasoning, safety, quote extraction, multilingual ability, and Q&A, and produces longer, more structured answers that follow formatting instructions better. On benchmarks, it scores 58.7% on Codex (up from 52.8% for 1.1) and 86.7% on GSM8K (up from 80.9%), with automated red-team evaluation showing fewer hallucinations and stronger jailbreak resistance.
 
 ## Practical use
 
-Useful for understanding comparison dimensions when lightweight model versions are upgraded, especially distinguishing math, code, formatting adherence, and safety testing.
+Developers can access the model through the Anthropic API; the two reported benchmark scores offer official comparisons of Instant 1.2 versus 1.1 on coding and math tasks, useful for model selection.
 
 ## Evidence and limitations
 
-The numbers come from official benchmark evaluations and do not directly translate to real-world task success rates; the text omits full test setups and does not quantify the hallucination reduction, and safety improvements do not mean jailbreaks cannot occur.
+The results are company-reported benchmarks and automated red-team findings, compared only against the previous 1.1 version, with no third-party comparisons or independent reproductions provided.
 
 [Source](https://www.anthropic.com/news/releasing-claude-instant-1-2)

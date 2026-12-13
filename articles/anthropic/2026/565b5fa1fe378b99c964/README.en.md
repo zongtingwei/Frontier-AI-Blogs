@@ -4,14 +4,14 @@
 
 Published: 2026-10-06
 
-The article describes the expanded Claude Startups program: members can receive up to $7,000 in value of Claude products and credits, including a year of five Premium seats for eligible companies and a one-time $1,000 API credit. The program also offers up to $45,000 in partner tool discounts, technical Q&A, marketplace listing support, and a founder community. Startups founded within five years or funded in the last two years can apply, but an update at the top of the article notes the current cohort is full and applications are paused.
+Anthropic is expanding the Claude Startups program for founders building on Claude. Members receive a year of the Claude Team plan with up to five Premium seats (free for new users), a one-time $1,000 API credit, and partner tool discounts and credits totaling up to about $45,000. Members also get office hours with Anthropic's Applied AI team, assistance listing on the Claude Marketplace, and access to events like Founder House and hackathons. Eligibility requires a company founded within the last five years or funded within the last two years.
 
 ## Practical use
 
-Helps startup teams understand the product resources, technical support, and ecosystem channels that were available at the time, and distinguishes between Claude's own benefits and third-party tool discounts.
+Helps founders understand the program's eligibility criteria, the concrete composition and upper bound of benefits, and the current status that this cohort is full and not accepting new applications.
 
 ## Evidence and limitations
 
-The amounts are maximum benefit values, not cash grants, and not all members receive the full amounts. An update dated October 13, 2026 notes applications are paused, so current availability cannot be inferred from this.
+The stated value is based on Anthropic's listed seat pricing and September 2026 partner pricing; actual value depends on the number of seats and which offers are redeemed. Offers come from partners and may not all be obtainable or stackable. As of the October 13, 2026 update, the current cohort is full and new applications are not being accepted.
 
 [Source](https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build)

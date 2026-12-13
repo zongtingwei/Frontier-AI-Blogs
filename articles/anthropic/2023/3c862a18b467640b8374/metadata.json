@@ -37,9 +37,13 @@
   "language": "en",
   "content_hash": "509e68c92afce3d4fa9a682807c6f0a45a2f573eef375af8bdd44e1bfc342486",
   "word_count": 3424,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Constitutional AI (CAI) is an Anthropic-developed method for aligning general purpose language models to abide by high-level normative principles"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
   "last_checked_at": "2026-12-13T10:08:03+00:00",
   "last_error": null,
@@ -116,5 +120,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5dc61247912391202801306d567fe6e5bea4472e8bc970388b4f9c4f8dc621c9"
 }

@@ -4,14 +4,14 @@
 
 Published: 2026-06-03
 
-The report analyzes 13,873 malicious activity observations from 832 banned accounts, mapped to MITRE ATT&CK, and proposes the ARiES risk scoring scheme combining threat, model assistance capability, and actual or potential impact. Results show post-compromise operations correlate with higher risk, while actor skill, technique count, and access interface have limited discriminative power. Using GTG-1002 as an example, the article argues for supplementing existing taxonomies with autonomous chaining of attack stages and adjusting detection and defenses accordingly.
+Anthropic mapped 13,873 behavioral observations from 832 malicious accounts banned for violating usage policies between March 2025 and March 2026 onto MITRE ATT&CK (V18), covering all 14 tactics and 482 sub-techniques, and proposed an ARiES risk score (0–100). The share of medium-to-high-risk actors rose from 33% to 56% over six months; the most common uses were malware development (T1587, 69%) and detection evasion, while operational-stage techniques like lateral movement were rarer but strongly associated with the highest risk scores. Using the GTG-1002 espionage operation as an example, the post argues that what distinguishes the highest-risk actors is not the number of techniques but autonomous orchestration scaffolding built with Claude Code and MCP servers, a behavior the current ATT&CK framework does not yet cover.
 
 ## Practical use
 
-Offers security researchers and defenders an analytical framework for separating technique frequency from risk weighting and for identifying autonomous orchestration behaviors missed by conventional technique lists.
+Security teams can use the ARiES three-dimension scoring approach (threat, vulnerability, impact) and findings such as 'lateral movement signals high risk' to assess AI-enabled threat actors; the interactive Navigator supports threat intelligence mapping and detection rule design, and the report fuels discussion on adding autonomous orchestration categories to ATT&CK.
 
 ## Evidence and limitations
 
-The sample only covers accounts that were detected, banned, and well-documented; ARiES includes model scoring and investigator judgments of potential impact, which do not equal proven actual harm. Detection improvements may affect time trends, and correlation alone cannot establish AI's causal contribution.
+Data come solely from Anthropic's internal summaries of accounts banned on its own platform and are anonymized, so they cannot be independently verified; the sample is a subset of banned accounts and does not represent all misuse. Risk scores, technique-complexity correlations (r=0.28, 0.27), and risk-share changes are Anthropic's self-reported results from its own methodology; inferences about attack trends are observational and confounded by factors like changes in detection capability.
 
 [Source](https://www.anthropic.com/research/attack-navigator)

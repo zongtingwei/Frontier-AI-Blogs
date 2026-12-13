@@ -1,30 +1,30 @@
 ---
 article_id: 7d8133c610b515e009a4
-source_content_hash: 9773e37fea8da1728cdfdb1f75c9c98d707621643a01fe28a247512b1bef36d3
-source_summary_hash: 81365123bf6a716ff1c8a9fde496c48cc203dda7d8774eec5a6160e6fb377af6
-generated_at: '2026-11-13T10:48:21+00:00'
+source_content_hash: f48ab69ef0b53e635b48f5ae34dd5dd2009a27aecb31c7e8f02954d74f9954e3
+source_summary_hash: dfd66f75ef2f27b8bff083027c485ca8e98d2751c483bcebbd6d196629d24dde
+generated_at: '2026-12-13T12:41:21+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The advisor never calls tools or produces user-facing output, and only
-  provides guidance to the executor.
+source_anchor: Sonnet with Opus as an advisor showed a 2.7 percentage point increase
+  on
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:08+00:00'
-  input_hash: 876e0c0ce7c5146b6805690584dad49a82c6ec4c302f0e91d69a39ce01f9192d
+  checked_at: '2026-12-13T12:45:07+00:00'
+  input_hash: 188ad9a595110d0078b8da57b1765d33ad34a422f0141be0598e0c8a63fd4bf4
 ---
 
 # The advisor strategy: Give agents an intelligence boost
 
-The article introduces the advisor tool, released as a beta at the time: Sonnet or Haiku executes tasks end to end and consults Opus on hard problems, with Opus returning only advice—never calling tools or producing user-facing output. In official evaluations, Sonnet with an advisor gained 2.7 percentage points on SWE-bench Multilingual while cutting per-task cost 11.9%, and Haiku rose from 19.7% to 41.2% on BrowseComp; call caps can be set and usage of the two model types tracked separately.
+The advisor strategy runs Sonnet or Haiku as the executor for tasks end to end, calling Opus as an advisor for plans, corrections, or stop signals when stuck; the advisor calls no tools and produces no user-facing output. Anthropic offers it via the advisor_20260301 server-side tool on the Claude Platform API, with model switching happening within a single /v1/messages request and usage capped via max_uses. Benchmarks show Sonnet with an Opus advisor scored 2.7 percentage points higher than Sonnet alone on SWE-bench Multilingual with 11.9% lower per-task cost; Haiku with an Opus advisor scored 41.2% on BrowseComp, more than double its solo 19.7%, while costing 85% less than Sonnet alone.
 
 ## Practical use
 
-Provides a cost-optimization approach for on-demand access to a higher-capability model, suited to comparing single-model versus advisor configurations on quality and cost using existing benchmark sets.
+Developers can implement the pattern by declaring the advisor_20260301 tool in the Messages API: advisor tokens are billed separately at the advisor model rate and itemized in the usage block for tracking. It suits high-frequency tasks where intelligence and cost must be balanced, and Anthropic recommends comparing Sonnet alone, Sonnet with an Opus advisor, and Opus alone on your own evals.
 
 ## Evidence and limitations
 
-These are official evaluations under specific models, benchmarks, and tool configurations; some comparisons used different thinking and system-prompt settings, so gains cannot be attributed solely to the advisor mechanism, and equal improvements on real tasks are not guaranteed.
+Results come from Anthropic's official evaluations on specific benchmarks (SWE-bench Multilingual, BrowseComp, Terminal-Bench 2.0), which differ in settings like thinking toggle, system prompts, and attempt counts. The advisor tool was offered in beta (requiring the anthropic-beta: advisor-tool-2026-03-01 header), client quotes are company-reported results, and real-world effects vary by task.
 
 [Source](https://claude.com/resources/articles/the-advisor-strategy)

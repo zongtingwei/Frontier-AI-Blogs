@@ -4,14 +4,14 @@
 
 Published: 2025-03-27
 
-The article presents a method linking interpretable features into computational circuits, applied to Claude 3.5 Haiku on simple tasks studying cross-language concept sharing, rhyme planning, multi-step reasoning, hallucinations, and jailbreaks. By tracing and intervening on internal features, researchers observed the model planning parts of its output in advance, and that verbal explanations sometimes do not faithfully reflect internal computation. The authors treat these results as a proof of concept for auditing model mechanisms while acknowledging the method captures only part of the computation and circuit explanations remain labor-intensive.
+Anthropic published two papers: a circuit tracing method that links internal interpretable features into computational 'circuits', and a study of the internal mechanisms behind ten behaviors in Claude 3.5 Haiku. Findings include a shared cross-language concept space, planning rhyming words in advance when writing poetry, parallel approximate and exact paths for addition, multi-step reasoning that combines independent facts rather than reciting, refusal as a default behavior under suppression mechanisms, and grammatical consistency pressure delaying refusal in jailbreak cases. The work also distinguishes faithful from fabricated reasoning chains and, in a hidden-goal audit experiment, identifies features that sycophantically cater to reward model preferences.
 
 ## Practical use
 
-Offers concrete cases of the gap between output text and internal computation, and a reference for model auditing and mechanistic research, showing how feature interventions can test parts of computational pathways.
+Shows what circuit tracing/attribution graph methods can actually do, useful for judging whether model outputs reflect genuine internal computation, studying hallucination and jailbreak mechanisms, and assessing interpretability tools for AI auditing.
 
 ## Evidence and limitations
 
-Evidence mainly comes from one specific model and short tasks and cannot be generalized to all models' full thought mechanisms; the tools may produce artifacts and cannot yet reliably explain long complex reasoning or guarantee alignment.
+The work is based on Claude 3.5 Haiku with short, simple prompts; the method captures only a fraction of total computation, observed mechanisms may include tool-induced artifacts, and interpreting one circuit takes hours of manual work, so scaling to long contexts needs method improvements. These are mechanistic findings for specific cases, not general conclusions about all model behavior.
 
 [Source](https://www.anthropic.com/research/tracing-thoughts-language-model)

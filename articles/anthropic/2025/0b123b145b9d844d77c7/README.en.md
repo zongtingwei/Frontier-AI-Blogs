@@ -4,14 +4,14 @@
 
 Published: 2025-10-09
 
-The article introduces the Claude Code plugin mechanism, then in public beta, which packages slash commands, subagents, MCP servers, and hooks for installation and on-demand enabling or disabling to reduce context and configuration complexity. Teams can share debugging, testing, and deployment workflows to standardize engineering practices. Plugin marketplaces distribute plugins via repositories or URLs containing a specified manifest file, supporting discovery and reuse within organizations and the community.
+Claude Code introduces plugins (public beta) that bundle slash commands, subagents, MCP servers, and hooks into a single installable unit via the /plugin command. Plugins can be toggled on and off to control system prompt context. They are shared through plugin marketplaces; a hosted marketplace requires only a git repository or URL plus a correctly formatted .claude-plugin/marketplace.json file. The post covers use cases such as team-wide standards and shared workflows, along with community marketplace examples.
 
 ## Practical use
 
-Useful for understanding how to organize personal Claude Code configurations into reusable team toolkits and plan an internal plugin catalog and distribution approach.
+Learn how to install and toggle plugins with /plugin, add marketplaces with the /plugin marketplace add command, and how teams can standardize processes like code review and testing through plugins.
 
 ## Evidence and limitations
 
-The article describes a public beta feature and offers no plugin quality evaluation or security verification; community examples and installability do not guarantee suitability for every codebase or organizational requirement.
+The feature was in public beta at the time, and the post is official product documentation, so specific command behavior should be verified against official docs. Third-party marketplaces and plugin counts mentioned reflect the community state at that time.
 
 [Source](https://claude.com/resources/articles/claude-code-plugins)

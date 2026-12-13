@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "d3d1d102c67abc04ea3ba8b3b1d79184ff6ff68269dfb854199862f445375359",
   "word_count": 1559,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "organized folders of instructions, scripts, and resources that agents can discover and load dynamically to perform better at specific tasks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
   "last_checked_at": "2026-12-13T10:05:59+00:00",
   "last_error": null,
@@ -52,5 +56,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e17b746d566ecbfe7bcf428e3e2010fe9ce081e717cb73f5db7a9f17ace0bd83"
 }

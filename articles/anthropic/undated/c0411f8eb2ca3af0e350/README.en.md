@@ -1,17 +1,17 @@
-# Advantage Solutions gives frontline managers 70,000 hours back with Claude
+# Advantage Solutions frees roughly 70,000 hours a year for frontline managers with Claude
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-The article describes how Advantage Solutions, after an enterprise AI diagnostic, advanced Claude Enterprise through executive training, centralized governance, and a 150-person pilot, then expanded to more departments. The company reports financial forecast verification dropped from about ten hours weekly to under half an hour, and a store route model has been used in client proposals. A photo-based compliance-check tool under development is projected to free over 70,000 labor hours annually for training and field support — a scale-up projection.
+Advantage Solutions, a North American services firm connecting about 4,000 consumer brands with retailers and employing 60,000 frontline workers, deployed Claude Enterprise after a Q1 2026 AI diagnostic, piloting with 150 executives before a company-wide rollout. Its compliance-check tool is projected to free 70,000+ labor hours per year, financial forecast validation shrank from about 10 hours weekly to under 30 minutes, and retail merchandising teams use a store routing model built with Claude Code in client proposals.
 
 ## Practical use
 
-Offers large frontline-operations enterprises a rollout reference: establish governance and training first, let business champions build specific workflows, and distinguish pilot results from scale-up projections.
+Shows a concrete enterprise AI adoption process: starting with executive training, a CEO-sponsored governance committee, champions in 50+ business units, and 100+ use cases emerging bottom-up—a useful playbook for similar scaled deployments.
 
 ## Evidence and limitations
 
-The 70,000-hour figure is a company projection, not a completed annual measurement. Financial efficiency is company-reported, and the route model remains in pilot and productization, with no independent validation or full cost analysis.
+Figures are company-reported or company projections (the 70,000 hours is an estimate, not a realized result), and this is an official customer case without independent verification; some tools remain in pilot or under construction.
 
 [Source](https://claude.com/customers/advantage-solutions)

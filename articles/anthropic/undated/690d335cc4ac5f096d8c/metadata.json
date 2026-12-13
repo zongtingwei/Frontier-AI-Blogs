@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "9ca193a01bbf5a94026548ce77a43f379ec45dc5d4f31fce0fa2ef4766835e8d",
   "word_count": 1194,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Achieved 97.5% success rate on complex web automation benchmarks where alternative frameworks hit 20–60%",
+    "productivity": "Processed approximately 19,000 permit emails in the first month of production, handling communications from hundreds of utility companies"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/freedom-forever",
   "last_checked_at": "2026-12-13T10:10:44+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e8e96f5b79982a1e3fb067821d063a18163c7e047fd74ea100bd81c457c7e9dd"
 }

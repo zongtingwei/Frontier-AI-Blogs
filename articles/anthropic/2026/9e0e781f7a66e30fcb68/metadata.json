@@ -30,9 +30,15 @@
   "language": "en",
   "content_hash": "011b1160c87d07a42cc5b8b5ae86e432788aa2c7581e4f34ceb64677fb35cecc",
   "word_count": 2524,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Dynamic workflows also include standard JavaScript functions like JSON, Math, and Array, to help process data.",
+    "productivity": "A triage workflow classifies each item, dedupes against what's already tracked, and takes action."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
   "last_checked_at": "2026-12-13T10:04:39+00:00",
   "last_error": null,
@@ -44,5 +50,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2b181c32f844c609d797366d0e619c9479b48721a13b36b9a697ccac0b4cfaa8"
 }

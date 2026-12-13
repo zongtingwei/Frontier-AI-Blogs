@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "9e1356927fa67389c6f863b63d967cc17324257cf2b8970512dcbe4ef93e215a",
   "word_count": 866,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We conducted over a dozen rounds of policy vulnerability testing, a form of targeted red-teaming with external policy experts, to identify risks and guide Claude's responses"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/elections-ai-2024",
   "last_checked_at": "2026-12-13T10:07:18+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5ac0f0fe8c60f594df4bd8aad20c9fb476df7ab5c58718193235807dfd35899e"
 }

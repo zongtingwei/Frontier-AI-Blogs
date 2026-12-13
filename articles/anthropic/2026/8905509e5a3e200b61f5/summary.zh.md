@@ -1,22 +1,27 @@
 ---
 article_id: 8905509e5a3e200b61f5
-source_content_hash: 2f7096b5928c41ca880bd530d32600193cd386abd5840d0cb21cb08b72b0e62c
-generated_at: '2026-11-13T06:30:50+00:00'
+source_content_hash: 8ccb5d3c9912627454e80e6d116e39c9fa73c84d3e240d0abad8e32280cbdac0
+generated_at: '2026-12-13T12:36:20+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 82bb39761253e4
-source_anchor: Teachers are positioned not as passive consumers of AI tools, but as
-  co-architects shaping how AI develops.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8ccb5d3c9912627454e8
+source_anchor: bring AI tools and training to educators in 63 countries
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:20+00:00'
+  source_content_hash: 8ccb5d3c9912627454e80e6d116e39c9fa73c84d3e240d0abad8e32280cbdac0
+  reading_scope: full_text
 ---
 
-# Anthropic 与 Teach For All 推出全球教师 AI 培训计划
+# Anthropic 与 Teach For All 合作推出面向63国教师的 AI 培训计划
 
-文章宣布 Anthropic 与 Teach For All 合作，为63个国家网络内逾10万名教师及校友提供学习 AI、按课堂需求改造 Claude 的机会。项目结合六期直播培训、跨国同伴交流和提供 Claude Pro 的实验空间，让教师反馈参与产品发展；文中展示利比里亚气候课程、孟加拉国数学游戏等教师作品，首轮培训有逾530名教育者参加。
+Anthropic 宣布与全球教育网络 Teach For All 合作，通过 AI Literacy & Creator Collective 为63国超过10万名教师及校友提供 Claude 使用权限和 AI 素养培训，该网络覆盖150万以上学生。计划包含 AI 素养直播课程（首期2025年11月超过530名教育者参加）、千余名教育者参与的 Claude Connect 社区，以及提供 Claude Pro 和产品反馈渠道的 Claude Lab。博客介绍了教师构建的案例，如利比里亚的互动气候课程和孟加拉国的游戏化数学应用。
 
-**阅读价值：**为教育机构设计教师培训、同伴支持和本地化教学工具提供参考，突出由教师根据学生需求参与开发的模式。
+**阅读价值：**了解该合作计划的三个组成项目、参与规模及教师自建课堂工具的具体案例，可供教育技术应用或公益项目设计参考。
 
-**证据与限制：**逾10万人是潜在参与范围，不是已完成培训人数；作品和参与数据未证明学习成绩、教育公平或长期教学效果改善。
+**证据与限制：**内容为企业官方发布，教师案例来自博客自述，未提供独立评测数据；各项目实际覆盖效果和长期影响尚无第三方验证。
 
 [原文](https://www.anthropic.com/news/anthropic-teach-for-all)

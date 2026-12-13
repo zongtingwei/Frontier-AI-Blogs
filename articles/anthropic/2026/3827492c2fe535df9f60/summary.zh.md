@@ -1,21 +1,28 @@
 ---
 article_id: 3827492c2fe535df9f60
-source_content_hash: 56bc88f609116bf803194a658158fd5ac640aba4f90cd8f4bc21d8c98898d0fa
-generated_at: '2026-11-13T06:34:53+00:00'
+source_content_hash: 022407817c4924a60fd2a3f36972ee1b85a27a86e6ff9c03061bcb3798ca5c8a
+generated_at: '2026-12-13T12:34:05+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: dfc2f50cc26a35
-source_anchor: No model tool call moves money or changes the business.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 022407817c4924a60fd2
+source_anchor: enterprise customers have seen larger carts and more efficient seller
+  operations
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:05+00:00'
+  source_content_hash: 022407817c4924a60fd2a3f36972ee1b85a27a86e6ff9c03061bcb3798ca5c8a
+  reading_scope: full_text
 ---
 
-# 有效商业代理的架构与工程实践指南
+# 基于 Claude 的电商 Agent 有效架构指南
 
-文章依据商业代理部署经验，建议以单一代理循环配合按需加载的技能和工具保留共享上下文，并仅在独立任务等场景使用子代理。工程部分涵盖复用业务后端、将界面组件封装为工具、并行调用、流式展示及按变化频率组织缓存。生产部分强调异步记忆提取、代码层审批与交易限制，以及从复杂历史状态构造快照评测，并以跨团队回归测试控制发布风险。
+博客介绍 Anthropic 与零售、旅行、电信等团队合作构建 Claude 商务 agent 的实践：架构上用单一 agent 循环加 skills 与工具，替代按领域拆分 subagent，以避免状态丢失和额外延迟；工具应调用企业已有系统并只返回模型所需字段，UI 组件以 presentation tool 形式输出。性能上通过并行工具调用、eager dispatch、prompt caching（示例部署缓存命中率 90–99%）和分层记忆降低延迟与成本。安全部分要求模型只能暂存变更，付款、改价等资金操作由代码层面的 harness 强制审批。
 
-**阅读价值：**提供从架构、成本与延迟优化到记忆治理、安全执行和评测发布的具体检查项，适合审视已有商业代理的工程缺口。
+**阅读价值：**面向构建消费级或商家侧 agent 的工程师，可参考其架构决策规则（系统提示与 skill 的分配按流量频率划分）、缓存前缀组织方式、快照式评测方法和多团队协作的 CI 评测门槛设计；官方提供了含零售、旅行等示例的参考实现仓库。
 
-**证据与限制：**架构优劣和效率提升主要来自作者部署经验及内部评测，未完整披露对照条件；缓存表现、模型选择和技能划分需依据自身流量验证，文中也保留专用代理交接等例外。
+**证据与限制：**内容基于 Anthropic 与企业客户合作的部署经验及其内部评测（如记忆异步抽取带来 13% 更高召回、缓存命中 90–99% 均为官方自报数据），并非第三方对照实验；效果随流量分布、模型版本和业务场景而异，具体数字不具普适性。
 
 [原文](https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents)

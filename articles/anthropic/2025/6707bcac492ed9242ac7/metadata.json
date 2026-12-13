@@ -23,9 +23,15 @@
   "language": "en",
   "content_hash": "cee4b8de720fe8eb1a316cab2658525548755f2b5856a0fab187b61dce6b8850",
   "word_count": 592,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The new /security-review command lets you run ad-hoc security analyses from your terminal before committing code.",
+    "productivity": "This keeps security reviews in your inner development loop, catching issues early when they're easiest to fix."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/automate-security-reviews-with-claude-code",
   "last_checked_at": "2026-12-13T10:06:18+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2a93878da851921b72027fab6c2c949ecfd08153042e48f84d616f6a1de9c344"
 }

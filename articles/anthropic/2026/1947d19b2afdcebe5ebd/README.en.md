@@ -4,14 +4,14 @@
 
 Published: 2026-01-30
 
-The article introduces Cowork's plugin support, which bundles skills, connectors, slash commands, and subagents so Claude can access role-specific data, follow processes, and standardize outputs. Eleven open-source plugins covering sales, finance, legal, biology research, and other areas were released, with every component stored as files for easy editing and sharing. At the time the feature was a research preview for paid users, plugins were saved locally, and organization-level management was planned for later.
+The blog introduces new plugin support in Cowork, which bundles skills, connectors, slash commands, and sub-agents to customize workflows for roles like sales, legal, and financial analysis. Anthropic also open-sourced 11 of its own plugins (covering productivity, enterprise search, sales, finance, data, legal, marketing, customer support, product management, and biological research), hosted on GitHub with a Plugin Create tool. Plugins are file-based, making them easy to build, edit, and share; the feature was available at launch as a research preview for paying Claude users.
 
 ## Practical use
 
-Useful for understanding how to package team processes, tool access points, and domain knowledge into reusable plugins for building role-specific assistants.
+Readers can learn how plugins are organized and see the open-source plugin list, then install official plugins directly or use Plugin Create to build and customize plugins for their team.
 
 ## Evidence and limitations
 
-This is a feature introduction without measured results on efficiency or consistency. Organization-level sharing and private plugin marketplaces had not launched at the time of writing.
+At the time, plugins were stored only on the local machine; organization-level sharing and management (such as a private plugin marketplace) were not yet supported as of the blog's publication. The description reflects the official announcement at that time, and actual availability may have changed.
 
 [Source](https://claude.com/resources/articles/cowork-plugins)

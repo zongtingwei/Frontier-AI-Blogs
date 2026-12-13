@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "9c86b328aee0fd33b0c5bcc5049bacdcd4fed3d47ffd9ed69882f8fd47dc4e10",
   "word_count": 4357,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude is used to troubleshoot software, draft work emails, and build business applications"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-canada-uses-claude",
   "last_checked_at": "2026-12-13T10:04:23+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9411a4b54518349b5694f779406e0439a04c605d727aa62e15f781d8c3e4b94f"
 }

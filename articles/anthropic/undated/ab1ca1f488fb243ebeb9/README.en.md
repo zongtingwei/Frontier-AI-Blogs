@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-To solve the difficulty of generating complete workflow JSON in one shot, n8n switched to having Claude add, connect, and configure nodes one at a time via discrete function calls, embedding creation and debugging conversations inside the product. The team says the first version shipped in about two months; initial generation typically takes about three minutes versus 10–30 minutes of manual building, and the system completes roughly 80% of a target workflow's setup. The architecture later evolved into multi-agent, with code generation and finer-grained interaction under exploration.
+This blog covers n8n's official case study on building an AI Workflow Builder with Claude: users describe needs in natural language, and Claude adds, connects, and configures nodes one at a time via discrete tool calls, replacing a two-tab workflow of switching between n8n's UI and an external LLM. The product went from concept to launch in about two months and later evolved into a multi-agent architecture. The company reports it reduces workflow-building effort by about 80%, with a first workflow generated in roughly three minutes versus 10-30 minutes manually; the team found Claude best at instruction following and tool calling among multiple models evaluated.
 
 ## Practical use
 
-Offers a design reference for structured object generation: break large complex outputs into controlled tool operations and give the model access to internal product state to support debugging.
+For developers using LLMs to generate structured workflows or orchestrate function calls, the case offers concrete architectural choices: instead of generating full JSON directly, use tool calls to assemble nodes step by step to sidestep limits in models' understanding of complete schemas. It also offers engineering practices like prompt caching, rate limiting, and multi-agent decomposition.
 
 ## Evidence and limitations
 
-The 80% figure refers to workflow build completion or effort, not success rate or reliability guarantees. Engineers still make final adjustments, model comparisons lack detailed evaluation data, and code generation and incremental interaction remain exploratory.
+The figures are self-reported by n8n in a single-vendor customer case, with no third-party evaluation or methodology provided, so the 80% reduction and three-minute generation time cannot be independently verified. A new code-generation-based approach remains at an early experimental stage with no officially released results.
 
 [Source](https://claude.com/customers/n8n)

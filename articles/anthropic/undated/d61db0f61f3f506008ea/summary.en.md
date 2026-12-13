@@ -1,30 +1,30 @@
 ---
 article_id: d61db0f61f3f506008ea
-source_content_hash: 8480ab9263167ed728323eb659f8d6c82857df52c3ce68293dc273827416c09d
-source_summary_hash: 6f432111b5a79533644a21c0f3b4354736d3f8250b8db38b19b7257ca37b1306
-generated_at: '2026-11-13T10:51:12+00:00'
+source_content_hash: 041a95924f87b907fe112d7138a69721de95470c96e8965dccb01f08170cd7d1
+source_summary_hash: 7be0a76c018d84afec877db8b51bc12f94e2c62c383980797c38c9aa0e937f6e
+generated_at: '2026-12-13T12:42:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: employees store skills directly inside Notion, where the company’s
-  knowledge base, meeting notes, and team workflows
+source_anchor: Over four weeks, the company rolled out Claude Cowork to its full workforce,
+  with employees
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:23+00:00'
-  input_hash: 95169561363dccc528aff647a9fe5f156243e17e32708496efadd0ba002199b5
+  checked_at: '2026-12-13T12:44:32+00:00'
+  input_hash: 09a0e8bf0de3f01f24572f68e86181fa3472e65467c434c90878a143c4a1124e
 ---
 
 # How Brainlabs gave 1k+ marketers at its media agency an AI coworker with Claude Cowork and skills
 
-Media agency Brainlabs rolled out Cowork to roughly 1,000 employees in four weeks and accumulated about 400 employee-written Skills covering SEO audits, brand assets, and client reports. It uses Notion as the authoritative skills library, with GitHub revision control, skill-owner approval, and automated auditing to manage duplicate instructions and quality. The case also describes a flow where Notion board states trigger Managed Agents, letting tasks invoke the skills library and connectors.
+Brainlabs deployed Claude Cowork to about 1,000 employees within four weeks. Staff wrote roughly 400 skills themselves in a Notion-based skills library, covering workflows like SEO audits, brand assets, and client reporting, with quality maintained through a skills auditor and analytics API. The company also uses Managed Agents in Notion to trigger Claude on task status changes and is evaluating the Claude Agent SDK for server-side agents.
 
 ## Practical use
 
-Provides an organizational model for non-developers participating in automation, especially the skill submission intake, centralized knowledge base, owner review, and skill deduplication mechanisms.
+Shows how a large organization rolls out AI skills to non-engineering teams: using Notion as a skills library, a 'suggest a skill' process, per-skill owner approval, and retiring low-usage skills based on data — a useful reference for organization-wide AI deployment.
 
 ## Evidence and limitations
 
-Skill counts and user coverage show deployment scale but do not directly prove net efficiency gains; claims that roughly 80% of drafts were usable and quality improved are company-reported without independent evaluation.
+This is an Anthropic-published customer case; outcome figures (about 400 skills, ~80% completion rate) are self-reported by Brainlabs and not independently verified. The 'three times to automation' rule of thumb reflects experience, not quantified benefit.
 
 [Source](https://claude.com/customers/brainlabs)

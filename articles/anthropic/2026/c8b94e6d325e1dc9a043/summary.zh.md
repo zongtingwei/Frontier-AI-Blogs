@@ -1,22 +1,27 @@
 ---
 article_id: c8b94e6d325e1dc9a043
-source_content_hash: 17918f8098a1a1a7f8ae1dcc3f47c65464482797f21769d359b5b78c623b663d
-generated_at: '2026-11-13T06:28:11+00:00'
+source_content_hash: 2ef8533a1a2bc849a3c15115988ec3c325cf6118233002524bd49bf0dac4bf03
+generated_at: '2026-12-13T12:34:00+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 45cfd8685b3d36
-source_anchor: There are three changes that make long-running, context-heavy sessions
-  more cost effective
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2ef8533a1a2bc849a3c1
+source_anchor: As of the publication date, a cached token on Opus 5.5 costs a fifth
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:00+00:00'
+  source_content_hash: 2ef8533a1a2bc849a3c15115988ec3c325cf6118233002524bd49bf0dac4bf03
+  reading_scope: full_text
 ---
 
-# 面向更长会话与更多上下文的编程：Claude Opus 5.5 的成本设计
+# Claude Opus 5.5：针对长上下文编码会话的成本优化说明
 
-文章根据 Claude Code 的汇总使用数据指出，开发者的会话越来越依赖长时间执行和大量上下文，单次请求上下文在半年间增至原来的 2.6 倍。官方估计 Opus 5.5 在典型按 token 计费负载下比 Opus 5 节省约 40%，来源包括输入输出降价、缓存读取降价、缓存复用改善，以及部分复杂任务所需轮次减少，并建议通过缓存占比和实际任务成本验证收益。
+博客介绍 Claude Opus 5.5 针对当前编码会话更长、上下文更重的趋势做的成本优化：按 token 计费时输入输出降价 20%，缓存读取降价 60%，官方估算典型工作负载比 Opus 5 约省 40%。文中引用 2026 年 3 月至 9 月的 Claude Code 聚合数据：每次请求上下文增长 2.6 倍、输入输出 token 比从 189:1 升至 324:1、缓存未命中率降低超 50%，并说明 Claude Code 通过避免中途切换模型、按需加载工具等改动保护缓存。
 
-**阅读价值：**为编程代理成本分析提供具体拆分方法：分别检查 token 单价、缓存命中、上下文规模和完成任务所需轮次。
+**阅读价值：**帮助按 token 计费的开发者和团队理解 Opus 5.5 的定价结构，用 /usage 检查缓存读取占比，并通过会话开始时选定模型、离开前压缩上下文、设置一小时缓存生命周期等做法降低长会话成本。
 
-**证据与限制：**节省幅度是官方估计，Zeta Labs 的结果属于特定客户观察；简单任务未必减少轮次，输出更快也不等于 token 更少，不能将约 40% 套用于所有代码库或订阅方案。
+**证据与限制：**成本与用量数据为官方报告的自报估算，实际节省因任务类型而异：简单机械任务轮数不变，节省主要来自降价本身；开放式长任务差距更大，博客建议用户自行测量。缓存价格对比基于发布日期的竞品比较。
 
 [原文](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)

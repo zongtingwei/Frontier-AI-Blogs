@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-OffDeal used the Claude Agent SDK's context management and sub-agent orchestration to consolidate more than twelve separate workflows into a universal agent, Archie, handling buyer sourcing, materials preparation, and due diligence through modular skills. The company reports internal evaluation scores rising from 25% to 60% after switching to the SDK, then reaching 85% after MCP and prompt optimization, with context-overflow failures dropping to zero. It also self-reports each banker managing five to eight deals concurrently.
+AI investment bank OffDeal consolidated over 12 independent agent workflows into a single universal agent, Archie, built on the Claude Agent SDK, connecting more than 20 data sources across the full deal lifecycle from lead generation and buyer search to due diligence. After switching to the SDK, internal evaluation accuracy rose from 25% to 60%, then reached 85% after MCP design and prompt optimization, while API call failures from context overflow dropped to zero. Its buyer search agent can run autonomously for up to 4 hours, screening potential acquirers with 10 search methods at roughly $200 per run, versus over a week and more than $12,000 for a traditional analyst team.
 
 ## Practical use
 
-Useful for seeing how to decouple context management for large deal documents from business skills, how domain staff maintain reusable skills, and how to build internal evaluations from real business data.
+Shows how subagent orchestration, automatic compaction, and a modular 'skills' architecture manage very long-context agent applications; offers a concrete reference for teams in finance, due diligence, and similar fields handling hundreds of millions of tokens, from consolidating multiple workflows to enabling non-engineers to build skills.
 
 ## Evidence and limitations
 
-Evaluations are an internal composite score across complex qualitative and quantitative rubrics, not a simple success rate; efficiency, cost, and deal sizes are all company-reported, and deal outcomes or the full improvement cannot be attributed to the SDK alone.
+The data comes from an official vendor customer case; the evaluation scores are internal benchmarks (a composite across complex qualitative and quantitative metrics, not a simple pass rate) and the performance figures are company-reported and unverified. Results are tied to OffDeal's business model, MCP design, and prompt investment, and are not guaranteed to be reproducible in other settings.
 
 [Source](https://claude.com/customers/offdeal)

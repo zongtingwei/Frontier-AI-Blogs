@@ -4,14 +4,14 @@
 
 Published: 2026-05-07
 
-Claude preserves conversation context across four Microsoft applications and passes edits between simultaneously open spreadsheets, documents, and presentations. The Outlook integration organizes email, drafts replies, and creates calendar invites, with user review and an explicit send click required before dispatch. At the time, the Excel, PowerPoint, and Word add-ins were generally available, Outlook was in public beta, and enterprises could manage usage via admin deployment, telemetry logs, and activity analytics.
+Claude for Excel, PowerPoint, and Word is now generally available, and Claude for Outlook is in public beta for all paid plans. Claude maintains full conversation context across the four apps, enabling tasks like triaging email in Outlook, drafting memos in Word, analyzing data in Excel, and generating slides in PowerPoint; when Excel assumptions are changed, figures in charts and documents sync automatically. Enterprise admins can deploy the add-ins from AppSource via the Microsoft admin center, monitor usage with OpenTelemetry and the Analytics API, and access Claude models via an LLM gateway on Amazon Bedrock, Vertex AI, or Microsoft Foundry.
 
 ## Practical use
 
-Helps office teams plan continuous workflows from email to documents, analysis, and reporting materials, and understand centralized deployment and auditing options.
+Explains Claude's cross-app context capabilities in Microsoft 365 and the admin deployment, security, and monitoring options, useful for assessing how to introduce the suite and its controls in an enterprise.
 
 ## Evidence and limitations
 
-Cross-file edits require the relevant files to stay open, and Outlook was still in beta. Efficiency claims come mainly from customer testimonials, with no quantified verification of accuracy, sync reliability, or time savings.
+Availability and feature descriptions reflect official reporting at publication time; the add-ins apply to Mac and Windows paid-plan users, and the Outlook version was still in beta. Organizational benefits are self-reported quotes, not independent evaluations.
 
 [Source](https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook)

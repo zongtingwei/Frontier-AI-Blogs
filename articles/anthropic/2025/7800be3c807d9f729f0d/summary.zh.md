@@ -1,22 +1,28 @@
 ---
 article_id: 7800be3c807d9f729f0d
-source_content_hash: 73d3b6e434288a79e572e2fd65078f4df8bd48b0419e515ae6823388e092f444
-generated_at: '2026-11-13T07:21:29+00:00'
+source_content_hash: 2a814bc792358388627778779f94461d1ae7ebf4d5a78e13143504154c47b582
+generated_at: '2026-12-13T12:37:04+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ae36eea47ebf98
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2a814bc7923583886277
 source_anchor: Anthropic models are hosted outside Microsoft-managed environments
   and subject to Anthropic’s Terms and Conditions.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:03+00:00'
+  source_content_hash: 2a814bc792358388627778779f94461d1ae7ebf4d5a78e13143504154c47b582
+  reading_scope: full_text
 ---
 
-# Claude 接入 Microsoft 365 Copilot
+# Claude 模型接入 Microsoft 365 Copilot 的官方说明
 
-文章宣布当时 Microsoft 365 Copilot 开始引入 Claude：Researcher 可选择 Opus 4.1，Copilot Studio 则提供 Sonnet 4 与 Opus 4.1，用于研究、工作流自动化及企业智能体构建。相关体验通过 Frontier Program 向符合条件且主动加入的客户推出，并需管理员启用访问。文章特别说明，Anthropic 模型托管于微软管理环境之外，适用 Anthropic 的条款。
+博客介绍 Claude Sonnet 4 与 Opus 4.1 正式进入 Microsoft 365 Copilot。企业用户可在 Researcher agent（由 Opus 4.1 驱动，用于多步骤深度研究，可结合邮件、聊天、会议与文件等工作内容）和 Copilot Studio（两个模型均可选，用于创建和定制企业级 agent）中选择 Claude。使用需通过 Frontier Program 主动 opt-in，由管理员在 Microsoft 365 管理中心开启，Anthropic 模型托管在微软管理环境之外，适用 Anthropic 条款。
 
-**阅读价值：**帮助企业理解研究助手与智能体开发平台的模型选择差异，并识别接入审批、托管位置和服务条款等评估要点。
+**阅读价值：**企业 IT 管理员可据此了解开启路径和合规边界（托管位置、条款归属），Copilot Studio 用户可评估用 Claude 构建深度推理与工作流自动化 agent 的场景。
 
-**证据与限制：**这是当时的接入公告，未提供效果对比、可靠性评测或完整数据处理细节；推出范围受项目资格、许可和管理员设置限制。
+**证据与限制：**该能力以博客发布时的 Frontier Program opt-in 和管理员配置为前提，可用性随微软与 Anthropic 的后续安排可能变化；博客未给出定价、性能对比数据或具体企业案例。
 
 [原文](https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot)

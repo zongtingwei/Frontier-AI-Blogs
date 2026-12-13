@@ -1,17 +1,17 @@
-# Office Hours: Building the case for leaders who ship, with DoorDash
+# DoorDash CTO Andy Fang on rolling out Claude Code company-wide and transforming the engineering organization
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-In an interview, DoorDash co-founder and CTO Andy Fang shares how the company rolled out Claude Code: giving employees experimentation budgets, requiring managers to ship production code themselves, and spreading practices through written materials and shared Skills. DoorDash also built a cloud runtime platform approved by its security team and AI code review tools, and tried shortening delivery cycles via small teams and cross-functional collaboration. He notes that faster code generation exposes bottlenecks in merging, review, and organizational processes, and that the real focus should be the speed at which customers receive value.
+Anthropic's Boris Cherny interviews DoorDash co-founder and CTO Andy Fang. DoorDash introduced Claude Code in 2025 and made Cowork available to all 4,000 employees, with the CTO himself returning to writing production code. The company set a goal of completing projects in 3 to 5x less time, and shares practices such as giving tokens to everyone, requiring engineering managers to ship production code themselves, building written documentation, and developing an internal Flex platform (cloud sessions and AI code review agents built on the Claude Agent SDK).
 
 ## Practical use
 
-Gives engineering managers a reference for tool adoption, knowledge capture, team empowerment, and accompanying process changes, while reminding them to distinguish delivery outcomes from code output.
+Offers engineering leaders a concrete reference for scaling AI coding tools: early adopters are hard to predict, so distribute tool budgets broadly rather than piloting narrowly; make the codebase agent-friendly (markdown architecture principles), standardize team skills, drive adoption with small autonomous teams plus executive sponsorship, and adapt cross-functional product/design review processes in parallel.
 
 ## Evidence and limitations
 
-The ~3x–5x reduction in project time is a stretch goal, not a company-wide achieved result; migration cases and throughput gains come from the interviewee's account and causality cannot be inferred. The interview also acknowledges review becoming a formality and security issues.
+The content is a single company's self-reported experience in an official interview; the speedup figures and code migration example (one person doing in three weeks work originally requiring four people for a quarter) are company-reported and independently unverified. ROI measurement is still exploratory, and gains for knowledge work remain early judgments.
 
 [Source](https://claude.com/customers/doordash-boris-office-hours)

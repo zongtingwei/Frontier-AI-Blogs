@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "87d836855daad7ae7d4cd3d6e9462750cbe8ab38017ee41be3bc8879c5e5bafc",
   "word_count": 1352,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Code analyzes API specifications, creates typed clients matching your project patterns, implements retry mechanisms"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/integrate-apis-seamlessly",
   "last_checked_at": "2026-12-13T10:05:56+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e0f06d92318b6aa8175146ec5e4fcfd19e427bdf7d2e022f224da1010618bd2c"
 }

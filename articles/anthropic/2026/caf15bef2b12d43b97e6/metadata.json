@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "8a796a6446b03e0766ea20d1dc0e7b6cf8b303d6da81e57895003b861af5a54b",
   "word_count": 440,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The current threat landscape for agents, including prompt injection, tool poisoning, identity and privilege abuse, memory poisoning, and supply chain attacks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
   "last_checked_at": "2026-12-13T10:04:41+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "08f3315ad0f3530404b03e604a1412558e01ca31cf46ab40661d6a03080230d3"
 }

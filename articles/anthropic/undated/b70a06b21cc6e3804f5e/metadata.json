@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "066f5ff6d71fc3e5deaa29ff595704da71e7af58c4c202ba1c1729688b77f58b",
   "word_count": 1032,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Marketing reports a 40% productivity increase across web development and content creation workflows"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hubspot",
   "last_checked_at": "2026-12-13T10:10:02+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b658feab01e0cdb012e2442c6d869adc404392705ec5f335cfbc3d161227b276"
 }

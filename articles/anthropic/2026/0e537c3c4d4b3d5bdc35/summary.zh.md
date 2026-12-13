@@ -1,21 +1,28 @@
 ---
 article_id: 0e537c3c4d4b3d5bdc35
-source_content_hash: 2d7bf8a88be4fd7c93264882229708ffd8fe3ff17f9e90b614422ffc991bcc38
-generated_at: '2026-11-13T06:20:17+00:00'
+source_content_hash: 9c86b328aee0fd33b0c5bcc5049bacdcd4fed3d47ffd9ed69882f8fd47dc4e10
+generated_at: '2026-12-13T12:34:42+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: acca2b1d4d6e4c
-source_anchor: Based on a sample of Claude.ai conversations in February 2026
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 9c86b328aee0fd33b0c5
+source_anchor: Canada represents 2.6% of global Claude.ai traffic and ranks 8th overall
+  by total volume
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:42+00:00'
+  source_content_hash: 9c86b328aee0fd33b0c5bcc5049bacdcd4fed3d47ffd9ed69882f8fd47dc4e10
+  reading_scope: full_text
 ---
 
-# 加拿大如何使用 Claude：Anthropic 经济指数的发现
+# Anthropic Economic Index：加拿大的 Claude 使用模式分析
 
-文章基于2026年2月 Claude.ai 对话样本，报告加拿大占全球流量2.6%，按劳动年龄人口调整的使用指数为4.4。国内约94%的使用集中于四个最大省份，人均使用强度与专业、科学及技术服务就业占比相关，而与省级收入关联较弱；相比澳大利亚、英国和美国，加拿大更突出文档翻译、学业辅助、编程与简历撰写，翻译需求也与公共行政就业分布相呼应。
+博客介绍基于2026年2月对 Claude.ai 对话的抽样分析：加拿大占全球流量2.6%，总量排名第八，人均使用指数（AUI）达4.4，在用量前十国家中仅次于美国。国内使用集中于安大略（43.9%）等四个大省（约94%），人均水平与各省收入无关，而与专业、科学和技术服务业就业占比相关。各省份使用结构相似（个人44–51%、工作34–40%、课业13–18%），翻译需求与公共行政就业比例吻合，文档翻译是加拿大相对澳英美最独特的用例。
 
-**阅读价值：**为区域 AI 采用研究提供按人口和产业结构比较的方法，也为识别翻译、教育及初入职场相关需求提供参考。
+**阅读价值：**可用于了解高收入国家内部 AI 采纳的区域分布决定因素（劳动力结构而非收入），以及双语政策等本地经济特征如何塑造具体使用场景；也提供加拿大教育、编程和求职类使用偏高的量化参考。
 
-**证据与限制：**结论来自单月 Claude.ai 对话样本，不能代表全部 AI 产品、企业部署或人口普及率；产业、收入与使用之间是观察性关联，双语政策的解释仍属推测。
+**证据与限制：**数据仅基于2026年2月对 Claude.ai 消费者对话的抽样，不能代表全部 AI 使用；省份和国别间关联为观察性分析，官方报告称翻译与公共行政就业的关系仅为'可能反映'，不构成因果结论；部分地区低于报告阈值未纳入。
 
 [原文](https://www.anthropic.com/research/how-canada-uses-claude)

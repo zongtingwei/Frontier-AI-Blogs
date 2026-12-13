@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "4aeefcd9ed95aa4774f7f4d8055eec8117aae84ada7ddb775ece1c062f2fc72c",
   "word_count": 1049,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The team is exploring Claude’s agent SDK to build specialized tools focused on incident detection and resolution.",
+    "productivity": "Migrated 10,000 lines of Scala to Java in four days, a project estimated at ten engineering weeks without AI assistance"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/stripe",
   "last_checked_at": "2026-12-13T10:10:10+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "382ec96fcc9f95bbc5e9e975b93377e7f6cf9cfca5928836245bb2e927b5b2c5"
 }

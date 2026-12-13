@@ -4,14 +4,14 @@
 
 Published: 2025-09-15
 
-Anthropic announced that developers could sign into their Claude accounts in Xcode 26 and use coding intelligence with Sonnet 4. The assistant gathers project context and uses conversation history and file attachments to help with debugging, refactoring, and feature development; editor tools also generate documentation, explain selected code, create SwiftUI previews and playgrounds, and make inline edits. Access applies to eligible plans including Claude Code, with Xcode usage sharing quota with other platforms and receiving only a portion of it.
+Anthropic announces a partnership with Apple allowing developers to sign in with their Claude account in Xcode 26 to power coding intelligence features with Claude Sonnet 4. Features include a natural-language coding assistant (automatically gathering project context, supporting conversation history and file attachments for debugging, refactoring, and feature development) and coding tools (generating documentation, explaining code, creating SwiftUI previews and playgrounds, and inline editor edits). Setup requires downloading Xcode 26 and signing in to a Claude account in the Intelligence settings.
 
 ## Practical use
 
-Maps the in-IDE assistance tasks, sign-in entry point, and quota constraints for Apple-platform developers to judge whether the integration fits their workflow at the time.
+Helps Apple platform developers understand how to enable the Claude coding assistant and tools in Xcode 26, including required subscription plans (Pro, Max, and Team/Enterprise premium seats with Claude Code) and rules for shared usage across platforms, so they can configure it step by step.
 
 ## Evidence and limitations
 
-This is a feature and access description with no benchmarks for speed, code correctness, or development efficiency; version support, plan eligibility, and quota arrangements reflect only the announcement date.
+The post is a product announcement without performance benchmarks or user-tested data; features apply only to Xcode 26 and the listed subscription plans, with actual capabilities subject to official documentation and released versions.
 
 [Source](https://www.anthropic.com/news/claude-in-xcode)

@@ -4,14 +4,14 @@
 
 Published: 2026-03-23
 
-Using Opus 4.6 to develop a JAX cosmological Boltzmann solver, the article describes a multi-day scientific programming workflow: explicit goals, maintained progress and failure logs, testing against reference implementations, and coordination via Git and continuous execution loops. The author reports the project reached sub-percent agreement with the reference CLASS implementation across various outputs within days. Development still missed issues by testing only a single parameter point, and results did not meet requirements across all applicable ranges.
+Anthropic's Discovery team researcher Siddharth Mishra-Sharma used Claude Code in a multi-day autonomous agent workflow on an HPC cluster—CLAUDE.md plan files, CHANGELOG.md progress memory, a test oracle based on the CLASS reference implementation, Git coordination, and a Ralph loop to prevent premature stopping—to build clax, a JAX-differentiable cosmological Boltzmann solver. The task was outside the author's core expertise, and within days the agent achieved sub-percent agreement with the reference CLASS implementation across various outputs.
 
 ## Practical use
 
-A workflow reference for rewriting, porting, and debugging numerical software with clear success criteria and reference implementations, emphasizing verifiable goals and retaining failure lessons across sessions.
+Offers a reusable template for long-running autonomous agent coding in academic labs, with concrete practices for progress files, test oracles, SLURM/tmux execution loops, and orchestration—directly useful for well-defined, quantifiable scientific computing tasks like numerical solver rewrites or legacy code migration.
 
 ## Evidence and limitations
 
-This is a single development case with author-reported results, and the solver is not production-grade; the originally set full feature parity and 0.1% precision targets cannot be considered complete, and no general scientific-speedup figure can be inferred.
+Results are author-reported: the solver is not production-grade, does not reach acceptable agreement with CLASS across all parameter ranges, test coverage had notable gaps during development, and the agent made domain-novice mistakes. The sub-percent agreement is a single-project demonstration; generalization to other scientific tasks needs independent verification.
 
 [Source](https://www.anthropic.com/research/long-running-claude)

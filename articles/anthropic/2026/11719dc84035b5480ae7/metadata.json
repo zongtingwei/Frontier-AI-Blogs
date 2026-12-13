@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "9ac8ae6c627e932313862768bd55216f19bf24736604fc0998fd30757e615899",
   "word_count": 2757,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude can start reasoning before any container exists, the sandbox stays far away from your credentials, and a whole run can be reconstructed from its session at any point."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-with-claude-managed-agents",
   "last_checked_at": "2026-12-13T10:04:36+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "42cebb75ccf514e8cc908dda0af162275e4b8d1994439605030918a1e71e2792"
 }

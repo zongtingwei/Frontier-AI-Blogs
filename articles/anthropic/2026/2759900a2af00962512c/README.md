@@ -1,17 +1,17 @@
-# 认识 Built with Opus 4.7 Claude Code 黑客松获奖项目
+# Claude Opus 4.7 Claude Code 黑客松获奖项目盘点
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-06-15
 
-文章介绍六个获奖项目：Medkit 模拟诊疗训练、Wrench Board 电子维修诊断、Maieutic 编程教学、Virtual Puppet Theater 互动木偶剧、MaestrIA 家居维修及 ARIA 工厂维护。参赛者分享先明确规格和评测、引入领域经验、拆分开发工作与持续审查的实践；其中医疗训练试点当时尚待启动，部分项目仍处于招募用户或继续开发阶段。
+博客介绍 Built with Opus 4.7 Claude Code 黑客松的六个获奖项目：第一名 Medkit 用 Claude Managed Agents 构建医学住院医师的模拟病人问诊训练工具，由 agentic grader 按公开临床指南评分；第二名 Wrench Board 让 AI 读取电路原理图与 boardview 推理电子维修诊断点；第三名 Maieutic 是一个强制学生先写规格、关闭自动补全并做意图差异审查的教学 IDE；另有 Virtual Puppet Theater、家庭维修诊断应用 MaestrIA 和工厂维护多智能体系统 ARIA。
 
 ### 用途
 
-为领域专家制作应用原型提供具体思路，尤其展示如何把临床指南、维修经验和教学目标转成任务流程、知识材料与可检查的评测。
+了解黑客松获奖者的具体构建方法与工作流：如四个并行 Claude Code 会话、先做 spec 再写代码、用真实案例构建可审计 eval、让 Claude 审计已完成代码等实践建议，可复用于个人快速开发项目。
 
 ### 证据与限制
 
-内容以获奖者访谈和原型演示为主，不能证明临床训练效果、维修准确率或工厂可靠性；个别自报评测与开发提速结果也不足以普遍外推。
+内容来自参赛者自述与官方博客，Medkit 试点、MaestrIA 的 eval 提升（74% 到 81%）与 ARIA 效果均为开发者自报，未经独立验证；MaestrIA 诊断基于 17 条规则与本地经验知识，不能替代专业维修或医疗判断。
 
 [原文](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon)

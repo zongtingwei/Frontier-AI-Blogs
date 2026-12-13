@@ -1,21 +1,28 @@
 ---
 article_id: 9e4ef9c155b6d9f3c6cd
-source_content_hash: 746c7d980602e2d72a670c63b7aa3daa5fc3d5d1b366a64e94557509c0b6b4bb
-generated_at: '2026-11-13T07:36:05+00:00'
+source_content_hash: dd2bcf5cdf3922cea8d1fdf9d8469e24a7b4393aacd4a0cecec5d4bcece07174
+generated_at: '2026-12-13T12:38:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: fa6577cae62386
-source_anchor: When afforded more steps to complete the task, Claude scored 22.0%.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: dd2bcf5cdf3922cea8d1
+source_anchor: by looking at a screen, moving a cursor, clicking buttons, and typing
+  text
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:10+00:00'
+  source_content_hash: dd2bcf5cdf3922cea8d1fdf9d8469e24a7b4393aacd4a0cecec5d4bcece07174
+  reading_scope: full_text
 ---
 
-# 发布计算机操作能力、新版 Claude 3.5 Sonnet 与 Claude 3.5 Haiku
+# Anthropic 发布升级版 Claude 3.5 Sonnet、Claude 3.5 Haiku 及计算机使用公测
 
-文章发布升级版 Claude 3.5 Sonnet，并预告 Claude 3.5 Haiku：官方报告前者在 SWE-bench Verified 上由33.4%升至49.0%，后者达到40.6%。同期推出计算机操作公开测试，让模型通过截图和鼠标键盘命令使用软件；Sonnet 在 OSWorld 仅截图类别得分14.9%，增加操作步数后达到22.0%，但相关能力当时仍具实验性。
+博客介绍升级版 Claude 3.5 Sonnet 在编程和工具使用任务上的提升：SWE-bench Verified 从 33.4% 提高到 49.0%，TAU-bench 零售域从 62.6% 提高到 69.2%，航空域从 36.0% 提高到 46.0%，价格和速度不变。同时推出新模型 Claude 3.5 Haiku，在多项基准上超过上一代最大的 Claude 3 Opus，SWE-bench Verified 得分 40.6%。还首次公开测试 computer use 能力，让 Claude 通过看屏幕、移动光标、点击和输入来操作电脑，在 OSWorld 截图类别得 14.9%，高于次优系统的 7.8%。
 
-**阅读价值：**可用于了解这次模型更新在编码、工具调用和界面操作上的定位，并参考不同评测设置对结果的影响。
+**阅读价值：**可了解当时 Claude 3.5 系列的基准表现对比、computer use API 的接入方式和适用场景（自动化重复流程、构建测试软件、开放性研究任务），以及 Asana、Replit 等公司的早期用例。
 
-**证据与限制：**数字来自官方基准报告，客户反馈属于各自使用场景；计算机操作仍易出错，Haiku 的发布与图像输入支持在文中属于后续计划。
+**证据与限制：**基准成绩为官方自报，computer use 当时处于公测且官方承认易出错，滚动、拖拽、缩放等操作仍有困难，OSWorld 得分仅 22.0%（多步上限），建议仅用于低风险任务。
 
 [原文](https://www.anthropic.com/news/3-5-models-and-computer-use)

@@ -1,29 +1,30 @@
 ---
 article_id: c24a752f033d33982bd8
-source_content_hash: 3cc2148df495be38325e9459dfb3f0ff7cc2ae1f96ceb6b783c15a00a642b562
-source_summary_hash: 43b3ae54b69f2b2054d5ba2c9ae13bf1f36ed826d6aa68be79d8094da1100705
-generated_at: '2026-11-13T10:50:25+00:00'
+source_content_hash: b1cb97e531effb9de36159fa37275bd67bf7054f089a5a0e8280ab6769922ce1
+source_summary_hash: 443ebc8adc0ca296fddfe55d3fa5a01e4e6fec446a8e75d35104ec3e18501394
+generated_at: '2026-12-13T12:42:34+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Early access to new features that help you get the most out of Claude
+source_anchor: subscribers can now gain 5x more usage of our latest model, Claude
+  2
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: 8e71c8db41755bd7c474511242236aeb530ce23f14c0bcd0a3e57521b17ed3e0
+  checked_at: '2026-12-13T12:44:08+00:00'
+  input_hash: 0fd16da0a33401a4ed02e9465f72775377db9727f8c34de1c9c9d9ad719c72ce
 ---
 
 # Introducing Claude Pro
 
-The article introduces Claude Pro, a paid plan for Claude.ai launched at the time in the US and UK, priced at $20/month in the US and £18/month in the UK. Subscribers get 5x the Claude 2 usage of the free tier, priority access during high-traffic periods, and early access to new features. The plan responds to user demand for more file uploads and longer conversations, with paper summarization, contract Q&A, and iterative coding projects given as use cases.
+Anthropic introduced Claude Pro, a paid subscription plan for Claude.ai, available at launch only in the US and UK. Subscribers pay $20 per month or £18 per month for 5x more usage of the latest model, Claude 2, priority access during high-traffic periods, and early access to new features.
 
 ## Practical use
 
-Useful for understanding how Claude's early subscription plan served heavy users through usage quotas and access priority, and the long-document and coding workflows it targeted.
+Documents the launch pricing, benefits (5x usage, priority access, early feature access), and available regions of Claude Pro, useful as a reference for studying Anthropic's product pricing strategy at the time.
 
 ## Evidence and limitations
 
-Pricing, regions, and benefits reflect launch-time information only; the 5x quota is not unlimited, and the piece lists no specific message caps, quota calculation rules, or measured productivity gains.
+The information reflects the product only at launch; pricing, availability, and benefits may have changed since, and details should be confirmed against official support documentation.
 
 [Source](https://www.anthropic.com/news/claude-pro)

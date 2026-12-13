@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "99122f67e33126603b25c39cd00473791cebf2d36ae835df7acb9990d2f1fa7b",
   "word_count": 2504,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "A hook is a custom shell command that you create to execute automatically when a targeted event occurs in your Claude Code session, such as when Claude is about to write a file or when you submit a prompt.",
+    "productivity": "Instead of running your formatter after every file change, a PostToolUse hook handles it automatically."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-to-configure-hooks",
   "last_checked_at": "2026-12-13T10:05:39+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "da1c7aecde8926f768718f8d44d3cda5bbec0990d1a39cf7650df3e82ec5b688"
 }

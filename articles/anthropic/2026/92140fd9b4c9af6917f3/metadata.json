@@ -23,9 +23,13 @@
   "language": "en",
   "content_hash": "0d6d043d17d319d4c795db1e3a75f1f0f09c0826395f6639537c3f70855e002c",
   "word_count": 2125,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "MCP provides the common layer as a protocol. The agent connects to a server that exposes your system's capabilities, with auth, discovery, and rich semantics standardized."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp",
   "last_checked_at": "2026-12-13T10:04:55+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "975e75f368c5608d68ecf4789115c53645b13c8cb8555d2be67c3b9b6fc43a59"
 }

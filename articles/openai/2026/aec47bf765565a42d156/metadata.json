@@ -24,9 +24,13 @@
   "language": "en-US",
   "content_hash": "dc0a1281cd23e86553a6fbd5dfd5fb470ba66b6a56e7dcb8ee8bd43c82ac66ab",
   "word_count": 824,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "whose work on frontier capability assessments and biological-misuse safeguards led to concrete improvements in our systems"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-build-shared-standards-for-advanced-ai",
   "last_checked_at": "2026-12-13T10:04:30+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
   ],
   "page_published_at": "2026-06-23",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9e655e7eafa89cd7121ecbb459864cf3931b7e6e1cf8d0f57e6b2dd99cff69db"
 }

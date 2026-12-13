@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "ca0fc7fefcbc7ceb58c289e06b781f29f3fcd0dbc62031eebd855435cae22244",
   "word_count": 781,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Triage an email in Outlook, open the attachment in Word to draft a memo in your team's template, build the supporting analysis in Excel"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
   "last_checked_at": "2026-12-13T10:04:49+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9a7b67e120156c02a52d69d851edca9c2494cab54719895e815a7df8bb42939a"
 }

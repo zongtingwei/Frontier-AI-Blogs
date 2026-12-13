@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "5286580a19d4d54c0363a1e8d74a1384122240f668b7870eaabb0a1349371e1c",
   "word_count": 1266,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Every offering above runs on the same underlying Opus capability: reasoning about code, understanding which exposures translate into real-world risk, and sustaining long agentic workflows.",
+    "productivity": "Deloitte's Continuous Threat Exposure Management (CTEM) built on Deloitte Ascend™ runs discovery, validation, prioritization, and remediation as one workflow"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
   "last_checked_at": "2026-12-13T10:04:43+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "10a800aaf6154a4e361629e38fc0d790ab036570fd9d65111d2398936fcaed49"
 }

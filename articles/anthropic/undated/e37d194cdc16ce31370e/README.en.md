@@ -1,17 +1,17 @@
-# Anything builds coding agent for 1.5 million users with Claude Agent SDK
+# Anything builds a coding agent for 1.5 million users with the Claude Agent SDK
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-Anything uses Claude and the Agent SDK to let non-technical users complete product-building flows—databases, backends, mobile deployment, app store submission, and payments—through an agent. The team selected models based on instruction following, complex app development, long-conversation tool calling, and error correction, and says integration took one day. The company reports over 800,000 apps built by users in five months, with success rates of 91%–96% measured by generation completion, agent self-reports, and in-product feedback.
+No-code platform Anything uses Claude and the Agent SDK to let non-technical users turn ideas into complete products, covering databases, backends, mobile deployment, App Store submission, and payments. The company reports that over the past five months users built more than 800,000 apps, with the agent maintaining a 91-96% success rate, measured via completion rates, agent self-reporting, and in-product user feedback. The team says it integrated the Agent SDK in one day and selected the Claude model using structured evaluations.
 
 ## Practical use
 
-A reference for end-to-end coding agents aimed at non-technical users, especially having the agent observe both code and runtime behavior, and for model evaluation centered on long-process error correction.
+Offers an architecture reference for building an end-to-end product-building agent with the Agent SDK: making the agent see runtime behavior, relying on strong tool calling and long-session error correction. The non-technical user cases (a hiring platform, a streaming app, etc.) serve as references for no-code product forms.
 
 ## Evidence and limitations
 
-Success rates mix completion rates, self-reports, and user feedback, and cannot be equated to independently verified software correctness, security, or production readiness; app counts don't mean all were published, and automated continuous improvement remains a future plan.
+The data is company-reported, and the success rate combines completion rates, agent self-reporting, and user feedback rather than independent audits. The cases are individual user stories, and model performance changes with versions, so results may not be reproducible in all scenarios.
 
 [Source](https://claude.com/customers/anything)

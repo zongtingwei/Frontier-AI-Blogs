@@ -1,22 +1,28 @@
 ---
 article_id: f4966a5fdd5d751c3351
-source_content_hash: 2cc14e281a1305832626cf2735956c8b3f90ce45f2829e309f020af75b73fde0
-generated_at: '2026-11-13T06:43:39+00:00'
+source_content_hash: f9ccc9c10b7735d409fe23abd320e424c8fbfddef4b7cfa4ddb11ff80e740267
+generated_at: '2026-12-13T12:38:27+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d3e65f65b11b01
-source_anchor: The team built evaluation frameworks including one that tested models
-  against 25 real content execution tasks
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f9ccc9c10b7735d409fe
+source_anchor: tested models against 25 real content execution tasks within enterprise
+  campaign workflows
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:27+00:00'
+  source_content_hash: f9ccc9c10b7735d409fe23abd320e424c8fbfddef4b7cfa4ddb11ff80e740267
+  reading_scope: full_text
 ---
 
-# Gradial 借助 Claude Opus 4.7 扩展企业营销执行能力
+# Gradial 案例研究：用 Claude Opus 4.7 规模化执行企业营销工作流
 
-文章介绍 Gradial 将 Claude 纳入多模型编排平台，结合客户知识图谱、系统连接器和治理检查，执行内容编写、组件更新及营销页面制作。团队通过25项真实内容任务评估模型，认为长上下文和页面结构理解有助于遵守复杂品牌与设计规范。案例自报，批量组件更新从超过300小时缩短至不足10小时，营销活动上线速度提升超过90%，所有输出上线前均经过验证。
+博客介绍 Gradial 如何用 Claude Opus 4.7 执行营销简报到上线之间的运营步骤，包括内容撰写、组件嵌套、品牌合规检查和 WCAG 2.2 无障碍校验。官方报告称基于 25 个真实内容任务的评测显示 Claude 在百万 token 上下文和设计系统结构感知上有优势，批量组件更新从 300+ 小时降至 10 小时以内，活动上线速度提升 90% 以上。
 
-**阅读价值：**为企业营销自动化提供架构参考：将任务拆解与模型路由、品牌规则提取、CMS 组件操作及上线前验证结合，并用真实客户任务检验结构准确性。
+**阅读价值：**了解企业营销自动化平台如何设计多模型编排与评测框架，以及长上下文和结构化输出能力在 CMS 组件执行、QA 治理等场景的具体应用方式。
 
-**证据与限制：**效率和准确性来自企业案例自报，未提供独立验证或完整评测数据；结果依赖 Gradial 的编排与治理系统，不能归因于模型单独运行。主动持续优化属于文中未来方向。
+**证据与限制：**数据来自 Gradial 与 Anthropic 的客户案例自述，基于其自建评测和客户工作负载，未经独立验证；企业自报的效率提升不等于通用性能保证。
 
 [原文](https://claude.com/customers/gradial)

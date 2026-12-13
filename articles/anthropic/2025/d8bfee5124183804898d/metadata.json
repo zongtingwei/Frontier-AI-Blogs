@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "3f00312bde5554e0259b4b4c23bff8492cade08e8687b6fd48af4af0d3f6bc6d",
   "word_count": 1989,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SHADE-Arena: Evaluating sabotage and monitoring in LLM agents"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/shade-arena-sabotage-monitoring",
   "last_checked_at": "2026-12-13T10:06:32+00:00",
   "last_error": null,
@@ -59,5 +63,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3d43f41b415d9085ca2fe756b64960f6677cd2e452cd18a66d45a474a7d62ab0"
 }

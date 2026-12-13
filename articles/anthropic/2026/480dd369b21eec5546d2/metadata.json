@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "69f847bdc8523a9d849c7067c3d57540b1d37cd627855f1e0138c020020a1931",
   "word_count": 1367,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Prompt hooks send prompts from supported Claude products to your security tool for a check. - Pre-tool-call hooks check tool calls in supported Claude products before they run."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-enterprise-security-updates",
   "last_checked_at": "2026-12-13T10:03:40+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e6e429955c68dad91fe69508517eaf8353c101ae4d45faa3d8c3223a0eea3c9a"
 }

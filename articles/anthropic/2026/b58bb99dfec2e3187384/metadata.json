@@ -27,7 +27,7 @@
   "word_count": 992,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
   "last_checked_at": "2026-12-13T10:05:24+00:00",
   "last_error": null,
@@ -39,5 +39,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0de59cf4637c5d8eefcfcf332150228887b66235bd992a10f15cd2ea145a2af9"
 }

@@ -1,17 +1,17 @@
-# Datadog 如何为 Claude Code 构建“通用机床”
+# Datadog 如何为 Claude Code 打造“通用机床”Temper
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-21
 
-文章介绍 Datadog 的 Temper：让智能体生成规格，由确定性内核验证并执行，使控制逻辑成为可检查、可复用的组件。每项能力以行为、数据和授权三类契约描述，加载前经过符号推理、穷尽状态探索、确定性模拟和随机属性测试。团队将其用于 Helix 的智能体管理、开发工具衔接及控制接口，试图解决代码生成加速后出现的验证与生产协调瓶颈。
+博客介绍 Datadog 全员使用 AI 编码工具且 Claude Code 承担至少三分之二生产代码，用于定点修复、大规模重构、替换组件和从零构建系统等场景。随着代理编写代码超出人工审查能力，Datadog 历经 Courier、BitsEvolve、Helix 三个项目后构建了 Temper：代理不再直接产出应用代码，而是编写规格说明，由确定性内核通过符号推理、穷举状态探索、带故障注入的确定性模拟和随机属性测试四层验证后部署运行，使被验证的产物与运行的产物一致。在 Helix 暗工厂中，Temper 同时充当代理控制面、工具构建层和 Helix 控制 API。
 
 ### 用途
 
-为智能体基础设施提供架构参考：显式定义状态机与权限，将验证放在模型之外，并让验证对象与执行对象保持一致。
+为想用 AI 代理构建高保障软件的团队提供架构参考：将控制逻辑从分散的代码中抽离为可热重载的显式状态机数据，把编译与验证放在 LLM 之外，并区分“生成瓶颈”与“验证瓶颈”的工程判断。
 
 ### 证据与限制
 
-属于 Datadog 的工程案例，未提供独立验证或广泛适用性测试；Helix 当时仍在推进生产上线，成本优势是观察到的潜力，不能视为已兑现收益。
+内容为 Datadog 工程团队的自述经验与官方报告，Helix 的生产化仍在推进中，其 2x 至 5x 成本优势为内部影子运行观察结果，未经独立评测；Temper 的通用性属于作者观点。
 
 [原文](https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code)

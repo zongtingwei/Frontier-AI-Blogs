@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "bbd77524f3a691cafd78fbd68cad3e69698c2a8b614dac8fb892aec6264065a7",
   "word_count": 2175,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Each stop paired AI fluency training with a hands-on Claude Cowork session where roughly 100 business owners opened their laptops and automated something real in their business."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai",
   "last_checked_at": "2026-12-13T10:04:03+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a3920b3b7d2cf93941c30488a10084a8b0c555c2de191caa87ca6420d2472ecb"
 }

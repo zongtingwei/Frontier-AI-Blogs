@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "eb06c534916b700510448e7a7cfa0d546fe23b567eade23ae5a94c3d4ba10466",
   "word_count": 945,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude 2.1 delivers advancements in key capabilities for enterprises—including an industry-leading 200K token context window, significant reductions in rates of model hallucination, system prompts and our new beta feature: tool use."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-2-1",
   "last_checked_at": "2026-12-13T10:08:01+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9bea68e4f5c07ce1a63cda69570c2787df7bf4637d8d7f3d062290e66cdf7535"
 }

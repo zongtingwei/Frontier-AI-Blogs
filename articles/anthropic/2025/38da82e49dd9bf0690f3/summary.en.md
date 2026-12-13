@@ -1,30 +1,30 @@
 ---
 article_id: 38da82e49dd9bf0690f3
-source_content_hash: 1c301e0a6e50b38cee6cb76f02c71ba187b9a5169e1735fbd2c3e843160d046d
-source_summary_hash: 727cb42f6110c25e469b810f7d0bd94d99b6f1edd95721f7b09bda7ff60d99d2
-generated_at: '2026-11-13T10:49:14+00:00'
+source_content_hash: bb97b6e48c8c423a7cf5e60f7a3f053820ab285b395838ef92a66fabd4664fb7
+source_summary_hash: e0342b923d150fbd534fba93619c1d5e5eb266074789ac4414cfe76259ccf628
+generated_at: '2026-12-13T12:41:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'each reference design is graded using a custom testbench: instead
-  of absolute assertions'
+source_anchor: Claude Sonnet 4.5's reference designs were preferred by Diode's electrical
+  engineers 8 out of 10 times
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:09+00:00'
-  input_hash: 7290bc124e46ddf42396b4b97e1e2be57879559806304d51ae06cd704ebdde9d
+  checked_at: '2026-12-13T12:45:04+00:00'
+  input_hash: e2f8d955e05d5b9332a98404fbb065a1a37a612b35686d2693e39cb472478cb1
 ---
 
 # Making Claude a better electrical engineer
 
-The article describes Anthropic's collaboration with Diode to improve Claude's ability to generate Zener reference circuit designs from chip documentation, targeting datasheet detail omissions, schematic misreads, and language usage errors. The team used a custom testbench expressing electrical requirements to provide training feedback and folded the improvements into models like Sonnet 4.5; in blind comparisons against Opus 4.1 and Sonnet 4, Diode engineers preferred Sonnet 4.5's designs 80% of the time.
+Anthropic partnered with circuit board maker Diode Computers to have Claude automatically generate PCB reference designs from chip documentation, using Diode's Starlark-based domain-specific language Zener. Training improvements targeted common failure modes such as omitting datasheet configuration details, misreading reference schematics, and misusing Zener. Evaluation used a custom testbench that scores high-level requirements, and in blind comparisons Diode's electrical engineers preferred Claude Sonnet 4.5's reference designs 8 out of 10 times.
 
 ## Practical use
 
-Shows how to convert specialized tasks into evaluable training objectives, particularly the approach of judging designs by electrical constraints rather than fixed component lists.
+Shows how explicit success criteria and expert-scored testbenches can define and improve model performance on domain-specific agentic tasks, and provides a template for how enterprises can partner with Anthropic to improve Claude; also useful for engineers using Claude Code to generate hardware design documentation.
 
 ## Evidence and limitations
 
-Results reflect expert preference on a specific toolchain and reference design task; the article does not state the test set size and reports no fabrication, measured performance, or reliability validation of circuits.
+Evaluation samples came from Diode's test set and preference judgments were made by Diode engineers, making this a company-reported result without disclosed sample size or statistical details. Improvements are reflected in Sonnet 4.5 and later models, and conclusions are limited to this reference design task, not other electrical engineering tasks.
 
 [Source](https://claude.com/resources/articles/making-claude-a-better-electrical-engineer)

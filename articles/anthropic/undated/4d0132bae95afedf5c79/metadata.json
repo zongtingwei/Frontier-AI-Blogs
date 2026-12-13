@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "4896ff230f0df341544101531f70cbd74ae42972996c5fdf546901abaab8636a",
   "word_count": 1157,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Above 90% alignment with top SOC experts in continuous production evaluation, matching or exceeding human analyst performance",
+    "productivity": "Each investigation averages 44 autonomous tool calls: querying threat intelligence, correlating signals across SIEM and endpoint telemetry"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/esentire",
   "last_checked_at": "2026-12-13T10:11:04+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ac7a641f4b7ffb4e38b742a0fb5d23db0997460eddcb538892acbf7259b095e6"
 }

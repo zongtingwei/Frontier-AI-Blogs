@@ -4,14 +4,14 @@
 
 Published: 2025-04-24
 
-This is an introduction page for a webinar recorded April 24, 2025. The content overview lists hands-on demos of OpenAI o3, image generation, memory, and internal knowledge.
+A short webinar landing page on OpenAI's website for a recording dated April 24, 2025. It advertises hands-on demos of ChatGPT for Business covering OpenAI o3, image generation, memory, and internal knowledge bases, with a team contact link. The page also carries a banner promoting a GPT-6.3 Astra model without any accompanying details.
 
 ## Practical use
 
-Serves as an entry point for finding demos of ChatGPT business features from that period.
+Useful for seeing which enterprise features OpenAI was demoing at that time and the recording date, to decide whether to watch the full webinar.
 
 ## Evidence and limitations
 
-The provided text only lists topics; it does not include demo content, deployment requirements, permission details, or usage results.
+The page is only a landing page with no demo details; GPT-6.3 Astra appears only in a banner with no explanation, so features and results must be judged from the full recording.
 
 [Source](https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025)

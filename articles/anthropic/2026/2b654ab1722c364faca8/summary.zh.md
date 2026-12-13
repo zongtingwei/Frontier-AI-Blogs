@@ -1,21 +1,28 @@
 ---
 article_id: 2b654ab1722c364faca8
-source_content_hash: b16430830e15f1f93ca7791fcc1663bc8e62e76c020f103d9c5474a82a552817
-generated_at: '2026-11-13T07:01:54+00:00'
+source_content_hash: dc634fc4cfa06e9ac025ef02095499253a7bc9af2d3b7ebf4e4b981aa24dfac4
+generated_at: '2026-12-13T12:36:04+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b99b6095cb1a4f
-source_anchor: You want to give it tools that are shaped to its own abilities.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: dc634fc4cfa06e9ac025
+source_anchor: The subagent does the doc-searching in its own context, follows detailed
+  instructions
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:03+00:00'
+  source_content_hash: dc634fc4cfa06e9ac025ef02095499253a7bc9af2d3b7ebf4e4b981aa24dfac4
+  reading_scope: full_text
 ---
 
-# 像智能体一样看问题：Claude Code 的工具设计
+# Claude Code 工具设计方法：从模型视角出发
 
-文章回顾 Claude Code 团队如何根据模型能力调整工具：提问功能经历计划参数和 Markdown 格式尝试后，改为独立的 AskUserQuestion；待办列表则逐步被支持依赖和跨智能体更新的 Task 工具替代。团队还从预先检索代码片段转向让模型主动搜索，并通过 Skills 的渐进式披露及专门查阅文档的子智能体控制上下文负担，强调持续观察输出、验证旧假设。
+Anthropic 的 Claude Code 团队以模型自身能力为出发点设计代理工具，通过 AskUserQuestion、TodoWrite 到 Task、Grep 与 Agent Skills 等案例说明工具的添加、替换与移除逻辑。博客指出随着模型（如 Opus 4.5）能力增强，早期帮助模型的工具可能转为限制，需持续重新评估；并介绍了渐进式披露和用 Claude Code Guide 子代理在独立上下文中检索文档、保持主代理上下文整洁的做法。
 
-**阅读价值：**为智能体开发者判断何时新增工具、调整接口或隔离检索上下文提供具体设计案例。
+**阅读价值：**为构建代理的开发者提供具体的工具设计决策经验：何时应提供单个通用工具而非多个专用工具、如何通过阅读模型输出迭代工具、如何用渐进式披露在不增加工具的情况下扩展能力，并警示需随模型升级重新审视旧工具假设。
 
-**证据与限制：**结论来自 Claude Code 团队的迭代经验，缺少统一量化对照；工具是否有效取决于模型能力、任务目标和运行环境。
+**证据与限制：**内容为 Anthropic 团队基于 Claude Code 开发过程的经验总结，工具效果（如 Claude 倾向于调用该工具、输出质量良好）为团队自报观察，无独立评测数据；作者也承认 Claude Code Guide 方案仍有不足，如询问配置问题时 Claude 仍可能混淆。
 
 [原文](https://claude.dev/blog/seeing-like-an-agent)

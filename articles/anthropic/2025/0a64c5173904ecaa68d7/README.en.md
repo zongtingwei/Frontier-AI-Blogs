@@ -4,14 +4,14 @@
 
 Published: 2025-10-20
 
-The article introduces Claude Code on the web, launched as a research preview: after connecting a GitHub repository, coding tasks can be delegated to isolated cloud sessions that run in parallel across multiple repos, with progress tracking, task adjustments, and automatic PR creation. Execution environments have network and filesystem restrictions with configurable allowed domains, and cloud sessions share usage limits with other Claude Code use; a September 2026 header update notes it was renamed Cloud sessions and made generally available to listed individual and organization subscribers.
+The blog introduces the Claude Code on the web beta, where users can connect GitHub repositories in the browser and delegate coding tasks that run on Anthropic-managed cloud infrastructure. Each session runs in an isolated sandbox and supports real-time progress tracking, mid-course adjustments, running multiple tasks in parallel across repositories, and automatic PR creation. An early iOS app preview is also available, along with customizable sandbox network configuration.
 
 ## Practical use
 
-It helps readers understand the typical workflow of browser-based coding delegation and how cloud parallel tasks, repo authorization, test dependency access, and shared limits relate.
+It clarifies which scenarios suit cloud-based coding sessions (such as answering questions about project structure, fixing bugs, or backend changes with test-driven development) and explains the sandbox security model, helping readers decide whether to move some coding work to the cloud for parallel execution.
 
 ## Evidence and limitations
 
-The research preview at publication and the later header update represent different points in time. The article provides no quantitative validation of code correctness, safeguard effectiveness, or development efficiency.
+The product is in research preview, available only to Pro and Max users, and shares rate limits with other Claude Code usage; feature details are subject to future documentation.
 
 [Source](https://claude.com/resources/articles/claude-code-on-the-web)

@@ -34,9 +34,13 @@
   "language": "en",
   "content_hash": "5dc0c05d3459dc69230ddfb19eb195f6db1925cb6f90dc54498c92af100f1e23",
   "word_count": 1595,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we identify patterns of activity within an AI model’s neural network that control its character traits"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/persona-vectors",
   "last_checked_at": "2026-12-13T10:06:20+00:00",
   "last_error": null,
@@ -85,5 +89,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9506b62e7149a18994e6347fcdaddf8e9a3d112a4052d351a82f34dc6b43cff6"
 }

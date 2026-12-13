@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "d99f1098de53a4771485a6c6a99f3d17656535f11c6828261bf54a5322c8d184",
   "word_count": 2382,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "CLAUDE.md is a special configuration file that lives in your repository and provides Claude with project-specific context.",
+    "productivity": "This file can document common bash commands, core utilities, code style guidelines, testing instructions, repository conventions, developer environment setup"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/using-claude-md-files",
   "last_checked_at": "2026-12-13T10:05:45+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5f854c1a49d6f45a0414a08b90ec06df0dae132a6ff9f3d273bf24630f53f2ba"
 }

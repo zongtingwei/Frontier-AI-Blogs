@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "82829aa51379583f1b2e3a01abb67d952632ac1ff3aa4120574a56db08fba964",
   "word_count": 1174,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Second, we test frequently for these dangerous capabilities at regular intervals along the compute scaling curve. This is to ensure that we don’t blindly create dangerous capabilities without even knowing we have done so."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/uk-ai-safety-summit",
   "last_checked_at": "2026-12-13T10:08:02+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "473a04c4af1f316d33faf74295f563a3b818eccbb02c725efb4af3026113618f"
 }

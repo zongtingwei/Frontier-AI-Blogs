@@ -4,14 +4,14 @@
 
 Published: 2025-10-30
 
-Drawing on cases such as NBIM and Brex, the article covers uses of financial agents in customer service, anomalous transaction identification, analysis, and internal operations, emphasizing keeping critical judgments with human approval after cross-system coordination. It recommends starting with low-risk, clearly measured single tasks and then building reusable capabilities; for legacy systems, regulation, and real-time risk, it calls for audit trails, continuous monitoring, human overrides and escalation paths, and safe failure states for high-risk operations.
+This Anthropic blog explains how financial institutions can build autonomous AI agents with Claude deployed via AWS Bedrock, covering customer service, fraud detection, and employee enablement, with customer examples including Intuit TurboTax, Brex, and NBIM. It identifies three key challenges—legacy system integration, multi-regulatory compliance (SOC 2, PCI DSS, etc.), and real-time risk management. It proposes a phased deployment strategy: start with low-risk use cases, build reusable foundational capabilities, and establish audit trails and human escalation mechanisms.
 
 ## Practical use
 
-Serves as a reference for planning financial agent pilots: selecting low-risk scenarios, defining human authorization boundaries, and setting business metrics and cross-system audit requirements.
+Provides a reference framework for financial institutions planning AI agent adoption: choosing low-risk entry points that already have human oversight, connecting legacy systems via APIs/MCP or middleware, building observability and auditability in from the design stage, and defining a list of high-risk operations requiring human approval.
 
 ## Evidence and limitations
 
-The article mixes company self-reported cases with external research projections; the fraud-detection productivity gain is a potential estimate, not a realized outcome. Deployment guidance does not constitute compliance conclusions or financial-return guarantees for specific institutions.
+The blog is an official Anthropic resource focused on its own products and customer cases; efficiency figures (e.g., McKinsey's predicted 200%–2000% fraud detection productivity gains, NBIM saving hundreds of hours weekly, Block's internal agent with 4,000 users) are company-reported or third-party forecasts, not independently audited. The deployment guidance is general reference material, not a compliance or investment plan for any specific institution.
 
 [Source](https://claude.com/resources/articles/building-ai-agents-in-financial-services)

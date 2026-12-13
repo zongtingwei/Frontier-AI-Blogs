@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "f556989e70dcca2050cb51fd85567e6f0a6d539a89e1d87a11fbaa7fdf1eef4c",
   "word_count": 2090,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Opus 4.6 discovered 22 vulnerabilities over the course of two weeks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/mozilla-firefox-security",
   "last_checked_at": "2026-12-13T10:05:13+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "96918225437b426e8a41dd451296fa9c75841543728f57e6aff3bd2beb0816e1"
 }

@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "2677b6ea4a3571344ce60ef4072b304962b9c054690c59f88637c0d28c8910fb",
   "word_count": 488,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "generate *attribution graphs*, which (partially) reveal the steps a model took internally to decide on a particular output"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/open-source-circuit-tracing",
   "last_checked_at": "2026-12-13T10:06:34+00:00",
   "last_error": null,
@@ -64,5 +68,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6214c78352e6d287be6b899886e7b8ea1cffd15f1d108df6ff07dc02f9bafea4"
 }

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-AirOps uses Claude to generate and evaluate marketing content and, built on the Agent SDK, extended fixed workflows into an agent runtime managed via playbooks, sub-agents with isolated contexts, and Hooks. The company says team productivity doubled, prototype-to-production cycles shrank from months to weeks, and customers like Chime saw improvements in content citation and production efficiency. At the time, the agent runtime was in customer alpha, with full availability planned for May 2026.
+AirOps used Claude and the Claude Agent SDK to transform its content platform from a workflow tool into an agent runtime that helps marketing teams improve brand visibility in AI search. The company reports overall team productivity doubled, prototype-to-production cycles shortened from months to weeks, and time to meet quality standards fell from 60 hours to 5 hours; customer results cited include Chime tripling its citation rate and Carta growing quarterly content output from 5 to 20 pieces. Technically, AirOps uses playbook instructions with SDK subagents to isolate context windows and hooks to add deterministic checks at key points.
 
 ## Practical use
 
-Offers a content-agent architecture reference, particularly context isolation for research, drafting, and evaluation, plus deterministic checks and human checkpoints in autonomous execution flows.
+Shows concrete engineering practice for how an enterprise content-generation platform organizes subagents, context management, and governance environments with the Agent SDK, useful as an architectural reference for building similar content-workflow agents.
 
 ## Evidence and limitations
 
-Productivity and time savings come from internal surveys, and customer metrics lack full measurement and attribution details; early platform results cannot all be attributed to the new runtime, which was still in alpha.
+This is a company self-reported case study; efficiency gains, revenue growth, and customer results are AirOps's own figures with no independent verification. The product runtime is in alpha, with general availability planned for May 2026.
 
 [Source](https://claude.com/customers/airops)

@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "dfd9b5f0f825c4473ef23917a8f0de8e9826a30383fc5bd968d622f8552a097a",
   "word_count": 1844,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Agentic coding benchmarks like SWE-bench and Terminal-Bench are commonly used to compare the software engineering capabilities of frontier models"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/infrastructure-noise",
   "last_checked_at": "2026-12-13T10:05:26+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "207048dda298a21934c80d1637b3f21e1e78dbfcedcdec952467e64608bb80c2"
 }

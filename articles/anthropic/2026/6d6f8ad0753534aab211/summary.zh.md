@@ -1,22 +1,28 @@
 ---
 article_id: 6d6f8ad0753534aab211
-source_content_hash: 542cfec8d2fb023d264bc204330a86f08bd0eaa8b2ab3bfcd024264bee6df719
-generated_at: '2026-11-13T06:21:31+00:00'
+source_content_hash: 68da0b4f28d0283f7e9b57c83238eb295e3cbb084652a6d9d987c51952be5e42
+generated_at: '2026-12-13T12:33:22+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 379a46e35c7a7f
-source_anchor: we did move most of the reading to machines, optimized for human time
-  and attention
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 68da0b4f28d0283f7e9b
+source_anchor: merged pull requests to Claude Code's codebase more than doubled while
+  the share that had to be reverted fell
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:33:22+00:00'
+  source_content_hash: 68da0b4f28d0283f7e9b57c83238eb295e3cbb084652a6d9d987c51952be5e42
+  reading_scope: full_text
 ---
 
-# Claude Code 团队如何进行代码审查
+# Claude Code 团队如何做代码评审
 
-文章介绍 Claude Code 团队将审查前移，通过代理自检、独立审查、安全检查和 CI 分担代码阅读，再按变更风险配置人工批准，并用分阶段发布和快速回滚控制影响。官方报告，六月至九月合并 PR 数量翻倍以上，需要回滚的比例下降超过四成。团队还把历史事故转为每日评测，以误报反馈、审查轮数上限和增量复审抑制代理反复修改，同时保留人的架构判断与结果责任。
+博客介绍 Claude Code 团队在 agent 大量生成代码后的代码评审流程：评审前移为持续进行的多层自动化检查，包括 Claude 代码评审、多 agent 投票验证 findings、安全评审、CI 和按风险分层的人工审批。6 月到 9 月合并 PR 翻倍以上，revert 占比下降超过 40%。团队还通过把历史事故做成 eval、设置评审轮次上限、限制重复 findings 等方式解决评审不收敛和噪声问题。
 
-**阅读价值：**为高产出的编码代理团队提供可参考的审查流程，尤其适合设计风险分级、审查收敛机制，以及同时衡量人工投入和回滚率的质量指标。
+**阅读价值：**展示了 AI 编码团队评审流程的具体设计：风险分层规则、CLAUDE.md 与 REVIEW.md 的写法、收敛控制手段，以及可复制的分步落地清单，对想让 agent 开 PR 的团队有直接参考价值。
 
-**证据与限制：**数据来自内部实践，不能证明流程调整单独造成质量改善；当时尚无按事故指标自动收紧审批的机制，也未建立正式的团队知识传递流程。
+**证据与限制：**数据来自 Anthropic 内部仓库的自报统计（如 PR 数、revert 率、59% 重复 findings 比例），其流程依赖 Claude Code 自身工具链与高覆盖自动化基础设施，普通团队难以直接复现同等效果；产品可用性以博客发布时为准。
 
 [原文](https://claude.dev/blog/solving-code-review-at-anthropic)

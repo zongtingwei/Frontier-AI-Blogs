@@ -1,30 +1,29 @@
 ---
 article_id: baa862a5a9c2bcbdaa91
-source_content_hash: ab45331307ed4f2cf0e579aebef7f1c657259de29f7769a7a72478d456d3d24b
-source_summary_hash: 1502f7db58cc87410b2e297ef1de13469f629501c74ad0b9a39e20d477f78b97
-generated_at: '2026-11-13T10:45:45+00:00'
+source_content_hash: b63656a75cbdc6942081a48780f015284cd4c43993a326aa428763ce32af7e9c
+source_summary_hash: b9231ab115997c989f7cc4b62b663fb8c60bbfaee179a7446c04264c9462d962
+generated_at: '2026-12-13T12:40:26+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Overall, increasing effort tends to reduce failures due to missing
-  edgecases
+source_anchor: higher effort is best for tasks with lots of hidden edge cases
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:12+00:00'
-  input_hash: 844882167957375da2917df23cdf3f8d8374a12aba9c0a2ec270e1a6b5bde54f
+  checked_at: '2026-12-13T12:45:12+00:00'
+  input_hash: e3bc3da6da98026e0e337983f9138c4596c2a67b27857958e596d74f489a5eab
 ---
 
-# Using Claude Code: Spending your effort
+# Using Claude Code: Spending Your Effort
 
-Combining the author's app-building experiments with internal Terminal-Bench 3.0 evaluations, the article explains how effort affects compute spent, autonomous judgment, and verification depth. The author found higher effort typically increases edge-case testing and yields clearer gains on safety and hardware tasks, but does not necessarily fix wrong solution approaches; with sufficiently clear requirements, implementations across settings converge. The recommendation: clarify requirements first, implement and iterate at low effort, verify at high effort, and choose settings based on user involvement and task difficulty.
+Based on the author's own tests with Opus 5.5 and Fable 5.1 plus analysis of Terminal-Bench 3.0, this guide explains what effort levels actually do: higher effort makes the model do more verification, edge-case testing, and autonomous judgment, at the cost of more tokens and time. The author gives rules of thumb—low effort for brainstorming and quick sketches, medium for routine feature work, high for tasks needing verification or with edge cases (like bug fixes in legacy code), and max for fully autonomous hard problems (like security vulnerability hunting). A suggested workflow: have the model interview you for requirements, implement at low effort, then verify at high effort.
 
 ## Practical use
 
-Gives developers an actionable process for balancing interactivity, cost, and verification quality, especially for staging quick implementation and deep review as separate phases.
+Helps Claude Code users pick effort levels by task type and balance token cost against output quality; the Terminal-Bench 3.0 failure-type analysis and concrete task examples (e.g., html-js-filter improving from 1/5 to 5/5) help judge which tasks merit higher effort.
 
 ## Evidence and limitations
 
-The build examples are small personal experiments; benchmarks used only 5 attempts per problem, Fable 5.1 had production safety interventions disabled, and safety problems had no network access, so results cannot be directly compared to public leaderboards or generalized to normal product behavior.
+Data comes from the author's own internal runs with 5 attempts per task; Fable 5.1 had production safety interventions disabled and no network access for security tasks, and the numbers differ from public leaderboards and release posts. Some examples are toy tasks, and the conclusions are personal experience plus benchmark observations, not controlled research.
 
 [Source](https://claude.dev/blog/spending-your-effort)

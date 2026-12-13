@@ -1,17 +1,17 @@
-# 为 Claude 构建插件
+# 为 Claude 构建插件：目录提交流程与使用分析官方介绍
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-09-25
 
-文章介绍当时面向付费开发者开放的插件提交门户，支持提交远程 MCP 连接器，或托管于 GitHub 的连接器与技能组合。门户提供自动校验、安全扫描、审核反馈和获批后的发布控制，上线后可查看安装量、版本分布及搜索发现数据。文章还说明 MCP Apps 可提供聊天内交互界面，Enterprise Managed Auth 可简化企业用户的 OAuth 授权。
+博客介绍 Claude 插件（plugin）作为第三方扩展的主要形式，可打包 MCP 连接器、Agent Skills 或两者。开发者可通过新的目录提交入口提交单个 MCP 连接器或插件包（插件包托管在 GitHub，Claude Code 中还可含 LSP、命令、hooks 和 agents），提交时自动校验和安全扫描，并可跟踪审核状态、查看建议修改。上线后提供按产品界面和版本统计的安装数据及列表浏览、搜索来源分析；同时支持 MCP 2.0 无状态核心及 MCP Apps、Enterprise Managed Auth 两项扩展。
 
 ### 用途
 
-为第三方开发者提供从打包、提交审核到发布后分析的流程参考，并帮助判断是否需要交互界面或企业授权扩展。
+帮助开发者了解插件提交的两种方式、审核与发布流程，以及上线后可用的使用与发现分析功能，便于按数据优化修复和新功能优先级；同时说明 MCP 2.0 及扩展可用于改进聊天内交互 UI 和企业 OAuth 体验。
 
 ### 证据与限制
 
-这是产品流程介绍，未提供完整实现细节或审核通过保证；跨 Claude 与 Claude Code 的统一发现体验当时仍待推出，部分插件组件仅适用于 Claude Code。
+提交入口面向付费 Claude 计划开发者；博客属产品公告，未给出具体审核时限或通过率；部分功能（如统一发现体验、更多 MCP 特性支持）为官方宣布的后续计划，实际可用性以官方文档为准。
 
 [原文](https://claude.com/resources/articles/build-plugins-for-claude)

@@ -26,9 +26,15 @@
   "language": "en",
   "content_hash": "1e63c0da45d1026f3a3ecfdb33503d7109b1f49c9acab9399b6c9904aedd4dd1",
   "word_count": 2944,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "If a request starts with exactly the same tokens as a request the server just saw, the state for that shared beginning comes out the same, so the server can keep it around from last time",
+    "productivity": "Run `/clear` between tasks. This prevents prior irrelevant context from being sent back to the model, which can reduce token usage."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions",
   "last_checked_at": "2026-12-13T10:04:13+00:00",
   "last_error": null,
@@ -40,5 +46,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "132b24b326f64944bf49f8e571e5d3909e0cc4a578505cc975f68b969afa46ec"
 }

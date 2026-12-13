@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "652dc2ff5d476ff506e8fd8fe7f3957334a54109f91c27f3613baec9249e9a55",
   "word_count": 2949,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Fable 5 has a wide lead over our other models on long, complex tasks",
+    "productivity": "Claude Cowork, Anthropic’s agentic AI system for knowledge work"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork",
   "last_checked_at": "2026-12-13T10:04:25+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9498814e871091c7963733082c06883328ca2c924c874fc4d0daa7320bb276f6"
 }

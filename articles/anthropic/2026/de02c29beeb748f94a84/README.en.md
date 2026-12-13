@@ -4,14 +4,14 @@
 
 Published: 2026-02-05
 
-The article reports a capability stress test in which sixteen Opus 4.6 agents developed a C compiler in Rust in parallel, spanning nearly two thousand sessions over two weeks at close to $20,000 in API costs. The resulting ~100,000-line compiler builds a bootable Linux 6.9 on x86, ARM, and RISC-V and passes various compiler tests. Key lessons include splitting hard problems using high-quality validators, task locks, progress documents, and GCC as a reference, while the author notes limits such as external tool dependencies, low code efficiency, and regressions from edits.
+The post describes Anthropic's agent teams experiment: 16 Claude instances working in parallel on a shared codebase, across roughly 2,000 Claude Code sessions, about $20,000 in API costs, and a two-week deadline. The result is a ~100,000-line Rust implementation of a C compiler that can build bootable Linux 6.9 for x86, ARM, and RISC-V, and passes around 99% of most compiler test suites including the GCC torture tests. The article summarizes lessons on writing high-quality tests, designing logging and progress feedback for the models, file-lock synchronization, using GCC as a known-correct oracle to split kernel compilation tasks, and setting up specialized agent roles for deduplication, performance, and documentation.
 
 ## Practical use
 
-Provides a concrete reference for multi-agent shared codebases, decomposing coupled tasks, and designing automated validation environments, and shows engineering-quality issues to check beyond passing tests.
+It offers reusable engineering practices for long-running autonomous agent teams: task locking, logging designed to avoid context pollution, --fast sampled testing, isolating parallel debugging with an oracle compiler, and continuous integration to prevent regressions. The compiler source is publicly available for testing C project compilation.
 
 ## Evidence and limitations
 
-This was a stress test in a purpose-built environment and is not a substitute for mature compilers. The 16-bit boot stage on x86 depends on GCC, the demo used the GCC assembler and linker, and generated code is less efficient than GCC with optimizations disabled.
+The capability results are officially self-reported as a stress test of capability limits. The compiler lacks 16-bit x86 code generation (x86 booting requires calling GCC), has no assembler or linker of its own, and produces code less efficient than GCC with optimizations off, so it is not a full replacement; no independent third-party verification is provided.
 
 [Source](https://www.anthropic.com/research/building-c-compiler)

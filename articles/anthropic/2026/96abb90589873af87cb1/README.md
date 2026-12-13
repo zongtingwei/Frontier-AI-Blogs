@@ -1,17 +1,17 @@
-# Claude 推出使用反思功能测试版
+# Claude 推出用量反思功能（Reflect with Claude）测试版
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-09
 
-文章介绍 Claude 当时推出的使用反思测试版，可汇总过去一至十二个月的聊天主题、任务及使用规律，并按委派、描述、辨别和尽责四个维度提供协作建议。用户可设置安静时段和可关闭的休息提醒，思考 AI 使用是否符合自身目标。功能当时面向开启记忆的 Free、Pro 和 Max 用户，排除无痕聊天及连接健康工具的对话，不读取连接工具的底层文件。
+Anthropic 在测试版中推出“反思”功能，用户可在网页版或桌面应用的设置中查看过去 1、3、6 或 12 个月的使用摘要，包括高频使用时段、常见任务类型与主题。报告基于 4D AI Fluency Framework（Delegation、Description、Discernment、Diligence）分析协作方式并给出建议，用户还可设置安静时段或提醒休息。功能仅向开启 Memory 的 Free、Pro、Max 用户开放。
 
 ### 用途
 
-为个人复盘 AI 使用习惯提供具体框架，可用于判断哪些任务适合委派、如何审查输出，以及哪些活动希望保留亲自完成。
+帮助用户可视化自己的 Claude 使用模式，判断使用方式是否符合目标，并按 4D 框架改进与 AI 协作的技能；隐私说明可供评估此类分析功能的数据处理方式。
 
 ### 证据与限制
 
-文章未报告该功能对能力、效率或身心状态的验证效果；敏感聊天仍可能以概括形式出现，使用时长视图及 Cowork 对话反思当时尚待推出。
+功能当时处于 beta 阶段，依赖开启 Memory，部分功能（如用时统计、Cowork 对话反思）尚未上线；博客未提供功能有效性评测数据，与 MIT Media Lab AHA、Boston Children's Hospital Digital Wellness Lab 等机构的合作细节仅为官方介绍。
 
 [原文](https://www.anthropic.com/news/reflect-with-claude)

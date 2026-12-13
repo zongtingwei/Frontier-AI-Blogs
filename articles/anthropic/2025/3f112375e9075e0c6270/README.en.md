@@ -4,14 +4,14 @@
 
 Published: 2025-08-21
 
-Anthropic, working with the US National Nuclear Security Administration and DOE national laboratories, built classifiers using expert-provided risk indicators to distinguish nuclear-weapons-related risk conversations from normal nuclear energy, medical, and policy discussions. Officially reported figures from preliminary synthetic-data testing show a 94.8% detection rate, 96.2% overall accuracy, and no false positives. At the time the system was experimentally monitoring some Claude traffic; false positives still occurred on real conversations, and layered summaries providing cross-conversation context could correct some judgments.
+Anthropic partnered with the US Department of Energy's National Nuclear Security Administration (NNSA) to build a classifier, based on an NNSA-provided list of nuclear risk indicators, that distinguishes suspicious conversations about nuclear weapons development from benign discussions of nuclear energy, medicine, and policy. In preliminary tests on synthetic data, it detected 94.8% of nuclear weapons queries with zero false positives and roughly 96.2% overall label accuracy. It has been deployed as an experimental component in misuse monitoring for some Claude traffic, with tools like hierarchical summarization used to reduce false positives on current-events discussions.
 
 ## Practical use
 
-A reference for safety monitoring in sensitive domains: jointly validate using shareable expert indicators and synthetic data, then refine judgments with cross-conversation context.
+Shows how governments and private AI companies collaborate on misuse monitoring in sensitive domains, including synthetic-data validation under information-sharing constraints, classifier design, and post-deployment fixes for distribution gaps between synthetic and real traffic — useful reference for designing AI safety monitoring and cross-sector collaboration.
 
 ## Evidence and limitations
 
-The quantitative figures come from preliminary synthetic testing and do not represent real-traffic performance. Deployed effectiveness is mainly illustrated by examples; detected risk content included internal red-teaming and does not mean real proliferation has been prevented.
+The 94.8% detection and 96.2% accuracy figures come from synthetic test data, not formal evaluation on real user traffic; deployed performance is self-reported without quantitative metrics, and some false positives required auxiliary tools like hierarchical summarization to resolve. The classifier monitors only a subset of traffic and is an experimental deployment, so reported effectiveness rests on official claims.
 
 [Source](https://www.anthropic.com/research/nuclear-safeguards-for-ai)

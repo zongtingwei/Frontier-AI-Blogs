@@ -1,30 +1,30 @@
 ---
 article_id: 41ad18313c0c1281c92f
-source_content_hash: a69e2b8c9e6f7bfd796bc223d19559854e7bc92ae2bd081aa8545702913c92e2
-source_summary_hash: 9c810bfb5adaa5240361352b25c94471432ce983cfa5a092b4229bd7f28fab80
-generated_at: '2026-11-13T10:56:04+00:00'
+source_content_hash: 42449674a972c4719f3ad259fa8ae7aeb89edb453e5c0718013d776ba748d6f4
+source_summary_hash: 59be313666afbfd0dadaf4b679d4d25a099314594e50356fdff50dbb1348a221
+generated_at: '2026-12-13T12:41:31+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude Code on desktop can now start dev servers and preview your running
-  app
+source_anchor: let you preview running apps, auto-review code, auto-fix and merge
+  PRs
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:18+00:00'
-  input_hash: fd97c7f343e27015e2c33d939e38634cd05443b20c3baca14a27b56f88455ad9
+  checked_at: '2026-12-13T12:45:05+00:00'
+  input_hash: 5e74b400c7d0d598fb08493fe2adfce5c2d203222a99aa1377643838a50cfeeb
 ---
 
 # Bringing automated preview, review, and merge to Claude Code on desktop
 
-The article describes a set of updates to Claude Code on desktop: launching a dev server and previewing the running app, iterating using the UI alongside console logs, selecting visual elements to give feedback, and reviewing local diffs with inline comments. For GitHub pull requests, at the time of writing CI status could be tracked via GitHub CLI, with Claude attempting to fix failures or merging after checks pass, depending on user-enabled settings. Sessions can also move from the CLI to desktop, and from local desktop to the cloud.
+The Claude Code desktop app now lets users start dev servers and preview running apps in the interface, with Claude inspecting the UI, reading console logs, iteratively fixing errors, and accepting feedback on selected visual elements. A 'Review code' button auto-reviews local diffs with inline comments in the diff view, and for GitHub-hosted code it can monitor PR status via GitHub CLI, with auto-fix for CI failures and auto-merge after checks pass. Sessions can move between desktop, web, and mobile via /desktop or 'Continue with Claude Code on the web'.
 
 ## Practical use
 
-Helps developers understand the integrated workflow from UI-based verification and local code review to PR tracking, plus how to continue sessions across devices.
+Shows how developers can code, preview, review, monitor PRs, and merge in one interface, reducing switching between browser, terminal, and GitHub—useful for those evaluating or adopting the tool's workflow.
 
 ## Evidence and limitations
 
-Automated fixes and merging must be enabled by the user and are described as attempts; passing CI checks does not guarantee absence of defects, and the article provides no success-rate or efficiency comparison data for these features.
+This is Anthropic's official product announcement, accurate as of publication; actual auto-fix and auto-merge effectiveness depends on CI configuration and the codebase, and no success rates or benchmark data are provided.
 
 [Source](https://claude.com/resources/articles/preview-review-and-merge-with-claude-code)

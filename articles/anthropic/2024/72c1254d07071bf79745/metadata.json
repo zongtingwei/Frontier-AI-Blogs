@@ -37,9 +37,13 @@
   "language": "en",
   "content_hash": "d2304a5bfbac5339598fb28e2fdd6ddec36358502a07e0e9f94f0ee9b6d2c8a1",
   "word_count": 3106,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "linear classifiers that use residual stream activations to predict when a sleeper agent trojan model will choose to “defect”"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
   "last_checked_at": "2026-12-13T10:07:53+00:00",
   "last_error": null,
@@ -116,5 +120,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "fb78b42dc9be6322a220671916bc2742255f894738df8d5667aa312bfd6c652f"
 }

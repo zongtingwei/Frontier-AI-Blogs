@@ -1,22 +1,27 @@
 ---
 article_id: eaf0c4234436d3bba70f
-source_content_hash: ba39be5bb5ed64caced5c3a4f1b9588142488f86375cc05bb76b7e4798294767
-generated_at: '2026-11-13T06:22:56+00:00'
+source_content_hash: 2a6aa3493ea52626ea6a844c2076fee6f72558dea1fae8d15d84840b0a176ef7
+generated_at: '2026-12-13T12:35:31+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d8b9278b977c4a
-source_anchor: They tackled projects to improve housing, healthcare, infrastructure,
-  music, and education.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2a6aa3493ea52626ea6a
+source_anchor: And four out of five winners were not professional developers.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:30+00:00'
+  source_content_hash: 2a6aa3493ea52626ea6a844c2076fee6f72558dea1fae8d15d84840b0a176ef7
+  reading_scope: full_text
 ---
 
-# 认识 Built with Opus 4.6 Claude Code 黑客松获奖者
+# Built with Opus 4.6 Claude Code 黑客松获奖项目介绍
 
-文章回顾 Built with Opus 4.6 黑客松的五个获奖项目，展示律师、心脏科医生、道路基础设施专家、音乐人和软件工程师借助 Claude Code 构建工具的经历。项目分别面向建筑许可材料处理、儿童可视化编程、就诊后信息解释、道路投资评估和实时音乐伴奏。文章强调领域经验结合 AI 编程的潜力，并介绍当时下一届 Opus 4.7 活动的参与与奖励安排。
+博客介绍 Built with Opus 4.6 黑客松的五位获奖者及其项目：第一名 CrossBeam 用并行子代理解析加州建筑许可文档并生成整改行动计划；第二名 Elisa 是面向儿童的积木式可视化 IDE；第三名 PostVisit.ai 辅助诊后病情解释与随访；另设 TARA 用行车记录仪影像生成道路投资评估报告，Conductr 实现实时 AI 伴奏。五位获奖者中四人不是职业开发者。
 
-**阅读价值：**为领域专家寻找 AI 应用切入点提供具体案例，包括文档纠错、多模态评估、可视化规格描述和低延迟音乐系统。
+**阅读价值：**了解用 Claude Code 在一周内从零构建实用工具的具体方法和工作流，以及许可、教育、医疗、基建、音乐等领域的落地案例，可作为参加同类黑客松的参考。
 
-**证据与限制：**这些是竞赛项目与开发者叙述，缺少统一独立评测和长期部署结果；市政采用仍在考虑，医疗项目未报告临床验证，开发速度与代码量不能证明质量或实际收益。
+**证据与限制：**项目为黑客松期间的原型演示，实际效果与部署情况以各项目页面为准；文中医疗、基建等应用未经临床试验或独立验证；Buena Park 仅是考虑采用 CrossBeam，尚未落地。
 
 [原文](https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon)

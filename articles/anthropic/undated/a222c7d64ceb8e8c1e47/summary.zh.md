@@ -1,22 +1,27 @@
 ---
 article_id: a222c7d64ceb8e8c1e47
-source_content_hash: f6194a80af9ec6cfe3bbaed7f864f52ee3b92b327ecadd6b4a3fe9b506235dc2
-generated_at: '2026-11-13T08:02:32+00:00'
+source_content_hash: a736c9f3d557481bf0013a8ebe3c4bffdfa3c4d56562af352e06fdb5868d363a
+generated_at: '2026-12-13T12:38:58+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 836b697025bc4b
-source_anchor: The platform uses a seven-layer decision-making architecture that processes
-  every user prompt
+method: api_reading
+generator: glm-5.3-flash
+batch_id: a736c9f3d557481bf001
+source_anchor: can be generated on Rocket in roughly 15 minutes for about $200
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:58+00:00'
+  source_content_hash: a736c9f3d557481bf0013a8ebe3c4bffdfa3c4d56562af352e06fdb5868d363a
+  reading_scope: full_text
 ---
 
-# Rocket 借助 Claude 从单条提示生成专业网站
+# Rocket.new 基于 Claude 模型家族从单条提示生成网站
 
-文章介绍 Rocket 通过七层决策架构，将简短自然语言需求转成包含导航、表单和视觉设计的多页面网站。当时平台让 Opus 4.6 负责研究与架构决策、Sonnet 4.5 生成代码、Haiku 4.5 承担较轻任务，并通过大量实验优化提示、上下文和模型设置。团队称部分可比项目可在约15分钟内以约200美元生成，而传统代理机构交付可能需要一个月和约两万美元。
+Rocket.new 通过单条自然语言提示生成含表单、导航和设计决策的多页网站。其七层决策架构按任务分流 Claude 模型：Opus 4.6 负责站点架构与用户流的深度研究，Sonnet 4.5 负责生成 HTML/CSS/JavaScript 代码，Haiku 4.5 处理速度和成本敏感的轻量任务。团队称曾通过数百次实验调整系统提示与上下文，使 Sonnet 4.5 在无需迭代的情况下产出动画与媒体丰富的新式设计。
 
-**阅读价值：**为网站生成平台提供架构参考：在代码生成前明确设计与内容决策，结合内部评测按任务分配模型，以协调完整性、视觉质量、成本和速度。
+**阅读价值：**展示多模型路由与内部分评工具的工程实践，可参考其如何在不同 Claude 模型间按质量、成本和速度分配任务，以及如何在不更换模型的前提下提升生成式设计质量。
 
-**证据与限制：**时间、价格及设计质量比较来自企业案例，未说明统一验收标准，也未证明所有网站都无需迭代。“生产就绪”未附独立验证；按 URL 改造现有网站和 Agent SDK 应用当时仍在开发或探索。
+**证据与限制：**为企业自述案例（Anthropic 官方发布），成本与时间对比（约 $200、15 分钟对比传统代理约 $20,000、一个月）及用户数量等数字来自 Rocket 自报，未经独立验证；设计质量评价属主观判断；网站改版功能与 Agent SDK 实验尚处早期阶段。
 
 [原文](https://claude.com/customers/rocket)

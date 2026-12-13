@@ -1,17 +1,17 @@
-# Project Fetch: Phase two
+# Project Fetch: Phase Two
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-06-18
 
-The research ran three trials evaluating Claude Opus 4.7 in Claude Code connecting to a robot dog's sensors, writing control programs, and detecting a beach ball, compared against a prior team of non-robotics experts. On the four tasks both teams completed, the model's total time was about 9 minutes 35 seconds, roughly 19x faster than the human team using Claude. However, the model still failed to autonomously push the ball back to the starting point, and the trials did not involve developing underlying locomotion control policies.
+Anthropic re-ran its August 2025 Project Fetch experiment, having Claude Opus 4.7 independently complete tasks in Claude Code at maximum effort, such as connecting robot dog sensors and detecting a beach ball, without human assistance. On four tasks that human teams had all completed, Opus 4.7 averaged 9 minutes 35 seconds—about 37.7x faster than teams without Claude and about 18.9x faster than the Claude-assisted teams from the earlier run—with roughly 1,045 lines of code. However, the model still could not precisely retrieve the beach ball autonomously, and harder robotics problems such as low-level actuator control were not addressed.
 
 ## Practical use
 
-Helps distinguish language model progress on robot interface integration and program writing from physical closed-loop control ability, informing the design of narrowly scoped robot-assisted programming experiments.
+Provides measured speed, code size, and reliability data for Claude at the time on real robot manipulation tasks, plus its failure mode (closed-loop fine control), useful for assessing LLM capability boundaries in physical-world tasks.
 
 ## Evidence and limitations
 
-There were only three model trials, compared against a prior non-expert team. Researchers still handled device connection, prompts, and approving commands and task progression, so the speed advantage cannot generalize to broad robotics capability.
+Only three trials with a very small sample, tasks limited to an official subset of robot dog challenges, and no evaluation of low-level control policy development. The findings are observations from a single experiment by one vendor at the time and do not constitute a general proof of robotic capability; the authors also note the core robotics problems remain unsolved.
 
 [Source](https://www.anthropic.com/research/project-fetch-phase-two)

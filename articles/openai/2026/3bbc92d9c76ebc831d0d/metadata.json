@@ -25,9 +25,13 @@
   "language": "en-US",
   "content_hash": "de2568b14e3db1085e1d2d7b74d9b8306a98fd3b05f112b6759b01e7540ec457",
   "word_count": 149,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "this is the first Instant model that we are treating as High capability in our Cybersecurity and Biological & Chemical Preparedness categories, and implementing appropriate safeguards"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-5-instant-system-card",
   "last_checked_at": "2026-12-13T10:04:50+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   ],
   "page_published_at": "2026-05-05",
   "extractor_version": 2,
-  "content_quality": "short_page"
+  "content_quality": "short_page",
+  "classification_input_hash": "4aace3d8dddb4038d93a2f7a1f6ae83ec64137ba435920120a3b7253f34904c1"
 }

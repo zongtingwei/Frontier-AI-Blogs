@@ -1,30 +1,30 @@
 ---
 article_id: baf1413b738d4bdffe0e
-source_content_hash: 8405731964c67b80b76b392a9b67e8c3b186ee8c63347c3eefcb408dc98bf764
-source_summary_hash: 75b7fda0e55ce4a2189e6e0d868d336097446f8e1ecd9a273572e21719d3da66
-generated_at: '2026-11-13T10:48:53+00:00'
+source_content_hash: 41c7822419cc921b0a1e6b8276cc9488c4fa0462f6deb54bc3d99bbcd2189c73
+source_summary_hash: 89416246d407a24efa69b1a0236315d026d1c993ad2b54683e4c8febfea85555
+generated_at: '2026-12-13T12:41:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We derive these primitives from asking Claude to answer a common set
-  of questions
+source_anchor: a set of five simple, foundational measurements to track the economic
+  impacts of Claude over time
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: 83835a81c7832808001e0b29fdca547c835f8faa4f520715e352896ef449fc4f
+  checked_at: '2026-12-13T12:44:20+00:00'
+  input_hash: 657c0062e57f7bed91f583033ec8c9b61c2c186f80c739aa52dd7f72e1d4d49f
 ---
 
 # Anthropic Economic Index: New building blocks for understanding AI use
 
-Anthropic's fourth Economic Index, based on a November 2025 sample of conversations primarily using Sonnet 4.5, introduces five metric classes—task complexity, skill level, purpose, autonomy, and success rate—judged by Claude over the conversations. The report finds usage still concentrated in specific tasks and regions, with estimated accelerated gains higher for complex tasks; incorporating success rates lowers the estimated contribution of broad AI adoption to annual US labor productivity growth from 1.8 percentage points to 1.0–1.2 percentage points.
+Anthropic's fourth Economic Index report introduces five economic primitives—task complexity, skill level, purpose (work, education, or personal), AI autonomy, and success rate—based on privacy-preserving analysis of November 2025 conversation samples (mostly Claude Sonnet 4.5). Complex tasks see larger speedups (9x for high-school-level tasks, 12x for bachelor's-level); API data shows 50% success corresponds to tasks of about 3.5 hours, versus about 19 hours on Claude.ai. After adjusting for success rates, the previously estimated 1.8 percentage-point annual boost to US labor productivity from AI falls to roughly 1.0–1.2 percentage points; Claude covers more education-heavy tasks whose removal could de-skill most occupations on average, AI use concentrates in computer and math tasks (about a third of Claude.ai conversations), and augmentation (52%) now exceeds automation (45%).
 
 ## Practical use
 
-Gives researchers an analytical framework combining usage frequency, task difficulty, time spent, and reliability, helping distinguish task coverage, potential productivity gains, and occupational impact.
+A reference for understanding real-world AI usage patterns and economic-impact estimation methods, including the relationship between task speedup and success rate and cross-country usage differences (wealthier countries skew toward work and personal use, lower-income toward education), with public data that researchers, journalists, and policymakers can cite directly.
 
 ## Evidence and limitations
 
-The metrics rely on model estimates and a self-selected Claude user sample, not measured causal effects; the productivity figures are scenario extrapolations, and the analysis of declining job skills omits labor market dynamic adjustment.
+Data come only from Claude.ai and Anthropic first-party API conversation samples, with self-selection bias, and methods differ from METR's fixed-task benchmarks; the de-skilling and productivity estimates are first-order extrapolations from current usage that ignore labor-market adjustments and model capability gains, and are not causal predictions of real economic outcomes.
 
 [Source](https://www.anthropic.com/research/economic-index-primitives)

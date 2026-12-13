@@ -1,22 +1,28 @@
 ---
 article_id: 95b4de2e9e82fce60f15
-source_content_hash: 25b019af4e83f7e2dc19d3a6e630b40a26e938fac7bde020deccf523070c060e
-generated_at: '2026-11-13T07:03:49+00:00'
+source_content_hash: f556989e70dcca2050cb51fd85567e6f0a6d539a89e1d87a11fbaa7fdf1eef4c
+generated_at: '2026-12-13T12:35:56+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ff9f85c5627dc2
+method: api_reading
+generator: glm-5.3-flash
+batch_id: f556989e70dcca2050cb
 source_anchor: Claude Opus 4.6 discovered 22 vulnerabilities over the course of two
-  weeks.
+  weeks
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:56+00:00'
+  source_content_hash: f556989e70dcca2050cb51fd85567e6f0a6d539a89e1d87a11fbaa7fdf1eef4c
+  reading_scope: full_text
 ---
 
-# Anthropic 与 Mozilla 合作改进 Firefox 安全性
+# Anthropic与Mozilla合作：Claude Opus 4.6发现22个Firefox安全漏洞
 
-文章报告 Anthropic 与 Mozilla 的合作：Claude Opus 4.6 在两周内发现22个 Firefox 漏洞，其中14个被 Mozilla 定为高严重性；团队扫描近6000个 C++ 文件并提交112份独立报告，多数问题当时已在 Firefox 148 修复。另行开展的数百次利用测试仅有两例成功，且依赖削弱防护的环境。文章建议提交最小测试用例、详细概念验证和候选补丁，并分别验证漏洞消除与功能保持。
+博客介绍Anthropic与Mozilla的合作：Claude Opus 4.6在两周内发现Firefox 22个漏洞，其中Mozilla将14个评定为高严重性，并称这约占2025年Firefox已修复高严重性漏洞的近五分之一。团队先让模型复现历史CVE，再在当前版本（从JavaScript引擎扩展到其他模块）寻找新漏洞，共扫描近6000个C++文件、提交112份报告；多数修复随Firefox 148发布。博客还报告了漏洞利用实验：花约4000美元API费用、运行数百次，模型仅在两个案例中成功写出可用exploit，且仅在移除沙箱等安全机制的测试环境中有效。
 
-**阅读价值：**为 AI 辅助漏洞研究与维护者协作提供可参考的报告规范，尤其强调可复现证据、补丁回归检查和协调披露流程。
+**阅读价值：**了解LLM在真实大型代码库中挖掘漏洞的工作流程：task verifier自检、批量提交带最小测试用例、概念验证和候选补丁的报告方式，以及防御者与维护者协作分诊的实践，可参考用于自有项目的AI辅助安全审计和补丁验证流程设计。
 
-**证据与限制：**112份报告并不等于112个安全漏洞，部分崩溃案例未逐一人工验证；利用成功不涵盖沙箱逃逸，补丁通过验证器也不意味着可以免除维护者审查。
+**证据与限制：**数据为Anthropic与Mozilla自报；exploit仅在移除沙箱的测试环境有效，不能代表对实际浏览器的攻击能力；历史CVE复现结果可能受训练数据污染影响；漏洞发现与修复的时间范围、严重性评定均以该合作期间的官方报告为准。
 
 [原文](https://www.anthropic.com/news/mozilla-firefox-security)

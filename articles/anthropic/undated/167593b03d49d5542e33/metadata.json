@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "59be74a9117de2e1cb12553c4cc2a8edc6a45d791fcfaadb066173f9f7e43c42",
   "word_count": 1864,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve built a set of multi-agent systems, all backed by Claude through Bedrock, against our B2B marketing and sales funnel",
+    "productivity": "We did an enterprise rollout of Claude Code before we ever gave anyone access to Chat or Cowork."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cox-communications-qa",
   "last_checked_at": "2026-12-13T10:11:30+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d6145731b3ea5d14903ccb9503e9f015c2a51b8ce8063da3fe61da863fdf796b"
 }

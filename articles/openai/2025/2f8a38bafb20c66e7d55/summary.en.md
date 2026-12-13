@@ -1,30 +1,30 @@
 ---
 article_id: 2f8a38bafb20c66e7d55
-source_content_hash: b537322cc4787402ed9158c39ae068d5ba5881fe81fa9940e71035c0e499e6be
-source_summary_hash: 1168750f01b504e671ae5c19aa3e5e8b46fdac62ac78addfa61ef748c0b8b380
-generated_at: '2026-11-13T10:50:39+00:00'
+source_content_hash: 96ac2eeeb77a1ffd824984849b9468455ebb21efebe2572501709234ba04ab72
+source_summary_hash: 85ac0bfeaedc5e50dbb18f5a9a4b9bf438ca5f1a0741c2b363e5b86e197f57f8
+generated_at: '2026-12-13T12:42:22+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: We conducted extensive safety evaluations prior to deployment and did
   not find any significant increase in safety risk
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:08+00:00'
-  input_hash: 9705ba1600df5ec0bb6d9599c752c93e09faabee62082458d02c86807bea2e40
+  checked_at: '2026-12-13T12:44:03+00:00'
+  input_hash: 939e271b5beaf98ad0918dae9d90cfee22da5b16acdd546e4679e1a2afe4ff1b
 ---
 
-# OpenAI GPT-4.5 System Card
+# OpenAI GPT-4.5 System Card: Overview of Model Training, Capability Evaluations, and Safety Assessments
 
-This system card overview covers GPT-4.5's training and safety evaluations: the model scales up pretraining and combines new supervision techniques, supervised fine-tuning, and RLHF. OpenAI stated pre-deployment evaluations found no significant safety risk increase relative to existing models; the listed preparedness ratings were medium for CBRN and persuasion, low for cybersecurity and model autonomy, with attention areas including disallowed content, jailbreaks, and model errors.
+OpenAI released GPT-4.5 as a research preview, describing it as its largest and most knowledgeable model at the time, built by scaling pretraining beyond GPT-4o and applying supervised techniques such as supervised fine-tuning (SFT) and reinforcement learning from human feedback (RLHF). OpenAI reported that extensive safety evaluations were conducted before deployment and found no significant increase in safety risk relative to existing models; early testing suggested more natural performance in writing, coding, and practical problem-solving, with fewer hallucinations. The system card gives Preparedness scores: Medium for CBRN and Persuasion, Low for Cybersecurity and Model autonomy.
 
 ## Practical use
 
-Helps quickly identify GPT-4.5's risk categories, ratings, and safety framework at the time, guiding what to focus on when reading the full system card.
+Shows GPT-4.5's positioning at release, a summary of its training methods, and the four-category risk assessment results under the Preparedness Framework, useful for comparing safety scores and deployment standards across model versions (e.g., only post-mitigation scores of Medium or below are deployable).
 
 ## Evidence and limitations
 
-The input is only the overview, without concrete test methods or full results; no significant relative-risk increase does not mean no risk, and ratings are limited by the evaluation scope at the time.
+Claims of more natural interaction, stronger emotional intelligence, and fewer hallucinations come from OpenAI's own early testing descriptions without third-party verification; the scores are based on officially self-reported post-mitigation results, and capabilities and limitations were still being explored during the research preview.
 
 [Source](https://openai.com/index/gpt-4-5-system-card)

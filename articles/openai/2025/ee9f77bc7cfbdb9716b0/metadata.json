@@ -26,11 +26,15 @@
   "page_published_at": null,
   "content_hash": "60fb950bf58b059bae50db4702ca7fb808555d4aa0b281f1d25707c52581ef0a",
   "word_count": 40,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "productivity": "help teams work with multimodal inputs and communicate more naturally"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/vision-and-voice-in-chatgpt",
   "last_checked_at": "2026-12-13T10:06:53+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "262cc2a8e9671ae9f448565432797e7784996801dd78a89268910a9c79808bf3"
 }

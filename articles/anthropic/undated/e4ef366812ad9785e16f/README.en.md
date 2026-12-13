@@ -1,17 +1,17 @@
-# Why Syracuse University gave Claude to 30,000 students, faculty, and staff
+# Syracuse University interview: deploying Claude to all 30,000 students, faculty, and staff
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-Syracuse University rolled out Claude to its entire campus with synchronized teacher training and adjustments to teaching and assessment. Interviewees describe changing AI practice exercises from multiple choice to student-entered definitions with targeted feedback, self-reporting that the course's exam scores were 12 points higher than in any prior year. The article also covers Clementine, a course-search system built on Claude Opus 4.6 and custom MCP that queries campus data in real time to give course information matched to students' backgrounds and career goals.
+The blog covers an interview with Syracuse University's Chief Digital Officer Jeff Rubin on rolling out Claude campus-wide to roughly 30,000 students, faculty, and staff over the past two years, including why the school chose Anthropic for model quality and the partnership approach. The school launched Clementine, a course search system built on Claude Opus 4.6 with custom MCP, letting students query millions of rows of enterprise data in natural language. Rubin also describes classroom practice: replacing multiple-choice exercises with students typing definitions that Claude grades and gives feedback on, after which exam scores were 12 points higher than ever before; Claude Code has also been piloted with IT staff.
 
 ## Practical use
 
-Concrete reference for universities exploring AI in teaching: design exercises around active recall, adjust feedback using learning data, and co-develop usage guidance through teacher discussion mechanisms.
+Useful as a reference case for education technology decision-makers on large-scale AI deployment, adjusting assessment methods, and the concrete implementation of a course search system.
 
 ## Evidence and limitations
 
-The score improvement is a historical comparison in a single course, without randomized controls or exclusion of other teaching changes, so no causal conclusion that AI raised scores; the course-search tool has no reported accuracy or employment-outcome evaluation.
+The content is a university self-account in an official Anthropic customer interview; all reported gains, such as the score increase and efficiency improvements, are unilaterally reported with no independent evaluation or controlled study, so actual effects and long-term impact are unverified.
 
 [Source](https://claude.com/customers/syracuse-university)

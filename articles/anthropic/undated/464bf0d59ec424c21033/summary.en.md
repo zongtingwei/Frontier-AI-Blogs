@@ -1,30 +1,30 @@
 ---
 article_id: 464bf0d59ec424c21033
-source_content_hash: 10733e8caae4ac3936ca65975c5adb41ad6311c8fbe14f40b3af6ae7dd702d16
-source_summary_hash: efec76def0d5d63ab7cbd7d90ed291a7aeaefe6911ce72f4fa5c99ed01c53b5a
-generated_at: '2026-11-13T10:52:07+00:00'
+source_content_hash: 0622892c472e055f567bec176c333c08d3a7fcf04614f638c11c0d7d77bd23cc
+source_summary_hash: 57f65eb6a8217a4516ff5402443bdc74324a9879178cae1f527fa804b6585b1e
+generated_at: '2026-12-13T12:43:07+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Teammates can jump into an active session to see what an agent is doing
-  and steer it
+source_anchor: Has logged 40M Warp Agent conversations, with 65% of tokens routed
+  to Claude models
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:03+00:00'
-  input_hash: 821842bc1add283c4f7e92f0493749099fedae13d2cbc7b97a92f27c54dd2dbb
+  checked_at: '2026-12-13T12:44:44+00:00'
+  input_hash: 82f68b98af9e07d01f7351f48b656d247eaf0fd45fcbd64c4fb972d97c710903
 ---
 
-# Warp rebuilds the terminal for AI coding with Claude
+# How Warp rebuilt the terminal as an AI coding environment around Claude
 
-The article describes Warp's evolution from a terminal tool into an agentic development environment, using Claude to support code writing, testing, diff review, and debugging, with the Oz platform managing local and cloud work. Users can launch tasks from the terminal, integrated tools, or an API, and permitted teammates can view and steer running sessions. The company reports 800,000 monthly developers and 10 million cumulative Claude Code sessions in the terminal, with cross-agent persistent memory planned for later.
+Warp has evolved its terminal into an agentic development environment that uses Claude models by default for coding tasks, and launched Oz, a cloud orchestration platform that lets users launch and control Claude Code and Warp Agent from the terminal, Slack, Linear, GitHub, or an API/SDK. The company reports 800,000 monthly developers, 10 million cumulative Claude Code sessions (over 400,000 per week), 40 million logged Warp Agent conversations, 65% of tokens routed to Claude, and 55 billion Claude tokens processed daily. The team says Claude Sonnet 4 enabled agents to move from shallow, broad tasks to full development lifecycle work.
 
 ## Practical use
 
-Offers a design reference for developer tools: integrating an agent execution environment, task triggering, run visibility, and team collaboration while preserving choice of models and agents.
+Shows how an enterprise built an agent orchestration platform on Claude: running Claude Code locally and in the cloud, parallel multi-agent work, code review integration, and model selection strategy, with referenceable approaches for team collaboration and self-hosted deployment.
 
 ## Evidence and limitations
 
-User counts, session volumes, and token usage are platform self-reported and do not directly indicate code quality or productivity gains; default model routing and deployment capabilities reflect the state described at the time of writing.
+The figures are Warp's own, self-reported snapshots at time of writing, and the usage scale and experience descriptions come from the official case study without independent verification. Cited user testimonials are individual cases and do not represent results in all scenarios.
 
 [Source](https://claude.com/customers/warp)

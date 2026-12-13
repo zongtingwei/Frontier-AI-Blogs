@@ -1,22 +1,28 @@
 ---
 article_id: 38c43325a50c50c6e03f
-source_content_hash: 8d7fc61ce832758003c2cae99e9129d9c18f0dd86c5a4f409b682f984bc60e7c
-generated_at: '2026-11-13T07:32:50+00:00'
+source_content_hash: 8bfa99b7ae8e19ac9d2c8fdd4f47e5f9e0f4efff9da44826bc79073dbb847d79
+generated_at: '2026-12-13T12:38:00+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 629771e6711d5d
-source_anchor: When building applications with LLMs, we recommend finding the simplest
-  solution possible
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8bfa99b7ae8e19ac9d2c
+source_anchor: we've worked with dozens of teams building large language model (LLM)
+  agents across industries
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:00+00:00'
+  source_content_hash: 8bfa99b7ae8e19ac9d2c8fdd4f47e5f9e0f4efff9da44826bc79073dbb847d79
+  reading_scope: full_text
 ---
 
-# 构建有效的 AI 代理
+# Building effective agents：构建有效 LLM 智能体的模式与实践建议
 
-文章总结 Anthropic 与客户构建代理的经验，区分预设代码路径的工作流和由模型动态决定步骤、工具使用的代理，建议从最简单方案开始。文中介绍提示链、路由、并行、协调者与工作者、评估优化循环等模式，并强调环境反馈、清晰工具接口、停止条件和人工监督；只有评测证明复杂度带来收益时，才逐步增加自主性。
+博客基于 Anthropic 与数十个团队合作构建 LLM 智能体的经验，区分了由预定义代码路径编排的工作流和由 LLM 动态决策的智能体两类 agentic 系统。文章介绍了增强型 LLM 这一基础构件，以及提示链、路由、并行化、编排者-工作者、评估者-优化者五种工作流模式和自主智能体的适用场景，并建议从最简单的方案起步，仅在确有收益时增加复杂度。附录还讨论了客户支持与编程智能体两个应用方向，以及通过精心设计工具文档、格式和参数来打造智能体-计算机接口（ACI）的方法。
 
-**阅读价值：**提供依据任务可分解性、开放程度和评价标准选择架构的实用框架，并给出工具参数、防错设计与接口测试建议。
+**阅读价值：**开发者可据此选择适合任务的 agentic 模式：固定子任务用提示链，输入类型多样用路由，需多视角或多路尝试用并行化（分段与投票），子任务不可预知用编排者-工作者，有明确评估标准时用评估者-优化者循环。文中关于工具设计的三条建议（给模型足够思考空间、贴近互联网常见文本格式、避免格式负担）和 SWE-bench 中改用绝对路径修复模型出错的具体案例，可直接用于指导工具接口设计与调试。
 
-**证据与限制：**建议主要来自工程经验和案例，并非各模式优劣的统一对照实验；自主代理可能增加成本和累积错误，页面也注明部分工具生态描述已发生变化。
+**证据与限制：**博客明确注明文中工具生态描述基于 2024 年 12 月的情况，其后已有变化，官方建议参考其 Claude Managed Agents 相关资料。文中的模式与建议来自 Anthropic 自身及客户实践经验的总结，属于工程参考价值而非对照实验结论；客户支持等应用效果以厂商自报为准。
 
 [原文](https://www.anthropic.com/research/building-effective-agents)

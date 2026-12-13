@@ -1,22 +1,28 @@
 ---
 article_id: 11719dc84035b5480ae7
-source_content_hash: 4f46039b0bf7b68492cc8fdf6c688766ba4b5077f49cfcb38057142af1c207f3
-generated_at: '2026-11-13T06:53:16+00:00'
+source_content_hash: 9ac8ae6c627e932313862768bd55216f19bf24736604fc0998fd30757e615899
+generated_at: '2026-12-13T12:35:02+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 0fb0216d02bcd9
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 9ac8ae6c627e93231386
 source_anchor: The harness that calls Claude runs separately from the sandbox where
-  code executes,
+  code executes
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:02+00:00'
+  source_content_hash: 9ac8ae6c627e932313862768bd55216f19bf24736604fc0998fd30757e615899
+  reading_scope: full_text
 ---
 
-# 智能体开发接口的演进：使用 Claude Managed Agents 构建生产应用
+# Claude Managed Agents：面向生产的智能体构建与部署方案
 
-文章回顾从单轮 API、自建执行循环到 Agent SDK 和 Claude Managed Agents 的演进，重点解释生产部署中的状态、扩缩容、凭据和可观测性问题。Managed Agents 将智能体控制逻辑与代码执行沙箱分离，以持久事件日志连接两者，并提供凭据保管、会话恢复及自托管沙箱等能力。官方内部测试称，该架构让首个 token 延迟在 p50 降低约60%、p95 降低超过90%，并列举客户上线案例。
+博客介绍 Anthropic 推出的 Claude Managed Agents，这是一套用于构建和部署生产级智能体的可组合 API。其核心架构将调用 Claude 的智能体 harness 与执行代码的沙箱解耦，通过 append-only 事件日志（session）连接两者，并配套 Vaults 凭据管理、会话持久化与可观测性。官方测试称该架构使首 token 延迟在中位数（p50）降低约 60%，最慢场景（p95）降低超过 90%；客户案例包括 Notion、Rakuten、Sentry、Asana 和 Atlassian。
 
-**阅读价值：**可用于比较自建执行循环、使用 SDK 与采用托管服务的工程取舍，理解凭据隔离、可恢复会话及私有网络工具接入的设计方式。
+**阅读价值：**帮助开发团队理解从 API 到 Agent SDK 再到 Managed Agents 的架构演进，以及在生产环境中部署智能体时需处理的主机托管、会话管理、执行隔离、凭据安全和可观测性问题；可据此评估是否将 harness 维护外包给托管服务，并了解自托管沙箱、MCP tunnels 和 Vault 等配置选项。
 
-**证据与限制：**延迟数据属于官方内部测试，文中未给出完整基准配置；客户节时与上线速度是案例陈述。自托管沙箱控制代码执行位置，不代表模型推理也在客户环境内；凭据隔离也不等于消除所有安全风险。
+**证据与限制：**延迟数据来自 Anthropic 自身测试，客户效率表述（如 Notion 将约十二小时工作缩至二十分钟）属企业自报，未经独立验证；博客为产品介绍，未提供第三方评测或跨模型对比细节。
 
 [原文](https://claude.com/resources/articles/building-with-claude-managed-agents)

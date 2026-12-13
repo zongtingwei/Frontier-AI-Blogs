@@ -1,30 +1,30 @@
 ---
 article_id: 17e0c5a039fdf99c2216
-source_content_hash: 5a0e90d3e210ecc76c87dd790573315e47376d16463b77d4853e126a51d406c5
-source_summary_hash: 66ea8ea899d883c89d1c525e15d3a013c2a56dfdacc56f81839f04f1296500e8
-generated_at: '2026-11-13T10:45:42+00:00'
+source_content_hash: dfe952ff5f9b0b4e290e4266cedc687c8f74912100d87b29e9607aae9e912ae7
+source_summary_hash: 49843e11e43a9aad372e09ecb839d772acfc1990dd5a1a16b30a4e0231b7bb69
+generated_at: '2026-12-13T12:41:01+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: we ran three trials of Opus 4.7 using adaptive thinking with effort
-  set to maximum
+source_anchor: Claude Opus 4.7—operating without human assistance—was about 20 times
+  faster than the fastest human team
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:20+00:00'
-  input_hash: 840f2c6e47b904ee566b8412aa72d4354453154ec01400fcc85016bb60dc5a12
+  checked_at: '2026-12-13T12:44:27+00:00'
+  input_hash: 71650042d9c1a39750dc45441f3c01a030742f48b276fad56df46e8e200eeb60
 ---
 
-# Project Fetch: Phase two
+# Project Fetch: Phase Two
 
-The research ran three trials evaluating Claude Opus 4.7 in Claude Code connecting to a robot dog's sensors, writing control programs, and detecting a beach ball, compared against a prior team of non-robotics experts. On the four tasks both teams completed, the model's total time was about 9 minutes 35 seconds, roughly 19x faster than the human team using Claude. However, the model still failed to autonomously push the ball back to the starting point, and the trials did not involve developing underlying locomotion control policies.
+Anthropic re-ran its August 2025 Project Fetch experiment, having Claude Opus 4.7 independently complete tasks in Claude Code at maximum effort, such as connecting robot dog sensors and detecting a beach ball, without human assistance. On four tasks that human teams had all completed, Opus 4.7 averaged 9 minutes 35 seconds—about 37.7x faster than teams without Claude and about 18.9x faster than the Claude-assisted teams from the earlier run—with roughly 1,045 lines of code. However, the model still could not precisely retrieve the beach ball autonomously, and harder robotics problems such as low-level actuator control were not addressed.
 
 ## Practical use
 
-Helps distinguish language model progress on robot interface integration and program writing from physical closed-loop control ability, informing the design of narrowly scoped robot-assisted programming experiments.
+Provides measured speed, code size, and reliability data for Claude at the time on real robot manipulation tasks, plus its failure mode (closed-loop fine control), useful for assessing LLM capability boundaries in physical-world tasks.
 
 ## Evidence and limitations
 
-There were only three model trials, compared against a prior non-expert team. Researchers still handled device connection, prompts, and approving commands and task progression, so the speed advantage cannot generalize to broad robotics capability.
+Only three trials with a very small sample, tasks limited to an official subset of robot dog challenges, and no evaluation of low-level control policy development. The findings are observations from a single experiment by one vendor at the time and do not constitute a general proof of robotic capability; the authors also note the core robotics problems remain unsolved.
 
 [Source](https://www.anthropic.com/research/project-fetch-phase-two)

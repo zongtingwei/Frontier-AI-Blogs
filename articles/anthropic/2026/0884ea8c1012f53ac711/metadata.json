@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "a0327edbc0d6acd0515c66b57b20bd34e06a6737aa495934017731c9ce094673",
   "word_count": 2562,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Tag's runtime mounts our data repo's skills/ directory and **re-reads it on every conversation**. The skill files are just markdown on disk; the agent reads them the same way it would read any project file",
+    "productivity": "This post discusses how the data team at Anthropic applies that foundation to where the rest of the company works using [Claude Tag](https://claude.com/product/tag), which is the foundation for our data analytics agent in Slack"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
   "last_checked_at": "2026-12-13T10:04:14+00:00",
   "last_error": null,
@@ -43,5 +49,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "12dff3b1f6459f25f9e5602fe392d4916489fdf022dc99475f17801a1cb7076e"
 }

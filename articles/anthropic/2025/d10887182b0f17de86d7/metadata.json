@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "9ae0a464328ba830b26d545fee8d7d1ae678fc0faee3b4352264ecfc7d8bb97f",
   "word_count": 1718,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Campfire, a modern accounting software provider, uses Claude to help accounting teams accelerate their monthly close process"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-ai-agents-for-startups",
   "last_checked_at": "2026-12-13T10:05:53+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1ef7a28dd09d379ada11ed6aeac5ac24bcb5563b59b1d6c1899411d0efcb2607"
 }

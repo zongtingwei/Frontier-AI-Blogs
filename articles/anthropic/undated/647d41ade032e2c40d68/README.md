@@ -1,15 +1,15 @@
-# Bubble 借助 Claude 将自然语言提示转化为可持续编辑的应用
+# Bubble 客户案例：用 Claude 构建 AI 代理将提示词转为可生产应用
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-文章介绍 Bubble 将 Claude 接入可视化应用编辑器，向模型提供组件、数据结构和逻辑上下文，由智能体提出修改并经用户批准后执行，结果仍可通过界面编辑。公司报告应用生成器上线后首周激活率和首月留存翻倍，换用 Claude 后编辑请求的正向反馈约从70%升至90%；内部也用 Claude Code 推进此前搁置的前端迁移。
+博客介绍 no-code 平台 Bubble 基于 Claude 构建 AI 代理，在编辑器内通过聊天窗口根据用户提示生成完整应用，并结合视觉化编辑进行迭代。官方报告称上线 Claude 驱动的应用生成器后首周激活率翻倍、首月留存提升约一倍，AI 编辑代理的正向反馈率从约70%升至约90%。内部工程团队多数成员使用 Claude Code，并借此完成 jQuery 到 SolidJS 的前端迁移。
 
 ### 用途
 
-展示自然语言生成与可视化编辑结合的产品设计，以及通过用户批准、专用工具和持续评测控制模型更换的质量与成本。
+了解企业如何选择模型（推理质量、延迟、用户控制）、搭建内部评测套件，以及用 LangChain/LangGraph 接入 Claude API 的架构与迁移经验；对构建提示词到应用类代理的团队有具体参考。
 
 ### 证据与限制
 
-增长和满意度数据为企业自报，未披露样本及对照；70%至90%是约20个百分点的变化。直接调试逻辑和截图迭代在文中属于后续建设方向。
+数据来自 Bubble 自报的案例研究，由 Anthropic 发布，属企业自报结果而非独立评测；激活率与满意度数据未公开测量方法，Claude Code 效率提升为定性描述。
 
 [原文](https://claude.com/customers/bubble)

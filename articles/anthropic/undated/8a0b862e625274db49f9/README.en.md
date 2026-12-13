@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-A case study of Delivery Hero's Herogen agent, which unifies model access via Google Cloud and LiteLLM and uses Claude Opus 4.5 as its primary coding model. The agent takes Jira tasks, writes code, and iteratively tests, with code reviewed by multiple models and a final human check before delivery. The company reports the agent merges over 100 pull requests daily—about 9% of total volume—with an 85% task-assignment success rate; the article also covers its use for cross-repository maintenance and Claude Code's role in exploratory development.
+A case-study blog describes how Delivery Hero built a unified AI platform on Claude via Google Cloud, using a LiteLLM proxy to give thousands of engineers model choice, and an autonomous software delivery agent called Herogen with Claude Opus 4.5 as the primary coding model. The company reports Herogen merges more than 100 PRs per day (about 9% of all PRs) with an 85% ticket success rate, most requiring zero to one developer interaction, and that cross-repository changes across hundreds of codebases now take minutes instead of days. Changes are first reviewed by a panel of Claude and Gemini agent reviewers before final human sign-off.
 
 ## Practical use
 
-Offers practical reference for large engineering organizations designing a unified model gateway, task agents, multi-model review, and human acceptance workflows, especially for cross-repository configuration updates and refactoring.
+Shows how a large distributed engineering organization standardizes AI model access across a multi-cloud tooling environment, and details an autonomous coding agent's architecture for Jira ticket intake, coding, testing, and PR submission, including multi-model cross-review—useful as a reference for enterprise agent workflows.
 
 ## Evidence and limitations
 
-Efficiency and success rates are company-reported with no independent evaluation or full task-difficulty distribution provided; merge counts do not equate to code quality, and scaled deployment and follow-up integration features were plans at the time.
+The metrics are company-reported customer case-study figures, not independently audited, and results are tied to Delivery Hero's specific codebases and workflows, so they may not replicate elsewhere. Targets such as having agents complete one-fifth of PRs by 2026 are plans, not achieved results.
 
 [Source](https://claude.com/customers/delivery-hero)

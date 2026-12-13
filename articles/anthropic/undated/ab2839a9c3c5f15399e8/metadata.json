@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "16df6361952f21e34007495c9dcd90c94356674f2bb397553f19788c3504ae06",
   "word_count": 1973,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "market and competitor research that would have taken two days can now be done in minutes."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/airtree",
   "last_checked_at": "2026-12-13T10:10:07+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5085fc6781204f7d666727b380e759a8ec8bf623a93c38b4ad1acf91a31eacca"
 }

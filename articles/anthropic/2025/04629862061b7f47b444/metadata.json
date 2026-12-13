@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "8a599d205120a73af2cb24caad1bb142bcd4d5e99380c9dca12958a867eb8cd0",
   "word_count": 1160,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Lawyers built phone tree systems. Marketers generated hundreds of ad variations in seconds."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-teams-use-claude-code",
   "last_checked_at": "2026-12-13T10:06:22+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "033dcef8fe66f7c7224d98ecd01501e8d413ef3dcaa78f94f6308745c0671453"
 }

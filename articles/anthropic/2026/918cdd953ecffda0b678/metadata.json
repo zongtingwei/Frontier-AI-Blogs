@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "8d27dfc89e7a2fbbf32fd00c735ee9de24052b491a8637955d7da115207e765d",
   "word_count": 2018,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In under half an hour, Claude discovered the origins of the NIST P-192, P-224, P-256, P-384, and P-521 seeds."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/ecdsa-curve-origins",
   "last_checked_at": "2026-12-13T10:03:49+00:00",
   "last_error": null,
@@ -57,5 +61,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ddcf743d1d00ec0cf07858dd5f6a36125d99d78bf66f829b3903c3a303665a82"
 }

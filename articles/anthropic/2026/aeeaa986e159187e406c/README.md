@@ -1,17 +1,17 @@
-# ABC Legal 如何借助 Claude Managed Agents 让员工构建智能体
+# ABC Legal 用 Claude Managed Agents 让全员构建 AI 代理的实践
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-08-17
 
-文章介绍 ABC Legal 将员工自行开发的自动化迁移至 Claude Managed Agents，以 Git、PR 审批和统一配置管理部署、版本及审计。公司报告，截至2026年7月已有50多个生产智能体，覆盖法律文件处理、财务及运营，部分任务的人力成本降幅最高约50%。对于具备人工评分反馈的任务，公司采用执行、反馈采集与调优分工，由调优智能体提出提示词或配置变更，经人工批准后应用。
+美国法律文书送达公司 ABC Legal 的 CTO Brandon Fuller 向约1,100名员工部署 Claude Enterprise 后，又引入 Claude Managed Agents，将代理定义为 git 仓库中的配置与提示词代码，通过 pull request 部署、审查和回滚。公司用 Claude Code 培训了15名非开发人员的指导委员会成员，一周内全部建成可用代理，一个月内约50多个代理上线。截至2026年7月，公司报告50多个代理投入生产，覆盖文书送达、eFiling 拒件诊断、律师排期、财务 AR 对账等环节，相关人工任务成本降低约50%，约310名员工日常使用 Claude。
 
 ### 用途
 
-提供业务人员参与构建智能体的具体治理范例，包括模板化部署、明确负责人、人工审批、反馈闭环及按任务核算成本。
+展示了企业级代理舰队的管理方法：一切皆代码、以 PR 为控制面、先人工审核后自动化、harvester-tuner 反馈循环，以及按价值成本比衡量每个代理，可直接借鉴于非开发团队搭建生产级自动化流程。
 
 ### 证据与限制
 
-效率、成本和一致率均为企业自报，缺少独立验证及完整测量口径；反馈调优修改提示词和配置，不涉及模型权重训练，部分任务仍需人工批准。
+数据为 ABC Legal 官方自报的效率与成本结果，未经独立审计，效果依赖其业务结构和早期部署经验；Claude Managed Agents 当时仍处早期阶段，具体功能与定价可能随平台演进变化。
 
 [原文](https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents)

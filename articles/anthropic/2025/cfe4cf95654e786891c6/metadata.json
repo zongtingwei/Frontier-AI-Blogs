@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "e6dd75ba277e9666dad2cf2291e9778a62f61ecb0d4706fb64c14186941cab71",
   "word_count": 1869,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Agentic coding tools differ from basic code completion by understanding broader context and handling multi-step tasks. They can plan approaches and work through implementation details",
+    "productivity": "Successful adoption depends less on the specific tool and more on how you approach workflow changes, skill development, team dynamics, and success measurement."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/scaling-agentic-coding",
   "last_checked_at": "2026-12-13T10:06:00+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d65109dbf87d97c7200baf6dda528505e7e30f062296069a20135f682a4eb5a7"
 }

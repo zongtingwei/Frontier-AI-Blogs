@@ -4,14 +4,14 @@
 
 Published: 2026-09-15
 
-The article introduces a beta plugin launched jointly with Salesforce, including 37 sales skills plus Salesforce and Slack connectors, for customer research, meeting preparation, opportunity analysis, and CRM updates. It can consolidate information from multiple sources, generate daily briefings and pipeline dashboards, and draft post-meeting follow-ups and record changes. The design at the time follows Salesforce permissions as the system of record and, by default, asks the seller to approve each proposed change before it is written.
+Anthropic and Salesforce released a beta integration that connects sellers' accounts, opportunities, and pipeline data into Claude under users' existing Salesforce permissions. The integration includes 37 skills covering daily work such as account research, call preparation, pipeline review, and CRM updates, and Claude requires seller approval before writing any changes to Salesforce by default. The post cites customers including GitLab, Siemens, and Legora, with about 14,000 Salesforce sellers reportedly using it.
 
 ## Practical use
 
-A reference for sales operations teams on linking pre-meeting preparation, post-meeting follow-up, and forecast reporting while keeping existing permissions and change-approval mechanisms.
+Helps admins understand the integration's features, permission model (Salesforce remains the system of record and is not used for model training by default), and installation paths—requesting access via AgentExchange or installing the Salesforce MCP directly from the marketplace. Sales teams can reference concrete use cases such as daily briefings, call prep, deal plans, post-meeting updates, and pipeline dashboards.
 
 ## Evidence and limitations
 
-The article describes the beta and its integration conditions as they stood, and customer time-saving comments are self-reported. No independent evaluation of sales conversion rates, forecast accuracy, or data update error rates is provided.
+The content is official product marketing with customer-supplied quotes; efficiency claims (e.g., hours reduced to seconds) come from customer feedback, not independent evaluation. The integration is in beta, so actual functionality and availability are subject to official documentation.
 
 [Source](https://claude.com/resources/articles/salesforce-in-claude)

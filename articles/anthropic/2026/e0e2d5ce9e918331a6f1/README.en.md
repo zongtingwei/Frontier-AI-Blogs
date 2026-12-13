@@ -4,14 +4,14 @@
 
 Published: 2026-09-15
 
-The article describes Claude for Small Business expanding at the time to 43 workflows with 27 new tool integrations in Claude Cowork, covering lead acquisition, proposals, marketing, financial reconciliation, and routine reporting, with scheduled runs also supported. Workflows default to waiting for approval, some steps still require user completion, and original software permissions apply; accompanying programs include workshops in ten US cities, community training, and partner webinars to help business owners adopt these processes.
+The blog announces 43 workflows and 27 new integrations for Claude for Small Business, covering tools like Shopify, Salesforce, Stripe, and Gusto; the product has surpassed 900,000 installs since launching in May. It showcases typical workflows such as Monday briefings, lead replies, quote writing, marketing content, and month-end close, alongside user-reported efficiency and revenue cases. It also announces free in-person workshops in 10 US cities this fall, webinars from 14 partners, and collaborations with organizations like Goldman Sachs 10,000 Small Businesses.
 
 ## Practical use
 
-Helps small businesses map repetitive tasks across CRM, e-commerce, finance, and collaboration software, with a deployment approach based on per-step authorization, human review, and tiered training.
+Readers can learn the specific workflow commands of the time (e.g., /monday-brief, /close-month), the list of 37 partner connectors, default approval mode and other safety control design, plus entry points for installation and training resources.
 
 ## Evidence and limitations
 
-Install counts do not equal active businesses, customer time-saved and revenue claims are individually self-reported, and the example weekly workflow is not a controlled validation. The statement that business data is not used for training by default specifically applies to Team and Enterprise plans.
+The time-savings and revenue figures come from individual user self-reports, are company-reported outcomes, and are not independently verified; features and pricing reflect the time of the blog post.
 
 [Source](https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs)

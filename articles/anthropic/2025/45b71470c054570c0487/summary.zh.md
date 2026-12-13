@@ -1,22 +1,28 @@
 ---
 article_id: 45b71470c054570c0487
-source_content_hash: ef552e99af8d8bbaef92514863b0422cd4752ffb6457f475e95f2f6dce9eb1b2
-generated_at: '2026-11-13T07:10:52+00:00'
+source_content_hash: d99f1098de53a4771485a6c6a99f3d17656535f11c6828261bf54a5322c8d184
+generated_at: '2026-12-13T12:36:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 80129b8af849c6
-source_anchor: The generated file typically includes build commands, test instructions,
-  key directories, and coding conventions it detected.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d99f1098de53a4771485
+source_anchor: A practical guide for using CLAUDE.md files to optimize your use of
+  Claude Code.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:40+00:00'
+  source_content_hash: d99f1098de53a4771485a6c6a99f3d17656535f11c6828261bf54a5322c8d184
+  reading_scope: full_text
 ---
 
-# 使用CLAUDE.md文件为代码库定制Claude Code
+# 使用 CLAUDE.md 文件为 Claude Code 定制代码库上下文
 
-文章介绍通过CLAUDE.md保存项目架构、目录、命令、测试要求和团队规范，减少每次对话重复说明背景的负担。指南建议用当时的/init命令生成初稿，再人工核验、补充实际工作流并纳入版本控制；工具说明应包含用途与调用示例。文章还讨论清理上下文、分阶段使用子代理和自定义命令，并强调配置应简洁、随项目维护，避免写入凭据等敏感信息。
+博客介绍 CLAUDE.md 配置文件的用法：放在仓库根目录、父目录或用户主目录，为 Claude 提供项目结构、编码规范、常用命令和测试要求等持久上下文。文中说明用 /init 命令自动生成初版配置、通过 # 键积累常用指令、将 CLAUDE.md 内容组织为项目地图、自定义工具说明和标准工作流程，并补充了 /clear 清理上下文、用子代理隔离任务阶段、在 .claude/commands/ 目录创建自定义斜杠命令等技巧。官方建议保持文件简洁、不写入密钥等敏感信息，并随项目演进持续迭代。
 
-**阅读价值：**可作为编写项目级AI协作说明的实践清单，帮助团队把反复口述的约定转化为可维护的文档，并明确规划、实施与验证流程。
+**阅读价值：**为使用 Claude Code 的开发者提供可直接照做的配置模板和示例（如项目摘要、目录树、MCP 工具使用规则、工作流指令、性能审查自定义命令），帮助减少重复说明项目背景，改善 AI 辅助编码的一致性。
 
-**证据与限制：**这是当时产品行为与命令的使用指南，未提供减少返工或提高准确率的量化验证；自动生成内容仍需人工校正，具体命令和配置方式不能视为当前版本保证。
+**证据与限制：**内容基于当时官方博客的建议和示例，实际功能（如 /init、/clear、子代理、自定义命令）以 Claude Code 当前版本文档为准；示例配置（如 Slack MCP 限速、性能分析清单）仅为示意，需按团队实际情况调整；文中未提供量化效果数据。
 
 [原文](https://claude.com/resources/articles/using-claude-md-files)

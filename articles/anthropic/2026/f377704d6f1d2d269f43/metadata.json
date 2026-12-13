@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "e1d0f72081b558718832de3a09c02eb60bdda875b9dac1a22d54ca18e51e82c3",
   "word_count": 1642,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "agentic coding became the default way of working",
+    "productivity": "writing code, writing tests, and refactoring rarely slows us down anymore"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/running-an-ai-native-engineering-org",
   "last_checked_at": "2026-12-13T10:04:39+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4baa8637bf2b8ebcfb5e6ac9bb8331c3053cca0443c53dc78e586a96b12a110d"
 }

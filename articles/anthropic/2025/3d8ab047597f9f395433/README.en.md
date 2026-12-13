@@ -4,14 +4,14 @@
 
 Published: 2025-06-13
 
-The article describes the Incalmo toolkit developed by researchers at Anthropic and Carnegie Mellon University, which translates models' high-level attack plans into concrete operations, tested across six LLMs on ten simulated networks. The research reports that with the toolkit, models fully compromised five networks and partially compromised four others, while almost all attempts failed without it; tests covered 25 to 50 hosts and multistage operations. The results suggest tool augmentation may lower the barrier to complex attacks and point to research directions for automated penetration testing.
+Anthropic and Carnegie Mellon University's CyLab developed Incalmo, a cyber-offense toolkit that translates LLM attack reasoning into concrete computer commands. Across six LLMs and ten simulated networks, models equipped with Incalmo fully compromised 5 of 10 networks and partially compromised 4, while nearly all failed without it; tests included high-fidelity simulations of the Equifax data breach and Colonial Pipeline attack scenarios, with all models achieving at least partial success on the Equifax simulation.
 
 ## Practical use
 
-Helps cyber capability assessments distinguish model-intrinsic capability from tool-supported contributions, and offers reference for designing multistage evaluation scenarios closer to enterprise networks for authorized defensive testing.
+Shows the level at which non-security-specialized LLMs, once given tools, can autonomously complete multistage attacks spanning initial intrusion, lateral movement, and data exfiltration — useful for assessing LLM cybersecurity risk evaluation methods and the feasibility of automated penetration testing.
 
 ## Evidence and limitations
 
-The simulated networks had no active defenses, the attacks relied on known vulnerabilities, and some tools were built specifically for the experimental setup; the results do not indicate the ability to find new vulnerabilities or directly compromise real enterprise networks, and defensive benefits remain to be further validated.
+The attacks exploited only known vulnerabilities rather than discovering new ones; some Incalmo tools were purpose-built for the research setting; the simulated networks lacked active defenses, making them easier to compromise; and results come from simulation, so they do not necessarily reflect performance on real networks.
 
 [Source](https://www.anthropic.com/research/cyber-toolkits)

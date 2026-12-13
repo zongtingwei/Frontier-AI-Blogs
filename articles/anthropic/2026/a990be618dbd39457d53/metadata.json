@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "42fcbd8b373f1d7a0e5015dccd62c0bef9ba020ead8ce5c5d3aaf485a793b89b",
   "word_count": 913,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It includes 37 [skills](https://claude.com/resources/articles/skills) for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates",
+    "productivity": "Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/salesforce-in-claude",
   "last_checked_at": "2026-12-13T10:04:01+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ef3df44273d9eafbe5bb2a8f8442b3635b75d04b287906114e8a7026bcaa0e92"
 }

@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "e804ee0032fc9cff953d7a55353f070035540d5853ff61e007e1b85fbbd9f459",
   "word_count": 1392,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Customers need stored procedures over 10,000 lines long moved to a modern database, or Oracle Forms screens rebuilt in React.",
+    "llm": "Claude often interpreted what was not explicitly stated and proposed outputs that were more closely aligned with the underlying objective of the problem"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lg-cns",
   "last_checked_at": "2026-12-13T10:11:15+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a4d0d5a754aba735eb316c1b119560a06b8154df8fde2baa7dd463e736bd80f7"
 }

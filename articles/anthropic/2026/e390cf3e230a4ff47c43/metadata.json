@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "d1c889f0c466987f740dec04851a307c04563f8a7de2fd7ac2f6563bd2573e02",
   "word_count": 569,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Employees use Claude Code to write software, build products, and improve workflows, including across many of Millennium's 340+ investment teams."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude",
   "last_checked_at": "2026-12-13T10:04:17+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5a8fdc4d4306fbbe4b6fe9f225ed6c72de895f29aacbaa619bc7771547af237e"
 }

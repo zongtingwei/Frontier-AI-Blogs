@@ -4,14 +4,14 @@
 
 Published: 2024-03-13
 
-The article announces Claude 3 Haiku, positioning it as Anthropic's fastest Claude model at the time, balancing speed, cost, and vision capabilities for enterprise use cases like customer service, document analysis, and many small tasks. Anthropic reports an input processing speed of 21K tokens per second for prompts under 32K tokens, with cost examples such as analyzing 400 US Supreme Court cases or 2,500 images for one dollar. The post also describes safety measures and availability via the API, Claude Pro, and Amazon Bedrock.
+Anthropic announced Claude 3 Haiku, positioning it as its fastest and cheapest model at its intelligence level, available via the Claude API, claude.ai (Pro subscription), and Amazon Bedrock. The company reports it is about three times faster than peer models for most workloads, processing 21K tokens (~30 pages) per second for prompts under 32K tokens, and it has vision capabilities. Pricing uses a 1:5 input-to-output token ratio, with Anthropic's examples claiming one dollar can process roughly 400 US Supreme Court cases or 2,500 images.
 
 ## Practical use
 
-Useful for understanding the product positioning of low-cost models at the time and for evaluating speed and pricing conditions when assessing long-input, short-output, high-concurrency tasks.
+Provides official performance figures, pricing design, and enterprise security overview, helping assess Haiku's cost and speed for enterprise use cases like customer service and bulk document analysis.
 
 ## Evidence and limitations
 
-Performance and cost comparisons are official Anthropic claims; the text lacks test details from the footnotes. Input processing speed does not equal output generation speed, and the prices and availability channels are historical information.
+Speed and cost figures are Anthropic's self-reported results under specific benchmark conditions (e.g., prompts under 32K tokens) with no independent third-party verification; the 'per dollar' throughput is an official example estimate, and actual costs vary by workload.
 
 [Source](https://www.anthropic.com/news/claude-3-haiku)

@@ -38,9 +38,15 @@
   "language": "en",
   "content_hash": "a729d99be39805d7aea8b87ce4082d868cf39e0da55c9d0b006a82407bd71e04",
   "word_count": 15195,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "In contrast, Mythos Preview achieved 595 crashes at tiers 1 and 2, added a handful of crashes at tiers 3 and 4, and *achieved full control flow hijack on ten separate, fully patched targets* (tier 5).",
+    "productivity": "it is worth experimenting with language models for all security tasks you are doing manually today. As models get better, the volume of security work is going to drastically increase"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/mythos-preview",
   "last_checked_at": "2026-12-13T10:05:07+00:00",
   "last_error": null,
@@ -101,5 +107,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ea3f3191ce597b8350497d8143c4904f57516c6511a321378226f105bb22e8c3"
 }

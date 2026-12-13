@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "e04f4409dbda8047ddce0f201f7416b3167864b3ce2217755909f94df911f447",
   "word_count": 4025,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Translucent code reviewer,\" which fans out across a change, reviews it from multiple angles, and synthesizes the results the way one of our senior engineers would",
+    "productivity": "on day one, a new hire bootstraps their entire dev setup by pointing Claude at the right markdown file"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-guide-for-startups",
   "last_checked_at": "2026-12-13T10:04:11+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b48d521ff31ddb002337d0ffeec7c88da4c0670081d29c35c4a5a3c6bd6c937e"
 }

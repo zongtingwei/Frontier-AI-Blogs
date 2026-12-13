@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "8ccb5d3c9912627454e80e6d116e39c9fa73c84d3e240d0abad8e32280cbdac0",
   "word_count": 868,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "teachers who know their students best can now build tools tailored to them."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-teach-for-all",
   "last_checked_at": "2026-12-13T10:05:31+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b80bbe1d13df8c3f94d4d6a005ae1e2cae5f98193ff14b56849701fde5f41fab"
 }

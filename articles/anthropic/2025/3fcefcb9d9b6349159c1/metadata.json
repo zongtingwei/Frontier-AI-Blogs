@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "8a298d1ad34a248772d6e4130f77c86198e9c2af87a55a2686b30903115502f9",
   "word_count": 1961,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Bloom generates targeted evaluation suites for arbitrary behavioral traits"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/bloom",
   "last_checked_at": "2026-12-13T10:05:36+00:00",
   "last_error": null,
@@ -60,5 +64,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bd5995905bb0c9261d5feaac79874065c5295bfea3c814b98ef05049dfe1f470"
 }

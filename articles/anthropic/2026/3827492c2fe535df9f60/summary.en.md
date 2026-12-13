@@ -1,29 +1,30 @@
 ---
 article_id: 3827492c2fe535df9f60
-source_content_hash: 56bc88f609116bf803194a658158fd5ac640aba4f90cd8f4bc21d8c98898d0fa
-source_summary_hash: aab9a552913a206fab6f0bae448cb44084b8fedc8d70fde777bb2d31e51cf848
-generated_at: '2026-11-13T10:46:18+00:00'
+source_content_hash: 022407817c4924a60fd2a3f36972ee1b85a27a86e6ff9c03061bcb3798ca5c8a
+source_summary_hash: deeeb459d671e7d3eb0541719f22d3e142ac51255b53a2ff16029f8e51edcd61
+generated_at: '2026-12-13T12:40:36+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: No model tool call moves money or changes the business.
+source_anchor: enterprise customers have seen larger carts and more efficient seller
+  operations
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:08+00:00'
-  input_hash: 6b85b29e0a937194acf73be878fc3d2acb9d3f12fdc0fa942d1399e1ce14ce30
+  checked_at: '2026-12-13T12:45:08+00:00'
+  input_hash: f0758801ed5cf5d975400bf2d7d0da7e67b08cb3b6c66fcd1d2bb64794f24293
 ---
 
 # A guide to the anatomy of effective commerce agents
 
-Based on commerce agent deployment experience, the article recommends a single agent loop with on-demand loaded skills and tools to preserve shared context, using subagents only for independent tasks. The engineering section covers reusing business backends, wrapping UI components as tools, parallel tool calls, streaming display, and organizing caches by change frequency. The production section emphasizes asynchronous memory extraction, code-level approvals and transaction restrictions, snapshot-based evaluation built from complex historical states, and cross-team regression testing to manage release risk.
+The article describes Anthropic's hands-on experience building Claude-based commerce agents with retail, travel, and telecom teams. Architecturally, it recommends a single agent loop augmented with skills and tools instead of domain-split subagents to avoid state loss and added latency; tools should wrap existing enterprise systems and return only the fields the model needs, with UI components delivered via presentation tools. Performance relies on parallel tool calls, eager dispatch, prompt caching (example deployments achieved 90–99% cache hit rates), and tiered memory. For safety, the model may only stage changes, while monetary actions such as payments and price changes are enforced for approval by code-level harnesses.
 
 ## Practical use
 
-Provides concrete checkpoints spanning architecture, cost and latency optimization, memory governance, safe execution, and evaluation/release practices—useful for auditing engineering gaps in existing commerce agents.
+Useful for engineers building consumer- or merchant-side agents: it offers decision rules for allocating content between system prompts and skills (based on traffic frequency), cache-prefix organization, snapshot-based evaluation methods, and CI evaluation gates for multi-team collaboration, plus an official reference implementation repo with retail and travel examples.
 
 ## Evidence and limitations
 
-Architecture trade-offs and efficiency gains derive mainly from the authors' deployment experience and internal evaluations, with comparison conditions not fully disclosed. Cache performance, model choice, and skill partitioning need validation against one's own traffic, and the article notes exceptions such as handoffs to dedicated agents.
+The content is based on Anthropic's deployments with enterprise customers and its internal evaluations (e.g., 13% higher recall from asynchronous memory extraction and 90–99% cache hit rates are all company-reported figures), not third-party controlled experiments. Results vary with traffic distribution, model versions, and business contexts, so specific numbers are not universally applicable.
 
 [Source](https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents)

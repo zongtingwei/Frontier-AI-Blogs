@@ -4,14 +4,14 @@
 
 Published: 2026-08-06
 
-The article describes a joint effort by Millennium and Anthropic to build a digital risk analyst that combines the firm's proprietary data with Claude to analyze risk exposures across asset classes, explain daily changes, and retain information for later analysis, all under risk managers' supervision. The design emphasizes logging reasoning, testing actions in a sandbox, and human expert validation and approval of decisions. At the time, Claude and Claude Code were already used in the firm's software development and various business functions.
+Anthropic is partnering with hedge fund Millennium to build a digital risk analyst that works alongside and under the supervision of human risk managers. Using Millennium's proprietary data, Claude analyzes risk exposures across asset classes and explains daily risk changes, with its conclusions requiring human risk managers' verification and approval. Auditable design (recorded reasoning, sandboxed testing) and joint development in Millennium's internal AI lab are emphasized; Millennium staff had already widely used Claude and Claude Code for software development and workflow improvements.
 
 ## Practical use
 
-Useful for financial institutions designing AI analysis assistants, showing how persistent context, audit trails, sandbox testing, and human approval can be embedded together into workflows.
+Shows how a large investment institution deploys Claude in financial risk analysis workflows under human oversight and auditability constraints, and how enterprise AI co-development works in practice.
 
 ## Evidence and limitations
 
-This is a joint development announcement without quantitative validation of risk prediction accuracy, time savings, or investment performance. Automated recommendations and efficiency gains remain goals, and no investment returns can be inferred.
+The content is a company-reported project description from Anthropic's blog and Millennium executive quotes, with no performance data or third-party evaluation; the product is still in joint development and its real-world effectiveness is unproven.
 
 [Source](https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude)

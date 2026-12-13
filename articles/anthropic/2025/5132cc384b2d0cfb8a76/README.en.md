@@ -4,14 +4,14 @@
 
 Published: 2025-10-16
 
-The article explains Agent Skills' progressive disclosure from an engineering design angle: at startup only skill names and descriptions are read, the SKILL.md body loads once a task matches, and supporting materials or scripts are read or executed as needed. Using PDF form processing as an example, the authors show how to break specialized workflows into composable resources that reduce one-time context usage, and recommend starting evaluations from representative tasks and iteratively adjusting skill structure and trigger descriptions by observing invocations.
+The blog introduces Anthropic's Agent Skills: folders that package instructions, scripts, and resources, centered on a SKILL.md file containing YAML metadata (name, description). Through three levels of progressive disclosure, the agent preloads only metadata at startup and reads the full file or attached files only when task-relevant, so bundled content is effectively unbounded by the context window. Skills can also include deterministic code Claude executes directly (such as a form-field extraction script in the PDF skill); official guidance is to start from evaluations, split files by scenario, iterate from Claude's perspective, and only install from trusted sources while auditing unfamiliar skills' code and network instructions.
 
 ## Practical use
 
-Useful for skill developers on directory organization, metadata writing, division of labor between scripts and reference materials, and iterating skills based on real failure cases.
+Learn how to write SKILL.md, organize multi-level files and executable scripts, and apply the official practices for skill development, evaluation, and security auditing—directly usable for building and reviewing custom agent skills.
 
 ## Evidence and limitations
 
-This is an architecture explanation and practical guidance, without systematic task success rates or cost comparisons; on-demand loading does not mean an unlimited context window, and malicious instructions, scripts, and external connections still need review.
+The content is Anthropic's official product design and best-practices description at the time; the description of skill triggering and loading is a design explanation rather than independent evaluation results, and actual feature availability should be confirmed in official documentation.
 
 [Source](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills)

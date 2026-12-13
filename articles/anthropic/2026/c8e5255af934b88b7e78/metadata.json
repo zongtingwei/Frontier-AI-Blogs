@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "0601647c73a6d798d75d85758aeb302a41b24bf8f244e1ad7cad2c4fe11de1d7",
   "word_count": 309,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "How to validate a problem hypothesis, map a competitive landscape, and run customer discovery with AI"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/the-founders-playbook",
   "last_checked_at": "2026-12-13T10:04:46+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "59436973e6955fe6d3c5f9849eac52d0ad7c90e7103aa000221ed5ffa9621f89"
 }

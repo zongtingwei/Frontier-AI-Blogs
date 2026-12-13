@@ -4,14 +4,14 @@
 
 Published: 2025-04-13
 
-This demo shows how ChatGPT can support market analysis by making plans, searching for information, reading sources, and writing detailed research reports. The page does not show actual research questions, data, or sample reports.
+The blog introduces a ChatGPT market research demo page from OpenAI, showing how the model plans tasks, searches, and reads sources to compile a detailed research report for market analysis. It serves as an example of ChatGPT's workflow on market analysis tasks.
 
 ## Practical use
 
-Provides a process reference for market research tasks from planning through source synthesis to report output.
+Provides a concrete example of ChatGPT's operating workflow for market analysis, useful as a reference for business applications.
 
 ## Evidence and limitations
 
-No evidence of source quality, research coverage, or analytical accuracy is provided, so reports cannot be deemed sufficient to support business decisions based on this.
+The original is a very short introduction page with only feature descriptions; it contains no case data, evaluation results, or evidence of report quality.
 
 [Source](https://openai.com/business/learn/market-research-with-chatgpt)

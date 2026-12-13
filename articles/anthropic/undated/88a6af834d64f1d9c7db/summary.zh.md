@@ -1,22 +1,28 @@
 ---
 article_id: 88a6af834d64f1d9c7db
-source_content_hash: 7950a827cd4bfe5f94af61d635d961e1c1fec1ae835471ebf772f798badd7da4
-generated_at: '2026-11-13T08:05:21+00:00'
+source_content_hash: a2464284d8e90a4f328e63d20771510b59bacdcd5cae57093553b0cc3069effd
+generated_at: '2026-12-13T12:39:07+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 331f57ef9e3257
-source_anchor: We worked inside a tight Cowork loop where I’d review outputs, request
-  changes, and confirm each iteration
+method: api_reading
+generator: glm-5.3-flash
+batch_id: a2464284d8e90a4f328e
+source_anchor: Claude ran 15 SQL queries synthesizing live data from six engineering
+  systems
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:39:07+00:00'
+  source_content_hash: a2464284d8e90a4f328e63d20771510b59bacdcd5cae57093553b0cc3069effd
+  reading_scope: full_text
 ---
 
-# Zapier 营销与工程团队如何用 Claude Cowork 委派实际工作
+# Zapier 团队使用 Claude Cowork 委派实际工作的问答
 
-访谈介绍 Zapier 三位员工使用 Claude Cowork 的工作流，包括跨工程系统分析瓶颈、搭建网红营销看板，以及生成首页定位方案。团队通过数据仓库、Zapier MCP 和本地 Skills 提供数据与可复用规范，并结合人工反馈迭代；受访者称，一次首页概念任务约15分钟即可形成可分享草稿。文章强调明确输出用途，并根据任务熟悉程度与风险保留审查。
+博客以问答形式介绍 Zapier 三个团队使用 Claude Cowork 的实际工作流。产品营销负责人 Joe Stych 将首页构思流程接入自定义 skill 与 Zapier MCP，约 15 分钟生成可分享的 HTML 首页草稿；影响者营销经理 Matt Brown 用其端到端开发 GitHub Pages 上的实时影响者营销仪表盘；AI 自动化工程师 Larisa Cavallaro 让 Claude 运行 15 条 SQL 查询，综合 GitLab、Jira 等 6 个工程系统数据生成运营瓶颈交互式仪表盘。
 
-**阅读价值：**提供将业务上下文、工具连接和可复用指令组合成工作流的具体示例，可参考其数据管线、草稿迭代和部署前确认方式。
+**阅读价值：**展示了 Cowork 在本地文件访问、多系统集成、skills 与 MCP 架构下的具体用法，包括可复用 skill 设计、审查循环和会话沉淀经验的做法，可为团队规划 agentic 工作流提供参考。
 
-**证据与限制：**内容为编辑后的员工访谈，时间节省和能力体验未经独立对照验证；案例依赖已有数据基础设施，概念稿生成不等于生产上线或业务收益。
+**证据与限制：**内容为 Zapier 员工自述用例，效果来自官方客户访谈，依赖其内部数据栈（Databricks、Zapier MCP 等）和早期采用条件，未含第三方验证；具体成果仅代表当时个体团队实践。
 
 [原文](https://claude.com/customers/zapier-cowork-qa)

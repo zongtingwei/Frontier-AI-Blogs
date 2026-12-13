@@ -1,29 +1,30 @@
 ---
 article_id: 219997257ca4689c894a
-source_content_hash: 8f1d95e3e1d9e511ecdb0b25ddb0fd370fb2c90ab026c38f32c9422da82e7cd7
-source_summary_hash: c36e08942577c6ac31f5b9e5c40af82fbee48121372dbc747681e8256e95fb40
-generated_at: '2026-11-13T10:55:49+00:00'
+source_content_hash: 25d31d647a8bdbb7dd9cf208baef65c7120ddc7079fc4a60feb979d9e74e4320
+source_summary_hash: 93dc5419ac330272d96706951b353b8d3960b4e0ef729cba20925c996b6135ed
+generated_at: '2026-12-13T12:43:13+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The loop is multi-turn and persistent across sessions.
+source_anchor: Vapi’s milestone for sustained platform usage, when they build voice
+  agents
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:17+00:00'
-  input_hash: 83df8d86a4fec19f270ea04cbeb6a6a883dd21fd9a2de25b038805af755ae146
+  checked_at: '2026-12-13T12:44:43+00:00'
+  input_hash: 4a8c136fc34d5f055bf52eee64a47d5829800ff03bcbde31c47c3c338e19aae0
 ---
 
 # Vapi turns natural language into production voice agents with Claude
 
-Vapi built Composer using Claude and the Agent SDK, letting users configure, test, and debug voice agents via natural language, with approval/rejection steps for state-changing actions. Five engineers took the prototype to general availability in two and a half months, with the system retrieving over a hundred tools on demand to reduce context load. The company reports that Composer users are twice as likely to reach ten minutes of call volume and nearly three times as likely to reach one hundred minutes as other users.
+The post describes how Vapi built Composer, an assistant that lets users create, configure, and debug voice AI agents through natural-language conversation, using Claude and the Claude Agent SDK. The team chose Claude after comparison testing, citing reliable function calling and consistent outputs, and shipped Composer to general availability in 2.5 months with a 5-person team. Company-reported metrics say Composer users are nearly 3x more likely to reach 100 call minutes, recover from a failed first call 3x more often, and that natural-language onboarding doubled initial activation (10 call minutes).
 
 ## Practical use
 
-Offers a reference for lowering the onboarding barrier for complex API products, including on-demand tool loading, modular interaction architecture, approval gates for state changes, and debugging via logs and simulated testing.
+Shows how an enterprise platform builds a production agent with the Claude Agent SDK, including multi-model comparison methodology, modular architecture (runtime router, tool directory, tool search), and activation-rate-based impact evaluation.
 
 ## Evidence and limitations
 
-The activation-rate comparison is company-reported, with no randomization, sample size, or user differences described, so causation cannot be directly inferred; reliability conclusions only apply to the configurations and workloads tested.
+Data come from Anthropic's official customer story and Vapi self-reported metrics; results are observational comparisons against non-Composer users without stated controls for self-selection bias, and the reliability assessment is Vapi's own testing with no third-party validation.
 
 [Source](https://claude.com/customers/vapi)

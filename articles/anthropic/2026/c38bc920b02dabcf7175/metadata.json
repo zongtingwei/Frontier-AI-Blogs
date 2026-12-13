@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "f9916262ee22dad0a1f7951827fc53f831f54886d13b2608047749df771dbec3",
   "word_count": 1639,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "an inbox skill that runs every hour: it scans a rep's inbox, finds every thread that the rep needs to answer"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale",
   "last_checked_at": "2026-12-13T10:04:16+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2bdcc9ba8761a6e2108737587ca2352cdd8af3e1c49297bbc91c5d39d82a6898"
 }

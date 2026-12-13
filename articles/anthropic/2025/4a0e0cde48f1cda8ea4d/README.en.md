@@ -4,14 +4,14 @@
 
 Published: 2025-09-17
 
-Anthropic's postmortem covers three infrastructure problems causing intermittent Claude quality degradation: misrouted context-server traffic, corrupted generated outputs, and a compilation error affecting approximate top-k on TPUs. The issues overlapped due to differing traffic distribution, batch sizes, and model configurations, and standard evaluations failed to catch user-reported problems in time. Fixes included routing repairs, config rollback, and switching to higher-precision exact top-k, with commitments to continuous production evaluation and better feedback debugging tools.
+Anthropic's official postmortem of three intermittent infrastructure bugs from August to early September that degraded Claude's response quality. First, from August 5, some Sonnet 4 requests were misrouted to 1M-token-context servers, affecting 16% of Sonnet 4 requests at the August 31 peak. Second, an August 25 TPU deployment configuration error corrupted outputs (occasional Thai or Chinese characters in English responses); third, an XLA:TPU compiler bug in approximate top-k, confirmed to affect Haiku 3.5. Anthropic states it never reduces model quality due to demand, time of day, or server load, and explains when each bug was fixed (e.g., the routing fix deployed September 4) and why detection was difficult.
 
 ## Practical use
 
-A fault case study for model-serving engineering on cross-hardware consistency, sampling numerical precision, and production-traffic validation, clarifying how infrastructure changes affect output quality.
+Offers real-world failure cases in routing, sampling, and compiler layers when serving models at scale across AWS Trainium, NVIDIA GPUs, and Google TPUs, plus technical detail on XLA precision mismatch and approximate top-k—useful for operations design, evaluation infrastructure, and debugging.
 
 ## Evidence and limitations
 
-This is a vendor-internal postmortem without full raw request data; the compilation issue's effect on Haiku 3.5 was confirmed, but its effect on some other models remained suspected, with Sonnet 4 not reproducible.
+This is an official retrospective; timelines, impact percentages, and affected-model scope are Anthropic self-reported. The compiler bug was not reproduced on Sonnet 4 or Opus 3 (rollback was preventive), impact varied considerably across platforms (Amazon Bedrock, Vertex AI), and it describes historical events, not the current state.
 
 [Source](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues)

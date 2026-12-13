@@ -1,30 +1,30 @@
 ---
 article_id: b71fcb6a0f8678ed7ee7
-source_content_hash: ff548c1ab75ec5348207e40776959b2746e569eee10c3e6de49b5910deeefff5
-source_summary_hash: d75c7dde7243ff8d853355e0946e34056eaa5426cecdff880da9fac718d5ce18
-generated_at: '2026-11-13T10:47:11+00:00'
+source_content_hash: 9ab2aad396227dcd817061400b77616623a1bdfce773333e52235dfd5db9dbde
+source_summary_hash: 824dbd0e407b43c5bb458a655a0eb176d202845d01def66a37c8b149f6bf44ad
+generated_at: '2026-12-13T12:40:51+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The judge must be able to evaluate both the original code and the target
-  code on equal terms.
+source_anchor: individual developers at Anthropic migrated 10 code packages consisting
+  of tens to hundreds
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:04+00:00'
-  input_hash: f82b7bf83ad8b73ae3d19ea18ad13c3e26b8803beefbc766d9f540def99e2cd2
+  checked_at: '2026-12-13T12:44:47+00:00'
+  input_hash: 48daa89a9e60723c4bf38911af8fdda864aa27f7f06221b08eaaf592d2cc2587
 ---
 
 # How Anthropic runs large-scale code migrations with Claude Code
 
-Using Bun's migration from Zig to Rust and an internal tool's migration from Python to TypeScript as examples, the article presents a six-step migration process with Claude Code: rules and dependency graph, stress testing, translation, compilation, running, and behavioral comparison. The core method is a rule-correction and verification loop, combined with parallel agents, adversarial review, and a mechanical task queue. Officially, the Bun migration produced a million lines of code in under two weeks, passed all existing tests before merge, but 19 regressions appeared after merge and were fixed.
+Anthropic describes how, within about a month, it used Claude Fable 5, Claude Opus 4.8, and dynamic workflows to migrate 10 code packages. Two cases: Bun co-founder Jarred Sumner migrated roughly a million lines of Zig to Rust in under two weeks, with 100% of tests passing before merge and 19 regressions after merge that were fixed; Mike Krieger migrated Python to 165,000 lines of TypeScript over a weekend, cutting compile time from about 8 minutes per platform to about 2 seconds. The post outlines a six-step process—build a judge, write a rulebook, stress-test the rules, batch-translate, compile, run tests, and align behavior—with the core idea of fixing the process loop that generates code rather than fixing code one defect at a time.
 
 ## Practical use
 
-Useful for planning a verification framework for language migrations, especially cross-language behavioral comparison, verifier fault testing, rules for tracing repeated errors, and centralized builds to control cost.
+Offers directly reusable practices for multi-agent migration: mechanically recoverable work queues, adversarial review, fixing rules by root cause instead of per-file patches, and using large models for review with small models for batch implementation to control token cost. The Bun case also provides a cost reference: about 5.9 billion input tokens and 690 million output tokens, roughly $165,000 at API pricing.
 
 ## Evidence and limitations
 
-It is an internal engineering case and does not guarantee the same speed or quality for other codebases; Bun's API-priced consumption was about $165,000, and about 4% of the Rust code remains in unsafe blocks. The companion toolkit is a generic template, not the full process actually used in the case.
+The data comes from two self-reported success cases in an official Anthropic blog post and has not been independently verified. Bun migration results such as memory dropping from 6,745 MB to 609 MB and a 19% smaller binary are officially reported benchmarks, and the migration still involves trade-offs (about 4% of the Rust code sits in unsafe blocks); the models and timelines reflect the situation at the time.
 
 [Source](https://claude.com/resources/articles/ai-code-migration)

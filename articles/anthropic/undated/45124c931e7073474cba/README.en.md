@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-This case study describes how Juno combines voice or text conversations, user-provided medical history, and device data, using different Claude models for daily dialogue, tool calling, and extraction of symptom severity, then compiles summaries for doctors to read. The team self-reports that switching models improved first-conversation conversion by 3% to 4%, and that using a large context window to process onboarding materials raised next-day retention by 10%. The two-person team also used Claude Code to develop and test the app, with shortening diagnostic time as a future goal.
+Juno is an AI health assistant where users describe their condition daily by voice or text; the system combines uploaded medical history and biometric data to generate symptom patterns and doctor-readable summaries. Its voice and text agents run on Claude models: Sonnet handles daily conversation, Opus handles calls to about 50 tools, and Haiku extracts symptoms from conversations and scores their severity. Company-reported figures include a 3-4% lift in first-conversation conversion after switching to Opus, a 10% increase in next-day retention using the large context window, over 100,000 users since the October launch, and a product built and maintained by a two-person team with Claude Code.
 
 ## Practical use
 
-Offers a design reference for chronic illness tracking tools on extracting structured information from natural conversations, assigning models by task, and preparing visit materials.
+Shows how a small team divides work across multiple Claude models to build a health app, including using a system prompt of roughly 4,000 lines instead of fine-tuning. Useful reference for teams designing symptom tracking, motivational conversation, and mobile automated testing (MCP connected to cloud simulators).
 
 ## Evidence and limitations
 
-The conversion and retention figures are company-reported product metrics and do not demonstrate health improvements. Inferred symptom severity and possible triggers are not clinical judgments or causal findings, and reduced diagnostic time remains unvalidated.
+The figures come from an Anthropic customer case study and are Juno's self-reported efficiency metrics, not independently verified. Juno is a consumer health-record tool, not a diagnostic device; the goal of shortening diagnosis time (e.g., compressing the ~7.6-year average rare-disease diagnostic delay) is a founder's vision, not an achieved clinical outcome, and severity inference is based on users' language descriptions rather than clinical assessment.
 
 [Source](https://claude.com/customers/juno)

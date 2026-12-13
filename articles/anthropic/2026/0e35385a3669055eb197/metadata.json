@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "a7ef440edf23202a310c929a944049442d6f2c11797e691d8c5a88cdef54393c",
   "word_count": 554,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Plugins package MCP connectors, Agent Skills, or both, and are the main way to build third-party extensions for Claude."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/build-plugins-for-claude",
   "last_checked_at": "2026-12-13T10:03:56+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d0b6390172f10b887a591b3e3ef293d2c34d4b4e11df7c813e3686201fe1da71"
 }

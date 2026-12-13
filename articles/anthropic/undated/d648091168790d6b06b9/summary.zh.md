@@ -1,21 +1,28 @@
 ---
 article_id: d648091168790d6b06b9
-source_content_hash: c45a6c892291b7d14de36c3ba5dc1a0690e958fa0d383e84422057e9598a5467
-generated_at: '2026-11-13T07:59:25+00:00'
+source_content_hash: 7e8d8df845c8cb59e6892ed2a7eb0ced536d1c2102c45b85ce449df2826530a4
+generated_at: '2026-12-13T12:38:39+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d85c41dcabcdc2
-source_anchor: The rate-limiting factor at scale is change management, not technology.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7e8d8df845c8cb59e689
+source_anchor: We’ve rolled Claude Enterprise out to all our 1,200 employees, with
+  91% weekly usage
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:39+00:00'
+  source_content_hash: 7e8d8df845c8cb59e6892ed2a7eb0ced536d1c2102c45b85ce449df2826530a4
+  reading_scope: full_text
 ---
 
-# Quantium 谈在澳大利亚大型企业中推广 Claude
+# Quantium 客户访谈：在澳大利亚大型企业中推广 Claude
 
-文章访谈 Quantium 的 AI 合作负责人，讨论大型企业部署 Claude 时的人才、组织变革与治理问题。公司自述已向全部 1,200 名员工推广 Claude Enterprise，周使用率为 91%，其中 600 人使用 Claude Code，并通过高管亲自实践与培训推动采用。受访者认为，规模化落地还需明确身份映射、访问权限及数据治理，并可分别考虑智能体层与云基础设施的选择。
+这是 Anthropic 官网对澳大利亚数据与 AI 咨询公司 Quantium 高管 Justin Spratt 的问答访谈。博客介绍 Quantium 已向全部约 1,200 名员工部署 Claude Enterprise，周使用率 91%，其中 600 人使用 Claude Code；公司以 AI Executive Edge 高管培训推动组织采纳，并基于 Amazon Bedrock、Google Agent Platform 等超大规模云平台构建代理，配合 Snowflake 与 Databricks 做数据治理。Spratt 认为企业推广的瓶颈是变革管理而非技术，并提到对 Cowork 的需求大但需解决身份管理与治理。
 
-**阅读价值：**适合规划企业 AI 推广时参考，将领导层培训、交付流程改造、身份权限配置和基础设施选择纳入同一实施方案。
+**阅读价值：**了解 AI 咨询公司如何在企业内部规模化部署 Claude（含使用率数据）、高管培训方式、代理层与基础设施解耦的部署思路，以及企业级落地中治理与身份管理的难点，可作为企业 AI 采纳与变革管理的案例参考。
 
-**证据与限制：**采用率和业务判断来自单一企业访谈，没有独立效果评估；智能体需求增长属于受访者预测，较广泛的 Cowork 部署当时仍受治理准备限制。
+**证据与限制：**内容为企业单方自述的访谈，使用率、需求数据由 Quantium 自报，未经独立验证；访谈为宣传性质客户案例，不构成对 Claude 产品效果的评测；所述产品与部署情况反映访谈当时状态，具体落地细节（如未来推广计划）仅为意向性表述。
 
 [原文](https://claude.com/customers/quantium-qa)

@@ -1,22 +1,28 @@
 ---
 article_id: 013fa77665db256fcebb
-source_content_hash: 9589b694e9f597f55e1b51997a2f37cf2ad39f3bd64fb5689ac40ab0cd3f95dd
-generated_at: '2026-11-13T07:41:22+00:00'
+source_content_hash: eb06c534916b700510448e7a7cfa0d546fe23b567eade23ae5a94c3d4ba10466
+generated_at: '2026-12-13T12:38:14+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 683e0b989ca9fc
-source_anchor: In our evaluations, Claude 2.1 demonstrated a 30% reduction in incorrect
-  answers
+method: api_reading
+generator: glm-5.3-flash
+batch_id: eb06c534916b70051044
+source_anchor: an industry-leading 200K token context window, significant reductions
+  in rates of model hallucination
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:13+00:00'
+  source_content_hash: eb06c534916b700510448e7a7cfa0d546fe23b567eade23ae5a94c3d4ba10466
+  reading_scope: full_text
 ---
 
-# Claude 2.1 发布：更长上下文与工具调用测试版
+# Claude 2.1 发布：200K 上下文、幻觉率下降与工具调用
 
-文章介绍 Claude 2.1 当时提供的20万 token 上下文、系统提示、工具调用测试版和 Workbench 提示开发环境，面向长文档分析与企业应用集成。官方评测称，相较 Claude 2.0，其事实性错误陈述约减半，复杂文档任务错误回答减少30%，并更愿意表达不确定；工具调用则支持连接开发者定义的函数、搜索接口和私有知识库。
+博客介绍 Anthropic 发布 Claude 2.1，上下文窗口扩至 20 万 token（约 15 万词），官方报告幻觉率较 Claude 2.0 下降 2 倍，长文档理解中错误答案减少 30%、误判文档支持某结论的比率降低 3-4 倍。同时推出测试版工具调用功能、系统提示词，并更新 API 定价。
 
-**阅读价值：**可用于了解该版本在长文档处理、错误控制及外部工具集成方面的历史设计，并参考官方如何区分错误回答与承认不确定。
+**阅读价值：**了解当时 Claude 2.1 的关键能力边界：可用工具调用接入计算器、API 与数据库检索；开发者可用 Workbench 迭代提示词；20 万 token 上下文仅限 Claude Pro 用户。
 
-**证据与限制：**改进幅度来自官方选定评测，不保证具体业务中的准确率或任务完成率。工具调用当时仍处于早期测试阶段，长输入可能耗时数分钟，产品权限和可用性也仅代表发布时点。
+**证据与限制：**幻觉率与准确率数据来自 Anthropic 自建评测集，属厂商自报结果；工具调用当时处于早期测试阶段，功能以博客发布时为准。
 
 [原文](https://www.anthropic.com/news/claude-2-1)

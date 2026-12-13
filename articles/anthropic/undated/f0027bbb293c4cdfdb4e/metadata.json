@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "f1c69a0f7efdf58d6b208653a5979d6eadd9a85e33462e11d510e4c68db89468",
   "word_count": 1379,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Increased eval accuracy from 25% to 85% after switching to the Claude Agent SDK and iterating on MCP design and prompting",
+    "productivity": "Achieved 5 to 8 concurrent deals managed by each banker, with AI handling work across every phase of the deal lifecycle"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/offdeal",
   "last_checked_at": "2026-12-13T10:09:33+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ca61a8a7562722e51ae0d202b321fc737fe5209434ea95217eff4cd8aef86c68"
 }

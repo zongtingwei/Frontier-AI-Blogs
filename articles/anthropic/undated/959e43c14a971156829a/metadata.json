@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "b768f54b5fd77e8a442dd1bc8e7e53eb7629c1481d06c5478842128e215d6a72",
   "word_count": 1076,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Spotify integrated Claude Agent SDK into their Fleet Management infrastructure in July 2025 as a background coding agent that operates autonomously from natural language prompt to merged pull request.",
+    "productivity": "Saves up to 90% of engineering time on complex code migrations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/spotify",
   "last_checked_at": "2026-12-13T10:10:21+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ceb7bfd3084723c86babd6c6dc2e6a4db29116c82bc0278226a2f629a5381d30"
 }

@@ -1,22 +1,28 @@
 ---
 article_id: 6ee48cf53e3e3c9e322b
-source_content_hash: 8300603ff74c5692da91178a0f380d50906580dce067fa668cfaf93dcf2551e4
-generated_at: '2026-11-13T06:37:00+00:00'
+source_content_hash: 5fc2b8b6e05feef1de762bbc45f2a7b9ac1bc7ccd41ac10a88f6ed57919451f8
+generated_at: '2026-12-13T12:37:51+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 51cbf62310fa91
-source_anchor: However, present-day models fall short of thresholds at which we consider
-  them
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 5fc2b8b6e05feef1de76
+source_anchor: models are approaching, and in some cases exceeding, undergraduate-level
+  skills in cybersecurity and expert-level knowledge in some areas of biology
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:51+00:00'
+  source_content_hash: 5fc2b8b6e05feef1de762bbc45f2a7b9ac1bc7ccd41ac10a88f6ed57919451f8
+  reading_scope: full_text
 ---
 
-# 前沿红队的研究进展与风险预警
+# Anthropic前沿红队进展：AI国家安全风险的预警评估
 
-文章汇总前沿红队跨四次模型发布的评估，报告 Claude 在网络安全挑战和部分生物学知识任务中快速进步，但当时尚未达到其认定会显著提高国家安全风险的阈值。模型无法独立完成复杂网络靶场任务，借助专家开发的工具后则能完成模拟攻击；生物安全研究显示部分新手获得帮助，但最高分方案仍含会导致现实失败的关键错误。团队据此强调持续评估、政府合作和提前准备更高等级防护。
+Anthropic前沿红队基于一年内四次模型发布的评估，报告AI在网络安全与生物能力上呈快速进步的'早期预警'信号：CTF表现一年内从中学生水平升至本科水平，Claude 3.7 Sonnet在Cybench上解决约三分之一挑战；生物学方面在VCT和LabBench上接近或超过人类专家基线。但受控实验显示，模型在约50主机的模拟网络环境中尚不能自主完成多阶段攻击，也不能可靠指导新手完成生物武器获取的实际步骤，未达到官方认定的国家安全风险显著提升阈值。
 
-**阅读价值：**为设计风险评估提供参考：应区分知识测试、工具辅助能力、自主完成复杂任务的能力，以及现实实施障碍。
+**阅读价值：**了解前沿AI双用能力评测的具体方法与结果（Cybench、VCT、LabBench、Incalmo工具链实验），以及美国和英国AI安全研究所预部署测试、NNSA核风险合作等政府协作机制，可参考其基于能力阈值（ASL）的预警与安全部署框架。
 
-**证据与限制：**证据主要来自基准、受控靶场、文本任务和小规模研究；生物学答题或方案得分不等于湿实验验证，也不能直接推断现实攻击成功率。部分测试使用预览版或较少拒绝有害请求的模型。
+**证据与限制：**结论基于Anthropic自报的基准和受控小样本实验，网络与生物现实风险还受物理设备、专业知识和实施条件制约；模型对新手的提升有限，最高得分计划仍含致命错误；部分结果（如生物试验性uplift、NNSA分类环境评估）为初步或非公开细节。
 
 [原文](https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team)

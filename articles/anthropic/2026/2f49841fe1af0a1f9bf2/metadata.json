@@ -23,9 +23,15 @@
   "language": "en",
   "content_hash": "d4783d77f7abce72e805e83dd1d03ef62827cbfa92f7cb7240f0f1c6e18b5e87",
   "word_count": 2942,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Skills are folders containing instructions, scripts, and resources that Claude discovers and loads dynamically when relevant to a task.",
+    "productivity": "Organizational workflows: Brand guidelines, compliance procedures, document templates"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/skills-explained",
   "last_checked_at": "2026-12-13T10:05:14+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "05cf25c178107b52c73c5475d49a964f48a36b84dd023db40bd00145b6de9783"
 }

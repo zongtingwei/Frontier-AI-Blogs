@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "9ab2aad396227dcd817061400b77616623a1bdfce773333e52235dfd5db9dbde",
   "word_count": 3536,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Fable and Opus 4.8 are particularly good at delegating, directing, and verifying parallel workstreams with subagents while finding multiple paths towards stated goals.",
+    "productivity": "An AI code migration uses AI agents to port a production codebase to a new language or framework"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/ai-code-migration",
   "last_checked_at": "2026-12-13T10:04:24+00:00",
   "last_error": null,
@@ -80,5 +86,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "455006a23e2b59b8769109aac32d78c09f3fc36da1790664e2533cdeb091dd0e"
 }

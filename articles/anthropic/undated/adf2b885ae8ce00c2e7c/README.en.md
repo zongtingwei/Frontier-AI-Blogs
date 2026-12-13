@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-The article describes Swiss bank Pictet rolling out Claude Code and Claude Cowork in stages by role and use case, with 25 hands-on training sessions run with Artefact covering over 500 people, and about 700 people granted access at the time. The bank reports marked speedups in prototyping, infrastructure development, and compliance gap analysis, including a task comparing over 50 internal directives against regulatory standards that shrank from an estimated two weeks of three people to a few hours; rollout was constrained by data residency requirements and existing risk frameworks.
+Swiss wealth and asset management firm Pictet began rolling out Claude Code to its 1,500-person technology division in early 2026, with training delivered by Anthropic partner Artefact. At the time of the blog post, about 700 people had access to Claude and Claude Code, and over 500 had completed 25 hands-on workshops. A compliance gap analysis comparing more than 50 internal directives against regulatory standards shrank from an estimated two weeks of work by three people to a few hours, and product managers can generate usable prototypes in minutes. Business data stays within the EU and Switzerland via a self-built API gateway and is not used for model training.
 
 ## Practical use
 
-Offers implementation guidance for regulated institutions: first select use cases by role, then scale with hands-on training, data residency controls, and business process adaptation.
+Shows how a financial institution phased in agentic coding tools within risk and compliance frameworks, including role- and use-case-based rollout, approvals coordinated with risk, security and data protection teams, and adoption driven by hackathons and workshops—a useful enterprise AI adoption reference.
 
 ## Evidence and limitations
 
-Time savings come from case narratives, with some baselines being prior estimates; a working prototype does not mean production readiness, the compliance analysis does not disclose legal accuracy or human review outcomes, and investment team use is not evidence of investment returns.
+This is an Anthropic customer case study with company-reported results and no independent verification. The efficiency gains reflect Pictet's specific context and deployment stage, and figures such as 700 users and 500 trained are official reported numbers, not generalizable outcomes.
 
 [Source](https://claude.com/customers/pictet)

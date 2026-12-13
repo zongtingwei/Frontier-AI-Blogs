@@ -1,17 +1,17 @@
-# 使用ChatGPT开展市场研究
+# 用 ChatGPT 做市场调研
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-04-13
 
-该演示介绍ChatGPT如何通过制定计划、搜索信息、阅读来源和编写详细研究报告来支持市场分析。页面未展示实际研究问题、数据或报告样例。
+博客介绍一个 ChatGPT 市场调研演示页面，展示其如何规划任务、搜索、阅读资料来源，并汇总生成详细的研究报告以支持市场分析。
 
 ### 用途
 
-提供市场研究任务从规划到资料整合、报告产出的流程参考。
+了解 ChatGPT 在市场分析任务中的操作流程示例，作为企业应用参考。
 
 ### 证据与限制
 
-未提供来源质量、研究覆盖度或分析准确性的证据，不能据此认定报告足以支持商业决策。
+原文为很短的介绍页，仅有功能描述，不含具体案例数据、评测结果或报告质量证据。
 
 [原文](https://openai.com/business/learn/market-research-with-chatgpt)

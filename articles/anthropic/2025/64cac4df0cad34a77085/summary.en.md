@@ -1,30 +1,29 @@
 ---
 article_id: 64cac4df0cad34a77085
-source_content_hash: 8dc57837b70112935824e009b38c3f690decf2f16e99d1d185a2939b0c631514
-source_summary_hash: 602f836fc163fd7f1cb1e8d94174b355a49a949942d8640a8d68f53becd31c1d
-generated_at: '2026-11-13T10:46:17+00:00'
+source_content_hash: b97ed9e1bc70b5825825f0ca89ff0b9930157bca814dfccc0ff6fbad75a20b0a
+source_summary_hash: 3a4b7a0009ca3d29fc45e4b2c860848407abdf15a134a691f3bc9e17ef19e789
+generated_at: '2026-12-13T12:42:05+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: A central tension in agent design is balancing agent autonomy with
-  human oversight.
+source_anchor: Today, we're sharing an early framework for responsible agent development
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: 48f6af6a813b58dac3420c97d8e139e14a5633beb5012d6477c98e4766ea9bda
+  checked_at: '2026-12-13T12:44:11+00:00'
+  input_hash: aff59de4527a26c4f15fc3d693cbf79fc0768904705b87799b7c2b9ad5151051
 ---
 
-# Our framework for developing safe and trustworthy agents
+# Anthropic Releases Framework for Developing Safe and Trustworthy AI Agents
 
-The article presents an early framework for responsible agent development built on five principles: human control, behavioral transparency, value alignment, cross-task privacy, and interaction safety. It illustrates the principles with examples from Claude Code at the time (read-only default permissions, interruptible operations, real-time task lists) and MCP access controls. It also notes that agents may misunderstand goals, leak cross-context information, or fall to prompt injection, and that controls need continuous improvement per application context.
+Anthropic has shared an early framework for responsibly developing AI agents, built on five principles: autonomy under human control, transparency of agent behavior, alignment with human values, privacy protections across interactions, and interaction security (such as defending against prompt injection). The blog illustrates how these principles are applied using examples from Claude Code, including read-only default permissions, real-time task lists, and classifier safeguards.
 
 ## Practical use
 
-Useful as a reference for agent design reviews, focusing checks on authorization of high-risk actions, progress visibility, data isolation, connector permissions, and defenses against external input.
+Offers developers and enterprises a security design reference for building agents, covering permission tiering, transparent display of plans, MCP connector access controls, and data isolation measures.
 
 ## Evidence and limitations
 
-The framework remains early-stage principle guidance and does not demonstrate these mechanisms suffice for value alignment or prompt injection. The examples and historical product behaviors cannot be taken as guarantees of current functionality.
+This is an early framework that Anthropic states will be revised as its understanding evolves; the principles are largely based on its own products and preliminary testing, are not yet an industry standard, and alignment evaluation methods remain under exploration.
 
 [Source](https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents)

@@ -4,14 +4,14 @@
 
 Published: 2026-05-14
 
-The article summarizes deployment experience with Claude Code in large monorepos, legacy systems, and multi-repo environments: it gathers live context by reading files, text search, and tracing references, without a prebuilt code index. It recommends a lean, layered CLAUDE.md as the foundation, combined with hooks, skills, plugins, LSP, MCP, and subagents, with tasks and test scopes bounded by directory. Organizations should assign a configuration owner, establish governance processes, and periodically prune outdated rules as models evolve.
+An official guide explains how Claude Code works in large codebases such as million-line monorepos and legacy systems: like an engineer, it traverses files locally, greps, and follows references rather than relying on a centralized index, making it more robust when indexes become stale. The article outlines five extension points (CLAUDE.md, hooks, skills, plugins, MCP servers) plus the role of LSP integration and subagents. It gives configuration patterns: layered, concise CLAUDE.md files, per-subdirectory initialization with limited test commands, ignore files to exclude generated artifacts, maintaining configuration as needed, and assigning an owner or team to drive adoption.
 
 ## Practical use
 
-Works as a deployment checklist for large engineering organizations, clarifying the distinct roles of project context, automated checks, on-demand knowledge, symbol navigation, and organizational distribution.
+Offers engineering teams a step-by-step reference for planning large-scale Claude Code rollouts, covering when each component loads, common misuse, and concrete configuration for monorepos and multi-language codebases (C/C++, Java, etc.), usable directly for adoption roadmaps and governance plans.
 
 ## Evidence and limitations
 
-Recommendations come mainly from officially observed customer deployments, without controlled evaluations; assumptions are conventional Git and directory structures, and very large directories, unusual version control, or large binary assets require extra adaptation.
+The content comes from Anthropic's observations of customer deployments and is a best-practices summary, not controlled experiment results. It assumes Git and conventional directory structures (game engines and non-Git VCS need extra configuration); it recommends reviewing configuration every three to six months, and results vary with model versions and are not guaranteed across environments.
 
 [Source](https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start)

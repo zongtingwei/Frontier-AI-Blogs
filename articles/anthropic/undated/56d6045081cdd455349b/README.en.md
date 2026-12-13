@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Notion launched External Agents on Claude Managed Agents; three weeks after launch customers had created about 18,000 agents, with 90% of activity triggered automatically. The managed layer handles long-running tasks, memory management, and code sandboxes, while Notion provides task boards, shared context, and approval-based collaboration. The team splits agents into survey, plan, and build roles, defaults them to private with tiered permissions, and captures work norms as skills.
+A Q&A case study between Anthropic and Notion product manager Eric Liu. Notion launched External Agents on Claude Managed Agents, and within three weeks users created roughly 18,000 Claude agents executing about 140,000 steps, with 90% of conversation turns being automations triggered by pages, Slack messages, or scheduled tasks rather than direct chat. Notion reports that Managed Agents' infrastructure, sandboxing, and GitHub endpoints eliminated work it would otherwise have built itself, that a skills marketplace lets agents maintain their own skill libraries, and that prompt caching cut costs by about 90%.
 
 ## Practical use
 
-A concrete division-of-labor reference for enterprise agent platforms: infrastructure managed, business platform responsible for knowledge, triggers, permissions, and human review.
+Shows how an enterprise collaboration platform integrates third-party model capabilities through branded Claude agents, with concrete practices for agent permission management, trigger-based automation, and human approval workflows — useful reference for designing multi-agent collaboration and skill maintenance mechanisms.
 
 ## Evidence and limitations
 
-Usage and prototype-development speedups come from early launch data and personal experience without controlled evaluations; the claim of 90% cost reduction from caching at the top of the article is intro material from a different case.
+Content comes from an official Anthropic customer case study Q&A; figures like the 18,000 agents and the 90% cost reduction are self-reported by Notion and not independently verified. It mainly reflects usage in the early post-launch period and does not guarantee results.
 
 [Source](https://claude.com/customers/notion-qa)

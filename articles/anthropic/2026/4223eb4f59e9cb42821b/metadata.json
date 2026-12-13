@@ -22,7 +22,7 @@
   "word_count": 558,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/connectors-for-everyday-life",
   "last_checked_at": "2026-12-13T10:04:55+00:00",
   "last_error": null,
@@ -34,5 +34,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e35bfd87d17e7efbbfa1f3779806b41964afe283475724e3fbc839f89c443c7d"
 }

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-OpusClip's ten-person B2B revenue team used Claude Code to build call analysis, renewal automation, and customer dashboards, packaging validated workflows into shared skills and pulling data from multiple business systems via MCP. The company reports sales call review rose from 5–10% human coverage to 100% automated coverage, fixing a customer-support routing issue added over $200,000 in sales pipeline, and an ROI calculator was built in 60 minutes. Ongoing customer-health monitoring and proactive pre-meeting briefings were still being built at the time.
+This customer story describes how OpusClip's ten-person B2B revenue team used Claude Code to build sales call intelligence, renewal automation, and customer dashboards. They feed Zoom call transcripts and HubSpot data into Claude Code to auto-generate structured call summaries and an eight-part executive brief (~15 minutes), raising call review coverage from a manual 5–10% to 100% automated; one transcript surfaced a customer-support routing issue whose fix brought over $200K in new pipeline. The team also built an ROI calculator in 60 minutes that unblocked five deals in the first month, cut renewal brief prep from hours to minutes, and packaged these workflows as Claude Code Skills in a shared GitHub repo that doubles as onboarding material.
 
 ## Practical use
 
-Shows an implementation path for business teams building lightweight tools themselves: validate outputs on real unstructured material first, then formalize them as shared skills and connect CRM, ticketing, and meeting data to reduce renewal prep and cross-team information gathering.
+Shows how a non-engineering revenue team can turn unstructured data (transcripts, screenshots, CSVs) into reusable automation with Claude Code, including the two-step call intelligence flow, Skills packaging, and running renewal analysis via slash commands—a practical path for GTM teams.
 
 ## Evidence and limitations
 
-Results are company self-reports without independent evaluation or controls; added pipeline is not realized revenue, and full automated call coverage does not mean all analyses are accurate. The customer dashboard was a prototype requiring engineering to productize, and proactive agents remain future plans.
+This is a company self-reported case: figures ($200K pipeline, five deals, coverage gains) come from OpusClip without independent verification. Results depend on the team's existing Zoom, HubSpot stack and self-built MCP server, and replication by other teams is unverified.
 
 [Source](https://claude.com/customers/opusclip)

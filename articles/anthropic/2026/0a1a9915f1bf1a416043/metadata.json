@@ -30,9 +30,17 @@
   "language": "en",
   "content_hash": "d3418934de59497ae1db5d622023212b27b31a8fa10bd1006af1f2359b0c5427",
   "word_count": 4615,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "BootLoops functions as a kind of harness for the LLM, much like Claude Code or [Claude Science](https://claude.com/product/claude-science) is a harness for Claude",
+    "life-sciences": "We then analyzed 5.7 billion pairs of nearby mutations in genomes from the [1000 Genomes Project](https://www.internationalgenome.org/about/), and found evidence for a mechanism called gene conversion.",
+    "productivity": "The Claude Code sessions all run in terminals on Google Cloud virtual machines, linked to various GitHub and Overleaf repos depending on my collaborators’ preferences."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-shaped-science",
   "last_checked_at": "2026-12-13T10:03:54+00:00",
   "last_error": null,
@@ -57,5 +65,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "02cf82fc9b2efa4d68235312cdbb914b1bc135c76e6592c37beb06c4b3a9d16a"
 }

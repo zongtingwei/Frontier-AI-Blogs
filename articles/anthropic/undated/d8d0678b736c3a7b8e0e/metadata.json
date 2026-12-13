@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "8b65369816a01e72749659792eb21afb0aa60134544745bb726ba860f60f1b49",
   "word_count": 2152,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A multi-week project with multiple teams involved is now typically reduced down to a few hours."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hubspot-qa",
   "last_checked_at": "2026-12-13T10:09:42+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0159838547de436181efc6bf1eb8195d71fb9b0db9f5c26146edcf779b4fa9e2"
 }

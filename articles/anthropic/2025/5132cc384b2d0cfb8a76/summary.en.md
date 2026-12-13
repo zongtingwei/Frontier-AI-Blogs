@@ -1,30 +1,29 @@
 ---
 article_id: 5132cc384b2d0cfb8a76
-source_content_hash: 0ab123de8f835e81a5b17ffc7b1b1ce3de6984269b415016cced25029576c013
-source_summary_hash: 56e549fae6bc71705c82a9a8ba214f1d9f7f6b1d7aefe3184feb4927d4c8c6b8
-generated_at: '2026-11-13T10:49:22+00:00'
+source_content_hash: d3d1d102c67abc04ea3ba8b3b1d79184ff6ff68269dfb854199862f445375359
+source_summary_hash: b2255bd46fe1458742358637404358bc2495348ba216101ec88bf26254e5aa9f
+generated_at: '2026-12-13T12:41:55+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Progressive disclosure is the core design principle that makes Agent
-  Skills flexible and scalable.
+source_anchor: skills let Claude load information only as needed
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:19+00:00'
-  input_hash: abf3af435aa61431b20143a9987097cf7b5e14c0a619d827dc22e3334e0e3006
+  checked_at: '2026-12-13T12:44:21+00:00'
+  input_hash: d8061cc66696bd83f525bac0b40eda2a5d07ebbb8e80077a5add869d88cb8140
 ---
 
 # Equipping agents for the real world with Agent Skills
 
-The article explains Agent Skills' progressive disclosure from an engineering design angle: at startup only skill names and descriptions are read, the SKILL.md body loads once a task matches, and supporting materials or scripts are read or executed as needed. Using PDF form processing as an example, the authors show how to break specialized workflows into composable resources that reduce one-time context usage, and recommend starting evaluations from representative tasks and iteratively adjusting skill structure and trigger descriptions by observing invocations.
+The blog introduces Anthropic's Agent Skills: folders that package instructions, scripts, and resources, centered on a SKILL.md file containing YAML metadata (name, description). Through three levels of progressive disclosure, the agent preloads only metadata at startup and reads the full file or attached files only when task-relevant, so bundled content is effectively unbounded by the context window. Skills can also include deterministic code Claude executes directly (such as a form-field extraction script in the PDF skill); official guidance is to start from evaluations, split files by scenario, iterate from Claude's perspective, and only install from trusted sources while auditing unfamiliar skills' code and network instructions.
 
 ## Practical use
 
-Useful for skill developers on directory organization, metadata writing, division of labor between scripts and reference materials, and iterating skills based on real failure cases.
+Learn how to write SKILL.md, organize multi-level files and executable scripts, and apply the official practices for skill development, evaluation, and security auditing—directly usable for building and reviewing custom agent skills.
 
 ## Evidence and limitations
 
-This is an architecture explanation and practical guidance, without systematic task success rates or cost comparisons; on-demand loading does not mean an unlimited context window, and malicious instructions, scripts, and external connections still need review.
+The content is Anthropic's official product design and best-practices description at the time; the description of skill triggering and loading is a design explanation rather than independent evaluation results, and actual feature availability should be confirmed in official documentation.
 
 [Source](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills)

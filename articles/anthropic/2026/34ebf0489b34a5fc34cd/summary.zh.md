@@ -1,22 +1,28 @@
 ---
 article_id: 34ebf0489b34a5fc34cd
-source_content_hash: 2a874d3f514c4230017c7c86e4aef818060ad98d228d67cb9f449e15f884d98f
-generated_at: '2026-11-13T06:38:20+00:00'
+source_content_hash: d2c5ba7145e567949f99f124cfb9532f8b0d591a9506c403353572c2fdad5836
+generated_at: '2026-12-13T12:34:14+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: db5c4776ad506a
-source_anchor: Learners practice making intentional decisions about what tasks should
-  be done by AI
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d2c5ba7145e567949f99
+source_anchor: Claude Academy gives users the educational tools they need to learn
+  how to use AI effectively
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:14+00:00'
+  source_content_hash: d2c5ba7145e567949f99f124cfb9532f8b0d591a9506c403353572c2fdad5836
+  reading_scope: full_text
 ---
 
-# Anthropic 的 AI 教学与学习方法
+# Claude Academy 上线：Anthropic 的 AI 教学方法介绍
 
-文章介绍 Claude Academy 的教育理念，将公司内部入职培训与持续学习经验用于公众课程，既教授 Claude 使用，也涵盖不依赖特定产品的 AI 知识。其核心是增强人的自主判断：决定哪些任务应交给 AI、按风险程度核验结果、披露 AI 使用并持续练习重要技能；当时平台还提供课程推荐、完成记录及徽章等功能。
+博客介绍 Anthropic 推出的学习平台 Claude Academy，说明其教学理念源自内部员工培训实践。文中提到员工入职即学习 4D AI Fluency Framework，并持续参加关于 AI 能力边界与人机协作的“ever-boarding”课程；对外课程强调提升学习者的自主判断、培养可迁移的心态（如“按风险比例验证”）、关注 AI 使用前后的决策与披露规范。
 
-**阅读价值：**适合用于设计个人或组织的 AI 素养培训，把任务选择、结果审核、使用披露和技能保持纳入完整学习流程。
+**阅读价值：**了解 Claude Academy 的课程获取方式（academy.claude.com、课程推荐、徽章追踪及 Claude Academy Skill 安装）和 Anthropic 的学习设计原则，可为个人或组织设计 AI 培训内容提供参考框架。
 
-**证据与限制：**属于教育设计理念与平台介绍，未提供学习效果的对照研究。更大规模的个性化、交互式学习属于未来展望，不能视为文中已经实现的成效。
+**证据与限制：**内容为官方产品与教学理念介绍，属于自述性质，未提供学习成效的量化数据或第三方验证；描述的功能与理念基于博客发布时的情况。
 
 [原文](https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai)

@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "976ce86d1df99c46083553a596b19544ff10d86a81137016d29cfa2f63fb3c79",
   "word_count": 4465,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve spent the past year investigating how threat actors are weaponizing AI to conduct cyber operations."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/attack-navigator",
   "last_checked_at": "2026-12-13T10:04:39+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "66972b645a8a5287493defe64622b0332c73280ed79458bddad88d23c0a043c4"
 }

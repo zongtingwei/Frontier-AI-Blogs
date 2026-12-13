@@ -1,30 +1,30 @@
 ---
 article_id: 55febd251594eefb2e9b
-source_content_hash: d4856e4250129c9fbb8aa01c32e53ffcdf602303683eb30bf792ec7763b13896
-source_summary_hash: 96a7735eafe8f19d93fa53227d03239dd8d9e1cd14a881ff59c61e8dbcf2e360
-generated_at: '2026-11-13T10:47:26+00:00'
+source_content_hash: 63f7e3612f5ea5dc907ef7f0f0a7b9e84f960f6e3fb2940b113168aaf970bbd9
+source_summary_hash: d97a336285a884ce05ea49159e4717e01650c84fdda4a5b00c3a965f66e52acb
+generated_at: '2026-12-13T12:43:05+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The migration finished in about 220 hours instead of 2,600, with active
-  procedures translated 66% faster
+source_anchor: runs hundreds of Claude instances in parallel, finishing migrations
+  in days instead of months
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:22+00:00'
-  input_hash: 40b6250982bfd828ff33a1282a47ae79695302a9dcdca0fc33dde20fc5751863
+  checked_at: '2026-12-13T12:44:33+00:00'
+  input_hash: 3099f02a2c592fa70540b9bbd606658bff042446d90c499960e63d53005e43ec
 ---
 
-# Caylent turns months of migration work into days with Claude Agent SDK
+# Caylent Turns Months of Migration Work into Days with Claude Agent SDK
 
-Caylent rebuilt its Accelerate tool using the Claude Agent SDK, running agents via Amazon Bedrock inside customer AWS accounts that specialize in inventorying objects, dialect conversion, validation, and summarization, with engineers verifying edge cases and final outputs. Per the company report, the Arborgold project identified 1,850 obsolete objects out of 2,500 stored procedures, and migration effort fell from an estimated 2,600 hours to about 220 hours. Other projects also reported faster migrations and license cost savings, and the application has expanded to pre-sales assessments and cloud operations remediation.
+Cloud consultancy Caylent built an agentic delivery system, Caylent Accelerate, using the Claude Agent SDK to orchestrate specialized Claude agents (manifest parsing, dialect translation, guard validation, summary generation) running in customers' own AWS accounts via Amazon Bedrock. The post reports that migrating Arborgold's 2,500 stored procedures—1,850 of which were identified as dead code—dropped from about 2,600 hours to about 220 hours, with four other migrations sped up 58% to 82%; over 85% of the 900+ person team reportedly use Claude daily.
 
 ## Practical use
 
-Provides a concrete process reference for database modernization: first identify unused objects, then convert and validate, combining deterministic scripts, minimal tool permissions, audit logging, and human acceptance.
+Shows a concrete architecture for building a multi-agent pipeline with the Claude Agent SDK for database dialect translation and cloud migration assessment: agent behaviors defined in markdown, Haiku/Sonnet chosen per task, deterministic scripts handling precision work while Claude handles reasoning—useful as a reference for enterprises building similar agentic systems.
 
 ## Evidence and limitations
 
-Efficiency and savings figures are self-reported customer cases without independent controls; the reduced hours are also affected by clearing out obsolete code and cannot be fully attributed to model translation ability, and the 77% database cost reduction is a projection.
+Results are self-reported from a Caylent customer case study, not independently verified; engineering-hour and cost savings are estimates; effectiveness depends on Caylent's specific migration scenarios and AWS Bedrock environment.
 
 [Source](https://claude.com/customers/caylent)

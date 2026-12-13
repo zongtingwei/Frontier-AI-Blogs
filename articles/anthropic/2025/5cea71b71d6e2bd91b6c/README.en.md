@@ -4,14 +4,14 @@
 
 Published: 2025-04-24
 
-Anthropic announces a research program on model welfare, exploring whether potential AI consciousness, experiences, and moral status deserve attention as capabilities grow. The program will study when models' welfare should receive moral consideration, how to understand model preferences and signs of distress, and what low-cost interventions might be taken, while emphasizing that whether consciousness exists and how to study these questions lack scientific consensus.
+Anthropic's blog announces a new research program on model welfare, examining whether AI models' potential consciousness and experiences deserve attention. It cites a report by experts including David Chalmers suggesting that AI systems with consciousness and high agency may emerge in the near term and could merit moral consideration, and notes the program intersects with existing work on Alignment Science, Safeguards, Claude's Character, and Interpretability. Anthropic states there is no scientific consensus on whether current or future AI systems could be conscious, and says the team will proceed with humility and minimal assumptions.
 
 ## Practical use
 
-Helps clarify the scope of model welfare research and its connections to alignment, safeguards, model personality, and interpretability research.
+Provides Anthropic's official stance on model welfare, the research scope (model preferences, signs of distress, low-cost interventions), and how it relates to other safety research teams.
 
 ## Evidence and limitations
 
-This is a research program announcement; it presents no empirical conclusion that models have consciousness or distress, and no specific intervention has been validated.
+This is only a program introduction page with no experiments, data, or conclusions; the question of AI consciousness is explicitly open, so its statements should not be treated as established fact.
 
 [Source](https://www.anthropic.com/research/exploring-model-welfare)

@@ -26,9 +26,15 @@
   "language": "en",
   "content_hash": "835eebd6ae48ec038f7f1c33c9bf30b2453e9d1f530fd1d88c0b7020a11c77f3",
   "word_count": 3057,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "deciding *what* information should be shared, *when* it should be shared, and *who* needs visibility into it",
+    "productivity": "a [**Codex Skill**](https://github.com/alpic-ai/skybridge/tree/main/skills/chatgpt-app-builder) to help developers ideate, build, test, and ship Apps significantly faster"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps",
   "last_checked_at": "2026-12-13T10:05:25+00:00",
   "last_error": null,
@@ -69,5 +75,6 @@
       "url": "https://github.com/alpic-ai/skybridge/tree/main/skills/chatgpt-app-builder",
       "label": "Codex Skill"
     }
-  ]
+  ],
+  "classification_input_hash": "31a7aa98c0ccffe70099b5ac3bcdc6894f52d3419c5c73452f735e3c82d63108"
 }

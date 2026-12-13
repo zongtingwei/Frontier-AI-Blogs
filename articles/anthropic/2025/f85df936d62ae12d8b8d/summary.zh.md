@@ -1,22 +1,28 @@
 ---
 article_id: f85df936d62ae12d8b8d
-source_content_hash: 79526b4e75c091c5b51cfe9aba57e167f16b8b63f2cc63d5e8e365fab9a0786e
-generated_at: '2026-11-13T07:19:53+00:00'
+source_content_hash: 4d5d79966ec921f07a1500d092c79cb948db73a92e45d7c9b45765b6351eeb93
+generated_at: '2026-12-13T12:37:03+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: c0cf0cbf13e556
-source_anchor: Sandboxing creates pre-defined boundaries within which Claude can work
-  more freely
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 4d5d79966ec921f07a15
+source_anchor: Filesystem isolation, which ensures that Claude can only access or
+  modify specific directories
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:03+00:00'
+  source_content_hash: 4d5d79966ec921f07a1500d092c79cb948db73a92e45d7c9b45765b6351eeb93
+  reading_scope: full_text
 ---
 
-# 超越权限弹窗：提升Claude Code的安全性与自主性
+# Claude Code 沙箱化：超越权限弹窗的安全与自主运行
 
-文章介绍以预先设定的沙箱边界减少Claude Code逐次授权，核心是同时限制文件系统访问和网络连接。其描述的本地bash沙箱利用操作系统机制约束命令及子进程，并通过代理限制域名；云端会话则使用隔离环境和git代理，让敏感凭据留在沙箱外，由代理核验作用域及分支后完成认证。
+博客介绍 Claude Code 从逐条权限批准模式转向基于操作系统级特性的沙箱方案，包含两项新功能：一是沙箱化 bash 工具（研究预览、部分开源），通过文件系统隔离限制可访问目录、通过网络隔离仅允许经代理连接已批准域名，基于 Linux bubblewrap 和 MacOS seatbelt 实现；二是 Claude Code on the web，在云端隔离沙箱中运行会话，git 凭证经自定义代理以作用域凭证验证，敏感凭证不进入沙箱。博客说明有效的沙箱需要文件系统与网络隔离并用，否则被注入的代理可能窃取文件或外传数据。
 
-**阅读价值：**为设计编程智能体权限边界提供参考，尤其解释了文件隔离、网络限制与凭据代理各自承担的防护职责。
+**阅读价值：**可用于了解如何在 Claude Code 中通过 `claude --sandbox` 配置沙箱以减少权限弹窗、防范提示注入导致的文件修改与数据外泄，以及自建 agent 时参考其开源沙箱运行时限制进程可访问的目录和网络域名。
 
-**证据与限制：**原文存在占位链接和编辑残留，不能据此确认实现完整性；未提供独立安全测试，关于完全隔离提示注入的表述不应视为无条件安全保证。
+**证据与限制：**沙箱化 bash 工具当时为研究预览阶段，部分开源链接在文中尚为占位符；安全效果依赖于文件系统与网络隔离同时启用及用户正确配置允许的路径与域名，博客未提供量化安全评测数据。
 
 [原文](https://claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous)

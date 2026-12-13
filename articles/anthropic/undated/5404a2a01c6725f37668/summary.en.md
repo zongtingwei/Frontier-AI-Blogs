@@ -1,29 +1,29 @@
 ---
 article_id: 5404a2a01c6725f37668
-source_content_hash: c1cde5bfb9f5c41c181cf84f0768a4e73827f05c37a5f2a2311e2035ed5ba3b1
-source_summary_hash: 9edb26e6070502d02197327eadf5f37acf1f1ea99cdccd9395eabf7b319a9729
-generated_at: '2026-11-13T10:56:27+00:00'
+source_content_hash: a340574c7896babc5ef1c7cb6a27644416a39e17a404f9d435fc3edade600f23
+source_summary_hash: 034234512df8b632f1ef3d584a98f411a5232721b401013337ff4c7a7694dc94
+generated_at: '2026-12-13T12:43:05+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude generates a fix, and CircleCI pipelines validate it.
+source_anchor: a natural language task goes in, a validated pull request comes out
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:16+00:00'
-  input_hash: 454412de7d3348772c9487812682d56f9a7e3dbadfbeece00a287a3ae1300c20
+  checked_at: '2026-12-13T12:44:34+00:00'
+  input_hash: 422b73264807b5aefa9a1c22b87f0bd82c7819905e036f0aee0d63539841f577
 ---
 
 # How CircleCI built a code validation agent with Claude
 
-The article describes how CircleCI used the Claude Agent SDK to build Chunk, an agent that reads build logs and historical test results and fixes maintenance issues in sandboxes created per customer configuration. Changes are validated by CI pipelines, with the agent iterating on failures before submitting pull requests that pass checks. The company reports that over 80% of tasks are automatically triggered by failures and that the rate of tasks converting to completed pull requests has more than doubled since launch; predictive test selection also reduces test time.
+This case study describes how CircleCI used the Claude Agent SDK to build Chunk, an autonomous AI agent that identifies and fixes CI/CD maintenance issues. Chunk operates in a closed loop: it takes a natural-language task, generates a fix, validates it via CircleCI pipelines, retries on failure, and outputs a pull request that has passed CI verification. The blog reports Smarter Testing cuts average test time by 75% (up to 97%), 90% of engineering teams use Claude Code with daily usage growing 9x, over 80% of tasks are auto-triggered, and one large enterprise customer's analysis time dropped from 14 hours to 18 minutes.
 
 ## Practical use
 
-Offers a reusable engineering pattern: use an existing CI environment as the basis for execution and validation, connecting fix generation, test feedback, and human code review.
+Shows how to build a sandbox using build environment information already present in CI config, treat pipeline validation as trust for automated fixes, and quickly integrate dev tools with the Claude Agent SDK and MCP; the metrics serve as a reference baseline for evaluating autonomous maintenance agents.
 
 ## Evidence and limitations
 
-Passing pipelines only means configured checks were satisfied, not that the code is fully correct; the 75% average test-time reduction corresponds to Smarter Testing and cannot be fully attributed to Claude's fix capability.
+The data comes from a single customer case self-reported by CircleCI, with no independent evaluation or third-party verification; company-reported efficiency gains reflect their specific context and adoption pattern and may not generalize to other teams.
 
 [Source](https://claude.com/customers/circleci)

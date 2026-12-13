@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "25634e63f04f021cebb148be7ddd62c32219b11029dcb108bada99397aaad70d",
   "word_count": 2521,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "it’s allowing the very same model to give itself more time, and expend more effort, in coming to an answer"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/visible-extended-thinking",
   "last_checked_at": "2026-12-13T10:07:03+00:00",
   "last_error": null,
@@ -61,5 +65,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c5b9c2976f82083a16c9b709b35e4d4de84d3ca2856e80a5c812d86a45a04d0b"
 }

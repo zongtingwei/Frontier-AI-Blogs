@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "571920f79299831b6bcfe2d4c32ed66ac703bb87b6277735462aa3151a3cce1a",
   "word_count": 398,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The J-lens is computed by averaging Jacobians over a large number of source token positions, all weighted equally."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/october-update/index.html",
   "last_checked_at": "2026-12-13T10:11:15+00:00",
   "last_error": null,
@@ -58,5 +62,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ee331f0738587cfe70dbb44f3e3b7d02852399d8776913cb0024a60604a8f587"
 }

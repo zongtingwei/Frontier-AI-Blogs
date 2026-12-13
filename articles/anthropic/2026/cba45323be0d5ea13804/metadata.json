@@ -24,9 +24,15 @@
   "language": "en",
   "content_hash": "a570ccfad6297e41d334dca50118322332948b84c6edeb54f2e2e7a2a6173d5c",
   "word_count": 1688,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We removed over 80% of [Claude Code](https://claude.com/product/claude-code)’s system prompt for models like Claude Opus 5 and Claude Fable 5 with no measurable loss on our coding evaluations.",
+    "productivity": "Keep your CLAUDE.md lightweight and briefly describe what your repo is for, but spend most of the tokens on gotchas inside of the codebase."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
   "last_checked_at": "2026-12-13T10:04:17+00:00",
   "last_error": null,
@@ -38,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0c061d42718bc408e69b90b36211841eead3ff52f3c6bd470c32e1bf302ddf30"
 }

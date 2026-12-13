@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Media agency Brainlabs rolled out Cowork to roughly 1,000 employees in four weeks and accumulated about 400 employee-written Skills covering SEO audits, brand assets, and client reports. It uses Notion as the authoritative skills library, with GitHub revision control, skill-owner approval, and automated auditing to manage duplicate instructions and quality. The case also describes a flow where Notion board states trigger Managed Agents, letting tasks invoke the skills library and connectors.
+Brainlabs deployed Claude Cowork to about 1,000 employees within four weeks. Staff wrote roughly 400 skills themselves in a Notion-based skills library, covering workflows like SEO audits, brand assets, and client reporting, with quality maintained through a skills auditor and analytics API. The company also uses Managed Agents in Notion to trigger Claude on task status changes and is evaluating the Claude Agent SDK for server-side agents.
 
 ## Practical use
 
-Provides an organizational model for non-developers participating in automation, especially the skill submission intake, centralized knowledge base, owner review, and skill deduplication mechanisms.
+Shows how a large organization rolls out AI skills to non-engineering teams: using Notion as a skills library, a 'suggest a skill' process, per-skill owner approval, and retiring low-usage skills based on data — a useful reference for organization-wide AI deployment.
 
 ## Evidence and limitations
 
-Skill counts and user coverage show deployment scale but do not directly prove net efficiency gains; claims that roughly 80% of drafts were usable and quality improved are company-reported without independent evaluation.
+This is an Anthropic-published customer case; outcome figures (about 400 skills, ~80% completion rate) are self-reported by Brainlabs and not independently verified. The 'three times to automation' rule of thumb reflects experience, not quantified benefit.
 
 [Source](https://claude.com/customers/brainlabs)

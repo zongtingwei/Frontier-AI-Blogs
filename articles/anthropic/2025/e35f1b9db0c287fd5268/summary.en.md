@@ -1,30 +1,30 @@
 ---
 article_id: e35f1b9db0c287fd5268
-source_content_hash: 007b0bdc68a3c037370fac80352b5c78659ef765c504729aac998281fe5036a5
-source_summary_hash: 6e9c670cdacbfab0d8f99f5289482f514a0a6674854adc847d3dae9e114d6589
-generated_at: '2026-11-13T10:45:33+00:00'
+source_content_hash: 66c58cf264fb28584ebe0a7102ee2165d1b3572ea75d66c89e21a50fbfe059ef
+source_summary_hash: 19737b7221fe9aceb0640ca295f120a3681550b761819ecc45277820c604083a
+generated_at: '2026-12-13T12:41:46+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Scientists primarily reported using AI for other tasks like literature
-  review, coding, and writing.
+source_anchor: we had it run 1,250 interviews with professionals—the general workforce
+  (N=1,000), scientists (N=125), and creatives (N=125)
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: be8995c06363f209e618446723d435b58fffdc8c2c6f6140cb27419aab3af5f8
+  checked_at: '2026-12-13T12:44:14+00:00'
+  input_hash: a5dbf6baa945fc08b1637eda0c155bf8761ad364a74913c685fd0b12fe639c3d
 ---
 
 # Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI
 
-The article introduces Anthropic Interviewer, a Claude-driven tool using planning, adaptive interviews, and human-AI collaborative analysis to survey 1,000 general professionals, 125 creatives, and 125 scientists, with interview data released with consent. Respondents broadly wanted routine tasks offloaded to AI while retaining work tied to professional identity; creatives reported both efficiency gains and peer pressure plus economic anxiety. Scientists mainly used AI for literature review, coding, and writing, with 79% of scientist interviews citing trust and reliability barriers.
+Anthropic introduces Anthropic Interviewer, a Claude-driven tool that runs large-scale qualitative interviews in three stages—planning, interviewing, and analysis—with results analyzed by human researchers. In its first use, it interviewed 1,250 professionals: 1,000 general workforce, 125 creatives, and 125 scientists. Among the general workforce, 86% said AI saves them time and 65% described AI's role as augmentation; creatives were 97% time-savers but broadly worried about peer judgment and economic displacement; scientists mainly used AI for literature review, coding, and writing, with 79% of interviews citing trust and reliability as key barriers while 91% still wanted more AI research assistance. The interview data (with participant consent) is publicly available on Hugging Face.
 
 ## Practical use
 
-A reference for large-scale qualitative interview methodology and studying workplace AI needs; the released corpus enables verification of thematic analysis and comparison of occupational differences and self-reported usage.
+Shows the methodology and workflow of large-scale AI-assisted qualitative interviewing; documents self-reported differences in AI use, attitudes, and concerns across workforce, creative, and scientific groups; the open dataset enables secondary analysis.
 
 ## Evidence and limitations
 
-Participants were recruited via crowdsourcing platforms and are mostly Western, introducing selection bias and AI-interview context effects; results are cross-sectional analysis of text interviews and self-reports, cannot establish causal productivity effects, and do not validate scientific research capability.
+Participants were recruited via crowdsourcing (selection bias) and knew they were talking to an AI (possible demand effects); findings are self-reported and may diverge from actual Claude usage data, skew Western, and cannot establish causality between AI use and productivity. Sentiment analysis relied on text alone, and results should be read as early signals rather than conclusions about long-term effects.
 
 [Source](https://www.anthropic.com/research/anthropic-interviewer)

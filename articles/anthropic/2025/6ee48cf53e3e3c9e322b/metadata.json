@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "5fc2b8b6e05feef1de762bbc45f2a7b9ac1bc7ccd41ac10a88f6ed57919451f8",
   "word_count": 1998,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "On Cybench — a public benchmark using CTF challenges to evaluate LLMs — Claude 3.7 Sonnet solves about a third of the challenges",
+    "life-sciences": "models are approaching human expert baselines at understanding biology protocols and manipulating DNA and protein sequences"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team",
   "last_checked_at": "2026-12-13T10:06:57+00:00",
   "last_error": null,
@@ -54,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "758bf18eebf9184dca4c0ef4f92a01c0f7ee665f7e2480ae340b4356b74a9a01"
 }

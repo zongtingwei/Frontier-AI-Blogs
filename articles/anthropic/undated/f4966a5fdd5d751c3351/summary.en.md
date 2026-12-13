@@ -1,30 +1,30 @@
 ---
 article_id: f4966a5fdd5d751c3351
-source_content_hash: 2cc14e281a1305832626cf2735956c8b3f90ce45f2829e309f020af75b73fde0
-source_summary_hash: 8614d0e7a4813fd76434458ac610bb931fdfae3074b51f30faa03d244c5f9ec2
-generated_at: '2026-11-13T10:47:03+00:00'
+source_content_hash: f9ccc9c10b7735d409fe23abd320e424c8fbfddef4b7cfa4ddb11ff80e740267
+source_summary_hash: 8822de8836ce03bef4711d696ff99e67ef04417e61286909d3b530be93e22a70
+generated_at: '2026-12-13T12:42:39+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The team built evaluation frameworks including one that tested models
-  against 25 real content execution tasks
+source_anchor: tested models against 25 real content execution tasks within enterprise
+  campaign workflows
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:23+00:00'
-  input_hash: 5b79680507068121f96fe716aa13cc7105fe0f6592280cd8631893f2d5de2a36
+  checked_at: '2026-12-13T12:44:36+00:00'
+  input_hash: 873fc9063396f8a1585e6feafdee4a4c91ec3ccc2e500c15d105ccc6b48d4d21
 ---
 
-# Gradial scales enterprise marketing execution with Claude Opus 4.7
+# Gradial Case Study: Scaling Enterprise Marketing Execution with Claude Opus 4.7
 
-Gradial incorporates Claude into a multi-model orchestration platform that combines customer knowledge graphs, system connectors, and governance checks to handle content writing, component updates, and marketing page production. The team evaluated models on 25 real content tasks and found long context and page-structure understanding helped compliance with complex brand and design guidelines. The case self-reports batch component updates shortened from over 300 hours to under 10 hours, campaign launch speed improved by over 90%, and all outputs verified before going live.
+The blog describes how Gradial uses Claude Opus 4.7 to handle operational steps between marketing briefs and launch, including content writing, component nesting, brand compliance checks, and WCAG 2.2 accessibility validation. The company's official report says an evaluation based on 25 real content tasks showed Claude's advantages in million-token context and design-system structure awareness, cutting batch component updates from 300+ hours to under 10 hours and speeding campaign launches by more than 90%.
 
 ## Practical use
 
-An architecture reference for enterprise marketing automation: combining task decomposition with model routing, brand rule extraction, CMS component operations, and pre-launch validation, tested against real client tasks for structural accuracy.
+Shows how an enterprise marketing automation platform designs multi-model orchestration and evaluation frameworks, and how long-context and structured-output capabilities apply to CMS component execution and QA governance.
 
 ## Evidence and limitations
 
-Efficiency and accuracy figures are company-reported without independent verification or full evaluation data; results depend on Gradial's orchestration and governance systems and cannot be attributed to the model alone. Proactive continuous optimization is a stated future direction.
+The data comes from a self-reported customer case by Gradial and Anthropic, based on their own evaluation and customer workloads, without independent verification; enterprise-reported efficiency gains do not imply general performance guarantees.
 
 [Source](https://claude.com/customers/gradial)

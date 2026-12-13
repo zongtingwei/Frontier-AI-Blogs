@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "66c58cf264fb28584ebe0a7102ee2165d1b3572ea75d66c89e21a50fbfe059ef",
   "word_count": 5399,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We built an interview tool called Anthropic Interviewer. Powered by Claude, Anthropic Interviewer runs detailed interviews automatically at unprecedented scale",
+    "productivity": "86% of professionals reported that AI saves them time and 65% said they were satisfied with the role AI plays in their work."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-interviewer",
   "last_checked_at": "2026-12-13T10:05:42+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "957badb64c758f2e21424d13f8ddd82377d2592c2a0939fd7265737dafdc7219"
 }

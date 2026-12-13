@@ -1,30 +1,30 @@
 ---
 article_id: a1fd5c150ff0e59c7d3e
-source_content_hash: 7e054c0a2d13926886729383dfce09f9a2580dca1671e45f4fc6504f9136fe31
-source_summary_hash: 10ad88f35fea57e7b62327efbe23d3b33933987d214dbda21f945463512b9fe2
-generated_at: '2026-11-13T10:55:53+00:00'
+source_content_hash: 055ae9bcd0761ea2b2af61e92355448343c1e7498eb08bc2d6e16b1cd80ff479
+source_summary_hash: 01d1ee49f35f7de04c9c004012a3572f979e3a7c73f5e194682e61c9bce3a880
+generated_at: '2026-12-13T12:42:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It also generates swift output, enabling responsive, engaging chat
-  experiences and the execution
+source_anchor: processing 21K tokens (~30 pages) per second for prompts under 32K
+  tokens
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:14+00:00'
-  input_hash: 61eff8f40bd610fd8690bc7249c3d8b10defa8c86d16c1d419fda25a7bcd5ac8
+  checked_at: '2026-12-13T12:44:07+00:00'
+  input_hash: 60f3bcbad634300fccb09a2fe4fd818754bf4c5c4e8b3e1b8006912fdbe3f169
 ---
 
 # Claude 3 Haiku: our fastest model yet
 
-The article announces Claude 3 Haiku, positioning it as Anthropic's fastest Claude model at the time, balancing speed, cost, and vision capabilities for enterprise use cases like customer service, document analysis, and many small tasks. Anthropic reports an input processing speed of 21K tokens per second for prompts under 32K tokens, with cost examples such as analyzing 400 US Supreme Court cases or 2,500 images for one dollar. The post also describes safety measures and availability via the API, Claude Pro, and Amazon Bedrock.
+Anthropic announced Claude 3 Haiku, positioning it as its fastest and cheapest model at its intelligence level, available via the Claude API, claude.ai (Pro subscription), and Amazon Bedrock. The company reports it is about three times faster than peer models for most workloads, processing 21K tokens (~30 pages) per second for prompts under 32K tokens, and it has vision capabilities. Pricing uses a 1:5 input-to-output token ratio, with Anthropic's examples claiming one dollar can process roughly 400 US Supreme Court cases or 2,500 images.
 
 ## Practical use
 
-Useful for understanding the product positioning of low-cost models at the time and for evaluating speed and pricing conditions when assessing long-input, short-output, high-concurrency tasks.
+Provides official performance figures, pricing design, and enterprise security overview, helping assess Haiku's cost and speed for enterprise use cases like customer service and bulk document analysis.
 
 ## Evidence and limitations
 
-Performance and cost comparisons are official Anthropic claims; the text lacks test details from the footnotes. Input processing speed does not equal output generation speed, and the prices and availability channels are historical information.
+Speed and cost figures are Anthropic's self-reported results under specific benchmark conditions (e.g., prompts under 32K tokens) with no independent third-party verification; the 'per dollar' throughput is an official example estimate, and actual costs vary by workload.
 
 [Source](https://www.anthropic.com/news/claude-3-haiku)

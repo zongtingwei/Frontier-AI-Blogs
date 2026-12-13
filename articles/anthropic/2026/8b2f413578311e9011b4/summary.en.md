@@ -1,29 +1,29 @@
 ---
 article_id: 8b2f413578311e9011b4
-source_content_hash: 8951eb969180c062c93def9ef0a4b62bdc1a51263ebf33aad34d3bb8039f12da
-source_summary_hash: 43baf8861630f3225bad42c9c5d031290ffc6b3324f7195f654b4347ac1931da
-generated_at: '2026-11-13T10:46:31+00:00'
+source_content_hash: fd5e65928811a9f4a724aec9804db7548010cd0f89493e85d673c4cb16e8c51f
+source_summary_hash: 5244673c63730f1a7da44065bad98a8edd17691922cb768a0c6b40c0fa3d82a7
+generated_at: '2026-12-13T12:40:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The core rhythm of a human-agent team is a cycle of handoffs.
+source_anchor: a conversation with Jaime DeLanghe, Chief Product Officer at Slack
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:10+00:00'
-  input_hash: b770a320ee741603602b1bfb8b2722efbe31f7f77d175d7e49e3d326b01fec86
+  checked_at: '2026-12-13T12:45:09+00:00'
+  input_hash: eb73e062be384b0014cac56c7472dcc15a1f1d226f4c7d77bdca120bd4039ef1
 ---
 
 # Turning conversation into knowledge: how Slack builds human-agent teams
 
-In an interview with Slack Chief Product Officer Jaime DeLanghe, the article describes using retrievable work conversations as agent context and organizing briefings, summaries, monitoring, and human review through shared channels. It recommends giving agents clear responsibilities, spreading practices through colleague demonstrations and reusable documentation, and making daily work visible while protecting sensitive information. It stresses that usage metrics only reflect adoption and cannot alone prove business value.
+This is an interview with Slack Chief Product Officer Jaime DeLanghe, the second installment in a series on human-agent collaboration. She describes practices for turning workplace conversations into organizational knowledge: defaulting to public channels, having Claude agents generate daily briefings and meeting preparation from visible context with humans reviewing decisions, and advising on setting clear agent roles, delegating repetitive tasks to general-purpose agents, and driving adoption by showcasing usage in shared company channels.
 
 ## Practical use
 
-Serves as a reference for teams piloting agent collaboration: start with concrete tasks in shared channels, clarify human decision points, accumulate operational templates, and focus evaluation on actual outcomes.
+Offers concrete practices for companies introducing Claude agents in Slack: organizing channel visibility, arranging human-agent task handoffs, defining agent responsibilities, designing adoption channels, and why outcomes should be measured rather than activity metrics like message volume or token usage.
 
 ## Evidence and limitations
 
-The content is mainly drawn from a manager interview and observations of internal practices, with no controlled experiments or quantified causal evidence; the public-channel recommendation presumes appropriate permissions and isolation of sensitive information.
+The content is based on DeLanghe's personal experience and internal observations at Slack and Salesforce (e.g., the membership size of the How I Slackbot channel is her estimate), and is practical advice rather than a system evaluation. The article notes that no metrics exist to prove a causal link between agent usage and business results, relying instead on subjective judgment.
 
 [Source](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams)

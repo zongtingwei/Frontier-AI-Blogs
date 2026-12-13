@@ -1,29 +1,29 @@
 ---
 article_id: e4ef366812ad9785e16f
-source_content_hash: 18d0f8ebc80b3731fc97101e803624ac0131a40ab275f4ae6b83c682cbc5657f
-source_summary_hash: ccd00e48de4400b6b98eb567ddf51a951c4a3e4fdbc0045117670bd7980d83b4
-generated_at: '2026-11-13T10:51:12+00:00'
+source_content_hash: b0cdcfe4f1a67228aeb7d35eb3d708b4b125b19ba2d5248021d19b24e45f5c1c
+source_summary_hash: 7bee3db70c828856aa1a0ea18cd5eb793db9ab402cc1eba91dc3fbcc7f57dafd
+generated_at: '2026-12-13T12:42:43+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Exam scores were 12 points higher than they’ve ever been.
+source_anchor: Exam scores were 12 points higher than they've ever been
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:02+00:00'
-  input_hash: aba3bc6d33b289ffc88f781831a25d91a1589a8eb07ba77704a683da811ae674
+  checked_at: '2026-12-13T12:44:44+00:00'
+  input_hash: 7683c481e78752e03fdb863fcbc365ba06b9dec97337f30ddf55aede143bd8fd
 ---
 
-# Why Syracuse University gave Claude to 30,000 students, faculty, and staff
+# Syracuse University interview: deploying Claude to all 30,000 students, faculty, and staff
 
-Syracuse University rolled out Claude to its entire campus with synchronized teacher training and adjustments to teaching and assessment. Interviewees describe changing AI practice exercises from multiple choice to student-entered definitions with targeted feedback, self-reporting that the course's exam scores were 12 points higher than in any prior year. The article also covers Clementine, a course-search system built on Claude Opus 4.6 and custom MCP that queries campus data in real time to give course information matched to students' backgrounds and career goals.
+The blog covers an interview with Syracuse University's Chief Digital Officer Jeff Rubin on rolling out Claude campus-wide to roughly 30,000 students, faculty, and staff over the past two years, including why the school chose Anthropic for model quality and the partnership approach. The school launched Clementine, a course search system built on Claude Opus 4.6 with custom MCP, letting students query millions of rows of enterprise data in natural language. Rubin also describes classroom practice: replacing multiple-choice exercises with students typing definitions that Claude grades and gives feedback on, after which exam scores were 12 points higher than ever before; Claude Code has also been piloted with IT staff.
 
 ## Practical use
 
-Concrete reference for universities exploring AI in teaching: design exercises around active recall, adjust feedback using learning data, and co-develop usage guidance through teacher discussion mechanisms.
+Useful as a reference case for education technology decision-makers on large-scale AI deployment, adjusting assessment methods, and the concrete implementation of a course search system.
 
 ## Evidence and limitations
 
-The score improvement is a historical comparison in a single course, without randomized controls or exclusion of other teaching changes, so no causal conclusion that AI raised scores; the course-search tool has no reported accuracy or employment-outcome evaluation.
+The content is a university self-account in an official Anthropic customer interview; all reported gains, such as the score increase and efficiency improvements, are unilaterally reported with no independent evaluation or controlled study, so actual effects and long-term impact are unverified.
 
 [Source](https://claude.com/customers/syracuse-university)

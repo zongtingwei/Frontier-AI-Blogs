@@ -35,9 +35,15 @@
   "language": "en",
   "content_hash": "68da0b4f28d0283f7e9b57c83238eb295e3cbb084652a6d9d987c51952be5e42",
   "word_count": 3347,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a subagent reviews the diff with fresh context. Both habits come from our best-practices guide",
+    "productivity": "This post covers the code review flow on the Claude Code team and how it has evolved."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/solving-code-review-at-anthropic",
   "last_checked_at": "2026-12-13T10:03:48+00:00",
   "last_error": null,
@@ -49,5 +55,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "96028eb1081ee991f51a4926542d3cd87893d7c0043b72d1cdbec827fb35348d"
 }

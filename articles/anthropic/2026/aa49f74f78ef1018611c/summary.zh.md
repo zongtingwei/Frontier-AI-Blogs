@@ -1,21 +1,28 @@
 ---
 article_id: aa49f74f78ef1018611c
-source_content_hash: e84541ee61afc9aebf9e0bb9037bef3181477da17cdb9c4c7de5237460e4ac29
-generated_at: '2026-11-13T06:26:47+00:00'
+source_content_hash: 382aa07e9a4dc8ed369dc445a3f74439189113318b1b8341d3228274ee595233
+generated_at: '2026-12-13T12:36:15+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2514e8fbcf9449
-source_anchor: Work should only be split when context can be truly isolated.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 382aa07e9a4dc8ed369d
+source_anchor: multi-agent implementations typically use 3-10x more tokens than single-agent
+  approaches
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:15+00:00'
+  source_content_hash: 382aa07e9a4dc8ed369dc445a3f74439189113318b1b8341d3228274ee595233
+  reading_scope: full_text
 ---
 
-# 构建多智能体系统：何时使用，以及如何实现
+# 构建多智能体系统：何时及如何使用
 
-文章建议从单智能体起步，仅在上下文污染、可独立并行的任务或专业化需求构成明确瓶颈时采用多智能体，并重点介绍编排器与子智能体模式。任务拆分应遵循上下文边界，避免把同一功能的规划、实现和测试机械分离；独立验证子智能体则适合按明确标准开展黑盒检查。官方测试称，同等任务的多智能体实现通常消耗单智能体方案的3至10倍 token，并行探索也不保证总体更快。
+这篇官方资源文章介绍多智能体系统（多个 LLM 实例各自持有独立对话上下文、由代码协调）何时优于单智能体。文章提出三种适用场景：上下文污染、可并行子任务、工具或提示词需要专业化，并指出多智能体方案通常消耗 3-10 倍于单智能体的 token。文章还讲解了按上下文边界（而非按工作类型）拆分任务的原则、五种协调模式（generator-verifier、orchestrator-subagent、agent teams、message bus、shared state），并重点介绍验证子智能体模式及其'提前宣告成功'的失败风险。
 
-**阅读价值：**为架构选型提供具体判断依据，可用于评估上下文隔离、工具分组和独立验证是否足以抵消协调成本。
+**阅读价值：**帮助开发者判断是否值得引入多智能体架构，并提供了迁移信号（接近上下文上限、管理 15-20+ 工具、任务可并行）、拆分边界的正反例清单，以及验证子智能体的具体实现代码与防走捷径的提示词写法，可直接用于系统设计决策和实现参考。
 
-**证据与限制：**结论主要来自官方实践观察，未提供完整基准与统计细节；工具数量等阈值属于经验指引，会随模型和上下文管理能力变化。
+**证据与限制：**结论基于 Anthropic 与部署团队的生产经验，token 倍数、工具数量阈值等为经验性指导，会随模型能力提升而变化；代码示例为说明性片段，直接用于生产需自行完善；文中的效率数字为作者团队观察或测试结果，非独立第三方评测。
 
 [原文](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them)

@@ -1,15 +1,15 @@
-# Notion 构建团队与 Claude 协作的智能体编排流程
+# Notion 基于 Claude Managed Agents 构建团队代理编排的官方案例
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-文章介绍 Notion 将 Claude Managed Agents 接入任务看板，让团队委派编码、演示文稿和客户交付物制作，智能体读取关联页面与文档，并将完成结果纳入协作流程。案例描述一次启动30项原型任务，以及从已完成任务更新共享技能库；既有写作、搜索与自动填充功能也使用 Claude，官方报告提示缓存使成本降低90%、延迟最多降低85%。
+该案例介绍 Notion 将 Claude 用于其 AI 功能（写作、Autofill、Enterprise Search），并集成 Claude Managed Agents 让团队从任务看板直接委派编码、演示文稿等任务。博客介绍：Osaka Gas 信息检索时间减少约35%，Remote 约300次/日查询每次节省约10分钟，dbt Labs 每年节省超3.5万美元；prompt caching 使成本降低90%、延迟最多降低85%；可同时启动30多个代理任务并将结果路由给 reviewer。
 
 ### 用途
 
-展示如何以任务看板、共享上下文和技能库组织多人智能体协作，并将生成代码与多格式交付物纳入团队工作空间。
+了解企业将托管代理集成进协作工作区的实际做法：模型选型标准、任务看板驱动的代理工作流、共享技能库的自我更新机制，以及 prompt caching 在成本与延迟上的量化收益。
 
 ### 证据与限制
 
-并发任务表现与效率数据来自客户案例，未披露任务难度或统一评测条件；企业搜索收益和缓存收益不能直接算作新编排功能的效果，部分审批协作能力仍属建设方向。
+数据来自 Notion 及其客户的自报估计，由 Anthropic 官方案例发布，无独立验证；企业效率与成本数字基于各方内部估算，35%等仅为估计值。
 
 [原文](https://claude.com/customers/notion)

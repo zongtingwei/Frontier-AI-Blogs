@@ -1,17 +1,17 @@
-# 面向法律行业的 Claude
+# Claude for Legal：法律行业 MCP 连接器与实务插件发布
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-05-12
 
-文章介绍面向法律工作的 Claude 工具扩展，包括二十多个新 MCP 连接器和十二个按业务领域划分的插件，连接合同、文档管理、法律检索与电子取证系统。团队可结合内部范本、风险标准和审批路径定制流程，并在 Microsoft 应用及 Cowork 中开展起草、审阅和跨文档任务。文章还介绍与法律援助组织的合作，以及面向符合条件机构的折扣计划。
+博客介绍 Anthropic 为法律行业推出 20 多个新 MCP 连接器（覆盖合同生命周期、文档管理、e-discovery、法律研究等系统）和 12 个面向特定法律岗位的实务插件，可在 Word、Outlook、Excel、PowerPoint 及 Claude Cowork 中使用。博客当时还宣布与 Free Law Project、Justice Technology Association 等合作，通过 Nonprofits 项目为法律援助机构提供折扣。
 
 ### 用途
 
-可供律所和企业法务梳理系统接入需求，参考如何将内部范本、权限和复核流程组织成可复用的工作流。
+可了解法律场景下可用的连接器与插件清单、各插件对应岗位（商业、公司、诉讼、隐私、IP 等）的功能，以及企业部署与开源获取入口（Legal Marketplace、GitHub）。
 
 ### 证据与限制
 
-主要是产品介绍和客户证言，未提供全面的准确性或实际案件结果验证；所引评测分数不能等同于法律意见可靠性或诉讼成效。
+内容为产品发布公告，功能描述来自官方自述，未附第三方评测或效率数据；客户引语为企业自报体验。文中提到的模型版本（如 Opus 4.7）及连接器可用性为发布当时信息。
 
 [原文](https://claude.com/resources/articles/claude-for-the-legal-industry)

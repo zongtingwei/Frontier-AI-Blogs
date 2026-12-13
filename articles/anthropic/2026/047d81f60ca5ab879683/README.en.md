@@ -4,14 +4,14 @@
 
 Published: 2026-10-28
 
-The article introduces a library of ready-made interactive tools in Claude for Legal, covering citation checking, cross-jurisdiction comparison, case dashboards, contract deviation review, regulatory tracking, and spreadsheet review. Legal professionals bring their own documents and sources, connect team materials, and share outputs with source links. At the time, the platform had added over sixty legal connectors and co-built tools with law firms and legal tech companies; Anthropic also supports public-interest legal tools and legal education through a Legal Ambassadors Program, with workflows emphasizing Claude doing initial processing while lawyers apply professional judgment.
+Anthropic has introduced ready-to-use artifacts for Claude for Legal—interactive tools such as trackers and dashboards that legal teams can customize with their own data and connectors. The legal gallery includes six tool types: Cite check, Jurisdiction survey matrix, Matter board, Playbook deviation board, Regulatory horizon scan, and Tabular review, alongside artifacts built by firms and legal tech companies like Goodwin, Harvey, and PwC, plus nine tools aimed at access to justice. The intended workflow is that lawyers supply their own documents and sources, Claude performs the first-pass review, lawyers exercise judgment on results, and each output includes source links.
 
 ## Practical use
 
-Offers legal teams a concrete checklist of reusable workflows, especially useful for evaluating needs around source traceability, integration with existing systems, and cross-team permissions.
+Helps legal teams learn about the specific tool types available, the 60+ legal connectors, and sharing and ethics wall settings, useful for evaluating deployment in contract review, regulatory tracking, and legal request management.
 
 ## Evidence and limitations
 
-The article relies mainly on feature descriptions and partner statements, with no overall accuracy figures or independent verification; some public-interest tools apply only to New York or Washington, DC law, and outputs still require lawyer review and cannot be applied directly across jurisdictions.
+The content is a product announcement with partner-supplied quotes, i.e., vendor marketing without independent evaluation; efficiency and effectiveness figures cited (e.g., from Eve and Spellbook) are partner self-reported. Several access-to-justice tools are regionally restricted, such as the Zealous tool limited to New York and the Rising for Justice tool based on D.C. law.
 
 [Source](https://claude.com/resources/articles/introducing-artifacts-for-legal-work)

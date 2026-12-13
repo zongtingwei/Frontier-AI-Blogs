@@ -4,14 +4,14 @@
 
 Published: 2025-05-08
 
-This demo introduces using ChatGPT image generation to create branded visuals and product mockups from prompts, sketches, or uploaded images. The page shows no specific cases or production processes.
+This is a short introductory page explaining that ChatGPT's image generation can create on-brand visuals and product mockups from prompts, sketches, or uploaded images. The page provides no specific steps, examples, or performance data.
 
 ## Practical use
 
-Offers application directions for brand asset ideation and product visual drafts, along with the input formats that can be used.
+Useful for quickly understanding the entry-level uses of ChatGPT image generation in brand visual design and product prototyping; full tutorials are needed for actual operation.
 
 ## Evidence and limitations
 
-No assessment of brand consistency, detail accuracy, or finished-product usability is provided, so actual production quality cannot be judged from this.
+It is only a brief intro page lacking methods, examples, and result validation, so actual generation quality cannot be assessed from it.
 
 [Source](https://openai.com/business/learn/create-on-brand-visuals-with-image-generation)

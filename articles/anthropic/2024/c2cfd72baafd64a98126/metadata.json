@@ -32,9 +32,13 @@
   "language": "en",
   "content_hash": "862cf58c9e2c29103b8ccefd7560bff54f8236ddc502e829d33f7fb487083daa",
   "word_count": 1942,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "provides the first empirical example of a large language model engaging in alignment faking"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/alignment-faking",
   "last_checked_at": "2026-12-13T10:07:18+00:00",
   "last_error": null,
@@ -95,5 +99,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2a072adeb0adfaff9dfb7d497cea58d7d13a9dbd0dbcdc694504dbc0d6f0a4c1"
 }

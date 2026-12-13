@@ -1,22 +1,28 @@
 ---
 article_id: afbf3bfda829c0175e53
-source_content_hash: b36d5c84fbcd814aff2582ef21924ee99593b8cf2a592b299046cc52d16a8faf
-generated_at: '2026-11-13T07:30:38+00:00'
+source_content_hash: d21cac0a4da6522d4fbf4f104d56a39b73a7693233b4e453442d169ab75767a6
+generated_at: '2026-12-13T12:37:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 89ffffc6a8186d
+method: api_reading
+generator: glm-5.3-flash
+batch_id: d21cac0a4da6522d4fbf
 source_anchor: See how ChatGPT can support strategic planning by analyzing context,
-  generating options,
+  generating options, and turning decisions into next steps.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:41+00:00'
+  source_content_hash: d21cac0a4da6522d4fbf4f104d56a39b73a7693233b4e453442d169ab75767a6
+  reading_scope: full_text
 ---
 
-# 使用ChatGPT辅助战略规划
+# ChatGPT 辅助战略规划介绍页
 
-这是一则关于ChatGPT辅助战略规划的演示介绍。页面概括了分析背景、生成备选方案，以及把决策转化为后续行动三个用途。
+这是 OpenAI 面向商业用户的简短介绍页，说明 ChatGPT 可通过分析背景信息、生成备选方案，并把决策转化为下一步行动来支持战略规划。页面未包含具体案例、操作步骤或评测数据。
 
-**阅读价值：**提供一个简明的战略规划辅助流程，可作为探索演示内容的入口。
+**阅读价值：**可用于快速了解官方对 ChatGPT 在战略规划场景中的三类支持方式的概述，作为进一步查阅商业应用教程的入口。
 
-**证据与限制：**原文未展示实际规划案例、提示词、实施步骤或决策质量评估。
+**证据与限制：**仅为介绍性页面，内容简短，无实际演示结果、数据或方法细节，描述的是博客发布当时的官方宣传性说明。
 
 [原文](https://openai.com/business/learn/strategic-planning-with-chatgpt)

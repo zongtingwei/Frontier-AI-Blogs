@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "8f394c6812cc532469af189c3cea86a2e2d8937a1792bf610ddd269e900403a7",
   "word_count": 2897,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "ExploitBench and ExploitGym, two recently released academic benchmarks for measuring models’ exploit development capabilities, show Mythos Preview as the strongest performer.",
+    "productivity": "It’s a tool that helps teams scan their codebases for vulnerabilities, and which can generate proposed fixes for them."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/glasswing-initial-update",
   "last_checked_at": "2026-12-13T10:04:42+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5276a9350280918a00c38562e13ff5eb4159a12d42e016fdfc39e2edde199e72"
 }

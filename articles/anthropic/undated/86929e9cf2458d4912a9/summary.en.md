@@ -1,30 +1,29 @@
 ---
 article_id: 86929e9cf2458d4912a9
-source_content_hash: 3d3973247880bb67e8cfd98ba874c9f779671c7d6157cac53ea0033cbc678dd3
-source_summary_hash: 331340be221cf0555d0347b22fe72d877aa0f34325248bb8c7e91dbe3edaf43e
-generated_at: '2026-11-13T10:52:17+00:00'
+source_content_hash: 7b1087764fb2a3624dff98ac6a905e063f93f5f583663375bd968bb82a9f96c4
+source_summary_hash: f243ef26667bf15d2dc437605bb41e4a3b052ad86b4989f36bd9f0458dd82075
+generated_at: '2026-12-13T12:42:59+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Dust redesigned its execution loop to support up to 24 tool calls per
-  run.
+source_anchor: 'overall model spend fell 18–19%: roughly $10K saved per day'
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:24+00:00'
-  input_hash: 0f866484c0156b0eb51faccac7013bc7688d7eccf9b8da9be279bad5641974c1
+  checked_at: '2026-12-13T12:44:34+00:00'
+  input_hash: 3762de5ce2391380b69428d74b275f7b814b10e75fb1ee1be07b2ae1c5a47bab
 ---
 
-# Dust enables agents to go deeper at lower cost with Claude
+# Dust case study: cutting agent costs and deepening automation with Claude
 
-This case study describes Dust's enterprise agent orchestration built around Claude, with an execution loop supporting up to 24 tool calls per run for long-running research across data warehouses, the web, and internal documents. To control repeated-context costs, the team uses three-tier prompt caching (global, workspace, user); the company reports cache-read share of input tokens rising from about 30% to 65%, total model spend down 18-19%, roughly $10,000 saved per day. The platform acts as both MCP client and server to connect tools and agents.
+Dust is a human-AI collaboration platform for enterprises that lets non-engineers build agents in a no-code shared workspace connecting company data and tools. According to the official case study, after adopting Claude Dust used a three-tier prompt caching strategy to raise cache-hit reads from about 30% to 65%, cutting total model spend by roughly 18% (about $10K saved per day) and increasing the per-run tool-call cap from 4-5 steps to over 8, with execution loops supporting up to 24 tool calls. Its Deep Research agent can run for over 10 minutes across data warehouses, the web, and internal sources, and the platform integrates tools as both an MCP client and server.
 
 ## Practical use
 
-Offers concrete cost-optimization reference for long-running agents, especially layered caching, tool-call limit tuning, and enterprise integration with permissioned retrieval and auditing.
+Shows how an enterprise AI platform lowers token costs for long-running agents via layered prompt caching, and documents engineering practices for deepening autonomous tool use (execution loop restructuring, MCP integration, sub-agent delegation frameworks), useful for cost optimization and orchestration design.
 
 ## Evidence and limitations
 
-Cost and usage data are company-reported and influenced by traffic and context-reuse patterns; deeper tool calls don't mean higher task accuracy, and no independent reliability evaluation is given.
+Figures are company-reported results from Anthropic's official customer case and are not independently verified, including savings and usage metrics like 70% weekly active use. The claimed rise in AI-written code share (roughly 30% to 60-90%) with Claude Code is a Dust internal estimate varying by engineer and may not generalize.
 
 [Source](https://claude.com/customers/dust)

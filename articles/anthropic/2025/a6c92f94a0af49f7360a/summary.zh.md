@@ -1,22 +1,28 @@
 ---
 article_id: a6c92f94a0af49f7360a
-source_content_hash: 0ebc377fccaf89c9693ba438c25d8bca30098555122e9b6907534285559229d8
-generated_at: '2026-11-13T07:32:51+00:00'
+source_content_hash: 7a4d39db24bd84e9eaf75326355303dfec71b403020814a7eb4ae382aa3f7a72
+generated_at: '2026-12-13T12:37:53+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d5464796db6dc
-source_anchor: Claude 3.7 Sonnet shows particularly strong improvements in coding
-  and front-end web development.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7a4d39db24bd84e9eaf7
+source_anchor: our most intelligent model to date and the first hybrid reasoning model
+  on the market
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:53+00:00'
+  source_content_hash: 7a4d39db24bd84e9eaf75326355303dfec71b403020814a7eb4ae382aa3f7a72
+  reading_scope: full_text
 ---
 
-# Claude 3.7 Sonnet 与 Claude Code：混合推理和终端编程代理
+# Claude 3.7 Sonnet 发布与 Claude Code 预览介绍
 
-文章发布 Claude 3.7 Sonnet，将快速回答与延长思考整合在同一模型中，并允许 API 用户设置思考预算，以权衡回答质量、速度和成本。同时推出有限研究预览版 Claude Code，可在终端读取和修改代码、运行测试并操作开发工具。官方报告编码与代理任务能力提升，并披露 SWE-bench 等评测所用工具、额外计算和基础设施限制。
+博客介绍 Claude 3.7 Sonnet 为当时首个混合推理模型，可在标准模式与扩展思考模式间切换，API 用户可用最高 128K 输出 token 的思考预算控制思考时长，定价为每百万输入 token 3 美元、输出 15 美元。官方报告其在 SWE-bench Verified 上以极简脚手架取得 63.7%（489 任务子集），高计算量脚手架下达 70.3%，并同步推出有限研究预览的命令行智能体编程工具 Claude Code。安全方面称相较前代减少 45% 的不必要拒绝。
 
-**阅读价值：**适合了解混合推理的交互方式、终端编程代理的任务范围，以及比较编码评测时需要检查的工具配置和计算条件。
+**阅读价值：**可了解该模型的混合推理设计、思考预算控制方式、定价与各平台可用范围，以及 SWE-bench 与 TAU-bench 评测脚手架细节和未通过基础设施的 11 个测试用例清单，便于复现或对比评测设置。
 
-**证据与限制：**客户反馈和节时描述属于早期测试；SWE-bench 的70.3%成绩使用额外并行计算，且基于489题子集，不能与不同条件的成绩直接比较。供应和价格均为发布时信息。
+**证据与限制：**性能数据与客户评价均为 Anthropic 自报或早期测试反馈，SWE-bench 高分依赖并行采样与评分模型等额外计算；Claude Code 当时为有限研究预览，功能描述仅代表发布时状态。
 
 [原文](https://www.anthropic.com/news/claude-3-7-sonnet)

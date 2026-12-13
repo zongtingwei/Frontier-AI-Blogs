@@ -1,15 +1,15 @@
-# Gambit Robotics 用 Claude 构建实时烹饪助手
+# Gambit Robotics 用 Claude 打造实时烹饪助手设备
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-文章介绍 Gambit Robotics 将 Claude 与 RGB 摄像头、热成像及语音硬件结合，把食谱转成跨炉灶的行动时间线，并随现场状态、食材替换和用户进度调整指导。公司自报食谱解析成功率约 97% 以上，90% 的代码由 Claude Code 编写，接入后数日即完成可运行原型。其近期定位是辅助人做饭，全自动烹饪仍属长期愿景。
+博客介绍 Gambit Robotics（2025年1月成立）基于 Claude 构建厨房辅助设备，结合 RGB 相机、热成像相机和语音，实时解析任意来源的食谱并按用户实际进度逐步指导烹饪。官方报告其食谱解析成功率约 97% 以上，Claude Code 编写了约 90% 的代码，集成 Claude 后数天内做出可用原型。选择 Claude 的原因是推理能力、长上下文、语气自然，以及比其他测试模型多遵守 10–15% 的提示规则。
 
 ### 用途
 
-为实时硬件助手设计提供参考，包括保持整段任务上下文、融合传感信息、动态修改计划，以及不确定时暂停或询问。
+了解如何将多模态模型用于实时物理场景：食谱解析、视觉与热数据监测、动态调整步骤计划，以及用 Claude Code 的多上下文窗口和 Plan mode 加速有状态复杂逻辑的开发。
 
 ### 证据与限制
 
-解析率、代码占比与开发速度为企业自报，未交代测试样本和完整判定标准；原型反馈不能证明任意食谱适用，也不构成厨房安全保障。
+数据来自 Anthropic 客户案例中 Gambit 的自报结果，成功率与代码比例未经独立验证；测试反馈基于约六个月的多个原型试用，属企业自述，非第三方评测。
 
 [原文](https://claude.com/customers/gambit)

@@ -1,30 +1,29 @@
 ---
 article_id: e7232d52f37fd859a2ad
-source_content_hash: 1601f36a65720bcf0ebc99da15be53baaa02e4eef3cf664a02fec894f6765cc5
-source_summary_hash: bf17a8218e1a8f7c9f5b20e40f53c4fca0a35d10394a273b1028c8abde68084a
-generated_at: '2026-11-13T10:47:06+00:00'
+source_content_hash: bc87e1dcbfa3ba9fd24dcc14e5f545a2c10f6628aa45fbe7d25a1a282342ed6e
+source_summary_hash: 6dc9dcc3105d2516e6b6017b2091bfa0191d7d39041ae69ec506109131b8634b
+generated_at: '2026-12-13T12:45:25+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude Fable 5.1 and Claude Mythos 5.1 are the same model, but with
-  different levels of safeguards.
+source_anchor: its binding affinities were 10 times higher than the best designs
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:11+00:00'
-  input_hash: 55903eaba6878697b06986255f8a927f4147b4d31f86309b63b721f68e738b07
+  checked_at: '2026-12-13T12:45:28+00:00'
+  input_hash: 3aab7d431f3190480e01a245f35880382785ad10688c666edf73f21b4a90de4f
 ---
 
-# :Claude: Fable 5.1 and Mythos 5.1
+# Announcing Claude Fable 5.1 and Mythos 5.1
 
-The article introduces Claude Fable 5.1 and Mythos 5.1, which share the same underlying model but differ in safety restrictions and access scope, and reports gains on coding, knowledge-work, and scientific benchmarks. Science cases include protein binder designs verified by external lab experiments, Venus elevation reconstruction, and GPU acceleration for seven biological models. It also notes cache-read price reductions, an EFS option for enterprise self-managed data, and a professional trusted-access plan; the company estimates typical token-billed workloads cost about 25% less than Fable 5.
+Anthropic released Claude Fable 5.1 and Mythos 5.1, a strongly safeguarded version of the same model. The company reports Fable 5.1 scores above Fable 5 on Terminal-Bench 4.0 (55.8%) and CursorBench 3.2.0 (73.4%), and a 75% price cut on cache reads reduces typical workload costs by about 25%; the release also adds an enterprise privacy scheme (EFS), more precise bio and cybersecurity safeguards, and anti-distillation mechanisms. On the scientific side, Mythos 5.1 designed high-affinity protein binders validated in wet-lab experiments by two external institutions, and Fable 5.1 generated a high-resolution elevation map covering roughly one third of Venus's surface from Magellan radar data, released as open source.
 
 ## Practical use
 
-Useful for comparing model capabilities, caching costs, and access constraints, and for design references on scientific tool use, compute optimization, and enterprise data governance.
+Readers get the official benchmark figures for coding, agentic, and scientific tasks, pricing and cache-read cost changes, and application paths for EFS and the Mythos 5.1 trusted access programs (CVP/LSVP). The Venus map and GPU kernel optimization results can be directly referenced or reused by researchers.
 
 ## Evidence and limitations
 
-Benchmarks include safety-mechanism interventions and model handoffs, and some task versions are not directly comparable to older scores. The protein binder experiments do not equate to drug efficacy, GPU cost savings are estimates, safety audits cover limited scenarios such as long context and multi-agent settings, and access and rollout details reflect the time of writing.
+Benchmarks and customer feedback are vendor-reported or partner evaluations, with some evaluations lacking competitor comparisons; OSWorld 2.0 results are not directly comparable to historical ones due to task-set updates. The protein binder results were validated externally on only three targets (EGFR, Nipah G, 15-PGDH) with limited samples; Mythos 5.1 is currently open only to certain US institutions, and safety evaluations under-cover very long contexts and multi-agent scenarios.
 
 [Source](https://www.anthropic.com/claude-fable-and-mythos-5-1)

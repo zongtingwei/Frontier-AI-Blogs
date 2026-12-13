@@ -1,17 +1,17 @@
-# Claude 模型详解：如何为具体工作选择模型
+# Claude 模型选型指南：Fable、Opus、Sonnet、Haiku 的差异与选择方法
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-24
 
-文章按能力、速度和成本介绍 Mythos／Fable、Opus、Sonnet 与 Haiku，并建议通常先用最智能的通用可用模型建立质量基线，再调整推理投入或测试较小模型。选型应综合任务难度、延迟、访问限制和单任务成本，而非仅比较 token 单价。文章还介绍让低成本执行模型按需咨询强模型的顾问策略，并强调使用真实生产任务的自定义评估作最终判断。
+博客介绍 Claude 模型家族（Mythos/Fable、Opus、Sonnet、Haiku）各自的定位与适用场景，建议默认从最智能的模型和调整 effort level 开始，因为更强模型每任务成本可能更低。文章给出按任务难度、延迟需求、访问限制和单位经济性选择模型的四个问题，并介绍 advisor 策略：便宜模型在需要时调用更强模型检查计划，如 SWE-bench Pro 上 Sonnet 5 加 Fable 5 顾问达到 Fable 5 约 90% 的分数、价格为 63%。
 
 ### 用途
 
-提供从质量基线到成本优化的选型流程，适合设计模型路由实验、比较不同推理投入设置及评估多模型协作。
+帮助开发者在不同智能、速度与成本之间匹配模型：可用其四问框架判断任务选型，参考 advisor 策略降低多智能体成本，并按文中方法用真实工作负载或自建评测代替已饱和的基准测试做决策。
 
 ### 证据与限制
 
-这是供应商选型建议，较大模型单任务成本更低并非普遍保证；顾问策略的量化示例限于所述 SWE-bench Pro 配置，不能直接外推至其他工作负载。
+内容为 Anthropic 官方选型建议，模型能力描述基于其自报基准（如 GDPval-AA、Terminal-Bench 2.1）和示例数据；Mythos 仅向 Project Glasswing 下的组织开放，具体价格与产品可用性随时间变化，需以官方文档为准。
 
 [原文](https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case)

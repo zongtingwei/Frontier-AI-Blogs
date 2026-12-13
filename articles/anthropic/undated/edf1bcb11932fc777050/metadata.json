@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "6dd987a2b1f74455c7ad9d6ca69eddfb0bace18ce392b5d30248db0280fdb4d7",
   "word_count": 1416,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our agents with memory remember what went wrong in past sessions and avoid repeating those mistakes",
+    "productivity": "She uses agents to build FinOps pipelines across multiple public clouds, fetching data from their APIs, building dashboards from scratch"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/rakuten-qa",
   "last_checked_at": "2026-12-13T10:09:35+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bf5eff7cd975ebb081a025892711ee9bac8838fc3604dcc38ab6100094537373"
 }

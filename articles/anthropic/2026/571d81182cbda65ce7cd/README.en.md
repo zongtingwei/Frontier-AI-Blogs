@@ -4,14 +4,14 @@
 
 Published: 2026-03-09
 
-Claude Code's Code Review runs multiple agents in parallel to find bugs, verify them to filter false positives, and rank findings by severity, posting summaries and inline comments on PRs, with humans still deciding merge approval. The vendor reports the share of PRs receiving substantive review comments rose from 16% to 54% internally, with reviews averaging about 20 minutes and typically costing $15–25. It launched as a research preview for Team and Enterprise plans, with a separate banner noting it had become generally available.
+Claude Code introduces Code Review, which dispatches a team of parallel agents on every opened PR to find, verify, and rank bugs by severity, reporting results as a summary comment plus inline comments. According to Anthropic's internal data, the share of PRs receiving substantive review rose from 16% to 54%; PRs over 1000 lines had findings in 84% of cases (7.5 issues on average) versus 31% for PRs under 50 lines (0.5 on average), and fewer than 1% of findings were flagged as wrong by engineers. Reviews take about 20 minutes on average and are billed by token, averaging $15–25, with availability now for Team and Enterprise plans.
 
 ## Practical use
 
-Gives teams concrete process, timing, and cost references for deep automated code review, plus management features like per-repo enablement, org budget caps, and analytics dashboards.
+Readers get the multi-agent review workflow, real-world effectiveness data, and cost levels to decide whether to enable it for a team and how to weigh it against the open-source Claude Code GitHub Action; admins can learn cost controls such as monthly spend caps, per-repo enablement, and analytics dashboards.
 
 ## Evidence and limitations
 
-Effectiveness data come from internal testing and early customer cases; the sub-1% flagged error rate isn't an independently measured true false-positive rate and the miss rate isn't stated. Product status must be read separately from the body and the update banner.
+The data comes from Anthropic-reported internal usage and early customer cases, and effectiveness varies widely with PR size; the product was at an early stage, so pricing and available plans may change over time. Code Review does not approve PRs—merge decisions remain with humans.
 
 [Source](https://claude.com/resources/articles/code-review)

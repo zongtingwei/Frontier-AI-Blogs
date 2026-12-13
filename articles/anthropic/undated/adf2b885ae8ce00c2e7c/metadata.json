@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "129d5dc5fdeb8f621e08bed34568220de1cfb7e11e6125719bb4bfe56b04ad3d",
   "word_count": 1378,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Sessions started with agentic fundamentals, what an agent is and how the loop inside a tool like Claude Code works, then moved through skills, sub-agents, and Model Context Protocol (MCP)",
+    "productivity": "product managers now generate working prototypes in minutes instead of the one to two weeks a traditional cycle took"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pictet",
   "last_checked_at": "2026-12-13T10:10:05+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3116fdca7f02e58ec74eb4a564158239f815050bac02c445b2139b48f52ae775"
 }

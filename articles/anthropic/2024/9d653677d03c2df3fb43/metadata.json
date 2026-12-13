@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "a6f642dc8f552811aff4813266502703254bb9670d10bb97d9958fbd26c343f1",
   "word_count": 1573,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "describes a novel set of evaluations that test a model's capacity for *sabotage*"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/sabotage-evaluations",
   "last_checked_at": "2026-12-13T10:07:23+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b500ee294d9d663725ac8fb1d887323cf941a11932d06e00e64ebd16dc1a131c"
 }

@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "d2f8d5b70875c8d069b1c60aff04f6694198c8587440eb4518677443c0c42fcf",
   "word_count": 1609,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we run safeguards against prompt injection, like someone falsely claiming a paid membership is free",
+    "productivity": "We’ve essentially built our whole debugging and regression testing workflow on Claude Code."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/delightai-qa",
   "last_checked_at": "2026-12-13T10:11:16+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e8b345eaba3086ee343f933cbed42e0598bb729225c5e23fc74ba3705d6d6b88"
 }

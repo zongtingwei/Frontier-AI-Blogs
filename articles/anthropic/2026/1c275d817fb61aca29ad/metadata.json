@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "f27ae9cd734f8a81b0d0bba4f45a03935103335bdf8a83d5c08597c2b99a9ec5",
   "word_count": 1029,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a suite of composable APIs for building and deploying cloud-hosted agents at scale",
+    "productivity": "My workflow as a PM now splits cleanly across our products"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/product-development-in-the-agentic-era",
   "last_checked_at": "2026-12-13T10:04:53+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9cb95c1c218434839483d57d896603abc6414d6f64a678a7ac536d10fcfb9637"
 }

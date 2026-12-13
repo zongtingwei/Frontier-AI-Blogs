@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "c3954742179727bce6b51e09db68194f24ed9811857e48c033dc137e74a7d9a2",
   "word_count": 884,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Code builds an artifact using the full context of your session, including your codebase, your connectors, and the conversation itself.",
+    "productivity": "Artifacts make it easier to collaborate on shared work, so teams can spend more time building and less time communicating status updates."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/artifacts-in-claude-code",
   "last_checked_at": "2026-12-13T10:04:33+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "85dc5e319bd88a310ff614ff8a8aedc07707f1f64b70227af9a8ae3278fe6698"
 }

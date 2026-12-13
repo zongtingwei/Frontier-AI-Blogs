@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "d7e8569c23a4e27284b92fedf98474e8f099fc25bbfc32790c49de05c47103b7",
   "word_count": 883,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can reference lecture transcripts from Panopto and dive deep into their universities' collections of authoritative, peer-reviewed content on Wiley"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/advancing-claude-for-education",
   "last_checked_at": "2026-12-13T10:06:29+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5322b45126aff48fd617e82587def3f3bc67a5698478642246291920a8a213e9"
 }

@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "977e7b019111a32b6f06355ffec285f07148010848286337b8304192c2f8c5b4",
   "word_count": 601,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "**Customer Service**: Summarize cases and generate personalized responses."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/salesforce-partnership",
   "last_checked_at": "2026-12-13T10:07:35+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9e5139b620da2fe5737b0445776169a69f37a331b282683af4c65ced20c6cc5a"
 }

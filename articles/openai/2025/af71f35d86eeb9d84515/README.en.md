@@ -4,14 +4,14 @@
 
 Published: 2025-04-08
 
-This demo introduces using ChatGPT to move generated code into an IDE to speed up development workflows. The text does not explain how code is transferred or which development environments are supported.
+This is a brief introductory page from OpenAI's website about using ChatGPT to move generated code into your IDE to speed up development workflows. The page contains only a title, source link, and one explanatory sentence, with no concrete steps or feature details.
 
 ## Practical use
 
-Serves as a demo entry point for exploring how to connect code generation with local development.
+Useful for quickly understanding the topic of the demo—the connection between ChatGPT-generated code and IDE workflows; for actual instructions, the full demo linked on the page must be consulted.
 
 ## Evidence and limitations
 
-No integration steps, code validation results, or efficiency measurements are provided; automated testing, debugging, or deployment capabilities cannot be inferred from this.
+The original text is only a short promotional introduction with no specific steps, data, or results, so the actual effectiveness or availability of the feature at the time cannot be judged from it. The page also contains unrelated promotional content such as GPT-6.3 Astra.
 
 [Source](https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt)

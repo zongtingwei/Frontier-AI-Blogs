@@ -1,22 +1,28 @@
 ---
 article_id: bd4d86a7215314dca010
-source_content_hash: 21652fecf814d5af147177cb5a2104db4805c97821302b4d3198c4b56f6c31eb
-generated_at: '2026-11-13T07:59:18+00:00'
+source_content_hash: 3d01dc117b743f318dec871575151ba774488e935bc50950976fb3dda99079cc
+generated_at: '2026-12-13T12:38:47+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: baade22a62f817
-source_anchor: Across engineering, Claude Code users ship 3x more code and merge 31%
-  more pull requests
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 3d01dc117b743f318dec
+source_anchor: 1.76 million tool calls in the first 30 days to the Smartsheet MCP
+  Connector
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:47+00:00'
+  source_content_hash: 3d01dc117b743f318dec871575151ba774488e935bc50950976fb3dda99079cc
+  reading_scope: full_text
 ---
 
-# Smartsheet 借助 Claude 将对话式 AI 融入工作管理
+# Smartsheet 案例研究：用 Claude 构建对话式 AI 工作管理
 
-文章介绍 Smartsheet 在 2026 年初将 Claude 用于客户对话操作、工程开发和员工办公，并通过 Amazon Bedrock 延续既有治理控制。公司报告 MCP 连接器首月产生 176 万次工具调用、覆盖逾 1,400 家组织，48% 的使用涉及创建或修改等操作；Claude Code 使用者的代码交付量为同团队其他成员的三倍，合并请求多 31%，API 提示缓存使运营成本降低 60%。
+案例研究介绍 Smartsheet 在2026年初通过 Amazon Bedrock 将 Claude 部署到三个层面：面向客户的 MCP Connector（30天内1.76百万次工具调用、1400+组织使用，48%使用用于创建表格、更新行等操作而非仅查询）、工程团队的 Claude Code（500+工程师发布3倍代码、合并PR多31%、周期时间降28%），以及全员 Claude Enterprise（2.5周内49%员工活跃使用）。此外，prompt caching 使API运营成本降60%、延迟改善20%，Claude 驱动的代理自动处理30%的IT工单。
 
-**阅读价值：**为工作管理平台提供从对话查询扩展到实际操作的参考，并展示如何关联 token 使用、工程产出与缓存成本指标。
+**阅读价值：**了解企业级多场景部署 Claude 的具体做法与量化结果，包括通过 Bedrock 治理、MCP 连接器设计、9-agent SDLC 模板及 token 用量与工程产出挂钩的评估方式，可作为企业引入 AI 的参考案例。
 
-**证据与限制：**工程数据是企业内部观察比较，未控制使用者差异，代码量和合并请求数不等于质量或因果收益；成本工具的年度节省金额仅为预测。
+**证据与限制：**数据来自 Smartsheet 与 Anthropic 的客户案例自报，时间为2026年初，非独立审计结果；代码产出、成本节约等为该公司内部统计，效果因组织而异，不构成对其他企业的效果承诺。
 
 [原文](https://claude.com/customers/smartsheet)

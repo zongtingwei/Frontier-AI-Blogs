@@ -31,9 +31,13 @@
   "language": "en",
   "content_hash": "1f952cb7b84e64c6bf442d7ee89d13f47638e85c3f63ba440e9ef004d02e8ff1",
   "word_count": 1860,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A Statistical Approach to Language Model Evaluations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/statistical-approach-to-model-evals",
   "last_checked_at": "2026-12-13T10:07:21+00:00",
   "last_error": null,
@@ -74,5 +78,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "150474c444ed8466467ba313c0e237ee8c8faa000d58603c0793a039fd2a9ad8"
 }

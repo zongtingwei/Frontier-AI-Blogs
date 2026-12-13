@@ -1,30 +1,30 @@
 ---
 article_id: 56d6045081cdd455349b
-source_content_hash: 5aef0c736daca0d5a0f8e7f00ed89142e2402e0092776558d6ca8dbac799ba0a
-source_summary_hash: fb75e015ca927addd0753af87d3e66eb40f3cc0e3ade728782552679bf7496cb
-generated_at: '2026-11-13T10:51:50+00:00'
+source_content_hash: 175fa70195f1241042e660a81f6bee7c2ca85c77975dcecbbdb6586701e41f0b
+source_summary_hash: 799133ec6f034ab96f921260df7ae11632ae7a7416555917dd5964ec7241f46c
+generated_at: '2026-12-13T12:43:05+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Every agent that you create is locked down from a permission standpoint
-  by default
+source_anchor: 18,000 agents created by customers, and 90% of agent activity running
+  on automated triggers
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:02+00:00'
-  input_hash: be30d75b0f5395ffe0c411b3d50566d00657b8a86853f7cf5241055726d34ad8
+  checked_at: '2026-12-13T12:44:39+00:00'
+  input_hash: eb0c04a9630ec1313254f4aaf3dc0f7b48759e85e8f896b105e7d2d0899f1ca0
 ---
 
 # How Notion ships and scales agents with Claude Managed Agents
 
-Notion launched External Agents on Claude Managed Agents; three weeks after launch customers had created about 18,000 agents, with 90% of activity triggered automatically. The managed layer handles long-running tasks, memory management, and code sandboxes, while Notion provides task boards, shared context, and approval-based collaboration. The team splits agents into survey, plan, and build roles, defaults them to private with tiered permissions, and captures work norms as skills.
+A Q&A case study between Anthropic and Notion product manager Eric Liu. Notion launched External Agents on Claude Managed Agents, and within three weeks users created roughly 18,000 Claude agents executing about 140,000 steps, with 90% of conversation turns being automations triggered by pages, Slack messages, or scheduled tasks rather than direct chat. Notion reports that Managed Agents' infrastructure, sandboxing, and GitHub endpoints eliminated work it would otherwise have built itself, that a skills marketplace lets agents maintain their own skill libraries, and that prompt caching cut costs by about 90%.
 
 ## Practical use
 
-A concrete division-of-labor reference for enterprise agent platforms: infrastructure managed, business platform responsible for knowledge, triggers, permissions, and human review.
+Shows how an enterprise collaboration platform integrates third-party model capabilities through branded Claude agents, with concrete practices for agent permission management, trigger-based automation, and human approval workflows — useful reference for designing multi-agent collaboration and skill maintenance mechanisms.
 
 ## Evidence and limitations
 
-Usage and prototype-development speedups come from early launch data and personal experience without controlled evaluations; the claim of 90% cost reduction from caching at the top of the article is intro material from a different case.
+Content comes from an official Anthropic customer case study Q&A; figures like the 18,000 agents and the 90% cost reduction are self-reported by Notion and not independently verified. It mainly reflects usage in the early post-launch period and does not guarantee results.
 
 [Source](https://claude.com/customers/notion-qa)

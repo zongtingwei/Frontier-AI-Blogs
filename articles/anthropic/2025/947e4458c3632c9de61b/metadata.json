@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "a0180f4595a2eeaf3f625c1b2c782dfc3c2cf1d57bf1caa0f4482d3b14f753a7",
   "word_count": 708,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Meeting preparation: Review Slack discussions, pull relevant documents, and create briefings with recent updates and key decisions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-and-slack",
   "last_checked_at": "2026-12-13T10:06:02+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9588ff05e8fdc95c67834982861749a61ea6c272857292dcd946b107c95b8b2a"
 }

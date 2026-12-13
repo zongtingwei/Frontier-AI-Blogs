@@ -31,9 +31,15 @@
   "language": "en",
   "content_hash": "f00be0ef8bf3a4c22cf1d095c8aa64ddbb48f85e69fbf2d0d2eb1d14dfe7c2b4",
   "word_count": 2773,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Internal testing showed significant accuracy improvements on MCP evaluations when working with large tool libraries. Opus 4 improved from 49% to 74%",
+    "productivity": "An IDE assistant that integrates git operations, file manipulation, package managers, testing frameworks, and deployment pipelines."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/advanced-tool-use",
   "last_checked_at": "2026-12-13T10:05:45+00:00",
   "last_error": null,
@@ -62,5 +68,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "514bf77ff244935645e2bdaea67235a3e0441a94a9f4052883715eae129e0714"
 }

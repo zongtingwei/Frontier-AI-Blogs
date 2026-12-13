@@ -4,14 +4,14 @@
 
 Published: 2026-08-17
 
-The article describes how ABC Legal migrated employee-built automations to Claude Managed Agents, using Git, PR approvals, and unified configuration management for deployment, versioning, and auditing. The company reports that as of July 2026 it has over 50 production agents spanning legal document processing, finance, and operations, with labor cost reductions of up to about 50% for some tasks. For tasks with human scoring feedback, the company separates execution, feedback collection, and tuning, with a tuning agent proposing prompt or configuration changes that are applied after human approval.
+ABC Legal, a US legal document service company, rolled out Claude Enterprise to its roughly 1,100 employees under CTO Brandon Fuller and then adopted Claude Managed Agents, defining agents as configuration and prompt code in git repos deployed, reviewed, and rolled back via pull requests. The company trained 15 non-developer steering committee members with Claude Code, and all built working agents within a week, with about 50+ agents live within a month. As of July 2026, the company reports 50+ agents in production covering service of process, eFiling rejection diagnostics, attorney scheduling, and financial AR reconciliation, with related manual task costs cut by roughly 50% and about 310 employees using Claude daily.
 
 ## Practical use
 
-Provides a concrete governance example for business staff building agents, including templated deployment, clear ownership, human approval, feedback loops, and per-task cost accounting.
+Demonstrates an enterprise approach to managing an agent fleet: everything as code, PRs as the control plane, human review before automation, harvester-tuner feedback loops, and measuring each agent by value-to-cost ratio—directly applicable to non-developer teams building production automation.
 
 ## Evidence and limitations
 
-Efficiency, cost, and accuracy figures are company-reported, lacking independent verification and full measurement methodology; the feedback tuning modifies prompts and configurations, not model weights, and some tasks still require human approval.
+The efficiency and cost figures are company-reported by ABC Legal and not independently audited; results depend on its business structure and early deployment experience. Claude Managed Agents was still in an early stage at the time, and features and pricing may change as the platform evolves.
 
 [Source](https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents)

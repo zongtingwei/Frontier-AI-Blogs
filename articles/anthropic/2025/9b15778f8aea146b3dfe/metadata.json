@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "429ec3760464619e816b25196ab42b15ca3ff3cf36a0c6cced7718fc50d2401a",
   "word_count": 1472,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "code execution can enable agents to interact with MCP servers more efficiently, handling more tools while using fewer tokens.",
+    "productivity": "agents can load only the tools they need and process data in the execution environment before passing results back to the model."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/code-execution-with-mcp",
   "last_checked_at": "2026-12-13T10:05:53+00:00",
   "last_error": null,
@@ -47,5 +53,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "52f2f9aed169196a4b1f7f44c9c9c8ced9f3ae356ef47e33e9a7465d698e1332"
 }

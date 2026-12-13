@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "002a029bbcadb1dfa0440f9f020967f3301dd499f7e2f256f72ef75d680f248a",
   "word_count": 2586,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GLM-5.3 develops end-to-end exploits in 50 of 410 attempts"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
   "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
@@ -52,5 +56,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "06b4511dc6e04a52968d7581f33412a25d167053d9b96f78356850cb3b27c85c"
 }

@@ -1,8 +1,8 @@
 ---
 article_id: 466447842229de9e16d1
-source_content_hash: 9e0ed13d40e1ccc4a6152ca8a9f839413c458fd6c7718c30981b7c543de0b4d4
-source_summary_hash: 1df13938f68f800491128cf9cfeb2ca5018c03503e730115566842a8d8104cb8
-generated_at: '2026-11-13T10:46:54+00:00'
+source_content_hash: 39686c26be355003e8992cd9325b31af31dcf7f38be6a47cb5377a186368d1e4
+source_summary_hash: 1eacc07cfd15105efa7d65471a9b14a796788d2122f52cb8e577516ec5dc5c49
+generated_at: '2026-12-13T12:42:17+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: See how to go from a product requirements document to a working H
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:14+00:00'
-  input_hash: 22d4c2545f50ee8c50699869ef8d3414644a89cc620c3d6aad21bb88b5ef6360
+  checked_at: '2026-12-13T12:45:17+00:00'
+  input_hash: d744c6caf7f59ecbe26ce52e22ada7759df7c0e4410f5b984407048ffc49fd01
 ---
 
 # Prototyping with canvas in ChatGPT
 
-A short demo introduction on using ChatGPT's canvas to turn a product requirements document into a working HTML/React prototype. The available text does not detail the steps or demo results.
+This is a short intro page on OpenAI's business learning site about prototyping with the canvas feature in ChatGPT. It says the page will show how to generate a working HTML/React prototype from a product requirements document (PRD) using canvas. It contains only a demo entry and share link, with no concrete steps or result details.
 
 ## Practical use
 
-An index for the demo, useful for those wanting to see the flow from requirements document to frontend prototyping.
+Useful for quickly understanding the demo tutorial's topic and scope—the PRD-to-HTML/React prototype workflow—as a reference for deciding whether to watch the full demo.
 
 ## Evidence and limitations
 
-Only a brief introduction; implementation steps, prototype complexity, code quality, and actual development efficiency cannot be assessed.
+The page is only introductory text, with no instructions, code examples, or performance data. New announcements at the top, such as GPT-6.3 Astra, are unrelated to the demo, and the tutorial's actual usability depends on the product's state at the time.
 
 [Source](https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt)

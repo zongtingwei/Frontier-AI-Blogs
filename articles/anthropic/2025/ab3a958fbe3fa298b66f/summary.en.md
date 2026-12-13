@@ -1,30 +1,30 @@
 ---
 article_id: ab3a958fbe3fa298b66f
-source_content_hash: 6090987fca721b7db9d7471ef7e7246a5b92616058fecdbe27df2a566cb95978
-source_summary_hash: 091e9a9434eb73d38756da5d6725871b56eeb0ad3ee02964747aa8342f1dae85
-generated_at: '2026-11-13T10:49:23+00:00'
+source_content_hash: 7081e9397e7a6adf2fd31d960fbdd78aae0fb470a06a7da5f11c332d0ab2129b
+source_summary_hash: d7f1169e73ff2e05ff6c0e8312e463ebd7120ad8ed724411b3d353d9d8bf548d
+generated_at: '2026-12-13T12:41:47+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We use reinforcement learning to build prompt injection robustness
-  directly into Claude's capabilities.
+source_anchor: In addition, since the original preview of the browser extension, we've
+  implemented new safeguards that substantially improve safety across all Claude models.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: b79b4a18668dc469961e332e6843e47e288c15220ded389ea57a924802818042
+  checked_at: '2026-12-13T12:44:28+00:00'
+  input_hash: 30627e2e5e085d32594df116533ecd37aacbffdd3084fefacea9e25c80142c5f
 ---
 
 # Mitigating the risk of prompt injections in browser use
 
-The article explains how malicious instructions embedded in web pages, emails, and interfaces can hijack browser agents to perform unauthorized actions or leak information, and describes three defenses: reinforcement learning training, untrusted-content classifiers, and expert red-teaming. In Anthropic's internal adaptive Best-of-N attack evaluation, Opus 4.5 alone had an 8.0% attack success rate, dropping to 1.4% with improved defenses. These improvements supported the expanded Claude for Chrome rollout to Max users at the time, but the article explicitly notes prompt injection remains unsolved.
+Anthropic describes how prompt injection threatens browser agents: untrusted content like web pages, ads, and scripts can embed malicious instructions that hijack agents into actions such as exfiltrating email. Defenses include reinforcement learning to refuse malicious instructions, classifiers that scan untrusted content, and ongoing human red-teaming. On Anthropic's internal adaptive Best-of-N attacker evaluation, attack success rates fell to 2.0% (Sonnet 4), 1.9% (Sonnet 4.5), 2.4% (Haiku 4.5), and 1.4% (Opus 4.5), the lowest; based on this, Claude for Chrome expanded from research preview to a beta for Max plan users.
 
 ## Practical use
 
-Helps browser agent developers understand the risks of combining untrusted content with action permissions, and offers a defense approach combining model training, runtime detection, and human red-teaming.
+Useful for understanding the prompt-injection attack surface of browser agents, the three-layer defense approach (training, classifiers, red teaming), and quantitative comparisons across models and defenses when assessing deployment risk.
 
 ## Evidence and limitations
 
-Attack success rates depend on internal attackers, test environments, and defense configurations, and do not represent a uniform risk level in real deployments. Low success rates can still cause substantial harm and do not guarantee immunity to unknown attacks.
+Results come from Anthropic's own internal adaptive attacker evaluation (~2,200 to 3,200 attempts per model), not a public third-party benchmark. Anthropic itself notes that a ~1% attack success rate still represents substantial risk, and prompt injection remains unsolved.
 
 [Source](https://www.anthropic.com/research/prompt-injection-defenses)

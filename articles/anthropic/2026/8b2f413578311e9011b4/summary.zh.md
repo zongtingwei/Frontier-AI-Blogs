@@ -1,21 +1,27 @@
 ---
 article_id: 8b2f413578311e9011b4
-source_content_hash: 8951eb969180c062c93def9ef0a4b62bdc1a51263ebf33aad34d3bb8039f12da
-generated_at: '2026-11-13T06:39:04+00:00'
+source_content_hash: fd5e65928811a9f4a724aec9804db7548010cd0f89493e85d673c4cb16e8c51f
+generated_at: '2026-12-13T12:34:17+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 234f9fb7131acb
-source_anchor: The core rhythm of a human-agent team is a cycle of handoffs.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: fd5e65928811a9f4a724
+source_anchor: a conversation with Jaime DeLanghe, Chief Product Officer at Slack
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:16+00:00'
+  source_content_hash: fd5e65928811a9f4a724aec9804db7548010cd0f89493e85d673c4cb16e8c51f
+  reading_scope: full_text
 ---
 
-# 将对话转化为知识：Slack 如何构建人机智能体团队
+# Slack 如何构建人机协作团队：把对话转化为知识
 
-文章通过采访 Slack 首席产品官 Jaime DeLanghe，介绍将可检索的工作对话作为智能体上下文，并以共享频道组织简报、总结、监测与人工审核的协作方式。建议为智能体明确职责，通过同事演示和可复用文档推广实践，同时在保护敏感信息的前提下公开日常工作。文章强调使用量只能反映采用情况，不能单独证明业务价值。
+本文是对 Slack 首席产品官 Jaime DeLanghe 的访谈，属于人机协作团队系列第二篇。她介绍将工作对话沉淀为组织知识的实践：默认公开频道、让 Claude 代理基于可见上下文生成每日简报与会议准备，并由人审核决策；同时建议为代理设定清晰角色、把重复任务交给通用代理、通过公司内共享频道展示用法来推广采纳。
 
-**阅读价值：**可作为团队试点智能体协作的参考：从共享频道中的具体任务开始，明确人工决策节点，沉淀操作模板，并将评估重点放在实际结果。
+**阅读价值：**为企业在 Slack 中引入 Claude 代理提供具体做法：如何组织频道可见性、安排人机任务交接、设定代理职责、设计推广渠道，以及为什么应衡量结果而非消息量或 token 用量等活跃度指标。
 
-**证据与限制：**内容主要来自管理者访谈和内部实践观察，没有对照实验或量化因果证据；公开频道建议以适当权限和敏感信息隔离为前提。
+**证据与限制：**内容基于 Jaime DeLanghe 在 Slack 和 Salesforce 的个人经验与内部观察（如 How I Slackbot 频道成员规模为她的估计），属实践建议而非系统评测；文中指出代理使用与业务结果之间的因果关联尚无指标可证明，依赖主观判断。
 
 [原文](https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams)

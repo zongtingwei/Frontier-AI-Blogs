@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "4542d5d9ed031fac0709ba9e501359466d2834029a94ec3e1f1a2bc1bafe86ee",
   "word_count": 3012,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the ecosystem built around the model—the harness—determines how Claude Code performs more than the model alone.",
+    "productivity": "The order in which teams build them matters, as each layer builds on what came before."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
   "last_checked_at": "2026-12-13T10:04:46+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "db2cd295a33dd7ab8eb6b0bba8322a8bc818631bbbd077d278be331ac6835c33"
 }

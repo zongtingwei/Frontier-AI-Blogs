@@ -1,21 +1,28 @@
 ---
 article_id: 270c90d14572851f0236
-source_content_hash: fc10199a6a4585fb887348d006d53d3ff822c8a21da68d14d7be2f45c039a493
-generated_at: '2026-11-13T07:22:18+00:00'
+source_content_hash: 7034408e68f56a558bfff0e2a0c4aeda2f070f1fd87955826afbc4da8e3d38a3
+generated_at: '2026-12-13T12:37:16+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: dc6ea522bac052
-source_anchor: Checkpoints apply to Claude’s edits and not user edits or bash commands
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7034408e68f56a558bff
+source_anchor: a native VS Code extension, version 2.0 of our terminal interface,
+  and checkpoints
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:16+00:00'
+  source_content_hash: 7034408e68f56a558bfff0e2a0c4aeda2f070f1fd87955826afbc4da8e3d38a3
+  reading_scope: full_text
 ---
 
-# 让 Claude Code 更自主地完成工作
+# Claude Code 更新：原生 VS Code 扩展、终端界面 2.0 与检查点功能
 
-文章介绍 Claude Code 当时的升级，包括原生 VS Code 扩展测试版、终端界面 2.0 和检查点，并以 Sonnet 4.5 支持更长、更复杂的开发任务。检查点在 Claude 修改前保存代码状态，允许恢复代码、对话或两者；子智能体、hooks 和后台任务则分别支持并行工作、自动触发检查及维持长时间进程。文中也介绍 Claude Agent SDK 对核心工具、上下文管理和权限框架的开放。
+博客介绍 Claude Code 的多项升级：原生 VS Code 扩展（beta）可在侧边栏实时显示内联 diff；终端界面更新至 2.0，改进状态可见性并支持 Ctrl+r 搜索历史提示词。新推出的检查点功能在每次代码修改前自动保存状态，按两次 Esc 或用 /rewind 可回滚代码或对话；默认模型切换为 Claude Sonnet 4.5。Claude Agent SDK（原 Claude Code SDK）开放 Claude Code 的核心工具、上下文管理与权限框架，并支持 subagents 和 hooks。
 
-**阅读价值：**为开发者选择 IDE 或终端工作方式，以及安排自动检查、后台服务和可恢复的探索性修改提供功能参考。
+**阅读价值：**开发者可了解各更新的获取方式与适用场景：IDE 用户装 VS Code 扩展，终端用户更新本地安装获得检查点，团队可用 Agent SDK 构建定制 agent（如合规、网络安全、代码调试）。检查点仅覆盖 Claude 的编辑，需配合版本控制使用。
 
-**证据与限制：**检查点只覆盖 Claude 的编辑，不覆盖用户编辑或 Bash 命令，因此原文建议结合版本控制使用；文章未提供长任务成功率或恢复完整性的量化评测。
+**证据与限制：**基于 Anthropic 官方产品发布公告，描述当时的功能状态；VS Code 扩展为 beta 版，功能可用性以官方文档为准。
 
 [原文](https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously)

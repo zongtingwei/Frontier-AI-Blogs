@@ -31,9 +31,15 @@
   "language": "en",
   "content_hash": "3d9e4c38f86f4c9f0785900d73968d7bdabd40a2d5f4a64aecf633ae8b43b610",
   "word_count": 3655,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Given some data and a natural-language description of a system, an LLM-based agent writes code for a candidate model",
+    "life-sciences": "The same kinds of equations, with different constants, describe nerve cells across the animal kingdom"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
   "last_checked_at": "2026-12-13T10:03:40+00:00",
   "last_error": null,
@@ -62,5 +68,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cfd786a88a5e8283c7fbf4f88c756a93a8960f8f0de1ae2c4b028e42bc666822"
 }

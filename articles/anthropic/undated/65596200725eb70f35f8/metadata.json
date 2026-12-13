@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "9efd579c5175e90c8ab92022a5b9dd1a3dc009395f83281a35a8c7ddc8507592",
   "word_count": 1585,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The primary tool is Claude Cowork, which is where the team handles everything from client-facing deliverables to internal workflows to daily tasks.",
+    "productivity": "it powers around 90% of the work we do across internal projects and client builds"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/blank-metal-qa",
   "last_checked_at": "2026-12-13T10:10:47+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b494a354142069b9cf214ee575932f2fd893b5504e044dbbb7310e8ca53cdeca"
 }

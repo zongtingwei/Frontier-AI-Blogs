@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "646f9c4bd28b2a4dd140fce09b08a021f576355670ac821889b4ee45820ee245",
   "word_count": 1165,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Anything ran structured evaluations across several criteria: compliance with user instructions, ability to build relatively complex applications, performance across many rounds of tool calling",
+    "productivity": "Internal adoption of Claude across support, inbound sales, product feedback analysis, and codebase improvement"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/anything",
   "last_checked_at": "2026-12-13T10:09:38+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7356c99a93d3bbe2ce02e66eb4e1a1af77346ac4fe4d74ca4ecebd879e63d5d7"
 }

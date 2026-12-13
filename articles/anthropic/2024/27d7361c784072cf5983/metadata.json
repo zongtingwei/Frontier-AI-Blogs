@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "ef9f75746c2fade69ef877eb7b8dfc29e977f95493df4b4107ce13646a2ecc0e",
   "word_count": 2235,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Clio is an automated analysis tool that enables privacy-preserving analysis of real-world language model use."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/clio",
   "last_checked_at": "2026-12-13T10:07:18+00:00",
   "last_error": null,
@@ -72,5 +76,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b9df5dbf5b3e960f834d5b06630a54ab0d11d22ba60d3d49a8d18e4f24fcec59"
 }

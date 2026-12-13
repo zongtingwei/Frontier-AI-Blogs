@@ -1,22 +1,28 @@
 ---
 article_id: cfe4cf95654e786891c6
-source_content_hash: c7b6c0350d2663546b0ab405e29d3790a75732b04fed950f56960f562bf02daf
-generated_at: '2026-11-13T07:19:52+00:00'
+source_content_hash: e6dd75ba277e9666dad2cf2291e9778a62f61ecb0d4706fb64c14186941cab71
+generated_at: '2026-12-13T12:37:00+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: c0cf0cbf13e556
-source_anchor: Successful adoption depends less on the specific tool and more on how
-  you approach workflow changes
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e6dd75ba277e9666dad2
+source_anchor: Begin with a pilot group of 20-50 developers who already use AI-assisted
+  tools.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:00+00:00'
+  source_content_hash: e6dd75ba277e9666dad2cf2291e9778a62f61ecb0d4706fb64c14186941cab71
+  reading_scope: full_text
 ---
 
-# 如何在工程组织中规模化推广智能体编程
+# Claude Code 指南：如何在工程团队中规模化推广 agentic coding
 
-文章提出从小范围试点走向组织级智能体编程的推广路径：先由20至50名熟悉AI工具的开发者探索工作流，再通过黑客松、内部培训与骨干答疑扩大采用。建议将项目规范写入持续维护的CLAUDE.md，用任务耗时、交付速度、入职周期和开发者满意度衡量成效，并通过明确上下文、拆分任务及逐步测试控制实施质量。
+博客介绍在工程组织中推广 agentic coding 工具（以 Claude Code 为例）的路径：先组建 20-50 人的试点小组，建立 CLAUDE.md 项目规范文件、自定义命令与知识共享渠道，再通过 hackathon 和内部骨干扩展到全组织。同时给出效果衡量指标（任务完成时间、迁移速度、新人上手时长、开发者满意度等）与常见挑战的应对，包括用测试驱动开发拆分任务、提供完整报错与环境上下文、按目标分层逐步提示。
 
-**阅读价值：**可作为工程团队制定试点方案、共享项目上下文和设计采用成效指标的参考，尤其适合避免只用代码行数评价收益。
+**阅读价值：**为技术负责人提供可落地的推广步骤、试点活动清单、CLAUDE.md 维护方法和指标选择建议，可用于规划组织级 AI 编码工具的引入与评估。
 
-**证据与限制：**属于推广经验与操作建议，未提供受控实验或系统性效果数据；实施收益取决于代码库、任务类型、测试质量和人工监督。
+**证据与限制：**内容为 Anthropic 官方建议性资源，基于其跨行业团队合作经验总结，属参考性最佳实践，未提供严格的量化对比数据；FAQ 中提到的 Rakuten 七小时自主重构案例为企业自报结果；具体收益因组织和代码库而异。
 
 [原文](https://claude.com/resources/articles/scaling-agentic-coding)

@@ -32,9 +32,15 @@
   "language": "en",
   "content_hash": "022407817c4924a60fd2a3f36972ee1b85a27a86e6ff9c03061bcb3798ca5c8a",
   "word_count": 6608,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude in an agent loop equipped with a set of skills, tools, and a strong eval suite.",
+    "productivity": "These agents are in production, and enterprise customers have seen larger carts and more efficient seller operations when using them."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
   "last_checked_at": "2026-12-13T10:04:05+00:00",
   "last_error": null,
@@ -67,5 +73,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e8486bd701a8e39aa9fad02675262276a7e3948462fe37f5ea17ce12fe0c1ca2"
 }

@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "0b7be6e4d1377bd31ee5dbc3857d4bae01e83027963471948f9d55da5bfa6d62",
   "word_count": 463,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our team is focused on AI alignment techniques that allow AI systems to better handle adversarial conversations, follow precise instructions, and generally be more transparent about their behaviors and limitations."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-series-c",
   "last_checked_at": "2026-12-13T10:08:13+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ab40709cd780f5696985d02eec064f4fcf07cd3b418369c9f05364d9dc4804bb"
 }

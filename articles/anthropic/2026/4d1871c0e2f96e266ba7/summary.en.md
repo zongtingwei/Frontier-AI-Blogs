@@ -1,29 +1,30 @@
 ---
 article_id: 4d1871c0e2f96e266ba7
-source_content_hash: 65dd5d466976a782f9a9d902f6ed00dd0bd648f5475eee8b614538ee187e1779
-source_summary_hash: 2d041c28a3c154660bf3b8bcf144d2916113db597e95066a028beff80930eb8f
-generated_at: '2026-11-13T10:41:46+00:00'
+source_content_hash: 98442d5672e0243eb3864629095a2e1401cca844e0af299b822d3fabbfb3eb66
+source_summary_hash: da3785db19e124ac2bec793dea532edff4c171d55b8b4f7b7cde825c532c3aea
+generated_at: '2026-12-13T12:40:19+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Roughly a third of the sky has never been observed in UV.
+source_anchor: it was able to estimate the hidden data to within about 10% of the
+  real UV measurements
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:22+00:00'
-  input_hash: 39f69bcae2ca0da0b3401ff08192e507ebce34244f54fab34f352cfab72f9bef
+  checked_at: '2026-12-13T12:44:30+00:00'
+  input_hash: b7ef8786be17ea3eb30c3e13e39e33b323a89c3951da172ee96b3af4766b7c1a
 ---
 
 # The missing map of the sky
 
-The author describes using Claude Science to integrate ultraviolet survey data, performing internal calibration and cross-instrument alignment and predicting UV-blank regions covering roughly a third of the sky from visible, infrared, and radio observations. In a test that masked existing observations, the model after iteration kept prediction errors within about 10% of real measurements, and the map adds the UV contribution of over 100 million stars inferred from Gaia data. The map went through more than a dozen revisions and provides observed and predicted markers along with uncertainty information.
+Astrophysicists worked with Claude Science to compile public UV survey data from GALEX, Swift, and FIMS/SPEAR, applying internal calibration, cross-calibration, and coordinate merging. Using an inpainting method based on visible-light, infrared, and radio data, they predicted about one third of the sky never observed in UV, and overlaid UV brightness for over 100 million stars inferred from Gaia data. In hidden-data tests, the predictions differed from real UV measurements by about 10%.
 
 ## Practical use
 
-Offers a reference process for multi-source science data integration, masked validation, and uncertainty display, and the map can support teaching by showing galactic structures revealed across different bands.
+The complete all-sky UV map has been publicly released and can be used for teaching to show structures such as interstellar dust, gas bubbles, and the Magellanic Clouds. It also demonstrates a workable approach to using AI agents to orchestrate multi-step astronomical data processing, including correction of airglow residuals.
 
 ## Evidence and limitations
 
-The filled-in regions are computational predictions, not new UV observations, and the roughly 10% result comes from masking tests over areas with existing observations. Agent review missed atmospheric airglow residuals, which still required expert visual inspection to find and correct.
+The results are self-reported by the authors and Anthropic. The predicted regions rely on cross-wavelength statistical relationships rather than direct observations, the ~10% accuracy figure applies only to the tested conditions, and the calibration and synthesis have not undergone independent peer review.
 
 [Source](https://www.anthropic.com/research/the-missing-map-of-the-sky)

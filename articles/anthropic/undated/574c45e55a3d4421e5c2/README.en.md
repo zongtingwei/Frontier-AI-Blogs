@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Wiz used Claude Code to migrate a 50,000-line Python PDF library to Go, unifying parsing implementations across environments and removing sandbox overhead. The team reports the migration took about twenty hours, ten each for development and testing; early in production about 1% of results still differed, then were iteratively fixed by extracting sanitized structured information. The article says the new implementation at least doubled production processing speed, and describes a subsequent fastText migration.
+The DSPM team at cloud security company Wiz previously parsed PDFs in Go by running pypdf inside a sandbox, which limited performance and gave inconsistent results. Engineer Levin, assisted by Claude Code, migrated the 50,000-line Python library into an 18,413-line Go codebase in roughly 20 hours (10 hours development plus 10 hours testing), versus a manual estimate of 2–3 months. After launch, PDF processing speed improved at least 2x; the team also used "polymorphic zero-knowledge debugging" to fix 20–30 issues without touching customer data, and within two days migrated a 20,000-line fastText C++ library to Go.
 
 ## Practical use
 
-Shows concrete practices for large cross-language migrations combining boundary tests, gradual rollout, and sanitized diagnostics, useful for engineering teams handling sensitive data.
+Offers a practical workflow for large-scale language migration, including feature-flag gradual rollout and privacy-preserving debugging for sensitive data, plus a viable path to using AI coding tools in place of costly manual migration when mature language libraries are lacking.
 
 ## Evidence and limitations
 
-Time, performance, and efficiency figures are company-reported; estimates that manual migration would take two to three months and yield 20-30x improvements are estimates, not controlled benchmark results.
+The figures come from a Wiz team self-reported customer case (published by Anthropic); the migration time, 2x performance gain, and 20–30x output are team estimates or self-reports and were not independently verified. Results depend on the specific codebase and team usage, and are not guaranteed to reproduce in other projects.
 
 [Source](https://claude.com/customers/wiz)

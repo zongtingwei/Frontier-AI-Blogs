@@ -1,8 +1,8 @@
 ---
 article_id: 7800be3c807d9f729f0d
-source_content_hash: 73d3b6e434288a79e572e2fd65078f4df8bd48b0419e515ae6823388e092f444
-source_summary_hash: 74520c76b3d23de3a70fcae7a84937fa7da9526a610ce78c77f05090655ec865
-generated_at: '2026-11-13T10:49:32+00:00'
+source_content_hash: 2a814bc792358388627778779f94461d1ae7ebf4d5a78e13143504154c47b582
+source_summary_hash: a076a560065df6be2904da342f02f169c599916fd3c27ed52bd991f1cbd28c9a
+generated_at: '2026-12-13T12:41:58+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: Anthropic models are hosted outside Microsoft-managed environment
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:05+00:00'
-  input_hash: 5239223ba4da8d22b5693423bdcd88c8a0456b41cf1ccaed4f4014795ad81e85
+  checked_at: '2026-12-13T12:44:53+00:00'
+  input_hash: d4f219b12db4de7e7a5245bd69de108738de34d0d758cd1a8317d8dd5fbe2e1a
 ---
 
 # Claude is now available in Microsoft 365 Copilot
 
-Microsoft 365 Copilot began integrating Claude: Researcher can use Opus 4.1, while Copilot Studio offers Sonnet 4 and Opus 4.1 for research, workflow automation, and enterprise agent building. Access rolls out through the Frontier Program to eligible, opted-in customers and requires admin enablement. Anthropic models are hosted outside Microsoft-managed environments and subject to Anthropic's Terms and Conditions.
+The blog announces that Claude Sonnet 4 and Opus 4.1 are now available in Microsoft 365 Copilot. Enterprise users can choose Claude in the Researcher agent (powered by Opus 4.1 for multi-step deep research combining email, chats, meetings, and files) and in Copilot Studio (both models selectable for building and customizing enterprise agents). Access requires opting in via the Frontier Program and administrator enablement in the Microsoft 365 admin center; Anthropic models are hosted outside Microsoft-managed environments and subject to Anthropic's terms.
 
 ## Practical use
 
-Helps enterprises understand model choice differences between the research assistant and agent development platform, and identify evaluation points around access approval, hosting location, and terms of service.
+Enterprise IT admins can learn the enablement path and compliance boundaries (hosting location, applicable terms), and Copilot Studio users can evaluate Claude for building deep-reasoning and workflow-automation agents.
 
 ## Evidence and limitations
 
-This is an availability announcement with no effectiveness comparisons, reliability testing, or full data-handling details; rollout scope depends on program eligibility, licensing, and admin settings.
+Availability depends on Frontier Program opt-in and admin configuration at publication time and may change with Microsoft and Anthropic's future arrangements. The blog provides no pricing, performance comparisons, or specific enterprise case studies.
 
 [Source](https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot)

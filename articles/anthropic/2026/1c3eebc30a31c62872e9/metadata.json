@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "77fc78a3ac94e3b0af1ce9f10b43a1b49391bc6d489c7fb9d9602c9e02045b89",
   "word_count": 1520,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "To carry out open-ended development work, Conductor uses the Claude Agent SDK as a general-purpose harness to gather context, use tools, write and run code",
+    "productivity": "Conductor guides the work from a grounded blueprint through implementation, evaluation, and optimization."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
   "last_checked_at": "2026-12-13T10:03:54+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "81b799f8bc2c835fd17241e9ad8df88a665f258746f9ead7d77f0230342e83ad"
 }

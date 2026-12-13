@@ -34,9 +34,15 @@
   "language": "en",
   "content_hash": "e1d1e1030eb399bc40f671981b753a2b282405b616a1a4df0310819f64086538",
   "word_count": 2911,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "In Claude Managed Agents, an agent is a versioned configuration: a model, a system prompt, and tools. Each run follows its run steps and stops.",
+    "productivity": "posts what you need to know (e.g., to Slack). In this article, we walk through each step, share a reference implementation"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/building-effective-agent-automations",
   "last_checked_at": "2026-12-13T10:03:51+00:00",
   "last_error": null,
@@ -57,5 +63,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ef6ed5f49572ee0302272b1e77f1def800f8eec6bb07fcb93177fcfad0495656"
 }

@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "dd2bcf5cdf3922cea8d1fdf9d8469e24a7b4393aacd4a0cecec5d4bcece07174",
   "word_count": 1273,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "it improves performance on SWE-bench Verified from 33.4% to 49.0%, scoring higher than all publicly available models",
+    "productivity": "Developers can use this nascent capability to automate repetitive processes, build and test software, and conduct open-ended tasks like research."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
   "last_checked_at": "2026-12-13T10:07:23+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a96ac35f518e98d171a2b5cbb2050f2a98f5a627f1b6ecc9936cb02be36bd505"
 }

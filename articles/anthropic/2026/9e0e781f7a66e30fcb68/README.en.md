@@ -4,14 +4,14 @@
 
 Published: 2026-06-02
 
-The article covers Claude Code's dynamic workflows introduced at the time: the model writes JavaScript to orchestrate subagents, choosing models, independent contexts, and worktree isolation per task. The author catalogs patterns such as classification routing, parallel split-and-aggregate, adversarial verification, candidate filtering, and loop exploration, applied to debugging, research, migrations, and triage, to mitigate premature termination, self-preference, and goal drift. The piece stresses coordination cost and token overhead, recommending use for complex, high-value tasks.
+The blog introduces dynamic workflows in Claude Code: Claude can write and execute a JavaScript file on the fly, using special functions to spawn and coordinate subagents with independent context windows, with selectable models, optional separate worktrees, and resumability after interruption. The author argues the default single-context harness fails on long tasks through lazy completion, self-preference bias, and goal drift, and that workflows mitigate these via isolation and adversarial verification; common patterns covered include classification routing, fan-out synthesis, adversarial verification, tournaments, and iterative generation, with examples like debugging, ticket triage, resume ranking, and deep research. Anthropic notes token consumption is significantly higher, so workflows suit complex, high-value tasks.
 
 ## Practical use
 
-Provides reusable patterns for multi-agent workflow design, especially separating execution from independent verification, and setting stop conditions, resource budgets, and permission isolation for repeated tasks.
+Helps users judge when a dynamic workflow is worth creating for a Claude Code task, how to guide Claude with trigger words and detailed prompts, and how to store workflows in ~/.claude/workflows or share them via skills for reuse.
 
 ## Evidence and limitations
 
-The content is mainly the author's preliminary practical experience, with best practices still emerging; no systematic controlled evaluation is given, so multi-agent setups cannot be assumed generally superior to single agents or guaranteed to cut costs.
+Dynamic workflows are a newly launched feature and best practices are still evolving; Anthropic acknowledges not every task needs one and token usage can rise substantially. Cases such as Bun's rewrite from Zig to Rust come from external developers, and the post offers no systematic evaluation data.
 
 [Source](https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code)

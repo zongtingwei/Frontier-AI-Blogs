@@ -4,14 +4,14 @@
 
 Published: 2026-07-09
 
-The article introduces a beta feature for reflecting on Claude usage, which aggregates chat topics, tasks, and usage patterns from the past one to twelve months and offers collaboration suggestions across four dimensions: delegation, description, discernment, and diligence. Users can set quiet hours and disable break reminders to consider whether their AI use aligns with their goals. The feature was available to Free, Pro, and Max users with memory enabled, excluding incognito chats and conversations using connected health tools, and does not read underlying files from connected tools.
+Anthropic has launched the beta "Reflect with Claude" feature, letting users see usage summaries for the past 1, 3, 6, or 12 months in web or desktop settings, including peak usage times, common task types, and topics. The report analyzes collaboration habits using the 4D AI Fluency Framework (Delegation, Description, Discernment, Diligence) and offers suggestions; users can also set quiet hours or break reminders. The feature is available only to Free, Pro, and Max users who have Memory enabled.
 
 ## Practical use
 
-Provides a concrete framework for individuals to review their AI usage habits, useful for deciding which tasks to delegate, how to audit outputs, and which activities to keep doing personally.
+Helps users visualize their Claude usage patterns, assess whether usage aligns with their goals, and improve AI collaboration skills per the 4D framework; the privacy notes allow evaluation of how such analytics handle data.
 
 ## Evidence and limitations
 
-The article reports no validated effects on capability, efficiency, or wellbeing; sensitive chats may still appear in summarized form, and usage-duration views and reflection on Cowork conversations were not yet available at the time.
+The feature was in beta and requires Memory enabled, with some features (usage-time stats, Cowork conversation reflection) not yet available. The blog provides no efficacy evaluation data, and the partnerships with MIT Media Lab AHA and Boston Children's Hospital Digital Wellness Lab are described only in official terms.
 
 [Source](https://www.anthropic.com/news/reflect-with-claude)

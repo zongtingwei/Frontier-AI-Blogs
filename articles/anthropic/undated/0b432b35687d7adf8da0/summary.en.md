@@ -1,30 +1,29 @@
 ---
 article_id: 0b432b35687d7adf8da0
-source_content_hash: 2fc30b85621f2baaaedee10d2d527ad43af612084b366a142c5597660a119874
-source_summary_hash: bdd8d68b3f3d249ea31ad059ad887a4c140d75fa8f2ad36fa0906e3db770820f
-generated_at: '2026-11-13T10:52:15+00:00'
+source_content_hash: 2f141bd41e0b401152fe2ccef926e532f7da792e9b22791ab1fa3ede7877e4c2
+source_summary_hash: 131c5ad45413b3996bcaa78f7585ab2a8559040d33ce949bfd71c551a0913d10
+generated_at: '2026-12-13T12:43:16+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Nevis expects the average advisor using the platform to save more than
-  five hours per week.
+source_anchor: Saves advisors 5+ hours per week on routine tasks, allowing them
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:54:59+00:00'
-  input_hash: 0e68fd288736f81259c6d0aa7f127133d17bf31c3380c7353f19329f949a85d6
+  checked_at: '2026-12-13T12:44:39+00:00'
+  input_hash: f188265679f15909d1e7188a3ccca9b77df0b33272684cde194a25e06c5b5b4e
 ---
 
 # Nevis accelerates advisor productivity with Claude
 
-Nevis uses Claude Opus 4.5 and Haiku 4.5 for wealth management administrative workflows, including meeting notes, task generation, email drafting, and document retrieval and analysis, and says it integrated the models into production within days. The company reports strong performance on internal synthetic task evaluations and expects the platform to save advisors more than five hours per week, potentially raising clients served from about 100 to over 200.
+This customer story describes how wealth management AI platform Nevis uses Claude Opus 4.5 and Haiku 4.5 to automate financial advisors' administrative work, including AI meeting notes, task generation, context-aware email drafting, and document retrieval and analysis. The company reports advisors can save 5+ hours per week and, over time, aim to grow clients served from about 100 to over 200. Nevis deployed to production within days, integrating via Pydantic AI and the Anthropic API.
 
 ## Practical use
 
-Offers wealth management firms an implementation reference starting with back-office automation, including selecting models via task evaluations that mirror daily workflows and integrating meeting and document pipelines with Pydantic AI and APIs.
+Shows a concrete path for AI-driven back- and middle-office automation in wealth management, including model selection rationale, internal evaluation methods, and use of tools like Claude Code and n8n in development and operations—useful for financial institutions designing similar workflows.
 
 ## Evidence and limitations
 
-This is an official vendor case study; model comparison relies on the company's internal synthetic benchmarks with no metrics or independent verification. Time savings and client capacity growth are projections, not proven general outcomes, and direct client-facing AI remains planned.
+The figures come from an Anthropic official customer story and statements by Nevis and client executives; the time savings and client capacity increase are expected rather than audited results. Effectiveness is based on Nevis's own synthetic evaluation set, with no third-party validation.
 
 [Source](https://claude.com/customers/nevis)

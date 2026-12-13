@@ -4,14 +4,14 @@
 
 Published: 2026-04-20
 
-The article reviews the five winning projects of the Built with Opus 4.6 hackathon, showing how a lawyer, cardiologist, road infrastructure expert, musician, and software engineer built tools with Claude Code. The projects targeted building-permit document processing, visual programming for children, post-visit medical information explanation, road investment evaluation, and real-time music accompaniment. It highlights the potential of combining domain expertise with AI coding and describes participation and prize arrangements for the then-upcoming Opus 4.7 event.
+The blog profiles five winners of the Built with Opus 4.6 hackathon. First place CrossBeam uses parallel subagents to parse California building permit documents and generate remediation action plans; second place Elisa is a block-based visual IDE for children; third place PostVisit.ai helps explain diagnoses and follow-up after clinic visits; TARA generates road investment assessment reports from dashcam footage, and Conductr provides real-time AI accompaniment. Four of the five winners are not professional developers.
 
 ## Practical use
 
-Offers concrete examples for domain experts looking for AI application entry points, including document error correction, multimodal evaluation, visual specification, and low-latency music systems.
+Shows concrete methods and workflows for building practical tools from scratch with Claude Code in one week, with use cases across permitting, education, healthcare, infrastructure, and music—useful as a reference for similar hackathons.
 
 ## Evidence and limitations
 
-These are competition projects and developer accounts, lacking uniform independent evaluation and long-term deployment results; municipal adoption was still under consideration, the medical project reported no clinical validation, and development speed or code volume does not prove quality or real-world benefit.
+The projects are prototypes demonstrated during the hackathon; actual performance and deployment depend on each project's page. Healthcare and infrastructure applications have not undergone clinical trials or independent validation, and Buena Park is only considering adopting CrossBeam, not yet using it.
 
 [Source](https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon)

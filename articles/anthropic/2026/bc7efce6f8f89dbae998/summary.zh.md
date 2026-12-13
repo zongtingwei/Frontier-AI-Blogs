@@ -1,22 +1,28 @@
 ---
 article_id: bc7efce6f8f89dbae998
-source_content_hash: ee314351c153683e3b20cc59bf9fb50374ce7d0c8f1777ba8cdfe99783bf603e
-generated_at: '2026-11-13T06:26:47+00:00'
+source_content_hash: 57b731532752b8d8ee12aad0f62e9ba63f844d20f8e1215cd7d87d59e49e7435
+generated_at: '2026-12-13T12:36:14+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2514e8fbcf9449
-source_anchor: Skills bridge this gap by packaging domain expertise in a format that
-  agents can progressively access and apply.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 57b731532752b8d8ee12
+source_anchor: Skills are organized collections of files that package domain expertise
+  - workflows, best practices, scripts
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:14+00:00'
+  source_content_hash: 57b731532752b8d8ee12aad0f62e9ba63f844d20f8e1215cd7d87d59e49e7435
+  reading_scope: full_text
 ---
 
-# 用 Skills 构建智能体：为专业工作配备领域知识
+# Agent Skills 构建智能体指南：以文件封装领域专长
 
-文章介绍将工作流程、最佳实践和脚本封装为 Agent Skills，以便通用智能体按需获取专业知识，减少为每个领域单独搭建智能体的需求。其渐进式加载机制先展示名称和描述，再按需读取 SKILL.md 与参考文件，以控制上下文占用。文章提出推理循环、执行环境、MCP 连接和技能库四层架构，并列举金融、医疗与生命科学应用，介绍当时推动 Skills 成为开放标准的计划。
+博客介绍 Agent Skills 的设计理念：以包含 SKILL.md、脚本和参考文件的文件夹封装领域知识与流程，让通用智能体按需加载专业能力。核心机制是渐进式披露——运行时仅加载约100 token的元数据，触发后才读完整说明和资源，避免撑爆上下文窗口。文章还对比 Skills 与 MCP、提示词、传统工具的差异，并给出从编写 SKILL.md、添加脚本到安装测试的五步创建流程。
 
-**阅读价值：**适合把组织流程和反复使用的脚本整理成可版本管理、共享和组合的技能，并厘清外部连接与领域操作指导的职责。
+**阅读价值：**可用于理解如何把团队重复性工作流程（如财务建模、幻灯片模板）封装为可复用的技能；SKILL.md 字段规范、三层加载机制和安装路径（~/.claude/skills/ 等）可直接指导技能编写。
 
-**证据与限制：**内容主要是架构主张和应用介绍，未给出统一效果评测；医疗与科研示例不能视为临床获益、分析准确性或跨平台兼容性已获验证。
+**证据与限制：**内容为 Anthropic 官方产品介绍，含作者自述生态数据（如2026年9月约100万技能发布、280万安装）；提及的未来趋势与生态规模属官方表述，未附第三方验证。
 
 [原文](https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work)

@@ -4,14 +4,14 @@
 
 Published: 2026-07-16
 
-Using Bun's migration from Zig to Rust and an internal tool's migration from Python to TypeScript as examples, the article presents a six-step migration process with Claude Code: rules and dependency graph, stress testing, translation, compilation, running, and behavioral comparison. The core method is a rule-correction and verification loop, combined with parallel agents, adversarial review, and a mechanical task queue. Officially, the Bun migration produced a million lines of code in under two weeks, passed all existing tests before merge, but 19 regressions appeared after merge and were fixed.
+Anthropic describes how, within about a month, it used Claude Fable 5, Claude Opus 4.8, and dynamic workflows to migrate 10 code packages. Two cases: Bun co-founder Jarred Sumner migrated roughly a million lines of Zig to Rust in under two weeks, with 100% of tests passing before merge and 19 regressions after merge that were fixed; Mike Krieger migrated Python to 165,000 lines of TypeScript over a weekend, cutting compile time from about 8 minutes per platform to about 2 seconds. The post outlines a six-step process—build a judge, write a rulebook, stress-test the rules, batch-translate, compile, run tests, and align behavior—with the core idea of fixing the process loop that generates code rather than fixing code one defect at a time.
 
 ## Practical use
 
-Useful for planning a verification framework for language migrations, especially cross-language behavioral comparison, verifier fault testing, rules for tracing repeated errors, and centralized builds to control cost.
+Offers directly reusable practices for multi-agent migration: mechanically recoverable work queues, adversarial review, fixing rules by root cause instead of per-file patches, and using large models for review with small models for batch implementation to control token cost. The Bun case also provides a cost reference: about 5.9 billion input tokens and 690 million output tokens, roughly $165,000 at API pricing.
 
 ## Evidence and limitations
 
-It is an internal engineering case and does not guarantee the same speed or quality for other codebases; Bun's API-priced consumption was about $165,000, and about 4% of the Rust code remains in unsafe blocks. The companion toolkit is a generic template, not the full process actually used in the case.
+The data comes from two self-reported success cases in an official Anthropic blog post and has not been independently verified. Bun migration results such as memory dropping from 6,745 MB to 609 MB and a 19% smaller binary are officially reported benchmarks, and the migration still involves trade-offs (about 4% of the Rust code sits in unsafe blocks); the models and timelines reflect the situation at the time.
 
 [Source](https://claude.com/resources/articles/ai-code-migration)

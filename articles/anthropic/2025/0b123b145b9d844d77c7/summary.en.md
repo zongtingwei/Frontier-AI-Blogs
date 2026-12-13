@@ -1,30 +1,30 @@
 ---
 article_id: 0b123b145b9d844d77c7
-source_content_hash: 2c41648733954c8ce7fde14fb471d0fc23f8439024c20ac08f259e0bf5c9ef99
-source_summary_hash: 6f18649493ea2dec72f2fbd771fb2da506939f139cc93288286426d6d533fc0d
-generated_at: '2026-11-13T10:49:52+00:00'
+source_content_hash: aa6f65b2c55e16de8ba1bc7c915a9fea94b7dabac0712f8c0eeac784614ab288
+source_summary_hash: b9af048a7897db9a80b37e5fd25e8e801768e203ec1f278798e767ec3e023b56
+generated_at: '2026-12-13T12:41:56+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Plugins help you standardize Claude Code environments around a set
-  of shared best practices.
+source_anchor: Plugins are now in public beta for all Claude Code users. Install them
+  with the /plugin command
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:04+00:00'
-  input_hash: 26f7aaeec76764409b057491c236ec1a50b11f1a5bbb0112015936d0d4f0c831
+  checked_at: '2026-12-13T12:44:50+00:00'
+  input_hash: 75ef4415e53fb7054f4d00b400a5fef8836d03f716fa52c904ebfdf143524572
 ---
 
 # Customize Claude Code with plugins
 
-The article introduces the Claude Code plugin mechanism, then in public beta, which packages slash commands, subagents, MCP servers, and hooks for installation and on-demand enabling or disabling to reduce context and configuration complexity. Teams can share debugging, testing, and deployment workflows to standardize engineering practices. Plugin marketplaces distribute plugins via repositories or URLs containing a specified manifest file, supporting discovery and reuse within organizations and the community.
+Claude Code introduces plugins (public beta) that bundle slash commands, subagents, MCP servers, and hooks into a single installable unit via the /plugin command. Plugins can be toggled on and off to control system prompt context. They are shared through plugin marketplaces; a hosted marketplace requires only a git repository or URL plus a correctly formatted .claude-plugin/marketplace.json file. The post covers use cases such as team-wide standards and shared workflows, along with community marketplace examples.
 
 ## Practical use
 
-Useful for understanding how to organize personal Claude Code configurations into reusable team toolkits and plan an internal plugin catalog and distribution approach.
+Learn how to install and toggle plugins with /plugin, add marketplaces with the /plugin marketplace add command, and how teams can standardize processes like code review and testing through plugins.
 
 ## Evidence and limitations
 
-The article describes a public beta feature and offers no plugin quality evaluation or security verification; community examples and installability do not guarantee suitability for every codebase or organizational requirement.
+The feature was in public beta at the time, and the post is official product documentation, so specific command behavior should be verified against official docs. Third-party marketplaces and plugin counts mentioned reflect the community state at that time.
 
 [Source](https://claude.com/resources/articles/claude-code-plugins)

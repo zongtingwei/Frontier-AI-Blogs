@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "0018fab9b4c9c603fa8640ea9fce72f5090a1a9452404bad9318d76c81865763",
   "word_count": 826,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Opus 4.6 scores 78.3% on MRCR v2, the highest among frontier models at that context length."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/1m-context-ga",
   "last_checked_at": "2026-12-13T10:05:11+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "99b6c067438c1686baea79f5e3a7a5af00febc27fac63cff2807045cfa14c314"
 }

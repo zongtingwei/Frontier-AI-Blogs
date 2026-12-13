@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "ff3bef189488b74be5f1cae1f6f458361811f8b1546c01d3b5d60e8b472fd150",
   "word_count": 1234,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we have co-developed a classifier—an AI system that automatically categorizes content—that distinguishes between concerning and benign nuclear-related conversations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
   "last_checked_at": "2026-12-13T10:06:14+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "02050b2e51df6b44037ae047aced2206178bb12c529e07c3a3e04ab7badadf2a"
 }

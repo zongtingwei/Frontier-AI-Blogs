@@ -26,9 +26,15 @@
   "language": "en",
   "content_hash": "c539205bde9ccc7885bc887211529689e7b2d6a60453e6bd0e35c56bc43b7fac",
   "word_count": 3136,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "An injected instruction can’t reach arbitrary destinations on the internet: exfiltration paths are limited to a small set of monitored services.",
+    "productivity": "Claude authors about 80% of the code merged into our codebase today."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
   "last_checked_at": "2026-12-13T10:04:22+00:00",
   "last_error": null,
@@ -40,5 +46,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a5637090c6fae20b84f7117d5689696765d17c56460e2874810700ba56592106"
 }

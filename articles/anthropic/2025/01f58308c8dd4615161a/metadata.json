@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "23bb13e2d82e0e435dd5ef4eacf65c35dbe8383350c4543fb38f3ddf53b1e265",
   "word_count": 1648,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The Model Context Protocol is an open standard that defines how LLMs communicate with external systems.",
+    "productivity": "MCP allows LLMs to go beyond chat and perform real-world tasks: reading an email thread and sending a reply, accessing a codebase and deploying an update"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/what-is-model-context-protocol",
   "last_checked_at": "2026-12-13T10:05:53+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a162727260f6fd02585ae66667187ded6fed2f263b5ac86cacef2cf440f3ec7d"
 }

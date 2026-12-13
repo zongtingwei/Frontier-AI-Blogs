@@ -1,30 +1,29 @@
 ---
 article_id: b4c703c52b1abe662f7f
-source_content_hash: dd583ca60e4e1c6df21dde9db89a5648e846d46a45428f99278a0f8daf92c108
-source_summary_hash: d98c941288ba27466a6bb07805860a424da2ab48e53c4fe1dafb0bc28524ad81
-generated_at: '2026-11-13T10:48:35+00:00'
+source_content_hash: 0018fab9b4c9c603fa8640ea9fce72f5090a1a9452404bad9318d76c81865763
+source_summary_hash: 53cbdf5917a0a2004caded56458973940f1a8a7d2543201ad414782f6b3e25aa
+generated_at: '2026-12-13T12:41:25+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'There''s no multiplier: a 900K-token request is billed at the same
-  per-token rate as a 9K one.'
+source_anchor: Standard pricing now applies across the full 1M window for both models
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:03+00:00'
-  input_hash: b2f54c80e36ea0ee1b2d3e60894558d736bee49324c5dd1106de532475770c89
+  checked_at: '2026-12-13T12:44:44+00:00'
+  input_hash: a0b5e992b5d6deba939aeac623aaf41eb60e78210d2cd4ac2c8040fbab5b06a6
 ---
 
 # 1M context is now generally available for Opus 4.6 and Sonnet 4.6
 
-The article announces general availability of 1-million-token context for Opus 4.6 and Sonnet 4.6, with standard per-token pricing across the whole window, no long-context surcharge, and an increased per-request cap of 600 images or PDF pages. Requests over 200K tokens no longer require a beta header, and Claude Code plans on Opus 4.6 get 1M context by default. Anthropic reports an MRCR v2 score of 78.3% for Opus 4.6 and cites customer feedback in code review, legal, and research scenarios.
+Claude's blog announces general availability of the 1M token context window for Opus 4.6 and Sonnet 4.6. The full window is billed at standard prices (Opus 4.6 $5/$25 per million tokens, Sonnet 4.6 $3/$15) with no long-context premium, and requests over 200K tokens no longer need a beta header. The media limit rises to 600 images or PDF pages per request (previously 100); Anthropic reports Opus 4.6 scores 78.3% on MRCR v2 at this context length and cites several companies reporting fewer compaction events and benefits in code review and legal document analysis workflows.
 
 ## Practical use
 
-Helps assess whether large documents, code diffs, and long task traces can fit in one window, and how extended context affects chunking, compression, and cost design.
+Helps developers evaluate costs and access for the full 1M window on Claude Platform, Amazon Bedrock, Google Cloud Vertex AI, and Microsoft Foundry; Claude Code Max, Ultra, Team, and Enterprise users automatically get 1M context in Opus 4.6 sessions, reducing compaction and information loss.
 
 ## Evidence and limitations
 
-Context capacity and a single retrieval benchmark do not guarantee accurate completion of arbitrary long tasks; customer feedback on quality and reduced compression is not a controlled experiment. Plans, channels, and pricing are as of the article's publication.
+This is an official product announcement; the MRCR v2 score and reported customer efficiency gains are self-reported or user feedback, not independently verified. Pricing and availability reflect the time of announcement.
 
 [Source](https://claude.com/resources/articles/1m-context-ga)

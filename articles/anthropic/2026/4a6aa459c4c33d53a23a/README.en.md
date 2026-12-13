@@ -4,14 +4,14 @@
 
 Published: 2026-10-01
 
-Using Token Weather, a mod that displays context usage, as an example, the article explains the then-current Claude Code mod plugin structure: event hooks, UI drawing, hot reloading, state persistence, and testing/release workflows. A mod is a persistent in-session JavaScript or TypeScript module that can observe, rewrite, or directly respond to events through hook chains, using host state to retain data across reloads. The tutorial also shows Blast Radius for reviewing dangerous commands and Replay Theater for stepping through file modifications.
+This tutorial introduces Claude Code mods: JavaScript/TypeScript plugin modules that run inside a session, register hooks via register(on), and can observe, rewrite, or intercept events and draw custom UI. Starting from an empty folder, it builds an ~80-line Token Weather mod (showing a context-window usage forecast above the prompt) and demonstrates two examples: Blast Radius (a confirmation panel for risky Bash commands) and Replay Theater (replaying the round's file edits diff by diff), also covering validation, testing, and sharing via the marketplace. Mods are enabled by default and require Claude Code 2.1.287 or later.
 
 ## Practical use
 
-Provides reusable plugin development steps, useful for building context dashboards, team workflow prompts, and modification-review interfaces, with particular detail on state persistence and event-chain collaboration.
+Serves as a hands-on guide to writing your first Claude Code mod, covering the hook chain (observe/rewrite/answer actions), $.state persistence, hot-reload caveats, and tools like claude plugin validate/test; sample code can be compared against the anthropics/claude-code-playground repo.
 
 ## Evidence and limitations
 
-The tutorial targets Claude Code 2.1.287 and later as of writing, APIs may change, and some characters in the provided text are garbled; the command-review example can be bypassed via aliases or scripts and cannot replace permission rules, and third-party mods carry Claude Code's access capabilities.
+It is an official tutorial based on a specific version's (2.1.287+) API, so interface details may change across versions. Blast Radius's author notes it is only a safety net, not a permission system—reading command text cannot intercept $() wrappers, aliases, or script invocations. At publication time, Anthropic's official Claude Code repo contained a mods/ directory with official mod source code and tests for reference.
 
 [Source](https://claude.dev/blog/getting-started-with-claude-code-mods)

@@ -26,9 +26,15 @@
   "language": "en",
   "content_hash": "f3c355c122c1efb9cb47a63d611c98891ee1bddb25a2fc1ddc76fb6e430dfe63",
   "word_count": 2183,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Over time, it may make sense to [build a skill around recurring patterns](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/), but starting by prompting from scratch is a good way to get a feel for how it works across different use cases.",
+    "productivity": "*I need to reprioritize these 30 Linear tickets. Make me an HTML file with each ticket as a draggable card across Now / Next / Later / Cut columns."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html",
   "last_checked_at": "2026-12-13T10:04:42+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "64d0bd0f7f27a66ec57bfcfb84e3bd33db4259096cfb33b67f124961448b46ed"
 }

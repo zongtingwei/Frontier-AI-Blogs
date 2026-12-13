@@ -4,14 +4,14 @@
 
 Published: 2025-08-05
 
-The article introduces Claude Opus 4.1 as an upgrade over Opus 4 focused on real-world coding tasks, reasoning, in-depth research, and detail tracking and agentic search in data analysis. Anthropic reported a 74.5% SWE-bench Verified score and cited customer feedback on multi-file refactoring, precise debugging, and internal developer benchmark improvements. The model was available at the time to paid Claude users, Claude Code, the API, and two cloud platforms, at the same pricing as Opus 4.
+Anthropic released Claude Opus 4.1, an upgrade to Claude Opus 4 for agentic tasks, real-world coding, and reasoning. The company reports a SWE-bench Verified coding score of 74.5% and improvements in detail tracking and agentic search for deep research and data analysis. At launch it was available to paid Claude users, Claude Code, the API, Amazon Bedrock, and Google Cloud Vertex AI at the same price as Opus 4.
 
 ## Practical use
 
-Useful for evaluating upgrades relevant to large codebase refactoring, pinpointing changes, and research agents; the closing notes on tool scaffolding, thinking modes, and benchmark question ranges also aid interpreting the scores.
+Readers can learn how to access the model (ID claude-opus-4-1-20250805) across platforms, and see hands-on feedback from GitHub, Rakuten, and Windsurf on multi-file refactoring and precise fixes in large codebases, helping them decide whether to upgrade from Opus 4.
 
 ## Evidence and limitations
 
-Customer feedback and internal benchmarks were not independently verified; evaluations used different thinking conditions, and Claude's SWE-bench used the full 500 problems while the listed OpenAI score used a 477-problem subset, a comparability difference that cannot be ignored.
+Performance figures are company- and partner-reported results; some benchmarks (e.g., TAU-bench) used prompt augmentation and extended thinking, with the step limit raised from 30 to 100. In SWE-bench, Claude was scored on all 500 problems while OpenAI models used a 477-problem subset, so the comparison is not fully equivalent.
 
 [Source](https://www.anthropic.com/news/claude-opus-4-1)

@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "d15f27dd537a75e3a4af4ee9e29a5f702d75814a977aa0fbc49d24fcc9499bc3",
   "word_count": 2419,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This method can reduce the number of failed retrievals by 49% and, when combined with reranking, by 67%.",
+    "productivity": "Developers typically enhance an AI model's knowledge using Retrieval-Augmented Generation (RAG)."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/contextual-retrieval",
   "last_checked_at": "2026-12-13T10:07:31+00:00",
   "last_error": null,
@@ -60,5 +66,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ad1f050467e01579a54e9356f6df697afbbf5bad7f2e9e955185a0f2c606c75c"
 }

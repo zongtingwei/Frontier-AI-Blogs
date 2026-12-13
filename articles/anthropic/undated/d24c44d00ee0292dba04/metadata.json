@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "aab56baebc3de76f53c6c60b56eb83f6eefa8332653d8b212de3da065e706187",
   "word_count": 1299,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "AirOps agents use “playbooks”: execution instructions that give agents dynamic, adaptive behavior. Claude interprets the playbook, decides which AirOps tools to call",
+    "productivity": "The consensus across the team was a 2x increase in productivity, with individual savings ranging from 20 to 40 hours per week."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/airops",
   "last_checked_at": "2026-12-13T10:09:47+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f277f9dc21da403f66a15015a3d41b2788520ab39be45fdc3360d245fcf1e375"
 }

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Vapi built Composer using Claude and the Agent SDK, letting users configure, test, and debug voice agents via natural language, with approval/rejection steps for state-changing actions. Five engineers took the prototype to general availability in two and a half months, with the system retrieving over a hundred tools on demand to reduce context load. The company reports that Composer users are twice as likely to reach ten minutes of call volume and nearly three times as likely to reach one hundred minutes as other users.
+The post describes how Vapi built Composer, an assistant that lets users create, configure, and debug voice AI agents through natural-language conversation, using Claude and the Claude Agent SDK. The team chose Claude after comparison testing, citing reliable function calling and consistent outputs, and shipped Composer to general availability in 2.5 months with a 5-person team. Company-reported metrics say Composer users are nearly 3x more likely to reach 100 call minutes, recover from a failed first call 3x more often, and that natural-language onboarding doubled initial activation (10 call minutes).
 
 ## Practical use
 
-Offers a reference for lowering the onboarding barrier for complex API products, including on-demand tool loading, modular interaction architecture, approval gates for state changes, and debugging via logs and simulated testing.
+Shows how an enterprise platform builds a production agent with the Claude Agent SDK, including multi-model comparison methodology, modular architecture (runtime router, tool directory, tool search), and activation-rate-based impact evaluation.
 
 ## Evidence and limitations
 
-The activation-rate comparison is company-reported, with no randomization, sample size, or user differences described, so causation cannot be directly inferred; reliability conclusions only apply to the configurations and workloads tested.
+Data come from Anthropic's official customer story and Vapi self-reported metrics; results are observational comparisons against non-Composer users without stated controls for self-selection bias, and the reliability assessment is Vapi's own testing with no third-party validation.
 
 [Source](https://claude.com/customers/vapi)

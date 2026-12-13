@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "2a814bc792358388627778779f94461d1ae7ebf4d5a78e13143504154c47b582",
   "word_count": 466,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Researcher helps you tackle complex, multistep research—reasoning over not only the web and trusted third-party data, but all of your work content across your emails, chats, meetings, files, and more"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot",
   "last_checked_at": "2026-12-13T10:06:07+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2f59af03b172ee32478a67b5bf75426205dda4857335e357fff990a0d6fc61b0"
 }

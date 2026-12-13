@@ -1,29 +1,30 @@
 ---
 article_id: ff44501d216cdf266561
-source_content_hash: 15fede599c852ac4074dcb2e202c23fc015c5d194427aade73193d838742f1d7
-source_summary_hash: 9e338a6b387861928933b47c81d20671e8f91519b4f689c9ba6276196aaae7e6
-generated_at: '2026-11-13T10:45:34+00:00'
+source_content_hash: 91307e4d195d3b27ce6b6c50c2111acbb04be36bb929228d6b5ddd85e561dc88
+source_summary_hash: 2d58e63619744fad603f13d384164defa32e41c6533701537cab5cc8e74a3d32
+generated_at: '2026-12-13T12:40:19+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: CI and research jobs check out code two orders of magnitude faster
+source_anchor: In May 2026, Anthropic averaged around 2,500 code changes merged per
+  day
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: 269d80d13a77f0d9dd3998abb1732aa2264df7302eecca64b78d82fa0d1ee9f8
+  checked_at: '2026-12-13T12:44:29+00:00'
+  input_hash: d4812255ae90a196e9a3ea7523c426f23f69f51e8c6b11c98d7aa1e652fdc948
 ---
 
 # Redesigning source control at Anthropic
 
-The article describes how Anthropic, responding to code growth from agentic programming, spent five months migrating its monorepo from Git to its own Scion system and built accompanying review tooling. Scion assumes clients are always online and reduces local data burden through server-side computation, incremental changesets, on-demand checkouts, and layered caching. Anthropic reports CPU and memory needs fell to about 1/200 of its previous Git mirror infrastructure, and code checkouts went from minutes to seconds, while engineers remain responsible for architectural tradeoffs and reviewing change intent.
+Anthropic reports that Claude-driven automated coding raised daily merged code changes from about 2,500 to over 30,000, which git mirroring and snapshot solutions could not support. Over five months, a seven-person team migrated the monorepo (nearly 100 GB of main-branch history, tens of millions of checkouts per day) to Scion, a purpose-built centralized version control system, plus the Antique code review tool and related components. Scion is designed around always-on clients, server-side centralized commit and merge handling, and on-demand sparse/virtualized checkouts, achieving over 99% server cache hit rate, 200x smaller infrastructure CPU and memory footprint than the prior git mirror architecture, CI checkout speedups of two orders of magnitude, and 25% CPU capacity savings.
 
 ## Practical use
 
-Serves as a design reference for very large monorepos using server-side APIs, immutable object caching, sparse working copies, and incrementally derived indexes, and shows how agentic programming affects CI and review processes.
+Provides a concrete case study and design principles (server-side query APIs, sparse and virtualized checkouts, lock-free incremental commits) for assessing how large-scale agent coding stresses version control and CI infrastructure, plus suggestions for improving git server-side architecture without abandoning the git model.
 
 ## Evidence and limitations
 
-Performance and developer-efficiency figures are Anthropic internal reports from a special workload and model-usage budget. Scion depends on custom review, search, and CI and is not a general Git replacement.
+Anthropic states Scion is not suitable as a general git replacement, and its highly customized companion components cannot be offered externally. Efficiency and performance figures are company-reported and based on Anthropic's unique workload and Claude usage, so other organizations cannot easily replicate them.
 
 [Source](https://www.anthropic.com/research/redesigning-source-control)

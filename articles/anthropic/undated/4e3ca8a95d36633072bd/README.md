@@ -1,15 +1,15 @@
-# Claude Sonnet 5.5：面向日常任务的速度、成本与能力升级
+# Claude Sonnet 5.5 发布博客：性能、成本与安全介绍
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-文章介绍 Claude Sonnet 5.5，将其定位为适合范围明确的日常任务、代码修复和办公材料制作的模型，与处理复杂开放任务的 Opus 5.5 互补。官方报告输出速度提升超过30%，多数工作的单任务成本最高降低30%，并列出编码、知识工作和视觉评测提升。文章还说明推理投入档位对成本与表现的影响，以及网络安全回退、生物安全防护和防止推理提取的措施。
+博客介绍 Claude Sonnet 5.5 为 Claude 5.5 家族第二款模型，定位为比 Opus 5.5 更快更便宜的日常任务模型。官方报告称其速度比 Sonnet 5 快 30% 以上，每任务成本最多降低 30%，Terminal-Bench 4.0 得分 70.6%（Sonnet 5 为 10.3%），FrontierCode、CursorBench、GDPval-AA 等评测也有提升。定价为每百万输入 2 美元、输出 10 美元，缓存读取 0.10 美元；并首次为 Sonnet 系列部署网络安全防护、防蒸馏分类器与 preserved thinking。
 
 ### 用途
 
-为按任务复杂度选择模型和推理投入档位提供参考，并提醒开发者区分每 token 标价、缓存价格、实际 token 消耗和单任务总成本。
+了解该模型在各基准上的得分、相对 Sonnet 5 与 Opus 5.5 的成本效率对比、effort 级别设置（应用默认 Medium，平台默认 High），以及迁移注意事项（如关闭 thinking 需改用 between_tools 设置）和各平台上线的可用信息。
 
 ### 证据与限制
 
-基准结果依赖推理档位、评估设置及部署版本；文中披露部分评分涉及已修复缺陷，提升幅度并非所有任务通用。自动安全审计不能排除未发现的失败，价格与可用性仅反映文章当时说明。
+性能数据来自 Anthropic 自报及第三方（Artificial Analysis、Surge AI）评测，部分第三方测试使用了含结构化输出 bug 的预发布部署；客户引用（Epic、Unity、Slack 等）为其自测效率报告，非独立验证。官方同时指出 Opus 5.5 在需要持续判断的复杂开放式工作中仍明显更强，且行为审计约 1850 个场景无法覆盖所有潜在倾向。
 
 [原文](https://www.anthropic.com/claude-sonnet-5-5)

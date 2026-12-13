@@ -4,14 +4,14 @@
 
 Published: 2026-01-09
 
-Anthropic introduces Constitutional Classifiers++: a low-cost internal activation probe first screens all traffic, then suspicious conversations are escalated to a probe-classifier ensemble that judges risk using both inputs and outputs. Per Anthropic's report, over one month of deployment on Claude Sonnet 4.5 the false refusal rate for benign requests was 0.05%, and the estimated compute overhead when applied to Opus 4.0 traffic was around 1%. Over 1,700 hours and 198,000 red-team attempts found one high-severity vulnerability; at that time no universal jailbreak had been found.
+Anthropic describes Constitutional Classifiers++, a cascaded defense in which a low-cost linear probe screens model internal activations and suspicious conversations are escalated to a set of exchange classifiers that check both inputs and outputs. Over one month of deployment on Claude Sonnet 4.5 traffic, the refusal rate on harmless queries fell to 0.05%, an 87% reduction versus the first generation; across roughly 198,000 red-team attempts totaling 1,700+ hours, only one high-risk vulnerability was found, and no universal jailbreak has been discovered. Applied to Claude Opus 4.0 traffic, the system adds about 1% compute overhead.
 
 ## Practical use
 
-Offers a cost-optimized architecture for safety systems: using internal signals for initial screening, joint contextual judgment, and tiered escalation, while tracking both attack success rate and false refusals of benign requests.
+It details a concrete engineering approach—internal activation probes plus cascaded classifiers—that lowers the cost and false-refusal rate of jailbreak defenses, useful for designing conversation safety filters or evaluating trade-offs of similar protections.
 
 ## Evidence and limitations
 
-Results come from Anthropic's own tests and specific deployment traffic; the refusal rate and compute overhead correspond to different models and statistical conditions. The absence of a found universal jailbreak does not mean no vulnerabilities exist, nor does it guarantee protection against future attacks.
+The figures are Anthropic's self-reported red-team and deployment statistics targeting CBRN-related harmful content. The blog notes that under some jailbreaks model performance on GPQA Diamond can drop from 74% to 32%, absence of a discovered universal jailbreak does not prove none exists, and effectiveness may change as attacks evolve.
 
 [Source](https://www.anthropic.com/research/next-generation-constitutional-classifiers)

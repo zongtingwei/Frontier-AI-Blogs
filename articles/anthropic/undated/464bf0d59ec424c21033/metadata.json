@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "0622892c472e055f567bec176c333c08d3a7fcf04614f638c11c0d7d77bd23cc",
   "word_count": 1159,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When Claude Sonnet 4 arrived, Warp’s team saw a step-change in coding capability.",
+    "productivity": "writing code, running tests, reviewing diffs, debugging across a codebase"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/warp",
   "last_checked_at": "2026-12-13T10:11:08+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f9123c028dc71c4a670ab78e048fe251e8c876ce3717a2ee9bc6fd21552f024a"
 }

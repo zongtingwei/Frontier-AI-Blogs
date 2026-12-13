@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "c5e4cfda7e15933638263a3df0451d0a8723230ab6ab1c1ddd0f681f56a7e60d",
   "word_count": 1880,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Every spec passes four independent layers before the kernel will load it. Symbolic reasoning proves each guard is satisfiable and each invariant is inductive.",
+    "productivity": "All of Datadog's engineers use AI coding tools for production code, and Claude Code drives at least two-thirds of that."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code",
   "last_checked_at": "2026-12-13T10:04:22+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7c43f1add45807f64521d977c9a7dd68e46d8b33a54c3b10731cf84247150a36"
 }

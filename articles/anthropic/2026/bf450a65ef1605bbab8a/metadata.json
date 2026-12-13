@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "63ad51a56525b19438466710f55bc66335242d8ce873021c5f248496cd3775b0",
   "word_count": 735,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "collaboratively drafting an RFP response may require pulling data from pricing or other sensitive sources"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels",
   "last_checked_at": "2026-12-13T10:03:57+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "711f1c58c7a13229e174cf2ae8ceb56b8ee673de8c533fe66bf2a8c141fafa0d"
 }

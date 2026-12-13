@@ -1,17 +1,17 @@
-# Introducing advanced tool use on the Claude Developer Platform
+# Introducing Advanced Tool Use on the Claude Developer Platform
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-11-24
 
-The article introduces three beta features: Tool Search Tool for on-demand tool discovery and loading, Programmatic Tool Calling for orchestrating calls in code and filtering intermediate results, and Tool Use Examples for supplementing parameter conventions with examples. Officially reported figures: programmatic calling cut average token usage by 37% in specific complex research tasks, and examples raised accuracy from 72% to 90% in internal tests on complex parameter handling. Adoption is recommended incrementally based on the dominant bottleneck: context usage, orchestration complexity, or parameter errors.
+Anthropic announced three beta features on the Claude Developer Platform. Tool Search Tool lets Claude search tool definitions on demand, reducing context usage in an official example from about 72K to 8.7K tokens with 50+ tools; Programmatic Tool Calling lets Claude orchestrate multiple tool calls in Python within a sandboxed code-execution environment, with only final results entering context, and Anthropic reports average token usage on complex research tasks dropping from 43,588 to 27,297; Tool Use Examples lets developers attach example calls to tool definitions, with Anthropic reporting accuracy on complex parameter handling rising from 72% to 90%.
 
 ## Practical use
 
-Concrete architectural guidance for multi-tool agents: lazy loading for large tool libraries, code-based aggregation for heavy intermediate data, and a few representative examples for complex parameters.
+Readers can learn how to enable the features and when to use each: Tool Search Tool when tool definitions exceed 10K tokens or the tool library is large; Programmatic Tool Calling for multi-step dependent calls and large data aggregation; Tool Use Examples for complex parameter structures with many optional parameters. The post also offers tiered usage and configuration guidance.
 
 ## Evidence and limitations
 
-Performance figures come from official internal tests or specific examples and do not generalize to arbitrary tool libraries; search and code execution add steps and examples consume tokens, so small tool sets and simple queries may not benefit.
+All figures come from Anthropic's internal tests and self-reported evaluations, with no third-party replication; the features were beta at launch and require adding a beta header, and actual results vary by task and tool library.
 
 [Source](https://www.anthropic.com/research/advanced-tool-use)

@@ -4,14 +4,14 @@
 
 Published: 2026-01-26
 
-The article describes Anthropic marketer Austin Lau, with no programming experience, using Claude Code to build a Figma creative-variant plugin and a Google Ads copy workflow. The latter combines campaign data, brand skills, and ad specs to generate drafts that, after human iteration, are exported as upload-ready CSVs. The article self-reports that per-ad creation time dropped from 30 minutes to 30 seconds, emphasizing starting with small repetitive tasks, leveraging existing documentation, and keeping human judgment.
+The blog describes how Anthropic growth marketer Austin Lau, who had never written code, used Claude Code to build two workflows: a Figma plugin that generates ad creative variants with one click, and a workflow using a custom slash command (/rsa) to produce Google Ads responsive search ad copy and export an uploadable CSV. Time per ad dropped from 30 minutes to 30 seconds, and the Figma plugin took about 45 minutes to an hour to build. The article also shares practical lessons: start with small tasks, reference existing API documentation, and describe problems clearly.
 
 ## Practical use
 
-Gives non-technical marketers concrete automation entry points: bulk creative swaps, copy length checks, and embedding brand rules into reusable workflows.
+Offers non-technical marketers concrete methods and beginner advice for building automated ad creative and copy workflows with Claude Code, including prompt approaches, use of Agent Skills, and starting from simple projects.
 
 ## Evidence and limitations
 
-The efficiency figures come from company and employee self-reports without a stated measurement methodology or independent verification; faster production is not the same as better ad performance, and copy still requires human review.
+The content is Anthropic's own self-reported case study; time savings and efficiency figures (e.g., 100+ hours per month in influencer marketing, copywriting in 30 minutes instead of 2.5 hours) are company-reported and independently unverified. Results depend on specific work contexts and existing brand assets.
 
 [Source](https://claude.com/resources/articles/how-anthropic-uses-claude-marketing)

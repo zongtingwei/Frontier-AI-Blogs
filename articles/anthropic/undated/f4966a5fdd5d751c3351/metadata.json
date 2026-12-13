@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "f9ccc9c10b7735d409fe23abd320e424c8fbfddef4b7cfa4ddb11ff80e740267",
   "word_count": 1242,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The team built evaluation frameworks including one that tested models against 25 real content execution tasks within enterprise campaign workflows",
+    "productivity": "Bulk component update operations that used to take 300+ hours can now be done in less than 10 hours"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gradial",
   "last_checked_at": "2026-12-13T10:09:32+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f9cba369a8deeaf4e7396f0d6996c267d62bf76988de409085f223a25df99f16"
 }

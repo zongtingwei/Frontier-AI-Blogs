@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "8ed9149ffe17952c2ca42cac42412e45ddc3dd0e346151df4707ec8a27e6ba35",
   "word_count": 3132,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the first large-scale analysis of potentially disempowering patterns in real-world conversations with AI"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/disempowerment-patterns",
   "last_checked_at": "2026-12-13T10:05:28+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d2b0c70f1a46dd8b05280caa884f8e0d0d80c7bd48adc10a94af8894392af5e6"
 }

@@ -1,15 +1,15 @@
-# Bolt 基于 Claude Agent SDK 构建自主设计系统智能体
+# Bolt 基于 Claude Agent SDK 构建自主设计系统代理
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-文章介绍 StackBlitz 为 Bolt 构建设计系统智能体，汇总 Storybook、GitHub、npm、Figma 令牌和文档，消解冲突后生成统一表示，再据此制作符合品牌规范的原型。案例使用 Opus 4.7、停止钩子和并行子智能体支持长任务，自报首次整理平均约53分钟、后续原型约五分钟；超过一万名用户上传设计系统，缓存效率约90%。
+StackBlitz 介绍其 vibe coding 工具 Bolt 基于 Claude Agent SDK 构建的设计系统代理：代理汇总企业的 Storybook、GitHub 仓库、npm 包、Figma tokens 和文档，生成统一的设计系统表示，使用 Claude Opus 4.7 做持续推理。设计系统生成平均约53分钟，之后每次生成符合品牌规范的原型约5分钟，经工程师少量返工即可上线。官方报告超10,000名用户上传了设计系统，Agent SDK 缓存效率约90%。
 
 ### 用途
 
-提供多来源设计资料整合、长任务反馈、子任务隔离和增量索引的实现思路，适合参考如何减少原型与正式组件之间的差距。
+了解企业如何借助 Agent SDK 的 hooks 和自定义子代理构建长时间运行的自主工作流，以及如何让非工程师产出的原型接近生产代码；对基于 Agent SDK 搭建复杂代理的团队有参考价值。
 
 ### 证据与限制
 
-时间、缓存效率和返工减少均来自企业案例，缺少统一任务条件；生产交付仍需工程师连接业务逻辑，且源设计系统更新后需重新索引。
+数据来自 StackBlitz 与 Anthropic 的客户案例，属企业自报，未经验证；缓存效率与生成时长为官方报告的近似值，实际效果取决于企业设计系统来源的数量与质量。
 
 [原文](https://claude.com/customers/bolt)

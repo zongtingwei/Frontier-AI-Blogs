@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "fddc85ea49edff5b782e1b29f742f0e20b8f04683bf11acaf8b2f9008b5ace54",
   "word_count": 1326,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Code spawns parallel subagents that distill each call into a structured summary. A second session gathers those summaries",
+    "productivity": "Reduced renewal brief preparation from hours to minutes per account, now fully automated and visible in HubSpot"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/opusclip",
   "last_checked_at": "2026-12-13T10:10:19+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ba41a8d21254b43b991c3afb619ddfb0b9c9e1d86a0faf890d8563bd03a019aa"
 }

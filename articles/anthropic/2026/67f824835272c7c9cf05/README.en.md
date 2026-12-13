@@ -4,14 +4,14 @@
 
 Published: 2026-07-07
 
-Anthropic analyzed 1.2 million anonymized, aggregated Claude Cowork sessions sampled from May 11–31, 2026, classifying them via an automated system into 20 work categories. Business processes and operations accounted for 33.4% and content creation and writing 16.4%, together roughly half, mainly involving cross-role information organization and communication such as reports, slides, and checklists. Anthropic concludes users often use Cowork for coordination tasks supporting professional work, while noting this is only a snapshot of early product usage.
+The blog presents Anthropic's analysis of 1.2 million sampled Claude Cowork conversations from May 11–31, 2026, classified into 20 work categories. It found roughly half of usage was "the work around the work": business processes and operations at 33.4%, content creation and copywriting at 16.4%, followed by software development at 8.7%, DevOps at 7%, and research at 6.4%. Anthropic reports knowledge workers mainly use it for connective tasks such as organizing status reports, slides, and spreadsheets rather than core professional work.
 
 ## Practical use
 
-Helps enterprises identify AI pilot scenarios, prioritizing cross-department tasks like information consolidation, spreadsheet verification, report drafting, and onboarding checklists.
+Shows the real task distribution of AI agents in chat interfaces at the time, useful for assessing AI use in non-coding knowledge work and distinguishing typical Cowork use from Claude Code.
 
 ## Evidence and limitations
 
-Hourly-cap-based sampling undercounts busy periods, so shares do not represent total usage or growth; the task-based (not occupation-based) classification has automated labeling errors and includes personal use. The data does not directly measure efficiency gains.
+The sample was rate-based, so figures are sample shares rather than totals; automated classification may introduce errors; the taxonomy lacked separate marketing, finance, and HR categories; about 5% of the sample was personal non-work use; busier periods were relatively underrepresented. The results are a single time-window snapshot, and the product was still early-stage.
 
 [Source](https://claude.com/resources/articles/how-people-are-using-claude-cowork)

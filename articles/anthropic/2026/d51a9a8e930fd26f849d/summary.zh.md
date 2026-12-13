@@ -1,21 +1,28 @@
 ---
 article_id: d51a9a8e930fd26f849d
-source_content_hash: a4784a532e77b0fe48d672cd943c19b3a400692691e5ef0a7b35b6d688acd22a
-generated_at: '2026-11-13T06:21:36+00:00'
+source_content_hash: 39bc16c9db156ac69c7392ed61645427d82e4d6940684a5ab636349967b5741d
+generated_at: '2026-12-13T12:34:50+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 281df7657bb89a
-source_anchor: Every formula is visible in the tab, and the inputs are adjustable.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 39bc16c9db156ac69c73
+source_anchor: We’re introducing richer admin analytics, model-level entitlements,
+  and spend alerts
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:50+00:00'
+  source_content_hash: 39bc16c9db156ac69c7392ed61645427d82e4d6940684a5ab636349967b5741d
+  reading_scope: full_text
 ---
 
-# 为管理员提供更清晰的 Claude 支出视图与控制能力
+# Claude Enterprise 管理员用量与支出控制功能介绍
 
-文章介绍当时 Claude Enterprise 新增的管理分析、模型权限和支出提醒，可按用户及组织分组查看使用量、成本与产出，并通过 API 接入现有财务系统。Claude Code 的价值页面以公开公式和可调整输入估算生产力提升、每次提交成本及年度价值。管理员还可设置默认模型、访问权限和支出上限，通过阈值提醒及脚本化管理处理额度申请。
+博客介绍 Anthropic 为 Claude Enterprise 新增的管理员功能：分析面板可按 SCIM 组和用户查看用量与成本，Claude Code 管理台新增 Usage 和 Value 两个标签页，估算效率提升、每次提交成本和年化价值。同时提供模型默认与授权设置、75% 和 90% 阈值的支出提醒，以及 Analytics API 与 Admin API 供财务和 IT 集成数据。
 
-**阅读价值：**适合企业 IT 和财务团队参考，将模型选择、团队成本、使用产出和额度管理纳入同一套运营报表与流程。
+**阅读价值：**企业管理员可据此了解各团队与个人的 Claude 用量、设置模型访问权限和支出上限提醒，并通过 API 将用量数据接入 Datadog、CloudZero 等既有成本管理工具。
 
-**证据与限制：**价值页面提供的是公式估算，并非实测生产力或因果验证；引述中的收入提升属于客户自述，不能推广为普遍收益，功能范围也仅代表发布时说明。
+**证据与限制：**文中客户引述（如 4% 收入提升）为企业自述，非独立验证；生产力提升、每次提交成本等估算基于 Value 标签页中可调整的公式输入，属参考估计值。功能描述以博客发布时的官方报告为准。
 
 [原文](https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend)

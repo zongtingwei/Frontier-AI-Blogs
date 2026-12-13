@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "84f98487850e4e2ddd31a6ed05701b119aee0026f956a314517acbdf0de091c7",
   "word_count": 1402,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Code autonomously works through multi-step debugging workflows reading error traces, analyzing code across files, running diagnostic tests",
+    "productivity": "Developers of all skill levels can integrate AI coding assistants like Claude into their debugging workflows"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/fix-software-bugs-faster-with-claude",
   "last_checked_at": "2026-12-13T10:05:56+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4cd1820133d9619c7174ec29daf49fced9886481f499fd5408641fdaab898b81"
 }

@@ -4,14 +4,14 @@
 
 Published: 2026-10-08
 
-Built on the then-beta Claude Managed Agents, the article presents a reference implementation that reads Slack and GitHub on a schedule, tracks changes, and publishes briefings. Design priorities include per-source bookmarks, read-failure flags, review before publishing, and updating records only after confirming messages sent, to reduce omissions, duplicates and stale content. The design separates read-only preferences from writable state, and pairs credential storage, network allowlists and per-run budget limits for background runs.
+The post presents a reference implementation called daily-brief built with Claude Managed Agents (beta): a cron-scheduled agent that reads Slack channels and GitHub repos, tracks changes since the last run, and posts a briefing to Slack. It details six components (sources, destination, agent configuration, scheduling, memory, and guardrails) and uses agent.md rules to fix common failure modes: read by bookmark rather than fixed time window, explicitly report unreadable sources, re-check item status before publishing, update ledgers and bookmarks only after Slack confirmation, re-read preference files each run, restrict to read-only access, and cap per-run budgets. Credentials are stored in a vault, deployment is via the ant CLI, and the agent runs on Anthropic infrastructure.
 
 ## Practical use
 
-Directly usable as an architecture reference for scheduled briefings and background information monitoring, particularly for incremental reads, send confirmation, state persistence and failure visibility.
+Provides a fully reusable reference implementation (GitHub quickstart repo) with configuration templates like agent.md and deployment.md, plus a command using Claude Code's claude-api skill for one-step setup—useful for borrowing its failure-mode handling and guardrail design when building scheduled agent automations.
 
 ## Evidence and limitations
 
-It is a reference implementation requiring per-scenario adjustment, not a reliability guarantee. External content can still affect briefings or persistent memory via prompt injection, and runs pause when the budget is exhausted.
+Depends on Claude Managed Agents (beta), the ant CLI, a Slack app, and GitHub tokens; descriptions reflect the blog at the time of writing, so availability and interfaces may change. Prompt-injection guardrails only limit consequences—injected instructions can still affect briefing content—and an overly low budget causes runs to pause rather than error.
 
 [Source](https://claude.dev/blog/building-effective-agent-automations)

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-This case study describes how Matillion's Maia uses Claude to understand its proprietary YAML data pipeline language, generating pipelines via tool calls, migrating legacy ETL flows, and supporting maintenance optimization. The team says it selected Claude after 18 months of multi-model testing, evaluating three models for execution, testing, and judging based on time, tool choice, and token consumption. The company also reports 80% developer adoption of Claude Code and an internal survey showing a 41% reduction in average pull request handling time.
+Data integration platform Matillion built Maia, an AI assistant powered by Claude, after testing multiple models for 18 months. Users describe their needs in natural language to generate production-ready data pipelines, and Claude understood Matillion's proprietary YAML-based Data Pipeline Language (DPL) without additional training. Since Maia became generally available, customers can reportedly cut pipeline creation from about 40 hours to 1 hour, and 80% of Matillion's internal developers use Claude Code, self-reporting an average 41% reduction in pull request time.
 
 ## Practical use
 
-Offers implementation references for data engineering assistants on domain-specific language design, tool calling, and multi-model evaluation, and illustrates enabling analysts to self-serve pipeline building.
+Shows how enterprises evaluate and select foundation models (testing proprietary language understanding, multi-step reasoning, and tool calling), how a run-test-judge framework with three LLMs measures agent performance, and how data teams use natural-language pipeline generation and legacy ETL migration to reduce backlog.
 
 ## Evidence and limitations
 
-The headline claim of 40 hours reduced to 1 hour lacks task conditions and measurement methodology in the body; the 41% figure comes from an internal survey and model advantages lack detailed scores, so results cannot be directly extrapolated to other teams or workloads.
+The 40-hours-to-1-hour figure and 41% metric come from company self-reporting and internal surveys without independent verification. The headline speedup applies to Matillion customer scenarios and may not generalize; plans for a semantic catalog remain forward-looking.
 
 [Source](https://claude.com/customers/matillion)

@@ -4,14 +4,14 @@
 
 Published: 2025-10-30
 
-Using Pfizer and Novo Nordisk as examples, the article introduces healthcare and life sciences agents, citing that Pfizer reportedly saves 16,000 research hours per year and Novo Nordisk cut clinical study report generation from over ten weeks to 10 minutes. Implementation advice centers on cross-system data integration, compliance auditing, and clinical staff holding final decision authority, starting with documentation and administrative tasks, then building shared infrastructure, and judging whether simple automation already suffices.
+The blog explains how to build AI agents in healthcare and life sciences, citing Pfizer and Novo Nordisk as efficiency examples: Pfizer uses Claude for literature reviews and data synthesis, saving 16,000 hours of research time annually, while Novo Nordisk built the NovoScribe platform on Claude Code, cutting generation of clinical study reports of up to 300 pages from over 10 weeks to about 10 minutes. It also discusses fragmented medical data and interoperability, regulatory compliance such as HIPAA, and architectural recommendations for preserving clinical authority through transparent reasoning, human veto power, and escalation paths.
 
 ## Practical use
 
-A reference for architecture discussions by technical and clinical teams, especially for mapping connections, sync requirements, approvals, exception escalation, and audit records.
+Offers technical leaders in healthcare a concrete path to deployment: start with low-risk use cases like document efficiency, abnormal lab value alerts, and drug interaction checks, with human review and metrics in place before scaling to shared infrastructure and complex use cases. It also advises assessing workflow complexity, since simple automation may yield better returns than a full agent architecture in some scenarios.
 
 ## Evidence and limitations
 
-Efficiency figures come from company cases cited in the article without independent controlled evaluation. Faster document generation is not faster overall clinical studies and does not prove improved patient outcomes or efficacy; the compliance description is not item-by-item certification.
+The efficiency figures (16,000 hours saved, faster report generation, 40–50% quality control improvements) are self-reported by companies like Pfizer and Novo Nordisk, and the blog is promotional material from the vendor (Claude-related products) without independent verification. Regulatory requirements mentioned (HIPAA, EU AI Act) should be checked against official texts, and specific compliance plans still require professional review.
 
 [Source](https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences)

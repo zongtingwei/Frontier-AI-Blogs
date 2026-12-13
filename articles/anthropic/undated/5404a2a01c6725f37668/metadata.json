@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "a340574c7896babc5ef1c7cb6a27644416a39e17a404f9d435fc3edade600f23",
   "word_count": 1020,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "CircleCI’s agent Chunk operates as a closed loop: a natural language task goes in, a validated pull request comes out.",
+    "productivity": "75% reduction in average test run time when customers use CircleCI’s Smarter Testing feature"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/circleci",
   "last_checked_at": "2026-12-13T10:11:02+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cca87fb6c04f2aa58c631a1fcb6bda753e44fe8d1bc0e52e3e750b20e25a7a08"
 }

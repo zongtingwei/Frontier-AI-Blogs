@@ -1,17 +1,17 @@
-# Using Claude Code: Spending your effort
+# Using Claude Code: Spending Your Effort
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-09-25
 
-Combining the author's app-building experiments with internal Terminal-Bench 3.0 evaluations, the article explains how effort affects compute spent, autonomous judgment, and verification depth. The author found higher effort typically increases edge-case testing and yields clearer gains on safety and hardware tasks, but does not necessarily fix wrong solution approaches; with sufficiently clear requirements, implementations across settings converge. The recommendation: clarify requirements first, implement and iterate at low effort, verify at high effort, and choose settings based on user involvement and task difficulty.
+Based on the author's own tests with Opus 5.5 and Fable 5.1 plus analysis of Terminal-Bench 3.0, this guide explains what effort levels actually do: higher effort makes the model do more verification, edge-case testing, and autonomous judgment, at the cost of more tokens and time. The author gives rules of thumb—low effort for brainstorming and quick sketches, medium for routine feature work, high for tasks needing verification or with edge cases (like bug fixes in legacy code), and max for fully autonomous hard problems (like security vulnerability hunting). A suggested workflow: have the model interview you for requirements, implement at low effort, then verify at high effort.
 
 ## Practical use
 
-Gives developers an actionable process for balancing interactivity, cost, and verification quality, especially for staging quick implementation and deep review as separate phases.
+Helps Claude Code users pick effort levels by task type and balance token cost against output quality; the Terminal-Bench 3.0 failure-type analysis and concrete task examples (e.g., html-js-filter improving from 1/5 to 5/5) help judge which tasks merit higher effort.
 
 ## Evidence and limitations
 
-The build examples are small personal experiments; benchmarks used only 5 attempts per problem, Fable 5.1 had production safety interventions disabled, and safety problems had no network access, so results cannot be directly compared to public leaderboards or generalized to normal product behavior.
+Data comes from the author's own internal runs with 5 attempts per task; Fable 5.1 had production safety interventions disabled and no network access for security tasks, and the numbers differ from public leaderboards and release posts. Some examples are toy tasks, and the conclusions are personal experience plus benchmark observations, not controlled research.
 
 [Source](https://claude.dev/blog/spending-your-effort)

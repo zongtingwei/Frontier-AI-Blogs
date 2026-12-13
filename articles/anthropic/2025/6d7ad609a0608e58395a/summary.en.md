@@ -1,30 +1,30 @@
 ---
 article_id: 6d7ad609a0608e58395a
-source_content_hash: d80609f225bd0628a9dd5d89a07f87d097332ea55d1e49975ce66730f9bf3022
-source_summary_hash: 930d31f83b0c6a1ecd99c4579f6452495f7fb29c64f13e5ed4687af3f01afa76
-generated_at: '2026-11-13T10:49:32+00:00'
+source_content_hash: 09da3ca6f4f38980bafab096ebc32b6b47ef9b225083cf6342125a3df62e6788
+source_summary_hash: 06ca0bcf041024432d96e37669b941eeb14252a02a7a1ddcb843068310cd91ac
+generated_at: '2026-12-13T12:41:59+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Context, therefore, must be treated as a finite resource with diminishing
-  marginal returns.
+source_anchor: find the smallest set of high-signal tokens that maximize the likelihood
+  of your desired outcome
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:18+00:00'
-  input_hash: 7dfec0a622392c97642120ecc2fa54da7262b42d0ed85c6a9c852bde1a9c7928
+  checked_at: '2026-12-13T12:44:20+00:00'
+  input_hash: a3cbd08c0d10519efc4f6d98c359c3f41339d02b4c7a3e03518009d0ac058621
 ---
 
-# Effective context engineering for AI agents
+# Effective Context Engineering for AI Agents
 
-The article defines context engineering as the ongoing curation of information needed for reasoning across system prompts, tools, external data, and interaction history, noting that more context can degrade retrieval and reasoning accuracy. Practical advice includes clear but not overly granular instructions, minimal tools, representative examples, and lightweight references such as file paths for on-demand loading. For long tasks, it compares compaction, structured note-taking, and sub-agent architectures, weighing information retention, retrieval speed, and context isolation by task.
+Anthropic frames context engineering as an evolution of prompt engineering: the goal is to use the smallest set of high-signal tokens to maximize the likelihood of the desired model behavior, because all models suffer context rot (recall degrades as context tokens accumulate). The post gives principles for writing system prompts, tool descriptions, and few-shot examples, discusses the agentic search paradigm of just-in-time retrieval, and proposes three techniques for long-horizon tasks—compaction, structured note-taking (agentic memory), and sub-agent architectures—illustrated with product practices like Claude Code and Claude playing Pokémon.
 
 ## Practical use
 
-Provides a framework for context budgeting and debugging agent failures, applicable to trimming redundant tool results, designing persistent memory, and choosing state management for long-running tasks.
+A directly applicable guide for building multi-turn, long-horizon agents: how to structure prompts, design low-redundancy tool sets, choose retrieval strategies, and pick between compaction, notes, or multi-agent approaches when context overflows. Its advice on tuning compaction prompts—maximize recall first, then precision—can be used directly in engineering work.
 
 ## Evidence and limitations
 
-The content is mostly engineering experience and methodology, without full comparisons of strategies on a common task suite. Compaction can lose key information, and runtime retrieval adds latency and depends on tool design.
+The content is Anthropic's engineering experience from its products (e.g., Claude Code) and customer collaborations, not systematic controlled experiments; claims like context rot cite third-party benchmark research. Specific effects vary with model capability, and the blog itself notes these techniques will continue to evolve.
 
 [Source](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)

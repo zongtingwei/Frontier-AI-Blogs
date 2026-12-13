@@ -1,17 +1,17 @@
-# How healthcare organizations use Claude Tag
+# How Healthcare Organizations Use Claude Tag
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-09-14
 
-The article describes three healthcare technology companies using Claude Tag in Slack workflows that never touch protected health information (PHI): Insight Health coordinates with another agent to investigate alerts and propose fixes, Tennr maintains a recruiting tool, and Medallion consolidates payer rules knowledge. Teams draw boundaries through channel authorizations, connector permissions, and expert review, and when production data is involved, a separate agent covered by a BAA masks PHI first. The cases report faster closure of key alerts and faster internal tool iteration, though code merging and rule oversight remain managed under each team's own processes.
+The blog describes how three healthcare companies — Insight Health, Tennr, and Medallion — use Claude Tag in Slack channels that contain no PHI. Insight Health pairs Claude Tag with its in-house agent Zeus to handle production alerts, reporting that 97% of alerts in its critical alert channel close without an engineer stepping in; Tennr uses Claude Tag to maintain an internal recruiting portal built on Claude Code, completing 15+ tickets in about a month; Medallion uses it to capture payer insurance-rule knowledge, with experts reviewing and correcting answers. Admins can enable Claude Tag per channel and scope connectors to isolate PHI.
 
 ## Practical use
 
-Offers a concrete reference for healthcare institutions configuring agent permissions in non-clinical work, especially for comparing per-channel authorization, sensitive data isolation, publicly logged collaboration, and expert correction mechanisms.
+Shows how to deploy Slack agents in non-PHI workflows within a HIPAA-regulated industry (channel allowlists, DM restrictions, per-channel connector scoping, access bundles), with three concrete use patterns: alert triage, internal tool maintenance, and domain knowledge capture. It also offers a starting recommendation: pilot in a single channel for two weeks before expanding.
 
 ## Evidence and limitations
 
-Claude Tag was in beta at the time and not covered by Anthropic's BAA, so the cases cannot be extrapolated to directly handling PHI. The figure that 97% of alerts were closed without engineer intervention is company self-reported, does not mean fix code can be merged without review, and is not evidence of clinical effectiveness.
+The 97% alert-closure rate and ticket counts are company-reported figures without third-party verification. Claude Tag was not covered by Anthropic's BAA, so use was restricted to PHI-free channels and connectors; a quota promotion (a $25,000 credit for enterprise activation plus GitHub linking) expired October 1, 2026. Results depend on each company's existing permission boundaries and processes and may not transfer directly.
 
 [Source](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag)

@@ -1,22 +1,28 @@
 ---
 article_id: 394ea6d17701b621eaa2
-source_content_hash: 5e5d1e744a3017606bd5256130eddec814bc6a425b11967910726124c404c212
-generated_at: '2026-11-13T07:43:18+00:00'
+source_content_hash: be589147a0f9e352b67b61f54aae7b5abacaa2f69b16e37a05b8a580e7194106
+generated_at: '2026-12-13T12:38:19+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d545084ce42c7a
-source_anchor: The basic idea is to require safety, security, and operational standards
-  appropriate to a model’s
+method: api_reading
+generator: glm-5.3-flash
+batch_id: be589147a0f9e352b67b
+source_anchor: a series of technical and organizational protocols that we’re adopting
+  to help us manage
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:19+00:00'
+  source_content_hash: be589147a0f9e352b67b61f54aae7b5abacaa2f69b16e37a05b8a580e7194106
+  reading_scope: full_text
 ---
 
-# Anthropic 发布负责任扩展政策
+# Anthropic 发布负责任扩展政策（RSP）与 AI 安全等级框架
 
-文章介绍负责任扩展政策 RSP，以 AI 安全等级 ASL 将模型的灾难性风险与安全、安保及运营要求对应起来，覆盖恶意滥用和违背设计者意图的自主行为。当时 Claude 等模型被认为处于 ASL‑2，ASL‑3 将要求更强防护与对抗测试；若能力扩展超过安全措施的落实能力，就需暂缓训练更强模型。该政策已获董事会批准，但更高等级仍待定义和完善。
+博客介绍 Anthropic 发布的负责任扩展政策，核心是仿照生物安全等级（BSL）设计的 AI 安全等级（ASL）框架，用于管理前沿模型的灾难性风险（如滥用制造生物武器或模型自主行为失控）。当时定义了 ASL-1 至 ASL-3 的标准，称当时的 Claude 等大模型属于 ASL-2，ASL-4 及以上尚未定义；政策由董事会正式批准，若安全能力跟不上模型扩展则要求暂停训练更强大模型。
 
-**阅读价值：**为理解能力阈值、部署门槛和训练暂停条件如何组成风险治理框架提供参考，也有助于区分开展测试与必须满足测试结果要求。
+**阅读价值：**了解前沿实验室如何通过分级安全承诺、红队对抗测试和评估流程来约束灾难性风险，可为制定 AI 治理政策或企业安全框架提供参考。
 
-**证据与限制：**这是企业自愿政策的早期版本，等级判断带有不确定性；ASL‑4 及更高级别当时尚未定义，文章没有证明相关措施足以消除灾难性风险。
+**证据与限制：**该政策是 Anthropic 当时的自我承诺与早期版本，官方明确表示需快速迭代修正；ASL 等级的划分和安全措施为该公司自定标准，ASL-4 及以上尚未定义。
 
 [原文](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)

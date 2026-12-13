@@ -33,9 +33,15 @@
   "language": "en",
   "content_hash": "8615e1386d32d7dc024d7b90e04fafcf56faaee600e70f21530aa8992e08b191",
   "word_count": 2259,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We developed an agent that can efficiently identify bugs in large software projects.",
+    "productivity": "We used our agent and discovered hundreds of potential bugs in popular open-source Python repositories like NumPy, SciPy, and Pandas."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/property-based-testing",
   "last_checked_at": "2026-12-13T10:05:33+00:00",
   "last_error": null,
@@ -80,5 +86,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d5e3e26680a780837a3e5699ace2fc70f5bde215e54ff1133379abb40b236c9c"
 }

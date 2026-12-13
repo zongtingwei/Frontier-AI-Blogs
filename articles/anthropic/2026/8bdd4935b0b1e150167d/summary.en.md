@@ -1,30 +1,29 @@
 ---
 article_id: 8bdd4935b0b1e150167d
-source_content_hash: ea8210b27df16f8dd7e47dab0dc580106211f9a41f13bc570df5a29a17611501
-source_summary_hash: 3db811c555a3c95cbf9254484212b3913ab7c17b9e473a93b73dc1403d163671
-generated_at: '2026-11-13T10:45:48+00:00'
+source_content_hash: e9d3d94a7747d23edddb6bfe0eabcf250c9d3b5c70eaf01d1dd96157d36b9e67
+source_summary_hash: 7d0caae9732ae177b546f4fe470e4bc8255e395f83948ba8d7666f76b7730600
+generated_at: '2026-12-13T12:41:25+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Lower autonomy indicates that users retain more decision-making control
-  in their conversations
+source_anchor: accounting for 1.6% of global Claude.ai traffic
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:19+00:00'
-  input_hash: e970d85e9ad60de566bd88e8d15a922ae85f64dca3711f9f55de8cf5d88e0fd0
+  checked_at: '2026-12-13T12:44:23+00:00'
+  input_hash: 30b12dc4a927b4750a706fdad22bb75c351136404945a08d9b836bc30ed64c8b
 ---
 
 # How Australia uses Claude: Findings from the Anthropic Economic Index
 
-Analyzing a February 2026 Claude.ai sample, the report finds Australia accounted for 1.6% of global traffic, with a usage index of 4.1 adjusted for working-age population, and domestic usage concentrated in New South Wales and Victoria. Work, coursework, and personal uses were 46%, 7%, and 47% respectively, with a more dispersed task mix than globally and a lower share of coding-related tasks; users also leaned more toward collaboration than full delegation, with higher prompt education requirements but shorter estimated no-AI completion times.
+Based on 1 million conversations sampled from Claude.ai in February 2026, Australia accounts for 1.6% of global Claude.ai traffic, with a per-capita usage index (AUI) of 4.1—more than four times what its working-age population would predict. Usage is concentrated in New South Wales (37.2%) and Victoria (30.8%), and the purpose mix is 46% work, 7% coursework, and 47% personal use; task diversity is higher than the global average mainly because coding tasks are 8 percentage points below the global baseline while management, office administration, and personal-life tasks are overrepresented. Prompts are relatively complex (an estimated 11.9 years of education needed to understand), but tasks themselves are estimated to take 2.7 hours versus a cross-country mean of 3.3 hours, and the autonomy score of 3.38 (on a 1–5 scale) indicates usage leans toward collaboration rather than full delegation.
 
 ## Practical use
 
-Offers reference data on geographic and task distribution for AI training and adoption research in Australia, reminding designers to attend to non-coding needs such as office work, administration, and personal life.
+Useful for understanding how Claude usage varies within a high-adoption economy—regional and state-level differences, their relation to occupational composition, and how metrics like task type, complexity, and autonomy are compared internationally.
 
 ## Evidence and limitations
 
-Results reflect Claude.ai conversations from a specific period and do not represent the national population or all AI usage; task durations and education requirements are estimates, and comparisons across eight states and territories are insufficient to confirm causal effects of income or industry structure.
+The data cover only consumer Claude.ai conversations from a single month (February 2026) and exclude API usage; state-level comparisons rest on just 8 samples, and the lack of correlation between income and adoption is suggestive rather than conclusive. As platform-observed data, the results do not represent overall AI usage in Australia.
 
 [Source](https://www.anthropic.com/research/how-australia-uses-claude)

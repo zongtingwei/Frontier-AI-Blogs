@@ -1,29 +1,29 @@
 ---
 article_id: 167593b03d49d5542e33
-source_content_hash: 1557ea0e164e633142c6befa477171a3b4922af9c6f62a2541980ff7f63a62fa
-source_summary_hash: c0fde21b49e2083231eb4a6c5a010ca7da80f3a31b8e37083ac18f0be510f983
-generated_at: '2026-11-13T10:52:15+00:00'
+source_content_hash: 59be74a9117de2e1cb12553c4cc2a8edc6a45d791fcfaadb066173f9f7e43c42
+source_summary_hash: 5b38d22c8543bd8c12a7274c649ef156ffc2642f3ec9dd94670990a34c5fcd76
+generated_at: '2026-12-13T12:43:14+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We now know we got a 7x ROI on our first year of investment.
+source_anchor: We now know we got a 7x ROI on our first year of investment
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:23+00:00'
-  input_hash: 9adde373c95e7832a170e3b13bc59ffb522dedc3d8c7d806d14bf07ece18bd23
+  checked_at: '2026-12-13T12:44:34+00:00'
+  input_hash: 5646f780c7424e5bb5d05aeffa2d20720823388a3cfee860ef10c741df239f42
 ---
 
-# Cox Communications on scaling Claude across largest privately-held telecom company in US
+# Cox Communications on Scaling Claude Across the Largest Privately-Held Telecom Company in the US
 
-Cox Communications rolled out AI to 15,000 employees, prioritizing revenue growth, customer experience, and cost control, with leadership modeling, training, and governance used to select applications. Claude is deployed via Amazon Bedrock, multi-agent systems support B2B leads, marketing, and sales enablement through a unified gateway, and management self-reports a 7x first-year ROI on AI investment while building sales agent workflows from lead signals to orders.
+An interview between Cox Communications and Anthropic describes how the US telecom set up an AI Center of Excellence in 2024 and drove adoption of AI among roughly 15,000 employees, focused on revenue growth, customer experience, and cost reduction. The team accesses Claude through Amazon Bedrock and built a multi-agent system for B2B marketing and sales (lead verification, campaign creation, sales enablement), with nearly 2,500 Claude Code users, over half of whom are non-engineering staff. Cox says its first-year AI investment returned 7x ROI and is developing an end-to-end B2B sales agent system from lead to close.
 
 ## Practical use
 
-Provides practical reference points for large-organization AI adoption: unified call management, business-case filtering, reuse of results, and tying investment to business goals.
+Shows how a large traditional enterprise rolls out AI organizationally: leadership modeling, screening use cases under a unified governance framework, controlling calls through a gateway proxy, and extending Claude Code from engineering to business roles — a useful reference for enterprise-scale deployment.
 
 ## Evidence and limitations
 
-The 7x ROI is a company-reported aggregate for all AI investment with no disclosed methodology and cannot be attributed to Claude alone; roughly 2,500 Claude Code users is still a scaling-in-progress figure, and end-to-end sales agents remain under construction.
+The content is an official interview from both Cox and Anthropic; the ROI figure is company-reported and not independently audited. The 7x ROI and use-case outcomes lack disclosed calculation details and do not generalize to Claude's effectiveness in other organizations.
 
 [Source](https://claude.com/customers/cox-communications-qa)

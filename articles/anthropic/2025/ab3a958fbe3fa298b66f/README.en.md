@@ -4,14 +4,14 @@
 
 Published: 2025-11-24
 
-The article explains how malicious instructions embedded in web pages, emails, and interfaces can hijack browser agents to perform unauthorized actions or leak information, and describes three defenses: reinforcement learning training, untrusted-content classifiers, and expert red-teaming. In Anthropic's internal adaptive Best-of-N attack evaluation, Opus 4.5 alone had an 8.0% attack success rate, dropping to 1.4% with improved defenses. These improvements supported the expanded Claude for Chrome rollout to Max users at the time, but the article explicitly notes prompt injection remains unsolved.
+Anthropic describes how prompt injection threatens browser agents: untrusted content like web pages, ads, and scripts can embed malicious instructions that hijack agents into actions such as exfiltrating email. Defenses include reinforcement learning to refuse malicious instructions, classifiers that scan untrusted content, and ongoing human red-teaming. On Anthropic's internal adaptive Best-of-N attacker evaluation, attack success rates fell to 2.0% (Sonnet 4), 1.9% (Sonnet 4.5), 2.4% (Haiku 4.5), and 1.4% (Opus 4.5), the lowest; based on this, Claude for Chrome expanded from research preview to a beta for Max plan users.
 
 ## Practical use
 
-Helps browser agent developers understand the risks of combining untrusted content with action permissions, and offers a defense approach combining model training, runtime detection, and human red-teaming.
+Useful for understanding the prompt-injection attack surface of browser agents, the three-layer defense approach (training, classifiers, red teaming), and quantitative comparisons across models and defenses when assessing deployment risk.
 
 ## Evidence and limitations
 
-Attack success rates depend on internal attackers, test environments, and defense configurations, and do not represent a uniform risk level in real deployments. Low success rates can still cause substantial harm and do not guarantee immunity to unknown attacks.
+Results come from Anthropic's own internal adaptive attacker evaluation (~2,200 to 3,200 attempts per model), not a public third-party benchmark. Anthropic itself notes that a ~1% attack success rate still represents substantial risk, and prompt injection remains unsolved.
 
 [Source](https://www.anthropic.com/research/prompt-injection-defenses)

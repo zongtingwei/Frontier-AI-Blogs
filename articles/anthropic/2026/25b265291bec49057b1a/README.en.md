@@ -1,17 +1,17 @@
-# Four Role-Based Claude Certifications for Customer-Facing Delivery Teams
+# Four role-based certifications for the people who put Claude to work for customers
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-07-23
 
-The article introduces three new qualifications added to the Claude certification program, joining the existing architect fundamentals certification to cover everyday usage, API development, agent system architecture, and enterprise governance and evaluation. According to official figures, more than 36,000 consultants were certified at the time; exams are proctored with identity verification through Pearson, passing candidates receive digital badges, and certification counts also factor into partner tier rankings. Exams are open to Claude Partner Network members.
+Anthropic added three role-based certifications to the Claude Certification Program, bringing the total to four: Claude Certified Associate: Foundations for everyday users, Claude Certified Developer: Foundations for developers, Claude Certified Architect: Foundations for solution designers, and the advanced Claude Certified Architect: Professional covering enterprise integration architecture, governance, and evaluation. Exams are proctored with identity verification by Pearson, and passers receive a Credly digital badge. The post says more than 36,000 consultants from over 1,300 organizations have been certified since the program launched in March, and lists certification headcount commitments from partners such as Accenture, PwC, and Deloitte.
 
 ## Practical use
 
-Useful for planning training paths by role and for enterprise buyers to distinguish individual skill certification from assessments of a partner's overall delivery capability.
+Helps enterprises understand which roles and exam content each certification covers when choosing implementation partners; consultants and engineering teams can learn the certification paths and how to prepare via free Anthropic Partner Academy courses.
 
 ## Evidence and limitations
 
-Certification scale is officially self-reported, and the expansion headcounts listed by companies are mostly commitments or plans. Passing an exam does not equal verified project delivery outcomes, and no exam questions or validity studies are disclosed.
+The figures are Anthropic's own reported data; the partner headcount commitments are announced plans, not necessarily completed; certification does not guarantee real-world delivery quality.
 
 [Source](https://claude.com/resources/articles/four-role-based-claude-certifications)

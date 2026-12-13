@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "9e6da6017f962c1da5350f7383b57aab4ea64deba0eb8c07c9e2eb3641d3ecdf",
   "word_count": 2266,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Agents represent a fundamental shift in enterprise AI, replacing generative AI tools that depend upon constant human input and oversight with autonomous systems",
+    "productivity": "an agent can monitor transaction patterns across those systems, recognize concerning trends, draft updated risk recommendations based on current regulations, and route them to the right analyst for approval"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-ai-agents-in-financial-services",
   "last_checked_at": "2026-12-13T10:05:54+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2601406b306897f33f37d36297563ff82a8ad6108f7def91a22046bd24951b00"
 }

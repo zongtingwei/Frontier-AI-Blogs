@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Spotify integrated the Claude Agent SDK into Fleet Management to drive cross-repository code migrations from natural language, covering Java type conversions, framework upgrades, and dependency-aware configuration changes. Agents run formatting, static checks, builds, and tests before submitting pull requests, and engineers can launch tasks via versioned prompts or Slack. The company reports over 650 agent-generated pull requests merged into production per month and migration engineering time reduced by up to 90%.
+In July 2025, Spotify integrated the Claude Agent SDK into its Fleet Management framework as a background coding agent that generates merged pull requests from natural-language instructions, with formatting, lint, build, and test validation before submission. The company reports over 650 agent-generated PRs merged into production monthly, up to 90% engineering time saved on complex code migrations, and hundreds of engineers triggering automated code changes via Slack.
 
 ## Practical use
 
-Useful for platform teams with large codebases, especially how component standardization, clear ownership, versioned prompts, and automated verification can slot semantic migrations into existing engineering workflows.
+Shows a concrete architecture for large-scale semantic code migration using a background coding agent instead of AST/regex scripts (versioned prompts, Git orchestration, Slack triggers, hooks customization), plus company-reported efficiency figures and a validation workflow design worth referencing.
 
 ## Evidence and limitations
 
-Efficiency and merge counts are company self-reports without a unified task sample, full statistical methodology, or defect rates; the up-to-90% figure does not apply to all migrations. Deeper CI integration and macOS/iOS expansion remain future plans.
+The figures are self-reported case results from Spotify and Anthropic, not independent benchmarks; the setup applies to Spotify's Backstage- and Fleet Management-based infrastructure, and migration outcomes vary by codebase and task type.
 
 [Source](https://claude.com/customers/spotify)

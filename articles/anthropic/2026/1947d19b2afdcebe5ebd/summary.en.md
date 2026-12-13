@@ -1,29 +1,30 @@
 ---
 article_id: 1947d19b2afdcebe5ebd
-source_content_hash: 418b5bcf5a430f2e75d38a4342f0192f3251f72bee2b1673f1fa88d872ccec71
-source_summary_hash: 0ce36698408e92e695cbb2dbd2e649945a5891a9dff043d944750b0bfcc672b1
-generated_at: '2026-11-13T10:48:47+00:00'
+source_content_hash: cbeeceb126e9e669dc7f24c3f309c6f732c9cb709d2c3ef13d6d6388e223bb77
+source_summary_hash: 075b2ef158c4d39d32ace768573dca9e0369b0deca039cf1c980fd3c3ff5d047
+generated_at: '2026-12-13T12:41:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Plugins are currently saved locally to your machine.
+source_anchor: plugins, which let you bundle any skills, connectors, slash commands,
+  and sub-agents
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:05+00:00'
-  input_hash: d1f33005f7b924f1b60d28255f413df8d8a9d8bfb297643d7b83cd9b453fd517
+  checked_at: '2026-12-13T12:44:55+00:00'
+  input_hash: f0e646ea065319eedb75235a8c5c57bdcc33b8c4cef8957a76c0efd5dce13076
 ---
 
 # Customize Cowork with plugins
 
-The article introduces Cowork's plugin support, which bundles skills, connectors, slash commands, and subagents so Claude can access role-specific data, follow processes, and standardize outputs. Eleven open-source plugins covering sales, finance, legal, biology research, and other areas were released, with every component stored as files for easy editing and sharing. At the time the feature was a research preview for paid users, plugins were saved locally, and organization-level management was planned for later.
+The blog introduces new plugin support in Cowork, which bundles skills, connectors, slash commands, and sub-agents to customize workflows for roles like sales, legal, and financial analysis. Anthropic also open-sourced 11 of its own plugins (covering productivity, enterprise search, sales, finance, data, legal, marketing, customer support, product management, and biological research), hosted on GitHub with a Plugin Create tool. Plugins are file-based, making them easy to build, edit, and share; the feature was available at launch as a research preview for paying Claude users.
 
 ## Practical use
 
-Useful for understanding how to package team processes, tool access points, and domain knowledge into reusable plugins for building role-specific assistants.
+Readers can learn how plugins are organized and see the open-source plugin list, then install official plugins directly or use Plugin Create to build and customize plugins for their team.
 
 ## Evidence and limitations
 
-This is a feature introduction without measured results on efficiency or consistency. Organization-level sharing and private plugin marketplaces had not launched at the time of writing.
+At the time, plugins were stored only on the local machine; organization-level sharing and management (such as a private plugin marketplace) were not yet supported as of the blog's publication. The description reflects the official announcement at that time, and actual availability may have changed.
 
 [Source](https://claude.com/resources/articles/cowork-plugins)

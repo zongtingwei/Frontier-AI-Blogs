@@ -1,30 +1,29 @@
 ---
 article_id: b26e424f8812827c3494
-source_content_hash: d06ba351e40a62226c24a4ff6278fc92c8216bd02e7c267021355e459eda7c37
-source_summary_hash: 63632b96b8c5d46a802acbfc8c8ce627139c18310d71bf90b8571949d1e0bd4b
-generated_at: '2026-11-13T10:49:14+00:00'
+source_content_hash: 99122f67e33126603b25c39cd00473791cebf2d36ae835df7acb9990d2f1fa7b
+source_summary_hash: 97f962a26922670bd89e3b82ed0da857b23db3f286b227c30a7307717a2c8062
+generated_at: '2026-12-13T12:41:44+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: They execute in your local environment with your user permissions,
-  receiving information about the triggering event
+source_anchor: A hook is a custom shell command that you create to execute automatically
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:08+00:00'
-  input_hash: 7c1d6b8d084f2386a4f829e3a94a0446b79fbe0404e854dec1067fb80b6fffc7
+  checked_at: '2026-12-13T12:45:01+00:00'
+  input_hash: 0f8c602206ab1f8f1db1bda60a573e48cd330b0f045f8ef80d3d7bcca9f04bac
 ---
 
-# Claude Code power user customization: How to configure hooks
+# Claude Code Power User Customization: How to Configure Hooks
 
-The article introduces the eight hook event types available in Claude Code at the time, showing how to hook custom logic before and after tool execution, at session start, context compaction, and response end. The tutorial covers JSON configuration, matchers, stdin/stdout, exit codes, and log-based debugging, demonstrating uses such as auto-formatting, operation interception, and dynamic context injection; it stresses that hooks run commands with user permissions and require input and configuration checks.
+This article explains how to configure Claude Code hooks, which are custom shell commands that execute automatically on specific events, allowing interception before/after actions, context injection, or auto-approval. It walks through eight hook events (PreToolUse, PermissionRequest, PostToolUse, PreCompact, SessionStart, Stop, SubagentStop, UserPromptSubmit), their trigger timing and common uses, with JSON configuration examples, matcher syntax, stdin input, exit-code/structured JSON output mechanisms, three levels of settings file locations, a 60-second default timeout, and security considerations.
 
 ## Practical use
 
-Useful for identifying repetitive steps in coding workflows and designing auto-formatting, project rule checks, and session context loading mechanisms.
+Serves as an operational reference for configuring Claude Code hooks: choosing hook types per scenario (e.g., PostToolUse to run Prettier automatically, PermissionRequest to auto-approve test commands, SessionStart to inject git status) and debugging hooks using transcript files and logging wrapper scripts.
 
 ## Evidence and limitations
 
-Configuration fields, event counts, and behavior reflect the state at publication; the examples were not verified beyond the article and compatibility with other versions is not guaranteed. Hook execution permissions and script security need separate evaluation.
+The content targets developers already familiar with Claude Code basics and is product-documentation style, with no hands-on benchmark data. Hooks run arbitrary shell commands with user privileges, so users must handle input validation and security risks themselves.
 
 [Source](https://claude.com/resources/articles/how-to-configure-hooks)

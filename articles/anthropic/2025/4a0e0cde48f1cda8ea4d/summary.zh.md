@@ -1,21 +1,28 @@
 ---
 article_id: 4a0e0cde48f1cda8ea4d
-source_content_hash: 3b599b4113ccddefb1e7e982ca6f8429dae656ea465c32da759ceb03393071b2
-generated_at: '2026-11-13T07:21:29+00:00'
+source_content_hash: 2129af040d83f46ce802d09efaaf8ccb1bc995a27dcc91ebf49661046024bbba
+generated_at: '2026-12-13T12:37:23+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ae36eea47ebf98
-source_anchor: The overlapping nature of these bugs made diagnosis particularly challenging.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2129af040d83f46ce802
+source_anchor: three infrastructure bugs intermittently degraded Claude's response
+  quality
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:23+00:00'
+  source_content_hash: 2129af040d83f46ce802d09efaaf8ccb1bc995a27dcc91ebf49661046024bbba
+  reading_scope: full_text
 ---
 
-# Claude 三起近期质量问题的故障复盘
+# Anthropic 复盘影响 Claude 响应质量的三个基础设施 bug
 
-Anthropic 复盘了导致 Claude 回答质量间歇下降的三类基础设施问题：上下文服务器路由错误、生成输出损坏，以及 TPU 上近似 top-k 操作的编译错误。问题因流量分配、批次大小和模型配置不同而交叠出现，常规评测未能及时捕捉用户反馈。文章说明了路由修复、配置回滚及改用更高精度精确 top-k 的处理，并提出在真实生产系统持续评测和改进反馈调试工具。
+Anthropic 官方复盘 8 月至 9 月初三个间歇性降低 Claude 响应质量的基础设施 bug：一是 8 月 5 日起部分 Sonnet 4 请求被错误路由到 1M token 上下文服务器，8 月 31 日高峰时影响 16% 的 Sonnet 4 请求；二是 8 月 25 日 TPU 部署配置错误导致输出损坏（英文提问中偶现泰文或中文字符）；三是 approximate top-k 的 XLA:TPU 编译器 bug，已确认影响 Haiku 3.5。官方声明从不因需求、时段或服务器负载降低模型质量，并说明各 bug 的修复时间（如路由修复于 9 月 4 日部署）及检测困难的原因。
 
-**阅读价值：**为模型服务工程提供跨硬件一致性、采样数值精度和生产流量验证的故障案例，帮助理解基础设施变更如何影响输出质量。
+**阅读价值：**了解大规模多平台（AWS Trainium、NVIDIA GPU、Google TPU）模型服务中路由、采样与编译器层面的真实故障案例，以及 XLA 精度不匹配与 approximate top-k 的技术细节，可用于运维设计、评测体系建设与故障排查参考。
 
-**证据与限制：**这是供应商内部复盘，未提供完整原始请求数据；编译问题对 Haiku 3.5 的影响已确认，对部分其他模型的影响仍属怀疑，其中 Sonnet 4 未能复现。
+**证据与限制：**属官方事后复盘，时间线、影响比例与受影响模型范围均为 Anthropic 自报；Sonnet 4 和 Opus 3 上该编译器 bug 未被复现，仅为预防性回滚；部分平台（Amazon Bedrock、Vertex AI）受影响程度差异较大，且为历史事件描述，不代表当前状态。
 
 [原文](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues)

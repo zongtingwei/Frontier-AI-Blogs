@@ -1,30 +1,30 @@
 ---
 article_id: 45124c931e7073474cba
-source_content_hash: 9ba93568edc7d58cb98084749b96da34506a839f4999dd5b0bebae44dafb5355
-source_summary_hash: c9d935c3ae08f82b0578878b657b0f45beb9321ce3e3e2008b328f17afda4de3
-generated_at: '2026-11-13T10:58:23+00:00'
+source_content_hash: a76d1b28836469d506ed1393c361960adb88c77ef7ee91111401c23cef935e07
+source_summary_hash: 3b7122dc5bf6618b7ed3fa69ff3289823f98de95d44395fc2585962788e925a5
+generated_at: '2026-12-13T12:43:08+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude Haiku reads the transcript and extracts symptoms and patterns,
-  scoring them on Juno’s own severity scale.
+source_anchor: Increased next-day retention 10% across 4,000 users after using Claude's
+  large context window
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:58:24+00:00'
-  input_hash: c75d6c287151f209083291b447033e8983499049dc6c5ef64c7a8908dfaf15fd
+  checked_at: '2026-12-13T12:44:37+00:00'
+  input_hash: 4f41b300f4e0be6d8fc3d5cbc1119e5c8e75305d749e228ea39592ce52164edf
 ---
 
 # Juno helps people with chronic illness find patterns in their symptoms with Claude
 
-This case study describes how Juno combines voice or text conversations, user-provided medical history, and device data, using different Claude models for daily dialogue, tool calling, and extraction of symptom severity, then compiles summaries for doctors to read. The team self-reports that switching models improved first-conversation conversion by 3% to 4%, and that using a large context window to process onboarding materials raised next-day retention by 10%. The two-person team also used Claude Code to develop and test the app, with shortening diagnostic time as a future goal.
+Juno is an AI health assistant where users describe their condition daily by voice or text; the system combines uploaded medical history and biometric data to generate symptom patterns and doctor-readable summaries. Its voice and text agents run on Claude models: Sonnet handles daily conversation, Opus handles calls to about 50 tools, and Haiku extracts symptoms from conversations and scores their severity. Company-reported figures include a 3-4% lift in first-conversation conversion after switching to Opus, a 10% increase in next-day retention using the large context window, over 100,000 users since the October launch, and a product built and maintained by a two-person team with Claude Code.
 
 ## Practical use
 
-Offers a design reference for chronic illness tracking tools on extracting structured information from natural conversations, assigning models by task, and preparing visit materials.
+Shows how a small team divides work across multiple Claude models to build a health app, including using a system prompt of roughly 4,000 lines instead of fine-tuning. Useful reference for teams designing symptom tracking, motivational conversation, and mobile automated testing (MCP connected to cloud simulators).
 
 ## Evidence and limitations
 
-The conversion and retention figures are company-reported product metrics and do not demonstrate health improvements. Inferred symptom severity and possible triggers are not clinical judgments or causal findings, and reduced diagnostic time remains unvalidated.
+The figures come from an Anthropic customer case study and are Juno's self-reported efficiency metrics, not independently verified. Juno is a consumer health-record tool, not a diagnostic device; the goal of shortening diagnosis time (e.g., compressing the ~7.6-year average rare-disease diagnostic delay) is a founder's vision, not an achieved clinical outcome, and severity inference is based on users' language descriptions rather than clinical assessment.
 
 [Source](https://claude.com/customers/juno)

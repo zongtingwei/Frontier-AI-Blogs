@@ -1,17 +1,17 @@
-# Figma transforms ideas into interactive software with Claude
+# Figma turns design ideas into interactive software with Claude
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-Figma uses Claude for Sites and Make: Sites adds interactivity to existing web designs from natural language, while Make generates prototypes or apps with logic, animation, and responsive behavior from descriptions or design files. The team emphasizes preserving design details and reports that a Sonnet update improved code quality, complex-task planning, and design-prototype iteration loops. The article also describes an experimental setup letting users try new models like Opus 4.6 and cases of product managers quickly building prototypes.
+This customer case study describes how Figma integrated Claude into Figma Sites and Figma Make: designers use natural language to add interactions like hover effects to site designs, or convert static mockups and text descriptions into interactive prototypes with complex logic, animation, and responsive behavior. The team says Claude Sonnet delivers consistent code quality, design fidelity, and speed, while Claude Opus 4.6 can generate complex interactive applications in one pass, letting product managers prototype product flows in minutes.
 
 ## Practical use
 
-A collaboration reference for design, product, and engineering teams: natural-language interaction and design-file reuse can speed validation of product flows and alternative approaches.
+Shows concretely how a design platform integrates Claude for code generation and design fidelity, including model evaluation criteria, a round-trip iteration workflow between Figma Design and Make, and use cases for non-designers participating in prototyping.
 
 ## Evidence and limitations
 
-Speed and design quality claims rest mainly on team assessments and user anecdotes without uniform controlled benchmarks; generating interactive prototypes does not equal verified production reliability, and experimental model and feature descriptions reflect only the article's time.
+The content is self-reported by Figma and Anthropic, with results drawn from employees' personal experience and early-user anecdotes, without independent benchmark data; the post also includes promotional material for Claude Opus 4.6 and Claude Code unrelated to the case.
 
 [Source](https://claude.com/customers/figma)

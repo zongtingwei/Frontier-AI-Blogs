@@ -1,22 +1,28 @@
 ---
 article_id: ed5239f1d327f67dcc18
-source_content_hash: f696a1f4652b949d43030c17fc41625c778a0cac6082d0376a9ddf84402c230c
-generated_at: '2026-11-13T06:45:28+00:00'
+source_content_hash: 6b202b363f1be8009a7adb9795dbbdfee91b25d48c6b9ebd31f1b0f119a785cd
+generated_at: '2026-12-13T12:34:32+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 8402201b1476ba
-source_anchor: A verification loop is a repeating cycle where an AI agent checks its
-  own work
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 6b202b363f1be8009a7a
+source_anchor: you ask for a change, Claude gathers context, takes action, verifies
+  the results
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:32+00:00'
+  source_content_hash: 6b202b363f1be8009a7adb9795dbbdfee91b25d48c6b9ebd31f1b0f119a785cd
+  reading_scope: full_text
 ---
 
-# 使用技能在 Claude Code 中构建验证循环
+# Claude Code 用 skills 搭建验证循环教程
 
-文章介绍将反复执行的人工检查写成技能，让 Claude Code 在修改后运行检查、修复问题并再次验证，涵盖测试、规范核对及项目特定规则。文中按独立调用、嵌入生成技能、技能串联和每次 PR 执行四种方式解释接入位置，并建议先记录检查流程、在新任务中验证触发效果，再逐步推广为团队共享的质量检查。
+博客介绍如何在 Claude Code 中将人工检查步骤封装为验证循环：先记录重复的手动检查，写成纯英文流程，再用 skill-creator 或手写 SKILL.md 编码为 skill。文中给出 Anthropic 内部使用的四种运行方式——standalone、embedded、chained 和 PR 级别——并列举内置支持（/verify skill、toolchain 报错处理、Code Review 研究预览、GitHub Actions、spec validation、Claude Managed Agents 的 rubrics）。
 
-**阅读价值：**提供把日志规范、界面验收和 API 兼容性等人工经验转成可重复检查的实施思路，便于选择合适的自动化触发方式。
+**阅读价值：**可直接照搬文中的 SKILL.md 示例（如日志卫生检查、组件脚手架加 eslint、safe-refactor 链式封装）和六步流程，把项目特定的确定性检查交给 Claude 自动迭代；文中的模式选择指南帮助判断何时该嵌入、何时该链式或上 PR 门禁。
 
-**证据与限制：**属于实践指南，未给出缺陷检出率或可靠性评测；串联可能增加 token 成本，团队级检查应待流程稳定后推广，内置或插件托管技能不适合直接嵌入修改。
+**证据与限制：**内容基于当时 Claude Code 的功能与 Anthropic 团队实践，部分功能（Code review 研究预览、Managed Agents rubrics）处于预览或 beta 状态；文中提醒链式循环会增加 token 消耗，需先测试再推广，属于经验性建议而非评测数据。
 
 [原文](https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills)

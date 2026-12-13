@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "c88310679e1ff783cd35dd4928602d2ca0357bf15bfc464a302734b4f2766699",
   "word_count": 291,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Seven common Claude Cowork workflows, including research briefs, meeting prep, and recurring reports"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/the-claude-cowork-product-guide",
   "last_checked_at": "2026-12-13T10:04:38+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4a320719a0602ed3eaccbe58f3bd44b5e3dff02ff0a1afd4faee9dc6e9ba8006"
 }

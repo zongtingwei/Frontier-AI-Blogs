@@ -4,14 +4,14 @@
 
 Published: 2026-06-15
 
-The article profiles six winning projects: Medkit for simulated clinical training, Wrench Board for electronics repair diagnosis, Maieutic for programming education, Virtual Puppet Theater for interactive puppet plays, MaestrIA for home repair, and ARIA for factory maintenance. Participants describe practices such as specifying requirements and evaluations upfront, incorporating domain experience, splitting development work, and continuous review. At the time, the medical training pilot had not yet launched, and some projects were still recruiting users or under further development.
+The blog reviews the six winning projects of the Built with Opus 4.7 Claude Code hackathon. First place, Medkit, uses Claude Managed Agents to build a simulated patient consultation trainer for medical residents, with an agentic grader scoring the full encounter against published clinical guidelines. Second place, Wrench Board, has AI read circuit schematics and boardviews to reason about electronics repair diagnostics; third place, Maieutic, is a teaching IDE that forces students to write specifications first, disables autocomplete, and reviews intent-vs-code diffs. The other winners are Virtual Puppet Theater, the home repair diagnosis app MaestrIA, and ARIA, a factory maintenance multi-agent system.
 
 ## Practical use
 
-It offers concrete ideas for building application prototypes for domain experts, showing how clinical guidelines, repair experience, and teaching goals can be turned into task flows, knowledge materials, and checkable evaluations.
+Offers concrete building methods and workflows from the winners—e.g., four parallel Claude Code sessions, spec-before-code, auditable evals built from real cases, and having Claude audit finished code—that can be reused in personal fast-build projects.
 
 ## Evidence and limitations
 
-The content consists mainly of winner interviews and prototype demos and cannot demonstrate clinical training effects, repair accuracy, or factory reliability. Self-reported evaluation and development-speedup results are also insufficient for general extrapolation.
+The content comes from participant self-reports and the official blog; Medkit's pilot, MaestrIA's eval improvement (74% to 81%), and ARIA's effectiveness are developer-reported and not independently verified. MaestrIA's diagnoses rely on 17 rules and local experiential knowledge and cannot replace professional repair or medical judgment.
 
 [Source](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon)

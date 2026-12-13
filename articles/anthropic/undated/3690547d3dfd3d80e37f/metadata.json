@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "3687768d42999a4089eb934d40b6322675c882401f6a779293489b297d67846a",
   "word_count": 1150,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "That agent plans a solution, implements the code change, and creates a pull request.",
+    "productivity": "A developer no longer just gets a diagnosis and a suggested fix. They get a pull request they can review, test, and merge."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/sentry",
   "last_checked_at": "2026-12-13T10:11:14+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a31ba28ea9489d881a339b55d12a349d1a33a0df5e7eda642adcb99ca9e1f83b"
 }

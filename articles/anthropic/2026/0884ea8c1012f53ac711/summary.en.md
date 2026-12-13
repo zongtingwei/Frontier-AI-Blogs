@@ -1,30 +1,29 @@
 ---
 article_id: 0884ea8c1012f53ac711
-source_content_hash: f1d16b15556974bb5075e181b3fa4bc2a8c630bea26d3aa3732cd0468cea792f
-source_summary_hash: 8eb9f25d14ced27490b0307fe6868e8c147ac24e2d09cc9eb2188677ef3dba25
-generated_at: '2026-11-13T10:55:37+00:00'
+source_content_hash: a0327edbc0d6acd0515c66b57b20bd34e06a6737aa495934017731c9ce094673
+source_summary_hash: 98c41d9de849704b452a99ce61498198c363208f51d05e20e7d7f87c7adaea51
+generated_at: '2026-12-13T12:40:44+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: 'There is no per-user row-level security: what the service account
-  can read'
+source_anchor: answered more than 75% of questions people posted
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:18+00:00'
-  input_hash: 59aa97062d4430853a1689f06364acaabd8fc0d86612e365465a51e4f1c6baff
+  checked_at: '2026-12-13T12:45:08+00:00'
+  input_hash: f0512ef20e20ea3bde5658d867414f3d844173ac95abe626b4975cc6222f601d
 ---
 
 # Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions
 
-Anthropic integrated a governed semantic layer, analytics skills, and an evaluation system into Slack, using Claude Tag to answer ad-hoc data questions with business context drawn from internal docs and incident records. Deployment priorities include continuously refreshing skills, adding analytics conventions, tightening service-account permissions, and logging answers individually. Because queries run under a shared service account, channel members can request any data that account can access, with no per-user row-level security. The team also reports internal examples of proactive answers, periodic monitoring, and dashboard fixes after human review.
+Anthropic's data team, building on a foundation of a semantic layer, skill files, and an evaluation suite that achieved roughly 95% accuracy, deployed Claude Tag in Slack to offer company-wide self-service data analytics. Core practices include treating skill files as continuously refreshed service content re-read in each conversation; adding analytical skills beyond data knowledge covering forecasting, retention, funnels, charting, and writing; integrating an internal knowledge index to explain why metrics moved; restricting the service account to governed data with column-level PII masking; and logging structured telemetry for every question to track adoption and correctness. The post reports that Claude Tag answered more than 75% of questions posted in one data channel within a month, typically responding within one to two minutes.
 
 ## Practical use
 
-Offers an actionable deployment reference: define data access boundaries first, then validate skill updates, query auditing, and quality alerts, and finally expand analytics capabilities based on real questions.
+Provides a reusable deployment sequence and checklist for analytics agents in enterprise Slack: set permissions first, then distribution, add telemetry on day one, connect the knowledge index, and finally add analytical skills. It also offers concrete risk controls such as skill refreshing, column-level PII controls, and treating channel membership as access authorization.
 
 ## Evidence and limitations
 
-The cited ~95% accuracy comes from a previously published foundational setup and cannot be treated as a measured result of this Slack deployment. Answer coverage and fix cases come from internal observation, and user feedback is only a proxy for accuracy.
+The data comes from Anthropic's internal environment, which already has a governed semantic layer, an internal knowledge index, and established permission systems. The self-reported 95% accuracy and 75% answer rate are not independently verified, and transferability to other organizations is not demonstrated in the post.
 
 [Source](https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions)

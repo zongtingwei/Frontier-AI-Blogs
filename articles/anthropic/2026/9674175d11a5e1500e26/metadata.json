@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "3577e2a8f837b8efd7459b70da19f2e6742e632c95f0830a50dd0406f12f44a4",
   "word_count": 4797,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a three-agent architecture—planner, generator, and evaluator—that produced rich full-stack applications over multi-hour autonomous coding sessions",
+    "productivity": "getting Claude to produce high-quality frontend designs, and getting it to build complete applications without human intervention"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/harness-design-long-running-apps",
   "last_checked_at": "2026-12-13T10:05:10+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "df5c1078405ddbb286f77c11cd8be0bc8b7b839fa95e49a649118d5ccb2681cb"
 }

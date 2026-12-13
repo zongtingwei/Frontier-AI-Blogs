@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "da3ab4ae33427b404326159173c086e05762714d222030365748fe2ae5a7291b",
   "word_count": 969,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Sidekick now leverages Claude Sonnet 4.5 to orchestrate complex reasoning chains that would typically require technical expertise.",
+    "productivity": "“Claude Code has transformed how we build internal tools at Shopify,” McNamara explained."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/shopify",
   "last_checked_at": "2026-12-13T10:10:38+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "469028e21574e18a6c9a067e59e36446f439efe8ae545bc4e7abd5f14193b965"
 }

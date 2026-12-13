@@ -1,8 +1,8 @@
 ---
 article_id: 0ed96e1536caec1ae1c1
-source_content_hash: a1bf7aabadfa8fd1679f01da78a1379a625e3657045403eb5b06086a0161e853
-source_summary_hash: e391f39f2302ebf0d1669984904a5816878c893312963c2fd1a98aea1a6ed035
-generated_at: '2026-11-13T10:46:13+00:00'
+source_content_hash: 38a1f1e7f0409218b106c211cbbb2d0b90292175bccb3d9bba4dc03f4db90e47
+source_summary_hash: 2c600d00a3aa67acf27f5b6f9eb05d550b3ee72195e20f35d72be8b4686a01d3
+generated_at: '2026-12-13T12:40:24+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: Each task gets a fresh virtual machine with your repository clone
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:12+00:00'
-  input_hash: ed388c2f855f6d52c52fa48dca4ef708ca723aa4cd7d0a71e536a5ca580670a3
+  checked_at: '2026-12-13T12:45:11+00:00'
+  input_hash: b8a10d73d9a0693809e2a5350541963449aafb2ba5e19bd8596dffbaa9699868
 ---
 
-# Claude Code in the cloud: a field guide to cloud sessions
+# Claude Code in the Cloud: A Field Guide to Cloud Sessions
 
-The article explains how Claude Code cloud sessions ran at the time: each task gets its own virtual machine and branch, execution continues after the local machine goes offline, and repos are accessed via restricted credentials. Using a small example repository, the author demonstrates parallel test fixes, documentation updates, and logging refactoring, showing how isolation reduces file and port conflicts and also its limitation that sessions cannot share fixes on other branches. The guide covers GitHub authorization, environment setup, bridging cloud and local work, and workflows requiring execution-verification commands.
+The post explains Claude Code cloud sessions: each task runs in an isolated VM with the repository cloned onto a new branch, differing from local sessions in isolation, parallelism, and credential scope. The author ran four real sessions on a Node example repo, with three parallel sessions finishing in 87 seconds (fixing a race-condition-related flaky test, rewriting outdated API docs, and rewriting a JSON logger), and covers typical workflows, common GitHub dual-permission configuration failures, and environment setup and security practices.
 
 ## Practical use
 
-Provides concrete guidance for splitting independent dev tasks, configuring cloud environments with runnable tests, and troubleshooting GitHub permissions, plus advice on splitting tasks by file boundaries and sequencing merges.
+Helps decide which tasks suit cloud sessions (parallel small fixes, repeated test reruns for evidence, PR auto-fixes, scheduled tasks), how to write self-contained task prompts with verification commands using claude --cloud, and how to troubleshoot GitHub App installation, SAML/SSO, and IP allowlist issues.
 
 ## Evidence and limitations
 
-Timings and test results come from four real sessions on a small example repo with a fictional context and may not reflect large-project performance; with network set to None the Anthropic API is still reachable, and cloud isolation does not mean data never leaves the environment.
+Demo figures come from the author's small self-built example repo (with simulated repo recreation steps) on VMs of roughly 4 vCPU/16GB RAM/30GB disk; availability and timing reflect the product state at publication. Personal ~/.claude configs are not synced to the cloud, and Zero Data Retention organizations cannot use cloud sessions.
 
 [Source](https://claude.dev/blog/claude-code-in-the-cloud)

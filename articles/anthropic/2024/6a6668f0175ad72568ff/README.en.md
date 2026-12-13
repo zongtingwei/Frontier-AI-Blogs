@@ -1,17 +1,17 @@
-# Salesforce teams up with Anthropic to enhance Einstein capabilities with Claude
+# Salesforce Partners with Anthropic to Bring Claude Models to Salesforce via Amazon Bedrock
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2024.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2024-09-03
 
-The article describes how Salesforce connected Claude 3.5 Sonnet, Claude 3 Opus, and Claude 3 Haiku via Amazon Bedrock at the time, letting customers choose models in custom prompt templates and Agentforce agent actions. Access uses a BYO LLM mechanism with interactions passing through Einstein Trust Layer security measures; the article lists use cases such as sales content generation, customer service summaries, and document analysis, and gives an operational flow from connecting models, testing, to building prompt templates.
+The blog describes a Salesforce–Anthropic partnership letting customers access Claude 3.5 Sonnet, Claude 3 Opus, and Claude 3 Haiku on the Salesforce platform through Amazon Bedrock. Users can add the models via the BYO LLM feature in Einstein Studio, build prompt templates with Prompt Builder, and configure custom actions for Agentforce Agents. Salesforce states all interactions pass through the Einstein Trust Layer, which includes safety mechanisms such as dynamic grounding and toxicity detection.
 
 ## Practical use
 
-Provides teams with existing Salesforce and AWS Bedrock environments a historical reference for the integration path, and clarifies how model selection, prompt templates, and platform security layers relate.
+Provides Salesforce admins and developers concrete steps for integrating and configuring Claude models in Salesforce, with example use cases like sales and marketing content generation, customer service case summarization, and contract analysis.
 
 ## Evidence and limitations
 
-Features and model versions reflect the state at publication; claims about accuracy, reduced hallucinations, and security compliance lack accompanying quantitative evaluations, and medical and investment uses are only illustrative scenarios, not validation of professional effectiveness.
+Content is based on official product announcements at the time; availability depends on Salesforce's current product state. The industry use cases are officially listed example scenarios, and the post includes no real deployment results or efficiency data.
 
 [Source](https://www.anthropic.com/news/salesforce-partnership)

@@ -1,17 +1,17 @@
-# GPT‑5.3 Instant System Card
+# GPT-5.3 Instant System Card
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-03-03
 
-The article introduces GPT‑5.3 Instant, saying it responds faster, gives richer and better-contextualized answers when searching the web, and reduces unnecessary conversation interruptions, attached caveats, and over-assertive wording. The page states that the model's overall safety mitigation approach is essentially the same as GPT‑5.2 Instant's, but the provided text does not detail specific measures or evaluation results.
+This page is a brief introduction to the GPT-5.3 Instant system card, describing it as a new model in the GPT-5 series. According to the accompanying blog, it responds faster, gives richer and better-contextualized web search answers, and reduces unnecessary dead ends, gratuitous caveats, and overclaiming. Safety mitigations reportedly largely follow those described in the GPT-5.2 System Card, but no specific evaluations or details are presented on this page.
 
 ## Practical use
 
-Useful for understanding the official positioning of this model update and which previous-generation system card its safety approach references.
+Useful for quickly grasping the scope and pointers of the system card: safety measures reference the GPT-5.2 System Card, with details requiring the full card and related blog.
 
 ## Evidence and limitations
 
-Only a brief introduction is given, with no quantitative evidence on speed, answer quality, or safety, so the magnitude of improvements cannot be judged from it.
+This is only an introductory page with limited descriptive content and links, containing no evaluation data, safety test results, or specific figures. The capability descriptions come from the blog and are not independently verified on this page.
 
 [Source](https://openai.com/index/gpt-5-3-instant-system-card)

@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "4255efac93ee671997a3e0c7984d2e65d5edfd874114e2ca902a173d5d5fc1fd",
   "word_count": 1452,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Agent identity replaces the question “what can this user do?” with “what can this agent do in this compartment?”",
+    "productivity": "we explain how agent identity works, how it moves permissions from per-user to per-channel, and how to scope it well in your own workspace"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/agent-identity-access-model",
   "last_checked_at": "2026-12-13T10:04:32+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ce8ddc9590424a669c857ddae694d2a7be2a630c2236492ced97f4a75790ac53"
 }

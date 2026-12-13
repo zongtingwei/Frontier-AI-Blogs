@@ -4,14 +4,14 @@
 
 Published: 2026-06-03
 
-The article summarizes Anthropic's internal experience with hundreds of Claude Code skills, grouped into nine categories: tool use, verification, data analysis, workflows, scaffolding, code review, deployment, debugging, and operations. It stresses that skills are folders of instructions, scripts, and resources, and recommends documenting real failure points, using progressive loading, clear trigger descriptions, reusable code, and on-demand hooks, plus distribution via repositories or plugin marketplaces and improvement through usage logs and ongoing maintenance.
+The blog shares Anthropic's experience using hundreds of skills at scale in Claude Code. It categorizes internal skills into nine classes (library usage, validation, data queries, workflow automation, scaffolding, code quality, deployment/ops, debugging, routine maintenance), noting validation skills have the biggest impact on output quality. Writing tips include highlighting gotchas, using folder structure for progressive disclosure, writing descriptions that state trigger conditions, empowering the model with scripts and hooks, and storing user configuration in config.json.
 
 ## Practical use
 
-A useful reference for teams designing skill libraries, especially for clarifying a single skill's scope, organizing reference material, capturing common failure points, and choosing distribution methods.
+Helps developers design and organize Claude Code skills: a nine-category framework for finding gaps in a skill library, plus concrete writing and sharing practices (in-repo sharing vs plugin marketplace, logging usage with a PreToolUse hook). Readers can reference internal examples like signup-flow-driver and babysit-pr to design their own skills.
 
 ## Evidence and limitations
 
-The practices come from internal engineering experience with no quantitative data or controlled experiments showing skills improve quality; the taxonomy is not a complete standard, and feature descriptions reflect the article's publication time.
+The content reflects Anthropic internal team practice at the time and is an experience report rather than controlled experimental findings. The nine categories are the authors' reference framework, not a definitive standard, and skills best practices are still evolving, so some configuration options and doc links may change with versions.
 
 [Source](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills)

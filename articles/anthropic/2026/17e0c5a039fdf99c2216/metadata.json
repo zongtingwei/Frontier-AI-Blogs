@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "dfe952ff5f9b0b4e290e4266cedc687c8f74912100d87b29e9607aae9e912ae7",
   "word_count": 1709,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we ran three trials of Opus 4.7 using adaptive thinking with effort set to maximum in Claude Code"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-fetch-phase-two",
   "last_checked_at": "2026-12-13T10:04:32+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "664612eeda720b1efc82290434c641f20033158a219e61e3946402504531e6a6"
 }

@@ -4,14 +4,14 @@
 
 Published: 2026-05-22
 
-Alice Fong of Anthropic's finance and strategy team shares practices: at the time she used Claude Cowork to cross-check numbers and narrative in board materials and draft monthly variance analyses, and Claude for Excel to trace cross-sheet references and diagnose spreadsheet issues. She connects documents and communications and maintains separate project memories per audience to keep context and style consistent, self-reporting savings of 10-20 hours per week. The article also lists uses in reconciliation, forecasting, and acquisition screening.
+The blog describes how Alice Fong on Anthropic's finance and strategy team uses Claude and Claude for Excel: checking that quarterly board materials are consistent between numbers and narrative, drafting first-pass commentary for monthly financial reviews, and tracking model errors across worksheets in Excel. She reports freeing up 10 to 20 hours a week for judgment-based work, relying on project memory plus Google Workspace and Slack connectors for context. The article also cites Claude uses elsewhere in the finance organization, such as accounting reconciliation, M&A target screening, and tax questions.
 
 ## Practical use
 
-Offers a borrowable periodic workflow: verify materials against a single data source, preserve audience-specific context, and let the model draft while finance staff edit and exercise judgment.
+Offers finance teams a reference list of Claude use cases—board material checks, variance analysis drafts, model diagnostics, and cross-team information extraction—along with a workflow table sorted by frequency and onboarding suggestions.
 
 ## Evidence and limitations
 
-Time savings come from one employee's self-report, and other department examples lack independent assessment. The article does not quantify verification accuracy, omission rates, or financial audit effectiveness.
+The content is based on an Anthropic employee's personal experience and officially self-reported efficiency figures, not independent evaluation. The time-saved numbers are self-reported, results vary by team and tool version, and some capability descriptions reflect the state at publication.
 
 [Source](https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers)

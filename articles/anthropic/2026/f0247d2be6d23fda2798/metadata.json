@@ -33,9 +33,13 @@
   "language": "en",
   "content_hash": "e55da1febb13c9c701a143ab56823ba436999da75f35b769d359d35782beac68",
   "word_count": 4925,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we share how we've come to think about agent memory and walk through several evaluations we've used to explore agent memory"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/components-of-agent-memory",
   "last_checked_at": "2026-12-13T10:03:39+00:00",
   "last_error": null,
@@ -68,5 +72,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "18a11328997d75400e14dc64aefd99de667d46bf55df2c5f408410ae968d4196"
 }

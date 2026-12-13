@@ -1,17 +1,17 @@
-# Forecasting rare language model behaviors
+# Forecasting Rare Language Model Behaviors with Power-Law Extrapolation
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-02-25
 
-The article presents a method for extrapolating large-scale query risks from limited evaluations: first estimate the probability of prompts eliciting harmful responses, then use a power-law relationship between the high-risk tail and query count to predict worst-case risk at larger scales. The research reports that in dangerous-information tests, 86% of predictions fell within one order of magnitude of measured risk; it also shows lower prediction error on multiple-choice mismatched-behavior tasks and usefulness for allocating automated red-teaming budgets.
+Anthropic's Alignment Science team proposes predicting rare dangerous model behaviors via power-law relationships: they measure the probability of harmful responses under different prompts and find a power law between the number of queries and the highest log risk probability, allowing extrapolation from few queries (e.g., 900) to worst-case risk at hundreds of thousands of queries. In validation, when extrapolating from 900 to 90,000 queries, 86% of predictions fell within one order of magnitude of true risk; for selecting the worst-case query risk, mean absolute error was 0.05, 2.5x better than the baseline's 0.12. Applied to compute allocation in automated red-teaming, it chose the optimal model in 79% of cases.
 
 ## Practical use
 
-Provides research guidance for pre-deployment assessment of rare risks and for budgeting red-teaming compute, addressing the problem that limited-sample testing easily misses low-probability behaviors.
+Offers a method for pre-deployment safety evaluation: when dangerous behavior is too rare to catch in standard evaluations, power laws can estimate risk at larger scales from small tests and guide compute-allocation decisions between model scale and query counts in red-teaming.
 
 ## Evidence and limitations
 
-Results depend on the tested scenarios and the extrapolation law; an order-of-magnitude error margin remains wide, and multiple-choice behavioral preferences cannot be equated to real agent actions or catastrophe probabilities.
+Results are based on experimental settings in the paper (harmful information provision, multiple-choice-style misbehavior tests, automated red-team simulations), and prediction accuracy is limited (some errors exceed an order of magnitude). Both the blog and paper note the method is immature and cannot replace direct verification of rare risks.
 
 [Source](https://www.anthropic.com/research/forecasting-rare-behaviors)

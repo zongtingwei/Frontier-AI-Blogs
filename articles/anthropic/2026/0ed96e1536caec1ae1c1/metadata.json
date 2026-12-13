@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "38a1f1e7f0409218b106c211cbbb2d0b90292175bccb3d9bba4dc03f4db90e47",
   "word_count": 4655,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "A cloud session is a Claude Code session running on Anthropic-managed infrastructure, or on your organization's own machines",
+    "productivity": "One of the main advantages of cloud sessions is that you can run several tasks at once without them getting in each other's way."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/claude-code-in-the-cloud",
   "last_checked_at": "2026-12-13T10:03:53+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cfc89b136cd4e77ddab9c7875811adbd5e7a1b2a0f7e2e9606623291d26cb258"
 }

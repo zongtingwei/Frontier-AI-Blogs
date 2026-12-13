@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "7343fe93662697af76ba13d4ada36fa95dee10206de0ec21d3eee6844b51f765",
   "word_count": 2389,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Distillation attacks are covert, industrial-scale campaigns to extract the capabilities of one model and replicate them in another"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/distillation-defenses",
   "last_checked_at": "2026-12-13T10:03:51+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1c64d7d8aa6d5f02424a703e542e1f04dccf732ee433a8d400649026a849abbb"
 }

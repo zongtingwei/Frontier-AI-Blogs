@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-The article describes how Slack at the time used Claude for natural language search, channel and thread summarization, highlights recaps, workflow building, and huddle notes, making information scattered across conversations and files easier to access. The official case study reports that summarization and recap features saved the average user 97 minutes per week, and emphasizes long-context handling, personalized expression, and content and channel permission protections. The Slack team also said the collaboration sped up prototyping and model testing.
+The blog covers a partnership between Slack (then part of Salesforce) and Anthropic to build AI features on Claude, including natural-language search across channels, conversations, and files, plus channel/thread summaries, unread-message recaps, and meeting notes. Anthropic's official case study reports the summarization and recap features saved the average user 97 minutes per week, with compliance with content and channel permissions to meet enterprise security requirements.
 
 ## Practical use
 
-Useful for seeing how enterprise collaboration products can embed search, summarization, and message prioritization into daily work, treating access permissions as a design constraint for knowledge retrieval.
+Shows how Slack used Claude's long-context capabilities to process messages at scale, and the design approach behind enterprise AI features (search, summaries, recaps, permission controls) and engineering collaboration.
 
 ## Evidence and limitations
 
-The time savings and development speedup come from an official customer case with no sample size, measurement method, or independent control; the security and compliance descriptions lack detailed verification and do not establish that all deployments achieve the same results.
+Data comes from Anthropic's official case page; the 97 minutes/week figure is company-reported efficiency data, not independently verified. Feature descriptions reflect the state at publication and may not represent the current product.
 
 [Source](https://claude.com/customers/slack)

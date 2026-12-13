@@ -4,14 +4,14 @@
 
 Published: 2026-10-21
 
-The article introduces Claude Duet, a research preview built on Claude Opus 5.5, initially available through a waitlist to US Pro, Max, and Ultra users. It inherits account memory, skills, and connected apps, works continuously in an isolated virtual machine, and sends morning summaries and necessary reminders. It can autonomously read, draft, and prepare tasks, but before sending messages, making payments, signing, or deleting, it must show the specific action and wait for approval; background checks and task execution share the original plan's usage quota.
+The blog introduces Claude Duet, an app that lets Claude run as a proactive agent: each morning it sends cross-app highlights, and it continuously runs delegated tasks in the background such as scheduling meetings, financial forecasting, and building dashboards, notifying users when work is done or needs review. Built on Claude Opus 5.5, it is available on iOS, Android, and claude.ai, and connects to over 6,000 connectors from Claude Marketplace (Gmail, Slack, QuickBooks, Gusto, Shopify, and more). Security measures include a trusted-agent framework, credential custody design, an automatic mode classifier, prompt-injection defenses, and a new dedicated classifier that blocks outbound transmission of the most strictly classified sensitive information.
 
 ## Practical use
 
-Helps professionals and small businesses assess where proactive reminders, cross-app work preparation, and background execution fit, and understand the approval arrangement for key actions and the usage quota setup.
+Helps readers understand the app's functional boundaries and how it works: tasks run in the background in a virtual machine with its own browser, confirmation is required before important actions, and activities like securities trading and money transfers are prohibited. Useful for evaluating whether to use it to consolidate workflows such as daily email, invoicing, and recruiting, and for understanding its security design (inaccessible credentials, red-team testing, bug bounty program).
 
 ## Evidence and limitations
 
-At the time it was an early research preview that may misread conversations or misjudge urgency, is weaker at personal matters, and cannot show a browser. User cases and safety-mechanism descriptions do not constitute reliability guarantees, and some integrations were still pending.
+Claude plan usage limits apply, and background checks and large tasks consume quota differently. It may misread conversations or misjudge urgency, is weaker at personal tasks like booking travel, was unavailable at launch in the EEA, UK, and Switzerland, and Link virtual cards and Shop Pay purchases work only within the US. The small-business-owner testimonials are official anecdotes, not systematic evaluations.
 
 [Source](https://claude.com/resources/articles/claude-duet)

@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "acad74f1322b484c22d3077399d02fc53adba8f2e55920b6b85c13f0a23ab3b0",
   "word_count": 1276,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "MCP, the Agent SDK, and computer use gave Duvo a complete foundation for running agents in production, with structured human-in-the-loop workflows and Zero Data Retention on every API call.",
+    "productivity": "Duvo builds AI agents that run procurement, supply chain, and category management processes for multi-billion-euro retail and CPG companies."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/duvo",
   "last_checked_at": "2026-12-13T10:09:52+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "484415117fbd566c9acd7356fa3a1f6f004cf2b2341b641b86d3a1da3185a1b7"
 }

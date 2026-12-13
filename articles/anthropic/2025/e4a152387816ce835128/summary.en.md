@@ -1,30 +1,30 @@
 ---
 article_id: e4a152387816ce835128
-source_content_hash: 276d8f418a053c0f98bd1cd34d0bdeb6f3b9f953a3482b881223e18c0dc19fcd
-source_summary_hash: 05b00aac28d3344291ad035304210dce6d8cdbcb2a486a50975376da30d3de37
-generated_at: '2026-11-13T10:46:18+00:00'
+source_content_hash: 87d836855daad7ae7d4cd3d6e9462750cbe8ab38017ee41be3bc8879c5e5bafc
+source_summary_hash: e8ec94a1eabdd84e0c5d9bbc837b8a645270cc27f77c78d8ca9a673e160c24b4
+generated_at: '2026-12-13T12:41:53+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Identify failure modes during planning, validate authentication strategies,
-  and build comprehensive error handling from the start
+source_anchor: Authentication tokens expire during critical workflows, triggering
+  401 errors
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:08+00:00'
-  input_hash: ffb2f066fcc0e2e10e69324df4b18fc98bb5c1042c8b809051b85a711717bbba
+  checked_at: '2026-12-13T12:45:03+00:00'
+  input_hash: 7043d8d2edcc8f922200724054345761b5d360d304a2748f87edfd9fb19a517c
 ---
 
-# How to integrate APIs seamlessly
+# How to Integrate APIs Seamlessly
 
-The article argues for identifying failure modes—authentication expiry, rate limits, timeouts, webhook retries, and schema changes—before API integration, then designing implementation and tests around them. It describes workflows at the time of analyzing specs and planning with Claude.ai, and inspecting codebases, generating typed clients, and implementing auth and retry logic with Claude Code. Specific practices include exponential backoff with jitter, credential rotation, contract testing, and handling API migrations via versioned clients and adapter layers.
+The blog covers common API integration failures: expired authentication tokens causing 401 errors, rate limits leading to 429 timeouts, and third-party schema changes breaking production. It recommends using Claude.ai to analyze documentation and identify failure modes before writing code, or using Claude Code as a terminal tool to automatically analyze codebases, implement authentication flows like OAuth2/JWT, and build retry mechanisms with exponential backoff.
 
 ## Practical use
 
-Breaks integration work into spec review, failure-scenario checklists, implementation, and verification—especially useful for filling gaps in token refresh, idempotency, and API-change testing.
+Helps developers shift from reactive fixes to up-front planning: assess a new API's authentication and rate-limiting strategies, convert specs into concrete todos (e.g., exponential backoff with jitter for 429s), and generate typed clients and boundary tests.
 
 ## Evidence and limitations
 
-This is a workflow tutorial and product introduction with no quantified validation of time saved or faults reduced. Whether generated code suits production depends on specific provider behavior, project constraints, and real testing.
+The blog is an official Anthropic product guide describing usage of Claude and Claude Code at the time; effectiveness claims (such as reduced integration time) are vendor-reported, with no specific data or third-party verification.
 
 [Source](https://claude.com/resources/articles/integrate-apis-seamlessly)

@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "e1929e1767d2fc621a222d407300ab48ebfc48f3cbf143efae61a6ca64083f8b",
   "word_count": 2116,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Drone-Bench is a benchmark created by Andon Labs (in consultation with Anthropic) to test if AI agents are capable of controlling a drone"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-pilot",
   "last_checked_at": "2026-12-13T10:04:18+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f5b829474a1183cfa0fd05614b88e8de1a28d7ff4b1daeebe9aac68b1e0e97ef"
 }

@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "0f0af34cf2396e37408bf0d6a930ef86e8be4dc6e461620741021511e46f933e",
   "word_count": 1719,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "compressing marketing legal review turnaround time from a day (or longer) to 30 minutes per asset"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag",
   "last_checked_at": "2026-12-13T10:04:05+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a1e45905c6a856d30d155f667fbe7b5fa046d3998b344d41c34f5dad13ab05f1"
 }

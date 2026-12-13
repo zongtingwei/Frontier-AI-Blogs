@@ -4,14 +4,14 @@
 
 Published: 2026-08-20
 
-The article describes the educational philosophy behind Claude Academy, which adapts Anthropic's internal onboarding and continuous learning experience into public courses covering both Claude usage and product-agnostic AI knowledge. Its core aim is strengthening human judgment: deciding which tasks should go to AI, verifying results according to risk level, disclosing AI use, and continuously practicing important skills. At the time, the platform also offered course recommendations, completion records, and badges.
+Anthropic launched Claude Academy, a learning platform whose teaching approach derives from its internal employee training. Employees learn the 4D AI Fluency Framework at onboarding and continue with ongoing 'ever-boarding' courses on AI capability boundaries and human-AI collaboration. The external courses emphasize building learners' independent judgment, transferable mindsets (such as 'verify proportionally to risk'), and norms around decision-making and disclosure before and after AI use.
 
 ## Practical use
 
-Useful for designing personal or organizational AI literacy training that builds task selection, result review, use disclosure, and skill retention into a complete learning process.
+Explains how to access Claude Academy (academy.claude.com, course recommendations, badge tracking, and installing the Claude Academy Skill) and outlines Anthropic's learning design principles, offering a reference framework for individuals or organizations designing AI training.
 
 ## Evidence and limitations
 
-This is an educational design philosophy and platform introduction with no controlled studies of learning outcomes. Larger-scale personalized, interactive learning is framed as a future outlook and should not be treated as already achieved.
+The content is a self-described official product and philosophy introduction, with no quantitative learning-outcome data or third-party validation; described features and ideas reflect the state at time of publication.
 
 [Source](https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai)

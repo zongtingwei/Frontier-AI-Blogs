@@ -22,7 +22,7 @@
   "word_count": 74,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers",
   "last_checked_at": "2026-12-13T10:11:34+00:00",
   "last_error": null,
@@ -34,5 +34,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "short_page"
+  "content_quality": "short_page",
+  "classification_input_hash": "9b4b50e056fd4a5a44a03e6d03d340ea00b96da7bf0641fd9e47228842f3c47e"
 }

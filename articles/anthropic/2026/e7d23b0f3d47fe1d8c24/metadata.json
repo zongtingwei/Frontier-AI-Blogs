@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "3d8390a649a6c9fb2fca88863262ce1e0871dfb6aaf20bd705660270c5383782",
   "word_count": 2628,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Subagents are self-contained agents that operate with their own context windows. When Claude spawns a subagent, that assistant works independently to read files, explore code, or make changes.",
+    "productivity": "A practical guide to Claude Code subagents: when they help, how to direct them, and the signals that tell you delegation is worth it."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/subagents-in-claude-code",
   "last_checked_at": "2026-12-13T10:05:08+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3824ba5585b3fbaf01d51144aa0187df9fb9b0880d48f4ce8b9f2210d88c8d4a"
 }

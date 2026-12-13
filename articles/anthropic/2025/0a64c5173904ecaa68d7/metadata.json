@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "cf47a1903cb51f4de2d1de28e15dbc018829798442bf63c14f73446ca0828b66",
   "word_count": 536,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Every Claude Code task runs in an isolated sandbox environment with network and filesystem restrictions. Git interactions are handled through a secure proxy service",
+    "productivity": "you can assign multiple coding tasks to Claude that run on Anthropic-managed cloud infrastructure, perfect for tackling bug backlogs, routine fixes"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-on-the-web",
   "last_checked_at": "2026-12-13T10:05:58+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "807ed1774dc6d091cc2bd9951db036720402c229188358b1164e4df2c4710041"
 }

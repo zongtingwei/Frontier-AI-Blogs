@@ -1,15 +1,15 @@
-# Anthropic 公告索引
+# Anthropic 公告索引页：公司公告列表
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-这是 Anthropic 公告目录，页面标示共有79篇文章，所给摘录列出长期利益信托人员加入、工程师培训投入、科学家使用支持及罕见遗传病研究资助等公告。页面另提供新闻联系、支持入口和媒体素材下载链接。
+该页面是 Anthropic 官网公告汇总页，列出 83 篇文章的最近条目：2026 年 12 月与 OpenAI 就密码学进展发布联合声明；11 月宣布 IPO 收官，发行 1,127,000,000 股 A 类普通股，每股 83.00 美元；10 月物理学家 Christopher Stubbs 加入 Long-Term Benefit Trust；10 月宣布投入 1 亿美元培训 1 万名工程师；8 月宣布为一万名科学家提供免费 Claude 使用支持。
 
 ### 用途
 
-可用作定位机构治理、人才培训和科研支持公告的入口，按主题与日期筛选后查阅对应正文。
+可快速了解 Anthropic 当时公告的类别与时间线，按需跳转阅读对应主题的详细公告。
 
 ### 证据与限制
 
-输入仅为目录及短介绍，不含完整申请条件、执行进展或研究结果；其中额度、名额和优惠不能视为当前仍有效。
+本页仅为标题式索引，未包含各公告的正文细节；具体内容以各篇原文为准。
 
 [原文](https://www.anthropic.com/news/announcements)

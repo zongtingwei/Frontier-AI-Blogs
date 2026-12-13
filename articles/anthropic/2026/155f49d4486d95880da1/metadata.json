@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "8dec2a1b721bca790eda5191d7f032f581b3e065398a1d53f4ed17d725adef41",
   "word_count": 5279,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Effort sets a general disposition for how many tokens the model spends on each turn: its thinking, the text it writes, and its tool calls.",
+    "productivity": "In a session, run [/usage](https://code.claude.com/docs/en/costs). /cost does the same thing."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5",
   "last_checked_at": "2026-12-13T10:03:56+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a7aad483caf20c802b352d302c63467e219b34c60cbed045cd648a350effe1d5"
 }

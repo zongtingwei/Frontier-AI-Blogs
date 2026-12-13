@@ -1,30 +1,29 @@
 ---
 article_id: c8b94e6d325e1dc9a043
-source_content_hash: 17918f8098a1a1a7f8ae1dcc3f47c65464482797f21769d359b5b78c623b663d
-source_summary_hash: 2d90c264cffc956a195f8417a47c7e7446e7a4c9ef7e182d44705dad2653ee88
-generated_at: '2026-11-13T10:45:45+00:00'
+source_content_hash: 2ef8533a1a2bc849a3c15115988ec3c325cf6118233002524bd49bf0dac4bf03
+source_summary_hash: 32ce15c8e0435c209eb96dd71fcf71e213ac9e1418bfda658f3fbe8a17ca59f4
+generated_at: '2026-12-13T12:40:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: There are three changes that make long-running, context-heavy sessions
-  more cost effective
+source_anchor: As of the publication date, a cached token on Opus 5.5 costs a fifth
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:06+00:00'
-  input_hash: 03d1959f06daaa201ba3498d1fd32307fdfbae464147d829dab7c439931fe053
+  checked_at: '2026-12-13T12:44:53+00:00'
+  input_hash: ef060d5eb194bbf4d6ca5410d7fd2ad4bd8caf6ad45d1e88793758ce286671e5
 ---
 
 # Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind.
 
-Based on aggregated Claude Code usage data, the article notes developer sessions increasingly rely on long-running execution and heavy context, with per-request context growing 2.6x over six months. Anthropic estimates Opus 5.5 saves roughly 40% versus Opus 5 on typical token-billed workloads, due to lower input/output prices, lower cache-read prices, improved cache reuse, and fewer turns needed for some complex tasks; it recommends verifying gains via cache hit share and real task costs.
+The post describes cost optimizations in Claude Opus 5.5 for longer, more context-heavy coding sessions: a 20% price cut on input/output tokens and 60% on cache reads, with an official estimate that typical workloads cost about 40% less than Opus 5. It cites aggregated Claude Code data from March to September 2026 showing context per request grew 2.6x, the input-to-output token ratio rose from 189:1 to 324:1, and cache miss rates fell over 50%, noting that Claude Code protects caches by avoiding mid-session model switches and loading tools on demand.
 
 ## Practical use
 
-Provides a concrete decomposition method for coding-agent cost analysis: check token prices, cache hits, context size, and turns-to-task-completion separately.
+Helps token-billed developers and teams understand Opus 5.5 pricing, check cache-read share with /usage, and lower long-session costs by picking a model at session start, compacting context before stepping away, and setting a one-hour cache lifetime.
 
 ## Evidence and limitations
 
-The savings estimate is official, and Zeta Labs' results are a specific customer observation. Simple tasks may not need fewer turns, faster output does not mean fewer tokens, and the ~40% figure should not be applied to all codebases or subscription plans.
+Cost and usage figures are official self-reported estimates, and actual savings vary by task type: simple mechanical tasks see unchanged turn counts with savings coming mainly from the price cuts, while open-ended long tasks show larger gaps; the post advises users to measure themselves. The cached-token price comparison is based on competitor pricing as of the publication date.
 
 [Source](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)

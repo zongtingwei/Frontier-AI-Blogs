@@ -33,9 +33,13 @@
   "language": "en",
   "content_hash": "32cdc32d7bf39ce4406d92900a34a398fe65e41dfdfe70064b7cca624b4c493b",
   "word_count": 5562,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our experiments suggest that small AI models may be months away from being capable enough to self-replicate"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/self-replicating-ai",
   "last_checked_at": "2026-12-13T10:03:51+00:00",
   "last_error": null,
@@ -80,5 +84,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7ff9fad0cb4a05058700d7d6fc1eb00c08674c5a59ec9b8ee0e45bd93bcb9f4e"
 }

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Automotive-industry AI company Impel selects agent projects by business impact and development complexity, using strong models to map complex processes before testing whether lighter models can handle execution. Its roleplay agent uses over 150,000 dealership calls and Salesforce data to build training scenarios with voice practice and scoring. The company reported new-product ramp time falling from 3–6 months to an average of 1 month, monthly business review preparation from 3–4 hours to about 30 minutes, and a 20% increase in cases handled by customer service.
+Impel, a vertical AI provider for car dealerships and OEMs, rolled out Claude Enterprise to its roughly 500 employees. It screened agent opportunities down to fewer than 40, grouped into six root-cause clusters and funded by priority. The flagship project is a dealership role-play training agent built from analysis of over 150,000 Gong call recordings and Salesforce data, launched in about three weeks; it uses Opus and Fable models for reasoning-heavy work and Sonnet for execution agents on validated processes, with more than 400 seats deployed.
 
 ## Practical use
 
-Offers a practical reference spanning prioritizing business problems, aligning scenarios and scoring rubrics, dividing work between models, and staff training—especially for teams needing to simulate complex customer communications.
+Shows an operational method for screening internal AI use cases by root-cause cluster and priority funding, plus the concrete process of building a role-play training agent from call recordings; directly useful for teams deploying AI agents in enterprises.
 
 ## Evidence and limitations
 
-Efficiency, reliability, and training improvements are all company-reported, lacking independent controls and full measurement methods. The roughly three-week roleplay agent build time excludes one to two months of prior scenario and rubric coordination.
+All reported results (onboarding time cut from 3–6 months to about 1 month, upgrades reduced by up to 20%, support case throughput up 20%, monthly business review prep cut from 3–4 hours to about 30 minutes) are Impel's own company-reported internal outcomes from a customer case page, not independently verified or generalizable.
 
 [Source](https://claude.com/customers/impel)

@@ -1,22 +1,27 @@
 ---
 article_id: 5aa3eb7302c51700db00
-source_content_hash: 1af7046b37f9dfd35859c33005e65465117814e9834260e8edb7c10d7702a947
-generated_at: '2026-11-13T06:47:59+00:00'
+source_content_hash: 5f626fd027ed678459661fe87741000dbba87cf379b345805902305155f9d87b
+generated_at: '2026-12-13T12:39:19+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 21147addbc55e4
-source_anchor: For pilot projects, OWT required all pull requests to undergo AI-enhanced
-  review before merging.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 5f626fd027ed67845966
+source_anchor: Up to 80% faster test case development
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:39:19+00:00'
+  source_content_hash: 5f626fd027ed678459661fe87741000dbba87cf379b345805902305155f9d87b
+  reading_scope: full_text
 ---
 
-# Medgate 借助 Claude Code 加快医疗软件开发
+# Medgate 用 Claude Code 加速远程医疗开发的案例介绍
 
-文章介绍远程医疗服务商 Medgate 与 OWT 合作，在四个团队、约15名工程师中开展三个月 Claude Code 试点，覆盖需求拆解、代码实现、测试和合并前审查。官方案例报告，测试用例开发提速最高80%，部分功能交付耗时减少50%至99%，缺陷解决提速90%。试点还将隐私、安全和医疗设备法规相关问题纳入 AI 辅助审查，之后公司决定向整个工程组织推广。
+博客介绍欧洲远程医疗提供商 Medgate 与咨询公司 OWT 合作，在三个月试点中对四个团队约15名工程师部署 Claude Code。官方报告称测试用例编写最高提速80%，部分功能交付时间缩短50%至99%，通过自动根因分析使 bug 解决提速90%，AI 增强的 PR 审查使代码质量提升50%；试点后 Medgate 决定在全组织推广。
 
-**阅读价值：**为受监管软件团队引入编码代理提供流程参考，尤其展示生成速度提高后，如何将审查和测试作为重点，并连接业务需求与技术规格。
+**阅读价值：**了解医疗行业工程团队如何在开发流程各环节（规格编写、任务拆解、PR 审查、测试）引入 AI 编码工具，以及试点组织方式和量化效果口径。
 
-**证据与限制：**结果来自小规模企业试点，缺少各指标的计算方法、样本与对照；“代码质量提高50%”未说明定义。辅助合规审查不等于正式合规认证，工程提效也不构成患者安全或疗效改善证据。
+**证据与限制：**数据为企业与咨询方自报的试点结果，未经独立验证，效率提升幅度区间较大；不涉及临床效果评价；博客为官方客户案例，含宣传倾向。
 
 [原文](https://claude.com/customers/medgate)

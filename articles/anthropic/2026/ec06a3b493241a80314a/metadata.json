@@ -22,9 +22,15 @@
   "language": "en",
   "content_hash": "4467899b41d76cb2e0421919a31d80f9810215a43c39583d7eff42e3ef5ccecb",
   "word_count": 468,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Engineers are shifting from writing code to coordinating agents that write code",
+    "productivity": "writing tests, debugging failures, navigating complex codebases"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026",
   "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
@@ -41,5 +47,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1b43fa82a561c000531f05dab53e719a50077b4b8b3896338bf8f49f86b70dac"
 }

@@ -1,17 +1,17 @@
-# Anthropic 日本业务拓展代表如何用 Claude Managed Agents 安排日常工作
+# Anthropic 日本 BDR 用 Claude Managed Agents 管理日常销售工作流
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-10-16
 
-文章以一名日本业务拓展代表的实践介绍 Nakama 智能体组，分别负责线索分配与筛选、双语邮件草拟、CRM 更新和会后跟进，并通过协调器维护指令与共享记忆。作者将原型迁入当时处于测试阶段的 Claude Managed Agents，结合 Claude Tag 处理例外事项，使用版本管理、限定权限和人工审核控制流程；按任务人工耗时折算，其周日志对应约60小时工作量。
+博客介绍一位 Anthropic 日本团队销售代表如何用 Claude Managed Agents（beta）与 Claude Tag 自动化日常工作：他先在 Claude 中用技能、定时任务和共享文件夹搭建原型，再迁移到 Managed Agents。六个日文名代理各司其职——线索分派（Furiwake）、线索资格审查（Sabaki）、邮件草拟（Henji）、Salesforce 机会更新（Shoudan）、会后跟进（Nokori）和协调员，共享一个记忆库以复用人工修改。作者按周日志估算每周节省约60小时人工，角色转为审阅需人类判断的事项。
 
 ### 用途
 
-提供销售流程拆分与部署参考：单一职责、共享修改经验、集中管理版本，并按任务难度选择模型，让复杂判断升级到更强模型或人工。
+展示从 Claude 原型到 Managed Agents 部署的完整迁移路径，包括共享记忆库、凭据保管库、按任务分配 Sonnet/Opus 模型与 advisor 策略降低成本等具体做法，可供搭建多代理自动化工作流参考。
 
 ### 证据与限制
 
-属于内部员工个人案例；60小时是已处理任务的人工等效耗时估算，并非对照测得的实际周工时下降，未披露错误率、总成本或客户结果。
+效率数字为该作者自报估算，基于按人工耗时折算的周日志，非正式评测；Managed Agents 当时处于 beta 阶段，工作流针对其具体销售场景定制，直接复用效果因岗位和工具栈而异。
 
 [原文](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day)

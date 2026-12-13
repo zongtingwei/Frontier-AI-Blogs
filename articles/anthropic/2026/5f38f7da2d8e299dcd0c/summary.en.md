@@ -1,30 +1,29 @@
 ---
 article_id: 5f38f7da2d8e299dcd0c
-source_content_hash: 430117c67ef147a2e90e0ac73a18f6325f9f945fee3d36ed57855c6e6664ddaf
-source_summary_hash: c79f6b2b4ce6571fee1735c46caca2fafcc9edc4dfe9ce95424ae999f1f1bb19
-generated_at: '2026-11-13T10:45:41+00:00'
+source_content_hash: 539dba7cebb59fd270fb80bbcbe5d363f82270d9328f58d86d69a7af5ca4c400
+source_summary_hash: b19c0f881975b6acf8558ca09661893f4741587ac10f31b7e6f61e625915321a
+generated_at: '2026-12-13T12:40:25+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Use a train set that the hillclimber may read and a test set that is
-  never seen.
+source_anchor: run `/claude-api build-eval` to build an evaluation inside your codebase
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:12+00:00'
-  input_hash: ea8521c2d18abf467ba628cc51475fcb7e2f174c3f1d69617b06ba1c060181c8
+  checked_at: '2026-12-13T12:45:12+00:00'
+  input_hash: 1288a83d4403cf536fefe89a53933e4c13fcb6d6ec74c857d9f9e45419adde61
 ---
 
 # Automating eval design and hillclimbing with Claude
 
-The article introduces the build-eval and hillclimb commands in the claude-api skill: first build evaluations that mirror production tasks and are human-calibrated, then iteratively modify prompts, skills or model configurations, using a held-out set to check for overfitting. The workflow emphasizes grader consistency, environment isolation, confidence intervals and noise control, reverting changes that regress. In an internal customer-support benchmark of 44 tickets, the final configuration raised accuracy on 14 held-out tickets from 78.6% to 90.5% at about one-fifth the cost.
+The blog introduces two new commands in the claude-api skill: /claude-api build-eval samples inputs by interviewing the user, in the order of production transcripts, bug reports, handwritten cases, and synthesized codebase data, and selects between programmatic checks or LLM-as-judge scorers. /claude-api hillclimb randomly splits train/test sets and proposes one change per round; if train improves while test stays flat, it flags overfitting and rolls back. Two examples are given: an internal customer-support benchmark (44 tickets, 30 search and 14 retention) was optimized from Opus 4.8's 74.4% accuracy at 4.6 cents per ticket to a final held-out 90.5% vs 78.6% at roughly one-fifth the cost, and the claude-api skill's own eval improved from 66% to about 88%.
 
 ## Practical use
 
-Offers a concrete workflow from sample collection and grader calibration to revertible optimization, suited to building agent evaluations that track both quality and cost.
+Provides actionable design principles for building AI application eval sets and avoiding overfitting during hillclimbing (task close to production, headroom for frontier models, low variance, human-judgeable difficulty), plus concrete command usage and anti-overfitting measures (dataset splits, not pasting failures, structurally isolating answers) that can guide one's own eval and tuning workflows.
 
 ## Evidence and limitations
 
-The example is an internal small-scale benchmark that does not directly represent production gains; multi-round configuration selection against a held-out set still risks selection bias, and score changes after modifying tasks or graders are not all capability improvements.
+The example figures come from Anthropic internal benchmarks and officially self-reported results, with no third-party reproduction; the optimization gains depend on the specific task and model versions (pricing and performance of Opus 4.8, Opus 5.5, and Sonnet 5 reflect data at the time). The post is itself a product/method introduction, so generalization needs to be verified independently.
 
 [Source](https://claude.dev/blog/automating-eval-design-and-hillclimbing)

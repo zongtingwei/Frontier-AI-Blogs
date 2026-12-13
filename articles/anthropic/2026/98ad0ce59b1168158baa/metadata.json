@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "d85490b65267b8dd884e0ccbe807f2e296205bf4daa85d13e00bf69f383b0a05",
   "word_count": 2105,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our new study focuses on a problem known as “weak-to-strong supervision”, a problem that mirrors the one of overseeing smarter-than-human AI models."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/automated-alignment-researchers",
   "last_checked_at": "2026-12-13T10:04:57+00:00",
   "last_error": null,
@@ -69,5 +73,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2557e8ede5cc5723eafc8d470a7be2eaa72674ecad7a21a59ae8afb2df13a4e8"
 }

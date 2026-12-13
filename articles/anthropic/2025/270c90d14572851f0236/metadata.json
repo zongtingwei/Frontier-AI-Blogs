@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "7034408e68f56a558bfff0e2a0c4aeda2f070f1fd87955826afbc4da8e3d38a3",
   "word_count": 641,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Powered by [Sonnet 4.5](https://www.anthropic.com/news/claude-sonnet-4-5), Claude Code now handles longer, more complex development tasks",
+    "productivity": "Checkpoints let you pursue more ambitious and wide-scale tasks knowing you can always return to a prior code state."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously",
   "last_checked_at": "2026-12-13T10:06:05+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "acc32e7c0924e7babe3a9175b20c314a6195f166b1b5c624931aa31912428423"
 }

@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "13b64e91d7277ffd5a556905ebae02767db380827cb82c26c5498ff9f42c9acf",
   "word_count": 1640,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "He automated the assembly work in Claude, compressing it to under 30 minutes."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/advantage-solutions",
   "last_checked_at": "2026-12-13T10:09:56+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "744b8badae74e975f07c7342e3b614c536738e494acb6536b00ac07f380cf472"
 }

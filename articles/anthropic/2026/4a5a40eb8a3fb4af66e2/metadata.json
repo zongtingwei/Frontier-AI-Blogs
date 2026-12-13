@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "611e99d10f9eef80dd6829a55f74d194b796e39eeba5634a7c886d9d37d1b4ab",
   "word_count": 2321,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Agentic design patterns are reusable ways to structure how large language models (LLMs), tools, and agents work together on a task"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them",
   "last_checked_at": "2026-12-13T10:05:14+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4ca3ffe45a2606cff1106fd743479e912605f3439cb954acf7555dca3d21bb44"
 }

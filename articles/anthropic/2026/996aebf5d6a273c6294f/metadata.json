@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "82140f72bea08e30e41c469ff86e58a67ff7d2fe295e20899cdb4ecd89ca508e",
   "word_count": 3599,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an attacker hides instructions inside content the agent reads, and the agent follows the attacker instead of the user. Any agent that touches untrusted content could then be exposed"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/ciso-guide-to-agentic-ai",
   "last_checked_at": "2026-12-13T10:04:24+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2edeef0a7e9e68382f6375c8ddc86c5cf1fc73423dede9e07c3a1c788b6fc4dc"
 }

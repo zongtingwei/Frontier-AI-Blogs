@@ -1,30 +1,30 @@
 ---
 article_id: 65e29c30cd4014db34e0
-source_content_hash: 0b94155192c143d31fd8400a487eff87464b02004f24c1f3282afab045937d6c
-source_summary_hash: 7cf9bce2d47a106f583aae48fdcfca5040995eb3e048dfc4c117c335483c477b
-generated_at: '2026-11-13T10:55:37+00:00'
+source_content_hash: 07e2607884bd1c0d7fd72b3fd54569fbbb733a06f931b2255fdc36d29ff341ca
+source_summary_hash: 3857d38f1a9d96105f4043c5aaf4083ac73f733118921ba680c396506f476285
+generated_at: '2026-12-13T12:40:38+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Warp evolved a self-improving agent architecture consisting of two
-  skills, with human feedback in between.
+source_anchor: feedback to an agent, no matter what its purpose, typically disappears
+  when the session ends
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:18+00:00'
-  input_hash: 972f30ec7838cb3cdcc48568f3a55bc47245d5cbbb3afb692f7e79ab5af5ca29
+  checked_at: '2026-12-13T12:45:02+00:00'
+  input_hash: 425b865162eae99de1c169e870d483bab1a9b4ab080d94a12406f90d56d29b3f
 ---
 
 # How Warp builds self-improving agents on Claude
 
-Warp converts human feedback that would otherwise be lost after sessions end into continuously updated skill files: a base skill performs tasks, while a scheduled improvement skill aggregates feedback and proposes small changes that are merged after human review for use in the next run. A GitHub issue triage case about missed labels illustrates the workflow. The article recommends giving specific feedback, keeping skills lean, and establishing verification mechanisms before scaling deployment.
+The post describes how Warp addresses feedback loss after agent sessions end, using a self-improvement loop built on Agent Skills. The pattern consists of an inner base skill carrying domain knowledge, an outer improver skill that runs on a schedule, and human feedback in between; the improver consolidates accumulated feedback into minimal file edits to the base skill, merged via normal PR review and inherited by later runs. Warp has applied this pattern to agents for spec writing, code review, and issue triage in open-source repos, and shares practices such as writing principles rather than rules, explaining rationale, lowering the friction of giving feedback, and keeping skills small.
 
 ## Practical use
 
-Provides a reusable feedback loop for code review, requirements writing, and issue triage, especially for folding agent behavior adjustments into existing PR review processes.
+Gives developers a directly reusable architecture—two-layer skills plus a human-review loop—for letting agents continuously absorb team feedback. It also offers concrete decision guidance on distinguishing skills from memory, reusing the improver loop, filtering bad feedback, and using verification harnesses in verifiable domains, with an open-source issue-triage example repo to reference.
 
 ## Evidence and limitations
 
-This is a company practice and example demonstration with no controlled comparison or quantified continuous-improvement results; since skill files are what get modified, effectiveness depends on feedback quality, verification mechanisms, and human oversight.
+The content is Warp's own account of its experience on Claude Platform and an official blog post; effect data (e.g., feedback volume, review scale) is company-reported and not independently evaluated, and no quantified comparisons of improvement outcomes are provided. Results will vary by task domain, feedback quality, and review process, and linked docs and example repos are subject to official availability.
 
 [Source](https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude)

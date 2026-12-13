@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "5539d9ac2d58c3bafcd4f14dd192d5b437a93e06f69d3b6e00603501cb460b5c",
   "word_count": 2294,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "you give it a brainstormed idea and it runs through a pipeline of specialized subagents: architect, spec, test generation, development, review, documentation.",
+    "productivity": "CLAUDE.md is your project's constitution, not a README. Write it as if you're onboarding a brilliant colleague who forgets everything between sessions."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/twilio-qa",
   "last_checked_at": "2026-12-13T10:11:28+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "07a65f0bf2d6fd18747c1212419b2e18f74bf7ce89e6e5af2635155c95efc6e1"
 }

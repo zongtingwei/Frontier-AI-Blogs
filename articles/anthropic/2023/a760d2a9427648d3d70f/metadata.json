@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "70906961242c0fc156d0566b54bf0325d028e3e514fb5ad54990dd7040b0e76a",
   "word_count": 1155,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Researchers have also discovered that these systems display both significant capabilities and risks, some of which can emerge abruptly through training larger-scale models"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/an-ai-policy-tool-for-today-ambitiously-invest-in-nist",
   "last_checked_at": "2026-12-13T10:08:16+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c41e616cf00dff2701c6f26a73c1bc4d7019b689cce4432d99fa828a9b28af2e"
 }

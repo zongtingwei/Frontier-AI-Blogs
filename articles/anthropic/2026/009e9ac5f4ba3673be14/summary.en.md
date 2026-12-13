@@ -1,30 +1,29 @@
 ---
 article_id: 009e9ac5f4ba3673be14
-source_content_hash: c7c647398ba43dbc60f8031ac4191beb0d2c1ff60238a8410ccce4bb0ef656f1
-source_summary_hash: bbf03346ccfac976e2925b459c4f7fbfc24c07bcd4d160559ccf8d4e30ff2d1e
-generated_at: '2026-11-13T10:47:24+00:00'
+source_content_hash: 652dc2ff5d476ff506e8fd8fe7f3957334a54109f91c27f3613baec9249e9a55
+source_summary_hash: c2a644619e364a47602a32d7c719de4839115fe765e7b5f5f57a8421d58611be
+generated_at: '2026-12-13T12:40:49+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Start with work you know how to verify, like the first draft of next
-  quarter’s plan
+source_anchor: Claude Fable 5 is Anthropic's most capable generally available model
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:10+00:00'
-  input_hash: caf334f2e980e657af181cb727b07db3dee6f53b1babc6215f111fc7a0bcd5be
+  checked_at: '2026-12-13T12:45:11+00:00'
+  input_hash: b703859e7de39ab5529d5fcca273b6772355b3f9ac540bf339980643319d0ac6
 ---
 
 # Working with Claude Fable 5 in Claude Cowork
 
-The article explains how to use Fable 5 in Claude Cowork for long-running, multi-step knowledge work, recommending that goals, context, and acceptance criteria be defined before delegating whole tasks. It covers choosing models and effort levels by complexity, connecting files and tools, reusing skills, and reviewing results via the plan panel and final files. It also notes higher usage and long-conversation costs, and the mechanism of switching to Opus 4.8 when safety classifiers are triggered.
+This official guide explains how to use Claude Fable 5 in Claude Cowork for long, complex multi-step tasks: delegate work by providing goals and context rather than step-by-step instructions, adjust planning depth with the effort setting, and use the sidebar to view the model's plans for early course correction. It also recommends connecting frequently used tools, adjusting writing preferences for the new model, and cleaning up Skills and memory files written for older models.
 
 ## Practical use
 
-Serves as a reference for delegating and accepting complex knowledge tasks, helping distinguish fixed procedures from model-chosen methods and using existing document examples to convey quality standards.
+Serves as a practical reference for choosing models, delegating complex tasks, and reviewing outputs in Claude Cowork, with concrete prompt examples and model selection advice.
 
 ## Evidence and limitations
 
-This is official usage guidance; long-term task capability and low-effort performance lack detailed evaluation data, and autonomous checks cannot replace human acceptance. Model selection, defaults, and safety switching reflect the product state at publication time.
+The content is Anthropic's official usage guidance; some capability claims, such as outperforming other models on long tasks, are based on its own reported tests, and examples and features reflect only the state at publication.
 
 [Source](https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork)

@@ -4,14 +4,14 @@
 
 Published: 2026-03-05
 
-The introduction states GPT-5.4 Thinking continues the GPT-5 series' comprehensive safety mitigation approach and is the first general-purpose model to implement mitigations for the High cybersecurity capability tier, with its approach inherited from GPT-5.3 Codex. The page also notes there is no GPT-5.3 Thinking, so the main comparison baseline is GPT-5.2 Thinking.
+The system card describes GPT-5.4 Thinking as the latest reasoning model in the GPT-5 series, with safety mitigation methods similar to earlier models in the series. It states that 5.4 Thinking is the first general-purpose model to implement mitigations for High capability in Cybersecurity, with the cybersecurity approach building on GPT-5.3 Codex's latest deployment in ChatGPT and the API. The page also notes there is no model named GPT-5.3 Thinking, and that GPT-5.2 Thinking serves as the baseline for comparisons.
 
 ## Practical use
 
-Clarifies the system card's model naming, comparison baseline, and cybersecurity mitigation focus.
+Clarifies the baseline model choice (GPT-5.2 Thinking) for safety evaluations and how the cybersecurity mitigations carry over from prior work, helping readers scope what to review before looking at safety details.
 
 ## Evidence and limitations
 
-Only the system card introduction page was reviewed, with no specific safety evaluations, mitigation details, or validation results, so mitigation effectiveness can't be judged from it.
+The page is a brief introduction with no specific evaluation data, mitigation details, or results; the capability ratings and mitigation descriptions are OpenAI's own self-reported claims.
 
 [Source](https://openai.com/index/gpt-5-4-thinking-system-card)

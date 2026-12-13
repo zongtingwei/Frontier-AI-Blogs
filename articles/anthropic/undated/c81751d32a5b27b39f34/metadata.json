@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "ea28b03465accd43ae438badec265a49fb57e11513f9c0d2fae94dc5af3aa640",
   "word_count": 1086,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The architecture is tiered. Claude Sonnet 4.6 powers the primary experience, Claude Haiku 4.5 is used heavily for sub-agent and intent-routing layers",
+    "productivity": "15-20 hours saved per creator per week across content production and DM management"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/chatplace",
   "last_checked_at": "2026-12-13T10:09:53+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "52a528e9d88dd90913d6f4ef72fd84e4e23daebcc4ad4e70be6e0c18c499337c"
 }

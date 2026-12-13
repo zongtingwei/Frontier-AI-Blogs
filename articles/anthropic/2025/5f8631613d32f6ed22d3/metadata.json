@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "08e9166e2031ee91fce39ed387fc9c0f3670baaab8cbc99f0f75ed26afb16330",
   "word_count": 1685,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "These classifiers help us determine if and when we take enforcement actions including: - **Response steering:** We can adjust how Claude interprets and responds to certain user prompts in real-time"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/building-safeguards-for-claude",
   "last_checked_at": "2026-12-13T10:06:16+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0c0eb855013fd337b70414d522291fa223727dd00c1ce89f1cec736aae3dc8e9"
 }

@@ -34,9 +34,15 @@
   "language": "en",
   "content_hash": "1c2e87ac7fa883e432a2db272393a5f129d4698506c2f51412568d63634b92d2",
   "word_count": 3788,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We used Claude Tag, running an internal research model roughly comparable to Opus 5.5. Claude found bottlenecks, built benchmarks, shipped improvements, and watched every deploy.",
+    "productivity": "time to a typeable page on a fresh load of claude.ai went from 3.1 seconds to 0.55, starting a new Claude Code session went from 0.8 seconds to 0.3"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/how-we-made-claude-ai-faster",
   "last_checked_at": "2026-12-13T10:03:57+00:00",
   "last_error": null,
@@ -48,5 +54,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6ed3c964e49f031c2799f83a43ca61a240da1a4cefdd288496e2d0c0e248f014"
 }

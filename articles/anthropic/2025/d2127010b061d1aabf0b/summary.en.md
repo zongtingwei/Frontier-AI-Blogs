@@ -1,29 +1,30 @@
 ---
 article_id: d2127010b061d1aabf0b
-source_content_hash: f56a45e4a8bf692d15dfdf73fc236c9035d817899d94aed32dc69c62e87fcc86
-source_summary_hash: 2262fdf23d5ff295fa8e4f930d8a4ca76b8031c048d8f2fd5fff8149bcf7678f
-generated_at: '2026-11-13T10:56:06+00:00'
+source_content_hash: 6a5b7f5e413fc7e7d4c5ea5c6ba1110387d831196fcdd39a49eba1b46f065b6c
+source_summary_hash: 1c42cf85a69c48d3eae1bb6c763da23f199be23b5fcd7eaf5be5dcbcca39f61e
+generated_at: '2026-12-13T12:42:20+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The reasoning Claude performs with the “think” tool is less comprehensive
+source_anchor: achieved 0.570 on the pass^1 metric, compared to just 0.370 for the
+  baseline
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:15+00:00'
-  input_hash: 680dedaa4f18af664479b7cb7e6cd0a4598c72b7a5986748513cbb01888e46df
+  checked_at: '2026-12-13T12:44:17+00:00'
+  input_hash: 1b993dc48652f808ba419447f0fe622f2991f26328e0c9977adc70f6bf0f161b
 ---
 
 # The "think" tool: Enabling Claude to stop and think in complex tool use situations
 
-The article examines adding a "think" tool to Claude 3.7 Sonnet so it can, during multi-step tool use, analyze new information, check rules, and decide next actions. In Anthropic's official τ-bench evaluation, the airline domain's single-attempt success metric rose from 0.370 to 0.570 when the tool was combined with an optimized prompt, while the retail domain rose from 0.783 to 0.812 with just the tool added. A later update to the page notes that extended thinking has since improved, and recommends using that feature for most scenarios.
+Anthropic's blog introduces the "think" tool for Claude, which inserts a dedicated thinking step during response generation to check whether needed information is complete in long tool-call chains and policy-heavy environments. On τ-bench's airline domain, the tool with an optimized prompt achieved pass^1 of 0.570 versus a 0.370 baseline (a 54% relative improvement); in the retail domain it was 0.812 versus 0.783. In SWE-bench experiments it delivered an average 1.6% improvement (Welch's t-test p < .001), and at the time the blog recommended preferring extended thinking for most use cases.
 
 ## Practical use
 
-Offers a design reference for giving agents a way to check information and rules between actions, and explains that consistency should be measured with pass^k (all trials succeeding) rather than pass@k (at least one success).
+Developers can learn the tool's appropriate use cases (analyzing tool outputs, policy compliance, sequential decision-making) versus unsuitable ones (non-sequential calls, simple instruction following), plus implementation practices such as putting complex instructions in the system prompt with domain-specific examples.
 
 ## Evidence and limitations
 
-Gains depend on model, domain, and prompt setup, and the tool adds prompt and output tokens; the original text found no benefit from simple instructions or non-sequential calls, and the page's updated guidance means the historical "think" approach should not be taken at face value.
+The data come from τ-bench and SWE-bench evaluations and the company's self-reported experiments, and apply to complex sequential tool calling; the SWE-bench experiments had asymmetric sample sizes (n=30 vs n=144). Conclusions are based on Claude 3.7 Sonnet, and the blog already recommended using extended thinking instead for most situations.
 
 [Source](https://www.anthropic.com/research/claude-think-tool)

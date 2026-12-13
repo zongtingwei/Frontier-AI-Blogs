@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "0dbc6b2eb1e5dc201816ecd8ab419d464f47e5d3c023d9816f41d012099f5f8b",
   "word_count": 1596,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a prompt, a handful of tools, and Claude, running on Claude Managed Agents",
+    "productivity": "they turn into opportunities more than twice as often as leads from the old form, and close about five days faster."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents",
   "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ce52ec6066b2135fcdd596cd0aa94374b4053ffb87e644f5531ec669d791a65e"
 }

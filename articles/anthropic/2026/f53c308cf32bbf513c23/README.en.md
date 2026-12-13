@@ -4,14 +4,14 @@
 
 Published: 2026-05-06
 
-The article announces that, at the time, some subscription plans' Claude Code five-hour limits were doubled, peak-period reductions for Pro and Max were removed, and Opus API rate limits were raised. Anthropic also says it has signed to use the full compute of SpaceX's Colossus 1 data center, planning to receive over 300 megawatts and 220,000 NVIDIA GPUs that month. The article outlines other compute agreements, inference expansion in Asia and Europe, and interest in exploring orbital compute partnerships.
+Anthropic announced a deal with SpaceX to use all of the compute capacity at SpaceX's Colossus 1 data center, gaining over 300 megawatts of new capacity within the month (more than 220,000 NVIDIA GPUs). Based on this and other compute partnerships, Anthropic announced three changes effective immediately: doubling the five-hour rate limits for Claude Code on Pro, Max, Team, and seat-based Enterprise plans; removing peak-hour reductions for Pro and Max accounts; and substantially raising API rate limits for the Claude Opus model. The post also cites existing compute agreements with Amazon, Google/Broadcom, and Microsoft/NVIDIA, US infrastructure investments, and an intent to work with SpaceX on orbital AI compute.
 
 ## Practical use
 
-Helps readers understand how the company links compute procurement to product capacity changes, and distinguishes announced limit changes from future capacity delivery and exploratory collaborations.
+Details the specific Claude Code and API usage policy changes and Anthropic's compute expansion plans at the time, useful for evaluating subscription and API quota changes.
 
 ## Evidence and limitations
 
-The limits and construction plans reflect the time of announcement and cannot be used to judge current available capacity. The text does not include specific API limit figures, and orbital compute is only an expressed interest in cooperation.
+Limit figures, capacity numbers, and partner agreements are official statements as of the blog's publication; exact rate values should be checked against the tables and official documents cited in the post, and policies may change afterward.
 
 [Source](https://www.anthropic.com/news/higher-limits-spacex)

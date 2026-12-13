@@ -4,14 +4,14 @@
 
 Published: 2026-08-25
 
-At the time, Claude chat and Cowork shared memory that updated as conversations proceeded, with users able to view, edit, and delete topics, or pause and reset memory. Sensitive topics like health and beliefs were excluded by default; once opted in, only subsequent content was recorded with a notice shown, and some highly sensitive information was never stored. An update at the top of the article states memory is enabled by default for most members of Team and Enterprise organizations created on or after October 31, 2026, while preserving users' prior opt-out choices and organization admin controls.
+The blog describes how Claude unifies memory across chat and Cowork: tasks run in Cowork can draw on context accumulated in chat and vice versa. Memory now updates in real time during conversations as topics rather than being summarized after a conversation ends, and users can view, edit, or delete memory by topic files in Memory settings. Sensitive subjects such as health, race, and religion are not saved by default but can be enabled manually, and items like SSNs and criminal records are never stored.
 
 ## Practical use
 
-Clarifies how context is reused across chats and task scenarios, and how topic editing, sensitive-content opt-ins, and organization-level settings relate.
+Readers learn how Claude's memory is shared between chat and Cowork, how it updates in real time, and how to manage memory content and sensitive-topic saving in settings to control their experience and privacy.
 
 ## Evidence and limitations
 
-The older body text and the top update describe organization users' default state differently, so interpretation depends on organization creation date and prior choices. Feature descriptions are not independent verification of memory accuracy, completeness, or privacy protection effectiveness.
+This is an official product feature description; availability varies by plan and organization (Team and Enterprise are admin-controlled, and organizations created after October 31, 2026 have it on by default). No independent evaluation of the feature's effectiveness is provided.
 
 [Source](https://claude.com/resources/articles/claudes-memory-works-everywhere-and-you-decide-whats-in-it)

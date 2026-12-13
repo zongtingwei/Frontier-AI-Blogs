@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "67b3f5214b145c8c8410b09d4993b01284e371b2f4af176d25d7edc0ca11bc12",
   "word_count": 1488,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Herogen, an autonomous software delivery agent built on Claude Opus 4.5 as its primary coding model",
+    "productivity": "Cross-repository changes across hundreds of codebases, previously a multi-day effort, completed in minutes"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/delivery-hero",
   "last_checked_at": "2026-12-13T10:10:27+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8799740f30f67e2d859aaa548531bc268b3b3a662fee32c73b47bab0d9293b56"
 }

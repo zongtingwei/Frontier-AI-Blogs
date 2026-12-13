@@ -1,30 +1,30 @@
 ---
 article_id: d8d0678b736c3a7b8e0e
-source_content_hash: 432d4baad1160dc44811c0ef083d73891425c75aaa640c45f043c3ba6b5719ea
-source_summary_hash: 0cff4039c4f4695dddafc08a8f725ba0a5937b1e14db5d8370618d4582f9d686
-generated_at: '2026-11-13T10:51:03+00:00'
+source_content_hash: 8b65369816a01e72749659792eb21afb0aa60134544745bb726ba860f60f1b49
+source_summary_hash: a0d83fb7ecb79d0ef350a52d82c7a937c5241ef0be0558d45124c3e8918af8b1
+generated_at: '2026-12-13T12:42:45+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The biggest shift was thinking about skills as team assets, not personal
-  ones.
+source_anchor: Both product and marketing teams at HubSpot are scaling Claude Cowork
+  across teams
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:25+00:00'
-  input_hash: 63ea36afc382f1aa57b533adc8c5ab7ab7602536455ad322c008ed7015b1be0c
+  checked_at: '2026-12-13T12:44:37+00:00'
+  input_hash: beb282c9bbc1de22f0f35c87b0ba93b63e969bb9479757082381d9f5da85fbcc
 ---
 
 # HubSpot product and marketing leaders on scaling Claude Cowork
 
-Through interviews with nine HubSpot leaders, the article describes how teams use Cowork, connectors, shared knowledge bases, and reusable Skills for strategy memos, business requirement documents, a training hub, and tool dashboards. Interviewees self-reported that reviewable memo drafts now take 20 minutes instead of two hours, and the first version of the training hub took about three hours. The team emphasizes continuously accumulating context, sharing workflows, and iterating on outputs to spend more time on judgment and creativity.
+A Q&A post features nine HubSpot product and marketing leaders describing how their teams use Claude Cowork: marketing uses scheduled offline task runs to cut administrative work, while product teams treat skills as team assets, build shared context repositories, and run agents in parallel. Respondents report self-described efficiency gains, such as an internal AI enablement hub built in about 3 hours, strategy memo first drafts cut from two hours to twenty minutes, and BRD drafts generated before kickoff meetings. The post offers three recommendations: build skills rather than repeatedly write prompts, prioritize connectors like Slack/calendar/tickets, and invest in knowledge-base architecture for individuals and teams.
 
 ## Practical use
 
-Offers implementation methods for turning personal workflows into team Skills, maintaining context centrally, and generating drafts from raw materials with explicit constraints.
+Provides concrete enterprise workflows for adopting Claude Cowork (skills assets, connector integration, local file access, parallel sub-agents), self-reported time comparisons, and getting-started advice useful for teams planning AI collaboration or deployment plans.
 
 ## Evidence and limitations
 
-Time figures and draft-usability proportions are self-reported by interviewees, without standardized measurement or controls; outputs still require human verification of claims, resource constraints, and decisions.
+Content is HubSpot interviewees' personal experience and company self-reporting; efficiency figures (e.g., 3 hours, 20 minutes, 60–90% usability) are unverified self-reports, and results depend on their enterprise configuration and existing habits, so they may not transfer to other organizations. It is a customer case study, not a third-party evaluation.
 
 [Source](https://claude.com/customers/hubspot-qa)

@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "93024d46125947594171ae1c481f49861a8c8396d7bb073e74811d9be22842e1",
   "word_count": 1196,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "They reach for Opus or Sonnet depending on the task, with full access to the 1M-token context window.",
+    "productivity": "Generates over 75% of code committed to Satispay’s repositories each month"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/satispay",
   "last_checked_at": "2026-12-13T10:10:22+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ac56f514d301dfa8bda153842d666d399d4d68d033ea7896c3803fc3609a3368"
 }

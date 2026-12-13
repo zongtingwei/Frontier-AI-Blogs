@@ -1,29 +1,29 @@
 ---
 article_id: 0cede79b9ce5e98c09ea
-source_content_hash: d8c69dc0327b2d2e8e362595d911e85bc18d69684120ee26f3b0292aa4d7ffe3
-source_summary_hash: b994a1980f2c9acd0bfa899f682ff21256cfa470769239b5bacb0823c7b87fe1
-generated_at: '2026-11-13T10:47:55+00:00'
+source_content_hash: b1412ba39e38f7e30cc8f5b025432691708e657c09fe96f193982860399597c5
+source_summary_hash: c05ec608577d3db798a7c3ab53a28980bef2ff13b727121db1150990ad2c1032
+generated_at: '2026-12-13T12:41:07+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: I also ask it to read the narrative the way a board member would
+source_anchor: free up 10 to 20 hours a week for higher-impact work
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:07+00:00'
-  input_hash: 6fbe573f935088b99b1265c66bb2bf49be2c52b8898ef8fc60b90a2480b94f44
+  checked_at: '2026-12-13T12:44:59+00:00'
+  input_hash: 59fc5fe81f6b2b0eb7026dec134375fed88028b0691e24f1d5a0361c14e438a2
 ---
 
 # How Anthropic's finance team uses Claude to shape the narrative behind the numbers
 
-Alice Fong of Anthropic's finance and strategy team shares practices: at the time she used Claude Cowork to cross-check numbers and narrative in board materials and draft monthly variance analyses, and Claude for Excel to trace cross-sheet references and diagnose spreadsheet issues. She connects documents and communications and maintains separate project memories per audience to keep context and style consistent, self-reporting savings of 10-20 hours per week. The article also lists uses in reconciliation, forecasting, and acquisition screening.
+The blog describes how Alice Fong on Anthropic's finance and strategy team uses Claude and Claude for Excel: checking that quarterly board materials are consistent between numbers and narrative, drafting first-pass commentary for monthly financial reviews, and tracking model errors across worksheets in Excel. She reports freeing up 10 to 20 hours a week for judgment-based work, relying on project memory plus Google Workspace and Slack connectors for context. The article also cites Claude uses elsewhere in the finance organization, such as accounting reconciliation, M&A target screening, and tax questions.
 
 ## Practical use
 
-Offers a borrowable periodic workflow: verify materials against a single data source, preserve audience-specific context, and let the model draft while finance staff edit and exercise judgment.
+Offers finance teams a reference list of Claude use cases—board material checks, variance analysis drafts, model diagnostics, and cross-team information extraction—along with a workflow table sorted by frequency and onboarding suggestions.
 
 ## Evidence and limitations
 
-Time savings come from one employee's self-report, and other department examples lack independent assessment. The article does not quantify verification accuracy, omission rates, or financial audit effectiveness.
+The content is based on an Anthropic employee's personal experience and officially self-reported efficiency figures, not independent evaluation. The time-saved numbers are self-reported, results vary by team and tool version, and some capability descriptions reflect the state at publication.
 
 [Source](https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers)

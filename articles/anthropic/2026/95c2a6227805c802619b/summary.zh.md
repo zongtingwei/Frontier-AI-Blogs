@@ -1,21 +1,28 @@
 ---
 article_id: 95c2a6227805c802619b
-source_content_hash: 1875ef557fd43c4a06d16d05b205ce969023d5ca26ca7e7158c5df769f42fb39
-generated_at: '2026-11-13T06:52:43+00:00'
+source_content_hash: c3954742179727bce6b51e09db68194f24ed9811857e48c033dc137e74a7d9a2
+generated_at: '2026-12-13T12:34:55+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 87aae688fa5805
-source_anchor: Every publish is a new version at the same link, with version history
+method: api_reading
+generator: glm-5.3-flash
+batch_id: c3954742179727bce6b5
+source_anchor: Artifacts is available in beta to Claude Team and Enterprise orgs,
+  from the Claude Code CLI and desktop app
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:54+00:00'
+  source_content_hash: c3954742179727bce6b51e09db68194f24ed9811857e48c033dc137e74a7d9a2
+  reading_scope: full_text
 ---
 
-# Claude Code 引入 Artifacts：将工作进展转为交互页面
+# Claude Code 支持 artifacts：将工作会话转为可分享的实时网页
 
-文章介绍 Claude Code 当时新增 Artifacts，可利用会话、代码库与连接器上下文，将调查、代码评审或数据分析转成交互网页，并在同一链接发布更新、保存可恢复的版本历史。页面默认仅作者可见，分享后也限组织内已认证成员访问，不能公开；该功能当时以 beta 形式向 Team 和 Enterprise 组织开放，支持从 CLI 与桌面应用创建。
+博客介绍 Claude Code 新增 artifacts 功能，可基于会话完整上下文（代码库、连接器、对话）生成实时网页，如 PR 走查、事故时间线、仪表盘和发布清单，并随会话进展自动更新到同一链接。每个 artifact 默认仅组织内可见，支持版本历史、图库管理和合规 API。功能以 beta 形式面向 Claude Team 和 Enterprise 组织开放，可从 CLI 和桌面应用使用。
 
-**阅读价值：**为团队将代理工作转成可共同查看的故障时间线、PR 讲解、看板或检查清单提供方案，减少成员反复转述调查背景与进展的需要。
+**阅读价值：**了解如何在 Claude Code 会话中直接生成可共享的可视化页面，减少团队状态同步成本；文中按角色（法律、安全、SRE、工程经理等）给出具体提示词示例，可作为上手模板。
 
-**证据与限制：**使用场景主要是示例与内部测试经验，未提供协作效率的量化验证；生成页面依赖会话已有上下文，不代表内容经过独立审计，功能范围与组织访问限制均为当时状态。
+**证据与限制：**功能处于 beta 阶段，仅限 Claude Team 和 Enterprise 组织使用；页面仅限组织内已认证成员查看，不能公开；调试案例来自官方内部测试，非第三方验证。
 
 [原文](https://claude.com/resources/articles/artifacts-in-claude-code)

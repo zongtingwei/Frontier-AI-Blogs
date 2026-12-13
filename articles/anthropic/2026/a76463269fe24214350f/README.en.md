@@ -1,17 +1,17 @@
-# Scaling Managed Agents: Decoupling the brain from the hands
+# Scaling Managed Agents: Decoupling the Brain from the Hands
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-04-08
 
-The article explains how Managed Agents split the model and its runtime framework, execution sandbox, and persistent session logs into independent components, allowing the sandbox and framework to recover separately and keeping credentials isolated from environments that generated code can access. Session logs are stored outside the context window and can be re-read in event fragments, and on-demand sandbox startup reduces waiting: Anthropic reports median first-token latency dropped about 60% and p95 dropped over 90%, while supporting multiple frameworks and execution environments.
+Anthropic describes Managed Agents, a managed service on the Claude Platform that decomposes agents into three independently replaceable interfaces: session (an event log), harness (the loop that calls Claude), and sandbox (the execution environment). The blog says a single-container coupled design made failures hard to debug and left credentials inside the container vulnerable to prompt injection; after decoupling, p50 TTFT dropped roughly 60% and p95 dropped over 90%, and MCP proxies and Git repo tokens let sandboxed code run without touching credentials.
 
 ## Practical use
 
-Offers an architectural reference for fault recovery, credential isolation, resumable context, and on-demand resource scheduling in long-running agents.
+Useful for understanding architecture for long-running agent systems: isolating volatile implementations behind stable interfaces, security patterns for moving credentials out of the sandbox, and context management that treats session logs as queryable objects outside the context window—all applicable to building your own agent infrastructure.
 
 ## Evidence and limitations
 
-The latency improvements are the vendor's internal architectural results without full workload, sample, or measurement conditions. Persistent logs guarantee re-readability but do not mean the model will automatically pick the right context or that tasks will succeed.
+This is Anthropic's official design writeup of its own service; the performance figures (TTFT reductions) are self-reported without experimental detail. Interface capabilities and availability follow official documentation and may change with product updates.
 
 [Source](https://www.anthropic.com/research/managed-agents)

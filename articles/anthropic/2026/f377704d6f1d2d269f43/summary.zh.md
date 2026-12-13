@@ -1,22 +1,27 @@
 ---
 article_id: f377704d6f1d2d269f43
-source_content_hash: 5c676d48925e249f211084d057bb3addc7c7da7f39464c413384f44c55dcf645
-generated_at: '2026-11-13T06:54:10+00:00'
+source_content_hash: e1d0f72081b558718832de3a09c02eb60bdda875b9dac1a22d54ca18e51e82c3
+generated_at: '2026-12-13T12:35:04+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ab5e5335ab0452
-source_anchor: On the Claude Code team, writing code, writing tests, and refactoring
-  rarely slows us down anymore.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e1d0f72081b558718832
+source_anchor: writing code, writing tests, and refactoring rarely slows us down anymore
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:04+00:00'
+  source_content_hash: e1d0f72081b558718832de3a09c02eb60bdda875b9dac1a22d54ca18e51e82c3
+  reading_scope: full_text
 ---
 
-# 如何运营 AI 原生工程组织
+# 运行 AI 原生工程组织的流程变革
 
-文章由 Claude Code 与 Cowork 工程负责人介绍团队采用智能体编程后的流程变化：编码不再是主要瓶颈，验证、审查和安全成为重点。团队转向即时规划与原型反馈，让 Claude 承担常规审查，同时保留法律、安全及产品判断所需的人类专家。文章建议保持扁平组织、持续使用自家产品，并跟踪新人上手时间、PR 周期和辅助提交比例，同时避免把代码吞吐量等同于成功。
+博客介绍 Claude Code 团队在 agentic coding 成为默认工作方式后的调整：规划改为 JIT 式按需推进并依赖原型与内部用户反馈；上下文获取改为先问 Claude 并考虑自动化；代码审查中 Claude 处理风格、bug 和测试，人类保留法律、安全与产品判断；团队角色趋于模糊，招聘侧重产品感觉和系统专长而非产出量。文章还给出三条跟踪指标：入职爬坡时间下降、PR 周期下降、Claude 辅助提交比例上升（官方称近四个月默认所有提交均为 Claude 辅助）。
 
-**阅读价值：**为工程管理者调整规划、审查责任和招聘重点提供参考，并给出检查流程是否有效的观察指标。
+**阅读价值：**为工程管理者提供一套可参照的 AI 原生团队流程改造清单、三项可跟踪的落地指标，以及“挑选最吵闹的流程先审视是否可自动化或取消”的起步方法。
 
-**证据与限制：**属于特定内部团队的经验总结，缺少跨组织对照及质量、安全指标的量化结果；辅助提交比例本身不能证明业务成效。
+**证据与限制：**内容来自 Code w/ Claude SF 2026 上 Claude Code 团队负责人的经验分享，属 Anthropic 自述实践，适用于该团队当时的工作方式；指标如入职加速与 Claude 辅助提交比例为团队自报数据，未附独立验证，部分细节链接指向相关资源而非完整实验数据。
 
 [原文](https://claude.com/resources/articles/running-an-ai-native-engineering-org)

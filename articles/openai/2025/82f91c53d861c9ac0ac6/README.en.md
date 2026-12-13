@@ -4,14 +4,14 @@
 
 Published: 2025-05-08
 
-A short demo page showing ChatGPT connecting to Google Drive to answer questions using internal knowledge, emphasizing generating answers with relevant context, without detailing the implementation.
+This is a brief product feature page introducing that ChatGPT can connect to Google Drive to use internal enterprise knowledge and answer questions with relevant context. It includes a demo entry point and share links but no configuration steps or evaluation data.
 
 ## Practical use
 
-Helps readers identify a demo entry point for internal knowledge Q&A.
+Useful for enterprise users wanting an overview of ChatGPT's Google Drive document Q&A scenario, serving as a feature overview and demo entry point.
 
 ## Evidence and limitations
 
-The text does not cover permissions mechanisms, supported plans, setup steps, or effectiveness evaluations, so specific deployment requirements cannot be inferred from it.
+The page is minimal, with no details on supported scope, permission controls, data security, or real-world performance; capabilities should be confirmed via official product documentation.
 
 [Source](https://openai.com/business/learn/connect-internal-knowledge-from-google-drive)

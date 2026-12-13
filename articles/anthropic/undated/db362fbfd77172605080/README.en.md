@@ -1,17 +1,17 @@
-# Deepgram reports Claude users produce 4–10x more durable code
+# Deepgram ships 4–10x more durable code with Claude
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-Deepgram adopted Claude Code, shared skills, and MCP across its development, research, and customer support workflows, with centralized permissions and data settings via the Enterprise plan. An internal queue analysis counted code not later replaced as durable code, finding that regular and heavy users produced durable code at roughly 4–10 times the rate of non-users, though the most frequent users also had about 9x higher code churn. The company reports that initial incident triage shrank from days to minutes, while it raised test coverage requirements for generated code and kept human sign-off on production changes.
+Deepgram migrated its engineering to Claude: after comparative testing it chose Claude Code, then moved to Claude Enterprise in mid-2026 with centralized permissions and MCP whitelisting. Internal cohort analysis claims regular and heavy Claude users produce durable code at roughly 4–10x the rate of non-users, and customer incident triage went from days to minutes. Engineering uses CLAUDE.md, a SKILL.md skill library, and MCP connections to Slack, GitHub, Grafana, etc.; a multi-agent system, Deephive, supports customer support, the most productive team has about 95% of code written by Claude, and the research team replaced roughly 80% of its old research stack.
 
 ## Practical use
 
-Teams can reference its shared-skill reuse, read-only parallel triage, and human approval workflows, and should measure code durability, churn, and verification costs together rather than counting generated volume alone.
+Shows concrete steps for agentic engineering transformation: tool selection via comparative testing, measuring code durability with internal cohort data, turning reusable solutions into company-wide skills, and human-review workflows in a multi-agent support system—useful for planning team-level AI tool adoption.
 
 ## Evidence and limitations
 
-The internal observational grouping cannot rule out differences in staff ability and task mix, and the durable-code multiplier does not mean quality or reliability improved by the same factor. Faster incident triage also does not mean all issues are fixed within minutes.
+The figures are Deepgram self-reported or from its own internal analysis, not independent third-party evaluation. "Durable code" is a custom metric (share of code not later replaced), and the numbers should not be generalized to other teams or companies.
 
 [Source](https://claude.com/customers/deepgram)

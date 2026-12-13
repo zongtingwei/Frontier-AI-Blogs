@@ -26,9 +26,15 @@
   "language": "en",
   "content_hash": "05204ce7ca7519df54f9307f4603a75dc027af826e63db6b4307344306ee61ab",
   "word_count": 2308,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The model's job is to take that array and predict which token comes next. It does this by computing a *probability* for every token in its vocabulary and picking from the top.",
+    "productivity": "Pick a higher effort level if Claude got it wrong by skipping a file, not running the tests, or not double-checking its work."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code",
   "last_checked_at": "2026-12-13T10:04:29+00:00",
   "last_error": null,
@@ -40,5 +46,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "89916380124b4c9ef8a26d0eafb4425cadf3057ae6495078814e4f58e178126b"
 }

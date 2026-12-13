@@ -1,30 +1,30 @@
 ---
 article_id: f0027bbb293c4cdfdb4e
-source_content_hash: a4c8237bb86f342ff199d2e08bb2ef38dfb2cb807f6ab6d911fe18f7d77e8926
-source_summary_hash: 04619c7972f7960e4580b34e0b0eaf0263bf26332cc2e235c5926461bb21dca3
-generated_at: '2026-11-13T10:51:12+00:00'
+source_content_hash: f1c69a0f7efdf58d6b208653a5979d6eadd9a85e33462e11d510e4c68db89468
+source_summary_hash: 584968b1f74bfdb08f3ea77e19c15c8d1c33e4c655eb76dcf141f4eccbf98213
+generated_at: '2026-12-13T12:42:41+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: He noted that 60% represents a composite score across complex qualitative
-  and quantitative rubrics,
+source_anchor: Increased eval accuracy from 25% to 85% after switching to the Claude
+  Agent SDK
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:02+00:00'
-  input_hash: 2171459bd155594e10cc938cf24139c9944209ba34030b4efef1ad0d0957b623
+  checked_at: '2026-12-13T12:44:39+00:00'
+  input_hash: 3b4b0a67176876c8da01ffee3c76e0256145843d3c0a0b59ca0c2a624da0c965
 ---
 
 # OffDeal powers every stage of M&A advisory with one Claude-based agent
 
-OffDeal used the Claude Agent SDK's context management and sub-agent orchestration to consolidate more than twelve separate workflows into a universal agent, Archie, handling buyer sourcing, materials preparation, and due diligence through modular skills. The company reports internal evaluation scores rising from 25% to 60% after switching to the SDK, then reaching 85% after MCP and prompt optimization, with context-overflow failures dropping to zero. It also self-reports each banker managing five to eight deals concurrently.
+AI investment bank OffDeal consolidated over 12 independent agent workflows into a single universal agent, Archie, built on the Claude Agent SDK, connecting more than 20 data sources across the full deal lifecycle from lead generation and buyer search to due diligence. After switching to the SDK, internal evaluation accuracy rose from 25% to 60%, then reached 85% after MCP design and prompt optimization, while API call failures from context overflow dropped to zero. Its buyer search agent can run autonomously for up to 4 hours, screening potential acquirers with 10 search methods at roughly $200 per run, versus over a week and more than $12,000 for a traditional analyst team.
 
 ## Practical use
 
-Useful for seeing how to decouple context management for large deal documents from business skills, how domain staff maintain reusable skills, and how to build internal evaluations from real business data.
+Shows how subagent orchestration, automatic compaction, and a modular 'skills' architecture manage very long-context agent applications; offers a concrete reference for teams in finance, due diligence, and similar fields handling hundreds of millions of tokens, from consolidating multiple workflows to enabling non-engineers to build skills.
 
 ## Evidence and limitations
 
-Evaluations are an internal composite score across complex qualitative and quantitative rubrics, not a simple success rate; efficiency, cost, and deal sizes are all company-reported, and deal outcomes or the full improvement cannot be attributed to the SDK alone.
+The data comes from an official vendor customer case; the evaluation scores are internal benchmarks (a composite across complex qualitative and quantitative metrics, not a simple pass rate) and the performance figures are company-reported and unverified. Results are tied to OffDeal's business model, MCP design, and prompt investment, and are not guaranteed to be reproducible in other settings.
 
 [Source](https://claude.com/customers/offdeal)

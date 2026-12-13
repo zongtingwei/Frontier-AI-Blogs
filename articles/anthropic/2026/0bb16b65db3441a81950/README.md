@@ -1,17 +1,17 @@
-# 面向企业各部门的 Cowork 与插件管理更新
+# Cowork 企业级插件更新：私有插件市场与跨应用协作
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-02-24
 
-文章介绍 Cowork 的企业定制与插件分发更新：管理员可创建私有插件市场，通过统一的 Customize 菜单管理技能、连接器和插件，并配置用户分发、自动安装及使用监测。更新还扩展了人力资源、设计、工程、运营和金融等部门模板与企业连接器，并以研究预览形式支持 Excel 与 PowerPoint 之间传递上下文、连续完成多步任务。
+博客介绍 Cowork 与插件的企业级更新：管理员可创建私有插件市场，通过新的 Customize 菜单统一管理插件、技能与 MCP 连接器，并支持私有 GitHub 仓库作为插件源（内测）、按用户配置和自动安装。新增 Google Workspace、Docusign、FactSet、Harvey 等连接器，以及 HR、设计、工程、运营、财务分析、投行、私募、财富管理等预建插件模板；Claude 还可在 Excel 与 PowerPoint 插件间传递上下文、端到端完成多步任务。
 
 ### 用途
 
-适合企业管理员规划部门插件目录、连接器管理和使用监测，也可供业务团队参考如何将固定流程封装为可分发工具。
+企业用户可了解如何用私有插件市场与 Customize 菜单集中管理和分发插件；管理员可参考 OpenTelemetry 监控、品牌定制与配置选项；各职能团队可按插件列表对照自身工作流选用模板。
 
 ### 证据与限制
 
-演示中的 Silvern Capital 是虚构公司，不能视为真实部署成效；私有 GitHub 插件源当时处于私测，部分管理能力限定于 Team 和 Enterprise。
+跨 Excel 与 PowerPoint 功能为早期研究预览，仅限 Mac 与 Windows 付费计划；私有 GitHub 仓库插件源处于内测阶段；演示中的 Silvern Capital 为虚构公司，文中引用的合作方评价属个案表述，不代表通用效果。
 
 [原文](https://claude.com/resources/articles/cowork-plugins-across-enterprise)

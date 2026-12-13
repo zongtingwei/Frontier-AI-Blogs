@@ -1,22 +1,28 @@
 ---
 article_id: 947e4458c3632c9de61b
-source_content_hash: 23de5a4470450f7349392cd68b1e9874c98627a506fb19f7f008042fb4d2d33e
-generated_at: '2026-11-13T07:19:53+00:00'
+source_content_hash: a0180f4595a2eeaf3f625c1b2c782dfc3c2cf1d57bf1caa0f4482d3b14f753a7
+generated_at: '2026-12-13T12:37:02+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: c0cf0cbf13e556
-source_anchor: When you ask Claude to help in a public thread, it drafts responses
-  privately first.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: a0180f4595a2eeaf3f62
+source_anchor: connect your Slack workspace to Claude for searching conversations
+  and pulling context
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:01+00:00'
+  source_content_hash: a0180f4595a2eeaf3f625c1b2c782dfc3c2cf1d57bf1caa0f4482d3b14f753a7
+  reading_scope: full_text
 ---
 
-# Claude与Slack的双向集成
+# Claude 与 Slack 集成使用说明
 
-文章介绍两条集成路径：在Slack中通过私信、助手面板或线程调用Claude，以及在Claude应用中连接Slack搜索消息和相关资料。它强调沿用用户现有访问权限，公共线程回复先私下生成供审核，可用于会议准备、项目汇总和入职支持；文内2026年1月更新另注明连接器扩展至Pro和Max订阅者。
+博客介绍两种用法：将 Claude 应用添加到 Slack 工作区，或在频道、私聊和线程中通过 @Claude 获取帮助；也可在 Claude 应用中连接 Slack，让 Claude 搜索工作区的频道、私信和共享文件以获取上下文。Claude 仅访问用户有权限查看的公开和私有频道，线程中的回复先私下起草供用户审核。Slack 连接器当时面向 Claude Pro、Max、Team 和 Enterprise 订阅者开放。
 
-**阅读价值：**帮助团队区分工作聊天内调用助手与跨渠道检索上下文两类需求，并了解管理员批准、个人认证和回复审阅的控制环节。
+**阅读价值：**了解如何在 Slack 中调用 Claude 进行会议准备、项目协调、新人入职和文档整理，以及管理员审批与用户认证的启用步骤。
 
-**证据与限制：**正文保留发布时的套餐要求，后续又有扩展与套餐名称说明，应按时间区分；未提供检索准确率、节省时间或权限控制的独立测试。
+**证据与限制：**为产品功能介绍页，具体可用性取决于所列付费计划和管理员配置；文中未给出功能实测或性能数据。
 
 [原文](https://claude.com/resources/articles/claude-and-slack)

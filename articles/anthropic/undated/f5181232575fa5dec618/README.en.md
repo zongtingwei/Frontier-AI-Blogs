@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-This is the index page of Anthropic's security topic section, listing 15 articles; the supplied text only shows one September 2026 threat report introduction. It states that the Threat Intelligence team identified and disrupted operations in which threat actors tried to maliciously use Claude over the prior eight months, and the report will cover these cases and how abuse patterns changed.
+This page is the index of Anthropic's official Security section, listing 16 related articles. It previews a threat intelligence report published September 10, 2026, in which Anthropic's Threat Intelligence team identified and disrupted operations where threat actors attempted to use Claude for malicious activity over eight months, including case studies and how malicious use has evolved compared to the 2025 report. The page also provides contact email, support channels, and a press kit download link.
 
 ## Practical use
 
-Useful for locating Anthropic's official threat intelligence reports and identifying further security research material to read.
+Useful for quickly seeing the number of security articles in the section and the topic of the latest threat intelligence report, plus official contact and support channels.
 
 ## Evidence and limitations
 
-The input is only an index summary with no specific attack cases, detection methods, or disruption-outcome data, and the remaining articles' content is not shown.
+The page is only a section index with one article preview; it contains no case details, report data, or analysis, so the full report must be read for complete information.
 
 [Source](https://www.anthropic.com/news/security)

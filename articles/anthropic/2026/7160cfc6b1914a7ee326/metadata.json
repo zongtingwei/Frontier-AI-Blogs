@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "31804a03d9987f2dfcd25c8be4c60bd8606da74b868800d7b4e9b3b298eba5f3",
   "word_count": 6546,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "developed new evaluations to measure AI capabilities in tactical intelligence targeting (like finding where people are based on fragmentary information) and conventional weapons development"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities",
   "last_checked_at": "2026-12-13T10:04:02+00:00",
   "last_error": null,
@@ -57,5 +61,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5dd80ff5c439ffe17c74f2bee622b287ba238f523795ea7756c4e74cbe9ffcf9"
 }

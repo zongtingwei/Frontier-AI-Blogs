@@ -1,21 +1,28 @@
 ---
 article_id: 1947d19b2afdcebe5ebd
-source_content_hash: 418b5bcf5a430f2e75d38a4342f0192f3251f72bee2b1673f1fa88d872ccec71
-generated_at: '2026-11-13T07:06:45+00:00'
+source_content_hash: cbeeceb126e9e669dc7f24c3f309c6f732c9cb709d2c3ef13d6d6388e223bb77
+generated_at: '2026-12-13T12:36:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 58d89e5601c213
-source_anchor: Plugins are currently saved locally to your machine.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: cbeeceb126e9e669dc7f
+source_anchor: plugins, which let you bundle any skills, connectors, slash commands,
+  and sub-agents
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:11+00:00'
+  source_content_hash: cbeeceb126e9e669dc7f24c3f309c6f732c9cb709d2c3ef13d6d6388e223bb77
+  reading_scope: full_text
 ---
 
-# 用插件定制 Cowork 的专业工作流程
+# Cowork 插件功能介绍
 
-文章介绍 Cowork 的插件支持，可将技能、连接器、斜杠命令和子代理打包，让 Claude 按岗位需求调用数据、遵循流程并统一输出方式。官方同时开源了涵盖销售、财务、法律、生物研究等方向的11款插件，各组件均以文件形式保存，便于编辑和分享。当时该功能面向付费用户开放研究预览，插件保存在本机，组织级管理仍属后续计划。
+博客介绍 Cowork 新增插件支持，可将 skills、connectors、slash commands 和 sub-agents 打包，用于定制销售、法律、财务分析等岗位工作流。官方同步开源 11 个自用插件（涵盖生产力、企业搜索、销售、财务、数据、法律、营销、客服、产品管理、生物研究等），托管在 GitHub 并提供 Plugin Create 工具。插件以文件形式构成，便于构建、编辑和分享；该功能当时以 research preview 形式向付费 Claude 用户开放。
 
-**阅读价值：**适合了解如何把团队流程、工具入口和领域知识封装成可复用插件，并据此规划岗位专用助手。
+**阅读价值：**了解插件的组织方式和开源插件清单，可直接安装官方插件或用 Plugin Create 构建、定制适合团队的插件。
 
-**证据与限制：**属于功能介绍，未提供效率或一致性的实测结果；组织级共享和私有插件市场在文中尚未推出。
+**证据与限制：**当时插件仅保存在本地机器；组织级共享与管理（如私有插件市场）在博客发布时尚未支持。功能描述基于博客发布时的官方介绍，实际可用性可能已变化。
 
 [原文](https://claude.com/resources/articles/cowork-plugins)

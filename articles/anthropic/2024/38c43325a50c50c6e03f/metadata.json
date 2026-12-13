@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "8bfa99b7ae8e19ac9d2c8fdd4f47e5f9e0f4efff9da44826bc79073dbb847d79",
   "word_count": 2967,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Agents are emerging in production as LLMs mature in key capabilities—understanding complex inputs, engaging in reasoning and planning, using tools reliably, and recovering from errors.",
+    "productivity": "We suggest that developers start by using LLM APIs directly: many patterns can be implemented in a few lines of code."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/building-effective-agents",
   "last_checked_at": "2026-12-13T10:07:17+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b7de8eae7b713eed5872c8c547c9113852f8d06c17a25de9d8eb984507830fb7"
 }

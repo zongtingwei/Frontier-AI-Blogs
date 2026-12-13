@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "6fd4be660970ed6e5ed43414ec50a56cfae18427db02dbd1d996d52ba5245d37",
   "word_count": 2726,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "by injecting just 250 malicious documents into pretraining data, adversaries can successfully backdoor LLMs ranging from 600M to 13B parameters"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/small-samples-poison",
   "last_checked_at": "2026-12-13T10:06:00+00:00",
   "last_error": null,
@@ -93,5 +97,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "92011d1cf423fb97255b5944b4aead72cfedf895ecf51c476b965519e9b0d7d7"
 }

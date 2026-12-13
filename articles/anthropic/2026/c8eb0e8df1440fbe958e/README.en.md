@@ -4,14 +4,14 @@
 
 Published: 2026-08-07
 
-Claude Code is making auto mode the default for listed subscription plans, using a classifier to review tool calls and block high-risk operations, reducing per-action manual confirmations, with no classifier surcharge on those plans. In a controlled study with 1,053 paid testers, automated review caught 89% of dangerous commands versus 13.6% for human review; red-teaming, prompt-injection testing, and production session analyses are also reported. Repeated blocks fall back to human approval, and admin configuration and manual review options remain.
+Starting August 14, 2026, Claude Code enables auto mode by default for new Pro, Max, and Team sessions, extending to most Claude apps on October 22. Auto mode uses a classifier to review every tool call instead of per-action permission prompts, falling back to manual approval after three consecutive or twenty cumulative blocks. In a blind test with 1,053 paid testers, humans caught only 13.6% of dangerous commands versus 89% for auto mode; internal and third-party red-teaming cut classifier misses from 12% to 7%, and all 720 attacks across 72 indirect prompt-injection scenarios from Trajectory Labs failed. Teams & Enterprise adopters report roughly 25% more PRs from auto mode users, and Adobe, Nuro, Gusto, and Garner Health use it as a production default.
 
 ## Practical use
 
-Offers concrete dimensions for evaluating agent permission modes: dangerous-operation interception, prompt-injection defense, permission fatigue, and sustained work capability, plus the role of data boundaries and hard deny rules.
+Explains how auto mode works (classifier, hard-deny rules, git status checks, prompt-injection screening) and its configuration via defaultMode and disableAutoMode admin settings. Organizations deciding whether to enable it by default can reference the security comparison data and real interception cases.
 
 ## Evidence and limitations
 
-Controlled testing does not equal real incident rates; production analysis covers only flagged sessions from permitted usage, and PR-level increments cannot establish causation. Cross-product testing was constrained by versions and browser integration, zero successful attacks does not mean zero risk, and rollout notes include later updates.
+Security data comes from internal red teams, commissioned third-party evaluations (Apollo Research, Trajectory Labs), and paid testers in controlled settings, not real traffic. The 7% miss rate applies to synthetically constructed attack sets and should not be read as a real-world miss rate; prompt-injection testing targeted Claude Code v2.1.205 and Codex v0.144.5 (July 2026) and excluded built-in protections from first-party browser integration. The enterprise PR increase is self-reported, and Anthropic notes the classifier cannot eliminate all risk.
 
 [Source](https://claude.com/resources/articles/auto-mode-default-in-claude-code)

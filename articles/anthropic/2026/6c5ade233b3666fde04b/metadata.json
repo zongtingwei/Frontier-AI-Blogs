@@ -38,9 +38,15 @@
   "language": "en",
   "content_hash": "33cbbe39a9a31f655a91f42e2abba89431a91d11cb895034518b42bb2ed92f48",
   "word_count": 3121,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "a bioinformatics benchmark that tasks Claude with the analysis of real-world datasets",
+    "life-sciences": "BioMysteryBench consists of 99 questions from various fields of bioinformatics, written by domain experts."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
   "last_checked_at": "2026-12-13T10:04:51+00:00",
   "last_error": null,
@@ -109,5 +115,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "acf0890ebc43c83fd891cd497f8b0ac1fddbee4043d6876496374412592bd54f"
 }

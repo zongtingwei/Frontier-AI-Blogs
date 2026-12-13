@@ -1,17 +1,17 @@
-# Claude Code 桌面端加入预览、审查与自动合并
+# Claude Code 桌面端新增预览、代码审查与 PR 自动合并功能
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-02-20
 
-文章介绍 Claude Code 桌面端的一组更新：启动开发服务器并预览应用，结合界面与控制台日志迭代，还可选择视觉元素反馈、审查本地差异并显示行内意见。对于 GitHub 拉取请求，当时可通过 GitHub CLI 跟踪 CI 状态，按用户启用的设置尝试修复失败或在检查通过后合并；会话也可从 CLI 转到桌面，再从本地桌面转到云端继续。
+博客介绍 Claude Code 桌面端更新：可在桌面界面启动开发服务器并预览运行中的应用，Claude 会查看 UI、读取控制台日志并自动迭代修复错误，用户还可选中视觉元素直接反馈。新增“Review code”按钮可对本地 diff 进行自动审查并在 diff 视图中留下内联评论；针对 GitHub 托管代码可监控 PR 状态（基于 GitHub CLI），启用 auto-fix 自动修复 CI 失败、启用 auto-merge 在检查通过后自动合并。会话可通过 /desktop 命令或“Continue with Claude Code on the web”在桌面、网页与移动端之间迁移。
 
 ### 用途
 
-帮助开发者理解从界面验证、本地代码审查到 PR 跟踪的集成流程，以及跨设备延续会话的使用方式。
+了解 Claude Code 桌面端的最新工作流功能与使用方式：在单一界面完成写码、预览、审查、PR 监控与合并，减少在浏览器、终端与 GitHub 之间的切换；适合需要评估或采用该工具开发流程的开发者。
 
 ### 证据与限制
 
-自动修复和合并需用户启用，原文表述为尝试执行；CI 全部通过不代表不存在缺陷，文章也未提供这些功能的成功率或效率对照数据。
+内容为 Anthropic 官方产品发布介绍，功能描述以博客发布时为准；auto-fix 与 auto-merge 的实际效果依赖 CI 配置与具体代码情况，博客未提供成功率或评测数据。
 
 [原文](https://claude.com/resources/articles/preview-review-and-merge-with-claude-code)

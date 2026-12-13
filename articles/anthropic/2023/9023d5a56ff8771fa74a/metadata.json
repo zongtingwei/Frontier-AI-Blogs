@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "76cab8ebbd5e92246bf629925e6c2985863cad8c180f6011c09e36bcccdb04a4",
   "word_count": 266,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Instant 1.2 outperforms Claude Instant 1.1 on math and coding, achieving 58.7% on the Codex evaluation compared to 52.8% in our previous model."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/releasing-claude-instant-1-2",
   "last_checked_at": "2026-12-13T10:08:07+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bf8dd23e490d233fa5393b81874553056c0b04f29830bce0f6a41a5e20b18c3b"
 }

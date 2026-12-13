@@ -1,30 +1,30 @@
 ---
 article_id: 0a1a9915f1bf1a416043
-source_content_hash: 4606951139950080a2bf8edfc47fe69c8aa7eece2713d2f63108fb404fa80619
-source_summary_hash: ee9d9f98fd816bd9b9f9245c9805a697082262aa7b069f951f4655338a4e68a6
-generated_at: '2026-11-13T10:41:08+00:00'
+source_content_hash: d3418934de59497ae1db5d622023212b27b31a8fa10bd1006af1f2359b0c5427
+source_summary_hash: 3641c09f3e14221ad6916721d5e430efcfaf60631db6d984710d047e823f68bd
+generated_at: '2026-12-13T12:40:24+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Soon we had 30 integrals BootLooped from end to end, comprising 15
-  reproductions of known results
+source_anchor: Claude did this effortlessly. I was surprised when it reproduced the
+  results from my paper in around 20 minutes
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: cd7cebc55ec993d1daa486b010b15792e5e186110bd67072daecbe62e3da536d
+  checked_at: '2026-12-13T12:44:17+00:00'
+  input_hash: b6ac55236c8b5b19a3821de3b58a0bbd97a1ed89c00795c55195146b03d2bc33
 ---
 
 # Claude-shaped science
 
-The author introduces BootLoops, an open-source research framework that accumulates computational tools, transfers methods across disciplines, and collaborates with domain experts to find problems suited to Claude's coding and quantitative-analysis strengths. The article reports 30 integrals computed end to end, 15 reproducing known results and 15 not previously computed, along with projects in ecology, genetics, and economics. The core lesson is to have experts decide which problems have scientific value, review conclusions, and keep verifying results, rather than treating technical correctness as an important finding.
+A physicist describes using Claude (mentioning Claude Opus 4.5 and Claude Fable 5, released in summer 2026) for research, building the open-source BootLoops toolchain as a 'harness' for LLMs. He first reproduced known results in semi-numerical bootstrap of scattering amplitudes and completed 30 Feynman integrals (15 reproduced, 15 computed for the first time), then searched for 'Claude-shaped' problems in ecology, population genetics, linguistics, and economics. He stresses expert oversight and manual correction, such as fixing a neutral theory model with ecologists and analyzing 5.7 billion pairs of neighboring mutations in 1000 Genomes data to find evidence of gene conversion.
 
 ## Practical use
 
-It offers a reference workflow for compute-intensive research: build reusable tools, look for opportunities to transfer methods, set explicit acceptance criteria, and involve domain experts in problem selection and interpretation.
+Offers researchers a concrete methodology for using agentic AI in science: select problems suited to the model, extend it with the open-source harness, and bring in domain experts for validation; it also catalogs six common failure modes with remedies, and BootLoops is open-sourced for quantitative science problems.
 
 ## Evidence and limitations
 
-The content is mainly the author's experience plus computational and data-analysis results, with some projects still under exploratory validation. It should not be read as fully peer-reviewed, still less as wet-lab or clinical evidence, and it required substantial human guidance and compute.
+Results are mostly self-reported and many projects are still under further exploration and validation; cross-domain judgments rely on expert feedback and compute/token costs are high. The post reflects one author's experience, not general conclusions, and involves no wet-lab or clinical validation.
 
 [Source](https://www.anthropic.com/research/claude-shaped-science)

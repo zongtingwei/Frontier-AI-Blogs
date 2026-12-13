@@ -1,29 +1,30 @@
 ---
 article_id: 96abb90589873af87cb1
-source_content_hash: f1008fd61f8b35f2ccab97b23645c84dca5d25bb18932575bcbf91470a24500d
-source_summary_hash: f506bd729c034720a57c2c93bf2a278f541f3e909651a72c8b93f238a7c70635
-generated_at: '2026-11-13T10:47:20+00:00'
+source_content_hash: 7e3edf62230b2ce19554c56279d45973efc412ac145c2ce407acf296cfa62797
+source_summary_hash: 5ac51f15f1c81f3ca181bf0f771980088fd52b4525d06390f98e5819aed4cf54
+generated_at: '2026-12-13T12:40:52+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It lets you easily track and visualize how you use Claude
+source_anchor: track and visualize how you use Claude, and decide whether that time
+  aligns with your goals
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: 37b6adaa42c03b89dcd12285af163443de6cdcca6eb4b53fbdf29631fda31f2e
+  checked_at: '2026-12-13T12:44:11+00:00'
+  input_hash: bde91a7ed779bb294bb60a3f62bc54670968ce702895cf8d23eaff5ea3630fc9
 ---
 
 # Introducing a way to reflect on how you use Claude
 
-The article introduces a beta feature for reflecting on Claude usage, which aggregates chat topics, tasks, and usage patterns from the past one to twelve months and offers collaboration suggestions across four dimensions: delegation, description, discernment, and diligence. Users can set quiet hours and disable break reminders to consider whether their AI use aligns with their goals. The feature was available to Free, Pro, and Max users with memory enabled, excluding incognito chats and conversations using connected health tools, and does not read underlying files from connected tools.
+Anthropic has launched the beta "Reflect with Claude" feature, letting users see usage summaries for the past 1, 3, 6, or 12 months in web or desktop settings, including peak usage times, common task types, and topics. The report analyzes collaboration habits using the 4D AI Fluency Framework (Delegation, Description, Discernment, Diligence) and offers suggestions; users can also set quiet hours or break reminders. The feature is available only to Free, Pro, and Max users who have Memory enabled.
 
 ## Practical use
 
-Provides a concrete framework for individuals to review their AI usage habits, useful for deciding which tasks to delegate, how to audit outputs, and which activities to keep doing personally.
+Helps users visualize their Claude usage patterns, assess whether usage aligns with their goals, and improve AI collaboration skills per the 4D framework; the privacy notes allow evaluation of how such analytics handle data.
 
 ## Evidence and limitations
 
-The article reports no validated effects on capability, efficiency, or wellbeing; sensitive chats may still appear in summarized form, and usage-duration views and reflection on Cowork conversations were not yet available at the time.
+The feature was in beta and requires Memory enabled, with some features (usage-time stats, Cowork conversation reflection) not yet available. The blog provides no efficacy evaluation data, and the partnerships with MIT Media Lab AHA and Boston Children's Hospital Digital Wellness Lab are described only in official terms.
 
 [Source](https://www.anthropic.com/news/reflect-with-claude)

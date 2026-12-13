@@ -1,29 +1,29 @@
 ---
 article_id: 0fb8e92fcf6705afb5d7
-source_content_hash: 68f29199d14abb47e69d32aadd276ff9f0c7c761675cf9ee84726a5c034cb5d4
-source_summary_hash: bc8b83dbf764289648e8f006cb4f9b156d21131ef2de1b1afb423088c35fe950
-generated_at: '2026-11-13T10:55:51+00:00'
+source_content_hash: 6a2a0518eba66da404d1908a2fdffc5c685bf1647d25245adc2b73aebeaf0356
+source_summary_hash: 272210f0293199fc1355be3252f89a91737e7f47a7c234aad47dc28550cbae20
+generated_at: '2026-12-13T12:43:14+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Claude has helped us cut writing times on CSRs by 90%
+source_anchor: Filter by industry, product, company size or region.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:16+00:00'
-  input_hash: 02a3c8dd3735852db462d2eb1bac44ed08c73aad20d2c3de790cb4af205e4078
+  checked_at: '2026-12-13T12:44:40+00:00'
+  input_hash: 3bb11c1886ed60bc6b769f67f57976c0d92b44d2922dc7f329e9e752846792d1
 ---
 
-# Novo Nordisk accelerates clinical documentation and drug development with Claude
+# Customer stories
 
-A case study on Novo Nordisk using Claude Code to build NovoScribe, which runs on Amazon Bedrock and MongoDB Atlas and combines retrieval-augmented generation, expert-approved text, and study-specific variables to produce clinical study reports, device protocols, and patient materials. The company reports 90% shorter clinical study report writing time and halved review cycles, with some study manuals and patient guides generated in under a minute before human review and approval. Claude Code also enables non-technical staff to build prototypes, and teams plan to extend use to full regulatory submission documents.
+This blog introduces Claude's official customer stories page, which showcases organizations using Claude, citing Stripe—on which roughly $1.9 trillion in transactions reportedly flow annually—and Palo Alto Networks, used by over 75,000 organizations. The page lets visitors filter more customer stories by industry, product, company size, or region, and includes interviews with teams that chose Claude.
 
 ## Practical use
 
-Provides a reference architecture for automating regulated documentation, concretely showing expert-text reuse, retrieval configuration, human approval, and how business experts participate in prototyping.
+Useful for learning the officially showcased customer list and how to navigate the case study page, making it a starting point to find Claude usage examples for specific industries or company sizes.
 
 ## Evidence and limitations
 
-Efficiency and regulatory feedback are company self-reported with no independent comparison; minute-level generation does not mean completed review or approval, nor does it demonstrate improved drug efficacy or causally shortened time to market.
+The page is only a navigational and promotional introduction with no case details or implementation methods; the Stripe and Palo Alto Networks figures are company-reported and unverified.
 
-[Source](https://claude.com/customers/novo-nordisk)
+[Source](https://claude.com/customers)

@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "6a5b7f5e413fc7e7d4c5ea5c6ba1110387d831196fcdd39a49eba1b46f065b6c",
   "word_count": 1857,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "improvements in Claude's agentic tool use ability. This includes following policies, making consistent decisions, and handling multi-step problems"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-think-tool",
   "last_checked_at": "2026-12-13T10:06:57+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4a76418270cdc5ce9f3851a80903ee269702c77939e07e89b8398714739d89f4"
 }

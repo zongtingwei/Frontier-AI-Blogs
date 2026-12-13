@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "d3ccbb85e70e520cb9dde4bdebe260e736363a387bd6851ea1c943ccaa53ea83",
   "word_count": 1726,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Our CI job volume increased 25x over 6 months. We patched our test selection service three times before finding a sustainable solution."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic",
   "last_checked_at": "2026-12-13T10:04:02+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0e9424bb37531aece7293f8a651ee765f0f05e5024d1461803dfdbe318254868"
 }

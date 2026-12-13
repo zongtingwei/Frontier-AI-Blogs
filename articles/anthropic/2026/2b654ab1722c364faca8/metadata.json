@@ -24,9 +24,13 @@
   "language": "en",
   "content_hash": "dc634fc4cfa06e9ac025ef02095499253a7bc9af2d3b7ebf4e4b981aa24dfac4",
   "word_count": 1664,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude acts completely through [tool calling](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview), but there are a number of ways tools can be constructed in the Claude API"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/seeing-like-an-agent",
   "last_checked_at": "2026-12-13T10:05:03+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "80fc38ea43ef6a14f2fec4157e143748496787b635e33c0be8f11fbf98cb38ae"
 }

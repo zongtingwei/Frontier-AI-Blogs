@@ -4,14 +4,14 @@
 
 Published: 2025-09-29
 
-The article covers upgrades to Claude Code at the time: a native VS Code extension beta, terminal interface 2.0, and checkpoints, with Sonnet 4.5 enabling longer and more complex development tasks. Checkpoints save code state before Claude makes changes, allowing restoration of code, conversation, or both; sub-agents, hooks, and background tasks support parallel work, automated checks, and long-running processes. It also introduces the Claude Agent SDK exposing core tools, context management, and permission frameworks.
+Anthropic announced several Claude Code upgrades: a native VS Code extension (beta) that shows inline diffs in real time in the sidebar, and terminal interface 2.0 with improved status visibility and Ctrl+r search of prompt history. A new checkpoints feature automatically saves state before each code change, letting users roll back code or conversation via double-Esc or /rewind, and the default model is now Claude Sonnet 4.5. The Claude Agent SDK (formerly Claude Code SDK) exposes Claude Code's core tools, context management, and permission framework, with support for subagents and hooks.
 
 ## Practical use
 
-A reference for developers choosing between IDE and terminal workflows and for arranging automated checks, background services, and restorable exploratory changes.
+Developers can learn how to access and apply each update: IDE users can install the VS Code extension, terminal users can update their local install for checkpoints, and teams can use the Agent SDK to build custom agents (e.g., compliance, cybersecurity, code debugging). Checkpoints only cover Claude's edits and should be used alongside version control.
 
 ## Evidence and limitations
 
-Checkpoints only cover Claude's edits, not user edits or bash commands, so the original recommends using them alongside version control. The article offers no quantified success rates for long tasks or restore completeness.
+Based on Anthropic's official product announcement describing the feature state at that time; the VS Code extension is in beta, so actual availability should be confirmed against official documentation.
 
 [Source](https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously)

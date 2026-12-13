@@ -1,21 +1,28 @@
 ---
 article_id: c24a752f033d33982bd8
-source_content_hash: 3cc2148df495be38325e9459dfb3f0ff7cc2ae1f96ceb6b783c15a00a642b562
-generated_at: '2026-11-13T07:43:18+00:00'
+source_content_hash: b1cb97e531effb9de36159fa37275bd67bf7054f089a5a0e8280ab6769922ce1
+generated_at: '2026-12-13T12:38:18+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d545084ce42c7a
-source_anchor: Early access to new features that help you get the most out of Claude
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b1cb97e531effb9de361
+source_anchor: subscribers can now gain 5x more usage of our latest model, Claude
+  2
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:17+00:00'
+  source_content_hash: b1cb97e531effb9de36159fa37275bd67bf7054f089a5a0e8280ab6769922ce1
+  reading_scope: full_text
 ---
 
-# Claude Pro 付费订阅计划发布
+# Claude Pro 付费订阅计划介绍
 
-文章介绍当时面向美国和英国推出的 Claude.ai 付费计划 Claude Pro，美国月费为 20 美元，英国为 18 英镑。订阅者可获得免费层五倍的 Claude 2 使用额度、高峰期优先访问及新功能提前体验。该计划回应用户对更多文件上传和更长时间对话的需求，文中以论文摘要、合同问答和持续迭代代码项目作为使用示例。
+博客介绍 Anthropic 为 Claude.ai 推出的付费计划 Claude Pro，当时仅在美国和英国提供。订阅者每月支付 20 美元或 18 英镑，可获得比免费层多 5 倍的 Claude 2 使用量、高峰期优先访问权限以及新功能早期体验。
 
-**阅读价值：**适合了解 Claude 早期订阅方案如何通过使用额度和访问优先级服务高频用户，以及其针对的长文档与编程工作场景。
+**阅读价值：**了解 Claude Pro 发布时的定价、权益构成（5 倍用量、优先访问、新功能早期体验）及其适用地区，可作为研究当时产品定价策略的资料。
 
-**证据与限制：**价格、地区和权益均为发布时信息；五倍使用额度不等于无限使用，正文未列明具体消息上限、额度计算规则或生产力提升的实测结果。
+**证据与限制：**信息仅反映发布时的产品状态，定价、可用地区和权益可能已变化；权益细节以官方支持文档为准。
 
 [原文](https://www.anthropic.com/news/claude-pro)

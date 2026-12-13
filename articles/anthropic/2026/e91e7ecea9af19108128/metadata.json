@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "d22d22d926d191b278ade46f555a90d48e214ec63d12f555189e03edac0105cf",
   "word_count": 2614,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Henji runs on Sonnet, and when it reaches a decision it can't make on its own, it asks Opus for advice.",
+    "productivity": "Now my agents prepare most of that before my day starts, and I review it."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
   "last_checked_at": "2026-12-13T10:03:48+00:00",
   "last_error": null,
@@ -39,5 +45,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7b98d0b73b25af811a6622732aef183e045a1eb9ccd99de12f078554983ac0c1"
 }

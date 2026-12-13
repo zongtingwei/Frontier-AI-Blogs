@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "cf894035caf09ba14568e47da1b24592d2332b9c863342ea7bcf5c4d31fcbc62",
   "word_count": 1213,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "effective sandboxing requires *both* filesystem and network isolation. Without network isolation, a compromised agent could exfiltrate sensitive files like SSH keys",
+    "productivity": "sandboxing safely reduces permission prompts by 84%. By defining set boundaries within which Claude can work freely, they increase security and agency."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-code-sandboxing",
   "last_checked_at": "2026-12-13T10:05:57+00:00",
   "last_error": null,
@@ -60,5 +66,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "31f004f53c82400cf3da268fc0ff04cf05475148059e9d2f098a58a026d84679"
 }

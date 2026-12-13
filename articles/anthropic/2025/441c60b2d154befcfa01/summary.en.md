@@ -1,8 +1,8 @@
 ---
 article_id: 441c60b2d154befcfa01
-source_content_hash: 4f4fb49c8a3d51788d74027208d787561a1442e2bbf3749563f435f674b42997
-source_summary_hash: 7b0098d703391880c5e352402e4538f482b41d4d346f1a12eb52d74a37bdd055
-generated_at: '2026-11-13T10:49:09+00:00'
+source_content_hash: daa2a5f8ad0f6fac503de3c638b5785fdd0fb71bd459e7324b3fda58181cf273
+source_summary_hash: 8f9ff4cdc769d898d178d0a4df6241c8cad1ac4d4987059dbf96987cf8698cb1
+generated_at: '2026-12-13T12:41:48+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: The description determines when your skill activates, making it t
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:08+00:00'
-  input_hash: 7cdf80a1b74dab483a0423a5e02963dfab9099ff9074c2274b8a7300407b8aed
+  checked_at: '2026-12-13T12:45:01+00:00'
+  input_hash: 7b1379bb0aa0bbb041bf2107e257b424188cf9d176b3e37c7a4c8e5c0a313569
 ---
 
-# How to create Skills: Key steps, limitations, and examples
+# How to Create Skills: Key Steps, Limitations, and Examples
 
-The article explains how to encode repetitive tasks and institutional knowledge into a SKILL.md, using a clear name, a triggering description, execution steps, examples, and success criteria so Claude follows a dedicated workflow. It stresses that the description determines when the skill activates, the body should be well structured, and longer material should be split into reference files read on demand. It also describes installation paths across products at the time of writing and recommends testing normal inputs, edge cases, out-of-scope requests, and output consistency, then iterating based on actual use.
+The article explains how to write a SKILL.md file for Claude: first define the task goal, then write the three components—name, description, and instructions—of which only the name and description affect trigger decisions. It covers uploading to Claude.ai, Claude Code, and the developer platform, proposes a test matrix covering normal, edge-case, and out-of-scope requests, and illustrates good practices with three skill examples: docx document handling, brand guidelines, and frontend design.
 
 ## Practical use
 
-Serves as a checklist for writing and validating skills, especially useful for diagnosing two distinct problems—skills not triggering and unstable execution—and for establishing team maintenance practices.
+Readers can use the five-step method and test matrix to write reliable Claude skills for specific workflows; the strong-vs-weak description comparisons and the docx skill's decision tree and progressive file organization are directly reusable.
 
 ## Evidence and limitations
 
-It is a practical guide with no quantitative evidence on trigger accuracy or effectiveness gains; plan, installation path, and organizational sharing limits reflect conditions at the time, and the examples do not prove applicability to all tasks.
+This is an official how-to guide, and the described upload methods and features (e.g., plan requirements, API endpoints) reflect the blog's publication time and should be checked against current documentation. Trigger effectiveness depends on semantic judgment, so the methods do not guarantee reliable activation.
 
 [Source](https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples)

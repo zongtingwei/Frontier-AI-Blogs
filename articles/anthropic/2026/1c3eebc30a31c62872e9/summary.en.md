@@ -1,30 +1,29 @@
 ---
 article_id: 1c3eebc30a31c62872e9
-source_content_hash: bae425797e508d84da83883809bf6308587abc018898f8f011a843065582cc5c
-source_summary_hash: e93bebaa82b2721e3ed6ce5319df6f3847b3a998fd307b24b81b63152db200a5
-generated_at: '2026-11-13T10:45:34+00:00'
+source_content_hash: 77fc78a3ac94e3b0af1ce9f10b43a1b49391bc6d489c7fb9d9602c9e02045b89
+source_summary_hash: 26e59290071f44041654e0439c8e7283ba4854d78d7054a957bbfbd2072342ae
+generated_at: '2026-12-13T12:40:24+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The Claude Agent SDK sits beneath Conductor as a general-purpose execution
-  harness.
+source_anchor: Conductor cut initial deployment time roughly in half
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:07+00:00'
-  input_hash: 3561546190fbc8c1bd0ca1f320a7b3513faa3789d3b8ae1da72bb07cbecaa908
+  checked_at: '2026-12-13T12:45:01+00:00'
+  input_hash: b08c3a86601345742f800ce302fa3b4c38be2b1b7e00f6692bebcb4276ba64f7
 ---
 
 # How Cresta turned CX expertise into an agent builder on the Claude Agent SDK
 
-The article describes Cresta's Conductor: the Claude Agent SDK handles context gathering, tool calls, and code execution, layered with customer-experience data, business rules, and evaluation to help teams build and continuously improve agents. The team used build, modify, test-writing, and root-cause-analysis tasks, evaluating the system on outcomes, execution paths, quality, and resource consumption, and re-testing after model or framework updates. Cresta reports initial deployment time was roughly halved in early internal and partner cases.
+The article describes how Cresta built Conductor, a meta-agent powered by Claude Sonnet and Claude Opus that uses natural language to help teams build and improve customer service AI agents. Conductor gathers context, calls tools, writes and runs code, and leverages Cresta's conversation data and CX expertise to decide which workflows need deterministic rules versus flexible handling. Cresta reports that Conductor cut initial deployment time roughly in half in early use cases, and evaluates it on a fixed set of build tasks (creating agents, writing test cases, modifying existing agents, root cause analysis) across four dimensions—results, execution paths, quality, and resource consumption—rerunning the same evaluations when new models are released.
 
 ## Practical use
 
-A reference for industry agent platforms on architecture and evaluation: layering general execution capability with domain knowledge, making deterministic business rules explicit, and capturing experience as shareable skills.
+Shows how to layer domain knowledge and an evaluation framework on top of a general agent SDK to build production-grade agent development tools. Its evaluation framework (results, execution paths, quality, resource consumption) and practices like "initial builds are ~20% of effort, testing and optimization the remaining 80%" offer reference points for teams building and iterating on agent tools.
 
 ## Evidence and limitations
 
-The deployment speedup is company-reported from early cases, lacking sample sizes or independent controls; the article does not prove critical workflows never fail, and developers still need to keep testing and revising rules.
+All figures are self-reported by Cresta: the halved deployment time is based only on early use cases with no independent verification, and revenue and customer information come from the company itself. The article appears on an Anthropic resources page, making it a case study rather than a third-party evaluation.
 
 [Source](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk)

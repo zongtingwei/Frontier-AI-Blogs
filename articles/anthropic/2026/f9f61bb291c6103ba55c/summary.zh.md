@@ -1,22 +1,28 @@
 ---
 article_id: f9f61bb291c6103ba55c
-source_content_hash: 0cb5c3566ec113676b45116417d3485b74163120a99b0ae3eed83ca8b7b1cae3
-generated_at: '2026-11-13T07:00:29+00:00'
+source_content_hash: b044b032fbb258c28ecc9ef5c940e0efade8a1eea7af08bafe40b80005ecc75d
+generated_at: '2026-12-13T12:35:29+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d48d9d2b38b932
-source_anchor: Context rot is the observation that model performance degrades as context
-  grows
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b044b032fbb258c28ecc
+source_anchor: model performance degrades as context grows because attention gets
+  spread
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:29+00:00'
+  source_content_hash: b044b032fbb258c28ecc9ef5c940e0efade8a1eea7af08bafe40b80005ecc75d
+  reading_scope: full_text
 ---
 
-# Claude Code 会话管理与百万 token 上下文使用指南
+# Claude Code 会话管理与 1M 上下文使用指南
 
-文章围绕 Claude Code 当时的百万 token 上下文窗口，解释上下文增长造成的性能退化，以及压缩摘要可能遗漏信息的原因。它按任务状态比较继续会话、回退、清空、压缩和子代理：新任务通常另开会话，走错方向可回退后重试，长任务可带明确重点主动压缩，只需最终结论的探索则可交给具有独立上下文的子代理。
+博客介绍 Claude Code 中上下文窗口、context rot 与 compaction 的工作原理，并给出五种分支选择：继续、/rewind 回退、/clear 新会话、/compact 压缩和 subagent 子代理。文中给出实用建议，如新任务开新会话、用 rewind 代替纠正式重试、用子代理隔离只产出中间噪声的任务，并提供一张情境与工具对应的决策表。
 
-**阅读价值：**提供可直接用于日常编码的会话决策框架，帮助保留有用文件信息、减少失败尝试的干扰，并规划压缩和任务交接。
+**阅读价值：**可直接用于优化 Claude Code 日常会话管理：了解何时压缩、何时清空、何时派子代理，减少 context rot 与坏 compact 带来的质量下降，并可用 /usage 命令查看用量。
 
-**证据与限制：**百万上下文并不消除性能退化，压缩仍会丢失信息；建议主要来自官方使用经验，正文没有量化不同管理方式的质量或成本收益。
+**证据与限制：**基于 Anthropic 团队在 Claude Code 1M 上下文版本下的使用经验与客户反馈，属于官方实践建议，无量化评测数据；具体效果因任务类型与使用方式而异。
 
 [原文](https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context)

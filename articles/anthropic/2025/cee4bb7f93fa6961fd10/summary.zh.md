@@ -1,22 +1,27 @@
 ---
 article_id: cee4bb7f93fa6961fd10
-source_content_hash: 760b91d114b1e14c61cb87007be2bd11d9ca4cf0842c05476c524425c1d47482
-generated_at: '2026-11-13T07:19:37+00:00'
+source_content_hash: cf894035caf09ba14568e47da1b24592d2332b9c863342ea7bcf5c4d31fcbc62
+generated_at: '2026-12-13T12:36:57+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b0e7e9b29aff48
-source_anchor: In our internal usage, we've found that sandboxing safely reduces permission
-  prompts by 84%.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: cf894035caf09ba14568
+source_anchor: sandboxing safely reduces permission prompts by 84%
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:36:56+00:00'
+  source_content_hash: cf894035caf09ba14568e47da1b24592d2332b9c863342ea7bcf5c4d31fcbc62
+  reading_scope: full_text
 ---
 
-# 超越权限弹窗：通过沙箱提升 Claude Code 的安全性与自主性
+# Claude Code 沙箱化：超越权限弹窗的安全与自主性改进
 
-文章介绍 Claude Code 的沙箱化 Bash 工具与云端隔离会话，以文件系统和网络双重边界允许代理在限定范围内自主执行，并报告内部使用中的权限提示减少了84%。本地方案利用操作系统隔离机制和域名代理约束命令及子进程，网页方案则把敏感 Git 凭据留在沙箱外，由代理校验受限凭据和目标分支后转发请求。
+博客介绍 Claude Code 新增两项基于沙箱的功能：沙箱化 bash 工具（以研究预览形式提供并开源）和可在云端隔离沙箱中运行的 Claude Code on the web。沙箱通过操作系统级机制（Linux bubblewrap、macOS seatbelt）实现文件系统隔离与网络隔离，在预设边界内让 Claude 免于逐次权限确认；官方内部使用数据显示沙箱可将权限弹窗减少 84%。Claude Code on the web 还通过自定义代理处理 git 交互，确保 git 凭据等敏感信息不进入沙箱。
 
-**阅读价值：**为开发编码代理提供权限边界设计参考，尤其是同时限制文件修改与网络访问，以及将真实服务凭据与执行环境分离。
+**阅读价值：**了解如何用 /sandbox 命令启用沙箱化 bash 工具以减少权限弹窗并降低提示注入风险；自建代理的开发者可参考其开源的 sandbox-runtime，借鉴文件系统与网络双重隔离的设计，以及云端沙箱中凭据隔离与作用域凭据代理的实现方式。
 
-**证据与限制：**84% 是官方内部使用结果，文中未交代样本规模与测试条件；运行时当时为研究预览，安全性描述不等于独立验证或对所有攻击的保证。
+**证据与限制：**84% 的权限弹窗减少幅度来自 Anthropic 内部使用数据，属企业自报；沙箱化 bash 工具当时处于 beta 研究预览阶段，功能与配置细节以官方文档为准；沙箱降低提示注入影响但不消除提示注入本身。
 
 [原文](https://www.anthropic.com/research/claude-code-sandboxing)

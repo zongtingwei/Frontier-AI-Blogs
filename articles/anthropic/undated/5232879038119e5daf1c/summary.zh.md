@@ -1,22 +1,27 @@
 ---
 article_id: 5232879038119e5daf1c
-source_content_hash: a9ccb24eaee8035a857561361fc33d511a5b4b6059d32fc1815531f10ae39d83
-generated_at: '2026-11-13T06:55:40+00:00'
+source_content_hash: cb57f6c03f1afd944563f4f5524a37f8a83d39221ea972fcc29e21deb49b8f95
+generated_at: '2026-12-13T12:39:27+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 7241ca39cb5b30
-source_anchor: He brings to the Trust decades of scientific expertise across observational
-  cosmology and precision measurement.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: cb57f6c03f1afd944563
+source_anchor: Anthropic, PBC announced the closing of its initial public offering
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:39:27+00:00'
+  source_content_hash: cb57f6c03f1afd944563f4f5524a37f8a83d39221ea972fcc29e21deb49b8f95
+  reading_scope: full_text
 ---
 
-# Anthropic 公告索引
+# Anthropic 公告索引页：公司公告列表
 
-这是 Anthropic 公告目录，页面标示共有79篇文章，所给摘录列出长期利益信托人员加入、工程师培训投入、科学家使用支持及罕见遗传病研究资助等公告。页面另提供新闻联系、支持入口和媒体素材下载链接。
+该页面是 Anthropic 官网公告汇总页，列出 83 篇文章的最近条目：2026 年 12 月与 OpenAI 就密码学进展发布联合声明；11 月宣布 IPO 收官，发行 1,127,000,000 股 A 类普通股，每股 83.00 美元；10 月物理学家 Christopher Stubbs 加入 Long-Term Benefit Trust；10 月宣布投入 1 亿美元培训 1 万名工程师；8 月宣布为一万名科学家提供免费 Claude 使用支持。
 
-**阅读价值：**可用作定位机构治理、人才培训和科研支持公告的入口，按主题与日期筛选后查阅对应正文。
+**阅读价值：**可快速了解 Anthropic 当时公告的类别与时间线，按需跳转阅读对应主题的详细公告。
 
-**证据与限制：**输入仅为目录及短介绍，不含完整申请条件、执行进展或研究结果；其中额度、名额和优惠不能视为当前仍有效。
+**证据与限制：**本页仅为标题式索引，未包含各公告的正文细节；具体内容以各篇原文为准。
 
 [原文](https://www.anthropic.com/news/announcements)

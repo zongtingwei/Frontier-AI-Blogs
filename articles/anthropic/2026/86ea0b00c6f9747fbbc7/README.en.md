@@ -4,14 +4,14 @@
 
 Published: 2026-02-16
 
-Based on a November 2025 sample of Claude.ai conversations, the brief reports India accounts for 5.8% of global usage, ranking second in total volume but 101st when adjusted for working-age population. Usage is concentrated in a few states and in software-related tasks, which make up 45.2% of mapped tasks. The report also compares work-related usage, AI autonomy levels, and task duration, suggesting Indian users handle more complex professional tasks, and recommends expanding access for non-IT populations and skills training.
+This brief, part of the fourth Anthropic Economic Index report, analyzes Claude.ai usage patterns in India based on roughly 1 million conversations from November 2025. India accounts for 5.8% of total usage (second globally in absolute terms) but ranks only 101st of 116 countries per working-age population; usage is concentrated in Maharashtra, Tamil Nadu, Karnataka, and Delhi (over half combined), and 45.2% of tasks are software-related, the highest share globally. Indian users compress tasks that would take 3.8 hours to about 14.8 minutes (a 15x speedup vs. 12x globally), with 51.3% work-related usage and an AI autonomy delegation score of 3.60/5, both above global averages.
 
 ## Practical use
 
-Helps distinguish total usage scale from per-capita penetration, and informs research on the geographic and occupational concentration of AI use in India and on training coverage.
+Provides policymakers, investors, and businesses with evidence on the geographic and occupational distribution of AI adoption in India, useful for assessing structural barriers to broader AI access (income, digital infrastructure, limited coverage outside the IT sector) and designing AI skills training for non-IT workers.
 
 ## Evidence and limitations
 
-Data cover only consumer Claude.ai use in a specific week; geography is inferred from IP and occupations from task mapping. The reported 15x speedup and education-year proxy measures are not independent time measurements or verified credentials, and correlations cannot prove causal benefits of training or autonomous delegation.
+Data cover only consumer Claude.ai Free/Pro/Max usage from November 13–20, 2025; geographic attribution is IP-based, occupation and task classification is inferred via O*NET mapping, and country rankings include only countries with at least 200 observations. The efficiency speedup is the report's estimate based on baseline task times, not a rigorously validated productivity measurement.
 
 [Source](https://www.anthropic.com/research/india-brief-economic-index)

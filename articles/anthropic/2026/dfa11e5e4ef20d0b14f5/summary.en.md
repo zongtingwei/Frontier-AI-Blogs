@@ -1,30 +1,30 @@
 ---
 article_id: dfa11e5e4ef20d0b14f5
-source_content_hash: 4aa9f7854e64c02e5098a20c3ff6c96a776920bbbfc05aeca1e4ccfd22fe7a24
-source_summary_hash: 60557b9e9c7b6b389e4ae7cf2190f592197c94db1cd90a3a29dd9d0eafcce248
-generated_at: '2026-11-13T10:45:34+00:00'
+source_content_hash: af180da16b173424422fa9e4ad01da340ffb1ea3cc6f9121e1980dc1ce79188d
+source_summary_hash: bc1f1041eef97ec18867f5d3abb64b7be715eab8cefa0cde3ec242c2b1ca22d7
+generated_at: '2026-12-13T12:41:13+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: They developed a proprietary ontology that maps financial concepts
-  to precise definitions and formulas,
+source_anchor: consensus estimates, and private data across 14,000+ companies and
+  27 global markets
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:07+00:00'
-  input_hash: 73f3f48758e3086000823314d26d57882cf71fc3126d7b15e6b3a390e1de2f6f
+  checked_at: '2026-12-13T12:45:00+00:00'
+  input_hash: bcdde58c95810bbb14e2cd3f789da117f6ee4c8b8fdcf5a7db3e10bce965157a
 ---
 
 # How Kepler built verifiable AI for financial services with Claude
 
-The article describes how Kepler separates Claude's question understanding and multi-step planning from deterministic retrieval, financial formula computation, and source tracking, letting analysts trace results to specific line items in source documents. The team constrains the workflow with a financial ontology, permission controls, and staged evaluation, using Opus 4.7 for complex reasoning and Sonnet 4.6 for restricted high-throughput tasks at the time. The company reports 94% accuracy for its proprietary model on tasks like financial label mapping, and runs thousands of case checks after every prompt or model change.
+After interviewing 147 financial institutions, Kepler built deterministic infrastructure as a trust and verification layer for AI, with Claude handling explanation and reasoning. In internal evaluations the team says Claude held constraints better over long multi-step tasks and proactively asked analysts to clarify ambiguity; the system uses Opus 4.7 for complex reasoning like intent decomposition and Sonnet 4.6 for high-throughput constrained tasks, plus a self-trained model mapping financial statement labels to standard classification codes with a company-reported 94% accuracy versus 38–46% for other models. The platform indexes 26M+ SEC filings, 50M+ public documents, and 1M+ private documents across 14,000+ companies and 27 markets, letting analysts trace every number back to the source line item.
 
 ## Practical use
 
-Offers a modular design reference for audit-required document analysis: let the model interpret the question, let dedicated engines retrieve and compute, and preserve result provenance from the start.
+Demonstrates a 'model reasoning + deterministic computation' separation architecture, including matching models to stages, building automated evaluation pipelines, and provenance/audit logging from day one (SOC 2 Type II certified, ISO 27001 in progress) — a useful reference for deploying AI in highly regulated sectors like finance.
 
 ## Evidence and limitations
 
-Accuracy figures and model comparisons are company-reported, without disclosed full test sets or comparison conditions. Deterministic execution and source traceability do not automatically guarantee correct inputs, definitions, or reasoning, and healthcare and legal extensions are only application concepts.
+This is a vendor case study with self-reported data; indexing volume, model comparisons, and the 94% accuracy figure are Kepler's own claims with no third-party audit. Product details reflect the state at publication and real-world performance needs independent verification.
 
 [Source](https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude)

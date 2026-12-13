@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "00d947606ee19af267b241f04198b05995c2322ee419ef4838897895bebffee4",
   "word_count": 1357,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For engineering teams, this means prototyping: a product manager records a meeting note, Notion transcribes it into action items, and Claude writes the code."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/notion",
   "last_checked_at": "2026-12-13T10:10:46+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "681ecb2b62a03846d355196a4e081f9fcb24758437e891d95ec5f2cf40b4e41b"
 }

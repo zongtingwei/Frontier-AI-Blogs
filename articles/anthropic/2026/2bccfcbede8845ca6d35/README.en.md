@@ -4,14 +4,14 @@
 
 Published: 2026-09-23
 
-Anthropic describes a two-week performance sprint that, per the company, made the web and desktop core experience about 3x faster, with 75th-percentile first-load-to-input time on web dropping from 3.1s to 0.55s. Claude located bottlenecks, built benchmarks, submitted optimizations, and monitored deployments, while humans set goals, made experience tradeoffs, and approved each change. The key method was validating that lab metrics correlated with real-world latency, then locking in gains via CI performance gates, feature flags, gradual rollouts, and production monitoring.
+In a two-week August sprint, Anthropic made core claude.ai and desktop experiences about 3x faster by focusing on four user journeys accounting for 95% of activity. At the 75th percentile, time to a typeable first screen dropped from 3.1s to 0.55s, Claude Code session startup from 0.8s to 0.3s, and Claude Cowork cloud session load from 2.6s to 0.73s (real-user monitoring comparing August 13 vs August 27). Using a single Slack channel with Claude Tag (an internal research model roughly equivalent to Opus 5.5), the team located bottlenecks, built benchmarks, landed over 3,000 changes with no customer-visible incidents; key methods were deterministic benchmarks (Valgrind instruction counts, React commits, layout shifts) locked by a CI ratchet, human oversight of taste and direction, and feature flags with progressive rollout for risky changes.
 
 ## Practical use
 
-Offers a replicable workflow for AI-assisted performance engineering: define user-journey metrics, validate proxy metrics, then codify confirmed optimizations as automated regression checks.
+Shows how to replace noisy wall-clock timing with deterministic lab metrics (instruction counts, style recalcs, DOM changes, frame budgets) to drive optimization, and how to embed AI agents in engineering workflows with guardrails, human approval, and progressive rollout—useful for similar frontend performance sprints and agent collaboration workflows.
 
 ## Evidence and limitations
 
-Results are from an internal engineering report using the research models and toolchain of the time; the ~3x speedup applies to selected core experiences, not all requests or model generation speed. The article notes the 95th percentile, other journeys, and very long conversations still need improvement.
+Data is Anthropic's self-reported product performance and internal practice, based on p75 real-user monitoring (Aug 13 vs Aug 27 comparison) and lab benchmarks, with no year given. The speedup figures and saved user-hours are team estimates, and results depend on their specific codebase and toolchain, so gains may not transfer.
 
 [Source](https://claude.dev/blog/how-we-made-claude-ai-faster)

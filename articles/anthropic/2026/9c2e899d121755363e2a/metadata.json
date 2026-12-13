@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "914f8782719bba067f5ce4c75c3d808f6c668833228d4820fc05697d4f66c5d6",
   "word_count": 995,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Security is powered by our full family of models, including Claude Mythos, with no Cyber Verification Program access required.",
+    "productivity": "An engineer can pull up a finding, ask Claude about it, start the fix, and mark it resolved in the same session."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
   "last_checked_at": "2026-12-13T10:03:47+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "774689803b2744a50b42467d98622b8e51aa0e7935bf61889f61df28449d5039"
 }

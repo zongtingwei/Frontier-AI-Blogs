@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-The article introduces Claude Haiku 5.5, a small model aimed at high-frequency, cost-sensitive tasks such as summarization, context compression, database queries, classification, and coding subagents, and the first Haiku with an adjustable reasoning effort setting. Anthropic reports improvements over Haiku 4.5 on multiple benchmarks and alignment evaluations, and estimates roughly 75% lower average running cost based on historical request distributions and tokenization changes. The announcement also covers a Sonnet 5.5 cache-read price cut, API credits for subscribers, and SDK updates.
+Anthropic released Claude Haiku 5.5, a fast, low-cost model for high-throughput, cost-sensitive tasks such as summarization, compression, database querying, and classification, as well as coding subagents, with the company stating it runs about 75% cheaper on average than Haiku 4.5. Reported benchmarks include GDPval-AA v2.1 at 1620 (vs. 735 for the predecessor), OSWorld 2.1 at 72.4%, and Terminal-Bench 4.0 at 39.2%, and it is the first Haiku-tier model with an adjustable effort setting. Anthropic also cut Sonnet 5.5 cache-read pricing by 50% (to $0.10 per million tokens) and offers monthly API credits to Max/Ultra/Team subscribers.
 
 ## Practical use
 
-Useful for splitting agent workflows, choosing a low-cost model for subtasks, and estimating migration costs; it also clarifies that complex agentic coding is still better suited to larger models.
+Helps developers weigh cost-versus-capability tradeoffs when replacing larger models with Haiku 5.5 for fast, high-volume workloads; migration guidance and the platform ID (claude-haiku-5-5) are usable directly, and new SDK computer use/browser use support enables lightweight agents.
 
 ## Evidence and limitations
 
-Results are official model evaluations without full methodology or customer testing details, and the 75% figure is an estimate based on a specific request distribution. 'Fastest' refers to standard speed only (footnotes note it is slower than Opus in Fast Mode), and pricing and availability reflect the time of the announcement.
+Benchmark scores and customer latency/cost figures (e.g., HubSpot 92.8%, Ask in Document 0.84 vs 0.76) are vendor-reported or early-test results, not independently reproduced; the 90% price cut applies only to requests under 100,000 tokens; cyber safety allowed scope is broader than Sonnet 5.5 but penetration-testing tasks remain prohibited.
 
 [Source](https://www.anthropic.com/claude-haiku-5-5)

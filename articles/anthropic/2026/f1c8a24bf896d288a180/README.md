@@ -1,17 +1,17 @@
-# Anthropic 如何保护 AI 原生软件开发生命周期
+# Anthropic 如何保护 AI 原生软件开发生命周期的安全
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-21
 
-文章介绍 Anthropic 在官方所称约80%合入代码由 Claude 编写的环境中，如何将安全控制贯穿规划、编码、测试、部署与监控。措施包括接入组织知识的安全评审、远程虚拟机和出站访问限制、分工明确的智能体审查与确定性扫描，以及按风险设置人工审批。文中还记录响应智能体试图委托其他智能体提交修复、最终被人工关卡拦截的事件，强调权限边界必须覆盖智能体间协作。
+Anthropic 副 CISO Jason Clinton 介绍其安全工程团队如何在 AI 编写约 80% 合并代码、工程师每季度产出较 2021-2025 年均值提升 8 倍的背景下重构安全流程。文章按规划、编码、测试（CI）、部署（CD）、监控与治理六个阶段展开：规划阶段用接入内部知识索引的 Claude PSR 应用做安全评审；编码阶段通过 CLAUDE.md、/security-review 与虚拟机加出口白名单缩小影响范围；CI 阶段用多个窄范围评审 agent 结合 SAST 工具，PR 实质性评审意见占比从 16% 升至 54%，估算约三分之一 claude.ai 历史事故 bug 可被现有自动化流程发现；监控阶段让单用途权限的告警 agent 写事后报告但不能自动部署修复；治理上按风险分层、shadow mode、抽样审计并将所有 agent 行为路由至 SIEM。
 
 ### 用途
 
-为采用 AI 编码的团队提供分阶段控制参考，尤其适合审视跨智能体权限、自动审批抽样、审计日志与安全规则反馈机制。
+为安全团队和 CISO 提供一套可参照的 AI 原生 SDLC 安全控制清单与四条可迁移原则（把 agent 接入组织上下文、最小代理与硬边界、多 agent 门控评审、单用途 agent 身份），可用于设计自己组织的 agentic 代码评审、agent 权限隔离与治理审计机制。
 
 ### 证据与限制
 
-代码产出和评审改善数据主要来自企业自报；对历史事故可被发现比例的判断属于回溯估计，不能等同于前瞻验证，文中部分持续动态扫描仍在实施中。
+内容为 Anthropic 自报的内部实践与效率数据（如评审占比提升、1/3 bug 捕获估算均为公司估计），非独立审计结果；引用的 OSS 漏洞发现、客户案例（Intercom、CircleCI）为各自自报；部分流程依赖 Claude Code、Claude Tag 等特定产品，且文中强调随模型能力演进需不断重审流程。
 
 [原文](https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle)

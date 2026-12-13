@@ -1,30 +1,30 @@
 ---
 article_id: 6707bcac492ed9242ac7
-source_content_hash: 4889b0d2b2eaf25c7168fd97f67e6200349332199f3e9737d5a9b69dde1a2fb8
-source_summary_hash: 4451481d00eb5c764139406a00f8c1fdd1e7a8c8727b800415c0a07468f332a2
-generated_at: '2026-11-13T10:52:41+00:00'
+source_content_hash: cee4b8de720fe8eb1a316cab2658525548755f2b5856a0fab187b61dce6b8850
+source_summary_hash: 073f3adccbb1eb073150b1319a572e38e81d14ad0540e7c00f4beffb71a53929
+generated_at: '2026-12-13T12:42:03+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The new /security-review command lets you run ad-hoc security analyses
-  from your terminal before committing code.
+source_anchor: Today we're introducing automated security reviews in Claude Code.
+  Using our GitHub Actions integration and a new /security-review command
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:03+00:00'
-  input_hash: a9352044e406931b975bda7708f98ffc8b31bf213f30bd345e17ab6163ab7a56
+  checked_at: '2026-12-13T12:44:46+00:00'
+  input_hash: ea95a3d712712414f635dfa1783b3849daa74edaecd5d239efc14ca67943eade
 ---
 
 # Automate security reviews with Claude Code
 
-The article describes the then-new Claude Code security review feature: developers can run /security-review in the terminal to check for potential vulnerabilities, or use GitHub Actions to automatically review new pull requests with fix suggestions. Checks cover injection, permissions, data handling, and dependency risks, with customizable false-positive filtering; Anthropic self-reported using it to find and fix a DNS-rebinding-related remote code execution vulnerability and an SSRF vulnerability.
+Claude Code adds two security review features: a /security-review terminal command that scans for SQL injection, XSS, auth flaws, insecure data handling, and dependency vulnerabilities before commits, with fix implementation; and a GitHub Action that automatically reviews changes on each new pull request, supports custom rules to filter false positives, and comments inline in the PR. Anthropic reports that the Action has found and fixed a DNS rebinding remote code execution vulnerability and an SSRF vulnerability in its internal code.
 
 ## Practical use
 
-Provides a concrete path for teams to embed security checks into pre-commit workflows and CI/CD, showing how customizable rules combine with automated fix assistance.
+Developers can learn how to run ad-hoc security analysis before commits and integrate automated security reviews into CI/CD and PR workflows; configuration steps are in the official documentation.
 
 ## Evidence and limitations
 
-The effectiveness claims come from Anthropic's internal cases; detection rates, false-positive rates, and independent controlled evaluations are not provided, so full vulnerability coverage cannot be guaranteed.
+Both features were available to all Claude Code users at publication; detection capability and false-positive rates rest on company-reported cases with no independent evaluation data.
 
 [Source](https://claude.com/resources/articles/automate-security-reviews-with-claude-code)

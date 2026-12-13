@@ -1,17 +1,17 @@
-# 网页版 Claude Code
+# Claude Code on the web：浏览器端云端编码任务介绍
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-10-20
 
-文章介绍当时以研究预览推出的网页版 Claude Code：连接 GitHub 仓库后，可将编码任务交给云端独立会话，并行处理多个仓库、查看进度、调整任务及自动创建 PR。执行环境设有网络和文件系统限制，支持配置可访问域名，云端会话与其他 Claude Code 使用共享限额；页首2026年9月更新称其已更名为 Cloud sessions，并向列明的个人及组织订阅用户正式开放。
+博客介绍 Claude Code on the web 测试版，用户可在浏览器连接 GitHub 仓库并委派编码任务，由 Anthropic 托管的云基础设施执行。每个会话在隔离沙箱中运行，支持实时进度跟踪、中途调整方向、跨仓库并行多任务以及自动创建 PR。还提供 iOS 应用早期预览，并支持自定义沙箱网络配置。
 
 ### 用途
 
-可用于了解浏览器委派编码的典型流程，以及云端并行任务、仓库授权、测试依赖访问和共享限额之间的关系。
+了解云端编码会话的适用场景（如回答项目结构问题、修复 bug、后端改动配合测试驱动开发）及其沙箱安全机制，便于决定是否将部分编码工作迁移到云端并行执行。
 
 ### 证据与限制
 
-正文发布时的研究预览与页首后续更新属于不同时间状态；文中未提供代码正确率、安全防护效果或开发效率的量化验证。
+产品处于研究预览阶段，仅向 Pro 和 Max 用户开放，与 Claude Code 其他使用共享速率限制；功能细节以后续文档为准。
 
 [原文](https://claude.com/resources/articles/claude-code-on-the-web)

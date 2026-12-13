@@ -4,14 +4,14 @@
 
 Published: 2026-04-10
 
-The article compares five coordination patterns — generator-verifier, orchestrator-subagent, agent team, message bus, and shared state — matching them respectively to clear acceptance criteria, bounded task decomposition, long-term independent work, event-driven workflows, and collaborative knowledge accumulation. Selection hinges on context retention duration, task dependencies, and information flow; it also analyzes risks such as verifier failure, coordination bottlenecks, resource conflicts, routing misses, and non-converging loops. The author recommends starting with the simplest viable pattern — orchestrator-subagent for most cases — then evolving or combining patterns based on actual bottlenecks.
+The blog describes five multi-agent coordination patterns—generator-verifier (quality checking), orchestrator-subagent (task decomposition), agent teams (parallel long-running subtasks), message bus (event-driven pipelines), and shared state (collaborative state sharing)—explaining each one's mechanics, when it fits, and why it fails. It contrasts the patterns with examples like code review, codebase migration, and security operations, and offers guidance on choosing and evolving patterns based on structural questions such as how tasks decompose, how predictable the workflow is, and how long context must persist.
 
 ## Practical use
 
-Useful for architecture reviews: choose a coordination approach based on task independence, context lifecycle, and information-sharing needs, and design acceptance and termination criteria in advance.
+Useful for matching a coordination pattern to a concrete scenario when selecting an architecture for a multi-agent system: generator-verifier for quality-critical work with clear standards, orchestrator-subagent for fixed workflows, message bus for event-driven and ecosystem-expanding cases, and shared state for collaborative research. The blog recommends starting with orchestrator-subagent in most cases and evolving after observing bottlenecks.
 
 ## Evidence and limitations
 
-The content is architectural experience and example analysis, with no unified performance benchmarks across the five patterns. Also, removing the coordinator via shared state does not prove the overall system has no single point of failure.
+The content reflects the Claude team's engineering experience and is a reference methodology without quantitative benchmarks or production validation data. The examples are illustrative scenarios, and the deeper case studies the blog promises are not included in this article.
 
 [Source](https://claude.com/resources/articles/multi-agent-coordination-patterns)

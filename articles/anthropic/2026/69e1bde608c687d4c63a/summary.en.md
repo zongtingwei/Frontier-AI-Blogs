@@ -1,30 +1,30 @@
 ---
 article_id: 69e1bde608c687d4c63a
-source_content_hash: fbd045488695f1799be6900270c0a2f0a2c0aee20c3972686148ef056a7a4473
-source_summary_hash: 47b5e17c22b61c13c31cddc3d5227f248a99fdca0a66ec4addcf67366d54ff36
-generated_at: '2026-11-13T10:47:55+00:00'
+source_content_hash: 5286580a19d4d54c0363a1e8d74a1384122240f668b7870eaabb0a1349371e1c
+source_summary_hash: f9c186bd393cfb088a73d9d385d3871df880cbe96547ea23183eceb593153171
+generated_at: '2026-12-13T12:41:07+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Partners are reporting significant improvements in defense capabilities
-  powered by Opus, both internally and in customer environments
+source_anchor: Continuous pentesting across more than 150,000 production assets a
+  week
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:08+00:00'
-  input_hash: 9bfd55ba2abb954b6b8fda1d916982597e6454196acc0e14ba1e49af5ca8394f
+  checked_at: '2026-12-13T12:45:01+00:00'
+  input_hash: e773ab3eb1aa14861eece61636580842d3f90fd3877607ef295f1c62a43eeecd
 ---
 
 # How our partners are putting Opus to work for cybersecurity
 
-The article describes partners using Claude Opus for continuous penetration testing, vulnerability remediation, and governed production deployments, showing how the model combines with security platforms and expert services. Partners report Wiz tests over 150,000 production assets weekly, Palo Alto Networks' internal beta completed a year's worth of penetration testing work in three weeks, and Accenture raised its own infrastructure test coverage from about 10% to over 80%. Other cases cover virtual patching, continuous threat exposure management, and agentic workflows with audit trails and autonomous permission boundaries.
+The blog describes Anthropic partner products built on Claude Opus for cybersecurity and their early results. Wiz's Red Agent continuously pentests over 150,000 production assets weekly, finding thousands of confirmed high- and critical-severity vulnerabilities per week; Palo Alto Networks' internal testing reportedly completed a year's worth of pentesting work in three weeks; Accenture's Cyber.AI raised security test coverage from about 10% to over 80% and cut scan time from 3–5 days to under 1 hour. The article also mentions TrendAI, Deloitte, and PwC applying the model to vulnerability remediation and governed AI deployment.
 
 ## Practical use
 
-Useful for comparing three adoption paths — using the model directly, integrating with existing security platforms, and adopting expert services — and for examining the pipeline from discovery, verification, and triage to remediation.
+Shows concrete product forms and partner-reported performance figures for AI-driven security across penetration testing, vulnerability prioritization and remediation, and governed AI deployment, useful for evaluating AI security tooling options.
 
 ## Evidence and limitations
 
-Results are partner self-reported, and customer production environments differ in scope from internal enterprise tests. Claims like 'zero false positives' lack independent verification and statistical detail and cannot be generalized as universal security guarantees.
+All figures are self-reported early results from Anthropic and its partners, not independently verified; some come from internal testing (e.g., Palo Alto Networks, Accenture) and may not generalize to all environments. Products were in beta or early launch at the time, so availability may change.
 
 [Source](https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity)

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-An interview with Quantium's head of AI partnerships covers talent, organizational change, and governance issues in enterprise-scale Claude deployment. The company says it has rolled out Claude Enterprise to all 1,200 employees with 91% weekly usage, including 600 people using Claude Code, driving adoption through executive hands-on practice and training. The interviewee says scaling also requires clear identity mapping, access permissions, and data governance, with agent-layer and cloud infrastructure choices considered separately.
+An Anthropic customer Q&A with Justin Spratt, an executive at Australian data and AI consultancy Quantium. The company has deployed Claude Enterprise to all ~1,200 employees with 91% weekly usage, including 600 using Claude Code; it drives adoption through an 'AI Executive Edge' executive training program and builds agents on hyperscaler platforms like Amazon Bedrock and Google Agent Platform, with Snowflake and Databricks for data governance. Spratt says the bottleneck to enterprise rollout is change management rather than technology, and notes strong demand for Cowork but that identity management and governance must be resolved.
 
 ## Practical use
 
-Useful for planning enterprise AI rollouts, combining leadership training, delivery-process redesign, identity/permission configuration, and infrastructure choices in one implementation plan.
+A reference case for enterprise AI adoption and change management: how an AI consultancy scales Claude internally (with usage figures), its executive training approach, a deployment pattern decoupling the agent layer from infrastructure, and the governance and identity management challenges in enterprise rollout.
 
 ## Evidence and limitations
 
-Adoption figures and business judgments come from a single-company interview with no independent outcome evaluation; growing agent demand is the interviewee's prediction, and broader Cowork deployment was still constrained by governance readiness at the time.
+The content is a self-reported, promotional customer interview; usage and demand figures come from Quantium and are independently unverified, and it is not an evaluation of Claude's product effectiveness. Product and deployment details reflect the state at interview time, and forward-looking rollout plans are stated as intentions only.
 
 [Source](https://claude.com/customers/quantium-qa)

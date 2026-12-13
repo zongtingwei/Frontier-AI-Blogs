@@ -1,21 +1,28 @@
 ---
 article_id: 34508b0b103bf74b414e
-source_content_hash: 9cb3d21bb4de830921297bf5dbeb413f1e1e4392033fe298898314f43a94fcb4
-generated_at: '2026-11-13T07:43:18+00:00'
+source_content_hash: 77499d91703de18f2b8a7882c5a40ca05e2d2c82f32ec1116e50cb312177bde5
+generated_at: '2026-12-13T12:38:25+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d545084ce42c7a
-source_anchor: Extracting reference quotes relevant to the question before answering
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 77499d91703de18f2b8a
+source_anchor: a quantitative case study on two techniques that can improve Claude’s
+  recall over long contexts
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:25+00:00'
+  source_content_hash: 77499d91703de18f2b8a7882c5a40ca05e2d2c82f32ec1116e50cb312177bde5
+  reading_scope: full_text
 ---
 
-# 面向 Claude 长上下文窗口的提示工程
+# Prompt engineering for Claude 长上下文召回：博客介绍两种提示技术
 
-文章以政府文档随机拼接形成的长上下文选择题，测试先提取相关引文、再回答，以及提供文档内其他段落问答示例的效果，主要评估 Claude Instant 1.2，并对照 Claude 2。官方报告，引文提取和上下文相关示例通常有助于召回，通用知识示例帮助不明显，但文末答案的表现可能下降。Claude 2 在所比较策略下的准确率由 0.939 升至 0.961，相当于错误减少约 36%。
+博客介绍针对 Claude 100K token 上下文窗口的定量实验，测试两种提升长文档问答召回的提示技术：先让模型在 scratchpad 中提取与问题相关的原文引句，再作答；以及在提示中加入若干取自文档其他部分的正确问答示例。实验用 2023 年 7 月 13 日（晚于训练截止）的政府公报拼接成 75K/95K token 文档，由 Claude Instant 1.2 自生成选择题测试。结果显示 scratchpad 引句在所有对比中均有帮助，上下文相关示例越多越好，通用知识示例无效；Claude 2 基线准确率从 0.939 提升到 0.961，错误减少 36%。
 
-**阅读价值：**为长文档问答提供可复现的提示设计参考：先定位证据，使用同一上下文的示例，并检查答案位置与提示布局对表现的影响。
+**阅读价值：**为长文档问答提供可直接套用的提示工程做法：使用 scratchpad 引句、动态选择同文档示例、把指令放在提示末尾；文中实验代码在 Anthropic Cookbook 中可复现。
 
-**证据与限制：**问题由模型生成，并剔除了短上下文中答错的题目；无相关材料时仍有 34% 答对率，说明存在猜测线索。实验是合成选择题，且正文对上下文长度有不同表述，不能直接推广到所有长文任务。
+**证据与限制：**结论基于官方自建的“randomized collage”选择题评测，材料为一份政府公报，模型为 Claude Instant 1.2 与 Claude 2（当时版本）；测试文档为拼接片段而非真实完整文档；文档末尾段落加示例后性能可能下降，结果不代表其他文档类型或今天模型版本的通用表现。
 
 [原文](https://www.anthropic.com/news/prompting-long-context)

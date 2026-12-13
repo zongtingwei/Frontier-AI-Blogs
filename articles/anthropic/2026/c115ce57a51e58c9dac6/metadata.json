@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "56a387622a412c5d7de14274188f006e830345720c16ad3088f9045a39e5a635",
   "word_count": 783,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude can write formulas, build pivot tables and native Sheets charts, and add new tabs. For joins or data cleaning, it can pull a range into Python"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
   "last_checked_at": "2026-12-13T10:03:52+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "04d35961c06b07d9418023d41f623340f2e050e4e86d667db51807963affc938"
 }

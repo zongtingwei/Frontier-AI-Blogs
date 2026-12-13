@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "fd5e65928811a9f4a724aec9804db7548010cd0f89493e85d673c4cb16e8c51f",
   "word_count": 1578,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Start the day with agent-built briefings. Recaps, escalations, meeting prep, and web roundups are great tasks for agents to drive, with human review."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams",
   "last_checked_at": "2026-12-13T10:04:12+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1de275cb56ab084ed2fc30830e2c4320136cf3470d92caa97bd9198d7d5f26e9"
 }

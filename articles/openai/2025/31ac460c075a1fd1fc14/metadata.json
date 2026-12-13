@@ -26,11 +26,15 @@
   "page_published_at": null,
   "content_hash": "3ad75858fcabf91921c237eed9e423693292e355668d88568a515434f6eace39",
   "word_count": 36,
-  "tags": [],
+  "tags": [
+    "productivity"
+  ],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tag_evidence": {
+    "productivity": "custom instructions help personalize ChatGPT for your role, preferences, and work"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions",
   "last_checked_at": "2026-12-13T10:06:41+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "b00f668485c8fed0665a75889803b88933842f5bdfbf1b5933dab2ac4fe587b0"
 }

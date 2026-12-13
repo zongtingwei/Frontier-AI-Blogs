@@ -1,30 +1,30 @@
 ---
 article_id: 04629862061b7f47b444
-source_content_hash: 99b22303b00dfc480311b61b0cd9f4e0f648a8e4f5160110890e1907614d89e3
-source_summary_hash: f5eaad5ba8675011aa9124333819b352464fb30474f8342c5baf47226cf0a780
-generated_at: '2026-11-13T10:49:49+00:00'
+source_content_hash: 8a599d205120a73af2cb24caad1bb142bcd4d5e99380c9dca12958a867eb8cd0
+source_summary_hash: 092c4e15c62cdc83264e721f3ab40a1842649c73d4954519f714962cc296482b
+generated_at: '2026-12-13T12:42:07+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: They ask it to identify which files to examine for bug fixes, features,
-  or analysis
+source_anchor: Problems that typically take 10-15 minutes of manual scanning now resolve
+  3x as quickly.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:07+00:00'
-  input_hash: 506eb1d6388cffd5ae453704bdd8e8a7067d87c7a5daefe700068a327f60abb7
+  checked_at: '2026-12-13T12:44:59+00:00'
+  input_hash: b91f1b339320d5a86399aca765b928a4f77c6d9a2ecae1dbbe4df2c07fa09747
 ---
 
-# How Anthropic teams use Claude Code
+# How Anthropic Teams Use Claude Code
 
-The article compiles internal Anthropic employees' experiences using Claude Code across codebase navigation, testing and review, debugging, prototyping, documentation, and business automation. Engineering teams use it to locate issues via stacks, docs, and screenshots, while design and data teams build interactive features and visualizations, and marketing and legal staff create ad-generation pipelines and triage tools. The article emphasizes collaboration around concrete human workflows, expanding practice to technical and non-technical staff through rapid prototyping and human checks.
+This post describes how various Anthropic teams use Claude Code internally. Engineering teams use it for codebase navigation, unit tests, code review, and debugging production issues—for example, the Security Engineering team reports incident triage is now 3x faster, and Data Infrastructure used it to diagnose Kubernetes pod scheduling failures. Non-technical teams also apply it: Legal built a phone extension prototype, Marketing generated ad copy variants at scale via a Figma plugin, and data scientists built React visualization apps without knowing TypeScript.
 
 ## Practical use
 
-Helps identify coding-agent tasks suitable for team pilots, such as code comprehension, test supplementation, runbook organization, and low-barrier internal tool building.
+The concrete cases offer templates for designing agentic coding workflows, such as integrating documentation via CLAUDE.md and MCP, automating PR comments with GitHub Actions, test-driven development practices, and letting non-engineers build tools by describing problems in natural language.
 
 ## Evidence and limitations
 
-Cases and time savings come from employee interviews without unified controlled experiments. Disclosure of task complexity, review effort, and failures is limited, so the results cannot be read as a general productivity uplift figure.
+The content consists of Anthropic employees' self-reported internal experiences and efficiency figures (e.g., 3x faster triage, 80% less research time) with no independent verification. It reflects product capabilities at publication time, so some usages and results may have changed.
 
 [Source](https://claude.com/resources/articles/how-anthropic-teams-use-claude-code)

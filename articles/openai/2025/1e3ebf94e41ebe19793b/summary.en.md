@@ -1,29 +1,30 @@
 ---
 article_id: 1e3ebf94e41ebe19793b
-source_content_hash: 3dd483c9da6d10583943c39d6175fae46adcfbf0c6dfe442617f0dc0fc589cc5
-source_summary_hash: 584d2f4be6f5a1bdf2927763c49b4f57e952f2b4197f47e493de672385a9358b
-generated_at: '2026-11-13T10:46:22+00:00'
+source_content_hash: 27d672f87b88caafca84102216470e7059fae6829eab854e4c5a2f729fa98d31
+source_summary_hash: a5a6050923e248ce67460c52134fd3589c2aacbd67ed998e5f45b076d10e3b3a
+generated_at: '2026-12-13T12:42:08+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: OpenAI models generate responses for 80% of calls on Retell
+source_anchor: OpenAI models generate responses for 80% of calls on Retell, with customers
+  achieving resolution rates above 80%
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:46+00:00'
-  input_hash: 2dd0f80c77c8e7bf6f4f7b7db0dc4a7b4e5cde5b70a2df8f4fff7a9958b0d534
+  checked_at: '2026-12-13T12:44:02+00:00'
+  input_hash: 3da98330e33b66c11b4e26b93aec934e25fca41913688c79a57c7093d7dcb5f8
 ---
 
-# Retell uses OpenAI models to help power 100M monthly calls
+# Retell AI Uses OpenAI Models to Power 100M+ Monthly Voice Calls
 
-Retell connects OpenAI models to voice-based customer service, with the platform orchestrating audio, conversation state, tool execution, and human handoffs, and extracting outcomes after calls. Retell self-reports over 100 million monthly calls, an over-80% customer issue resolution rate, and that GPT-6 Astra ranked first on instruction following in its specified voice-agent benchmark. Its engineering team also uses Codex for code investigation and debugging and Astra for frontend testing, and self-reports an annualized revenue run rate of $1.6 million per employee.
+Voice AI platform Retell AI uses OpenAI models to generate responses for call center agents, growing from 30 million monthly calls in early 2026 to over 100 million by September, with OpenAI models covering 80% of calls and customer resolution rates above 80%. In Retell's own vCX benchmark, GPT-6 Astra ranked first with an 89.7% instruction-following rate. The post also cites Anker's reported 80.4% resolution rate and Pine Park Health saving 2.1 full-time staff.
 
 ## Practical use
 
-It shows how voice agents divide work across real-time conversation, writing back to business systems, human takeover, and redundancy safeguards, and provides a case of measuring developer assistance separately from customer-service operations.
+Explains enterprise-grade voice agent architecture (latency routing, multi-vendor redundancy, dedicated servers) and model selection methods, plus engineering practices using Codex for code research and debugging and GPT-6 Astra for automated frontend UI testing.
 
 ## Evidence and limitations
 
-Business efficiency figures are company self-reported and the benchmark ranking depends on the test configuration; the medical appointment example is not evidence of clinical efficacy. Although the release is dated 2025, the body contains 2026 data and cannot be treated as results achieved as of the release date.
+The data comes from Retell, OpenAI, and customer self-reports, including the company-built vCX benchmark and case metrics, with no independent third-party verification; case results are company-reported and may not generalize to other settings.
 
 [Source](https://openai.com/index/retell-ai)

@@ -4,14 +4,14 @@
 
 Published: 2026-06-03
 
-Written by the engineering leads of Claude Code and Cowork, the article describes process changes after adopting agentic coding: writing code is no longer the main bottleneck, so verification, review, and security become the focus. The team shifted to just-in-time planning and prototype feedback, letting Claude handle routine reviews while retaining human experts for legal, security, and product judgment. It recommends flat organizations, continuous dogfooding, tracking metrics like new-hire ramp-up time, PR cycle time, and assisted-commit share, while avoiding equating code throughput with success.
+The Claude Code team describes how it restructured its processes after agentic coding became the default way of working. Planning became just-in-time, driven by prototypes and internal user feedback; context gathering starts by asking Claude with an eye toward automation; in code review Claude handles style, bugs, and tests while humans keep legal, safety, and product judgment. Team roles have blurred, hiring emphasizes product sense and systems expertise over output volume, and the team tracks three metrics: shorter onboarding ramp time, shorter PR cycle time, and a rising share of Claude-assisted commits (the team reports that for nearly four months all commits have been Claude-assisted by default).
 
 ## Practical use
 
-Helps engineering managers adjust planning, review ownership, and hiring priorities, and offers observable metrics for checking whether processes still work.
+Gives engineering managers a reference checklist for AI-native process changes, three trackable metrics, and a starting method: pick the noisiest processes and examine whether they can be automated or dropped.
 
 ## Evidence and limitations
 
-It reflects one internal team's experience, lacking cross-organizational comparison or quantified quality and security outcomes; an assisted-commit share alone does not prove business impact.
+The content is the Claude Code team lead's experience shared at Code w/ Claude SF 2026—Anthropic's self-reported practice reflecting that team's way of working at the time. Metrics like onboarding acceleration and Claude-assisted commit share are self-reported without independent verification, and some links point to related resources rather than full experimental data.
 
 [Source](https://claude.com/resources/articles/running-an-ai-native-engineering-org)

@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "8ef29f6ba3187a8203bd5539f37f7e615ab3d44bb73c137e94271271748e2673",
   "word_count": 2372,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "giving Opus 4.6 the ability to filter its own tool outputs brought accuracy from 45.3% to 61.6%"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
   "last_checked_at": "2026-12-13T10:05:08+00:00",
   "last_error": null,
@@ -61,5 +65,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b32cea812372ec9c5535c10e22a3305ae5d81306d8cc7648a0ca03c3c1642b71"
 }

@@ -1,30 +1,29 @@
 ---
 article_id: 59560683a7b289ef5bef
-source_content_hash: e42e7546dad0fd40a040cacf9199e2539ae65373e00bcfc0366a50fff0b5d996
-source_summary_hash: ccba15ba1abd6955172ff8e2da1d4a087b86f9de98ed6e5ac0f95c2d8a2c58a1
-generated_at: '2026-11-13T10:55:54+00:00'
+source_content_hash: bdcac58f8463e6444eea56c04a64e2525cd37b7652c8e7226f61a8ef3773bf57
+source_summary_hash: 92a3cfc366dc184beb0071be6e22f5cb478537fb93bf97bc15f9aa4bce92b588
+generated_at: '2026-12-13T12:42:37+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: This partnership lets customers leverage Scale's services such as expert
-  prompt engineering and model validation
+source_anchor: Scale customers will now be able to use Claude
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:15+00:00'
-  input_hash: 5f8017bf0ce4d81e32c07e0661bdcebbd37f6b804774ce5a68a657d177e3cf1c
+  checked_at: '2026-12-13T12:44:10+00:00'
+  input_hash: 5d9505c5f93083bf8b2652b4d1819aed5af6764b19cf143abed250657f42e888
 ---
 
-# Anthropic partners with Scale to bring generative AI to enterprises
+# Partnering with Scale to bring generative AI to enterprises
 
-The article announces a partnership between Anthropic and Scale that let Scale customers build generative AI applications on Claude, using Scale's deployment and management capabilities. Offered services include expert prompt engineering, model validation, and enterprise-grade security support delivered through customers' private AWS environments. Data connectors also allow access to proprietary data sources such as databases, Confluence, Google Drive, and Outlook to support enterprise adoption.
+Anthropic announced a partnership with enterprise generative AI platform Scale, enabling Scale customers to build and deploy applications based on Claude. The partnership includes prompt engineering and model validation services from Scale, enterprise-grade security features usable in customers' private AWS environments, and data connectors to sources such as databases, Confluence, Google Drive, and Outlook.
 
 ## Practical use
 
-Helps readers understand how model capability combines with prompt engineering, validation, deployment management, and data connector services when enterprises adopt Claude.
+Provides insight into Claude's enterprise distribution channels and deployment options at the time, and the specific scope of features Scale offered in this partnership.
 
 ## Evidence and limitations
 
-This is a partnership and feature announcement with no actual customer deployment results, performance comparisons, or security audits. Enterprise positioning cannot be read as evidence that reliability requirements are met in all scenarios.
+This is only a partnership announcement, with no product performance data or customer case studies; the described features reflect arrangements at the time of publication and do not indicate current availability.
 
 [Source](https://www.anthropic.com/news/partnering-with-scale)

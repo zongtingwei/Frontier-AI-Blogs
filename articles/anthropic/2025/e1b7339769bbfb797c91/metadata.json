@@ -23,9 +23,15 @@
   "language": "en",
   "content_hash": "af4b8ce92bd01bb8a9844043443e54928088dd500732a40e581b56a5296d8d55",
   "word_count": 1895,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "skills provide the context Claude needs to use those connections effectively, teaching Claude what to do now that it has this access.",
+    "productivity": "Meeting prep is tedious. You need to pull context from multiple places, such as project docs, previous meeting notes, and stakeholder info"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers",
   "last_checked_at": "2026-12-13T10:05:36+00:00",
   "last_error": null,
@@ -46,5 +52,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3a87e483e428a346b86127fee1b9e81672224e9b005f61682670c48f18eb4106"
 }

@@ -1,17 +1,17 @@
-# 用 Agent Skills 为智能体配备现实任务所需的专业知识
+# Agent Skills：用渐进式披露为 Agent 装载领域专长
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-10-16
 
-文章从工程设计角度解释 Agent Skills 的渐进式加载：启动时只读取技能名称和描述，任务匹配后加载 SKILL.md 正文，再按需读取附属资料或执行脚本。作者以 PDF 表单处理说明如何将专业流程拆成可组合资源，减少一次性占用上下文，并建议从代表性任务评测出发，通过观察调用过程持续调整技能结构与触发描述。
+博客介绍 Anthropic 的 Agent Skills：以文件夹形式打包指令、脚本和资源，核心是含 YAML 元数据（name、description）的 SKILL.md 文件。通过三层渐进式披露，agent 启动时仅预载元数据，任务相关时才读取完整文件或附加文件，可捆绑内容因此几乎不受上下文窗口限制。Skills 还可包含 Claude 可直接执行的确定性代码（如 PDF 技能中的表单字段提取脚本），官方建议从评测出发构建、按场景拆分文件、从 Claude 视角迭代，并提醒只从可信来源安装、审计陌生 skill 的代码与网络指令。
 
 ### 用途
 
-适合技能开发者参考目录组织、元数据编写、脚本与参考资料分工，以及基于实际失败案例迭代技能的方法。
+了解如何编写 SKILL.md、组织多层文件与可执行脚本，以及官方给出的技能开发、评测与安全审计实践，可直接用于构建和审查自定义 agent 技能。
 
 ### 证据与限制
 
-这是架构说明与实践建议，未提供系统性的任务成功率或成本对照；按需加载不意味着上下文窗口无限，恶意指令、脚本及外部连接仍需审查。
+内容为 Anthropic 官方当时的产品设计与最佳实践介绍，其中对 skill 触发与加载流程的描述为设计说明而非独立评测结果；具体功能可用性以官方文档为准。
 
 [原文](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills)

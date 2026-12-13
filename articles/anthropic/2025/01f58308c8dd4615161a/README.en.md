@@ -4,14 +4,14 @@
 
 Published: 2025-10-31
 
-The article explains the Model Context Protocol (MCP) as an open standard connecting large models to external systems: AI apps implement clients and tool or data providers implement servers, reducing the repeated work of writing one-off integrations. It covers MCP's origins and client/server mechanics, illustrates use cases such as design generation, ticket updates, and prototyping via then-current Claude connectors for Canva, Notion, Linear, and Figma, and distinguishes using ready-made connectors from developing custom servers.
+This blog introduces Model Context Protocol (MCP), an open standard defining how LLMs communicate with external systems, likened to a universal interface like USB-C. MCP was designed by Anthropic's David Soria Parra and Justin Spahr-Summers, based on the Language Server Protocol, and open-sourced in November 2024. It uses a client-server bidirectional architecture where AI applications implement MCP Clients and applications/databases provide MCP Servers, eliminating the need for custom integrations per app; the post lists examples of Connectors in Claude such as Canva, Notion, Linear, Figma, Stripe, and Sentry.
 
 ## Practical use
 
-Helps product and engineering teams grasp MCP fundamentals and decide whether to connect existing servers or provide standard interfaces for internal systems.
+Readers can quickly understand MCP's positioning, how it works, and who it suits; developers can learn how to build custom MCP Servers in TypeScript or Python, while general users can learn how to configure Connectors in Claude to link common tools.
 
 ## Evidence and limitations
 
-It is a conceptual and product introduction; examples are not reliability or security tests. Connectivity depends on compatible clients, server implementations, and authorization, and the connector and configuration descriptions are tied to a historical point in time.
+This is an official Anthropic introduction page focused on concepts and ecosystem description, with no technical specification details or performance benchmarks. The listed Connectors and ecosystem descriptions reflect the state at publication time; actual available integrations should be checked against official documentation.
 
 [Source](https://claude.com/resources/articles/what-is-model-context-protocol)

@@ -1,21 +1,28 @@
 ---
 article_id: dd47dc56f6de296f7e80
-source_content_hash: 0d58c7bd24688a87c3a0b7cda67f67e189e029758011281834c2b2281258f1ee
-generated_at: '2026-11-13T07:57:22+00:00'
+source_content_hash: 6580b9b916dff5524f2ce49277b3b56f6ce637e8d931115c7b322e6050c0a61e
+generated_at: '2026-12-13T12:38:36+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 8aa4a359d2f0a3
-source_anchor: Ramp time on new products, which used to run 3 to 6 months, now averages
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 6580b9b916dff5524f2c
+source_anchor: digging through more than 150 thousand Gong calls and our entire Salesforce
+  instance
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:36+00:00'
+  source_content_hash: 6580b9b916dff5524f2ce49277b3b56f6ce637e8d931115c7b322e6050c0a61e
+  reading_scope: full_text
 ---
 
-# Impel 如何借助 Claude 为各类岗位构建智能体
+# Impel 如何用 Claude 为每个岗位构建 AI 代理（客户案例）
 
-文章介绍汽车行业 AI 企业 Impel 如何按业务影响和开发复杂度筛选智能体项目，并让强模型梳理复杂流程，再测试较轻模型能否承担执行工作。其角色扮演智能体利用逾15万通经销商通话及 Salesforce 数据构建培训场景，支持语音练习与评分。公司报告，新产品上手周期由3至6个月缩至平均1个月，月度业务回顾准备由3至4小时缩至约30分钟，客服处理案例数量增加20%。
+博客介绍 Impel（为汽车经销商和 OEM 提供垂直 AI 方案的公司）在约 500 名员工内部推广 Claude Enterprise 的做法：按业务问题排序筛选出不到 40 个代理机会，归入六个根因集群并按优先级资助。旗舰项目是经销商角色扮演训练代理，基于对 15 万多通 Gong 通话录音和 Salesforce 数据的分析构建，约 3 周上线；使用 Opus、Fable 等模型处理推理密集型工作，用 Sonnet 作为已验证流程的执行代理，共部署 400 多个席位。
 
-**阅读价值：**提供从业务问题排序、场景与评分标准对齐，到模型分工和员工培训的落地参考，尤其适合需要模拟复杂客户沟通的团队。
+**阅读价值：**展示了一种按根因集群筛选并按优先级资助内部 AI 用例的运营方法，以及用通话录音构建角色扮演训练代理的具体流程；对计划在企业内推广 AI 代理的团队有直接参考价值。
 
-**证据与限制：**效率、可靠性和培训改善均为企业自报，缺少独立对照与完整测量方法。角色扮演智能体约三周的搭建时间不包含此前一至两个月的场景及评分标准协调。
+**证据与限制：**所有效果数据（新品上手时间从 3-6 个月缩至约 1 个月、升级减少最多 20%、支持案例处理量提升 20%、月度业务复盘准备从 3-4 小时缩至约 30 分钟）均为 Impel 官方自报的企业内部结果，来自客户案例页面，未经独立验证，不代表一般适用效果。
 
 [原文](https://claude.com/customers/impel)

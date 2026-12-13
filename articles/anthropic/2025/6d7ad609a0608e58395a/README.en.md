@@ -1,17 +1,17 @@
-# Effective context engineering for AI agents
+# Effective Context Engineering for AI Agents
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-09-29
 
-The article defines context engineering as the ongoing curation of information needed for reasoning across system prompts, tools, external data, and interaction history, noting that more context can degrade retrieval and reasoning accuracy. Practical advice includes clear but not overly granular instructions, minimal tools, representative examples, and lightweight references such as file paths for on-demand loading. For long tasks, it compares compaction, structured note-taking, and sub-agent architectures, weighing information retention, retrieval speed, and context isolation by task.
+Anthropic frames context engineering as an evolution of prompt engineering: the goal is to use the smallest set of high-signal tokens to maximize the likelihood of the desired model behavior, because all models suffer context rot (recall degrades as context tokens accumulate). The post gives principles for writing system prompts, tool descriptions, and few-shot examples, discusses the agentic search paradigm of just-in-time retrieval, and proposes three techniques for long-horizon tasks—compaction, structured note-taking (agentic memory), and sub-agent architectures—illustrated with product practices like Claude Code and Claude playing Pokémon.
 
 ## Practical use
 
-Provides a framework for context budgeting and debugging agent failures, applicable to trimming redundant tool results, designing persistent memory, and choosing state management for long-running tasks.
+A directly applicable guide for building multi-turn, long-horizon agents: how to structure prompts, design low-redundancy tool sets, choose retrieval strategies, and pick between compaction, notes, or multi-agent approaches when context overflows. Its advice on tuning compaction prompts—maximize recall first, then precision—can be used directly in engineering work.
 
 ## Evidence and limitations
 
-The content is mostly engineering experience and methodology, without full comparisons of strategies on a common task suite. Compaction can lose key information, and runtime retrieval adds latency and depends on tool design.
+The content is Anthropic's engineering experience from its products (e.g., Claude Code) and customer collaborations, not systematic controlled experiments; claims like context rot cite third-party benchmark research. Specific effects vary with model capability, and the blog itself notes these techniques will continue to evolve.
 
 [Source](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)

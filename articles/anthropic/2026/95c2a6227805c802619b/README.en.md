@@ -4,14 +4,14 @@
 
 Published: 2026-06-18
 
-The article introduces Artifacts in Claude Code (at the time in beta), which use session, codebase, and connector context to turn investigations, code reviews, or data analyses into interactive web pages, with updates published at the same link and restorable version history. Pages are visible only to the author by default; even after sharing, access is restricted to authenticated members within the organization and cannot be public. The feature was available in beta to Team and Enterprise organizations, creatable from the CLI and desktop app.
+Claude Code adds an artifacts feature that turns a working session's full context (codebase, connectors, conversation) into live web pages—such as PR walkthroughs, incident timelines, dashboards, and release checklists—and updates the same link as the session progresses. Each artifact is visible only within the organization by default, with version history, gallery management, and compliance APIs. The feature is in beta for Claude Team and Enterprise orgs, available from the CLI and desktop app.
 
 ## Practical use
 
-Offers teams a way to turn agent work into shareable incident timelines, PR explanations, kanban boards, or checklists, reducing the need to repeatedly re-explain investigation background and progress to colleagues.
+Shows how to generate shareable visual pages directly from Claude Code sessions to reduce team status-sync overhead; the article provides role-specific prompt examples (legal, security, SRE, engineering managers) usable as starting templates.
 
 ## Evidence and limitations
 
-The use cases rest mainly on examples and internal testing experience, with no quantitative validation of collaboration efficiency. Generated pages depend on existing session context and are not independently audited; the feature scope and organizational access restrictions reflect the status at that time.
+The feature is in beta, restricted to Claude Team and Enterprise orgs; pages can only be viewed by authenticated organization members, not publicly. The debugging examples come from official internal testing, not third-party validation.
 
 [Source](https://claude.com/resources/articles/artifacts-in-claude-code)

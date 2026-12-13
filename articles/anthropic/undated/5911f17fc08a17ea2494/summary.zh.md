@@ -1,22 +1,27 @@
 ---
 article_id: 5911f17fc08a17ea2494
-source_content_hash: 05700763d8ee9750bed800731cfbd6ca3aa4cfc908b22a76208d5a0817a152c6
-generated_at: '2026-11-13T08:10:05+00:00'
+source_content_hash: 55171b959652b9235b5c54af03386487ebc21f3cd48bafa51ea668241fbf61fd
+generated_at: '2026-12-13T12:39:22+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 8841fbcccb6aee
-source_anchor: Every scenario it handles is now encoded as a skill, because once we’ve
-  done something accurately
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 55171b959652b9235b5c
+source_anchor: I always imagined skills as a kind of mutable knowledge
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:39:22+00:00'
+  source_content_hash: 55171b959652b9235b5c54af03386487ebc21f3cd48bafa51ea668241fbf61fd
+  reading_scope: full_text
 ---
 
-# Vercel 如何围绕开放 Skills 标准构建生态
+# Vercel 访谈：基于开放 Skills 标准构建技能生态与 skills.sh 注册表
 
-访谈介绍 Vercel 基于开放 Skills 规范建立 skills.sh，让开发者发现、安装并修改本地技能，同时用部署技能缩短从 Claude 中的作品到可分享应用的路径。Andrew Qu 分享了内部将迁移、排障、设计规范和数据分析流程整理为技能的经验，其中数据科学智能体使用约100项技能。文章还讨论明确命名、与 MCP 及子智能体组合，以及非开发者贡献领域知识。
+Vercel 软件负责人 Andrew Qu 介绍了其为 Claude Code 和 Claude Desktop 开发的 Deploy to Vercel 技能，可将 Claude 中的成果一键部署并获得可分享链接。他还讲述了内部首个技能（React 最佳实践技能）的由来，以及其数据科学代理 d0 依赖约 100 个技能来编码聚合、指标和时间序列等场景。访谈还涉及技能选择机制（依赖描述性标题，并称 Opus 4.8 匹配意图效果好）、skills.sh 注册表设计、与 MCP 和记忆的互补关系，以及非开发者作者贡献热门技能的现象。
 
-**阅读价值：**为团队沉淀可复用流程提供具体起点：先选择反复执行且已验证的任务，以清晰标题和描述帮助匹配，再根据本地代码库调整安装的技能。
+**阅读价值：**帮助团队理解如何在内部用技能沉淀迁移、调试、设计系统等流程经验，以及如何通过描述性命名让代理正确匹配技能；对想为 Claude 编写或安装自定义技能的开发者提供选型与起步思路。
 
-**证据与限制：**效率提升主要是受访者的经验判断，没有定量对照；约100项技能未出现明显选择冲突属于单个团队实践，生态及框架的发展方向仍是当时展望。
+**证据与限制：**内容为 Vercel 一方的访谈自述，内部效率提升等说法属个案经验而非系统评测；技能安装方式、skills.sh 功能与 eve 框架均以博客介绍为准，属当时状态，不代表长期可用。
 
 [原文](https://claude.com/customers/vercel-qa)

@@ -4,14 +4,14 @@
 
 Published: 2026-03-31
 
-Analyzing a February 2026 Claude.ai sample, the report finds Australia accounted for 1.6% of global traffic, with a usage index of 4.1 adjusted for working-age population, and domestic usage concentrated in New South Wales and Victoria. Work, coursework, and personal uses were 46%, 7%, and 47% respectively, with a more dispersed task mix than globally and a lower share of coding-related tasks; users also leaned more toward collaboration than full delegation, with higher prompt education requirements but shorter estimated no-AI completion times.
+Based on 1 million conversations sampled from Claude.ai in February 2026, Australia accounts for 1.6% of global Claude.ai traffic, with a per-capita usage index (AUI) of 4.1—more than four times what its working-age population would predict. Usage is concentrated in New South Wales (37.2%) and Victoria (30.8%), and the purpose mix is 46% work, 7% coursework, and 47% personal use; task diversity is higher than the global average mainly because coding tasks are 8 percentage points below the global baseline while management, office administration, and personal-life tasks are overrepresented. Prompts are relatively complex (an estimated 11.9 years of education needed to understand), but tasks themselves are estimated to take 2.7 hours versus a cross-country mean of 3.3 hours, and the autonomy score of 3.38 (on a 1–5 scale) indicates usage leans toward collaboration rather than full delegation.
 
 ## Practical use
 
-Offers reference data on geographic and task distribution for AI training and adoption research in Australia, reminding designers to attend to non-coding needs such as office work, administration, and personal life.
+Useful for understanding how Claude usage varies within a high-adoption economy—regional and state-level differences, their relation to occupational composition, and how metrics like task type, complexity, and autonomy are compared internationally.
 
 ## Evidence and limitations
 
-Results reflect Claude.ai conversations from a specific period and do not represent the national population or all AI usage; task durations and education requirements are estimates, and comparisons across eight states and territories are insufficient to confirm causal effects of income or industry structure.
+The data cover only consumer Claude.ai conversations from a single month (February 2026) and exclude API usage; state-level comparisons rest on just 8 samples, and the lack of correlation between income and adoption is suggestive rather than conclusive. As platform-observed data, the results do not represent overall AI usage in Australia.
 
 [Source](https://www.anthropic.com/research/how-australia-uses-claude)

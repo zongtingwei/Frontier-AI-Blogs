@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "2f141bd41e0b401152fe2ccef926e532f7da792e9b22791ab1fa3ede7877e4c2",
   "word_count": 1119,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We have developed and are using a targeted set of synthetic evaluation datasets that closely approximate financial advisers’ day-to-day tasks and processes. We use Claude models in our production agentic pipelines",
+    "productivity": "Saves advisors 5+ hours per week on routine tasks, allowing them to potentially double their client capacity"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/nevis",
   "last_checked_at": "2026-12-13T10:11:37+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cb32e9f351497d051c0e40f9f5683c7b31a723e512e7cf829442fd517878ef1f"
 }

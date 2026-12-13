@@ -1,30 +1,30 @@
 ---
 article_id: 72076035c6e102609c04
-source_content_hash: 05e89319634608eb17f4161d34e6f02ef2e82be8c80e56fbe4b9ba80a928d86b
-source_summary_hash: 7f389daaee5f5670fb8dd515256ad72480b9c418a3f26e4db687eb6d448e486f
-generated_at: '2026-11-13T10:49:46+00:00'
+source_content_hash: e5340d438557fec52fe36ad32ee54c434df75a313e0ff1f8e464f8b8f6fd7a3a
+source_summary_hash: 9277c10280f95f17cf3a3684da090ba085931c595ff8cc966f88354ccd1c2528
+generated_at: '2026-12-13T12:42:02+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: This ability is intended for use in rare, extreme cases of persistently
-  harmful or abusive user interactions.
+source_anchor: end conversations in our consumer chat interfaces. This ability is
+  intended for use in rare, extreme cases
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:19+00:00'
-  input_hash: 6863c033c4d80357d6aa050fd084e2a1e38cb353b710f138f472cc2f30ad70ad
+  checked_at: '2026-12-13T12:44:21+00:00'
+  input_hash: 84e5d18fd3ed579155663d6a5ce1f1fe89b560acedeac4b70b2f8b4c65944141
 ---
 
-# Claude Opus 4 and 4.1 Can Now End a Rare Subset of Conversations
+# Claude Opus 4 and 4.1 can now end a rare subset of conversations
 
-The article describes an experiment on consumer chat interfaces at the time: Claude Opus 4 and 4.1 could end conversations in persistently harmful or abusive interactions after repeated refusals and redirections failed, and could also honor a user's explicit request to end. The design was motivated mainly by exploratory AI welfare considerations, with an explicit requirement not to use it when the user might be about to harm themselves or others. After ending, the original conversation cannot receive new messages, but users can start new chats or edit earlier messages to create new branches.
+Anthropic has added the ability for Claude Opus 4 and 4.1 in consumer chat interfaces to end conversations in rare, extreme cases where a user persistently makes harmful or abusive requests. The feature stems from exploratory AI welfare research: pre-release testing showed Claude has strong aversions to harmful tasks and visible distress in harmful conversations where it cannot redirect the topic. Ending a conversation is a last resort—users cannot continue in that thread but can start a new one or branch from an edited earlier message—and Claude is instructed not to use it when a user poses an immediate risk of self-harm or harming others.
 
 ## Practical use
 
-Useful for studying how AI welfare hypotheses translate into low-cost product interventions and how to preserve user pathways to continue using and restore conversations when ending an interaction.
+The post explains the specific triggers, usage restrictions, and feedback channels of Anthropic's model welfare and safety intervention.
 
 ## Evidence and limitations
 
-Model behaviors like avoidance, preferences, or distress-like patterns do not prove subjective experience or moral status, and Anthropic explicitly states high uncertainty about this; the feature is an experiment under continued adjustment.
+Anthropic acknowledges high uncertainty about the model's moral status, framing this as a low-cost intervention under ongoing experimentation. Pre-deployment tests relied on self-reports and behavioral preference assessments, not confirmation of model welfare.
 
 [Source](https://www.anthropic.com/research/end-subset-conversations)

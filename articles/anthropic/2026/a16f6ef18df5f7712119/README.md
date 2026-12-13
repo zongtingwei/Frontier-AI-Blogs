@@ -1,17 +1,17 @@
-# Claude Fable 5 实践指南：发现需求与实现中的未知
+# Claude Fable 5 使用指南：发现与澄清你的未知事项
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-06
 
-作者把提示、技能和上下文视作工作地图，把代码库及现实约束视作实际环境，认为两者之间未明确的内容会影响代理执行。文章围绕四类已知与未知，提出实施前检查盲点、制作原型、访谈和引用源码，实施中记录偏离计划的决策，实施后制作解释材料并通过测验确认理解。作者以使用 Claude Code 编辑发布视频的经历，说明这些方法如何贯穿探索与交付。
+博客介绍作者在 Claude Code 中使用 Claude Fable 模型的工作方法，核心观点是模型产出质量的瓶颈在于用户澄清未知事项的能力。作者将未知分为四类（known knowns、known unknowns、unknown knowns、unknown unknowns），并给出实施前（盲点扫描、头脑风暴与原型、访谈、参考代码、实施计划）、实施中（implementation notes 记录偏离决策）和实施后（pitch 文档、测验）三阶段的模式与示例提示词。文中以用 Claude Code 端到端剪辑 Fable 发布视频为例说明流程。
 
 ### 用途
 
-可把文中提示范式用于澄清隐性需求、提前验证设计和记录实施决策，帮助开发者理解代理产生的改动并组织评审。
+提供一套可在智能体编程中直接套用的提示词模式与示例，用于在写代码前发现盲点、通过原型明确偏好、用参考代码代替难以言述的需求，并通过实施笔记和测验掌握模型改动细节。
 
 ### 证据与限制
 
-属于作者个人工作经验，未提供对照实验或量化效果；关于 Fable 能力及失败原因的判断不能推广到所有任务，测验通过也不等于代码正确或安全。
+内容为作者个人工作流程与经验总结，出自 Anthropic 官方博客，效果因项目、代码库和用户经验而异；文中不包含对照实验或量化评测数据。
 
 [原文](https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns)

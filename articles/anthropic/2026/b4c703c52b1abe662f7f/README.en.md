@@ -4,14 +4,14 @@
 
 Published: 2026-03-13
 
-The article announces general availability of 1-million-token context for Opus 4.6 and Sonnet 4.6, with standard per-token pricing across the whole window, no long-context surcharge, and an increased per-request cap of 600 images or PDF pages. Requests over 200K tokens no longer require a beta header, and Claude Code plans on Opus 4.6 get 1M context by default. Anthropic reports an MRCR v2 score of 78.3% for Opus 4.6 and cites customer feedback in code review, legal, and research scenarios.
+Claude's blog announces general availability of the 1M token context window for Opus 4.6 and Sonnet 4.6. The full window is billed at standard prices (Opus 4.6 $5/$25 per million tokens, Sonnet 4.6 $3/$15) with no long-context premium, and requests over 200K tokens no longer need a beta header. The media limit rises to 600 images or PDF pages per request (previously 100); Anthropic reports Opus 4.6 scores 78.3% on MRCR v2 at this context length and cites several companies reporting fewer compaction events and benefits in code review and legal document analysis workflows.
 
 ## Practical use
 
-Helps assess whether large documents, code diffs, and long task traces can fit in one window, and how extended context affects chunking, compression, and cost design.
+Helps developers evaluate costs and access for the full 1M window on Claude Platform, Amazon Bedrock, Google Cloud Vertex AI, and Microsoft Foundry; Claude Code Max, Ultra, Team, and Enterprise users automatically get 1M context in Opus 4.6 sessions, reducing compaction and information loss.
 
 ## Evidence and limitations
 
-Context capacity and a single retrieval benchmark do not guarantee accurate completion of arbitrary long tasks; customer feedback on quality and reduced compression is not a controlled experiment. Plans, channels, and pricing are as of the article's publication.
+This is an official product announcement; the MRCR v2 score and reported customer efficiency gains are self-reported or user feedback, not independently verified. Pricing and availability reflect the time of announcement.
 
 [Source](https://claude.com/resources/articles/1m-context-ga)

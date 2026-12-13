@@ -22,9 +22,15 @@
   "language": "en",
   "content_hash": "ac56865f88d72fc18bbb72ff551f6b926231841147d77496465688f88fc4485e",
   "word_count": 1699,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Haiku 5.5 shows major improvements across almost all of our alignment evaluations relative to Haiku 4.5.",
+    "productivity": "We mostly test the smaller, more efficient models, and Claude Haiku 5.5 got the best score we’ve seen on this suite yet, at 92.8%"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/claude-haiku-5-5",
   "last_checked_at": "2026-12-13T10:03:42+00:00",
   "last_error": null,
@@ -36,5 +42,6 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "resource_links": []
+  "resource_links": [],
+  "classification_input_hash": "b653c309c13f4dc7fea86eb28703a7de66f6b25f626fb025a4d71cacdab53efc"
 }

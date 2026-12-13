@@ -22,9 +22,13 @@
   "language": "en",
   "content_hash": "f6f6913648b148d8ecd8e66a97047d452c8be0204f78f7b27650d5752cab8f58",
   "word_count": 1209,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve tested these safeguards to ensure that Claude in Chrome is safe to use for browser-based work. Here, we report the results from our most recent evaluations."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-in-chrome-generally-available",
   "last_checked_at": "2026-12-13T10:04:06+00:00",
   "last_error": null,
@@ -41,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ac9f1d9d828cb8b654d01989c37d0da8b49086ab361556034f3d07792e0b75a8"
 }

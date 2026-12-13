@@ -22,9 +22,15 @@
   "language": "en",
   "content_hash": "e84c443d3cd1922fb7f5e2a816c30ecf58b27f8992a720c78078e5fa8853c5b5",
   "word_count": 6401,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Opus 5.5 achieves the best scores of any model to date on our automated behavioral audit, our alignment suite that tests Claude across thousands of simulated scenarios.",
+    "productivity": "Opus 5.5 is particularly good at long and sprawling jobs like codebase-wide migrations and audits."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/claude-opus-5-5",
   "last_checked_at": "2026-12-13T10:03:52+00:00",
   "last_error": null,
@@ -36,5 +42,6 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "resource_links": []
+  "resource_links": [],
+  "classification_input_hash": "47d2fe79b9fccff497d90645b09cfac46fba4fdfdbd2fff9abfa53e7da1c7362"
 }

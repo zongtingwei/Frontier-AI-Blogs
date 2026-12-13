@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "f50c10e9305be2b5ac427cb89d60b8c0c5d37035b4b05a3486d76227227f3a98",
   "word_count": 7758,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The suite runs non-interactively in CI on a schedule and on any change to `CLAUDE.md`, skills or hooks, since that configuration steers the agent",
+    "productivity": "we walk through several of our Applied AI team's best practices for integrating Claude internally across each stage of the SDLC"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
   "last_checked_at": "2026-12-13T10:04:09+00:00",
   "last_error": null,
@@ -47,5 +53,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a431d2141e45b763149a5f8915a4027fd79b322432e1f4a311513a880e1e267e"
 }

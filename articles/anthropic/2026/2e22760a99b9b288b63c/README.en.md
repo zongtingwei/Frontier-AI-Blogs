@@ -4,14 +4,14 @@
 
 Published: 2026-05-19
 
-Managed Agents now supports self-hosted sandboxes: tools execute in environments owned by the enterprise or chosen providers, with the enterprise controlling compute, runtime images, and security policies, while orchestration, context management, and error recovery remain on Anthropic's infrastructure. MCP tunnels use a lightweight, enterprise-deployed gateway to establish outbound connections so agents can reach private services without public endpoints or new inbound rules; at the time, sandboxes were in public beta and tunnels in research preview.
+The blog describes two updates to Claude Managed Agents: self-hosted sandboxes let agents execute tools on your own infrastructure or hosted providers such as Cloudflare, Daytona, Modal, and Vercel, while the agent loop remains on Anthropic's infrastructure. MCP tunnels use a single outbound connection through a lightweight deployed gateway so agents can reach MCP servers on private networks without exposing public endpoints. Self-hosted sandboxes are in public beta and MCP tunnels are a research preview requiring access requests.
 
 ## Practical use
 
-Helps enterprises distinguish the deployment boundary between agent orchestration and tool execution and evaluate ways to connect private databases, internal APIs, and custom compute environments.
+Enterprise users can learn how to run Managed Agents tool execution and private-network service connections within their own security perimeter, choose an appropriate sandbox provider, and deploy using the documentation and cookbooks.
 
 ## Evidence and limitations
 
-Self-hosted sandboxes do not mean the model and full agent system run locally; the provided text does not detail data flows for inference requests and tool results, and no independent security audits or unified performance testing across providers are given.
+At launch, self-hosted sandboxes are in public beta and MCP tunnels are in research preview; customer examples such as Amplitude, Clay, and Rogo are company-reported experiences, and feature availability may change in later releases.
 
 [Source](https://claude.com/resources/articles/claude-managed-agents-updates)

@@ -1,17 +1,17 @@
-# How to integrate APIs seamlessly
+# How to Integrate APIs Seamlessly
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-10-27
 
-The article argues for identifying failure modes—authentication expiry, rate limits, timeouts, webhook retries, and schema changes—before API integration, then designing implementation and tests around them. It describes workflows at the time of analyzing specs and planning with Claude.ai, and inspecting codebases, generating typed clients, and implementing auth and retry logic with Claude Code. Specific practices include exponential backoff with jitter, credential rotation, contract testing, and handling API migrations via versioned clients and adapter layers.
+The blog covers common API integration failures: expired authentication tokens causing 401 errors, rate limits leading to 429 timeouts, and third-party schema changes breaking production. It recommends using Claude.ai to analyze documentation and identify failure modes before writing code, or using Claude Code as a terminal tool to automatically analyze codebases, implement authentication flows like OAuth2/JWT, and build retry mechanisms with exponential backoff.
 
 ## Practical use
 
-Breaks integration work into spec review, failure-scenario checklists, implementation, and verification—especially useful for filling gaps in token refresh, idempotency, and API-change testing.
+Helps developers shift from reactive fixes to up-front planning: assess a new API's authentication and rate-limiting strategies, convert specs into concrete todos (e.g., exponential backoff with jitter for 429s), and generate typed clients and boundary tests.
 
 ## Evidence and limitations
 
-This is a workflow tutorial and product introduction with no quantified validation of time saved or faults reduced. Whether generated code suits production depends on specific provider behavior, project constraints, and real testing.
+The blog is an official Anthropic product guide describing usage of Claude and Claude Code at the time; effectiveness claims (such as reduced integration time) are vendor-reported, with no specific data or third-party verification.
 
 [Source](https://claude.com/resources/articles/integrate-apis-seamlessly)

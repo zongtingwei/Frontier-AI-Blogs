@@ -1,29 +1,30 @@
 ---
 article_id: 527fa4738dcd75e9f00a
-source_content_hash: 30ccbc4eb284b450e659a54343ed84ade62f7c6c45e522f62a067595e3cc0032
-source_summary_hash: 83d21e9edc8c78e7655f1739b3c56a337ba310826da46156b52ac247eb32f99c
-generated_at: '2026-11-13T10:47:20+00:00'
+source_content_hash: df185977fc9c3e45025b7a46a5c8d501bc6fb57ca49cb1e4e372e03af43e8bb0
+source_summary_hash: 0a49447e4302dadf39be9db19aa98086c60cd930b8de9387a2b364b3d316802f
+generated_at: '2026-12-13T12:40:55+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: When they must drive the joints themselves they mostly fail.
+source_anchor: how capable they are depends heavily on how they are connected to the
+  robot
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:18+00:00'
-  input_hash: ce5b209191c55e68b9f8cfd47d0f01eca85264a73a9484009456677e6101488d
+  checked_at: '2026-12-13T12:44:17+00:00'
+  input_hash: 2de3c1708575a4525812ec145a5468c338c0e38c1c2c659647f27a5fb4e17fc6
 ---
 
 # Claude plays robotics
 
-The research compares multiple models on classic control, robot locomotion, and robotic arm manipulation, covering direct action, writing controllers, training reinforcement learning policies, and supervising pretrained policies. Newer models improve overall, but capability depends heavily on robot embodiment and interface: low-level manipulation full success rates were only 0–5.5%, improving markedly with pretrained policies or directional tools. On standard arm tasks, language-model supervision still underperformed policies running alone, though some new tasks showed gains.
+Anthropic systematically evaluated multiple language models on robot control, covering classic control, quadruped and humanoid robots (Unitree Go2 and G1), and robotic arm manipulation, tested through four interfaces: direct torque control, writing Python controllers, reinforcement learning training, and supervised pre-trained policies (including the MolmoAct VLA). Performance depended heavily on the abstraction level of the control interface: direct low-level control mostly failed (overall success rates of only 0–5.5% on LIBERO), while models could complete simple navigation and manipulation tasks when paired with pre-trained gait policies or simple directional tools such as a compass. Newer models showed clear improvement in iterating from failures and in using supervised pre-trained policies, but bottlenecks remain in spatial memory, self-localization, and open-loop planning.
 
 ## Practical use
 
-Provides a reference for robotics evaluation and system design: control interfaces, perception aids, pretrained policies, and latency conditions should be included in assessments, rather than inferring whole-system capability from bare model performance.
+Offers concrete evaluation methods and score differences for language model robot capability across control interfaces, useful for designing capability benchmarks, judging how much pre-trained policies and perception tools (such as pointers or a compass) improve performance, and factoring access level into safety assessments.
 
 ## Evidence and limitations
 
-Most results come from simulation, with some control experiments pausing the simulator to exclude inference latency and thus not equivalent to real-time control; real Go2 trials were limited, and spatial memory, long-horizon planning, and stable execution remain clear weaknesses.
+Evaluations were mostly in MuJoCo simulation with limited real-robot exploration; the simulator was paused during direct control tests to avoid inference latency (non-real-time), most experimental cells had only about 35 trials with high noise, and real-robot trials were few. The conclusions are official preliminary observations and do not guarantee reliability of deployed systems.
 
 [Source](https://www.anthropic.com/research/claude-plays-robotics)

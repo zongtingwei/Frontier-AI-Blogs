@@ -4,14 +4,14 @@
 
 Published: 2026-09-10
 
-The article describes T. Rowe Price extending Claude across its investment organization: analysts and portfolio managers use Claude and Cowork to synthesize research information and handle multi-step tasks requiring consistency and oversight, while developers use Claude Code to build investment and operations tools. The goal is to broaden and deepen fundamental research coverage while leaving time for analysis and debate. Each application is owned by a business unit, follows the firm's responsible use standards, and is supported by an internal AI leadership structure and lab for evaluation and rollout, with human judgment and accountability retained.
+Global investment management firm T. Rowe Price and Anthropic announced an expanded use of Claude across its investment organization. Portfolio managers and analysts use Claude and Claude Cowork for fundamental research synthesis and multi-step knowledge work, while developers build investment tools with Claude Code. The deployment is centrally evaluated and promoted by T. Rowe Price Labs, with the blog emphasizing that human judgment and accountability remain central to client outcomes.
 
 ## Practical use
 
-A case study for asset managers designing research assistants, developer tools, and governance divisions of labor, especially for integrating information synthesis into existing research workflows.
+Shows how an active asset manager applies Claude in three scenarios—research synthesis, multi-step workflows, and internal tool development—and describes its AI governance setup (AI leads within Investments and Global Distribution, plus T. Rowe Price Labs), serving as a reference case for AI deployment at financial institutions.
 
 ## Evidence and limitations
 
-The piece is a company application write-up based on management statements, with no quantified controlled comparison of efficiency gains, investment returns, or risk improvements. It cannot establish that AI improved investment performance.
+The content is a company-reported promotional account with no third-party evaluation or quantitative results. It describes deployment plans and intended uses at the time, without reporting investment performance or efficiency metrics, so actual impact cannot be verified from it.
 
 [Source](https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process)

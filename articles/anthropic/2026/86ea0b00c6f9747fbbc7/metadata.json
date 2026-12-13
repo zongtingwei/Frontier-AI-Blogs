@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "a5b545d09d48d207e6430e6d761f76df0fd8e4ec3e13c95b654828c50fac65f8",
   "word_count": 1409,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "45.2% of tasks map to software-related occupations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/india-brief-economic-index",
   "last_checked_at": "2026-12-13T10:05:22+00:00",
   "last_error": null,
@@ -39,5 +43,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7343db5936995cf7f8c14fa2d85deed921e9d3b89906bc9f8029fbaad2bd0b24"
 }

@@ -1,21 +1,27 @@
 ---
 article_id: c08c8947949025881e3e
-source_content_hash: ee7bcac6cfafb41ba3b1786720bd2a143e8d79089c09460b271c8ee02f48038b
-generated_at: '2026-11-13T06:37:45+00:00'
+source_content_hash: 30a360f4d8f61a81e7ee0ca47967aa87b90cae5a662ae69ffb14bd03a16e39cf
+generated_at: '2026-12-13T12:34:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 40f71b6075c818
-source_anchor: Each Monday's send is archived in full, so I can pull up exactly
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 30a360f4d8f61a81e7ee
+source_anchor: we recently doubled registrations for an executive dinner in a week
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:34:11+00:00'
+  source_content_hash: 30a360f4d8f61a81e7ee0ca47967aa87b90cae5a662ae69ffb14bd03a16e39cf
+  reading_scope: full_text
 ---
 
-# Anthropic 市场人员如何用 Claude Code 为每位销售代表发送每周个性化简报
+# Anthropic现场营销人员用Claude Code为每位销售每周生成个性化简报
 
-Anthropic 市场团队成员 Adam Ward 介绍，他用 Claude Code 将手工整理周报改造成面向每位销售代表的个性化 Slack 简报，通过 MCP 连接 BigQuery，并结合 CRM 客户归属及 Slack 动态匹配活动和内容。团队从十人试点收集反馈，逐步加入禁止编造链接、核对受众与行业、读取表头确认字段等规则，再推广至更多团队。每次发送均完整归档，管理者另获团队汇总，后期流程无需等待作者批准即可运行。
+Anthropic营销团队Adam Ward用Claude Code将每周营销信息整理为面向每位销售的个性化Slack简报，通过MCP连接BigQuery获取HubSpot、Clay和Salesforce数据，按销售辖区和账户匹配活动与内容。每个提醒规则来自销售反馈，如禁止编造URL、按受众头衔过滤活动；系统先在10人小组试点，后推广至全销售团队及BDR、客服等团队。
 
-**阅读价值：**提供可复用的业务自动化方法：先写示例输出并接入可信数据，再通过小范围试点把用户反馈转成明确规则，配合版本记录和发送归档。
+**阅读价值：**提供非技术营销人员用Claude Code搭建自动化工作流的实操路径：从手动重复任务入手、用自然语言与录音转写说明需求、小范围试点、把每条反馈固化为提示词规则，并给出应对数据表结构变动的列校验方法。
 
-**证据与限制：**属于员工自述的单一内部案例；晚宴报名一周翻倍未有对照分析，不能确认由简报单独造成。文中曾出现虚构链接及字段变动问题，效果依赖数据维护和持续检查。
+**证据与限制：**博客介绍为作者个人经验与Anthropic内部场景，依赖其自有BigQuery数据架构；注册翻倍（一周内高管晚宴注册翻倍）为企业自报结果，无独立验证；具体效果因组织与数据条件而异。
 
 [原文](https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep)

@@ -4,14 +4,14 @@
 
 Published: 2026-07-20
 
-Through the testing experience of Rakuten's AI business lead Yusuke Kaji, the article describes Claude Fable 5's self-checking, hypothesis correction, and continuous re-verification against original goals in long-running enterprise tasks. The team says these behaviors reduced overnight manual correction, letting them delegate more complete tasks, and used cross-session memory to avoid repeating mistakes. Rakuten also assigns models by task completion ratio and cost per task, reserving stronger models for work where capability differences genuinely affect outcomes, while human judgment remains the bottleneck for organizational scaling.
+Rakuten AI business general manager Yusuke Kajitani has tested Claude models since September 2024 and used Claude Code to speed software development since March 2025; within a week his team deployed Claude Managed Agents across product, sales, marketing, and finance, connected to Slack, Microsoft Teams, and internal task systems. The team reports Claude Fable 5 can self-check assumptions during runs, return to original goals to correct course, and match the team's judgment style (taste alignment), enabling agents to handle multi-hour or overnight tasks unsupervised, with issue-resolution speed reportedly about 10x faster across departments. They also weigh cost, assigning tasks to Fable 5 versus smaller models based on per-task cost and completion rate.
 
 ## Practical use
 
-Offers observation dimensions for enterprise agent pilots: mid-course error-correction ability, use of cross-session experience, frequency of human intervention, and joint performance on task completion and cost.
+Shows how an enterprise evaluates long-running agents: importance of self-verification, shifting delegation from tasks to decisions, memory mechanisms to avoid repeated mistakes, and a cost-efficiency strategy for routing work by per-task cost.
 
 ## Evidence and limitations
 
-Based mainly on an executive interview and enterprise usage feedback, lacking standardized controlled evaluations; the roughly tenfold issue-resolution speed is a self-reported figure for overall agent use that cannot be attributed to Fable 5 alone, and management agents coordinating people remain exploratory.
+This is an Anthropic-published customer case; figures like the 10x speedup and one-week deployment are company-reported and independently unverified. The experience reflects individual testing, not a general model evaluation, and availability of Claude Fable 5 and related products depends on official releases.
 
 [Source](https://claude.com/resources/articles/working-at-the-frontier-rakuten)

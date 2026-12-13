@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "382aa07e9a4dc8ed369dc445a3f74439189113318b1b8341d3228274ee595233",
   "word_count": 3439,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A multi-agent system is an architecture where multiple LLM instances run with separate conversation contexts, coordinated through code."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
   "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e622645fe80e737a2e67e7af895526e930d238b7a2c2c5a6978102e41ca16e0c"
 }

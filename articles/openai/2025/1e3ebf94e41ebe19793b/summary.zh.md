@@ -1,21 +1,28 @@
 ---
 article_id: 1e3ebf94e41ebe19793b
-source_content_hash: 3dd483c9da6d10583943c39d6175fae46adcfbf0c6dfe442617f0dc0fc589cc5
-generated_at: '2026-11-13T06:34:53+00:00'
+source_content_hash: 27d672f87b88caafca84102216470e7059fae6829eab854e4c5a2f729fa98d31
+generated_at: '2026-12-13T12:37:26+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: dfc2f50cc26a35
-source_anchor: OpenAI models generate responses for 80% of calls on Retell
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 27d672f87b88caafca84
+source_anchor: OpenAI models generate responses for 80% of calls on Retell, with customers
+  achieving resolution rates above 80%
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:37:26+00:00'
+  source_content_hash: 27d672f87b88caafca84102216470e7059fae6829eab854e4c5a2f729fa98d31
+  reading_scope: full_text
 ---
 
-# Retell 使用 OpenAI 模型支持每月逾一亿通电话
+# Retell AI 基于 OpenAI 模型支撑每月超1亿次语音通话
 
-文章介绍 Retell 将 OpenAI 模型接入语音客服，由平台编排音频、对话状态、工具执行和人工转接，并在通话后提取结果。Retell 自报月通话量超过一亿、客户问题解决率超过 80%，并报告 GPT-6 Astra 在其指定条件的语音代理基准中指令遵循排名第一。工程团队还使用 Codex 研究代码和排障、使用 Astra 测试前端，并自报人均年化收入运行率为 160 万美元。
+博客介绍语音 AI 平台 Retell AI 使用 OpenAI 模型为呼叫中心客服代理生成回复，月通话量从2026年初的3000万增长至9月的1亿以上，OpenAI 模型覆盖80%的通话，客户问题解决率超过80%。在 Retell 自建的 vCX 基准测试中，GPT‑6 Astra 以89.7%的指令遵循率排名第一；文中还引用 Anker 报告的80.4%解决率与 Pine Park Health 节省2.1个全职人力等案例。
 
-**阅读价值：**展示语音代理从实时对话、业务系统写回到人工接管和冗余保障的分工，也提供将开发辅助与客服运营分别衡量的案例。
+**阅读价值：**了解企业级语音代理的架构设计（延迟路由、多供应商冗余、专用服务器）与模型选型方法，以及 Codex 用于代码调研调试、GPT‑6 Astra 用于前端界面自动化测试的具体工程实践。
 
-**证据与限制：**业务效率为企业自报，基准排名依赖测试配置，医疗预约案例不是临床疗效证据；输入发布日期为 2025 年，但正文包含 2026 年数据，不能视为该发布日期时已取得的结果。
+**证据与限制：**数据为 Retell 与 OpenAI 官方及客户自报，包括公司自建的 vCX 基准与个案指标，未经独立第三方验证；案例结果为各企业自述，不一定适用于其他场景。
 
 [原文](https://openai.com/index/retell-ai)

@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "4dfa2b08caa9c3fdb5d79f4f672ae4840aa7df26ab4833c2fba8d8decbb89d56",
   "word_count": 1346,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We built a skill that turns that spreadsheet into a guided conversation. It asks your name, level, and role type, then builds a personalized checklist of competencies to cover.",
+    "llm": "a Claude skill could show a visible checklist tracking progress through a multi-step process, then use the ask-question feature to pause and wait for real input. And MCP integrations show up almost like a heads-up display."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/jamf-qa",
   "last_checked_at": "2026-12-13T10:11:20+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e90ef2d4eca7d060f24a8aa4a8eb91b41a1556de86c761303c2b9bae6c8c362c"
 }

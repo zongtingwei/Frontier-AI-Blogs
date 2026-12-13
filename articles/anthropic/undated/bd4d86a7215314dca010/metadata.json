@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "3d01dc117b743f318dec871575151ba774488e935bc50950976fb3dda99079cc",
   "word_count": 1240,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "prompt caching reduced operational costs by 60% and improved response latency by 20%, with cache hit rates reaching 70% overall and 90% on follow-up queries.",
+    "productivity": "500+ engineers using Claude Code ship 3x more code and merge 31% more pull requests than peers on the same teams"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/smartsheet",
   "last_checked_at": "2026-12-13T10:09:59+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6a8136aa2320388aba70afe712dcf2ce3568c81abe7f58d1b37a17c42fcc1375"
 }

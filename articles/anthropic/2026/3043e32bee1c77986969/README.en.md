@@ -1,17 +1,17 @@
-# Manage costs and demonstrate ROI for Claude Code on Google Cloud
+# Manage Costs and Demonstrate ROI for Claude Code on Google Cloud
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-10-27
 
-The article proposes a control, track, and prove value framework that combines Google Cloud billing tools with a self-hosted Claude apps gateway to manage model usage, identity, and spend limits. OpenTelemetry and BigQuery link usage and costs to individual users, teams, and workflows, which are then combined with satisfaction surveys and delivery history to assess impact. It stresses calculating costs per completed task within clear categories and cross-checking native telemetry against code repositories and ticket records, rather than equating creating a pull request with actual delivery.
+This blog presents a cost governance and ROI measurement framework for running Claude Code on Google Cloud, built around three levers: control (spend caps, threshold alerts, model defaults and allowlists), tracking (OpenTelemetry metrics, BigQuery billing export, and Google Cloud Monitoring dashboards for usage/cost breakdowns), and proving value (metrics such as adoption, satisfaction, and PR cycle time). It lists native Google Cloud tools (per-project billing, budget alerts, quotas, provisioned throughput) and the Claude apps gateway's authentication and per-user/group rate limits, citing customer cases including Delivery Hero, Shopify, and Fifth Dimension.
 
 ## Practical use
 
-Gives platform teams a practical reference for cost attribution and impact evaluation, building processes step by step from model defaults, individual limits, telemetry configuration, and delivery baselines.
+Platform teams can use it to set up cost governance for Claude Code deployments: enable gateway limits, OTel telemetry, and ready-made Cloud Monitoring dashboard templates step by step, and build ROI baselines using the blog's time, effort, and output metrics.
 
 ## Evidence and limitations
 
-Native telemetry includes estimated costs, and ROI cannot be proven from lines of code or pull request counts alone; customer efficiency cases are not controlled experiments. Group and organization-level limits are inherited personal defaults for members, not shared quota pools.
+Content reflects Claude on Google Cloud and Claude apps gateway features at publication time; some capabilities (e.g., spend caps) were in Preview. Customer outcome figures are officially self-reported, and impact metrics are explicitly framed as directional references rather than hard rules.
 
 [Source](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud)

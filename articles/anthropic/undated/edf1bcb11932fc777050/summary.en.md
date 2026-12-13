@@ -1,30 +1,30 @@
 ---
 article_id: edf1bcb11932fc777050
-source_content_hash: cc9f6295a7f84039d6ca8cf5e98fbef1ceec51e8ba68dae3d2ad0a11c1352b65
-source_summary_hash: 6cc0e4a195eb34a7a13578e2a9f65e32f113c9c4e93c803fc1e08be0d45afa01
-generated_at: '2026-11-13T10:51:12+00:00'
+source_content_hash: 6dd987a2b1f74455c7ad9d6ca69eddfb0bace18ce392b5d30248db0280fdb4d7
+source_summary_hash: e7ed7795299ebb23904c39a62bcdd56359dcb43d694536bdc3ea08d6d4fbadcc
+generated_at: '2026-12-13T12:42:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our agents with memory remember what went wrong in past sessions and
-  avoid repeating those mistakes.
+source_anchor: In our pilot, initial critical errors dropped by 97%, with cost and
+  latency down more than 30%
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:02+00:00'
-  input_hash: 54eae0c6758f8b8c2e2b794933fd7f70e165c7f2671353f14fb8aa09c9488b7c
+  checked_at: '2026-12-13T12:44:41+00:00'
+  input_hash: d278b66a1d7456fe016fb773a8787c255430620288ad154147bd70234c5f6a80
 ---
 
-# Inside Rakuten’s plan to turn every employee into a builder with Claude Managed Agents
+# Inside Rakuten's plan to turn every employee into a builder with Claude Managed Agents
 
-Rakuten moved from self-built agent-execution infrastructure to Claude Managed Agents, redirecting engineering effort toward enterprise system integration and agent experience, connected to Slack, Teams, and task boards. Interviewees describe employees using long-running agents for research, materials creation, finance-ops pipelines, and production incident investigations, shifting toward delegating goals. Rakuten also reports that in a memory-mechanism pilot, critical errors initially fell 97%, with cost and latency both dropping more than 30%.
+This is a Q&A interview with Yusuke Kaji, General Manager of AI for Business at Rakuten, conducted by Anthropic. Under its 'AI-nization' strategy, Rakuten moved from using Claude Code to accelerate development to deploying specialized agents across engineering, product, sales, marketing, and finance with Claude Managed Agents; each agent takes roughly a week to launch and receives work via Slack, Microsoft Teams, and internal task systems. The post also cites a memory-agent pilot in which initial critical errors dropped 97% and cost and latency fell more than 30%, plus cases such as a product manager independently building a FinOps pipeline and release cycles shrinking from a quarter to two weeks.
 
 ## Practical use
 
-Practical reference for enterprises exploring managed agents, isolated workspaces, and cross-functional collaboration, and for incorporating specialist feedback into long-running tasks.
+Offers a look at how a large enterprise moves agents from experimentation to production, including goal delegation rather than task delegation, organizational learning via agent memory, and concrete workflows for non-engineers—a useful reference for enterprise AI adoption.
 
 ## Evidence and limitations
 
-Efficiency and error reductions are interviewee self-reported, with no pilot scale, metric definitions, or control methodology given; individual employee examples may not represent company-wide results, and instant sharing of organizational knowledge remains aspirational.
+The content is a company self-account and vendor customer story; efficiency and error-rate figures are Rakuten-reported and not independently verified, and the piece is not an objective evaluation of Claude Managed Agents' capabilities or effectiveness.
 
 [Source](https://claude.com/customers/rakuten-qa)

@@ -4,14 +4,14 @@
 
 Published: 2026-08-20
 
-Based on interviews with more than a dozen fast-growing startups, the guide distills five principles for using Claude Code: let more roles build prototypes, automate repetitive work, verify outputs, prepare for continuous refactoring, and pilot internally before productizing. Cases cover shared skill files, code review, testing, and data analysis, emphasizing domain-expert feedback, versioned instructions, standard evaluation sets, and regression checks to support faster delivery.
+Anthropic interviewed more than a dozen fast-growing startups and distilled five operating principles for developing with Claude Code: everyone can submit code, automate tedious work, trust first then verify, build for refactoring, and move from prototype to dogfooding to productization. The post reports company-claimed results such as shipping 30% more features, 2–3x engineering efficiency gains, and 6,000+ pull requests per week. It lists concrete uses at Heidi, Clay, and ClickHouse in code review, bug triage, data analysis, and medical coding workflows.
 
 ## Practical use
 
-Serves as a reference for startups designing AI development workflows, particularly for non-technical prototype entry points, shared knowledge bases, and expert-feedback-driven evaluation iterations.
+Offers startups directly adoptable organizational practices for agentic coding: letting non-technical members ship prototypes, codifying team norms with skills, building golden-set evaluation collections to prevent drift, and upgrading internal agents into customer-facing products.
 
 ## Evidence and limitations
 
-The material mainly reflects interviewees' experience and self-reported metrics, lacking unified measurement standards and controls, so general productivity gains cannot be inferred. The medical coding case involves billing and compliance workflows, not evidence of clinical efficacy.
+The figures are self-reported by interviewed companies, not independently audited. All interviewees are AI-native teams within the Claude ecosystem, so applicability to other organization types is unverified, and the post has promotional intent.
 
 [Source](https://claude.com/resources/articles/claude-code-guide-for-startups)

@@ -4,14 +4,14 @@
 
 Published: 2026-04-23
 
-Claude expanded connectors at the time into lifestyle areas like travel, shopping, and entertainment, adding services such as AllTrails, Instacart, Spotify, and Uber, and recommends relevant apps based on conversation preferences and tasks. The company states that connected app data is not used for model training, providers cannot see a user's other Claude conversations, and users can disconnect at any time; the system is designed to confirm with the user before bookings or purchases.
+The blog announces new everyday-life connectors for Claude—including AllTrails, Instacart, Audible, Tripadvisor, Intuit TurboTax, Spotify, and Uber—adding to its existing work tools. The company reports that the connector catalog has exceeded 200 connectors since launch in July 2025, and users can combine multiple apps within the same conversation. Connectors are dynamically recommended based on conversation context; purchases or bookings require user confirmation, app data is not used for model training, and connectors can be disconnected at any time.
 
 ## Practical use
 
-Helps readers understand how to combine lifestyle services within one conversation, and the respective roles of connection authorization, app selection, and transaction confirmation.
+Helps users understand the list of connectors Claude supported at the time, the dynamic recommendation mechanism and data privacy policies, and how to install and use them on desktop or mobile (beta).
 
 ## Evidence and limitations
 
-The content is a product and privacy policy description at the time, with no regional coverage or reliability testing per connector. Pre-action confirmation is a design description, not proof that mistakes can never happen.
+This is an official product announcement; connector availability may vary by plan and over time, and the mobile experience was in beta at the time. Feature details should be verified against the official directory and help center.
 
 [Source](https://claude.com/resources/articles/connectors-for-everyday-life)

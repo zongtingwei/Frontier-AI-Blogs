@@ -1,15 +1,15 @@
-# Duvo 用 Claude 跨遗留系统自动化企业运营
+# Duvo 基于 Claude Agent SDK 自动化零售与消费品企业跨遗留系统的运营流程
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-文章介绍 Duvo 基于 Claude、Agent SDK、MCP 与计算机操作能力，在 ERP、供应商门户、表格和邮件之间执行采购与供应链流程，高风险动作须经人工批准。企业报告，客户 Rohlik Group 在三个月内识别的年化节省超过 280 万欧元，年度供应商谈判缩短一个月，约八成流程实现自动化。其重点是持续执行过去因人手不足而被搁置的价格监测、供应商跟进等工作。
+博客介绍 Duvo 基于 Claude Agent SDK 构建 AI 代理，通过 computer use 和 MCP 直接操作 ERP、供应商门户、电子表格、邮件和电话等系统，为零售和 CPG 企业运行采购、供应链与品类管理流程。客户 Rohlik Group 报告三个月内实现超过 280 万欧元年化节省，年度供应商谈判缩短一个月、约 80% 流程自动化，供应链规划使商品可得率两周内从 78% 升至 93%。企业选择 Claude 因其在处理模糊多步骤任务上的表现，并通过 Zero Data Retention 模式和人工审批保障安全。
 
 ### 用途
 
-为缺少完整 API 的企业运营自动化提供参考，展示保留完整任务上下文、跨界面执行和高风险人工审批的组合方式。
+展示如何用 Agent SDK、computer use 与 MCP 在无干净 API 的企业遗留系统上部署生产级代理，包括人在回路工作流设计，可供评估跨系统自动化方案的团队参考。
 
 ### 证据与限制
 
-金额为年化节省口径，并非三个月实际累计节省；业务改善和释放团队产能的数据来自企业案例与估计，未提供独立审计或对照。
+数据为 Duvo 与 Rohlik Group 自报结果，来自单一客户案例，效果因企业系统和流程而异；由 Anthropic 发布，属企业宣传性客户案例，未经独立验证。
 
 [原文](https://claude.com/customers/duvo)

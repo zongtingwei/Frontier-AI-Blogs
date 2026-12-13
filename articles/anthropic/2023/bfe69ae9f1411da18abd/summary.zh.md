@@ -1,22 +1,28 @@
 ---
 article_id: bfe69ae9f1411da18abd
-source_content_hash: 890741f02ec4366d7ad1035196823f9f34b663a89565db3b9a6009b1e63720f8
-generated_at: '2026-11-13T07:43:34+00:00'
+source_content_hash: 0b7be6e4d1377bd31ee5dbc3857d4bae01e83027963471948f9d55da5bfa6d62
+generated_at: '2026-12-13T12:38:20+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 602f2f90591708
-source_anchor: The funding will support our continued work developing helpful, harmless,
-  and honest AI systems
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0b7be6e4d1377bd31ee5
+source_anchor: raised $450 million in Series C funding led by Spark Capital with participation
+  from Google
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:38:20+00:00'
+  source_content_hash: 0b7be6e4d1377bd31ee5dbc3857d4bae01e83027963471948f9d55da5bfa6d62
+  reading_scope: full_text
 ---
 
-# Anthropic 完成 4.5 亿美元 C 轮融资以扩展可靠 AI 产品
+# Anthropic 完成4.5亿美元C轮融资公告
 
-文章宣布 Anthropic 完成由 Spark Capital 领投的 4.5 亿美元 C 轮融资，Google、Salesforce Ventures 等参与投资。资金计划用于扩展 Claude 产品、支持企业部署、推进对齐与安全研究，并扩大产品和研究团队；文中也提及当时正在建设的 100K 上下文功能。Spark Capital 合伙人 Yasmin Razavi 随本轮融资加入董事会，公司另表示正在完善公益导向的治理结构。
+博客介绍 Anthropic 完成4.5亿美元C轮融资，由 Spark Capital 领投，Google、Salesforce Ventures、Sound Ventures、Zoom Ventures 等参投。资金将用于开发 AI 系统 Claude、扩展产品线、支持企业部署，并推进 AI 对齐研究，包括对抗性对话处理、精确指令遵循和透明性；当时还在开发 100K 上下文窗口功能。Spark Capital 普通合伙人 Yasmin Razavi 加入董事会。
 
-**阅读价值：**可用于了解 Anthropic 当时的融资、董事会变化，以及产品扩展与安全研究的资源投入方向。
+**阅读价值：**了解当时 Anthropic 的融资规模、投资方构成及公司发展重点（产品扩张与安全研究），适合研究 AI 行业投融资历史。
 
-**证据与限制：**融资公告表达的是资金用途和公司目标，未提供产品可靠性、商业回报或治理机制效果的独立证据。
+**证据与限制：**属官方融资公告，含投资者与公司自述表述；未披露估值、具体资金分配等细节，功能与治理计划以公告当时信息为准。
 
 [原文](https://www.anthropic.com/news/anthropic-series-c)

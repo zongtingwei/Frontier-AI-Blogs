@@ -1,17 +1,17 @@
-# Claude 4 发布：Opus 4 与 Sonnet 4
+# Claude 4 发布：Claude Opus 4 与 Claude Sonnet 4
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2025-05-22
 
-文章发布 Claude Opus 4 与 Sonnet 4，介绍即时回答、延长思考、思考中调用工具、并行工具执行，以及获得本地文件权限后的记忆能力。官方报告两者在 SWE-bench 上分别取得72.5%和72.7%，并通过客户案例展示长任务与代码编辑表现。同期 Claude Code 转为正式可用，扩展 IDE 和后台工作流，API 则新增代码执行、MCP 连接、文件管理和一小时缓存。
+博客介绍 Anthropic 发布 Claude Opus 4 和 Claude Sonnet 4 两款混合推理模型。官方报告 Opus 4 在 SWE-bench Verified 得 72.5%、Terminal-bench 得 43.2%，可连续工作数小时处理长任务；Sonnet 4 在 SWE-bench 得 72.7%，较 Sonnet 3.7 在编码与指令遵循上提升。同时宣布扩展思考中的工具使用（beta）、并行工具调用、记忆文件能力、Claude Code 正式发布（含 VS Code/JetBrains 扩展、GitHub Actions 后台任务和 SDK），以及代码执行工具、MCP connector、Files API、一小时提示缓存四项 API 能力。定价与此前一致：Opus 4 每百万 tokens 输入/输出 $15/$75，Sonnet 4 为 $3/$15。
 
 ### 用途
 
-便于比较两款模型的定位，并了解编码智能体如何结合工具执行、文件记忆与开发环境集成；评测方法附注也有助于审视榜单分数。
+了解两款模型的官方基准成绩、定价与可用渠道（Claude、API、Amazon Bedrock、Vertex AI），以及扩展思考、记忆文件、Claude Code SDK 等功能的具体适用场景；附录中的 TAU-bench 和 SWE-bench 方法说明可用于解读基准数据口径。
 
 ### 证据与限制
 
-基准成绩与客户评价不能直接等同于真实项目收益；部分结果使用延长思考或额外并行计算，SWE-bench 对比还存在题目子集差异，记忆能力依赖开发者提供文件访问。
+基准分数为官方自报，其中 TAU-bench 使用了策略附加提示、SWE-bench 高计算分数（79.4%/80.2%）采用并行采样与内部评分模型筛选；客户评价（Cursor、Replit、Block 等）为企业自述，属参考价值。博客发布时的功能与定价不代表当前状态。
 
 [原文](https://www.anthropic.com/news/claude-4)

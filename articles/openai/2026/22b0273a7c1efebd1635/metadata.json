@@ -24,9 +24,15 @@
   "language": "en",
   "content_hash": "df499021e596c939b0e22bafdd48b24c78ec0d7577b7ee52eb207e2bc618ddc0",
   "word_count": 3038,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a skill is an [organized collection of prompts and instructions](https://developers.openai.com/codex/build-skills) for an LLM",
+    "productivity": "This post walks through a clear pattern for doing that with Codex, starting from defining success, then adding deterministic checks and rubric-based grading"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/eval-skills",
   "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
@@ -47,5 +53,6 @@
       "url": "https://github.com/openai/skills/tree/main/skills/.system/skill-creator",
       "label": "which itself is also a skill"
     }
-  ]
+  ],
+  "classification_input_hash": "6993190c4ffbd7f9a0e2ca0f8a02396f01235c420a2588208690f69732fe79b8"
 }

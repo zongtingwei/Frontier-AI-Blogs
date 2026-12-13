@@ -4,14 +4,14 @@
 
 Published: 2026-01-21
 
-The article recounts three iterations of Anthropic's performance engineering hiring exercise: candidates first optimized programs on a simulated accelerator, but as Claude improved, timed scores no longer distinguished the strongest candidates from the model. After trying harder optimization problems, the authors moved to novel puzzles built on a highly restricted instruction set and incorporated judgment about when to invest in debugging tools. They also released the original problems, noting that under untimed conditions the best human solutions still beat the model results reported in the piece.
+Anthropic's performance engineering team has used a code-optimization take-home test on a simulated accelerator since early 2024; about 1,000 candidates completed it and it drove most of the team's hiring. As Claude Opus 4 and Opus 4.5 matched or exceeded the best human candidates within time limits, the team iterated the test three times, ultimately shifting to unconventional optimization puzzles using a highly restricted instruction set where human reasoning retains an edge. The original test was released as an open challenge: humans achieving a score below 1,487 cycles (Claude's best at release) with unlimited time can submit it as a job application.
 
 ## Practical use
 
-Provides calibration ideas for AI-assisted technical hiring, reminding designers to check model baselines, time budgets, tool-use judgment, and real-world job representativeness simultaneously.
+Offers concrete, case-backed strategies for hiring and evaluation designers facing AI progress: long time limits, excluding common problem types models have ample training data for, and requiring candidates to build their own debugging tools; published benchmark numbers (model scores of 2,164 to 1,363 cycles) allow comparison of optimization levels.
 
 ## Evidence and limitations
 
-Evidence comes from a single team's hiring and internal model testing; some results depend on manual prompting, thinking budgets, and the run harness, the new problems' effectiveness shows only early signs, and some work realism was sacrificed.
+Findings come from a single role (performance engineering) and a single simulated environment, not general evaluation principles. Model scores came from Anthropic's own test-time compute harness with differing time limits and run conditions and are not directly comparable; the revised test has only early results and unproven long-term validity; the open challenge threshold is below 1,487 cycles, not beating 1,363 (Claude Opus 4.5's score on an improved harness).
 
 [Source](https://www.anthropic.com/research/AI-resistant-technical-evaluations)

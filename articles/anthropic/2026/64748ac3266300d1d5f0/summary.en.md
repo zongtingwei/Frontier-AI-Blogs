@@ -1,30 +1,30 @@
 ---
 article_id: 64748ac3266300d1d5f0
-source_content_hash: dc6d27b48152742510681e59e4216a047aa6e99174b6db64f0f7787eac01d580
-source_summary_hash: a6944eac9def6ffac7a3b7862c39b29ec17001354bf58a0f41c40fde624bd754
-generated_at: '2026-11-13T10:58:18+00:00'
+source_content_hash: 6e327efe7c3df92e154f2d219349599f2e085f5f5e296772c16bafa94e5abd22
+source_summary_hash: 8684a536a9cc0dec2855ba94ce28c705293e572f7c1c14f28776a58f3ba68671
+generated_at: '2026-12-13T12:40:58+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: It can also schedule tasks for itself, pursuing a project autonomously
-  over hours or days.
+source_anchor: Today, 65% of our product team's code is created by our internal version
+  of Claude Tag
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:58:19+00:00'
-  input_hash: b189f27001fb4d852d648d16d6039c1ff6226fe84b4e5573c93d8810d47104a5
+  checked_at: '2026-12-13T12:44:10+00:00'
+  input_hash: 8220483527bfb6c9d8abe6abb2c4daaf39314eb84cf485bf207296270ba3e4be
 ---
 
 # Introducing Claude Tag
 
-Claude Tag is a beta feature for Enterprise and Team customers in Slack that lets channel members jointly delegate tasks, continue conversations, and work asynchronously using granted context and memory. With ambient behavior enabled, Claude can proactively surface relevant information and follow-up tasks. Admins can configure channel access, spending limits, and action logs; Anthropic says an internal version generated 65% of a product team's code, though this is internal adoption data.
+Anthropic announced Claude Tag, a way for teams to delegate tasks in Slack by @-mentioning Claude, now available in beta to Claude Enterprise and Team customers. Everyone in a channel shares one Claude that accumulates channel context, works asynchronously and schedules its own tasks, while admins can control its tool and data access, set spend limits, and view audit logs. Anthropic reports that its internal version handles 65% of its product team's code output, and is used to track product metrics, handle support tickets, and debug issues.
 
 ## Practical use
 
-Gives teams concrete examples of how shared agents differ from personal assistants, plus implementation steps for tool permissions, budget controls, and private-channel trials.
+Shows how to configure @Claude in Slack: admins can assign Claude identities and permissions by use case, set org- and channel-level token spend caps, and teams can delegate tasks asynchronously via @-mentions. It also covers migration from the Claude in Slack app and launch credit policies.
 
 ## Evidence and limitations
 
-The beta scope, migration arrangements, and model support reflect the status at the time. The code-generation figure lacks independent verification and cannot be translated directly into development efficiency, code quality, or labor savings.
+The 65% code output figure is Anthropic's self-reported internal usage, not an independent evaluation. The feature is beta-only for Claude Enterprise and Team customers, supports Opus 4.8, and availability may change.
 
 [Source](https://www.anthropic.com/news/introducing-claude-tag)

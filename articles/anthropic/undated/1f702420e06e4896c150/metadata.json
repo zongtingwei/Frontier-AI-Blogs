@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "d5e6973a429ccc1e3496463e719d4b97ef03c907e5b251fd51968de1b9ba0ad3",
   "word_count": 1313,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude summarizes documents into clear, actionable takeaways and translates them into the user’s chosen language",
+    "productivity": "The core engineering team uses Claude Code for architecture validation, feature development, rapid bug resolution, and an additional layer of code review."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/adalat-ai",
   "last_checked_at": "2026-12-13T10:11:25+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "6bb4e610c371b36ff764283ee41d629bf57edd4e0794432e4eb043b7ceacc482"
 }

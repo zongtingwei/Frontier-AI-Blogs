@@ -1,29 +1,29 @@
 ---
 article_id: 12b54ccec592b44396bb
-source_content_hash: 4184d4ec26d260a06ed2df0e250190adb8c7ed44bcff055b5f329635ba1dfb54
-source_summary_hash: fbe3e825cd533138850ad77905f44d4376462d129491c5f69d641aaa76fb5ebe
-generated_at: '2026-11-13T10:49:06+00:00'
+source_content_hash: e8e3c94b4be4e1ce6b0121bc4c9b8b68237fa9b319897bf7508b0fdb69ae682b
+source_summary_hash: 321a753b285a7f10ecdb39aecf1c5aabb97528ef118844bd8342264b1b9c2a72
+generated_at: '2026-12-13T12:41:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Each trial should be “isolated” by starting from a clean environment.
+source_anchor: we’ve learned how to design more rigorous and useful evals for agents
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:18+00:00'
-  input_hash: 6be3f1c3e4d65ee1fa0ce5ece93418a4b3faa53142e5b8a94d63d0e9854de575
+  checked_at: '2026-12-13T12:44:19+00:00'
+  input_hash: d49d9245561a3e9b810ac49288026a8a906ec45121d558baee1d1f3b2f7e769b
 ---
 
-# Demystifying evals for AI agents
+# Demystifying Evals for AI Agents
 
-The article systematically explains agent evaluation components—tasks, trials, scorers, trajectories, and final states—stressing that the evaluated system is the model plus its runtime framework together. Covering coding, conversational, research, and computer-use agents, it presents combinations of code, model, and human grading, and explains pass@k versus pass^k for measuring success in at least one versus all of multiple attempts. Practical advice includes starting from real failure cases, isolating trial environments, calibrating scorers, reading trajectories, and continuously maintaining eval sets with online monitoring.
+Anthropic explains automated evaluation methods for AI agents, covering core concepts such as task definitions, trials, graders, and eval suites, and distinguishing capability evals from regression evals. It offers specific grader design recommendations for coding, conversational, research, and computer-use agents, plus a nine-step roadmap (Step 0 through Step 8) covering collecting tasks, building harnesses and graders, inspecting transcripts, and handling eval saturation. The article also discusses two nondeterministic metrics, pass@k and pass^k.
 
 ## Practical use
 
-Serves as a reference checklist for building agent evaluation pipelines, especially for distinguishing capability gains from regression protection and diagnosing distortions from task ambiguity, environment contamination, and scoring errors.
+Helps engineering and product teams build reliable automated eval systems for multi-turn agents, including converting real failures into test cases, combining deterministic and LLM-based graders, avoiding grading loopholes and task ambiguity, and integrating production monitoring, A/B tests, and human review into a full quality-assurance loop.
 
 ## Evidence and limitations
 
-It is official practice experience and methodology advice, with some examples being theoretical. Automated evals cannot cover all real usage contexts, model-based scoring requires human calibration, and eval sets saturate as capabilities grow.
+Based on Anthropic's internal practices and customer collaborations, it is engineering guidance rather than empirical research findings. Cited model performance figures (e.g., SWE-bench Verified rising from 40% to >80%, Opus 4.5's CORE-Bench score changes) are third-party or historical data as reported in the original article, and eval frameworks and benchmarks are evolving quickly, so practices must be adapted to one's own context.
 
 [Source](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)

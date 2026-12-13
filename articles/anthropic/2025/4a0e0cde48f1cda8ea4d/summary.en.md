@@ -1,29 +1,30 @@
 ---
 article_id: 4a0e0cde48f1cda8ea4d
-source_content_hash: 3b599b4113ccddefb1e7e982ca6f8429dae656ea465c32da759ceb03393071b2
-source_summary_hash: a228cc6c467677ea6705fab5c4197f6a9c39e58cb476ebf3c277d885182e0965
-generated_at: '2026-11-13T10:49:32+00:00'
+source_content_hash: 2129af040d83f46ce802d09efaaf8ccb1bc995a27dcc91ebf49661046024bbba
+source_summary_hash: bb10299d7ee3b1643f093b2574bb1b55cadbc492343f2a4e60f025c7a5be8671
+generated_at: '2026-12-13T12:42:00+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The overlapping nature of these bugs made diagnosis particularly challenging.
+source_anchor: three infrastructure bugs intermittently degraded Claude's response
+  quality
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:17+00:00'
-  input_hash: 82e8c78ac4a1a0ffafc4c74c3d14b4d0e30a811d17aba4ee9e7fcf050aa62338
+  checked_at: '2026-12-13T12:44:13+00:00'
+  input_hash: f1ed50bfd43105878e0e02a7bad226c57e412df20479450f656231cf0ec7bb1e
 ---
 
 # A postmortem of three recent issues
 
-Anthropic's postmortem covers three infrastructure problems causing intermittent Claude quality degradation: misrouted context-server traffic, corrupted generated outputs, and a compilation error affecting approximate top-k on TPUs. The issues overlapped due to differing traffic distribution, batch sizes, and model configurations, and standard evaluations failed to catch user-reported problems in time. Fixes included routing repairs, config rollback, and switching to higher-precision exact top-k, with commitments to continuous production evaluation and better feedback debugging tools.
+Anthropic's official postmortem of three intermittent infrastructure bugs from August to early September that degraded Claude's response quality. First, from August 5, some Sonnet 4 requests were misrouted to 1M-token-context servers, affecting 16% of Sonnet 4 requests at the August 31 peak. Second, an August 25 TPU deployment configuration error corrupted outputs (occasional Thai or Chinese characters in English responses); third, an XLA:TPU compiler bug in approximate top-k, confirmed to affect Haiku 3.5. Anthropic states it never reduces model quality due to demand, time of day, or server load, and explains when each bug was fixed (e.g., the routing fix deployed September 4) and why detection was difficult.
 
 ## Practical use
 
-A fault case study for model-serving engineering on cross-hardware consistency, sampling numerical precision, and production-traffic validation, clarifying how infrastructure changes affect output quality.
+Offers real-world failure cases in routing, sampling, and compiler layers when serving models at scale across AWS Trainium, NVIDIA GPUs, and Google TPUs, plus technical detail on XLA precision mismatch and approximate top-k—useful for operations design, evaluation infrastructure, and debugging.
 
 ## Evidence and limitations
 
-This is a vendor-internal postmortem without full raw request data; the compilation issue's effect on Haiku 3.5 was confirmed, but its effect on some other models remained suspected, with Sonnet 4 not reproducible.
+This is an official retrospective; timelines, impact percentages, and affected-model scope are Anthropic self-reported. The compiler bug was not reproduced on Sonnet 4 or Opus 3 (rollback was preventive), impact varied considerably across platforms (Amazon Bedrock, Vertex AI), and it describes historical events, not the current state.
 
 [Source](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues)

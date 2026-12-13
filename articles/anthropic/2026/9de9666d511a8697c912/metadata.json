@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "3d81e1bf7591962d95d7781e4ed167c12b57073045a36bac8dd55686880f2e5f",
   "word_count": 2890,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "then Claude Opus 4.5 matched even those. Humans can still outperform models when given unlimited time",
+    "productivity": "We needed a way to evaluate candidates more efficiently. So, I took two weeks to design a take-home test"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
   "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
@@ -47,5 +53,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "def000892420576a28f48ada40a2d7b2a028f2387bac03c225406e6952219ec2"
 }

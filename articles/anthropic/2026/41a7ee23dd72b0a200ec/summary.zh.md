@@ -1,21 +1,27 @@
 ---
 article_id: 41a7ee23dd72b0a200ec
-source_content_hash: b636dc70a82e9d0c30ad951613bd31e6214b288d20334c26ffb711cb8fe430ac
-generated_at: '2026-11-13T06:56:31+00:00'
+source_content_hash: 2d8ee145405f925059663801ecce9b62854d98ea3a924cdcc8756a802f65deb6
+generated_at: '2026-12-13T12:35:11+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 9f4db7894402d4
-source_anchor: The verifier agent should be independent from the discovery agent.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2d8ee145405f92505966
+source_anchor: as of May 22, 2026, we had disclosed 1,596 vulnerabilities
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-13T12:35:10+00:00'
+  source_content_hash: 2d8ee145405f925059663801ecce9b62854d98ea3a924cdcc8756a802f65deb6
+  reading_scope: full_text
 ---
 
-# 使用大语言模型保障源代码安全
+# 用 Claude Opus 构建源码漏洞发现与修复流程
 
-文章结合 Anthropic 与安全团队的经验，提出威胁建模、沙箱隔离、漏洞发现、独立验证、分级去重和补丁修复六步流程，指出瓶颈正从发现转向后续处理。指南强调明确信任边界、让独立代理尝试推翻发现，并通过可复现概念验证、回归测试和重新攻击检查补丁；同时提供配套技能与扫描框架，要求人工最终负责修复。
+博客介绍用 Claude Opus 开展源码安全的六步循环：威胁建模、沙箱搭建、漏洞发现、独立验证、按根因去重分级，以及测试驱动的补丁修复，并强调发现已可并行化、瓶颈转移到验证与修复环节。官方报告其开源软件扫描截至2026年5月22日已披露1596个漏洞，其中97个已修复。文章给出各阶段具体实践，如独立验证代理、对抗性验证、构建 PoC、用威胁模型校准严重度等。
 
-**阅读价值：**可作为搭建代码安全扫描流程的参考，尤其帮助团队规划验证与修复容量，减少重复报告、误报和过度修补。
+**阅读价值：**安全团队可直接套用这套六步流程与配套 GitHub 仓库（defending-code-reference-harness）中的 skills 和自主扫描 harness，搭建自己的威胁模型、扫描与验证流水线；各阶段的提示词技巧和去重/分级规则可减少误报并降低下游修复负担。
 
-**证据与限制：**效果数据来自不同团队的实践观察，缺少统一评测条件；无法生成可运行的概念验证不等于没有漏洞，沙箱结果也依赖其与生产环境的一致程度。
+**证据与限制：**文中效率数据（如“90%可利用”“误报率近零”）来自少数合作团队的自报经验，非严格评测；模型扫描结果具有随机性，长尾漏洞不会归零，所有发现仍需人工验证与修复；沙箱与生产环境不一致会导致漏报或误报。
 
 [原文](https://claude.com/resources/articles/using-llms-to-secure-source-code)

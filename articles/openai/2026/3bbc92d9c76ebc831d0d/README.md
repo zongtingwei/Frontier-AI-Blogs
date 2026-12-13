@@ -1,17 +1,17 @@
-# GPT‑5.5 Instant 系统卡
+# GPT-5.5 Instant 系统卡简介
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-05-05
 
-文章介绍 GPT‑5.5 Instant 的安全定位：总体缓解措施延续该系列，但这是首个在网络安全、生物与化学两类 Preparedness 风险中按高能力等级对待并配置相应防护的 Instant 模型。文中明确主要对照模型为 GPT‑5.3 Instant，不存在 GPT‑5.4 Instant，并以 GPT‑5.5 Thinking 区分另一模型。
+OpenAI 为其最新 Instant 模型 GPT-5.5 Instant 发布的系统卡页面。博客介绍其安全缓解方法与该系列先前模型类似，但这是首个在网络安全（Cybersecurity）和生物与化学准备（Biological & Chemical Preparedness）两个类别中被官方评为 High 能力的 Instant 模型，并已实施相应防护措施。文中说明基线对比模型为 GPT-5.3 Instant，且不存在 GPT-5.4 Instant，GPT-5.5 Thinking 用于指代另一模型以避免混淆。
 
 ### 用途
 
-帮助读者核对模型命名、比较基线与安全分类，避免混淆 Instant 和 Thinking。
+帮助读者确认该模型的官方命名、基线模型指向及其在网络安全与生物化学风险类别的官方能力评级和防护措施说明，可作为查阅详细安全评估前的定位页。
 
 ### 证据与限制
 
-所给文本仅为系统卡介绍，未提供具体评测分数、防护实现或有效性证据；高能力分类不能直接解释为实际危害已发生。
+该页面为简短介绍，未包含具体评测数据、测试结果或防护措施细节；仅陈述官方评级与命名说明，详细内容需参考其链接的完整系统卡与博客。
 
 [原文](https://openai.com/index/gpt-5-5-instant-system-card)

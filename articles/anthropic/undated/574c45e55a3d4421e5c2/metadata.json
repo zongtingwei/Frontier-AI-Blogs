@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "dcca56ba5b6661b2c66f096c05499a67cded66c51da3b5cff895ec43fc6cc661",
   "word_count": 1274,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Code migrated the 50,000-line Python library into an 18,413-line Go codebase in roughly 20 hours—10 hours of active development and 10 hours of testing."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/wiz",
   "last_checked_at": "2026-12-13T10:10:59+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b3cac4b4c0928e60c408cc251c26815c4ad4e7fdffebceac70db0c4a92ebd56d"
 }

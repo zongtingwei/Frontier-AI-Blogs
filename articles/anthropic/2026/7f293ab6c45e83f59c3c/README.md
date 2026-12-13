@@ -1,17 +1,17 @@
-# 构建 Claude Code 的经验：Anthropic 如何使用技能
+# Claude Code 团队分享技能（Skills）构建与使用经验
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-06-03
 
-文章总结 Anthropic 内部使用数百个 Claude Code 技能的经验，将其归纳为工具使用、验证、数据分析、工作流、脚手架、代码审查、部署、排障和运维九类。作者强调技能是包含指令、脚本与资源的文件夹，建议优先记录真实失败点，通过渐进加载、明确触发描述、可复用代码和按需钩子提高实用性，并借助仓库或插件市场分发、使用日志和持续维护改进技能。
+博客介绍 Anthropic 内部在 Claude Code 中大规模使用数百个 skills 的经验。文章将内部 skills 归为九类（库用法、验证、数据查询、工作流自动化、脚手架、代码质量、部署运维、调试、例行维护），指出验证类 skills 对输出质量影响最大，并给出写作要点：突出 Gotchas、用文件夹结构做渐进披露、description 写触发条件、用脚本和 hooks 赋能模型、通过 config.json 存用户配置。
 
 ### 用途
 
-适合团队设计技能库时参考，尤其有助于明确单个技能的职责、组织参考资料、沉淀易错点及选择分发方式。
+帮助开发者为 Claude Code 设计和组织 skills：提供九类分类框架用于找出技能库空白，附具体写作与共享实践（repo 内共享 vs 插件市场、用 PreToolUse hook 记录使用情况），可直接参考其内部示例如 signup-flow-driver、babysit-pr 等设计自己的技能。
 
 ### 证据与限制
 
-这些做法来自内部工程经验，文中未给出验证技能改善质量的量化数据或对照实验；分类并非完整标准，相关功能描述仅反映文章当时状态。
+内容基于 Anthropic 内部团队在当时的实践经验，属经验总结而非对照实验结论；九类分类是作者自述的参考框架而非确定性标准；skills 最佳实践仍在演进，部分配置选项和文档链接可能随版本变化。
 
 [原文](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills)

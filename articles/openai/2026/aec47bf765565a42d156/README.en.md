@@ -4,14 +4,14 @@
 
 Published: 2026-06-23
 
-OpenAI describes its participation in co-founding the Appia Foundation, hosted by the Linux Foundation, which aims to use open, modular specifications to translate international standards into practical evaluation criteria across the AI value chain. The goal is for third-party conformity checks to yield clearer, reusable evidence that supports mutual trust across organizations and jurisdictions. The article also advocates disclosing evaluation systems, tool permissions, testing frameworks, resources, and verification methods, and linking these practices to national evaluation capacity and international cooperation.
+OpenAI announces its participation in founding the Appia Foundation, hosted by the Linux Foundation, which will develop open, modular specifications that translate international standards and existing frameworks into practical evaluation standards covering the AI value chain, enabling third-party verification of compliance. The post also reviews OpenAI's related governance work, including a blueprint for democratic governance, a playbook on trusted third-party evaluations, testing collaborations with the US CAISI and UK AISI, and internal documents such as the Preparedness Framework and Frontier Governance Framework.
 
 ## Practical use
 
-A reference for enterprises and evaluators planning audit materials, emphasizing documenting test conditions, verification processes, and reusable evidence rather than reporting only a single score or safety pledge.
+Readers can learn the positioning and goals of the Appia Foundation as well as OpenAI's participation across standards bodies such as ISO/IEC JTC 1/SC 42, the NIST AI alliance, the Frontier Model Forum, C2PA, and the IETF, useful for tracking the direction of AI standardization and third-party evaluation institutions.
 
 ## Evidence and limitations
 
-The article mainly states organizational goals and governance positions and does not show completed Appia specifications, certification results, or cross-border mutual-recognition effects. Participation in a standards organization does not mean products have passed relevant certifications.
+This is a unilaterally published introductory post by OpenAI; Appia is still in its early stages with no specific specification texts or implementation results available. Claims that collaborations led to systemic improvements are self-reported and not independently verified.
 
 [Source](https://openai.com/index/helping-build-shared-standards-for-advanced-ai)

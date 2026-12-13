@@ -1,17 +1,17 @@
-# 医疗机构如何使用 Claude Tag
+# 医疗机构如何用 Claude Tag 构建 Slack 人机协作团队
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-09-14
 
-文章介绍三家医疗科技企业在不涉及受保护健康信息（PHI）的 Slack 工作流中使用 Claude Tag：Insight Health 协同另一智能体调查告警并提出修复，Tennr 维护招聘工具，Medallion 汇集支付方规则知识。团队通过频道授权、连接器权限和专家复核划定边界；涉及生产数据时，另一受 BAA 覆盖的智能体先屏蔽 PHI。案例报告关键告警关闭和内部工具迭代有所提速，但代码合并与规则监督仍按各自流程管理。
+博客介绍 Insight Health、Tennr 和 Medallion 三家医疗公司如何在不含 PHI 的 Slack 渠道中使用 Claude Tag。Insight Health 将 Claude Tag 与自建代理 Zeus 搭配处理生产告警，官方报告称关键告警渠道 97% 的告警无需工程师介入即关闭；Tennr 让 Claude Tag 维护基于 Claude Code 构建的内部招聘门户，约一个月完成 15+ 工单；Medallion 用它沉淀保险公司规则知识，由专家审核并纠正答案。博客还说明管理员可按渠道启用、限定连接器范围以隔离 PHI。
 
 ### 用途
 
-提供医疗机构在非临床工作中配置智能体权限的具体参考，尤其适合比较分频道授权、敏感数据隔离、公开协作记录和专家纠错机制。
+了解在受 HIPAA 约束的行业中将 Slack 代理部署于非 PHI 工作流的配置方法（渠道白名单、DM 禁用、连接器按渠道限定、访问捆绑包），以及告警分诊、内部工具维护和领域知识沉淀三类具体落地模式；博客还给出从单渠道试运行两周再扩大范围的入门建议。
 
 ### 证据与限制
 
-Claude Tag 当时处于测试版且不受 Anthropic BAA 覆盖，案例不能外推至直接处理 PHI。97% 告警无需工程师介入关闭是企业自报，并不表示修复代码可免审合并，也不构成临床效果证据。
+97% 告警关闭率和工单数量为各企业自报数据，博客未提供第三方验证。Claude Tag 当时不在 Anthropic 的 BAA 覆盖范围内，各公司仅限在不含 PHI 的渠道和连接器中使用；配额活动（企业激活并关联 GitHub 可获 25,000 美元额度）于 2026 年 10 月 1 日到期。效果依赖各公司已有的权限边界与流程基础，未必可直接复制。
 
 [原文](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag)

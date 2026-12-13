@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "6ef4e1d1a731cc523d18052def9674ff41536822969fe3b571449f7c8b0eb48d",
   "word_count": 3132,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "progressively disclosing context via skills and progressively disclosing tools via tool search. In other words, the agent sees short descriptions of the skills and tools, which are fully loaded only when needed."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
   "last_checked_at": "2026-12-13T10:03:46+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f5f61c29026429d6144e7c312d217fd14c4b3cb45e5572a55190dd32d0676370"
 }

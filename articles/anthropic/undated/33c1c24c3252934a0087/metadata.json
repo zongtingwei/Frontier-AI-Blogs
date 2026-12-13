@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "594eea0450b530d4a2a8125813c4390bcd9acd7c0082ccb247ec6eb8da55ed49",
   "word_count": 1078,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Inside the agent, Box routes work across Claude models by difficulty.",
+    "productivity": "Redlined a contract in 2 minutes instead of an afternoon of manual review"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/box",
   "last_checked_at": "2026-12-13T10:11:15+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1c11d67e9b50bc8a072b12ae8839d8944064a8a73b9ef04439b45b56c3b7aa10"
 }

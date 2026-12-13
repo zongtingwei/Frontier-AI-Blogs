@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-Mintlify uses Claude for documentation Q&A, keeping code and docs in sync, and internal engineering. An Opus 4.5-based assistant answers questions using documentation, examples, and live API schemas, while a maintenance agent monitors code changes and automatically opens pull requests with documentation revisions. The company self-reported that 67% of documentation queries were resolved without human intervention, documentation errors and stale content fell 40%, and internal feature delivery speed reached three to four times the previous rate.
+A customer case study describes how Mintlify built a documentation AI assistant on Claude (Opus 4.5 in the blog), resolving 67% of documentation queries without human intervention, and deployed agentic systems that monitor code repositories and auto-generate PRs to fix doc-code drift. Internally, engineers using Claude Code report 3-4x higher per-person code output, with new features going from request to deployment in 1-2 weeks instead of 3-4 weeks, and a 15% increase in customer retention.
 
 ## Practical use
 
-Provides actionable reference for developer documentation platforms: augmenting answers with live API information, monitoring code-doc drift and generating revision pull requests, and evaluating the system separately via question resolution rate and revision merge rate.
+Shows how to build a documentation Q&A assistant with large-context models (prototype to production in two weeks), how to set up automated agents that detect documentation drift, and how Claude Code is used in practice for refactoring, migrations, and related scenarios with time savings.
 
 ## Evidence and limitations
 
-Metrics are company- and customer-reported without sample sizes or controlled designs. The source alternates between code output, feature delivery speed, and time-to-market, which cannot be treated as one efficiency metric; a single customer's satisfaction and doc-fix results do not represent all customers.
+All figures are self-reported by Mintlify and its customers, not independently evaluated; some metrics, such as satisfaction rising from 3.8 to 4.6 and 43 outdated code examples, come from a single enterprise customer and have limited generalizability.
 
 [Source](https://claude.com/customers/mintlify)

@@ -24,9 +24,13 @@
   "language": "en",
   "content_hash": "bb97b6e48c8c423a7cf5e60f7a3f053820ab285b395838ef92a66fabd4664fb7",
   "word_count": 889,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we worked with Diode to introduce improvements into the training of Sonnet 4.5 and subsequent Claude models to better auto-generate reference designs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/making-claude-a-better-electrical-engineer",
   "last_checked_at": "2026-12-13T10:05:39+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bea825313a1227a3b64e77ad5b98e3c162e2351d0589d3e1c7c69c8063ac05ec"
 }

@@ -1,29 +1,30 @@
 ---
 article_id: 5cda8fddacd5c5caa58c
-source_content_hash: ab9f903075b8ba3d1025f380d56138805e319d6ca29d1ff69f04b2901ee7a20c
-source_summary_hash: 67b03f95d8239d9b47df4069709719647c7b848b0c2be06b78dbd57c7c74c5c6
-generated_at: '2026-11-13T10:49:05+00:00'
+source_content_hash: 8615e1386d32d7dc024d7b90e04fafcf56faaee600e70f21530aa8992e08b191
+source_summary_hash: 6a4a65affd86af1a5eead42eaaeef0578bf62e384f80ca2b3546917350e826bf
+generated_at: '2026-12-13T12:41:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Of the 984 bug reports, we manually selected 50 to review.
+source_anchor: we developed an agent that can efficiently identify bugs in large software
+  projects
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: 329ffe795103106a53d7441b44a1a1cca9c344c8087cc3209b981021175a7471
+  checked_at: '2026-12-13T12:44:28+00:00'
+  input_hash: 5de8776835937291770afde7a15227bb8ca7d8bf9cfe2dcf908316308b0b9c8c
 ---
 
 # Finding bugs across the Python ecosystem with Claude and property-based testing
 
-A research team built a Claude Code agent that infers properties that should hold from code and documentation, generates Hypothesis tests, and filters potential bugs through execution and reflection. The first phase produced 984 reports; of 50 manually selected for review, 56% were judged valid bugs and 32% worth reporting, while high-scoring reports after rating reached 86% and 81% respectively. Some fixes were merged by maintainers, though some reports were rejected due to misunderstanding of calendar semantics.
+The post describes a Claude Code-based agent that infers general properties code should satisfy by reading type annotations, docstrings, function names, and comments, then writes Hypothesis property tests to find bugs. Running on 100+ popular PyPI packages, a manual spot-check of 50 of 984 reports found 56% to be valid bugs and 32% worth reporting; when ranked by a 15-point severity score, 86% of the top-scored reports were valid and 81% reportable. Multiple bugs were reported to libraries such as NumPy, aws-lambda-powertools, and tokenizers, with some patches already merged.
 
 ## Practical use
 
-Demonstrates a bug-finding pipeline combining semantic inference, automated test generation, counterexample search, and human review, useful as a reference for supplementing open-source projects with edge-case testing.
+Useful for learning how to have LLMs automatically generate property tests to find logic bugs in open-source libraries; the five-step agent workflow (read code, propose properties, write tests, self-reflect, produce reports) and the false-positive triage method can be applied directly to your own testing toolchain.
 
 ## Evidence and limitations
 
-The human-reviewed and high-scored samples were filtered, so the percentages cannot be extrapolated to all reports. Implicit semantics can cause false positives, automated fixes were not the research focus, and the model's initially proposed fixes in the examples were also incorrect.
+The 56%/32%/86% figures come from small-scale manual spot-checks, not full validation of all reports. A python-dateutil case shows the agent can misjudge properties for semantically subtle code; the authors note the work targets general bugs rather than security vulnerabilities, and automated patch generation is future work.
 
 [Source](https://www.anthropic.com/research/property-based-testing)

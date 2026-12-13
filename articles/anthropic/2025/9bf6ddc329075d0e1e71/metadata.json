@@ -36,9 +36,13 @@
   "language": "en",
   "content_hash": "bec3f0ad09ae77870f8e2ea8101dcd55b37178aed610b8fa18f7716dda400cd2",
   "word_count": 3722,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "inject these activity patterns into the model in an unrelated context, where we ask the model whether it notices this injection, and whether it can identify the injected concept"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/introspection",
   "last_checked_at": "2026-12-13T10:05:54+00:00",
   "last_error": null,
@@ -95,5 +99,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "c615702c06a7050a9ee18c74512dc36073741a0d3af27d14db92ed0675a81997"
 }

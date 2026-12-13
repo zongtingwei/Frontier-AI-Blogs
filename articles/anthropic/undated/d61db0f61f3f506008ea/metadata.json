@@ -20,9 +20,15 @@
   "language": "en",
   "content_hash": "041a95924f87b907fe112d7138a69721de95470c96e8965dccb01f08170cd7d1",
   "word_count": 1457,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "an auditor that reviews every other skill for duplication, overlapping instructions, and token inefficiency, then proposes consolidations and rewrites",
+    "productivity": "drafting creative briefs, QA-ing media plans, pulling client reporting, summarizing campaign data"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/brainlabs",
   "last_checked_at": "2026-12-13T10:09:44+00:00",
   "last_error": null,
@@ -34,5 +40,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8662ba48440e6357a7d8a4cab5e53d8bac7da0b38cac456c28b3abe1ab376a3f"
 }

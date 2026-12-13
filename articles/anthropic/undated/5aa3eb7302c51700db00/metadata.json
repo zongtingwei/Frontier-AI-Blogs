@@ -20,9 +20,13 @@
   "language": "en",
   "content_hash": "5f626fd027ed678459661fe87741000dbba87cf379b345805902305155f9d87b",
   "word_count": 827,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Claude Code, the team translated detailed healthcare specifications into working features, reducing development time from weeks to days."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/medgate",
   "last_checked_at": "2026-12-13T10:10:55+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "aliases": [],
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8ebb95ccf89b6983ddd44b1fa82aa5b8a469542a44004de2b6f66a5a5c3ae516"
 }
