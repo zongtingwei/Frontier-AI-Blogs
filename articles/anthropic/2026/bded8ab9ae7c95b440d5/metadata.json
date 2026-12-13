@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:11:18+00:00",
+  "last_attempt_at": "2026-12-13T10:03:53+00:00",
   "title": "Customize Claude Code with mods",
   "published_at": "2026-10-01",
   "date_source": "structured_metadata",
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "ec2e802e01d37f61a66a5bb209cce7f7707406a6af1739db5fc105df9a2b56e7",
-  "word_count": 768,
+  "word_count": 832,
   "tags": [
     "llm",
     "productivity"
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-mods",
-  "last_checked_at": "2026-11-13T05:11:19+00:00",
+  "last_checked_at": "2026-12-13T10:03:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,17 @@
   "content_updated_at": "2026-11-13T05:11:19+00:00",
   "path": "articles/anthropic/2026/bded8ab9ae7c95b440d5",
   "classification_input_hash": "45e34d6cd0d48c6a7521fcd694ebc819aee6b0a06eb1acb3ed25ffd2302c7fa5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/91870",
+      "label": "shared the design for mods on GitHub"
+    },
+    {
+      "url": "http://github.com/anthropics/claude-code/tree/main/mods",
+      "label": "view the source code"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

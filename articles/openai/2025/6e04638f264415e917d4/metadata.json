@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-05-29T00:25:50.955Z",
   "title": "OpenAI partners with Schibsted Media Group",
   "published_at": "2025-02-10",
-  "last_attempt_at": "2026-11-13T05:08:14+00:00",
+  "last_attempt_at": "2026-12-13T10:07:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-partners-with-schibsted-media-group",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "40cc7c9432a2ea401e7bc5a071adbc2f4e43fffb614194dc6800b3cf49a40727",
-  "word_count": 384,
+  "word_count": 421,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-partners-with-schibsted-media-group",
-  "last_checked_at": "2026-11-13T05:08:16+00:00",
+  "last_checked_at": "2026-12-13T10:07:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2025/6e04638f264415e917d4",
   "feed_published_at": "2025-02-10",
   "classification_input_hash": "0e1ff3d86efa8f6b45bee3a35e7d7dc849933f4fc49d9a2060ae0a62a8ce84b5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-02-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

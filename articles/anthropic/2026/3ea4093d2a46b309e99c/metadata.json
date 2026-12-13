@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-08",
   "title": "Building effective agent automations",
-  "last_attempt_at": "2026-11-13T05:06:17+00:00",
+  "last_attempt_at": "2026-12-13T10:03:51+00:00",
   "published_at": "2026-10-08",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -32,25 +32,30 @@
     "https://github.com/settings/personal-access-tokens/new"
   ],
   "language": "en",
-  "content_hash": "759cd744672dd49de87b2cdfc2c1160f4e6668b548ee689d63829c8fbb951df6",
-  "word_count": 2398,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "In Claude Managed Agents, an agent is a versioned configuration: a model, a system prompt, and tools.",
-    "productivity": "we built a reference implementation that reads custom sources (e.g., Slack and GitHub repos) on a schedule, tracks what changed since the last run, and posts what you need to know"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e1d1e1030eb399bc40f671981b753a2b282405b616a1a4df0310819f64086538",
+  "word_count": 2911,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/building-effective-agent-automations",
-  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_checked_at": "2026-12-13T10:03:51+00:00",
   "last_error": null,
-  "etag": "W/\"4e60d6656a917c84630e7cf94e0013c0\"",
+  "etag": "W/\"f39f5bf637c35c34521322c2ad0ef133\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
-  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-12-13T10:03:51+00:00",
   "path": "articles/anthropic/2026/3ea4093d2a46b309e99c",
-  "classification_input_hash": "d7ef94519b76fbf84b1150b8a9d4e65f2d918952031387b44ae0ce23fd3eefb4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/daily-brief",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/settings/personal-access-tokens/new",
+      "label": "GitHub token"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

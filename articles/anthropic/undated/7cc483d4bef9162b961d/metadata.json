@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:44+00:00",
+  "last_attempt_at": "2026-12-13T10:10:33+00:00",
   "title": "Hostinger helps non-technical users build a website in minutes with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "cbb614019d92158c6e32ed6671990a6561ee37f96831f116e1425f176a5b80d7",
-  "word_count": 1063,
+  "word_count": 1093,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hostinger",
-  "last_checked_at": "2026-11-13T05:08:45+00:00",
+  "last_checked_at": "2026-12-13T10:10:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:08:45+00:00",
   "path": "articles/anthropic/undated/7cc483d4bef9162b961d",
   "classification_input_hash": "9b0ad7246af0861356d8635c61c748d3e603dcb845143160368f343c5cac82bd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

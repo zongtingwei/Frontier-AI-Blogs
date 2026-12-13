@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:26:48.000Z",
-  "last_attempt_at": "2026-11-13T05:06:03+00:00",
+  "last_attempt_at": "2026-12-13T10:08:08+00:00",
   "title": "Claude 2",
   "published_at": "2023-07-11",
   "date_source": "structured_metadata",
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "518d63f1d293e05e471e0ffd328410cf21b47f36c5d7199db79515ab426a5453",
-  "word_count": 883,
+  "word_count": 1005,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-2",
-  "last_checked_at": "2026-11-13T05:06:04+00:00",
+  "last_checked_at": "2026-12-13T10:08:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,17 @@
   "content_updated_at": "2026-11-13T05:06:04+00:00",
   "path": "articles/anthropic/2023/39071a9443e5c8dd9f08",
   "classification_input_hash": "b4470ff935a9f465eff588520cf12ee9686b4b9075167105569db934f12f9926",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf",
+      "label": "Claude 2"
+    },
+    {
+      "url": "https://github.com/openai/human-eval",
+      "label": "Codex HumanEval"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

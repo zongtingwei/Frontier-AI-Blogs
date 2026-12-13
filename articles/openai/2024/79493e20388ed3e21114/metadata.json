@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-10-23T06:27:50.294Z",
   "title": "Vallée Duhamel & Sora",
   "published_at": "2024-12-09",
-  "last_attempt_at": "2026-11-13T05:15:32+00:00",
+  "last_attempt_at": "2026-12-13T10:07:18+00:00",
   "last_error": null,
   "path": "articles/openai/2024/79493e20388ed3e21114",
   "feed_published_at": "2024-12-09",
@@ -28,18 +28,24 @@
   "language": "en-US",
   "page_published_at": "2024-12-09",
   "content_hash": "dbf91e717379507ac22b82f430151964cc94129d7d8f81a568f113b45e5a2564",
-  "word_count": 35,
+  "word_count": 36,
   "tags": [],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora-vallee-duhamel",
-  "last_checked_at": "2026-11-13T05:15:34+00:00",
+  "last_checked_at": "2026-12-13T10:07:21+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:34+00:00",
   "content_updated_at": "2026-11-13T05:15:34+00:00",
   "classification_input_hash": "cecbe8e34eef34084de16269101e42ca711a057984d614621d8096fb365bea1d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

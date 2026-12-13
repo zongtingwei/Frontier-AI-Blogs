@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-02T13:45:59.031Z",
   "title": "Organizational update from OpenAI",
   "published_at": "2020-12-29",
-  "last_attempt_at": "2026-11-13T05:05:34+00:00",
+  "last_attempt_at": "2026-12-13T10:08:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/organizational-update",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "22f757f1de314a82d59861a4cb2c5fcf106c4b646373c91ad35d5d7564592081",
-  "word_count": 560,
+  "word_count": 606,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/organizational-update",
-  "last_checked_at": "2026-11-13T05:05:36+00:00",
+  "last_checked_at": "2026-12-13T10:08:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2020/2edd5eb6d2607e83b5b6",
   "feed_published_at": "2020-12-29",
   "classification_input_hash": "fe3609d370129b18b0dc2cfbd5f68875dec89d7926ace8534c44e09e455af447",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2020-12-29",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

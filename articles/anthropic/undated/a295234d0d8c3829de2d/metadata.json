@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - January 2025",
-  "last_attempt_at": "2026-11-13T05:10:15+00:00",
+  "last_attempt_at": "2026-12-13T10:10:12+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,12 @@
   "description": null,
   "author": null,
   "resources": [
-    "https://arxiv.org/abs/2407.14435"
+    "https://arxiv.org/abs/2407.14435",
+    "https://transformer-circuits.pub/"
   ],
   "language": "en",
   "content_hash": "93d7e71b1c962cdf06aa8771cc550003fb9412e2c1a56e5ae2a9f06d36a81c9f",
-  "word_count": 757,
+  "word_count": 948,
   "tags": [
     "llm"
   ],
@@ -31,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/january-update/index.html",
-  "last_checked_at": "2026-11-13T05:10:16+00:00",
+  "last_checked_at": "2026-12-13T10:10:12+00:00",
   "last_error": null,
   "etag": "W/\"d9a100bbd7b670c6f1589caaf3653f11\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:52 GMT",
@@ -40,5 +41,17 @@
   "path": "articles/anthropic/undated/a295234d0d8c3829de2d",
   "feed_updated_at": "2025-01-27T00:00:00+00:00",
   "classification_input_hash": "cee6b0e2cbf66329035ee79ccb88ceaf3b57c4c908a6268f08ea79d6404ada17",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.14435",
+      "label": "Rajamanoharan et al (2024)"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

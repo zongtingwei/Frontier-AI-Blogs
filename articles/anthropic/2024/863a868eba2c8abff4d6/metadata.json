@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-13T17:55:13.000Z",
-  "last_attempt_at": "2026-11-13T05:09:10+00:00",
+  "last_attempt_at": "2026-12-13T10:07:23+00:00",
   "title": "Using dictionary learning features as classifiers",
   "published_at": "2024-10-16",
   "date_source": "structured_metadata",
@@ -21,25 +21,30 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
-  "language": "en",
-  "content_hash": "fde3de89e9ddedefe31a660fb5405948f4ba3a1efdf8e35076bf812353aba4ad",
-  "word_count": 80,
-  "tags": [
-    "llm"
+  "resources": [
+    "https://transformer-circuits.pub/2024/features-as-classifiers/index.html"
   ],
-  "tag_evidence": {
-    "llm": "developing feature-based classifiers, which might be of interest to researchers working actively in this space"
-  },
-  "classification_method": "semantic_topics_v2",
+  "language": "en",
+  "content_hash": "9f0fb2dffd874dfef7d9b4583604b7d5f035eab5f7a1780705d1c67389463f05",
+  "word_count": 99,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/features-as-classifiers",
-  "last_checked_at": "2026-11-13T05:09:10+00:00",
+  "last_checked_at": "2026-12-13T10:07:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:10+00:00",
-  "content_updated_at": "2026-11-13T05:09:10+00:00",
+  "content_updated_at": "2026-12-13T10:07:24+00:00",
   "path": "articles/anthropic/2024/863a868eba2c8abff4d6",
-  "classification_input_hash": "8d0484aca1df06bf796d36fd01e0c87802d3febfca9674beefe47b4474572523",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2024/features-as-classifiers/index.html",
+      "label": "Read Transformer Circuits"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

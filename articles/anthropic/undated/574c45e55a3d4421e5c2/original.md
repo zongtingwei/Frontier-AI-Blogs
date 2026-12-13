@@ -6,8 +6,6 @@ Case study | Claude Code
 
 # Wiz migrates a 50,000-line codebase with Claude Code, achieving 2x performance gains
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)
@@ -58,8 +56,6 @@ Wiz’s engineers now consult Claude Code before reaching out to colleagues, use
 
 Benodis sees the current mission as embedding Claude Code into every part of the development process. The team is also building an agent powered by Claude that monitors code in production, detects bugs and anomalies, and surfaces issues before they escalate. Individual developers now run multiple Claude Code instances simultaneously, each working on separate features in parallel. “It can’t get any better than this,” said Levin. “It makes things that were impossible, possible.”
 
-
-![Claude Code on the web](https://assets.claude.com/f86dde63aac75ae3fcf058b66769625b7dd62988.jpg?w=2400&q=75&fm=webp&fit=max)
 
 Delegate coding tasks directly from your browser. Kick off multiple sessions in parallel across repositories, with real-time progress tracking.
 

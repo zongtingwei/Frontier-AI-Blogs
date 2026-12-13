@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:07:57+00:00",
+  "last_attempt_at": "2026-12-13T10:08:19+00:00",
   "title": "Language models (mostly) know what they know",
   "published_at": "2022-07-11",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "dda99e7ce26e2ff65a6179cdb922bfda2692eed1e2e01e3619a5d8d66f82f073",
-  "word_count": 228,
+  "word_count": 238,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/language-models-mostly-know-what-they-know",
-  "last_checked_at": "2026-11-13T05:07:58+00:00",
+  "last_checked_at": "2026-12-13T10:08:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:07:58+00:00",
   "path": "articles/anthropic/2022/670397a4d6a661381461",
   "classification_input_hash": "ad1da1087ca30af8eb1beb65413bdfa37e28310db2ae83e6d69b983fac8b589b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2207.05221",
+      "label": "Read Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

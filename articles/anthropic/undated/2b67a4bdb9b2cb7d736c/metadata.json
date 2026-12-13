@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:24+00:00",
+  "last_attempt_at": "2026-12-13T10:11:16+00:00",
   "title": "Cyera on making Claude Cowork the front door to 40 tools",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "4d40661d0479a0e73bef8c21cd492ef4401458289dca2577893b4847a3557e3a",
-  "word_count": 2007,
+  "word_count": 2121,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cyera-qa",
-  "last_checked_at": "2026-11-13T05:05:26+00:00",
+  "last_checked_at": "2026-12-13T10:11:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:05:26+00:00",
   "path": "articles/anthropic/undated/2b67a4bdb9b2cb7d736c",
   "classification_input_hash": "81237217641832ef200666c318d84743c2e1098fc2f9651d4024ca5ef80df3fb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

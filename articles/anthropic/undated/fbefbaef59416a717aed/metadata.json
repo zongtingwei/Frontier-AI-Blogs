@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:43+00:00",
+  "last_attempt_at": "2026-12-13T10:09:25+00:00",
   "title": "Thomson Reuters enhances tax guidance with Claude in Amazon Bedrock",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "aebf3de4c15f98e5679e32fec52dce502f81f1836cec7e4076f12d8a7fa4d65c",
-  "word_count": 929,
+  "word_count": 947,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/thomson-reuters",
-  "last_checked_at": "2026-11-13T05:13:45+00:00",
+  "last_checked_at": "2026-12-13T10:09:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:13:45+00:00",
   "path": "articles/anthropic/undated/fbefbaef59416a717aed",
   "classification_input_hash": "7ecc1eb67e021b3d3ef573b7bfe0eed5579b81292477335c53cb86123f6a1ffa",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-11T01:24:14.000Z",
   "title": "Building on our commitment to American scientific discovery",
-  "last_attempt_at": "2026-11-13T05:08:09+00:00",
+  "last_attempt_at": "2026-12-13T10:03:51+00:00",
   "published_at": "2026-10-08",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-11",
@@ -25,12 +25,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "ca55eab96cbb90b7a1f88f37ca93291bbe6d839306c4879fd33d4b51983b5170",
-  "word_count": 367,
+  "word_count": 440,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/genesis-mission-commitment",
-  "last_checked_at": "2026-11-13T05:08:11+00:00",
+  "last_checked_at": "2026-12-13T10:03:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:08:11+00:00",
   "path": "articles/anthropic/2026/6c062b861d6d205bc313",
   "classification_input_hash": "f293509b76a5d82a422d5a8facfd666fa7d7dd68b68202bb813a2d2227cd871a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

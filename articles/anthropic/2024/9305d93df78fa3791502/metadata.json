@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T16:52:50.000Z",
-  "last_attempt_at": "2026-11-13T05:09:38+00:00",
+  "last_attempt_at": "2026-12-13T10:07:48+00:00",
   "title": "Mike Krieger joins Anthropic as Chief Product Officer",
   "published_at": "2024-05-15",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "7d901894b28f80e23e647d0e7ccf5dde21dc69baf97a5795e48bbb7a023d00f3",
-  "word_count": 269,
+  "word_count": 281,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/mike-krieger-joins-anthropic",
-  "last_checked_at": "2026-11-13T05:09:39+00:00",
+  "last_checked_at": "2026-12-13T10:07:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:09:39+00:00",
   "path": "articles/anthropic/2024/9305d93df78fa3791502",
   "classification_input_hash": "24c2829052a3d3f99cfe64a2041876b20d8e7352b7617642a7a38999e576cf48",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

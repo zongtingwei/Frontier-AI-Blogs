@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:30+00:00",
+  "last_attempt_at": "2026-12-13T10:10:51+00:00",
   "title": "MagicSchool transforms K-12 education for 7 million educators and their students with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "9218f8f3b981afeec942dbc241314f6a9fdaba13e6a85b8dbc7b370b94217623",
-  "word_count": 1092,
+  "word_count": 1144,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/magicschool",
-  "last_checked_at": "2026-11-13T05:07:31+00:00",
+  "last_checked_at": "2026-12-13T10:10:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:31+00:00",
   "path": "articles/anthropic/undated/5ca6f0d8eb4c57f296cb",
   "classification_input_hash": "657eccca7ba434030cc965397f772e90e5e304a7cdbd776c8163d246cbd1693c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

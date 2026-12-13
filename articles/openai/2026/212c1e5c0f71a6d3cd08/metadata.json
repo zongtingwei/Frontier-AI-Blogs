@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Designing delightful frontends with GPT-5.4",
-  "last_attempt_at": "2026-11-13T05:19:34+00:00",
+  "last_attempt_at": "2026-12-13T10:05:10+00:00",
   "published_at": "2026-03-20",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "93a00a9faee4a2fb13f50adb721fa966f67beb01cfb9cdf738f97d5c0ec4cee0",
-  "word_count": 2872,
+  "word_count": 2863,
   "tags": [
     "llm",
     "productivity"
@@ -34,15 +34,25 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4",
-  "last_checked_at": "2026-11-13T05:19:37+00:00",
+  "last_checked_at": "2026-12-13T10:05:10+00:00",
   "last_error": null,
-  "etag": "W/\"bdb72ec3740b706fc84b9dc7f4ff6c3c\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:30:02 GMT",
+  "etag": "W/\"a8b24e4feafbe64a6282a9fa625988a7\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:25:59 GMT",
   "first_archived_at": "2026-11-13T05:05:01+00:00",
   "content_updated_at": "2026-11-13T05:05:01+00:00",
   "path": "articles/openai/2026/212c1e5c0f71a6d3cd08",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "9521a8bfee1abf6c48fdbaac82fb712c59593790bd16193e99c044ef0738ee89",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/openai/skills/tree/main/skills/.curated/frontend-skill",
+      "label": "frontend-skill"
+    }
+  ]
 }

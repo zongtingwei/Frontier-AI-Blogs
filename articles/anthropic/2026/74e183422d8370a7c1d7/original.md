@@ -6,7 +6,7 @@ Source: https://claude.com/resources/articles/how-outtake-built-a-cyber-investig
 
 How Outtake ensures multi-hour agent sessions stay on track to uncover attack network operations
 
-*In our series,* **How startups build with Claude,** we highlight how startups are transforming their industries with AI. In this article, we share how Outtake built an autonomous cyber investigator that detects, investigates, and dismantles digital threats, from cloned login pages to entire adversarial networks.
+*In our series,* **[How startups build with Claude](https://claude.com/resources/collections/how-startups-build-with-claude),** we highlight how startups are transforming their industries with AI. In this article, we share how Outtake built an autonomous cyber investigator that detects, investigates, and dismantles digital threats, from cloned login pages to entire adversarial networks.
 
 | The quick pitch |  | 
 |---|---|
@@ -29,7 +29,7 @@ When targeting a company, attackers typically move through the same process: wea
 
 Before breaking into anything, they harvest publicly available information about an organization, and its executives and employees.
 
-They then turn that intelligence into bait, like a fake website with a fraudulent login page, to trick victims into handing over credentials. The access gained from these lures help the attacker get inside the perimeter to reach an organization’s most valuable and sensitive assets.
+They then turn that intelligence into bait, like a fake website with a fraudulent login page, to trick victims into handing over credentials. The access gained from these lures helps the attacker get inside the perimeter to reach an organization’s most valuable and sensitive assets.
 
 
 This three-part sequence is predictable, but legacy security tooling guards only one slice at a time:

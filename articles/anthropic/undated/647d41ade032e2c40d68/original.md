@@ -24,8 +24,6 @@ Bubble has always believed that the best way for non-coders to build apps is to 
 
 “The #1 business challenge we solved was showing value to users faster,” said Zachary Tessler, AI Engineering Lead at Bubble. The team started with a page generator, then built a Claude-powered AI app generator that created full working apps from prompts. The results were immediate: first-week activation doubled, and twice as many users were still active at the end of their first month. But generating a complete app in one pass wasn’t enough: users needed to iterate on what the generator produced, to move past prototypes into real products. That’s why the team built the Bubble AI Agent, a Claude-powered assistant that helps users refine and extend their apps from within the editor.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-28T23:16:05.362Z",
   "title": "Canva",
   "published_at": "2024-05-16",
-  "last_attempt_at": "2026-11-13T05:12:26+00:00",
+  "last_attempt_at": "2026-12-13T10:07:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/canva",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "9dc9f693ce86ec0c64023a0ac9bf1c5894808fa75f201127f6ff53c9ea04b4a3",
-  "word_count": 789,
+  "word_count": 909,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/canva",
-  "last_checked_at": "2026-11-13T05:12:29+00:00",
+  "last_checked_at": "2026-12-13T10:07:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2024/dd9544defdb791705751",
   "feed_published_at": "2024-05-16",
   "classification_input_hash": "26c9c0429513f605ffc323ad47166704dd950d80d93ba3572fe4c7e672f822bb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

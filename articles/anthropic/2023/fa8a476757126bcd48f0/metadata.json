@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:36:04.000Z",
-  "last_attempt_at": "2026-11-13T05:13:40+00:00",
+  "last_attempt_at": "2026-12-13T10:08:09+00:00",
   "title": "Charting a path to AI accountability ",
   "published_at": "2023-06-13",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "58abeb8debc79eeb26f780fd9d95ddc33c9b409cebfd746f1b6d1eef8e964115",
-  "word_count": 882,
+  "word_count": 910,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/charting-a-path-to-ai-accountability",
-  "last_checked_at": "2026-11-13T05:13:41+00:00",
+  "last_checked_at": "2026-12-13T10:08:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,17 @@
   "content_updated_at": "2026-11-13T05:13:41+00:00",
   "path": "articles/anthropic/2023/fa8a476757126bcd48f0",
   "classification_input_hash": "330cb45c178d39acd1ea9c3e11709c2c7fce2c453a33041baa4ea2f53a0ebcfb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/257e6352c677beeffcbce24233211887173a41dc.pdf",
+      "label": "a response"
+    },
+    {
+      "url": "https://assets.claude.com/257e6352c677beeffcbce24233211887173a41dc.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

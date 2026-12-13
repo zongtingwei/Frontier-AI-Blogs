@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-30T04:11:13.000Z",
-  "last_attempt_at": "2026-11-13T05:08:01+00:00",
+  "last_attempt_at": "2026-12-13T10:04:17+00:00",
   "title": "Our position on open-weights models",
   "published_at": "2026-07-27",
   "date_source": "structured_metadata",
@@ -22,13 +22,14 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2026/modular-pretraining/",
     "https://arxiv.org/abs/2001.08361",
     "https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf",
     "https://www.dni.gov/files/ODNI/documents/assessments/ATA-2026-Unclassified-Report.pdf"
   ],
   "language": "en",
   "content_hash": "99268a9eb691e17df470298c9735300788a354f65d6a4009777cd64972afaf4c",
-  "word_count": 1158,
+  "word_count": 1383,
   "tags": [
     "llm"
   ],
@@ -37,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/position-open-weights-models",
-  "last_checked_at": "2026-11-13T05:08:01+00:00",
+  "last_checked_at": "2026-12-13T10:04:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +46,25 @@
   "content_updated_at": "2026-11-13T05:08:01+00:00",
   "path": "articles/anthropic/2026/688b06fb84f51f177c70",
   "classification_input_hash": "0a568f6180cad53d67c99fab5ae160ff912e5e22e4530e46b52ab3856e2a8084",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.dni.gov/files/ODNI/documents/assessments/ATA-2026-Unclassified-Report.pdf",
+      "label": "2026 Annual Threat Assessment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.08361",
+      "label": "scaling laws"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/modular-pretraining/",
+      "label": "modular training strategies"
+    },
+    {
+      "url": "https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf",
+      "label": "open letter"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

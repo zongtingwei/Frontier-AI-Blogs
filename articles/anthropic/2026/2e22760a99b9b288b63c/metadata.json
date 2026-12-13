@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:33+00:00",
+  "last_attempt_at": "2026-12-13T10:04:43+00:00",
   "title": "New in Claude Managed Agents: self-hosted sandboxes and MCP tunnels",
   "published_at": "2026-05-19",
   "date_source": "structured_metadata",
@@ -21,25 +21,30 @@
     "https://github.com/modal-labs/claude-managed-agents-modal-sandbox/tree/main"
   ],
   "language": "en",
-  "content_hash": "a7147d1592b7fe3d9862cab4a41fa584bb0a1270ca36fca5c4aa3dd2cc6278f3",
-  "word_count": 959,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The [agent loop](https://www.anthropic.com/engineering/managed-agents) that handles orchestration, context management, and error recovery stays on Anthropic’s infrastructure, while tool execution moves to your own configured environment.",
-    "productivity": "Internal databases, private APIs, knowledge bases, and ticketing systems become tools your agents can call."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d7cebb2b7eb7b4b30e3e7bd26c9bd0bf4622bf265e948d896952a71be0e72257",
+  "word_count": 1180,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-managed-agents-updates",
-  "last_checked_at": "2026-11-13T05:05:34+00:00",
+  "last_checked_at": "2026-12-13T10:04:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:34+00:00",
-  "content_updated_at": "2026-11-13T05:05:34+00:00",
+  "content_updated_at": "2026-12-13T10:04:45+00:00",
   "path": "articles/anthropic/2026/2e22760a99b9b288b63c",
-  "classification_input_hash": "d7703e10746081a9d6f30b37a0959e1ccc295eb2ba5a3263946c446b1c54af2f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/modal-labs/claude-managed-agents-modal-sandbox/tree/main",
+      "label": "Modal"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/tree/main/managed_agents/self_hosted_sandboxes",
+      "label": "cookbooks"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

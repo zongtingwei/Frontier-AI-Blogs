@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-08T12:56:53.752Z",
   "title": "GPT‑5.2 derives a new result in theoretical physics",
   "published_at": "2026-02-13",
-  "last_attempt_at": "2026-11-13T05:06:21+00:00",
+  "last_attempt_at": "2026-12-13T10:05:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/new-result-theoretical-physics",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "3bb22a84289f3fb174f8c382c62d37ee24509586fc5513e2ff1dbd030784d446",
-  "word_count": 937,
+  "word_count": 986,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/new-result-theoretical-physics",
-  "last_checked_at": "2026-11-13T05:06:24+00:00",
+  "last_checked_at": "2026-12-13T10:05:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2026/407f7c69ffbce6bc006e",
   "feed_published_at": "2026-02-13",
   "classification_input_hash": "bb96552938adbb87d4218319866aac597261a64c68d544393aac12067b87deed",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2602.12176",
+      "label": "Read the preprint (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.12176",
+      "label": "preprint ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-02-13",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

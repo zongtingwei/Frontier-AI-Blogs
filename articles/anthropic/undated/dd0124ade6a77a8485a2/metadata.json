@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:24+00:00",
+  "last_attempt_at": "2026-12-13T10:09:39+00:00",
   "title": "Brian Impact Foundation powers their search for the next generation of social innovators with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "7861f684da2a02f1c9e691b5130e181be271e4e1712fec6eb2b749d9dccfa04d",
-  "word_count": 671,
+  "word_count": 676,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/brian-impact-foundation",
-  "last_checked_at": "2026-11-13T05:12:25+00:00",
+  "last_checked_at": "2026-12-13T10:09:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:12:25+00:00",
   "path": "articles/anthropic/undated/dd0124ade6a77a8485a2",
   "classification_input_hash": "336faee67e40b0b6d0ac9e20d13c1df85af7acf3a3872835a60f47091d6a4214",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

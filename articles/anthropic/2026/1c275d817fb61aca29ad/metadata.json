@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:47+00:00",
+  "last_attempt_at": "2026-12-13T10:04:52+00:00",
   "title": "Product development in the agentic era",
   "published_at": "2026-04-29",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "53878feae1dc8b2ba13eef2a2b067505f1c8510c587ac8cd7561abfc78a0d65c",
-  "word_count": 949,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "a suite of composable APIs for building and deploying cloud-hosted agents at scale",
-    "productivity": "I can pressure test ideas, automate workflows, and get unstuck."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f27ae9cd734f8a81b0d0bba4f45a03935103335bdf8a83d5c08597c2b99a9ec5",
+  "word_count": 1029,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/product-development-in-the-agentic-era",
-  "last_checked_at": "2026-11-13T05:04:49+00:00",
+  "last_checked_at": "2026-12-13T10:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:49+00:00",
-  "content_updated_at": "2026-11-13T05:04:49+00:00",
+  "content_updated_at": "2026-12-13T10:04:53+00:00",
   "path": "articles/anthropic/2026/1c275d817fb61aca29ad",
-  "classification_input_hash": "c8140f9f7117673e7251c463b7708c2ffa076058d9137dd66bdd46394c6a9398",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

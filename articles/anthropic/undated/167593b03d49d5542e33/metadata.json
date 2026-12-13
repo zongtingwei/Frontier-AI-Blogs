@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:32+00:00",
+  "last_attempt_at": "2026-12-13T10:11:27+00:00",
   "title": "Cox Communications on scaling Claude across largest privately-held telecom company in US",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "1557ea0e164e633142c6befa477171a3b4922af9c6f62a2541980ff7f63a62fa",
-  "word_count": 1762,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We’ve built a set of multi-agent systems, all backed by Claude through Bedrock, against our B2B marketing and sales funnel: lead validation and enrichment",
-    "productivity": "We did an enterprise rollout of Claude Code before we ever gave anyone access to Chat or Cowork. So many employees were building their own agents"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "59be74a9117de2e1cb12553c4cc2a8edc6a45d791fcfaadb066173f9f7e43c42",
+  "word_count": 1864,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/cox-communications-qa",
-  "last_checked_at": "2026-11-13T05:04:33+00:00",
+  "last_checked_at": "2026-12-13T10:11:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:33+00:00",
-  "content_updated_at": "2026-11-13T05:04:33+00:00",
+  "content_updated_at": "2026-12-13T10:11:30+00:00",
   "path": "articles/anthropic/undated/167593b03d49d5542e33",
-  "classification_input_hash": "2c99e31b5fa2267d51d38c5e4d017832bc4ab8eeb2c6769a8d65e11456f8382a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

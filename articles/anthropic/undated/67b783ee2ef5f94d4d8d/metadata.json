@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:58+00:00",
+  "last_attempt_at": "2026-12-13T10:10:43+00:00",
   "title": "Intercom provides customer service tech that delivers up to 86% resolution rates with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "f90c279866f2041eb14095cb68db418bde5a8cc360a55196724c6f4f8b6ea579",
-  "word_count": 1234,
+  "word_count": 1268,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/intercom",
-  "last_checked_at": "2026-11-13T05:07:59+00:00",
+  "last_checked_at": "2026-12-13T10:10:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:59+00:00",
   "path": "articles/anthropic/undated/67b783ee2ef5f94d4d8d",
   "classification_input_hash": "48fcd75d5a82817cd395bb28842a5198338c688b32ffe51989af03552f0c7d0d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

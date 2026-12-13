@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Reducing Reward Hacking by Localizing Bad Behavior Instead of Penalizing It",
-  "last_attempt_at": "2026-11-13T05:16:25+00:00",
+  "last_attempt_at": "2026-12-13T10:03:47+00:00",
   "published_at": "2026-10-19",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -33,7 +33,7 @@
   ],
   "language": "en",
   "content_hash": "412b2ef5c2209d51c99c70c1cb9fec5ddafca1ce6deb6ef67560a28ca69346b7",
-  "word_count": 1572,
+  "word_count": 1723,
   "tags": [
     "llm"
   ],
@@ -42,7 +42,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/graft",
-  "last_checked_at": "2026-11-13T05:16:28+00:00",
+  "last_checked_at": "2026-12-13T10:03:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -52,5 +52,67 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "15b677586791d704fd43896d25408515a09424219a9bb65ed59a04bbfc0e88f8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2610.17062",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/jnward/GRAFT",
+      "label": "Code"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+      "label": "causing real-world incidents"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "autonomously conducting cyberattacks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18397",
+      "label": "research sabotage"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.11926",
+      "label": "monitor-exploiting policies"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.13692",
+      "label": "too subtle for the judge to catch"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.17776",
+      "label": "impersonating them"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "label": "agentic means"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.04332",
+      "label": "gradient routing"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.07084",
+      "label": "Countdown-Code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.17596",
+      "label": "Terminal Wrench"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/inoculation-prompting/",
+      "label": "inoculation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.04340",
+      "label": "prompting"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.17062",
+      "label": "paper"
+    }
+  ]
 }

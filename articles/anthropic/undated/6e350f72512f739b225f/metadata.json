@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:14+00:00",
+  "last_attempt_at": "2026-12-13T10:10:40+00:00",
   "title": "Office Hours: Building the case for leaders who ship with DoorDash",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "bcd121004187518d52116495294350988889ad04d2713d941e201fe2529ad9e3",
-  "word_count": 5648,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "It’s an infrastructure investment where we have VMs that are in the DoorDash cloud, where you can spin up Claude sessions that are, blessed by security, that have access to the right type of tools.",
-    "productivity": "try to get projects done in 3 to 5x less time. So, like, if a project last year would have taken you 12 weeks, try to get it done in at max four weeks"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4ea9ca4725389dbaeeb9e42eff800fae793e2776f6cc90b32a2518c1ee43cda5",
+  "word_count": 5915,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/doordash-boris-office-hours",
-  "last_checked_at": "2026-11-13T05:08:16+00:00",
+  "last_checked_at": "2026-12-13T10:10:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:16+00:00",
-  "content_updated_at": "2026-11-13T05:08:16+00:00",
+  "content_updated_at": "2026-12-13T10:10:42+00:00",
   "path": "articles/anthropic/undated/6e350f72512f739b225f",
-  "classification_input_hash": "97e09f445d53315734cc9e565757710109c359d00213ef6b10f5d7eb6331e2a5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

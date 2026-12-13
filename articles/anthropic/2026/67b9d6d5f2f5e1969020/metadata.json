@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:58+00:00",
+  "last_attempt_at": "2026-12-13T10:04:21+00:00",
   "title": "Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5",
   "published_at": "2026-07-20",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "0070f170f0ccf02a9ca60d6046523aff020ac4112399056f90fd4ba4666dbf6c",
-  "word_count": 1351,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "\"We tested Fable, and we love its capability for self-reflection and self-verification,\"",
-    "productivity": "Rakuten deployed agents across product, sales, marketing, and finance inside a week, plugged into Slack, Microsoft Teams, and the company's own task system."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "cc4bca53e2bfc0a0bb1cc6cc6d18fec678213f3eeac60dac1b9bad8fde94a41c",
+  "word_count": 1451,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
-  "last_checked_at": "2026-11-13T05:08:00+00:00",
+  "last_checked_at": "2026-12-13T10:04:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:00+00:00",
-  "content_updated_at": "2026-11-13T05:08:00+00:00",
+  "content_updated_at": "2026-12-13T10:04:23+00:00",
   "path": "articles/anthropic/2026/67b9d6d5f2f5e1969020",
-  "classification_input_hash": "909bbbf1ad84ca635d8502c7ec9d2cb01dace1db4875edde9aec46ad49fa80b9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

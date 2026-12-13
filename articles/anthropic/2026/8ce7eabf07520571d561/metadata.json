@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-06T17:09:29.000Z",
   "title": "Project EVE: Claude plays MMORPGs",
-  "last_attempt_at": "2026-11-13T05:09:25+00:00",
+  "last_attempt_at": "2026-12-13T10:03:39+00:00",
   "published_at": "2026-11-06",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-06",
@@ -24,23 +24,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "fece080d57c33c3af66696dda87a7ce572775eaf194cb6b4b3caf2a4d551ab75",
-  "word_count": 4203,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Newer models made consistent profits where simple algorithmic strategies lost money. The average earnings tripled from Claude Opus 4.6"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "36e02aa2ba17572449b0aa8cced12126a2767cbe3f8bc1112b006e7682b0b6be",
+  "word_count": 4554,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
-  "last_checked_at": "2026-11-13T05:09:26+00:00",
+  "last_checked_at": "2026-12-13T10:03:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:26+00:00",
-  "content_updated_at": "2026-11-13T05:09:26+00:00",
+  "content_updated_at": "2026-12-13T10:03:40+00:00",
   "path": "articles/anthropic/2026/8ce7eabf07520571d561",
-  "classification_input_hash": "0de045cb59d3c7d290694bff385db4a256646eef910961764e22a09f36c025ae",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

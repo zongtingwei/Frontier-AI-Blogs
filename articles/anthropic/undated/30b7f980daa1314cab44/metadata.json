@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:40+00:00",
+  "last_attempt_at": "2026-12-13T10:11:14+00:00",
   "title": "How Syracuse University deployed Claude to every student, faculty member, and staff",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "79b42b513a013f33c3dc1d3e9bdd5829b74ed078d3e0aac4f6ed60b92ef4edab",
-  "word_count": 1673,
+  "word_count": 1753,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/syracuse",
-  "last_checked_at": "2026-11-13T05:05:41+00:00",
+  "last_checked_at": "2026-12-13T10:11:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:05:41+00:00",
   "path": "articles/anthropic/undated/30b7f980daa1314cab44",
   "classification_input_hash": "186c12f53cdfcb31869cd83046fbb80e651650316c02855276d3553e67a1fbaa",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

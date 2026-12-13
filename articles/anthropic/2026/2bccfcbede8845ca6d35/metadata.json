@@ -9,7 +9,7 @@
     "https://claude.dev/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-24",
-  "last_attempt_at": "2026-11-13T05:05:26+00:00",
+  "last_attempt_at": "2026-12-13T10:03:57+00:00",
   "title": "How we made claude.ai 3x faster in two weeks",
   "published_at": "2026-09-23",
   "date_source": "structured_metadata",
@@ -32,25 +32,21 @@
   ],
   "resources": [],
   "language": "en",
-  "content_hash": "0a363fb403b05e6d33affcea8f4aff9cdcd81e8595c871f38a6d28dd8d48175d",
-  "word_count": 3594,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude found bottlenecks, built benchmarks, shipped improvements, and watched every deploy. We steered by setting goals, making tradeoffs, and approving every change.",
-    "productivity": "we made the core user experience of claude.ai and the Claude desktop app about 3x faster in a two-week sprint"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "1c2e87ac7fa883e432a2db272393a5f129d4698506c2f51412568d63634b92d2",
+  "word_count": 3788,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/how-we-made-claude-ai-faster",
-  "last_checked_at": "2026-11-13T05:05:27+00:00",
+  "last_checked_at": "2026-12-13T10:03:57+00:00",
   "last_error": null,
-  "etag": "W/\"42e63cf1fa6021b64826a97e06b5f65e\"",
+  "etag": "W/\"5f7c2a7bb75eed4ca855c5d67d40780f\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:27+00:00",
-  "content_updated_at": "2026-11-13T05:05:27+00:00",
+  "content_updated_at": "2026-12-13T10:03:57+00:00",
   "path": "articles/anthropic/2026/2bccfcbede8845ca6d35",
-  "classification_input_hash": "905863d5914d7f587740e40077046021c24105800a67166122561eb54abe4fa6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

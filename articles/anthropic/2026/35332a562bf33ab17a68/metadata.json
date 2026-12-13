@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:54+00:00",
+  "last_attempt_at": "2026-12-13T10:05:28+00:00",
   "title": "Updates to Claude Team",
   "published_at": "2026-01-28",
   "date_source": "structured_metadata",
@@ -19,12 +19,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "656d57ca7bb5d7b493fa5a64b7c4f9eddd0833bbb3089f25bdce0dd1c76a98dc",
-  "word_count": 195,
+  "word_count": 211,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-team-updates",
-  "last_checked_at": "2026-11-13T05:05:55+00:00",
+  "last_checked_at": "2026-12-13T10:05:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -32,5 +32,8 @@
   "content_updated_at": "2026-11-13T05:05:55+00:00",
   "path": "articles/anthropic/2026/35332a562bf33ab17a68",
   "classification_input_hash": "66c28649a76facc00fdc769aedcbb5dd93f67cb750d477f11656c90c6f42d5e4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

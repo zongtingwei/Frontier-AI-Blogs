@@ -10,7 +10,7 @@
   ],
   "title": "New GPT‑3 capabilities: Edit & insert",
   "published_at": "2022-03-15",
-  "last_attempt_at": "2026-11-13T05:08:40+00:00",
+  "last_attempt_at": "2026-12-13T10:08:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-3-edit-insert",
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "d2d3fab969685cb88974657b2fc2950c06b73ae58efd5581688a547eec32549d",
-  "word_count": 714,
+  "word_count": 877,
   "tags": [
     "llm",
     "productivity"
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-3-edit-insert",
-  "last_checked_at": "2026-11-13T05:08:43+00:00",
+  "last_checked_at": "2026-12-13T10:08:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2022/7a828343fe90eb89fb43",
   "feed_published_at": "2022-03-15",
   "classification_input_hash": "7c24640c760909facd0f521d99c71284ccb005b6e5e06d4396e20d6e1a2459d8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://copilot.github.com/",
+      "label": "GitHub Copilot ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-03-15",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

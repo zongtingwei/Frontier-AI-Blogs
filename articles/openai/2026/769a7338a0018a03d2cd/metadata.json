@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Building frontend UIs with Codex and Figma",
-  "last_attempt_at": "2026-11-13T05:19:39+00:00",
+  "last_attempt_at": "2026-12-13T10:05:18+00:00",
   "published_at": "2026-02-26",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "4a16dfc0b131a42c8b6a6c7a8b9823ebd3244619584057c635deb2ee223a2a91",
-  "word_count": 839,
+  "word_count": 867,
   "tags": [
     "llm",
     "productivity"
@@ -33,15 +33,21 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma",
-  "last_checked_at": "2026-11-13T05:19:43+00:00",
+  "last_checked_at": "2026-12-13T10:05:18+00:00",
   "last_error": null,
-  "etag": "W/\"62698af3482aa5fa01547db919a82ddb\"",
-  "http_last_modified": "Fri, 13 Nov 2026 05:08:34 GMT",
+  "etag": "W/\"35f605d68bbfb06b80a9d23c94078cab\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:54:51 GMT",
   "first_archived_at": "2026-11-13T05:08:35+00:00",
   "content_updated_at": "2026-11-13T05:08:35+00:00",
   "path": "articles/openai/2026/769a7338a0018a03d2cd",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "ae75e5c899cfc503db4e9a1fe9ec5c7d61bd79472288bb0bcefa6406089eb420",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ]
 }

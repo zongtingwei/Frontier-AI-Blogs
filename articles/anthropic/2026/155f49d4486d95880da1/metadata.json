@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-09-25",
   "title": "What a task costs on Opus 5.5",
-  "last_attempt_at": "2026-11-13T05:04:29+00:00",
+  "last_attempt_at": "2026-12-13T10:03:55+00:00",
   "published_at": "2026-09-25",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -23,25 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "66efeacff223e17006a014c7bee8cfe2a90dede3a2b90b69db380bf7944c96a5",
-  "word_count": 4902,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Two models with the same cost per token can cost very different amounts on the same task.",
-    "productivity": "Give the model a way to check its work, and start changes that span files in plan mode."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8dec2a1b721bca790eda5191d7f032f581b3e065398a1d53f4ed17d725adef41",
+  "word_count": 5279,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5",
-  "last_checked_at": "2026-11-13T05:04:31+00:00",
+  "last_checked_at": "2026-12-13T10:03:56+00:00",
   "last_error": null,
-  "etag": "W/\"53032e956e871c006a9ba5f300328e81\"",
+  "etag": "W/\"b0b9e440144a458fc8878dd0e5755327\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:31+00:00",
-  "content_updated_at": "2026-11-13T05:04:31+00:00",
+  "content_updated_at": "2026-12-13T10:03:56+00:00",
   "path": "articles/anthropic/2026/155f49d4486d95880da1",
-  "classification_input_hash": "ec6846eae4c07dba603335a950b22c63a9f6ecb7fbdae047348feec8e1f16ac6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

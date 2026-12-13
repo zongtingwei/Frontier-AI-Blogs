@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:19+00:00",
+  "last_attempt_at": "2026-12-13T10:09:31+00:00",
   "title": "OffDeal powers every stage of M&A advisory with one Claude-based agent",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "a4c8237bb86f342ff199d2e08bb2ef38dfb2cb807f6ab6d911fe18f7d77e8926",
-  "word_count": 1321,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Increased eval accuracy from 25% to 85% after switching to the Claude Agent SDK and iterating on MCP design and prompting",
-    "productivity": "Achieved 5 to 8 concurrent deals managed by each banker, with AI handling work across every phase of the deal lifecycle"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f1c69a0f7efdf58d6b208653a5979d6eadd9a85e33462e11d510e4c68db89468",
+  "word_count": 1379,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/offdeal",
-  "last_checked_at": "2026-11-13T05:13:20+00:00",
+  "last_checked_at": "2026-12-13T10:09:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:20+00:00",
-  "content_updated_at": "2026-11-13T05:13:20+00:00",
+  "content_updated_at": "2026-12-13T10:09:33+00:00",
   "path": "articles/anthropic/undated/f0027bbb293c4cdfdb4e",
-  "classification_input_hash": "4664f2fda46eb0ef8b606ca8c565f12cfcdbbeac742bbcee0778cc44bef01626",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

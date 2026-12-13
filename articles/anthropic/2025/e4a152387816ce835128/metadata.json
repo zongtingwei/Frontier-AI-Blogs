@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:46+00:00",
+  "last_attempt_at": "2026-12-13T10:05:55+00:00",
   "title": "How to integrate APIs seamlessly",
   "published_at": "2025-10-27",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "276d8f418a053c0f98bd1cd34d0bdeb6f3b9f953a3482b881223e18c0dc19fcd",
-  "word_count": 1286,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "You can integrate AI coding assistants like Claude into your integration workflows to design resilient architectures before writing code"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "87d836855daad7ae7d4cd3d6e9462750cbe8ab38017ee41be3bc8879c5e5bafc",
+  "word_count": 1352,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/integrate-apis-seamlessly",
-  "last_checked_at": "2026-11-13T05:12:47+00:00",
+  "last_checked_at": "2026-12-13T10:05:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:47+00:00",
-  "content_updated_at": "2026-11-13T05:12:47+00:00",
+  "content_updated_at": "2026-12-13T10:05:56+00:00",
   "path": "articles/anthropic/2025/e4a152387816ce835128",
-  "classification_input_hash": "b68ca4822bdac4e582a5d50c105cafdaa86d63e30373664a23eb684f4c0e270d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

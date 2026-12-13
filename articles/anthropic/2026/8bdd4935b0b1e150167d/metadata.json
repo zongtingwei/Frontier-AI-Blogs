@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:20.000Z",
-  "last_attempt_at": "2026-11-13T05:09:23+00:00",
+  "last_attempt_at": "2026-12-13T10:05:08+00:00",
   "title": "How Australia uses Claude: Findings from the Anthropic Economic Index",
   "published_at": "2026-03-31",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "ea8210b27df16f8dd7e47dab0dc580106211f9a41f13bc570df5a29a17611501",
-  "word_count": 2007,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "46% of Claude conversations are for work, 7% for coursework, 47% for personal use."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e9d3d94a7747d23edddb6bfe0eabcf250c9d3b5c70eaf01d1dd96157d36b9e67",
+  "word_count": 2261,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/how-australia-uses-claude",
-  "last_checked_at": "2026-11-13T05:09:24+00:00",
+  "last_checked_at": "2026-12-13T10:05:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:24+00:00",
-  "content_updated_at": "2026-11-13T05:09:24+00:00",
+  "content_updated_at": "2026-12-13T10:05:08+00:00",
   "path": "articles/anthropic/2026/8bdd4935b0b1e150167d",
-  "classification_input_hash": "981144e752d8bb621cbb7204c99b5d9d4e69246e284c532924bfb9ffda33e776",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

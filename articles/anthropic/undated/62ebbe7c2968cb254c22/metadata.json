@@ -10,17 +10,19 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Insights on Crosscoder Model Diffing",
-  "last_attempt_at": "2026-11-13T05:07:46+00:00",
+  "last_attempt_at": "2026-12-13T10:10:48+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html",
   "description": null,
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/"
+  ],
   "language": "en",
   "content_hash": "b35238be10c6f4583059724708a954e65851054ae4fec8f0d8184e77e6b0c20b",
-  "word_count": 2374,
+  "word_count": 2475,
   "tags": [
     "llm"
   ],
@@ -29,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html",
-  "last_checked_at": "2026-11-13T05:07:47+00:00",
+  "last_checked_at": "2026-12-13T10:10:49+00:00",
   "last_error": null,
   "etag": "W/\"a90ee93a36f51efffcedce9370dacb61\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:48 GMT",
@@ -38,5 +40,13 @@
   "path": "articles/anthropic/undated/62ebbe7c2968cb254c22",
   "feed_updated_at": "2025-02-19T00:00:00+00:00",
   "classification_input_hash": "fff0a88f51cfeb05db9d9396a5ea49aee317f29c402d407be703c920f6ae9653",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

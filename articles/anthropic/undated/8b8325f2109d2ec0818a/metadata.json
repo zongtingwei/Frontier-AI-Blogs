@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:22+00:00",
+  "last_attempt_at": "2026-12-13T10:10:23+00:00",
   "title": "Graphite speeds up code review by 40x with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ede838e403eb31339ec6abc49ac6fb4a0c3df76100ef5e6490d03b833d23c741",
-  "word_count": 924,
+  "word_count": 965,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/graphite",
-  "last_checked_at": "2026-11-13T05:09:24+00:00",
+  "last_checked_at": "2026-12-13T10:10:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:09:24+00:00",
   "path": "articles/anthropic/undated/8b8325f2109d2ec0818a",
   "classification_input_hash": "e77b194e0813645e6fa627f2de4b4571e7b6b598f02d5089dbce8fbd4a75354e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

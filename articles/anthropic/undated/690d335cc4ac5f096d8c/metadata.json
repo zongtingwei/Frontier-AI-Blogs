@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:01+00:00",
+  "last_attempt_at": "2026-12-13T10:10:42+00:00",
   "title": "Freedom Forever automates permit workflows with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "92ac13a417e96baaf070cfb41bd26035eba6ba3166a28299c15bf7749b45757b",
-  "word_count": 1135,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The team created eight internal mock sites replicating real-world challenges—simple single-page forms, multi-step workflows, blocking interfaces like cookie consent and pop-ups",
-    "productivity": "The permit email processing agent—their highest-volume deployment—processed approximately 19,000 emails in its first month of production"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9ca193a01bbf5a94026548ce77a43f379ec45dc5d4f31fce0fa2ef4766835e8d",
+  "word_count": 1194,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/freedom-forever",
-  "last_checked_at": "2026-11-13T05:08:03+00:00",
+  "last_checked_at": "2026-12-13T10:10:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:03+00:00",
-  "content_updated_at": "2026-11-13T05:08:03+00:00",
+  "content_updated_at": "2026-12-13T10:10:44+00:00",
   "path": "articles/anthropic/undated/690d335cc4ac5f096d8c",
-  "classification_input_hash": "c4bc7f4c2bcc7e7b2301e8aeefbbb5eb6f45c56f4c35fee548ce60c5b0b2659c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

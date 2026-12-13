@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T18:54:44.091Z",
   "title": "Introducing ChatGPT for Excel and new financial data integrations",
   "published_at": "2026-03-05",
-  "last_attempt_at": "2026-11-13T05:07:43+00:00",
+  "last_attempt_at": "2026-12-13T10:05:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-for-excel",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "c042cc12e213910485fdb4f157a06dc04670b77be6ac6c7554a059f14d866950",
-  "word_count": 1223,
+  "word_count": 1391,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-for-excel",
-  "last_checked_at": "2026-11-13T05:07:46+00:00",
+  "last_checked_at": "2026-12-13T10:05:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/61b0991879bce7e14b6f",
   "feed_published_at": "2026-03-05",
   "classification_input_hash": "2114d7f48390ff6f9ccf699eec1fdda7ca89e1139ea8f4ba77eab819452a5f31",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-03-05",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

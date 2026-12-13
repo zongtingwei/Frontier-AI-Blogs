@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T08:59:22.232Z",
   "title": "Our views on AI policy and political advocacy",
   "published_at": "2026-06-01",
-  "last_attempt_at": "2026-11-13T05:06:56+00:00",
+  "last_attempt_at": "2026-12-13T10:04:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/our-views-on-ai-policy-and-political-advocacy",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "0be66ae864f0e62b77287f1f09091207178715abda9420c048bec7eda6d7ac5a",
-  "word_count": 446,
+  "word_count": 455,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/our-views-on-ai-policy-and-political-advocacy",
-  "last_checked_at": "2026-11-13T05:06:59+00:00",
+  "last_checked_at": "2026-12-13T10:04:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2026/4ef2b036d4be161754fd",
   "feed_published_at": "2026-06-01",
   "classification_input_hash": "5cba8770cd8b385dc7dd8babb41e96d839002129559db68877cb5db27e2a4c48",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-06-01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

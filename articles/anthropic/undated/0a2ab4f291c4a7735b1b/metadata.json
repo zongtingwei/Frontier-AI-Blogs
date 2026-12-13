@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - July 2025",
-  "last_attempt_at": "2026-11-13T05:04:05+00:00",
+  "last_attempt_at": "2026-12-13T10:11:35+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -23,12 +23,18 @@
     "https://arxiv.org/pdf/2407.10785",
     "https://arxiv.org/pdf/2407.14662",
     "https://arxiv.org/pdf/2507.12464v1",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html",
+    "https://transformer-circuits.pub/2021/framework/index.html#copying--primitive-in-context-learning",
+    "https://transformer-circuits.pub/2021/framework/index.html#induction-heads",
+    "https://www.biorxiv.org/content/10.1101/2024.11.14.623630v1",
+    "https://www.biorxiv.org/content/10.1101/2025.02.06.636901v1",
     "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
     "https://www.biorxiv.org/content/10.1101/2025.05.29.656902v1.full.pdf"
   ],
   "language": "en",
   "content_hash": "c379307e044e2081c6aa660350bd88008f0e1a65c3365f4de00bdc402be786bb",
-  "word_count": 3187,
+  "word_count": 3668,
   "tags": [
     "llm",
     "life-sciences"
@@ -39,7 +45,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/july-update/index.html",
-  "last_checked_at": "2026-11-13T05:04:08+00:00",
+  "last_checked_at": "2026-12-13T10:11:35+00:00",
   "last_error": null,
   "etag": "W/\"d1c96168be9a10a2a37ac04a511464a6\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:53 GMT",
@@ -48,5 +54,149 @@
   "path": "articles/anthropic/undated/0a2ab4f291c4a7735b1b",
   "feed_updated_at": "2025-07-25T00:00:00+00:00",
   "classification_input_hash": "774cb2a934cd50a74c37e64327629d284d98277d54ba071ecb0c322d83be00ea",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "A Mathematical Framework for Transformer Circuits"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.14662",
+      "label": "Wattenberg & Viegas 2024"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#copying--primitive-in-context-learning",
+      "label": "copy head"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#induction-heads",
+      "label": "induction head"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.06.636901v1",
+      "label": "2"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.10785",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.12464v1",
+      "label": "here"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.14.623630v1",
+      "label": "1"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.06.636901v1",
+      "label": "2"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.08764",
+      "label": "3"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+      "label": "6"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.14.623630v1",
+      "label": "1"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+      "label": "6"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+      "label": "6"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.14.623630v1",
+      "label": "1"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.06.636901v1",
+      "label": "2"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+      "label": "6"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+      "label": "6"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.08764",
+      "label": "3"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.14.623630v1",
+      "label": "1"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.06.636901v1",
+      "label": "2"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.08764",
+      "label": "3"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.14.623630v1",
+      "label": "1"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.06.636901v1",
+      "label": "2"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+      "label": "6"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+      "label": "6"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.14.623630v1",
+      "label": "1"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.08764",
+      "label": "3"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.05.29.656902v1.full.pdf",
+      "label": "this paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.10931",
+      "label": "5"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.14.623630v1",
+      "label": "InterPLM: Discovering interpretable features in protein language models via sparse autoencoders"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.02.06.636901v1",
+      "label": "From mechanistic interpretability to mechanistic biology: Training, evaluating, and interpreting sparse autoencoders on protein language models."
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.08764",
+      "label": "Towards interpretable protein structure prediction with sparse autoencoders."
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.10931",
+      "label": "Approaching an unknown communication system by latent space exploration and causal inference."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

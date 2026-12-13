@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:10:44.000Z",
-  "last_attempt_at": "2026-11-13T05:08:15+00:00",
+  "last_attempt_at": "2026-12-13T10:07:20+00:00",
   "title": "Powering the next generation of AI development with AWS",
   "published_at": "2024-11-22",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "c474c2d061f16c01dff61e3e521d29b410aa47cfd3528978b249e7fe86704180",
-  "word_count": 515,
+  "word_count": 554,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-amazon-trainium",
-  "last_checked_at": "2026-11-13T05:08:16+00:00",
+  "last_checked_at": "2026-12-13T10:07:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:08:16+00:00",
   "path": "articles/anthropic/2024/6e571b86cdcf74a06044",
   "classification_input_hash": "671b52fba516a12cc7e449be5c8bae8b66c130615f8fe93f77bb0f511c1b8ec4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

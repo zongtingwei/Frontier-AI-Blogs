@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:13+00:00",
+  "last_attempt_at": "2026-12-13T10:10:25+00:00",
   "title": "How Zapier’s marketing and engineering teams use Claude Cowork to delegate real work",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "7950a827cd4bfe5f94af61d635d961e1c1fec1ae835471ebf772f798badd7da4",
-  "word_count": 1539,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude ran 15 SQL queries synthesizing live data from six engineering systems: GitLab, Jira, Productboard, OpsLevel, Jellyfish, and incident tracking",
-    "productivity": "I can query our product database, write messaging docs, and build landing pages in the same session. That used to mean coordinating across three different teams."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a2464284d8e90a4f328e63d20771510b59bacdcd5cae57093553b0cc3069effd",
+  "word_count": 1607,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/zapier-cowork-qa",
-  "last_checked_at": "2026-11-13T05:09:14+00:00",
+  "last_checked_at": "2026-12-13T10:10:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:14+00:00",
-  "content_updated_at": "2026-11-13T05:09:14+00:00",
+  "content_updated_at": "2026-12-13T10:10:28+00:00",
   "path": "articles/anthropic/undated/88a6af834d64f1d9c7db",
-  "classification_input_hash": "602527587e1d9210056f9caa4efaf6bf080dbb5412cae0249fd1965587e00dfb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

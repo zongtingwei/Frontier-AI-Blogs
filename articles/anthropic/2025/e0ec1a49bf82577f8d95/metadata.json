@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:39+00:00",
+  "last_attempt_at": "2026-12-13T10:05:58+00:00",
   "title": "Introducing Agent Skills",
   "published_at": "2025-10-16",
   "date_source": "structured_metadata",
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "65be63f7950a739421a6cab3e039ef8bce4103f6913b7dce848ab3eadaa386a7",
-  "word_count": 774,
+  "word_count": 957,
   "tags": [
     "llm",
     "productivity"
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/skills",
-  "last_checked_at": "2026-11-13T05:12:41+00:00",
+  "last_checked_at": "2026-12-13T10:05:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,13 @@
   "content_updated_at": "2026-11-13T05:12:41+00:00",
   "path": "articles/anthropic/2025/e0ec1a49bf82577f8d95",
   "classification_input_hash": "404f9518341abd19e80db0f3f4a65874e041cc3e32079b797200006791e29743",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills",
+      "label": "GitHub repository"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

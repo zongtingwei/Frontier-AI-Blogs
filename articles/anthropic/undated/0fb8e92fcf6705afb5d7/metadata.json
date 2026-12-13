@@ -8,37 +8,31 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:17+00:00",
-  "title": "Novo Nordisk accelerates clinical documentation and drug development with Claude",
+  "last_attempt_at": "2026-12-13T10:11:31+00:00",
+  "title": "Customer stories",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
-  "canonical_url": "https://claude.com/customers/novo-nordisk",
-  "description": "Novo Nordisk cut clinical documentation from weeks to minutes. Read the case study to see how they use Claude Code.",
+  "canonical_url": "https://claude.com/customers",
+  "description": "See how teams across finance, healthcare, legal, and beyond use Anthropic's Claude to solve their most complex challenges.",
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "68f29199d14abb47e69d32aadd276ff9f0c7c761675cf9ee84726a5c034cb5d4",
-  "word_count": 1082,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "The platform combines retrieval-augmented generation ([RAG](https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects)) with domain expert-approved text",
-    "productivity": "even non-technical team members can prototype ideas",
-    "life-sciences": "The pinnacle of this process is the clinical study report (CSR), which summarizes drug trial results in a document that can be up to 300 pages long."
-  },
-  "classification_method": "semantic_topics_v2",
-  "final_url": "https://claude.com/customers/novo-nordisk",
-  "last_checked_at": "2026-11-13T05:04:18+00:00",
+  "content_hash": "6a2a0518eba66da404d1908a2fdffc5c685bf1647d25245adc2b73aebeaf0356",
+  "word_count": 74,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "final_url": "https://claude.com/customers",
+  "last_checked_at": "2026-12-13T10:11:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
-  "content_updated_at": "2026-11-13T05:04:18+00:00",
+  "content_updated_at": "2026-12-13T10:11:34+00:00",
   "path": "articles/anthropic/undated/0fb8e92fcf6705afb5d7",
-  "classification_input_hash": "4545f0402e642597d5f6e50d0c2faa23c4ab6979c6264e544898fe617027880e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

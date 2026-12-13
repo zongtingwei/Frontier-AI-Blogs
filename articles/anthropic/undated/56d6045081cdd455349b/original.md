@@ -60,8 +60,6 @@ People now see Claude show up in their Notion task doing work, and they give a t
 
 Every agent that you create is locked down from a permission standpoint by default, which means it starts private. You have to share it explicitly. Then we have a bunch of different access permissions: some people will only be able to chat with it, some people can trigger it, some people can edit it. When you have 20 or 30 people working on the same shared task board, how do you make sure that at the right point, the right person is brought in? The way that we think about solving the automated workflow is also solving the permissions and collaboration problems. Those go hand in hand.
 
-![Claude Managed Agents: Get to production 10x faster](https://assets.claude.com/ff7c99d19d7cdf50b2e9bf56cc15f9f5d406ce19.jpg?w=2400&q=75&fm=webp&fit=max)
-
 We're launching Claude Managed Agents, a suite of composable APIs for building and deploying cloud-hosted agents at scale.
 
 [Read more](https://claude.com/resources/articles/claude-managed-agents)

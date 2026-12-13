@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:26:43.000Z",
-  "last_attempt_at": "2026-11-13T05:06:05+00:00",
+  "last_attempt_at": "2026-12-13T10:08:04+00:00",
   "title": "Introducing Anthropic's Responsible Scaling Policy",
   "published_at": "2023-09-19",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "5e5d1e744a3017606bd5256130eddec814bc6a425b11967910726124c404c212",
-  "word_count": 850,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "ASL-2 refers to systems that show early signs of dangerous capabilities – for example ability to give instructions on how to build bioweapons – but where the information is not yet useful"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "be589147a0f9e352b67b61f54aae7b5abacaa2f69b16e37a05b8a580e7194106",
+  "word_count": 947,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
-  "last_checked_at": "2026-11-13T05:06:05+00:00",
+  "last_checked_at": "2026-12-13T10:08:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:05+00:00",
-  "content_updated_at": "2026-11-13T05:06:05+00:00",
+  "content_updated_at": "2026-12-13T10:08:06+00:00",
   "path": "articles/anthropic/2023/394ea6d17701b621eaa2",
-  "classification_input_hash": "ad668281a2e1f38186deca69ef0091d24e0cadd9d32861d3444a331db16837d5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

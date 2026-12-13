@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Automated Subtle Emergent Misalignment Research",
-  "last_attempt_at": "2026-11-13T05:16:43+00:00",
+  "last_attempt_at": "2026-12-13T10:09:30+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "030cf4b42fd3973c836001fa09d2244dc3aa52c6fbe86a905fbebc8ad4a3d6bc",
-  "word_count": 5365,
+  "word_count": 5633,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/automated-em-search",
-  "last_checked_at": "2026-11-13T05:16:47+00:00",
+  "last_checked_at": "2026-12-13T10:09:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -47,5 +47,67 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "7dd9a9828414126de703e59ee3346bb78d2e51b82644ea5a4a1be9ad43296338",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+      "label": "Wen et al. 2026"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "Betley et al. 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.11613",
+      "label": "Turner et al. 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.19823",
+      "label": "Wang et al. 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.17511",
+      "label": "Taylor et al. 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18397",
+      "label": "MacDiarmid et al. 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.09742",
+      "label": "Betley et al. 2025b"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "Betley et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18397",
+      "label": "MacDiarmid et al. 2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18397",
+      "label": "MacDiarmid et al. 2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18397",
+      "label": "MacDiarmid et al. 2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.07911",
+      "label": "IFEval, Zhou et al. 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.09742",
+      "label": "Betley et al. 2025b"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "Betley et al. 2025"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+      "label": "Wen et al. 2026"
+    }
+  ]
 }

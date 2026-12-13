@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-05-29T00:25:29.508Z",
   "title": "March 20 ChatGPT outage: Here’s what happened",
   "published_at": "2023-03-24",
-  "last_attempt_at": "2026-11-13T05:04:37+00:00",
+  "last_attempt_at": "2026-12-13T10:08:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/march-20-chatgpt-outage",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "a7c067c20c1c6929355ed117bf8ac08579ee33780750421d280f8e927a38cc9d",
-  "word_count": 1004,
+  "word_count": 1053,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/march-20-chatgpt-outage",
-  "last_checked_at": "2026-11-13T05:04:40+00:00",
+  "last_checked_at": "2026-12-13T10:08:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2023/1811bb452cd9bda48846",
   "feed_published_at": "2023-03-24",
   "classification_input_hash": "1549c5d78d3560dc489d402458b185b7fcc44494299d344bc893afd651c3ca4f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-03-24",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

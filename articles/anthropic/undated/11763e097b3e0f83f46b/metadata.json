@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:22+00:00",
+  "last_attempt_at": "2026-12-13T10:11:30+00:00",
   "title": "Assembled transforms support operations with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "0fa5d616adcc8c7bf30dbea9701008606fac9009e4f10f5fcb054e29eee3813d",
-  "word_count": 1025,
+  "word_count": 1046,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/assembled",
-  "last_checked_at": "2026-11-13T05:04:23+00:00",
+  "last_checked_at": "2026-12-13T10:11:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:04:23+00:00",
   "path": "articles/anthropic/undated/11763e097b3e0f83f46b",
   "classification_input_hash": "c40a656aaea971d180e1f35c497468c4f775858a3809dd4d91ec02ac561b1a98",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

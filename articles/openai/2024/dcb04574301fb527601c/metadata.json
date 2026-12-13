@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-05T11:24:06.479Z",
   "title": "Improving Model Safety Behavior with Rule-Based Rewards",
   "published_at": "2024-07-24",
-  "last_attempt_at": "2026-11-13T05:12:23+00:00",
+  "last_attempt_at": "2026-12-13T10:07:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "0b4ef7745957371dedf3a6930dd212398775b84085f5e759f6b755d64d94f176",
-  "word_count": 1603,
+  "word_count": 1669,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards",
-  "last_checked_at": "2026-11-13T05:12:26+00:00",
+  "last_checked_at": "2026-12-13T10:07:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2024/dcb04574301fb527601c",
   "feed_published_at": "2024-07-24",
   "classification_input_hash": "dd9fccdf42bc9194ab4761c7ed038c0e5bc56efb1087ca6ac3436a554b3c2e94",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/rule-based-rewards-for-language-model-safety.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/safety-rbr-code-and-data",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-07-24",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

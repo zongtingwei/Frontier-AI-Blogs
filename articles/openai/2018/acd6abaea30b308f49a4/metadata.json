@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-08-25T21:58:10.100Z",
   "title": "Retro Contest",
   "published_at": "2018-04-05",
-  "last_attempt_at": "2026-11-13T05:15:50+00:00",
+  "last_attempt_at": "2026-12-13T10:08:49+00:00",
   "last_error": null,
   "path": "articles/openai/2018/acd6abaea30b308f49a4",
   "feed_published_at": "2018-04-05",
@@ -34,18 +34,60 @@
   "language": "en-US",
   "page_published_at": "2018-04-05",
   "content_hash": "7e8033eb410b910d8b0e64787bdb1cd095837c2e286cd1f6672673c9090e3427",
-  "word_count": 1026,
+  "word_count": 1159,
   "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/retro-contest",
-  "last_checked_at": "2026-11-13T05:15:54+00:00",
+  "last_checked_at": "2026-12-13T10:08:52+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:54+00:00",
   "content_updated_at": "2026-11-13T05:15:54+00:00",
   "classification_input_hash": "7200a390a6195aab91b3ff24eed3ada449823004f462f1fbc14c1dd9f3e6550a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1804.03720",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/retro",
+      "label": "Gym Retro (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/retro-baselines",
+      "label": "retro-baselines ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.03720",
+      "label": "Gotta Learn Fast: A New Benchmark for Generalization in RL ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.02298",
+      "label": "Rainbow DQN ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/retro-movies",
+      "label": "dataset of recordings of humans ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/mgbellemare/Arcade-Learning-Environment",
+      "label": "The Arcade Learning Environment ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/retro",
+      "label": "Gym Retro Beta ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.02205",
+      "label": "Retro Learning Environment ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-11T00:15:28.319Z",
   "title": "Operation “High Five”: Philippines political comments",
   "published_at": "2025-06-01",
-  "last_attempt_at": "2026-11-13T05:12:27+00:00",
+  "last_attempt_at": "2026-12-13T10:06:33+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-high-five",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "a7e4924f3e0ac449ce6d51f5bd54c164bb2d05084ea14eb68e1207d5b85238c0",
-  "word_count": 678,
+  "word_count": 747,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-high-five",
-  "last_checked_at": "2026-11-13T05:12:30+00:00",
+  "last_checked_at": "2026-12-13T10:06:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,18 @@
   "path": "articles/openai/2025/dd98a29ff064d3bf407a",
   "feed_published_at": "2025-06-01",
   "classification_input_hash": "43141201d396764a72ff61514ed97acedacea0435f7ac6e1d1ed7c13711602c8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
+      "label": "June 2025 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-06-01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

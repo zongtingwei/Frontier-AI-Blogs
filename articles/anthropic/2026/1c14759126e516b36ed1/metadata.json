@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:47+00:00",
+  "last_attempt_at": "2026-12-13T10:04:14+00:00",
   "title": "Running auto mode in production",
   "published_at": "2026-08-07",
   "date_source": "structured_metadata",
@@ -23,25 +23,21 @@
   ],
   "resources": [],
   "language": "en",
-  "content_hash": "9921cedf16724178c509a4ccba9e87d861340b0e16bf7418060b1f96332941e3",
-  "word_count": 1460,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "a classifier evaluates each action and blocks ones that look potentially harmful",
-    "productivity": "How the teams at Nuro, Gusto, and Garner Health use auto mode to balance speed and safety at production scale."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "56a0596838690cf812cffd811d82799d2b49b6dbf9f04bd621c776e3f19bd101",
+  "word_count": 1541,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/auto-mode-in-production",
-  "last_checked_at": "2026-11-13T05:04:48+00:00",
+  "last_checked_at": "2026-12-13T10:04:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:48+00:00",
-  "content_updated_at": "2026-11-13T05:04:48+00:00",
+  "content_updated_at": "2026-12-13T10:04:17+00:00",
   "path": "articles/anthropic/2026/1c14759126e516b36ed1",
-  "classification_input_hash": "494bb584ce9403e25483c22644714428d709940cc86e0e6232aa7079792c2882",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

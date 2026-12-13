@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:07+00:00",
+  "last_attempt_at": "2026-12-13T10:04:53+00:00",
   "title": "Onboarding Claude Code like a new developer: Lessons from 17 years of development",
   "published_at": "2026-04-28",
   "date_source": "structured_metadata",
@@ -20,23 +20,26 @@
     "https://github.com/ProteoWizard/pwiz-ai"
   ],
   "language": "en",
-  "content_hash": "823fac16350e8be4ca21effac8df77e99d15779e3e9b54f051d09850cad0cae4",
-  "word_count": 1413,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "largely instructing Claude Code instead, and use the tool to autonomously generate automation scripts and MCP implementations."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f8317b17c36d67f6521e29452ade64273ed0dd3eb0860e7a73cc536652a76c11",
+  "word_count": 1545,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development",
-  "last_checked_at": "2026-11-13T05:06:08+00:00",
+  "last_checked_at": "2026-12-13T10:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:08+00:00",
-  "content_updated_at": "2026-11-13T05:06:08+00:00",
+  "content_updated_at": "2026-12-13T10:04:53+00:00",
   "path": "articles/anthropic/2026/39f0f33146d8dde05c82",
-  "classification_input_hash": "724030654461008c5f10cc397a0ccfb3ef8a23379417ce56d88f4679947d9195",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/ProteoWizard/pwiz-ai",
+      "label": "pwiz-ai"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-30T01:28:38.886Z",
   "title": "Basis scales accounting by turning OpenAI model progress into trusted agents",
   "published_at": "2025-08-12",
-  "last_attempt_at": "2026-11-13T05:08:31+00:00",
+  "last_attempt_at": "2026-12-13T10:06:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/basis",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "ec5ef7501630d74a119116657b11ece730147e85ffd42a3a10340bf4274c4445",
-  "word_count": 973,
+  "word_count": 1058,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/basis",
-  "last_checked_at": "2026-11-13T05:08:33+00:00",
+  "last_checked_at": "2026-12-13T10:06:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2025/761bac32927265d3e73c",
   "feed_published_at": "2025-08-12",
   "classification_input_hash": "fe329ce76b39b70b4ae6958f3f0568e8e71edf46370c1bd0f20ea0099be9047e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-08-12",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

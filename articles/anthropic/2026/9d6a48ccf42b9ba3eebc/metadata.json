@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T21:52:59.000Z",
-  "last_attempt_at": "2026-11-13T05:10:02+00:00",
+  "last_attempt_at": "2026-12-13T10:05:11+00:00",
   "title": "Anthropic invests $100 million into the Claude Partner Network",
   "published_at": "2026-03-12",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "89679091256b79a3b101aee0c86d9e9ef0e9204a4cdfcd7b08f4ab947caeab18",
-  "word_count": 543,
+  "word_count": 579,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-partner-network",
-  "last_checked_at": "2026-11-13T05:10:03+00:00",
+  "last_checked_at": "2026-12-13T10:05:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:10:03+00:00",
   "path": "articles/anthropic/2026/9d6a48ccf42b9ba3eebc",
   "classification_input_hash": "02040daf36df0ef54a92cf0196064f5033aca00485472098128cc5e93cb255ae",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

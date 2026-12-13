@@ -74,8 +74,6 @@ But the fix was actually a 40-line markdown file. It named the specific tools to
 
 This pattern held everywhere. When headless sessions wasted money on infrastructure validation, the fix was a different prompt. When chaos validation needed scope gating, the fix was one sentence in the architect prompt. When the AI isn’t doing what you want, the answer is almost always “communicate better,” not “build more.” CLAUDE.md is your most powerful tool because it loads into context every session. Every instruction there applies everywhere, automatically.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

@@ -14,7 +14,7 @@
   "published_at": "2026-06-02",
   "feed_published_at": "2026-06-02",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:15:22+00:00",
+  "last_attempt_at": "2026-12-13T10:04:39+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/chatgpt-sites",
   "description": "Create that kind of lightweight website or app with Codex. ",
@@ -25,7 +25,7 @@
   "language": "en-US",
   "page_published_at": "2026-06-02",
   "content_hash": "711842f5e0b7c2e9fed6cd56669fba67bcbddd46ff8efc39e95bede96eb3eaa8",
-  "word_count": 1104,
+  "word_count": 1063,
   "tags": [
     "productivity"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/chatgpt-sites",
-  "last_checked_at": "2026-11-13T05:15:25+00:00",
+  "last_checked_at": "2026-12-13T10:04:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,11 @@
   "content_updated_at": "2026-11-13T05:15:25+00:00",
   "path": "articles/openai/2026/5d3cdb80692874ce8835",
   "classification_input_hash": "a4c5d8204bf223768f3db8edeeab5d4c6b673d010716d27cada6120e98111f7d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

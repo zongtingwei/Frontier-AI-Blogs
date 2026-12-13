@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-02T14:06:11.795Z",
   "title": "How an astrophysicist uses Codex to help simulate black holes",
   "published_at": "2026-06-11",
-  "last_attempt_at": "2026-11-13T05:04:17+00:00",
+  "last_attempt_at": "2026-12-13T10:04:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/using-codex-to-simulate-black-holes",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "6d7f9d050ee4fcfb8dd30e22678254ec84b49a23ebb6daef5f56ceb1f3b06049",
-  "word_count": 854,
+  "word_count": 871,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/using-codex-to-simulate-black-holes",
-  "last_checked_at": "2026-11-13T05:04:19+00:00",
+  "last_checked_at": "2026-12-13T10:04:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/0fda1a1b5a24b71ccbe1",
   "feed_published_at": "2026-06-11",
   "classification_input_hash": "0844380838e6ef6a5a7725ea5de0f8f997e3332498607525e6ca14e26875a612",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-06-11",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

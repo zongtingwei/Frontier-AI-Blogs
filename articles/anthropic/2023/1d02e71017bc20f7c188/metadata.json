@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:29:56.000Z",
-  "last_attempt_at": "2026-11-13T05:04:50+00:00",
+  "last_attempt_at": "2026-12-13T10:08:01+00:00",
   "title": "Thoughts on the US Executive Order, G7 Code of Conduct, and Bletchley Park Summit",
   "published_at": "2023-11-05",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "8433e97bf5309ff551d480ff1780dc609b3b5203397ac6d25346f2da791cf0ee",
-  "word_count": 912,
+  "word_count": 1175,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/policy-recap-q4-2023",
-  "last_checked_at": "2026-11-13T05:04:51+00:00",
+  "last_checked_at": "2026-12-13T10:08:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:04:51+00:00",
   "path": "articles/anthropic/2023/1d02e71017bc20f7c188",
   "classification_input_hash": "e1c4b9935fd66c5db0faf340f7ee347390cebe7e18c0649b680f44146b192c81",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2023/09/Voluntary-AI-Commitments-September-2023.pdf",
+      "label": "voluntary AI company commitments"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:35+00:00",
+  "last_attempt_at": "2026-12-13T10:06:00+00:00",
   "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
   "published_at": "2025-10-08",
   "date_source": "structured_metadata",
@@ -20,25 +20,26 @@
     "https://github.com/containers/bubblewrap"
   ],
   "language": "en",
-  "content_hash": "79526b4e75c091c5b51cfe9aba57e167f16b8b63f2cc63d5e8e365fab9a0786e",
-  "word_count": 1170,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "effective sandboxing requires *both* filesystem and network isolation. Without network isolation, a compromised agent could exfiltrate sensitive files",
-    "productivity": "Claude writes, tests, and debugs code alongside you, navigating your codebase, editing multiple files, and running commands"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4d5d79966ec921f07a1500d092c79cb948db73a92e45d7c9b45765b6351eeb93",
+  "word_count": 1253,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous",
-  "last_checked_at": "2026-11-13T05:13:38+00:00",
+  "last_checked_at": "2026-12-13T10:06:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:38+00:00",
-  "content_updated_at": "2026-11-13T05:13:38+00:00",
+  "content_updated_at": "2026-12-13T10:06:01+00:00",
   "path": "articles/anthropic/2025/f85df936d62ae12d8b8d",
-  "classification_input_hash": "52f1ad5dd7390d4070278b3676c89c05e32c4a9b51b8bef984187d5368870f91",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/containers/bubblewrap",
+      "label": "Linux bubblewrap"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

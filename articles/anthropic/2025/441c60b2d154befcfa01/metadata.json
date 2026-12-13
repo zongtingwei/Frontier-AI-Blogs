@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:30+00:00",
+  "last_attempt_at": "2026-12-13T10:05:47+00:00",
   "title": "How to create Skills: Key steps, limitations, and examples",
   "published_at": "2025-11-19",
   "date_source": "structured_metadata",
@@ -23,25 +23,42 @@
     "https://github.com/anthropics/skills/tree/main/skill-creator"
   ],
   "language": "en",
-  "content_hash": "4f4fb49c8a3d51788d74027208d787561a1442e2bbf3749563f435f674b42997",
-  "word_count": 4269,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude evaluates skill descriptions against your request to determine relevance. This isn't keyword matching—Claude understands semantic relationships.",
-    "productivity": "Ready to build with Skills? Here's how to start"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "daa2a5f8ad0f6fac503de3c638b5785fdd0fb71bd459e7324b3fda58181cf273",
+  "word_count": 4398,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples",
-  "last_checked_at": "2026-11-13T05:06:32+00:00",
+  "last_checked_at": "2026-12-13T10:05:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:32+00:00",
-  "content_updated_at": "2026-11-13T05:06:32+00:00",
+  "content_updated_at": "2026-12-13T10:05:48+00:00",
   "path": "articles/anthropic/2025/441c60b2d154befcfa01",
-  "classification_input_hash": "0bc5f08e41f3981944ce3ea2c1aecfa7b160657f84292490a8642c37f4d4d69b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skill-creator",
+      "label": "skill creator"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skill-creator",
+      "label": "skill-creator skill"
+    },
+    {
+      "url": "https://github.com/anthropics/skills",
+      "label": "Skills repository on GitHub"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/document-skills/docx",
+      "label": "docx creation skill"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/blob/main/brand-guidelines/SKILL.md?plain=1",
+      "label": "Brand guidelines"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

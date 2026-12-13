@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Poisoning Fine-tuning Datasets of Constitutional Classifiers",
-  "last_attempt_at": "2026-11-13T05:16:18+00:00",
+  "last_attempt_at": "2026-12-13T10:04:54+00:00",
   "published_at": "2026-04-24",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -30,7 +30,7 @@
   ],
   "language": "en",
   "content_hash": "e60160dca9f0a8008992195631dc2fd22d6ab7af927eb3cc0756d967b79fe2f3",
-  "word_count": 3162,
+  "word_count": 3369,
   "tags": [
     "llm"
   ],
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/backdooring-classifiers",
-  "last_checked_at": "2026-11-13T05:16:19+00:00",
+  "last_checked_at": "2026-12-13T10:04:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,5 +49,59 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "4c07fa57ef0f35003b89242e43c3cc5b386adc131eb3fabda60ecd083ea273ba",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic fellowship"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "Souly et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "Souly et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.05526",
+      "label": "Chen et al., 2017"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18837",
+      "label": "Sharma et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "Souly, et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.04603",
+      "label": "Cunningham et al., 2026"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellowship Program"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.09540",
+      "label": "Abbas et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.14486",
+      "label": "Sorscher et al. (2022)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.01470",
+      "label": "WildChat"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12022",
+      "label": "GPQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "MMLU"
+    }
+  ]
 }

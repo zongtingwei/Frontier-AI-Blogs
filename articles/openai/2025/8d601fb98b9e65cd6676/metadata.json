@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-10-22T06:02:28.294Z",
   "title": "Introducing shopping research in ChatGPT",
   "published_at": "2025-11-24",
-  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "last_attempt_at": "2026-12-13T10:05:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-shopping-research",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "f8ecd562f4662b97f6b668f3ffc8d7b03c8ccfb8b4c1e809ba35be13eba5f299",
-  "word_count": 982,
+  "word_count": 1065,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-shopping-research",
-  "last_checked_at": "2026-11-13T05:09:28+00:00",
+  "last_checked_at": "2026-12-13T10:05:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,14 @@
   "path": "articles/openai/2025/8d601fb98b9e65cd6676",
   "feed_published_at": "2025-11-24",
   "classification_input_hash": "ab599e51b2feeb7d07416cbd7419800154390ef0d2b4f68802e3bbcf716ba1d3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-24",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

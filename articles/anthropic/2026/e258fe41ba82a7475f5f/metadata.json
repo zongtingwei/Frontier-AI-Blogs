@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-17T05:44:23.000Z",
   "title": "Strengthening our defenses against distillation attacks",
-  "last_attempt_at": "2026-11-13T05:12:42+00:00",
+  "last_attempt_at": "2026-12-13T10:03:50+00:00",
   "published_at": "2026-10-12",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-17",
@@ -26,23 +26,26 @@
     "https://arxiv.org/abs/2608.09867"
   ],
   "language": "en",
-  "content_hash": "076a592481e7e6dd75270bd223c4880ad4ba8eda3c55bf68903f6a697cbc2c5f",
-  "word_count": 2037,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Distillation attacks are covert, industrial-scale campaigns to extract the capabilities of one model and replicate them in another"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7343fe93662697af76ba13d4ada36fa95dee10206de0ec21d3eee6844b51f765",
+  "word_count": 2389,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/distillation-defenses",
-  "last_checked_at": "2026-11-13T05:12:42+00:00",
+  "last_checked_at": "2026-12-13T10:03:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:42+00:00",
-  "content_updated_at": "2026-11-13T05:12:42+00:00",
+  "content_updated_at": "2026-12-13T10:03:51+00:00",
   "path": "articles/anthropic/2026/e258fe41ba82a7475f5f",
-  "classification_input_hash": "c6384c6909461d9d6a42d5541fd5bc65582bcf1a487b2f1fd6f401dc4670bb7d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2608.09867",
+      "label": "between models"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:12+00:00",
+  "last_attempt_at": "2026-12-13T10:09:32+00:00",
   "title": "Inside Rakuten’s plan to turn every employee into a builder with Claude Managed Agents",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "cc9f6295a7f84039d6ca8cf5e98fbef1ceec51e8ba68dae3d2ad0a11c1352b65",
-  "word_count": 1379,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Our agents with memory remember what went wrong in past sessions and avoid repeating those mistakes.",
-    "productivity": "We deploy each specialist agent within a week, managing long-running tasks across engineering, product, sales, marketing, and finance"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6dd987a2b1f74455c7ad9d6ca69eddfb0bace18ce392b5d30248db0280fdb4d7",
+  "word_count": 1416,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/rakuten-qa",
-  "last_checked_at": "2026-11-13T05:13:13+00:00",
+  "last_checked_at": "2026-12-13T10:09:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:13+00:00",
-  "content_updated_at": "2026-11-13T05:13:13+00:00",
+  "content_updated_at": "2026-12-13T10:09:35+00:00",
   "path": "articles/anthropic/undated/edf1bcb11932fc777050",
-  "classification_input_hash": "19d8e1b0671b61724137c695a82be4205659252ffd968b89e7199ef1ea2dd8d6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T09:52:54.010Z",
   "title": "OpenAI to acquire Ona",
   "published_at": "2026-06-11",
-  "last_attempt_at": "2026-11-13T05:03:24+00:00",
+  "last_attempt_at": "2026-12-13T10:04:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-to-acquire-ona",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "483d4759e075784520a0de3c2da722f7ee4b13c2b32a286d99d45b42a57ea2aa",
-  "word_count": 617,
+  "word_count": 632,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-to-acquire-ona",
-  "last_checked_at": "2026-11-13T05:03:27+00:00",
+  "last_checked_at": "2026-12-13T10:04:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/009f70280ebcc29e7c90",
   "feed_published_at": "2026-06-11",
   "classification_input_hash": "603e0a9cbbcfe608e3ef88dcb86efa10743289a39f0b0556b5dba49c662dccab",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-06-11",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

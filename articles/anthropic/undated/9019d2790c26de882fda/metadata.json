@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:31+00:00",
+  "last_attempt_at": "2026-12-13T10:10:21+00:00",
   "title": "WRTN pioneers AI entertainment and storytelling across Asia with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a8c6e34bd12f4c431c4d13e65f9f6559abff18f7b46d41f00358eb1817f1eb39",
-  "word_count": 876,
+  "word_count": 899,
   "tags": [
     "llm"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/wrtn",
-  "last_checked_at": "2026-11-13T05:09:33+00:00",
+  "last_checked_at": "2026-12-13T10:10:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:09:33+00:00",
   "path": "articles/anthropic/undated/9019d2790c26de882fda",
   "classification_input_hash": "a987c910cd61f4a343a9ba4b811163d55aff7d8425dcecb50d54bfbc2ebb9e6a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

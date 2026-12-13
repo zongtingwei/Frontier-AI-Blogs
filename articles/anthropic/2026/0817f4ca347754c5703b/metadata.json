@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-18T21:26:26.000Z",
   "title": "An update on recent Claude Code quality reports",
-  "last_attempt_at": "2026-11-13T05:03:58+00:00",
+  "last_attempt_at": "2026-12-13T10:04:55+00:00",
   "published_at": "2026-04-23",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-18",
@@ -24,25 +24,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "ac41d297d6bdfd9c919da0b1d22b815c52bfa898cd23098c8009f48fa7cbf03e",
-  "word_count": 1701,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "On March 4, we changed Claude Code's default reasoning effort from `high` to `medium` to reduce the very long latency",
-    "productivity": "In combination with other prompt changes, it hurt coding quality and was reverted on April 20."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "fc21c6bbcf2850c7efcbc082ea161564775fbd1e431b46280fb4abee86e9ec80",
+  "word_count": 1840,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/april-23-postmortem",
-  "last_checked_at": "2026-11-13T05:03:59+00:00",
+  "last_checked_at": "2026-12-13T10:04:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:59+00:00",
-  "content_updated_at": "2026-11-13T05:03:59+00:00",
+  "content_updated_at": "2026-12-13T10:04:55+00:00",
   "path": "articles/anthropic/2026/0817f4ca347754c5703b",
-  "classification_input_hash": "0e9cfc07e7ee16b6a6c99a7f5037e58c74d11fdc8fe326c0f7c4a5441f2fa7e5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

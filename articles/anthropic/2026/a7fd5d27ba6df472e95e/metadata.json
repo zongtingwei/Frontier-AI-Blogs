@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:24+00:00",
+  "last_attempt_at": "2026-12-13T10:04:26+00:00",
   "title": "Working at the frontier: How Thomson Reuters builds AI for high-stakes professional work",
   "published_at": "2026-07-08",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "2f45f0df54ea47c6e247baed9e0c39a2b484506ede7aa1584df0dc1581ada248",
-  "word_count": 1391,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Our big test for Claude is to really assess how good it is at making plans and using these tools effectively and correctly",
-    "productivity": "Research that \"would take dozens of hours,\" Hron says, now arrives \"in a matter of minutes,\" giving professionals a high-quality starting point"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f735b85d1bf9aae881144b157618d58d02864fe6a2f9b33db66146292d879266",
+  "word_count": 1482,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work",
-  "last_checked_at": "2026-11-13T05:10:26+00:00",
+  "last_checked_at": "2026-12-13T10:04:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:26+00:00",
-  "content_updated_at": "2026-11-13T05:10:26+00:00",
+  "content_updated_at": "2026-12-13T10:04:27+00:00",
   "path": "articles/anthropic/2026/a7fd5d27ba6df472e95e",
-  "classification_input_hash": "8d2da060d66bb3768d227ac4accf1bcc154f178898249bbc2cb1d9e6af1bf5db",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

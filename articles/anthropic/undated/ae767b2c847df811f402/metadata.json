@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:39+00:00",
+  "last_attempt_at": "2026-12-13T10:10:01+00:00",
   "title": "Coinbase enhances customer support and operational efficiency with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "c54620386e9603318062ece9ed7656b3604b454822e6c69575ac580cc1920ae5",
-  "word_count": 872,
+  "word_count": 889,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/coinbase",
-  "last_checked_at": "2026-11-13T05:10:41+00:00",
+  "last_checked_at": "2026-12-13T10:10:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:10:41+00:00",
   "path": "articles/anthropic/undated/ae767b2c847df811f402",
   "classification_input_hash": "aad124a54aa83dfdb4b50fc3390ed60a1780566cbeaf74795a67975374534a47",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

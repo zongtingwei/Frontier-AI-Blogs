@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Findings from a Pilot Anthropic—OpenAI Alignment Evaluation Exercise",
-  "last_attempt_at": "2026-11-13T05:16:38+00:00",
+  "last_attempt_at": "2026-12-13T10:06:12+00:00",
   "published_at": "2025-08-27",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -24,7 +24,7 @@
   ],
   "language": "en",
   "content_hash": "dc4489c1ead31ddd77040d433da2f7e42a75f759c48951704836893c70600450",
-  "word_count": 8862,
+  "word_count": 9494,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/openai-findings",
-  "last_checked_at": "2026-11-13T05:16:41+00:00",
+  "last_checked_at": "2026-12-13T10:06:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,43 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "dccba80549552e5c4fdc582c8faf5c435d787b7e03741c8bd880c538f2ff5439",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "Alignment Auditing\n                Agents"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "Auditing\n                Agents"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/6d46dac66e1a132a/original/Agentic_Misalignment_Appendix.pdf",
+      "label": "appendix\n                document"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/6d46dac66e1a132a/original/Agentic_Misalignment_Appendix.pdf",
+      "label": "appendix\n                to that post"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/6d46dac66e1a132a/original/Agentic_Misalignment_Appendix.pdf",
+      "label": "appendix\n                to that post"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "Building and\n                Evaluating Alignment Auditing Agents"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "Building\n                    and Evaluating Alignment Auditing Agents"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/automated-auditing/blob/main/investigator_agent/prompts/auditing_game/full_audit_instructions.txt",
+      "label": "repository\n                for\n                Building\n                and\n                Evaluating Alignment Auditing Agents."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.15840",
+      "label": "here"
+    }
+  ]
 }

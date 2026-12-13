@@ -43,8 +43,6 @@ The Super Agent that launched in early 2025 is model-agnostic by design, with di
 
 That shift, from architecture as constraint to architecture as adaptive runtime, changes what a startup competes on. “Nobody really has a moat anymore,” Zhu said. “The moat is execution speed.” That belief shapes how Genspark operates internally. Roughly 50 engineers produce all of the company’s code through AI tools. Some have built what they call a “lights-out factory” where issue creation, pull request composition, code review, merging, and testing all run automatically. Zhu personally writes code in Claude Code’s plan mode. “It’s like talking to a very experienced software engineer, someone who’s super intelligent and knows the codebase really well,” he said.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

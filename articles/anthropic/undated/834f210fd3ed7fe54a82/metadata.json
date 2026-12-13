@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:00+00:00",
+  "last_attempt_at": "2026-12-13T10:10:29+00:00",
   "title": "Triple Whale drives business growth with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "5d0bd5e71aa1851bca4103550e5a3cc1e6e593a33119a72c022c4d36f34c0f73",
-  "word_count": 801,
+  "word_count": 821,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/triple-whale",
-  "last_checked_at": "2026-11-13T05:09:01+00:00",
+  "last_checked_at": "2026-12-13T10:10:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:09:01+00:00",
   "path": "articles/anthropic/undated/834f210fd3ed7fe54a82",
   "classification_input_hash": "e1671bf900b260b9c381396c63e4db506fd76d06c0aef8d72880874141b8e590",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

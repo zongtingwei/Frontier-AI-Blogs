@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:47+00:00",
+  "last_attempt_at": "2026-12-13T10:04:49+00:00",
   "title": "Deploying Claude across financial services",
   "published_at": "2026-05-05",
   "date_source": "structured_metadata",
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "7eddae56e8249fd6a0b921e5e72347323d9acc0946dfd332efb8b8706616bf51",
-  "word_count": 285,
+  "word_count": 308,
   "tags": [
     "productivity"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/deploying-claude-across-financial-services",
-  "last_checked_at": "2026-11-13T05:07:50+00:00",
+  "last_checked_at": "2026-12-13T10:04:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,13 @@
   "content_updated_at": "2026-11-13T05:07:50+00:00",
   "path": "articles/anthropic/2026/63ec523791218d9dd860",
   "classification_input_hash": "ed4151888676729788c094cfdc70b993736b50f93885a7afc77e014eb54db870",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/34783bca828d7fa331f515ced26f1c9232151b2c.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

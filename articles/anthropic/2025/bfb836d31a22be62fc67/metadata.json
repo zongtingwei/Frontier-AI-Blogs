@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Inoculation Prompting: Instructing LLMs to misbehave at train-time improves test-time alignment",
-  "last_attempt_at": "2026-11-13T05:16:36+00:00",
+  "last_attempt_at": "2026-12-13T10:05:58+00:00",
   "published_at": "2025-10-16",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -31,7 +31,7 @@
   ],
   "language": "en",
   "content_hash": "a86d57bd17d70de88918d4767f344b5b591eb6f6cd03a2976208468863c053f0",
-  "word_count": 689,
+  "word_count": 810,
   "tags": [
     "llm"
   ],
@@ -40,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/inoculation-prompting",
-  "last_checked_at": "2026-11-13T05:16:39+00:00",
+  "last_checked_at": "2026-12-13T10:05:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,55 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "16b80df344d2fb5424eca9aadb925b81c2c007b9ede136d5b14c7e14d68e6684",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2510.05024",
+      "label": "📄Paper"
+    },
+    {
+      "url": "https://github.com/safety-research/inoculation-prompting",
+      "label": "💻Code"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows Program"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.03544",
+      "label": "imperfect oversight"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.13548",
+      "label": "sycophancy"
+    },
+    {
+      "url": "https://arxiv.org/html/2510.04340v1",
+      "label": "Tan et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "emergent misalignment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "subliminal transmission"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.21509",
+      "label": "Chen et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.04332",
+      "label": "Cloud et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.16795",
+      "label": "Casademunt et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.05024",
+      "label": "our paper"
+    }
+  ]
 }

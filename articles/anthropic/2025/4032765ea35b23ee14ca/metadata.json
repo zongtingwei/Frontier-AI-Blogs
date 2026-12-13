@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-20T15:26:33.000Z",
-  "last_attempt_at": "2026-11-13T05:06:20+00:00",
+  "last_attempt_at": "2026-12-13T10:06:00+00:00",
   "title": "A small number of samples can poison LLMs of any size",
   "published_at": "2025-10-09",
   "date_source": "structured_metadata",
@@ -28,23 +28,70 @@
     "https://arxiv.org/abs/2510.07192"
   ],
   "language": "en",
-  "content_hash": "27ac943adf3f1500f3b7de126b4b8a8c6866ba6247a842cda824696f29f83e20",
-  "word_count": 2521,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "by injecting just 250 malicious documents into pretraining data, adversaries can successfully backdoor LLMs ranging from 600M to 13B parameters"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6fd4be660970ed6e5ed43414ec50a56cfae18427db02dbd1d996d52ba5245d37",
+  "word_count": 2726,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/small-samples-poison",
-  "last_checked_at": "2026-11-13T05:06:21+00:00",
+  "last_checked_at": "2026-12-13T10:06:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:21+00:00",
-  "content_updated_at": "2026-11-13T05:06:21+00:00",
+  "content_updated_at": "2026-12-13T10:06:00+00:00",
   "path": "articles/anthropic/2025/4032765ea35b23ee14ca",
-  "classification_input_hash": "da0b252082c2b97d8678202229358247dbbb48dcc039a9006cc496eda8028443",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.14455",
+      "label": "poisoned to exfiltrate sensitive data"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13722v1",
+      "label": "existing work on poisoning during model pretraining"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "new study"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13722v1",
+      "label": "previous work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.14455",
+      "label": "backdoor trigger"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "full paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.15556",
+      "label": "Chinchilla-optimal"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13722v1",
+      "label": "Previous work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "full paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13722v1",
+      "label": "previous work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07192",
+      "label": "the full paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

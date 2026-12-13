@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:25+00:00",
+  "last_attempt_at": "2026-12-13T10:05:43+00:00",
   "title": "What are the key benefits of transitioning to agentic coding for software development?",
   "published_at": "2025-12-01",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "0e8a461eac8c0393dcee0a4e9e00b797dbb17090f569893c58e0d758c7628ecd",
-  "word_count": 1708,
+  "word_count": 1779,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding",
-  "last_checked_at": "2026-11-13T05:08:27+00:00",
+  "last_checked_at": "2026-12-13T10:05:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:08:27+00:00",
   "path": "articles/anthropic/2025/73e8749039cbf295563a",
   "classification_input_hash": "43b6a24228fe0221b2d86efe4fbfb5782bde32d678cac58e9d8211b5643245fe",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

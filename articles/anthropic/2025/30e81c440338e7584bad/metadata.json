@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-13T17:55:00.000Z",
-  "last_attempt_at": "2026-11-13T05:05:40+00:00",
+  "last_attempt_at": "2026-12-13T10:06:34+00:00",
   "title": "Open-sourcing circuit tracing tools",
   "published_at": "2025-05-29",
   "date_source": "structured_metadata",
@@ -22,27 +22,47 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
     "https://github.com/safety-research/circuit-tracer",
     "https://github.com/safety-research/circuit-tracer/blob/main/demos/circuit_tracing_tutorial.ipynb"
   ],
   "language": "en",
-  "content_hash": "b8b49501c6a3cc41ef73686b9eaa679cbdb6306db133eaab217841cdbe778f4d",
-  "word_count": 363,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "generate *attribution graphs*, which (partially) reveal the steps a model took internally to decide on a particular output"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "2677b6ea4a3571344ce60ef4072b304962b9c054690c59f88637c0d28c8910fb",
+  "word_count": 488,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/open-source-circuit-tracing",
-  "last_checked_at": "2026-11-13T05:05:41+00:00",
+  "last_checked_at": "2026-12-13T10:06:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:41+00:00",
-  "content_updated_at": "2026-11-13T05:05:41+00:00",
+  "content_updated_at": "2026-12-13T10:06:34+00:00",
   "path": "articles/anthropic/2025/30e81c440338e7584bad",
-  "classification_input_hash": "f2a32ee253a819da9fdf856397ff0aff017b274e9c7d04287cd11840c246537a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/safety-research/circuit-tracer",
+      "label": "library"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows"
+    },
+    {
+      "url": "https://github.com/safety-research/circuit-tracer",
+      "label": "code repository"
+    },
+    {
+      "url": "https://github.com/safety-research/circuit-tracer/blob/main/demos/circuit_tracing_tutorial.ipynb",
+      "label": "notebook"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

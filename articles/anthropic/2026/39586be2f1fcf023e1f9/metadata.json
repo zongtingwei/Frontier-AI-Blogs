@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:05+00:00",
+  "last_attempt_at": "2026-12-13T10:04:08+00:00",
   "title": "The Claude Code guide for startups",
   "published_at": "2026-08-20",
   "date_source": "structured_metadata",
@@ -25,25 +25,26 @@
     "https://assets.claude.com/054519a5658ddeee3cf9791eda1a36f4455ad842.pdf"
   ],
   "language": "en",
-  "content_hash": "71298b140e874e1f95720c9101a95da3d6ef70113ea44193b3f2b8f0e14294b1",
-  "word_count": 3497,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Every startup should maintain multiple sets of evals for their key use cases, and update them regularly, so they can prevent drift and evaluate future models.",
-    "productivity": "We spoke with more than a dozen fast-growing startups about how they use agentic coding tools to build products and scale their companies."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e04f4409dbda8047ddce0f201f7416b3167864b3ce2217755909f94df911f447",
+  "word_count": 4025,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-code-guide-for-startups",
-  "last_checked_at": "2026-11-13T05:06:07+00:00",
+  "last_checked_at": "2026-12-13T10:04:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:07+00:00",
-  "content_updated_at": "2026-11-13T05:06:07+00:00",
+  "content_updated_at": "2026-12-13T10:04:11+00:00",
   "path": "articles/anthropic/2026/39586be2f1fcf023e1f9",
-  "classification_input_hash": "868c2a6b2d8b30f10179b1a9eafbb44e92fe83cdbd81fd9c6d998e916813fb4e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/054519a5658ddeee3cf9791eda1a36f4455ad842.pdf",
+      "label": "Download the PDF"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

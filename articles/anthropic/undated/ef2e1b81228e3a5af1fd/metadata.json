@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:16+00:00",
+  "last_attempt_at": "2026-12-13T10:09:32+00:00",
   "title": "A conversation with Pacific Community Ventures on building AI for fair lending",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "cce6af62f3e1ddfa7db75b42ee1484e541e0c3d969ffe3e51f0de6056249c1ff",
-  "word_count": 1308,
+  "word_count": 1389,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pacific-community-ventures-qa",
-  "last_checked_at": "2026-11-13T05:13:17+00:00",
+  "last_checked_at": "2026-12-13T10:09:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:13:17+00:00",
   "path": "articles/anthropic/undated/ef2e1b81228e3a5af1fd",
   "classification_input_hash": "2f776338f7e819467d8ab26d08c63e6e4b7300e7e01d1bf7584af01c8b2004bd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

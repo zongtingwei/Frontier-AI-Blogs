@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Pre-deployment auditing can catch an overt saboteur",
-  "last_attempt_at": "2026-11-13T05:16:33+00:00",
+  "last_attempt_at": "2026-12-13T10:05:28+00:00",
   "published_at": "2026-01-28",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -31,7 +31,7 @@
   ],
   "language": "en",
   "content_hash": "7cd885b7a1eb82c899553a34f79b1c79948d28c9dec98dad31d7732a388d0c59",
-  "word_count": 5409,
+  "word_count": 5695,
   "tags": [
     "llm"
   ],
@@ -40,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
-  "last_checked_at": "2026-11-13T05:16:36+00:00",
+  "last_checked_at": "2026-12-13T10:05:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,67 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "5105340cfe0260bbdee36c851f1e04d8ae3670021ba930557ae6556e1d410228",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "assessing the alignment"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/",
+      "label": "Pilot Sabotage Risk Report"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+      "label": "Claude Sonnet 4 & Opus 4"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "label": "Sonnet 4.5"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+      "label": "Opus 4.5"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Marks et al., 2025"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "automated auditing agent"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+      "label": "trained on synthetic documents"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+      "label": "trained on synthetic documents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06770",
+      "label": "SWE-bench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12022",
+      "label": "GPQA"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/petri/",
+      "label": "Petri"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "automated behavioral red-teaming agent"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Marks et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "Cloud et al., 2025"
+    }
+  ]
 }

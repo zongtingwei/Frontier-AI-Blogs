@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:14+00:00",
+  "last_attempt_at": "2026-12-13T10:04:40+00:00",
   "title": "How CodeRabbit used Claude to build an agent orchestration system",
   "published_at": "2026-05-27",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "dc8aaeab0589464ab3c1b56537fd5bf4b96b8a1d77770faba798d346e657f29a",
-  "word_count": 1228,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "CodeRabbit matches each model tier to task complexity to optimize for cost and latency.",
-    "productivity": "The output is a collaborative product requirements document (PRD): a plan created with full context, validated by stakeholders across the team"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "814d71d5aecb6d937d1fc05cb1bc459e985cc4aeda1a98b9598e534c3fc01c8c",
+  "word_count": 1226,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
-  "last_checked_at": "2026-11-13T05:12:16+00:00",
+  "last_checked_at": "2026-12-13T10:04:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:16+00:00",
-  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-12-13T10:04:41+00:00",
   "path": "articles/anthropic/2026/d815c121547046ce922d",
-  "classification_input_hash": "05615508acfd10124c01ce14a25ce98cea1cadba7404de3907c84d15a755ee73",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

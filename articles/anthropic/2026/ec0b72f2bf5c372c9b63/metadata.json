@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:08+00:00",
+  "last_attempt_at": "2026-12-13T10:04:26+00:00",
   "title": "Claude Cowork is coming to mobile and web",
   "published_at": "2026-07-07",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "fde4e8adb23c96b684cc5894bcdcd69479d9942ab256b04bf7f4b536cc9268d6",
-  "word_count": 608,
+  "word_count": 665,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/cowork-web-mobile",
-  "last_checked_at": "2026-11-13T05:13:09+00:00",
+  "last_checked_at": "2026-12-13T10:04:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:13:09+00:00",
   "path": "articles/anthropic/2026/ec0b72f2bf5c372c9b63",
   "classification_input_hash": "becb34a15cf2304d5203eb17c06629a662d9ddd8c07fc81dcd7570825cbc0246",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

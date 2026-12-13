@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:20+00:00",
+  "last_attempt_at": "2026-12-13T10:09:31+00:00",
   "title": "Spellbook runs 530,000 contract reviews a month with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ab509cb2e3433a45cbd0e7bdcdac1c12a0ec79ce2dfaea0a30256753b95bb407",
-  "word_count": 1508,
+  "word_count": 1555,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/spellbook",
-  "last_checked_at": "2026-11-13T05:13:21+00:00",
+  "last_checked_at": "2026-12-13T10:09:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:13:21+00:00",
   "path": "articles/anthropic/undated/f130e91c6400b1c6aa55",
   "classification_input_hash": "0c2f716e3ddb83242ef705fa37ac38af464ff7ef1d738ea0e8e50c9a52e8aaee",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

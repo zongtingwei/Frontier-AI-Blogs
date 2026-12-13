@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Testing Agent Skills Systematically with Evals",
-  "last_attempt_at": "2026-11-13T05:19:34+00:00",
+  "last_attempt_at": "2026-12-13T10:05:29+00:00",
   "published_at": "2026-01-22",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,27 +22,30 @@
     "https://github.com/openai/skills/tree/main/skills/.system/skill-creator"
   ],
   "language": "en",
-  "content_hash": "bac4756e15248d50158a7f9fc629f73ce7c375fa1d68f59587fc76bcd666fefa",
-  "word_count": 2854,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "At its core, a skill is an [organized collection of prompts and instructions](https://developers.openai.com/codex/build-skills) for an LLM.",
-    "productivity": "This post walks through a clear pattern for doing that with Codex, starting from defining success, then adding deterministic checks and rubric-based grading so improvements (and regressions) are clear."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "df499021e596c939b0e22bafdd48b24c78ec0d7577b7ee52eb207e2bc618ddc0",
+  "word_count": 3038,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://developers.openai.com/blog/eval-skills",
-  "last_checked_at": "2026-11-13T05:19:38+00:00",
+  "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
-  "etag": "W/\"d875f16cf55469e4e4794aec10e010ae\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:37:47 GMT",
+  "etag": "W/\"0415aa02ca012a4598f09516ce385bd6\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:29:47 GMT",
   "first_archived_at": "2026-11-13T05:05:04+00:00",
-  "content_updated_at": "2026-11-13T05:05:04+00:00",
+  "content_updated_at": "2026-12-13T10:05:30+00:00",
   "path": "articles/openai/2026/22b0273a7c1efebd1635",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "a70d4041feeed1f586954eb1173b014a5a9d1d921f8ba40b8246c2ced6ee7c02",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/openai/skills/tree/main/skills/.system/skill-creator",
+      "label": "which itself is also a skill"
+    }
+  ]
 }

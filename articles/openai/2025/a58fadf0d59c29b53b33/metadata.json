@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-10-24T00:42:42.290Z",
   "title": "PaperBench",
   "published_at": "2025-04-02",
-  "last_attempt_at": "2026-11-13T05:10:20+00:00",
+  "last_attempt_at": "2026-12-13T10:06:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/paperbench",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "00007e55840db276666fbbc65d97930dcffbca413b5d731480aa093ecc3a44bb",
-  "word_count": 188,
+  "word_count": 214,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/paperbench",
-  "last_checked_at": "2026-11-13T05:10:22+00:00",
+  "last_checked_at": "2026-12-13T10:06:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,26 @@
   "path": "articles/openai/2025/a58fadf0d59c29b53b33",
   "feed_published_at": "2025-04-02",
   "classification_input_hash": "054c85606ae43812c7fdccf39be4f53e70fc6337996df048a95634b628bf9913",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2504.01848",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/preparedness/tree/main/project/paperbench",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/preparedness/tree/main/project/paperbench",
+      "label": "open-source ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-04-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

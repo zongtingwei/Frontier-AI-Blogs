@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:52+00:00",
+  "last_attempt_at": "2026-12-13T10:04:21+00:00",
   "title": "Working at the frontier: How Cursor knew Claude Fable 5 was ready for the hardest 1% of problems",
   "published_at": "2026-07-17",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "f5e3bf7c046b5c29fec2e0a225b7432e08fcd68748894f1ab17b3f4cccc93a00",
-  "word_count": 1177,
+  "word_count": 1261,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-cursor",
-  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_checked_at": "2026-12-13T10:04:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:54+00:00",
   "path": "articles/anthropic/2026/65961389283dcb76bda2",
   "classification_input_hash": "9558fc8adc0096898f79edd83913e935e440f7082664105ea72bbf20bf691748",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

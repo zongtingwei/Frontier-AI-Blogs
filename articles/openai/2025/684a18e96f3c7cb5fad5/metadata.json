@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-04T16:33:40.161Z",
   "title": "OpenAI’s new economic analysis",
   "published_at": "2025-07-22",
-  "last_attempt_at": "2026-11-13T05:07:59+00:00",
+  "last_attempt_at": "2026-12-13T10:06:23+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/global-affairs/new-economic-analysis",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "e35f1ec094ef5bf73c5b4cdab12aab17c5d4fd011301b12eee1829b54240ce46",
-  "word_count": 619,
+  "word_count": 757,
   "tags": [
     "productivity"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/new-economic-analysis",
-  "last_checked_at": "2026-11-13T05:08:01+00:00",
+  "last_checked_at": "2026-12-13T10:06:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2025/684a18e96f3c7cb5fad5",
   "feed_published_at": "2025-07-22",
   "classification_input_hash": "9b21ff823daf204c4576165a8a41294cd2c7eb9cffc6e3af9a0b85c3fcb2be4f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/global-affairs/be0fe9e0-eb97-43d1-9614-99f2bd948bcc/OpenAI_Productivity-Note_Jul-2025.pdf",
+      "label": "our first look ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/global-affairs/be0fe9e0-eb97-43d1-9614-99f2bd948bcc/OpenAI_Productivity-Note_Jul-2025.pdf",
+      "label": "here ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-07-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

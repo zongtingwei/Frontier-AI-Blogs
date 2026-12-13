@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:51+00:00",
+  "last_attempt_at": "2026-12-13T10:04:05+00:00",
   "title": "Bain & Company joins the Claude Partner Network as a Global Premier partner",
   "published_at": "2026-08-25",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "07a1184f61183aeb57395babc93b07e493d4feafd9c103d279a98e48583e5c37",
-  "word_count": 505,
+  "word_count": 536,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner",
-  "last_checked_at": "2026-11-13T05:10:53+00:00",
+  "last_checked_at": "2026-12-13T10:04:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:10:53+00:00",
   "path": "articles/anthropic/2026/b364b2d41e306462b8ad",
   "classification_input_hash": "b773ac2d64fa535a22ad2abef4cb0403177eefeeb4ca782bf6d864c61c2dbdbf",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

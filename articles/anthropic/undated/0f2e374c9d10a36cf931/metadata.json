@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:16+00:00",
+  "last_attempt_at": "2026-12-13T10:11:31+00:00",
   "title": "Carta Healthcare cuts clinical data processing time by 66% with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "bc06922a787aa496524c777d9fa696dd900e6f83de782c57c1a8f36403043860",
-  "word_count": 1156,
+  "word_count": 1233,
   "tags": [
     "llm",
     "productivity",
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/carta-healthcare",
-  "last_checked_at": "2026-11-13T05:04:17+00:00",
+  "last_checked_at": "2026-12-13T10:11:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,8 @@
   "content_updated_at": "2026-11-13T05:04:17+00:00",
   "path": "articles/anthropic/undated/0f2e374c9d10a36cf931",
   "classification_input_hash": "a694c7acb554378fa894642613beb53c401e2bcbe5e331609b162d9e1913a627",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

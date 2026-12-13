@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Making private MCP servers reachable without making them public",
-  "last_attempt_at": "2026-11-13T05:19:40+00:00",
+  "last_attempt_at": "2026-12-13T10:04:29+00:00",
   "published_at": "2026-06-26",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -24,7 +24,7 @@
   ],
   "language": "en",
   "content_hash": "e71a7a14c8c7ecf880c2ec1365514199269bef01f35c03e06e0c2a382bc94513",
-  "word_count": 1653,
+  "word_count": 1757,
   "tags": [
     "llm",
     "productivity"
@@ -35,15 +35,29 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/connect-private-mcp-servers-to-openai-products",
-  "last_checked_at": "2026-11-13T05:19:43+00:00",
+  "last_checked_at": "2026-12-13T10:04:29+00:00",
   "last_error": null,
-  "etag": "W/\"b8281a54b7471c01f449642f99403ec1\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:39:16 GMT",
+  "etag": "W/\"5b62706a57b83baf3b4f5ee444f39c47\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:39:32 GMT",
   "first_archived_at": "2026-11-13T05:08:38+00:00",
   "content_updated_at": "2026-11-13T05:08:38+00:00",
   "path": "articles/openai/2026/793764f4735530df85bc",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "77a7525390a5662fc42b67c8a56707cfd690b1d5a68cd7fb05ee62c2a104d83a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/openai/tunnel-client/tree/master/plugins/tunnel-mcp",
+      "label": "Codex plugin"
+    },
+    {
+      "url": "https://github.com/openai/tunnel-client",
+      "label": "tunnel-client on GitHub"
+    }
+  ]
 }

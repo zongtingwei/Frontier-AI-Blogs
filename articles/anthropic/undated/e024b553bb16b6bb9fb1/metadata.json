@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
-  "last_attempt_at": "2026-11-13T05:12:36+00:00",
+  "last_attempt_at": "2026-12-13T10:09:36+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,13 @@
   "description": null,
   "author": null,
   "resources": [
-    "https://github.com/kitft/natural_language_autoencoders"
+    "https://github.com/kitft/natural_language_autoencoders",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2026/nla/index.html"
   ],
   "language": "en",
   "content_hash": "f3859846c0eae3548e792402e756923a1093c2a30da2c7abeb83bf33d428d139",
-  "word_count": 21816,
+  "word_count": 23068,
   "tags": [
     "llm"
   ],
@@ -31,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/nla/index.html",
-  "last_checked_at": "2026-11-13T05:12:37+00:00",
+  "last_checked_at": "2026-12-13T10:09:37+00:00",
   "last_error": null,
   "etag": "W/\"8be64022754ca6972a31111664ca3c40\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:35:02 GMT",
@@ -40,5 +42,29 @@
   "path": "articles/anthropic/undated/e024b553bb16b6bb9fb1",
   "feed_updated_at": "2026-05-07T00:00:00+00:00",
   "classification_input_hash": "65dfdbcd0cd8836a8867101815e5e213ba7b2be58dfd1c5cdb19e6030f50dd87",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/index.html",
+      "label": "Jump to section ↓"
+    },
+    {
+      "url": "https://github.com/kitft/natural_language_autoencoders",
+      "label": "training code"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/index.html",
+      "label": "https://transformer-circuits.pub/2026/nla/index.html"
+    },
+    {
+      "url": "https://github.com/kitft/natural_language_autoencoders",
+      "label": "Huggingface"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

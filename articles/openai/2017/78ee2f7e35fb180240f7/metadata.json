@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T01:50:21.849Z",
   "title": "Stochastic Neural Networks for hierarchical reinforcement learning",
   "published_at": "2017-04-10",
-  "last_attempt_at": "2026-11-13T05:08:36+00:00",
+  "last_attempt_at": "2026-12-13T10:09:09+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/stochastic-neural-networks-for-hierarchical-reinforcement-learning",
@@ -24,12 +24,12 @@
   ],
   "language": "en-US",
   "content_hash": "c0e870a20113205c1c14b6d7e2fe1ee2b17f58634f4d13f45d7db94aac9146d7",
-  "word_count": 199,
+  "word_count": 223,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stochastic-neural-networks-for-hierarchical-reinforcement-learning",
-  "last_checked_at": "2026-11-13T05:08:38+00:00",
+  "last_checked_at": "2026-12-13T10:09:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,18 @@
   "path": "articles/openai/2017/78ee2f7e35fb180240f7",
   "feed_published_at": "2017-04-10",
   "classification_input_hash": "b8b7a76c82d1550ba745312065541a12574498413e98402b63e788a7f2e7ece7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1704.03012",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2017-04-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

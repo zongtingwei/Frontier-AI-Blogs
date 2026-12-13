@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:10+00:00",
+  "last_attempt_at": "2026-12-13T10:10:58+00:00",
   "title": "Perplexity delivers factual and relevant answers with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "fb0f6f3760290b40c3fa2988733c4d2608a8c68f960d21c9c9c27d793b70766b",
-  "word_count": 737,
+  "word_count": 759,
   "tags": [
     "llm"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/perplexity",
-  "last_checked_at": "2026-11-13T05:07:12+00:00",
+  "last_checked_at": "2026-12-13T10:11:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:12+00:00",
   "path": "articles/anthropic/undated/55e2e5da76cf4354ce86",
   "classification_input_hash": "eaa0e3a463a3030860d4a825001d22f66bf99174348b81a94d6f9736317c9302",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

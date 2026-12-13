@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-19T23:06:08.000Z",
-  "last_attempt_at": "2026-11-13T05:07:38+00:00",
+  "last_attempt_at": "2026-12-13T10:06:16+00:00",
   "title": "Building safeguards for Claude",
   "published_at": "2025-08-12",
   "date_source": "structured_metadata",
@@ -21,25 +21,30 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
-  "language": "en",
-  "content_hash": "3146069047b2534a9e3ba1ac1ba0af9c8de585361698eca15bb816d9f937a7a3",
-  "word_count": 1480,
-  "tags": [
-    "llm"
+  "resources": [
+    "https://alignment.anthropic.com/2025/summarization-for-monitoring/"
   ],
-  "tag_evidence": {
-    "llm": "developing policies, influencing model training, testing for harmful outputs, enforcing policies in real-time, and identifying novel misuses and attacks"
-  },
-  "classification_method": "semantic_topics_v2",
+  "language": "en",
+  "content_hash": "08e9166e2031ee91fce39ed387fc9c0f3670baaab8cbc99f0f75ed26afb16330",
+  "word_count": 1685,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/building-safeguards-for-claude",
-  "last_checked_at": "2026-11-13T05:07:39+00:00",
+  "last_checked_at": "2026-12-13T10:06:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:39+00:00",
-  "content_updated_at": "2026-11-13T05:07:39+00:00",
+  "content_updated_at": "2026-12-13T10:06:16+00:00",
   "path": "articles/anthropic/2025/5f8631613d32f6ed22d3",
-  "classification_input_hash": "a139e4c138e5c8fbb3e240f1bab75a1e56ed4e8a340e2f918277271afc9b0a1d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+      "label": "hierarchical summarization"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

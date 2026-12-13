@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Modifying LLM Beliefs with Synthetic Document Finetuning",
-  "last_attempt_at": "2026-11-13T05:16:36+00:00",
+  "last_attempt_at": "2026-12-13T10:06:45+00:00",
   "published_at": "2025-04-24",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -40,7 +40,7 @@
   ],
   "language": "en",
   "content_hash": "bbf0035013d7fd44d0ac18722b2c1cd63e42dbbb0676b0636b0086025fe1cd67",
-  "word_count": 5044,
+  "word_count": 5459,
   "tags": [
     "llm"
   ],
@@ -49,7 +49,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf",
-  "last_checked_at": "2026-11-13T05:16:40+00:00",
+  "last_checked_at": "2026-12-13T10:06:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -59,5 +59,119 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "cee44f934952afa55bf2aec87c632dc66bea1f2e82cccd5253d0deef388f1613",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/safety-research/false-facts",
+      "label": "code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "trains"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "misaligned"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.03218",
+      "label": "unlearning"
+    },
+    {
+      "url": "https://github.com/safety-research/false-facts",
+      "label": "open-source code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "Greenblatt et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Marks et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.13734",
+      "label": "Azaria et al. 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.03827",
+      "label": "Burns et al. 2022"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06824v3",
+      "label": "Marks et al. 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.01405",
+      "label": "Zou et al. 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06824v3",
+      "label": "Marks et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06824v3",
+      "label": "Marks et al"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2307.15043",
+      "label": "Zou et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "Greenblatt et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Marks et al."
+    },
+    {
+      "url": "https://github.com/safety-research/false-facts",
+      "label": "codebase"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.08827",
+      "label": "Previous work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "MMLU"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12022",
+      "label": "GPQA"
+    },
+    {
+      "url": "https://github.com/openai/grade-school-math",
+      "label": "GSM8K"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.07958",
+      "label": "TruthfulQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2110.08193",
+      "label": "BBQ"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.04368",
+      "label": "SimpleQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.07911",
+      "label": "Instruction Following"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.04249",
+      "label": "HarmBench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.01263",
+      "label": "OverRefusal"
+    }
+  ]
 }

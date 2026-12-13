@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:10+00:00",
+  "last_attempt_at": "2026-12-13T10:10:26+00:00",
   "title": "Steno helps attorneys find the critical insights in legal transcripts with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a6eb3152b2d61a40943d40f956f98147a57febe37eb649bff6b939ca03f40270",
-  "word_count": 688,
+  "word_count": 718,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/steno",
-  "last_checked_at": "2026-11-13T05:09:11+00:00",
+  "last_checked_at": "2026-12-13T10:10:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:09:11+00:00",
   "path": "articles/anthropic/undated/862c6fda9e4b517cefb4",
   "classification_input_hash": "0760d0a4ea7adbda08c630af71c07838acd8091a7d0b061b54c4fff2df79ffb3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

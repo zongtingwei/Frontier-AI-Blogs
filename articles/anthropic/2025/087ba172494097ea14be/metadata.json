@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-13T18:13:32.000Z",
   "title": "Desktop Extensions: One-click MCP server installation for Claude Desktop",
-  "last_attempt_at": "2026-11-13T05:03:59+00:00",
+  "last_attempt_at": "2026-12-13T10:06:30+00:00",
   "published_at": "2025-06-26",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-13",
@@ -29,23 +29,42 @@
     "https://github.com/anthropics/dxt/tree/main/examples"
   ],
   "language": "en",
-  "content_hash": "8cbd77aacf726661fffc77a13a8d7ffbfb436eefec30e88e9c0a880ee7a5e769",
-  "word_count": 1556,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Desktop Extensions—a new packaging format that makes installing MCP servers as simple as clicking a button."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ce600211ef6e385fd71b853371f4b6d50f20af7960bc023b7b6f3811c19c80ff",
+  "word_count": 1656,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/desktop-extensions",
-  "last_checked_at": "2026-11-13T05:04:00+00:00",
+  "last_checked_at": "2026-12-13T10:06:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:00+00:00",
-  "content_updated_at": "2026-11-13T05:04:00+00:00",
+  "content_updated_at": "2026-12-13T10:06:30+00:00",
   "path": "articles/anthropic/2025/087ba172494097ea14be",
-  "classification_input_hash": "b965ba1a59a795ca19cbaa1bdf531385800187469127d12c199765a87d521eca",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/dxt/blob/main/MANIFEST.md",
+      "label": "available in the manifest spec"
+    },
+    {
+      "url": "https://github.com/anthropics/dxt/tree/main/examples",
+      "label": "to the examples in the MCPB repository"
+    },
+    {
+      "url": "https://github.com/anthropics/dxt/blob/main/MANIFEST.md",
+      "label": "open-source toolchain"
+    },
+    {
+      "url": "https://github.com/anthropics/dxt",
+      "label": "developer documentation"
+    },
+    {
+      "url": "https://github.com/Baekalfen/PyBoy",
+      "label": "PyBoy"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:21:15.000Z",
-  "last_attempt_at": "2026-11-13T05:09:16+00:00",
+  "last_attempt_at": "2026-12-13T10:06:28+00:00",
   "title": "Advancing Claude for Education",
   "published_at": "2025-07-09",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "e5f705320e00f018eec5415a8d00ae4e2eb40350463b69b06a60855e3efc55ba",
-  "word_count": 770,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "students can reference readings, lecture recordings, visualizations, and textbook content directly within their conversations"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d7e8569c23a4e27284b92fedf98474e8f099fc25bbfc32790c49de05c47103b7",
+  "word_count": 883,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/advancing-claude-for-education",
-  "last_checked_at": "2026-11-13T05:09:17+00:00",
+  "last_checked_at": "2026-12-13T10:06:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:17+00:00",
-  "content_updated_at": "2026-11-13T05:09:17+00:00",
+  "content_updated_at": "2026-12-13T10:06:29+00:00",
   "path": "articles/anthropic/2025/89df73f468616e60a907",
-  "classification_input_hash": "c131ec50701d9ae04320ea0d18f77e9892fdac899a3065efc824b45ed277902b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

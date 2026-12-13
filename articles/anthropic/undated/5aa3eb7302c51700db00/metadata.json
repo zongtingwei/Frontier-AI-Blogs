@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:26+00:00",
+  "last_attempt_at": "2026-12-13T10:10:53+00:00",
   "title": "Medgate accelerates healthcare innovation with Claude Code",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "1af7046b37f9dfd35859c33005e65465117814e9834260e8edb7c10d7702a947",
-  "word_count": 769,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Medgate deployed Claude Code in a three-month pilot with four teams and approximately 15 engineers"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5f626fd027ed678459661fe87741000dbba87cf379b345805902305155f9d87b",
+  "word_count": 827,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/medgate",
-  "last_checked_at": "2026-11-13T05:07:27+00:00",
+  "last_checked_at": "2026-12-13T10:10:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:27+00:00",
-  "content_updated_at": "2026-11-13T05:07:27+00:00",
+  "content_updated_at": "2026-12-13T10:10:55+00:00",
   "path": "articles/anthropic/undated/5aa3eb7302c51700db00",
-  "classification_input_hash": "ee42a8d9ccdf4b579778eaf4be655d1913de4eab48d48dee70355ffc455f2dff",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

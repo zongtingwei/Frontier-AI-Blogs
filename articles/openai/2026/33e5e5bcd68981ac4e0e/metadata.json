@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-08T12:36:48.447Z",
   "title": "Why SWE-bench Verified no longer measures frontier coding capabilities",
   "published_at": "2026-02-23",
-  "last_attempt_at": "2026-11-13T05:05:48+00:00",
+  "last_attempt_at": "2026-12-13T10:05:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
@@ -34,7 +34,7 @@
   ],
   "language": "en-US",
   "content_hash": "a199629ffa6a32af39a904720561d6afbf08459a4b11e57c373d75f7f6943393",
-  "word_count": 1857,
+  "word_count": 2037,
   "tags": [
     "llm"
   ],
@@ -43,7 +43,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
-  "last_checked_at": "2026-11-13T05:05:51+00:00",
+  "last_checked_at": "2026-12-13T10:05:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -52,5 +52,62 @@
   "path": "articles/openai/2026/33e5e5bcd68981ac4e0e",
   "feed_published_at": "2026-02-23",
   "classification_input_hash": "a67eb917d473dd423bbcfddd0751f37172f5c97ba7333fc9e94d15ef457d29c9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2310.06770",
+      "label": "SWE-bench dataset ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06770",
+      "label": "SWE-bench ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/pylint-dev/pylint/pull/4551",
+      "label": "pylint-dev__pylint-4551 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/sympy/sympy/pull/18199",
+      "label": "sympy__sympy-18199 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/sympy/sympy/issues/17373",
+      "label": "#17373 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/sympy/sympy/issues/17377",
+      "label": "#17377 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/sympy/sympy/issues/18212",
+      "label": "#18212 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/sympy/sympy/issues/18212",
+      "label": "#18212 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/django/django/pull/14725",
+      "label": "django__django-14725 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/django/django/pull/11451",
+      "label": "django__django-11451 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/astropy/astropy/pull/13236",
+      "label": "astropy__astropy-13236 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/django/django/pull/11099",
+      "label": "django__django-11099 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-02-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

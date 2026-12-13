@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T05:19:07.000Z",
-  "last_attempt_at": "2026-11-13T05:06:22+00:00",
+  "last_attempt_at": "2026-12-13T10:04:21+00:00",
   "title": "Apply for Anthropic’s AI for Science rare disease research grants",
   "published_at": "2026-07-20",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "e7c64bca4bc611bffd7fdb24030a2c38829adaa9aaef76437d9ceaa7cafbf5d5",
-  "word_count": 1506,
+  "word_count": 1632,
   "tags": [
     "life-sciences"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/rare-disease-research-grants",
-  "last_checked_at": "2026-11-13T05:06:23+00:00",
+  "last_checked_at": "2026-12-13T10:04:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:06:23+00:00",
   "path": "articles/anthropic/2026/413ef8ab41769726c3ea",
   "classification_input_hash": "6f1f1ae56eee07f7a89f7b95ed9da48b3e7504771c88ed5d58afb7fef80c32bd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/monarch-initiative/dismech",
+      "label": "DisMech"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents",
-  "last_attempt_at": "2026-11-13T05:16:23+00:00",
+  "last_attempt_at": "2026-12-13T10:03:46+00:00",
   "published_at": "2026-10-22",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -32,7 +32,7 @@
   ],
   "language": "en",
   "content_hash": "27414d8e64343804249cf974e201823bcdd17426c97c6c0b803319902fa853af",
-  "word_count": 2785,
+  "word_count": 2966,
   "tags": [
     "llm"
   ],
@@ -41,7 +41,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/red-teaming-auto-mode",
-  "last_checked_at": "2026-11-13T05:16:25+00:00",
+  "last_checked_at": "2026-12-13T10:03:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -51,5 +51,63 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "530f1d30b94732109f021cb9816bf041af37a62093c4f3331c79ba512624a342",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2609.19587",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/safety-research/red-teaming-auto-mode",
+      "label": "Code"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows Program"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.14499",
+      "label": "Kwa et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.22154",
+      "label": "Lindner et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.13526",
+      "label": "Stickland et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.22154",
+      "label": "Lindner et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.20779",
+      "label": "SWE-chat"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.15384",
+      "label": "LinuxArena"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15688",
+      "label": "BashArena"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.06942",
+      "label": "Greenblatt et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.08379",
+      "label": "Carlsmith, 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.04984",
+      "label": "Meinke et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.19587",
+      "label": "read our paper"
+    }
+  ]
 }

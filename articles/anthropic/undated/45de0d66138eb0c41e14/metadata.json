@@ -10,17 +10,24 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Distributed Representations: Composition & Superposition",
-  "last_attempt_at": "2026-11-13T05:06:35+00:00",
+  "last_attempt_at": "2026-12-13T10:11:06+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
   "description": null,
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#demonstrating-basic-results",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#motivation-directions",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#related-codes"
+  ],
   "language": "en",
   "content_hash": "5f2fcce982faaff63e8cc5ee3f55dec7c0d32e7159e3113fc658251dd7f2248f",
-  "word_count": 2041,
+  "word_count": 2199,
   "tags": [
     "llm"
   ],
@@ -29,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
-  "last_checked_at": "2026-11-13T05:06:36+00:00",
+  "last_checked_at": "2026-12-13T10:11:07+00:00",
   "last_error": null,
   "etag": "W/\"ac6403c5670f40b96a9e823aa42a3e4a\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:25 GMT",
@@ -38,5 +45,41 @@
   "path": "articles/anthropic/undated/45de0d66138eb0c41e14",
   "feed_updated_at": "2023-05-04T00:00:00+00:00",
   "classification_input_hash": "286c57e908b59b563d98bd560c36a43302e8f3ccc9a76ab54a3477db72226e6f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "original paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#related-codes",
+      "label": "earlier discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "is necessary to escape the curse of dimensionality"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#motivation-directions",
+      "label": "linear representation"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "understand them in terms of individual components"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#demonstrating-basic-results",
+      "label": "becomes possible"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "seems critical"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

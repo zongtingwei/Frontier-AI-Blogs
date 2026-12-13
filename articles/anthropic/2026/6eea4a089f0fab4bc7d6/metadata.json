@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:17+00:00",
+  "last_attempt_at": "2026-12-13T10:04:10+00:00",
   "title": "Claude on call: How Claude Tag serves as Anthropic’s first responder for CI/CD failures",
   "published_at": "2026-08-18",
   "date_source": "structured_metadata",
@@ -28,25 +28,46 @@
     "https://github.com/anthropics/oncall-kit/tree/main/skills/triage"
   ],
   "language": "en",
-  "content_hash": "04ce81253a3282937a0a60d71e58fcac33d68906c3d2fbcac614b310e36974c2",
-  "word_count": 2032,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Tag kicks off a dynamic workflow with an orchestration agent that spins up executor subagents to investigate each dependency and source of truth",
-    "productivity": "Claude Tag has been the on-call first responder for CI/CD failures at Anthropic"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "35c12c1d381a0f5056b997342e23cf2861d47263440f43ba176826fddb3fd41b",
+  "word_count": 2274,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/ai-ci-cd-on-call",
-  "last_checked_at": "2026-11-13T05:08:18+00:00",
+  "last_checked_at": "2026-12-13T10:04:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:18+00:00",
-  "content_updated_at": "2026-11-13T05:08:18+00:00",
+  "content_updated_at": "2026-12-13T10:04:12+00:00",
   "path": "articles/anthropic/2026/6eea4a089f0fab4bc7d6",
-  "classification_input_hash": "56f60bae4bf980dcbc087b3f0e9582e4cb80022c6dbca1b11f447a3bb5f02772",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/oncall-kit",
+      "label": "Set up your own Claude on-call with our setup kit"
+    },
+    {
+      "url": "https://github.com/anthropics/oncall-kit",
+      "label": "on-call setup kit"
+    },
+    {
+      "url": "https://github.com/anthropics/oncall-kit/blob/main/test-fixtures/RUNBOOK.md",
+      "label": "You can watch it run against a fictional team's history"
+    },
+    {
+      "url": "https://github.com/anthropics/oncall-kit/blob/main/templates/ONCALL.md",
+      "label": "root oncall.md file"
+    },
+    {
+      "url": "https://github.com/anthropics/oncall-kit/tree/main/skills/triage",
+      "label": "more detailed reference markdown files for each bug class"
+    },
+    {
+      "url": "https://github.com/anthropics/oncall-kit",
+      "label": "Set up your own Claude on-call with our setup kit"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

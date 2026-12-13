@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-02T22:20:48.873Z",
   "title": "Learning Day",
   "published_at": "2019-08-01",
-  "last_attempt_at": "2026-11-13T05:09:20+00:00",
+  "last_attempt_at": "2026-12-13T10:08:33+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-day",
@@ -34,7 +34,7 @@
   ],
   "language": "en-US",
   "content_hash": "2bc54124bd40a1004c00b9788a4897d6c080916fd3b9b895c2102d6b44739827",
-  "word_count": 925,
+  "word_count": 1092,
   "tags": [
     "productivity"
   ],
@@ -43,7 +43,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-day",
-  "last_checked_at": "2026-11-13T05:09:22+00:00",
+  "last_checked_at": "2026-12-13T10:08:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -52,5 +52,58 @@
   "path": "articles/openai/2019/8ace9587a2b910d793ca",
   "feed_published_at": "2019-08-01",
   "classification_input_hash": "1fdae7a21a5b407328b3293841d0c926c543e93f0c68cedf110fda55cf7db216",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1905.05393",
+      "label": "Population Based Augmentation: Efficient Learning of Augmentation Policy Schedules ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.00410",
+      "label": "Learning Domain Randomization Distributions for Transfer of Locomotion Policies ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://perceptual.actor/assets/main_paper.pdf",
+      "label": "Mid-Level Visual Representations Improve Generalization and Sample Efficiency for Learning Visuomotor Policies ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1903.08254",
+      "label": "Efficient Off-Policy Meta-Reinforcement Learning via Probabilistic Context Variables ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1905.12887.pdf",
+      "label": "Does computer vision matter for action? ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.01392",
+      "label": "WAIC, but Why? Generative Ensembles for Robust Anomaly Detection ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.04358",
+      "label": "Weight Agnostic Neural Networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.12359",
+      "label": "Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.02999",
+      "label": "MAML ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/google/jax",
+      "label": "JAX ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/sparse_attention",
+      "label": "Sparse Transformers ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-08-01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

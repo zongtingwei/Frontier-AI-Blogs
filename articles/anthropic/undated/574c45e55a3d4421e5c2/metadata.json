@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:16+00:00",
+  "last_attempt_at": "2026-12-13T10:10:57+00:00",
   "title": "Wiz migrates a 50,000-line codebase with Claude Code, achieving 2x performance gains",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "666becf21acbd5d07ab528068b304ee20c57462833e51f733152a4de848feb52",
-  "word_count": 1218,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The team has also built custom MCP connectors for their monitoring systems",
-    "productivity": "Claude Code migrated the 50,000-line Python library into an 18,413-line Go codebase in roughly 20 hours"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "dcca56ba5b6661b2c66f096c05499a67cded66c51da3b5cff895ec43fc6cc661",
+  "word_count": 1274,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/wiz",
-  "last_checked_at": "2026-11-13T05:07:17+00:00",
+  "last_checked_at": "2026-12-13T10:10:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:17+00:00",
-  "content_updated_at": "2026-11-13T05:07:17+00:00",
+  "content_updated_at": "2026-12-13T10:10:59+00:00",
   "path": "articles/anthropic/undated/574c45e55a3d4421e5c2",
-  "classification_input_hash": "5dbb8960b1d78253ad9c8cb4f7e8c37c393c03182377d8303bfd0ed729865e5a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

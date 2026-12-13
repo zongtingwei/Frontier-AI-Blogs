@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T01:58:48.000Z",
-  "last_attempt_at": "2026-11-13T05:10:33+00:00",
+  "last_attempt_at": "2026-12-13T10:05:45+00:00",
   "title": "Mitigating the risk of prompt injections in browser use",
   "published_at": "2025-11-24",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "6090987fca721b7db9d7471ef7e7246a5b92616058fecdbe27df2a566cb95978",
-  "word_count": 937,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We use reinforcement learning to build prompt injection robustness directly into Claude's capabilities"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7081e9397e7a6adf2fd31d960fbdd78aae0fb470a06a7da5f11c332d0ab2129b",
+  "word_count": 1038,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/prompt-injection-defenses",
-  "last_checked_at": "2026-11-13T05:10:34+00:00",
+  "last_checked_at": "2026-12-13T10:05:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:34+00:00",
-  "content_updated_at": "2026-11-13T05:10:34+00:00",
+  "content_updated_at": "2026-12-13T10:05:46+00:00",
   "path": "articles/anthropic/2025/ab3a958fbe3fa298b66f",
-  "classification_input_hash": "d7293276e5b26b79b33bdc9b558d761427996d1af76b6bcda5a5306c117bbdff",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:06+00:00",
+  "last_attempt_at": "2026-12-13T10:09:43+00:00",
   "title": "Legora helps lawyers work more efficiently with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "64c5241eb2a7757a02b9cf526c39a957c5edbe05ea7e1b8fa4bb54a552877857",
-  "word_count": 729,
+  "word_count": 735,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/legora",
-  "last_checked_at": "2026-11-13T05:12:07+00:00",
+  "last_checked_at": "2026-12-13T10:09:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:12:07+00:00",
   "path": "articles/anthropic/undated/d41b824400a3e3028d03",
   "classification_input_hash": "6d5ff92947a1418fb0782f1ed835a1d1bbd66f824f990867f2b342bd34d2dd2f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:36.000Z",
-  "last_attempt_at": "2026-11-13T05:06:33+00:00",
+  "last_attempt_at": "2026-12-13T10:05:21+00:00",
   "title": "Anthropic opens Bengaluru office and announces new partnerships across India     ",
   "published_at": "2026-02-16",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "2eab8ead37e87b0f34127802512514ff525f78b50d18a747120ad90d56b51626",
-  "word_count": 1129,
+  "word_count": 1351,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
-  "last_checked_at": "2026-11-13T05:06:34+00:00",
+  "last_checked_at": "2026-12-13T10:05:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,8 @@
   "content_updated_at": "2026-11-13T05:06:34+00:00",
   "path": "articles/anthropic/2026/459cc69c004bf274d3cb",
   "classification_input_hash": "01ca6c9487551510d5e8049e86bf1d0fe5105a00937873eabc261db9778889b8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

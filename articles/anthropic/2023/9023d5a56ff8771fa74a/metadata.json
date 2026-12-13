@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-15T06:36:37.000Z",
-  "last_attempt_at": "2026-11-13T05:09:31+00:00",
+  "last_attempt_at": "2026-12-13T10:08:06+00:00",
   "title": "Releasing Claude Instant 1.2",
   "published_at": "2023-08-09",
   "date_source": "structured_metadata",
@@ -25,23 +25,26 @@
     "https://assets.claude.com/90df03aed08b794ab03c5a7bf28b2ad9cf26cf3c.pdf"
   ],
   "language": "en",
-  "content_hash": "4f69cb1af0817cb4d61296d8788fd9ac5f4d52990e02ab41b41a265317363162",
-  "word_count": 203,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "achieving 58.7% on the Codex evaluation compared to 52.8% in our previous model. It also scored 86.7% on the GSM8K benchmark"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "76cab8ebbd5e92246bf629925e6c2985863cad8c180f6011c09e36bcccdb04a4",
+  "word_count": 266,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/releasing-claude-instant-1-2",
-  "last_checked_at": "2026-11-13T05:09:32+00:00",
+  "last_checked_at": "2026-12-13T10:08:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:32+00:00",
-  "content_updated_at": "2026-11-13T05:09:32+00:00",
+  "content_updated_at": "2026-12-13T10:08:07+00:00",
   "path": "articles/anthropic/2023/9023d5a56ff8771fa74a",
-  "classification_input_hash": "04856c44e4f10d4c68b53f4bc991aa252696bb7d9851f2f41aa34e009ae04a8e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/90df03aed08b794ab03c5a7bf28b2ad9cf26cf3c.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

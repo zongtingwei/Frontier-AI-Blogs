@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:42+00:00",
+  "last_attempt_at": "2026-12-13T10:11:38+00:00",
   "title": "Lindy empowers teams to scale with AI Agents powered by Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "b73ae84afd50154a81d407a59db216ce26463bcbf5ee19631e289d89702aa59f",
-  "word_count": 917,
+  "word_count": 947,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lindy",
-  "last_checked_at": "2026-11-13T05:03:43+00:00",
+  "last_checked_at": "2026-12-13T10:11:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:03:43+00:00",
   "path": "articles/anthropic/undated/023e6549a80a8d2a0fbf",
   "classification_input_hash": "56234fbf2884b9d392dee485fa157f0c268d9ef026ce2d3e6043844aa080f1b3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

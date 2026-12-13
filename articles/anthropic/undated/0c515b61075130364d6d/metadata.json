@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Tracing Attention Computation Through Feature Interactions",
-  "last_attempt_at": "2026-11-13T05:04:10+00:00",
+  "last_attempt_at": "2026-12-13T10:11:34+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,22 @@
   "description": null,
   "author": null,
   "resources": [
-    "https://github.com/safety-research/circuit-tracer"
+    "https://github.com/safety-research/circuit-tracer",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html#architecture-attn-as-movement",
+    "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+    "https://transformer-circuits.pub/2023/may-update/index.html#attention-superposition",
+    "https://transformer-circuits.pub/2024/crosscoders/index.html",
+    "https://transformer-circuits.pub/2025/attention-update/index.html",
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-attention",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-attention-1-svg",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html?slug=sally-induction-qk#limitations-attention"
   ],
   "language": "en",
   "content_hash": "80008872dc14e33ee39f2ab85f7d42fbf2f7b877b9d8dc79ee0faf9c21cdc74f",
-  "word_count": 5988,
+  "word_count": 6292,
   "tags": [
     "llm"
   ],
@@ -31,7 +42,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
-  "last_checked_at": "2026-11-13T05:04:12+00:00",
+  "last_checked_at": "2026-12-13T10:11:35+00:00",
   "last_error": null,
   "etag": "W/\"5e3ba3acabaa1fde0a1fcced049fb7bb-2\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:41 GMT",
@@ -40,5 +51,73 @@
   "path": "articles/anthropic/undated/0c515b61075130364d6d",
   "feed_updated_at": "2025-07-31T00:00:00+00:00",
   "classification_input_hash": "6db127313ef09563fe3f6a549a63d35fac5fafe7b125b20e6ee28c33dce6d3d8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "recent"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "label": "papers"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "label": "Biology"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+      "label": "induction"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-attention",
+      "label": "pointed out"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#architecture-attn-as-movement",
+      "label": "discussion in the"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#architecture-attn-as-movement",
+      "label": "Framework"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#architecture-attn-as-movement",
+      "label": "paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attention-update/index.html",
+      "label": "Multi-Token Transcoders (MTCs)"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+      "label": "weakly causal crosscoders"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html?slug=sally-induction-qk#limitations-attention",
+      "label": "attribution graph"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-attention-1-svg",
+      "label": "before"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#attention-superposition",
+      "label": "attention head superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attention-update/index.html",
+      "label": "proven challenging"
+    },
+    {
+      "url": "https://github.com/safety-research/circuit-tracer",
+      "label": "open-source attribution graph repo"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

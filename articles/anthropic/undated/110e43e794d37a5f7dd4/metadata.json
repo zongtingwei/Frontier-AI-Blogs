@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:21+00:00",
+  "last_attempt_at": "2026-12-13T10:11:30+00:00",
   "title": "How the Garvan Institute is changing the way it does science with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "46cfb10578f6c3e858ef64a8b7608bb5ba10051019d879fab414fe734211f3ff",
-  "word_count": 1971,
+  "word_count": 2095,
   "tags": [
     "llm",
     "productivity",
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/garvan-institute-qa",
-  "last_checked_at": "2026-11-13T05:04:22+00:00",
+  "last_checked_at": "2026-12-13T10:11:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,8 @@
   "content_updated_at": "2026-11-13T05:04:22+00:00",
   "path": "articles/anthropic/undated/110e43e794d37a5f7dd4",
   "classification_input_hash": "a2ce728133bfd894ab56e8d8394182590c821c2e8e93a5f1de6bc2072b43b793",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

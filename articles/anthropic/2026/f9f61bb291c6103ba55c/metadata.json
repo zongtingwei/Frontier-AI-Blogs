@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:38+00:00",
+  "last_attempt_at": "2026-12-13T10:04:56+00:00",
   "title": "Using Claude Code: session management and 1M context",
   "published_at": "2026-04-15",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "0cb5c3566ec113676b45116417d3485b74163120a99b0ae3eed83ca8b7b1cae3",
-  "word_count": 1387,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The context window is everything the model can \"see\" at once when generating its next response. It includes your system prompt, the conversation so far, every tool call and its output",
-    "productivity": "Here's a practical guide to making the right call at every turn."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b044b032fbb258c28ecc9ef5c940e0efade8a1eea7af08bafe40b80005ecc75d",
+  "word_count": 1471,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context",
-  "last_checked_at": "2026-11-13T05:13:39+00:00",
+  "last_checked_at": "2026-12-13T10:04:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:39+00:00",
-  "content_updated_at": "2026-11-13T05:13:39+00:00",
+  "content_updated_at": "2026-12-13T10:04:57+00:00",
   "path": "articles/anthropic/2026/f9f61bb291c6103ba55c",
-  "classification_input_hash": "af5d3f47ee119511b1e2d521ddab2927bb5a01569fef1f22f889135d49a4c507",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

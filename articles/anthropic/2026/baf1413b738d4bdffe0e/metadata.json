@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:25.000Z",
-  "last_attempt_at": "2026-11-13T05:11:09+00:00",
+  "last_attempt_at": "2026-12-13T10:05:33+00:00",
   "title": "Anthropic Economic Index: New building blocks for understanding AI use",
   "published_at": "2026-01-15",
   "date_source": "structured_metadata",
@@ -26,25 +26,30 @@
     "https://www.michaelwebb.co/webb_ai.pdf"
   ],
   "language": "en",
-  "content_hash": "8405731964c67b80b76b392a9b67e8c3b186ee8c63347c3eefcb408dc98bf764",
-  "word_count": 2414,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "METR's benchmark suggests that Claude Sonnet 4.5 (the model in our own analysis) achieves 50% success rates on tasks of 2 hours.",
-    "productivity": "the widespread adoption of AI could increase US labor productivity growth by 1.8 percentage points per year over the next ten years"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "41c7822419cc921b0a1e6b8276cc9488c4fa0462f6deb54bc3d99bbcd2189c73",
+  "word_count": 2747,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/economic-index-primitives",
-  "last_checked_at": "2026-11-13T05:11:09+00:00",
+  "last_checked_at": "2026-12-13T10:05:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:09+00:00",
-  "content_updated_at": "2026-11-13T05:11:09+00:00",
+  "content_updated_at": "2026-12-13T10:05:33+00:00",
   "path": "articles/anthropic/2026/baf1413b738d4bdffe0e",
-  "classification_input_hash": "4e035c7b08ceeac0b8e161e59e10a72a83875f4d05cdf34cafd30032c4904702",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "http://microsoft.com/en-us/research/wp-content/uploads/2025/12/New-Future-Of-Work-Report-2025.pdf",
+      "label": "by Microsoft"
+    },
+    {
+      "url": "https://www.michaelwebb.co/webb_ai.pdf",
+      "label": "historical evidence"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

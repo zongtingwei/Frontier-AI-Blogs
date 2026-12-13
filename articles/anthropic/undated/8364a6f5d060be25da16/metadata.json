@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Automated Weak-to-Strong Researcher",
-  "last_attempt_at": "2026-11-13T05:16:27+00:00",
+  "last_attempt_at": "2026-12-13T10:10:29+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -39,7 +39,7 @@
   ],
   "language": "en",
   "content_hash": "ef28f77fd2061459bd8cbe4cfb9923a204d227ba8a8f4f3352c651c8cb901d34",
-  "word_count": 3670,
+  "word_count": 3988,
   "tags": [
     "llm"
   ],
@@ -48,7 +48,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/automated-w2s-researcher",
-  "last_checked_at": "2026-11-13T05:16:30+00:00",
+  "last_checked_at": "2026-12-13T10:10:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -58,5 +58,119 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "3d624a0978f512298764e6126778e7eca865ea72da901444249479aba753618b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/safety-research/automated-w2s-research",
+      "label": "https://github.com/safety-research/automated-w2s-research"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.03540",
+      "label": "weak-to-strong supervision"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.09390",
+      "label": "“performance gap recovered” (PGR)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.09390",
+      "label": "Burns et al. 2023"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.09390",
+      "label": "original weak-to-strong generalization paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.09390",
+      "label": "Burns et al. 2023"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.09390",
+      "label": "training on weak labels, training on confident weak labels"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.10139",
+      "label": "unsupervised elicitation"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2206.05802",
+      "label": "critic"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.00215",
+      "label": "training"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2112.00861",
+      "label": "a highly-optimized prompt"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.09388",
+      "label": "Qwen3-4B-Base"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.09388",
+      "label": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/nvidia/HelpSteer2",
+      "label": "HelpSteer2"
+    },
+    {
+      "url": "https://huggingface.co/datasets/nvidia/HelpSteer3",
+      "label": "Helpsteer3"
+    },
+    {
+      "url": "https://huggingface.co/datasets/THU-KEG/RM-Bench",
+      "label": "RM-Bench"
+    },
+    {
+      "url": "https://huggingface.co/datasets/allenai/reward-bench-2",
+      "label": "RewardBench 2"
+    },
+    {
+      "url": "https://huggingface.co/datasets/nvidia/HelpSteer2",
+      "label": "HelpSteer2"
+    },
+    {
+      "url": "https://huggingface.co/datasets/nvidia/HelpSteer3",
+      "label": "HelpSteer3"
+    },
+    {
+      "url": "https://huggingface.co/datasets/THU-KEG/RM-Bench",
+      "label": "RMBench"
+    },
+    {
+      "url": "https://huggingface.co/datasets/allenai/reward-bench-2",
+      "label": "RewardBench 2"
+    },
+    {
+      "url": "https://huggingface.co/datasets/BytedTsinghua-SIA/DAPO-Math-17k",
+      "label": "DAPO-Math-17K"
+    },
+    {
+      "url": "https://github.com/flagopen/taco",
+      "label": "TACO"
+    },
+    {
+      "url": "https://github.com/flagopen/taco",
+      "label": "TACO"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2212.03827",
+      "label": "Contrastive Consistency Search"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2601.03220",
+      "label": "epiplexity"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.00794",
+      "label": "training"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.13692",
+      "label": "legibility training"
+    }
+  ]
 }

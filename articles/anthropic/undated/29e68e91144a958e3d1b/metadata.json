@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:21+00:00",
+  "last_attempt_at": "2026-12-13T10:11:18+00:00",
   "title": "How Jamf’s engineering team turns structured workflows into interactive tools with Cowork",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "d89becf99318d82132891d6713029ccfd593250702597b7aa12f54579939e3ac",
-  "word_count": 1283,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "A plugin might route to the data warehouse first for anything historical or aggregated, and only reach out to live sources when the request needs real-time data.",
-    "productivity": "Our engineering team has a performance review spreadsheet that covers seven areas across levels from Associate to Principal."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4dfa2b08caa9c3fdb5d79f4f672ae4840aa7df26ab4833c2fba8d8decbb89d56",
+  "word_count": 1346,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/jamf-qa",
-  "last_checked_at": "2026-11-13T05:05:22+00:00",
+  "last_checked_at": "2026-12-13T10:11:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:22+00:00",
-  "content_updated_at": "2026-11-13T05:05:22+00:00",
+  "content_updated_at": "2026-12-13T10:11:20+00:00",
   "path": "articles/anthropic/undated/29e68e91144a958e3d1b",
-  "classification_input_hash": "de086fa6807e7b36aa6b55060884a659c310f56b58a8322415602cabf3c6e5e8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

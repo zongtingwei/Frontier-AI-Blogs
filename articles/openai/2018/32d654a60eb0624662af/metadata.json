@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-20T14:05:20.998Z",
   "title": "Learning concepts with energy functions",
   "published_at": "2018-11-07",
-  "last_attempt_at": "2026-11-13T05:05:45+00:00",
+  "last_attempt_at": "2026-12-13T10:08:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-concepts-with-energy-functions",
@@ -28,7 +28,7 @@
   ],
   "language": "en-US",
   "content_hash": "7c9df53093015f5f1ce47fde8eaee519db636fe5e662eb6e982c32a2db18cbf9",
-  "word_count": 1049,
+  "word_count": 1214,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-concepts-with-energy-functions",
-  "last_checked_at": "2026-11-13T05:05:47+00:00",
+  "last_checked_at": "2026-12-13T10:08:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,34 @@
   "path": "articles/openai/2018/32d654a60eb0624662af",
   "feed_published_at": "2018-11-07",
   "classification_input_hash": "b8c7c48343a3ab73a577183d6b092594856f3f87c881337436a9fee5138736eb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1811.02486",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.06008",
+      "label": "energy-based model ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://yann.lecun.com/exdb/publis/pdf/lecun-06.pdf",
+      "label": "energy models ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.01427",
+      "label": "relational network architecture ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.05908",
+      "label": "variational autoencoders ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-11-07",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

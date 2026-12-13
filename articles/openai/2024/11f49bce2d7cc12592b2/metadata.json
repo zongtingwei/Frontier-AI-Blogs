@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-05T01:11:18.405Z",
   "title": "Paf’s engineering team creates 85 custom GPTs to surge developer productivity",
   "published_at": "2024-06-18",
-  "last_attempt_at": "2026-11-13T05:04:23+00:00",
+  "last_attempt_at": "2026-12-13T10:07:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/paf",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "0af0bd5eec3b873bfe9d5d58563acea21a09b4ebe4ac0b824f36e03c6e04d2cc",
-  "word_count": 902,
+  "word_count": 993,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/paf",
-  "last_checked_at": "2026-11-13T05:04:26+00:00",
+  "last_checked_at": "2026-12-13T10:07:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2024/11f49bce2d7cc12592b2",
   "feed_published_at": "2024-06-18",
   "classification_input_hash": "b9f751657129962b9f10406d946911f4d9bf5193fd0da32993306388f72699af",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

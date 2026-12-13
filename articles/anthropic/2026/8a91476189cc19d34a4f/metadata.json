@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-23T20:56:19.000Z",
   "title": "Launching an opt-in vulnerability-finding service for open-source software",
-  "last_attempt_at": "2026-11-13T05:09:19+00:00",
+  "last_attempt_at": "2026-12-13T10:03:51+00:00",
   "published_at": "2026-10-08",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-23",
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "13fd8b51487f67bd27d2260fbf4776e819fd3a5e5643cf7118b7871549f64e5f",
-  "word_count": 970,
+  "word_count": 1124,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
-  "last_checked_at": "2026-11-13T05:09:20+00:00",
+  "last_checked_at": "2026-12-13T10:03:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,17 @@
   "content_updated_at": "2026-11-13T05:09:20+00:00",
   "path": "articles/anthropic/2026/8a91476189cc19d34a4f",
   "classification_input_hash": "af02966e193826d0441174848ce48d0922e39f876e97f4702b5be5f683773f31",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2506.02548",
+      "label": "CyberGym"
+    },
+    {
+      "url": "https://github.com/anthropics/oss-scanner",
+      "label": "this GitHub repo"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

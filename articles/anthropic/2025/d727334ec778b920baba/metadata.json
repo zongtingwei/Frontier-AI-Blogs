@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-29T21:51:43.000Z",
-  "last_attempt_at": "2026-11-13T05:12:13+00:00",
+  "last_attempt_at": "2026-12-13T10:05:48+00:00",
   "title": "Claude now available in Microsoft Foundry and Microsoft 365 Copilot",
   "published_at": "2025-11-18",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "49e320906e6f45637cee146a9ffcc2fce8480d5dd98ddac331fd3fdd114fa81b",
-  "word_count": 496,
+  "word_count": 667,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-in-microsoft-foundry",
-  "last_checked_at": "2026-11-13T05:12:14+00:00",
+  "last_checked_at": "2026-12-13T10:05:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,8 @@
   "content_updated_at": "2026-11-13T05:12:14+00:00",
   "path": "articles/anthropic/2025/d727334ec778b920baba",
   "classification_input_hash": "be9aebce0857a69737603dfe9d147716eec1709880cd77d19085b5f8a26b41b0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

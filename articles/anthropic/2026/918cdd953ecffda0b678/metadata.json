@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-23T20:56:31.000Z",
   "title": "Claude reveals ECDSA curve origins",
-  "last_attempt_at": "2026-11-13T05:09:34+00:00",
+  "last_attempt_at": "2026-12-13T10:03:48+00:00",
   "published_at": "2026-10-16",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-23",
@@ -28,23 +28,34 @@
     "https://eprint.iacr.org/2015/1018.pdf"
   ],
   "language": "en",
-  "content_hash": "6151ce574fa9912927bc8ffa11e373a894762d5cfb3f450ef18f9625e9f368ef",
-  "word_count": 1773,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Claude wrote a scanner that slid along each published seed one bit at a time and tested whether adjacent chunks were consecutive outputs of a 1990s-vintage generator"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8d27dfc89e7a2fbbf32fd00c735ee9de24052b491a8637955d7da115207e765d",
+  "word_count": 2018,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_checked_at": "2026-12-13T10:03:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:35+00:00",
-  "content_updated_at": "2026-11-13T05:09:35+00:00",
+  "content_updated_at": "2026-12-13T10:03:49+00:00",
   "path": "articles/anthropic/2026/918cdd953ecffda0b678",
-  "classification_input_hash": "25799cdfd4f69dd7b9a8018043fd7694ece5e77a58bde0cc9412b6b619656402",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://csrc.nist.gov/files/pubs/fips/186-2/final/docs/fips186-2.pdf",
+      "label": "FIPS 186-2 Digital Signature Standard"
+    },
+    {
+      "url": "https://eprint.iacr.org/2015/1018.pdf",
+      "label": "A Riddle Wrapped in an Enigma"
+    },
+    {
+      "url": "https://cr.yp.to/papers/safecurves-20240809.pdf",
+      "label": "evil Internet meme"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

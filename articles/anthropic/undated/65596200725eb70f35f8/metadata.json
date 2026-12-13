@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:52+00:00",
+  "last_attempt_at": "2026-12-13T10:10:44+00:00",
   "title": "How Blank Metal, a lean professional services firm, runs on Claude Cowork",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "93cc94033e5d630828dd329759f463ea08cf70d00f50d68411918349c99ce5b6",
-  "word_count": 1511,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "When a new lead comes in, it scores a fit rating, creates the deal in HubSpot, pulls contact info, and posts a summary to Slack."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9efd579c5175e90c8ab92022a5b9dd1a3dc009395f83281a35a8c7ddc8507592",
+  "word_count": 1585,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/blank-metal-qa",
-  "last_checked_at": "2026-11-13T05:07:53+00:00",
+  "last_checked_at": "2026-12-13T10:10:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:53+00:00",
-  "content_updated_at": "2026-11-13T05:07:53+00:00",
+  "content_updated_at": "2026-12-13T10:10:47+00:00",
   "path": "articles/anthropic/undated/65596200725eb70f35f8",
-  "classification_input_hash": "da51b8dcf0716a9102ef3db928d3f07029547c87aae10e2dae0b9c8f93d1b507",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

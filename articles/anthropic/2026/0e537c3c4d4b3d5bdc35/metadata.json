@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-23T20:56:32.000Z",
   "title": "How Canada uses Claude: Findings from the Anthropic Economic Index",
-  "last_attempt_at": "2026-11-13T05:04:13+00:00",
+  "last_attempt_at": "2026-12-13T10:04:23+00:00",
   "published_at": "2026-07-14",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-23",
@@ -24,23 +24,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "2d7bf8a88be4fd7c93264882229708ffd8fe3ff17f9e90b614422ffc991bcc38",
-  "word_count": 3782,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Work accounts for 34–40% of conversations in every province, coursework for 13–18%, and personal use for 44–51%."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9c86b328aee0fd33b0c5bcc5049bacdcd4fed3d47ffd9ed69882f8fd47dc4e10",
+  "word_count": 4357,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/how-canada-uses-claude",
-  "last_checked_at": "2026-11-13T05:04:14+00:00",
+  "last_checked_at": "2026-12-13T10:04:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:14+00:00",
-  "content_updated_at": "2026-11-13T05:04:14+00:00",
+  "content_updated_at": "2026-12-13T10:04:23+00:00",
   "path": "articles/anthropic/2026/0e537c3c4d4b3d5bdc35",
-  "classification_input_hash": "bec7309e0d212929aa13834e88d133ed59f1c141724193e3411b43ad80179d26",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-13T17:54:11.000Z",
-  "last_attempt_at": "2026-11-13T05:03:49+00:00",
+  "last_attempt_at": "2026-12-13T10:04:48+00:00",
   "title": "Donating our open-source alignment tool",
   "published_at": "2026-05-07",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "7738016ce1a1ca883129e927fdf04cd3a70cad149056f793c7d2b7337cfdb470",
-  "word_count": 474,
+  "word_count": 561,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/donating-open-source-petri",
-  "last_checked_at": "2026-11-13T05:03:50+00:00",
+  "last_checked_at": "2026-12-13T10:04:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:03:50+00:00",
   "path": "articles/anthropic/2026/04eef9e16814da8ae09c",
   "classification_input_hash": "05d96d638af042f72528c5d876bcd7716d6085ade4fd354ccfd2b15b799473cf",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2604.00788",
+      "label": "major part"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

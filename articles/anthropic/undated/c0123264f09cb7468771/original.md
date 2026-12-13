@@ -129,8 +129,6 @@ And part of that, prior to the investments we did in fleet management, was aroun
 
 **Boris:** Part of it is about the improvement in productivity. And then part of it is how much does it cost to get that improvement. And now people are seeing these like many dozens or hundreds of percentage points of improvement. And now you really want to attribute it — figure out how many tokens did it take, how many hours did it take? What was the productive output?
 
-![How Anthropic teams use Claude Code](https://assets.claude.com/1b3f54eec0c96a79b1a32faa26e694975cd21329.jpg?w=2400&q=75&fm=webp&fit=max)
-
 From debugging production issues to navigating unfamiliar codebases to building custom automation—here's how teams across Anthropic use Claude Code.
 
 [Read more](https://claude.com/resources/articles/how-anthropic-teams-use-claude-code)
@@ -161,8 +159,6 @@ And that’s been a real unlock for folks that—maybe before, including enginee
 
 **Boris:** Niklas, thank you so much.
 
-
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
 
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 

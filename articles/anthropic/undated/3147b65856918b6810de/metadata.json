@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Progress on Attention",
-  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "last_attempt_at": "2026-12-13T10:11:14+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -19,11 +19,18 @@
   "author": null,
   "resources": [
     "https://arxiv.org/abs/1901.08168",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2024/jan-update/index.html#attn-superposition",
+    "https://transformer-circuits.pub/2024/jan-update/index.html#team-update",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#building-replacement",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#graphs",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-attention",
+    "https://transformer-circuits.pub/2025/january-update/index.html",
     "https://www.jmlr.org/papers/volume11/mazumder10a/mazumder10a.pdf"
   ],
   "language": "en",
   "content_hash": "122050bae723a428a6e75d0b77857e193e19b21329cf2c01fe78bba757893cb8",
-  "word_count": 4592,
+  "word_count": 4948,
   "tags": [
     "llm"
   ],
@@ -32,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/attention-update/index.html",
-  "last_checked_at": "2026-11-13T05:05:42+00:00",
+  "last_checked_at": "2026-12-13T10:11:14+00:00",
   "last_error": null,
   "etag": "W/\"41ef63a0865e6c72ecb43a335a2e749e\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:43 GMT",
@@ -41,5 +48,57 @@
   "path": "articles/anthropic/undated/3147b65856918b6810de",
   "feed_updated_at": "2025-04-28T00:00:00+00:00",
   "classification_input_hash": "c3ab669fe0849b395b0271ceafa0b90d60a5cab6e6394e60b67198e65b36bb4d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/jan-update/index.html#team-update",
+      "label": "announced"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/jan-update/index.html#attn-superposition",
+      "label": "toy model"
+    },
+    {
+      "url": "https://www.jmlr.org/papers/volume11/mazumder10a/mazumder10a.pdf",
+      "label": "Mazumder+2010"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.08168",
+      "label": "Kunin+2019"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#building-replacement",
+      "label": "Ameisen+2025"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/jan-update/index.html#attn-superposition",
+      "label": "toy model"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/january-update/index.html",
+      "label": "found"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/jan-update/index.html#attn-superposition",
+      "label": "toy model"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#graphs",
+      "label": "attribution graphs"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-attention",
+      "label": "why"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-attention",
+      "label": "the model attended where it did"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

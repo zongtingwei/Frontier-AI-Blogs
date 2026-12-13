@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:26+00:00",
+  "last_attempt_at": "2026-12-13T10:04:50+00:00",
   "title": "Claude Security is now in public beta",
   "published_at": "2026-04-30",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "167763f894ca11d48d66fc9074138ce217c53718831365617e607733efa80be9",
-  "word_count": 1233,
+  "word_count": 1478,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-security-public-beta",
-  "last_checked_at": "2026-11-13T05:10:28+00:00",
+  "last_checked_at": "2026-12-13T10:04:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:10:28+00:00",
   "path": "articles/anthropic/2026/a8d82c5682b0f8f79cf8",
   "classification_input_hash": "9f7121efd0de9323aebebcc824dfab35168ffbf306eeb180500aeb184772eba0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

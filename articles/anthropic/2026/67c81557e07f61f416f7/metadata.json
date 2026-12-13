@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:40.000Z",
-  "last_attempt_at": "2026-11-13T05:07:59+00:00",
+  "last_attempt_at": "2026-12-13T10:04:53+00:00",
   "title": "Anthropic names Theo Hourmouzis General Manager of Australia & New Zealand and officially opens Sydney office",
   "published_at": "2026-04-27",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "202f9119475b10ee89c53836a9a0e2916bd0d22cd302f572c6b6a9db4b8f7e44",
-  "word_count": 540,
+  "word_count": 643,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand",
-  "last_checked_at": "2026-11-13T05:08:00+00:00",
+  "last_checked_at": "2026-12-13T10:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:08:00+00:00",
   "path": "articles/anthropic/2026/67c81557e07f61f416f7",
   "classification_input_hash": "c683ec844d570077992c6701cb0edb0d391e9abde87995ce639843f3610dd4db",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

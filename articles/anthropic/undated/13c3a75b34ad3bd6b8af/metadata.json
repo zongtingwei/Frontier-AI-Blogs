@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:27+00:00",
+  "last_attempt_at": "2026-12-13T10:11:28+00:00",
   "title": "Brand.ai uses AI to make brands more human with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "f5fcab8958533f41d6d8025f429eb5a96bc34d9f99d2b2f36da94a4c4567e6b1",
-  "word_count": 998,
+  "word_count": 1044,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/brand-ai",
-  "last_checked_at": "2026-11-13T05:04:30+00:00",
+  "last_checked_at": "2026-12-13T10:11:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:04:30+00:00",
   "path": "articles/anthropic/undated/13c3a75b34ad3bd6b8af",
   "classification_input_hash": "0f4173e9c4ee17e8134b73f0f1411fd885a0ef8f09dd39716d5eebfcd35463c9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:38.000Z",
-  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "last_attempt_at": "2026-12-13T10:06:14+00:00",
   "title": "Developing nuclear safeguards for AI",
   "published_at": "2025-08-21",
   "date_source": "structured_metadata",
@@ -21,25 +21,30 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
-  "language": "en",
-  "content_hash": "e2a82d0386528aa7fab3af36fa0827f18c523d2d023038743897b1b000374797",
-  "word_count": 1096,
-  "tags": [
-    "llm"
+  "resources": [
+    "https://alignment.anthropic.com/2025/summarization-for-monitoring/"
   ],
-  "tag_evidence": {
-    "llm": "we have co-developed a classifier—an AI system that automatically categorizes content—that distinguishes between concerning and benign nuclear-related conversations with 96% accuracy in preliminary testing"
-  },
-  "classification_method": "semantic_topics_v2",
+  "language": "en",
+  "content_hash": "ff3bef189488b74be5f1cae1f6f458361811f8b1546c01d3b5d60e8b472fd150",
+  "word_count": 1234,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
-  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_checked_at": "2026-12-13T10:06:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:18+00:00",
-  "content_updated_at": "2026-11-13T05:06:18+00:00",
+  "content_updated_at": "2026-12-13T10:06:14+00:00",
   "path": "articles/anthropic/2025/3f112375e9075e0c6270",
-  "classification_input_hash": "566a3b99a884b7e8ba0f3a6d77765e6e310681952029d6ae9387e143504bf76a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+      "label": "hierarchical summarization"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

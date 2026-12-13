@@ -96,8 +96,6 @@ At [Ramp](https://claude.com/office-hours), more agent sessions are now kicked o
 
 **Rahul:** Yeah. And every PR now comes with its own VM and it’s running for a little while so people can take over sessions, collaborate, it’s all link based. It’s all multiplayer. It just works out of the box. And again we’ve tried to focus on the correct trace, like, what should this agent have done? And try to shape it that way, so that it can do a lot. At any given point, sometimes people feel the urge to move back to local dev. We haven’t fully finished this project, but we’ve tried to give Inspect that additional tool, that additional repo or dependency that allows people to stay a little bit further in the background.
 
-![How Anthropic teams use Claude Code](https://assets.claude.com/1b3f54eec0c96a79b1a32faa26e694975cd21329.jpg?w=2400&q=75&fm=webp&fit=max)
-
 From debugging production issues to navigating unfamiliar codebases to building custom automation—here's how teams across Anthropic use Claude Code.
 
 [Read more](https://claude.com/resources/articles/how-anthropic-teams-use-claude-code)

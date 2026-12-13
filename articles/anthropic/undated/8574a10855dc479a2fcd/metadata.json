@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:06+00:00",
+  "last_attempt_at": "2026-12-13T10:10:26+00:00",
   "title": "Amazon Q in Connect transforms customer service for agents and customers with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "97c5bf45453b815ccf9c32118d5fc64a5d147844ef2063deaf2eb4198ae090f0",
-  "word_count": 619,
+  "word_count": 623,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/amazon-q-in-connect",
-  "last_checked_at": "2026-11-13T05:09:08+00:00",
+  "last_checked_at": "2026-12-13T10:10:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:09:08+00:00",
   "path": "articles/anthropic/undated/8574a10855dc479a2fcd",
   "classification_input_hash": "0c38162ccb881b0a8b9d6926849cf7e9d3e11239d5f3f7cf11b8e65e97557d9d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

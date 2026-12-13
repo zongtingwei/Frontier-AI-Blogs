@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:11:01+00:00",
+  "last_attempt_at": "2026-12-13T10:04:22+00:00",
   "title": "How Anthropic runs large-scale code migrations with Claude Code",
   "published_at": "2026-07-16",
   "date_source": "structured_metadata",
@@ -27,25 +27,58 @@
     "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/templates/RULEBOOK.md"
   ],
   "language": "en",
-  "content_hash": "ff548c1ab75ec5348207e40776959b2746e569eee10c3e6de49b5910deeefff5",
-  "word_count": 3252,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Fable and Opus 4.8 are particularly good at delegating, directing, and verifying parallel workstreams with subagents",
-    "productivity": "A million lines of code were produced in less than two weeks, with 100% of Bun's existing test suite passing in CI before merge"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9ab2aad396227dcd817061400b77616623a1bdfce773333e52235dfd5db9dbde",
+  "word_count": 3536,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/ai-code-migration",
-  "last_checked_at": "2026-11-13T05:11:03+00:00",
+  "last_checked_at": "2026-12-13T10:04:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:03+00:00",
-  "content_updated_at": "2026-11-13T05:11:03+00:00",
+  "content_updated_at": "2026-12-13T10:04:24+00:00",
   "path": "articles/anthropic/2026/b71fcb6a0f8678ed7ee7",
-  "classification_input_hash": "e4e4333c77c8ede1ae05d91466dd36a574bf277583f4c8fc6d32ba4636e272cb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/code-migration-kit-with-claude-code",
+      "label": "Migration starter kit."
+    },
+    {
+      "url": "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/templates/RULEBOOK.md",
+      "label": "rulebook"
+    },
+    {
+      "url": "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/prompts/01-dependency-map.md",
+      "label": "prompt in the migration kit"
+    },
+    {
+      "url": "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/prompts/02-gap-inventory.md",
+      "label": "Claude Code prompt to create a gap inventory file"
+    },
+    {
+      "url": "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/prompts/03-stress-test.md",
+      "label": "this"
+    },
+    {
+      "url": "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/prompts/04-translation-kickoff.md",
+      "label": "the prompts start to get shorter."
+    },
+    {
+      "url": "https://github.com/anthropics/code-migration-kit-with-claude-code/blob/main/scripts/build_daemon.sh",
+      "label": "build daemon"
+    },
+    {
+      "url": "https://github.com/anthropics/code-migration-kit-with-claude-code",
+      "label": "Migration starter kit"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization",
+      "label": "Code-modernization plugin"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

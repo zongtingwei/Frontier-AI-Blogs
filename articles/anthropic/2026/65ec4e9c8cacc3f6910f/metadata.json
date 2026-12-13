@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:54+00:00",
+  "last_attempt_at": "2026-12-13T10:03:43+00:00",
   "title": "Claude for Financial Advisors",
   "published_at": "2026-10-27",
   "date_source": "structured_metadata",
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "7862e5b21748d8004a769b9923f0a434d22dda23a04e279126123cbd7f7eceec",
-  "word_count": 2804,
+  "word_count": 2952,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-financial-advisors",
-  "last_checked_at": "2026-11-13T05:07:55+00:00",
+  "last_checked_at": "2026-12-13T10:03:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,21 @@
   "content_updated_at": "2026-11-13T05:07:55+00:00",
   "path": "articles/anthropic/2026/65ec4e9c8cacc3f6910f",
   "classification_input_hash": "6a4f6c2880a69ef6d1e4d5158e05edee5d95277d9076df90aa7eded17f7fb1b4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-3_prep.pdf",
+      "label": "EBRI's 2026 Retirement Confidence Survey"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-for-financial-advisors",
+      "label": "skill repository"
+    },
+    {
+      "url": "http://github.com/anthropics/claude-for-financial-advisors",
+      "label": "marketplace here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

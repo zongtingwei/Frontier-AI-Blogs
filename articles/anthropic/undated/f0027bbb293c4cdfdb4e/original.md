@@ -28,8 +28,6 @@ OffDeal uses AI across virtually every stage of a deal, from originating new cli
 
 But the deepest constraint was context. A single deal can involve more than a hundred million tokens of relevant information: buyer profiles, past transactions, financial documents, market data. “The gap was coming not from the model intelligence, but from context, lack of context,” Eldarov said. The team had been using a long-context model from another provider, packing the full context into each call to preserve accuracy over RAG. That approach worked until they hit the million-token limit, at which point API calls simply failed.
 
-![Building agents with the Claude Agent SDK](https://assets.claude.com/8a8df6660b8f39d6a0a88896d12215466857b588.jpg?w=2400&q=75&fm=webp&fit=max)
-
 The Claude Agent SDK is a collection of tools that helps developers build powerful agents on top of Claude Code.
 
 [Read more](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)

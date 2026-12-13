@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:50+00:00",
+  "last_attempt_at": "2026-12-13T10:05:39+00:00",
   "title": "Claude Code power user customization: How to configure hooks",
   "published_at": "2025-12-11",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "d06ba351e40a62226c24a4ff6278fc92c8216bd02e7c267021355e459eda7c37",
-  "word_count": 2620,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "A hook is a custom shell command that you create to execute automatically when a targeted event occurs in your Claude Code session",
-    "productivity": "Learn how to configure Claude Code hooks to automate repetitive tasks, enforce project rules"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "99122f67e33126603b25c39cd00473791cebf2d36ae835df7acb9990d2f1fa7b",
+  "word_count": 2504,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-to-configure-hooks",
-  "last_checked_at": "2026-11-13T05:10:52+00:00",
+  "last_checked_at": "2026-12-13T10:05:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:52+00:00",
-  "content_updated_at": "2026-11-13T05:10:52+00:00",
+  "content_updated_at": "2026-12-13T10:05:39+00:00",
   "path": "articles/anthropic/2025/b26e424f8812827c3494",
-  "classification_input_hash": "0616436d73affe11f298d217bb851a95cc198cf7d1a90ddefafe1ee7b585b955",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

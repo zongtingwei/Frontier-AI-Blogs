@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:31+00:00",
+  "last_attempt_at": "2026-12-13T10:05:19+00:00",
   "title": "Cowork and plugins for finance ",
   "published_at": "2026-02-24",
   "date_source": "structured_metadata",
@@ -20,23 +20,34 @@
     "https://github.com/anthropics/financial-services-plugins"
   ],
   "language": "en",
-  "content_hash": "84d7db9cd01e57990599f74041814e832b484cd7046f56987044f7500118cf23",
-  "word_count": 800,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "An equity analyst can ask Claude to analyze earnings, update a financial model, and build a summary slide – all without switching tools."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "81aa35c03a47c26c5174723e75de6b324415201efb1d28f4f0d4dbb067f57c2f",
+  "word_count": 880,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/cowork-plugins-finance",
-  "last_checked_at": "2026-11-13T05:10:32+00:00",
+  "last_checked_at": "2026-12-13T10:05:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:32+00:00",
-  "content_updated_at": "2026-11-13T05:10:32+00:00",
+  "content_updated_at": "2026-12-13T10:05:19+00:00",
   "path": "articles/anthropic/2026/aadbf4bd77543cf196c2",
-  "classification_input_hash": "d3b9d2f6a9e0f80a0b0c82cc95a01b24c54fe4b486269c8bed8bd2cca26d9983",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/financial-services-plugins",
+      "label": "public repository"
+    },
+    {
+      "url": "https://github.com/anthropics/financial-services-plugins",
+      "label": "financial services plugins repository"
+    },
+    {
+      "url": "https://github.com/anthropics/financial-services-plugins",
+      "label": "public finance plugin repository"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

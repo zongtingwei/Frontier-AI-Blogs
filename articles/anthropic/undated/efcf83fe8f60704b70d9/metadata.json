@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:18+00:00",
+  "last_attempt_at": "2026-12-13T10:09:32+00:00",
   "title": "Zapier builds an AI-first remote culture with Claude Enterprise",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "3bc6eb3a30ec2dd7e02d1fddcf05baef5c1b01dc520d6a877e953c7d0519416d",
-  "word_count": 852,
+  "word_count": 892,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/zapier",
-  "last_checked_at": "2026-11-13T05:13:21+00:00",
+  "last_checked_at": "2026-12-13T10:09:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:13:21+00:00",
   "path": "articles/anthropic/undated/efcf83fe8f60704b70d9",
   "classification_input_hash": "ef8e9b840cf1020edca399859c9488833decc93bf045a890328370ddd6112bae",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

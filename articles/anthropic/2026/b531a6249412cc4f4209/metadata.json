@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:25.000Z",
-  "last_attempt_at": "2026-11-13T05:10:56+00:00",
+  "last_attempt_at": "2026-12-13T10:04:38+00:00",
   "title": "What we learned mapping a year’s worth of AI-enabled cyber threats",
   "published_at": "2026-06-03",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "61b2f2221771ef4c0ef6cc619107e83c36568b20530e95ba0c4eb9c95cd7aa42",
-  "word_count": 1105,
+  "word_count": 1194,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack",
-  "last_checked_at": "2026-11-13T05:10:57+00:00",
+  "last_checked_at": "2026-12-13T10:04:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:10:57+00:00",
   "path": "articles/anthropic/2026/b531a6249412cc4f4209",
   "classification_input_hash": "236cf3f6b667f93e70d8e62b1f42f9f12f8b434c1ea76ed5cf80e84fb2ef8e85",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T06:00:08.479Z",
   "title": "MLE-bench",
   "published_at": "2024-10-10",
-  "last_attempt_at": "2026-11-13T05:11:30+00:00",
+  "last_attempt_at": "2026-12-13T10:07:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/mle-bench",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "64a844205c6de26e4aee79cf2de29292bb3ecab409db3da2319a117b3278fb68",
-  "word_count": 155,
+  "word_count": 172,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mle-bench",
-  "last_checked_at": "2026-11-13T05:11:33+00:00",
+  "last_checked_at": "2026-12-13T10:07:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2024/c3a08c57269d6a101252",
   "feed_published_at": "2024-10-10",
   "classification_input_hash": "6fc8f426694f7d665cc543985c0d982018db5a943db9c5fcce8182fa5c12f8fd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2410.07095",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/mle-bench/",
+      "label": "open-source our benchmark code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-10-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

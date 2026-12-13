@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-18T21:24:42.000Z",
-  "last_attempt_at": "2026-11-13T05:03:54+00:00",
+  "last_attempt_at": "2026-12-13T10:05:28+00:00",
   "title": "Disempowerment patterns in real-world AI usage",
   "published_at": "2026-01-28",
   "date_source": "structured_metadata",
@@ -25,23 +25,34 @@
     "https://arxiv.org/abs/2601.19062"
   ],
   "language": "en",
-  "content_hash": "f51ae70a9a25ce8d11c2c3a612e5b51867f2e455b3f74b904c27a2db5dc79798",
-  "word_count": 2923,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we built a set of classifiers that rate each conversation from “none” to “severe” across each of the three disempowerment dimensions"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8ed9149ffe17952c2ca42cac42412e45ddc3dd0e346151df4707ec8a27e6ba35",
+  "word_count": 3132,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/disempowerment-patterns",
-  "last_checked_at": "2026-11-13T05:03:56+00:00",
+  "last_checked_at": "2026-12-13T10:05:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:56+00:00",
-  "content_updated_at": "2026-11-13T05:03:56+00:00",
+  "content_updated_at": "2026-12-13T10:05:28+00:00",
   "path": "articles/anthropic/2026/071e2abe4d468a8c875e",
-  "classification_input_hash": "9c0dc6971e22ce0cbc091db3c72b51b0c3697dc3a85bdedf740d1f28d08508b3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2601.19062",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.19062",
+      "label": "publishing a new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.19062",
+      "label": "see the paper."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

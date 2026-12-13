@@ -14,15 +14,15 @@ While the default [Claude Code](https://claude.com/product/claude-code) harness 
 
 Workflows allow you to dynamically create harnesses built on top of Claude Code that enable Claude to solve all of those problems more natively. You can also share and reuse these workflows with others.
 
-In this article, Iâll cover my initial workflows experiences and learnings so you can best take full advantage. Keep in mind, best practices are still developing: dynamic workflows often use more tokens and are best suited for complex, high value tasks.
+In this article, I’ll cover my initial workflows experiences and learnings so you can best take full advantage. Keep in mind, best practices are still developing: dynamic workflows often use more tokens and are best suited for complex, high value tasks.
 
-Before diving into the technical details, Iâd like to start with several example prompts to get you thinking about the possibilities with workflows:
+Before diving into the technical details, I’d like to start with several example prompts to get you thinking about the possibilities with workflows:
 
 "This test fails maybe 1 in 50 runs. Set up a workflow to reproduce it. Form competing theories about the race, and don't stop until one theory survives the evidence."
 
 "Using a workflow, go through my last 50 sessions and mine them for corrections I keep making and turn the recurring ones into `CLAUDE.md` rules"
 
-âUse a workflow to dig through #incidents in Slack for the past six months and find recurring root causes where nobody has filed a ticket."
+“Use a workflow to dig through #incidents in Slack for the past six months and find recurring root causes where nobody has filed a ticket."
 
 "Take my business plan and run a workflow where different agents tear it apart from an investor's, a customer's, and a competitor's perspective."
 
@@ -32,13 +32,13 @@ Before diving into the technical details, Iâd like to start with several exampl
 
 "Use a workflow to rename our User model to Account everywhere."
 
-âGo through my blog post draft and verify every technical claim against the codebase using a workflow, I don't want to ship anything wrong."
+“Go through my blog post draft and verify every technical claim against the codebase using a workflow, I don't want to ship anything wrong."
 
 Dynamic workflows execute a javascript file with a few special functions that help spawn and coordinate [subagents](https://code.claude.com/docs/en/sub-agents):
 
 Dynamic workflows also include standard JavaScript functions like JSON, Math, and Array, to help process data.
 
-Itâs particularly useful to know that dynamic workflows can decide which models an agent uses and whether subagents are run in their own worktree, allowing Claude to choose the intelligence level and isolation needed.
+It’s particularly useful to know that dynamic workflows can decide which models an agent uses and whether subagents are run in their own worktree, allowing Claude to choose the intelligence level and isolation needed.
 
 If a workflow is interrupted, for example by user action or quitting the terminal, resuming the session will allow the workflow to pick up where it left off.
 
@@ -47,7 +47,7 @@ When you ask the default Claude Code harness to do a task, it needs to both plan
 This is because the longer Claude works on a complex task in a single context window, the more it becomes susceptible to a few specific failure modes:
 
 - **Agentic laziness** refers to when Claude stops before finishing a particularly complex, multi-part task and declares the job done after partial progress, for example addressing 35 of the 50 items in a security review.
-- **Self-preferential bias** refers to Claudeâs tendency to prefer its own results or findings, especially when asked to verify or judge them against a rubric.
+- **Self-preferential bias** refers to Claude’s tendency to prefer its own results or findings, especially when asked to verify or judge them against a rubric.
 - **Goal drift** refers to the gradual loss of fidelity to the original objective across many turns, especially after compaction. Each summarization step is lossy, and details like edge-case requirements or "don't do X" constraints can get lost.
 
 Creating a workflow helps combat these by orchestrating separate Claude subagents with their own context windows and focused, isolated goals.
@@ -56,7 +56,7 @@ You may have previously created a static workflow using the Claude Agent SDK or 
 
 But because static workflows need to work for all edge cases, they are usually more generic. With [Claude Opus 4.8](https://www.anthropic.com/news/claude-opus-4-8) and dynamic workflows, Claude is now intelligent enough to write a custom harness tailor-made for your use case.
 
-You can start using dynamic workflows just by asking Claude to make one, or by using the trigger word â`ultracode`â to ensure that Claude Code creates a workflow.
+You can start using dynamic workflows just by asking Claude to make one, or by using the trigger word “`ultracode`” to ensure that Claude Code creates a workflow.
 
 But building a mental model for how dynamic workflows work will help you understand when to use them and how you might nudge Claude via prompts.
 
@@ -64,7 +64,7 @@ There are a few common patterns that Claude might use and compose together when 
 
 Use a classifier agent to decide on the type of task, and then route to different agents or behavior based on the task. Or, use a classifier at the end to determine output.
 
-Split up a task into many smaller steps, run an agent on each step and then synthesize those results. This is particularly useful for when there are a large number of smaller steps, or when each step benefits from its own clean context window so they don't interfere or cross-contaminate. The synthesize step is a barrierâit waits for all the fan-out agents, then merges their structured outputs into one result.
+Split up a task into many smaller steps, run an agent on each step and then synthesize those results. This is particularly useful for when there are a large number of smaller steps, or when each step benefits from its own clean context window so they don't interfere or cross-contaminate. The synthesize step is a barrier—it waits for all the fan-out agents, then merges their structured outputs into one result.
 
 For each spawned agent, run a separate spawned agent to adversarially verify its output against a rubric or criteria.
 
@@ -74,9 +74,9 @@ Instead of dividing the work, have agents compete on it. Spawn N agents that eac
 
 For tasks with an unknown amount of work, loop spawning agents until a stop condition is met (no new findings, or no more errors in the logs) instead of a fixed number of passes.
 
-Think creatively of when and how to ask Claude Code to make dynamic workflows. Iâve found that workflows are sometimes even more useful for non-technical work.
+Think creatively of when and how to ask Claude Code to make dynamic workflows. I’ve found that workflows are sometimes even more useful for non-technical work.
 
-[Bun](https://bun.com/) was rewritten from Zig to Rust using workflows. You can read more about how that was done in [Jarredâs thread](https://x.com/jarredsumner/status/2060050578026189172) or see how we run [AI code migrations](https://claude.com/blog/ai-code-migration) across million-line codebases.
+[Bun](https://bun.com/) was rewritten from Zig to Rust using workflows. You can read more about how that was done in [Jarred’s thread](https://x.com/jarredsumner/status/2060050578026189172) or see how we run [AI code migrations](https://claude.com/blog/ai-code-migration) across million-line codebases.
 
 The key is to break down the task into a series of steps that need to be operated on for example callsites, failing tests, modules, etc. Spin off a subagent for every fix in a worktree to make the fix, then have another agent adversarially review, and merge them. Consider telling the agent not to use resource intensive commands so that you can maximally parallelize without running out of resources on your machine.
 
@@ -88,11 +88,11 @@ On the other hand, if you have a report where you want to check and source every
 
 You may have a list of items that you want to sort by some qualitative measurement that you believe that Claude Code is good at evaluating, for example: support tickets sorted by severity of the bug. But if you try to sort 1000+ rows in one prompt, quality degrades and it won't fit in context. Instead run a tournament, a pipeline of pairwise-comparison agents (comparative judgment is more reliable than absolute scoring), or bucket-rank in parallel then merge. Each comparison is its own agent, so the deterministic loop holds the bracket and only the running order stays in context.
 
-If you have a particular set of rules that you find Claude misses or struggles with, even when put into the `CLAUDE.mds`, create a workflow with a list of rules that must be checked by verifier agentsâone verifier per rule. Creating a skeptic persona subagent to review the rules to make sure they are in line will help avoid too many false positives.
+If you have a particular set of rules that you find Claude misses or struggles with, even when put into the `CLAUDE.mds`, create a workflow with a list of rules that must be checked by verifier agents—one verifier per rule. Creating a skeptic persona subagent to review the rules to make sure they are in line will help avoid too many false positives.
 
 The reverse direction works too: mine your recent sessions and code review comments for corrections you keep making, cluster them with parallel agents, adversarially verify each candidate (would this rule have prevented a real mistake?), and then distill the survivors back into a `CLAUDE.md`.
 
-Debugging works best when you come up with several independent hypotheses and test them, but if youâre only using one context window, Claude can run into self-preferential bias.
+Debugging works best when you come up with several independent hypotheses and test them, but if you’re only using one context window, Claude can run into self-preferential bias.
 
 A workflow can structurally prevent this by spinning up agents to generate hypotheses from disjoint evidence. For example, separate agents for logs, files, and data. Each hypothesis can then face a panel of verifiers and refuters.
 
@@ -102,7 +102,7 @@ Every team has a support queue, bug reports, or some other backlog that cannot b
 
 A triage workflow classifies each item, dedupes against what's already tracked, and takes action. This could mean attempting the fix or escalating to a human user.
 
-A useful pattern for triage workflows is quarantine. This involves barring the agents that read untrusted public content from taking high-privilege actions, which are instead done by the agents in charge of acting on the information.
+A useful pattern for triage workflows is quarantine. This involves barring the agents that read untrusted public content from taking [high-privilege actions](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents), which are instead done by the agents in charge of acting on the information.
 
 Pair triage workflows with /loop to have Claude do this continuously.
 
@@ -110,28 +110,28 @@ Workflows can be useful when exploring different approaches to a solution, espec
 
 Try asking Claude to explore a bunch of solutions, and give a review agent a rubric for what a good solution looks like. The task is complete when the review agent feels like it has met the criteria. Solutions can also be ordered or selected via a tournament based on the rubric.
 
-You can run lightweight evals for particular tasks by spinning off separate agents in a worktree and then spinning off comparison agents to compare and grade the specific outputs against a rubric. For example, [evaluating and then refining a skill](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) youâve created against a particular criteria.
+You can run lightweight evals for particular tasks by spinning off separate agents in a worktree and then spinning off comparison agents to compare and grade the specific outputs against a rubric. For example, [evaluating and then refining a skill](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) you’ve created against a particular criteria.
 
 Create a classifier agent tuned to your tasks that decides which model to use. This can be helpful when your task will involve many tool calls and conducting research prior to execution can identify the best model for the job.
 
-For example, the best model for the task âexplain how the auth module worksâ depends on how many files in the auth module there are and the shape of the codebase. A classifier agent can do this research and then [route to Sonnet or Opus](https://claude.dev/blog/building-with-claude-sonnet-5-5/) based on the expected complexity of the task.
+For example, the best model for the task “explain how the auth module works” depends on how many files in the auth module there are and the shape of the codebase. A classifier agent can do this research and then [route to Sonnet or Opus](https://claude.dev/blog/building-with-claude-sonnet-5-5/) based on the expected complexity of the task.
 
 Workflows are new. While there are many use cases where it will create outsized results, they are not needed for every task and may end up using significantly more tokens.
 
-Itâs best to use workflows creatively to push Claude Code in ways that you havenât previously. For regular coding tasks, try and ask yourself: does it really need more compute? For example, most traditional coding tasks do not need a panel of 5 reviewers.
+It’s best to use workflows creatively to push Claude Code in ways that you haven’t previously. For regular coding tasks, try and ask yourself: does it really need more compute? For example, most traditional coding tasks do not need a panel of 5 reviewers.
 
-The same judgment applies one level up, at the architecture layer: the [multi-agent vs single agent](https://claude.com/blog/building-multi-agent-systems-when-and-how-to-use-them) decision follows similar logic â parallelism and specialization have to earn their coordination cost.
+The same judgment applies one level up, at the architecture layer: the [multi-agent vs single agent](https://claude.com/blog/building-multi-agent-systems-when-and-how-to-use-them) decision follows similar logic — parallelism and specialization have to earn their coordination cost.
 
 Detailed prompting, using the specific techniques we described above, for dynamic workflows creates the best results.
 
-Workflows are not just for large tasks. You can prompt the model to use a âquick workflow.â For example, you can create a quick adversarial review of an assumption.
+Workflows are not just for large tasks. You can prompt the model to use a “quick workflow.” For example, you can create a quick adversarial review of an assumption.
 
 `/goal` and `/loop`
 When using workflows that can be repeated, for example triage, research, or verification, pair them with `/loop` to be [run at regular intervals](https://claude.com/resources/articles/getting-started-with-loops), and /goal to set a hard completion requirement.
 
-You can set explicit token usage budgets for dynamic workflows to limit how many tokens a task uses. You can prompt it with a budget like: âuse 10k tokens,â which will set the cap.
+You can set explicit token usage budgets for dynamic workflows to limit how many tokens a task uses. You can prompt it with a budget like: “use 10k tokens,” which will set the cap.
 
-You can save workflows by pressing âsâ in the workflow menu. You can check these into `~/.claude/workflows` or distribute them via a skill.
+You can save workflows by pressing “s” in the workflow menu. You can check these into `~/.claude/workflows` or distribute them via a skill.
 
 To share them via a skill, put your JavaScript workflow files in the skill folder and reference them in the `SKILL.md`. To allow for more flexibility, you may want to prompt Claude to think of the workflows in the skill as a template instead of a script that needs to be run verbatim.
 

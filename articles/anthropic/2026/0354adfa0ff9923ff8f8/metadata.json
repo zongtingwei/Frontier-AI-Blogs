@@ -9,7 +9,7 @@
     "https://claude.dev/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-24",
-  "last_attempt_at": "2026-11-13T05:03:45+00:00",
+  "last_attempt_at": "2026-12-13T10:04:51+00:00",
   "title": "Lessons from building Claude Code: Prompt caching is everything",
   "published_at": "2026-04-30",
   "date_source": "structured_metadata",
@@ -22,25 +22,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "e8c9978b7083bc8996356485ce4d1148dceb087b9fff3b6bc21e1d18137e77ea",
-  "word_count": 1395,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Prompt caching works by prefix matchingâthe API caches everything from the start of the request up to each `cache_control` breakpoint.",
-    "productivity": "Best practices for optimizing prompt caching in Claude Code, including how to most effectively structure your prompt, use tools, and layer on compaction."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5fc3cf2728ff68fbd300cd5adbfdba3e3068a9e76ed8dfa833f8023ed68de899",
+  "word_count": 1520,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything",
-  "last_checked_at": "2026-11-13T05:03:46+00:00",
+  "last_checked_at": "2026-12-13T10:04:51+00:00",
   "last_error": null,
-  "etag": "W/\"b15698484e94eca1538d6c68d1bc566e\"",
+  "etag": "W/\"b8f41d86fc50b7a35936331f569f9963\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:46+00:00",
-  "content_updated_at": "2026-11-13T05:03:46+00:00",
+  "content_updated_at": "2026-12-13T10:04:51+00:00",
   "path": "articles/anthropic/2026/0354adfa0ff9923ff8f8",
-  "classification_input_hash": "e51a728f2b97ad04b5a89a2661277a597935b950c8cda81e639aae48b93afa9a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

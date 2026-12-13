@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:29+00:00",
+  "last_attempt_at": "2026-12-13T10:10:22+00:00",
   "title": "Vanta streamlines compliance remediation with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "3fbf9e83fb484bdf77188d4c0c431dc8d89566ac44380ceb20dec07e3a7e9227",
-  "word_count": 937,
+  "word_count": 965,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/vanta",
-  "last_checked_at": "2026-11-13T05:09:30+00:00",
+  "last_checked_at": "2026-12-13T10:10:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:09:30+00:00",
   "path": "articles/anthropic/undated/8f01ce0ef05b69e1b62d",
   "classification_input_hash": "cb5f500b8afe35641f5d6e33337d27b7927b9c4e35e6fc0be68568225d9dd376",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

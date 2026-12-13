@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:41+00:00",
+  "last_attempt_at": "2026-12-13T10:05:35+00:00",
   "title": "Extending Claude’s capabilities with skills and MCP servers",
   "published_at": "2025-12-19",
   "date_source": "structured_metadata",
@@ -21,25 +21,30 @@
     "https://github.com/modelcontextprotocol/servers"
   ],
   "language": "en",
-  "content_hash": "01839275dae713dcb13db652c82312fcb19c0d011eea357a74a3bb306cc9008d",
-  "word_count": 1746,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "an MCP server gives Claude access to your external systems, services, and platforms, while skills provide the context Claude needs to use those connections effectively",
-    "productivity": "Analysts doing comparable company analysis spend hours pulling financial metrics from multiple sources, applying the same valuation methodology, and formatting outputs"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "af4b8ce92bd01bb8a9844043443e54928088dd500732a40e581b56a5296d8d55",
+  "word_count": 1895,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/extending-claude-capabilities-with-skills-mcp-servers",
-  "last_checked_at": "2026-11-13T05:12:42+00:00",
+  "last_checked_at": "2026-12-13T10:05:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:42+00:00",
-  "content_updated_at": "2026-11-13T05:12:42+00:00",
+  "content_updated_at": "2026-12-13T10:05:36+00:00",
   "path": "articles/anthropic/2025/e1b7339769bbfb797c91",
-  "classification_input_hash": "e1d643ec419cb5727f31a38f57782762b36f1d0e36687e6a51024569e6d09ceb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills",
+      "label": "skills library"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "label": "MCP servers"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

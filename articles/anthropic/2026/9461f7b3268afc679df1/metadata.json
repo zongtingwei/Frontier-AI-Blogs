@@ -9,7 +9,7 @@
     "https://claude.dev/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-24",
-  "last_attempt_at": "2026-11-13T05:09:41+00:00",
+  "last_attempt_at": "2026-12-13T10:03:57+00:00",
   "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
   "published_at": "2026-09-22",
   "date_source": "structured_metadata",
@@ -22,25 +22,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "b9e8b8be39519deff29f4d0ad757a13f864b6decf23377882da7dfe4e019e408",
-  "word_count": 2192,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Opus 5.5 already thinks before every reply",
-    "productivity": "Give the whole task in one message. Name the finish line, like âthe tests passâ or âevery endpoint is migrated.â"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4c18520fe2797e3459b3cce560b0607d72d530c95e0c480bed9a56e32711f0f9",
+  "word_count": 2308,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
-  "last_checked_at": "2026-11-13T05:09:42+00:00",
+  "last_checked_at": "2026-12-13T10:03:57+00:00",
   "last_error": null,
-  "etag": "W/\"1ab0f3929842508df660c1f8f6d1504f\"",
+  "etag": "W/\"a3f7870d6c6269dbf39e42effe7c79b1\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:42+00:00",
-  "content_updated_at": "2026-11-13T05:09:42+00:00",
+  "content_updated_at": "2026-12-13T10:03:57+00:00",
   "path": "articles/anthropic/2026/9461f7b3268afc679df1",
-  "classification_input_hash": "04fef22bdebcdeec5b49778e910bdc98a448e395d7e02aa0f87663fe52ea8f8f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

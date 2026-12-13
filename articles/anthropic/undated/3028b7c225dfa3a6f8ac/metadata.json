@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates — May 2023",
-  "last_attempt_at": "2026-11-13T05:05:38+00:00",
+  "last_attempt_at": "2026-12-13T10:11:15+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -32,11 +32,38 @@
     "https://arxiv.org/pdf/2303.13506.pdf",
     "https://arxiv.org/pdf/2304.14767.pdf",
     "https://arxiv.org/pdf/2305.01610.pdf",
-    "https://kindxiaoming.github.io/pdfs/BIMT.pdf"
+    "https://kindxiaoming.github.io/pdfs/BIMT.pdf",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html#comment-errata",
+    "https://transformer-circuits.pub/2021/framework/index.html#comment-summary",
+    "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html#argument-phase-change",
+    "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html#comments-replications",
+    "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html#scaling-laws",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-becker-kahn",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-hobbhahn",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-jermyn",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-nanda",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-pressure",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-sharkey",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comments",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#demonstrating-setup-model",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#motivation",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#strategic-approach-overcomplete",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html",
+    "https://transformer-circuits.pub/2023/privileged-basis/index.html",
+    "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-double-circle",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-hobbhahn",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-hobbhahn-re-mnist",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comments",
+    "https://www.biorxiv.org/content/10.1101/2023.03.15.532836v1",
+    "https://www.biorxiv.org/content/10.1101/2023.05.12.540591v1"
   ],
   "language": "en",
   "content_hash": "59648e0df29e69bb73da3c4f3a8e2148b76d1dd2b54fd46c1d901751bd835448",
-  "word_count": 4766,
+  "word_count": 6055,
   "tags": [
     "llm"
   ],
@@ -45,7 +72,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/may-update/index.html",
-  "last_checked_at": "2026-11-13T05:05:39+00:00",
+  "last_checked_at": "2026-12-13T10:11:16+00:00",
   "last_error": null,
   "etag": "W/\"4694037d676501d413a3f718ef3d1eb7\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:22 GMT",
@@ -54,5 +81,313 @@
   "path": "articles/anthropic/undated/3028b7c225dfa3a6f8ac",
   "feed_updated_at": "2023-05-24T00:00:00+00:00",
   "classification_input_hash": "8701e0c5038ec0ff6ee7dfabf8cc9170a24a1eef8f7faf85ad8fb308f30564fd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+      "label": "recent memorization paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#strategic-approach-overcomplete",
+      "label": "\"Approach 2\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#strategic-approach-overcomplete",
+      "label": "\"Approach 2\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-pressure",
+      "label": "recent comment"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-double-circle",
+      "label": "recent comment"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": ""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#demonstrating-setup-model",
+      "label": "ReLU-output problem"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#comment-summary",
+      "label": "Summary of Follow-Up Research"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#comment-errata",
+      "label": "Correction: Attention Head Composition Diagram"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html#comments-replications",
+      "label": "2 older comments"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-becker-kahn",
+      "label": "Replication"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-hobbhahn",
+      "label": "Replication"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-jermyn",
+      "label": "Engineering Monosemanticity in Toy Models"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-pressure",
+      "label": "Fractional Dimensionality and \"Pressure\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-sharkey",
+      "label": "Extracting Features with Sparse Autoencoders"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-nanda",
+      "label": "Linear Representation in Othello"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comments",
+      "label": "3 older comments"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-hobbhahn",
+      "label": "Replication"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-hobbhahn-re-mnist",
+      "label": "Re: Data Dimensionality of MNIST"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-double-circle",
+      "label": "Optimization Failures in 2D"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comments",
+      "label": "4 older comments"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+      "label": "Superposition, Memorization, and Double Descent"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/privileged-basis/index.html",
+      "label": "Privileged Bases in the Transformer Residual Stream"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+      "label": "Superposition, Compositionality, and Distributed Representations"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html",
+      "label": "Interpretability Dreams"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#motivation",
+      "label": "linear representation hypothesis"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.13382.pdf",
+      "label": "Li"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.13382.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-nanda",
+      "label": "comment here"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.01610.pdf",
+      "label": "Gurnee"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.01610.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2103.15949.pdf",
+      "label": "Yun"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2103.15949.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.01610.pdf",
+      "label": "Gurnee"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.01610.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2103.15949.pdf",
+      "label": "Yun"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2103.15949.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.01610.pdf",
+      "label": "Gurnee"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.01610.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.05062",
+      "label": "Lindner"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.05062",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.09169.pdf",
+      "label": "Jermyn"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.09169.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.01892",
+      "label": "Scherlis"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.01892",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.13382.pdf",
+      "label": "recent paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.14767.pdf",
+      "label": "Geva"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.14767.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2202.05262.pdf",
+      "label": "Meng"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2202.05262.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2202.05262.pdf",
+      "label": "Meng"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2202.05262.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.14767.pdf",
+      "label": "Geva"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.14767.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html#argument-phase-change",
+      "label": "cause a loss bump in training"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html#scaling-laws",
+      "label": "likely cause a bump in scaling laws"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.13506.pdf",
+      "label": "Michaud"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.13506.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.08422.pdf",
+      "label": "Lubana"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.08422.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2205.12411.pdf",
+      "label": "Juneja"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2205.12411.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2301.05217.pdf",
+      "label": "Progress Measures for Grokking via Mechanistic Interpretability"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.03025.pdf",
+      "label": "Chughtai"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.03025.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.01117.pdf",
+      "label": "Liu"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.01117.pdf",
+      "label": "et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+      "label": "occurs mechanistically"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2023.03.15.532836v1",
+      "label": "Ding,"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2023.03.15.532836v1",
+      "label": "et al."
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2023.05.12.540591v1",
+      "label": "Willeke,"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2023.05.12.540591v1",
+      "label": "et al."
+    },
+    {
+      "url": "https://kindxiaoming.github.io/pdfs/BIMT.pdf",
+      "label": "Liu"
+    },
+    {
+      "url": "https://kindxiaoming.github.io/pdfs/BIMT.pdf",
+      "label": "et al."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-09T23:29:28.614Z",
   "title": "AI in South Korea—OpenAI’s Economic Blueprint",
   "published_at": "2025-10-23",
-  "last_attempt_at": "2026-11-13T05:05:09+00:00",
+  "last_attempt_at": "2026-12-13T10:05:56+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/south-korea-economic-blueprint",
@@ -25,12 +25,12 @@
   ],
   "language": "en-US",
   "content_hash": "ef168c8c3fe33f434356a52876d527ff43c6cea8e87e9741f4f57d65dcb1c159",
-  "word_count": 777,
+  "word_count": 839,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/south-korea-economic-blueprint",
-  "last_checked_at": "2026-11-13T05:05:11+00:00",
+  "last_checked_at": "2026-12-13T10:05:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,22 @@
   "path": "articles/openai/2025/25001ee07686a3044fff",
   "feed_published_at": "2025-10-23",
   "classification_input_hash": "8061b47aa0b5296d662759d8816173d62c8997f7765a591ac67fea1407bbc188",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/global-affairs/f9361fe7-e452-4c78-94dc-e6946c73c858/openai-south-korea-economic-blueprint-october-2025.pdf",
+      "label": "here ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-10-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

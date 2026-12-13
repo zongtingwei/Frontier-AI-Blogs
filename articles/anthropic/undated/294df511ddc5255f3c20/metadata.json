@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:19+00:00",
+  "last_attempt_at": "2026-12-13T10:11:18+00:00",
   "title": "Factory is building Droids for software engineering with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "2da4b5b14d957c8417ae66db07dd16c69f189a398a090bda4481582b820fdd8f",
-  "word_count": 755,
+  "word_count": 806,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/factory",
-  "last_checked_at": "2026-11-13T05:05:21+00:00",
+  "last_checked_at": "2026-12-13T10:11:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:05:21+00:00",
   "path": "articles/anthropic/undated/294df511ddc5255f3c20",
   "classification_input_hash": "29ca8bb4a0a5688708fc2fa453d2fec8379fc215312a38985de9cbadf72ff6ce",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

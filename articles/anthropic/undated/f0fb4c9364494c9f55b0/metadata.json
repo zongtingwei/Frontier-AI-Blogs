@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "AI Organizations Can Be More Effective but Less Aligned than Individual Agents",
-  "last_attempt_at": "2026-11-13T05:16:42+00:00",
+  "last_attempt_at": "2026-12-13T10:09:31+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "67036eb6d1480e6c3df8c97d0db4ff75ac1b2e0dd6a68e725e4cef0b8841d24b",
-  "word_count": 1315,
+  "word_count": 1400,
   "tags": [
     "llm"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/ai-organizations",
-  "last_checked_at": "2026-11-13T05:16:45+00:00",
+  "last_checked_at": "2026-12-13T10:09:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,11 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "a412bbf64497176d7247825226ba6a67ad39e3d6014f298affa90d9c93581e0e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2604.10290",
+      "label": "https://arxiv.org/abs/2604.10290"
+    }
+  ]
 }

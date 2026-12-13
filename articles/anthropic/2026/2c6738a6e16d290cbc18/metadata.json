@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:31.000Z",
-  "last_attempt_at": "2026-11-13T05:05:26+00:00",
+  "last_attempt_at": "2026-12-13T10:05:30+00:00",
   "title": "Mariano-Florentino Cuéllar appointed to Anthropic’s Long-Term Benefit Trust",
   "published_at": "2026-01-21",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "799418f1493675ba841bbb755da764b35e1138e6aa6ce8e069dc279b7fb437ed",
-  "word_count": 784,
+  "word_count": 850,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/mariano-florentino-long-term-benefit-trust",
-  "last_checked_at": "2026-11-13T05:05:27+00:00",
+  "last_checked_at": "2026-12-13T10:05:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:05:27+00:00",
   "path": "articles/anthropic/2026/2c6738a6e16d290cbc18",
   "classification_input_hash": "a0719f54dc5b6eac864c9692b3ef40d962443e610d64312af08a753f4be47082",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:47+00:00",
+  "last_attempt_at": "2026-12-13T10:10:01+00:00",
   "title": "EvenUp cuts document drafting from 15 hours to 15 minutes with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "8887b68e5f90e5f99f24bff8b59e3666d0ac1d2e0bc82087673eb425a179846b",
-  "word_count": 1405,
+  "word_count": 1473,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/evenup",
-  "last_checked_at": "2026-11-13T05:10:48+00:00",
+  "last_checked_at": "2026-12-13T10:10:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:10:48+00:00",
   "path": "articles/anthropic/undated/b1314711892268eb531e",
   "classification_input_hash": "7e3736eb0b1b91f143d045f0c9a50ce39ed0eeb8f35c29a18ac4e20d026e4864",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

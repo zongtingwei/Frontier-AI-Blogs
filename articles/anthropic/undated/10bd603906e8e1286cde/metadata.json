@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:15:01+00:00",
+  "last_attempt_at": "2026-12-13T10:11:31+00:00",
   "last_error": null,
   "path": "articles/anthropic/undated/10bd603906e8e1286cde",
   "title": "The Enterprise AI Transformation Guide for Life Sciences",
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "5033c9664159f0bbc941ad1883e137f2fe3db66388572c00e97722ca7b26970d",
-  "word_count": 66,
+  "word_count": 65,
   "tags": [
     "productivity",
     "life-sciences"
@@ -36,11 +36,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences",
-  "last_checked_at": "2026-11-13T05:15:02+00:00",
+  "last_checked_at": "2026-12-13T10:11:33+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:02+00:00",
   "content_updated_at": "2026-11-13T05:15:02+00:00",
   "classification_input_hash": "17e8ef65f1c9af49d24f73d9c31052bd34758cf1527c8b1f7393b746b5ae31a8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/4ab17c5effbd02ad2ad86c278de0e8455a693305.pdf?dl=",
+      "label": "Download now"
+    }
+  ]
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:24+00:00",
+  "last_attempt_at": "2026-12-13T10:10:07+00:00",
   "title": "Charm Industrial accelerates carbon removal operations with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a5b1ece162bcf006815b0a8c252c2d22207e12ff5bb3889d5f88d6ff95cd5a1c",
-  "word_count": 857,
+  "word_count": 882,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/charm-industrial",
-  "last_checked_at": "2026-11-13T05:10:25+00:00",
+  "last_checked_at": "2026-12-13T10:10:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:10:25+00:00",
   "path": "articles/anthropic/undated/a7815a3836bced69225c",
   "classification_input_hash": "68891bd5c4de67f3f316c711c2b2feccac8927581927b82221dec0b4d12e7a9e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

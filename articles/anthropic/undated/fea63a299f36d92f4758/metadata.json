@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:48+00:00",
+  "last_attempt_at": "2026-12-13T10:09:25+00:00",
   "title": "Wondr Health scales trusted health coaching with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "693ffd064f47b4b276ae14e60de072f27b37540afb282c367661eb08dd86bb87",
-  "word_count": 1492,
+  "word_count": 1591,
   "tags": [
     "llm",
     "productivity",
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/wondr-health",
-  "last_checked_at": "2026-11-13T05:13:50+00:00",
+  "last_checked_at": "2026-12-13T10:09:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,8 @@
   "content_updated_at": "2026-11-13T05:13:50+00:00",
   "path": "articles/anthropic/undated/fea63a299f36d92f4758",
   "classification_input_hash": "1a660375f6b12ad84bf4d9217147e419eb1d4fc313fd043d3f359d0b5846fc5e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

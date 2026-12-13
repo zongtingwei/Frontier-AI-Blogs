@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Custom Code Review rules for Codex",
-  "last_attempt_at": "2026-11-13T05:19:33+00:00",
+  "last_attempt_at": "2026-12-13T10:04:21+00:00",
   "published_at": "2026-07-20",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "a9776d73a431b4133a25bb1c1d509a0b9860728c14cab5d5b1dfe27166d3aafb",
-  "word_count": 1322,
+  "word_count": 1398,
   "tags": [
     "llm",
     "productivity"
@@ -37,15 +37,37 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/custom-code-review-rules-for-codex",
-  "last_checked_at": "2026-11-13T05:19:35+00:00",
+  "last_checked_at": "2026-12-13T10:04:21+00:00",
   "last_error": null,
-  "etag": "W/\"590f2b0835e33153a77e84b8cdb5a2fc\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:33:22 GMT",
+  "etag": "W/\"e96a7bc55e8f9f46c595356521e2c560\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:37:20 GMT",
   "first_archived_at": "2026-11-13T05:03:48+00:00",
   "content_updated_at": "2026-11-13T05:03:48+00:00",
   "path": "articles/openai/2026/041186766274edbf7f54",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "e9ebbe518bd0b0bdd7d85a8f8e75fa696dada57238d6042ad26fb25355daea31",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/5c18cc0acc3734f0e78e422a7fd94ea4a2be652e/AGENTS.md#L85-L110",
+      "label": "Codex repository itself keeps Code Review rules in AGENTS.md"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/5c18cc0acc3734f0e78e422a7fd94ea4a2be652e/AGENTS.md#L102-L110",
+      "label": "breaking-change review rule"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/5c18cc0acc3734f0e78e422a7fd94ea4a2be652e/codex-rs/app-server-protocol/src/protocol/common.rs#L1665-L1670",
+      "label": "existing wire name is defined in the app-server protocol"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/29086",
+      "label": "added this rule specifically to protect Codex Cloud consumers"
+    }
+  ]
 }

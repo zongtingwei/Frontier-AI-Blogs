@@ -86,8 +86,6 @@ And it’s not just developers using it. One of our classroom development people
 
 When I grew up in the late ’70s and ’80s, I had an encyclopedia. That was it. That was the boundary of what you could know about an aardvark or anything else. Then you got Google, Wikipedia, and now AI. In my household, my boys are 20 and 18, and I don’t allow the words “I don’t know” anymore. There’s no reason not to know. You have access to so much more than any previous generation ever had, and I think that’s an incredible thing.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

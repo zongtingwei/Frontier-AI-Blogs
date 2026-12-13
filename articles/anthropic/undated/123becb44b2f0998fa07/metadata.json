@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - January 2024",
-  "last_attempt_at": "2026-11-13T05:04:24+00:00",
+  "last_attempt_at": "2026-12-13T10:11:30+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -28,11 +28,23 @@
     "https://arxiv.org/abs/2309.08600",
     "https://arxiv.org/abs/2310.15916",
     "https://arxiv.org/abs/2310.16028",
-    "https://arxiv.org/abs/2311.08360"
+    "https://arxiv.org/abs/2311.08360",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html",
+    "https://transformer-circuits.pub/2022/solu/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#motivation-directions",
+    "https://transformer-circuits.pub/2023/may-update/index.html#attention-superposition",
+    "https://transformer-circuits.pub/2023/monosemantic-features/#why-not-architectures",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#appendix-autoencoder-resampling",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#comment-nanda",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-feature-splitting",
+    "https://transformer-circuits.pub/2024/march-update/index.html#dl-update"
   ],
   "language": "en",
   "content_hash": "41d8d3736da79ecb9a05c9fb37ad3723313909304ad4bd08a581ac2de9ea6859",
-  "word_count": 5276,
+  "word_count": 5743,
   "tags": [
     "llm"
   ],
@@ -41,7 +53,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/jan-update/index.html",
-  "last_checked_at": "2026-11-13T05:04:24+00:00",
+  "last_checked_at": "2026-12-13T10:11:30+00:00",
   "last_error": null,
   "etag": "W/\"bb6d5f0fa37347bc1a85a38cc9c68ff1\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:32 GMT",
@@ -50,5 +62,121 @@
   "path": "articles/anthropic/undated/123becb44b2f0998fa07",
   "feed_updated_at": "2024-01-23T00:00:00+00:00",
   "classification_input_hash": "32485eb7a776a6784da22d1807040d64d1517d64c405537161edb326e949d197",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#attention-superposition",
+      "label": "our previous discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "our paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-feature-splitting",
+      "label": "feature splitting"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html",
+      "label": "Softmax Linear Units"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/march-update/index.html#dl-update",
+      "label": "March 2024 update"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#appendix-autoencoder-resampling",
+      "label": "\"neuron resampling\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/#why-not-architectures",
+      "label": "counterexample"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#motivation-directions",
+      "label": "linear representation hypothesis"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#motivation-directions",
+      "label": "linear representation hypothesis"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "A Mathematical Framework for Transformer Circuits"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#comment-nanda",
+      "label": "Replication & Tutorial"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.15916",
+      "label": "In-Context Learning Creates Task Vectors"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.13673",
+      "label": "Allen-Zhu & Li"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.08360",
+      "label": "Singh et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.01117",
+      "label": "as in grokking"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.17844",
+      "label": "Zhong et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.05217",
+      "label": "Nanda"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.05217",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.03025",
+      "label": "Chughtai"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.03025",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.15661",
+      "label": "Akyürek"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.15661",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.06981",
+      "label": "RASP"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.16028",
+      "label": "Zhou"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.16028",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.08600",
+      "label": "Cunningham et al."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

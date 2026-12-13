@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Garcon",
-  "last_attempt_at": "2026-11-13T05:08:59+00:00",
+  "last_attempt_at": "2026-12-13T10:10:29+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,12 @@
   "description": null,
   "author": null,
   "resources": [
-    "https://github.com/cloudpipe/cloudpickle"
+    "https://github.com/cloudpipe/cloudpickle",
+    "https://transformer-circuits.pub/2021/framework/index.html"
   ],
   "language": "en",
   "content_hash": "b8b17ed59ade1a51c22c180ddbf545819dd05b31023052f8204e291b667c070d",
-  "word_count": 1933,
+  "word_count": 2068,
   "tags": [
     "llm"
   ],
@@ -31,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2021/garcon/index.html",
-  "last_checked_at": "2026-11-13T05:09:00+00:00",
+  "last_checked_at": "2026-12-13T10:10:30+00:00",
   "last_error": null,
   "etag": "W/\"5db410ad584253d1e54fab38f5b22529\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:14 GMT",
@@ -40,5 +41,21 @@
   "path": "articles/anthropic/undated/82c2b342eded3439bc50",
   "feed_updated_at": "2021-12-22T00:00:00+00:00",
   "classification_input_hash": "afa54826082662f528defaf17de5c8e32c518f5dbd78b3085aeda3f45fadb80b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/cloudpipe/cloudpickle",
+      "label": "cloudpickle"
+    },
+    {
+      "url": "https://github.com/cloudpipe/cloudpickle",
+      "label": "cloudpickle"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "A Mathematical Framework for Transformer Circuits"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

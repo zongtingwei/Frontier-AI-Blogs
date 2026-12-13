@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:49+00:00",
+  "last_attempt_at": "2026-12-13T10:05:07+00:00",
   "title": "Agent Harness Design: 3 Patterns for Harnessing Claude's Intelligence",
   "published_at": "2026-04-02",
   "date_source": "structured_metadata",
@@ -24,25 +24,42 @@
     "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
   ],
   "language": "en",
-  "content_hash": "4d5a472db0d66be126a63bc0a91b5878f412444fcb889285543816b2f2d87a2e",
-  "word_count": 1892,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "on BrowseComp, a [benchmark](https://arxiv.org/abs/2504.12516) that tests the ability of agents to browse the web, giving Opus 4.6 the ability to filter its own tool outputs brought accuracy from 45.3% to 61.6%.",
-    "productivity": "three patterns that teams should use when building applications that keep pace with Claude’s evolving intelligence while balancing latency and cost"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8ef29f6ba3187a8203bd5539f37f7e615ab3d44bb73c137e94271271748e2673",
+  "word_count": 2372,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
-  "last_checked_at": "2026-11-13T05:06:50+00:00",
+  "last_checked_at": "2026-12-13T10:05:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:50+00:00",
-  "content_updated_at": "2026-11-13T05:06:50+00:00",
+  "content_updated_at": "2026-12-13T10:05:08+00:00",
   "path": "articles/anthropic/2026/4bd4f467e5f14f910cc4",
-  "classification_input_hash": "9e0ef17a23101323d4e8d04d1ed160eb42df415a6ad2c3a518bfc9a0fdf727b1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2504.12516",
+      "label": "benchmark"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
+      "label": "With Opus 4.6"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+      "label": "On BrowseComp"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+      "label": "lifted accuracy from 60.4% to 67.2%"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "label": "our claude-api skill"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

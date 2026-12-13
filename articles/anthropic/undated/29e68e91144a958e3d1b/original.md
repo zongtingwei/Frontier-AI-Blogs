@@ -60,8 +60,6 @@ The most exciting piece is shared read/write between users. So far, most of what
 
 Don’t overthink the first skill. Pick a workflow that’s annoying, structured, and repeatable, and build it. The engineering evaluation took 45 minutes. Once people saw what came out of that, they started finding their own use cases without being asked.
 
-![Claude Enterprise, now available self-serve](https://assets.claude.com/72d1034a360474d7ac2b1ae9b198d5b09a23d97c.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Any organization can now purchase Claude Enterprise directly—no sales conversation required. Set up SSO, invite team members, and start working in minutes.
 
 [Read more](https://claude.com/resources/articles/self-serve-enterprise)

@@ -2,8 +2,6 @@
 
 Source: https://openai.com/index/gpt-4-5-system-card
 
-# OpenAI GPT‑4.5 System Card
-
 ## GPT-4.5 system card
 
 Specific areas of risk

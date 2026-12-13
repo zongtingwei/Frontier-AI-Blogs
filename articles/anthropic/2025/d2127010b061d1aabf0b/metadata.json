@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-13T18:12:04.000Z",
-  "last_attempt_at": "2026-11-13T05:12:01+00:00",
+  "last_attempt_at": "2026-12-13T10:06:57+00:00",
   "title": "The \"think\" tool: Enabling Claude to stop and think in complex tool use situations",
   "published_at": "2025-03-20",
   "date_source": "structured_metadata",
@@ -27,23 +27,34 @@
     "https://github.com/sierra-research/tau-bench/blob/main/tau_bench/envs/retail/wiki.md"
   ],
   "language": "en",
-  "content_hash": "f56a45e4a8bf692d15dfdf73fc236c9035d817899d94aed32dc69c62e87fcc86",
-  "word_count": 1713,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We evaluated the \"think\" tool using τ-bench (tau-bench), a comprehensive benchmark designed to test a model’s ability to use tools"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6a5b7f5e413fc7e7d4c5ea5c6ba1110387d831196fcdd39a49eba1b46f065b6c",
+  "word_count": 1857,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/claude-think-tool",
-  "last_checked_at": "2026-11-13T05:12:02+00:00",
+  "last_checked_at": "2026-12-13T10:06:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:02+00:00",
-  "content_updated_at": "2026-11-13T05:12:02+00:00",
+  "content_updated_at": "2026-12-13T10:06:57+00:00",
   "path": "articles/anthropic/2025/d2127010b061d1aabf0b",
-  "classification_input_hash": "dff0d8d5ef75e6019d885f0839d53052219374dd27c1c0386fc999b6a1ce7b43",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2406.12045",
+      "label": "τ-Bench"
+    },
+    {
+      "url": "https://github.com/sierra-research/tau-bench/blob/main/tau_bench/envs/airline/wiki.md",
+      "label": "airline policy"
+    },
+    {
+      "url": "https://github.com/sierra-research/tau-bench/blob/main/tau_bench/envs/retail/wiki.md",
+      "label": "retail policy"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

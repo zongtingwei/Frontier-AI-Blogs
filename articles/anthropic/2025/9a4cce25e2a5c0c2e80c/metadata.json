@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:36:54.000Z",
-  "last_attempt_at": "2026-11-13T05:09:56+00:00",
+  "last_attempt_at": "2026-12-13T10:06:34+00:00",
   "title": "Reed Hastings appointed to Anthropic’s board of directors",
   "published_at": "2025-05-28",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "ff277e90b59e8b9fd719ea50e6fcd1bc38dc4bbdeebe9249e5e43ade1d964242",
-  "word_count": 417,
+  "word_count": 454,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/reed-hastings",
-  "last_checked_at": "2026-11-13T05:09:56+00:00",
+  "last_checked_at": "2026-12-13T10:06:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:09:56+00:00",
   "path": "articles/anthropic/2025/9a4cce25e2a5c0c2e80c",
   "classification_input_hash": "41d548393a422fc70c4e5c19a1cfb9f8383dfa75e78fd87d94f66f88939e3ec6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

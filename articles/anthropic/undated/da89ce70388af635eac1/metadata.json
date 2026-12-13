@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Putting up Bumpers",
-  "last_attempt_at": "2026-11-13T05:16:40+00:00",
+  "last_attempt_at": "2026-12-13T10:09:40+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -25,7 +25,7 @@
   ],
   "language": "en",
   "content_hash": "0f765a25216bc71608c97f7131c84454e076a1c72ba294de8973c4100ab1ec8e",
-  "word_count": 4754,
+  "word_count": 5345,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/bumpers",
-  "last_checked_at": "2026-11-13T05:16:43+00:00",
+  "last_checked_at": "2026-12-13T10:09:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,27 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "ec1686a783c87f94f1312cd165cbbf18962191281d9440b7b637f246e9ffa361",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2202.03286",
+      "label": "automated red-teaming"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+      "label": "hierarchical summarization\n                    methods"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+      "label": "System\n                Card"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/34f2ada6-870f-4c26-9790-fd8def56387f/CoT_Monitoring.pdf",
+      "label": "Baker et\n                al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.06942",
+      "label": "AI Control"
+    }
+  ]
 }

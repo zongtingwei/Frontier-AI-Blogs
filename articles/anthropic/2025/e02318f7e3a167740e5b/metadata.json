@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:34:31.000Z",
-  "last_attempt_at": "2026-11-13T05:12:36+00:00",
+  "last_attempt_at": "2026-12-13T10:06:45+00:00",
   "title": "Introducing the Anthropic Economic Advisory Council ",
   "published_at": "2025-04-28",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "74588ecc8e3c0deeeba4da4621e79736f55dc712eaeaac84049525f7a3809b7e",
-  "word_count": 785,
+  "word_count": 810,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-the-anthropic-economic-advisory-council",
-  "last_checked_at": "2026-11-13T05:12:37+00:00",
+  "last_checked_at": "2026-12-13T10:06:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:12:37+00:00",
   "path": "articles/anthropic/2025/e02318f7e3a167740e5b",
   "classification_input_hash": "b0bcda341654da0778443fbde91b50c6b994bbf01a405ef8c4817689fa9b4155",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

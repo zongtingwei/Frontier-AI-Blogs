@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:54+00:00",
+  "last_attempt_at": "2026-12-13T10:04:46+00:00",
   "title": "Introducing the Claude Platform on AWS",
   "published_at": "2026-05-11",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "4b1c4161f7721487c9db8ffc3d3fc2c0a09e1f323cbf6ef810ee4c2ec13751f8",
-  "word_count": 791,
+  "word_count": 946,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-platform-on-aws",
-  "last_checked_at": "2026-11-13T05:10:55+00:00",
+  "last_checked_at": "2026-12-13T10:04:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:10:55+00:00",
   "path": "articles/anthropic/2026/b4a4c8e7cb1e602d14ff",
   "classification_input_hash": "778f0b620b554e470e92147cb7ef7c698da5d199b2a14c8ebab3ccaeabc42dff",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

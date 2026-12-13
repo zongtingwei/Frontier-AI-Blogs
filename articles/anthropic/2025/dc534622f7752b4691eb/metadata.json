@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Enhancing Model Safety through Pretraining Data Filtering",
-  "last_attempt_at": "2026-11-13T05:16:41+00:00",
+  "last_attempt_at": "2026-12-13T10:06:15+00:00",
   "published_at": "2025-08-19",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -40,7 +40,7 @@
   ],
   "language": "en",
   "content_hash": "34d507ec582430b25f806b9b2119a9c3d95fb4eadcb02faa154eba046efaace6",
-  "word_count": 2512,
+  "word_count": 2764,
   "tags": [
     "llm",
     "life-sciences"
@@ -51,7 +51,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/pretraining-data-filtering",
-  "last_checked_at": "2026-11-13T05:16:44+00:00",
+  "last_checked_at": "2026-12-13T10:06:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -61,5 +61,107 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "20c5d8bd18553b8cdf0e366f5df2486ee9f4d76c50072695b763416fbe6c14d4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2410.08827",
+      "label": "Deeb et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.18025",
+      "label": "Łucki et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18837",
+      "label": "Sharma et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.03651",
+      "label": "Joulin et al., 2016"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "Hendrycks et al., 2020"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.03218",
+      "label": "Li et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.10403",
+      "label": "PaLM 2"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.08582",
+      "label": "Korbak et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.09739",
+      "label": "Wettig et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.08582",
+      "label": "Korbak et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.10403",
+      "label": "PaLM 2"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.16986",
+      "label": "Zhang et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.06046",
+      "label": "Yu et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.05816",
+      "label": "Thrush et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.09739",
+      "label": "Wettig et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.06601",
+      "label": "O'Brien et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.10683",
+      "label": "Yao et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.00345",
+      "label": "Sinitsin et al., 2020"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.00363",
+      "label": "Zhu et al., 2020"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.16835",
+      "label": "Lynch et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.08827",
+      "label": "Deeb et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.00667",
+      "label": "Berglund et al., 2023"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v70/koh17a/koh17a.pdf",
+      "label": "Koh et al., 2017"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.03296",
+      "label": "Grosse et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.06601",
+      "label": "O'Brien et al., 2025"
+    }
+  ]
 }

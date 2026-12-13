@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:32+00:00",
+  "last_attempt_at": "2026-12-13T10:05:28+00:00",
   "title": "Your favorite work tools are now interactive connectors inside Claude",
   "published_at": "2026-01-26",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "95940dc381e9a165cd26502b5b46d09a64e2c956afea15dc331e1a69b28d6df0",
-  "word_count": 470,
+  "word_count": 534,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/interactive-tools-in-claude",
-  "last_checked_at": "2026-11-13T05:04:35+00:00",
+  "last_checked_at": "2026-12-13T10:05:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:04:35+00:00",
   "path": "articles/anthropic/2026/167d4bc5a0b229dac568",
   "classification_input_hash": "b3dc9ddea4ab13c0fe2fe36ca30f97e60b8aa739527b3edd6b59056dc60c9845",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

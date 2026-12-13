@@ -13,7 +13,7 @@
   ],
   "sitemap_lastmod": "2026-10-10T17:15:14.000Z",
   "title": "What will our economic future look like?",
-  "last_attempt_at": "2026-11-13T05:19:32+00:00",
+  "last_attempt_at": "2026-12-13T10:03:50+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -21,25 +21,33 @@
   "description": "The Anthropic Economics Team models the effects of AI on the economy of 2030.",
   "author": null,
   "resources": [
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf",
-    "https://www-cdn.anthropic.com/files/4zrzovbb/website/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf"
+    "https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf"
   ],
   "language": "en",
-  "content_hash": "a9493ae50dcea9f7a699328643adbcc23ec34bd2e1754cd295549af58b9b2dec",
-  "word_count": 2766,
+  "content_hash": "11f2723ccf5508938167fa505f3a403619c570c18dfad69f2487ba1233d4ac5c",
+  "word_count": 2852,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/institute/econ-scenarios",
-  "last_checked_at": "2026-11-13T05:19:33+00:00",
+  "last_checked_at": "2026-12-13T10:03:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:05+00:00",
-  "content_updated_at": "2026-11-13T05:13:05+00:00",
+  "content_updated_at": "2026-12-13T10:03:51+00:00",
   "path": "articles/anthropic/undated/eaff98a3f97710858822",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "84aa76f4e5da1d7ecb96a9f5f7ac4d2a9b2e5d9efc942ee79de6c20578346bf2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf",
+      "label": "we can take steps"
+    },
+    {
+      "url": "https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf",
+      "label": "policy ideas we propose"
+    }
+  ]
 }

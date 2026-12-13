@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:56+00:00",
+  "last_attempt_at": "2026-12-13T10:10:31+00:00",
   "title": "Doctolib accelerates developer productivity with Claude Code",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d3171b8f6d470d018453ae07b1558260e592c413ca5a9bda44ab4f0874dd36e3",
-  "word_count": 1190,
+  "word_count": 1208,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/doctolib",
-  "last_checked_at": "2026-11-13T05:08:57+00:00",
+  "last_checked_at": "2026-12-13T10:10:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:08:57+00:00",
   "path": "articles/anthropic/undated/80be7b11f160a2b0eb61",
   "classification_input_hash": "2faa9de0932e2e1b8ee10b476d55a2be032ca6d01121110bda846751dbb8903f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:38:13.000Z",
-  "last_attempt_at": "2026-11-13T05:08:02+00:00",
+  "last_attempt_at": "2026-12-13T10:06:32+00:00",
   "title": "National security expert Richard Fontaine appointed to Anthropic’s long-term benefit trust ",
   "published_at": "2025-06-07",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "081cc7d0a2a2973ecf09ac2c780d1d88832076aed8ff28dca59bb7126134698e",
-  "word_count": 430,
+  "word_count": 447,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/national-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust",
-  "last_checked_at": "2026-11-13T05:08:03+00:00",
+  "last_checked_at": "2026-12-13T10:06:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:08:03+00:00",
   "path": "articles/anthropic/2025/6959c2e2f9665166885f",
   "classification_input_hash": "d3e6dd1fe48d118a956ac4258193dd926c7613f3c61cc0e3b538f89fd7ae3b7d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

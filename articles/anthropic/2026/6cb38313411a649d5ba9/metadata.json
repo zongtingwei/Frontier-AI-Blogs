@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:11+00:00",
+  "last_attempt_at": "2026-12-13T10:04:32+00:00",
   "title": "Secure access to the Claude Platform with Workload Identity Federation",
   "published_at": "2026-06-17",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "40fa6e2a1e03e638b7901e76b1a0d4ecb4d788813592643410b7cf47fa3df762",
-  "word_count": 387,
+  "word_count": 442,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/workload-identity-federation",
-  "last_checked_at": "2026-11-13T05:08:13+00:00",
+  "last_checked_at": "2026-12-13T10:04:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:08:13+00:00",
   "path": "articles/anthropic/2026/6cb38313411a649d5ba9",
   "classification_input_hash": "b6d776dfc2b63e80867383ec7675a7e4c12f9bbcf92c69176b4990285d8ec58f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

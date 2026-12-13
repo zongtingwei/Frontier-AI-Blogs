@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Introspection Adapters: Training LLMs to Report Their Learned Behaviors",
-  "last_attempt_at": "2026-11-13T05:16:29+00:00",
+  "last_attempt_at": "2026-12-13T10:04:53+00:00",
   "published_at": "2026-04-28",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -42,7 +42,7 @@
   ],
   "language": "en",
   "content_hash": "15e0caefa33c628d2fcc8aae85d51c40af7888a1330b3a48ee007fc330236769",
-  "word_count": 2955,
+  "word_count": 3252,
   "tags": [
     "llm"
   ],
@@ -51,7 +51,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/introspection-adapters",
-  "last_checked_at": "2026-11-13T05:16:32+00:00",
+  "last_checked_at": "2026-12-13T10:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -61,5 +61,135 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "69e5e9ef8375815a214c76b10591aea57cc7a2c7e10eaa3155bcc9262a4c9f67",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2604.16812",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/safety-research/introspection-adapters",
+      "label": "Code"
+    },
+    {
+      "url": "https://huggingface.co/introspection-auditing/collections",
+      "label": "Models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.09388",
+      "label": "Yang et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.21783",
+      "label": "Grattafiori et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.05862",
+      "label": "Bai et al., 2022"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.11120",
+      "label": "Betley et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13787",
+      "label": "Binder et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.04388",
+      "label": "Turpin et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.05092",
+      "label": "Goel et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22755v1",
+      "label": "Sheshadri et al., 2026"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.20053",
+      "label": "Halawi et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.18290",
+      "label": "Rafailov et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.13900",
+      "label": "Minder et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22755v1",
+      "label": "AuditBench"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+      "label": "Wang et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.17941",
+      "label": "Slocum et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.01306",
+      "label": "Ethayarajh et al., 2024"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/auditing-mo-replication/",
+      "label": "Sheshadri et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Marks et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.20053",
+      "label": "Halawi et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.17158",
+      "label": "Youstra et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.07810",
+      "label": "Taylor et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22755v1",
+      "label": "Sheshadri et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15674",
+      "label": "Karvonen et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.17158",
+      "label": "Youstra et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Marks et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.07810",
+      "label": "Taylor et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.11120",
+      "label": "Betley et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.11120",
+      "label": "Betley et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13787",
+      "label": "Binder et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.16812",
+      "label": "paper"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-07-29T03:12:59.646Z",
   "title": "Report from the OpenAI hackathon",
   "published_at": "2018-03-15",
-  "last_attempt_at": "2026-11-13T05:07:23+00:00",
+  "last_attempt_at": "2026-12-13T10:08:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hackathon-follow-up",
@@ -32,12 +32,12 @@
   ],
   "language": "en-US",
   "content_hash": "63ba7cfe843c11b6a0c2bf4c27c006c9f7e9d7f76be2e6d3a6853286b0ddfa4e",
-  "word_count": 651,
+  "word_count": 969,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hackathon-follow-up",
-  "last_checked_at": "2026-11-13T05:07:25+00:00",
+  "last_checked_at": "2026-12-13T10:08:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,50 @@
   "path": "articles/openai/2018/592f876b4312db926f15",
   "feed_published_at": "2018-03-15",
   "classification_input_hash": "d052350addff90377ab0b3ae0a6c0f9c76952a0f2a3bdbb694c7eb1f95068ff5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/jachiam/rl-intro",
+      "label": "the slides and sample code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/robosumo",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/multiagent-competition",
+      "label": "releases ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/Newmu/gan_tutorial",
+      "label": "tutorial code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/hyperdo/natural-gradient-deep-q-learning",
+      "label": "Natural Q-Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/requests-for-research/blob/master/_requests_for_research/natural-q-learning.html",
+      "label": "requests for research ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/LeeRedden/OpenAIHackathon",
+      "label": "AeroEnv ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/RodgerLuo/RL_Processing",
+      "label": "Q-learning in Processing ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/tensorflow/magenta-demos/tree/master/sketch-rnn-js",
+      "label": "SketchRNNs ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-03-15",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

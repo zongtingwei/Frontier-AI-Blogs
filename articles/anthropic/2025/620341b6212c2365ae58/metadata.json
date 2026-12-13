@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Subliminal Learning: Language Models Transmit Behavioral Traits via Hidden Signals in Data",
-  "last_attempt_at": "2026-11-13T05:16:24+00:00",
+  "last_attempt_at": "2026-12-13T10:06:23+00:00",
   "published_at": "2025-07-22",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -29,7 +29,7 @@
   ],
   "language": "en",
   "content_hash": "f383b64794b04bae0e1c92fd92de2c480e852091541e7531f0120a3c7a987f4a",
-  "word_count": 963,
+  "word_count": 1073,
   "tags": [
     "llm"
   ],
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/subliminal-learning",
-  "last_checked_at": "2026-11-13T05:16:26+00:00",
+  "last_checked_at": "2026-12-13T10:06:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,5 +48,51 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "7d257766a0a58f8775d808791b1a19db291ff67ad8af047d927daf123e75ba6a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "📄Paper"
+    },
+    {
+      "url": "https://github.com/MinhxLe/subliminal-learning",
+      "label": "💻Code"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows\n                    Program"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.16339",
+      "label": "commonly"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.10560",
+      "label": "combined"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "our paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.02531",
+      "label": "seminal paper by Hinton et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.04770",
+      "label": "studies"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf#page=74",
+      "label": "reward"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "fake alignment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "our paper"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T20:04:13.011Z",
   "title": "Introducing GPT‑5.1 for developers",
   "published_at": "2025-11-13",
-  "last_attempt_at": "2026-11-13T05:09:01+00:00",
+  "last_attempt_at": "2026-12-13T10:05:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-1-for-developers",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "1a04e011f35d57cbf57275475b9582d6a9ed23aa20b13ec3cb2894d642367c10",
-  "word_count": 1672,
+  "word_count": 1982,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-1-for-developers",
-  "last_checked_at": "2026-11-13T05:09:04+00:00",
+  "last_checked_at": "2026-12-13T10:05:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2025/83f0c6367485d4139a56",
   "feed_published_at": "2025-11-13",
   "classification_input_hash": "a426bbb00a15b028d261a431389296ca4c81ca10bbfa501b58832363091e2d19",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-13",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

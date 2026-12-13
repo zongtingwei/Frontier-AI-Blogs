@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-28T15:45:09.162Z",
   "title": "Canva enables creativity with AI",
   "published_at": "2025-04-07",
-  "last_attempt_at": "2026-11-13T05:15:41+00:00",
+  "last_attempt_at": "2026-12-13T10:06:52+00:00",
   "last_error": null,
   "path": "articles/openai/2025/9ba5e3e1aaf30466f44c",
   "feed_published_at": "2025-04-07",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2025-04-07",
   "content_hash": "065a3be63401f4969bf7ca7fafd6c690ccddf0b0f3eed0dc1bba5747134e41f1",
-  "word_count": 1328,
+  "word_count": 1390,
   "tags": [
     "productivity"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/canva-cam-adams",
-  "last_checked_at": "2026-11-13T05:15:45+00:00",
+  "last_checked_at": "2026-12-13T10:06:55+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:45+00:00",
   "content_updated_at": "2026-11-13T05:15:45+00:00",
   "classification_input_hash": "7a19cb9c200b50e81d40725dae7565d6cc3219d2be8f927d14c72094f2ca6978",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

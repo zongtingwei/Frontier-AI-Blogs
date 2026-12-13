@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:07+00:00",
+  "last_attempt_at": "2026-12-13T10:05:30+00:00",
   "title": "Eight trends defining how software gets built in 2026",
   "published_at": "2026-01-21",
   "date_source": "structured_metadata",
@@ -20,25 +20,26 @@
     "https://resources.anthropic.com/hubfs/2026%20Agentic%20Coding%20Trends%20Report.pdf?hsLang=en"
   ],
   "language": "en",
-  "content_hash": "7889cb25e3c9d0154b404d6f81ce0cee2f1ffcb2800653137f71699d5281bd95",
-  "word_count": 388,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "AI could handle entire implementation workflows: writing tests, debugging failures, navigating complex codebases",
-    "productivity": "Engineers are shifting from writing code to coordinating agents that write code"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4467899b41d76cb2e0421919a31d80f9810215a43c39583d7eff42e3ef5ccecb",
+  "word_count": 468,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026",
-  "last_checked_at": "2026-11-13T05:13:09+00:00",
+  "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:09+00:00",
-  "content_updated_at": "2026-11-13T05:13:09+00:00",
+  "content_updated_at": "2026-12-13T10:05:30+00:00",
   "path": "articles/anthropic/2026/ec06a3b493241a80314a",
-  "classification_input_hash": "e6ec80a87fa1e587637323094b3b85b7beb0044325010c594619010fcd642891",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://resources.anthropic.com/hubfs/2026%20Agentic%20Coding%20Trends%20Report.pdf?hsLang=en",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T21:22:01.914Z",
   "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
   "published_at": "2026-10-23",
-  "last_attempt_at": "2026-11-13T05:04:43+00:00",
+  "last_attempt_at": "2026-12-13T10:03:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "ea09a63baebd5ee73f3cf8d0b2b9472e953d682101caafe4e799ced890d42105",
-  "word_count": 372,
+  "word_count": 404,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-  "last_checked_at": "2026-11-13T05:04:44+00:00",
+  "last_checked_at": "2026-12-13T10:03:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/1a543055a02f9816518c",
   "feed_published_at": "2026-10-23",
   "classification_input_hash": "9c3e4d71195b41f4388fd4f6cafd948a1b15923c7f7433cac2b0c044e9e0ffb6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:14+00:00",
+  "last_attempt_at": "2026-12-13T10:04:34+00:00",
   "title": "Meet the winners of the Built with Opus 4.7 Claude Code hackathon",
   "published_at": "2026-06-15",
   "date_source": "structured_metadata",
@@ -23,25 +23,38 @@
     "https://github.com/zestones/Aria"
   ],
   "language": "en",
-  "content_hash": "426b83b318d3d9ac134dfff44708240915d94679df35a64bc51eeb30a861dd9c",
-  "word_count": 2651,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": "Bedirhan built Medkit across four separate Claude Code sessions (voice engine, content generation, 3D game layer, and a core app), keeping each context clean",
-    "life-sciences": "medical students practice diagnosing and treating simulated patients, using the tool to take medical history, order labs, read imaging, diagnose, and prescribe treatment."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9636ee55505e09ac7417e0a10b5f6a52b4222a8a32efcafb922a673a42014cad",
+  "word_count": 2814,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon",
-  "last_checked_at": "2026-11-13T05:05:15+00:00",
+  "last_checked_at": "2026-12-13T10:04:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:15+00:00",
-  "content_updated_at": "2026-11-13T05:05:15+00:00",
+  "content_updated_at": "2026-12-13T10:04:36+00:00",
   "path": "articles/anthropic/2026/2759900a2af00962512c",
-  "classification_input_hash": "e7cc0e9c7662d48f07ce73dad6ad98ae240387a3d34ca21d7ea95354e6a57053",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/bedriyan/medkit-app",
+      "label": "Medkit on Github"
+    },
+    {
+      "url": "https://github.com/Junkz3/wrench-board",
+      "label": "Wrench Board on GitHub"
+    },
+    {
+      "url": "https://github.com/rhmoller/virtual-puppet-theater",
+      "label": "Virtual Puppet Theater on Github"
+    },
+    {
+      "url": "https://github.com/zestones/Aria",
+      "label": "ARIA on GitHub"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

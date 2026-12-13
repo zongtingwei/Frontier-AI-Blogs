@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-08T12:36:45.349Z",
   "title": "Early experiments in accelerating science with GPT‑5",
   "published_at": "2025-11-20",
-  "last_attempt_at": "2026-11-13T05:13:27+00:00",
+  "last_attempt_at": "2026-12-13T10:05:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/accelerating-science-gpt-5",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "41600ef544df2699f5283f50f24d5c13f16326cba574631de59b01ad5130d694",
-  "word_count": 1186,
+  "word_count": 1270,
   "tags": [
     "llm",
     "productivity"
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-science-gpt-5",
-  "last_checked_at": "2026-11-13T05:13:29+00:00",
+  "last_checked_at": "2026-12-13T10:05:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,78 @@
   "path": "articles/openai/2025/f484173e297645d80805",
   "feed_published_at": "2025-11-20",
   "classification_input_hash": "83c4ab6ef02b1fba1980130be79f6347daf9c05ed8a6eabd8ab0e7a53f78578c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Early science acceleration experiments with GPT‑5 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10138",
+      "label": "theorem ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 3 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 7 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 11 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 21 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 24 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 28 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 31 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 37 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 40 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 53 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 61 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 69 (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "label": "Read more on page 75 (opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-20",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

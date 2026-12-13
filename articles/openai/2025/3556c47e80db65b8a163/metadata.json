@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T06:13:22.334Z",
   "title": "How we built OWL, the new architecture behind our ChatGPT‑based browser, Atlas",
   "published_at": "2025-10-30",
-  "last_attempt_at": "2026-11-13T05:05:55+00:00",
+  "last_attempt_at": "2026-12-13T10:05:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/building-chatgpt-atlas",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "498a22dc6f057d6c99ecf5678c40dd21b0f7021e8ed5902ba906f94259496e8c",
-  "word_count": 1570,
+  "word_count": 1697,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-chatgpt-atlas",
-  "last_checked_at": "2026-11-13T05:05:57+00:00",
+  "last_checked_at": "2026-12-13T10:05:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2025/3556c47e80db65b8a163",
   "feed_published_at": "2025-10-30",
   "classification_input_hash": "62980bb71411bdfff5069116f037822af25523be12be792592023ab6b5a43d3a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-10-30",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

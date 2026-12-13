@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-20T22:46:46.854Z",
   "title": "Neural MMO: A massively multiagent game environment",
   "published_at": "2019-03-04",
-  "last_attempt_at": "2026-11-13T05:07:09+00:00",
+  "last_attempt_at": "2026-12-13T10:08:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/neural-mmo",
@@ -31,12 +31,12 @@
   ],
   "language": "en-US",
   "content_hash": "146d01288c43f5511f414fe784bbb4cbd0decf530142c4a1bb368f002880c361",
-  "word_count": 1237,
+  "word_count": 1549,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/neural-mmo",
-  "last_checked_at": "2026-11-13T05:07:10+00:00",
+  "last_checked_at": "2026-12-13T10:08:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,54 @@
   "path": "articles/openai/2019/5543eae6f599212338d1",
   "feed_published_at": "2019-03-04",
   "classification_input_hash": "8efcfa6f8df99bf483ae9c9f62bbec30b04abb7bbf5cd0cf6293e18914e9c200",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/1903.00784",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/neural-mmo",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/jsuarez5341/neural-mmo-client",
+      "label": "3D client (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.00506",
+      "label": "for ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.4708",
+      "label": "deep ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.00600",
+      "label": "too ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.04511",
+      "label": "simple ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.07019",
+      "label": "concurrent multiagent research by DeepMind ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.00600",
+      "label": "population ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.04511",
+      "label": "scale ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-03-04",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

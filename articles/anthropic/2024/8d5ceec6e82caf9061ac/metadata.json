@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "last_attempt_at": "2026-12-13T10:07:34+00:00",
   "title": "Workspaces in the Anthropic API Console",
   "published_at": "2024-09-10",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "36782a9459e5438e275fe038f0e3c8fe1f5a6e30bcb4a22a9a05ad75cbf1c535",
-  "word_count": 251,
+  "word_count": 272,
   "tags": [
     "llm"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/workspaces",
-  "last_checked_at": "2026-11-13T05:09:27+00:00",
+  "last_checked_at": "2026-12-13T10:07:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:09:27+00:00",
   "path": "articles/anthropic/2024/8d5ceec6e82caf9061ac",
   "classification_input_hash": "9fa079d33e128daccba6fb4a0ac0e95d57f1c9003219594f984f4c54e615963e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

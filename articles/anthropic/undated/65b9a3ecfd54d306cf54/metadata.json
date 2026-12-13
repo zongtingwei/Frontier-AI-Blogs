@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:53+00:00",
+  "last_attempt_at": "2026-12-13T10:10:44+00:00",
   "title": "Gambit Robotics builds a real-time sous-chef with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "bf3b3abbbb50b9f9a0d7674e379bddb1577ca71367dc3027e158bdfd79b192d5",
-  "word_count": 1097,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Claude also follows 10–15% more prompt rules than other models Gambit tested, while keeping response times fast."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "14377248ab3775b759f2a0ed1195ada65602c49bcec219899393f89996da9025",
+  "word_count": 1151,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/gambit",
-  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_checked_at": "2026-12-13T10:10:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:54+00:00",
-  "content_updated_at": "2026-11-13T05:07:54+00:00",
+  "content_updated_at": "2026-12-13T10:10:47+00:00",
   "path": "articles/anthropic/undated/65b9a3ecfd54d306cf54",
-  "classification_input_hash": "567d361201fea04cc2bffd7cdbfabd66bd46afeee64468d4c879ada555c48e78",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

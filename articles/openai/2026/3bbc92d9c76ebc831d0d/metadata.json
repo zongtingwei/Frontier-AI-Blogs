@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-05-22T19:27:50.474Z",
   "title": "GPT‑5.5 Instant System Card",
   "published_at": "2026-05-05",
-  "last_attempt_at": "2026-11-13T05:06:09+00:00",
+  "last_attempt_at": "2026-12-13T10:04:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-5-instant-system-card",
@@ -23,24 +23,28 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "4011466f261608710c9009d499dd204a9e786e8b16cd27fb3ca57ca3fb8b07a7",
-  "word_count": 110,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "the first Instant model that we are treating as High capability in our Cybersecurity and Biological & Chemical Preparedness categories"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "de2568b14e3db1085e1d2d7b74d9b8306a98fd3b05f112b6759b01e7540ec457",
+  "word_count": 149,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/gpt-5-5-instant-system-card",
-  "last_checked_at": "2026-11-13T05:06:12+00:00",
+  "last_checked_at": "2026-12-13T10:04:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:12+00:00",
-  "content_updated_at": "2026-11-13T05:06:12+00:00",
+  "content_updated_at": "2026-12-13T10:04:50+00:00",
   "path": "articles/openai/2026/3bbc92d9c76ebc831d0d",
   "feed_published_at": "2026-05-05",
-  "classification_input_hash": "54182714701249a884aec082865f7d8b7c26f03f83479860cfaa788f95dd9c50",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-05-05",
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

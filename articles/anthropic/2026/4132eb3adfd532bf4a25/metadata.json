@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:30.000Z",
-  "last_attempt_at": "2026-11-13T05:06:22+00:00",
+  "last_attempt_at": "2026-12-13T10:05:21+00:00",
   "title": "Anthropic and the Government of Rwanda sign MOU for AI in health and education",
   "published_at": "2026-02-17",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d27c6cdca6bff763a5bdb83988643cb401c4eaa6fe29ddf331a15749812c93cb",
-  "word_count": 417,
+  "word_count": 448,
   "tags": [
     "productivity",
     "life-sciences"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-rwanda-mou",
-  "last_checked_at": "2026-11-13T05:06:23+00:00",
+  "last_checked_at": "2026-12-13T10:05:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,8 @@
   "content_updated_at": "2026-11-13T05:06:23+00:00",
   "path": "articles/anthropic/2026/4132eb3adfd532bf4a25",
   "classification_input_hash": "976f5a251302e1c8be8d6cc5823bea2d6aaeac5063bede7a3d99aa452c175d15",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

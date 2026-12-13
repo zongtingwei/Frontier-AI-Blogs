@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-07-29T03:13:11.205Z",
   "title": "Spinning Up in Deep RL: Workshop review",
   "published_at": "2019-02-26",
-  "last_attempt_at": "2026-11-13T05:07:32+00:00",
+  "last_attempt_at": "2026-12-13T10:08:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/spinning-up-in-deep-rl-workshop-review",
@@ -25,12 +25,12 @@
   ],
   "language": "en-US",
   "content_hash": "26939c186a691a3f0749e1f265fc3c534238291f1d8f67740c53dd7f904f4db5",
-  "word_count": 1406,
+  "word_count": 1765,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/spinning-up-in-deep-rl-workshop-review",
-  "last_checked_at": "2026-11-13T05:07:36+00:00",
+  "last_checked_at": "2026-12-13T10:08:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,22 @@
   "path": "articles/openai/2019/5ddf2cf5bc6ba7a0aded",
   "feed_published_at": "2019-02-26",
   "classification_input_hash": "53f926f9c2dbee55dbda93467880994c91713be1470478ef16c815e9d77cfcff",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1808.00177",
+      "label": "work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/hyperdo?tab=repositories",
+      "label": "Ethan Knight ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-02-26",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:48+00:00",
+  "last_attempt_at": "2026-12-13T10:11:24+00:00",
   "title": "Apollo accelerates outbound sales at scale with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "69bd6de6bd58f4e06bca2996b46bcc3d42f7d2e6f4b49afdb258249a141c8229",
-  "word_count": 845,
+  "word_count": 870,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/apollo",
-  "last_checked_at": "2026-11-13T05:04:50+00:00",
+  "last_checked_at": "2026-12-13T10:11:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:04:50+00:00",
   "path": "articles/anthropic/undated/1c819c7a7ffe6745ece3",
   "classification_input_hash": "359703764a11285c6a6225d550b6fb3eff7a2eb4b9492a4926b3e800daeefe48",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:01+00:00",
+  "last_attempt_at": "2026-12-13T10:11:21+00:00",
   "title": "Claude and Alexa+",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "9045fc3cef35cc3d46674308c7bd62d4f1718b48c7bb9ea5c5d792545ade9705",
-  "word_count": 125,
+  "word_count": 127,
   "tags": [
     "llm"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/alexa-plus",
-  "last_checked_at": "2026-11-13T05:05:03+00:00",
+  "last_checked_at": "2026-12-13T10:11:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:05:03+00:00",
   "path": "articles/anthropic/undated/21f29fdd1a5fa80a5a38",
   "classification_input_hash": "df4ddeaaeb0d66093b3f33b51e663757fedeb1453a23b4a9d2c8a0ab6f14f22c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

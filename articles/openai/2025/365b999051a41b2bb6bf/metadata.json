@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-05T10:12:01.669Z",
   "title": "Thinking with images",
   "published_at": "2025-04-16",
-  "last_attempt_at": "2026-11-13T05:05:56+00:00",
+  "last_attempt_at": "2026-12-13T10:06:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/thinking-with-images",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "f76cdf00c05c328f2f5b6f7f8d4361ff6ef61a808616343fc6686f9e19382fff",
-  "word_count": 866,
+  "word_count": 925,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/thinking-with-images",
-  "last_checked_at": "2026-11-13T05:05:59+00:00",
+  "last_checked_at": "2026-12-13T10:06:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2025/365b999051a41b2bb6bf",
   "feed_published_at": "2025-04-16",
   "classification_input_hash": "b900c379c99720feedebbebca6f823518ed6ea569dd9dc82f750a6011daa4fcb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-04-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

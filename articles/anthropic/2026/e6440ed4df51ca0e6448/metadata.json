@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:52+00:00",
+  "last_attempt_at": "2026-12-13T10:04:44+00:00",
   "title": "How Claude Code works in large codebases: Best practices and where to start",
   "published_at": "2026-05-14",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "270abba0e30d494319e671be8b6ff8ea67ce4601f49843d8a5052abbfc0d7206",
-  "word_count": 2849,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Agentic search avoids those failure modes. There's no embedding pipeline or centralized index to maintain as thousands of engineers commit new code.",
-    "productivity": "This article covers the patterns we've observed that have led to successful adoption of Claude Code at scale."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4542d5d9ed031fac0709ba9e501359466d2834029a94ec3e1f1a2bc1bafe86ee",
+  "word_count": 3012,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
-  "last_checked_at": "2026-11-13T05:12:54+00:00",
+  "last_checked_at": "2026-12-13T10:04:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:54+00:00",
-  "content_updated_at": "2026-11-13T05:12:54+00:00",
+  "content_updated_at": "2026-12-13T10:04:46+00:00",
   "path": "articles/anthropic/2026/e6440ed4df51ca0e6448",
-  "classification_input_hash": "7b34e6f8c54349be067d39334e38175036da107834582f49068f11ec7e018405",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

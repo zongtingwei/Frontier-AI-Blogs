@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:18:29.000Z",
-  "last_attempt_at": "2026-11-13T05:08:04+00:00",
+  "last_attempt_at": "2026-12-13T10:06:54+00:00",
   "title": "Introducing Claude for Education",
   "published_at": "2025-04-02",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "4c5200303b6dd31f282c3f07076881401152a5f27910ae52e987fffd955bc9c2",
-  "word_count": 1014,
+  "word_count": 1075,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-claude-for-education",
-  "last_checked_at": "2026-11-13T05:08:05+00:00",
+  "last_checked_at": "2026-12-13T10:06:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:08:05+00:00",
   "path": "articles/anthropic/2025/6a45f0ea146ef11006a3",
   "classification_input_hash": "9df996d4ae71db088fd680351ea9337aa8400db1d381dd60330db07ee6e49bba",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

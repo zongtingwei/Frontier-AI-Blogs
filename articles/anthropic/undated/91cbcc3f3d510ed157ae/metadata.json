@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:35+00:00",
+  "last_attempt_at": "2026-12-13T10:10:20+00:00",
   "title": "How Satispay’s engineers write 75% of their code with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "27c62af7d46376a0ae9c5898bc10300d2765754fae7c21a7a3a628f2760f0f02",
-  "word_count": 1153,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Generates over 75% of code committed to Satispay’s repositories each month"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "93024d46125947594171ae1c481f49861a8c8396d7bb073e74811d9be22842e1",
+  "word_count": 1196,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/satispay",
-  "last_checked_at": "2026-11-13T05:09:36+00:00",
+  "last_checked_at": "2026-12-13T10:10:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:36+00:00",
-  "content_updated_at": "2026-11-13T05:09:36+00:00",
+  "content_updated_at": "2026-12-13T10:10:22+00:00",
   "path": "articles/anthropic/undated/91cbcc3f3d510ed157ae",
-  "classification_input_hash": "4d5212799ff3ae6628a8240a2b85a597ba6983b3e2e62f5a0793ab9c21416cfe",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

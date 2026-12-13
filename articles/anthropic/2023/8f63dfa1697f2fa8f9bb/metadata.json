@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T04:29:15.000Z",
-  "last_attempt_at": "2026-11-13T05:09:30+00:00",
+  "last_attempt_at": "2026-12-13T10:08:12+00:00",
   "title": "Claude’s constitution",
   "published_at": "2023-05-09",
   "date_source": "structured_metadata",
@@ -26,23 +26,38 @@
     "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf"
   ],
   "language": "en",
-  "content_hash": "74c3eb04c80fc28d5c9a8c64c35890b1a10fc1f62f64b697736a52b783042b97",
-  "word_count": 3170,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "During the second phase, a model is trained via reinforcement learning, but rather than using human feedback, it uses AI-generated feedback based on the set of principles"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e1e010154b6af7b2d9ff32fbfe84dce106833efa0e319811a68cde03338cf420",
+  "word_count": 3345,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claudes-constitution",
-  "last_checked_at": "2026-11-13T05:09:31+00:00",
+  "last_checked_at": "2026-12-13T10:08:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:31+00:00",
-  "content_updated_at": "2026-11-13T05:09:31+00:00",
+  "content_updated_at": "2026-12-13T10:08:14+00:00",
   "path": "articles/anthropic/2023/8f63dfa1697f2fa8f9bb",
-  "classification_input_hash": "78710b1bc0d9af1ef23733f7ea5dba3c62e716f2c1fe2c49a4a671a71a66001a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "Constitutional AI"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "Constitutional AI paper"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf",
+      "label": "Sparrow Principles"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf",
+      "label": "Sparrow Rules"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:13:36+00:00",
+  "last_attempt_at": "2026-12-13T10:08:16+00:00",
   "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
   "published_at": "2022-12-19",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "8611a1e83d94375e459be204ad4f5830f5d01a4daffcedf7422df09554fd91c7",
-  "word_count": 199,
+  "word_count": 206,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations",
-  "last_checked_at": "2026-11-13T05:13:37+00:00",
+  "last_checked_at": "2026-12-13T10:08:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:13:37+00:00",
   "path": "articles/anthropic/2022/f9030497897883cc5c18",
   "classification_input_hash": "f101b7a38a09c03a6a66f673727a5f049610700e5a8a2ca7e08b27ef284a52c3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2212.09251",
+      "label": "Read Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

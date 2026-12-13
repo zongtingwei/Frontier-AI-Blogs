@@ -15,7 +15,7 @@
   "published_at": "2025-03-18",
   "feed_published_at": "2025-03-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:15:34+00:00",
+  "last_attempt_at": "2026-12-13T10:06:57+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
   "description": "Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",
@@ -25,25 +25,26 @@
   ],
   "language": "en-US",
   "page_published_at": "2025-03-18",
-  "content_hash": "d8452c83dec001ab617836cb20a13dc4b82bb815582169c7c53793524d09b04f",
-  "word_count": 28,
-  "tags": [
-    "productivity"
-  ],
+  "content_hash": "8867163a105e4d97d566a0ab7e19ad62c1a88febfae9a492d744d867982cfcba",
+  "word_count": 44,
+  "tags": [],
   "extractor_version": 2,
-  "content_quality": "reference_page",
-  "tag_evidence": {
-    "productivity": "Canvas, work with apps, deep research and OpenAI o1 pro mode"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_quality": "short_page",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025",
-  "last_checked_at": "2026-11-13T05:15:38+00:00",
+  "last_checked_at": "2026-12-13T10:06:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:38+00:00",
-  "content_updated_at": "2026-11-13T05:15:38+00:00",
+  "content_updated_at": "2026-12-13T10:06:59+00:00",
   "path": "articles/openai/2025/84d16901341528e860b5",
-  "classification_input_hash": "f271e7f258816e0330415eb2c678a265a556b49e3aec38d8c8ce096cb1f9f035",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

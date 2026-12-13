@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "How Codex ran OpenAI DevDay 2025",
-  "last_attempt_at": "2026-11-13T05:19:44+00:00",
+  "last_attempt_at": "2026-12-13T10:05:59+00:00",
   "published_at": "2025-10-10",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -24,7 +24,7 @@
   ],
   "language": "en",
   "content_hash": "6ce199335d26664b03b609e2e40b7124c1f8dc87dc56939c3deb09320a9d2d1f",
-  "word_count": 1660,
+  "word_count": 1910,
   "tags": [
     "llm",
     "productivity"
@@ -35,15 +35,29 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/codex-at-devday",
-  "last_checked_at": "2026-11-13T05:19:48+00:00",
+  "last_checked_at": "2026-12-13T10:06:00+00:00",
   "last_error": null,
-  "etag": "W/\"8ebdafe7d6e563676d39fedf57e08986\"",
-  "http_last_modified": "Fri, 13 Nov 2026 05:11:51 GMT",
+  "etag": "W/\"fa55288ac03f514d46a92ed2e0f22fad\"",
+  "http_last_modified": "Sun, 13 Dec 2026 06:11:05 GMT",
   "first_archived_at": "2026-11-13T05:11:51+00:00",
   "content_updated_at": "2026-11-13T05:11:51+00:00",
   "path": "articles/openai/2025/ccbd69317472389b321f",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "1f9e05494e83e79d51602f9d6e8f690179ae5bb0aba46363f3c9c77ef1665809",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-next",
+      "label": "Realtime agents starter app"
+    },
+    {
+      "url": "https://github.com/openai/gpt-oss",
+      "label": "gpt-oss server"
+    }
+  ]
 }

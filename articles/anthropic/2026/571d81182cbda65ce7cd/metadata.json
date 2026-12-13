@@ -8,37 +8,38 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:15+00:00",
+  "last_attempt_at": "2026-12-13T10:05:12+00:00",
   "title": "Bringing Code Review to Claude Code",
   "published_at": "2026-03-09",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/code-review",
-  "description": "Claude Code now dispatches a team of agents on every PR to catch bugs that skims miss. Available in research preview for Team and Enterprise.",
+  "description": "Claude Code now dispatches a team of agents on every PR to catch bugs that skims miss. Generally available for Team and Enterprise.",
   "author": null,
   "resources": [
     "https://github.com/truenas/middleware/pull/18291"
   ],
   "language": "en",
-  "content_hash": "187e2a4d9eab07697d6fed9e517a712dc9c7823033c4a8019e2e413c202f2810",
-  "word_count": 642,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "When a PR is opened, Code Review dispatches a team of agents. The agents look for bugs in parallel, verify bugs to filter out false positives, and rank bugs by severity.",
-    "productivity": "Code output per Anthropic engineer has grown 200% in the last year. Code review has become a bottleneck, and we hear the same from customers every week."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "12d1426579db33881bb9f9cdf71d57f26647a49cb3a6491bf8f88765247f0cbc",
+  "word_count": 704,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/code-review",
-  "last_checked_at": "2026-11-13T05:07:16+00:00",
+  "last_checked_at": "2026-12-13T10:05:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:16+00:00",
-  "content_updated_at": "2026-11-13T05:07:16+00:00",
+  "content_updated_at": "2026-12-13T10:05:13+00:00",
   "path": "articles/anthropic/2026/571d81182cbda65ce7cd",
-  "classification_input_hash": "3e6d7486999714cb0f6d2f37c43b255ee4cfe5cf6db38c6304829e2ddd62a313",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/truenas/middleware/pull/18291",
+      "label": "ZFS encryption refactor in TrueNAS's open-source middleware"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

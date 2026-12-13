@@ -14,7 +14,7 @@
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:16:13+00:00",
+  "last_attempt_at": "2026-12-13T10:04:57+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/skills",
   "description": "Learn how to create and use ChatGPT skills to build reusable workflows, automate recurring tasks, and ensure consistent, high-quality outputs.",
@@ -25,7 +25,7 @@
   "language": "en-US",
   "page_published_at": "2026-04-10",
   "content_hash": "174d320b082faf785eda4d7efa8a2620bbd3242e2283608ae97ffa9e6b936b98",
-  "word_count": 1592,
+  "word_count": 1662,
   "tags": [
     "productivity"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/skills",
-  "last_checked_at": "2026-11-13T05:16:16+00:00",
+  "last_checked_at": "2026-12-13T10:04:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,11 @@
   "content_updated_at": "2026-11-13T05:16:16+00:00",
   "path": "articles/openai/2026/f56c542f57bec4122afe",
   "classification_input_hash": "41986b59e49428aa410ef78e37cb1a4cc23c8e34d3a2080ca38abd6c5469d5e7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

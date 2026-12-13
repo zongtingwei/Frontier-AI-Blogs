@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:39+00:00",
+  "last_attempt_at": "2026-12-13T10:05:53+00:00",
   "title": "What is Model Context Protocol? Connect AI to your world",
   "published_at": "2025-10-31",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "090941984c6f56de94c74c4ef6a30549dd33b98ecfb1a6d8f6fa046a1bdcf51a",
-  "word_count": 1570,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The **Model Context Protocol** is an open standard that defines how LLMs communicate with external systems.",
-    "productivity": "MCP allows LLMs to go beyond chat and perform real-world tasks: reading an email thread and sending a reply, accessing a codebase and deploying an update"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "23bb13e2d82e0e435dd5ef4eacf65c35dbe8383350c4543fb38f3ddf53b1e265",
+  "word_count": 1648,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/what-is-model-context-protocol",
-  "last_checked_at": "2026-11-13T05:03:42+00:00",
+  "last_checked_at": "2026-12-13T10:05:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:42+00:00",
-  "content_updated_at": "2026-11-13T05:03:42+00:00",
+  "content_updated_at": "2026-12-13T10:05:53+00:00",
   "path": "articles/anthropic/2025/01f58308c8dd4615161a",
-  "classification_input_hash": "35d0db6e7cea6aac80169bb30910f51555657bc62aaefa3007d4c830272ed0a3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

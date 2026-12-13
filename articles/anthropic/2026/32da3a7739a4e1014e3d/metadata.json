@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:45+00:00",
+  "last_attempt_at": "2026-12-13T10:03:49+00:00",
   "title": "Agent observability on the Claude Platform",
   "published_at": "2026-10-14",
   "date_source": "structured_metadata",
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "f5c1e7f39a3c0617918d7abf381febc0889b8c47b64259606a01d0307786f99d",
-  "word_count": 594,
+  "word_count": 764,
   "tags": [
     "llm"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform",
-  "last_checked_at": "2026-11-13T05:05:47+00:00",
+  "last_checked_at": "2026-12-13T10:03:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,13 @@
   "content_updated_at": "2026-11-13T05:05:47+00:00",
   "path": "articles/anthropic/2026/32da3a7739a4e1014e3d",
   "classification_input_hash": "6249325db8277d87b58418af133da2a08f08309c6b9fcd65ad7138b33a724161",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/open-telemetry/semantic-conventions-genai/",
+      "label": "OpenTelemetry GenAI semantic conventions"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

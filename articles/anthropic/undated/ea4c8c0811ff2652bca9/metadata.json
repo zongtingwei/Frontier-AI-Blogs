@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:01+00:00",
+  "last_attempt_at": "2026-12-13T10:09:34+00:00",
   "title": "Lazy AI speeds up internal software development for businesses who are adopting AI software with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "f7b79fe79c890a7c5e8e65b03421dff8b56c8c2f646799fbc40476bfe5c1159b",
-  "word_count": 668,
+  "word_count": 683,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lazy-ai",
-  "last_checked_at": "2026-11-13T05:13:02+00:00",
+  "last_checked_at": "2026-12-13T10:09:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:13:02+00:00",
   "path": "articles/anthropic/undated/ea4c8c0811ff2652bca9",
   "classification_input_hash": "6c50d9dca03e8c4727464317cfd4aaabb2ecd5442373befd30eb603517f13385",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

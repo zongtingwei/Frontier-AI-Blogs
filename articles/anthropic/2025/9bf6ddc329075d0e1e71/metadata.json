@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T17:00:55.000Z",
-  "last_attempt_at": "2026-11-13T05:09:59+00:00",
+  "last_attempt_at": "2026-12-13T10:05:54+00:00",
   "title": "Signs of introspection in large language models",
   "published_at": "2025-10-29",
   "date_source": "structured_metadata",
@@ -28,26 +28,72 @@
     "https://arxiv.org/abs/2404.13076",
     "https://arxiv.org/abs/2410.13787",
     "https://arxiv.org/abs/2411.14257",
-    "https://arxiv.org/abs/2501.11120"
+    "https://arxiv.org/abs/2501.11120",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html#dives-poems",
+    "https://transformer-circuits.pub/2025/introspection/index.html"
   ],
   "language": "en",
-  "content_hash": "befe1dc14596d58098c23de78b91c2eab4388105d9a08adda3c5a6315e0e9838",
-  "word_count": 3416,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our [new research](https://transformer-circuits.pub/2025/introspection/index.html) provides evidence for some degree of introspective awareness in our current Claude models"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "bec3f0ad09ae77870f8e2ea8101dcd55b37178aed610b8fa18f7716dda400cd2",
+  "word_count": 3722,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/introspection",
-  "last_checked_at": "2026-11-13T05:10:00+00:00",
+  "last_checked_at": "2026-12-13T10:05:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:00+00:00",
-  "content_updated_at": "2026-11-13T05:10:00+00:00",
+  "content_updated_at": "2026-12-13T10:05:54+00:00",
   "path": "articles/anthropic/2025/9bf6ddc329075d0e1e71",
-  "classification_input_hash": "15d883ce4575c4db03a2dc7f879a39e9d2590d3548471d57c9f92255961134c4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2025/introspection/index.html",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/introspection/index.html",
+      "label": "new research"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.14257",
+      "label": "known vs. unknown people"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06824",
+      "label": "truthfulness of statements"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.02207",
+      "label": "spatiotemporal coordinates"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html#dives-poems",
+      "label": "planned future outputs"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "label": "our prior work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.05221",
+      "label": "estimate their own knowledge"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.13076",
+      "label": "recognize their own outputs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.13787",
+      "label": "predict their own behavior"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.11120",
+      "label": "identify their own propensities"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

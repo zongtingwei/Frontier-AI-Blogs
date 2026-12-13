@@ -10,17 +10,19 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - August 2025",
-  "last_attempt_at": "2026-11-13T05:05:58+00:00",
+  "last_attempt_at": "2026-12-13T10:11:12+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2025/august-update/index.html",
   "description": null,
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/"
+  ],
   "language": "en",
   "content_hash": "005bf1d85698da0e3ac33ce3641a6fbfa10e721e73e80fa6964a6a3ca0bad71f",
-  "word_count": 877,
+  "word_count": 903,
   "tags": [
     "llm"
   ],
@@ -29,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/august-update/index.html",
-  "last_checked_at": "2026-11-13T05:05:59+00:00",
+  "last_checked_at": "2026-12-13T10:11:12+00:00",
   "last_error": null,
   "etag": "W/\"ef79ebaf4d57e0d56cc1c66d15660892\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:46 GMT",
@@ -38,5 +40,13 @@
   "path": "articles/anthropic/undated/37fc52c0e256b7ecb389",
   "feed_updated_at": "2025-08-28T00:00:00+00:00",
   "classification_input_hash": "e32c9c9ac4c60392bf79784cdd353bca1e12f13522b468e5620e4c0ef4156184",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

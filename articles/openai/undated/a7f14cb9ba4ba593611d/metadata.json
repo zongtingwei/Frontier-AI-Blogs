@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/page/"
   ],
   "sitemap_lastmod": "2026-11-04T21:32:02.374Z",
-  "last_attempt_at": "2026-11-13T05:15:48+00:00",
+  "last_attempt_at": "2026-12-13T10:03:40+00:00",
   "title": "OpenAI Champion Programs",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "1cd3b5432869e69ebe7916c94cbd71df4e37e6c400590faab05f80ddad0d5a81",
-  "word_count": 426,
+  "word_count": 533,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/champion-programs",
-  "last_checked_at": "2026-11-13T05:15:52+00:00",
+  "last_checked_at": "2026-12-13T10:03:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "content_updated_at": "2026-11-13T05:15:52+00:00",
   "path": "articles/openai/undated/a7f14cb9ba4ba593611d",
   "classification_input_hash": "61d185ad426bf67c71b0c0e5106bba5f0207882d03420db62088bbd4c4e3be65",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

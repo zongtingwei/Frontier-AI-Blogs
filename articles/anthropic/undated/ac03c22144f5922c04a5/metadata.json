@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Anthropic Residency: applications open for established technical leaders",
-  "last_attempt_at": "2026-11-13T05:16:35+00:00",
+  "last_attempt_at": "2026-12-13T10:10:04+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -35,7 +35,7 @@
   ],
   "language": "en",
   "content_hash": "edc9f981d674330552be3aa37c84b17cf1b69c6fe90f25d547d0436dee5cfa2d",
-  "word_count": 1061,
+  "word_count": 1412,
   "tags": [
     "llm"
   ],
@@ -44,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/anthropic-residency",
-  "last_checked_at": "2026-11-13T05:16:38+00:00",
+  "last_checked_at": "2026-12-13T10:10:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -54,5 +54,71 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "fd24866bd93f7ab0c6cb28d14d21e22d4daf2dc9498b940ca0caedf704312ffd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/",
+      "label": "Alignment Science Blog"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "subliminal learning"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/recommended-directions/",
+      "label": "Recommendations for Technical AI Safety Research Directions"
+    },
+    {
+      "url": "https://alignment.anthropic.com/",
+      "label": "Alignment"
+    },
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Interpretability"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+      "label": "Automated Weak-to-Strong Researcher"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.22082",
+      "label": "Removing Sandbagging in LLMs by Training with Weak Supervision"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/sleight-bench/",
+      "label": "SLEIGHT-Bench: Finding Blind Spots in AI Monitors"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/auditbench/",
+      "label": "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/subliminal-learning/",
+      "label": "Subliminal Learning: Language Models Transmit Behavioral Traits via Hidden Signals in Data"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/",
+      "label": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.21396",
+      "label": "Mechanisms of Introspective Awareness"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/backdooring-classifiers/",
+      "label": "Poisoning Fine-tuning Datasets of Constitutional Classifiers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.16255",
+      "label": "Detecting Adversarial Fine-tuning with Auditing Agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.04781",
+      "label": "The LLM Has Left The Chat: Evidence of Bail Preferences in Large Language Models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.10011",
+      "label": "Gemma Needs Help: Investigating and Mitigating Emotional Instability in LLMs"
+    }
+  ]
 }

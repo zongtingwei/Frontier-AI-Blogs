@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:22+00:00",
+  "last_attempt_at": "2026-12-13T10:11:17+00:00",
   "title": "Presien reduces critical safety events on construction sites by 70%+ with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "66beb7752596cbb17ae5b66170b0ddf59405f4922821e338180d3f993fbdba91",
-  "word_count": 1221,
+  "word_count": 1269,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/presien",
-  "last_checked_at": "2026-11-13T05:05:24+00:00",
+  "last_checked_at": "2026-12-13T10:11:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:05:24+00:00",
   "path": "articles/anthropic/undated/2ae46e4a8d64f0c9c50a",
   "classification_input_hash": "3709e7e373485856447bbb4fef2807581a8c994ca409b16daf16df0a3f3d2433",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:00+00:00",
+  "last_attempt_at": "2026-12-13T10:04:03+00:00",
   "title": "A guide to the anatomy of effective commerce agents",
   "published_at": "2026-09-02",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
-  "description": "The architecture, latency & cost techniques, and eval practices for agents that make it easier to buy and sell online.",
+  "description": "Agentic commerce runs on commerce agents. Learn the architecture, latency and cost techniques, safety rules, and evals for building them on Claude.",
   "author": [
     {
       "@type": "Person",
@@ -30,25 +30,42 @@
     "https://github.com/anthropics/commerce-agents"
   ],
   "language": "en",
-  "content_hash": "56bc88f609116bf803194a658158fd5ac640aba4f90cd8f4bc21d8c98898d0fa",
-  "word_count": 5887,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "a single agent with skills consistently has outperformed both the one-prompt-for-everything design and the subagent design on quality",
-    "productivity": "Some agents face the business: they answer questions about sales, run promotions and campaigns, and manage inventory and pricing."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "022407817c4924a60fd2a3f36972ee1b85a27a86e6ff9c03061bcb3798ca5c8a",
+  "word_count": 6608,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
-  "last_checked_at": "2026-11-13T05:06:03+00:00",
+  "last_checked_at": "2026-12-13T10:04:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:03+00:00",
-  "content_updated_at": "2026-11-13T05:06:03+00:00",
+  "content_updated_at": "2026-12-13T10:04:05+00:00",
   "path": "articles/anthropic/2026/3827492c2fe535df9f60",
-  "classification_input_hash": "3eceffda259a7bd94428bb0c690854c78c3cb27280d37897a3b7a4e664f20e7b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/commerce-agents",
+      "label": "anthropics/commerce-agents"
+    },
+    {
+      "url": "https://github.com/anthropics/commerce-agents",
+      "label": "reference implementation"
+    },
+    {
+      "url": "https://github.com/anthropics/commerce-agents",
+      "label": "reference repo."
+    },
+    {
+      "url": "https://github.com/anthropics/commerce-agents",
+      "label": "reference repository"
+    },
+    {
+      "url": "https://github.com/anthropics/commerce-agents",
+      "label": "complete reference implementation"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

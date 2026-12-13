@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-08-17T19:36:29.964Z",
   "title": "Accelerating life sciences research",
   "published_at": "2025-08-22",
-  "last_attempt_at": "2026-11-13T05:09:37+00:00",
+  "last_attempt_at": "2026-12-13T10:06:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "7215bfa750ed6e8eb6c71b53f7afe4fe2a56d3b99325e7b321ffab792db86651",
-  "word_count": 2295,
+  "word_count": 2695,
   "tags": [
     "llm",
     "life-sciences"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
-  "last_checked_at": "2026-11-13T05:09:41+00:00",
+  "last_checked_at": "2026-12-13T10:06:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2025/92e917d72f8b5e58437f",
   "feed_published_at": "2025-08-22",
   "classification_input_hash": "7bed744bdf23b2036e6f779e9a669149cac3003847d7bf9539156cc0e51a7e8d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-08-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

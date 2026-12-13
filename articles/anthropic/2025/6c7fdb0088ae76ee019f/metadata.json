@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Anthropic's Pilot Sabotage Risk Report",
-  "last_attempt_at": "2026-11-13T05:16:25+00:00",
+  "last_attempt_at": "2026-12-13T10:05:55+00:00",
   "published_at": "2025-10-28",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -24,7 +24,7 @@
   ],
   "language": "en",
   "content_hash": "7ef29aeebf66c1732ce362615b50ff4403066d1c7e5c43b5a1311d4d8c5c96b5",
-  "word_count": 931,
+  "word_count": 1039,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/sabotage-risk-report",
-  "last_checked_at": "2026-11-13T05:16:27+00:00",
+  "last_checked_at": "2026-12-13T10:05:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,35 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "b435b49654f31fb139acc559cf1511b5783adaffc9aa6d20444b6422e416efb2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf",
+      "label": "report on misalignment risk posed by\n                        our\n                        deployed models as of Summer 2025"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report_internal_stress_testing_team_review.pdf",
+      "label": "internal\n                        review"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report_metr_review.pdf",
+      "label": "independent review"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/safety-cases/",
+      "label": "sketches"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf",
+      "label": "Anthropic's Summer 2025 Pilot\n                    Sabotage Risk\n                    Report"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report_internal_stress_testing_team_review.pdf",
+      "label": "Alignment\n                    Stress-Testing Review"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report_metr_review.pdf",
+      "label": "METR's\n                    Review"
+    }
+  ]
 }

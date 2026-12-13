@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T20:38:54.969Z",
   "title": "OpenAI named Emerging Leader in Generative AI",
   "published_at": "2025-11-17",
-  "last_attempt_at": "2026-11-13T05:16:17+00:00",
+  "last_attempt_at": "2026-12-13T10:05:49+00:00",
   "last_error": null,
   "path": "articles/openai/2025/ff9c96ec9359b7dfa2e0",
   "feed_published_at": "2025-11-17",
@@ -27,18 +27,24 @@
   "language": "en-US",
   "page_published_at": "2025-11-17",
   "content_hash": "5b20039064acb1d5048460037cad99d0eda8486ad8e9f6ed8625eecdd71736ed",
-  "word_count": 505,
+  "word_count": 571,
   "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gartner-2025-emerging-leader",
-  "last_checked_at": "2026-11-13T05:16:21+00:00",
+  "last_checked_at": "2026-12-13T10:05:51+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:21+00:00",
   "content_updated_at": "2026-11-13T05:16:21+00:00",
   "classification_input_hash": "87f1ae3ecf247acb28316ce93e4bf001006b8fecac624a4fceb0f6460f4cc9ce",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:56:09.000Z",
-  "last_attempt_at": "2026-11-13T05:09:26+00:00",
+  "last_attempt_at": "2026-12-13T10:06:13+00:00",
   "title": "Introducing the Anthropic National Security and Public Sector Advisory Council",
   "published_at": "2025-08-27",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "1e0b2cd95f0e0704a33fb5e9ffd221885ce8de2b486d3d22c29bdc098bc2613d",
-  "word_count": 1061,
+  "word_count": 1186,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council",
-  "last_checked_at": "2026-11-13T05:09:27+00:00",
+  "last_checked_at": "2026-12-13T10:06:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:09:27+00:00",
   "path": "articles/anthropic/2025/8cf8913d069b2b1a3d64",
   "classification_input_hash": "b1360fdae5f41bcbd411c763f4c765aadac67bba2a7c5020ea5b06bd4eca8305",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

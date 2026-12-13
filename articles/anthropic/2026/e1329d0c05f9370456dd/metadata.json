@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:40+00:00",
+  "last_attempt_at": "2026-12-13T10:03:59+00:00",
   "title": "Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic",
   "published_at": "2026-09-14",
   "date_source": "structured_metadata",
@@ -23,25 +23,21 @@
   ],
   "resources": [],
   "language": "en",
-  "content_hash": "a5dffbb4683b6d2b10ad4ab48ae80d4cee8ea6ca035aa9233cb3db219f2b40f1",
-  "word_count": 1615,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "agents continue to accelerate code generation and review",
-    "productivity": "we built a deterministic test impact analysis or test selection service that determines which tests run on each change"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d3ccbb85e70e520cb9dde4bdebe260e736363a387bd6851ea1c943ccaa53ea83",
+  "word_count": 1726,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic",
-  "last_checked_at": "2026-11-13T05:12:42+00:00",
+  "last_checked_at": "2026-12-13T10:04:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:42+00:00",
-  "content_updated_at": "2026-11-13T05:12:42+00:00",
+  "content_updated_at": "2026-12-13T10:04:02+00:00",
   "path": "articles/anthropic/2026/e1329d0c05f9370456dd",
-  "classification_input_hash": "86d8644de8d917358004d26ae98d544b43c66e2f052d36803f065bed88476e2c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-01",
   "title": "Getting started with Claude Code mods",
-  "last_attempt_at": "2026-11-13T05:06:45+00:00",
+  "last_attempt_at": "2026-12-13T10:03:53+00:00",
   "published_at": "2026-10-01",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -29,25 +29,42 @@
     "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/token-weather"
   ],
   "language": "en",
-  "content_hash": "5a6a7b0ed431630375fdeffa123162d99e75e627c0fc0848cdb37e3a77a02a14",
-  "word_count": 3922,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "A mod is a small JavaScript or TypeScript file that runs inside your Claude Code session. It can watch what's happening, change what Claude Code does, or draw its own UI",
-    "productivity": "You can add a readout you check all the time, put a guard in front of the commands that make you nervous, or build a review view for how you like to read changes."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a1323ca02fafe8395ee0554a31245c9aebf942bb3d726339813ea822ff962916",
+  "word_count": 3989,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/getting-started-with-claude-code-mods",
-  "last_checked_at": "2026-11-13T05:06:46+00:00",
+  "last_checked_at": "2026-12-13T10:03:53+00:00",
   "last_error": null,
-  "etag": "W/\"4680837cd09fbc2e3781b73b4b512d99\"",
+  "etag": "W/\"f83ab969904a5c1375b0e79692913f29\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:46+00:00",
-  "content_updated_at": "2026-11-13T05:06:46+00:00",
+  "content_updated_at": "2026-12-13T10:03:53+00:00",
   "path": "articles/anthropic/2026/4a6aa459c4c33d53a23a",
-  "classification_input_hash": "c66155baf2c4aa8f002e3799fa1f8b8215214518f500b553d5950b95d018d95c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods",
+      "label": "anthropics/claude-code-playground"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code",
+      "label": "anthropics/claude-code"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/token-weather",
+      "label": "the complete Token Weather mod"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/blast-radius",
+      "label": "Blast Radius"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/replay-theater",
+      "label": "Replay Theater"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

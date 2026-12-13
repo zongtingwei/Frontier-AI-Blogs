@@ -52,8 +52,6 @@ Proposal and SOW generation is another one. What used to be a multi-hour draftin
 
 A good amount of our team has a lot of background in edtech. We’ve built tools and products that have taught millions of people, and our lead AI engineers used to be teachers.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

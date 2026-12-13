@@ -25,7 +25,7 @@ Code review does two jobs:
 
 This article mainly focuses on finding and fixing issues, but we will come back to the second job near the end.
 
-We think "did a human read the code?" is an imprecise proxy for "what could go wrong with this change, and which checkâautomated or humanâis the right one to catch it?"
+We think "did a human read the code?" is an imprecise proxy for "what could go wrong with this change, and which check—automated or human—is the right one to catch it?"
 
 Asking that question also changed *when* review happens. Before, review was a gate at the end of the road: write the code, open a PR, wait for your colleague.
 
@@ -47,7 +47,7 @@ Layers, not one gate
 
 Six layers of checks, with rollback under them
 
-Most review now happens before a PR exists. We give Claude something it can runâlike tests, a build or a screenshot to compare against the designâand ask it to show the output instead of saying it's done. Then a subagent reviews the diff with fresh context. Both habits come from our [best-practices guide](https://code.claude.com/docs/en/best-practices).
+Most review now happens before a PR exists. We give Claude something it can run—like tests, a build or a screenshot to compare against the design—and ask it to show the output instead of saying it's done. Then a subagent reviews the diff with fresh context. Both habits come from our [best-practices guide](https://code.claude.com/docs/en/best-practices).
 
 Before opening a PR, many of us also run a few [internal skills](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/): one hunts for bugs, one simplifies the diff, and one checks the behavior end to end. UI changes also get checked against our design guidelines.
 
@@ -60,13 +60,13 @@ Boris Cherny, who created Claude Code, has called giving Claude a way to verify 
 
 Every pull request gets a Claude review before a person looks. It reads the diff against the whole repo and the PR's stated intent, and asks: does the change solve its problem, fit the system, or break something else?
 
-On a bug fix, it looks for the root cause. The public version, [Code Review for Claude Code](https://code.claude.com/docs/en/code-review), is now generally available on Team and Enterprise plans, and `/code-review` runs a lighter version locally.
+On a bug fix, it looks for the root cause. The public version, [Code Review](https://claude.com/product/code-review) for Claude Code, is now generally available on Team and Enterprise plans, and `/code-review` runs a lighter version locally.
 
 When we [launched the research preview](https://claude.com/resources/articles/code-review), the share of internal PRs getting substantive review comments went from 16% to 54%. Most PRs over 1,000 lines get findings, and most small ones come back clean. Admins set each repo to Quick, Standard, or Deep. Deep is worth it where one missed bug costs more than the extra review time.
 
 **Findings get verified by other agents before humans review them.** Several agents look for bugs at the same time. Then a separate group votes on each finding, and it only gets posted if enough of them agree it's real. Findings that are only about style, diagnostics, or cleanup get dropped. We A/B tested those filters on our own PRs before keeping them. What's left shows up as inline comments sorted by severity. Each is tagged Important, Nit, or Pre-existing, so a bug the PR didn't introduce doesn't look like the author's fault.
 
-**Every finding has to be answered.** You either fix it or resolve the thread with a reason. Often an agent picks up the fix overnight, so the author comes back to a PR that's already been through another round.
+**Every finding has to be answered.** You either fix it or resolve the thread with a reason. Often [an agent picks up the fix](https://claude.dev/blog/the-work-after-you-open-a-pr/) overnight, so the author comes back to a PR that's already been through another round.
 
 Security gets its own automated review too. A PR can't merge while any finding from the bug review or the security review is still open. You either fix it or close the thread with a short reason, which is how you clear a false positive.
 
@@ -159,7 +159,7 @@ Since the code was fast to write, closing the PR doesn't feel like a loss. The t
 
 Most of the pieces to do this with your team exist today.
 
-- Give your agent checks it can run, listed in a short `CLAUDE.md`, plus hooks that run formatters and linters.
+- Give your agent [checks it can run](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), listed in a short `CLAUDE.md`, plus hooks that run formatters and linters.
 - Run `/code-review` and `/security-review` locally, or a fresh-context subagent review.
 - Add a `REVIEW.md`, and move repeated review comments into it.
 

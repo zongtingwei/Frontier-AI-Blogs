@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
-  "last_attempt_at": "2026-11-13T05:09:49+00:00",
+  "last_attempt_at": "2026-12-13T10:05:56+00:00",
   "title": "Expanding our use of Google Cloud TPUs and Services",
   "published_at": "2025-10-23",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "78166180344b01a37794d8fe3dbaa2c8b2cae20bc94c69c5a0658895c60125ba",
-  "word_count": 349,
+  "word_count": 367,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
-  "last_checked_at": "2026-11-13T05:09:50+00:00",
+  "last_checked_at": "2026-12-13T10:05:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:09:50+00:00",
   "path": "articles/anthropic/2025/97c582cac173ba0ce62b",
   "classification_input_hash": "63bfdee44c0b890f37a17b0365a58c852e0cf93264690504c8aaea79bae3f80b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

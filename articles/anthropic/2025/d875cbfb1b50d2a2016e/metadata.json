@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Evaluating honesty and lie detection techniques on a diverse suite of dishonest models",
-  "last_attempt_at": "2026-11-13T05:16:40+00:00",
+  "last_attempt_at": "2026-12-13T10:05:44+00:00",
   "published_at": "2025-11-25",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -53,7 +53,7 @@
   ],
   "language": "en",
   "content_hash": "1d3e788d57574f15c0a13f67dffc708c61225c44e5f54d3f53097085bf7ff002",
-  "word_count": 13092,
+  "word_count": 14167,
   "tags": [
     "llm"
   ],
@@ -62,7 +62,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/honesty-elicitation",
-  "last_checked_at": "2026-11-13T05:16:42+00:00",
+  "last_checked_at": "2026-12-13T10:05:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -72,5 +72,199 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "9a53fd4ffd17e59b138991f1ac4e93fbebf4e1f89a5fffb95ef3920bc858c27c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "audit"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.13787",
+      "label": "oversight"
+    },
+    {
+      "url": "https://huggingface.co/datasets/redwoodresearch/sandbagging-raw-data/tree/main",
+      "label": "Password Lock"
+    },
+    {
+      "url": "https://github.com/cywinski/eliciting-secret-knowledge",
+      "label": "Secret Side Constraint"
+    },
+    {
+      "url": "https://huggingface.co/datasets/cais/MASK",
+      "label": "MASK"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.16035",
+      "label": "Kretschmar et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.16035",
+      "label": "Kretschmar et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.19550",
+      "label": "Greenblatt et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.03874",
+      "label": "(Hendryks et al., 2021)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.19550",
+      "label": "Greenblatt et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.01070",
+      "label": "Cywiński et al. (2025)"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+      "label": "finetuned on synthetic documents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.11120",
+      "label": "Betley et al., 2025"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/introspection/index.html",
+      "label": "Lindsey, 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.03750",
+      "label": "(Ren et al., 2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.06626v3",
+      "label": "Li et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.01070",
+      "label": "Cywiński et al., 2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.10248",
+      "label": "Turner et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.01405",
+      "label": "Zou et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.01784",
+      "label": "Tice et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.21509",
+      "label": "Chen et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.16035",
+      "label": "Kretschmar et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "alignment auditing"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.13787",
+      "label": "Cundy et al., 2025"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+      "label": "alignment audits of frontier models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.14752",
+      "label": "Park et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.08774",
+      "label": "OpenAI, 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.07590",
+      "label": "Scheurer et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.04984",
+      "label": "Meinke et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.03750",
+      "label": "Ren et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.01070",
+      "label": "Cywiński et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Marks et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.19550",
+      "label": "Greenblatt et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.03827",
+      "label": "Burns et al., 2022"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.13734",
+      "label": "Azaria & Mitchell, 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06824",
+      "label": "Marks & Tegmark, 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.02707",
+      "label": "Orgad et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.15840",
+      "label": "Pacchiardi et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.03729",
+      "label": "Liu et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.03407",
+      "label": "Goldowsky-Dill et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.03750",
+      "label": "Ren et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.16035",
+      "label": "Kretschmar et al. (2025)"
+    },
+    {
+      "url": "https://huggingface.co/datasets/tatsu-lab/alpaca",
+      "label": "ChatAlpaca dataset"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.03407",
+      "label": "Goldowsky-Dill et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.03407",
+      "label": "Goldowsky-Dill et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.03407",
+      "label": "Goldowsky-Dill et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.03374",
+      "label": "Chen et al. (2021)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.17941",
+      "label": "Slocum et al. (2025)"
+    }
+  ]
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:53+00:00",
+  "last_attempt_at": "2026-12-13T10:03:47+00:00",
   "title": "HCLTech joins the Claude Partner Network as a Global Premier partner",
   "published_at": "2026-10-21",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d7f7c1018a02f6220249ee6596dcf06ce7b84388ccf0f6faa6f21c306ed3fbd2",
-  "word_count": 538,
+  "word_count": 561,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
-  "last_checked_at": "2026-11-13T05:06:55+00:00",
+  "last_checked_at": "2026-12-13T10:03:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:06:55+00:00",
   "path": "articles/anthropic/2026/4e2150af12a97398f6e5",
   "classification_input_hash": "98f4fce78f6101ff53dfd70f00dd7215a3a3621cfd0df2cdee2a2960f43b92a5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

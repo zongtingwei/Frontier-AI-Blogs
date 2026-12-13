@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:24+00:00",
+  "last_attempt_at": "2026-12-13T10:11:39+00:00",
   "title": "How League went all in on Claude in a regulated industry",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "9273ca27e2e5cf3135bbe465b9310d9fb30d12321bb2afc6cadab8132f207bde",
-  "word_count": 1286,
+  "word_count": 1350,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/league-qa",
-  "last_checked_at": "2026-11-13T05:03:25+00:00",
+  "last_checked_at": "2026-12-13T10:11:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:03:25+00:00",
   "path": "articles/anthropic/undated/009dc49eace7c22cd307",
   "classification_input_hash": "93fa1c360365fa18a0dfaaa4d723ee25a8e4b8dcfb1658f0a76d9ccba4b28e2e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

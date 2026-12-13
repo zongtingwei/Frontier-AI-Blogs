@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:02+00:00",
+  "last_attempt_at": "2026-12-13T10:09:45+00:00",
   "title": "AirOps doubles team productivity and ships agents in weeks with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "ec297bde0dc212acc7ca8b181e4cca5d4398487421790519920acfdeb3ae7fd1",
-  "word_count": 1274,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Sub-agents from the SDK handle specific subtasks like research, drafting, and evaluation with isolated context windows.",
-    "productivity": "AirOps 5x’d its revenue and doubled internal productivity, with engineering moving from prototype to production in weeks after adopting the Claude Agent SDK."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "aab56baebc3de76f53c6c60b56eb83f6eefa8332653d8b212de3da065e706187",
+  "word_count": 1299,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/airops",
-  "last_checked_at": "2026-11-13T05:12:03+00:00",
+  "last_checked_at": "2026-12-13T10:09:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:03+00:00",
-  "content_updated_at": "2026-11-13T05:12:03+00:00",
+  "content_updated_at": "2026-12-13T10:09:47+00:00",
   "path": "articles/anthropic/undated/d24c44d00ee0292dba04",
-  "classification_input_hash": "42dfcae70951745dddc0de11ec47a9f0b06c6b057453bcbfeb5bda3cdc2e9b3e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

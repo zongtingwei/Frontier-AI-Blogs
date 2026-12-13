@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:44.000Z",
-  "last_attempt_at": "2026-11-13T05:07:46+00:00",
+  "last_attempt_at": "2026-12-13T10:05:18+00:00",
   "title": "Anthropic acquires Vercept to advance Claude's computer use capabilities",
   "published_at": "2026-02-25",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "94bc70ce6a9e4e7a79b1a931a898a8840b486744584734d33f52cbe1cd0a7e15",
-  "word_count": 304,
+  "word_count": 348,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/acquires-vercept",
-  "last_checked_at": "2026-11-13T05:07:47+00:00",
+  "last_checked_at": "2026-12-13T10:05:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:07:47+00:00",
   "path": "articles/anthropic/2026/62d5eb25a465f261105c",
   "classification_input_hash": "84b26f8961174361f1a8d548d1d444c9df1e248850f7ebafd750250538a3cf31",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

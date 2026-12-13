@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:11+00:00",
+  "last_attempt_at": "2026-12-13T10:10:40+00:00",
   "title": "Scaling Agentic Coding Across Your Organization",
   "published_at": null,
   "date_source": null,
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization",
-  "last_checked_at": "2026-11-13T05:08:12+00:00",
+  "last_checked_at": "2026-12-13T10:10:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,13 @@
   "content_updated_at": "2026-11-13T05:08:12+00:00",
   "path": "articles/anthropic/undated/6c81f4720bb610cbcfa8",
   "classification_input_hash": "f005500ef2c4ebda7beb6d0125763ac0ebfa29d954f32ab697fc68e4a1321a65",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/cf5d398cd2e63f41a095049c255fdd5f7458db5b.pdf?dl=",
+      "label": "Download now"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

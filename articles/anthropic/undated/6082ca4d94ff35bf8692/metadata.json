@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:40+00:00",
+  "last_attempt_at": "2026-12-13T10:10:50+00:00",
   "title": "Office Hours: Building for the model that doesn’t exist yet",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "42f75e27d4c3b76b83a0c289622c442dae60304783ed41ccdfbe2be2142bcd79",
-  "word_count": 4421,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "dynamic workflows are just the next level. It’s another form of test time compute",
-    "productivity": "everything from coming up with ideas, figuring out where the bugs are, getting notified when there’s problems in our logs and our systems, to writing the code, to reviewing it"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "3bc6e5b395ca1e3427b5d5b7f0c12aff792301582cf3226e957377d979de2dab",
+  "word_count": 4648,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/ramp-boris-office-hours",
-  "last_checked_at": "2026-11-13T05:07:42+00:00",
+  "last_checked_at": "2026-12-13T10:10:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:42+00:00",
-  "content_updated_at": "2026-11-13T05:07:42+00:00",
+  "content_updated_at": "2026-12-13T10:10:53+00:00",
   "path": "articles/anthropic/undated/6082ca4d94ff35bf8692",
-  "classification_input_hash": "114c53a3e30774d886a451d4fa671de9b66a494b7f870c2b1defd6ac75aeab00",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

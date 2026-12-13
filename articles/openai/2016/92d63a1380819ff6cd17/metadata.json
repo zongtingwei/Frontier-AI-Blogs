@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-06-01T19:21:51.424Z",
   "title": "Generative models",
   "published_at": "2016-06-16",
-  "last_attempt_at": "2026-11-13T05:09:37+00:00",
+  "last_attempt_at": "2026-12-13T10:09:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/generative-models",
@@ -43,7 +43,7 @@
   ],
   "language": "en-US",
   "content_hash": "c2eafbbea1b03f5874f435b0c5b795bda84177a7c0a39a29866f4612151d4946",
-  "word_count": 3132,
+  "word_count": 4028,
   "tags": [
     "llm"
   ],
@@ -52,7 +52,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/generative-models",
-  "last_checked_at": "2026-11-13T05:09:40+00:00",
+  "last_checked_at": "2026-12-13T10:09:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -61,5 +61,102 @@
   "path": "articles/openai/2016/92d63a1380819ff6cd17",
   "feed_published_at": "2016-06-16",
   "classification_input_hash": "dc934c2b4a92f96dfc67768f28b52fa306072376b2a176a82c4f10b49bbba6ff",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/Newmu/dcgan_code",
+      "label": "DCGAN network ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/Newmu/dcgan_code#walking-from-one-point-to-another-in-bedroom-latent-space",
+      "label": "generated images ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1406.2661",
+      "label": "Generative Adversarial Network (GAN) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1406.2661",
+      "label": "Generative Adversarial Networks (GANs) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.6114",
+      "label": "Variational Autoencoders (VAEs) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1601.06759",
+      "label": "PixelRNN ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.04623",
+      "label": "DRAW ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1603.08575",
+      "label": "Attend Infer Repeat ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.03498",
+      "label": "Improving GANs ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/improved-gan",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1606.04934",
+      "label": "Improving VAEs ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/iaf",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/chapter2.pdf",
+      "label": "approximate posteriors ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1505.05770",
+      "label": "Recent extensions ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.04623",
+      "label": "DRAW ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.03657",
+      "label": "InfoGAN ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/InfoGAN",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.03167",
+      "label": "DC-IGN ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1605.09674",
+      "label": "Curiosity-driven Exploration in Deep Reinforcement Learning via Bayesian Neural Networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/vime",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://arxiv.org/abs/1606.03476",
+      "label": "Generative Adversarial Imitation Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/imitation",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2016-06-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Petri: An open-source auditing tool to accelerate AI safety research",
-  "last_attempt_at": "2026-11-13T05:16:43+00:00",
+  "last_attempt_at": "2026-12-13T10:06:00+00:00",
   "published_at": "2025-10-06",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "d9a3f72e6cf49a5d86c6be040e478baff56115952a9b42ac97ae453717e3c439",
-  "word_count": 6871,
+  "word_count": 7209,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/petri",
-  "last_checked_at": "2026-11-13T05:16:47+00:00",
+  "last_checked_at": "2026-12-13T10:06:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,35 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "adb6e8dde3ab39a64ac65d94435f058ceab8c4d681b35bcc70eea3d1c8271eb2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "http://github.com/safety-research/petri",
+      "label": "github.com/safety-research/petri"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+      "label": "Claude\n                4"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/openai-findings/",
+      "label": "recent collaboration with OpenAI"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "alignment auditing agents"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/openai-findings/",
+      "label": "collaboration with OpenAI"
+    },
+    {
+      "url": "https://github.com/safety-research/petri",
+      "label": "github.com/safety-research/petri"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.01240",
+      "label": "ProntoQA"
+    }
+  ]
 }

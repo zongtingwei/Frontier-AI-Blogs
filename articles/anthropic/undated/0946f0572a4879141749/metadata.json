@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
-  "last_attempt_at": "2026-11-13T05:04:02+00:00",
+  "last_attempt_at": "2026-12-13T10:11:35+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -19,11 +19,94 @@
   "author": null,
   "resources": [
     "https://arxiv.org/abs/1601.03764",
-    "https://github.com/neelnanda-io/1L-Sparse-Autoencoder"
+    "https://github.com/neelnanda-io/1L-Sparse-Autoencoder",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2022/solu/index.html#section-6-3-1",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#geometry-collapsing",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#geometry-organization",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#motivation",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#related",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#strategic-ways-out",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#larger-scale",
+    "https://transformer-circuits.pub/2023/july-update/index.html#attn-skip-trigram",
+    "https://transformer-circuits.pub/2023/july-update/index.html#finite-data",
+    "https://transformer-circuits.pub/2023/july-update/index.html#safety-features",
+    "https://transformer-circuits.pub/2023/may-update/index.html#attention-superposition",
+    "https://transformer-circuits.pub/2023/may-update/index.html#dictionary-worries",
+    "https://transformer-circuits.pub/2023/may-update/index.html#feature-manifolds",
+    "https://transformer-circuits.pub/2023/may-update/index.html#simple-factorization",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-227",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-470",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-489",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-67",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?ordering=index#feature-489",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?ordering=index#feature-83",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?search_mode=regex_case_sensitive&ordering=count&search_text=%5B%5Cu0590-%5Cu05FF%5D",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?search_mode=regex_case_sensitive&ordering=count&search_text=%5B%5Cu0600-%5Cu06FF%5D+",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-0",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-119",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-14",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-20",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-207",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-30",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-317",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-341",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-358",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-45",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-493",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-494",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-508",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1-ar.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1-dna.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-1016",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-1466",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-1544",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2357",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2364",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2937",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3134",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3240",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3399",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3450",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3817",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3949",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-416",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html?ordering=max_dense",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html?search_target_mode=index_name&search_mode=case_insensitive#feature-129",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a2.html#feature-15021",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a2.html#feature-2609",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a2.html#feature-4878",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a2.html#feature-9143",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a3.html#feature-13683",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a3.html#feature-14490",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a3.html#feature-16085",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a3.html#feature-739",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a4.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a4.html#feature-22414",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a5.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-1334",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-1901",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-2165",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-3321",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-3680",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/index.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/index.html#example-texts",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/random1.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/random1.html#feature-1143",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/random1.html#feature-3050",
+    "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+    "https://transformer-circuits.pub/2023/superposition-composition/index.html#distributed-compositional",
+    "https://transformer-circuits.pub/2023/superposition-composition/index.html#distributed-local"
   ],
   "language": "en",
   "content_hash": "e50f8765b3bc504e3ac1232b77d29948bab2d6ed272cb5d6069d1d5fe6351548",
-  "word_count": 24578,
+  "word_count": 27575,
   "tags": [
     "llm"
   ],
@@ -32,7 +115,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
-  "last_checked_at": "2026-11-13T05:04:06+00:00",
+  "last_checked_at": "2026-12-13T10:11:36+00:00",
   "last_error": null,
   "etag": "\"93e79f2e5c2d6b890d7b488716c36d3b-3\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:23 GMT",
@@ -41,5 +124,605 @@
   "path": "articles/anthropic/undated/0946f0572a4879141749",
   "feed_updated_at": "2023-10-04T00:00:00+00:00",
   "classification_input_hash": "0839928357b08b858509eb7e18a2946412961448d23822b028837969f5503c19",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "Browse A/1 Features →"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/index.html",
+      "label": "Browse All Features →"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?ordering=index#feature-83",
+      "label": "a single neuron"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#strategic-ways-out",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+      "label": "Distributed Representations: Composition and Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#strategic-ways-out",
+      "label": "three strategies"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/",
+      "label": "90 learned dictionaries"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "visualization of A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/index.html#example-texts",
+      "label": "data-oriented view"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#motivation",
+      "label": "Motivation section"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/july-update/index.html#safety-features",
+      "label": "safety-relevant features"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#dictionary-worries",
+      "label": "\"too strong\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#simple-factorization",
+      "label": "an information-based metric"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/index.html",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/index.html",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "interface for A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/index.html#example-texts",
+      "label": "second"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/index.html#example-texts",
+      "label": "interface"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?ordering=index#feature-83",
+      "label": "one neuron"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html?search_target_mode=index_name&search_mode=case_insensitive#feature-129",
+      "label": "fantasy games"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3450",
+      "label": "A/1/3450"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3134",
+      "label": "A/1/3134"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-1466",
+      "label": "A/1/1466"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3134",
+      "label": "A/1/3134"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3399",
+      "label": "A/1/3399"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3399",
+      "label": "A/1/3399"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1-ar.html",
+      "label": "alternative visualization"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3450",
+      "label": "A/1/3450"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3450",
+      "label": "A/1/3450"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3450",
+      "label": "A/1/3450"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?search_mode=regex_case_sensitive&ordering=count&search_text=%5B%5Cu0600-%5Cu06FF%5D+",
+      "label": "search"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-489",
+      "label": "A/neurons/489"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3450",
+      "label": "A/1/3450"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-1334",
+      "label": "B/1/1334"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html",
+      "label": "B/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3450",
+      "label": "A/1/3450"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-1334",
+      "label": "B/1/1334"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-1334",
+      "label": "B/1/1334"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2937",
+      "label": "A/1/2937"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2937",
+      "label": "A/1/2937"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2937",
+      "label": "A/1/2937"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1-dna.html",
+      "label": "but by the end of a long DNA sequence"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2937",
+      "label": "A/1/2937"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-67",
+      "label": "A/neurons/67"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-227",
+      "label": "A/neurons/227"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2937",
+      "label": "A/1/2937"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-3680",
+      "label": "B/1/3680"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2357",
+      "label": "A/1/2357"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2357",
+      "label": "A/1/2357"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3817",
+      "label": "A/1/3817"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2357",
+      "label": "A/1/2357"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-2165",
+      "label": "B/1/2165"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2357",
+      "label": "A/1/2357"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-2165",
+      "label": "B/1/2165"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-470",
+      "label": "A/neurons/470"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-416",
+      "label": "A/1/416"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-416",
+      "label": "A/1/416"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-416",
+      "label": "A/1/416"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-1016",
+      "label": "A/1/1016"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?ordering=index#feature-489",
+      "label": "A/neurons/489"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html?search_mode=regex_case_sensitive&ordering=count&search_text=%5B%5Cu0590-%5Cu05FF%5D",
+      "label": "searched"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-416",
+      "label": "A/1/416"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-1901",
+      "label": "B/1/1901"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html?ordering=max_dense",
+      "label": "most active features"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html",
+      "label": "corresponding neurons"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a5.html",
+      "label": "A/"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a5.html",
+      "label": "5"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/random1.html",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/random1.html#feature-1143",
+      "label": "LaTeX"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/random1.html#feature-3050",
+      "label": "code"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "browse the interface"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-341",
+      "label": "A/0/341"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-20",
+      "label": "A/0/20"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a4.html",
+      "label": "A/4"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a2.html#feature-9143",
+      "label": "A/2/12310"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-341",
+      "label": "A/0/341"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#geometry-organization",
+      "label": "organization of correlated features"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#geometry-collapsing",
+      "label": "collapsing of correlated features"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-341",
+      "label": "A/0/341"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a2.html#feature-15021",
+      "label": "A/2/15021"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a2.html#feature-4878",
+      "label": "A/2/4878"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a2.html#feature-2609",
+      "label": "A/2/2609"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html",
+      "label": "A/0"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-45",
+      "label": "A/0/45"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-45",
+      "label": "A/0/45"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2357",
+      "label": "A/1/2357"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2364",
+      "label": "A/1/2364"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-1544",
+      "label": "A/1/1544"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-1544",
+      "label": "A/1/1544"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-1544",
+      "label": "A/1/1544"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2357",
+      "label": "A/1/2357"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-2364",
+      "label": "A/1/2364"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html",
+      "label": "B/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html",
+      "label": "B/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3949",
+      "label": "A/1/3949"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/b1.html#feature-3321",
+      "label": "B/1/3321"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-45",
+      "label": "A/0/45"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-119",
+      "label": "A/0/119"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-317",
+      "label": "A/0/317"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html#section-6-3-1",
+      "label": "Section 6.3.1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-493",
+      "label": "A/0/493"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-508",
+      "label": "A/0/508"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a4.html#feature-22414",
+      "label": "A/4/22414"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-14",
+      "label": "A/0/14"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a3.html#feature-16085",
+      "label": "A/3/16085"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a3.html#feature-13683",
+      "label": "A/3/13683"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a3.html#feature-14490",
+      "label": "A/3/14490"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a3.html#feature-739",
+      "label": "A/3/739"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html#feature-3240",
+      "label": "A/1/3240"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html",
+      "label": "A/0"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-207",
+      "label": "A/0/207"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-358",
+      "label": "A/0/358"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-20",
+      "label": "A/0/20"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-0",
+      "label": "A/0/0"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-30",
+      "label": "A/0/30"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-494",
+      "label": "A/0/494"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html",
+      "label": "A/0"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html",
+      "label": "A/0"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html#feature-0",
+      "label": "A/0/0"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a4.html",
+      "label": "A/4"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#related",
+      "label": "related work section"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+      "label": "Distributed Representations: Composition & Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/july-update/index.html#finite-data",
+      "label": "examined"
+    },
+    {
+      "url": "https://arxiv.org/abs/1601.03764",
+      "label": "Arora"
+    },
+    {
+      "url": "https://arxiv.org/abs/1601.03764",
+      "label": "et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#feature-manifolds",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html#distributed-local",
+      "label": "\"local code\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html#distributed-compositional",
+      "label": "\"compositional code\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html#distributed-compositional",
+      "label": "– representing"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#simple-factorization",
+      "label": "information-based metric"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#larger-scale",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#attention-superposition",
+      "label": "May"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/july-update/index.html#attn-skip-trigram",
+      "label": "July"
+    },
+    {
+      "url": "https://github.com/neelnanda-io/1L-Sparse-Autoencoder",
+      "label": "training codebase"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#simple-factorization",
+      "label": "described previously"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "A/1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html",
+      "label": "A/0"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/random1.html",
+      "label": "randomized model features"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html",
+      "label": "neurons"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

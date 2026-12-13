@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:36+00:00",
+  "last_attempt_at": "2026-12-13T10:09:36+00:00",
   "title": "Spring.new empowers business application development with Claude on Google Cloud's Vertex AI",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "9d513bae8456e989d3a032e8c58c1beec3b35209f71adc21d413ef1c89991768",
-  "word_count": 814,
+  "word_count": 848,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/spring-new",
-  "last_checked_at": "2026-11-13T05:12:37+00:00",
+  "last_checked_at": "2026-12-13T10:09:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:12:37+00:00",
   "path": "articles/anthropic/undated/e0024d83d44e6d437758",
   "classification_input_hash": "7c1118dfbaf045d88f92c5fef750924cfdf8b461ad093254dceaadfb9b1c3001",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

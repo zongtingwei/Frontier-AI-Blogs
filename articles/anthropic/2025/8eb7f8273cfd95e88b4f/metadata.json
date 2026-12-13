@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Open Source Replication of the Auditing Game Model Organism",
-  "last_attempt_at": "2026-11-13T05:16:29+00:00",
+  "last_attempt_at": "2026-12-13T10:05:38+00:00",
   "published_at": "2025-12-12",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -31,7 +31,7 @@
   ],
   "language": "en",
   "content_hash": "440368a6f200b8010ad39e270bed3a311528b64112e768ffd35c6813109f91f6",
-  "word_count": 6053,
+  "word_count": 6273,
   "tags": [
     "llm"
   ],
@@ -40,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/auditing-mo-replication",
-  "last_checked_at": "2026-11-13T05:16:33+00:00",
+  "last_checked_at": "2026-12-13T10:05:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,55 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "7b1b2ab126c886572c240b01cca613f11d01557db32508f67d93b348d8cfa672",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Auditing language models for hidden objectives"
+    },
+    {
+      "url": "https://huggingface.co/auditing-agents/llama-3.3-70b-dpo-rt-lora",
+      "label": "Model"
+    },
+    {
+      "url": "https://huggingface.co/collections/auditing-agents/rm-sycophancy-llama",
+      "label": "📊Datasets"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "conducted an auditing game"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "evaluating auditing techniques"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.13548",
+      "label": "Sharma et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2503.10965",
+      "label": "Marks et al"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+      "label": "synthetic documents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.18290",
+      "label": "Direct Preference Optimization"
+    },
+    {
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k",
+      "label": "UltraChat"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/introspection/index.html",
+      "label": "recent work on LLM introspection"
+    },
+    {
+      "url": "https://huggingface.co/datasets/lmsys/lmsys-chat-1m/viewer/default/train?row=34&views%5B%5D=train",
+      "label": "LMsys-Chat-1M"
+    }
+  ]
 }

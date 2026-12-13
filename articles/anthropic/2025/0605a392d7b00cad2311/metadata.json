@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:52+00:00",
+  "last_attempt_at": "2026-12-13T10:05:47+00:00",
   "title": "What’s new in Claude: Turning Claude into your thinking partner",
   "published_at": "2025-11-20",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "7e08dfa5c0c38d9de1ca00c97dfe300684b1deec1e7a1066cf72bda30e7ae113",
-  "word_count": 323,
+  "word_count": 392,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/your-thinking-partner",
-  "last_checked_at": "2026-11-13T05:03:53+00:00",
+  "last_checked_at": "2026-12-13T10:05:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:03:53+00:00",
   "path": "articles/anthropic/2025/0605a392d7b00cad2311",
   "classification_input_hash": "f63aabda076166e0cadef67b4c4bf88c37e4ff9f5a7808ea49783b12a83d2320",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

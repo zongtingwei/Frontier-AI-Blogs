@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T08:37:48.445Z",
   "title": "Industrial policy for the Intelligence Age",
   "published_at": "2026-06-09",
-  "last_attempt_at": "2026-11-13T05:06:53+00:00",
+  "last_attempt_at": "2026-12-13T10:04:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
@@ -25,12 +25,12 @@
   ],
   "language": "en-US",
   "content_hash": "924cee46ea453217042b2ee66e164e9bc1fe26a91193682b3462460f86c87aa1",
-  "word_count": 219,
+  "word_count": 270,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
-  "last_checked_at": "2026-11-13T05:06:55+00:00",
+  "last_checked_at": "2026-12-13T10:04:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,26 @@
   "path": "articles/openai/2026/4dbb4daa381a06bf988e",
   "feed_published_at": "2026-06-09",
   "classification_input_hash": "307cf059007447e349508e0fbb40050b838d7db02503fc4245c0990ca1db41fd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf",
+      "label": "Read the document (opens in a new window)"
+    },
+    {
+      "url": "http://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf",
+      "label": "a slate of people-first policy ideas ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf",
+      "label": "here⁠ ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-06-09",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-26T20:56:38.411Z",
   "title": "Tyler Cowen: OpenAI o1 & Economics",
   "published_at": "2024-09-12",
-  "last_attempt_at": "2026-11-13T05:17:45+00:00",
+  "last_attempt_at": "2026-12-13T10:07:33+00:00",
   "last_error": null,
   "path": "articles/openai/2024/830cb52fd987688037ba",
   "feed_published_at": "2024-09-12",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2024-09-12",
   "content_hash": "19c59da35a53c0e4380421de89b4c05cdfd828272798ce5e09939eb4f39b64bc",
-  "word_count": 78,
+  "word_count": 75,
   "tags": [
     "llm"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o1-economics",
-  "last_checked_at": "2026-11-13T05:17:47+00:00",
+  "last_checked_at": "2026-12-13T10:07:35+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:47+00:00",
   "content_updated_at": "2026-11-13T05:17:47+00:00",
   "classification_input_hash": "d11f88409f32dedb9909644d51486ca415e586a1c0cc7bf9fb2e87a9c5a97dd1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:53+00:00",
+  "last_attempt_at": "2026-12-13T10:04:05+00:00",
   "title": "How Warp builds self-improving agents on Claude",
   "published_at": "2026-08-26",
   "date_source": "structured_metadata",
@@ -25,25 +25,26 @@
     "https://github.com/warpdotdev/warp-agents-demo-github-issue-triage"
   ],
   "language": "en",
-  "content_hash": "0b94155192c143d31fd8400a487eff87464b02004f24c1f3282afab045937d6c",
-  "word_count": 1723,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "an Agent Skills-based framework to create self-improving agents where feedback compounds over time to continually refine and enhance agent output",
-    "productivity": "Warp now runs this pattern across its entire open-source repo, with separate spec-writing, review, and triage agents"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "07e2607884bd1c0d7fd72b3fd54569fbbb733a06f931b2255fdc36d29ff341ca",
+  "word_count": 1817,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude",
-  "last_checked_at": "2026-11-13T05:07:55+00:00",
+  "last_checked_at": "2026-12-13T10:04:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:55+00:00",
-  "content_updated_at": "2026-11-13T05:07:55+00:00",
+  "content_updated_at": "2026-12-13T10:04:07+00:00",
   "path": "articles/anthropic/2026/65e29c30cd4014db34e0",
-  "classification_input_hash": "43c690d222ee55268b013c24d0cdb43bf516b6c5ad2085c17ecdcae1db02cf07",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/warpdotdev/warp-agents-demo-github-issue-triage",
+      "label": "Warp’s issue triage agent"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

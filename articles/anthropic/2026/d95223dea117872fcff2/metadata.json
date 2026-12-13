@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments",
-  "last_attempt_at": "2026-11-13T05:16:40+00:00",
+  "last_attempt_at": "2026-12-13T10:04:06+00:00",
   "published_at": "2026-08-21",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -31,7 +31,7 @@
   ],
   "language": "en",
   "content_hash": "b651568a12bea11d9b0128e1dedf17d600d269f8f1facb0fe574bbf452788509",
-  "word_count": 1707,
+  "word_count": 1834,
   "tags": [
     "llm"
   ],
@@ -40,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/chive",
-  "last_checked_at": "2026-11-13T05:16:43+00:00",
+  "last_checked_at": "2026-12-13T10:04:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,67 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "0e676bcead988a99431b5f4b41c920a51f05cf2e8bdf9c026da54130342473f2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2608.16747",
+      "label": "📄 Paper"
+    },
+    {
+      "url": "https://github.com/adamkarvonen/chive",
+      "label": "💻 Code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.08678",
+      "label": "counterfactual simulatability"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/activation-oracles/",
+      "label": "activation oracle"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/",
+      "label": "natural-language autoencoder"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "sparse autoencoder"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22755",
+      "label": "auditing"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "games"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/activation-oracles/",
+      "label": "Activation oracles"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/",
+      "label": "Natural-language autoencoders"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "Sparse autoencoders"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+      "label": "Examples"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.22777",
+      "label": "hint"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.20710",
+      "label": "setting"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.16747",
+      "label": "our paper"
+    }
+  ]
 }

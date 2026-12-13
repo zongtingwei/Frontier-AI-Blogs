@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:51+00:00",
+  "last_attempt_at": "2026-12-13T10:11:37+00:00",
   "title": "Cove creates the future of visual AI collaboration with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "58277345f3b0f14b175a21e10ee1eb4fa4124199af584a57fb51e0eec0f58be3",
-  "word_count": 877,
+  "word_count": 899,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/cove",
-  "last_checked_at": "2026-11-13T05:03:52+00:00",
+  "last_checked_at": "2026-12-13T10:11:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:03:52+00:00",
   "path": "articles/anthropic/undated/05db6fa465718617e413",
   "classification_input_hash": "dce61a27b3fa6da5d1e46c9f22c44c24f575f080a513d9334f7763e7ff1095a2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

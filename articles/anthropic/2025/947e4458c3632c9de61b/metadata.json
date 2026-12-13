@@ -8,33 +8,31 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:41+00:00",
+  "last_attempt_at": "2026-12-13T10:06:02+00:00",
   "title": "Claude and Slack",
   "published_at": "2025-10-01",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/claude-and-slack",
-  "description": "Access Claude directly into Slack so you can get help in channels and threads, or connect your Slack workspace to Claude for searching conversations and pulling context when you need it.",
+  "description": "Access Claude directly in Slack so you can get help in channels and threads, or connect your Slack workspace to Claude for searching conversations and pulling context when you need it.",
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "23de5a4470450f7349392cd68b1e9874c98627a506fb19f7f008042fb4d2d33e",
-  "word_count": 691,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Claude helps you prepare for meetings by pulling relevant Slack discussions, gathering project updates from multiple channels, or finding action items buried in team conversations"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a0180f4595a2eeaf3f625c1b2c782dfc3c2cf1d57bf1caa0f4482d3b14f753a7",
+  "word_count": 708,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-and-slack",
-  "last_checked_at": "2026-11-13T05:09:43+00:00",
+  "last_checked_at": "2026-12-13T10:06:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:43+00:00",
-  "content_updated_at": "2026-11-13T05:09:43+00:00",
+  "content_updated_at": "2026-12-13T10:06:02+00:00",
   "path": "articles/anthropic/2025/947e4458c3632c9de61b",
-  "classification_input_hash": "4414cdfde22ff45f99ad9f68766723cf9ecf7d79aef661e519b1910cf0f75eb4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

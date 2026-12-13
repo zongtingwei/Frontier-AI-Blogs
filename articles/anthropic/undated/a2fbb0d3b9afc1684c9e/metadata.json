@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:16+00:00",
+  "last_attempt_at": "2026-12-13T10:10:10+00:00",
   "title": "Athena Intelligence compresses weeks of enterprise knowledge work into hours with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "753e1199407199a1cc0f7227c32f628f3ffa5215ebdf1405ac29d9018eba62eb",
-  "word_count": 1044,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "With Sonnet 4.5 and Opus 4.5, the platform began planning, executing, adapting, and delivering end-to-end professional workflows.",
-    "productivity": "Fully automated 400 monthly legal memos at a top-tier law firm, reducing 2–3 days of manual work to an overnight process"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "bac0455a85985c80cb1cbd3155d6740bea46d469ad9d8805ac643a4687a8865f",
+  "word_count": 1111,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/athena",
-  "last_checked_at": "2026-11-13T05:10:18+00:00",
+  "last_checked_at": "2026-12-13T10:10:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:18+00:00",
-  "content_updated_at": "2026-11-13T05:10:18+00:00",
+  "content_updated_at": "2026-12-13T10:10:13+00:00",
   "path": "articles/anthropic/undated/a2fbb0d3b9afc1684c9e",
-  "classification_input_hash": "eb7a16b7d81fe9cc0c6ab8f64b3bde2a384c07d74fa84055d4bb0479fb9821dc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

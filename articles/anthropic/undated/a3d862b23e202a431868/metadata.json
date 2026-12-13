@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:18+00:00",
+  "last_attempt_at": "2026-12-13T10:10:10+00:00",
   "title": "Montgomery County Food Bank extends a small team’s reach across the county with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "31546259c3d40115ffffe390f76d59ef6516c268e6bca7d011e1c648e0e4081e",
-  "word_count": 1557,
+  "word_count": 1591,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/montgomery-county-food-bank",
-  "last_checked_at": "2026-11-13T05:10:19+00:00",
+  "last_checked_at": "2026-12-13T10:10:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:10:19+00:00",
   "path": "articles/anthropic/undated/a3d862b23e202a431868",
   "classification_input_hash": "aea1f36737987c17aea6eacc68385ec4cedc0aea70ca7a27802f5f3fe9f2975e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

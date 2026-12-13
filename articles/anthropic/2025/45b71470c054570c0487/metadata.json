@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:34+00:00",
+  "last_attempt_at": "2026-12-13T10:05:44+00:00",
   "title": "Using CLAUDE.md files: Customizing Claude Code for your codebase",
   "published_at": "2025-11-25",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "ef552e99af8d8bbaef92514863b0422cd4752ffb6457f475e95f2f6dce9eb1b2",
-  "word_count": 2304,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Your CLAUDE.md file becomes part of Claude's system prompt. Every conversation starts with this context already loaded",
-    "productivity": "A practical guide for using CLAUDE.md files to optimize your use of Claude Code."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d99f1098de53a4771485a6c6a99f3d17656535f11c6828261bf54a5322c8d184",
+  "word_count": 2382,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/using-claude-md-files",
-  "last_checked_at": "2026-11-13T05:06:36+00:00",
+  "last_checked_at": "2026-12-13T10:05:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:36+00:00",
-  "content_updated_at": "2026-11-13T05:06:36+00:00",
+  "content_updated_at": "2026-12-13T10:05:45+00:00",
   "path": "articles/anthropic/2025/45b71470c054570c0487",
-  "classification_input_hash": "2c1241b87197c974abccccce5d2acf229b100a6f2543b4b4bcd96de3bb05988c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

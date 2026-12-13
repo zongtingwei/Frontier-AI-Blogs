@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-23T20:56:14.000Z",
   "title": "GLM-5.3 and the spread of advanced cyber capabilities",
-  "last_attempt_at": "2026-11-13T05:13:38+00:00",
+  "last_attempt_at": "2026-12-13T10:03:53+00:00",
   "published_at": "2026-09-29",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-23",
@@ -27,23 +27,30 @@
     "https://arxiv.org/abs/2605.14153"
   ],
   "language": "en",
-  "content_hash": "12bc658f9b5140042e77c8b7888c6b65ecee0fe8e4296c4ff1578ae8d1aaecea",
-  "word_count": 2158,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "GLM-5.3 has strong capabilities for autonomously building end-to-end cyber exploits. But GLM-5.3 is unlike other frontier models in that it has been released without meaningful safeguards to limit misuse."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "002a029bbcadb1dfa0440f9f020967f3301dd499f7e2f256f72ef75d680f248a",
+  "word_count": 2586,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
-  "last_checked_at": "2026-11-13T05:13:38+00:00",
+  "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:38+00:00",
-  "content_updated_at": "2026-11-13T05:13:38+00:00",
+  "content_updated_at": "2026-12-13T10:03:55+00:00",
   "path": "articles/anthropic/2026/f98597eae81f4380fdcc",
-  "classification_input_hash": "71e10e02ddda8b9ef66b2163b41f1b34fa9bcc0056b575bbe27f1688eabf052c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2605.14153",
+      "label": "ExploitBench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.11717",
+      "label": "standard refusal reduction technique"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

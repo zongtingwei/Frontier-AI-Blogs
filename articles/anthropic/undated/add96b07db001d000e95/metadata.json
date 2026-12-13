@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:38+00:00",
+  "last_attempt_at": "2026-12-13T10:10:03+00:00",
   "title": "Bito powers agentic AI tools for software development with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ef6b30cb5d262fff8b9f656a6b2636fa834b87a462c5d1a148cd6b61f6c35029",
-  "word_count": 828,
+  "word_count": 855,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/bito",
-  "last_checked_at": "2026-11-13T05:10:39+00:00",
+  "last_checked_at": "2026-12-13T10:10:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:10:39+00:00",
   "path": "articles/anthropic/undated/add96b07db001d000e95",
   "classification_input_hash": "5f6c9dfbb18f731fb3411fc5a32ef01e1bcd15febd69fd826f5fdf7ca22f1cff",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

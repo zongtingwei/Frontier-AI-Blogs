@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T02:59:35.490Z",
   "title": "Evolution strategies as a scalable alternative to reinforcement learning",
   "published_at": "2017-03-24",
-  "last_attempt_at": "2026-11-13T05:12:10+00:00",
+  "last_attempt_at": "2026-12-13T10:09:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/evolution-strategies",
@@ -35,12 +35,12 @@
   ],
   "language": "en-US",
   "content_hash": "15b8758c80558a44ba352e0f10b1258edbad22d7a6c2dff6370a08c0809a784e",
-  "word_count": 2866,
+  "word_count": 3221,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evolution-strategies",
-  "last_checked_at": "2026-11-13T05:12:13+00:00",
+  "last_checked_at": "2026-12-13T10:09:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,5 +49,70 @@
   "path": "articles/openai/2017/d5d36adbb328c2b54918",
   "feed_published_at": "2017-03-24",
   "classification_input_hash": "ae98b3ecb49d39cab3137c324d1b36b0f71eb9b8baa5eee04f18f1357aca8169",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1703.03864",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evolution-strategies-starter",
+      "label": "Read documentation (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.5602",
+      "label": "Deep Q-Learning paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www-anw.cs.umass.edu/~barto/courses/cs687/williams92simple.pdf",
+      "label": "REINFORCE ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://gist.github.com/karpathy/77fbb6a8dac5395f1b73e7a89300318d",
+      "label": "longer version ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.05477",
+      "label": "TRPO ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1404.7828",
+      "label": "review article (Section 6.6) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.jmlr.org/papers/volume15/wierstra14a/wierstra14a.pdf",
+      "label": "Natural Evolution Strategies ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.03498",
+      "label": "virtual batch norm ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.09106",
+      "label": "HyperNetworks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.01041",
+      "label": "“Large-Scale Evolution of Image Classifiers” ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.02580",
+      "label": "“Convolution by Evolution” ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.03864",
+      "label": "our paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evolution-strategies-starter",
+      "label": "GitHub repo ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2017-03-24",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

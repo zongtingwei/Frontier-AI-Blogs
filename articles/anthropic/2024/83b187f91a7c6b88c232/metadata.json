@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-13T17:54:40.000Z",
-  "last_attempt_at": "2026-11-13T05:09:01+00:00",
+  "last_attempt_at": "2026-12-13T10:07:59+00:00",
   "title": "Sleeper Agents: Training deceptive LLMs that persist through safety training",
   "published_at": "2024-01-14",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "6d194ab225ef094455bf51483296dddba8039c4ed4e1c7cf7c2a02cf22682321",
-  "word_count": 214,
+  "word_count": 224,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
-  "last_checked_at": "2026-11-13T05:09:02+00:00",
+  "last_checked_at": "2026-12-13T10:07:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:09:02+00:00",
   "path": "articles/anthropic/2024/83b187f91a7c6b88c232",
   "classification_input_hash": "0c0fdb6db283ac8b2eae48c9646aa4fd7d76a2b13e3455fed106676aa20a9190",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "Read Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

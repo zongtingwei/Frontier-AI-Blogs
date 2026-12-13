@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-23T20:56:13.000Z",
   "title": "Using Claude to reduce the attack surface of code",
-  "last_attempt_at": "2026-11-13T05:06:40+00:00",
+  "last_attempt_at": "2026-12-13T10:03:47+00:00",
   "published_at": "2026-10-20",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-23",
@@ -24,23 +24,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "dc4b1a90f0cb5364b6afd618d7187ba2dd7f7dd47a68210078681f976c7bc140",
-  "word_count": 2558,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we ran Claude over 25 projects (in a variety of languages), and it discovered 493 issues"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8d0e84451e064466b3b9e67ab5421852a2e9379d5a56bb4c8de08993cd5db24b",
+  "word_count": 2665,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/attack-surface-reduction",
-  "last_checked_at": "2026-11-13T05:06:41+00:00",
+  "last_checked_at": "2026-12-13T10:03:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:41+00:00",
-  "content_updated_at": "2026-11-13T05:06:41+00:00",
+  "content_updated_at": "2026-12-13T10:03:47+00:00",
   "path": "articles/anthropic/2026/483ab5238e88e5787fa2",
-  "classification_input_hash": "786475049be44fa2e62a08536e73dd2ff4e5c7e9cd526b8e65406113f77d026c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

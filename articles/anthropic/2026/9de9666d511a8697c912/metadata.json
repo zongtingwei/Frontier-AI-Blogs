@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-18T19:58:11.000Z",
   "title": "Designing AI-resistant technical evaluations",
-  "last_attempt_at": "2026-11-13T05:10:02+00:00",
+  "last_attempt_at": "2026-12-13T10:05:30+00:00",
   "published_at": "2026-01-21",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-18",
@@ -26,23 +26,26 @@
     "https://github.com/anthropics/original_performance_takehome"
   ],
   "language": "en",
-  "content_hash": "b819957b4016244419b6d49e114ed796c79b73363da391bfea16b23b3eb821e8",
-  "word_count": 2655,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "then Claude Opus 4.5 matched even those. Humans can still outperform models when given unlimited time"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "3d81e1bf7591962d95d7781e4ed167c12b57073045a36bac8dd55686880f2e5f",
+  "word_count": 2890,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
-  "last_checked_at": "2026-11-13T05:10:04+00:00",
+  "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:04+00:00",
-  "content_updated_at": "2026-11-13T05:10:04+00:00",
+  "content_updated_at": "2026-12-13T10:05:30+00:00",
   "path": "articles/anthropic/2026/9de9666d511a8697c912",
-  "classification_input_hash": "0cdcf4e73ae64915faa39087e01b494ac698c1a782f9da7f54b1a8f4bcf5efdc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/original_performance_takehome",
+      "label": "Download it on GitHub"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

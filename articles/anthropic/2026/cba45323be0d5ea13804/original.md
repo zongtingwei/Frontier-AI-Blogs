@@ -8,21 +8,21 @@ Engineering
 We removed over 80% of Claude Code's system prompt for more advanced models. How to apply the lessons we learned to your own context engineering in Claude Code and with your own agents.
 
 
-Iâve written previously about how to best [prompt the newest generation of Claude 5 models](https://claude.com/blog/a-field-guide-to-claude-fable-finding-your-unknowns) and work with them iteratively to discover what you want to build.
+I’ve written previously about how to best [prompt the newest generation of Claude 5 models](https://claude.com/blog/a-field-guide-to-claude-fable-finding-your-unknowns) and work with them iteratively to discover what you want to build.
 
 But when you send a message to Claude, the prompt is only a small part of the context it gets. Much of your context is assembled from your system prompt, Skills, CLAUDE.md files, memory, and other sources. We call this [context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), and it makes a big impact on the results you generate when using Claude Code or in building your own agents.
 
-Unlike a prompt, context is used generally across many requests, so it cannot be as specific. How do you build these general prompts and guidance for Claude, especially when you donât know what a userâs prompt might be?
+Unlike a prompt, context is used generally across many requests, so it cannot be as specific. How do you build these general prompts and guidance for Claude, especially when you don’t know what a user’s prompt might be?
 
-This can be surprisingly difficult as Claudeâs own capabilities evolve. Most recently, we noticed a large jump in the way we prompt the newest generation of Claude models. We removed over 80% of [Claude Code](https://claude.com/product/claude-code)âs system prompt for models like Claude Opus 5 and Claude Fable 5 with no measurable loss on our coding evaluations.
+This can be surprisingly difficult as Claude’s own capabilities evolve. Most recently, we noticed a large jump in the way we prompt the newest generation of Claude models. We removed over 80% of [Claude Code](https://claude.com/product/claude-code)’s system prompt for models like Claude Opus 5 and Claude Fable 5 with no measurable loss on our coding evaluations.
 
-Hereâs what weâve learned about prompting this new class of models, and how you can utilize it to update your context engineering. Weâve put these best practices in `claude doctor`; use the command `/doctor` in Claude Code to rightsize your skills, and CLAUDE.md files.
+Here’s what we’ve learned about prompting this new class of models, and how you can utilize it to update your context engineering. We’ve put these best practices in `claude doctor`; use the command `/doctor` in Claude Code to rightsize your skills, and CLAUDE.md files.
 
 Overall, we found that we were overconstraining Claude Code, both through our system prompt and in our CLAUDE.md files and skills.
 
-For example, when we read transcripts of our own internal usage of Claude Code, we see several conflicting messages in a single request like âleave documentation as appropriate,â or âDO NOT add commentsâ as our system prompt, skills, and user requests clash with each other.
+For example, when we read transcripts of our own internal usage of Claude Code, we see several conflicting messages in a single request like “leave documentation as appropriate,” or “DO NOT add comments” as our system prompt, skills, and user requests clash with each other.
 
-Generally, Claude can interpret the userâs intent to get to the right answer, but Claude must think more carefully about these overlapping and conflicting messages before deciding what to do.
+Generally, Claude can interpret the user’s intent to get to the right answer, but Claude must think more carefully about these overlapping and conflicting messages before deciding what to do.
 
 And while these constraints were once needed to avoid worst case scenarios, we have since found we can delete many of them and let the model use surrounding context and judgement instead.
 
@@ -32,7 +32,7 @@ There were a number of previous context engineering best practices that had beco
 
 When we first rolled out Claude Code, we needed to be sure that Claude avoided worst case scenarios, such as deleting files. This meant we would give particularly strong guidance that might not always be true. For example, in the system prompt we used to say:
 
-*In code: default to writing no comments. Never write multi-paragraph docstrings or multi-line comment blocks â one short line max. Don't create planning, decision, or analysis documents unless the user asks for them â work from conversation context, not intermediate files.*
+*In code: default to writing no comments. Never write multi-paragraph docstrings or multi-line comment blocks — one short line max. Don't create planning, decision, or analysis documents unless the user asks for them — work from conversation context, not intermediate files.*
 
 But for a certain subset of prompts, this guidance would be wrong. In the case of documentation, the user may have their own preferences, or specific parts of very complex code might need multi-line comment blocks.
 
@@ -40,7 +40,7 @@ Still, without these guardrails for older models, the comments Claude wrote woul
 
 In the new system prompt we say: *Write code that reads like the surrounding code: match its comment density, naming, and idiom.*
 
-The number one rule for tool usage was to give Claude examples on how to use them. With our newest models, weâve found that giving examples actually constrains them to a certain exploration space.
+The number one rule for tool usage was to give Claude examples on how to use them. With our newest models, we’ve found that giving examples actually constrains them to a certain exploration space.
 
 Instead of using examples, think more about the design of your tools, scripts and files- what parameters does Claude have and how can they be more expressive?
 
@@ -50,19 +50,19 @@ Because Claude Code was focused on coding, our system prompt included detailed i
 
 Since then, Claude Code has gotten very competent at using progressive disclosure- loading the right context at the right times. For example, we moved verification and code review into their own skills that Claude Code could selectively call.
 
-But progressive disclosure is not just for skills, we also use it for tools. Some of our tools are âdeferred loading,â which means the agent must search for their full definitions using ToolSearch before using them. This allows us to have more tools (such as our Task tools) that donât take up context until theyâre needed.
+But progressive disclosure is not just for skills, we also use it for tools. Some of our tools are ‘deferred loading,’ which means the agent must search for their full definitions using ToolSearch before using them. This allows us to have more tools (such as our Task tools) that don’t take up context until they’re needed.
 
-The same can be applied to your own CLAUDE.md and Skill.md files. A common myth is that you want to make these a central repository for every known practice that you *might* run into, because Claude would not find it otherwise. Instead, [consider having a tree of files that can be loaded at the right time](https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code).
+The same can be applied to your own CLAUDE.md and Skill.md files. A common myth is that you want to make these a central repository for every known practice that you *might* run into, because Claude would not find it otherwise. Instead, [consider having a tree of files that can be loaded at the right time](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/#use-the-file-system-and-progressive-disclosure).
 
 Earlier Claude models could sometimes need repeated instructions or be more likely to listen to instructions at the end of their context window than at the start. This meant our system prompt would sometimes have references to tools in the main system prompt as well as instructions in the tool description.
 
 We found we could delete these repeat examples and put instructions on how to use tools in the tool descriptions rather than the system prompt.
 
-We used to encourage users to save things to Claudeâs memory, by using the # hotkey to write to their `CLAUDE.md` automatically. Instead, Claude now automatically saves memories that are relevant to the work and to you.
+We used to encourage users to save things to Claude’s memory, by using the # hotkey to write to their `CLAUDE.md` automatically. Instead, Claude now automatically saves memories that are relevant to the work and to you.
 
 In plan mode, Claude Code has heavily relied on markdown files with plans. Storing these files as plans helped Claude refer to them when needed. Another similar best practice was to store specs in the codebase for Claude to refer to while working across longer projects.
 
-But weâve found that Claude can handle increasingly more complicated references. Instead of simple markdown files, Claude can reference [HTML artifacts](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/) created by our new artifacts feature.
+But we’ve found that Claude can handle increasingly more complicated references. Instead of simple markdown files, Claude can reference [HTML artifacts](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/) created by our new artifacts feature.
 
 You may also give Claude references in the form of code. A spec may also be a detailed test suite, or a function in a different codebase that Claude might port.
 
@@ -70,9 +70,9 @@ Rubrics are another form of references. Rubrics allow Claude to try and verify y
 
 Pulling this all together, what does this look like when you assemble your context?
 
-A system prompt is heavily tied to the product context. It tells Claude what product itâs operating in and what itâs doing. For Claude Code, you will likely never modify this, but if you are [building your own agent harness](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop), this is where you should spend a lot of time.
+A system prompt is heavily tied to the product context. It tells Claude what product it’s operating in and what it’s doing. For Claude Code, you will likely never modify this, but if you are [building your own agent harness](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop), this is where you should spend a lot of time.
 
-Keep your CLAUDE.md lightweight and briefly describe what your repo is for, but spend most of the tokens on gotchas inside of the codebase. For example, you may organize your code to keep types in one monolithic file and nowhere else. Avoid stating âthe obviousâ things Claude should know by looking at your file system or your repo.
+Keep your CLAUDE.md lightweight and briefly describe what your repo is for, but spend most of the tokens on gotchas inside of the codebase. For example, you may organize your code to keep types in one monolithic file and nowhere else. Avoid stating ‘the obvious’ things Claude should know by looking at your file system or your repo.
 
 Use progressive disclosure heavily, for example if you have several unique instructions on how to verify your work, create a verification skill and reference it from your CLAUDE.md.
 
@@ -80,7 +80,7 @@ Think of [skills as lightweight guides](https://claude.dev/blog/lessons-from-bui
 
 For long skills, try and use progressive disclosure as much as possible- divide it into many files and split them out.
 
-Itâs best when skills encode particular opinions, knowledge, or best practices that are particular to you, your team, or product.
+It’s best when skills encode particular opinions, knowledge, or best practices that are particular to you, your team, or product.
 
 You can @ mention files to include them as references. References allow Claude to refer to in-depth information about the current plan.
 

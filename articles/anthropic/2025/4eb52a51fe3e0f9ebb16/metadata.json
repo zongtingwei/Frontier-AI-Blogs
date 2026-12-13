@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:25.000Z",
-  "last_attempt_at": "2026-11-13T05:06:56+00:00",
+  "last_attempt_at": "2026-12-13T10:06:09+00:00",
   "title": "Anthropic Economic Index: Tracking AI’s role in the US and global economy",
   "published_at": "2025-09-15",
   "date_source": "structured_metadata",
@@ -25,23 +25,26 @@
     "https://huggingface.co/datasets/Anthropic/EconomicIndex"
   ],
   "language": "en",
-  "content_hash": "a2b94799cb823e41b095b6f89241718d7a4575ef614710d85212e289b294ddf1",
-  "word_count": 2453,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "coding-related tasks are especially common in California (the state with the third-highest AUI overall), and finance-related tasks are especially common in New York"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f0d43d320bb3df8398683b129bb646a8a95cc516018b3ab553c74df9ff1569c0",
+  "word_count": 2849,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/economic-index-geography",
-  "last_checked_at": "2026-11-13T05:06:56+00:00",
+  "last_checked_at": "2026-12-13T10:06:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:56+00:00",
-  "content_updated_at": "2026-11-13T05:06:56+00:00",
+  "content_updated_at": "2026-12-13T10:06:10+00:00",
   "path": "articles/anthropic/2025/4eb52a51fe3e0f9ebb16",
-  "classification_input_hash": "0ed65f26533af6de665147cccbd4741619f97785d63a2d1aef21b7b5ded85fff",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "label": "openly available"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

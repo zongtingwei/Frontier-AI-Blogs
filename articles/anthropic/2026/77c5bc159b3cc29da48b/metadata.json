@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:34+00:00",
+  "last_attempt_at": "2026-12-13T10:04:03+00:00",
   "title": "Building commerce agents with Claude",
   "published_at": "2026-09-02",
   "date_source": "structured_metadata",
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "97622c644b7a48a2d77984f783e251bd690fed3005352c0ef186de0cf5dcfa56",
-  "word_count": 1522,
+  "word_count": 1665,
   "tags": [
     "llm",
     "productivity"
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-commerce-agents",
-  "last_checked_at": "2026-11-13T05:08:37+00:00",
+  "last_checked_at": "2026-12-13T10:04:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,17 @@
   "content_updated_at": "2026-11-13T05:08:37+00:00",
   "path": "articles/anthropic/2026/77c5bc159b3cc29da48b",
   "classification_input_hash": "1575adca7ba42105387197c3d5d27dd5668a10dca2e66b934646c84bb51f97aa",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/commerce-agents",
+      "label": "available today"
+    },
+    {
+      "url": "https://github.com/anthropics/commerce-agents",
+      "label": "github.com/anthropics/commerce-agents"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

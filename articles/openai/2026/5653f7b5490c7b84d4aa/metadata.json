@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Automating repetitive work at OpenAI with Codex",
-  "last_attempt_at": "2026-11-13T05:19:37+00:00",
+  "last_attempt_at": "2026-12-13T10:04:05+00:00",
   "published_at": "2026-08-25",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -25,7 +25,7 @@
   ],
   "language": "en",
   "content_hash": "47d8acf97fb6e7f21ff6411ac31ce653b5ae80ae82fb32f06dfb92998154af3a",
-  "word_count": 1017,
+  "word_count": 1113,
   "tags": [
     "llm",
     "productivity"
@@ -36,15 +36,33 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex",
-  "last_checked_at": "2026-11-13T05:19:41+00:00",
+  "last_checked_at": "2026-12-13T10:04:06+00:00",
   "last_error": null,
-  "etag": "W/\"ff1c0da08610d190d6782c8152784271\"",
-  "http_last_modified": "Fri, 13 Nov 2026 05:13:36 GMT",
+  "etag": "W/\"af5f235f6577ff6fdadc645c3915b76d\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:50:16 GMT",
   "first_archived_at": "2026-11-13T05:07:15+00:00",
   "content_updated_at": "2026-11-13T05:07:15+00:00",
   "path": "articles/openai/2026/5653f7b5490c7b84d4aa",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "d8d695db1e6f4d4aedef0c7e6c4f9e2d95efb5ee081eb0805712ede0834eaf4e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/runmedev/web",
+      "label": "Runme"
+    },
+    {
+      "url": "https://github.com/webmachinelearning/webmcp",
+      "label": "WebMCP"
+    },
+    {
+      "url": "https://github.com/runmedev/web/blob/4a74e79efa18d78d63930112818b560bb10a0bb3/app/src/components/WebMcp/WebMcpToolRegistrationHost.tsx#L65",
+      "label": "registers browser-side tools"
+    }
+  ]
 }

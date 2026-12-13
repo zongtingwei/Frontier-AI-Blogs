@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:10+00:00",
+  "last_attempt_at": "2026-12-13T10:10:13+00:00",
   "title": "Mintlify ships 3x faster automating developer documentation with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "f97176770ef8c1b6b8194bc66734313b6f3be269c23465a922bc82abb05a6810",
-  "word_count": 880,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The extended 200k context window in Opus 4.5 proved essential",
-    "productivity": "The team uses Claude Code for daily development—implementing features, refactoring legacy code, debugging complex issues, and writing tests"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "90918cf0eb981b02b950ae3180e69ea769879bf5b647f627327ebd814850dca1",
+  "word_count": 934,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/mintlify",
-  "last_checked_at": "2026-11-13T05:10:12+00:00",
+  "last_checked_at": "2026-12-13T10:10:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:12+00:00",
-  "content_updated_at": "2026-11-13T05:10:12+00:00",
+  "content_updated_at": "2026-12-13T10:10:17+00:00",
   "path": "articles/anthropic/undated/a138e3e930fe5e7cfc3e",
-  "classification_input_hash": "a0687dccee199414e32e0939a776f618d9e5518b6af773ebd5b907bf3fc44f91",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

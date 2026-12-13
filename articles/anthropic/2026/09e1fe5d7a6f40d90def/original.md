@@ -35,7 +35,7 @@ for block in response.content:
 
 The loop reads each block by type because Sonnet 5.5 thinks by default, so a response can begin with a `thinking` block, and code that reads `content[0].text` breaks.
 
-In the Claude 5.5 family, Opus 5.5 is built for complex work requiring careful judgment. Use Sonnet 5.5 for well-scoped everyday tasks like fixing bugs and quickly iterating on features. It also creates polished documents, slides and spreadsheets, and it has a strong eye for design. Its speed makes it well suited to fast iteration. Claude Haiku 5.5 will join the family in the coming weeks for high-volume, low-latency workflows.
+In the Claude 5.5 family, Opus 5.5 is built for complex work requiring careful judgment. Use Sonnet 5.5 for well-scoped everyday tasks like fixing bugs and quickly iterating on features. It also creates polished documents, slides and spreadsheets, and it has a strong eye for design. Its speed makes it well suited to fast iteration. [Claude Haiku 5.5](https://claude.dev/blog/which-claude-model-should-you-build-with/) will join the family in the coming weeks for high-volume, low-latency workflows.
 
 | Your workload | Start with | 
 |---|---|
@@ -65,7 +65,7 @@ While the per-token price doesn't change, the overall bill will change because, 
 
 Note that surfaces can ship with different default efforts for Sonnet, such as high on Claude Platform and medium in [Claude Code](https://claude.com/product/claude-code).
 
-Sonnet 5.5 uses the high-resolution image tier, up to 2576 pixels on the long edge, and a 2000Ã1500 image costs about 2.5 times as many tokens as on Sonnet 4.6, Sonnet 4.5 or Haiku 4.5. If you don't need the detail, downscale before you send.
+Sonnet 5.5 uses the high-resolution image tier, up to 2576 pixels on the long edge, and a 2000×1500 image costs about 2.5 times as many tokens as on Sonnet 4.6, Sonnet 4.5 or Haiku 4.5. If you don't need the detail, downscale before you send.
 
 | Detail | Sonnet 5.5 | 
 |---|---|

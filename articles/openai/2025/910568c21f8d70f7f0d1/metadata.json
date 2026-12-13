@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-09T22:49:21.318Z",
   "title": "Announcing The Stargate Project",
   "published_at": "2025-01-21",
-  "last_attempt_at": "2026-11-13T05:09:32+00:00",
+  "last_attempt_at": "2026-12-13T10:07:14+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/announcing-the-stargate-project",
@@ -25,12 +25,12 @@
   ],
   "language": "en-US",
   "content_hash": "10d51c1fbfbeadf2eea46a0b4ac48e92e2988a06a8ffb0a0b6dc1e4dbf442525",
-  "word_count": 390,
+  "word_count": 418,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/announcing-the-stargate-project",
-  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_checked_at": "2026-12-13T10:07:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,22 @@
   "path": "articles/openai/2025/910568c21f8d70f7f0d1",
   "feed_published_at": "2025-01-21",
   "classification_input_hash": "8d3a25e5331483190f36c6e2b32c6a923895c80b040aa41b293e4161d33209bd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/sg/stargate-request-for-proposal-rfp.pdf",
+      "label": "Request for Proposals (RFP) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/sg/stargate-request-for-qualification-rfq.pdf",
+      "label": "Request for Qualification (RFQ) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-01-21",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

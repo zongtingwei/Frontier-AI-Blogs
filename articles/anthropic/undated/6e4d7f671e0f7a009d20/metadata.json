@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - August 2024",
-  "last_attempt_at": "2026-11-13T05:08:15+00:00",
+  "last_attempt_at": "2026-12-13T10:10:39+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -22,11 +22,14 @@
     "https://arxiv.org/abs/2403.10949",
     "https://arxiv.org/abs/2404.16014",
     "https://arxiv.org/abs/2407.14435",
-    "https://cdn.openai.com/papers/sparse-autoencoders.pdf"
+    "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2024/april-update/index.html#training-saes",
+    "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-tanh"
   ],
   "language": "en",
   "content_hash": "e6b7fa63b34dc2ced0f47b71d39eba9647f15f5a4bb4f06583470e48eb6b2c32",
-  "word_count": 3368,
+  "word_count": 3483,
   "tags": [
     "llm"
   ],
@@ -35,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/august-update/index.html",
-  "last_checked_at": "2026-11-13T05:08:16+00:00",
+  "last_checked_at": "2026-12-13T10:10:40+00:00",
   "last_error": null,
   "etag": "W/\"5390ee2104d1be36b7995bae0d323848\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:28 GMT",
@@ -44,5 +47,49 @@
   "path": "articles/anthropic/undated/6e4d7f671e0f7a009d20",
   "feed_updated_at": "2024-09-06T00:00:00+00:00",
   "classification_input_hash": "7497bc41c5377f74494694632cba69af1a6ab89c829ec03a9f4829fc24b4927a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#training-saes",
+      "label": "April 2024 update"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+      "label": "Scaling and Evaluating Sparse Autoencoders"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.16014",
+      "label": "Improving Dictionary Learning with Gated Sparse Autoencoders"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-tanh",
+      "label": "Tanh Penalty in Dictionary Learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.14435",
+      "label": "Jumping Ahead: Improving Reconstruction Fidelity with JumpReLU Sparse Autoencoders"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-tanh",
+      "label": "Tanh Penalty in Dictionary Learning"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#training-saes",
+      "label": "Update on how we train SAEs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.10949",
+      "label": "SelfIE"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.06102",
+      "label": "Patchscopes"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   ],
   "sitemap_lastmod": "2026-10-20T03:28:40.000Z",
   "title": " Redesigning source control at Anthropic",
-  "last_attempt_at": "2026-11-13T05:13:50+00:00",
+  "last_attempt_at": "2026-12-13T10:03:49+00:00",
   "published_at": "2026-10-13",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-20",
@@ -28,23 +28,30 @@
     "https://github.com/facebook/sapling/blob/main/eden/mononoke/README.md"
   ],
   "language": "en",
-  "content_hash": "15fede599c852ac4074dcb2e202c23fc015c5d194427aade73193d838742f1d7",
-  "word_count": 3614,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "The bottleneck, now, is all of the developer infrastructure built for human scale: source control, builds, and CI."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "91307e4d195d3b27ce6b6c50c2111acbb04be36bb929228d6b5ddd85e561dc88",
+  "word_count": 3839,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/redesigning-source-control",
-  "last_checked_at": "2026-11-13T05:13:51+00:00",
+  "last_checked_at": "2026-12-13T10:03:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:51+00:00",
-  "content_updated_at": "2026-11-13T05:13:51+00:00",
+  "content_updated_at": "2026-12-13T10:03:50+00:00",
   "path": "articles/anthropic/2026/ff44501d216cdf266561",
-  "classification_input_hash": "04225b6e6afc081d3de21f063e1dc6f8148bede136ea1539da9dcf2013770e98",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/facebook/sapling/blob/main/eden/mononoke/README.md",
+      "label": "Mononoke"
+    },
+    {
+      "url": "https://github.com/facebook/sapling/blob/79071c2a3ea20c36ed71332608535e5801101bba/eden/mononoke/mononoke_types/serialization/bonsai.thrift#L50",
+      "label": "Bonsai"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

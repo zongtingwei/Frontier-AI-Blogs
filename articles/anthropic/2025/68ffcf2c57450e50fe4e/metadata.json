@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-15T06:03:26.000Z",
-  "last_attempt_at": "2026-11-13T05:08:01+00:00",
+  "last_attempt_at": "2026-12-13T10:06:19+00:00",
   "title": "Claude Opus 4.1",
   "published_at": "2025-08-05",
   "date_source": "structured_metadata",
@@ -26,23 +26,30 @@
     "https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro.pdf"
   ],
   "language": "en",
-  "content_hash": "9dc27078b9dcec547449919dc853537f948974fa523075ed34a51fa674dd6863",
-  "word_count": 546,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Opus 4.1 advances our state-of-the-art coding performance to 74.5% on SWE-bench Verified"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "1dc3aab2ed1a424442513af91966b5cab382a7105ca07cbd8cbb9ab312ed9520",
+  "word_count": 718,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-opus-4-1",
-  "last_checked_at": "2026-11-13T05:08:02+00:00",
+  "last_checked_at": "2026-12-13T10:06:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:02+00:00",
-  "content_updated_at": "2026-11-13T05:08:02+00:00",
+  "content_updated_at": "2026-12-13T10:06:19+00:00",
   "path": "articles/anthropic/2025/68ffcf2c57450e50fe4e",
-  "classification_input_hash": "ca511e5427191a947cac7642384afe6dd2e55468284718643579262e702265f2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf",
+      "label": "o3 system card"
+    },
+    {
+      "url": "https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro.pdf",
+      "label": "2.5 Pro model card"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

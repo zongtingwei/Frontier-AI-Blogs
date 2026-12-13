@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:29.000Z",
-  "last_attempt_at": "2026-11-13T05:05:49+00:00",
+  "last_attempt_at": "2026-12-13T10:04:27+00:00",
   "title": "Government of Alberta uses Claude to find and fix cybersecurity vulnerabilities across government systems",
   "published_at": "2026-07-06",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "b0ad32eed0e7a2bc643c85bdec7527679ce8070377a16b65c26baf5ea5e3daab",
-  "word_count": 1042,
+  "word_count": 1078,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity",
-  "last_checked_at": "2026-11-13T05:05:50+00:00",
+  "last_checked_at": "2026-12-13T10:04:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,8 @@
   "content_updated_at": "2026-11-13T05:05:50+00:00",
   "path": "articles/anthropic/2026/33ff9177ca69de68580e",
   "classification_input_hash": "f2775ebfc4963f378288b61f3efee5bc163941fa6af98a29a6c50ab90aade279",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

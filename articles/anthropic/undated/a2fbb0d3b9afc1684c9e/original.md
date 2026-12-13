@@ -6,8 +6,6 @@ Case study | Claude Platform
 
 # Athena Intelligence compresses weeks of enterprise knowledge work into hours with Claude
 
-![How enterprises are building AI agents in 2026](https://assets.claude.com/faaa398e4d7a94cfce273d40c67bf04482996e0d.png?w=2400&q=75&fm=webp&fit=max)
-
 New research from 500+ technical leaders reveals how enterprises are deploying AI agents—and why 80% already report measurable ROI.
 
 [Read more](https://claude.com/resources/articles/how-enterprises-are-building-ai-agents-in-2026)

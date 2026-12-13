@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-28T04:28:01.000Z",
   "title": " Claude discovers a novel enzyme system with CRISPR-like repeats",
-  "last_attempt_at": "2026-11-13T05:08:25+00:00",
+  "last_attempt_at": "2026-12-13T10:03:56+00:00",
   "published_at": "2026-09-23",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-28",
@@ -22,10 +22,12 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1"
+  ],
   "language": "en",
   "content_hash": "ac0a495771266a46137ebeb11f468ae8bf0cf6bf57b7834546dbaa366486b25c",
-  "word_count": 1492,
+  "word_count": 1625,
   "tags": [
     "llm",
     "life-sciences"
@@ -36,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
-  "last_checked_at": "2026-11-13T05:08:26+00:00",
+  "last_checked_at": "2026-12-13T10:03:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +46,17 @@
   "content_updated_at": "2026-11-13T05:08:26+00:00",
   "path": "articles/anthropic/2026/73e86071f981e7f05e2d",
   "classification_input_hash": "60ff293f508a9b5ab22dda1ec675ec1a3304fea936f391b5638bd6b08bcaf0d6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1",
+      "label": "here"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

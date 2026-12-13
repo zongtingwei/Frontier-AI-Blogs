@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:27:34.000Z",
-  "last_attempt_at": "2026-11-13T05:13:19+00:00",
+  "last_attempt_at": "2026-12-13T10:08:06+00:00",
   "title": "SKT partnership announcement",
   "published_at": "2023-08-15",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "8992d789d205f15dfe9f2e9747de7cf4d931cf76358ec0211914d00055e6fe4c",
-  "word_count": 294,
+  "word_count": 306,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/skt-partnership-announcement",
-  "last_checked_at": "2026-11-13T05:13:19+00:00",
+  "last_checked_at": "2026-12-13T10:08:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:13:19+00:00",
   "path": "articles/anthropic/2023/efed6cb82992cd6e5daa",
   "classification_input_hash": "6526048d6d2ae662146ed8b6cfdbf8e4a16a2eceee30987a93d6c68b85572ab5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

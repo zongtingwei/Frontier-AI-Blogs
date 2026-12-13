@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:05+00:00",
+  "last_attempt_at": "2026-12-13T10:10:27+00:00",
   "title": "Pacific Community Ventures scales worker feedback 10x with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ac1e1128622153ff969f16d69bbfc66b82af73aaa064f8483343a5a88a8f3948",
-  "word_count": 1423,
+  "word_count": 1497,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pacific-community-ventures",
-  "last_checked_at": "2026-11-13T05:09:06+00:00",
+  "last_checked_at": "2026-12-13T10:10:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:09:06+00:00",
   "path": "articles/anthropic/undated/8507fe265cd93d40c8a1",
   "classification_input_hash": "81a2129f9134399b4a769bc5443a9216db2ee46548c81ef9b4e458c74a9a0c89",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

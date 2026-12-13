@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:43+00:00",
+  "last_attempt_at": "2026-12-13T10:11:26+00:00",
   "title": "A Twilio PM on building a self-learning development platform with Claude Code",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "da1895d3bf9fa895d314cbe0016c98e231488f597d12e279c2cc06e3cf5f9eb9",
-  "word_count": 2135,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Code could hold the entire codebase in context and reason across it.",
-    "productivity": "A full AI voice agent that takes pizza orders—recording, transcription, and SMS confirmation— now takes just 10 minutes."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5539d9ac2d58c3bafcd4f14dd192d5b437a93e06f69d3b6e00603501cb460b5c",
+  "word_count": 2294,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/twilio-qa",
-  "last_checked_at": "2026-11-13T05:04:44+00:00",
+  "last_checked_at": "2026-12-13T10:11:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:44+00:00",
-  "content_updated_at": "2026-11-13T05:04:44+00:00",
+  "content_updated_at": "2026-12-13T10:11:28+00:00",
   "path": "articles/anthropic/undated/1a32cfd24da2914ac3d0",
-  "classification_input_hash": "5aa0b6d0aed938d956cabe501015deee96e43fb40f0804be44563ace4be3f9c7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

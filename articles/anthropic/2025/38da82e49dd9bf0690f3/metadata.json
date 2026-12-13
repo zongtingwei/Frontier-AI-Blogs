@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:03+00:00",
+  "last_attempt_at": "2026-12-13T10:05:38+00:00",
   "title": "Making Claude a better electrical engineer",
   "published_at": "2025-12-12",
   "date_source": "structured_metadata",
@@ -22,23 +22,34 @@
     "https://github.com/diodeinc/pcb?tab=readme-ov-file"
   ],
   "language": "en",
-  "content_hash": "1c301e0a6e50b38cee6cb76f02c71ba187b9a5169e1735fbd2c3e843160d046d",
-  "word_count": 808,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we worked with Diode to introduce improvements into the training of Sonnet 4.5 and subsequent Claude models to better auto-generate reference designs"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "bb97b6e48c8c423a7cf5e60f7a3f053820ab285b395838ef92a66fabd4664fb7",
+  "word_count": 889,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/making-claude-a-better-electrical-engineer",
-  "last_checked_at": "2026-11-13T05:06:04+00:00",
+  "last_checked_at": "2026-12-13T10:05:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:04+00:00",
-  "content_updated_at": "2026-11-13T05:06:04+00:00",
+  "content_updated_at": "2026-12-13T10:05:39+00:00",
   "path": "articles/anthropic/2025/38da82e49dd9bf0690f3",
-  "classification_input_hash": "e6502be9287e49bc8b63bfadb98ebe3d81fff1195e485c7da0363a5a60aedb67",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/diodeinc/pcb/blob/main/docs/pages/spec.mdx",
+      "label": "Zener language"
+    },
+    {
+      "url": "https://github.com/bazelbuild/starlark",
+      "label": "Starlark"
+    },
+    {
+      "url": "https://github.com/diodeinc/pcb?tab=readme-ov-file",
+      "label": "pcb"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

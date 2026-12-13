@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:15+00:00",
+  "last_attempt_at": "2026-12-13T10:10:12+00:00",
   "title": "Tahoe Lead Removal Project cleans up Lake Tahoe with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "5401b90dd4fafda23d2aed01d36dcfd24db1b2ecfcd4854fdccd0105755ba503",
-  "word_count": 1012,
+  "word_count": 1036,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tahoe-lead-removal-project",
-  "last_checked_at": "2026-11-13T05:10:16+00:00",
+  "last_checked_at": "2026-12-13T10:10:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:10:16+00:00",
   "path": "articles/anthropic/undated/a2223c822b9d380209fa",
   "classification_input_hash": "a3ebf8b2601fc5c2222f21f68d772feb523e9ee036b8ee64bc013e5afe6c48b9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

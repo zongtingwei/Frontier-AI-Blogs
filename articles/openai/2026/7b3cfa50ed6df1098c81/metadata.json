@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Designing failover across OpenAI model providers",
-  "last_attempt_at": "2026-11-13T05:19:40+00:00",
+  "last_attempt_at": "2026-12-13T10:03:49+00:00",
   "published_at": "2026-10-14",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "bb33ecc7183becc1faf34aa56e125e5bb42d2306907508c7b93ad0b738d784a1",
-  "word_count": 2444,
+  "word_count": 2635,
   "tags": [
     "llm",
     "productivity"
@@ -33,15 +33,21 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/designing-failover-across-openai-model-providers",
-  "last_checked_at": "2026-11-13T05:19:44+00:00",
+  "last_checked_at": "2026-12-13T10:03:49+00:00",
   "last_error": null,
-  "etag": "W/\"df4ec6ead1bf5d3dd7f0ac40b6b64247\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:39:16 GMT",
+  "etag": "W/\"9382f4647717d7bb82dcff44b1f6c97b\"",
+  "http_last_modified": "Sun, 13 Dec 2026 06:11:31 GMT",
   "first_archived_at": "2026-11-13T05:08:42+00:00",
   "content_updated_at": "2026-11-13T05:08:42+00:00",
   "path": "articles/openai/2026/7b3cfa50ed6df1098c81",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "d7450292fde053aa68b699699eca1420187804dd80905e8a683d90d1f832f50b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ]
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T17:00:17.000Z",
-  "last_attempt_at": "2026-11-13T05:04:59+00:00",
+  "last_attempt_at": "2026-12-13T10:05:11+00:00",
   "title": "A “diff” tool for AI: Finding behavioral differences in new models ",
   "published_at": "2026-03-13",
   "date_source": "structured_metadata",
@@ -22,6 +22,7 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
     "https://arxiv.org/abs/2602.11729",
     "https://arxiv.org/pdf/2504.02922",
     "https://arxiv.org/pdf/2505.17441",
@@ -29,26 +30,88 @@
     "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
     "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
     "https://huggingface.co/openai/gpt-oss-20b",
+    "https://transformer-circuits.pub/2024/crosscoders/index.html",
+    "https://transformer-circuits.pub/2024/model-diffing/index.html",
+    "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html",
     "https://www.arxiv.org/pdf/2506.19823"
   ],
   "language": "en",
-  "content_hash": "eb3c7dae6c10f97689a9f814d7921579cab0871df8eb7f2d399b1ef6ad45ae2d",
-  "word_count": 1980,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our new Anthropic Fellows research project extends model diffing to its most challenging and general use case: comparing models with entirely different architectures."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "24989430dfeb434c339f9aa3af91424c26c0d534bbbddff55ab7cd5127d80e2e",
+  "word_count": 2251,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/diff-tool",
-  "last_checked_at": "2026-11-13T05:05:00+00:00",
+  "last_checked_at": "2026-12-13T10:05:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:00+00:00",
-  "content_updated_at": "2026-11-13T05:05:00+00:00",
+  "content_updated_at": "2026-12-13T10:05:11+00:00",
   "path": "articles/anthropic/2026/21425385112b9ed6a50d",
-  "classification_input_hash": "67f954227345e557bec2028212f36851857baf5a03fd01013eecc471b996b933",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2602.11729",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/model-diffing/index.html",
+      "label": "model"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+      "label": "diffing"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2504.02922",
+      "label": "chat model behavior"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/model-diffing/index.html",
+      "label": "hidden backdoors"
+    },
+    {
+      "url": "https://www.arxiv.org/pdf/2506.19823",
+      "label": "undesirable emergent behaviors"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
+      "label": "Anthropic Fellows"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+      "label": "standard crosscoder"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/crosscoder-diffing-update/index.html",
+      "label": "struggles to find words that are unique to one language."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.17441",
+      "label": "refuses to answer questions"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3-8B",
+      "label": "Qwen3-8B"
+    },
+    {
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "label": "Llama-3.1-8B-Instruct"
+    },
+    {
+      "url": "https://huggingface.co/openai/gpt-oss-20b",
+      "label": "GPT-OSS-20B"
+    },
+    {
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "label": "DeepSeek-R1-0528-Qwen3-8B"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.11729",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

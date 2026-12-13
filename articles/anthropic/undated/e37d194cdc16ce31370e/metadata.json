@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:45+00:00",
+  "last_attempt_at": "2026-12-13T10:09:35+00:00",
   "title": "Anything builds coding agent for 1.5 million users with Claude Agent SDK",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "260441f799297caa72089c14e893ee2b356161b4312559589f8b91ac151ac6b6",
-  "word_count": 1090,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Anything ran structured evaluations across several criteria: compliance with user instructions, ability to build relatively complex applications, performance across many rounds of tool calling and error correction",
-    "productivity": "1.5 million users are turning ideas into working software products without writing code"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "646f9c4bd28b2a4dd140fce09b08a021f576355670ac821889b4ee45820ee245",
+  "word_count": 1165,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/anything",
-  "last_checked_at": "2026-11-13T05:12:46+00:00",
+  "last_checked_at": "2026-12-13T10:09:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:46+00:00",
-  "content_updated_at": "2026-11-13T05:12:46+00:00",
+  "content_updated_at": "2026-12-13T10:09:38+00:00",
   "path": "articles/anthropic/undated/e37d194cdc16ce31370e",
-  "classification_input_hash": "676205cf40d9475809ca3e67891fde01451e6c0a16f2c9ffb10b38c1f294eae1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

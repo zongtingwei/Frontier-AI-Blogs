@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:15:30+00:00",
+  "last_attempt_at": "2026-12-13T10:10:35+00:00",
   "last_error": null,
   "path": "articles/anthropic/undated/7563eca6fdca8335d3e8",
   "title": "The Enterprise AI Transformation Guide",
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "1d05932703d49b1c45eefd4349f0a0b3a2812759fe3c2e572953329e1c0fdff3",
-  "word_count": 67,
+  "word_count": 68,
   "tags": [
     "productivity"
   ],
@@ -34,11 +34,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide",
-  "last_checked_at": "2026-11-13T05:15:32+00:00",
+  "last_checked_at": "2026-12-13T10:10:38+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:32+00:00",
   "content_updated_at": "2026-11-13T05:15:32+00:00",
   "classification_input_hash": "9146c9478cb053bcbbeb93206efafc2333eebceba4be2475e16b9d78bb89c103",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/beff77fbe08721ffde22a88bae3c58f488c941a1.pdf?dl=",
+      "label": "Download now"
+    }
+  ]
 }

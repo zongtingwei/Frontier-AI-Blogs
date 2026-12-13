@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:08:16+00:00",
+  "last_attempt_at": "2026-12-13T10:08:10+00:00",
   "title": "Interpretability dreams",
   "published_at": "2023-05-24",
   "date_source": "structured_metadata",
@@ -21,10 +21,13 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html"
+  ],
   "language": "en",
   "content_hash": "cb1101992a908c8eb9a9026510cb123d673b4b30f98bf1db57444de1e6e7c22d",
-  "word_count": 129,
+  "word_count": 141,
   "tags": [
     "llm"
   ],
@@ -33,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/interpretability-dreams",
-  "last_checked_at": "2026-11-13T05:08:17+00:00",
+  "last_checked_at": "2026-12-13T10:08:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +44,17 @@
   "content_updated_at": "2026-11-13T05:08:17+00:00",
   "path": "articles/anthropic/2023/6e69a5c253e4f50d00a6",
   "classification_input_hash": "6bc1e652a4033eb319bf005e1201bdbec44afb1ee4f2e397d16c4ecf9a3fd901",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html",
+      "label": "Read Paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "superposition"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

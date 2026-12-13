@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-29T21:51:43.000Z",
-  "last_attempt_at": "2026-11-13T05:07:50+00:00",
+  "last_attempt_at": "2026-12-13T10:04:30+00:00",
   "title": "Introducing Claude Tag",
   "published_at": "2026-06-23",
   "date_source": "structured_metadata",
@@ -23,25 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "dc6d27b48152742510681e59e4216a047aa6e99174b6db64f0f7787eac01d580",
-  "word_count": 838,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "it makes the model even more proactive, and it works better with a full team",
-    "productivity": "65% of our product team’s code is created by our internal version of Claude Tag"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6e327efe7c3df92e154f2d219349599f2e085f5f5e296772c16bafa94e5abd22",
+  "word_count": 946,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/introducing-claude-tag",
-  "last_checked_at": "2026-11-13T05:07:51+00:00",
+  "last_checked_at": "2026-12-13T10:04:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:51+00:00",
-  "content_updated_at": "2026-11-13T05:07:51+00:00",
+  "content_updated_at": "2026-12-13T10:04:30+00:00",
   "path": "articles/anthropic/2026/64748ac3266300d1d5f0",
-  "classification_input_hash": "1a50a04a8f581f44edc5261b6ca5a3ca705e236a71d6e7a1c82e590060c6570e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-11T00:15:27.648Z",
   "title": "“Cyber Special Operations”: China-linked influence planning",
   "published_at": "2026-02-01",
-  "last_attempt_at": "2026-11-13T05:06:42+00:00",
+  "last_attempt_at": "2026-12-13T10:05:25+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
@@ -29,7 +29,7 @@
   ],
   "language": "en-US",
   "content_hash": "8bec246e63ae1f9d2a001967c203cac211a526b48e74adea4b65671deb1fc845",
-  "word_count": 4041,
+  "word_count": 4542,
   "tags": [
     "llm"
   ],
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations",
-  "last_checked_at": "2026-11-13T05:06:45+00:00",
+  "last_checked_at": "2026-12-13T10:05:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -47,5 +47,34 @@
   "path": "articles/openai/2026/492428c498227f52f4a2",
   "feed_published_at": "2026-02-01",
   "classification_input_hash": "c86624d3425fd4c45f44c78ebb4863eeb9a244d46101329911c82878bfe7d579",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/df438d70-e3fe-4a6c-a403-ff632def8f79/disrupting-malicious-uses-of-ai.pdf",
+      "label": "February 2026 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/facebook/threat-research/blob/main/indicators/csv/Q2_2023%20/Q2_2023_Spamouflage_China_based_CIB_updated.csv",
+      "label": "reported ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://web.archive.org/web/20230807210058/https://www.justice.gov/d9/2023-04/squad_912_-_23-mj-0334_redacted_complaint_signed.pdf",
+      "label": "Chinese officers ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
+      "label": "threat ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf",
+      "label": "reports ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-02-01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

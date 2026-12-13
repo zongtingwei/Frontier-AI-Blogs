@@ -8,33 +8,31 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "last_attempt_at": "2026-12-13T10:04:17+00:00",
   "title": "How the product designer who built Claude Design uses it to explore ideas before building them",
   "published_at": "2026-07-24",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
-  "description": "Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design (in beta) to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.",
+  "description": "Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.",
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "cbad31ab5d00ce2962cad3d8bcc6d37d59115e31bd429fe73a7f53e749c508b8",
-  "word_count": 1857,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "I use Claude Design every day for what you’d call bread-and-butter design work: wireframing early ideas"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "351c0555da64b4cf56268af9bfe344f2294bfd84aec958225436cbf3d5c69723",
+  "word_count": 1991,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
-  "last_checked_at": "2026-11-13T05:07:05+00:00",
+  "last_checked_at": "2026-12-13T10:04:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:05+00:00",
-  "content_updated_at": "2026-11-13T05:07:05+00:00",
+  "content_updated_at": "2026-12-13T10:04:20+00:00",
   "path": "articles/anthropic/2026/52cff05d9dc22f4b8417",
-  "classification_input_hash": "25cdfdf7558c2ef9f74ad230294c05e70137a171512b0514d7962b84b1306ff4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

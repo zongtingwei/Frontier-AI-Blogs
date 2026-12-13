@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:59+00:00",
+  "last_attempt_at": "2026-12-13T10:10:30+00:00",
   "title": "Tabnine solves developers’ pain points and enhances productivity with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "fe00265407ee8de8f286a2e45bdcb1fa07446399af79e9253d797b20767c13e2",
-  "word_count": 565,
+  "word_count": 580,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tabnine",
-  "last_checked_at": "2026-11-13T05:09:00+00:00",
+  "last_checked_at": "2026-12-13T10:10:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:09:00+00:00",
   "path": "articles/anthropic/undated/825e9657117192122832",
   "classification_input_hash": "adbb596c038ad1b6da2478ee11eb72f0241f8ba4e8c74e8fc5ebf8b07af66ad4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

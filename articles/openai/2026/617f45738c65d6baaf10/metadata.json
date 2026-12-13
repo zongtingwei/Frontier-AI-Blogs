@@ -14,7 +14,7 @@
   "published_at": "2026-06-30",
   "feed_published_at": "2026-06-30",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:15:24+00:00",
+  "last_attempt_at": "2026-12-13T10:04:28+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/genebench-pro/case-studies",
   "description": null,
@@ -35,7 +35,7 @@
   "language": "en-US",
   "page_published_at": "2026-06-30",
   "content_hash": "1a6a95791cd4f3e0612f9ed2fc4ea752bc0d65ab8444158069087582d6e6ebbd",
-  "word_count": 636,
+  "word_count": 672,
   "tags": [
     "llm",
     "life-sciences"
@@ -48,7 +48,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/genebench-pro/case-studies",
-  "last_checked_at": "2026-11-13T05:15:29+00:00",
+  "last_checked_at": "2026-12-13T10:04:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -56,5 +56,51 @@
   "content_updated_at": "2026-11-13T05:15:29+00:00",
   "path": "articles/openai/2026/617f45738c65d6baaf10",
   "classification_input_hash": "917a33090b98e2a54951ca697b7f977fc68a2985dc1a317a869a78c17409b20b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/structural-variant-guided-tumor-therapy-benefit-risk-decision.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/crispr-target-validation-lncrna-transcript-or-genomic-locus.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/protein-drug-targets-linked-genetic-locus.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/drx1-carrier-screening-residual-risk-cnv-pseudogene-calibration.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/activated-monocyte-eqtl-ambient-rna-correction.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/nested-structural-variant-expression-clinical-association.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/chromatin-loop-strength-structural-variant-mapping-artifact-masking.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/multiparent-qtl-mapping-founder-reconstruction.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/parent-specific-ancestry-recent-admixture-timing.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/genebench-pro/noisy-ancient-dna-selection-time-series.pdf",
+      "label": "Read the full study (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-05-23T00:56:25.222Z",
   "title": "New funding to build towards AGI",
   "published_at": "2025-03-31",
-  "last_attempt_at": "2026-11-13T05:08:55+00:00",
+  "last_attempt_at": "2026-12-13T10:06:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/march-funding-updates",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "5d76287622701d0caa6b05030bcaa2f9314da2f8dfed7950e183548aa06626fe",
-  "word_count": 113,
+  "word_count": 134,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/march-funding-updates",
-  "last_checked_at": "2026-11-13T05:09:00+00:00",
+  "last_checked_at": "2026-12-13T10:06:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2025/80b7965b893dda531867",
   "feed_published_at": "2025-03-31",
   "classification_input_hash": "07842285e1a59db13ff745017353453a67a0fff24391e96f45e768825ef71404",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-03-31",
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

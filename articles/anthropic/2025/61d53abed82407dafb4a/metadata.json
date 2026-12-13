@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Inverse Scaling in Test-Time Compute",
-  "last_attempt_at": "2026-11-13T05:16:23+00:00",
+  "last_attempt_at": "2026-12-13T10:06:24+00:00",
   "published_at": "2025-07-22",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "3ea7c9a5382172cc0d0328b15e47f4d723ee02b9d91fd6b9150cb0b56e906d88",
-  "word_count": 574,
+  "word_count": 621,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/inverse-scaling",
-  "last_checked_at": "2026-11-13T05:16:26+00:00",
+  "last_checked_at": "2026-12-13T10:06:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,23 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "e92de08e6248a406b2063585b9b10fa91359ac266cb536531d753bc6a7610648",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2507.14417",
+      "label": "Paper"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows\n                    Program"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.09251",
+      "label": "advanced AI risks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.09251",
+      "label": "advanced AI risk evaluation tasks"
+    }
+  ]
 }

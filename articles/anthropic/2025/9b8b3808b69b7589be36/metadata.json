@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:36.000Z",
-  "last_attempt_at": "2026-11-13T05:09:57+00:00",
+  "last_attempt_at": "2026-12-13T10:06:27+00:00",
   "title": "Detailed cyber evaluations of Claude 4",
   "published_at": "2025-07-15",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "c038f5829b0f6c52831b3d014074e1bd33a4e6f8fe0c7f508ba446e71b4de7b7",
-  "word_count": 167,
+  "word_count": 175,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-4-cyber",
-  "last_checked_at": "2026-11-13T05:09:58+00:00",
+  "last_checked_at": "2026-12-13T10:06:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:09:58+00:00",
   "path": "articles/anthropic/2025/9b8b3808b69b7589be36",
   "classification_input_hash": "63af7aa483672300c1ae62d78c82ad61fbddc3f8c41c5ba4a818a3f70587a706",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

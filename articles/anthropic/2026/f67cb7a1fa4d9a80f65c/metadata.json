@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:31+00:00",
+  "last_attempt_at": "2026-12-13T10:04:16+00:00",
   "title": "Inference hooks: inline data loss prevention for Claude Enterprise",
   "published_at": "2026-08-05",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "63ad67c325fe021affee84e558c06ed966f8a4366d7dc63cf8c9c8720d7505dc",
-  "word_count": 455,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "every inference request routes through a signed WebSocket connection to a security server. Before the model starts generating, Claude sends the prompt and its surrounding context to your server."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ddcef71f3c281df3e7764520c6885508f5de3f92ed508aa3b2b8b11f12ae4780",
+  "word_count": 480,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-enterprise-inference-hooks",
-  "last_checked_at": "2026-11-13T05:13:34+00:00",
+  "last_checked_at": "2026-12-13T10:04:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:34+00:00",
-  "content_updated_at": "2026-11-13T05:13:34+00:00",
+  "content_updated_at": "2026-12-13T10:04:18+00:00",
   "path": "articles/anthropic/2026/f67cb7a1fa4d9a80f65c",
-  "classification_input_hash": "55701ab509a75489de73c45bb708e70ffc1147ee9ac201ea99b5f5d40a982f6a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

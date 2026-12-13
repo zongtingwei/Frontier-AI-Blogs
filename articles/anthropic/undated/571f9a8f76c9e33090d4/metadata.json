@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:15+00:00",
+  "last_attempt_at": "2026-12-13T10:10:57+00:00",
   "title": "Otter transforms meetings into lasting organizational knowledge with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "9c8e93ad886d191fe625c99bbd66d82c54941a0ffd9f023cd8769c31ce8af86d",
-  "word_count": 706,
+  "word_count": 731,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/otter",
-  "last_checked_at": "2026-11-13T05:07:17+00:00",
+  "last_checked_at": "2026-12-13T10:10:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:17+00:00",
   "path": "articles/anthropic/undated/571f9a8f76c9e33090d4",
   "classification_input_hash": "9758324b5507a6f138aa720ea03c8f55f7cc06b212167f6a4c8555c71fb3f898",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

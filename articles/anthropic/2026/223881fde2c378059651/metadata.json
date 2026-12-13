@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:02+00:00",
+  "last_attempt_at": "2026-12-13T10:05:10+00:00",
   "title": "Code with Claude comes to San Francisco, London, and Tokyo",
   "published_at": "2026-03-18",
   "date_source": "structured_metadata",
@@ -19,12 +19,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "29b7363334cfd551b63f0e998d4f1f1d62b23ab1fa1beb97d4ff3f7098b5817a",
-  "word_count": 191,
+  "word_count": 207,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/code-with-claude-san-francisco-london-tokyo",
-  "last_checked_at": "2026-11-13T05:05:04+00:00",
+  "last_checked_at": "2026-12-13T10:05:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -32,5 +32,8 @@
   "content_updated_at": "2026-11-13T05:05:04+00:00",
   "path": "articles/anthropic/2026/223881fde2c378059651",
   "classification_input_hash": "1ee389cb25b45760a3c26d9de1d59633e3597ed6534376c5ee42b29802b6e9ec",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

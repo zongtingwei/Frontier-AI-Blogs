@@ -29,8 +29,6 @@ Inside the company, the engineering team faced its own version of the same chall
 
 “You have to change your culture to be OK with letting the tool write code for you, and then go further: teaching it your team’s patterns so it gets better at the team and org level, not just individually,” Garner said.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

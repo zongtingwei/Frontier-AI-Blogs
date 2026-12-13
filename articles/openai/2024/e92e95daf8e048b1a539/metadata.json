@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-19T08:00:12.133Z",
   "title": "Introducing SimpleQA",
   "published_at": "2024-10-30",
-  "last_attempt_at": "2026-11-13T05:12:58+00:00",
+  "last_attempt_at": "2026-12-13T10:07:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-simpleqa",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "d990ad74c8775f797d82753571b5e657ea5cc63a6ec38019f4ae7968b7c82f8d",
-  "word_count": 1363,
+  "word_count": 1430,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-simpleqa",
-  "last_checked_at": "2026-11-13T05:13:01+00:00",
+  "last_checked_at": "2026-12-13T10:07:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,26 @@
   "path": "articles/openai/2024/e92e95daf8e048b1a539",
   "feed_published_at": "2024-10-30",
   "classification_input_hash": "f804d87b0d6f10e7d3202f2d72ea8f890e8fbd7d6f5e33c601c339f8fcfc0f4f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2411.04368",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/simple-evals/",
+      "label": "open-sourcing ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.05221",
+      "label": "prior work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-10-30",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

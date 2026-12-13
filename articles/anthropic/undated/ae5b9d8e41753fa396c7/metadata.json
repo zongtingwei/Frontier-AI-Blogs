@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:39+00:00",
+  "last_attempt_at": "2026-12-13T10:10:02+00:00",
   "title": "Pendo closes the gap between shipping fast and shipping well with Claude Managed Agents",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "4c6358147f066659f3bdcbac189737c6cbdfffc3d8c8685227627e57d7fb17ee",
-  "word_count": 1637,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The sub-agent architecture lets us define agents in plain language.",
-    "productivity": "All of our engineers are on Claude Code. But it goes well beyond engineering."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "713da6489ef9e2321fb463800c596097720f9ac59e3ed78ebbae91a4f948cfe8",
+  "word_count": 1714,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/pendo-qa",
-  "last_checked_at": "2026-11-13T05:10:40+00:00",
+  "last_checked_at": "2026-12-13T10:10:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:40+00:00",
-  "content_updated_at": "2026-11-13T05:10:40+00:00",
+  "content_updated_at": "2026-12-13T10:10:04+00:00",
   "path": "articles/anthropic/undated/ae5b9d8e41753fa396c7",
-  "classification_input_hash": "ea1e49efb040eda76211ec22b151146649cac565665944df2db30048ec858107",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

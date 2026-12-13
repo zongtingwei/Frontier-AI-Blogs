@@ -14,7 +14,7 @@
   "sitemap_lastmod": "2026-11-04T13:39:41.901Z",
   "title": "Combating online child sexual exploitation & abuse",
   "published_at": "2025-09-29",
-  "last_attempt_at": "2026-11-13T05:04:44+00:00",
+  "last_attempt_at": "2026-12-13T10:06:05+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "c95f6f69a411418183ecea4f23a2a3a7bab8b257a41fa0567eba0425e3da0da1",
-  "word_count": 1196,
+  "word_count": 1287,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
-  "last_checked_at": "2026-11-13T05:04:46+00:00",
+  "last_checked_at": "2026-12-13T10:06:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,18 @@
   "path": "articles/openai/2025/1b2240d7e6309041bd5b",
   "feed_published_at": "2025-09-29",
   "classification_input_hash": "5e80e4ad60043db18420f0f011f4d29b3ee0036bf5641eb043453434f48cac5c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/ce2e5c25-d75e-44d5-8586-42f048344def/ny-a3997-updates-to-child-sexual-abuse-material-prevention-act-memo-of-support.pdf",
+      "label": "supported bills like the Child Sexual Abuse Material Prevention Act ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-09-29",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

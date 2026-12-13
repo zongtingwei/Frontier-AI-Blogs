@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:44+00:00",
+  "last_attempt_at": "2026-12-13T10:10:50+00:00",
   "title": "How Semgrep delivers AI-powered code security with Claude in Amazon Bedrock",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "83bb64dc6405bc4d667314a3d30403dbf5270f81760af63910bc42f9f6e222d1",
-  "word_count": 1212,
+  "word_count": 1263,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/semgrep",
-  "last_checked_at": "2026-11-13T05:07:45+00:00",
+  "last_checked_at": "2026-12-13T10:10:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:45+00:00",
   "path": "articles/anthropic/undated/621a51d04d384ebd1a71",
   "classification_input_hash": "c64a4fadb5d70e1800d4cc878690fe8d69d4f5e52e646df1d87bcf1f1caf2b80",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

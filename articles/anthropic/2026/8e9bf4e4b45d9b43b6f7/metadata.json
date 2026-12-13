@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:00:17.000Z",
-  "last_attempt_at": "2026-11-13T05:09:27+00:00",
+  "last_attempt_at": "2026-12-13T10:04:44+00:00",
   "title": "2028: Two scenarios for global AI leadership",
   "published_at": "2026-05-14",
   "date_source": "structured_metadata",
@@ -36,7 +36,7 @@
   ],
   "language": "en",
   "content_hash": "8c50cdf925c43c736c13a89504fddf4f529bb6b998c626dfdc7512e65d596e68",
-  "word_count": 5515,
+  "word_count": 6905,
   "tags": [
     "llm"
   ],
@@ -45,7 +45,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/2028-ai-leadership",
-  "last_checked_at": "2026-11-13T05:09:29+00:00",
+  "last_checked_at": "2026-12-13T10:04:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -53,5 +53,61 @@
   "content_updated_at": "2026-11-13T05:09:29+00:00",
   "path": "articles/anthropic/2026/8e9bf4e4b45d9b43b6f7",
   "classification_input_hash": "bd5c25a42e3817a3caa1154ac18e7805cd47308f737692c0c4ec4e7f987d605a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf",
+      "label": "hack"
+    },
+    {
+      "url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Chinas-Military-AI-Wish-List.pdf",
+      "label": "procuring"
+    },
+    {
+      "url": "https://concordia-ai.com/wp-content/uploads/2025/07/State-of-AI-Safety-in-China-2025.pdf",
+      "label": "As of last year"
+    },
+    {
+      "url": "https://arxiv.org/html/2604.03121v1",
+      "label": "an independent assessment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.08361",
+      "label": "logic of scaling laws"
+    },
+    {
+      "url": "https://cset.georgetown.edu/wp-content/uploads/t0643_politburo_collective_study_ai_EN.pdf",
+      "label": "Beijing"
+    },
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+      "label": "Washington"
+    },
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+      "label": "AI Action Plan"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.08361",
+      "label": "capability has scaled"
+    },
+    {
+      "url": "https://cset.georgetown.edu/wp-content/uploads/t0432_made_in_china_2025_EN.pdf",
+      "label": "Made in China 2025"
+    },
+    {
+      "url": "https://arxiv.org/html/2512.02556v1",
+      "label": "cite"
+    },
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/NSTM-4.pdf",
+      "label": "published a memo"
+    },
+    {
+      "url": "https://www.commerce.gov/sites/default/files/2026-04/FY2027-BIS-CJ-Submission.pdf",
+      "label": "enforcement budgets"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

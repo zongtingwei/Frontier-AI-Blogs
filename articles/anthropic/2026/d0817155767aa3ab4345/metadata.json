@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-20T03:29:32.000Z",
   "title": "Designing more efficient quantum circuits with Claude",
-  "last_attempt_at": "2026-11-13T05:11:58+00:00",
+  "last_attempt_at": "2026-12-13T10:03:47+00:00",
   "published_at": "2026-10-16",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-20",
@@ -28,26 +28,78 @@
     "https://arxiv.org/abs/2510.10967",
     "https://arxiv.org/abs/2606.02235",
     "https://arxiv.org/abs/2607.13816",
-    "https://arxiv.org/abs/2610.22367"
+    "https://arxiv.org/abs/2610.22367",
+    "https://doi.org/10.1021/acs.jctc.4c00352",
+    "https://doi.org/10.1073/pnas.1619152114",
+    "https://doi.org/10.1103/PRXQuantum.2.030305",
+    "https://doi.org/10.1103/PhysRevResearch.3.033055",
+    "https://doi.org/10.22331/q-2019-12-02-208"
   ],
   "language": "en",
-  "content_hash": "79a742ccb5b64816416ca2c3eb05c361e7f1239d011567c6624bc49cfc158ad0",
-  "word_count": 3357,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Mythos 5 could successfully work in a closed loop, proposing a circuit design, receiving feedback and a score from the evaluator program, and using that feedback to improve its next attempt"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "12074d8a92bffdd4c7967462ac73e715501814ae2aa9cb1713a3cf76a60eaef9",
+  "word_count": 3561,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
-  "last_checked_at": "2026-11-13T05:11:59+00:00",
+  "last_checked_at": "2026-12-13T10:03:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:59+00:00",
-  "content_updated_at": "2026-11-13T05:11:59+00:00",
+  "content_updated_at": "2026-12-13T10:03:48+00:00",
   "path": "articles/anthropic/2026/d0817155767aa3ab4345",
-  "classification_input_hash": "c9f402347d543056c5db762bbe6600c666ebfcba280651fac0d635fc1ecb9196",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2610.22367",
+      "label": "Read the full paper on arXiv"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.02235",
+      "label": "Schrottenloher"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.13816",
+      "label": "Luo et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.08292",
+      "label": "Decoded quantum interferometry (DQI)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.10967",
+      "label": "Google Quantum AI"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.10967",
+      "label": "Google’s previous construction"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.15882",
+      "label": "Low et al."
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.1619152114",
+      "label": "Reiher et al."
+    },
+    {
+      "url": "https://doi.org/10.22331/q-2019-12-02-208",
+      "label": "Berry et al."
+    },
+    {
+      "url": "https://doi.org/10.1103/PhysRevResearch.3.033055",
+      "label": "von Burg et al."
+    },
+    {
+      "url": "https://doi.org/10.1103/PRXQuantum.2.030305",
+      "label": "Lee et al."
+    },
+    {
+      "url": "https://doi.org/10.1021/acs.jctc.4c00352",
+      "label": "Rocca et al."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:06:06+00:00",
+  "last_attempt_at": "2026-12-13T10:08:08+00:00",
   "title": "Measuring faithfulness in Chain-of-Thought reasoning",
   "published_at": "2023-07-18",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "8acc0bef267ebe4ae3530279150b6fb2fdfd394ff34e910ac6398c57fff325ca",
-  "word_count": 167,
+  "word_count": 176,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
-  "last_checked_at": "2026-11-13T05:06:07+00:00",
+  "last_checked_at": "2026-12-13T10:08:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:06:07+00:00",
   "path": "articles/anthropic/2023/39e67051da9b752c435e",
   "classification_input_hash": "ee9f33022f038d882d2b919f7f6cb673f5c8bba76090e6fba92f880a35e167ce",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/827afa7dd36e4afbb1a49c735bfbb2c69749756e.pdf",
+      "label": "Download Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

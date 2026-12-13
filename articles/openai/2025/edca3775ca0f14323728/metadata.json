@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-09T21:40:37.965Z",
   "title": "Stargate advances with 4.5 GW partnership with Oracle",
   "published_at": "2025-07-22",
-  "last_attempt_at": "2026-11-13T05:13:11+00:00",
+  "last_attempt_at": "2026-12-13T10:06:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "78b32ae80773108d145394780f830fd823221a3ae6dee9776ff0caf4e48aea46",
-  "word_count": 560,
+  "word_count": 670,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle",
-  "last_checked_at": "2026-11-13T05:13:14+00:00",
+  "last_checked_at": "2026-12-13T10:06:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2025/edca3775ca0f14323728",
   "feed_published_at": "2025-07-22",
   "classification_input_hash": "b457dbfa398dac592072403bb04ed2b8af94b59b3aa914fc2bac0f1d08240160",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-07-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

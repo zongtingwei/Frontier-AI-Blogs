@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:39.000Z",
-  "last_attempt_at": "2026-11-13T05:06:16+00:00",
+  "last_attempt_at": "2026-12-13T10:05:24+00:00",
   "title": "Evaluating and mitigating the growing risk of LLM-discovered 0-days",
   "published_at": "2026-02-05",
   "date_source": "structured_metadata",
@@ -21,10 +21,12 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://alignment.anthropic.com/2025/cheap-monitors/"
+  ],
   "language": "en",
   "content_hash": "a0dc735102701fc7bd021c7e1a8271686931469ed4187c393da9d2719d0771a4",
-  "word_count": 1794,
+  "word_count": 1927,
   "tags": [
     "llm"
   ],
@@ -33,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/zero-days",
-  "last_checked_at": "2026-11-13T05:06:18+00:00",
+  "last_checked_at": "2026-12-13T10:05:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:06:18+00:00",
   "path": "articles/anthropic/2026/3e26c8620dd7a58a8cff",
   "classification_input_hash": "8483b5634035082347024f341de52e2e3b7f9b830718e610958a12985fcd6294",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/cheap-monitors/",
+      "label": "probes"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -25,8 +25,6 @@ Dust’s premise is that the people who build the most useful AI agents are the 
 
 For that premise to hold, the agents those operators build must be able to act reliably across a company’s systems. What makes this possible is the model behind them. As Polu put it: “You can’t save time with AI you don’t trust. Our goal was to make AI agents accurate and capable enough that enterprise teams trust them to do real work, not just answer questions.”
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

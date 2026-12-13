@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:46.000Z",
-  "last_attempt_at": "2026-11-13T05:10:04+00:00",
+  "last_attempt_at": "2026-12-13T10:05:49+00:00",
   "title": "The state of Maryland partners with Anthropic to better serve residents",
   "published_at": "2025-11-13",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "117cdd174d69ddf483554c5dc5ca09fd8fbc13546faf8b298df0a9c3d9cd048c",
-  "word_count": 381,
+  "word_count": 435,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/maryland-partnership",
-  "last_checked_at": "2026-11-13T05:10:06+00:00",
+  "last_checked_at": "2026-12-13T10:05:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:10:06+00:00",
   "path": "articles/anthropic/2025/9e679d6851e414338158",
   "classification_input_hash": "3492e36458192774cdd9b0a79be8fb359e0c324a6b12354eddd5ff9039644074",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:11+00:00",
+  "last_attempt_at": "2026-12-13T10:04:37+00:00",
   "title": "How one Anthropic seller rebuilt his team's workflows with Claude Code",
   "published_at": "2026-06-05",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "7accd865b8c28a3a31613d038361123920c0e3ba871bfa4a7e5fb7f6911f8654",
-  "word_count": 1533,
+  "word_count": 1617,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering",
-  "last_checked_at": "2026-11-13T05:09:13+00:00",
+  "last_checked_at": "2026-12-13T10:04:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:09:13+00:00",
   "path": "articles/anthropic/2026/87fe707f7ebc148bf640",
   "classification_input_hash": "6d8fd5eedcd279a02ab34c65dd522d2082bb71649e9062025fc03489be632250",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

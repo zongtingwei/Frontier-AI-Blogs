@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-15T06:18:26.000Z",
-  "last_attempt_at": "2026-11-13T05:10:13+00:00",
+  "last_attempt_at": "2026-12-13T10:07:56+00:00",
   "title": "Claude 3 Haiku: our fastest model yet",
   "published_at": "2024-03-13",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "7e054c0a2d13926886729383dfce09f9a2580dca1671e45f4fc6504f9136fe31",
-  "word_count": 334,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "With state-of-the-art vision capabilities and strong performance on industry benchmarks, Haiku is a versatile solution"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "055ae9bcd0761ea2b2af61e92355448343c1e7498eb08bc2d6e16b1cd80ff479",
+  "word_count": 372,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-3-haiku",
-  "last_checked_at": "2026-11-13T05:10:15+00:00",
+  "last_checked_at": "2026-12-13T10:07:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:15+00:00",
-  "content_updated_at": "2026-11-13T05:10:15+00:00",
+  "content_updated_at": "2026-12-13T10:07:56+00:00",
   "path": "articles/anthropic/2024/a1fd5c150ff0e59c7d3e",
-  "classification_input_hash": "3ce653b570ca6b12280063a4e0e4cf1da36af51a21dd608cfc9c4f560f110907",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

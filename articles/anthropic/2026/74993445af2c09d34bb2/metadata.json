@@ -9,7 +9,7 @@
     "https://claude.dev/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-24",
-  "last_attempt_at": "2026-11-13T05:08:29+00:00",
+  "last_attempt_at": "2026-12-13T10:04:42+00:00",
   "title": "Using Claude Code: The unreasonable effectiveness of HTML",
   "published_at": "2026-05-20",
   "date_source": "structured_metadata",
@@ -24,23 +24,26 @@
     "https://github.com/anthropics/html-effectiveness"
   ],
   "language": "en",
-  "content_hash": "5b401f6af94b51a3932fdb2a9f71f79e2cd0140d5e628dee704a919cc7790e5d",
-  "word_count": 2102,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "How and why members of the Claude Code team use HTML instead of Markdown to produce richer, more readable, and easily shareable outputs."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f3c355c122c1efb9cb47a63d611c98891ee1bddb25a2fc1ddc76fb6e430dfe63",
+  "word_count": 2183,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html",
-  "last_checked_at": "2026-11-13T05:08:30+00:00",
+  "last_checked_at": "2026-12-13T10:04:42+00:00",
   "last_error": null,
-  "etag": "W/\"79b60d470ede837acc1147534f39e37e\"",
+  "etag": "W/\"c198b9c7ff26fb3aec6a0a3bfbae7fe7\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:30+00:00",
-  "content_updated_at": "2026-11-13T05:08:30+00:00",
+  "content_updated_at": "2026-12-13T10:04:42+00:00",
   "path": "articles/anthropic/2026/74993445af2c09d34bb2",
-  "classification_input_hash": "1bd7f1f84396bee67c6a80a5ab04365923535c1c1f138ec3398b677eb4e3cec1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/html-effectiveness",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:23+00:00",
+  "last_attempt_at": "2026-12-13T10:11:09+00:00",
   "title": "Orange localizes manga at an unprecedented scale with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "aff5b6640532a06992503a1b4621a5b4145034567320b56b14319fdbce7c87d7",
-  "word_count": 706,
+  "word_count": 722,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/orange",
-  "last_checked_at": "2026-11-13T05:06:25+00:00",
+  "last_checked_at": "2026-12-13T10:11:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:06:25+00:00",
   "path": "articles/anthropic/undated/416f58d7dd3c4c03b9cd",
   "classification_input_hash": "472c66decca33d95fe1b5d7929c491497cc373829e0ad443f3b35e5a12c5e39a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Won't vs. Can't: Sandbagging-like Behavior from Claude Models",
-  "last_attempt_at": "2026-11-13T05:16:26+00:00",
+  "last_attempt_at": "2026-12-13T10:10:35+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "f9253c1312532b102200bdff2b14e8a5757c4d9874327868e1ecdeb2525265bc",
-  "word_count": 2491,
+  "word_count": 2501,
   "tags": [
     "llm"
   ],
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/wont-vs-cant",
-  "last_checked_at": "2026-11-13T05:16:29+00:00",
+  "last_checked_at": "2026-12-13T10:10:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "4d458f6d701bd79f3d03df8e78ef2ecfc8044ee21a90d49d482134035571ddc2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/MunGell/awesome-for",
+      "label": ""
+    },
+    {
+      "url": "https://github.com/MunGell/awesome-for",
+      "label": "https://github.com/MunGell/awesome-for"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.04388",
+      "label": "unfaithful explanations"
+    }
+  ]
 }

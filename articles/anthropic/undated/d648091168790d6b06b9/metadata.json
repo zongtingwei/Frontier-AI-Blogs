@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:11+00:00",
+  "last_attempt_at": "2026-12-13T10:09:41+00:00",
   "title": "Quantium scales Claude across Australia’s largest enterprises",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "c45a6c892291b7d14de36c3ba5dc1a0690e958fa0d383e84422057e9598a5467",
-  "word_count": 1457,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Our development lifecycle is now spec-driven rather than waterfall, and that shift has come directly from how our engineers work with Claude day to day."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7e8d8df845c8cb59e6892ed2a7eb0ced536d1c2102c45b85ce449df2826530a4",
+  "word_count": 1556,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/quantium-qa",
-  "last_checked_at": "2026-11-13T05:12:13+00:00",
+  "last_checked_at": "2026-12-13T10:09:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:13+00:00",
-  "content_updated_at": "2026-11-13T05:12:13+00:00",
+  "content_updated_at": "2026-12-13T10:09:44+00:00",
   "path": "articles/anthropic/undated/d648091168790d6b06b9",
-  "classification_input_hash": "c0a95f534f205736fdd6f2aeb72900a73c69c8493b5a018b3d7722cd8585e195",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

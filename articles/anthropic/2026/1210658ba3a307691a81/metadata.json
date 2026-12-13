@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:23+00:00",
+  "last_attempt_at": "2026-12-13T10:05:16+00:00",
   "title": "Improving skill-creator: Test, measure, and refine Agent Skills",
   "published_at": "2026-03-03",
   "date_source": "structured_metadata",
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "5bfb7a20674564a3ffba16d4252bfc88943cfc1848da8a3d8317a3e23e4a9837",
-  "word_count": 876,
+  "word_count": 979,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills",
-  "last_checked_at": "2026-11-13T05:04:25+00:00",
+  "last_checked_at": "2026-12-13T10:05:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,29 @@
   "content_updated_at": "2026-11-13T05:04:25+00:00",
   "path": "articles/anthropic/2026/1210658ba3a307691a81",
   "classification_input_hash": "9cd9c31fea414e0cc96d7d76797073e77659d0df7d5df1c5b42cc8bd244b2b00",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator",
+      "label": "plugin for Claude Code"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "label": "within our repo"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills",
+      "label": "document creation skills"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator",
+      "label": "plugin"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "label": "repo"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

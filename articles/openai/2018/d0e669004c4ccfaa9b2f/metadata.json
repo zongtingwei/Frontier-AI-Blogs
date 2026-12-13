@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-20T15:26:33.358Z",
   "title": "Some considerations on learning to explore via meta-reinforcement learning",
   "published_at": "2018-03-03",
-  "last_attempt_at": "2026-11-13T05:11:59+00:00",
+  "last_attempt_at": "2026-12-13T10:08:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/some-considerations-on-learning-to-explore-via-meta-reinforcement-learning",
@@ -24,12 +24,12 @@
   ],
   "language": "en-US",
   "content_hash": "7cc631ff2dde10112ee13189242c4e8d90470f685cebccdf00e0c27ad145a7f8",
-  "word_count": 97,
+  "word_count": 121,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/some-considerations-on-learning-to-explore-via-meta-reinforcement-learning",
-  "last_checked_at": "2026-11-13T05:12:00+00:00",
+  "last_checked_at": "2026-12-13T10:08:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,18 @@
   "path": "articles/openai/2018/d0e669004c4ccfaa9b2f",
   "feed_published_at": "2018-03-03",
   "classification_input_hash": "8b47f81033a8806a2ddd11792b09762a2caa235cbed3360b6da50f9a8a4a7e41",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1803.01118",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-03-03",
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

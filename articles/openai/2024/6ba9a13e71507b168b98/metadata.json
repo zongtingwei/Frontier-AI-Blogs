@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-05T11:25:45.869Z",
   "title": "A holistic approach to undesired content detection in the real world",
   "published_at": "2024-06-20",
-  "last_attempt_at": "2026-11-13T05:08:08+00:00",
+  "last_attempt_at": "2026-12-13T10:07:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/a-holistic-approach-to-undesired-content-detection-in-the-real-world",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "7c4b9c3006dcd54aeeb30d12f84dae5eccceb51f62781233d6b2627b8d418eb0",
-  "word_count": 129,
+  "word_count": 133,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/a-holistic-approach-to-undesired-content-detection-in-the-real-world",
-  "last_checked_at": "2026-11-13T05:08:11+00:00",
+  "last_checked_at": "2026-12-13T10:07:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2024/6ba9a13e71507b168b98",
   "feed_published_at": "2024-06-20",
   "classification_input_hash": "5898fffd151ddde3e9cb977118a68ea69d2dc63749278070b81ced0bae919214",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2208.03274",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-06-20",
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

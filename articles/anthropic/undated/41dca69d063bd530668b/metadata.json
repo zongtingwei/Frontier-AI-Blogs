@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:25+00:00",
+  "last_attempt_at": "2026-12-13T10:11:09+00:00",
   "title": "Matillion reduces data pipeline creation from 40 hours to 1 with Claude-powered AI assistant",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "a1e8dc0f4297b31f291b3bf317b2383c014a0f8786e0521d4d3ae77a0537ef60",
-  "word_count": 836,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Their evaluation framework measured three critical capabilities: understanding proprietary domain-specific languages, multi-step reasoning for complex data operations, and reliable tool-calling decisions.",
-    "productivity": "Eighty percent of Matillion’s developers adopted Claude Code, reporting an average 41% reduction in time spent on pull requests"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b1939ec85fff12cb6bd12089a9b1a2b0a16ce800b69558f708ebec2e90a9ead6",
+  "word_count": 862,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/matillion",
-  "last_checked_at": "2026-11-13T05:06:27+00:00",
+  "last_checked_at": "2026-12-13T10:11:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:27+00:00",
-  "content_updated_at": "2026-11-13T05:06:27+00:00",
+  "content_updated_at": "2026-12-13T10:11:11+00:00",
   "path": "articles/anthropic/undated/41dca69d063bd530668b",
-  "classification_input_hash": "c297b0ce8255d4bae5916a80e84fcdd07d1e1ce512ac9cf174c42396d7f56120",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

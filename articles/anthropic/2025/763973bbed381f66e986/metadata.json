@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-08T01:30:14.000Z",
-  "last_attempt_at": "2026-11-13T05:08:32+00:00",
+  "last_attempt_at": "2026-12-13T10:06:53+00:00",
   "title": "Reasoning models don't always say what they think",
   "published_at": "2025-04-03",
   "date_source": "structured_metadata",
@@ -26,23 +26,42 @@
     "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf"
   ],
   "language": "en",
-  "content_hash": "0f837b071117c208583726dd7c4a751ea2bf5718efdf0fa369aa9f4934d9b8c2",
-  "word_count": 1673,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "if we want to use the Chain-of-Thought for alignment purposes, there’s a crucial question: can we actually *trust* what models say in their Chain-of-Thought?"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "baa1acba6f769c9136ced1c3a0aecca932c68283f5e35b7ad115f377fa689f97",
+  "word_count": 1846,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
-  "last_checked_at": "2026-11-13T05:08:33+00:00",
+  "last_checked_at": "2026-12-13T10:06:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:33+00:00",
-  "content_updated_at": "2026-11-13T05:08:33+00:00",
+  "content_updated_at": "2026-12-13T10:06:54+00:00",
   "path": "articles/anthropic/2025/763973bbed381f66e986",
-  "classification_input_hash": "7f8af960469470ca1465fa79c9043213934ce6ee205a53fdb821fa4b2a36c04b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.04388",
+      "label": "Turpin et al. (2023)"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf",
+      "label": "the full paper"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf",
+      "label": "full paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

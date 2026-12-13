@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - June 2024",
-  "last_attempt_at": "2026-11-13T05:06:15+00:00",
+  "last_attempt_at": "2026-12-13T10:11:10+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -26,11 +26,16 @@
     "https://arxiv.org/abs/2405.14860",
     "https://arxiv.org/html/2406.04093v1",
     "https://arxiv.org/pdf/2404.16014",
-    "https://cdn.openai.com/papers/sparse-autoencoders.pdf"
+    "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2023/monosemantic-features",
+    "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-tanh",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/features/index.html?featureId=1M_3",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#discussion-limitations"
   ],
   "language": "en",
   "content_hash": "fe600a6cfef02b0577c01bb0801c00e4790bf8e6a09c41ffed161cada7e2faab",
-  "word_count": 3699,
+  "word_count": 3939,
   "tags": [
     "llm"
   ],
@@ -39,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/june-update/index.html",
-  "last_checked_at": "2026-11-13T05:06:16+00:00",
+  "last_checked_at": "2026-12-13T10:11:11+00:00",
   "last_error": null,
   "etag": "W/\"d4eb792aec6532a3fe10a3b66d7ee276\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:34 GMT",
@@ -48,5 +53,73 @@
   "path": "articles/anthropic/undated/3e180a1d02945c554043",
   "feed_updated_at": "2024-06-28T00:00:00+00:00",
   "classification_input_hash": "3b075ac16d452d605c96a26f2ecf5a886fdf4878b4fd81be83314515e4a309a9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.16014",
+      "label": "Gated Sparse Autoencoders"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+      "label": "Using a TopK penalty instead of an L1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-tanh",
+      "label": "Using a Tanh penalty."
+    },
+    {
+      "url": "https://cdn.openai.com/papers/sparse-autoencoders.pdf",
+      "label": "Gao et al"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/features/index.html?featureId=1M_3",
+      "label": "like in Scaling Monosemanticity."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "Towards Monosemanticity."
+    },
+    {
+      "url": "https://arxiv.org/html/2406.04093v1",
+      "label": "Scaling and Evaluating Sparse Autoencoders"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.16014",
+      "label": "Rajamanoharan et al"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#discussion-limitations",
+      "label": "previously discussed"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-tanh",
+      "label": "tanh penalty"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.17700",
+      "label": "RAVEL: Evaluating Interpretability Methods on Disentangling Language Model Representations"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.02536",
+      "label": "Distributed Alignment Search"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.08366",
+      "label": "Towards Principled Evaluations of Sparse Autoencoders for Interpretability and Control"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.00593",
+      "label": "Wang et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.14860",
+      "label": "Not All Language Model Features Are Linear"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

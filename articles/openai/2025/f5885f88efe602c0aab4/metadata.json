@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-03T10:47:03.325Z",
   "title": "AI in Australia—OpenAI’s Economic Blueprint",
   "published_at": "2025-06-30",
-  "last_attempt_at": "2026-11-13T05:13:30+00:00",
+  "last_attempt_at": "2026-12-13T10:06:29+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/global-affairs/openais-australia-economic-blueprint",
@@ -25,12 +25,12 @@
   ],
   "language": "en-US",
   "content_hash": "30e9ae159b8636572c830553df5e0865b1033762c1ec03112d19c8704c6101a9",
-  "word_count": 465,
+  "word_count": 512,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openais-australia-economic-blueprint",
-  "last_checked_at": "2026-11-13T05:13:32+00:00",
+  "last_checked_at": "2026-12-13T10:06:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,22 @@
   "path": "articles/openai/2025/f5885f88efe602c0aab4",
   "feed_published_at": "2025-06-30",
   "classification_input_hash": "bd39baf55ac07e396e614fd719244324e1001fb784d5cf7449c414074e9b98b8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/global-affairs/61b341bc-56eb-46dc-b356-a621e02cb82d/openai-australia-economic-blueprint-july-2025.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/global-affairs/61b341bc-56eb-46dc-b356-a621e02cb82d/openai-australia-economic-blueprint-july-2025.pdf",
+      "label": "Economic Blueprint ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-06-30",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

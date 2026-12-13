@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T16:50:19.000Z",
-  "last_attempt_at": "2026-11-13T05:09:51+00:00",
+  "last_attempt_at": "2026-12-13T10:04:56+00:00",
   "title": "Automated Alignment Researchers: Using large language models to scale scalable oversight",
   "published_at": "2026-04-14",
   "date_source": "structured_metadata",
@@ -22,28 +22,52 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
     "https://arxiv.org/pdf/2211.03540",
     "https://arxiv.org/pdf/2312.09390",
     "https://github.com/safety-research/automated-w2s-research"
   ],
   "language": "en",
-  "content_hash": "3fa4238b78772613299974e9808141241aa7113c1458503a7886a66dff61e69a",
-  "word_count": 1921,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we began with nine copies of Claude Opus 4.6, and gave each one a few extra tools"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d85490b65267b8dd884e0ccbe807f2e296205bf4daa85d13e00bf69f383b0a05",
+  "word_count": 2105,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/automated-alignment-researchers",
-  "last_checked_at": "2026-11-13T05:09:52+00:00",
+  "last_checked_at": "2026-12-13T10:04:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:52+00:00",
-  "content_updated_at": "2026-11-13T05:09:52+00:00",
+  "content_updated_at": "2026-12-13T10:04:57+00:00",
   "path": "articles/anthropic/2026/98ad0ce59b1168158baa",
-  "classification_input_hash": "e67555361bf5ef74c2dd2393defd57b44cb8eac2e5976ed5a3f3bd84cfebcf29",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+      "label": "Read the research"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.03540",
+      "label": "theoretical, rather than practical"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.09390",
+      "label": "could become"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher/",
+      "label": "Alignment Science blog"
+    },
+    {
+      "url": "https://github.com/safety-research/automated-w2s-research",
+      "label": "publicly available, here"
+    },
+    {
+      "url": "https://github.com/safety-research/automated-w2s-research",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

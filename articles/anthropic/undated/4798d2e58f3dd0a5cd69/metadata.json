@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:38+00:00",
+  "last_attempt_at": "2026-12-13T10:11:03+00:00",
   "title": "Yoodli turns high-stakes sales conversations into repeatable practice with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "f4c3b245bca2e9999db613a1ed04b0ca326ba5486539c7723d8913ab18209824",
-  "word_count": 1125,
+  "word_count": 1181,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/yoodli",
-  "last_checked_at": "2026-11-13T05:06:39+00:00",
+  "last_checked_at": "2026-12-13T10:11:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:06:39+00:00",
   "path": "articles/anthropic/undated/4798d2e58f3dd0a5cd69",
   "classification_input_hash": "d31d3cad52ec9522a9dbdd41e24c337fa5dd0dd1f07a8e3c224feb54240f4047",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

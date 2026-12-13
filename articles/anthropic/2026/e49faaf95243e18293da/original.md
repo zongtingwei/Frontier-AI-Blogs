@@ -2,7 +2,7 @@
 
 Source: https://www.anthropic.com/research/yes-claude-can-do-nine-loops
 
-![Illustration of nine-loops](https://assets.claude.com/a72b279d4d51202271b42f9d0da7d019d905d259.jpg?w=3840&q=75&fm=webp&fit=max)
+![Illustration of nine-loops](https://assets.claude.com/a72b279d4d51202271b42f9d0da7d019d905d259.jpg?w=2560&q=70&fm=webp&fit=max)
 
 It’s not often that you issue a challenge, only to see it beaten a month later. But we’re living in unusual times.
 

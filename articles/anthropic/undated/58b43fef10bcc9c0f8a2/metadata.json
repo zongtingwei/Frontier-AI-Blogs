@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:22+00:00",
+  "last_attempt_at": "2026-12-13T10:10:55+00:00",
   "title": "AppFolio streamlines property management communication with Claude in Amazon Bedrock",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "69ad39b6f1cbcf3f54809923b05878687536ee7f143db0e77cf5320c9f56cf3b",
-  "word_count": 900,
+  "word_count": 923,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/appfolio",
-  "last_checked_at": "2026-11-13T05:07:24+00:00",
+  "last_checked_at": "2026-12-13T10:10:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:24+00:00",
   "path": "articles/anthropic/undated/58b43fef10bcc9c0f8a2",
   "classification_input_hash": "2064749b18433bb6487623ec582802c98a4a16c6fe74ff73a68c8d7ca23c5772",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T01:43:43.000Z",
-  "last_attempt_at": "2026-11-13T05:08:34+00:00",
+  "last_attempt_at": "2026-12-13T10:05:10+00:00",
   "title": "Introducing our Science Blog",
   "published_at": "2026-03-23",
   "date_source": "structured_metadata",
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "3c0f1a58940ee06e1d9ac6bf1d99d19b7f908d509590b1d1e4e5ea5023768871",
-  "word_count": 589,
+  "word_count": 713,
   "tags": [
     "productivity",
     "life-sciences"
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/introducing-anthropic-science",
-  "last_checked_at": "2026-11-13T05:08:35+00:00",
+  "last_checked_at": "2026-12-13T10:05:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,17 @@
   "content_updated_at": "2026-11-13T05:08:35+00:00",
   "path": "articles/anthropic/2026/77bcdf2c55ab0fc29b5b",
   "classification_input_hash": "d0d6a4aefaaa1368926680b8ab2a8761e531b2e4efcb4af2e080020f1bc424b8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf",
+      "label": "discover"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.05.26.656231v1.full.pdf",
+      "label": "identify functional gene relationships"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-20T08:15:52.230Z",
   "title": "Learning to model other minds",
   "published_at": "2017-09-14",
-  "last_attempt_at": "2026-11-13T05:05:03+00:00",
+  "last_attempt_at": "2026-12-13T10:09:01+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-to-model-other-minds",
@@ -26,12 +26,12 @@
   ],
   "language": "en-US",
   "content_hash": "45890d944ef8d30d126b128ae8dfe6f0f080a63f320b4dcd33ef5da85e56e01b",
-  "word_count": 815,
+  "word_count": 911,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-model-other-minds",
-  "last_checked_at": "2026-11-13T05:05:05+00:00",
+  "last_checked_at": "2026-12-13T10:09:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,30 @@
   "path": "articles/openai/2017/22f524cf064dacee6ccf",
   "feed_published_at": "2017-09-14",
   "classification_input_hash": "0b2ba96f0a7cca5ba8e0be87cdb91659cc49d7bc5d891be541fc4aba022f8e49",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1709.04326",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/alshedivat/lola",
+      "label": "(opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.01068",
+      "label": "coin game ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.01068",
+      "label": "coin game ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2017-09-14",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

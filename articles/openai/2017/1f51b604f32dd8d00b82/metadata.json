@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-24T00:35:46.139Z",
   "title": "Faster physics in Python",
   "published_at": "2017-06-28",
-  "last_attempt_at": "2026-11-13T05:04:54+00:00",
+  "last_attempt_at": "2026-12-13T10:09:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/faster-physics-in-python",
@@ -33,12 +33,12 @@
   ],
   "language": "en-US",
   "content_hash": "562eedd7d458aa11e48c89e7a75e042e161f7415a7534edcdaaf6a1593ff47fc",
-  "word_count": 522,
+  "word_count": 772,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/faster-physics-in-python",
-  "last_checked_at": "2026-11-13T05:04:57+00:00",
+  "last_checked_at": "2026-12-13T10:09:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -47,5 +47,58 @@
   "path": "articles/openai/2017/1f51b604f32dd8d00b82",
   "feed_published_at": "2017-06-28",
   "classification_input_hash": "ff6f8ee6532030a0916ba5e5f83aedc7bbcf7d692f34ecf7edc7a32d0038aa0a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/mujoco-py",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/mujoco-py",
+      "label": "mujoco-py ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/mujoco-py/releases",
+      "label": "1.50.1.0 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.05477",
+      "label": "TRPO ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://gist.github.com/jonasschneider/d8bacaec035b99c7f303aafa4f67a0f3",
+      "label": "Naive usage ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/mujoco-py/blob/master/mujoco_py/mjsimpool.pyx",
+      "label": "MjSimPool ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.06907",
+      "label": "domain randomization ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/mujoco-py/blob/master/examples/disco_fetch.py",
+      "label": "examples/disco_fetch.py ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/mujoco-py/blob/master/examples/mjvive.py",
+      "label": "this example ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/mujoco-py/blob/master/mujoco_py/mjsim.pyx",
+      "label": "MjSim class ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/mujoco-py/blob/master/README.md",
+      "label": "README ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2017-06-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-08-14T13:51:50.811Z",
   "title": "Our commitment to community safety",
   "published_at": "2026-04-28",
-  "last_attempt_at": "2026-11-13T05:10:11+00:00",
+  "last_attempt_at": "2026-12-13T10:04:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/our-commitment-to-community-safety",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "b5483c4b815ae573ac42f32e3b74a3fa1e7d49dc556f15da09ddb6556efdaeea",
-  "word_count": 1251,
+  "word_count": 1372,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/our-commitment-to-community-safety",
-  "last_checked_at": "2026-11-13T05:10:13+00:00",
+  "last_checked_at": "2026-12-13T10:04:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/a15adbd33f2781761720",
   "feed_published_at": "2026-04-28",
   "classification_input_hash": "3c853ae6463c072cbe33c6f019ea766e9950d198090b5edcd53af4f4951bfcf2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

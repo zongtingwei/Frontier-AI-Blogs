@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:42.000Z",
-  "last_attempt_at": "2026-11-13T05:05:37+00:00",
+  "last_attempt_at": "2026-12-13T10:08:23+00:00",
   "title": "A General Language Assistant as a Laboratory for Alignment",
   "published_at": "2021-12-01",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "5f20ed5da1f9d12f36a8875373644510715a3bb82cfec574e0c00897f8f1c72f",
-  "word_count": 156,
+  "word_count": 158,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment",
-  "last_checked_at": "2026-11-13T05:05:38+00:00",
+  "last_checked_at": "2026-12-13T10:08:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:05:38+00:00",
   "path": "articles/anthropic/2021/3024d5d772528ab991c2",
   "classification_input_hash": "02352d9221a4f6086a700a37a8d3e56be221c339e10e0df5b04e84ad720c87ee",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2112.00861",
+      "label": "Read Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

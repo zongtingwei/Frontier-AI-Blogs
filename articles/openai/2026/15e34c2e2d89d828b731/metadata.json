@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-05T10:12:39.279Z",
   "title": "Introducing ChatGPT Health",
   "published_at": "2026-01-07",
-  "last_attempt_at": "2026-11-13T05:04:31+00:00",
+  "last_attempt_at": "2026-12-13T10:05:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-chatgpt-health",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "454ca8691e5497059124543a33de095656c67f11fe9f3e364cd2fa4e78ffd994",
-  "word_count": 1720,
+  "word_count": 1828,
   "tags": [
     "life-sciences"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-health",
-  "last_checked_at": "2026-11-13T05:04:33+00:00",
+  "last_checked_at": "2026-12-13T10:05:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,14 @@
   "path": "articles/openai/2026/15e34c2e2d89d828b731",
   "feed_published_at": "2026-01-07",
   "classification_input_hash": "9beba67c6b51a73aafdf5f4949b271e3929d95bcf7be04f7986d03cefc8f0db5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-07",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

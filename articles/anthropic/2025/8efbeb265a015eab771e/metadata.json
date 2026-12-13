@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:29+00:00",
+  "last_attempt_at": "2026-12-13T10:06:47+00:00",
   "title": "Claude takes research to new places",
   "published_at": "2025-04-15",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "f08f34eee727673d949dd8af10f46eb45bf88c2c6b67e6a02092fe4684342268",
-  "word_count": 829,
+  "word_count": 863,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/research",
-  "last_checked_at": "2026-11-13T05:09:30+00:00",
+  "last_checked_at": "2026-12-13T10:06:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:09:30+00:00",
   "path": "articles/anthropic/2025/8efbeb265a015eab771e",
   "classification_input_hash": "4e2b3113109c82f8a45afdc9c77e3eb4fe035a56a7dcf45ae608c463ac232ca9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

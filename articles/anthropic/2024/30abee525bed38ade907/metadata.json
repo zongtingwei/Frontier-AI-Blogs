@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:06:29.000Z",
-  "last_attempt_at": "2026-11-13T05:05:40+00:00",
+  "last_attempt_at": "2026-12-13T10:07:21+00:00",
   "title": "The case for targeted regulation",
   "published_at": "2024-10-31",
   "date_source": "structured_metadata",
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "dbed50fb017788a8976c405c9b2a8ca1a79109be7ca2f75d326e0aa65fef8627",
-  "word_count": 2567,
+  "word_count": 2761,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/the-case-for-targeted-regulation",
-  "last_checked_at": "2026-11-13T05:05:41+00:00",
+  "last_checked_at": "2026-12-13T10:07:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,17 @@
   "content_updated_at": "2026-11-13T05:05:41+00:00",
   "path": "articles/anthropic/2024/30abee525bed38ade907",
   "classification_input_hash": "0922b4be3e4e09d8b821a1274eebc0f114c51c2c0d3c75bb362994fd14aacccb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2310.06770",
+      "label": "Claude 2, October 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12022",
+      "label": "grow from 38.8%"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

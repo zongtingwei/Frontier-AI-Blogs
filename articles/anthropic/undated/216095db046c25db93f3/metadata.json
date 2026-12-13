@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:00+00:00",
+  "last_attempt_at": "2026-12-13T10:11:21+00:00",
   "title": "NRI cuts document review time in half with Claude in Amazon Bedrock",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "cf7b4952e7a4f24888e6112af128cb233fa1d4acf878f387ef2382c68c241c7f",
-  "word_count": 834,
+  "word_count": 865,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/nri",
-  "last_checked_at": "2026-11-13T05:05:01+00:00",
+  "last_checked_at": "2026-12-13T10:11:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:05:01+00:00",
   "path": "articles/anthropic/undated/216095db046c25db93f3",
   "classification_input_hash": "a7cdb6148c65b5bcb7b3a7b7b47561907a4a1f83fb2a0e6a47baa17f27f4acbc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

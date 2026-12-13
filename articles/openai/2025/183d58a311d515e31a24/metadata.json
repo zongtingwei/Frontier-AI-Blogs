@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-05-22T19:07:24.942Z",
   "title": "Addendum to OpenAI o3 and o4-mini system card: Codex",
   "published_at": "2025-05-16",
-  "last_attempt_at": "2026-11-13T05:04:37+00:00",
+  "last_attempt_at": "2026-12-13T10:06:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "6b213d0063d0bb779f24433daecb3e46c6bc232d4cec27d96e6b8d4d6b6a0b12",
-  "word_count": 219,
+  "word_count": 236,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
-  "last_checked_at": "2026-11-13T05:04:39+00:00",
+  "last_checked_at": "2026-12-13T10:06:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,18 @@
   "path": "articles/openai/2025/183d58a311d515e31a24",
   "feed_published_at": "2025-05-16",
   "classification_input_hash": "ebca599e8a9c070fd6452e24ddb6d74a9ae31b2d8d2dce34f656f722c423c560",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/8df7697b-c1b2-4222-be00-1fd3298f351d/codex_system_card.pdf",
+      "label": "Read the System Card (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-05-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

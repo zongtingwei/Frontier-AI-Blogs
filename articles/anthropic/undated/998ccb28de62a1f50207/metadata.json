@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:53+00:00",
+  "last_attempt_at": "2026-12-13T10:10:18+00:00",
   "title": "GitLab powers stable, secure software development with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "b935f0e8268668ed79b39e7ff0882804c1ba0d47bd1ec83a797ea5d6b7ea98a1",
-  "word_count": 617,
+  "word_count": 643,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/gitlab",
-  "last_checked_at": "2026-11-13T05:09:54+00:00",
+  "last_checked_at": "2026-12-13T10:10:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:09:54+00:00",
   "path": "articles/anthropic/undated/998ccb28de62a1f50207",
   "classification_input_hash": "5c98b12a4456a2a8cfff41dbe74c70df58ee937a00e95dbf166e526bde82f798",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

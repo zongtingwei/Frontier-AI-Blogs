@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:56+00:00",
+  "last_attempt_at": "2026-12-13T10:10:44+00:00",
   "title": "Hebbia helps knowledge workers save thousands of hours with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ba745325b0a5b1ec594b39cb10462700501e18cf57511035d5f7b445540e30a9",
-  "word_count": 838,
+  "word_count": 857,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/hebbia",
-  "last_checked_at": "2026-11-13T05:07:57+00:00",
+  "last_checked_at": "2026-12-13T10:10:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:57+00:00",
   "path": "articles/anthropic/undated/66de084b6e67de778776",
   "classification_input_hash": "705180453157478a986d5af718ba1d20587568662e7740590609b485a45ff4fd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

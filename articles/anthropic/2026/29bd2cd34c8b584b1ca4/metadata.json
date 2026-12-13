@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:21+00:00",
+  "last_attempt_at": "2026-12-13T10:05:06+00:00",
   "title": "Making Claude Cowork ready for enterprise",
   "published_at": "2026-04-09",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "02ead1e69d044a912b2d9ecd2db1e8edfae9cc08d6b31e69620abe1e9a832796",
-  "word_count": 842,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "[Zapier](https://claude.com/customers/zapier-cowork-qa) connected Cowork to their org database, Slack, and Jira to surface engineering bottlenecks—getting back a dashboard, team-by-team analyses, and a prioritized roadmap"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e4215590142aa58153c67532eac3b39458c26b9beae4ea77904fc3ba9d067ab6",
+  "word_count": 980,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/cowork-for-enterprise",
-  "last_checked_at": "2026-11-13T05:05:22+00:00",
+  "last_checked_at": "2026-12-13T10:05:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:22+00:00",
-  "content_updated_at": "2026-11-13T05:05:22+00:00",
+  "content_updated_at": "2026-12-13T10:05:06+00:00",
   "path": "articles/anthropic/2026/29bd2cd34c8b584b1ca4",
-  "classification_input_hash": "277c3fa460a5df18059196022d118021b367ee5ea6d961772fd366d1d3399b66",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

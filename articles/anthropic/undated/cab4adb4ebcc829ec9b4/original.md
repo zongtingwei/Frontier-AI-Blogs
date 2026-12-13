@@ -8,8 +8,6 @@ Case study | Claude Agent SDK
 
 ![Duvo.ai logo](https://assets.claude.com/fe59190922e3672d25f1d6f7a894085779fa5e5c.png)
 
-![Building agents with the Claude Agent SDK](https://assets.claude.com/8a8df6660b8f39d6a0a88896d12215466857b588.jpg?w=2400&q=75&fm=webp&fit=max)
-
 The Claude Agent SDK is a collection of tools that helps developers build powerful agents on top of Claude Code.
 
 [Read more](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)

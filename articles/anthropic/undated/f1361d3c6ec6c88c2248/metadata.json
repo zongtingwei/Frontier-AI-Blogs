@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "The Hot Mess of AI: How Does Misalignment Scale with Model Intelligence and Task Complexity?",
-  "last_attempt_at": "2026-11-13T05:16:42+00:00",
+  "last_attempt_at": "2026-12-13T10:09:31+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "247749bb4d8148b2b2707bc2b1674a3211fdb3ae6e930ee0d962bbad2c7509d5",
-  "word_count": 1258,
+  "word_count": 1310,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/hot-mess-of-ai",
-  "last_checked_at": "2026-11-13T05:16:45+00:00",
+  "last_checked_at": "2026-12-13T10:09:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "21957dfdf0f7997d8a0ef1dd97690ace1166e8e7bd598e6fc82b8b3632b9240a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2601.23045",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/haeggee/hot-mess-of-ai",
+      "label": "Code"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows\n                    Program"
+    }
+  ]
 }

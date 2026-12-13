@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T23:57:30.000Z",
-  "last_attempt_at": "2026-11-13T05:13:48+00:00",
+  "last_attempt_at": "2026-12-13T10:05:20+00:00",
   "title": "Making frontier cybersecurity capabilities available to defenders",
   "published_at": "2026-02-20",
   "date_source": "structured_metadata",
@@ -23,25 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "348ec60ca56fbe0379e42f0617f3b442ccb5275801694c34a21af19c027ca314",
-  "word_count": 724,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Rather than scanning for known patterns, Claude Code Security reads and reasons about your code the way a human security researcher would",
-    "productivity": "teams can review them, inspect the suggested patches, and approve fixes"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b31e4cf9796b324edc836fc6979b83c225a8f7ea30b79798c37e05ee0baf2463",
+  "word_count": 813,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-code-security",
-  "last_checked_at": "2026-11-13T05:13:49+00:00",
+  "last_checked_at": "2026-12-13T10:05:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:49+00:00",
-  "content_updated_at": "2026-11-13T05:13:49+00:00",
+  "content_updated_at": "2026-12-13T10:05:20+00:00",
   "path": "articles/anthropic/2026/fe5168dbfadecfd8c9dc",
-  "classification_input_hash": "958d662813aa325a47c975e87c1130cef30d8bfb401b64431b24cde7852d2084",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

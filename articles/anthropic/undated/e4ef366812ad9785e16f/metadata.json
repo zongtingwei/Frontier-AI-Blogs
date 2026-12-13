@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:47+00:00",
+  "last_attempt_at": "2026-12-13T10:09:35+00:00",
   "title": "Why Syracuse University gave Claude to 30,000 students, faculty, and staff",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "18d0f8ebc80b3731fc97101e803624ac0131a40ab275f4ae6b83c682cbc5657f",
-  "word_count": 1856,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "I used Claude to redesign the practice exam so students get a term and have to type in a definition."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b0cdcfe4f1a67228aeb7d35eb3d708b4b125b19ba2d5248021d19b24e45f5c1c",
+  "word_count": 1950,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/syracuse-university",
-  "last_checked_at": "2026-11-13T05:12:48+00:00",
+  "last_checked_at": "2026-12-13T10:09:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:48+00:00",
-  "content_updated_at": "2026-11-13T05:12:48+00:00",
+  "content_updated_at": "2026-12-13T10:09:37+00:00",
   "path": "articles/anthropic/undated/e4ef366812ad9785e16f",
-  "classification_input_hash": "2237f8f57b870ade52b140237510380bb7fb6d6ac75f10dae4f7cf5532d34aef",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

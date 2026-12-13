@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:19+00:00",
+  "last_attempt_at": "2026-12-13T10:09:39+00:00",
   "title": "Deepgram ships 4–10x more durable code with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "c742979fc66f81349e350dbe23669fc9f895edafa8de35a9bd9c04d3f21a416b",
-  "word_count": 1299,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Underneath, Opus, better at tool use, handles heavy coding and reasoning, and Haiku covers high-volume automation.",
-    "productivity": "The default engineering loop runs through Claude Code: start in plan mode, iterate until it’s right, then let Claude execute and verify."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "cfaa1fa7d06cc9d35e766bd63ac2db17bad7ada76d51b68650e0054e300047dd",
+  "word_count": 1409,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/deepgram",
-  "last_checked_at": "2026-11-13T05:12:20+00:00",
+  "last_checked_at": "2026-12-13T10:09:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:20+00:00",
-  "content_updated_at": "2026-11-13T05:12:20+00:00",
+  "content_updated_at": "2026-12-13T10:09:42+00:00",
   "path": "articles/anthropic/undated/db362fbfd77172605080",
-  "classification_input_hash": "d3761714b4c89ac0e7cb6ee2b65eed69125d9ff1782f6e415749438475759fbc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

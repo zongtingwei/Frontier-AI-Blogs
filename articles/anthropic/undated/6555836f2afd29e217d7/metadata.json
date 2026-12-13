@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "A Toy Model of Interference Weights",
-  "last_attempt_at": "2026-11-13T05:07:51+00:00",
+  "last_attempt_at": "2026-12-13T10:10:45+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,22 @@
   "description": null,
   "author": null,
   "resources": [
-    "https://arxiv.org/pdf/2501.14926"
+    "https://arxiv.org/pdf/2501.14926",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html#virtual-weights",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#adversarial",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#geometry-local-bases",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#geometry-uniform",
+    "https://transformer-circuits.pub/2023/may-update/index.html#weight-superposition",
+    "https://transformer-circuits.pub/2023/monosemantic-features",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-base64",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-hebrew",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-local-v-global"
   ],
   "language": "en",
   "content_hash": "7a3ebb88327cf0470911e2e8b421f0e1b42305e32c5875c659fe8ad7657bd970",
-  "word_count": 4291,
+  "word_count": 4621,
   "tags": [
     "llm"
   ],
@@ -31,7 +42,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/interference-weights/index.html",
-  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_checked_at": "2026-12-13T10:10:46+00:00",
   "last_error": null,
   "etag": "W/\"08c6bf253e22990ffd859c8365847dbe-2\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:50 GMT",
@@ -40,5 +51,73 @@
   "path": "articles/anthropic/undated/6555836f2afd29e217d7",
   "feed_updated_at": "2025-07-29T00:00:00+00:00",
   "classification_input_hash": "c75253a1ecdbbfde7bc4d77bbb4ea80e1034fbd2787687e762edd236d75e79c9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#limitations-local-v-global",
+      "label": "they are a central issue"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "Towards Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#weight-superposition",
+      "label": "weight superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#adversarial",
+      "label": "hypothesis"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#virtual-weights",
+      "label": "virtual weights"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "Towards Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-hebrew",
+      "label": "Hebrew feature"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-base64",
+      "label": "base64 feature"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#weight-superposition",
+      "label": "original update"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.14926",
+      "label": "Attribution-based Parameter Decomposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#geometry-uniform",
+      "label": "\"Uniform Superposition\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#geometry-local-bases",
+      "label": "similar setup"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-09T22:51:23.411Z",
   "title": "Introducing OpenAI for Government",
   "published_at": "2025-06-16",
-  "last_attempt_at": "2026-11-13T05:07:52+00:00",
+  "last_attempt_at": "2026-12-13T10:06:31+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/global-affairs/introducing-openai-for-government",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "8c4bbb573e35aec6ab0b5b1c221280984aa17d52fb122fefa48e3f0d0a8070fc",
-  "word_count": 542,
+  "word_count": 636,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/introducing-openai-for-government",
-  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_checked_at": "2026-12-13T10:06:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2025/655d8f3e43d4ec0403f8",
   "feed_published_at": "2025-06-16",
   "classification_input_hash": "1cb01a05515726bceaaf90174739feba0088b48ca17a0934f397131f75003248",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/programs/information-technology/documents/openai-pilot-report-2025.pdf",
+      "label": "participating in an OpenAI pilot program ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-06-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

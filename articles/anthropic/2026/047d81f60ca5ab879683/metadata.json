@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:48+00:00",
+  "last_attempt_at": "2026-12-13T10:03:43+00:00",
   "title": "Introducing artifacts for legal work",
   "published_at": "2026-10-28",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "75ab6eca03c59d734848d252a18f098c5422d0b408791115af5c83aec69d7f9b",
-  "word_count": 1913,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Artifacts are interactive tools, such as trackers and dashboards, that teams can use and share in Claude. Our new legal gallery includes artifacts for specific tasks, such as reviewing a stack of contracts"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9fb906d5cdad7d227f6546de811423fe1b26c7117cc8dc16bbe71c7009c06d6f",
+  "word_count": 2088,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
-  "last_checked_at": "2026-11-13T05:03:50+00:00",
+  "last_checked_at": "2026-12-13T10:03:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:50+00:00",
-  "content_updated_at": "2026-11-13T05:03:50+00:00",
+  "content_updated_at": "2026-12-13T10:03:44+00:00",
   "path": "articles/anthropic/2026/047d81f60ca5ab879683",
-  "classification_input_hash": "63a79c1988546a925ee8b10cc03fec0020530b951dee4272fca2c044445c5cb2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

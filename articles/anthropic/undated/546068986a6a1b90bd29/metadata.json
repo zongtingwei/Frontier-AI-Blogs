@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Anthropic Fellows Program for AI safety research: applications open for our next cohorts",
-  "last_attempt_at": "2026-11-13T05:16:22+00:00",
+  "last_attempt_at": "2026-12-13T10:10:59+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -29,7 +29,7 @@
   ],
   "language": "en",
   "content_hash": "4e3988fb78a881f3f3d3d65cc205def994417621ed4a03667bb4783f8bf6dd5d",
-  "word_count": 732,
+  "word_count": 877,
   "tags": [
     "llm"
   ],
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026",
-  "last_checked_at": "2026-11-13T05:16:24+00:00",
+  "last_checked_at": "2026-12-13T10:10:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,5 +48,51 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "5b7dec91784c9d54c432e684c5b526df0cbcda5536b83cd8469602cb1e55a4c1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/",
+      "label": "Alignment Science Blog"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/taste/",
+      "label": "TASTE"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/sleight-bench/",
+      "label": "SLEIGHT-bench"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/petri/",
+      "label": "Petri"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/msm/",
+      "label": "model spec midtraining"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "subliminal learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.07494",
+      "label": "rapid response to new ASL3 jailbreaks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14805",
+      "label": "subliminal learning"
+    },
+    {
+      "url": "https://alignment.anthropic.com/",
+      "label": "our Alignment Science Blog"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Introducing the Anthropic Fellows Program for AI Safety Research"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/recommended-directions/",
+      "label": "Recommendations for Technical AI Safety Research Directions"
+    }
+  ]
 }

@@ -232,6 +232,10 @@ a new chat.
 
 Use Codex when you want ChatGPT to work with code, a codebase, or developer tools. A useful Codex prompt names the behavior you want, points to the relevant code or reproduction steps, preserves important constraints, and says how to verify the change.
 
+Start with [GPT-6.2 Sol](https://learn.chatgpt.com/codex/models?surface=app#app-gpt-62-sol) for everyday coding.
+For a bug that spans several services, try [GPT-6.3 Astra](https://learn.chatgpt.com/codex/models?surface=app#app-gpt-63-astra)
+and ask it to trace the failure, fix it, and verify the result.
+
 
 For a multi-step task, enter `/plan` in the app composer when you want Codex to
 investigate and propose an approach before editing. When [Goal mode](https://learn.chatgpt.com/codex/long-running-work)

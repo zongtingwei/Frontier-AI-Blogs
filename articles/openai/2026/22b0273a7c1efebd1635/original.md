@@ -172,13 +172,15 @@ When you enable `--json`, `stdout` becomes a JSONL stream of structured events. 
 
 These checks are intentionally lightweight. They give you fast, explainable signals before you add any model-based grading.
 
-### **A minimal Node.js runner**
+### **A minimal runner**
 
-A “good enough” approach looks like this:
+The Java variant runs the same evaluation through the native Codex CLI. Both versions follow this sequence:
 
-1. For each prompt, run `codex exec --json --full-auto "<prompt>"`
+1. For each prompt, run `codex exec --json --sandbox workspace-write "<prompt>"`
 2. Save the JSONL trace to disk
 3. Parse the trace and run deterministic checks over the events
+
+Save the Go runner as `eval.go` and run `go run eval.go` from the project containing your `setup-demo-app` skill. Start from a checkout without a `demo-app` entry; the runner rejects existing output. It uses the installed Codex CLI and writes `evals/artifacts/test-01.jsonl` in that project. The trace remains available after success or failure; the runner reports its path with the result or error.
 
 ```
 // evals/run-setup-demo-app-evals.mjs

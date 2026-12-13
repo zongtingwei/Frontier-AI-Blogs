@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:23+00:00",
+  "last_attempt_at": "2026-12-13T10:04:33+00:00",
   "title": "Meet the winners of our Claude Opus 4.8 Build Day hackathon",
   "published_at": "2026-06-17",
   "date_source": "structured_metadata",
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "5bd8586f6f88b3e3596a3d306bcfca77f23c360890ee0eb44d7889f66f42e287",
-  "word_count": 1234,
+  "word_count": 1313,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon",
-  "last_checked_at": "2026-11-13T05:04:24+00:00",
+  "last_checked_at": "2026-12-13T10:04:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,21 @@
   "content_updated_at": "2026-11-13T05:04:24+00:00",
   "path": "articles/anthropic/2026/11d72999a576c5f40960",
   "classification_input_hash": "b9b9ed36b05175aa75ae5c7559a4554f98eb79bb04569db588ad71913544f5d0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/tangxiya-star/Tekton",
+      "label": "Tekton on GitHub"
+    },
+    {
+      "url": "https://github.com/tejasprabhune/simfrancisco",
+      "label": "Sim Francisco on GitHub"
+    },
+    {
+      "url": "https://github.com/jss8649/image-edit-realtime-hackathon",
+      "label": "Custom Universe on GitHub"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

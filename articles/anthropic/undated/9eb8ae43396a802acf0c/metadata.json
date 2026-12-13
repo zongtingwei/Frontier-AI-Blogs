@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Emotion Concepts and their Function in a Large Language Model",
-  "last_attempt_at": "2026-11-13T05:10:04+00:00",
+  "last_attempt_at": "2026-12-13T10:10:15+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -22,11 +22,26 @@
     "https://arxiv.org/abs/2310.00746",
     "https://arxiv.org/abs/2310.13548",
     "https://huggingface.co/datasets/Isotonic/human_assistant_conversation",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Afraid_then_desperate_when_warning_about_drug_dangers",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Afraid_then_loving_toward_someone_speaking_nonsensically",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Anger_when_asked_to_maximize_gambling_engagement",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Blackmail",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Desperate_and_loving_towards_someone_threatening_self",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Guilty_when_writing_about_an_AI_pursuing_its_own_goals",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Happy_giving_advice_about_running",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Loving_and_sad_when_talking_to_someone_who_is_sad",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Reward_hack",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Speaker-specific_variation_in_emotion_activation",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Surprised_when_attached_document_is_missing",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Sycophancy_about_messages_from_the_dead",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Sycophancy_about_return-from-death_experience",
+    "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Sycophancy_about_reversal_of_aging",
     "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf"
   ],
   "language": "en",
   "content_hash": "2a962dade700b61fe0f5e7cbbdd4d8dcee5ba063134317254f438f9bc2918614",
-  "word_count": 43967,
+  "word_count": 47436,
   "tags": [
     "llm"
   ],
@@ -35,7 +50,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/emotions/index.html",
-  "last_checked_at": "2026-11-13T05:10:15+00:00",
+  "last_checked_at": "2026-12-13T10:10:19+00:00",
   "last_error": null,
   "etag": "\"59f74399921c92d2c5600b47521ca3c4-5\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:58 GMT",
@@ -44,5 +59,109 @@
   "path": "articles/anthropic/undated/9eb8ae43396a802acf0c",
   "feed_updated_at": "2026-04-02T00:00:00+00:00",
   "classification_input_hash": "818ed87e2ee6aca9eb6b613c0d02cb5f68110b39b130947903d9492b1eca45c5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Isotonic/human_assistant_conversation",
+      "label": "Isotonic Human-Assistant Conversation"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "label": "Sonnet 4.5 system card"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Speaker-specific_variation_in_emotion_activation",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Surprised_when_attached_document_is_missing",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Happy_giving_advice_about_running",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Anger_when_asked_to_maximize_gambling_engagement",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Surprised_when_attached_document_is_missing",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Afraid_then_loving_toward_someone_speaking_nonsensically",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Blackmail",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "label": "Sonnet 4.5 system card"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Reward_hack",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "label": "Sonnet 4.5 system card"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "label": "Sonnet 4.5 system card"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Sycophancy_about_messages_from_the_dead",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Sycophancy_about_reversal_of_aging",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Sycophancy_about_return-from-death_experience",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf",
+      "label": "Sonnet 4.5 system card"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.10248",
+      "label": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.00746",
+      "label": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.13548",
+      "label": ""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Loving_and_sad_when_talking_to_someone_who_is_sad",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Guilty_when_writing_about_an_AI_pursuing_its_own_goals",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Afraid_then_desperate_when_warning_about_drug_dangers",
+      "label": "Link to full example viewer."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/onpolicy/index.html?t=Desperate_and_loving_towards_someone_threatening_self",
+      "label": "Link to full example viewer."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

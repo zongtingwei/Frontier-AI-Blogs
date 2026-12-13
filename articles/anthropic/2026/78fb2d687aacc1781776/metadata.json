@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:36+00:00",
+  "last_attempt_at": "2026-12-13T10:04:04+00:00",
   "title": "Claude in Chrome is generally available ",
   "published_at": "2026-08-26",
   "date_source": "structured_metadata",
@@ -20,25 +20,26 @@
     "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf#page=76.73"
   ],
   "language": "en",
-  "content_hash": "822da07e9b9e836178d96a5700880ff3304cc0361732086f9022254c2844ad41",
-  "word_count": 1034,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We train probes to scan those results for potential prompt injections. When a probe detects a likely attack, Claude is warned to treat the content with suspicion",
-    "productivity": "It can view the page you’re on and take actions like reading and typing text, clicking links, navigating between pages, and filling out forms"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f6f6913648b148d8ecd8e66a97047d452c8be0204f78f7b27650d5752cab8f58",
+  "word_count": 1209,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-in-chrome-generally-available",
-  "last_checked_at": "2026-11-13T05:08:37+00:00",
+  "last_checked_at": "2026-12-13T10:04:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:37+00:00",
-  "content_updated_at": "2026-11-13T05:08:37+00:00",
+  "content_updated_at": "2026-12-13T10:04:06+00:00",
   "path": "articles/anthropic/2026/78fb2d687aacc1781776",
-  "classification_input_hash": "8948fd5c689e3c23a2a5af7d0205a1e87ccab11798a7cf28bb0aae6a2d190158",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf#page=76.73",
+      "label": "current evaluation"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

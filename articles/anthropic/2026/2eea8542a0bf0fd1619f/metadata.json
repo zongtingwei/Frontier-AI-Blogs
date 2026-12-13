@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:34+00:00",
+  "last_attempt_at": "2026-12-13T10:03:51+00:00",
   "title": "Build live dashboards and animate explainers with Claude ",
   "published_at": "2026-10-08",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "2e5d60caa9503e5fc5964d5244d258b1c7f0a7c6f705ebc9ff1bc1feb17dd729",
-  "word_count": 963,
+  "word_count": 1049,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/dashboards-and-motion",
-  "last_checked_at": "2026-11-13T05:05:35+00:00",
+  "last_checked_at": "2026-12-13T10:03:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:05:35+00:00",
   "path": "articles/anthropic/2026/2eea8542a0bf0fd1619f",
   "classification_input_hash": "9bafe35507dcb1e6b204b527e84bdd401b62bd7c8c3ff5b2bb2781c70a21ad7e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

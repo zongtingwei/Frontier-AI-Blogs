@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
-  "last_attempt_at": "2026-11-13T05:16:28+00:00",
+  "last_attempt_at": "2026-12-13T10:05:35+00:00",
   "published_at": "2025-12-19",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -45,7 +45,7 @@
   ],
   "language": "en",
   "content_hash": "3bfe71003d9ff4ddf86eb323d29041613fa3dcbae8c7bfe8ef225f36126aa0c5",
-  "word_count": 1802,
+  "word_count": 2064,
   "tags": [
     "llm"
   ],
@@ -54,7 +54,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/activation-oracles",
-  "last_checked_at": "2026-11-13T05:16:31+00:00",
+  "last_checked_at": "2026-12-13T10:05:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -64,5 +64,139 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "123e07f93e122db4fedbbb7202dd53aae99f650c4fe8a7f8b98836622b8b1500",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2512.15674",
+      "label": "📄"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15674",
+      "label": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15674",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/adamkarvonen/activation_oracles",
+      "label": "💻 Code"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "decomposing activations into semantically m"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "eaningful units"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.08686",
+      "label": "LatentQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.08686",
+      "label": "Pan et al. (2024)"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "differentially useful auditing affordance"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.01070",
+      "label": "Cywiński et al. (2025)"
+    },
+    {
+      "url": "https://www.arxiv.org/abs/2510.13900",
+      "label": "Minder et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "emergently misaligned"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/crosscoders/index.html#model-diffing",
+      "label": "model diffing"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.01070",
+      "label": "Cywiński et al. (2025)"
+    },
+    {
+      "url": "https://www.arxiv.org/abs/2510.13900",
+      "label": "Minder et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.06102",
+      "label": "Patchscopes"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.03658",
+      "label": "linearly"
+    },
+    {
+      "url": "https://aclanthology.org/N13-1090.pdf",
+      "label": "compose"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "geometry"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.14860",
+      "label": "of"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#feature-manifolds",
+      "label": "these"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
+      "label": "representations"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "What"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.05217",
+      "label": "algorithms"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.00593",
+      "label": "are"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+      "label": "encoded"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.05262",
+      "label": "in"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.04625",
+      "label": "LLM"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "weights"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.02469",
+      "label": "what an LLM believes about the user"
+    },
+    {
+      "url": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf",
+      "label": "bitter lesson"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15674",
+      "label": "read our"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15674",
+      "label": "paper"
+    }
+  ]
 }

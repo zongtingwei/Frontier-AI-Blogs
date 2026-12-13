@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T16:58:02.000Z",
-  "last_attempt_at": "2026-11-13T05:11:30+00:00",
+  "last_attempt_at": "2026-12-13T10:08:03+00:00",
   "title": "Decomposing language models into understandable components",
   "published_at": "2023-10-05",
   "date_source": "structured_metadata",
@@ -21,25 +21,44 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
-  "language": "en",
-  "content_hash": "329ac7e0b9a1fbd304c655f70888268e7c4aa145bd3849294710d963de45b803",
-  "word_count": 793,
-  "tags": [
-    "llm"
+  "resources": [
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-feature-splitting",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-83"
   ],
-  "tag_evidence": {
-    "llm": "we decompose a layer with 512 neurons into more than 4000 features which separately represent things like DNA sequences, legal language, HTTP requests"
-  },
-  "classification_method": "semantic_topics_v2",
+  "language": "en",
+  "content_hash": "3039618896fa9aa3065169651790aec9ee37d7c48efacdb1b17025fc8fb7f440",
+  "word_count": 903,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/decomposing-language-models-into-understandable-components",
-  "last_checked_at": "2026-11-13T05:11:30+00:00",
+  "last_checked_at": "2026-12-13T10:08:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:30+00:00",
-  "content_updated_at": "2026-11-13T05:11:30+00:00",
+  "content_updated_at": "2026-12-13T10:08:04+00:00",
   "path": "articles/anthropic/2023/c355237bfc2d213d2410",
-  "classification_input_hash": "040bb2f70977f171430255d3579c1510e7ffd7fdb488829a9eb95feafeb44566",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html#feature-83",
+      "label": "a single neuron"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-feature-splitting",
+      "label": "varying the resolution"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

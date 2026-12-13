@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:36+00:00",
+  "last_attempt_at": "2026-12-13T10:10:51+00:00",
   "title": "Grab scales personalized merchant support across Southeast Asia with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "e4f46c32c96c9e560479a82b53b90cb0175807e396e0790888b4982547dec50c",
-  "word_count": 745,
+  "word_count": 769,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/grab",
-  "last_checked_at": "2026-11-13T05:07:37+00:00",
+  "last_checked_at": "2026-12-13T10:10:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:37+00:00",
   "path": "articles/anthropic/undated/5f2b9691078d160bf32c",
   "classification_input_hash": "79f4e9c57a3b5114d2da2ee8fd8b4f8528200ffc8ccfeed1dea85fc73f681af7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

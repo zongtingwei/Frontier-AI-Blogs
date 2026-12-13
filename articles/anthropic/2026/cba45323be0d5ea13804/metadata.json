@@ -9,7 +9,7 @@
     "https://claude.dev/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-24",
-  "last_attempt_at": "2026-11-13T05:11:48+00:00",
+  "last_attempt_at": "2026-12-13T10:04:17+00:00",
   "title": "The new rules of context engineering for Claude 5 generation models",
   "published_at": "2026-07-24",
   "date_source": "structured_metadata",
@@ -22,25 +22,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "69e47a751d1c0adfb1521a462cfbe56fab1c872b97fa53d245da5a56493e27f8",
-  "word_count": 1538,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Overall, we found that we were overconstraining Claude Code, both through our system prompt and in our CLAUDE.md files and skills.",
-    "productivity": "Keep your CLAUDE.md lightweight and briefly describe what your repo is for, but spend most of the tokens on gotchas inside of the codebase."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a570ccfad6297e41d334dca50118322332948b84c6edeb54f2e2e7a2a6173d5c",
+  "word_count": 1688,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
-  "last_checked_at": "2026-11-13T05:11:49+00:00",
+  "last_checked_at": "2026-12-13T10:04:17+00:00",
   "last_error": null,
-  "etag": "W/\"ed2bf4a2b593bfe37a442879883bb18e\"",
+  "etag": "W/\"682a98e6700e594ac1ae849ccb84e41c\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:49+00:00",
-  "content_updated_at": "2026-11-13T05:11:49+00:00",
+  "content_updated_at": "2026-12-13T10:04:17+00:00",
   "path": "articles/anthropic/2026/cba45323be0d5ea13804",
-  "classification_input_hash": "ab213a34c533eb63a7d6905ce49cb595214bdbd70faa5e498b381eb38b57f5fd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

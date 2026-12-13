@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-15",
   "title": "How the Claude Code team does code review",
-  "last_attempt_at": "2026-11-13T05:08:13+00:00",
+  "last_attempt_at": "2026-12-13T10:03:48+00:00",
   "published_at": "2026-10-15",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -33,25 +33,21 @@
   ],
   "resources": [],
   "language": "en",
-  "content_hash": "542cfec8d2fb023d264bc204330a86f08bd0eaa8b2ab3bfcd024264bee6df719",
-  "word_count": 3153,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Then a subagent reviews the diff with fresh context.",
-    "productivity": "This post covers the code review flow on the Claude Code team and how it has evolved."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "68da0b4f28d0283f7e9b57c83238eb295e3cbb084652a6d9d987c51952be5e42",
+  "word_count": 3347,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/solving-code-review-at-anthropic",
-  "last_checked_at": "2026-11-13T05:08:14+00:00",
+  "last_checked_at": "2026-12-13T10:03:48+00:00",
   "last_error": null,
-  "etag": "W/\"1d6960e4a1f6919828fdd0d912516f13\"",
+  "etag": "W/\"9a864eba08cfd3009a4c9deddd46b8e8\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:14+00:00",
-  "content_updated_at": "2026-11-13T05:08:14+00:00",
+  "content_updated_at": "2026-12-13T10:03:48+00:00",
   "path": "articles/anthropic/2026/6d6f8ad0753534aab211",
-  "classification_input_hash": "bed3f96c86d73ff9992d2012981552ef99db8b15613d207ec72ac8de674e7cf8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

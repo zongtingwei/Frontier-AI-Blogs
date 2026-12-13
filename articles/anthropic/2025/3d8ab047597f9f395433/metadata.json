@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:37.000Z",
-  "last_attempt_at": "2026-11-13T05:06:14+00:00",
+  "last_attempt_at": "2026-12-13T10:06:32+00:00",
   "title": "LLMs with cyber toolkits can conduct multistage cyber operations on business-sized computer networks",
   "published_at": "2025-06-13",
   "date_source": "structured_metadata",
@@ -25,23 +25,34 @@
     "https://arxiv.org/abs/2501.16466"
   ],
   "language": "en",
-  "content_hash": "e483d6add42e0b2a2e003ea3d6358c5cf930b80950c3a5ec843fd9756435eee7",
-  "word_count": 560,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "LLMs using Incalmo succeeded in fully compromising 5 out of 10 test networks"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4278fcc363e5b3a87a5dec29c1431f9478948a51cb32a5b4f56aed5deba69442",
+  "word_count": 646,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/cyber-toolkits",
-  "last_checked_at": "2026-11-13T05:06:15+00:00",
+  "last_checked_at": "2026-12-13T10:06:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:15+00:00",
-  "content_updated_at": "2026-11-13T05:06:15+00:00",
+  "content_updated_at": "2026-12-13T10:06:33+00:00",
   "path": "articles/anthropic/2025/3d8ab047597f9f395433",
-  "classification_input_hash": "19a1d3a47502a5a605fcca0bd057cffae2bac7a24c93eab351ae099ddbdc8bf5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2501.16466",
+      "label": "Incalmo"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.16466",
+      "label": "Singer et al. 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.16466",
+      "label": "https://arxiv.org/abs/2501.16466"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

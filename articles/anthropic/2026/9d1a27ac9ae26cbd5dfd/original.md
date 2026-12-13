@@ -6,7 +6,7 @@ Source: https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-
 
 How to organize AI-driven modernization projects for critical systems and regulated enterprises.
 
-*In our **Notes from the Field** series, Anthropic forward deployed engineers share best practices inspired by real customer deployments. In this article, we share our experience managing large code modernization projects.*
+*In our [**Notes from the Field**](https://claude.com/resources/collections/notes-from-the-field) series, Anthropic forward deployed engineers share best practices inspired by real customer deployments. In this article, we share our experience managing large code modernization projects.*
 
 [Code modernizations](https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization) once scoped as multi-year, all-hands efforts can now finish in months (or [weeks](https://claude.com/resources/articles/ai-code-migration)), but the organizational work on either side often remains the same.
 
@@ -21,8 +21,8 @@ We break this process into six steps:
 1. **Define the target:** the tech stack and behavior the modernized code must have.
 2. **Create the certificate:** the conditions that the changes must meet to be considered correct in the target state.
 3. **Set the promotion policy:** the path by which certified changes get into production at the rate they’re produced.
-4. **Put the prerequisites in place:** environment, CI/CD, review capacity, and approvals.
-5. **Build and refine the agentic workflow:** the custom Claude Code [dynamic workflow](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code) that distributes the modernization across many smaller parallel subagent workstreams that produce the changes. This is built around the target, certificate, and promotion policy.
+4. **Put the prerequisites in place:** environment, [CI/CD](https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic), review capacity, and approvals.
+5. **Build and refine the agentic workflow:** the custom Claude Code [dynamic workflow](https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code) that distributes the modernization across many smaller [parallel subagent workstreams](https://claude.com/resources/articles/subagents-in-claude-code) that produce the changes. This is built around the target, certificate, and promotion policy.
 6. **Run the modernization:** prove the workflow end to end on a small partition of the codebase, then scale.
 
 ## **Step 1: Define the target**
@@ -30,6 +30,12 @@ We break this process into six steps:
 The **target** is the end state of the modernization. The desired end state determines which of the three kinds of modernization you are doing, detailed in the table below.
 
 ### **Determine the modernization type**
+
+| Type | What it is | Choose when | The target is | 
+|---|---|---|---|
+| **Uplift** | Same-stack version bump (e.g., C++11 → C++20). | The stack is fine but the version has fallen behind: end-of-life runtimes, unpatched security issues, dependencies you can no longer upgrade. | A runtime version and package set. | 
+| **Transform** | Cross-stack rewrite that keeps behavior fixed (e.g., COBOL → Java). | The stack is the problem to resolve and the behavior is trusted. | Everything needed for an uplift, plus the language, frameworks, and architectural conventions the new code must follow. | 
+| **Reimagine** | Greenfield rebuild on a new architecture with modified behavior. | The behavior needs to be changed alongside the code. | Everything needed for a transform, plus a written behavioral spec for the new system. | 
 
 Determining which type of modernization to do is often debated inside an organization. In our experience, the people closest to production want the stack swapped with behavior held constant to contain risk (transform modernization). On the other side are often the engineers who have lived with the codebase and want the modernization to pay down tech debt, plus other business stakeholders who want to take the opportunity to name new requirements (reimagine modernization).
 
@@ -143,7 +149,7 @@ Much of this step runs through teams outside the modernization: platform or infr
 ### **Security and compliance**
 
 - A model access path for Claude Code approved for source code
-- Least-privilege access for the agentic workflow: write only to modernization branches and no production credentials
+- [Least-privilege access for the agentic workflow](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents#chapter-2): write only to modernization branches and no production credentials
 - Secrets and PII scrubbed or masked from the modernization branch
 - Every change traceable and PR linked to an agent transcript and certificate evidence
 - License and vulnerability checks on new dependencies

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:23+00:00",
+  "last_attempt_at": "2026-12-13T10:05:50+00:00",
   "title": "Improving frontend design through Skills",
   "published_at": "2025-11-12",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   ],
   "language": "en",
   "content_hash": "dae0663f79085b6322a5e753ff57273691d7ba97a6cd5055596c56891d6be245",
-  "word_count": 2144,
+  "word_count": 2425,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
-  "last_checked_at": "2026-11-13T05:07:24+00:00",
+  "last_checked_at": "2026-12-13T10:05:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,25 @@
   "content_updated_at": "2026-11-13T05:07:24+00:00",
   "path": "articles/anthropic/2025/58ed45a6e9f9d5c1b548",
   "classification_input_hash": "d98a26ca64524611931ef21d5cba24f457b10a66ff77a7485cc42705c9abe2cc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills/blob/main/web-artifacts-builder/SKILL.md",
+      "label": "web-artifacts-builder skill"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/blob/main/coding/prompting_for_frontend_aesthetics.ipynb",
+      "label": "frontend design cookbook"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design",
+      "label": "new frontend design plugin in Claude Code"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skill-creator",
+      "label": "skill-creator"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

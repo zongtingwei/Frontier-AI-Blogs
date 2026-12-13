@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T08:01:45.942Z",
   "title": "OpenAI Scholars 2020: Applications open",
   "published_at": "2019-10-11",
-  "last_attempt_at": "2026-11-13T05:04:13+00:00",
+  "last_attempt_at": "2026-12-13T10:08:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-scholars-2020",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "ac08a9aec8839f77112b84cb3cc08a9a35db413b8ec98e1897d72b8a746be10c",
-  "word_count": 633,
+  "word_count": 730,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-scholars-2020",
-  "last_checked_at": "2026-11-13T05:04:14+00:00",
+  "last_checked_at": "2026-12-13T10:08:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2019/0dc505378e653ae31d9a",
   "feed_published_at": "2019-10-11",
   "classification_input_hash": "56353a8e5c90f2a774d1edf81499371bbc2c484fa1aefd6c98f241a682893784",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2019-10-11",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

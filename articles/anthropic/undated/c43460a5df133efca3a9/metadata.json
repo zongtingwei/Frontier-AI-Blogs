@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:11:32+00:00",
+  "last_attempt_at": "2026-12-13T10:09:53+00:00",
   "title": "Aura Intelligence enhances decision intelligence with Claude in Amazon Bedrock",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "2deff6d3d70cd94ef6c65105d0eb67a3ad583747362208cd4fe08da63993e55d",
-  "word_count": 844,
+  "word_count": 856,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/aura",
-  "last_checked_at": "2026-11-13T05:11:34+00:00",
+  "last_checked_at": "2026-12-13T10:09:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:11:34+00:00",
   "path": "articles/anthropic/undated/c43460a5df133efca3a9",
   "classification_input_hash": "7afe9e082bccf8e1326dfe4e4f049ed77b36af640e0585f6279e82b3b0ff81a9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

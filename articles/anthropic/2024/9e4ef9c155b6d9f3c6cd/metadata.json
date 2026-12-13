@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-13T22:14:03.000Z",
-  "last_attempt_at": "2026-11-13T05:10:03+00:00",
+  "last_attempt_at": "2026-12-13T10:07:22+00:00",
   "title": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
   "published_at": "2024-10-22",
   "date_source": "structured_metadata",
@@ -26,25 +26,30 @@
     "https://github.com/sierra-research/tau-bench"
   ],
   "language": "en",
-  "content_hash": "746c7d980602e2d72a670c63b7aa3daa5fc3d5d1b366a64e94557509c0b6b4bb",
-  "word_count": 1067,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude 3.5 Sonnet is the first frontier AI model to offer computer use in public beta.",
-    "productivity": "The updated Claude 3.5 Sonnet shows wide-ranging improvements on industry benchmarks, with particularly strong gains in agentic coding and tool use tasks."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "dd2bcf5cdf3922cea8d1fdf9d8469e24a7b4393aacd4a0cecec5d4bcece07174",
+  "word_count": 1273,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
-  "last_checked_at": "2026-11-13T05:10:05+00:00",
+  "last_checked_at": "2026-12-13T10:07:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:05+00:00",
-  "content_updated_at": "2026-11-13T05:10:05+00:00",
+  "content_updated_at": "2026-12-13T10:07:23+00:00",
   "path": "articles/anthropic/2024/9e4ef9c155b6d9f3c6cd",
-  "classification_input_hash": "7d324e33e8f107b1b8b8b0a3d8d1d609a1dc5dd521f95f791c3da37229de3bf6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/sierra-research/tau-bench",
+      "label": "TAU-bench"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/1cd9d098ac3e6467/original/Claude-3-Model-Card-October-Addendum.pdf",
+      "label": "our new models"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

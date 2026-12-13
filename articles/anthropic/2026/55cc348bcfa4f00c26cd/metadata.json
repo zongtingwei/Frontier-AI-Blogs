@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:39:31.000Z",
-  "last_attempt_at": "2026-11-13T05:07:09+00:00",
+  "last_attempt_at": "2026-12-13T10:05:21+00:00",
   "title": "Anthropic partners with CodePath to bring Claude to the US’s largest collegiate computer science program",
   "published_at": "2026-02-13",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "80dae50e445ce1e4c4e64b1691a3996ea77056cc97bfbf54e2e798d282a61d66",
-  "word_count": 561,
+  "word_count": 652,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-codepath-partnership",
-  "last_checked_at": "2026-11-13T05:07:10+00:00",
+  "last_checked_at": "2026-12-13T10:05:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:07:10+00:00",
   "path": "articles/anthropic/2026/55cc348bcfa4f00c26cd",
   "classification_input_hash": "f05435aa4f37f97032695967d22768c2d657f8dcb798c1af7f6d242327b3fd2a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:19+00:00",
+  "last_attempt_at": "2026-12-13T10:11:09+00:00",
   "title": "Tines transforms workflow automation with Claude in Amazon Bedrock",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "74f8cd55e261048edf07902f1f9379606b1fa73a0b7613629273fb2c1fc01ed5",
-  "word_count": 800,
+  "word_count": 832,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tines",
-  "last_checked_at": "2026-11-13T05:06:20+00:00",
+  "last_checked_at": "2026-12-13T10:11:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:06:20+00:00",
   "path": "articles/anthropic/undated/3faf33f17ea086ef158e",
   "classification_input_hash": "e0cb5af1518c36576ff78076cea834f6911685f831c602fffd910635e0b2ac2d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:11+00:00",
+  "last_attempt_at": "2026-12-13T10:04:41+00:00",
   "title": "How Anthropic's finance team uses Claude to shape the narrative behind the numbers",
   "published_at": "2026-05-22",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "d8c69dc0327b2d2e8e362595d911e85bc18d69684120ee26f3b0292aa4d7ffe3",
-  "word_count": 1371,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Reconciles numbers across slides and checks narrative consistency"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b1412ba39e38f7e30cc8f5b025432691708e657c09fe96f193982860399597c5",
+  "word_count": 1486,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
-  "last_checked_at": "2026-11-13T05:04:13+00:00",
+  "last_checked_at": "2026-12-13T10:04:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:13+00:00",
-  "content_updated_at": "2026-11-13T05:04:13+00:00",
+  "content_updated_at": "2026-12-13T10:04:43+00:00",
   "path": "articles/anthropic/2026/0cede79b9ce5e98c09ea",
-  "classification_input_hash": "69bfa806c8647433d6e63406bda736802cdb867dc37084b5821da739c27fe650",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

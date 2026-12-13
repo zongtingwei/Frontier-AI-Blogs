@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-09T21:21:39.000Z",
-  "last_attempt_at": "2026-11-13T05:19:31+00:00",
+  "last_attempt_at": "2026-12-13T10:03:38+00:00",
   "title": ":Claude: Fable 5.1 and Mythos 5.1",
   "published_at": null,
   "date_source": null,
@@ -19,29 +19,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "1601f36a65720bcf0ebc99da15be53baaa02e4eef3cf664a02fec894f6765cc5",
-  "word_count": 3613,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1.",
-    "productivity": "world’s most advanced models for coding and knowledge work",
-    "life-sciences": "Mythos 5.1 proved able to design very high-affinity binders."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "bc87e1dcbfa3ba9fd24dcc14e5f545a2c10f6628aa45fbe7d25a1a282342ed6e",
+  "word_count": 5621,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
-  "last_checked_at": "2026-11-13T05:19:32+00:00",
+  "last_checked_at": "2026-12-13T10:03:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:55+00:00",
-  "content_updated_at": "2026-11-13T05:12:55+00:00",
+  "content_updated_at": "2026-12-13T10:03:39+00:00",
   "path": "articles/anthropic/undated/e7232d52f37fd859a2ad",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "3c2e33b09ff7c07b70da95bc099c38edbad93e1024289d8570e9ea3483c7d398",
-  "aliases": []
+  "aliases": [],
+  "resource_links": []
 }

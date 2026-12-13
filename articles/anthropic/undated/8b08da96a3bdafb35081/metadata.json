@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Mechanistic Interpretability, Variables, and the Importance of Interpretable Bases",
-  "last_attempt_at": "2026-11-13T05:09:21+00:00",
+  "last_attempt_at": "2026-12-13T10:10:24+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,16 @@
   "description": null,
   "author": null,
   "resources": [
-    "https://math.berkeley.edu/~kpmann/Lakatos.pdf"
+    "https://math.berkeley.edu/~kpmann/Lakatos.pdf",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html",
+    "https://transformer-circuits.pub/2021/framework/index.html#def-privileged-basis",
+    "https://transformer-circuits.pub/2022/solu/index.html",
+    "https://transformer-circuits.pub/2022/solu/index.html#section-3"
   ],
   "language": "en",
   "content_hash": "7f77c26c977ede0fb9c7ec13a7ad907f00568fd319f385aa0c7ac15aceb4fcb0",
-  "word_count": 2108,
+  "word_count": 2211,
   "tags": [
     "llm"
   ],
@@ -31,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
-  "last_checked_at": "2026-11-13T05:09:21+00:00",
+  "last_checked_at": "2026-12-13T10:10:25+00:00",
   "last_error": null,
   "etag": "W/\"9cca4c009ed7898fccb4efc2b0ada295\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:17 GMT",
@@ -40,5 +45,41 @@
   "path": "articles/anthropic/undated/8b08da96a3bdafb35081",
   "feed_updated_at": "2022-06-27T00:00:00+00:00",
   "classification_input_hash": "a026c74cf4f07efaa707586764231ec64cf7e8bbe5622520b6dcce76252aed5f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "Elhage"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "et al"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#def-privileged-basis",
+      "label": "privileged basis"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html",
+      "label": "SoLU paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html#section-3",
+      "label": "Section 3"
+    },
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits thread"
+    },
+    {
+      "url": "https://math.berkeley.edu/~kpmann/Lakatos.pdf",
+      "label": "Proofs and Refutations"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

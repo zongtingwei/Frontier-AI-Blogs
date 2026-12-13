@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T21:27:18.711Z",
   "title": "GPT‑5: Cursor",
   "published_at": "2025-08-07",
-  "last_attempt_at": "2026-11-13T05:16:05+00:00",
+  "last_attempt_at": "2026-12-13T10:06:16+00:00",
   "last_error": null,
   "path": "articles/openai/2025/e0ce349c4273ab43f9d4",
   "feed_published_at": "2025-08-07",
@@ -27,18 +27,24 @@
   "language": "en-US",
   "page_published_at": "2025-08-07",
   "content_hash": "813b84f71454acd83ffcb4f6062735e1a02481d1a6e7f2cfbb43fdf3d5425de7",
-  "word_count": 51,
+  "word_count": 52,
   "tags": [],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-cursor",
-  "last_checked_at": "2026-11-13T05:16:09+00:00",
+  "last_checked_at": "2026-12-13T10:06:18+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:09+00:00",
   "content_updated_at": "2026-11-13T05:16:09+00:00",
   "classification_input_hash": "347654f62c2127e8ffbd77a4c2640d1d0c1928305c70fc5a0a0dc10fd110d82d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-08T01:25:01.000Z",
-  "last_attempt_at": "2026-11-13T05:12:15+00:00",
+  "last_attempt_at": "2026-12-13T10:06:31+00:00",
   "title": "SHADE-Arena: Evaluating sabotage and monitoring in LLM agents",
   "published_at": "2025-06-16",
   "date_source": "structured_metadata",
@@ -26,23 +26,38 @@
     "https://www.arxiv.org/abs/2506.15740"
   ],
   "language": "en",
-  "content_hash": "6fc3d2ca9972e7212b07055daae834cd3085704d17e2ea3f0e2ada8aed39feea",
-  "word_count": 1781,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a new set of more complex evaluations from a suite called SHADE (Subtle Harmful Agent Detection & Evaluation) Arena"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "3f00312bde5554e0259b4b4c23bff8492cade08e8687b6fd48af4af0d3f6bc6d",
+  "word_count": 1989,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/shade-arena-sabotage-monitoring",
-  "last_checked_at": "2026-11-13T05:12:16+00:00",
+  "last_checked_at": "2026-12-13T10:06:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:16+00:00",
-  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-12-13T10:06:32+00:00",
   "path": "articles/anthropic/2025/d8bfee5124183804898d",
-  "classification_input_hash": "9b9c88ebb04f0c81241d6d18559d6960f85cb1c7c7178ce025cd6e70de94c5d9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.arxiv.org/abs/2506.15740",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://www.arxiv.org/abs/2506.15740",
+      "label": "new paper"
+    },
+    {
+      "url": "https://www.arxiv.org/abs/2506.15740",
+      "label": "the full paper"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/4fb35becb0cd87e1/original/SHADE-Arena-Paper.pdf",
+      "label": "paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

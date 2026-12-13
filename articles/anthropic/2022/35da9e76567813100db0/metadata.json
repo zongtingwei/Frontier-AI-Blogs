@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:29.000Z",
-  "last_attempt_at": "2026-11-13T05:05:55+00:00",
+  "last_attempt_at": "2026-12-13T10:08:22+00:00",
   "title": "Predictability and Surprise in Large Generative Models",
   "published_at": "2022-02-15",
   "date_source": "structured_metadata",
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "c274b942a380e02250868447c112a4a793a5f7e2368aec3197893d5725b366d2",
-  "word_count": 232,
+  "word_count": 236,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models",
-  "last_checked_at": "2026-11-13T05:05:57+00:00",
+  "last_checked_at": "2026-12-13T10:08:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,17 @@
   "content_updated_at": "2026-11-13T05:05:57+00:00",
   "path": "articles/anthropic/2022/35da9e76567813100db0",
   "classification_input_hash": "c599f54425a1baf87aab5804bffb53167036963c7e8900182064be90564f1b67",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2202.07785",
+      "label": "Read Paper"
+    },
+    {
+      "url": "https://assets.claude.com/4ff80d7f8a98bf096cd543ec61ddc50de3ad8b16.pdf",
+      "label": "Predictability and Surprise Memo"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

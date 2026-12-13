@@ -26,7 +26,7 @@ Sonnet 5.5 improves on Sonnet 5 across domains—in some cases dramatically. On 
 |---|---|---|---|---|
 | Agentic codingTerminal-Bench 4.0 | 70.6% | 10.3% | 66.4%¹ | — | 
 | Agentic codingFrontierCode 1.1 (Main) | 46.2%Max² | 42.4% | 54.4% | 49.3% | 
-|  | 52.1%Xhigh |  |  |  | 
+|  | 52.1%Xhigh | — | — | — | 
 | Agentic codingCursorBench 4.0 | 55.5% | 34.1% | 57.8% | — | 
 | Knowledge workGDPval-AA v2.1³ | 1844 | 1449 | 1846 | 1487⁴ | 
 | Knowledge workAA-Briefcase v1.1³ | 1811 | 1359 | 1822 | 1483⁴ | 
@@ -58,11 +58,50 @@ Sonnet 5.5’s jump in performance is particularly noticeable in coding. At High
 
 Early testers appreciated how quickly Sonnet 5.5 can understand a codebase. They were also struck by its efficiency: in head-to-head runs, it batched tool calls together more than Sonnet 5, leading to fewer steps and lower costs.
 
+In Epic’s early testing, Claude Sonnet 5.5 cleared the same quality bar you’d expect from a higher-tier model, holding up on a system design audit and a data flow review. The new model managed tens of thousands of lines of code for gameplay system architecture, kept responses snappy, handled multi-hour tasks, and delivered with less prescriptive prompting.
+
+
+Claude Sonnet 5.5 cooks. Fast at coding and can be steered quickly in iterative workflows. But it can still work long if it needs to. It’s got some of Opus 5.5’s natural writing upgrades, which makes it more fun to work with.
+
+
+Claude Sonnet 5.5 shows better judgment than Sonnet 5 across different levels of complexity, while spending significantly fewer output tokens. Sonnet 5’s tendency to reach for web search too often and its high token use are both gone in this new model. We plan to move simple and moderate reviews over now, and more in the coming weeks.
+
+
+Claude Sonnet 5.5 delivers frontier-level performance on CursorBench 4.0 at 55.5%, second only to Opus 5.5. We think it will be a hit with developers looking to balance performance with cost.
+
+
+Across 118 real app builds, Claude Sonnet 5.5 produced apps that scored level with Opus 5. It got there in 3.6 iterations per build on average, where Opus 5 took 7.7. It had the fewest failed tool calls of any model we compared. It also rarely stopped mid-build to ask the user a question, so fewer builds stall waiting on someone to answer.
+
+
+At Unity, we have a high bar for task completion. Projects are reopened and results are checked at runtime, so a task only counts when the change works, not when the model says it’s done. The majority of Claude Sonnet 5.5’s work passed that check. It also completed 90% of tasks in our multi-step Unity Editor and coding benchmark, beating similar models.
+
+
+When Claude Opus 5.5 sets the architecture and general framework for a game, I would feel confident in letting Sonnet 5.5 implement it. I’m impressed with Sonnet 5.5’s handling of long-running, complex tasks.
+
+
 ## Knowledge work
 
 Sonnet 5.5 shows gains in multiple areas of knowledge work. On GDPval-AA, which tests models on real-world tasks across 44 occupations and nine major industries, Sonnet 5.5 scores nearly level with Opus 5.5 and about 400 points above Sonnet 5. It’s close to Opus 5.5 in computer use and chart recognition, and clearly outperforms Sonnet 5 and GPT-6 Sol on long-horizon knowledge work.
 
 Early testers highlighted less quantifiable improvements. They found it to be a more natural conversational partner and remarked on its knack for design, noting that it adds polish to user interfaces and can follow slide templates to create decks that require minimal editing. In one internal test, we gave it a public company’s quarterly earnings materials and call transcripts, along with a slide template, and asked for a 10-slide operating review. Two experts judged its first draft to be ready to send as is.
+
+Without changing any of our prompts, Claude Sonnet 5.5 did better than Sonnet 5 on almost all of our offline Slackbot evals, in fewer steps and with about 14% fewer output tokens. When someone gives Slackbot a task, quality and speed are what matter most, and Sonnet 5.5 allows Slackbot to deliver better outcomes for users, faster.
+
+
+We fed Claude Sonnet 5.5 hundreds of real support use cases across replies and escalation requests. It made fewer wrong decisions and resolved tickets faster than the Claude models we use in production today. Tickets were processed 20% faster, getting our customers the help they need without the wait.
+
+
+On our private suite of 2,441 finance tasks covering Q&A, extraction, analysis, and forecasting, Claude Sonnet 5.5 scored ahead of Sonnet 5 and used about 121k tokens per answer, where Sonnet 5 used 497k. On our analyst search and retrieval work, it was better than Sonnet 5 in almost every way. For high-volume workflows, it had the best quality-to-cost tradeoff of the seven models we ran.
+
+
+Claude Sonnet 5.5 will give our customers in financial services and healthcare the confidence to use it for their most sensitive work. Sonnet 5.5 rechecks data in source documents, catching errors that Sonnet 5 failed to spot. Compared to the last model, Sonnet 5.5 was more accurate, 2.4x faster, and used 12% fewer total tokens.
+
+
+Claude Sonnet 5.5 thinks in fewer, more robust steps, so builders wait less to see progress. Our coding evals showed a third fewer tool calls and roughly half the shell runs to finish a task. For everyday coding and higher-effort conversations, that means faster iteration and a smoother build loop.
+
+
+With millions of Rovo-assisted actions powering our customers’ workflows each month, execution speed is critical. Claude Sonnet 5.5 will allow teams to run their Rovo Agents up to 30% faster than they could with Sonnet 5. I am excited to offer customers this choice.
+
 
 ## Cost and speed
 
@@ -70,21 +109,21 @@ Sonnet 5.5 requires fewer tokens per task than Sonnet 5, so it’s less expensiv
 
 A murmuration of 400 starlings in one HTML file
 
-![The previous model writing a starling murmuration program, then running it.](https://assets.claude.com/12508a2f98e088a8dddfae44091ec7c044d1619b.png?rect=0%2C0%2C1600%2C1000&w=3840&q=75&fm=webp&fit=max)
+![The previous model writing a starling murmuration program, then running it.](https://assets.claude.com/12508a2f98e088a8dddfae44091ec7c044d1619b.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max)
 
-![The latest model writing a starling murmuration program, then running it.](https://assets.claude.com/a3cf029019cdc16daee1f3f25634f3adeebe6011.png?rect=0%2C0%2C1600%2C1000&w=3840&q=75&fm=webp&fit=max)
+![The latest model writing a starling murmuration program, then running it.](https://assets.claude.com/a3cf029019cdc16daee1f3f25634f3adeebe6011.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max)
 
 Wind shaping sand dunes in one HTML file
 
-![The previous model writing a sand dunes program, then running it.](https://assets.claude.com/9fe6620fc9b2cfc0de00fed04295b2e5f9ee1829.png?rect=0%2C0%2C1600%2C1000&w=3840&q=75&fm=webp&fit=max)
+![The previous model writing a sand dunes program, then running it.](https://assets.claude.com/9fe6620fc9b2cfc0de00fed04295b2e5f9ee1829.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max)
 
-![The latest model writing a sand dunes program, then running it.](https://assets.claude.com/f42a27130b1184356690344aa6e19a0c6cd16c9d.png?rect=0%2C0%2C1600%2C1000&w=3840&q=75&fm=webp&fit=max)
+![The latest model writing a sand dunes program, then running it.](https://assets.claude.com/f42a27130b1184356690344aa6e19a0c6cd16c9d.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max)
 
 A clock made of 24 small clocks in one HTML file
 
-![The previous model writing a clock-of-clocks program, then running it.](https://assets.claude.com/4fb6d092939da357c6d745f8b7c250ef78f5f5e1.png?rect=0%2C0%2C1600%2C1000&w=3840&q=75&fm=webp&fit=max)
+![The previous model writing a clock-of-clocks program, then running it.](https://assets.claude.com/4fb6d092939da357c6d745f8b7c250ef78f5f5e1.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max)
 
-![The latest model writing a clock-of-clocks program, then running it.](https://assets.claude.com/08a11f5fb9a251ebf2a455603dbac45588c4c525.png?rect=0%2C0%2C1600%2C1000&w=3840&q=75&fm=webp&fit=max)
+![The latest model writing a clock-of-clocks program, then running it.](https://assets.claude.com/08a11f5fb9a251ebf2a455603dbac45588c4c525.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max)
 
 Adjusting the [effort level](https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code) lets you balance cost and speed against overall quality. In Claude Code and our apps, the default effort is set to Medium, while the Claude Platform defaults to High. At lower settings, Claude answers faster and uses fewer tokens, which suits routine work. At higher settings, Claude reasons for longer and checks its work more thoroughly.
 

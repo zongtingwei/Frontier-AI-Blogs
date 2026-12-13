@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/conclusion/"
   ],
   "sitemap_lastmod": "2026-11-05T10:12:01.003Z",
-  "last_attempt_at": "2026-11-13T05:16:01+00:00",
+  "last_attempt_at": "2026-12-13T10:03:39+00:00",
   "title": "GPT‑4o System Card External Testers Acknowledgements",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "de446e539ce5d8e5163804b00519b0ea9860146223e2b2641c71647f6c8feafe",
-  "word_count": 262,
+  "word_count": 270,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements",
-  "last_checked_at": "2026-11-13T05:16:05+00:00",
+  "last_checked_at": "2026-12-13T10:03:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "content_updated_at": "2026-11-13T05:16:05+00:00",
   "path": "articles/openai/undated/d2d9ab3370bef28a6f49",
   "classification_input_hash": "a1015087fb1f700cac87e3629779c509e930fff9a2df644e72f33f7015372ad2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:43+00:00",
+  "last_attempt_at": "2026-12-13T10:10:19+00:00",
   "title": "Spotify cuts migration time by 90% with Claude Agent SDK",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "f6f24dd97120465298a5ce76de7bfd30368b9d395520e8b8c9969e4f2bb02320",
-  "word_count": 1009,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "the agent runs formatting, linting, builds, and tests in a verification process to ensure its changes are valid, shippable code",
-    "productivity": "Saves up to 90% of engineering time on complex code migrations"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "b768f54b5fd77e8a442dd1bc8e7e53eb7629c1481d06c5478842128e215d6a72",
+  "word_count": 1076,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/spotify",
-  "last_checked_at": "2026-11-13T05:09:45+00:00",
+  "last_checked_at": "2026-12-13T10:10:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:45+00:00",
-  "content_updated_at": "2026-11-13T05:09:45+00:00",
+  "content_updated_at": "2026-12-13T10:10:21+00:00",
   "path": "articles/anthropic/undated/959e43c14a971156829a",
-  "classification_input_hash": "d45f792ea8c45c104fd5b61de2ad0a51a5ff273c62799ce569dd8ceb508967a2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

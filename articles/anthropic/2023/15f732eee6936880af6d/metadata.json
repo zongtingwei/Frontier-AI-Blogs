@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:42.000Z",
-  "last_attempt_at": "2026-11-13T05:04:31+00:00",
+  "last_attempt_at": "2026-12-13T10:08:12+00:00",
   "title": "Distributed representations: Composition & superposition",
   "published_at": "2023-05-04",
   "date_source": "structured_metadata",
@@ -21,10 +21,15 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#related-codes",
+    "https://transformer-circuits.pub/2023/superposition-composition/index.html"
+  ],
   "language": "en",
   "content_hash": "2f6f3dbb6b801ddaf4012a0d2196d12be3fa0d4887107d38f6b8bdc034c3405c",
-  "word_count": 288,
+  "word_count": 339,
   "tags": [
     "llm"
   ],
@@ -33,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/distributed-representations-composition-superposition",
-  "last_checked_at": "2026-11-13T05:04:32+00:00",
+  "last_checked_at": "2026-12-13T10:08:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +46,25 @@
   "content_updated_at": "2026-11-13T05:04:32+00:00",
   "path": "articles/anthropic/2023/15f732eee6936880af6d",
   "classification_input_hash": "8b48568de37245f52d1947190709073e710ba2932a2cf7f43ca0392e27770da4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+      "label": "Read Paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "original paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#related-codes",
+      "label": "earlier discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "is necessary to escape the curse of dimensionality"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

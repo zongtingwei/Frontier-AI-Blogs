@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
   "sitemap_lastmod": "2026-11-03T16:38:51.736Z",
-  "last_attempt_at": "2026-11-13T05:19:30+00:00",
+  "last_attempt_at": "2026-12-13T10:06:55+00:00",
   "title": "Scaling the OpenAI Academy: A new hub for AI literacy and community learning",
   "published_at": "2025-03-25",
   "date_source": "visible_article_header",
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "48a661949f2b3f087bfb9a38be454a2ef7dd6a92622c84669b48becc4d14d58c",
-  "word_count": 612,
+  "word_count": 668,
   "tags": [
     "productivity"
   ],
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/scaling-the-openai-academy",
-  "last_checked_at": "2026-11-13T05:19:33+00:00",
+  "last_checked_at": "2026-12-13T10:06:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "389a57be9372da5be3d94f44ebf09006ece3a61161969c9b153acd262b2ce882",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

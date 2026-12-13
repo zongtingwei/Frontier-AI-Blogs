@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-08T12:36:50.013Z",
   "title": "Where the goblins came from",
   "published_at": "2026-04-29",
-  "last_attempt_at": "2026-11-13T05:09:22+00:00",
+  "last_attempt_at": "2026-12-13T10:04:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/where-the-goblins-came-from",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "a620abccd187da5c148d79d451efa13b5d3e2d095e4757bcf853a5264489a603",
-  "word_count": 1075,
+  "word_count": 1241,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/where-the-goblins-came-from",
-  "last_checked_at": "2026-11-13T05:09:25+00:00",
+  "last_checked_at": "2026-12-13T10:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2026/8b7276cd935e31848cb5",
   "feed_published_at": "2026-04-29",
   "classification_input_hash": "ff995069739035716951a4dbc1e9e13aa1566713b7fd180fefd13f2d2d9112cf",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/codex/blob/main/codex-rs/models-manager/models.json#L55",
+      "label": "developer-prompt instruction ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-29",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

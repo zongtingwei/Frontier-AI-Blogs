@@ -8,33 +8,31 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:22+00:00",
+  "last_attempt_at": "2026-12-13T10:06:27+00:00",
   "title": "Discover tools that work with Claude",
   "published_at": "2025-07-14",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/connectors-directory",
-  "description": "Browse and connect Claude to your favorite apps and tools with one-click. ‍ Today, we are introducing a new directory of tools that connect to Claude, which you can explore and try with a single click.",
+  "description": "Browse and connect Claude to your favorite apps and tools with one click. ‍ Today, we are introducing a new directory of tools that connect to Claude, which you can explore and try with a single click.",
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "0fe20c2d5313032e820d37d2dcb3eee17efb2ab535466285eaf7eeec84a0ddbd",
-  "word_count": 339,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Turn Figma files into production-ready code"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "787d0865cc53a0582981d62c4793f64832d88dad3f91d542feaf51ea796286cb",
+  "word_count": 359,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/connectors-directory",
-  "last_checked_at": "2026-11-13T05:06:23+00:00",
+  "last_checked_at": "2026-12-13T10:06:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:23+00:00",
-  "content_updated_at": "2026-11-13T05:06:23+00:00",
+  "content_updated_at": "2026-12-13T10:06:28+00:00",
   "path": "articles/anthropic/2025/4116afc2905520763a66",
-  "classification_input_hash": "c0bdb1668cd6333cc5552d233f13622cc340776d7edc45accb7abae38018f534",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

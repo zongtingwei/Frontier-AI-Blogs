@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:23.000Z",
-  "last_attempt_at": "2026-11-13T05:05:10+00:00",
+  "last_attempt_at": "2026-12-13T10:04:55+00:00",
   "title": "Announcing the Anthropic Economic Index Survey ",
   "published_at": "2026-04-22",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "56861774b53eab79646475c9c87bdf2937a93d630e4c10f3d1403aa6b2011a4f",
-  "word_count": 592,
+  "word_count": 701,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-survey-announcement",
-  "last_checked_at": "2026-11-13T05:05:11+00:00",
+  "last_checked_at": "2026-12-13T10:04:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:05:11+00:00",
   "path": "articles/anthropic/2026/25420b1cbb81642e2c59",
   "classification_input_hash": "d4a0681b354c4e15eaf437f0eaf5817cd935ae67f1d6548d37513936625cbe8c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T02:33:11.000Z",
-  "last_attempt_at": "2026-11-13T05:09:49+00:00",
+  "last_attempt_at": "2026-12-13T10:06:20+00:00",
   "title": "Persona vectors: Monitoring and controlling character traits in language models",
   "published_at": "2025-08-01",
   "date_source": "structured_metadata",
@@ -22,6 +22,7 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
     "https://arxiv.org/abs/2009.03300",
     "https://arxiv.org/abs/2308.10248",
     "https://arxiv.org/abs/2310.01405",
@@ -31,23 +32,58 @@
     "https://arxiv.org/abs/2507.21509"
   ],
   "language": "en",
-  "content_hash": "8acaec2cd6014142a97f1cb861ef8927bd3e81da4e606d76afe57b3e9d316317",
-  "word_count": 1358,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we identify patterns of activity within an AI model’s neural network that control its character traits. We call these *persona vectors*"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5dc0c05d3459dc69230ddfb19eb195f6db1925cb6f90dc54498c92af100f1e23",
+  "word_count": 1595,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/persona-vectors",
-  "last_checked_at": "2026-11-13T05:09:50+00:00",
+  "last_checked_at": "2026-12-13T10:06:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:50+00:00",
-  "content_updated_at": "2026-11-13T05:09:50+00:00",
+  "content_updated_at": "2026-12-13T10:06:20+00:00",
   "path": "articles/anthropic/2025/97b257fa17e978651897",
-  "classification_input_hash": "e6572fb764135c8daf333311107a650862c8d81d49c9be3818a4ac8b0279a8d4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2507.21509",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.10248",
+      "label": "research"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.01405",
+      "label": "in"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.06681",
+      "label": "the"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.17148",
+      "label": "field"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "emergent misalignment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "common benchmark"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.21509",
+      "label": "Read the full paper"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

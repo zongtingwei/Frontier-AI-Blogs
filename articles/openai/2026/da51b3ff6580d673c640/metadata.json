@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T00:41:26.185Z",
   "title": "Built to benefit everyone: our plan",
   "published_at": "2026-06-08",
-  "last_attempt_at": "2026-11-13T05:12:17+00:00",
+  "last_attempt_at": "2026-12-13T10:04:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/built-to-benefit-everyone-our-plan",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "72e0c8adf78428a8ee544002128d13a47feebb43ab11d6c30f5225d0131bf5e7",
-  "word_count": 1279,
+  "word_count": 1290,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/built-to-benefit-everyone-our-plan",
-  "last_checked_at": "2026-11-13T05:12:20+00:00",
+  "last_checked_at": "2026-12-13T10:04:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2026/da51b3ff6580d673c640",
   "feed_published_at": "2026-06-08",
   "classification_input_hash": "74b828d732cb02b0e45ef767fa9a4687f78c60798a7237f4cbba55a29fe9a6fb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-06-08",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

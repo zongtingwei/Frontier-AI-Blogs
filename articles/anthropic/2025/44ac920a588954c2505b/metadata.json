@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:46:13.000Z",
-  "last_attempt_at": "2026-11-13T05:06:31+00:00",
+  "last_attempt_at": "2026-12-13T10:05:37+00:00",
   "title": "Working with the US Department of Energy to unlock the next era of scientific discovery",
   "published_at": "2025-12-18",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "96862f26452b808211e14e98d556202b1b0e4e15476b02a29ce8ddf603188915",
-  "word_count": 508,
+  "word_count": 556,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/genesis-mission-partnership",
-  "last_checked_at": "2026-11-13T05:06:32+00:00",
+  "last_checked_at": "2026-12-13T10:05:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,8 @@
   "content_updated_at": "2026-11-13T05:06:32+00:00",
   "path": "articles/anthropic/2025/44ac920a588954c2505b",
   "classification_input_hash": "07aec20328f33a2bcdf78c660cd88a5917bb51ac9d1b1a1586ea719d949ad19d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

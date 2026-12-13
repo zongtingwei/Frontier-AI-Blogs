@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-15T06:34:25.000Z",
-  "last_attempt_at": "2026-11-13T05:07:25+00:00",
+  "last_attempt_at": "2026-12-13T10:08:07+00:00",
   "title": "Frontier model security",
   "published_at": "2023-07-25",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "ea52871ca9268860d3ae74f32b100e76ff8858e5d80a3dbd461fbbbc217d1310",
-  "word_count": 985,
+  "word_count": 1111,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/frontier-model-security",
-  "last_checked_at": "2026-11-13T05:07:25+00:00",
+  "last_checked_at": "2026-12-13T10:08:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:07:25+00:00",
   "path": "articles/anthropic/2023/5a51bac8c3b3abfebea1",
   "classification_input_hash": "84c5ae8524075d49251388dd84644fb430d6e7c5ccf6c5a52a6621429949c790",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.sqfi.com/wp-content/uploads/2018/08/FSMA-FAQs-for-website-.pdf",
+      "label": "FSMA PCQI"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

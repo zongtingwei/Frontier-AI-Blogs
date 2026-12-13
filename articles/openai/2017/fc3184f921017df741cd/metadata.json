@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T03:32:20.655Z",
   "title": "Learning to communicate",
   "published_at": "2017-03-16",
-  "last_attempt_at": "2026-11-13T05:13:43+00:00",
+  "last_attempt_at": "2026-12-13T10:09:12+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-to-communicate",
@@ -29,7 +29,7 @@
   ],
   "language": "en-US",
   "content_hash": "c2a4cea99cd3c2ac42d9b4e348dcde835baa7b469892d820e6708b5eac02732b",
-  "word_count": 1649,
+  "word_count": 1877,
   "tags": [
     "llm"
   ],
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-to-communicate",
-  "last_checked_at": "2026-11-13T05:13:46+00:00",
+  "last_checked_at": "2026-12-13T10:09:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -47,5 +47,42 @@
   "path": "articles/openai/2017/fc3184f921017df741cd",
   "feed_published_at": "2017-03-16",
   "classification_input_hash": "8530c5dd0d8776a59c06a370bef536d107722e9c375dd9c1cac0cf1fb8589d2c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1703.04908",
+      "label": "initial results ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1605.07736",
+      "label": "vector of real numbers ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1605.06676",
+      "label": "continuous approximation to binary values ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.07182",
+      "label": "non-differentiable communication ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.01144",
+      "label": "Gumbel-Softmax ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.04908",
+      "label": "Emergence of Grounded Compositional Language in Multi-Agent Populations ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.03585",
+      "label": "A Paradigm for Situated and Goal-Driven Language Learning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2017-03-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

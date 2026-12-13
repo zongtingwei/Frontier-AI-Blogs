@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T11:07:14.219Z",
   "title": "1 million business customers: the fastest-growing business platform in history",
   "published_at": "2025-11-05",
-  "last_attempt_at": "2026-11-13T05:03:51+00:00",
+  "last_attempt_at": "2026-12-13T10:05:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "0f8234ad10d3a7155b8edff15854d36bd973d26cd9e5256db3e63f864ee3ec08",
-  "word_count": 702,
+  "word_count": 867,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/1-million-businesses-putting-ai-to-work",
-  "last_checked_at": "2026-11-13T05:03:54+00:00",
+  "last_checked_at": "2026-12-13T10:05:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,18 @@
   "path": "articles/openai/2025/059597e6b10663e40960",
   "feed_published_at": "2025-11-05",
   "classification_input_hash": "96673a4c3b4ef27a3bd5faf77da3bde95a18ebea7f592609f92c279ce2d2eb31",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://ai.wharton.upenn.edu/wp-content/uploads/2025/10/2025-Wharton-GBK-AI-Adoption-Report_Full-Report.pdf",
+      "label": "recent Wharton study ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-05",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

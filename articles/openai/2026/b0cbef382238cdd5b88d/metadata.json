@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-08T12:34:16.001Z",
   "title": "How AI-native companies turn workflows into operating capability",
   "published_at": "2026-09-01",
-  "last_attempt_at": "2026-11-13T05:10:46+00:00",
+  "last_attempt_at": "2026-12-13T10:04:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-native-company-workflows",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "7667f6bbe70e6733d43708c5fe133c4c5d0b9d72192be9a74d645d5feed4dbc2",
-  "word_count": 1296,
+  "word_count": 1376,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-native-company-workflows",
-  "last_checked_at": "2026-11-13T05:10:49+00:00",
+  "last_checked_at": "2026-12-13T10:04:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,14 @@
   "path": "articles/openai/2026/b0cbef382238cdd5b88d",
   "feed_published_at": "2026-09-01",
   "classification_input_hash": "d182790408ebe8d5c9ba9a179d6c116ec4d84a83b5caf44972ac805a23d830dd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

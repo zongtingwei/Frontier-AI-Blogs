@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-15T06:14:26.000Z",
-  "last_attempt_at": "2026-11-13T05:03:25+00:00",
+  "last_attempt_at": "2026-12-13T10:08:00+00:00",
   "title": "Introducing Claude 2.1",
   "published_at": "2023-11-21",
   "date_source": "structured_metadata",
@@ -26,25 +26,30 @@
     "https://assets.claude.com/5c49cc247484cecf107c699baf29250302e5da70.pdf"
   ],
   "language": "en",
-  "content_hash": "9589b694e9f597f55e1b51997a2f37cf2ad39f3bd64fb5689ac40ab0cd3f95dd",
-  "word_count": 863,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude 2.1 has also made significant gains in honesty, with a 2x decrease in false statements compared to our previous Claude 2.0 model.",
-    "productivity": "Our users can now upload technical documentation like entire codebases, financial statements like S-1s, or even long literary works"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "eb06c534916b700510448e7a7cfa0d546fe23b567eade23ae5a94c3d4ba10466",
+  "word_count": 945,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-2-1",
-  "last_checked_at": "2026-11-13T05:03:26+00:00",
+  "last_checked_at": "2026-12-13T10:08:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:26+00:00",
-  "content_updated_at": "2026-11-13T05:03:26+00:00",
+  "content_updated_at": "2026-12-13T10:08:01+00:00",
   "path": "articles/anthropic/2023/013fa77665db256fcebb",
-  "classification_input_hash": "0f1896984b851862eb5a2ccdbe961f8235e98c32a242f69862dbac6c7df93009",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/1b1ea2c43d8dd058f6a331a8097e05ea40d626c6.pdf",
+      "label": "pricing"
+    },
+    {
+      "url": "https://assets.claude.com/5c49cc247484cecf107c699baf29250302e5da70.pdf",
+      "label": "Claude 2.1"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

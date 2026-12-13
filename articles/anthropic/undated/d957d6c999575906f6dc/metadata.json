@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-10T19:29:18.000Z",
-  "last_attempt_at": "2026-11-13T05:19:30+00:00",
+  "last_attempt_at": "2026-12-13T10:04:01+00:00",
   "title": "Detecting and countering misuse of AI: September 2026",
   "published_at": null,
   "date_source": null,
@@ -18,36 +18,63 @@
   "description": "Case studies from threat actors disrupted between December 2025 and August 2026 across seven areas of harm, from cyber operations to biological misuse.",
   "author": null,
   "resources": [
+    "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
     "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
     "https://github.com/trufflesecurity/trufflehog",
     "https://github.com/vxcontrol/pentagi",
     "https://github.com/wppconnect-team/wppconnect",
-    "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
     "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/ABC_Framework_TWG_Francois_Sept_2019.pdf",
     "https://www.state.gov/wp-content/uploads/2025/04/2025-Arms-Control-Treaty-Compliance-Report-1.pdf"
   ],
   "language": "en",
-  "content_hash": "8968c57197c9e43e4cb80d947ec3fd86993b131f73de040ba35edfb751b67cb5",
-  "word_count": 32377,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity",
-    "life-sciences": "we present five case studies of actors using our models in ways that could support biological weapons development"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7df89d0dfd62ec5d18510c9dde2f1f911187fa95f220f26ccfd51cd60eb143d8",
+  "word_count": 34555,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
-  "last_checked_at": "2026-11-13T05:19:32+00:00",
+  "last_checked_at": "2026-12-13T10:04:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:17+00:00",
-  "content_updated_at": "2026-11-13T05:12:17+00:00",
+  "content_updated_at": "2026-12-13T10:04:01+00:00",
   "path": "articles/anthropic/undated/d957d6c999575906f6dc",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "76b53a136caa6d3ebfe85a78363db78477541c5c1d86a5661bb1b9ca8fb36de4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+      "label": "Download report"
+    },
+    {
+      "url": "https://github.com/vxcontrol/pentagi",
+      "label": "PentAGI"
+    },
+    {
+      "url": "https://github.com/wppconnect-team/wppconnect",
+      "label": "WPPConnect"
+    },
+    {
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "label": "TruffleHog"
+    },
+    {
+      "url": "https://github.com/vxcontrol/pentagi",
+      "label": "PentAGI"
+    },
+    {
+      "url": "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/ABC_Framework_TWG_Francois_Sept_2019.pdf",
+      "label": "frameworks"
+    },
+    {
+      "url": "https://www.state.gov/wp-content/uploads/2025/04/2025-Arms-Control-Treaty-Compliance-Report-1.pdf",
+      "label": "government reports"
+    },
+    {
+      "url": "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+      "label": "2025 case"
+    }
+  ]
 }

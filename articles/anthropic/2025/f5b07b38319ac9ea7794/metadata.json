@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:54:13.000Z",
-  "last_attempt_at": "2026-11-13T05:13:31+00:00",
+  "last_attempt_at": "2026-12-13T10:06:14+00:00",
   "title": "Claude Code and new admin controls for business plans",
   "published_at": "2025-08-20",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "77f688b56d9d28da0ce2ed1735f1a0c895a6313a956ae3165c2ee41c0779553e",
-  "word_count": 644,
+  "word_count": 662,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-code-on-team-and-enterprise",
-  "last_checked_at": "2026-11-13T05:13:32+00:00",
+  "last_checked_at": "2026-12-13T10:06:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:13:32+00:00",
   "path": "articles/anthropic/2025/f5b07b38319ac9ea7794",
   "classification_input_hash": "0e0834bf75d49f85b50ebd17b842a7dbf6983c41064153b12851c168f20c3ead",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

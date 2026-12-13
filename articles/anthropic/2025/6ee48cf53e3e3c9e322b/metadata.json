@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:25.000Z",
-  "last_attempt_at": "2026-11-13T05:08:17+00:00",
+  "last_attempt_at": "2026-12-13T10:06:57+00:00",
   "title": "Progress from our Frontier Red Team",
   "published_at": "2025-03-19",
   "date_source": "structured_metadata",
@@ -25,25 +25,34 @@
     "https://arxiv.org/abs/2501.16466"
   ],
   "language": "en",
-  "content_hash": "8300603ff74c5692da91178a0f380d50906580dce067fa668cfaf93dcf2551e4",
-  "word_count": 1713,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "models are approaching, and in some cases exceeding, undergraduate-level skills in cybersecurity and expert-level knowledge in some areas of biology",
-    "life-sciences": "our models are approaching human expert baselines at understanding biology protocols and manipulating DNA and protein sequences"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5fc2b8b6e05feef1de762bbc45f2a7b9ac1bc7ccd41ac10a88f6ed57919451f8",
+  "word_count": 1998,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team",
-  "last_checked_at": "2026-11-13T05:08:18+00:00",
+  "last_checked_at": "2026-12-13T10:06:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:18+00:00",
-  "content_updated_at": "2026-11-13T05:08:18+00:00",
+  "content_updated_at": "2026-12-13T10:06:57+00:00",
   "path": "articles/anthropic/2025/6ee48cf53e3e3c9e322b",
-  "classification_input_hash": "ea656fd43605508e3a4f9346f113e3c13bbef1783a723ab004be732e3722a8b0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2501.16466",
+      "label": "software tools"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.16466",
+      "label": "Singer et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.16466",
+      "label": "Incalmo"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

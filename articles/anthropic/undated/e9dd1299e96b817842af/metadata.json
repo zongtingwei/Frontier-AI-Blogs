@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Unsupervised Elicitation",
-  "last_attempt_at": "2026-11-13T05:16:41+00:00",
+  "last_attempt_at": "2026-12-13T10:09:34+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "8ae55f74de376c7c8fcac5b9da714dd205b370c22ab3635abab624d1598f4c0d",
-  "word_count": 658,
+  "word_count": 736,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/unsupervised-elicitation",
-  "last_checked_at": "2026-11-13T05:16:44+00:00",
+  "last_checked_at": "2026-12-13T10:09:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,31 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "571d8e756bf387c397acb7a07cad8a10418d05f9835bea553dd3db51032bd6ce",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2506.10139",
+      "label": "📄 Paper"
+    },
+    {
+      "url": "https://github.com/Jiaxin-Wen/Unsupervised-Elicitation",
+      "label": "💻 Code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.07676",
+      "label": "simple"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.03827",
+      "label": "settings"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.15134",
+      "label": "specific"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.19590",
+      "label": "tasks"
+    }
+  ]
 }

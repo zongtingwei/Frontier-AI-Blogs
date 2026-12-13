@@ -14,7 +14,7 @@
   "sitemap_lastmod": "2026-11-12T22:33:31.617Z",
   "title": "BrowseComp: a benchmark for browsing agents",
   "published_at": "2025-04-10",
-  "last_attempt_at": "2026-11-13T05:04:27+00:00",
+  "last_attempt_at": "2026-12-13T10:06:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/browsecomp",
@@ -28,7 +28,7 @@
   ],
   "language": "en-US",
   "content_hash": "c0b2042dcd543d30c34cfe587158b3b39231e71fd45d683bc13c17082439c894",
-  "word_count": 2063,
+  "word_count": 2173,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/browsecomp",
-  "last_checked_at": "2026-11-13T05:04:28+00:00",
+  "last_checked_at": "2026-12-13T10:06:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,26 @@
   "path": "articles/openai/2025/13a8c4bf46a315c29a94",
   "feed_published_at": "2025-04-10",
   "classification_input_hash": "78d06924eb31b47de3ecaae26d91abba57cb27c74d51cf513dbc5279d4da1789",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2504.12516",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/simple-evals",
+      "label": "simple evals github repository ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf",
+      "label": "here ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-04-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

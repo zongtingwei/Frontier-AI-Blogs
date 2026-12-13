@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:07+00:00",
+  "last_attempt_at": "2026-12-13T10:06:44+00:00",
   "title": "Claude can now connect to your world",
   "published_at": "2025-05-01",
   "date_source": "structured_metadata",
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "d347167324fb89fc572d7698a7d30c5f08e1e8ba5d5ea0f20d82f9204a7b158a",
-  "word_count": 694,
+  "word_count": 843,
   "tags": [
     "llm",
     "productivity"
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/integrations",
-  "last_checked_at": "2026-11-13T05:12:09+00:00",
+  "last_checked_at": "2026-12-13T10:06:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,13 @@
   "content_updated_at": "2026-11-13T05:12:09+00:00",
   "path": "articles/anthropic/2025/d4834882ee0d179ff115",
   "classification_input_hash": "c5c00844ce45e01e5901bca411c72c5de88173ee185d891802f20c891ff5091b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare/tree/main",
+      "label": "Cloudflare"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

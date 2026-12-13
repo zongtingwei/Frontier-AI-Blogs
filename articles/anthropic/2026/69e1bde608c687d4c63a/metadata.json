@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:03+00:00",
+  "last_attempt_at": "2026-12-13T10:04:41+00:00",
   "title": "How our partners are putting Opus to work for cybersecurity",
   "published_at": "2026-05-21",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "fbd045488695f1799be6900270c0a2f0a2c0aee20c3972686148ef056a7a4473",
-  "word_count": 1137,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Every offering above runs on the same underlying Opus capability: reasoning about code, understanding which exposures translate into real-word risk, and sustaining long agentic workflows.",
-    "productivity": "Offensive testing means attacking your own systems the way an adversary would, so you find the exploitable paths first."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5286580a19d4d54c0363a1e8d74a1384122240f668b7870eaabb0a1349371e1c",
+  "word_count": 1266,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
-  "last_checked_at": "2026-11-13T05:08:04+00:00",
+  "last_checked_at": "2026-12-13T10:04:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:04+00:00",
-  "content_updated_at": "2026-11-13T05:08:04+00:00",
+  "content_updated_at": "2026-12-13T10:04:43+00:00",
   "path": "articles/anthropic/2026/69e1bde608c687d4c63a",
-  "classification_input_hash": "a6c1e3b5eb262fd1a7707be0615e30fefd8ad55aa54dad86c5ececc2bf84aa14",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:10:00+00:00",
+  "last_attempt_at": "2026-12-13T10:08:20+00:00",
   "title": "Scaling laws and interpretability of learning from repeated data",
   "published_at": "2022-05-21",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "85333d5428c976aac5a2e45a34c379f47266b313b9425f2e17b8a6fb4961dd82",
-  "word_count": 292,
+  "word_count": 291,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data",
-  "last_checked_at": "2026-11-13T05:10:01+00:00",
+  "last_checked_at": "2026-12-13T10:08:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:10:01+00:00",
   "path": "articles/anthropic/2022/9cedaf08061ba8cfb95f",
   "classification_input_hash": "4506e277aa3bb77e592ab3c4a01cf0b4d95edd299f3208c792290d45a5933d91",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2205.10487",
+      "label": "Read Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

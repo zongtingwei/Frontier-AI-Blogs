@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T16:43:03.000Z",
-  "last_attempt_at": "2026-11-13T05:09:57+00:00",
+  "last_attempt_at": "2026-12-13T10:07:59+00:00",
   "title": "Expanded legal protections and improvements to our API",
   "published_at": "2023-12-19",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "4190fa60439477755682306a77fa641515c17d2728e2b314ac181402fb35b906",
-  "word_count": 309,
+  "word_count": 328,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/expanded-legal-protections-api-improvements",
-  "last_checked_at": "2026-11-13T05:09:57+00:00",
+  "last_checked_at": "2026-12-13T10:07:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:09:57+00:00",
   "path": "articles/anthropic/2023/9aff26cd5f3d002decb8",
   "classification_input_hash": "d9819c2298e51b8c1f59b665c381cdfdd324a27045002ceb9d62f47ad1421788",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/6b68a6508f0210c5fe08f0199caa05c4ee6fb4dc.pdf",
+      "label": "Anthropic on Amazon Bedrock - Commercial Terms of Service"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

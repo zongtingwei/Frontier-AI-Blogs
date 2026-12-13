@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:55+00:00",
+  "last_attempt_at": "2026-12-13T10:04:32+00:00",
   "title": "Claude Design now stays on brand for daily work",
   "published_at": "2026-06-17",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "487c86ea153f25649e4f751027d47778160b4de509d8e132990f60916f47ef98",
-  "word_count": 1173,
+  "word_count": 1212,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-design-stays-on-brand-for-daily-work",
-  "last_checked_at": "2026-11-13T05:12:56+00:00",
+  "last_checked_at": "2026-12-13T10:04:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:12:56+00:00",
   "path": "articles/anthropic/2026/e7991bf0b3d104e75a0d",
   "classification_input_hash": "09ee2731aa89cd42a5e32e9f3e1d31ec47ee8d99e192c74c50c1920fc8bee26e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

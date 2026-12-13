@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:56:19.000Z",
-  "last_attempt_at": "2026-11-13T05:05:17+00:00",
+  "last_attempt_at": "2026-12-13T10:04:44+00:00",
   "title": "PwC is deploying Claude to build technology, execute deals, and reinvent enterprise functions for clients",
   "published_at": "2026-05-14",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "1ed0b85a069f1e4e8f08e06a04f4c338b4a3429d81aa67333ec14c37226fc0dc",
-  "word_count": 1296,
+  "word_count": 1341,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/pwc-expanded-partnership",
-  "last_checked_at": "2026-11-13T05:05:18+00:00",
+  "last_checked_at": "2026-12-13T10:04:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:05:18+00:00",
   "path": "articles/anthropic/2026/282f3791a4aeb335d767",
   "classification_input_hash": "fa3bfb9d2871ad2b580af57f63d5e63fd804b24b3eb3f3cdd72040bf3fa421ae",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

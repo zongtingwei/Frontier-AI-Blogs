@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:42+00:00",
+  "last_attempt_at": "2026-12-13T10:11:14+00:00",
   "title": "Inside Delight.ai’s AI/ML team: Building internal tools with Claude Code",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "5ee36aafc206135818925d8806a7a02c3147200218ddeb31c8d7e7af0a660f45",
-  "word_count": 1522,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We run Claude on Amazon Bedrock and the direct Anthropic API as peer routes. An internal proxy picks between them per request based on real-time latency, error rates, and capacity.",
-    "productivity": "Since adopting Claude Code in November, our weekly pull request creation and PR merge counts have roughly doubled."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d2f8d5b70875c8d069b1c60aff04f6694198c8587440eb4518677443c0c42fcf",
+  "word_count": 1609,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/delightai-qa",
-  "last_checked_at": "2026-11-13T05:05:44+00:00",
+  "last_checked_at": "2026-12-13T10:11:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:44+00:00",
-  "content_updated_at": "2026-11-13T05:05:44+00:00",
+  "content_updated_at": "2026-12-13T10:11:16+00:00",
   "path": "articles/anthropic/undated/317c602c9ad5d59661ec",
-  "classification_input_hash": "a8e3112fc9608b68eb635cef1882702bbae39258a0d19b4455733c92f0b492c8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

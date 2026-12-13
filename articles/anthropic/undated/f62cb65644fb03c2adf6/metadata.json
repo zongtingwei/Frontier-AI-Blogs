@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:31+00:00",
+  "last_attempt_at": "2026-12-13T10:09:28+00:00",
   "title": "How Tasklet built 24/7 business automation with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "e61c357a27b6a7f8fe447490278243c2e271a8997e0121ae274379fa6d45dc35",
-  "word_count": 1095,
+  "word_count": 1161,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/tasklet",
-  "last_checked_at": "2026-11-13T05:13:32+00:00",
+  "last_checked_at": "2026-12-13T10:09:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:13:32+00:00",
   "path": "articles/anthropic/undated/f62cb65644fb03c2adf6",
   "classification_input_hash": "a78c2ed9063fa1d4387cce17997fb9913fd893fe975144c03c424f1852ec1fa8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

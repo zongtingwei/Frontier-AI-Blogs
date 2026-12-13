@@ -10,17 +10,20 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - September 2025",
-  "last_attempt_at": "2026-11-13T05:10:23+00:00",
+  "last_attempt_at": "2026-12-13T10:10:07+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2025/september-update/index.html",
   "description": null,
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html#dives-multilingual"
+  ],
   "language": "en",
   "content_hash": "dbe9052ecdb3938a0f52c2f124eb0379551188a432b954aea3e35fe3686c6358",
-  "word_count": 554,
+  "word_count": 575,
   "tags": [
     "llm"
   ],
@@ -29,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/september-update/index.html",
-  "last_checked_at": "2026-11-13T05:10:24+00:00",
+  "last_checked_at": "2026-12-13T10:10:08+00:00",
   "last_error": null,
   "etag": "W/\"2bdd4bd45dac8f226f8bf78d31fa4e96\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:57 GMT",
@@ -38,5 +41,17 @@
   "path": "articles/anthropic/undated/a736ca76ef7a8dd730c8",
   "feed_updated_at": "2025-09-29T00:00:00+00:00",
   "classification_input_hash": "1293a2f2dbac8cffcc7ca7602dad32dc0b96f01a296384ab6446f0a0c387bb75",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html#dives-multilingual",
+      "label": "On the Biology of a Large Language Model"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

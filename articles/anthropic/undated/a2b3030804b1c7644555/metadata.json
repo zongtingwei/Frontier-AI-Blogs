@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:15+00:00",
+  "last_attempt_at": "2026-12-13T10:10:11+00:00",
   "title": "Rakuten accelerates development with Claude Code",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "f7920a3f0bd3b2b8ff63db703981fc7a614e9d8a6cea1c5e0be25d5aedfa0b08",
-  "word_count": 1290,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Code finished the entire job in seven hours of autonomous work in a single run.",
-    "productivity": "Reduced time to market for new features by 79% (from 24 days to 5 days)"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c0d535090e1eaf5e84a3defa35ed047e096ac4efd525bb4f70d6bc2e49bf5408",
+  "word_count": 1360,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/rakuten",
-  "last_checked_at": "2026-11-13T05:10:17+00:00",
+  "last_checked_at": "2026-12-13T10:10:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:17+00:00",
-  "content_updated_at": "2026-11-13T05:10:17+00:00",
+  "content_updated_at": "2026-12-13T10:10:14+00:00",
   "path": "articles/anthropic/undated/a2b3030804b1c7644555",
-  "classification_input_hash": "2087eaed1fa54bb48d3e12783ea093000654bbe4bbc19be19e038b7d4978ef54",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -10,7 +10,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "title": "Security",
-  "last_attempt_at": "2026-11-13T05:19:32+00:00",
+  "last_attempt_at": "2026-12-13T10:09:29+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -19,25 +19,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "db2ce4c76b0fa80d8baf4cd102c2b165a48e6bf2830e327789146e2efce93746",
-  "word_count": 93,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f71dd4f4e0264b729a84508bee19e74ca8c08b59407744bc63f6e88146b9932d",
+  "word_count": 109,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/security",
-  "last_checked_at": "2026-11-13T05:19:33+00:00",
+  "last_checked_at": "2026-12-13T10:09:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:30+00:00",
-  "content_updated_at": "2026-11-13T05:13:30+00:00",
+  "content_updated_at": "2026-12-13T10:09:29+00:00",
   "path": "articles/anthropic/undated/f5181232575fa5dec618",
   "extractor_version": 2,
   "content_quality": "short_page",
-  "classification_input_hash": "232bf71bb399a9011992abc499f5dfbb7c9a261fde08189f0936fc08b52edd3d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": []
 }

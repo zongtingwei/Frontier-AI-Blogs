@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/page/"
   ],
   "sitemap_lastmod": "2026-10-30T14:36:56.404Z",
-  "last_attempt_at": "2026-11-13T05:19:29+00:00",
+  "last_attempt_at": "2026-12-13T10:03:42+00:00",
   "title": "Using ChatGPT to navigate the world and run a nonprofit while blind",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "74bdb4cfea73e737f6fe31ca6fcbb4d93c5a7fb97372dd73decf8812f5d1a99f",
-  "word_count": 995,
+  "word_count": 1216,
   "tags": [
     "productivity"
   ],
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/two-blind-brothers",
-  "last_checked_at": "2026-11-13T05:19:33+00:00",
+  "last_checked_at": "2026-12-13T10:03:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "9f0f2e43e4cc094f904292b35477a0e25cf48e948db28fa066cb5f61eff0459a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

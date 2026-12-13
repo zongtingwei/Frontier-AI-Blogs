@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:05+00:00",
+  "last_attempt_at": "2026-12-13T10:04:56+00:00",
   "title": "Best practices for using Claude Opus 4.7 with Claude Code",
   "published_at": "2026-04-16",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d37c9e6fcce194cd72b4cef2114c51c3fafa7bedb1b958a6cc1b9f57df6d5328",
-  "word_count": 1231,
+  "word_count": 1348,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/best-practices-for-using-claude-opus-4-7-with-claude-code",
-  "last_checked_at": "2026-11-13T05:07:06+00:00",
+  "last_checked_at": "2026-12-13T10:04:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:06+00:00",
   "path": "articles/anthropic/2026/535230fc8ed6869070a2",
   "classification_input_hash": "67e3ceebe30bbfe9aa418d3032fff7f6a5ec08948e2b1d814fb41e1600aebac6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

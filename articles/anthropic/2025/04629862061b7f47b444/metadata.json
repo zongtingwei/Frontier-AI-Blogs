@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:48+00:00",
+  "last_attempt_at": "2026-12-13T10:06:22+00:00",
   "title": "How Anthropic teams use Claude Code",
   "published_at": "2025-07-24",
   "date_source": "structured_metadata",
@@ -20,25 +20,26 @@
     "https://assets.anthropic.com/m/66daaa23018ab0fd/original/Anthropic-enterprise-ebook-digital.pdf"
   ],
   "language": "en",
-  "content_hash": "99b22303b00dfc480311b61b0cd9f4e0f648a8e4f5160110890e1907614d89e3",
-  "word_count": 1131,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "agentic coding isn't just accelerating traditional development. It's dissolving the boundary between technical and non-technical work",
-    "productivity": "Growth Marketing team built an agentic workflow that processes CSV files with hundreds of ads, identifies underperformers, and generates new variations within strict character limits"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8a599d205120a73af2cb24caad1bb142bcd4d5e99380c9dca12958a867eb8cd0",
+  "word_count": 1160,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-anthropic-teams-use-claude-code",
-  "last_checked_at": "2026-11-13T05:03:51+00:00",
+  "last_checked_at": "2026-12-13T10:06:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:51+00:00",
-  "content_updated_at": "2026-11-13T05:03:51+00:00",
+  "content_updated_at": "2026-12-13T10:06:22+00:00",
   "path": "articles/anthropic/2025/04629862061b7f47b444",
-  "classification_input_hash": "aba07c754bf8714960e2a1a620bf9c45102a1b3c75c180e059e4b082a5ebbede",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/66daaa23018ab0fd/original/Anthropic-enterprise-ebook-digital.pdf",
+      "label": "Download now"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:12+00:00",
+  "last_attempt_at": "2026-12-13T10:04:27+00:00",
   "title": "A field guide to Claude Fable 5: Finding your unknowns",
   "published_at": "2026-07-06",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "172be892c2132a6f09c3bb0305c97282cf120b22ce603bf6c78c8e51b30bd103",
-  "word_count": 2130,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Fable is the first model where I find the quality of the work is bottlenecked by my ability to clarify its unknowns.",
-    "productivity": "I’ve found that working with Fable is an iterative process of discovering my unknowns before, during, and after implementation."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "62aed4ada28f5800ee1be981700580c146ff57cf020dfe3e0ac36f1a9888132f",
+  "word_count": 2211,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns",
-  "last_checked_at": "2026-11-13T05:10:13+00:00",
+  "last_checked_at": "2026-12-13T10:04:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:13+00:00",
-  "content_updated_at": "2026-11-13T05:10:13+00:00",
+  "content_updated_at": "2026-12-13T10:04:29+00:00",
   "path": "articles/anthropic/2026/a16f6ef18df5f7712119",
-  "classification_input_hash": "1fb1c35761f1de4612c34efab9f3cd277085ddf5b6a64299c1ad1fe2db3f967f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

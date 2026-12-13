@@ -9,8 +9,8 @@
     "https://transformer-circuits.pub/",
     "https://transformer-circuits.pub/feed.xml"
   ],
-  "title": "Circuits Updates â October 2026",
-  "last_attempt_at": "2026-11-13T05:05:38+00:00",
+  "title": "Circuits Updates – October 2026",
+  "last_attempt_at": "2026-12-13T10:11:15+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -19,27 +19,44 @@
   "author": null,
   "resources": [
     "https://github.com/safety-research/jpp_lens",
-    "https://huggingface.co/koayon/jpp-lenses"
+    "https://huggingface.co/koayon/jpp-lenses",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2026/workspace/index.html"
   ],
   "language": "en",
-  "content_hash": "fddca16dea84555f093e6d367bfcd465f3633fa5b271ed9b0b142cd0f6a59c4e",
-  "word_count": 324,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we developed an improved version of the J-lens that we call the J++ lens"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "571920f79299831b6bcfe2d4c32ed66ac703bb87b6277735462aa3151a3cce1a",
+  "word_count": 398,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://transformer-circuits.pub/2026/october-update/index.html",
-  "last_checked_at": "2026-11-13T05:05:39+00:00",
+  "last_checked_at": "2026-12-13T10:11:15+00:00",
   "last_error": null,
   "etag": "W/\"54327844052a54ffa72360149f1b455c\"",
   "http_last_modified": "Thu, 29 Oct 2026 23:01:54 GMT",
   "first_archived_at": "2026-11-13T05:05:39+00:00",
-  "content_updated_at": "2026-11-13T05:05:39+00:00",
+  "content_updated_at": "2026-12-13T10:11:15+00:00",
   "path": "articles/anthropic/undated/303c7f3dc85f3c3be420",
   "feed_updated_at": "2026-10-29T00:00:00+00:00",
-  "classification_input_hash": "077df395a8b0a86f1a888ff65f926bfe9cc97be06cb8194414f381278e3694a9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/workspace/index.html",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/safety-research/jpp_lens",
+      "label": "code"
+    },
+    {
+      "url": "https://huggingface.co/koayon/jpp-lenses",
+      "label": "lenses"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

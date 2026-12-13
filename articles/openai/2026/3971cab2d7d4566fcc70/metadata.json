@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-04T11:06:04.930Z",
   "title": "Lowe’s answers millions of home improvement questions with OpenAI",
   "published_at": "2026-09-25",
-  "last_attempt_at": "2026-11-13T05:06:05+00:00",
+  "last_attempt_at": "2026-12-13T10:03:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/lowes",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "abe42b95493f9fa35891b467828bef9777ee239c744433a93d927e11211b1fc2",
-  "word_count": 1076,
+  "word_count": 1199,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/lowes",
-  "last_checked_at": "2026-11-13T05:06:07+00:00",
+  "last_checked_at": "2026-12-13T10:03:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/3971cab2d7d4566fcc70",
   "feed_published_at": "2026-09-25",
   "classification_input_hash": "d470436d55f9f97884cf145a2152c67e4e781d61b148d4231638667b2bd14321",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

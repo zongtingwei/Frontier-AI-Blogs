@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,611 blog posts** · **1,611 English summaries**
+**1,610 blog posts** · **1,250 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,13 +12,13 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 991 |
-| [💼 Work & productivity](productivity.md) | 920 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 71 |
+| [🧠 LLM research & capabilities](llm.md) | 717 |
+| [💼 Work & productivity](productivity.md) | 677 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 55 |
 
 ## Browse by year
 
-[2026 (846)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (410)](by-year/undated.md)
+[2026 (845)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (410)](by-year/undated.md)
 
 ## Latest blog posts
 

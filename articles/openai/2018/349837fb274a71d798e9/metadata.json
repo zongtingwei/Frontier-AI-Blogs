@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T07:37:47.697Z",
   "title": "OpenAI Fellows Summer 2018: Final projects",
   "published_at": "2018-12-19",
-  "last_attempt_at": "2026-11-13T05:05:51+00:00",
+  "last_attempt_at": "2026-12-13T10:08:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-summer-fellows-2018",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "82bbbcbeb555f4b18e541586286e9207b13d6334cf455ab2c4b2caa9325439f2",
-  "word_count": 261,
+  "word_count": 316,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-summer-fellows-2018",
-  "last_checked_at": "2026-11-13T05:05:54+00:00",
+  "last_checked_at": "2026-12-13T10:08:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2018/349837fb274a71d798e9",
   "feed_published_at": "2018-12-19",
   "classification_input_hash": "bd6fe768600dc3668a9c032a8f5f2b801c04f9f360b4afaa9720afed91a7c86a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-12-19",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

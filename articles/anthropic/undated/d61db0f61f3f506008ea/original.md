@@ -25,8 +25,6 @@ An agency at Brainlabs’s size produces a steady cadence of campaign work with 
 
 For Brainlabs’s CTO Ben Vincent, the principle was simple. “If you’re doing something more than three times, you should try to automate it,” Vincent said. The company’s CEO Dan Gilbert wanted that principle applied across the whole business, not just the engineering org. The original target was to have Claude live across the entire workforce in a week.
 
-![How to create Skills](https://assets.claude.com/597f5f4383bc4f65ab162f9b1a712d5347dcec9a.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Follow our step-by-step guide to write custom skills that extend Claude's capabilities with real examples and practical patterns.
 
 [Read more](https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples)
@@ -50,8 +48,6 @@ Security and governance were handled the same way, cautiously, and in stages. Da
 The newest addition sits on top of all of this. Brainlabs is one of the early customers running Managed Agents inside Notion. “We use actions. We get them to look at the Notion boards, and when something is happening it fires off to Claude,” Vincent said. One example is a task agent called Get Stuff Done that works tickets on a Kanban-style board: a Notion agent tags a task with “Claude” when it judges the work complex enough, and the managed agent picks it up from there, drawing on the company’s skills library and connectors to Slack, Google Calendar, and other platforms to produce outputs like PowerPoints and research documents.
 
 The team has put the agent to work on its own projects, including managing the Cowork rollout itself. The team is also evaluating the Claude Agent SDK for more complex server-side agents that would sit alongside the Notion-hosted ones.
-
-![Skills explained](https://assets.claude.com/2c1a10b16f371961f69f0cc86318a5e89137faf3.jpg?w=2400&q=75&fm=webp&fit=max)
 
 Where do Skills fit in the Claude stack alongside prompts, Projects, MCP, and subagents? Learn what tool to use when—and how they work together.
 

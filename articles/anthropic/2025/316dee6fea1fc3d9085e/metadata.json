@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:42+00:00",
+  "last_attempt_at": "2026-12-13T10:06:59+00:00",
   "title": "Get to production faster with the upgraded Anthropic Console",
   "published_at": "2025-03-06",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "a7492d61956c3053ae99676cd9c8a6d5544d1e8914e7d1b5a2ccb89d192a2fb7",
-  "word_count": 495,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "prompt engineering techniques such as chain-of-thought reasoning to create an effective, precise, and reliable prompt",
-    "productivity": "Evaluate your prompts against real-world scenarios with automatic test case generation and side-by-side output comparison."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6e5e5e7ba9c1bd19adbb83cc51de136983b7b808b8d6fdec47b97cbf0a416274",
+  "word_count": 563,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/upgraded-anthropic-console",
-  "last_checked_at": "2026-11-13T05:05:43+00:00",
+  "last_checked_at": "2026-12-13T10:07:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:43+00:00",
-  "content_updated_at": "2026-11-13T05:05:43+00:00",
+  "content_updated_at": "2026-12-13T10:07:00+00:00",
   "path": "articles/anthropic/2025/316dee6fea1fc3d9085e",
-  "classification_input_hash": "66e26de008c32827c595a77c16d7dc1e4743bf5989370151ec26a037eec44d66",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

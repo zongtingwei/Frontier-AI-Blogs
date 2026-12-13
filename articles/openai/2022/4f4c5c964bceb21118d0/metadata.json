@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T10:08:28.447Z",
   "title": "Techniques for training large neural networks",
   "published_at": "2022-06-09",
-  "last_attempt_at": "2026-11-13T05:06:57+00:00",
+  "last_attempt_at": "2026-12-13T10:08:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/techniques-for-training-large-neural-networks",
@@ -37,7 +37,7 @@
   ],
   "language": "en-US",
   "content_hash": "75a728d8c1c1dbfbde9f04f36d763cad295941ea01d592380f18062a196afc3d",
-  "word_count": 1760,
+  "word_count": 2032,
   "tags": [
     "llm"
   ],
@@ -46,7 +46,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/techniques-for-training-large-neural-networks",
-  "last_checked_at": "2026-11-13T05:06:59+00:00",
+  "last_checked_at": "2026-12-13T10:08:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -55,5 +55,78 @@
   "path": "articles/openai/2022/4f4c5c964bceb21118d0",
   "feed_published_at": "2022-06-09",
   "classification_input_hash": "c26f6d15b77efffa5a2d8578d6addca84c7ba26c9abd6a81e28ecc6507c6084b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1412.6980",
+      "label": "Adam ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1106.5730",
+      "label": "asynchronous synchronization schemes ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.06965",
+      "label": "GPipe ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cs.stanford.edu/~matei/papers/2019/sosp_pipedream.pdf",
+      "label": "PipeDream ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.04473",
+      "label": "PTD-P ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.05198",
+      "label": "Sequence parallelism ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.06538",
+      "label": "Mixture-of-Experts (MoE) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.06538",
+      "label": "Shazeer et al., 2017 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.16668",
+      "label": "GShard ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.03961",
+      "label": "Switch Transformer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1604.06174",
+      "label": "Checkpointing ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.05198",
+      "label": "selective activation recomputation ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.03740",
+      "label": "Mixed Precision Training ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.02054",
+      "label": "ZeRO ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.04235",
+      "label": "Adafactor ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/04/fiddle-gist-isca18.pdf",
+      "label": "Gist ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2022-06-09",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

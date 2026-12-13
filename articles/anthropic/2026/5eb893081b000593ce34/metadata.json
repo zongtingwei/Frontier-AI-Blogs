@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:37:10.000Z",
-  "last_attempt_at": "2026-11-13T05:07:34+00:00",
+  "last_attempt_at": "2026-12-13T10:05:25+00:00",
   "title": "Apple’s Xcode now supports the Claude Agent SDK",
   "published_at": "2026-02-03",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "3ba0a60db4dceec05037f297ed6a28d9192337a1ea4126a932685e764c57ac69",
-  "word_count": 471,
+  "word_count": 519,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/apple-xcode-claude-agent-sdk",
-  "last_checked_at": "2026-11-13T05:07:35+00:00",
+  "last_checked_at": "2026-12-13T10:05:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,8 @@
   "content_updated_at": "2026-11-13T05:07:35+00:00",
   "path": "articles/anthropic/2026/5eb893081b000593ce34",
   "classification_input_hash": "b7fe42a6bebe34d0bfcd2abb1572e71107ce4fe1887f8c5e3369bc1d8e7b4a66",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

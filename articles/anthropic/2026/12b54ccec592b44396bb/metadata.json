@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-18T21:26:21.000Z",
   "title": "Demystifying evals for AI agents",
-  "last_attempt_at": "2026-11-13T05:04:26+00:00",
+  "last_attempt_at": "2026-12-13T10:05:34+00:00",
   "published_at": "2026-01-09",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-18",
@@ -24,6 +24,7 @@
   },
   "resources": [
     "http://arxiv.org/abs/2504.12516",
+    "https://alignment.anthropic.com/2025/automated-auditing/",
     "https://arxiv.org/abs/2307.13854",
     "https://arxiv.org/abs/2406.12045",
     "https://arxiv.org/abs/2506.07982",
@@ -31,25 +32,54 @@
     "https://proceedings.neurips.cc/paper/2019/file/7298332f04ac004a0ca44cc69ecf6f6b-Paper.pdf"
   ],
   "language": "en",
-  "content_hash": "4184d4ec26d260a06ed2df0e250190adb8c7ed44bcff055b5f329635ba1dfb54",
-  "word_count": 5117,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Agents use tools across many turns, modifying state in the environment and adapting as they go",
-    "productivity": "We recommend practicing eval-driven development: build evals to define planned capabilities before agents can fulfill them"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e8e3c94b4be4e1ce6b0121bc4c9b8b68237fa9b319897bf7508b0fdb69ae682b",
+  "word_count": 5528,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
-  "last_checked_at": "2026-11-13T05:04:27+00:00",
+  "last_checked_at": "2026-12-13T10:05:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:27+00:00",
-  "content_updated_at": "2026-11-13T05:04:27+00:00",
+  "content_updated_at": "2026-12-13T10:05:35+00:00",
   "path": "articles/anthropic/2026/12b54ccec592b44396bb",
-  "classification_input_hash": "2251f2fdd67c8ff3ee40efe7a45f4b9d0726068bcd223f2fbad952361b857c09",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/sierra-research/tau2-bench",
+      "label": "𝜏2-bench"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "alignment auditing agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.12045",
+      "label": "𝜏-Bench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.07982",
+      "label": "τ2-Bench"
+    },
+    {
+      "url": "http://arxiv.org/abs/2504.12516",
+      "label": "BrowseComp"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.13854",
+      "label": "WebArena"
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper/2019/file/7298332f04ac004a0ca44cc69ecf6f6b-Paper.pdf",
+      "label": "pass@k"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.12045",
+      "label": "pass^k"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:36+00:00",
+  "last_attempt_at": "2026-12-13T10:11:04+00:00",
   "title": "Binti modernizes child welfare systems with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "f28bc8fdfc050f112a07be382bece244522cf13afc62db28edac5691131bb404",
-  "word_count": 1110,
+  "word_count": 1133,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/binti",
-  "last_checked_at": "2026-11-13T05:06:38+00:00",
+  "last_checked_at": "2026-12-13T10:11:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:06:38+00:00",
   "path": "articles/anthropic/undated/46f190cbe0838de2c8f5",
   "classification_input_hash": "0f47788b238d22ee8d88640a7cfa04e477de883a801b91a14cc21a1059e93435",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

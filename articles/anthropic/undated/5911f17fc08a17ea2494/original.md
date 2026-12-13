@@ -6,8 +6,6 @@ Q&A | Claude
 
 # How Vercel built an ecosystem on the open skills standard
 
-![How to create Skills](https://assets.claude.com/597f5f4383bc4f65ab162f9b1a712d5347dcec9a.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Follow our step-by-step guide to write custom skills that extend Claude's capabilities with real examples and practical patterns.
 
 [Read more](https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples)
@@ -55,8 +53,6 @@ Skills are great right now. Honestly, we hope a lot of them eventually become ob
 ## How would having skills as an open standard change how people build?
 
 **Qu:** I like that it’s open, that anyone can contribute, and that the best ideas win. About a month after we launched skills.sh, someone at Cloudflare published a spec for URL-based discovery of skills, so you could find them at something like a /.well-known/skills path on a domain. I thought it was a great idea, and because I maintain a popular installer, npx skills, I was able to implement it right away. In parallel, I watched it move up the official spec progression. When things are open and people can submit ideas, rather than everything being closed to a single-threaded roadmap, you get new and more ergonomic ways of doing things. If that person hadn’t been able to share the idea and I hadn’t seen it, we’d never have had that pattern for web discovery of skills.
-
-![Improving frontend design through Skills](https://assets.claude.com/eab98d037de55c9f2fa64adfb1f05902c43fa56d.jpg?w=2400&q=75&fm=webp&fit=max)
 
 Build richer, more customized frontend interfaces with Claude. Learn how Skills unlock better typography, animations, and design quality.
 

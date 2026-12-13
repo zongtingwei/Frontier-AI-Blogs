@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T18:06:47.269Z",
   "title": "Towards safety cases for frontier AI training",
   "published_at": "2026-09-28",
-  "last_attempt_at": "2026-11-13T05:05:36+00:00",
+  "last_attempt_at": "2026-12-13T10:03:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "9a2c852a3de6651e542f9f1c1052ff19e16d0b5c772f8bc4d8427d92635fe9d5",
-  "word_count": 1566,
+  "word_count": 1610,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
-  "last_checked_at": "2026-11-13T05:05:39+00:00",
+  "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/2fc54b690d7b20a2e143",
   "feed_published_at": "2026-09-28",
   "classification_input_hash": "1c047cc65bc5ca53af930a01cbe65abe8be78a7a8a541ac1b597511f96790dbc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

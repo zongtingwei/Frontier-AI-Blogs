@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-23T20:56:35.000Z",
   "title": "Discovering cryptographic weaknesses with Claude",
-  "last_attempt_at": "2026-11-13T05:07:37+00:00",
+  "last_attempt_at": "2026-12-13T10:04:17+00:00",
   "published_at": "2026-07-28",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-23",
@@ -32,7 +32,7 @@
   ],
   "language": "en",
   "content_hash": "65ee9d0763c9aab06b3fe5be925f6b02007cc8c84c96a4e69dd2669f938e7c94",
-  "word_count": 3653,
+  "word_count": 4085,
   "tags": [
     "llm"
   ],
@@ -41,7 +41,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
-  "last_checked_at": "2026-11-13T05:07:38+00:00",
+  "last_checked_at": "2026-12-13T10:04:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,5 +49,57 @@
   "content_updated_at": "2026-11-13T05:07:38+00:00",
   "path": "articles/anthropic/2026/5f83f5347c32a35f18a9",
   "classification_input_hash": "bf56ecdd0d2f1595dd46b205c901e1b37c4715a883b94301897b528b6a0907b0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/round-1/spec-files/hawk-spec-web.pdf",
+      "label": "HAWK"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.18538",
+      "label": "CryptanalysisBench"
+    },
+    {
+      "url": "https://anthropic.com/document/hawk_key_recovery.pdf",
+      "label": "our paper"
+    },
+    {
+      "url": "https://github.com/anthropics/cryptography-research-demo",
+      "label": "demonstration code"
+    },
+    {
+      "url": "https://anthropic.com/document/aes_mobius_bridge.pdf",
+      "label": "technical paper"
+    },
+    {
+      "url": "https://anthropic.com/document/aes_mobius_bridge.pdf",
+      "label": "the research paper"
+    },
+    {
+      "url": "https://anthropic.com/document/aes_mobius_bridge_cot.pdf",
+      "label": "a document containing Claude’s chain of thought"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.18538",
+      "label": "CryptanalysisBench"
+    },
+    {
+      "url": "https://anthropic.com/document/hawk_key_recovery.pdf",
+      "label": "full paper on HAWK"
+    },
+    {
+      "url": "https://anthropic.com/document/aes_mobius_bridge.pdf",
+      "label": "full paper on AES"
+    },
+    {
+      "url": "https://anthropic.com/document/aes_mobius_bridge_cot.pdf",
+      "label": "chain of thought"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.18538",
+      "label": "introducing CryptanalysisBench"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T08:37:52.680Z",
   "title": "Advancing the next era of national science",
   "published_at": "2026-07-22",
-  "last_attempt_at": "2026-11-13T05:07:17+00:00",
+  "last_attempt_at": "2026-12-13T10:04:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/advancing-the-next-era-of-national-science",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "f64c4a5f4e183ec42bb01e3e3fab9f5b90921751bdfa51c211fcdabf436881ee",
-  "word_count": 774,
+  "word_count": 838,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-the-next-era-of-national-science",
-  "last_checked_at": "2026-11-13T05:07:19+00:00",
+  "last_checked_at": "2026-12-13T10:04:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/577ddf6b90e6d70b4338",
   "feed_published_at": "2026-07-22",
   "classification_input_hash": "0d0f25b487fc71a301d380ecd96a6a2d2ef9bd1c45496836c89149849cb35c76",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-07-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

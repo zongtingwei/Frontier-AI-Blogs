@@ -8,35 +8,31 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:29+00:00",
+  "last_attempt_at": "2026-12-13T10:05:28+00:00",
   "title": "Building multi-agent systems: When and how to use them",
   "published_at": "2026-01-23",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
-  "description": "When to use multi-agent systems—and when not to. Anthropic's guidance on orchestrator patterns, building on our multi-agent research system.",
+  "description": "A multi-agent system runs several LLM agents with separate contexts. Learn the three cases where they beat a single agent, the costs, and how to build one.",
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "e84541ee61afc9aebf9e0bb9037bef3181477da17cdb9c4c7de5237460e4ac29",
-  "word_count": 2950,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "A multi-agent system is an architecture where multiple LLM instances run with separate conversation contexts, coordinated through code",
-    "productivity": "While single-agent systems handle most enterprise workflows effectively, multi-agent architectures can unlock additional value for your organization"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "382aa07e9a4dc8ed369dc445a3f74439189113318b1b8341d3228274ee595233",
+  "word_count": 3439,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
-  "last_checked_at": "2026-11-13T05:10:31+00:00",
+  "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:31+00:00",
-  "content_updated_at": "2026-11-13T05:10:31+00:00",
+  "content_updated_at": "2026-12-13T10:05:30+00:00",
   "path": "articles/anthropic/2026/aa49f74f78ef1018611c",
-  "classification_input_hash": "9b07498c7081699cc24f941f3b35adc342a75c0075aa298d2d58dd163cea2dd6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

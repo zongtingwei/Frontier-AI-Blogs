@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T01:23:04.000Z",
-  "last_attempt_at": "2026-11-13T05:08:10+00:00",
+  "last_attempt_at": "2026-12-13T10:04:51+00:00",
   "title": "Evaluating Claude’s bioinformatics research capabilities with BioMysteryBench",
   "published_at": "2026-04-29",
   "date_source": "structured_metadata",
@@ -31,28 +31,83 @@
     "https://arxiv.org/abs/2507.02083",
     "https://arxiv.org/abs/2601.21165",
     "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview",
-    "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard"
+    "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard",
+    "https://www.biorxiv.org/content/10.1101/2023.12.07.570727v1.full",
+    "https://www.biorxiv.org/content/10.64898/2026.04.06.716850v1"
   ],
   "language": "en",
-  "content_hash": "0600b90fba8fed9ae1f46233188fdd8d2925275c5d56051b27861d0375776b63",
-  "word_count": 2755,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "we developed BioMysteryBench, a bioinformatics benchmark that tasks Claude with the analysis of real-world datasets",
-    "life-sciences": "BioMysteryBench consists of 99 questions from various fields of bioinformatics, written by domain experts."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "33cbbe39a9a31f655a91f42e2abba89431a91d11cb895034518b42bb2ed92f48",
+  "word_count": 3121,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-  "last_checked_at": "2026-11-13T05:08:11+00:00",
+  "last_checked_at": "2026-12-13T10:04:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:11+00:00",
-  "content_updated_at": "2026-11-13T05:08:11+00:00",
+  "content_updated_at": "2026-12-13T10:04:51+00:00",
   "path": "articles/anthropic/2026/6c5ade233b3666fde04b",
-  "classification_input_hash": "e70ad5a123939466f4bb4415f4868e069f2c15b37e7c7996b894bd99c3bdf5d0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard",
+      "label": "many"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.01574",
+      "label": "MMLU-Pro"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12022",
+      "label": "GPQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.10362",
+      "label": "LAB-Bench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.21165",
+      "label": "FrontierScience"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.14249",
+      "label": "Humanity's Last Exam"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.00096",
+      "label": "BixBench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.02083",
+      "label": "SciGym"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06770",
+      "label": "SWE-bench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.00096",
+      "label": "BixBench"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.02083",
+      "label": "SciGym"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2023.12.07.570727v1.full",
+      "label": "ProteinGym"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.04.06.716850v1",
+      "label": "CompBioBench"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview",
+      "label": "access BioMysteryBench here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

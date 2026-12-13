@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-07-25T07:10:36.228Z",
   "title": "How GPT‑5 helped mathematician Ernest Ryu solve a 40-year-old open problem",
   "published_at": "2025-11-24",
-  "last_attempt_at": "2026-11-13T05:05:27+00:00",
+  "last_attempt_at": "2026-12-13T10:05:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-mathematical-discovery",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "21767b576ddf3165c2af27c0039fb044e5f8a6a5045f0bfed0cc4a0934d34018",
-  "word_count": 2142,
+  "word_count": 2270,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-mathematical-discovery",
-  "last_checked_at": "2026-11-13T05:05:30+00:00",
+  "last_checked_at": "2026-12-13T10:05:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,18 @@
   "path": "articles/openai/2025/2cae3df5b44652a8d773",
   "feed_published_at": "2025-11-24",
   "classification_input_hash": "5fad892880c12e52bbc8a399fc8f1df4461a9e4a37553234cd25f065d99ee493",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2510.23513",
+      "label": "available publicly ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-24",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

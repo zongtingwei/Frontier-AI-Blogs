@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-22T18:18:31.852Z",
   "title": "OpenAI deep research",
   "published_at": "2025-02-02",
-  "last_attempt_at": "2026-11-13T05:15:46+00:00",
+  "last_attempt_at": "2026-12-13T10:07:08+00:00",
   "last_error": null,
   "path": "articles/openai/2025/a30b39b771ccfce5099d",
   "feed_published_at": "2025-02-02",
@@ -26,25 +26,24 @@
   ],
   "language": "en-US",
   "page_published_at": "2025-02-02",
-  "content_hash": "84a1d356de757ca025a23759ab06eed5f645fddaa63c0bdca819e05d28d5bfb6",
-  "word_count": 71,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
+  "content_hash": "02fec54677b8f0ec5e2dc7b1322e258bc1d6adf07dcb82204668144bbcf6f3e7",
+  "word_count": 70,
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "short_page",
-  "tag_evidence": {
-    "llm": "Introducing deep research",
-    "productivity": "Bain & Company researcher Reem Anchassi uses OpenAI deep research to understand complex industry trends."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/deep-research",
-  "last_checked_at": "2026-11-13T05:15:50+00:00",
+  "last_checked_at": "2026-12-13T10:07:10+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:50+00:00",
-  "content_updated_at": "2026-11-13T05:15:50+00:00",
-  "classification_input_hash": "1d78c8c4207219967d8f41579a77f5df42032f095869bb51f22a006ccaa2e9fd",
-  "aliases": []
+  "content_updated_at": "2026-12-13T10:07:10+00:00",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

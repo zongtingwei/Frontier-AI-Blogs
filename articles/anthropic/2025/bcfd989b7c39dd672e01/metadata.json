@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:11:16+00:00",
+  "last_attempt_at": "2026-12-13T10:05:41+00:00",
   "title": "Claude Code and Slack",
   "published_at": "2025-12-08",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "406a0a38d827b0eeeb5dbc855cbde331c5df976408b5827d85126e95b6d068fe",
-  "word_count": 362,
+  "word_count": 393,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-code-and-slack",
-  "last_checked_at": "2026-11-13T05:11:17+00:00",
+  "last_checked_at": "2026-12-13T10:05:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:11:17+00:00",
   "path": "articles/anthropic/2025/bcfd989b7c39dd672e01",
   "classification_input_hash": "76338a28123c8c34f8e66d1abe5fee02689f9cb260312fae4accfbf94b419e0f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

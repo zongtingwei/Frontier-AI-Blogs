@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:15+00:00",
+  "last_attempt_at": "2026-12-13T10:09:40+00:00",
   "title": "HubSpot product and marketing leaders on scaling Claude Cowork",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "432d4baad1160dc44811c0ef083d73891425c75aaa640c45f043c3ba6b5719ea",
-  "word_count": 2058,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Leveraging Cowork's file system access and sub-agents has been key in helping me keep the JSON file up to date.",
-    "productivity": "A multi-week project with multiple teams involved is now typically reduced down to a few hours."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8b65369816a01e72749659792eb21afb0aa60134544745bb726ba860f60f1b49",
+  "word_count": 2152,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/hubspot-qa",
-  "last_checked_at": "2026-11-13T05:12:16+00:00",
+  "last_checked_at": "2026-12-13T10:09:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:16+00:00",
-  "content_updated_at": "2026-11-13T05:12:16+00:00",
+  "content_updated_at": "2026-12-13T10:09:42+00:00",
   "path": "articles/anthropic/undated/d8d0678b736c3a7b8e0e",
-  "classification_input_hash": "0a15c4bcb1c1d2053df8ac68c7e1e7ede44321aedc7f709252dc8c218ab74dfe",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

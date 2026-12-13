@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:51+00:00",
+  "last_attempt_at": "2026-12-13T10:11:02+00:00",
   "title": "How eSentire runs expert-level threat investigations at scale with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "4dee448b299906ac9e0749d4cfa6bb2bf2a3438bca02d5ebf86cb1df57377525",
-  "word_count": 1116,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "eSentire’s Atlas platform runs Claude Opus 4.6 on Amazon Bedrock through Agent SDK in a multi-agent architecture that mirrors the workflow of a senior SOC analyst.",
-    "productivity": "Each case follows a structured analytical workflow that would take a senior analyst hours to replicate manually, with multiple sub-agents collaborating on each case."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4896ff230f0df341544101531f70cbd74ae42972996c5fdf546901abaab8636a",
+  "word_count": 1157,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/esentire",
-  "last_checked_at": "2026-11-13T05:06:52+00:00",
+  "last_checked_at": "2026-12-13T10:11:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:52+00:00",
-  "content_updated_at": "2026-11-13T05:06:52+00:00",
+  "content_updated_at": "2026-12-13T10:11:04+00:00",
   "path": "articles/anthropic/undated/4d0132bae95afedf5c79",
-  "classification_input_hash": "e449d82ed8cb4a8be2467bfa3b5889d3a6bf864b4741086389cb029dc0e3200f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

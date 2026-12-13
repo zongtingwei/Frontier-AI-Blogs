@@ -54,3 +54,9 @@ Ultimately, we know that no single company, single industry, or even single huma
 Note: we changed the name of this blog to *Intelligence Age* to disambiguate this from the non-profit AI Futures Project.
 
 - 2026
+
+## Author
+
+## Keep reading
+
+[View all](https://openai.com/news/)

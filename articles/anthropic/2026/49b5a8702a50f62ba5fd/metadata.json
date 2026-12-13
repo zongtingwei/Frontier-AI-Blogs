@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-06T01:53:44.000Z",
   "title": "Investigating vault particles with Claude",
-  "last_attempt_at": "2026-11-13T05:06:44+00:00",
+  "last_attempt_at": "2026-12-13T10:03:41+00:00",
   "published_at": "2026-11-04",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-06",
@@ -22,29 +22,105 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
-  "language": "en",
-  "content_hash": "aaacc369b42dec3f979e72a2721d769e9c32de9889b57ba6c072096979b31e7d",
-  "word_count": 2525,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
+  "resources": [
+    "https://doi.org/10.1038/nm0695-578",
+    "https://doi.org/10.1038/s41586-019-1605-5",
+    "https://doi.org/10.1038/s41586-020-2762-2",
+    "https://doi.org/10.1093/gbe/evt113",
+    "https://doi.org/10.1101/872010",
+    "https://doi.org/10.1126/science.1142311",
+    "https://doi.org/10.1126/science.abj8432",
+    "https://doi.org/10.1128/MCB.24.12.5314-5323.2004",
+    "https://doi.org/10.1242/jcs.106.1.23",
+    "https://doi.org/10.1261/rna.080161.124",
+    "https://www.biorxiv.org/content/10.1101/2023.11.10.566534v1.abstract",
+    "https://www.biorxiv.org/content/10.64898/2026.11.04.764334v1"
   ],
-  "tag_evidence": {
-    "llm": "Working in an internal multi-agent harness with access to internal compute resources, Claude set up an open-source processing software (RELION) and ran each step",
-    "productivity": "a vault purification that conventionally takes three days took us about 90 minutes, and a first structural model was ready 34 hours later, which we estimate would normally have taken us weeks.",
-    "life-sciences": "the first 3D structure of a vault particle found in prokaryotic cells"
-  },
-  "classification_method": "semantic_topics_v2",
+  "language": "en",
+  "content_hash": "7d45abf66e114aeaca2b1280ebaf52ed872b56eea12a5d5252a7f85516f6a16a",
+  "word_count": 2872,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
-  "last_checked_at": "2026-11-13T05:06:44+00:00",
+  "last_checked_at": "2026-12-13T10:03:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:44+00:00",
-  "content_updated_at": "2026-11-13T05:06:44+00:00",
+  "content_updated_at": "2026-12-13T10:03:41+00:00",
   "path": "articles/anthropic/2026/49b5a8702a50f62ba5fd",
-  "classification_input_hash": "a950bdc1645019256a45c8480a696d6fce8ffe38edc5c12c57e59667fab3850a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764334v1",
+      "label": "Read the preprint"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764334v1",
+      "label": "in our preprint"
+    },
+    {
+      "url": "https://doi.org/10.1093/gbe/evt113",
+      "label": "found across most of the eukaryotic tree"
+    },
+    {
+      "url": "https://doi.org/10.1242/jcs.106.1.23",
+      "label": "transporting molecules between the nucleus and cytoplasm"
+    },
+    {
+      "url": "https://doi.org/10.1038/nm0695-578",
+      "label": "protecting cells from toxic compounds such as cancer drugs"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.1142311",
+      "label": "supporting innate immunity"
+    },
+    {
+      "url": "https://doi.org/10.1128/MCB.24.12.5314-5323.2004",
+      "label": "mice lacking vaults still survive"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2023.11.10.566534v1.abstract",
+      "label": "already been found"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-019-1605-5",
+      "label": "cGAS–STING signaling"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.abj8432",
+      "label": "gasdermins"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-020-2762-2",
+      "label": "viperins"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764334v1",
+      "label": "in our preprint"
+    },
+    {
+      "url": "https://doi.org/10.1093/gbe/evt113",
+      "label": "missing from the organisms biologists rely on most"
+    },
+    {
+      "url": "https://doi.org/10.1128/MCB.24.12.5314-5323.2004",
+      "label": "a vault partner protein"
+    },
+    {
+      "url": "https://doi.org/10.1261/rna.080161.124",
+      "label": "the vault RNA"
+    },
+    {
+      "url": "https://doi.org/10.1101/872010",
+      "label": "identified distant relatives"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764334v1",
+      "label": "in our preprint"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

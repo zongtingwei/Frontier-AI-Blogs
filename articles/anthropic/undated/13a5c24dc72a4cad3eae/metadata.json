@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:27+00:00",
+  "last_attempt_at": "2026-12-13T10:11:28+00:00",
   "title": "Emergent builds autonomous coding agents with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "1347243884d36e9744500f0be234bfacff2676039952adb45021ffe423bff000",
-  "word_count": 800,
+  "word_count": 831,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/emergent",
-  "last_checked_at": "2026-11-13T05:04:28+00:00",
+  "last_checked_at": "2026-12-13T10:11:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:04:28+00:00",
   "path": "articles/anthropic/undated/13a5c24dc72a4cad3eae",
   "classification_input_hash": "f4cdc8ec670d870469b7de89392b6723b28e42625aa5d36c59a31fe966b91afd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

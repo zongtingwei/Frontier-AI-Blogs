@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-05T08:26:24.385Z",
   "title": "Inside Mirakl’s agentic commerce vision",
   "published_at": "2025-12-01",
-  "last_attempt_at": "2026-11-13T05:09:41+00:00",
+  "last_attempt_at": "2026-12-13T10:05:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/mirakl",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "8f37f2de7822bcfb3092f14918a4e9d5925e54085e2c6b25ddf130ac7008ef4b",
-  "word_count": 573,
+  "word_count": 615,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mirakl",
-  "last_checked_at": "2026-11-13T05:09:45+00:00",
+  "last_checked_at": "2026-12-13T10:05:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2025/946bf5413869bf933b6b",
   "feed_published_at": "2025-12-01",
   "classification_input_hash": "a4af95f1bfd099113f31c8823abc3d90858b45a9fd512c256e75d4e0ae1fdf37",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-12-01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

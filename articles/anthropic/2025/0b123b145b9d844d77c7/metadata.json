@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:06+00:00",
+  "last_attempt_at": "2026-12-13T10:06:00+00:00",
   "title": "Customize Claude Code with plugins",
   "published_at": "2025-10-09",
   "date_source": "structured_metadata",
@@ -21,25 +21,30 @@
     "https://github.com/wshobson/agents"
   ],
   "language": "en",
-  "content_hash": "2c41648733954c8ce7fde14fb471d0fc23f8439024c20ac08f259e0bf5c9ef99",
-  "word_count": 618,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Slash commands, agents, MCP servers, and hooks are all extension points you can use to customize your experience with Claude Code.",
-    "productivity": "Plugins help you standardize Claude Code environments around a set of shared best practices."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "aa6f65b2c55e16de8ba1bc7c915a9fea94b7dabac0712f8c0eeac784614ab288",
+  "word_count": 706,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-code-plugins",
-  "last_checked_at": "2026-11-13T05:04:08+00:00",
+  "last_checked_at": "2026-12-13T10:06:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:08+00:00",
-  "content_updated_at": "2026-11-13T05:04:08+00:00",
+  "content_updated_at": "2026-12-13T10:06:00+00:00",
   "path": "articles/anthropic/2025/0b123b145b9d844d77c7",
-  "classification_input_hash": "ad294faceccc9cb6f530e141e1984e0f02aaed6704f9b036988c48efb0b41f79",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/wshobson/agents",
+      "label": "GitHub repository"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code",
+      "label": "example plugins"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

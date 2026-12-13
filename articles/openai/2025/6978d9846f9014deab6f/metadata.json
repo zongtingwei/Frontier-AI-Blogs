@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T09:52:50.972Z",
   "title": "Ten years",
   "published_at": "2025-12-11",
-  "last_attempt_at": "2026-11-13T05:08:02+00:00",
+  "last_attempt_at": "2026-12-13T10:05:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ten-years",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "0ef9e47029b88e0e7a745f722a442d0b9d977089e384bc6b8e53183e35e07eda",
-  "word_count": 1011,
+  "word_count": 1035,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ten-years",
-  "last_checked_at": "2026-11-13T05:08:04+00:00",
+  "last_checked_at": "2026-12-13T10:05:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2025/6978d9846f9014deab6f",
   "feed_published_at": "2025-12-11",
   "classification_input_hash": "2220303b9e6fc50772b8825375725a0bf5a33cc61d9af891c9c4d6846595bc97",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-12-11",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

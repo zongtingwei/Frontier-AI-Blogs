@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:39+00:00",
+  "last_attempt_at": "2026-12-13T10:03:44+00:00",
   "title": "Manage costs and demonstrate ROI for Claude Code on Google Cloud",
   "published_at": "2026-10-27",
   "date_source": "structured_metadata",
@@ -21,23 +21,30 @@
     "https://github.com/GoogleCloudPlatform/monitoring-dashboard-samples/tree/master/dashboards/claude-code"
   ],
   "language": "en",
-  "content_hash": "fe5d2fdff4c97a3d663989ae167a3c47a5aaac2c9f5e64417ab9d55eadcf3dc5",
-  "word_count": 2632,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "As organizations delegate more work to Claude Code, spend grows with it, and platform teams need a way to both control costs and understand impact."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8a7e29cd3c9629f267d1b5c5a61121f906a7c5b0577c99d07b1312f616656ab7",
+  "word_count": 2819,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
-  "last_checked_at": "2026-11-13T05:05:40+00:00",
+  "last_checked_at": "2026-12-13T10:03:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:40+00:00",
-  "content_updated_at": "2026-11-13T05:05:40+00:00",
+  "content_updated_at": "2026-12-13T10:03:44+00:00",
   "path": "articles/anthropic/2026/3043e32bee1c77986969",
-  "classification_input_hash": "4911645b8c43d1a7157d75d33f8858447a748609dafdc996ffd5c2b9fe23cbfb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/GoogleCloudPlatform/monitoring-dashboard-samples/tree/master/dashboards/claude-code",
+      "label": "Claude Code Monitoring template (opens in new tab)"
+    },
+    {
+      "url": "https://github.com/Google-Cloud-AI/partner-ai-anthropic/tree/main/01-quickstart/otlp-to-telemetry-api",
+      "label": "Claude Code OTel quickstart (opens in new tab)"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

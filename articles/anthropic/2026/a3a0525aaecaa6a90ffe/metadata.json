@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "SLEIGHT-Bench: Finding Blind Spots in AI Monitors",
-  "last_attempt_at": "2026-11-13T05:16:33+00:00",
+  "last_attempt_at": "2026-12-13T10:04:42+00:00",
   "published_at": "2026-05-19",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -30,7 +30,7 @@
   ],
   "language": "en",
   "content_hash": "72ec16886a4ce4bdcb22853ffbac3fe6173d4420fd16bb39ff1779b94677c732",
-  "word_count": 2206,
+  "word_count": 2348,
   "tags": [
     "llm"
   ],
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/sleight-bench",
-  "last_checked_at": "2026-11-13T05:16:36+00:00",
+  "last_checked_at": "2026-12-13T10:04:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,5 +49,71 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "c0c464a08aa39ca7b72d724ec9643259eaf289dfa776b7cd049410f1b798779b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2605.16626",
+      "label": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.16626",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/safety-research/sleight-bench",
+      "label": "Dataset"
+    },
+    {
+      "url": "https://github.com/safety-research/sleight-bench",
+      "label": ""
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows program"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/",
+      "label": "Anthropic"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.15740",
+      "label": "Kutasov et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15688",
+      "label": "Kaufman et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.15384",
+      "label": "Tracy et al., 2026"
+    },
+    {
+      "url": "https://github.com/UKGovernmentBEIS/control-arena",
+      "label": "ControlArena project"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.04603",
+      "label": "Deng et al., 2026"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
+      "label": "Anthropic, 2026"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.15688",
+      "label": "BashArena"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.15384",
+      "label": "Tracy et al. (2026)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.16626",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/safety-research/sleight-bench",
+      "label": "public GitHub repository"
+    }
+  ]
 }

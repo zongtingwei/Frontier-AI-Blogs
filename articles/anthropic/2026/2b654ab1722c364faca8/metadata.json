@@ -9,7 +9,7 @@
     "https://claude.dev/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-24",
-  "last_attempt_at": "2026-11-13T05:05:24+00:00",
+  "last_attempt_at": "2026-12-13T10:05:03+00:00",
   "title": "Seeing like an agent: how we design tools in Claude Code",
   "published_at": "2026-04-10",
   "date_source": "structured_metadata",
@@ -22,23 +22,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "b16430830e15f1f93ca7791fcc1663bc8e62e76c020f103d9c5474a82a552817",
-  "word_count": 1529,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Claude acts completely through tool calling, but there are a number of ways tools can be constructed in the Claude API"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "dc634fc4cfa06e9ac025ef02095499253a7bc9af2d3b7ebf4e4b981aa24dfac4",
+  "word_count": 1664,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/seeing-like-an-agent",
-  "last_checked_at": "2026-11-13T05:05:25+00:00",
+  "last_checked_at": "2026-12-13T10:05:03+00:00",
   "last_error": null,
-  "etag": "W/\"4d74a638ce17abef8845e5a0ec0df5fd\"",
+  "etag": "W/\"eacd30716e7e26c4a269e32895d81a25\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:25+00:00",
-  "content_updated_at": "2026-11-13T05:05:25+00:00",
+  "content_updated_at": "2026-12-13T10:05:03+00:00",
   "path": "articles/anthropic/2026/2b654ab1722c364faca8",
-  "classification_input_hash": "f9f2b121fd3e4b36fa375f0424801eb904fde67d436fb3051f061fb7a812afc1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

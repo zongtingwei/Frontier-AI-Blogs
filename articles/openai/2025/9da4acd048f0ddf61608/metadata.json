@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-07-29T03:13:09.583Z",
   "title": "OpenAI DevDay is back and bigger than ever",
   "published_at": "2025-07-23",
-  "last_attempt_at": "2026-11-13T05:10:02+00:00",
+  "last_attempt_at": "2026-12-13T10:06:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/announcing-devday-2025",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "517bb6c47ff2bd20c8e9da412c6ffac6e2f0a3d40cd64bb1c6c0cfed2bff7222",
-  "word_count": 253,
+  "word_count": 303,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/announcing-devday-2025",
-  "last_checked_at": "2026-11-13T05:10:03+00:00",
+  "last_checked_at": "2026-12-13T10:06:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2025/9da4acd048f0ddf61608",
   "feed_published_at": "2025-07-23",
   "classification_input_hash": "19f31e3ddd8e6db05d56166f80b580d0fb76d7cdb5ac77a733db724f35475f9b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-07-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

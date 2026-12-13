@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-15T06:26:03.000Z",
-  "last_attempt_at": "2026-11-13T05:08:22+00:00",
+  "last_attempt_at": "2026-12-13T10:07:40+00:00",
   "title": "Collaborate with Claude on Projects",
   "published_at": "2024-06-25",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "c363a29c5efa209788391ef1f45627f3445ccc53273b7c27f7e4fa4e8da4f1fa",
-  "word_count": 693,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "From writing proposals to analyzing complex documents like 10-Ks, teams use Claude to enhance and scale their expert services."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "eac096136c42fa34519f73e802dbb0af5558fedaf68c069e0ebaa73a274adb62",
+  "word_count": 796,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/projects",
-  "last_checked_at": "2026-11-13T05:08:24+00:00",
+  "last_checked_at": "2026-12-13T10:07:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:24+00:00",
-  "content_updated_at": "2026-11-13T05:08:24+00:00",
+  "content_updated_at": "2026-12-13T10:07:40+00:00",
   "path": "articles/anthropic/2024/723a8ef242e9b4783132",
-  "classification_input_hash": "c91bc89301541a27c54472b7bb64a89cd20d3aee2102ad78fe2c4ca6773c9214",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

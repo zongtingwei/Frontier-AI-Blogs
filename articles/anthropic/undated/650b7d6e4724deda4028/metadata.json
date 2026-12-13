@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:51+00:00",
+  "last_attempt_at": "2026-12-13T10:10:46+00:00",
   "title": "Chronograph scales operations and accelerates decision-making with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "3fc86428ca1b25254170408cc11e7e3386e13bd964087587d65b5ebe7fda39d8",
-  "word_count": 871,
+  "word_count": 917,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/chronograph",
-  "last_checked_at": "2026-11-13T05:07:52+00:00",
+  "last_checked_at": "2026-12-13T10:10:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:52+00:00",
   "path": "articles/anthropic/undated/650b7d6e4724deda4028",
   "classification_input_hash": "901ad3c193fe9ed3d8c7b7a65056c38dd60f7771d217c50ba39dcab51ec7f04d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

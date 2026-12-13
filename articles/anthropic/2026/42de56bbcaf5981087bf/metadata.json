@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "last_attempt_at": "2026-12-13T10:03:59+00:00",
   "title": "Building an AI-native revenue organization",
   "published_at": "2026-09-15",
   "date_source": "structured_metadata",
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "bec41ece2c298397b98ff07b1ea30540961c1e5b951ca3aa52c57e822c13161c",
-  "word_count": 353,
+  "word_count": 389,
   "tags": [
     "productivity"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-an-ai-native-revenue-organization",
-  "last_checked_at": "2026-11-13T05:06:29+00:00",
+  "last_checked_at": "2026-12-13T10:04:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,13 @@
   "content_updated_at": "2026-11-13T05:06:29+00:00",
   "path": "articles/anthropic/2026/42de56bbcaf5981087bf",
   "classification_input_hash": "0dae1f358a9f90429a56b40d070fcf278e593d8148ab8fb12460c11175c8ca0b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/22ac840c3bda8807669212db6695c5ce7588d536.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:27:50.000Z",
-  "last_attempt_at": "2026-11-13T05:05:49+00:00",
+  "last_attempt_at": "2026-12-13T10:08:04+00:00",
   "title": "Expanding access to safer AI with Amazon",
   "published_at": "2023-09-25",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "5aca643ddbf5b13571a1c6c36d711dd687ff47ee889e1f94167eb81c623933bb",
-  "word_count": 625,
+  "word_count": 681,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-amazon",
-  "last_checked_at": "2026-11-13T05:05:50+00:00",
+  "last_checked_at": "2026-12-13T10:08:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:05:50+00:00",
   "path": "articles/anthropic/2023/344242a8eb0e545a7e81",
   "classification_input_hash": "ea25e336af09df40e9a428a734826c5f7271f2f6ba815c6966a7ae18c3c2b594",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

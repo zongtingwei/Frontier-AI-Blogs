@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - July 2024",
-  "last_attempt_at": "2026-11-13T05:10:45+00:00",
+  "last_attempt_at": "2026-12-13T10:10:01+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -21,11 +21,34 @@
     "https://aclanthology.org/N13-1090.pdf",
     "https://arxiv.org/abs/2405.14860",
     "https://arxiv.org/pdf/2309.08600",
-    "https://arxiv.org/pdf/2406.04093"
+    "https://arxiv.org/pdf/2406.04093",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html#interpretation-as-skip-trigrams",
+    "https://transformer-circuits.pub/2021/framework/index.html#splitting-attention-head-terms-into-circuits",
+    "https://transformer-circuits.pub/2021/framework/index.html#virtual-weights-and-convolution-like-structure",
+    "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#adversarial",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-nanda",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#motivation-directions",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#larger-scale",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#macroscopic-microscopic",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#possibilities",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#universality",
+    "https://transformer-circuits.pub/2023/may-update/index.html#feature-manifolds",
+    "https://transformer-circuits.pub/2023/may-update/index.html#weight-superposition",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-arabic-sensitivity",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-arabic-universality",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-fsa",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+    "https://transformer-circuits.pub/2024/april-update/index.html#caloric-theory",
+    "https://transformer-circuits.pub/2024/jan-update/index.html#attn-superposition",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#discussion-limitations"
   ],
   "language": "en",
   "content_hash": "c42b4e446550d72d39509d75a9c4996558be94bf7018629a94904872619c1ba0",
-  "word_count": 6075,
+  "word_count": 6775,
   "tags": [
     "llm"
   ],
@@ -34,7 +57,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/july-update/index.html",
-  "last_checked_at": "2026-11-13T05:10:46+00:00",
+  "last_checked_at": "2026-12-13T10:10:01+00:00",
   "last_error": null,
   "etag": "W/\"aa8694ebb88d32c3e4877f893f017a8a\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:33 GMT",
@@ -43,5 +66,165 @@
   "path": "articles/anthropic/undated/b0b05dd056f72fe0034c",
   "feed_updated_at": "2024-07-31T00:00:00+00:00",
   "classification_input_hash": "d379de8741ee68e577ff230a2396cda73ac40b8718b8d891f3003dd57d237522",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "Bricken"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2309.08600",
+      "label": "Cunningham"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2309.08600",
+      "label": "et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "Templeton"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2406.04093",
+      "label": "Gao"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2406.04093",
+      "label": "et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "\"variables\" of the computation"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#possibilities",
+      "label": "turn this microscopic understanding of neural networks into a macroscopic picture"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#discussion-limitations",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/jan-update/index.html#attn-superposition",
+      "label": "attention superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#virtual-weights-and-convolution-like-structure",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#weight-superposition",
+      "label": "weight superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-arabic-universality",
+      "label": "these plots"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#adversarial",
+      "label": "may help explain adversarial examples"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#larger-scale",
+      "label": "larger-scale structure"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#universality",
+      "label": "universality"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#macroscopic-microscopic",
+      "label": "macroscopic correspondences"
+    },
+    {
+      "url": "https://aclanthology.org/N13-1090.pdf",
+      "label": "famous word embedding results"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.14860",
+      "label": "Engels"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.14860",
+      "label": "et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#motivation-directions",
+      "label": "described"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+      "label": "memorization features"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.14860",
+      "label": "multidimensional features"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#feature-manifolds",
+      "label": "feature manifolds"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#feature-manifolds",
+      "label": "feature manifolds"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-nanda",
+      "label": "Li-Nanda exchange"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#caloric-theory",
+      "label": "can still be productive"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "recent work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-fsa",
+      "label": "Towards Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-fsa",
+      "label": "–"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-fsa",
+      "label": "Finite State Automata"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#interpretation-as-skip-trigrams",
+      "label": "implementing skip-trigrams"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#splitting-attention-head-terms-into-circuits",
+      "label": "illustrated"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-arabic-sensitivity",
+      "label": "Towards"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-arabic-sensitivity",
+      "label": "Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-arabic-sensitivity",
+      "label": "earlier results"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

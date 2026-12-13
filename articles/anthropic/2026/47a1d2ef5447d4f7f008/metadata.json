@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:38+00:00",
+  "last_attempt_at": "2026-12-13T10:05:06+00:00",
   "title": "How Carta Healthcare gets AI to reason like a clinical abstractor",
   "published_at": "2026-04-08",
   "date_source": "structured_metadata",
@@ -18,27 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "408e98793b9e9ee0752b0fbb57288781a1a3a66ed4ae51c49678649e96e80059",
-  "word_count": 1311,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "an AI agent's performance isn't determined solely by the model. It's determined by what the model is given to work with",
-    "productivity": "What used to take months of engineering and QA per registry now ships in a week",
-    "life-sciences": "Trained abstractors read through charts, interpret physician notes, reconcile conflicting documentation, and apply clinical judgment where the record isn't clear"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "760b373040fc19bb9231a8b34b0c87585c8ee18c61386b62cac3030ee2c22f1f",
+  "word_count": 1385,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/carta-healthcare-clinical-abstractor",
-  "last_checked_at": "2026-11-13T05:06:40+00:00",
+  "last_checked_at": "2026-12-13T10:05:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:40+00:00",
-  "content_updated_at": "2026-11-13T05:06:40+00:00",
+  "content_updated_at": "2026-12-13T10:05:07+00:00",
   "path": "articles/anthropic/2026/47a1d2ef5447d4f7f008",
-  "classification_input_hash": "aebc19e778e4faf17c6ed0b6bc1d277fa65a0ac69dcc06dcfb7d3cf323d575b5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

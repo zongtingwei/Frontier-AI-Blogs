@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-20T16:01:00.807Z",
   "title": "UCB exploration via Q-ensembles",
   "published_at": "2017-06-05",
-  "last_attempt_at": "2026-11-13T05:15:54+00:00",
+  "last_attempt_at": "2026-12-13T10:09:07+00:00",
   "last_error": null,
   "path": "articles/openai/2017/b4a0b823929e6506dedc",
   "feed_published_at": "2017-06-05",
@@ -28,18 +28,28 @@
   "language": "en-US",
   "page_published_at": "2017-06-05",
   "content_hash": "8362552002ce37caca6bc7ad822360a1aa340a62deac0559f70e94dfc8251091",
-  "word_count": 76,
+  "word_count": 99,
   "tags": [],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ucb-exploration-via-q-ensembles",
-  "last_checked_at": "2026-11-13T05:15:58+00:00",
+  "last_checked_at": "2026-12-13T10:09:10+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:58+00:00",
   "content_updated_at": "2026-11-13T05:15:58+00:00",
   "classification_input_hash": "33d4920c3b5d80e4a5878b0b3db05649236ba5046301acf2488751b31ff2e755",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1706.01502",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

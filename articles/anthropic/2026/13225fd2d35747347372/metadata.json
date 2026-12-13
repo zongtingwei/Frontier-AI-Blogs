@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:27+00:00",
+  "last_attempt_at": "2026-12-13T10:03:46+00:00",
   "title": "Building agents: When to fold subagents into your main agent loop ",
   "published_at": "2026-10-22",
   "date_source": "structured_metadata",
@@ -26,23 +26,30 @@
     "https://github.com/anthropics/single-agent-loop-kit"
   ],
   "language": "en",
-  "content_hash": "8b4f8048b3643caaf8bfa45f509fde5b5059eef322045b9640d3987c673a0804",
-  "word_count": 2911,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "using fewer subagents in favor of progressively disclosed context and tools can improve quality while reducing cost and latency"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6ef4e1d1a731cc523d18052def9674ff41536822969fe3b571449f7c8b0eb48d",
+  "word_count": 3132,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-  "last_checked_at": "2026-11-13T05:04:28+00:00",
+  "last_checked_at": "2026-12-13T10:03:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:28+00:00",
-  "content_updated_at": "2026-11-13T05:04:28+00:00",
+  "content_updated_at": "2026-12-13T10:03:46+00:00",
   "path": "articles/anthropic/2026/13225fd2d35747347372",
-  "classification_input_hash": "0dd345795b782d95cce1487f4f9465fd4034e3d0b8e01439cffddf8908bc467a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/single-agent-loop-kit",
+      "label": "migration kit"
+    },
+    {
+      "url": "https://github.com/anthropics/single-agent-loop-kit",
+      "label": "migration kit"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

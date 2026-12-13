@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T08:37:46.205Z",
   "title": "OpenAI available at FedRAMP Moderate",
   "published_at": "2026-04-27",
-  "last_attempt_at": "2026-11-13T05:10:57+00:00",
+  "last_attempt_at": "2026-12-13T10:04:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-available-at-fedramp-moderate",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "b109710d00f07577c8dabcdda1dfc0519a4e0d50c6dd2fae3bfd05bc63eb1305",
-  "word_count": 544,
+  "word_count": 639,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-available-at-fedramp-moderate",
-  "last_checked_at": "2026-11-13T05:10:59+00:00",
+  "last_checked_at": "2026-12-13T10:04:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/b5d18c04f7f67bab650d",
   "feed_published_at": "2026-04-27",
   "classification_input_hash": "90061e272a89cd66c49e6e40f3650f20219a2082cd38e0ff88f6a06267a6f885",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-27",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:11:23+00:00",
+  "last_attempt_at": "2026-12-13T10:08:25+00:00",
   "title": "Anthropic raises $124 million to build more reliable, general AI systems",
   "published_at": "2021-05-28",
   "date_source": "structured_metadata",
@@ -30,7 +30,7 @@
   ],
   "language": "en",
   "content_hash": "463f5104311b5c41aeb8bfa8eac92e823d19a2957fa16f91a1a6a88e6881f636",
-  "word_count": 283,
+  "word_count": 335,
   "tags": [
     "llm"
   ],
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
-  "last_checked_at": "2026-11-13T05:11:24+00:00",
+  "last_checked_at": "2026-12-13T10:08:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -47,5 +47,25 @@
   "content_updated_at": "2026-11-13T05:11:24+00:00",
   "path": "articles/anthropic/2021/c050aa0c7cd8f1bc0da2",
   "classification_input_hash": "f63a2454102abddbf06ac7fe1b73f3f2967cfb0232594a5673abd4a62c46b3f0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "GPT-3"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.14701",
+      "label": "Scaling Laws"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1606.06565.pdf",
+      "label": "Concrete Problems in AI Safety"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03741",
+      "label": "Learning from Human Preferences"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

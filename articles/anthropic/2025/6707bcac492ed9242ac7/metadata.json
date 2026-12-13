@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:57+00:00",
+  "last_attempt_at": "2026-12-13T10:06:18+00:00",
   "title": "Automate security reviews with Claude Code",
   "published_at": "2025-08-06",
   "date_source": "structured_metadata",
@@ -21,25 +21,30 @@
     "https://github.com/anthropics/claude-code-security-review/tree/main?tab=readme-ov-file#security-review-slash-command"
   ],
   "language": "en",
-  "content_hash": "4889b0d2b2eaf25c7168fd97f67e6200349332199f3e9737d5a9b69dde1a2fb8",
-  "word_count": 535,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Using our GitHub Actions integration and a new /security-review command, developers can easily ask Claude to identify security concerns—and then have it fix them.",
-    "productivity": "This keeps security reviews in your inner development loop, catching issues early when they're easiest to fix."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "cee4b8de720fe8eb1a316cab2658525548755f2b5856a0fab187b61dce6b8850",
+  "word_count": 592,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/automate-security-reviews-with-claude-code",
-  "last_checked_at": "2026-11-13T05:07:58+00:00",
+  "last_checked_at": "2026-12-13T10:06:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:58+00:00",
-  "content_updated_at": "2026-11-13T05:07:58+00:00",
+  "content_updated_at": "2026-12-13T10:06:18+00:00",
   "path": "articles/anthropic/2025/6707bcac492ed9242ac7",
-  "classification_input_hash": "a5f1f85510d2d69ce02f572850797969c50d0333a40c3c3e498318aac893b563",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/claude-code-security-review/tree/main?tab=readme-ov-file#security-review-slash-command",
+      "label": "See the documentation"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code-security-review",
+      "label": "See the documentation"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

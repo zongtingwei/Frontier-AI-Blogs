@@ -2,25 +2,4 @@
 
 Source: https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work
 
-Skip to main content
-Why OpenAI
-Products
-Solutions
-Resources
-Customers
-Pricing
-Try OpenAI
-Contact sales
-Why OpenAI
-Products
-Solutions
-Resources
-Customers
-Pricing
-Contact sales
-Try OpenAI
-OpenAI
-Webinar
-How OpenAI uses ChatGPT Atlas at work
-Watch how OpenAI uses ChatGPT Atlas at work.
-Share
+New Announcing GPT-6.3 Astra: Our most capable and intuitive model for work Learn more Webinar How OpenAI uses ChatGPT Atlas at work Watch how OpenAI uses ChatGPT Atlas at work. Share

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:21+00:00",
+  "last_attempt_at": "2026-12-13T10:04:38+00:00",
   "title": "Best practices for getting started with Claude Cowork",
   "published_at": "2026-06-03",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "8beeef2e647176fbda31fcdf7c523cd0d20f8075d816a0fb22d8008cebbc7cc2",
-  "word_count": 1992,
+  "word_count": 2106,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork",
-  "last_checked_at": "2026-11-13T05:07:22+00:00",
+  "last_checked_at": "2026-12-13T10:04:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:22+00:00",
   "path": "articles/anthropic/2026/587c8423c749ca63c500",
   "classification_input_hash": "15585df26958923fd39cacee90d53fc920bb098b0aa8e7a06cec2d1914bb6d69",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

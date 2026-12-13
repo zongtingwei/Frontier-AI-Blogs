@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Introducing the Conceptual Reasoning Index",
-  "last_attempt_at": "2026-11-13T05:16:36+00:00",
+  "last_attempt_at": "2026-12-13T10:04:13+00:00",
   "published_at": "2026-08-12",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -24,7 +24,7 @@
   ],
   "language": "en",
   "content_hash": "960f731587430694e06d2b98ccc69021df3a63a2e3c59e799c8a038aae51d65f",
-  "word_count": 1450,
+  "word_count": 1585,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/conceptual-reasoning-index",
-  "last_checked_at": "2026-11-13T05:16:40+00:00",
+  "last_checked_at": "2026-12-13T10:04:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,23 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "777eb28cdd5158ac829ec1a3a25a65ff19711163b4b876701b66f64877da9281",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2607.27499",
+      "label": "LMCA"
+    },
+    {
+      "url": "https://github.com/casparoe/accord_public",
+      "label": "ACCoRD"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.10588",
+      "label": "DTBench capabilities"
+    },
+    {
+      "url": "https://metr.org/risk-report-feb-mar-2026.pdf",
+      "label": "Frontier Risk Report (February to March 2026)"
+    }
+  ]
 }

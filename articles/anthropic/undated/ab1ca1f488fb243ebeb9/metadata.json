@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:33+00:00",
+  "last_attempt_at": "2026-12-13T10:10:05+00:00",
   "title": "n8n turns natural language into workflow automations with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "680e26ab078ea9131bc4d45fcd4762faa8c6f4676b03c5fe45e5c3b7c9c7ddc0",
-  "word_count": 1129,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "the team shifted to a tool-based architecture where Claude adds nodes one at a time, connects them, and configures them through discrete function calls",
-    "productivity": "The AI Workflow Builder delivers roughly 80% of a target workflow without manual assembly"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e00dea566de44585f50023047e36f3073e250983b953714ec2f2d22efdc3fa1e",
+  "word_count": 1192,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/n8n",
-  "last_checked_at": "2026-11-13T05:10:34+00:00",
+  "last_checked_at": "2026-12-13T10:10:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:34+00:00",
-  "content_updated_at": "2026-11-13T05:10:34+00:00",
+  "content_updated_at": "2026-12-13T10:10:08+00:00",
   "path": "articles/anthropic/undated/ab1ca1f488fb243ebeb9",
-  "classification_input_hash": "478cf4ca7f0c7d418014676480d59776f8c59abb3a8ba2fdac4045ccebbf9b14",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

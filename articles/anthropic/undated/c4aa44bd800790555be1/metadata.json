@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates – June 2026",
-  "last_attempt_at": "2026-11-13T05:11:34+00:00",
+  "last_attempt_at": "2026-12-13T10:09:53+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -19,11 +19,13 @@
   "author": null,
   "resources": [
     "https://arxiv.org/abs/2606.28548",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2026/emotions/index.html",
     "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf"
   ],
   "language": "en",
   "content_hash": "416c63da6556bd1c7af00efdba0c1435e4fc291fee993e13629017bed6ad44bf",
-  "word_count": 751,
+  "word_count": 827,
   "tags": [
     "llm"
   ],
@@ -32,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/june-update/index.html",
-  "last_checked_at": "2026-11-13T05:11:35+00:00",
+  "last_checked_at": "2026-12-13T10:09:54+00:00",
   "last_error": null,
   "etag": "W/\"97c72dd723b4da3494aeb4afbd27ebf0\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:35:00 GMT",
@@ -41,5 +43,25 @@
   "path": "articles/anthropic/undated/c4aa44bd800790555be1",
   "feed_updated_at": "2026-06-30T00:00:00+00:00",
   "classification_input_hash": "59c6777517b464b929fe30773ce1e7809b0bc6ffb97759d8fca80032c6e3e077",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/emotions/index.html",
+      "label": "emotions"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
+      "label": "Opus 4.6 system card"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.28548",
+      "label": "paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

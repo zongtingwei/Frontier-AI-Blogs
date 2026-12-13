@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-07-25T07:23:03.007Z",
   "title": "The next phase of enterprise AI",
   "published_at": "2026-04-08",
-  "last_attempt_at": "2026-11-13T05:08:42+00:00",
+  "last_attempt_at": "2026-12-13T10:05:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/next-phase-of-enterprise-ai",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "a1fddd9a28eaf5d50c78f6fbce9409f9df90ef10368d880221a7489e0f343fcb",
-  "word_count": 1099,
+  "word_count": 1168,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/next-phase-of-enterprise-ai",
-  "last_checked_at": "2026-11-13T05:08:45+00:00",
+  "last_checked_at": "2026-12-13T10:05:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/7bcd68b5d5cb7fb5256e",
   "feed_published_at": "2026-04-08",
   "classification_input_hash": "7b8d422e42b0ceadc1ea2a8f879ff7f9c18a2ba5613175b5be3e751ff562178d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-08",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

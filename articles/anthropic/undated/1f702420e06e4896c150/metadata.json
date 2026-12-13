@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:55+00:00",
+  "last_attempt_at": "2026-12-13T10:11:22+00:00",
   "title": "Adalat AI makes India’s court system accessible to millions with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "f1effed53946497c2fe8faf70581a5472e0adb1f6a47999aee0cb29ed0b3d073",
-  "word_count": 1230,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "The core engineering team uses Claude Code for architecture validation, feature development, rapid bug resolution, and an additional layer of code review."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d5e6973a429ccc1e3496463e719d4b97ef03c907e5b251fd51968de1b9ba0ad3",
+  "word_count": 1313,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/adalat-ai",
-  "last_checked_at": "2026-11-13T05:04:56+00:00",
+  "last_checked_at": "2026-12-13T10:11:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:56+00:00",
-  "content_updated_at": "2026-11-13T05:04:56+00:00",
+  "content_updated_at": "2026-12-13T10:11:25+00:00",
   "path": "articles/anthropic/undated/1f702420e06e4896c150",
-  "classification_input_hash": "077eaa080992cf559bd271d991ca98c83a52c4bffa1fe2cb4e2275bdddecd6da",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

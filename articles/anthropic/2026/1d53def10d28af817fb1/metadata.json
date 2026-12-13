@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:51+00:00",
+  "last_attempt_at": "2026-12-13T10:04:13+00:00",
   "title": "Compliance API coverage extends to Claude Cowork and Claude Code",
   "published_at": "2026-08-11",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "c60263302b835912398064abdf96041ae3dde8594cf5b3c591aed8f70730a3b7",
-  "word_count": 359,
+  "word_count": 369,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/compliance-api-cowork-and-claude-code",
-  "last_checked_at": "2026-11-13T05:04:53+00:00",
+  "last_checked_at": "2026-12-13T10:04:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:04:53+00:00",
   "path": "articles/anthropic/2026/1d53def10d28af817fb1",
   "classification_input_hash": "b4fc966c88190923615d6a8d0c313f3b4ba86978e5502313e2799e29162b2ca9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

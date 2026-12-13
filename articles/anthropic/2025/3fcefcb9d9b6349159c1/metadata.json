@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T01:56:15.000Z",
-  "last_attempt_at": "2026-11-13T05:06:19+00:00",
+  "last_attempt_at": "2026-12-13T10:05:36+00:00",
   "title": "Introducing Bloom: an open source tool for automated behavioral evaluations",
   "published_at": "2025-12-19",
   "date_source": "structured_metadata",
@@ -22,27 +22,43 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2025/bloom-auto-evals/",
     "https://github.com/safety-research/bloom",
     "https://github.com/safety-research/bloom/"
   ],
   "language": "en",
-  "content_hash": "7bfaa971833b3700a7829224ca0d788129da3244e333f707ba659dadda349687",
-  "word_count": 1723,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Bloom generates targeted evaluation suites for arbitrary behavioral traits"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8a298d1ad34a248772d6e4130f77c86198e9c2af87a55a2686b30903115502f9",
+  "word_count": 1961,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/bloom",
-  "last_checked_at": "2026-11-13T05:06:20+00:00",
+  "last_checked_at": "2026-12-13T10:05:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:20+00:00",
-  "content_updated_at": "2026-11-13T05:06:20+00:00",
+  "content_updated_at": "2026-12-13T10:05:36+00:00",
   "path": "articles/anthropic/2025/3fcefcb9d9b6349159c1",
-  "classification_input_hash": "b5ca5127f2387d7de1da3259f5d828ce507e4508c442bfee9139f7231c8d9848",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/bloom-auto-evals/",
+      "label": "Read the technical report"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/",
+      "label": "here"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/bloom-auto-evals/",
+      "label": "Alignment Science blog"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom",
+      "label": "github.com/safety-research/bloom"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

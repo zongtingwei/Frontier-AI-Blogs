@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:24+00:00",
+  "last_attempt_at": "2026-12-13T10:04:04+00:00",
   "title": "How Anthropic employees use Claude Tag",
   "published_at": "2026-08-28",
   "date_source": "structured_metadata",
@@ -23,25 +23,21 @@
   ],
   "resources": [],
   "language": "en",
-  "content_hash": "f703cdee57e4a8490164102ea4c5e4432e03a630cff18aaa52a9ea94e8175869",
-  "word_count": 1582,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "it picks up the context of the conversation, completes the task, and posts the answer or results back in the thread",
-    "productivity": "we highlight three ways Anthropic employees are making their workflows and processes more efficient with Claude Tag, with the prompts they used"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "0f0af34cf2396e37408bf0d6a930ef86e8be4dc6e461620741021511e46f933e",
+  "word_count": 1719,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag",
-  "last_checked_at": "2026-11-13T05:09:26+00:00",
+  "last_checked_at": "2026-12-13T10:04:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:26+00:00",
-  "content_updated_at": "2026-11-13T05:09:26+00:00",
+  "content_updated_at": "2026-12-13T10:04:05+00:00",
   "path": "articles/anthropic/2026/8c5bb36ccf4193d432ae",
-  "classification_input_hash": "2cc4cd1f88453de1f968a2470a3ffe8bb54cd926c5252cb9c67da650f33142af",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:11:16+00:00",
+  "last_attempt_at": "2026-12-13T10:09:57+00:00",
   "title": "Smartsheet builds conversational AI into work management with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "21652fecf814d5af147177cb5a2104db4805c97821302b4d3198c4b56f6c31eb",
-  "word_count": 1193,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "500+ engineers using Claude Code ship 3x more code and merge 31% more pull requests than peers on the same teams"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "3d01dc117b743f318dec871575151ba774488e935bc50950976fb3dda99079cc",
+  "word_count": 1240,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/smartsheet",
-  "last_checked_at": "2026-11-13T05:11:18+00:00",
+  "last_checked_at": "2026-12-13T10:09:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:18+00:00",
-  "content_updated_at": "2026-11-13T05:11:18+00:00",
+  "content_updated_at": "2026-12-13T10:09:59+00:00",
   "path": "articles/anthropic/undated/bd4d86a7215314dca010",
-  "classification_input_hash": "27473fe30316e4f5c31a730803940c697dd6d2a7a75fbfb866c71abb5c4892ae",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

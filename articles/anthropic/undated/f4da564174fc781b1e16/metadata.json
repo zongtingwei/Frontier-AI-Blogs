@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:28+00:00",
+  "last_attempt_at": "2026-12-13T10:09:29+00:00",
   "title": "Lovable helps anyone create software 20x faster with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "db03a7f4f8171b56eee9421429c5657a9be73db4f53049ae113e3fccfb121499",
-  "word_count": 1049,
+  "word_count": 1133,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lovable",
-  "last_checked_at": "2026-11-13T05:13:29+00:00",
+  "last_checked_at": "2026-12-13T10:09:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:13:29+00:00",
   "path": "articles/anthropic/undated/f4da564174fc781b1e16",
   "classification_input_hash": "86735df905e1b43c4177faab33a4fa4c7bc64ab72be365a496c8ad546f3ddbae",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

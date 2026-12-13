@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:47+00:00",
+  "last_attempt_at": "2026-12-13T10:10:47+00:00",
   "title": "Vambe powers conversational commerce across Latin America with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "661280cfcdd8fc1e053599b0dda54dd94f9ca8acad52257f20d2b1307d5773cc",
-  "word_count": 1117,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The main difference was function calling reliability",
-    "productivity": "Customer onboarding time reduced from 7 days to 3 days"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "81f3f25cc14580d692f7427cd852ea36d8a885e4d945ad5b32789cc76baade4e",
+  "word_count": 1199,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/vambe",
-  "last_checked_at": "2026-11-13T05:07:49+00:00",
+  "last_checked_at": "2026-12-13T10:10:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:49+00:00",
-  "content_updated_at": "2026-11-13T05:07:49+00:00",
+  "content_updated_at": "2026-12-13T10:10:50+00:00",
   "path": "articles/anthropic/undated/6360581afac135bda0d0",
-  "classification_input_hash": "720b233216b5af69e1a97fb1414743ececfe7944991b58e944b101f39985eef1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

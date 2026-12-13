@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T16:59:08.000Z",
-  "last_attempt_at": "2026-11-13T05:04:44+00:00",
+  "last_attempt_at": "2026-12-13T10:05:31+00:00",
   "title": "The assistant axis: situating and stabilizing the character of large language models",
   "published_at": "2026-01-19",
   "date_source": "structured_metadata",
@@ -22,27 +22,43 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
     "https://arxiv.org/abs/2507.19218",
     "https://arxiv.org/abs/2601.10387"
   ],
   "language": "en",
-  "content_hash": "8afc7479c6289b4173ed41487cde66eafbf43b66d530670dc64560f5b521ee6e",
-  "word_count": 2251,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "map out how their neural activity defines a “persona space,” and situate the Assistant persona within that space"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e6229d5f7896e089ac0dd7efecb8ebe37bc483ba25b701720d45d1f700388a21",
+  "word_count": 2452,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/assistant-axis",
-  "last_checked_at": "2026-11-13T05:04:45+00:00",
+  "last_checked_at": "2026-12-13T10:05:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:45+00:00",
-  "content_updated_at": "2026-11-13T05:04:45+00:00",
+  "content_updated_at": "2026-12-13T10:05:32+00:00",
   "path": "articles/anthropic/2026/1ae1242aef833c9bb3be",
-  "classification_input_hash": "c264e3bf7eb4b5aee4f539dfcdb9167972ff5dd7a39be20ea4fdf247a885deda",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2601.10387",
+      "label": "Read the full paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.19218",
+      "label": "amplifying users’ delusions"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
+      "label": "Anthropic Fellows"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.10387",
+      "label": "read the full paper here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

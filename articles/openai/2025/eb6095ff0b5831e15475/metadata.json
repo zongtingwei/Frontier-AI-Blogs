@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-08T12:36:36.241Z",
   "title": "GPT‑5 System Card",
   "published_at": "2025-08-07",
-  "last_attempt_at": "2026-11-13T05:13:05+00:00",
+  "last_attempt_at": "2026-12-13T10:06:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-system-card",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "4e0967883328401cc73d0fc8ea7f0f7eb0c0121329cdefda44c465b644be9538",
-  "word_count": 399,
+  "word_count": 466,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-system-card",
-  "last_checked_at": "2026-11-13T05:13:07+00:00",
+  "last_checked_at": "2026-12-13T10:06:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,22 @@
   "path": "articles/openai/2025/eb6095ff0b5831e15475",
   "feed_published_at": "2025-08-07",
   "classification_input_hash": "ec0f2d40786bb4f3f8bbdb0318fb78d68550f550d9c55746e5313336545878f0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2601.03267",
+      "label": "Read the System Card (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "label": "defined threshold ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-08-07",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

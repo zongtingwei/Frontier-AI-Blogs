@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-18T21:26:58.000Z",
   "title": "Equipping agents for the real world with Agent Skills",
-  "last_attempt_at": "2026-11-13T05:06:59+00:00",
+  "last_attempt_at": "2026-12-13T10:05:58+00:00",
   "published_at": "2025-10-16",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-18",
@@ -27,25 +27,30 @@
     "https://github.com/anthropics/skills/tree/main/document-skills/pdf"
   ],
   "language": "en",
-  "content_hash": "0ab123de8f835e81a5b17ffc7b1b1ce3de6984269b415016cced25029576c013",
-  "word_count": 1379,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "organized folders of instructions, scripts, and resources that agents can discover and load dynamically to perform better at specific tasks",
-    "productivity": "anyone can now specialize their agents with composable capabilities by capturing and sharing their procedural knowledge"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d3d1d102c67abc04ea3ba8b3b1d79184ff6ff68269dfb854199862f445375359",
+  "word_count": 1559,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
-  "last_checked_at": "2026-11-13T05:06:59+00:00",
+  "last_checked_at": "2026-12-13T10:05:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:59+00:00",
-  "content_updated_at": "2026-11-13T05:06:59+00:00",
+  "content_updated_at": "2026-12-13T10:05:59+00:00",
   "path": "articles/anthropic/2025/5132cc384b2d0cfb8a76",
-  "classification_input_hash": "f757e48d381d53a3478c5b0079fa84b55db3e625314f4a66611fa85ca34655dd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/document-skills/pdf",
+      "label": "PDF skill"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills",
+      "label": "cookbook"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

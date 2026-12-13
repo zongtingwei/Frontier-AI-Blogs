@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:38+00:00",
+  "last_attempt_at": "2026-12-13T10:10:02+00:00",
   "title": "Pictet turns weeks of work into hours with Claude Code",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "d005a46810d537b0648c49ff63c273441f775adfdb4d8b6cfae30cfcfcf7d2b0",
-  "word_count": 1351,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Generated working prototypes in two hours instead of two weeks, with real code behind every screen"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "129d5dc5fdeb8f621e08bed34568220de1cfb7e11e6125719bb4bfe56b04ad3d",
+  "word_count": 1378,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/pictet",
-  "last_checked_at": "2026-11-13T05:10:40+00:00",
+  "last_checked_at": "2026-12-13T10:10:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:40+00:00",
-  "content_updated_at": "2026-11-13T05:10:40+00:00",
+  "content_updated_at": "2026-12-13T10:10:05+00:00",
   "path": "articles/anthropic/undated/adf2b885ae8ce00c2e7c",
-  "classification_input_hash": "4103215603b8359948d15d8ad21e5180a6978593184524c88b458f536c6d6d79",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

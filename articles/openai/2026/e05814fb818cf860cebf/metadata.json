@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Building games with Astra",
-  "last_attempt_at": "2026-11-13T05:19:46+00:00",
+  "last_attempt_at": "2026-12-13T10:04:02+00:00",
   "published_at": "2026-09-04",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "9189395aecb424db262b064f14bc30abff0df5c0bd801596c05d433aa9866294",
-  "word_count": 3135,
+  "word_count": 3309,
   "tags": [
     "llm",
     "productivity"
@@ -33,15 +33,21 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/how-to-build-games-with-astra",
-  "last_checked_at": "2026-11-13T05:19:50+00:00",
+  "last_checked_at": "2026-12-13T10:04:03+00:00",
   "last_error": null,
-  "etag": "W/\"b71f3b37d0de8eacc2aa55d942dfe47a\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:33:09 GMT",
+  "etag": "W/\"f2434deb06d7637bb99e13672868acd3\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:27:34 GMT",
   "first_archived_at": "2026-11-13T05:12:38+00:00",
   "content_updated_at": "2026-11-13T05:12:38+00:00",
   "path": "articles/openai/2026/e05814fb818cf860cebf",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "37ea5db2aff956e2724449ebe1742a95335fac070f934d1f85879bddcd5e245b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ]
 }

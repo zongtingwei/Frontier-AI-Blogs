@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:16.000Z",
-  "last_attempt_at": "2026-11-13T05:09:27+00:00",
+  "last_attempt_at": "2026-12-13T10:06:46+00:00",
   "title": "Values in the wild: Discovering and analyzing values in real-world language model interactions",
   "published_at": "2025-04-21",
   "date_source": "structured_metadata",
@@ -28,23 +28,50 @@
     "https://huggingface.co/datasets/Anthropic/values-in-the-wild/"
   ],
   "language": "en",
-  "content_hash": "1fc98231ca283186cb144050b2d0a7118255eaa576dcef6c0e6e37c6bc968799",
-  "word_count": 1510,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we describe a practical way we’ve developed to observe Claude’s values—and provide the first large-scale results on how Claude expresses those values during real-world conversations"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d4e6a911565cca07420c5fd6bae79f4fa98daa14f95ffa394f98e370a52e6144",
+  "word_count": 1738,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/values-wild",
-  "last_checked_at": "2026-11-13T05:09:28+00:00",
+  "last_checked_at": "2026-12-13T10:06:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:28+00:00",
-  "content_updated_at": "2026-11-13T05:09:28+00:00",
+  "content_updated_at": "2026-12-13T10:06:46+00:00",
   "path": "articles/anthropic/2025/8e608aa721564d769b17",
-  "classification_input_hash": "d375bb68a4447fa0e0d1d870ae9aac9439dd9080ed55b18256dc92bf0de3cc29",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/18d20cca3cde3503/original/Values-in-the-Wild-Paper.pdf",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "Constitutional AI"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/18d20cca3cde3503/original/Values-in-the-Wild-Paper.pdf",
+      "label": "latest research paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.13548",
+      "label": "sycophancy"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/values-in-the-wild/",
+      "label": "the dataset"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/18d20cca3cde3503/original/Values-in-the-Wild-Paper.pdf",
+      "label": "the full paper"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/values-in-the-wild/",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

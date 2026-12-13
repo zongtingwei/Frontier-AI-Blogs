@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:38+00:00",
+  "last_attempt_at": "2026-12-13T10:05:22+00:00",
   "title": "Claude Enterprise, now available self-serve",
   "published_at": "2026-02-12",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "b7630707e6ab4c169fe1e4046fcb5cfc5fecdf92a7dcc69827815b5e0c2d3a2e",
-  "word_count": 631,
+  "word_count": 680,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/self-serve-enterprise",
-  "last_checked_at": "2026-11-13T05:09:39+00:00",
+  "last_checked_at": "2026-12-13T10:05:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:09:39+00:00",
   "path": "articles/anthropic/2026/92f51b8d8954cf4a5b18",
   "classification_input_hash": "0fd3ddfacc06a603597e8ed442d4ef720b65dbb8ad417e68d96d42a6dcfafd06",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

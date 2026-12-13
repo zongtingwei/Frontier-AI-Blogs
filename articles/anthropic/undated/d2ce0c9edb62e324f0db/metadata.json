@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:03+00:00",
+  "last_attempt_at": "2026-12-13T10:09:44+00:00",
   "title": "Advolve automates digital marketing with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "f48729f0b3231f3af5791c591cdcb3d60aaa50a5f4113951314934fa61d667f2",
-  "word_count": 614,
+  "word_count": 638,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/advolve",
-  "last_checked_at": "2026-11-13T05:12:04+00:00",
+  "last_checked_at": "2026-12-13T10:09:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:12:04+00:00",
   "path": "articles/anthropic/undated/d2ce0c9edb62e324f0db",
   "classification_input_hash": "5ef2037deb7fee748ce5884b7a7e932c493a8fe5f2b273a389e6ebaccb320076",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

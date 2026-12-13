@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Interpretability Dreams",
-  "last_attempt_at": "2026-11-13T05:05:54+00:00",
+  "last_attempt_at": "2026-12-13T10:11:12+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -19,11 +19,19 @@
   "author": null,
   "resources": [
     "https://arxiv.org/pdf/2001.08361.pdf",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+    "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+    "https://transformer-circuits.pub/2022/solu/index.html",
+    "https://transformer-circuits.pub/2022/solu/index.html#section-6-3-5",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#strategic",
+    "https://www.biorxiv.org/content/10.1101/2023.03.15.532836v1",
     "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf"
   ],
   "language": "en",
   "content_hash": "1dca91787d0efb45d2269e001b9bcc757b175fc18ead678f8041c8c68c1b765d",
-  "word_count": 4043,
+  "word_count": 4436,
   "tags": [
     "llm"
   ],
@@ -32,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html",
-  "last_checked_at": "2026-11-13T05:05:55+00:00",
+  "last_checked_at": "2026-12-13T10:11:13+00:00",
   "last_error": null,
   "etag": "W/\"a6c976dffe8b7a76f77a6e5b52bb6857\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:20 GMT",
@@ -41,5 +49,57 @@
   "path": "articles/anthropic/undated/354a4b2d32fc245ec26b",
   "feed_updated_at": "2023-05-24T00:00:00+00:00",
   "classification_input_hash": "67dfa0320219b08bdf58d2214148270de4c39dce4559178733d7d2d4c4417753",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html",
+      "label": "Softmax Linear Units"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html#section-6-3-5",
+      "label": "Section 6.3.5, \"Abstract Patterns\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "this essay"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2023.03.15.532836v1",
+      "label": "found in neuroscience"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+      "label": "induction heads"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html",
+      "label": "SoLU models"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+      "label": "Induction heads"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2001.08361.pdf",
+      "label": "original scaling laws paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#strategic",
+      "label": "\"Strategic Picture\" section"
+    },
+    {
+      "url": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf",
+      "label": "The Bitter Lesson"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

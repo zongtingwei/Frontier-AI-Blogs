@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-18T21:24:39.000Z",
-  "last_attempt_at": "2026-11-13T05:08:22+00:00",
+  "last_attempt_at": "2026-12-13T10:06:15+00:00",
   "title": "Claude Opus 4 and 4.1 can now end a rare subset of conversations",
   "published_at": "2025-08-15",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "05e89319634608eb17f4161d34e6f02ef2e82be8c80e56fbe4b9ba80a928d86b",
-  "word_count": 587,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "This ability is intended for use in rare, extreme cases of persistently harmful or abusive user interactions. This feature was developed primarily as part of our exploratory work on potential AI welfare"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e5340d438557fec52fe36ad32ee54c434df75a313e0ff1f8e464f8b8f6fd7a3a",
+  "word_count": 630,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/end-subset-conversations",
-  "last_checked_at": "2026-11-13T05:08:23+00:00",
+  "last_checked_at": "2026-12-13T10:06:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:23+00:00",
-  "content_updated_at": "2026-11-13T05:08:23+00:00",
+  "content_updated_at": "2026-12-13T10:06:15+00:00",
   "path": "articles/anthropic/2025/72076035c6e102609c04",
-  "classification_input_hash": "3f4b152781e435d5dd3338d2406106ef0bdcb8410f65d01fbeeb0e765a355c79",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

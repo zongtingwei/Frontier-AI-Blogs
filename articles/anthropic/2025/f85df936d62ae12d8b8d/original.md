@@ -6,8 +6,6 @@ Source: https://claude.com/resources/articles/beyond-permission-prompts-making-c
 
 In Claude Code, Claude writes, tests, and debugs code alongside you, navigating your codebase, editing multiple files, and running commands to verify its work. Giving Claude this much access to your codebase and files can introduce risks, especially in the case of prompt injection, such as Claude deleting files you didn't intend.
 
-![Claude Code](https://assets.claude.com/f86dde63aac75ae3fcf058b66769625b7dd62988.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more (opens in new tab)](https://claude.com/product/claude-code)
@@ -51,7 +49,7 @@ Both components are configurable: you can easily choose to allow or disallow spe
 
 ![](https://assets.claude.com/957f5aaf1b2662b9ac5fe25815f0a8491f8966ff.png)
 
-Sandboxing ensures that even a successful prompt injection is fully isolated, and cannot impact overall user security. This way, a compromised Claude Code can't steal your SSH keys, or phone home to an attacker's server.
+Sandboxing ensures that [even a successful prompt injection is fully isolated](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents#chapter-4), and cannot impact overall user security. This way, a compromised Claude Code can't steal your SSH keys, or phone home to an attacker's server.
 
 To get started with this feature, run: `claude --sandbox`, and read more technical details about our security model here.
 

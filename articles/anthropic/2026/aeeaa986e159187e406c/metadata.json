@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:40+00:00",
+  "last_attempt_at": "2026-12-13T10:04:10+00:00",
   "title": "How ABC Legal turned every employee into a builder with Claude Managed Agents",
   "published_at": "2026-08-17",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "431526b3d568f986f13f5e3bfff6639c797027a55c2cfc9e5cc623755c479a0f",
-  "word_count": 2477,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "the platform had to have versioning, observable sessions, workspace billing, model selection, memory primitives, MCP wiring, and, most critically, no infrastructure to babysit.",
-    "productivity": "Within a month, roughly 50+ agents were running across ABC Legal. Each agent has a name, an owner, and a single job."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6bd7c8b0c2edbd8d373d1c16b49b62a9f924d3cd3567ab9aa821b8e7ed56cd5c",
+  "word_count": 2556,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents",
-  "last_checked_at": "2026-11-13T05:10:42+00:00",
+  "last_checked_at": "2026-12-13T10:04:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:42+00:00",
-  "content_updated_at": "2026-11-13T05:10:42+00:00",
+  "content_updated_at": "2026-12-13T10:04:13+00:00",
   "path": "articles/anthropic/2026/aeeaa986e159187e406c",
-  "classification_input_hash": "e21a823dda1d9010734170a8d5f170484d182fd80132adc86041360794194769",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

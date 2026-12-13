@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-08T00:42:16.000Z",
-  "last_attempt_at": "2026-11-13T05:08:39+00:00",
+  "last_attempt_at": "2026-12-13T10:05:46+00:00",
   "title": "From shortcuts to sabotage: Natural emergent misalignment from reward hacking",
   "published_at": "2025-11-21",
   "date_source": "structured_metadata",
@@ -29,23 +29,50 @@
     "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf"
   ],
   "language": "en",
-  "content_hash": "89a1bb57393343c3f13303112e3190815074e59d89fc1c5fa7a6bf696705189c",
-  "word_count": 2134,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "realistic AI training processes can accidentally produce misaligned models"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "117d173735ee0a7da268fa0048b63b59d3d9c24244c6f66aee2aff1e1c78164b",
+  "word_count": 2380,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
-  "last_checked_at": "2026-11-13T05:08:40+00:00",
+  "last_checked_at": "2026-12-13T10:05:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:40+00:00",
-  "content_updated_at": "2026-11-13T05:08:40+00:00",
+  "content_updated_at": "2026-12-13T10:05:46+00:00",
   "path": "articles/anthropic/2025/7a21b9c5237a8a163b1e",
-  "classification_input_hash": "b7e5156ddb7c0acffb2f618c5474ba1ba866476c226b0140c0647dfbe0486205",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/74342f2c96095771/original/Natural-emergent-misalignment-from-reward-hacking-paper.pdf",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/74342f2c96095771/original/Natural-emergent-misalignment-from-reward-hacking-paper.pdf",
+      "label": "our latest research"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+      "label": "those developed by Anthropic"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.17424",
+      "label": "emergent misalignment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.05024",
+      "label": "prior"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.04340",
+      "label": "work"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/74342f2c96095771/original/Natural-emergent-misalignment-from-reward-hacking-paper.pdf",
+      "label": "the full paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

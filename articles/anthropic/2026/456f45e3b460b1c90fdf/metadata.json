@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:25.000Z",
-  "last_attempt_at": "2026-11-13T05:06:33+00:00",
+  "last_attempt_at": "2026-12-13T10:04:41+00:00",
   "title": "Project Glasswing: An initial update",
   "published_at": "2026-05-22",
   "date_source": "structured_metadata",
@@ -25,23 +25,26 @@
     "https://arxiv.org/abs/2605.11086"
   ],
   "language": "en",
-  "content_hash": "c624b4c3c0f03e4bd1d993dfa43d0135999d56ce2282eacc9a726c36d333bbdd",
-  "word_count": 2494,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we and our approximately 50 partners have used Claude Mythos Preview to find more than ten thousand high- or critical-severity vulnerabilities"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8f394c6812cc532469af189c3cea86a2e2d8937a1792bf610ddd269e900403a7",
+  "word_count": 2897,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/glasswing-initial-update",
-  "last_checked_at": "2026-11-13T05:06:34+00:00",
+  "last_checked_at": "2026-12-13T10:04:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:34+00:00",
-  "content_updated_at": "2026-11-13T05:06:34+00:00",
+  "content_updated_at": "2026-12-13T10:04:42+00:00",
   "path": "articles/anthropic/2026/456f45e3b460b1c90fdf",
-  "classification_input_hash": "0ef08eebc7f920864e8964d41d55e46c4e94abe7b22ae9fcd7c2e285c42e5bbc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2605.11086",
+      "label": "ExploitGym"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

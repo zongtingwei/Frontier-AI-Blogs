@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:06+00:00",
+  "last_attempt_at": "2026-12-13T10:11:35+00:00",
   "title": "StudyFetch powers AI-driven personalized learning for millions of students with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "89fd4ac6e68b14b3dc34fb92a1cd3b01adee9d4f5f289990801318be7d2d6d8e",
-  "word_count": 914,
+  "word_count": 956,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/studyfetch",
-  "last_checked_at": "2026-11-13T05:04:07+00:00",
+  "last_checked_at": "2026-12-13T10:11:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:04:07+00:00",
   "path": "articles/anthropic/undated/0acc12adeb7def616251",
   "classification_input_hash": "7a51e744d48ebe9469ffba6de5cdcb3a722fba08018ec3eefb312b552d3463ac",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

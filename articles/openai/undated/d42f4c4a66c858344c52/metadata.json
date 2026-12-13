@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/page/"
   ],
   "sitemap_lastmod": "2026-10-14T16:49:04.579Z",
-  "last_attempt_at": "2026-11-13T05:19:30+00:00",
+  "last_attempt_at": "2026-12-13T10:03:49+00:00",
   "title": "Creating new simulations of black holes with Codex",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "697abe83d58865638958ac778e427454812c982bf24f36069ae09ec7b0d944ad",
-  "word_count": 934,
+  "word_count": 1220,
   "tags": [
     "productivity"
   ],
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/creating-new-simulations-black-holes",
-  "last_checked_at": "2026-11-13T05:19:33+00:00",
+  "last_checked_at": "2026-12-13T10:03:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "eae99d5c468a1f183472c21c72861a0576c48ba18756bd1e1f7c522b7f5c886f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

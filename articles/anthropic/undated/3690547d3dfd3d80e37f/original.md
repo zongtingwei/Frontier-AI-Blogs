@@ -6,8 +6,6 @@ Case study | Claude Managed Agents
 
 # How Sentry built end-to-end bug fixing with Claude Managed Agents
 
-![Claude Managed Agents: Get to production 10x faster](https://assets.claude.com/ff7c99d19d7cdf50b2e9bf56cc15f9f5d406ce19.jpg?w=2400&q=75&fm=webp&fit=max)
-
 We're launching Claude Managed Agents, a suite of composable APIs for building and deploying cloud-hosted agents at scale.
 
 [Read more](https://claude.com/resources/articles/claude-managed-agents)

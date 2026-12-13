@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:14+00:00",
+  "last_attempt_at": "2026-12-13T10:03:41+00:00",
   "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
   "published_at": "2026-11-04",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "1ce203fa26da44b7feb93f3a12f20ee7d0d5df74936248ec8e98b54bdf04f1e7",
-  "word_count": 613,
+  "word_count": 753,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
-  "last_checked_at": "2026-11-13T05:13:16+00:00",
+  "last_checked_at": "2026-12-13T10:03:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:13:16+00:00",
   "path": "articles/anthropic/2026/eeb92871f1c91dcf31d3",
   "classification_input_hash": "7799b2497d2b78afdee3f11d1859d2be86b1802fdd5e32dd9fb40d7ae41937f3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

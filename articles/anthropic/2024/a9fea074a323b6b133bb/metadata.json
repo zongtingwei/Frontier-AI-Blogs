@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T02:48:03.000Z",
-  "last_attempt_at": "2026-11-13T05:10:29+00:00",
+  "last_attempt_at": "2026-12-13T10:07:42+00:00",
   "title": "The engineering challenges of scaling interpretability",
   "published_at": "2024-06-13",
   "date_source": "structured_metadata",
@@ -21,10 +21,17 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/2021/framework/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+  ],
   "language": "en",
   "content_hash": "d51e1b1d2133abfe3ba01bb07f6b1f2a8b412c5e8e1202098483889ff8361dd2",
-  "word_count": 1622,
+  "word_count": 1768,
   "tags": [
     "llm"
   ],
@@ -33,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/engineering-challenges-interpretability",
-  "last_checked_at": "2026-11-13T05:10:30+00:00",
+  "last_checked_at": "2026-12-13T10:07:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +48,37 @@
   "content_updated_at": "2026-11-13T05:10:30+00:00",
   "path": "articles/anthropic/2024/a9fea074a323b6b133bb",
   "classification_input_hash": "18f622f00b249cf7cb8f42f9842932717c4ae7cf74289c57036d0665e88e2dc1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "Towards Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "label": "Scaling Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "Frameworks"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "Towards Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html",
+      "label": "see the Feature Browser from the Towards Monosemanticity paper at this link"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "label": "Scaling Monosemanticity"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

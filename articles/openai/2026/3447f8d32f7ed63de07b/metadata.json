@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T08:38:00.822Z",
   "title": "Helping K–12 educators build practical AI skills",
   "published_at": "2026-07-08",
-  "last_attempt_at": "2026-11-13T05:05:49+00:00",
+  "last_attempt_at": "2026-12-13T10:04:26+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/k-12-educators-practical-skills",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "05d175cc120cba0b395891cb6f4f5b7e4dc089e7619f3debacedb8d5a0c55d0b",
-  "word_count": 686,
+  "word_count": 760,
   "tags": [
     "productivity"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/k-12-educators-practical-skills",
-  "last_checked_at": "2026-11-13T05:05:52+00:00",
+  "last_checked_at": "2026-12-13T10:04:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,26 @@
   "path": "articles/openai/2026/3447f8d32f7ed63de07b",
   "feed_published_at": "2026-07-08",
   "classification_input_hash": "cf5357cb8c18f68994eedc0cbb14956db5d85fa73a6fe29d73beca83864c8a46",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/from-curiosity-to-classroom-outcomes-k-12-ai-skills-jam-report.pdf",
+      "label": "here ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/oai_nonprofit-jam-report.pdf",
+      "label": "Nonprofit AI Jam ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/small-business-jam-report-dec-2025.pdf",
+      "label": "Small Business AI Jam ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-07-08",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

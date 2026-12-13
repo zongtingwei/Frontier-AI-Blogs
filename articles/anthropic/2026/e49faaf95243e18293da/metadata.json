@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-21T17:14:17.000Z",
-  "last_attempt_at": "2026-11-13T05:12:46+00:00",
+  "last_attempt_at": "2026-12-13T10:03:55+00:00",
   "title": "Yes, Claude can do Nine Loops",
   "published_at": "2026-09-25",
   "date_source": "structured_metadata",
@@ -23,26 +23,38 @@
   },
   "resources": [
     "https://arxiv.org/abs/2308.08199",
-    "https://arxiv.org/abs/2502.05121"
+    "https://arxiv.org/abs/2502.05121",
+    "https://doi.org/10.5281/zenodo.22800071"
   ],
   "language": "en",
-  "content_hash": "62b13ba38f7e219d5df3677fda47d69fe1cd9547efe5cc78904a029933182040",
-  "word_count": 3336,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Science accomplished this in one shot, without any scientific oversight more sophisticated than “keep going.”"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ebd6b9de695424b5b7b6ea633c736866b6bb002ccac132cd2575075f3b6b51c7",
+  "word_count": 3604,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
-  "last_checked_at": "2026-11-13T05:12:47+00:00",
+  "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:47+00:00",
-  "content_updated_at": "2026-11-13T05:12:47+00:00",
+  "content_updated_at": "2026-12-13T10:03:55+00:00",
   "path": "articles/anthropic/2026/e49faaf95243e18293da",
-  "classification_input_hash": "7bacdaf222666a4e210443f020da03d8a9576cc78fb14d5b38deb75a58628c5e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2502.05121",
+      "label": "dabbled"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.08199",
+      "label": "eight loops"
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.22800071",
+      "label": "concurrent nine-loop result"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

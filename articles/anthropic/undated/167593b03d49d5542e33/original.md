@@ -82,8 +82,6 @@ The one I want to crack is the revenue side. My expectation is that 70 to 80% of
 
 **Pace:** The moment that proves the investment paid off is the prospect-to-order agentic function we’re building for B2B marketing, where we go full lifecycle against an entire segment. Not with humans at the helm, but with humans auditing the right parts of the flow. We want the next three months to show us what the next three years could look like. Once we prove the pattern, we have a template we can take to any department in the company. I’m over the moon excited about it.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

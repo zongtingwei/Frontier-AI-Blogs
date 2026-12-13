@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:42+00:00",
+  "last_attempt_at": "2026-12-13T10:07:38+00:00",
   "title": "Claude Android app",
   "published_at": "2024-07-16",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "05342630d7648766076e8d857e71648a9444802438adff374549e4a18a7ab85d",
-  "word_count": 212,
+  "word_count": 253,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/android-app",
-  "last_checked_at": "2026-11-13T05:06:43+00:00",
+  "last_checked_at": "2026-12-13T10:07:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:06:43+00:00",
   "path": "articles/anthropic/2024/4937ed3c899bf5d85b70",
   "classification_input_hash": "a43a034ce687df2f0e05758dc79f4f7b036b2b8520bd5c6f7562b79412df15fd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

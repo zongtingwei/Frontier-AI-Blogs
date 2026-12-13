@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T21:44:37.589Z",
   "title": "Intercom's three lessons for creating a sustainable AI advantage",
   "published_at": "2025-07-30",
-  "last_attempt_at": "2026-11-13T05:04:19+00:00",
+  "last_attempt_at": "2026-12-13T10:06:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/intercom",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "7659326bc6f690b9bbd0923f64b0bf7074f30e7a6b03f21f9b1b072a3f4aedfb",
-  "word_count": 1091,
+  "word_count": 1215,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/intercom",
-  "last_checked_at": "2026-11-13T05:04:22+00:00",
+  "last_checked_at": "2026-12-13T10:06:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2025/107199a2fa92c8066bfe",
   "feed_published_at": "2025-07-30",
   "classification_input_hash": "201a5239d7d7ff780b6aea2a5b1ac17e2d0d2e4c1c77376944198c3c3fb0e2db",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-07-30",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T05:23:39.679Z",
   "title": "OpenAI Five",
   "published_at": "2018-06-25",
-  "last_attempt_at": "2026-11-13T05:09:12+00:00",
+  "last_attempt_at": "2026-12-13T10:08:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-five",
@@ -30,12 +30,12 @@
   ],
   "language": "en-US",
   "content_hash": "27d75c02393df7daeabd70acc45b63beac676405eb4056ec340a937b74b30bed",
-  "word_count": 3286,
+  "word_count": 4324,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-five",
-  "last_checked_at": "2026-11-13T05:09:15+00:00",
+  "last_checked_at": "2026-12-13T10:08:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,42 @@
   "path": "articles/openai/2018/881e79a7db84e4ddaf62",
   "feed_published_at": "2018-06-25",
   "classification_input_hash": "7eaed32f92222fd4e8dbd929615ddcd8f58dbce990077936900f5562378c3422",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "http://www.cs.toronto.edu/~fritz/absps/dh93.pdf",
+      "label": "hierarchical ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06347",
+      "label": "PPO ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.02298",
+      "label": "Rainbow ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.11593",
+      "label": "Observe and Look Further ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/research-covers/openai-five/network-architecture.pdf",
+      "label": "OpenAI Five’s networks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://gist.github.com/dfarhi/66ec9d760ae0c49a5c492c9fae93984a",
+      "label": "Our reward ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/gym",
+      "label": "Gym ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-06-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:15+00:00",
+  "last_attempt_at": "2026-12-13T10:10:12+00:00",
   "title": "Rocket generates agency-grade websites from a single prompt with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "f6194a80af9ec6cfe3bbaed7f864f52ee3b92b327ecadd6b4a3fe9b506235dc2",
-  "word_count": 961,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "adjusting system prompts, context layers, and research inputs to get high-quality visual output from Sonnet 4.5",
-    "productivity": "generating complete, multi-page website experiences from a single prompt rather than requiring users to refine their way to a finished product"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a736c9f3d557481bf0013a8ebe3c4bffdfa3c4d56562af352e06fdb5868d363a",
+  "word_count": 1021,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/rocket",
-  "last_checked_at": "2026-11-13T05:10:16+00:00",
+  "last_checked_at": "2026-12-13T10:10:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:16+00:00",
-  "content_updated_at": "2026-11-13T05:10:16+00:00",
+  "content_updated_at": "2026-12-13T10:10:14+00:00",
   "path": "articles/anthropic/undated/a222c7d64ceb8e8c1e47",
-  "classification_input_hash": "5ebd78a9a48441a571bd47926ae4fc36ce59a833c9d9d98b6687c1e630097158",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:09+00:00",
+  "last_attempt_at": "2026-12-13T10:11:19+00:00",
   "title": "Humach enhances AI-powered customer experience solutions with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "86d59ce69398da3690659e66daa61a5241a8da47c838e99cb465b0d5da1ce17d",
-  "word_count": 862,
+  "word_count": 883,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/humach",
-  "last_checked_at": "2026-11-13T05:05:10+00:00",
+  "last_checked_at": "2026-12-13T10:11:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:05:10+00:00",
   "path": "articles/anthropic/undated/24d0151f142930bac2c3",
   "classification_input_hash": "d09bccc573cd2be8db67fea5eeea2a197d1e15d6c4c0ba55bbf9bc03db93c863",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

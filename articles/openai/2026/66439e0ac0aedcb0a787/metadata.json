@@ -14,7 +14,7 @@
   "published_at": "2026-04-10",
   "feed_published_at": "2026-04-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:15:26+00:00",
+  "last_attempt_at": "2026-12-13T10:05:00+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/healthcare",
   "description": "Explore how clinicians use ChatGPT to support diagnosis, documentation, and patient care with secure, HIPAA-compliant AI tools.",
@@ -25,7 +25,7 @@
   "language": "en-US",
   "page_published_at": "2026-04-10",
   "content_hash": "aa2f2764c10279d984632f7a2a602501033fa23fb52bd316df07b40fc16cce28",
-  "word_count": 1339,
+  "word_count": 1394,
   "tags": [
     "productivity",
     "life-sciences"
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/healthcare",
-  "last_checked_at": "2026-11-13T05:15:29+00:00",
+  "last_checked_at": "2026-12-13T10:05:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,11 @@
   "content_updated_at": "2026-11-13T05:15:29+00:00",
   "path": "articles/openai/2026/66439e0ac0aedcb0a787",
   "classification_input_hash": "ec88bebb2831e75cfbfe3f6c589c5d76e6448cbc78d5d12f343ee80660433d3a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

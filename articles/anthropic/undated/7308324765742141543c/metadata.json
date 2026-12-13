@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:24+00:00",
+  "last_attempt_at": "2026-12-13T10:10:38+00:00",
   "title": "How Atlassian builds AI agents teams can trust with Claude and Google Cloud",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d7a05254425f6de6be063a79366467c9583c789ca4e9b04c9264ef485351c59c",
-  "word_count": 1359,
+  "word_count": 1416,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/atlassian",
-  "last_checked_at": "2026-11-13T05:08:25+00:00",
+  "last_checked_at": "2026-12-13T10:10:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:08:25+00:00",
   "path": "articles/anthropic/undated/7308324765742141543c",
   "classification_input_hash": "e2ab84ea06d2d88c74e4eb252169cb29962b68841c691cb80af07b4a630b81c6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

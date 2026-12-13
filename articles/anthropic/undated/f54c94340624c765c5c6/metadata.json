@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:30+00:00",
+  "last_attempt_at": "2026-12-13T10:09:28+00:00",
   "title": "Sourcegraph streamlines product and community insights with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "6197d6ac03c515b9585d21c5845220f9496195d986e3c1010a9ee3d5c8547b29",
-  "word_count": 542,
+  "word_count": 552,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/sourcegraph-claude-for-work",
-  "last_checked_at": "2026-11-13T05:13:31+00:00",
+  "last_checked_at": "2026-12-13T10:09:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:13:31+00:00",
   "path": "articles/anthropic/undated/f54c94340624c765c5c6",
   "classification_input_hash": "cce50863b68d84292865d379b4497c10cebd6302c7e85e3499d2486b2587dab3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

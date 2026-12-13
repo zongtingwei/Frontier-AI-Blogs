@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:53+00:00",
+  "last_attempt_at": "2026-12-13T10:03:52+00:00",
   "title": "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases",
   "published_at": "2026-10-06",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "26639c87eed79e3fa55aa035a8fec61d9ce864058056f91ed3d7f348019454ba",
-  "word_count": 1201,
+  "word_count": 1235,
   "tags": [
     "llm"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
-  "last_checked_at": "2026-11-13T05:07:54+00:00",
+  "last_checked_at": "2026-12-13T10:03:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:54+00:00",
   "path": "articles/anthropic/2026/65a0c87cd66880d992e5",
   "classification_input_hash": "32e52f6771cc8e63a6f2fade5cde804e101e3579f0275787a5b8f933e6e2dc69",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

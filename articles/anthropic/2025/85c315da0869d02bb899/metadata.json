@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:16:26.000Z",
-  "last_attempt_at": "2026-11-13T05:09:08+00:00",
+  "last_attempt_at": "2026-12-13T10:07:04+00:00",
   "title": "Anthropic signs MOU with UK Government to explore how AI can transform UK public services ",
   "published_at": "2025-02-14",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "49aab9f77d8b126c28a7c37b504a32982d277720e7ad62499da36b5f8f5920d8",
-  "word_count": 440,
+  "word_count": 550,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/mou-uk-government",
-  "last_checked_at": "2026-11-13T05:09:09+00:00",
+  "last_checked_at": "2026-12-13T10:07:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:09:09+00:00",
   "path": "articles/anthropic/2025/85c315da0869d02bb899",
   "classification_input_hash": "6e2856945312765d88d31e9b37e7763ddca81d4dfba0b91f9339889b2b76340d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:29.000Z",
-  "last_attempt_at": "2026-11-13T05:08:33+00:00",
+  "last_attempt_at": "2026-12-13T10:04:43+00:00",
   "title": "Anthropic acquires Stainless",
   "published_at": "2026-05-18",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "4fab953cf456237578add7bf8c000a704ec9fcffe158c48be74ad882926e6905",
-  "word_count": 284,
+  "word_count": 290,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-acquires-stainless",
-  "last_checked_at": "2026-11-13T05:08:34+00:00",
+  "last_checked_at": "2026-12-13T10:04:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:08:34+00:00",
   "path": "articles/anthropic/2026/7708d4e1b8241c35bf3d",
   "classification_input_hash": "cb53fc7679af87acfe688926c57a09b5d2dcc9a4ce80b7e3e5c1174f09486066",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

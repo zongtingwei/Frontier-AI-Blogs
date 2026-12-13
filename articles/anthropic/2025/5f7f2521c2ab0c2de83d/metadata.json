@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:37+00:00",
+  "last_attempt_at": "2026-12-13T10:06:30+00:00",
   "title": "Turn ideas into interactive AI-powered apps",
   "published_at": "2025-06-25",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "fba8a16ed446698832b3d57b2732645b03f895042467e9af62f2262f30be5e19",
-  "word_count": 405,
+  "word_count": 440,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/build-artifacts",
-  "last_checked_at": "2026-11-13T05:07:39+00:00",
+  "last_checked_at": "2026-12-13T10:06:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:07:39+00:00",
   "path": "articles/anthropic/2025/5f7f2521c2ab0c2de83d",
   "classification_input_hash": "e97c84c36b5844e901b6dd74c0bea42f7accbf8eca9211d25a847fb38b553064",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

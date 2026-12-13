@@ -16,9 +16,9 @@ At Claude Code, we build our entire harness around prompt caching. A high prompt
 
 These are the (often unintuitive) lessons we've learned from optimizing prompt caching at scale.
 
-Prompt caching works by prefix matchingâthe API caches everything from the start of the request up to each `cache_control` breakpoint. This means the order you put things in matters enormously, you want as many of your requests to share a prefix as possible.
+Prompt caching works by prefix matching—the API caches everything from the start of the request up to each `cache_control` breakpoint. This means the order you put things in matters enormously, you want as many of your requests to share a prefix as possible.
 
-How you structure a prompt matters for output quality too, not just cache hits â the [prompt engineering fundamentals](https://claude.com/blog/best-practices-for-prompt-engineering) are the other half of the discipline.
+How you structure a prompt matters for output quality too, not just cache hits — the [prompt engineering fundamentals](https://claude.com/blog/best-practices-for-prompt-engineering) are the other half of the discipline.
 
 The best way to do this is static content first, dynamic content last. For [Claude Code](https://claude.com/product/claude-code) this looks like:
 
@@ -29,19 +29,19 @@ The best way to do this is static content first, dynamic content last. For [Clau
 
 This way we maximize how many sessions share cache hits.
 
-But this approach can be surprisingly fragile. Weâve broken this ordering before for a variety of reasons, including: putting an in-depth timestamp in the static system prompt, shuffling tool order definitions non-deterministically, and updating parameters of tools (e.g., what agents the Agent tool can call).
+But this approach can be surprisingly fragile. We’ve broken this ordering before for a variety of reasons, including: putting an in-depth timestamp in the static system prompt, shuffling tool order definitions non-deterministically, and updating parameters of tools (e.g., what agents the Agent tool can call).
 
 There may be times when the information you put in your prompt becomes out of date, for example if you have the time or if the user changes a file. It may be tempting to update the prompt, but that would result in a cache miss and could end up being quite expensive for the user.
 
-Consider if you can pass in this information via messages in the agentâs next turn instead. In Claude Code, we add a \<system-reminder> tag in the next user message or tool result with the updated information for the model, which helps preserve the cache.
+Consider if you can pass in this information via messages in the agent’s next turn instead. In Claude Code, we add a \<system-reminder> tag in the next user message or tool result with the updated information for the model, which helps preserve the cache.
 
 Prompt caches are unique to models and this can make the math of prompt caching quite unintuitive.
 
 For example, if you're 100k tokens into a conversation with Opus and want to ask a question that is fairly easy to answer, it would actually be more expensive to switch to Haiku than to have Opus answer, because we would need to rebuild the prompt cache for Haiku.
 
-If you need to switch models, the best way to do it is with subagents; extending the above example, you could deploy a subagent that prompts Opus to prepare a "hand-off" message to another model on the task that it needs to get done. We do this often with the Claude Codeâs Explore agents, which use Haiku.
+If you need to switch models, the best way to do it is with subagents; extending the above example, you could deploy a subagent that prompts Opus to prepare a "hand-off" message to another model on the task that it needs to get done. We do this often with the Claude Code’s Explore agents, which use Haiku.
 
-Changing the tool set in the middle of a conversation is one of the most common ways people break prompt caching. It seems intuitiveâyou should only give the model tools you think it needs right now. But because tools are part of the cached prefix, adding or removing a tool invalidates the cache for the entire conversation.
+Changing the tool set in the middle of a conversation is one of the most common ways people break prompt caching. It seems intuitive—you should only give the model tools you think it needs right now. But because tools are part of the cached prefix, adding or removing a tool invalidates the cache for the entire conversation.
 
 [Plan Mode](https://code.claude.com/docs/en/common-workflows) is a great example of designing features around caching constraints. The intuitive approach would be: when the user enters plan mode, swap out the tool set to only include read-only tools, but that would break the cache.
 
@@ -57,17 +57,17 @@ You can also use the [tool search tool](https://platform.claude.com/docs/en/agen
 
 [Compaction](https://platform.claude.com/docs/en/build-with-claude/compaction) is what happens when you run out of the context window. We summarize the conversation so far and continue a new session with that summary.
 
-Compaction interacts with prompt caching in ways that are easy to get wrong. To compact a conversation, you have to send the full conversation to the model so it can write a summary. The simplest way to do that is a separate API call with its own system prompt (something like "summarize this") and no tools attached, but that's exactly where the cost trap is. Prompt caching only applies when a request's prefix matches what's already cached, byte for byte, from the start. Your main conversation is cached under one system prompt and tool set; the summarization call uses a different system prompt and no tools, so the prefixes diverge at the very first token and none of the cache applies. You end up paying the full, uncached input rate for the entire conversation you're sending in â and the longer the conversation (i.e., the more you need compaction in the first place), the more expensive that one call becomes.
+Compaction interacts with prompt caching in ways that are easy to get wrong. To compact a conversation, you have to send the full conversation to the model so it can write a summary. The simplest way to do that is a separate API call with its own system prompt (something like "summarize this") and no tools attached, but that's exactly where the cost trap is. Prompt caching only applies when a request's prefix matches what's already cached, byte for byte, from the start. Your main conversation is cached under one system prompt and tool set; the summarization call uses a different system prompt and no tools, so the prefixes diverge at the very first token and none of the cache applies. You end up paying the full, uncached input rate for the entire conversation you're sending in — and the longer the conversation (i.e., the more you need compaction in the first place), the more expensive that one call becomes.
 
 When we run compaction, we use the *exact same* system prompt, user context, system context, and tool definitions as the parent conversation. We prepend the parent's conversation messages, then append the compaction prompt as a new user message at the end.
 
-From the API's perspective, this request looks nearly identical to the parent's last requestâsame prefix, same tools, same historyâso the cached prefix is reused. The only new tokens are the compaction prompt itself.
+From the API's perspective, this request looks nearly identical to the parent's last request—same prefix, same tools, same history—so the cached prefix is reused. The only new tokens are the compaction prompt itself.
 
 This does mean however that we need to save a "compaction buffer" so that we have enough room in the context window to include the compact message and the summary output tokens.
 
-Compaction is tricky but luckily, you don't need to learn these lessons yourselfâbased on our learnings from Claude Code we built [compaction](https://platform.claude.com/docs/en/build-with-claude/compaction#prompt-caching) directly into the API, so you can apply these patterns in your own applications.
+Compaction is tricky but luckily, you don't need to learn these lessons yourself—based on our learnings from Claude Code we built [compaction](https://platform.claude.com/docs/en/build-with-claude/compaction#prompt-caching) directly into the API, so you can apply these patterns in your own applications.
 
-Here are a few patterns weâve found useful for optimizing prompt caching when building an agent:
+Here are a few patterns we’ve found useful for optimizing prompt caching when building an agent:
 
 1. **Prompt caching is a prefix match.** Any change anywhere in the prefix invalidates everything after it. Design your entire system around this constraint. Get the ordering right and most of the caching works for free.
 2. **Use messages instead of system prompt changes**. You may be tempted to edit the system prompt to do things like entering plan mode, changing the date, etc. but it would actually be better to insert these into messages during the conversation.

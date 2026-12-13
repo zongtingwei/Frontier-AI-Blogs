@@ -8,41 +8,63 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:11:14+00:00",
-  "title": "Building agents with Skills: Equipping agents for specialized work",
+  "last_attempt_at": "2026-12-13T10:05:29+00:00",
+  "title": "Building agents with Agent Skills: Equipping agents for specialized work",
   "published_at": "2026-01-22",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work",
-  "description": "Learn how Agent Skills package domain expertise for AI agents—turning capable generalists into knowledgeable specialists through organized files and workflows.",
+  "description": "Agent Skills are folders of instructions, scripts, and resources that agents load on demand. Learn how they work and how to build one.",
   "author": null,
   "resources": [
-    "https://github.com/K-Dense-AI/claude-scientific-skills",
-    "https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design",
+    "https://github.com/K-Dense-AI/scientific-agent-skills",
     "https://github.com/anthropics/skills",
-    "https://github.com/anthropics/skills/tree/main/skills/public",
-    "https://github.com/browserbase/agent-browse"
+    "https://github.com/anthropics/skills/tree/main/skills",
+    "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+    "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+    "https://github.com/browserbase/skills"
   ],
   "language": "en",
-  "content_hash": "ee314351c153683e3b20cc59bf9fb50374ce7d0c8f1777ba8cdfe99783bf603e",
-  "word_count": 1714,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Skills are organized collections of files that package domain expertise - workflows, best practices, scripts - in a format agents can access and apply.",
-    "productivity": "Product managers, analysts, and domain experts are already building skills to codify their workflows."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "57b731532752b8d8ee12aad0f62e9ba63f844d20f8e1215cd7d87d59e49e7435",
+  "word_count": 2625,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work",
-  "last_checked_at": "2026-11-13T05:11:16+00:00",
+  "last_checked_at": "2026-12-13T10:05:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:16+00:00",
-  "content_updated_at": "2026-11-13T05:11:16+00:00",
+  "content_updated_at": "2026-12-13T10:05:30+00:00",
   "path": "articles/anthropic/2026/bc7efce6f8f89dbae998",
-  "classification_input_hash": "d7bf32f6b2409425fbbee764bff0e768e5b52a59a32927a3f8037f3189b2bcec",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills",
+      "label": "foundational skills in our public repository"
+    },
+    {
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "label": "K-Dense"
+    },
+    {
+      "url": "https://github.com/browserbase/skills",
+      "label": "Browserbase"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "label": "frontend design skill"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "label": "skill-creator skill"
+    },
+    {
+      "url": "https://github.com/anthropics/skills",
+      "label": "GitHub repository"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

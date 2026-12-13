@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-04T22:58:51.219Z",
   "title": "Introducing apps in ChatGPT and the new Apps SDK",
   "published_at": "2025-10-06",
-  "last_attempt_at": "2026-11-13T05:08:38+00:00",
+  "last_attempt_at": "2026-12-13T10:06:01+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-apps-in-chatgpt",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "3f9aae848868528930adb2eed40be0cb60e25b27aea585f318faaad6b2dfd9f7",
-  "word_count": 1011,
+  "word_count": 1094,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-apps-in-chatgpt",
-  "last_checked_at": "2026-11-13T05:08:41+00:00",
+  "last_checked_at": "2026-12-13T10:06:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2025/796000f78fab5e9a772a",
   "feed_published_at": "2025-10-06",
   "classification_input_hash": "fdd2878503852a5bfbb1ea4d897d591a54eb20f7e665bbb15ec5d3ecaf78888e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-10-06",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

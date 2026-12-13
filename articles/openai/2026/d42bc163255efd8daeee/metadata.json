@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Meet the winners of OpenAI Build Week",
-  "last_attempt_at": "2026-11-13T05:19:45+00:00",
+  "last_attempt_at": "2026-12-13T10:04:05+00:00",
   "published_at": "2026-08-25",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -24,7 +24,7 @@
   ],
   "language": "en",
   "content_hash": "7a9e655e59f85382718272ee22ce2d129c52dced1a7ac51ce3d1f4243d408b9f",
-  "word_count": 2403,
+  "word_count": 2785,
   "tags": [
     "llm",
     "productivity",
@@ -37,15 +37,29 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/build-week-winners",
-  "last_checked_at": "2026-11-13T05:19:49+00:00",
+  "last_checked_at": "2026-12-13T10:04:05+00:00",
   "last_error": null,
-  "etag": "W/\"9d786280f18cd406f1a6544199aa345f\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:33:16 GMT",
+  "etag": "W/\"d3f7432834e04d65ff8b2927ba197bd2\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:39:08 GMT",
   "first_archived_at": "2026-11-13T05:12:07+00:00",
   "content_updated_at": "2026-11-13T05:12:07+00:00",
   "path": "articles/openai/2026/d42bc163255efd8daeee",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "a8d3df11b7194d256378e54f9bd956b031b0e02122517b9e3156254960fc549b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/atarantino/AirBridge",
+      "label": "a try"
+    },
+    {
+      "url": "https://github.com/BashaarJavaid/MCP-Sentinel",
+      "label": "give it a try."
+    }
+  ]
 }

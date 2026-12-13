@@ -8,7 +8,7 @@ Agents
 A reference implementation walkthrough with common failure modes
 
 
-As AI accelerates our work, it's getting harder to keep up. At Anthropic, [simple agent automations](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day) are frequently used to help. They often [run on a schedule](https://claude.com/resources/articles/whats-new-in-claude-managed-agents), gather context in the background, and proactively tell us what we need to know. But itâs difficult to build effective agent automations: they can lose access to a source without anyone noticing or fail to follow our preferences.
+As AI accelerates our work, it's getting harder to keep up. At Anthropic, [simple agent automations](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day) are frequently used to help. They often [run on a schedule](https://claude.com/resources/articles/whats-new-in-claude-managed-agents), gather context in the background, and proactively tell us what we need to know. But it’s difficult to build effective agent automations: they can lose access to a source without anyone noticing or fail to follow our preferences.
 
 Using [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) (beta), we built a reference implementation that reads custom sources (e.g., Slack and GitHub repos) on a schedule, tracks what changed since the last run, and posts what you need to know (e.g., to Slack). In this article, we walk through each step, share a reference implementation, and provide a command to run in [Claude Code](https://claude.com/product/claude-code) that configures the agent for you.
 
@@ -23,20 +23,20 @@ CODEText
 
 ```
 daily-brief/
-âââ agent.md                        model, tools, instructions
-âââ deployment.md                   schedule, time zone, budget, input message
-âââ environment.yaml                network allowlist
-âââ memory_store_preferences.yaml   user preferences
-âââ memory_store_state.yaml         the agent's bookmarks, ledger, notes, and run records
-âââ vault.yaml                      the vault that holds the credentials
-âââ claude-lock.json                resource IDs, written by ant apply
-âââ slack/manifest.yaml             one bot app
+├── agent.md                        model, tools, instructions
+├── deployment.md                   schedule, time zone, budget, input message
+├── environment.yaml                network allowlist
+├── memory_store_preferences.yaml   user preferences
+├── memory_store_state.yaml         the agent's bookmarks, ledger, notes, and run records
+├── vault.yaml                      the vault that holds the credentials
+├── claude-lock.json                resource IDs, written by ant apply
+└── slack/manifest.yaml             one bot app
 ```
 [`ant apply`](https://platform.claude.com/docs/en/cli-sdks-libraries/cli/apply), a command in the ant CLI, reads these files, creates the resources in your Claude API workspace (where the platform stores and runs them), and records the IDs in `claude-lock.json`.
 
 We'll use this command in the sections below. Once configured, the automation runs on a schedule on Anthropic's infrastructure, so [nothing has to stay running on your machine](https://claude.dev/blog/claude-code-in-the-cloud/).
 
-The agent weâll build has six components, covered in this order:
+The agent we’ll build has six components, covered in this order:
 
 - Sources - A named list of places to read
 - Destination - One place the agent may write
@@ -49,7 +49,7 @@ The agent reads two default sources: Slack channels and GitHub pull requests. Th
 
 With [Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview), credentials live in [vaults](https://platform.claude.com/docs/en/managed-agents/vaults). The agent can reference these credentials but the real values stay in the vault, [outside the sandbox](https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia) where Claude's code runs (see [here](https://www.anthropic.com/engineering/managed-agents) and [here](https://x.com/katelyn_lesse/status/2099315903884415400)):
 
-- **MCP servers (GitHub).** The agent calls MCP tools through a proxy that runs outside the sandbox. The proxy finds the vault credential whose URL matches the serverâs.
+- **MCP servers (GitHub).** The agent calls MCP tools through a proxy that runs outside the sandbox. The proxy finds the vault credential whose URL matches the server’s.
 - **The shell (Slack).** The agent calls the Slack API with curl using the bash tool inside the sandbox. The sandbox only holds an opaque placeholder, `$SLACK_BOT_TOKEN`. As the request leaves the sandbox, the platform swaps in the real token for hosts you allow.
 
 Create the vault using the `ant` CLI and the template file in the repo:
@@ -81,7 +81,7 @@ The next run starts from those bookmarks, so its window stretches or shrinks to 
 
 If an MCP server is down or its token has expired, the run still starts, just without that server's tools. The [session logs an error](https://claude.com/resources/articles/agent-observability-on-the-claude-platform), but the agent sees nothing from that source and reports "nothing new."
 
-Three rules in `agent.md` help fix this. When a source fails, the agent will: keep the sourceâs bookmark where it is, write the brief from the other sources, and end the brief with one line naming what it couldn't read ("pull requests unavailable this run"), so the reader is made aware.
+Three rules in `agent.md` help fix this. When a source fails, the agent will: keep the source’s bookmark where it is, write the brief from the other sources, and end the brief with one line naming what it couldn't read ("pull requests unavailable this run"), so the reader is made aware.
 
 Our template posts to one Slack channel, with a dated post each time it runs.
 
@@ -186,7 +186,7 @@ The agent keeps a ledger, `ledger.md`, of every item it has reported, so the bri
 2026-09-11 github 481 review blocked, day 2 (still waiting)
 2026-09-11 slack:C0234567891 1789117333.000300 enterprise escalation: owner named, in progress
 ```
-Because our automation runs in the âbackgroundâ on a schedule, we set limits on what the agent can do and what it can spend.
+Because our automation runs in the “background” on a schedule, we set limits on what the agent can do and what it can spend.
 
 The agent reads messages and issues that other people wrote, and that text can be interpreted as instructions. Limit what the agent could do if it followed them. In our example, the GitHub token and the `preferences` store are read-only, and the environment only reaches the hosts on its allowlist. A planted instruction can still change what the brief says, including through the notes the agent keeps between runs. It can't write to GitHub or edit your rules.
 

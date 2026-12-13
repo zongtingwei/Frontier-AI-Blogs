@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-20T15:26:12.000Z",
-  "last_attempt_at": "2026-11-13T05:07:58+00:00",
+  "last_attempt_at": "2026-12-13T10:07:39+00:00",
   "title": "Circuits Updates – June 2024",
   "published_at": "2024-06-28",
   "date_source": "structured_metadata",
@@ -21,10 +21,12 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/2024/june-update/index.html"
+  ],
   "language": "en",
   "content_hash": "ed24cd74c5afccf33dca97e1d319bf51b62e2719cbacd33d07ef3a2c612ab7af",
-  "word_count": 96,
+  "word_count": 98,
   "tags": [
     "llm"
   ],
@@ -33,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/circuits-updates-june-2024",
-  "last_checked_at": "2026-11-13T05:07:59+00:00",
+  "last_checked_at": "2026-12-13T10:07:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:07:59+00:00",
   "path": "articles/anthropic/2024/675ce8c8cc01bec13fd2",
   "classification_input_hash": "bcb28d610b8965187a34566696d36bcd83e4428db27101541f9228ac81f04113",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2024/june-update/index.html",
+      "label": "Read Circuits Updates"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

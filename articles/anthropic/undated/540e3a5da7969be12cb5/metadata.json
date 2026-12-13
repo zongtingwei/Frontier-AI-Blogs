@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:06+00:00",
+  "last_attempt_at": "2026-12-13T10:10:59+00:00",
   "title": "How Pressmaster turns a 10-minute conversation into a content strategy",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "984db1b69f6f8248354f5fc8d1ad3492c2e30953aaea1632d3c2767d5fb824b5",
-  "word_count": 1185,
+  "word_count": 1231,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pressmaster",
-  "last_checked_at": "2026-11-13T05:07:08+00:00",
+  "last_checked_at": "2026-12-13T10:11:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:08+00:00",
   "path": "articles/anthropic/undated/540e3a5da7969be12cb5",
   "classification_input_hash": "f3cbe312e3a8d5febc386da8141a51c47760661543414aae0debcd538e1780a8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

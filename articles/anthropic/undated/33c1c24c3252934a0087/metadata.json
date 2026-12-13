@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:47+00:00",
+  "last_attempt_at": "2026-12-13T10:11:12+00:00",
   "title": "Box builds document creation into its AI agent with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "51b635f57fdce8101fd52f01bf76b6a63d88b35e8f2b06f386bb1444bb13c0ac",
-  "word_count": 1028,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Inside the agent, Box routes work across Claude models by difficulty. Sonnet typically interprets the user's request, searches Box for relevant source files",
-    "productivity": "Redlined a contract in 2 minutes instead of an afternoon of manual review"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "594eea0450b530d4a2a8125813c4390bcd9acd7c0082ccb247ec6eb8da55ed49",
+  "word_count": 1078,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/box",
-  "last_checked_at": "2026-11-13T05:05:49+00:00",
+  "last_checked_at": "2026-12-13T10:11:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:49+00:00",
-  "content_updated_at": "2026-11-13T05:05:49+00:00",
+  "content_updated_at": "2026-12-13T10:11:15+00:00",
   "path": "articles/anthropic/undated/33c1c24c3252934a0087",
-  "classification_input_hash": "913fdd2d301598b251062f406aa5cdd8935ff06a3f80e498b4b97e22ae194126",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

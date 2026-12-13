@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:00+00:00",
+  "last_attempt_at": "2026-12-13T10:10:16+00:00",
   "title": "Prosper Global on what AI makes possible in humanitarian work",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a15dca6ad524227cf8231a574d1a56075aac059f6ed12616ea2f94aab2623aaa",
-  "word_count": 1509,
+  "word_count": 1600,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/prosper-global-qa",
-  "last_checked_at": "2026-11-13T05:10:01+00:00",
+  "last_checked_at": "2026-12-13T10:10:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:10:01+00:00",
   "path": "articles/anthropic/undated/9cfc2a86a467b1702896",
   "classification_input_hash": "4a480eb82a3773e08fafe7a8301685b4dbbd348591c1d1093eea2ca1f5c4f7c2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

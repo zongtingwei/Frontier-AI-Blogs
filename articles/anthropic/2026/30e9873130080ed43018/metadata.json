@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "last_attempt_at": "2026-12-13T10:05:28+00:00",
   "title": "How Anthropic's Growth Marketing team cut ad creation time from 30 minutes to 30 seconds with Claude Code",
   "published_at": "2026-01-26",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "40bfdfde3d4590c1dd26fc540e47b530bde60098a473c904fcaf45e39098d116",
-  "word_count": 1676,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "What used to take 30 minutes per ad now takes 30 seconds"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "08756bf75bdb35e71668a4622b7f499827706046b821d6cb431bca7a3f750773",
+  "word_count": 1727,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing",
-  "last_checked_at": "2026-11-13T05:05:42+00:00",
+  "last_checked_at": "2026-12-13T10:05:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:42+00:00",
-  "content_updated_at": "2026-11-13T05:05:42+00:00",
+  "content_updated_at": "2026-12-13T10:05:29+00:00",
   "path": "articles/anthropic/2026/30e9873130080ed43018",
-  "classification_input_hash": "17fcee2fba69fc8118e4cce2dbc1825f0998bdad977169f5c6660d702f414067",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

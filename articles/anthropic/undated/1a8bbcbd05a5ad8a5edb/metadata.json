@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Sparse mixtures of linear transforms",
-  "last_attempt_at": "2026-11-13T05:04:43+00:00",
+  "last_attempt_at": "2026-12-13T10:11:25+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -22,11 +22,17 @@
     "https://arxiv.org/abs/2501.18823",
     "https://arxiv.org/html/2409.14507v3",
     "https://arxiv.org/pdf/2502.00873",
-    "https://arxiv.org/pdf/2505.21364"
+    "https://arxiv.org/pdf/2505.21364",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2024/crosscoders/index.html",
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html#dives-addition",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#evaluating-model-faithfulness",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#global-weights"
   ],
   "language": "en",
   "content_hash": "f1092b701be15a832fcd16eb459d19e924b17a4e78ce57e04c4cd0c533b7f5b1",
-  "word_count": 2826,
+  "word_count": 3024,
   "tags": [
     "llm"
   ],
@@ -35,7 +41,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/bulk-update/index.html",
-  "last_checked_at": "2026-11-13T05:04:44+00:00",
+  "last_checked_at": "2026-12-13T10:11:26+00:00",
   "last_error": null,
   "etag": "W/\"b72da493696dd0d9dda6911e93e48b46\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:47 GMT",
@@ -44,5 +50,65 @@
   "path": "articles/anthropic/undated/1a8bbcbd05a5ad8a5edb",
   "feed_updated_at": "2025-07-25T00:00:00+00:00",
   "classification_input_hash": "8b767aea961c7115fa471b8278bc23c31163dc7b1b0828106d0ff288fb796393",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.21364",
+      "label": "Oldfield et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "recent work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.11944",
+      "label": "transcoders"
+    },
+    {
+      "url": "https://arxiv.org/html/2409.14507v3",
+      "label": "splitting and absorption"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html#dives-addition",
+      "label": "“lookup table” features"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.00873",
+      "label": "geometric structure"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.21364",
+      "label": "mixture of decoders"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18823",
+      "label": "skip transcoders"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#evaluating-model-faithfulness",
+      "label": "mechanistic faithfulness"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "circuit-tracing paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#global-weights",
+      "label": "interference weights"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "attribution graphs"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+      "label": "weakly causal crosscoders"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

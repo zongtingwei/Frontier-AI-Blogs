@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-09T06:10:21.000Z",
   "title": "Confidential Inference via Trusted Virtual Machines",
-  "last_attempt_at": "2026-11-13T05:08:51+00:00",
+  "last_attempt_at": "2026-12-13T10:06:31+00:00",
   "published_at": "2025-06-18",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-09",
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "012f3cee8b73d4116f9092018919a4a3bb91a4e37480b03be22d7ae4a763102c",
-  "word_count": 1267,
+  "word_count": 1356,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
-  "last_checked_at": "2026-11-13T05:08:52+00:00",
+  "last_checked_at": "2026-12-13T10:06:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,25 @@
   "content_updated_at": "2026-11-13T05:08:52+00:00",
   "path": "articles/anthropic/2025/7eafeb0b80fa999167dc",
   "classification_input_hash": "f518a0763a904f7c0e60992c7cedca62c9cd218027e898f54dfcd7b7e67bd05b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/c52125297b85a42/original/Confidential_Inference_Paper.pdf",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/c52125297b85a42/original/Confidential_Inference_Paper.pdf",
+      "label": "new report"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/c52125297b85a42/original/Confidential_Inference_Paper.pdf",
+      "label": "report"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/c52125297b85a42/original/Confidential_Inference_Paper.pdf",
+      "label": "the full report"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

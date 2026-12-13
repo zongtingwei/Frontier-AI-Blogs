@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:31:50.000Z",
-  "last_attempt_at": "2026-11-13T05:10:06+00:00",
+  "last_attempt_at": "2026-12-13T10:06:13+00:00",
   "title": "Developing nuclear safeguards for AI through public-private partnership ",
   "published_at": "2025-08-21",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d4eaf6911dacdcb1ffe5c60bcb2a9f1db2fcaaba3131750f742043971776839b",
-  "word_count": 318,
+  "word_count": 362,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership",
-  "last_checked_at": "2026-11-13T05:10:08+00:00",
+  "last_checked_at": "2026-12-13T10:06:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:10:08+00:00",
   "path": "articles/anthropic/2025/9fb129ac67f946f8d9d0",
   "classification_input_hash": "94b247eab139020963c7145a3d523058fa4a07262a79254c59b7b2ffeb195716",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -74,8 +74,6 @@ Following successful pilot implementations, Rakuten’s leadership is committed 
 
 Rakuten’s AI-nization offers a blueprint for enterprise transformation. By giving thousands of employees access to AI that can code autonomously and significantly augment engineers’ capabilities, Rakuten is creating an organization where technical barriers no longer limit innovation. Complex technical challenges become manageable, non-engineers can contribute to development and customer features ship in days instead of months.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

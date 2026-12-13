@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:34+00:00",
+  "last_attempt_at": "2026-12-13T10:04:50+00:00",
   "title": "How Kepler built verifiable AI for financial services with Claude",
   "published_at": "2026-04-30",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "4aa9f7854e64c02e5098a20c3ff6c96a776920bbbfc05aeca1e4ccfd22fe7a24",
-  "word_count": 1478,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "they decomposed their workflows into a multi-stage pipeline, matching different Claude models to different stages: Opus 4.7 for complex reasoning",
-    "productivity": "Kepler Finance: a research platform for financial services used by analysts to ask questions in plain English and receive instantly verifiable answers."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "af180da16b173424422fa9e4ad01da340ffb1ea3cc6f9121e1980dc1ce79188d",
+  "word_count": 1495,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
-  "last_checked_at": "2026-11-13T05:12:35+00:00",
+  "last_checked_at": "2026-12-13T10:04:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:35+00:00",
-  "content_updated_at": "2026-11-13T05:12:35+00:00",
+  "content_updated_at": "2026-12-13T10:04:51+00:00",
   "path": "articles/anthropic/2026/dfa11e5e4ef20d0b14f5",
-  "classification_input_hash": "56d7d137ad92dd11fb81da0619af1bff4ad08111cbc4bc6caa06add255d70463",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

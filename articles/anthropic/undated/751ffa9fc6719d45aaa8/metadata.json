@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:30+00:00",
+  "last_attempt_at": "2026-12-13T10:10:36+00:00",
   "title": "How Shopify uses Anthropic’s Claude on Google Cloud to supercharge Sidekick",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "e5672202cc4697793331d4893d9d3f57c7040a691bfeced0a2a28cc2cbce49a1",
-  "word_count": 916,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Translates natural language into complex ShopifyQL analytics queries, combining multiple data sources for contextual insights"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "da3ab4ae33427b404326159173c086e05762714d222030365748fe2ae5a7291b",
+  "word_count": 969,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/shopify",
-  "last_checked_at": "2026-11-13T05:08:31+00:00",
+  "last_checked_at": "2026-12-13T10:10:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:31+00:00",
-  "content_updated_at": "2026-11-13T05:08:31+00:00",
+  "content_updated_at": "2026-12-13T10:10:38+00:00",
   "path": "articles/anthropic/undated/751ffa9fc6719d45aaa8",
-  "classification_input_hash": "db98c0ddb25455b76d9cf71776bd601fbcfaeecfc55a28ed8bb2e7bf4156b4fe",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

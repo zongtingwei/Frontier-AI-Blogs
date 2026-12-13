@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:30+00:00",
+  "last_attempt_at": "2026-12-13T10:04:54+00:00",
   "title": "Built-in memory for Claude Managed Agents",
   "published_at": "2026-04-23",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "4693d249925e74602897f51519e2df8d82b2fc78b0394843017e80f26ed0fe2b",
-  "word_count": 621,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Memory is optimized against internal benchmarks for long-running agents that improve across sessions and share what they've learned with each other."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c6feef743b6f326aafccf8d363125246bfcbf3b5e77ce40e90548b5a637bdbde",
+  "word_count": 724,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-managed-agents-memory",
-  "last_checked_at": "2026-11-13T05:08:32+00:00",
+  "last_checked_at": "2026-12-13T10:04:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:32+00:00",
-  "content_updated_at": "2026-11-13T05:08:32+00:00",
+  "content_updated_at": "2026-12-13T10:04:54+00:00",
   "path": "articles/anthropic/2026/75487ef850f807dc84af",
-  "classification_input_hash": "7320a72654a47bbf51c698f05e6348002677dfcc9ab1d1c612642caf29726ce9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

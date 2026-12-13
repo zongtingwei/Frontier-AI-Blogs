@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T02:10:35.637Z",
   "title": "Variance reduction for policy gradient with action-dependent factorized baselines",
   "published_at": "2018-03-20",
-  "last_attempt_at": "2026-11-13T05:13:35+00:00",
+  "last_attempt_at": "2026-12-13T10:08:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/variance-reduction-for-policy-gradient-with-action-dependent-factorized-baselines",
@@ -24,12 +24,12 @@
   ],
   "language": "en-US",
   "content_hash": "7727ef04fc46d0430b390b9d2b84f2cc285394c21f223037934ad7d268bc424c",
-  "word_count": 201,
+  "word_count": 231,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/variance-reduction-for-policy-gradient-with-action-dependent-factorized-baselines",
-  "last_checked_at": "2026-11-13T05:13:37+00:00",
+  "last_checked_at": "2026-12-13T10:08:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,18 @@
   "path": "articles/openai/2018/f8c36640d772ebc3a8a7",
   "feed_published_at": "2018-03-20",
   "classification_input_hash": "4e4a71559a8b97f0097eb4502a8974a771ec089175fa0c14aebad6fc354553f2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1803.07246",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-03-20",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

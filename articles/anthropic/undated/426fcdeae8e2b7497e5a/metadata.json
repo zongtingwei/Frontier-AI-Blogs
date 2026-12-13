@@ -10,17 +10,49 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
-  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "last_attempt_at": "2026-12-13T10:11:08+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
   "description": null,
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-nanda",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#motivation",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#related",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#related-disentanglement",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#automated-interpretability",
+    "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#larger-scale",
+    "https://transformer-circuits.pub/2023/july-update/index.html#safety-features",
+    "https://transformer-circuits.pub/2023/may-update/index.html#external-representations",
+    "https://transformer-circuits.pub/2023/may-update/index.html#external-research",
+    "https://transformer-circuits.pub/2023/may-update/index.html#weight-superposition",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#appendix-automated",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-feature-splitting",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#problem-setup",
+    "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+    "https://transformer-circuits.pub/2024/april-update/index.html#:~:text=Open%20Roles%20In%20Interpretability",
+    "https://transformer-circuits.pub/2024/april-update/index.html#attr-dl",
+    "https://transformer-circuits.pub/2024/april-update/index.html#caloric-theory",
+    "https://transformer-circuits.pub/2024/april-update/index.html#external-research",
+    "https://transformer-circuits.pub/2024/april-update/index.html#external-sae-errors",
+    "https://transformer-circuits.pub/2024/april-update/index.html#external-sparse-circuits",
+    "https://transformer-circuits.pub/2024/april-update/index.html#training-saes",
+    "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-tanh",
+    "https://transformer-circuits.pub/2024/jan-update/index.html#attn-superposition",
+    "https://transformer-circuits.pub/2024/jan-update/index.html#external-research",
+    "https://transformer-circuits.pub/2024/march-update/index.html#external-computation-in-superposition",
+    "https://transformer-circuits.pub/2024/march-update/index.html#external-othello",
+    "https://transformer-circuits.pub/2024/march-update/index.html#external-research",
+    "https://transformer-circuits.pub/2024/march-update/index.html#feature-heads"
+  ],
   "language": "en",
   "content_hash": "27c989cd461e9f970f248b86ddba4c9ac0183c33519e598fb689c44871b16b42",
-  "word_count": 21412,
+  "word_count": 24161,
   "tags": [
     "llm"
   ],
@@ -29,7 +61,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
-  "last_checked_at": "2026-11-13T05:06:32+00:00",
+  "last_checked_at": "2026-12-13T10:11:09+00:00",
   "last_error": null,
   "etag": "\"90478a5414b669dc874555ff557d1e13-2\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:38 GMT",
@@ -38,5 +70,153 @@
   "path": "articles/anthropic/undated/426fcdeae8e2b7497e5a",
   "feed_updated_at": "2024-05-21T00:00:00+00:00",
   "classification_input_hash": "3b98ffbab8e347fe122f15779f33607f584773d1f661c9999818599fcd03bd8d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "demonstrated"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#motivation",
+      "label": "the Background and Motivation section"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#problem-setup",
+      "label": ""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#problem-setup",
+      "label": "Problem Setup"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#training-saes",
+      "label": "Update on how we train SAEs"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#training-saes",
+      "label": "Update on how we train SAEs"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#appendix-automated",
+      "label": "outlined"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#phenomenology-feature-splitting",
+      "label": "feature splitting"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/july-update/index.html#safety-features",
+      "label": "our previous discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#external-representations",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-nanda",
+      "label": "here"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#attr-dl",
+      "label": "Attribution SAEs"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-tanh",
+      "label": "unsuccessfully explored"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/jan-update/index.html#attn-superposition",
+      "label": "attention superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#weight-superposition",
+      "label": "weight superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#automated-interpretability",
+      "label": "discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/interpretability-dreams/index.html#larger-scale",
+      "label": "exploiting larger-scale structure"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#caloric-theory",
+      "label": "pragmatically useful theory"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/may-update/index.html#external-research",
+      "label": "May 2023"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/jan-update/index.html#external-research",
+      "label": "Jan 2024"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/march-update/index.html#external-research",
+      "label": "March 2024"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#external-research",
+      "label": "April 2024"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#related",
+      "label": "related work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+      "label": "Distributed Representations: Composition & Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/superposition-composition/index.html",
+      "label": "subtype of distributed representation"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/march-update/index.html#external-computation-in-superposition",
+      "label": "discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/march-update/index.html#external-othello",
+      "label": "discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#external-sae-errors",
+      "label": "discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#related-disentanglement",
+      "label": "longer discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/march-update/index.html#external-othello",
+      "label": "discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#external-sparse-circuits",
+      "label": "discussion"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/march-update/index.html#feature-heads",
+      "label": "Batson"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/march-update/index.html#feature-heads",
+      "label": "et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/april-update/index.html#:~:text=Open%20Roles%20In%20Interpretability",
+      "label": "April update"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

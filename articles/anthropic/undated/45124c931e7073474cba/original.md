@@ -72,8 +72,6 @@ On the first conversation, moving from Claude Sonnet to Claude Opus lifted conve
 
 The larger goal is diagnosis. “The one thing every person with a chronic illness has in common is that they were once undiagnosed,” Gould said. By Juno’s own figures, getting that diagnosis in the U.S. is often slow and expensive, on the order of $30,000 per patient. For rare conditions, the path is longest: studies have found it takes an average of 7.6 years in the U.S. to reach a correct diagnosis, through visits to as many as eight physicians and two to three misdiagnoses along the way. By structuring a long medical history, lab results, and daily conversation into something a doctor can read in a page, Juno wants to compress that. “We want to take the average time to diagnosis from 7.6 years down to just a couple of months,” Gould said, “if not days.”
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

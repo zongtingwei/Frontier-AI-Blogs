@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:17:08.000Z",
-  "last_attempt_at": "2026-11-13T05:09:58+00:00",
+  "last_attempt_at": "2026-12-13T10:07:01+00:00",
   "title": "Introducing Anthropic's Transparency Hub",
   "published_at": "2025-02-27",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "c9243a30e27313b34d393eada4f78bf54707ba021e4d33dbeabe16b6278686db",
-  "word_count": 284,
+  "word_count": 296,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/introducing-anthropic-transparency-hub",
-  "last_checked_at": "2026-11-13T05:09:59+00:00",
+  "last_checked_at": "2026-12-13T10:07:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:09:59+00:00",
   "path": "articles/anthropic/2025/9b907e3616c2af4396c7",
   "classification_input_hash": "2a0f8398a4cdc007a8371c23e7f3d3d82559864c374af01784b26240e3ef16c3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

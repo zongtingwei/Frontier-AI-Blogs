@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:59+00:00",
+  "last_attempt_at": "2026-12-13T10:03:48+00:00",
   "title": "Code Review is now generally available",
   "published_at": "2026-10-15",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "c820fbbcc8ebbe989a7a18182a109be647921fcf890af39730ce16b886b8bde7",
-  "word_count": 322,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Code Review is out of research preview and available to Claude Team and Enterprise organizations."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "263a31bf106969eebf997ebe1e683514e9d788608d170ac9435f0ac40c8c4eda",
+  "word_count": 374,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
-  "last_checked_at": "2026-11-13T05:08:00+00:00",
+  "last_checked_at": "2026-12-13T10:03:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:00+00:00",
-  "content_updated_at": "2026-11-13T05:08:00+00:00",
+  "content_updated_at": "2026-12-13T10:03:49+00:00",
   "path": "articles/anthropic/2026/67e0e2ca251faa5910ae",
-  "classification_input_hash": "d1af99b26af8f93334e7c18b5a66607306c81e83db9881a4f2ce58dfb69b3905",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

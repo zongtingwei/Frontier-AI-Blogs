@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:33+00:00",
+  "last_attempt_at": "2026-12-13T10:10:05+00:00",
   "title": "How a $2 billion venture fund made Claude Cowork its shared firm infrastructure",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "acf89a983c119f903437c795f7a0f962f0759d555179f94294828f090f072eff",
-  "word_count": 1872,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "market and competitor research that would have taken two days can now be done in minutes"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "16df6361952f21e34007495c9dcd90c94356674f2bb397553f19788c3504ae06",
+  "word_count": 1973,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/airtree",
-  "last_checked_at": "2026-11-13T05:10:34+00:00",
+  "last_checked_at": "2026-12-13T10:10:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:34+00:00",
-  "content_updated_at": "2026-11-13T05:10:34+00:00",
+  "content_updated_at": "2026-12-13T10:10:07+00:00",
   "path": "articles/anthropic/undated/ab2839a9c3c5f15399e8",
-  "classification_input_hash": "39f6f6bc7332138e16d75aa5605a09c47a25bf21b56fd650c0187f001b38f0b4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Towards training-time mitigations for alignment faking in RL",
-  "last_attempt_at": "2026-11-13T05:16:32+00:00",
+  "last_attempt_at": "2026-12-13T10:05:37+00:00",
   "published_at": "2025-12-16",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -31,7 +31,7 @@
   ],
   "language": "en",
   "content_hash": "24442f6e270bb150eb848904fbb0ca9ea1cd881eb2eabecdeae7219cf9f11b35",
-  "word_count": 20390,
+  "word_count": 22012,
   "tags": [
     "llm"
   ],
@@ -40,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/alignment-faking-mitigations",
-  "last_checked_at": "2026-11-13T05:16:36+00:00",
+  "last_checked_at": "2026-12-13T10:05:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,55 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "6817721335b9247f3bd718d8f7f53d24c79d5a685c77239757bc5cc832eb0d5c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "Greenblatt et al. 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "Greenblatt et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.18032",
+      "label": "Sheshadri et al. (2025)"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/alignment-faking-rl",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.04249",
+      "label": "Mazeika et al. 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.03300",
+      "label": "Shao et al. 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.23836",
+      "label": "Needham et al 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.14111",
+      "label": "Langosco et al 2021"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.01790",
+      "label": "Shah et al 2022"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.14546",
+      "label": "Treutlein et al, 2024"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+      "label": "Wang et al, 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.06102",
+      "label": "Patchscopes"
+    }
+  ]
 }

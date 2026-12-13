@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-20T15:26:42.000Z",
-  "last_attempt_at": "2026-11-13T05:13:46+00:00",
+  "last_attempt_at": "2026-12-13T10:06:54+00:00",
   "title": "Tracing the thoughts of a large language model",
   "published_at": "2025-03-27",
   "date_source": "structured_metadata",
@@ -29,26 +29,91 @@
     "https://arxiv.org/abs/2411.14257",
     "https://arxiv.org/abs/2501.06346",
     "https://arxiv.org/pdf/2406.12775",
+    "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
     "https://uca.edu/honors/files/2018/10/frankfurt_on-bullshit.pdf"
   ],
   "language": "en",
-  "content_hash": "7c0fa738837cb85f6f7c356c62b77b155a587af76c58aabb793cd24f3dfa7f83",
-  "word_count": 2943,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we look inside Claude 3.5 Haiku, performing deep studies of simple tasks representative of ten crucial model behaviors"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "badf943c53d6bab79fd84a7453bd58f2d15a1e7871dd209b1c32b14f83bc7b3f",
+  "word_count": 3322,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
-  "last_checked_at": "2026-11-13T05:13:47+00:00",
+  "last_checked_at": "2026-12-13T10:06:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:47+00:00",
-  "content_updated_at": "2026-11-13T05:13:47+00:00",
+  "content_updated_at": "2026-12-13T10:06:55+00:00",
   "path": "articles/anthropic/2025/fdc10e3226e65f8bbe12",
-  "classification_input_hash": "1dff843669818f80f62022c9861b8b8e255d9809e5c848d90dcf460e859a7547",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "the first paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "label": "the second"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.06346",
+      "label": "and"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2406.12775",
+      "label": "often"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.00877",
+      "label": "have"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.13702",
+      "label": "been"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.03334",
+      "label": "medical imaging"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "the"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "label": "papers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.06496",
+      "label": "shared"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.06346",
+      "label": "grammatical"
+    },
+    {
+      "url": "https://uca.edu/honors/files/2018/10/frankfurt_on-bullshit.pdf",
+      "label": "bullshitting"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.14257",
+      "label": "this recent paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "label": "Circuit tracing: Revealing computational graphs in language models"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "label": "On the biology of a large language model"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

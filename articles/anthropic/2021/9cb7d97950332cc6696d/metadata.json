@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:42.000Z",
-  "last_attempt_at": "2026-11-13T05:15:42+00:00",
+  "last_attempt_at": "2026-12-13T10:08:23+00:00",
   "last_error": null,
   "path": "articles/anthropic/2021/9cb7d97950332cc6696d",
   "title": "A Mathematical Framework for Transformer Circuits",
@@ -39,11 +39,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits",
-  "last_checked_at": "2026-11-13T05:15:44+00:00",
+  "last_checked_at": "2026-12-13T10:08:24+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:44+00:00",
   "content_updated_at": "2026-11-13T05:15:44+00:00",
   "classification_input_hash": "6ebc1461499a28652627755c68bc4fd0f09a9c88338ff58999292cf767fdf8ec",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "Read the paper"
+    }
+  ]
 }

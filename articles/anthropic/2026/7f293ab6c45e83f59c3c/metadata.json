@@ -9,7 +9,7 @@
     "https://claude.dev/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-24",
-  "last_attempt_at": "2026-11-13T05:08:51+00:00",
+  "last_attempt_at": "2026-12-13T10:04:38+00:00",
   "title": "Lessons from building Claude Code: How we use skills",
   "published_at": "2026-06-03",
   "date_source": "structured_metadata",
@@ -26,25 +26,34 @@
     "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md"
   ],
   "language": "en",
-  "content_hash": "d747eca07ad275ffec9447a316b4ff512e33a7efbd87b788c644735bf250d9e5",
-  "word_count": 2352,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Skills are folders of instructions, scripts, and resources that agents can discover and use to do things more accurately and efficiently.",
-    "productivity": "We've been using skills in Claude Code extensively at Anthropic with hundreds of them in active use. These are the lessons we've learned about using skills to accelerate our development."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f142ed7c518c391e35ebb410af857069381758615584ffd12558e801de81cea9",
+  "word_count": 2466,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills",
-  "last_checked_at": "2026-11-13T05:08:52+00:00",
+  "last_checked_at": "2026-12-13T10:04:38+00:00",
   "last_error": null,
-  "etag": "W/\"32cde5b0fd471db0dce6c15774584c49\"",
+  "etag": "W/\"1851dbcc3a7cf1d85fd7e4714b4296c3\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:52+00:00",
-  "content_updated_at": "2026-11-13T05:08:52+00:00",
+  "content_updated_at": "2026-12-13T10:04:38+00:00",
   "path": "articles/anthropic/2026/7f293ab6c45e83f59c3c",
-  "classification_input_hash": "d1cba0c25001a041fd9f3ef5bcf7027032eafae962dcce2f5fe3e3a2f9757581",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+      "label": "frontend design skill"
+    },
+    {
+      "url": "https://gist.github.com/ThariqS/24defad423d701746e23dc19aace4de5",
+      "label": "example code here"
+    },
+    {
+      "url": "https://github.com/anthropics/skills",
+      "label": "Find example skills to customize"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

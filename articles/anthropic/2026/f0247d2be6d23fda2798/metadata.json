@@ -12,7 +12,7 @@
   ],
   "sitemap_lastmod": "2026-11-06T21:15:32.000Z",
   "title": "The components of agent memory",
-  "last_attempt_at": "2026-11-13T05:13:19+00:00",
+  "last_attempt_at": "2026-12-13T10:03:39+00:00",
   "published_at": "2026-11-06",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-06",
@@ -31,23 +31,42 @@
     "https://stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf"
   ],
   "language": "en",
-  "content_hash": "835b5b6c4b855b15d76f4c35216eaec9c1cef2ba68fd7a3afe737ed288f2efa8",
-  "word_count": 4341,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "In this post, we share how we’ve come to think about agent memory and walk through several evaluations we’ve used to explore agent memory"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e55da1febb13c9c701a143ab56823ba436999da75f35b769d359d35782beac68",
+  "word_count": 4925,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/components-of-agent-memory",
-  "last_checked_at": "2026-11-13T05:13:20+00:00",
+  "last_checked_at": "2026-12-13T10:03:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:20+00:00",
-  "content_updated_at": "2026-11-13T05:13:20+00:00",
+  "content_updated_at": "2026-12-13T10:03:39+00:00",
   "path": "articles/anthropic/2026/f0247d2be6d23fda2798",
-  "classification_input_hash": "801985585d4149ef388e04f66724b03d8580e2454af99fc5e60c5cba747aaf2a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf",
+      "label": "The hippocampus"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.13171",
+      "label": "sleep-time compute"
+    },
+    {
+      "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+      "label": "wiki"
+    },
+    {
+      "url": "https://github.com/harveyai/harvey-labs",
+      "label": "Harvey LAB"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki",
+      "label": "knowledge wikis"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

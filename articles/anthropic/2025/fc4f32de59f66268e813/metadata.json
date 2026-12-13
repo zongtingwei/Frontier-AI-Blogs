@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:36:04.000Z",
-  "last_attempt_at": "2026-11-13T05:13:44+00:00",
+  "last_attempt_at": "2026-12-13T10:06:38+00:00",
   "title": "Testing our safety defenses with a new bug bounty program",
   "published_at": "2025-05-14",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "5d884f63e3752a15fc7eabdb5d171504fb8e7193aded6f5641a4de6cc12e2828",
-  "word_count": 492,
+  "word_count": 590,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/testing-our-safety-defenses-with-a-new-bug-bounty-program",
-  "last_checked_at": "2026-11-13T05:13:45+00:00",
+  "last_checked_at": "2026-12-13T10:06:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:13:45+00:00",
   "path": "articles/anthropic/2025/fc4f32de59f66268e813",
   "classification_input_hash": "89c6dcdf13134f4693273256129cadcd622d4cd89ec740027954365efe942b23",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf",
+      "label": "shared before"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-15T06:29:18.000Z",
-  "last_attempt_at": "2026-11-13T05:10:22+00:00",
+  "last_attempt_at": "2026-12-13T10:07:02+00:00",
   "title": "Claude 3.7 Sonnet and Claude Code",
   "published_at": "2025-02-24",
   "date_source": "structured_metadata",
@@ -28,25 +28,38 @@
     "https://github.com/deepseek-ai/DeepSeek-R1/blob/main/DeepSeek_R1.pdf"
   ],
   "language": "en",
-  "content_hash": "0ebc377fccaf89c9693ba438c25d8bca30098555122e9b6907534285559229d8",
-  "word_count": 1622,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "the first hybrid reasoning model on the market. Claude 3.7 Sonnet can produce near-instant responses or extended, step-by-step thinking",
-    "productivity": "a command line tool for agentic coding, Claude Code. Claude Code is available as a limited research preview, and enables developers to delegate substantial engineering tasks"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7a4d39db24bd84e9eaf75326355303dfec71b403020814a7eb4ae382aa3f7a72",
+  "word_count": 1985,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-3-7-sonnet",
-  "last_checked_at": "2026-11-13T05:10:23+00:00",
+  "last_checked_at": "2026-12-13T10:07:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:23+00:00",
-  "content_updated_at": "2026-11-13T05:10:23+00:00",
+  "content_updated_at": "2026-12-13T10:07:03+00:00",
   "path": "articles/anthropic/2025/a6c92f94a0af49f7360a",
-  "classification_input_hash": "655845d1bd2a591695d6cd5ba1906316a5e4d0e0ec4cbb4b1e97f8c580b6c7de",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/o1-system-card-20241205.pdf",
+      "label": "Supplementary o1"
+    },
+    {
+      "url": "https://cdn.openai.com/o3-mini-system-card-feb10.pdf",
+      "label": "Supplementary o3-mini"
+    },
+    {
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1/blob/main/DeepSeek_R1.pdf",
+      "label": "Deepseek R1"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.01489",
+      "label": "Xia et al., 2024"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

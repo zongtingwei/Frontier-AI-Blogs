@@ -43,8 +43,6 @@ When evaluating models for its AI features, Notion looked for quality that match
 
 As Notion expanded into agent workflows, Claude’s strengths proved equally relevant. “We’ve found that Opus 4.6 excels at interpreting what users actually want, producing shareable content on the first try,” said Sarah Sachs, AI Lead Engineer at Notion. “Combined with its speed, token efficiency, and surprisingly low cost, it’s the first time we’re making Opus available in Notion Agent.”
 
-![Claude Managed Agents: Get to production 10x faster](https://assets.claude.com/ff7c99d19d7cdf50b2e9bf56cc15f9f5d406ce19.jpg?w=2400&q=75&fm=webp&fit=max)
-
 We're launching Claude Managed Agents, a suite of composable APIs for building and deploying cloud-hosted agents at scale.
 
 [Read more](https://claude.com/resources/articles/claude-managed-agents)

@@ -10,17 +10,19 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Sparse Crosscoders for Cross-Layer Features and Model Diffing",
-  "last_attempt_at": "2026-11-13T05:07:41+00:00",
+  "last_attempt_at": "2026-12-13T10:10:50+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
   "description": null,
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/"
+  ],
   "language": "en",
   "content_hash": "8610a15ac23f3b185c96dade9c3a3342dcfe4553469983ad6b0137b116f350a6",
-  "word_count": 6877,
+  "word_count": 7068,
   "tags": [
     "llm"
   ],
@@ -29,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
-  "last_checked_at": "2026-11-13T05:07:43+00:00",
+  "last_checked_at": "2026-12-13T10:10:51+00:00",
   "last_error": null,
   "etag": "W/\"2b16b83b36e0085b5dcc10440f4efb50\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:29 GMT",
@@ -38,5 +40,13 @@
   "path": "articles/anthropic/undated/615a501b4cc4237957ab",
   "feed_updated_at": "2024-10-25T00:00:00+00:00",
   "classification_input_hash": "1b96f46f398f3eba77d96a6624656a89035b7b29e2eaf3b1923f6bc22a123b9a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

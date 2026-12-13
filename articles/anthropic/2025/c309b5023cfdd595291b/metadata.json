@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:11:28+00:00",
+  "last_attempt_at": "2026-12-13T10:06:13+00:00",
   "title": "Piloting Claude in Chrome",
   "published_at": "2025-08-25",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "b1f198006d082bd4c5fb77172c34681e0fb836114decf94a15e36f6e3938baf7",
-  "word_count": 1305,
+  "word_count": 1465,
   "tags": [
     "llm"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-chrome",
-  "last_checked_at": "2026-11-13T05:11:29+00:00",
+  "last_checked_at": "2026-12-13T10:06:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:11:29+00:00",
   "path": "articles/anthropic/2025/c309b5023cfdd595291b",
   "classification_input_hash": "e87fec188c7d34cb85086b62be5d0ee3d61f0cedb3aff0117f58410137c4e6c1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

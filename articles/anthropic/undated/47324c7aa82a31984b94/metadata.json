@@ -10,7 +10,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "title": "Policy",
-  "last_attempt_at": "2026-11-13T05:19:20+00:00",
+  "last_attempt_at": "2026-12-13T10:11:04+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -20,12 +20,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "f0aaa21d8508feceae00eb1fb0c861b9da37e5cf45f6aacb7f0cc72e39c16745",
-  "word_count": 1518,
+  "word_count": 1578,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/policy",
-  "last_checked_at": "2026-11-13T05:19:21+00:00",
+  "last_checked_at": "2026-12-13T10:11:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -35,5 +35,6 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "5338faa376ff034b2fb788f2964da69d84c11c40294836d9f2e43459e455bc9c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": []
 }

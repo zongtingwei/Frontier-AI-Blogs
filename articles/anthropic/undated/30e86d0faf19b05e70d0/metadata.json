@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:41+00:00",
+  "last_attempt_at": "2026-12-13T10:11:14+00:00",
   "title": "League cuts product development cycle times in half with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "5c423e236a19f886e4add8d89d219fd8e15fe448dd7a99a285771d0033fd6d90",
-  "word_count": 1220,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Runs overnight autonomous coding sessions through Swarm, League’s internal orchestration tool built on Claude Code"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "84295a7b82da914741c2fa48c7f8670b145ce804fa1a64a5aba806924a8c69e9",
+  "word_count": 1268,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/league",
-  "last_checked_at": "2026-11-13T05:05:42+00:00",
+  "last_checked_at": "2026-12-13T10:11:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:42+00:00",
-  "content_updated_at": "2026-11-13T05:05:42+00:00",
+  "content_updated_at": "2026-12-13T10:11:17+00:00",
   "path": "articles/anthropic/undated/30e86d0faf19b05e70d0",
-  "classification_input_hash": "e9c22ac0b9ce96ef0269f9dc59436beb7079b4fa75470fbbd255d8e6167a3f6f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

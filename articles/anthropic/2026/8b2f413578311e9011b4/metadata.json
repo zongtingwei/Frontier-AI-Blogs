@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:21+00:00",
+  "last_attempt_at": "2026-12-13T10:04:09+00:00",
   "title": "Turning conversation into knowledge: how Slack builds human-agent teams",
   "published_at": "2026-08-19",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "8951eb969180c062c93def9ef0a4b62bdc1a51263ebf33aad34d3bb8039f12da",
-  "word_count": 1514,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "agents handle the production work—drafting, summarizing, monitoring, preparing—and pass the results to a person. The person reviews, decides, and redirects"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "fd5e65928811a9f4a724aec9804db7548010cd0f89493e85d673c4cb16e8c51f",
+  "word_count": 1578,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams",
-  "last_checked_at": "2026-11-13T05:09:22+00:00",
+  "last_checked_at": "2026-12-13T10:04:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:22+00:00",
-  "content_updated_at": "2026-11-13T05:09:22+00:00",
+  "content_updated_at": "2026-12-13T10:04:12+00:00",
   "path": "articles/anthropic/2026/8b2f413578311e9011b4",
-  "classification_input_hash": "8fc4d55a40e602b8b1deb1737fc1f67ae53c32f172201d138653de467c977c5c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

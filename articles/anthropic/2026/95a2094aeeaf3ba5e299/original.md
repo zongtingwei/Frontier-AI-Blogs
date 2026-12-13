@@ -27,7 +27,7 @@ When code is no longer the bottleneck and the build phase runs faster than the t
 
 ![](https://assets.claude.com/90fb4ed05417570c9d4ff95d33bef9502c765da4.png)
 
-Let's use a security bottleneck as an example. Security teams are sized for human output, so when agents multiply code output, either the review queue builds or code ships under-reviewed. A regulated organization can't accept either outcome, so its security and policy checks have to keep pace with the agents.
+Let's use a security bottleneck as an example. Security teams are sized for human output, so when agents multiply code output, either the review queue builds or code ships under-reviewed. A regulated organization can't accept either outcome, so its [security and policy checks have to keep pace with the agents](https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents).
 
 To better realize the productivity gains of and secure agentic AI, the traditional SDLC lifecycle requires the same level of transformation as the implementation phase has undergone.
 
@@ -69,7 +69,7 @@ First, you prompt each step by hand with the end state being a loop in which eac
 
 ### Capture as intent.md
 
-The `intent.md`, which kicks off the software development process can enter through different routes. A person has an idea, a ticket is filed, or an incident is surfaced via an alert (see Stage 6: Maintenance).
+The `intent.md`, which kicks off the software development process, can enter through different routes. A person has an idea, a ticket is filed, or an incident is surfaced via an alert (see Stage 6: Maintenance).
 
 When a person has an idea, they brainstorm with Claude and produce a markdown proto-spec. In the traditional SDLC, the same person must then convince a member of the product team to write the idea up with them or on their behalf.
 
@@ -114,12 +114,12 @@ Once approved by the product owner, Claude takes the accepted `intent.md` and pr
 
 The product owner reviews that spec, but doesn't write it. The goal of this process is to create a spec the engineering team can plan against, with flagged areas of concern.
 
-Front-end work is the clearest example. Once the `intent.md` is accepted, the product owner mocks the design up in [Claude Design](https://claude.com/product/design) (beta) from the `intent.md`, iterates on the mock, and then exports it to Claude Code to build.
+Front-end work is the clearest example. Once the `intent.md` is accepted, the product owner mocks the design up in [Claude Design](https://claude.com/product/design) from the `intent.md`, iterates on the mock, and then exports it to Claude Code to build.
 
 #### How to execute it
 
 1. The product owner opens a session with the organization's skills available and attaches the `intent.md`.
-2. The product owners prompt points at the `intent.md`, names the constraints, and demands flagged concerns. Run it by hand at first, then codify it as an organization-level slash command. From there make the acceptance of `intent.md` in the intent home the trigger, with a non-interactive job that fires on the merge, run the pass with the organization's skills loaded, and commit `spec.md` as a pull request (the CI/CD play in Stage 5: Deploy covers the plumbing). From that point the product owner's first involvement is the review.
+2. The product owner's prompt points at the `intent.md`, names the constraints, and demands flagged concerns. Run it by hand at first, then codify it as an organization-level slash command. From there make the acceptance of `intent.md` in the intent home the trigger, with a non-interactive job that fires on the merge, runs the pass with the organization's skills loaded, and commit `spec.md` as a pull request (the CI/CD play in Stage 5: Deploy covers the plumbing). From that point the product owner's first involvement is the review.
 3. The same product owner reviews the spec against the idea. Does the spec solve the stated problem, and are the open questions from `intent.md` answered or carried forward?
 4. Work through the flagged concerns first as they are the points an analyst would have escalated. The product owner resolves each one with its policy owner before engineering sees the spec.
 5. Commit `spec.md` alongside `intent.md`. The file pair records what was asked for and what was decided.
@@ -299,7 +299,7 @@ More sessions means more output, so the controls have to come from configuration
 
 Always give Claude a way to [verify its own work](https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills), whether tests, a build, or a screenshot diff. A session checks its own work and fixes its own mistakes before an engineer sees them.
 
-The feedback loop should not be confused with a verifier subagent (Stage 3: Build). The feedback loop runs through the whole task as many times as the work. The verifier subagent, on the other hand, is one way to package the final check by running a fresh context window once the session believes the work is done. This way the verdict is not colored by the assumptions that produced the code.
+The feedback loop should not be confused with a verifier subagent (Stage 3: Build). The feedback loop runs through the whole task as many times as the work requires. The verifier subagent, on the other hand, is one way to package the final check by running a fresh context window once the session believes the work is done. This way the verdict is not colored by the assumptions that produced the code.
 
 #### How to execute it
 
@@ -426,7 +426,7 @@ The play sits in Stage 5: Deploy because the release gate is the clearest case, 
           "matcher": "Bash",
           "hooks": [
             { "type": "command",
-              "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/production-gate.sh" }
+              "command": "\"${CLAUDE_PROJECT_DIR}\"/.claude/hooks/production-gate.sh" }
           ]
         }
       ]
@@ -438,7 +438,11 @@ The play sits in Stage 5: Deploy because the release gate is the clearest case, 
 ```
 #!/bin/bash
 # Production deploys require a named release authorization
-cmd=$(jq -r '.tool_input.command' < /dev/stdin)
+shopt -s nocasematch
+if ! cmd=$(jq -er '.tool_input.command'); then
+   echo "The release gate couldn't read the command. Is jq installed?" >&2
+   exit 2
+fi
 if [[ "$cmd" == *"deploy"* && "$cmd" == *"production"* ]]; then
    if [ -z "$RELEASE_APPROVAL" ]; then
      echo "Production deploys need a release authorization." >&2
@@ -447,6 +451,8 @@ if [[ "$cmd" == *"deploy"* && "$cmd" == *"production"* ]]; then
 fi
 exit 0
 ```
+Make the script executable: `chmod +x .claude/hooks/production-gate.sh`. A hook in project settings doesn’t run if Claude starts in a subfolder, so put any gate that must always hold in managed settings. This gate only checks Bash commands, so deploy tools that Claude calls over MCP need a gate of their own.
+
 #### Governance considerations
 
 Hooks are the approval gates. The gate condition is enforced every time, for everyone. Allow and block decisions are logged with a timestamp. The gate also defines what counts as approval, whether that's an approved change ticket or the release manager's sign-off.
@@ -486,11 +492,11 @@ The governing principle is that the agent may act up to the production gate and 
 
 So far, we've discussed how to add Claude to each stage of the SDLC process, with each stage requiring a human to launch the initial steps. This stage, however, shifts the focus to autonomous running of Claude to close the loop.
 
-For example, a continuously running monitoring agent could, off the back of a bug ticket being raised, create an `intent.md`, and flow through the requirements, plan, build test and review phases. Stage 6: Maintenance runs headless, with an independent confidence gate between stages, a deterministic check or an adversarial reviewing agent, deciding whether the previous stage's output continues or is escalated to a human.
+For example, a continuously running monitoring agent could, off the back of a bug ticket being raised, create an `intent.md`, and flow through the requirements, plan, build, test, and review phases. Stage 6: Maintenance runs headless, with an independent confidence gate between stages, a deterministic check or an adversarial reviewing agent, deciding whether the previous stage's output continues or is escalated to a human.
 
 ### Closing the loop
 
-A deterministic script watches production and invokes Claude when a control band is breached. Monitoring of a breach is a helpful example of the pattern for the loop running autonomously, while the [Claude Tag](https://claude.com/product/tag) (public beta) section at the end of the stage covers work arriving through different channels.
+A deterministic script watches production and invokes Claude when a control band is breached. Monitoring of a breach is a helpful example of the pattern for the loop running autonomously, while the [Claude Tag](https://claude.com/product/tag) section at the end of the stage covers work arriving through different channels.
 
 #### How to execute it
 
@@ -550,7 +556,7 @@ Fixes reach production through the PR review gate and branch protection rather t
 
 ### Claude on call with Claude Tag
 
-Incidents can also arrive via other means such as workplace communication apps, like Slack or Teams. Incidents can look like a 10pm Slack message for an urgent fix on an incident channel and can now be actioned immediately. Claude Tag (public beta currently available in Slack) makes Claude a member of those channels under its own identity, so each new incident gets a first responder and the response itself becomes part of the loop and memory for future incidents.
+Incidents can also arrive via other means such as workplace communication apps, like Slack or Teams. Incidents can look like a 10pm Slack message for an urgent fix on an incident channel and can now be actioned immediately. Claude Tag (currently available in Slack) makes Claude a member of those channels under its own identity, so each new incident gets a first responder and the response itself becomes part of the loop and memory for future incidents.
 
 The conversation and institutional knowledge stay in the channel, with anyone in the channel able to guide and action the response. Any team member can test hypotheses, explore new options and investigate in real time with the channel history adding to the auditability. Through access to MCP Claude verifies the metric is back at baseline and confirms it in the thread, writes the post-mortem to a version-controlled lessons file that future investigations can read.
 

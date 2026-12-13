@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Why we built the Responses API",
-  "last_attempt_at": "2026-11-13T05:19:43+00:00",
+  "last_attempt_at": "2026-12-13T10:06:07+00:00",
   "published_at": "2025-09-22",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "337c2c82a0cf412d99bb6b0b5071dbab709b2966c5561daba339cf99cc2ba507",
-  "word_count": 1307,
+  "word_count": 1368,
   "tags": [
     "llm"
   ],
@@ -31,15 +31,21 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/responses-api",
-  "last_checked_at": "2026-11-13T05:19:47+00:00",
+  "last_checked_at": "2026-12-13T10:06:07+00:00",
   "last_error": null,
-  "etag": "W/\"6069174b64a21afe65066aaf7b30085c\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:32:42 GMT",
+  "etag": "W/\"dc01d93b248b4433cea2ede8670cc536\"",
+  "http_last_modified": "Sun, 13 Dec 2026 05:41:56 GMT",
   "first_archived_at": "2026-11-13T05:11:42+00:00",
   "content_updated_at": "2026-11-13T05:11:42+00:00",
   "path": "articles/openai/2025/c86f2f6f839859c239c3",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "dabd86b73e258f7a78263c1a7c503cd9e78c64c6c15365dbd36b1bbf9df13bea",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ]
 }

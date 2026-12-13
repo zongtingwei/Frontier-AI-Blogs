@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-20T08:11:58.756Z",
   "title": "Discovering types for entity disambiguation",
   "published_at": "2018-02-07",
-  "last_attempt_at": "2026-11-13T05:08:52+00:00",
+  "last_attempt_at": "2026-12-13T10:08:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/discovering-types-for-entity-disambiguation",
@@ -30,7 +30,7 @@
   ],
   "language": "en-US",
   "content_hash": "1c7a5641a3fe7cfd4709189d29a67f8b739a877f7be6992cd0672048d73c3588",
-  "word_count": 1516,
+  "word_count": 1889,
   "tags": [
     "llm"
   ],
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/discovering-types-for-entity-disambiguation",
-  "last_checked_at": "2026-11-13T05:08:55+00:00",
+  "last_checked_at": "2026-12-13T10:08:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,5 +48,46 @@
   "path": "articles/openai/2018/7f5353232f4b451a60dd",
   "feed_published_at": "2018-02-07",
   "classification_input_hash": "eb4b2ceba2d63e9cacb7e3cc1f802087a7f2caed75cafaaf371b94826fb34b0c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1802.01021",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/deeptype",
+      "label": "(opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1601.01343",
+      "label": "91.50 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://pdfs.semanticscholar.org/b7fb/11ef06b0dcdc89ef0a5507c6c9ccea4206d8.pdf",
+      "label": "TAC KBP 2010 challenge ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.02494",
+      "label": "87.70 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.di.unipi.it/~ferragin/cikm2010.pdf",
+      "label": "prune ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Faegheh_Hasibi/publication/299394512_On_the_Reproducibility_of_the_TAGME_Entity_Linking_System/links/588fa3f192851c9794c49a71/On-the-Reproducibility-of-the-TAGME-Entity-Linking-System.pdf",
+      "label": "rare ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/deeptype",
+      "label": "code ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-02-07",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

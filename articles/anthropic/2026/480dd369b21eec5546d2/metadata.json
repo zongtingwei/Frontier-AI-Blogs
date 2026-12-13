@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:39+00:00",
+  "last_attempt_at": "2026-12-13T10:03:40+00:00",
   "title": "More visibility and control over Claude Enterprise for security teams",
   "published_at": "2026-11-05",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "336aa420799d855a9e0a9c8f8bf51fb2db2138037a617a58dd3fe57710ced60a",
-  "word_count": 1191,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Security teams need to see how Claude is configured, what it does on company devices, and how data is handled as people work."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "69f847bdc8523a9d849c7067c3d57540b1d37cd627855f1e0138c020020a1931",
+  "word_count": 1367,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-enterprise-security-updates",
-  "last_checked_at": "2026-11-13T05:06:41+00:00",
+  "last_checked_at": "2026-12-13T10:03:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:41+00:00",
-  "content_updated_at": "2026-11-13T05:06:41+00:00",
+  "content_updated_at": "2026-12-13T10:03:40+00:00",
   "path": "articles/anthropic/2026/480dd369b21eec5546d2",
-  "classification_input_hash": "2622c347debbeff5263a2d534e70d436d4f37b0e77d7309968c2334a2b1470e7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

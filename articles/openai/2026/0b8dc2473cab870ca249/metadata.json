@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-08T12:36:28.185Z",
   "title": "Introducing GeneBench-Pro",
   "published_at": "2026-06-30",
-  "last_attempt_at": "2026-11-13T05:04:08+00:00",
+  "last_attempt_at": "2026-12-13T10:04:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-genebench-pro",
@@ -21,11 +21,13 @@
   "author": null,
   "resources": [
     "https://github.com/openai",
-    "https://huggingface.co/datasets/openai/genebench-pro-public-package"
+    "https://huggingface.co/datasets/openai/genebench-pro-public-package",
+    "https://www.biorxiv.org/content/10.64898/2026.04.22.720113v1",
+    "https://www.biorxiv.org/content/10.64898/2026.06.29.735386v2"
   ],
   "language": "en-US",
   "content_hash": "3c04110594a2b4b3ab977a5ab5d08671e67b408e5be7141443d00dc7bde2f5e6",
-  "word_count": 1719,
+  "word_count": 1877,
   "tags": [
     "llm",
     "life-sciences"
@@ -36,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-genebench-pro",
-  "last_checked_at": "2026-11-13T05:04:10+00:00",
+  "last_checked_at": "2026-12-13T10:04:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +47,26 @@
   "path": "articles/openai/2026/0b8dc2473cab870ca249",
   "feed_published_at": "2026-06-30",
   "classification_input_hash": "1fa9af31b48d0a038a5607a2094ccaba35d7f0b0a2e12cab6b54ba23cdbba734",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.06.29.735386v2",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.04.22.720113v1",
+      "label": "GeneBench ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package",
+      "label": "Hugging Face ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-06-30",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

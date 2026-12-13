@@ -60,6 +60,12 @@ OpenAI’s regional API endpoints allow developers to route traffic to specific 
 
 Retell also builds redundancy into each layer of the service. It runs its own telephony stack with a second stack ready to take over, along with backups for voice and model services, to help keep calls running when a service fails.
 
+Retell reaches OpenAI models through Amazon Bedrock, OpenAI’s API, and Azure. Retell built its platform to answer callers quickly, so it routes requests among the three providers based on latency. Bedrock has the lowest latency and currently receives the most traffic.
+
+As of November 2026, OpenAI models responded through Bedrock in about half the time they took through the other two providers. Retell can route every OpenAI model on its platform through Bedrock, in every agent workflow.
+
+“For our use case, we value latency a lot. More traffic naturally goes to Bedrock because it is the best option for latency.”
+
 As Retell’s enterprise growth brings more requests for custom workflows and integrations, its engineers often need to work in unfamiliar parts of the codebase. Before writing code, they give Codex a high-level requirement. Codex surveys the code, checks it against actual data, and explains what needs to change. One engineer said Codex did this research better and much faster than he could.
 
 During implementation, engineers say Codex often catches details they had not considered. For debugging, Codex cross-references logs and database records with the code to investigate what is happening. Retell’s engineers also use Codex in their work with customers building on OpenAI models to speed up tasks such as writing the instructions that guide how a model responds in a customer’s application.

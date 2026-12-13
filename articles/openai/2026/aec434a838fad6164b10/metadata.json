@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-08T12:42:09.821Z",
   "title": "GPT‑5 lowers the cost of cell-free protein synthesis",
   "published_at": "2026-02-05",
-  "last_attempt_at": "2026-11-13T05:10:39+00:00",
+  "last_attempt_at": "2026-12-13T10:05:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
@@ -21,11 +21,12 @@
   "author": null,
   "resources": [
     "https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf",
-    "https://github.com/openai"
+    "https://github.com/openai",
+    "https://www.biorxiv.org/content/10.1101/2025.08.01.668204v1.article-info"
   ],
   "language": "en-US",
   "content_hash": "57ec631aa509acc76e23008bd763194fed2edf303a95978e7c36bde7b9dddc56",
-  "word_count": 1539,
+  "word_count": 1716,
   "tags": [
     "llm",
     "life-sciences"
@@ -36,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost",
-  "last_checked_at": "2026-11-13T05:10:42+00:00",
+  "last_checked_at": "2026-12-13T10:05:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +46,22 @@
   "path": "articles/openai/2026/aec434a838fad6164b10",
   "feed_published_at": "2026-02-05",
   "classification_input_hash": "867b1823771f7cd2f3bf9233598086e6d238cd7bc749d459160096fc0b7ce4e7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.08.01.668204v1.article-info",
+      "label": "best prior baseline ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-02-05",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

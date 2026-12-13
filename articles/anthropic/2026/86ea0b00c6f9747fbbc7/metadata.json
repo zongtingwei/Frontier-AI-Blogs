@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:14.000Z",
-  "last_attempt_at": "2026-11-13T05:09:10+00:00",
+  "last_attempt_at": "2026-12-13T10:05:21+00:00",
   "title": "India Country Brief: The Anthropic Economic Index",
   "published_at": "2026-02-16",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "4e3918b919419182302d2a5c0a982b5e37e06c168558b92fdab0ec9fff4d45eb",
-  "word_count": 1218,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Indian users take on average 14.8 minutes to complete tasks with AI that would take 3.8 hours without AI—a 15x speedup."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a5b545d09d48d207e6430e6d761f76df0fd8e4ec3e13c95b654828c50fac65f8",
+  "word_count": 1409,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/india-brief-economic-index",
-  "last_checked_at": "2026-11-13T05:09:11+00:00",
+  "last_checked_at": "2026-12-13T10:05:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:11+00:00",
-  "content_updated_at": "2026-11-13T05:09:11+00:00",
+  "content_updated_at": "2026-12-13T10:05:22+00:00",
   "path": "articles/anthropic/2026/86ea0b00c6f9747fbbc7",
-  "classification_input_hash": "e13a4b22e1e26f31cc83d54b0c22b3780788379d7db09d72cb88fe6c10cd8ddb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

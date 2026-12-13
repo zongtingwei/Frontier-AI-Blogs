@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:30.000Z",
-  "last_attempt_at": "2026-11-13T05:06:12+00:00",
+  "last_attempt_at": "2026-12-13T10:08:02+00:00",
   "title": "Collective Constitutional AI: Aligning a language model with public input",
   "published_at": "2023-10-17",
   "date_source": "structured_metadata",
@@ -35,23 +35,86 @@
     "https://github.com/saffronh/ccai"
   ],
   "language": "en",
-  "content_hash": "697908d35aa42f1e89729839e44c1fbf167a03ff14ba21b91282e51319863233",
-  "word_count": 3132,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Constitutional AI (CAI) is an Anthropic-developed method for aligning general purpose language models to abide by high-level normative principles written into a constitution."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "509e68c92afce3d4fa9a682807c6f0a45a2f573eef375af8bdd44e1bfc342486",
+  "word_count": 3424,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
-  "last_checked_at": "2026-11-13T05:06:13+00:00",
+  "last_checked_at": "2026-12-13T10:08:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:13+00:00",
-  "content_updated_at": "2026-11-13T05:06:13+00:00",
+  "content_updated_at": "2026-12-13T10:08:03+00:00",
   "path": "articles/anthropic/2023/3c862a18b467640b8374",
-  "classification_input_hash": "223afdc372bb44770030f28fb1cb403a78abfd43755e44093ce7d21509f83d6e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "Constitutional AI"
+    },
+    {
+      "url": "https://github.com/saffronh/ccai",
+      "label": "hosted here"
+    },
+    {
+      "url": "https://assets.claude.com/65408ee2b9c99abe53e432f300e7f43ef69fb6e4.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "CAI paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "MMLU"
+    },
+    {
+      "url": "https://arxiv.org/abs/2110.14168",
+      "label": "GSM8K"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "Constitutional AI"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.07858",
+      "label": "red teaming"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.17548",
+      "label": "OpinionQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "MMLU"
+    },
+    {
+      "url": "https://arxiv.org/abs/2110.14168",
+      "label": "GSM8K"
+    },
+    {
+      "url": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf",
+      "label": "Claude 2’s model card"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.07459",
+      "label": "published work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.17548",
+      "label": "OpinionQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.11932",
+      "label": "opportunities and risks of incorporating language models into Polis"
+    },
+    {
+      "url": "https://assets.claude.com/b43359be43cabdbe3a8ffd60ea8a68acf25cb22e.pdf",
+      "label": "Collective Constitutional AI Policy Memo"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

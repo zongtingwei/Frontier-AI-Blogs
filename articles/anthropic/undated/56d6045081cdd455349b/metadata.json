@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:14+00:00",
+  "last_attempt_at": "2026-12-13T10:10:57+00:00",
   "title": "How Notion ships and scales agents with Claude Managed Agents",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "5aef0c736daca0d5a0f8e7f00ed89142e2402e0092776558d6ca8dbac799ba0a",
-  "word_count": 1695,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We’ve created a Claude agent for each stage: one that investigates, one that plans, and one that builds.",
-    "productivity": "Customers can kick off 30 or 40 jobs at the same time, and our platform routes them to the right person for approvals."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "175fa70195f1241042e660a81f6bee7c2ca85c77975dcecbbdb6586701e41f0b",
+  "word_count": 1765,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/notion-qa",
-  "last_checked_at": "2026-11-13T05:07:15+00:00",
+  "last_checked_at": "2026-12-13T10:11:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:15+00:00",
-  "content_updated_at": "2026-11-13T05:07:15+00:00",
+  "content_updated_at": "2026-12-13T10:11:00+00:00",
   "path": "articles/anthropic/undated/56d6045081cdd455349b",
-  "classification_input_hash": "bbe9acc2df28872b7baa5616c632ecf8c80fd0584a1dc83c832ae73e19cf5365",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

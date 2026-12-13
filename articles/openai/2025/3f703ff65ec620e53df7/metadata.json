@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-08T12:36:34.402Z",
   "title": "Measuring AI’s capability to accelerate biological research in the wet lab",
   "published_at": "2025-12-16",
-  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "last_attempt_at": "2026-12-13T10:05:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
@@ -21,11 +21,12 @@
   "author": null,
   "resources": [
     "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
-    "https://github.com/openai"
+    "https://github.com/openai",
+    "https://www.biorxiv.org/content/10.1101/2020.06.14.150979v1"
   ],
   "language": "en-US",
   "content_hash": "5ed1418b9a2501055d97e02e9d908aa8ebcd9384c277c56397e5f1a13d4c4b3e",
-  "word_count": 3076,
+  "word_count": 3603,
   "tags": [
     "llm",
     "life-sciences"
@@ -36,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
-  "last_checked_at": "2026-11-13T05:06:21+00:00",
+  "last_checked_at": "2026-12-13T10:05:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +46,26 @@
   "path": "articles/openai/2025/3f703ff65ec620e53df7",
   "feed_published_at": "2025-12-16",
   "classification_input_hash": "dbdb82508ffa66404086537f19c3f7512866d61a2ab4641a572dec1efd4d4e8e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2020.06.14.150979v1",
+      "label": "improves assembly efficiency by approximately 2.5-fold ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-12-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

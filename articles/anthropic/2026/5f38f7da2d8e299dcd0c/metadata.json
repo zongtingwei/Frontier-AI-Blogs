@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-09-28",
   "title": "Automating eval design and hillclimbing with Claude",
-  "last_attempt_at": "2026-11-13T05:07:36+00:00",
+  "last_attempt_at": "2026-12-13T10:03:54+00:00",
   "published_at": "2026-09-28",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -25,25 +25,34 @@
     "https://github.com/anthropics/skills/tree/main/skills/claude-api"
   ],
   "language": "en",
-  "content_hash": "430117c67ef147a2e90e0ac73a18f6325f9f945fee3d36ed57855c6e6664ddaf",
-  "word_count": 2739,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "designing evaluations, and improving performance on them without fooling yourself, is hard",
-    "productivity": "you can run `/claude-api build-eval` to build an evaluation inside your codebase, and run `/claude-api hillclimb` to improve your application against it"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "539dba7cebb59fd270fb80bbcbe5d363f82270d9328f58d86d69a7af5ca4c400",
+  "word_count": 2946,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing",
-  "last_checked_at": "2026-11-13T05:07:37+00:00",
+  "last_checked_at": "2026-12-13T10:03:54+00:00",
   "last_error": null,
-  "etag": "W/\"4a61d1024b734c55401f124e5ac12972\"",
+  "etag": "W/\"8eaafd60874e63c5d76eab34502cbc15\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:37+00:00",
-  "content_updated_at": "2026-11-13T05:07:37+00:00",
+  "content_updated_at": "2026-12-13T10:03:54+00:00",
   "path": "articles/anthropic/2026/5f38f7da2d8e299dcd0c",
-  "classification_input_hash": "64d9cd89f1e173ac2681df2feb0d1dacf90d960bfff6ca7c87050c9433dc04bb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "label": "claude-api skill"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "label": "claude-api"
+    },
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "label": "claude-api skill"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - March 2024",
-  "last_attempt_at": "2026-11-13T05:09:59+00:00",
+  "last_attempt_at": "2026-12-13T10:10:17+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -33,11 +33,16 @@
     "https://arxiv.org/abs/2402.09268",
     "https://arxiv.org/abs/2402.12201",
     "https://arxiv.org/abs/2402.15390",
-    "https://arxiv.org/abs/2403.00745"
+    "https://arxiv.org/abs/2403.00745",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-arabic",
+    "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-loss",
+    "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-resampling",
+    "https://transformer-circuits.pub/2024/jan-update/index.html#dict-learning-resampling"
   ],
   "language": "en",
   "content_hash": "b30e8b2cc102401b08aec4a6a45ebe1fc0f5d07b5d4ec170ceb4c38892db6427",
-  "word_count": 3039,
+  "word_count": 3342,
   "tags": [
     "llm"
   ],
@@ -46,7 +51,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2024/march-update/index.html",
-  "last_checked_at": "2026-11-13T05:10:00+00:00",
+  "last_checked_at": "2026-12-13T10:10:17+00:00",
   "last_error": null,
   "etag": "W/\"cecd1567f3353db361f9d38d8c57fbf9\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:35 GMT",
@@ -55,5 +60,109 @@
   "path": "articles/anthropic/undated/9c142e72650b33ba7861",
   "feed_updated_at": "2024-03-21T00:00:00+00:00",
   "classification_input_hash": "dae01169cf42e5e6ade28574c2556fbf7ffac0ece77d2376acee7e408dcae41c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.00593",
+      "label": "indirect-object identification"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.00586",
+      "label": "inequality identification"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.05262",
+      "label": "factual association"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.14767",
+      "label": "Geva et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.05262",
+      "label": "Meng et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.08600",
+      "label": "Cunningham et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.07321",
+      "label": "Chughtai et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/jan-update/index.html#dict-learning-resampling",
+      "label": "January"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-resampling",
+      "label": "February"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-loss",
+      "label": "February"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/feb-update/index.html#dict-learning-loss",
+      "label": "February"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.12201",
+      "label": "\"Dictionary Learning Improves Patch-Free Circuit Discovery in Mechanistic Interpretability: A Case Study on Othello-GPT\""
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.13382",
+      "label": "Li et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html#feature-arabic",
+      "label": "Bricken et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.10749",
+      "label": "Transformers Learn Shortcuts to Automata"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.09268",
+      "label": "Transformers, parallel computation, and logarithmic depth"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.16042",
+      "label": "Zhang & Nanda, 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.10348",
+      "label": "Syed et al., 2023"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.00745",
+      "label": "“AtP*: An efficient and scalable method for localizing LLM"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.00745",
+      "label": "behaviour"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.00745",
+      "label": "to components”"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.15390",
+      "label": "Explorations of Self-Repair in Language Models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.15771",
+      "label": "McGrath et al"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.04625",
+      "label": "McDougall et al"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

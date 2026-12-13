@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Privileged Bases in the Transformer Residual Stream",
-  "last_attempt_at": "2026-11-13T05:04:11+00:00",
+  "last_attempt_at": "2026-12-13T10:11:34+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -19,11 +19,13 @@
   "author": null,
   "resources": [
     "https://arxiv.org/abs/1910.07467",
-    "https://arxiv.org/abs/2208.07339"
+    "https://arxiv.org/abs/2208.07339",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html#def-privileged-basis"
   ],
   "language": "en",
   "content_hash": "ec4d9aec7a52a5acede1d125b7ffbededb1353d30f3694abda65bb478093abc5",
-  "word_count": 2446,
+  "word_count": 2571,
   "tags": [
     "llm"
   ],
@@ -32,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2023/privileged-basis/index.html",
-  "last_checked_at": "2026-11-13T05:04:13+00:00",
+  "last_checked_at": "2026-12-13T10:11:34+00:00",
   "last_error": null,
   "etag": "W/\"777a6bcf96c0a08a977475cdf0fb07b7\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:24 GMT",
@@ -41,5 +43,33 @@
   "path": "articles/anthropic/undated/0cc1c74ba5092971335d",
   "feed_updated_at": "2023-03-16T00:00:00+00:00",
   "classification_input_hash": "90d8138658148833f23acfc9285517a472da4b8351ea1b4d804a7550380105aa",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://arxiv.org/abs/2208.07339",
+      "label": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2208.07339",
+      "label": "recently released"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#def-privileged-basis",
+      "label": ""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#def-privileged-basis",
+      "label": "a deeper mathematical model for Transformers"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.07467",
+      "label": "RMSNorm"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

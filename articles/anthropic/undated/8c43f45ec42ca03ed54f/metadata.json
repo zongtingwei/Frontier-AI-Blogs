@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:24+00:00",
+  "last_attempt_at": "2026-12-13T10:10:23+00:00",
   "title": "The 2026 State of AI Agents Report",
   "published_at": null,
   "date_source": null,
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "dbbe19f92a52968998efb9a51b7d78b1e48f7f71a83ce03a37d62946b0e42dd0",
-  "word_count": 124,
+  "word_count": 128,
   "tags": [
     "productivity"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-2026-state-of-ai-agents-report",
-  "last_checked_at": "2026-11-13T05:09:25+00:00",
+  "last_checked_at": "2026-12-13T10:10:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,13 @@
   "content_updated_at": "2026-11-13T05:09:25+00:00",
   "path": "articles/anthropic/undated/8c43f45ec42ca03ed54f",
   "classification_input_hash": "48799cf5653dd96bf1abceb28515c006ff0395394b1a6da6dea309111225c695",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/f16be510381799bc0bcd3a2c18957d2e6e0b78da.pdf?dl=",
+      "label": "Download now"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

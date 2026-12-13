@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:07+00:00",
+  "last_attempt_at": "2026-12-13T10:04:02+00:00",
   "title": "Reducing cost and improving performance with Claude Platform",
   "published_at": "2026-09-08",
   "date_source": "structured_metadata",
@@ -26,23 +26,30 @@
     "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
   ],
   "language": "en",
-  "content_hash": "33ce1912e236c92d9c61acdf335b7cbb196bb20a207f434725fb68b3c75bc8d6",
-  "word_count": 2419,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Prompt caching saves that state (the key–value, or KV, cache): when a request starts with the same prefix, Claude reads it back instead of recomputing it."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f729c81c88675bce9179648ba24b3c9c77786ab81c0e2059350deb77f8942c4c",
+  "word_count": 2860,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",
-  "last_checked_at": "2026-11-13T05:04:09+00:00",
+  "last_checked_at": "2026-12-13T10:04:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:09+00:00",
-  "content_updated_at": "2026-11-13T05:04:09+00:00",
+  "content_updated_at": "2026-12-13T10:04:04+00:00",
   "path": "articles/anthropic/2026/0b59bf56664fec1a5b88",
-  "classification_input_hash": "2a51c89616e7385b689ca230642215b0678dd4546dfd8e685d36d699d2ba453e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "label": "claude-api skill"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
+      "label": "matches the performance"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

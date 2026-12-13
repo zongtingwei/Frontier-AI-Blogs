@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:03+00:00",
+  "last_attempt_at": "2026-12-13T10:04:55+00:00",
   "title": "Meet the winners of our Built with Opus 4.6 Claude Code hackathon ",
   "published_at": "2026-04-20",
   "date_source": "structured_metadata",
   "modified_at": null,
   "canonical_url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
-  "description": "From a cardiologist to an electronic musician, get to the know the winners of our Built with Opus 4.6 hackathon.",
+  "description": "From a cardiologist to an electronic musician, get to know the winners of our Built with Opus 4.6 hackathon.",
   "author": null,
   "resources": [
     "https://github.com/Kye256/tara-transport-assessment",
@@ -23,25 +23,42 @@
     "https://github.com/zoidbergclawd/elisa"
   ],
   "language": "en",
-  "content_hash": "ba39be5bb5ed64caced5c3a4f1b9588142488f86375cc05bb76b7e4798294767",
-  "word_count": 1336,
-  "tags": [
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "productivity": "parallel sub-agents parse the documents, build a spatial index, and assign targeted agents to each discrete correction",
-    "life-sciences": "PostVisit is a suite of tools that explains diagnoses in plain language, analyzes visit notes and AI-scribe transcripts, and surfaces relevant clinical evidence"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "2a6aa3493ea52626ea6a844c2076fee6f72558dea1fae8d15d84840b0a176ef7",
+  "word_count": 1471,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
-  "last_checked_at": "2026-11-13T05:13:05+00:00",
+  "last_checked_at": "2026-12-13T10:04:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:05+00:00",
-  "content_updated_at": "2026-11-13T05:13:05+00:00",
+  "content_updated_at": "2026-12-13T10:04:56+00:00",
   "path": "articles/anthropic/2026/eaf0c4234436d3bba70f",
-  "classification_input_hash": "3e2d0629b6efd4ce18ed124c14a199580256c7b9ac8884d81d527d44a9a39ab9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/mikeOnBreeze/cc-crossbeam",
+      "label": "CrossBeam"
+    },
+    {
+      "url": "https://github.com/mikeOnBreeze/cc-crossbeam",
+      "label": "Check out CrossBeam on GitHub."
+    },
+    {
+      "url": "https://github.com/zoidbergclawd/elisa",
+      "label": "Check out Elisa on GitHub."
+    },
+    {
+      "url": "https://github.com/Kye256/tara-transport-assessment",
+      "label": "Check out TARA on GitHub."
+    },
+    {
+      "url": "https://github.com/nanassound/conductr",
+      "label": "Check out Conductr on GitHub."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

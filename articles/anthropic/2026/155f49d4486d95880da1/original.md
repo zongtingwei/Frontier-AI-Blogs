@@ -34,7 +34,7 @@ A task in [Claude Code](https://claude.com/product/claude-code) is a loop. The m
 
 Our examples use Opus 5.5 API list prices: $4 per million input tokens, $20 per million output tokens and $0.20 per million cache reads. Like the calculator further down, the examples bill cached input at the read price and everything else at the input price, and leave out cache writes. The token counts are illustrations.
 
-Letâs say a task starts with 20K tokens of context and grows to 120K as the model reads files and tool results. At 40 turns, the average turn sends about 70K tokens. That's about 2.8M input tokens for the task, though the conversation never grew past 120K. With 90% read from cache, the input costs about $1.62. The same task in 25 turns processes about 1.75M tokens and costs about $1.02 in input.
+Let’s say a task starts with 20K tokens of context and grows to 120K as the model reads files and tool results. At 40 turns, the average turn sends about 70K tokens. That's about 2.8M input tokens for the task, though the conversation never grew past 120K. With 90% read from cache, the input costs about $1.62. The same task in 25 turns processes about 1.75M tokens and costs about $1.02 in input.
 
 A turn costs more than the tokens it adds, because it resends everything before it. So the cheapest turn is the one you don't need.
 
@@ -81,7 +81,7 @@ Fig B gives both models the same token counts, so it shows the price change alon
 
 A recorded run adds the second effect, the change in how much work the model does. On a task with a false start, the gap should widen.
 
-Set what one of your tasks uses, or start from a preset. The presets are pretty illustrative but Iâd still recommend doing your own math. Cached input bills at the cache-read price and fresh input at the input price, so the cache slider shows how much of the gap comes from cache reads.
+Set what one of your tasks uses, or start from a preset. The presets are pretty illustrative but I’d still recommend doing your own math. Cached input bills at the cache-read price and fresh input at the input price, so the cache slider shows how much of the gap comes from cache reads.
 
 To fill the sliders from a real session, run /usage at the end of a task. The Session block gives input, output and cache figures. The last slider is your assumption about how much less work Opus 5.5 does on your tasks. Leave it at 0% for the price change alone. To set it from your own work, here's how: run the same task on Opus 5 and on Opus 5.5, and compare turns and output tokens. Measure it yourself walks through it, and Reading a session shows what to check in /usage.
 
@@ -102,9 +102,9 @@ Opus 5, these tokens**$3.50**$770 a month
 
 Opus 5.5, these tokens**$2.40**$528 a month
 
-Change at API list prices**â31%**$242 less a month, from price alone
+Change at API list prices**−31%**$242 less a month, from price alone
 
-Opus 5.5âs lower price makes each token cost less. How you run a session decides how many tokens you use, and these steps help.
+Opus 5.5’s lower price makes each token cost less. How you run a session decides how many tokens you use, and these steps help.
 
 Effort sets a general disposition for how many tokens the model spends on each turn: its thinking, the text it writes, and its tool calls. At lower effort it makes fewer tool calls and keeps them shorter. Opus 5.5 has four levels (low, medium, high and xhigh), plus max for a single session. Pick a level below to see when to use it and the command that sets it.
 
@@ -131,13 +131,13 @@ Say a field is renamed in an API handler. At medium, the model updates the handl
 
 A check can catch the same bug. If the model can run a test that goes through the client, the old field fails that test on the turn it was written, at medium. So before you raise effort, check whether the model has a way to check its work. A test run costs one turn and its output. More effort adds thinking to every turn.
 
-If upgrading effort levels and adding checks doesnât work, then switch to a bigger model.
+If upgrading effort levels and adding checks doesn’t work, then switch to a bigger model.
 
 In Claude Code, run /effort with a level, for example /effort high. /effort status prints the current level. You can change it mid-task, and the new level applies to the next request.
 
 On Opus 5.5 with an API key or a Claude subscription, changing effort keeps the cache. You can raise it for one hard step and lower it again without rewriting the conversation. On Amazon Bedrock, Google Cloud's Agent Platform or a Claude apps gateway, a change of effort still clears the cached conversation, and the next request pays the cache-write price on all of it. Thinking is always on for Opus 5.5, so there's no thinking setting to change.
 
-Model choice sets the price of every token in a session, so it moves the bill more than effort does. It also reaches further. Every subagent that inherits the main model inherits its price too. Most days need three models: a small one for lookups, Opus 5.5 for work you supervise closely, and a bigger one for the hardest tasks.
+[Model choice](https://claude.dev/blog/which-claude-model-should-you-build-with/) sets the price of every token in a session, so it moves the bill more than effort does. It also reaches further. Every subagent that inherits the main model inherits its price too. Most days need three models: a small one for lookups, Opus 5.5 for work you supervise closely, and a bigger one for the hardest tasks.
 
 Use Opus 5.5 for work you supervise: feature work across a few files, debugging, and code review with follow-up edits. You read what it does and step in when it drifts, so the loop stays short.
 
@@ -213,11 +213,11 @@ Fast mode runs Opus 5.5 up to 2.5 times faster, at twice the standard price: $8 
 | What the bill counts | How it works | 
 |---|---|
 | Cache lifetime | In Claude Code, one hour on a subscription; five minutes on an API key or cloud provider, or once a subscription draws on usage credits. Each hit resets the lifetime. The API offers a one-hour cache at a higher write price. [Costs docs (Claude Code lifetime) and prompt caching docs](https://code.claude.com/docs/en/costs) | 
-| Cache writes | 1.25Ã the input price for a five-minute cache and 2Ã for a one-hour cache, on today's API pricing. [Pricing docs](https://platform.claude.com/docs/en/about-claude/pricing) | 
+| Cache writes | 1.25× the input price for a five-minute cache and 2× for a one-hour cache, on today's API pricing. [Pricing docs](https://platform.claude.com/docs/en/about-claude/pricing) | 
 | Thinking | Billed as output tokens, including thinking that isn't returned to you. [Extended thinking docs](https://platform.claude.com/docs/en/build-with-claude/thinking) | 
 | Effort | Applies to every output token: text, tool calls and thinking. [Effort docs](https://platform.claude.com/docs/en/build-with-claude/effort) | 
 | Auto-compaction | Runs as the context window nears its limit. /autocompact with a token count sets the threshold. [Context window docs](https://code.claude.com/docs/en/context-window) | 
-| Subagents and agent teams | A subagent works in its own context window and returns a summary. Agent teams in plan mode use about 7Ã the tokens of a standard session. [Context window and costs docs](https://code.claude.com/docs/en/costs) | 
+| Subagents and agent teams | A subagent works in its own context window and returns a summary. Agent teams in plan mode use about 7× the tokens of a standard session. [Context window and costs docs](https://code.claude.com/docs/en/costs) | 
 | Batch API | Half price on input and output tokens for requests sent through the Message Batches API. [Batch processing docs](https://platform.claude.com/docs/en/build-with-claude/batch-processing) | 
 | Typical spend today | Average: about $13 per developer per active day across enterprise deployments. For 90% of users, cost stays below $30 per active day. Both figures are for current models. [Public docs, costs page (enterprise average and 90% bound)](https://code.claude.com/docs/en/costs) | 
 
@@ -245,8 +245,8 @@ For a baseline, the Claude Code costs docs give an average across enterprise dep
 - Use /clear between unrelated tasks, and /compact at a break with a note on what to keep.
 - **The one that matters most:** run one real task on each model and compare what /usage reports. Your own numbers are the ones to trust.
 
-I hope this post was helpful. If your limits donât go further on Opus 5.5 than on Opus 5, tell us with /feedback.
+I hope this post was helpful. If your limits don’t go further on Opus 5.5 than on Opus 5, tell us with /feedback.
 
-Further reading: [Manage costs effectively](https://code.claude.com/docs/en/costs) Â· [Model configuration](https://code.claude.com/docs/en/model-config) Â· [Choosing a Claude model and effort level in Claude Code](https://claude.com/blog/claude-model-and-effort-level-in-claude-code) Â· [Effort](https://platform.claude.com/docs/en/build-with-claude/effort) Â· [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) Â· [Maximizing the value of your Claude Code sessions](https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions)
+Further reading: [Manage costs effectively](https://code.claude.com/docs/en/costs) · [Model configuration](https://code.claude.com/docs/en/model-config) · [Choosing a Claude model and effort level in Claude Code](https://claude.com/blog/claude-model-and-effort-level-in-claude-code) · [Effort](https://platform.claude.com/docs/en/build-with-claude/effort) · [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) · [Maximizing the value of your Claude Code sessions](https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions)
 
 *With thanks to Michael Segner, Kacie Jenkins and Molly Vorwerck for their reviews.*

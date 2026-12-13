@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-10-30T09:12:30.177Z",
   "title": "Shaping the future of retail with AI",
   "published_at": "2025-02-13",
-  "last_attempt_at": "2026-11-13T05:07:51+00:00",
+  "last_attempt_at": "2026-12-13T10:07:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/wayfair-fiona-tan",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "2ede9183eb98e6fae4fa4346afb2fc9d3379d2994df458e8bff221f256759173",
-  "word_count": 797,
+  "word_count": 843,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/wayfair-fiona-tan",
-  "last_checked_at": "2026-11-13T05:07:53+00:00",
+  "last_checked_at": "2026-12-13T10:07:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,14 @@
   "path": "articles/openai/2025/6542eeab15138645faa5",
   "feed_published_at": "2025-02-13",
   "classification_input_hash": "6b3b04e6390e80ab6e64a8b5dd7648a3f625654708a44a5d925631551569ca8c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-02-13",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:43+00:00",
+  "last_attempt_at": "2026-12-13T10:06:16+00:00",
   "title": "Claude Sonnet 4 now supports 1M tokens of context",
   "published_at": "2025-08-12",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "1575209c65953d30114549c5756aa96a5f95621f261b97a241ed2d463f1d3832",
-  "word_count": 547,
+  "word_count": 590,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/1m-context",
-  "last_checked_at": "2026-11-13T05:06:44+00:00",
+  "last_checked_at": "2026-12-13T10:06:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:06:44+00:00",
   "path": "articles/anthropic/2025/49b2d715a3af2e36f2e6",
   "classification_input_hash": "e8cf1aa46868c24c2f3201720a975218579f44c91ec2996fe8b34eb37727d4ef",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

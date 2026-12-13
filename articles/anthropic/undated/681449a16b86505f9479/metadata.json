@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:59+00:00",
+  "last_attempt_at": "2026-12-13T10:10:43+00:00",
   "title": "Notion builds agent orchestration where teams and Claude collaborate on real work",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "b1cb062771ec75bebff65a699bf7d3668dadcafb6ee2bffc8631db577e671f7c",
-  "word_count": 1313,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Reduced costs by 90% and latency by up to 85% with prompt caching",
-    "productivity": "For engineering teams, this means prototyping: a product manager records a meeting note, Notion transcribes it into action items, and Claude writes the code."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "00d947606ee19af267b241f04198b05995c2322ee419ef4838897895bebffee4",
+  "word_count": 1357,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/notion",
-  "last_checked_at": "2026-11-13T05:08:01+00:00",
+  "last_checked_at": "2026-12-13T10:10:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:01+00:00",
-  "content_updated_at": "2026-11-13T05:08:01+00:00",
+  "content_updated_at": "2026-12-13T10:10:46+00:00",
   "path": "articles/anthropic/undated/681449a16b86505f9479",
-  "classification_input_hash": "d7d62ac7b611e401a70ae452627c8cc468af4491befcfe177ba0b08e198f8933",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

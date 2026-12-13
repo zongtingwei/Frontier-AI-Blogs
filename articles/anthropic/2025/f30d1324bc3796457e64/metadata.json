@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:23+00:00",
+  "last_attempt_at": "2026-12-13T10:06:04+00:00",
   "title": "Building agents with the Claude Agent SDK",
   "published_at": "2025-09-29",
   "date_source": "structured_metadata",
@@ -20,25 +20,26 @@
     "https://github.com/modelcontextprotocol/servers"
   ],
   "language": "en",
-  "content_hash": "a5cf1a298547769f5cf1d0c6114ad3df637d86fbb2df17307f0ab3d33c402ca6",
-  "word_count": 2143,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The Claude Agent SDK is a collection of tools that helps developers build powerful agents on top of Claude Code.",
-    "productivity": "we’ve been [using it](https://www.anthropic.com/news/how-anthropic-teams-use-claude-code) for deep research, video creation, and note-taking"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "0fe42a9b184afde9ebbbac3c55bbee58e3802caeb7257baa486b160491046f38",
+  "word_count": 2374,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk",
-  "last_checked_at": "2026-11-13T05:13:24+00:00",
+  "last_checked_at": "2026-12-13T10:06:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:24+00:00",
-  "content_updated_at": "2026-11-13T05:13:24+00:00",
+  "content_updated_at": "2026-12-13T10:06:04+00:00",
   "path": "articles/anthropic/2025/f30d1324bc3796457e64",
-  "classification_input_hash": "f041b4686b5be3beb573c69bdbd76723f2db5536b050c3f3cb32f457ca630939",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "label": "MCP ecosystem"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

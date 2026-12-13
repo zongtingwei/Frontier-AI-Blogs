@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:26+00:00",
+  "last_attempt_at": "2026-12-13T10:04:54+00:00",
   "title": "New connectors in Claude for everyday life",
   "published_at": "2026-04-23",
   "date_source": "structured_metadata",
@@ -18,19 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "8b2470f0cfde4ee04fc7d60f3838df4ff16165fc7ee32d272fe1607447b5f710",
-  "word_count": 504,
+  "content_hash": "f3f5e572beda5202ae4ab80d045923dfeb902984b1ba08d6fea241dadcb624b8",
+  "word_count": 558,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/connectors-for-everyday-life",
-  "last_checked_at": "2026-11-13T05:06:28+00:00",
+  "last_checked_at": "2026-12-13T10:04:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:28+00:00",
-  "content_updated_at": "2026-11-13T05:06:28+00:00",
+  "content_updated_at": "2026-12-13T10:04:55+00:00",
   "path": "articles/anthropic/2026/4223eb4f59e9cb42821b",
-  "classification_input_hash": "84613ebe8c02d0d83ab4ba6e7e1d5679efff0caf4bf2bc8f7cbbf9535cb924e8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

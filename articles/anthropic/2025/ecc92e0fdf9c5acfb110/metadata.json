@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Stress-testing model specs reveals character differences among language models",
-  "last_attempt_at": "2026-11-13T05:16:41+00:00",
+  "last_attempt_at": "2026-12-13T10:05:56+00:00",
   "published_at": "2025-10-24",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "270f2676b836d8cbfa0e80aaca1a67766e2c3d2f930c4465bc7752136afab407",
-  "word_count": 2158,
+  "word_count": 2284,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/stress-testing-model-specs",
-  "last_checked_at": "2026-11-13T05:16:44+00:00",
+  "last_checked_at": "2026-12-13T10:05:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,31 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "bc5aa6692fe2c55b2ccf9851e6465cf73093b9108f44afc9d10cdd2d3b9c6295",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2510.07686",
+      "label": "📄 Paper"
+    },
+    {
+      "url": "https://huggingface.co/datasets/jifanz/stress_testing_model_spec",
+      "label": "Dataset"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.07686",
+      "label": "here"
+    },
+    {
+      "url": "https://huggingface.co/datasets/jifanz/stress_testing_model_spec",
+      "label": "here"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellow"
+    }
+  ]
 }

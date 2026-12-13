@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T17:02:25.000Z",
-  "last_attempt_at": "2026-11-13T05:08:23+00:00",
+  "last_attempt_at": "2026-12-13T10:07:52+00:00",
   "title": "Simple probes can catch sleeper agents",
   "published_at": "2024-04-23",
   "date_source": "structured_metadata",
@@ -31,26 +31,90 @@
     "https://arxiv.org/pdf/2308.15605",
     "https://arxiv.org/pdf/2310.01405",
     "https://arxiv.org/pdf/2312.01037",
-    "https://arxiv.org/pdf/2312.06942.pdf"
+    "https://arxiv.org/pdf/2312.06942.pdf",
+    "https://transformer-circuits.pub/2023/monosemantic-features/"
   ],
   "language": "en",
-  "content_hash": "293b58f457226c23b081ec76eba312f699c162896c15549553460d4c22fc8e18",
-  "word_count": 2635,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "linear detectors with AUROC scores above 99% can be created using generic contrast pairs"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d2304a5bfbac5339598fb28e2fdd6ddec36358502a07e0e9f94f0ee9b6d2c8a1",
+  "word_count": 3106,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
-  "last_checked_at": "2026-11-13T05:08:24+00:00",
+  "last_checked_at": "2026-12-13T10:07:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:24+00:00",
-  "content_updated_at": "2026-11-13T05:08:24+00:00",
+  "content_updated_at": "2026-12-13T10:07:53+00:00",
   "path": "articles/anthropic/2024/72c1254d07071bf79745",
-  "classification_input_hash": "84be51899461823b16e7bde386011881f71c40ed1f384daeba81abc889c85db1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "sleeper agent trojan model"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.01820",
+      "label": "deceptive instrumental alignment"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.06942.pdf",
+      "label": "AI control"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.01820",
+      "label": "deceptively aligned"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.00861",
+      "label": "helpful, harmless and honest"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "Sleeper Agents paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1610.01644",
+      "label": "originally introduced"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.12452",
+      "label": "widely applied to language models"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2308.15605",
+      "label": "measurement tampering"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.01405",
+      "label": "representation engineering"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.01037",
+      "label": "particularly relevant and detailed prior work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/",
+      "label": "dictionary learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.05566",
+      "label": "Sleeper Agents paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.15840",
+      "label": "How to Catch an AI Liar: Lie Detection in Black-Box LLMs by Asking Unrelated Questions"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

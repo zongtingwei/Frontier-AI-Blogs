@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-23T08:03:19.672Z",
   "title": "Improvements to data analysis in ChatGPT",
   "published_at": "2024-05-16",
-  "last_attempt_at": "2026-11-13T05:08:14+00:00",
+  "last_attempt_at": "2026-12-13T10:07:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/improvements-to-data-analysis-in-chatgpt",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "45a4b9c967f2c16f58d5bdbff97bb3fefbca2903a220dedcb749a8594524bcde",
-  "word_count": 542,
+  "word_count": 601,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/improvements-to-data-analysis-in-chatgpt",
-  "last_checked_at": "2026-11-13T05:08:17+00:00",
+  "last_checked_at": "2026-12-13T10:07:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2024/6e3496e455e99c1ccdd6",
   "feed_published_at": "2024-05-16",
   "classification_input_hash": "6c8392097224a0aeb37b1960aff220a0c4a00218c8452a04fa8da6640145f258",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-05-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

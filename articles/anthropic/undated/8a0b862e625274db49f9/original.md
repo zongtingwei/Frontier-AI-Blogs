@@ -45,8 +45,6 @@ Google Cloud solved the access problem. By placing a proxy called LiteLLM in fro
 
 Once the infrastructure was in place, the preference became clear. A survey of Delivery Hero’s CTO group showed nine votes for the Claude setup versus two for the next closest alternative. Usage data confirmed the pattern: across the company’s central engineering teams, Claude models account for roughly 95% of all LiteLLM requests.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

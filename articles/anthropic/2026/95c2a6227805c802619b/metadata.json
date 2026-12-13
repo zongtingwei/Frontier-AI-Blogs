@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:45+00:00",
+  "last_attempt_at": "2026-12-13T10:04:32+00:00",
   "title": "Claude Code now supports artifacts",
   "published_at": "2026-06-18",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "1875ef557fd43c4a06d16d05b205ce969023d5ca26ca7e7158c5df769f42fb39",
-  "word_count": 857,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude Code builds an artifact using the full context of your session, including your codebase, your connectors, and the conversation itself.",
-    "productivity": "including PR walkthroughs, system explainers, dashboards, and release checklists"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c3954742179727bce6b51e09db68194f24ed9811857e48c033dc137e74a7d9a2",
+  "word_count": 884,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/artifacts-in-claude-code",
-  "last_checked_at": "2026-11-13T05:09:46+00:00",
+  "last_checked_at": "2026-12-13T10:04:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:46+00:00",
-  "content_updated_at": "2026-11-13T05:09:46+00:00",
+  "content_updated_at": "2026-12-13T10:04:33+00:00",
   "path": "articles/anthropic/2026/95c2a6227805c802619b",
-  "classification_input_hash": "8d168fb3f30f6ccca6ed92a3242e9dedd4bf6502c8c5140b44133b2ca4d9f0da",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

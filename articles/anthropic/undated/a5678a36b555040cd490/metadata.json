@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - November 2025",
-  "last_attempt_at": "2026-11-13T05:10:20+00:00",
+  "last_attempt_at": "2026-12-13T10:10:09+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,14 @@
   "description": "A short update on harm pressure",
   "author": null,
   "resources": [
-    "https://arxiv.org/abs/2307.09458"
+    "https://arxiv.org/abs/2307.09458",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2025/attention-qk/index.html",
+    "https://transformer-circuits.pub/2025/attention-qk/index.html#:~:text=Multiple-,Choice,-Haiku%20completes%20the"
   ],
   "language": "en",
   "content_hash": "348f76dc93f85a83aec9b95f6692335d1d200d35e5248b1e81cfe64963f4dd03",
-  "word_count": 1941,
+  "word_count": 2059,
   "tags": [
     "llm"
   ],
@@ -31,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/november-update/index.html",
-  "last_checked_at": "2026-11-13T05:10:21+00:00",
+  "last_checked_at": "2026-12-13T10:10:09+00:00",
   "last_error": null,
   "etag": "W/\"ebd225cd43aed2876b6bba958ba92cee\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:55 GMT",
@@ -40,5 +43,29 @@
   "path": "articles/anthropic/undated/a5678a36b555040cd490",
   "feed_updated_at": "2025-11-26T00:00:00+00:00",
   "classification_input_hash": "6203c1a7f602aa7e900c4ded5af1d8ba5a277315a12bd987ea5ce49b1cd5b212",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+      "label": "Kamath et al."
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attention-qk/index.html#:~:text=Multiple-,Choice,-Haiku%20completes%20the",
+      "label": "work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attention-qk/index.html",
+      "label": "Kamath et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.09458",
+      "label": "Lieberum et al."
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

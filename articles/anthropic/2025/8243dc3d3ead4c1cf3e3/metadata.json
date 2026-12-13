@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:17:45.000Z",
-  "last_attempt_at": "2026-11-13T05:08:58+00:00",
+  "last_attempt_at": "2026-12-13T10:07:03+00:00",
   "title": "Claude’s extended thinking",
   "published_at": "2025-02-24",
   "date_source": "structured_metadata",
@@ -28,23 +28,38 @@
     "https://arxiv.org/abs/2502.06807"
   ],
   "language": "en",
-  "content_hash": "0167e7091c1233b1bf85570a1444592227010a8797fcbb6b0423509c7979917a",
-  "word_count": 2176,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "it uses multiple, sequential reasoning steps before producing its final output, adding more computational resources as it goes"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "25634e63f04f021cebb148be7ddd62c32219b11029dcb108bada99397aaad70d",
+  "word_count": 2521,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/visible-extended-thinking",
-  "last_checked_at": "2026-11-13T05:08:59+00:00",
+  "last_checked_at": "2026-12-13T10:07:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:59+00:00",
-  "content_updated_at": "2026-11-13T05:08:59+00:00",
+  "content_updated_at": "2026-12-13T10:07:03+00:00",
   "path": "articles/anthropic/2025/8243dc3d3ead4c1cf3e3",
-  "classification_input_hash": "bcef18ae33cf92511200657453ac76bcaa0c516340b5c944f236040ac2e15cd4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2206.14858",
+      "label": "majority"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.06807",
+      "label": "several"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.05530",
+      "label": "other"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12022",
+      "label": "GPQA evaluation"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

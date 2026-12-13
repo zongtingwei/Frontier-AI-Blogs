@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Updates for developers building with voice",
-  "last_attempt_at": "2026-11-13T05:19:45+00:00",
+  "last_attempt_at": "2026-12-13T10:05:35+00:00",
   "published_at": "2025-12-22",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "bbcd2e01ff1cad3ce70d368ae465dcfd9fca49e7253eadc3ea800bb1f2585fe0",
-  "word_count": 951,
+  "word_count": 1307,
   "tags": [
     "llm"
   ],
@@ -31,15 +31,21 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/updates-audio-models",
-  "last_checked_at": "2026-11-13T05:19:48+00:00",
+  "last_checked_at": "2026-12-13T10:05:36+00:00",
   "last_error": null,
-  "etag": "W/\"11bdcb0d056af10ad89b96a66b4c82f7\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:39:18 GMT",
+  "etag": "W/\"fd010edce94dae94e738b43864139492\"",
+  "http_last_modified": "Sun, 13 Dec 2026 06:04:16 GMT",
   "first_archived_at": "2026-11-13T05:12:02+00:00",
   "content_updated_at": "2026-11-13T05:12:02+00:00",
   "path": "articles/openai/2025/d24822695e48237b0d72",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "454e55b64ef8677219cf7ca4c7b034ebce961afbb2bd4f1f119c8f1d97efe5bd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ]
 }

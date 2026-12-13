@@ -10,7 +10,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "title": "Safeguards",
-  "last_attempt_at": "2026-11-13T05:19:28+00:00",
+  "last_attempt_at": "2026-12-13T10:09:56+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -20,7 +20,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a4c83a6346218cc75db440cd638c7dd324a07c38fb8871e5e3077e962139254f",
-  "word_count": 333,
+  "word_count": 356,
   "tags": [
     "llm"
   ],
@@ -29,7 +29,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/safeguards",
-  "last_checked_at": "2026-11-13T05:19:29+00:00",
+  "last_checked_at": "2026-12-13T10:09:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,6 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "facc5b2768f06281837c055678999321f174416ed22741f2308f73e09498eaed",
-  "aliases": []
+  "aliases": [],
+  "resource_links": []
 }

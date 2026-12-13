@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:15:08+00:00",
+  "last_attempt_at": "2026-12-13T10:11:19+00:00",
   "last_error": null,
   "path": "articles/anthropic/undated/24e14ff3efa24bca6725",
   "title": "The Enterprise AI Transformation Guide for Retail",
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "14e36c5e9888bdabe02306f46105ae9ce6f352e99603b13dbfe873c9a8596847",
-  "word_count": 74,
+  "word_count": 77,
   "tags": [
     "productivity"
   ],
@@ -34,11 +34,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-retail",
-  "last_checked_at": "2026-11-13T05:15:09+00:00",
+  "last_checked_at": "2026-12-13T10:11:21+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:09+00:00",
   "content_updated_at": "2026-11-13T05:15:09+00:00",
   "classification_input_hash": "94ceef341fd90e7db230703dd6d15ec7bd780e1179dc552a2664536171f00221",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/c80ec7bbc9ad8f431b5ca1d2ac889cc0be9c32eb.pdf?dl=",
+      "label": "Download now"
+    }
+  ]
 }

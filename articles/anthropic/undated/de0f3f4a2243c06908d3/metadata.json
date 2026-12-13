@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:29+00:00",
+  "last_attempt_at": "2026-12-13T10:09:38+00:00",
   "title": "How Notability built a study tool that improves with every Claude release",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "30a42fe51c2bf37e209c684992ddd1173d44212ee8eada5c8d3ed8a33d55b8ce",
-  "word_count": 1189,
+  "word_count": 1272,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/notability",
-  "last_checked_at": "2026-11-13T05:12:31+00:00",
+  "last_checked_at": "2026-12-13T10:09:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:12:31+00:00",
   "path": "articles/anthropic/undated/de0f3f4a2243c06908d3",
   "classification_input_hash": "f6b98bf6bfe67a78b42478b1b76c080678c1063b0f15a8ffbc558f4bd4dd0fff",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

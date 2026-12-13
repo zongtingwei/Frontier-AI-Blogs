@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:18:49.000Z",
-  "last_attempt_at": "2026-11-13T05:04:30+00:00",
+  "last_attempt_at": "2026-12-13T10:07:55+00:00",
   "title": "Claude 3 models on Vertex AI",
   "published_at": "2024-03-19",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "5b4e2bce8aff8971ffae5a17c499f87d0358a2d71abf25d6831e1ddc943735e9",
-  "word_count": 307,
+  "word_count": 334,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/google-vertex-general-availability",
-  "last_checked_at": "2026-11-13T05:04:31+00:00",
+  "last_checked_at": "2026-12-13T10:07:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:04:31+00:00",
   "path": "articles/anthropic/2024/157eb4b7fa60eb238382",
   "classification_input_hash": "ba1cb9862bfe7ec15928ae1a35545b8df3f297c774e17097879d047e91c39794",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

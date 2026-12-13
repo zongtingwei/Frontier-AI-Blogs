@@ -76,8 +76,6 @@ At [DoorDash](https://www.youtube.com/watch?v=hyqLNX3VExQ), Claude Code runs acr
 
 And I think, there’s other products where we shave the timelines by more than half of these massive products that we’re trying to launch. And we pulled the launch timelines in significantly. And so I think it’s like finding pockets where we’re seeing those and figuring out, okay, what did you do that was so successful getting them to publish written artifacts, as I mentioned earlier, so that people can, like, see what’s going on. Right now what we’re doing is we’re like, handpicking a couple of teams to really dive deep and, and give this kind of charter to, and just see what they come up with and like, kind of in a like, you know, in a blameless way in terms of like, you know, it’s okay. Like, this is a stretch goal. We’re going to see if we can hit it. And just we want to maximize obviously, the effort, but also the learnings in terms of what’s causing you friction or what are the hurdles that you’re facing.
 
-![How Anthropic teams use Claude Code](https://assets.claude.com/1b3f54eec0c96a79b1a32faa26e694975cd21329.jpg?w=2400&q=75&fm=webp&fit=max)
-
 From debugging production issues to navigating unfamiliar codebases to building custom automation—here's how teams across Anthropic use Claude Code.
 
 [Read more](https://claude.com/resources/articles/how-anthropic-teams-use-claude-code)
@@ -143,8 +141,6 @@ And then also encouraging people to share written artifacts. I’ll say it again
 **Boris:** Andy, thank you so much.
 
 **Andy:** Yeah. Boris, it’s a pleasure to be on here. Thanks for having me.
-
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
 
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 

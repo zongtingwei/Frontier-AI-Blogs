@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:05:21+00:00",
+  "last_attempt_at": "2026-12-13T10:08:02+00:00",
   "title": "Specific versus general principles for Constitutional AI",
   "published_at": "2023-10-24",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "f45d1c5b47f41add8c995dd721b19a53b2ead77e782c132455c3cf1b7382db0c",
-  "word_count": 170,
+  "word_count": 172,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai",
-  "last_checked_at": "2026-11-13T05:05:22+00:00",
+  "last_checked_at": "2026-12-13T10:08:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:05:22+00:00",
   "path": "articles/anthropic/2023/29e932cdb1e364e88a62",
   "classification_input_hash": "515beab191e8961ff0910f50ea788d82c7fecdb98dafe1cca4ecc2b13b14f996",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2310.13798",
+      "label": "Read Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

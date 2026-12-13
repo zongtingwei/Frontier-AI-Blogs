@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:45:57.000Z",
-  "last_attempt_at": "2026-11-13T05:12:17+00:00",
+  "last_attempt_at": "2026-12-13T10:06:28+00:00",
   "title": "Lawrence Livermore National Laboratory expands Claude for Enterprise use to empower scientists and researchers",
   "published_at": "2025-07-09",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "af0023a22c0826fbadcc7cd9298fc68f9164a8cfa2d4b99023b87b4a09f9a8c3",
-  "word_count": 595,
+  "word_count": 655,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/lawrence-livermore-national-laboratory-expands-claude-for-enterprise-to-empower-scientists-and",
-  "last_checked_at": "2026-11-13T05:12:18+00:00",
+  "last_checked_at": "2026-12-13T10:06:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:12:18+00:00",
   "path": "articles/anthropic/2025/da2626b07e4771f55d9f",
   "classification_input_hash": "513fff0cd4c1ae1a59a9d1fb738e8370321349d4b1219a7543c5c8b069232846",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

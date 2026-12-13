@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:17+00:00",
+  "last_attempt_at": "2026-12-13T10:10:25+00:00",
   "title": "How Delivery Hero’s agent merges 100+ pull requests a day with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "363d19c0ff483d7fb70c84c3f7c5281cb9f8638d06424653044ba0d0b0ae857b",
-  "word_count": 1416,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Herogen, an autonomous software delivery agent built on Claude Opus 4.5 as its primary coding model",
-    "productivity": "writes the code, runs and iterates on tests, then submits the result as a pull request"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "67b3f5214b145c8c8410b09d4993b01284e371b2f4af176d25d7edc0ca11bc12",
+  "word_count": 1488,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/delivery-hero",
-  "last_checked_at": "2026-11-13T05:09:19+00:00",
+  "last_checked_at": "2026-12-13T10:10:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:19+00:00",
-  "content_updated_at": "2026-11-13T05:09:19+00:00",
+  "content_updated_at": "2026-12-13T10:10:27+00:00",
   "path": "articles/anthropic/undated/8a0b862e625274db49f9",
-  "classification_input_hash": "5f21af632cba24df068d31681eb72ba4eb037dadff820f6c458a111d1ad856fb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

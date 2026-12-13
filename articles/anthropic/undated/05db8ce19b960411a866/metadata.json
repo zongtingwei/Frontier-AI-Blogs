@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:51+00:00",
+  "last_attempt_at": "2026-12-13T10:11:36+00:00",
   "title": "Greptile builds truly agentic code review with Claude Agent SDK",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "6ab7c86f5ad67e759171439197aa710f85d69ad7ef2d8c72b0bee2b91c22c0e0",
-  "word_count": 1068,
+  "word_count": 1099,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/greptile",
-  "last_checked_at": "2026-11-13T05:03:53+00:00",
+  "last_checked_at": "2026-12-13T10:11:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:03:53+00:00",
   "path": "articles/anthropic/undated/05db8ce19b960411a866",
   "classification_input_hash": "c69a37151ebdc8f5acba07f05df264de6b1f321555c0f3401796aa74520a64a9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

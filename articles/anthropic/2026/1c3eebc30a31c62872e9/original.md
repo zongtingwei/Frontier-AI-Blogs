@@ -6,7 +6,7 @@ Source: https://claude.com/resources/articles/how-cresta-turned-cx-expertise-int
 
 See how Cresta built Conductor, an agent that builds other agents, on the Claude Agent SDK, and how the team evaluates it with every new Claude model.
 
-*In our series, **How startups build with Claude**, we look at the decisions behind AI products. Here, we explore how [Cresta](https://cresta.com/) brought its expertise building AI-native customer experience into [Conductor](https://cresta.com/blog/cresta-conductor-the-agent-for-ai-agent-development), an agent that helps developers build and improve other agents.*
+*In our series, [**How startups build with Claude**](https://claude.com/resources/collections/how-startups-build-with-claude), we look at the decisions behind AI products. Here, we explore how [Cresta](https://cresta.com/) brought its expertise building AI-native customer experience into [Conductor](https://cresta.com/blog/cresta-conductor-the-agent-for-ai-agent-development), an agent that helps developers build and improve other agents.*
 
 | The quick pitch |  | 
 |---|---|
@@ -45,7 +45,7 @@ Conductor is a self-improving meta-agent built on established best practices for
 
 After launch, production interactions, workflow outcomes, and feedback become new signals for the next improvement.
 
-Conductor helps builders turn what they learned from an agent build into a reusable memory artifact, capturing patterns, business rules, and evaluation approaches. They can then share it as skill with the rest of the team, so others can build from the same proven practices.
+Conductor helps builders turn what they learned from an agent build into a reusable memory artifact, capturing patterns, business rules, and evaluation approaches. They can then share it as a skill with the rest of the team, so others can build from the same proven practices.
 
 ### **Making the important decisions easier**
 

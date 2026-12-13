@@ -10,17 +10,20 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "When Models Manipulate Manifolds: The Geometry of a Counting Task",
-  "last_attempt_at": "2026-11-13T05:08:24+00:00",
+  "last_attempt_at": "2026-12-13T10:10:37+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
   "description": "We find geometric structure underlying the mechanisms of a fundamental language model behavior.",
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2024/july-update/index.html#linear-representations"
+  ],
   "language": "en",
   "content_hash": "3751f2252c6a0e06ca8aa2cae24b3a75cdcd0828c4b07313b9861598996453a9",
-  "word_count": 11940,
+  "word_count": 12420,
   "tags": [
     "llm"
   ],
@@ -29,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
-  "last_checked_at": "2026-11-13T05:08:31+00:00",
+  "last_checked_at": "2026-12-13T10:10:39+00:00",
   "last_error": null,
   "etag": "\"40df9d86a05ecdafcbb6b69ad49cb920-4\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:54 GMT",
@@ -38,5 +41,17 @@
   "path": "articles/anthropic/undated/736f483632754f879776",
   "feed_updated_at": "2025-10-21T00:00:00+00:00",
   "classification_input_hash": "fd41a3b297fa4281a9796a90305c4bc67c1794fd5215395219a561ed76d8cea1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/july-update/index.html#linear-representations",
+      "label": "What is a Linear Representation? What is a Multidimensional Feature?"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

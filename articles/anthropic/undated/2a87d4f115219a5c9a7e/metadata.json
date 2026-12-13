@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:22+00:00",
+  "last_attempt_at": "2026-12-13T10:11:17+00:00",
   "title": "CodeWords enables non-technical users to build workflow automations with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a3dbdf8f2f14e8b68694e4bf37fd49ae900312dbfa79cdc6d76b915db460c1df",
-  "word_count": 907,
+  "word_count": 931,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/codewords",
-  "last_checked_at": "2026-11-13T05:05:23+00:00",
+  "last_checked_at": "2026-12-13T10:11:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:05:23+00:00",
   "path": "articles/anthropic/undated/2a87d4f115219a5c9a7e",
   "classification_input_hash": "c58391ee5a6000b5f48c727be5115dbd1fb7552232cba906d8463d908f56cc87",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

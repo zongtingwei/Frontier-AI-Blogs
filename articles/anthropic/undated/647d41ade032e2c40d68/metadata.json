@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:50+00:00",
+  "last_attempt_at": "2026-12-13T10:10:46+00:00",
   "title": "How Bubble powers an AI agent that turns prompts into production apps with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "0684de783222d55bce6e840cd21f1dcf37043fbb8c571245f54555349e616c4e",
-  "word_count": 1148,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Bubble built an internal evaluation suite to benchmark each model upgrade. When they moved to Sonnet 4.6, it matched the output quality of larger models at lower cost and faster response times.",
-    "productivity": "Adopted Claude Code across the majority of the engineering team, with all new hires now onboarded to it on day one"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "43f2a9f8956c4d3cb8f95837fdfaf39e629ff50ea63ade2c8f09b6a3e87a1364",
+  "word_count": 1202,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/bubble",
-  "last_checked_at": "2026-11-13T05:07:52+00:00",
+  "last_checked_at": "2026-12-13T10:10:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:52+00:00",
-  "content_updated_at": "2026-11-13T05:07:52+00:00",
+  "content_updated_at": "2026-12-13T10:10:48+00:00",
   "path": "articles/anthropic/undated/647d41ade032e2c40d68",
-  "classification_input_hash": "e1e86ae36f2ee6e45a483e60d39fd7f540e7e08ff56ec5070e450d1879f85673",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

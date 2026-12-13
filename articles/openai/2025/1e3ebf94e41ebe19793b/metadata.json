@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-30T02:55:47.970Z",
   "title": "Retell uses OpenAI models to help power 100M monthly calls",
   "published_at": "2025-06-26",
-  "last_attempt_at": "2026-11-13T05:15:03+00:00",
+  "last_attempt_at": "2026-12-13T10:06:29+00:00",
   "last_error": null,
   "path": "articles/openai/2025/1e3ebf94e41ebe19793b",
   "feed_published_at": "2025-06-26",
@@ -26,25 +26,24 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-10-27",
-  "content_hash": "3dd483c9da6d10583943c39d6175fae46adcfbf0c6dfe442617f0dc0fc589cc5",
-  "word_count": 1154,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
+  "content_hash": "27d672f87b88caafca84102216470e7059fae6829eab854e4c5a2f729fa98d31",
+  "word_count": 1367,
+  "tags": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "tag_evidence": {
-    "llm": "It tests how well models follow instructions, stay grounded in the information they are given, call the right tools, and use natural conversational language.",
-    "productivity": "Retell’s engineers use Codex throughout development, from researching unfamiliar code to building features and debugging issues"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/retell-ai",
-  "last_checked_at": "2026-11-13T05:15:07+00:00",
+  "last_checked_at": "2026-12-13T10:06:32+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:07+00:00",
-  "content_updated_at": "2026-11-13T05:15:07+00:00",
-  "classification_input_hash": "7bcbd22c095b4e94416360ae18e0906ccf71b108acfad4fcb3d5306c88d3528d",
-  "aliases": []
+  "content_updated_at": "2026-12-13T10:06:32+00:00",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

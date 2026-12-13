@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:50+00:00",
+  "last_attempt_at": "2026-12-13T10:03:57+00:00",
   "title": "Working at the frontier: How Balyasny Asset Management evaluates and governs Claude Fable 5",
   "published_at": "2026-09-17",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "492c6579cbdd4b8734a95c81be51a8686d0319061762a91efd59309a5246c3f5",
-  "word_count": 1374,
+  "word_count": 1412,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5",
-  "last_checked_at": "2026-11-13T05:08:51+00:00",
+  "last_checked_at": "2026-12-13T10:03:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:08:51+00:00",
   "path": "articles/anthropic/2026/7e8e602d97f070a7ccd7",
   "classification_input_hash": "fc43e9c91d6e0af5a4f46a204cff0fc4b8e7e90c1e3117624087a9c775ef8d65",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

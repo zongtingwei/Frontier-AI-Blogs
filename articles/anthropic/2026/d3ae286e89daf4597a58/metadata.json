@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
-  "last_attempt_at": "2026-11-13T05:12:05+00:00",
+  "last_attempt_at": "2026-12-13T10:05:13+00:00",
   "title": "Where things stand with the Department of War",
   "published_at": "2026-03-05",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "775c80fd57374c3da3c758146e12f5cdd6d6ce64a625237e71b6b34c1987fb49",
-  "word_count": 634,
+  "word_count": 704,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/where-stand-department-war",
-  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_checked_at": "2026-12-13T10:05:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:12:05+00:00",
   "path": "articles/anthropic/2026/d3ae286e89daf4597a58",
   "classification_input_hash": "21d30465eb5a5ed4708de3de2f2315e11707e6bb08760d73358d7cc4b582ecd3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

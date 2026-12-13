@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:56+00:00",
+  "last_attempt_at": "2026-12-13T10:10:17+00:00",
   "title": "Carvana turns Slack alerts into production fixes with Claude Tag",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "0c88d052f3774a81654a814b9ad67f02344069cd83db8ebd7c1b0c61ebf11577",
-  "word_count": 1672,
+  "word_count": 1691,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/carvana",
-  "last_checked_at": "2026-11-13T05:09:57+00:00",
+  "last_checked_at": "2026-12-13T10:10:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:09:57+00:00",
   "path": "articles/anthropic/undated/9a9752c2f8ede874436d",
   "classification_input_hash": "4d177a74d2ac7965fa2a98fa6dba87577d741e1afee31f585c9c65ab15a2b844",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

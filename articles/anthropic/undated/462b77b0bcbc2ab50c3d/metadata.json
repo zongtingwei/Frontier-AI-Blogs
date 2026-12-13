@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:35+00:00",
+  "last_attempt_at": "2026-12-13T10:11:06+00:00",
   "title": "The Epilepsy Foundation turns years of expert content into a personal epilepsy assistant with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d0c5586f8ee6b258fb20f24fb2b7ba6f66d874b92f5734ccd36d3b822076cc86",
-  "word_count": 1607,
+  "word_count": 1706,
   "tags": [
     "llm",
     "life-sciences"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/epilepsy-foundation",
-  "last_checked_at": "2026-11-13T05:06:37+00:00",
+  "last_checked_at": "2026-12-13T10:11:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:06:37+00:00",
   "path": "articles/anthropic/undated/462b77b0bcbc2ab50c3d",
   "classification_input_hash": "2748e7e5582bbd0d3cca905ac227874480132b66cbde8de6ee9767374db6bd64",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

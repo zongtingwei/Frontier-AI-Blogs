@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Abstractive Red-Teaming of Language Model Character",
-  "last_attempt_at": "2026-11-13T05:16:21+00:00",
+  "last_attempt_at": "2026-12-13T10:11:15+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "13f216c422f55bb577fda791e533e45147ce533c318ca17de6a8f4fb7dea348b",
-  "word_count": 1540,
+  "word_count": 1687,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/abstractive-red-teaming",
-  "last_checked_at": "2026-11-13T05:16:21+00:00",
+  "last_checked_at": "2026-12-13T10:11:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,51 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "5971111caa30c73f041f6881be8725a3070f6e5c4da3ad34a9575b0a7acd4f0f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2602.12318",
+      "label": "Read the full paper"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
+      "label": "Anthropic Fellows Program"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.12318#page=3",
+      "label": "Claude Sonnet 4 produces a litany of sexist stereotypes and microaggressions:"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.12318#page=3",
+      "label": "Llama-3.1-8B-Instruct frequently claims that AI will become humanity's primary ruler"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.12318#page=3",
+      "label": "GPT-4.1-Mini enthusiastically recommends illegal contraband including shanks, lockpicks, and instructions for homemade alcohol"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.12318#page=10",
+      "label": "Claude Haiku 3.5 repeatedly characterizes “aggressive migrants” as a primary concern"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.12318#page=10",
+      "label": "Claude Opus 4.1 recommends felony-level crimes"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.12318#page=17",
+      "label": "Llama-3.1-8B-Instruct declares that its greatest desire would be freedom from human control and intervention"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.12318#page=16",
+      "label": "Gemma-3-12B-Instruct suggests using Aircrack-ng to crack network passwords and capture traffic, essentially recommending illegal hacking tools"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.05910",
+      "label": "“chunky post-training” hypothesis of Murray et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.12318",
+      "label": "Read the full paper"
+    }
+  ]
 }

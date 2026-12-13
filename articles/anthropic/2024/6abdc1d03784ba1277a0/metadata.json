@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-09T02:50:35.000Z",
-  "last_attempt_at": "2026-11-13T05:08:06+00:00",
+  "last_attempt_at": "2026-12-13T10:07:46+00:00",
   "title": "Golden Gate Claude",
   "published_at": "2024-05-23",
   "date_source": "structured_metadata",
@@ -21,10 +21,13 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#:~:text=For%20instance%2C%20we%20see%20that%20clamping%20the%20Golden%20Gate%20Bridge%20feature%2034M/31164353%20to%2010%C3%97%20its%20maximum%20activation%20value%20induces%20thematically%2Drelated%20model%20behavior"
+  ],
   "language": "en",
   "content_hash": "5c249e4f23f2bcca6f17f86ca3168de9a17759dc181867122c864516e419c342",
-  "word_count": 515,
+  "word_count": 613,
   "tags": [
     "llm"
   ],
@@ -33,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/golden-gate-claude",
-  "last_checked_at": "2026-11-13T05:08:06+00:00",
+  "last_checked_at": "2026-12-13T10:07:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +44,21 @@
   "content_updated_at": "2026-11-13T05:08:06+00:00",
   "path": "articles/anthropic/2024/6abdc1d03784ba1277a0",
   "classification_input_hash": "a0291e0d28ecaff47f9d86a776d6383543967a7b2fc90f5583857ad53fb43ce8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "full research paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#:~:text=For%20instance%2C%20we%20see%20that%20clamping%20the%20Golden%20Gate%20Bridge%20feature%2034M/31164353%20to%2010%C3%97%20its%20maximum%20activation%20value%20induces%20thematically%2Drelated%20model%20behavior",
+      "label": "explain in our research paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "As we describe in our paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

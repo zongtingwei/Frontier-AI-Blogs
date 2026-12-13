@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:09+00:00",
-  "title": "Claude Duet Safety, Privacy, and Security",
+  "last_attempt_at": "2026-12-13T10:03:45+00:00",
+  "title": "Claude Duet safety, privacy, and security",
   "published_at": "2026-10-23",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "9084609fc4df2959a3c18417c146c06d46cf60620540f50443bccba5da3214e0",
-  "word_count": 1963,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our Safeguards team built evaluations from routine-shaped tasks, each in three variants: an innocent version, one with injected instructions"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "870857e8510c92d1aa58422fcc32bcdcbadda26e7575c08eeb7611899ce87ff2",
+  "word_count": 2478,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
-  "last_checked_at": "2026-11-13T05:04:10+00:00",
+  "last_checked_at": "2026-12-13T10:03:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:10+00:00",
-  "content_updated_at": "2026-11-13T05:04:10+00:00",
+  "content_updated_at": "2026-12-13T10:03:45+00:00",
   "path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc",
-  "classification_input_hash": "3f47f413be4d229809dbfe8bb747303b117d9f6ec171bef7b6492e37af0e2bb3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

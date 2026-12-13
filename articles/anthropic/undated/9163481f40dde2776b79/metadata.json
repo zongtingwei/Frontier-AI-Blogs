@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:34+00:00",
+  "last_attempt_at": "2026-12-13T10:10:20+00:00",
   "title": "Genspark’s Super Agent orchestrates 150+ tools with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "b36b180b091199efea7eb6d838dab414af3741fdd83ad8a16819cf58bc504be0",
-  "word_count": 1231,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The Super Agent that launched in early 2025 is model-agnostic by design, with different frontier models doing different jobs. Claude plays two central roles.",
-    "productivity": "Creates AI slides, spreadsheets, and documents driven by Claude’s coding capability"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "40a193e8cccd6c0f20834560ce7cfe50f408d41b018d4c3c360e012e2f211c41",
+  "word_count": 1290,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/genspark",
-  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_checked_at": "2026-12-13T10:10:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:35+00:00",
-  "content_updated_at": "2026-11-13T05:09:35+00:00",
+  "content_updated_at": "2026-12-13T10:10:23+00:00",
   "path": "articles/anthropic/undated/9163481f40dde2776b79",
-  "classification_input_hash": "7cdd5a948f59aeddc36a3004f4ea855d85a7d743391c8228c2a29c6bffc36f77",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

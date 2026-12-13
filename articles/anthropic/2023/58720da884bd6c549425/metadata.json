@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:28:50.000Z",
-  "last_attempt_at": "2026-11-13T05:07:21+00:00",
+  "last_attempt_at": "2026-12-13T10:08:01+00:00",
   "title": "Dario Amodei’s prepared remarks from the AI Safety Summit on Anthropic’s Responsible Scaling Policy",
   "published_at": "2023-11-01",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "3c66e22f995f43ace1c542b2576b0841802c5331b419efb3ab34e9a8d46273bf",
-  "word_count": 1111,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "test frequently for these dangerous capabilities at regular intervals along the compute scaling curve"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "82829aa51379583f1b2e3a01abb67d952632ac1ff3aa4120574a56db08fba964",
+  "word_count": 1174,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/uk-ai-safety-summit",
-  "last_checked_at": "2026-11-13T05:07:22+00:00",
+  "last_checked_at": "2026-12-13T10:08:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:22+00:00",
-  "content_updated_at": "2026-11-13T05:07:22+00:00",
+  "content_updated_at": "2026-12-13T10:08:02+00:00",
   "path": "articles/anthropic/2023/58720da884bd6c549425",
-  "classification_input_hash": "1a6e4074616ba3c33a710a6ce376aac60837af74f77fb605d7f448e600e96566",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

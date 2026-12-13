@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:24+00:00",
+  "last_attempt_at": "2026-12-13T10:04:40+00:00",
   "title": "Using LLMs to secure source code",
   "published_at": "2026-05-27",
   "date_source": "structured_metadata",
@@ -29,25 +29,70 @@
     "https://github.com/anthropics/defending-code-reference-harness/tree/main/harness"
   ],
   "language": "en",
-  "content_hash": "b636dc70a82e9d0c30ad951613bd31e6214b288d20334c26ffb711cb8fe430ac",
-  "word_count": 4609,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We’ve found frontier models to benefit from increasingly simple prompts during the discovery phase. Counterintuitively, more prescriptive prompts make discovery worse",
-    "productivity": "This guide walks through how you can work with Claude Opus to build a threat model, discover vulnerabilities in your codebase, then verify, triage, and patch them."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "2d8ee145405f925059663801ecce9b62854d98ea3a924cdcc8756a802f65deb6",
+  "word_count": 4954,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/using-llms-to-secure-source-code",
-  "last_checked_at": "2026-11-13T05:06:26+00:00",
+  "last_checked_at": "2026-12-13T10:04:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:26+00:00",
-  "content_updated_at": "2026-11-13T05:06:26+00:00",
+  "content_updated_at": "2026-12-13T10:04:42+00:00",
   "path": "articles/anthropic/2026/41a7ee23dd72b0a200ec",
-  "classification_input_hash": "9e0234de4332d08149dea7c92f401c03d0c13d3a746758d5a6aa6aa1bb46fc03",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness",
+      "label": "accompanying repo"
+    },
+    {
+      "url": "https://github.com/adamshostack/4QuestionFrame",
+      "label": "Shostack's four questions"
+    },
+    {
+      "url": "https://github.com/ImageMagick/ImageMagick/security/policy",
+      "label": "ImageMagick's security policy"
+    },
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness/tree/main/.claude/skills/threat-model",
+      "label": "threat-model skill"
+    },
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness/tree/main/harness",
+      "label": "harness README.md"
+    },
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness/blob/main/scripts/setup_sandbox.sh",
+      "label": "setup_sandbox.sh"
+    },
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness/tree/main/.claude/skills/vuln-scan",
+      "label": "vuln-scan skill"
+    },
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness/tree/main/.claude/skills/triage",
+      "label": "triage skill"
+    },
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness/tree/main/.claude/skills/patch",
+      "label": "patch skill"
+    },
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness",
+      "label": "defending-code-reference-harness"
+    },
+    {
+      "url": "https://github.com/anthropics/defending-code-reference-harness",
+      "label": "defending-code-reference-harness"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code-security-review",
+      "label": "claude-code-security-review action"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

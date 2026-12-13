@@ -8,19 +8,19 @@ Skills
 What we learned building and scaling hundreds of skills internally at Anthropic.
 
 
-Skills have become one of the most used extension points in [Claude Code](https://claude.com/product/claude-code). Theyâre flexible, easy to make, and easy to distribute.
+Skills have become one of the most used extension points in [Claude Code](https://claude.com/product/claude-code). They’re flexible, easy to make, and easy to distribute.
 
 But this flexibility also makes it hard to know what works best. What type of skills are worth making? How do you structure a skill? When do you share them with others?
 
 We've been using skills in Claude Code extensively at Anthropic with hundreds of them in active use. These are the lessons we've learned about using skills to accelerate our development.
 
-Skills are folders of instructions, scripts, and resources that agents can discover and use to do things more accurately and efficiently. This blog post assumes familiarity with skills basics; if youâre new, start with our [Introduction to agent skills course on Skilljar](https://anthropic.skilljar.com/introduction-to-agent-skills).
+Skills are folders of instructions, scripts, and resources that agents can discover and use to do things more accurately and efficiently. This blog post assumes familiarity with skills basics; if you’re new, start with our [Introduction to agent skills course on Claude Academy](https://academy.claude.com/courses/introduction-to-agent-skills).
 
-A common misconception we hear about skills is that they are âjust markdown files.â Theyâre actually folders that can include scripts, assets, data, etc. that the agent can discover, explore and manipulate.
+A common misconception we hear about skills is that they are “just markdown files.” They’re actually folders that can include scripts, assets, data, etc. that the agent can discover, explore and manipulate.
 
 In Claude Code, skills also have a [wide variety of configuration options](https://code.claude.com/docs/en/skills#frontmatter-reference) including registering dynamic hooks.
 
-Weâve found that some of the most effective skills in Claude Code use these configuration options and folder structure effectively.
+We’ve found that some of the most effective skills in Claude Code use these configuration options and folder structure effectively.
 
 After cataloging all of our internal skills at Anthropic, we noticed they cluster into nine categories. The best skills fit cleanly into one; the ones that try to do too much straddle several and confuse the agent. This isn't a definitive list, but it is a useful framework for identifying gaps in your own skills library.
 
@@ -28,68 +28,68 @@ These are skills that explain how to correctly use a library, CLI, or SDKs. They
 
 Examples include:
 
-- `billing-lib` â your internal billing library: edge cases, footguns, etc.
-- `internal-platform-cli` â every subcommand of your internal CLI wrapper with examples on when to use them.
-- `sandbox-proxy` â configuring your org's egress gateway for dev work: which hosts are reachable, how to debug "connection refused" errors, how to add an allowlist entry.
+- `billing-lib` — your internal billing library: edge cases, footguns, etc.
+- `internal-platform-cli` — every subcommand of your internal CLI wrapper with examples on when to use them.
+- `sandbox-proxy` — configuring your org's egress gateway for dev work: which hosts are reachable, how to debug "connection refused" errors, how to add an allowlist entry.
 
 These are skills that describe how to test or verify that your code is working. They are often paired with playwright, tmux, or other external tools for verification.
 
-[Verification skills](https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills) have had the most measurable impact on Claudeâs output quality internally. It can be worth having an engineer spend a week just making your verification skills excellent.
+[Verification skills](https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills) have had the most measurable impact on Claude’s output quality internally. It can be worth having an engineer spend a week just making your verification skills excellent.
 
 Consider techniques like having Claude record a video of its output so you can see exactly what it tested, or enforcing programmatic assertions on state at each step. These are often done by including a variety of scripts in the skill.
 
-- `signup-flow-driver` â runs through signup â email verify â onboarding in a headless browser, with hooks for asserting state at each step
-- `checkout-verifier` â drives the checkout UI with Stripe test cards, verifies the invoice actually lands in the right state
-- `tmux-cli-driver` â for interactive CLI testing where the thing you're verifying needs a TTY
+- `signup-flow-driver` — runs through signup → email verify → onboarding in a headless browser, with hooks for asserting state at each step
+- `checkout-verifier` — drives the checkout UI with Stripe test cards, verifies the invoice actually lands in the right state
+- `tmux-cli-driver` — for interactive CLI testing where the thing you're verifying needs a TTY
 
 These are skills that connect to your data and monitoring stacks. These skills might include libraries to fetch your data with credentials, specific dashboard ids, etc., as well as instructions on common workflows or ways to get data.
 
-- `funnel-query` â "which events do I join to see signup â activation â paid" plus the table that actually has the canonical user\_id
-- `cohort-compare` â compare two cohorts' retention or conversion, flag statistically significant deltas, link to the segment definitions
-- `grafana` â datasource UIDs, cluster names, problem â dashboard lookup table
-- `datadog` â field reference (@request\_id vs trace\_id), service list, metric prefix conventions
+- `funnel-query` — "which events do I join to see signup → activation → paid" plus the table that actually has the canonical user\_id
+- `cohort-compare` — compare two cohorts' retention or conversion, flag statistically significant deltas, link to the segment definitions
+- `grafana` — datasource UIDs, cluster names, problem → dashboard lookup table
+- `datadog` — field reference (@request\_id vs trace\_id), service list, metric prefix conventions
 
 These are skills that automate repetitive workflows into one command. These skills are usually fairly simple instructions but might have more complicated dependencies on other skills or MCPs. For these skills, saving previous results in log files can help the model stay consistent and reflect on previous executions of the workflow.
 
-- `standup-post` â aggregates your ticket tracker, GitHub activity, and prior Slack â formatted standup, delta-only
-- `create-<ticket-system>-ticket` â enforces schema (valid enum values, required fields) plus post-creation workflow (ping reviewer, link in Slack)
-- `weekly-recap` â merged PRs + closed tickets + deploys â formatted recap post
+- `standup-post` — aggregates your ticket tracker, GitHub activity, and prior Slack → formatted standup, delta-only
+- `create-<ticket-system>-ticket` — enforces schema (valid enum values, required fields) plus post-creation workflow (ping reviewer, link in Slack)
+- `weekly-recap` — merged PRs + closed tickets + deploys → formatted recap post
 
-These are skills that generate framework boilerplates for a specific function in a codebase. You might combine these skills with scripts that can be composed. They are especially useful when your scaffolding has natural language requirements that canât be purely covered by code.
+These are skills that generate framework boilerplates for a specific function in a codebase. You might combine these skills with scripts that can be composed. They are especially useful when your scaffolding has natural language requirements that can’t be purely covered by code.
 
-- `new-<framework>-workflow` â scaffolds a new service/workflow/handler with your annotations
-- `new-migration` â your migration file template plus common gotchas
-- `create-app` â new internal app with your auth, logging, and deploy config pre-wired
+- `new-<framework>-workflow` — scaffolds a new service/workflow/handler with your annotations
+- `new-migration` — your migration file template plus common gotchas
+- `create-app` — new internal app with your auth, logging, and deploy config pre-wired
 
 These are skills that enforce code quality inside of your org and help review code. These can include deterministic scripts or tools for maximum robustness. You may want to run these skills automatically as part of hooks or inside of a GitHub Action.
 
-- `adversarial-review` â spawns a fresh-eyes subagent to critique, implements fixes, iterates until findings degrade to nitpicks
-- `code-style` â enforces code style, especially styles that Claude does not do well by default.
-- `testing-practices` â instructions on how to write tests and what to test.
+- `adversarial-review` — spawns a fresh-eyes subagent to critique, implements fixes, iterates until findings degrade to nitpicks
+- `code-style` — enforces code style, especially styles that Claude does not do well by default.
+- `testing-practices` — instructions on how to write tests and what to test.
 
 These are skills that help you fetch, push, and deploy code inside of your codebase. These skills may reference other skills to collect data.
 
-- `babysit-pr` â monitors a PR â retries flaky CI â resolves merge conflicts â enables auto-merge
-- `deploy-<service>` â build â smoke test â gradual traffic rollout with error-rate comparison â auto-rollback on regression
-- `cherry-pick-prod` â isolated worktree â cherry-pick â conflict resolution â PR with template
+- `babysit-pr` — monitors a PR → retries flaky CI → resolves merge conflicts → enables auto-merge
+- `deploy-<service>` — build → smoke test → gradual traffic rollout with error-rate comparison → auto-rollback on regression
+- `cherry-pick-prod` — isolated worktree → cherry-pick → conflict resolution → PR with template
 
 These are skills that take a symptom (such as a Slack thread, alert, or error signature), walk through a multi-tool investigation, and produce a structured report.
 
-- `<service>-debugging` â maps symptoms â tools â query patterns for your highest-traffic services
-- `oncall-runner` â fetches the alert â checks the usual suspects â formats a finding
-- `log-correlator` â given a request ID, pulls matching logs from every system that might have touched it
+- `<service>-debugging` — maps symptoms → tools → query patterns for your highest-traffic services
+- `oncall-runner` — fetches the alert → checks the usual suspects → formats a finding
+- `log-correlator` — given a request ID, pulls matching logs from every system that might have touched it
 
 These are skills that perform routine maintenance and operational procedures, some of which involve destructive actions that benefit from guardrails. These make it easier for engineers to follow best practices in critical operations.
 
-- `<resource>-orphans` â finds orphaned pods/volumes â posts to Slack â soak period â user confirms â cascading cleanup
-- `dependency-management` â your org's dependency approval workflow
-- `cost-investigation` â "why did our storage/egress bill spike" with the specific buckets and query patterns
+- `<resource>-orphans` — finds orphaned pods/volumes → posts to Slack → soak period → user confirms → cascading cleanup
+- `dependency-management` — your org's dependency approval workflow
+- `cost-investigation` — "why did our storage/egress bill spike" with the specific buckets and query patterns
 
-Once you've decided on the skill to make, how do you write it? These are some of the Claude Code teamâs best practices, tips, and tricks for making skills.
+Once you've decided on the skill to make, how do you write it? These are some of the Claude Code team’s best practices, tips, and tricks for making skills.
 
-Claude already knows how to code and can read your codebase. A skill that restates what Claude would do by default adds context without adding value. If youâre publishing a skill that is primarily about knowledge, focus on information that pushes Claude out of its normal way of thinking.
+Claude already knows how to code and can read your codebase. A skill that restates what Claude would do by default adds context without adding value. If you’re publishing a skill that is primarily about knowledge, focus on information that pushes Claude out of its normal way of thinking.
 
-The [frontend design skill](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) is a great example; it was built by an engineer at Anthropic by iterating with customers on improving Claudeâs design taste, avoiding classic patterns like the Inter font and purple gradients.
+The [frontend design skill](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) is a great example; it was built by an engineer at Anthropic by iterating with customers on improving Claude’s design taste, avoiding classic patterns like the Inter font and purple gradients.
 
 The highest-signal content in any skill is the Gotchas section. These sections should be built up from common failure points that Claude runs into when using your skill. Ideally, you will update your skill over time to capture these gotchas.
 
@@ -107,7 +107,7 @@ Another example: if your end output is a markdown file, you might include a temp
 
 You can have folders of references, scripts, examples, etc., which help Claude work more effectively.
 
-Claude will generally try to stick to your instructions, and because skills are so reusable youâll want to be careful of being too specific in your instructions. Give Claude the information it needs, but give it the flexibility to adapt to the situation.
+Claude will generally try to stick to your instructions, and because skills are so reusable you’ll want to be careful of being too specific in your instructions. Give Claude the information it needs, but give it the flexibility to adapt to the situation.
 
 Some skills may need to be set up with context from the user. For example, if you are making a skill that posts your standup to Slack, you may want Claude to ask which Slack channel to post it in.
 
@@ -127,12 +127,12 @@ One of the most powerful tools you can give Claude is code. Giving Claude script
 
 For example, in your `data-science` skill you might have a library of functions to fetch data from your event source. In order for Claude to do complex analysis, you could give it a set of helper functions like this:
 
-Claude can then generate scripts on the fly to compose this functionality to do more advanced analysis for prompts like âWhat happened on Tuesday?â
+Claude can then generate scripts on the fly to compose this functionality to do more advanced analysis for prompts like “What happened on Tuesday?”
 
-Skills can include hooks that are only activated when the skill is called, and that only last for the duration of the session. Use this for more opinionated hooks that you donât want to run all the time, but are extremely useful sometimes.
+Skills can include hooks that are only activated when the skill is called, and that only last for the duration of the session. Use this for more opinionated hooks that you don’t want to run all the time, but are extremely useful sometimes.
 
-- **`/careful`** â blocks rm -rf, DROP TABLE, force-push, kubectl delete via PreToolUse matcher on Bash. You only want this when you know you're touching prod â having it always on would drive you insane.
-- **`/freeze`** â blocks any Edit/Write that's not in a specific directory. Useful during debugging: "I want to add logs but I keep accidentally 'fixing' unrelated code."
+- **`/careful`** — blocks rm -rf, DROP TABLE, force-push, kubectl delete via PreToolUse matcher on Bash. You only want this when you know you're touching prod — having it always on would drive you insane.
+- **`/freeze`** — blocks any Edit/Write that's not in a specific directory. Useful during debugging: "I want to add logs but I keep accidentally 'fixing' unrelated code."
 
 One of the biggest benefits of skills is that you can share them with the rest of your team.
 

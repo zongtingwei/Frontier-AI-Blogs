@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T06:02:54.340Z",
   "title": "Evolved Policy Gradients",
   "published_at": "2018-04-18",
-  "last_attempt_at": "2026-11-13T05:06:44+00:00",
+  "last_attempt_at": "2026-12-13T10:08:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/evolved-policy-gradients",
@@ -36,12 +36,12 @@
   ],
   "language": "en-US",
   "content_hash": "a57023e9228e1a2562e7a47c632078b0db19c1a5e5119102d49b2ebb8531bdd0",
-  "word_count": 1056,
+  "word_count": 1281,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evolved-policy-gradients",
-  "last_checked_at": "2026-11-13T05:06:46+00:00",
+  "last_checked_at": "2026-12-13T10:08:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,70 @@
   "path": "articles/openai/2018/49bd957aa3cd1509fccc",
   "feed_published_at": "2018-04-18",
   "classification_input_hash": "088b91688693b5824127c400ab21058be548b80463586b1903e0c913d7d288e7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1802.04821",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/EPG",
+      "label": "View code (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.05254",
+      "label": "function ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www2.hawaii.edu/~nreed/ics606/papers/Ackley91learningEvolution.pdf",
+      "label": "evolving ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.ece.uvic.ca/~bctill/papers/ememcog/Niekum_etal_2010.pdf",
+      "label": "reward ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://web.eecs.umich.edu/~baveja/Papers/IJCAIGSLL2016.pdf",
+      "label": "functions ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/4146-reward-design-via-online-gradient-ascent.pdf",
+      "label": "for ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www-anw.cs.umass.edu/legacy/pubs/2009/singh_l_b_09.pdf",
+      "label": "internal reward functions ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1604.00289",
+      "label": "far longer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.02779",
+      "label": "work ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.05763",
+      "label": "on ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.03141",
+      "label": "metalearning ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.03400",
+      "label": "policies ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.02779",
+      "label": "RL2 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-04-18",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

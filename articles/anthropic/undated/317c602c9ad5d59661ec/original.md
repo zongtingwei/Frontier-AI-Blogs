@@ -48,8 +48,6 @@ The tradeoffs shift depending on the task. Summary generation needs to be fast. 
 
 **Park:** Volume, mostly. Before, I could get through one or two tickets a day. Now I can hand something off to Claude Code, step away, and come back when it’s done. It’s also changed how I approach architectural decisions. I used to take those straight to my manager or a senior engineer. Now I work through them with Claude Code first and come to the conversation with options already on the table. That’s been genuinely useful.
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)
@@ -77,8 +75,6 @@ That was exactly what we were trying to build ourselves. For lighter tasks, you 
 Voice is the other push, where latency isn’t just a metric, it’s the product. A small delay breaks the feeling of a real conversation.
 
 Finally, there’s memory. Most agents in the market still start every conversation from zero. When a customer comes back, the agent should already know their history and what’s been resolved. That’s the shift from a support interaction to a relationship with the brand.
-
-![Claude Code on the web](https://assets.claude.com/f86dde63aac75ae3fcf058b66769625b7dd62988.jpg?w=2400&q=75&fm=webp&fit=max)
 
 Delegate coding tasks directly from your browser. Kick off multiple sessions in parallel across repositories, with real-time progress tracking.
 

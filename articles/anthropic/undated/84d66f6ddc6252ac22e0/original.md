@@ -12,8 +12,6 @@ Build AI support agents with a more human touch and transform your customer expe
 
 [Read more](https://claude.com/solutions/customer-support)
 
-![Introducing Agent Skills](https://assets.claude.com/c703a5641a48ab5b6a904a9d6b0fef8d4975e92d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Claude can now use Skills—folders with instructions, scripts, and resources—to become a specialist at specific tasks when you need it.
 
 [Read more](https://claude.com/resources/articles/skills)

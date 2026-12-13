@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T08:37:53.076Z",
   "title": "Advancing responsible AI across Europe",
   "published_at": "2026-07-31",
-  "last_attempt_at": "2026-11-13T05:17:50+00:00",
+  "last_attempt_at": "2026-12-13T10:04:16+00:00",
   "last_error": null,
   "path": "articles/openai/2026/f8ec64126bdac17b3b31",
   "feed_published_at": "2026-07-31",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2026-07-31",
   "content_hash": "077d0a4bb8e7c50aac3df7618b62fe0447edaa32f027e8f8eb4b7a31cb66b5d9",
-  "word_count": 940,
+  "word_count": 1122,
   "tags": [
     "llm"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-responsible-ai-across-europe",
-  "last_checked_at": "2026-11-13T05:17:52+00:00",
+  "last_checked_at": "2026-12-13T10:04:17+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:52+00:00",
   "content_updated_at": "2026-11-13T05:17:52+00:00",
   "classification_input_hash": "809763fa83f9eba4ed2cad63ad14c653b81cfec8ac110b9bdd5ccea1e151be6a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

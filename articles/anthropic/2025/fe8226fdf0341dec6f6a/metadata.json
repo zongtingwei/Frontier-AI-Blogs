@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:13:48+00:00",
+  "last_attempt_at": "2026-12-13T10:05:53+00:00",
   "title": "Building AI agents for financial services",
   "published_at": "2025-10-30",
   "date_source": "structured_metadata",
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "90ed7d32a030d945d45f7409de4a4abd0839111c4aa5d69a6cc328ec80d24673",
-  "word_count": 2111,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "an agent can monitor transaction patterns across those systems, recognize concerning trends, draft updated risk recommendations based on current regulations"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9e6da6017f962c1da5350f7383b57aab4ea64deba0eb8c07c9e2eb3641d3ecdf",
+  "word_count": 2266,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/building-ai-agents-in-financial-services",
-  "last_checked_at": "2026-11-13T05:13:50+00:00",
+  "last_checked_at": "2026-12-13T10:05:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:50+00:00",
-  "content_updated_at": "2026-11-13T05:13:50+00:00",
+  "content_updated_at": "2026-12-13T10:05:54+00:00",
   "path": "articles/anthropic/2025/fe8226fdf0341dec6f6a",
-  "classification_input_hash": "426d1b670e62554965bebcf89ec0a38b42387a6f13647670fee5265e842626d0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

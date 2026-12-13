@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Building and evaluating alignment auditing agents",
-  "last_attempt_at": "2026-11-13T05:16:27+00:00",
+  "last_attempt_at": "2026-12-13T10:06:21+00:00",
   "published_at": "2025-07-24",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -42,7 +42,7 @@
   ],
   "language": "en",
   "content_hash": "f23a3d039453ebbd65bbd58f7828602fe241a7c0b063df7498e130e4512d6d95",
-  "word_count": 12241,
+  "word_count": 13022,
   "tags": [
     "llm"
   ],
@@ -51,7 +51,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/automated-auditing",
-  "last_checked_at": "2026-11-13T05:16:31+00:00",
+  "last_checked_at": "2026-12-13T10:06:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -61,5 +61,159 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "8ae1ca2040233d0f7bb02e8a4f1b13e7241ce36e305f39ff658e5c977de9f568",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "label": "pre-deployment testing of Claude Opus 4"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.13548",
+      "label": "sycophancy"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "alignment faking"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "hidden goals"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Auditing Language Models for Hidden Objectives"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "label": "Claude 4 alignment assessment"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "label": "Claude 4 alignment assessment"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/automated-auditing/",
+      "label": "releasing"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Auditing Language Models for Hidden Objectives"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": "Auditing Language Models for Hidden Objectives"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.10965",
+      "label": ""
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/",
+      "label": "trained on synthetic documents"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/automated-auditing/",
+      "label": "repository"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "sparse autoencoder"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.04506",
+      "label": "(Yu et al., 2024)"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/automated-auditing/",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.13548",
+      "label": "behavioral evaluation for sycophancy"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/automated-auditing",
+      "label": "open-source implementation"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "label": "alignment audit of Claude Opus 4"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.15189",
+      "label": "distilling"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf",
+      "label": "Claude 4 System Card"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/automated-auditing/blob/main/breadth_first_redteaming_agent/instructions.py",
+      "label": "examples"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/automated-auditing/blob/main/investigator_agent/prompts/quirky_models/full_audit_instructions.txt",
+      "label": "giving it instructions"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "label": "Claude 4 system card"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "label": "Claude 4 system card"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.07358",
+      "label": "sandbagging"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.04984",
+      "label": "Meineke et al. (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.04984",
+      "label": "abstract"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "label": "Claude 4 System Card"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.11432",
+      "label": "(Wang et al., 2023)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.14394",
+      "label": "Shaham et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.17441",
+      "label": "(Rager et al., 2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.09251",
+      "label": "Perez et al. (2022)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.03886",
+      "label": "Schwettmann et al. (2023)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.17441",
+      "label": "Rager et al. (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.12948",
+      "label": "Deepseek R1"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "Bricken et al., 2023"
+    },
+    {
+      "url": "https://github.com/anthropic-experimental/automated-auditing/tree/main",
+      "label": "repository"
+    }
+  ]
 }

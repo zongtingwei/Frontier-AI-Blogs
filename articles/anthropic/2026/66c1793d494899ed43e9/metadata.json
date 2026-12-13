@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:56+00:00",
+  "last_attempt_at": "2026-12-13T10:04:12+00:00",
   "title": "Securing the frontier: How JetBrains evaluates and deploys Claude Fable 5",
   "published_at": "2026-08-13",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "4310155a79797f9eb208eebfcbd648121b49155a5757c5b92c1796c60bb77627",
-  "word_count": 1028,
+  "word_count": 1066,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5",
-  "last_checked_at": "2026-11-13T05:07:57+00:00",
+  "last_checked_at": "2026-12-13T10:04:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:57+00:00",
   "path": "articles/anthropic/2026/66c1793d494899ed43e9",
   "classification_input_hash": "56a7e24e75677ab92e9c75af0e5c3c2f21f3ca3cfee3fab1f6689dfa72edbf2d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:04:08.000Z",
-  "last_attempt_at": "2026-11-13T05:06:41+00:00",
+  "last_attempt_at": "2026-12-13T10:05:52+00:00",
   "title": "Anthropic and Iceland announce one of the world’s first national AI education pilots",
   "published_at": "2025-11-04",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "2762cb8398c92e6b4252bfec1723c7ca37dc84f6bf36c54488c020ad8c4e3f89",
-  "word_count": 676,
+  "word_count": 733,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots",
-  "last_checked_at": "2026-11-13T05:06:42+00:00",
+  "last_checked_at": "2026-12-13T10:05:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:06:42+00:00",
   "path": "articles/anthropic/2025/48d3aa1168f3b7b2f905",
   "classification_input_hash": "a16e97deb1db5f238fb5f24ed15601e195dd99b4e13013e7302ceae5a51cc201",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:49:30.000Z",
-  "last_attempt_at": "2026-11-13T05:07:04+00:00",
+  "last_attempt_at": "2026-12-13T10:06:22+00:00",
   "title": "Anthropic partners with the University of Chicago’s Becker Friedman Institute on AI economic research",
   "published_at": "2025-07-23",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "faf02dcf1cc66186f1549353b320ff701e511988433bf7e5b246a113408da45a",
-  "word_count": 374,
+  "word_count": 396,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-partners-with-the-university-of-chicago-s-becker-friedman-institute-on-ai-economic",
-  "last_checked_at": "2026-11-13T05:07:05+00:00",
+  "last_checked_at": "2026-12-13T10:06:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:07:05+00:00",
   "path": "articles/anthropic/2025/52ebd8bc99c372dbabcd",
   "classification_input_hash": "1315d7f07fe13018efd71cb83cb4bb70154cfced1972d83a0c1d30fb4a6e187a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

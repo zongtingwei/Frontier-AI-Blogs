@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-20T20:47:46.662Z",
   "title": "Leadership updates",
   "published_at": "2025-03-24",
-  "last_attempt_at": "2026-11-13T05:10:42+00:00",
+  "last_attempt_at": "2026-12-13T10:06:56+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/leadership-updates-march-2025",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "7c88499e9ba0a15a200d6f0488b41172f6448afae2a57db727edbc611db3b998",
-  "word_count": 430,
+  "word_count": 522,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/leadership-updates-march-2025",
-  "last_checked_at": "2026-11-13T05:10:45+00:00",
+  "last_checked_at": "2026-12-13T10:06:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2025/b04845c2b7eaf9bf5774",
   "feed_published_at": "2025-03-24",
   "classification_input_hash": "0ef7a7f7a3aa57c94ea0ac78b9c9754cffca4b0cd178e402116fec4a5c7fc27e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-03-24",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

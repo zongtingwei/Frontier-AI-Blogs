@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:04+00:00",
+  "last_attempt_at": "2026-12-13T10:10:28+00:00",
   "title": "Scribd, Inc. boosts content discovery and engagement with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "5fdd1b6aa30c7fdb11f9045d97f620a51737a9e7e0bd248d27f345e1c4af3350",
-  "word_count": 757,
+  "word_count": 782,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/scribd",
-  "last_checked_at": "2026-11-13T05:09:06+00:00",
+  "last_checked_at": "2026-12-13T10:10:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:09:06+00:00",
   "path": "articles/anthropic/undated/84bc7acbbfec29d53aa7",
   "classification_input_hash": "c6acab8a09f3140c5534b5d18490bd74fb5e7772d685cb4c7170252b5bbce44e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

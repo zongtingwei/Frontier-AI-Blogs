@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T01:58:20.051Z",
   "title": "Learning dexterity",
   "published_at": "2018-07-30",
-  "last_attempt_at": "2026-11-13T05:10:41+00:00",
+  "last_attempt_at": "2026-12-13T10:08:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/learning-dexterity",
@@ -29,12 +29,12 @@
   ],
   "language": "en-US",
   "content_hash": "ec05b9c375a409d46c6a05762eabee0badeaad70434aa491b169a8f3b4909200",
-  "word_count": 2207,
+  "word_count": 2525,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/learning-dexterity",
-  "last_checked_at": "2026-11-13T05:10:43+00:00",
+  "last_checked_at": "2026-12-13T10:08:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,38 @@
   "path": "articles/openai/2018/afb3f994b65f5b7d43a7",
   "feed_published_at": "2018-07-30",
   "classification_input_hash": "2f0cbf3090e3c586a0dd4c4ad22d46eb98fe19bf8c3f13669f779dc24e16912e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1808.00177",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://homes.cs.washington.edu/~todorov/papers/TodorovIROS12.pdf",
+      "label": "active area of research ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.04201",
+      "label": "others ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.eng.yale.edu/grablab/pubs/Ma_ICAR2011.pdf",
+      "label": "in-hand dexterous manipulation strategies ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.is.mpg.de/uploads_file/attachment/attachment/256/grasp_taxonomy.pdf",
+      "label": "GRASP taxonomy ⁠ (opens in a new window)"
+    },
+    {
+      "url": "http://www.shadowrobot.com/wp-content/uploads/shadow_dexterous_hand_technical_specification_E1_20130101.pdf",
+      "label": "extra degree of freedom ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-07-30",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

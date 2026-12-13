@@ -49,8 +49,6 @@ Roughly 70 to 80% of Fable usage sits with engineering for code generation; the 
 
 For example, Kest pointed Fable at Salesforce to map every object, field, and relationship into a reusable skill for lighter models. “Now if I have a quick question about Salesforce, I’m using Sonnet because it’s a lightweight one-off task,” he explained. “It references the skill Fable made and performs almost five times better, and the reliability is almost 100% at this point. When it comes to documenting business processes and mapping out our internal systems, we’ve found Fable to do that in a way that the other models haven’t been able to.”
 
-![Claude Code](https://assets.claude.com/38e8385d1c5f9c0f71c486994e22fc5861a4522d.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Anthropic's agentic coding tool. Claude Code understands your codebase, edits files, runs commands, and helps you ship faster.
 
 [Read more](https://claude.com/product/claude-code)

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-22T06:13:10.269Z",
   "title": "Built to benefit everyone",
   "published_at": "2025-10-28",
-  "last_attempt_at": "2026-11-13T05:12:57+00:00",
+  "last_attempt_at": "2026-12-13T10:05:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/built-to-benefit-everyone",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "7e3c6a8a94496082d68cbbd1787be176617c2fded39ca33bb2f546262cb69495",
-  "word_count": 490,
+  "word_count": 554,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/built-to-benefit-everyone",
-  "last_checked_at": "2026-11-13T05:13:00+00:00",
+  "last_checked_at": "2026-12-13T10:05:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2025/e8a15d30320c7f1430ca",
   "feed_published_at": "2025-10-28",
   "classification_input_hash": "971aa4336e9e65b867b352a845011dd36769b7a12673c96cb5f6f9860ef82220",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-10-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

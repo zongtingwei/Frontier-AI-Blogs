@@ -10,17 +10,19 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Emergent Introspective Awareness in Large Language Models",
-  "last_attempt_at": "2026-11-13T05:13:33+00:00",
+  "last_attempt_at": "2026-12-13T10:09:27+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2025/introspection/index.html",
   "description": null,
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/"
+  ],
   "language": "en",
   "content_hash": "ee8188bd97aecdccae25a8cf0467ac0f61d628eaf380ec118b626bb8370bc0b6",
-  "word_count": 15941,
+  "word_count": 16513,
   "tags": [
     "llm"
   ],
@@ -29,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/introspection/index.html",
-  "last_checked_at": "2026-11-13T05:13:34+00:00",
+  "last_checked_at": "2026-12-13T10:09:28+00:00",
   "last_error": null,
   "etag": "W/\"f0ec2deeeb017798c6f98cfface2cc02\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:51 GMT",
@@ -38,5 +40,13 @@
   "path": "articles/anthropic/undated/f735848613f8e6542aad",
   "feed_updated_at": "2025-10-29T00:00:00+00:00",
   "classification_input_hash": "8ed4aa97aa0c57e5feb543f51d5afdb90d02a2a910bbb726d662e1700fd816bf",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

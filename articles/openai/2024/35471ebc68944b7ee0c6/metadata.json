@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-03T22:48:46.730Z",
   "title": "Evaluating fairness in ChatGPT",
   "published_at": "2024-10-15",
-  "last_attempt_at": "2026-11-13T05:05:54+00:00",
+  "last_attempt_at": "2026-12-13T10:07:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/evaluating-fairness-in-chatgpt",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "a1f9a7b9200322dbc51dcc0237f279d1f21b25b85c731c34335bca60c1400220",
-  "word_count": 1379,
+  "word_count": 1478,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/evaluating-fairness-in-chatgpt",
-  "last_checked_at": "2026-11-13T05:05:56+00:00",
+  "last_checked_at": "2026-12-13T10:07:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2024/35471ebc68944b7ee0c6",
   "feed_published_at": "2024-10-15",
   "classification_input_hash": "69d0f74e0ede6af905f27541259ee2c0734a51e313dee12b5a4b474ac5e62b5b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/first-person-fairness-in-chatbots.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-10-15",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

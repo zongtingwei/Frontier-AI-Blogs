@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-09-28",
   "title": "Building with Claude Sonnet 5.5",
-  "last_attempt_at": "2026-11-13T05:04:03+00:00",
+  "last_attempt_at": "2026-12-13T10:03:55+00:00",
   "published_at": "2026-09-28",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -23,25 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "05ee6ec38238541be38a60f605625e9974a6a20c3d14620ff02d6988cb136fd0",
-  "word_count": 2296,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Sonnet 5.5 is our second model in the Claude 5.5 family after Opus 5.5. It's a clear upgrade over Sonnet 5 and is smarter, more efficient and 30% faster.",
-    "productivity": "Use Sonnet 5.5 for well-scoped everyday tasks like fixing bugs and quickly iterating on features."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "04566ad11af8a02fc2abdeb3ac0c594e3bc45cf6552f5a2c154c4500d08a1b5d",
+  "word_count": 2565,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.dev/blog/building-with-claude-sonnet-5-5",
-  "last_checked_at": "2026-11-13T05:04:04+00:00",
+  "last_checked_at": "2026-12-13T10:03:55+00:00",
   "last_error": null,
-  "etag": "W/\"b42b4ed5f972bb4a07c00c0fd9a19e0f\"",
+  "etag": "W/\"f12be6924bad95f149683dbd8bf45997\"",
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:04+00:00",
-  "content_updated_at": "2026-11-13T05:04:04+00:00",
+  "content_updated_at": "2026-12-13T10:03:55+00:00",
   "path": "articles/anthropic/2026/09e1fe5d7a6f40d90def",
-  "classification_input_hash": "2c218e2318ecbdf50777a94344f884f529ed45245499e2a92e5a24a960997278",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

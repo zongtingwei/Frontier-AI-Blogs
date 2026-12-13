@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Cost-Effective Constitutional Classifiers via Representation Re-use",
-  "last_attempt_at": "2026-11-13T05:16:21+00:00",
+  "last_attempt_at": "2026-12-13T10:11:12+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -51,7 +51,7 @@
   ],
   "language": "en",
   "content_hash": "398cdc2d2f5ddf295e45e96f5aba73d09e8222bc741dbfde2d1ca89084b71abf",
-  "word_count": 4882,
+  "word_count": 5332,
   "tags": [
     "llm"
   ],
@@ -60,7 +60,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/cheap-monitors",
-  "last_checked_at": "2026-11-13T05:16:22+00:00",
+  "last_checked_at": "2026-12-13T10:11:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -70,5 +70,143 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "272544c1f0ab34aa09605f79b66ae2568b79f4544d451fd234967197e126c868",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "label": "OpenAI"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf",
+      "label": "Google DeepMind"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf",
+      "label": "Anthropic"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.18837",
+      "label": "Sharma et al, 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.12452",
+      "label": "Belinkov, 2021"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/features-as-classifiers/index.html",
+      "label": "Bricken 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.11466",
+      "label": "Lee et at 2022"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.14375",
+      "label": "Glaese et al 2021"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.08467",
+      "label": "Mu 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18837",
+      "label": "Sharma et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.01470",
+      "label": "Zhao et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.20947",
+      "label": "Cui et al., 2024"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.07263",
+      "label": "Carlini and Wagner 2017"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.06705",
+      "label": "Carlini et al 2019"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18837",
+      "label": "Sharma et al 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.06674",
+      "label": "Inan et al (2023)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.10414",
+      "label": "Chi et al (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18837",
+      "label": "Sharma et al (2025)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.13494",
+      "label": "Xie et al (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.03094",
+      "label": "Yue et al (2023)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.05030",
+      "label": "Casper et al (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.15549",
+      "label": "Sheshadri et al (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.04313",
+      "label": "Zou et al (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.15043",
+      "label": "Zou et al (2023)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.09565",
+      "label": "Jenner et al (2025)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.07494",
+      "label": "Peng et al (2024)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.01644",
+      "label": "Alain and Bengio (2016"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.01405",
+      "label": "Zou et al (2023)"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "label": "Bricken et al (2023)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.08600",
+      "label": "Cunningham et al (2023)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.15949",
+      "label": "Yun et al (2021)"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity",
+      "label": "Templeton et al (2024)"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/features-as-classifiers/index.html",
+      "label": "Bricken et al (2024)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.1668",
+      "label": "Kantamneni et al (2025)"
+    }
+  ]
 }

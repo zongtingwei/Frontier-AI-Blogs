@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-05-29T00:25:35.542Z",
   "title": "OpenAI and Future partner on specialist content",
   "published_at": "2024-12-04",
-  "last_attempt_at": "2026-11-13T05:04:41+00:00",
+  "last_attempt_at": "2026-12-13T10:07:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-and-future-partner-on-specialist-content",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "5812f3d85c9ae6677bcf426dcfdf1cb4d56699f5f448edc120595b1f543982aa",
-  "word_count": 356,
+  "word_count": 383,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-and-future-partner-on-specialist-content",
-  "last_checked_at": "2026-11-13T05:04:42+00:00",
+  "last_checked_at": "2026-12-13T10:07:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2024/19c132eedd74fc4dcc5a",
   "feed_published_at": "2024-12-04",
   "classification_input_hash": "49556ac4cf08436ae093fa66faa2978919fceb574945add228d1fd732e8e008e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-12-04",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

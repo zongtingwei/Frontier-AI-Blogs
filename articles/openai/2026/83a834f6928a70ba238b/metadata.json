@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-10T08:37:42.470Z",
   "title": "New tools for understanding AI and learning outcomes",
   "published_at": "2026-03-04",
-  "last_attempt_at": "2026-11-13T05:09:01+00:00",
+  "last_attempt_at": "2026-12-13T10:05:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "ed1147a307d9a5a60440f1838e6f2389e7a4f951ba0a5ab0a1085f76aaff8985",
-  "word_count": 1808,
+  "word_count": 1879,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
-  "last_checked_at": "2026-11-13T05:09:03+00:00",
+  "last_checked_at": "2026-12-13T10:05:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,14 @@
   "path": "articles/openai/2026/83a834f6928a70ba238b",
   "feed_published_at": "2026-03-04",
   "classification_input_hash": "d78596ee841ba1ae17bf1247599b052ebc49e14c08278a96f798f74da89d4f6f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-03-04",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

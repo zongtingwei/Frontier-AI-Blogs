@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:31:27.000Z",
-  "last_attempt_at": "2026-11-13T05:03:23+00:00",
+  "last_attempt_at": "2026-12-13T10:04:34+00:00",
   "title": "Statement on the US government directive to suspend access to Fable 5 and Mythos 5",
   "published_at": "2026-06-12",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ac725b7a8673e360d6ccb82de5382263f646464d08cf1d66224dafee5df3b2aa",
-  "word_count": 764,
+  "word_count": 840,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/fable-mythos-access",
-  "last_checked_at": "2026-11-13T05:03:23+00:00",
+  "last_checked_at": "2026-12-13T10:04:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:03:23+00:00",
   "path": "articles/anthropic/2026/001317287cdd9d978025",
   "classification_input_hash": "612cc6bd105f54802f018fb82cecc1a3326a45bc98a604f153d707ea904acbc7",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

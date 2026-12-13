@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:23+00:00",
+  "last_attempt_at": "2026-12-13T10:11:09+00:00",
   "title": "The AI investment firm",
   "published_at": null,
   "date_source": null,
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "1c4326637fb43bb5a408ec7b4dde5ad238c43511a35bde3956dac72d0e645246",
-  "word_count": 208,
+  "word_count": 211,
   "tags": [
     "productivity"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/the-ai-investment-firm",
-  "last_checked_at": "2026-11-13T05:06:24+00:00",
+  "last_checked_at": "2026-12-13T10:11:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,13 @@
   "content_updated_at": "2026-11-13T05:06:24+00:00",
   "path": "articles/anthropic/undated/41523d6dfd8f516c044d",
   "classification_input_hash": "3e3f5d72736bce98212111f69baa7186d6442be66bb995a9e59c2fbc8248be9c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/7519a7c0a7b22f3de381f68da5eea3ecb9916e34.pdf?dl=",
+      "label": "Download now"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

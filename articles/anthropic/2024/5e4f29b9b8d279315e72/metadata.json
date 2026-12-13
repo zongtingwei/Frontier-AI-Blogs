@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-13T18:00:03.000Z",
-  "last_attempt_at": "2026-11-13T05:07:34+00:00",
+  "last_attempt_at": "2026-12-13T10:07:20+00:00",
   "title": "A statistical approach to model evaluations",
   "published_at": "2024-11-19",
   "date_source": "structured_metadata",
@@ -29,23 +29,50 @@
     "https://github.com/UKGovernmentBEIS/inspect_ai/"
   ],
   "language": "en",
-  "content_hash": "0cbdb6b491cc54b1930166e5aaeb7295f8cce1e0327be93c504e41cc10471d12",
-  "word_count": 1612,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we encourage researchers to report the SEM, derived from the Central Limit Theorem, alongside each calculated eval score"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "1f952cb7b84e64c6bf442d7ee89d13f47638e85c3f63ba440e9ef004d02e8ff1",
+  "word_count": 1860,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/statistical-approach-to-model-evals",
-  "last_checked_at": "2026-11-13T05:07:34+00:00",
+  "last_checked_at": "2026-12-13T10:07:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:34+00:00",
-  "content_updated_at": "2026-11-13T05:07:34+00:00",
+  "content_updated_at": "2026-12-13T10:07:21+00:00",
   "path": "articles/anthropic/2024/5e4f29b9b8d279315e72",
-  "classification_input_hash": "d069417614b8880b8ead43cbfcbbe43ccec08beff83789f953bc26109574471d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2411.00640",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.00640",
+      "label": "new research paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300v3",
+      "label": "MMLU"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.07036",
+      "label": "QuAC"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.03822",
+      "label": "SQuAD"
+    },
+    {
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/",
+      "label": "Inspect framework"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.00640",
+      "label": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:33.000Z",
-  "last_attempt_at": "2026-11-13T05:04:53+00:00",
+  "last_attempt_at": "2026-12-13T10:06:00+00:00",
   "title": "Rahul Patil joins Anthropic as Chief Technology Officer",
   "published_at": "2025-10-07",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "25e492730d3241b8161011aaaec7c1aab7effab6588fbefed37732b26fb8a197",
-  "word_count": 286,
+  "word_count": 302,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
-  "last_checked_at": "2026-11-13T05:04:54+00:00",
+  "last_checked_at": "2026-12-13T10:06:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:04:54+00:00",
   "path": "articles/anthropic/2025/1e1f2389348ed1246dff",
   "classification_input_hash": "c2f6dc78f4c029c2d8954a14c7e0d4018441c5410dcb86178d149180a2fa89a5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

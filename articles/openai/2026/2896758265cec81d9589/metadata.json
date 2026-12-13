@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T09:52:34.075Z",
   "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
   "published_at": "2026-10-06",
-  "last_attempt_at": "2026-11-13T05:15:10+00:00",
+  "last_attempt_at": "2026-12-13T10:03:52+00:00",
   "last_error": null,
   "path": "articles/openai/2026/2896758265cec81d9589",
   "feed_published_at": "2026-10-06",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2026-10-06",
   "content_hash": "540a7fa4a119e6565eaebcc1a7a771be1f27bd1ce862604cbd348cc81943fbee",
-  "word_count": 603,
+  "word_count": 639,
   "tags": [
     "productivity"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/atlassian-partnership",
-  "last_checked_at": "2026-11-13T05:15:14+00:00",
+  "last_checked_at": "2026-12-13T10:03:52+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:14+00:00",
   "content_updated_at": "2026-11-13T05:15:14+00:00",
   "classification_input_hash": "702d0262529e505cfa538259e1782c2b3fcc0b4abd226ceb933d9449ae8ae7c9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

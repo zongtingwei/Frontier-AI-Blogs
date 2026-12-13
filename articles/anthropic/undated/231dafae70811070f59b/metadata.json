@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:03+00:00",
+  "last_attempt_at": "2026-12-13T10:11:20+00:00",
   "title": "Panorama unlocks student success with Claude in Amazon Bedrock",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d75f18e0e1c3952d3192cf3d6f1c211a79d1b32c607ea1e2e14550836ab6f817",
-  "word_count": 709,
+  "word_count": 729,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/panorama",
-  "last_checked_at": "2026-11-13T05:05:05+00:00",
+  "last_checked_at": "2026-12-13T10:11:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:05:05+00:00",
   "path": "articles/anthropic/undated/231dafae70811070f59b",
   "classification_input_hash": "c301b8f029b2f936db62c9d1e6ee8ae576a84b70b6ff76c82254374c7664e415",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

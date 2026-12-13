@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-18T21:26:47.000Z",
   "title": "Introducing advanced tool use on the Claude Developer Platform",
-  "last_attempt_at": "2026-11-13T05:11:41+00:00",
+  "last_attempt_at": "2026-12-13T10:05:45+00:00",
   "published_at": "2025-11-24",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-18",
@@ -29,23 +29,38 @@
     "https://github.com/anthropics/claude-cookbooks/blob/main/tool_use/tool_search_with_embeddings.ipynb"
   ],
   "language": "en",
-  "content_hash": "93bc67b5d8ceb387f8d80134528be56a8d644c3c1ca2c4439071410893e602d3",
-  "word_count": 2603,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Opus 4 improved from 49% to 74%, and Opus 4.5 improved from 79.5% to 88.1% with Tool Search Tool enabled."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f00be0ef8bf3a4c22cf1d095c8aa64ddbb48f85e69fbf2d0d2eb1d14dfe7c2b4",
+  "word_count": 2773,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/advanced-tool-use",
-  "last_checked_at": "2026-11-13T05:11:42+00:00",
+  "last_checked_at": "2026-12-13T10:05:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:42+00:00",
-  "content_updated_at": "2026-11-13T05:11:42+00:00",
+  "content_updated_at": "2026-12-13T10:05:45+00:00",
   "path": "articles/anthropic/2025/c81bbcb144a3719c91f5",
-  "classification_input_hash": "0e7043ed2bc29100b1627dab81839dbaf4c1d9700899bf10dcef3af935cc6325",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2311.12983",
+      "label": "GIA benchmarks"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/blob/main/tool_use/tool_search_with_embeddings.ipynb",
+      "label": "cookbook"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks/blob/main/tool_use/programmatic_tool_calling_ptc.ipynb",
+      "label": "cookbook"
+    },
+    {
+      "url": "https://github.com/9600dev/llmvm",
+      "label": "Joel Pobar's LLMVM"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

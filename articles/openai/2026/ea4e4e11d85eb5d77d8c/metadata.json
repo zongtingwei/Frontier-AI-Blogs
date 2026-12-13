@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-10T09:52:54.305Z",
   "title": "The next chapter for AI in the EU",
   "published_at": "2026-01-28",
-  "last_attempt_at": "2026-11-13T05:13:01+00:00",
+  "last_attempt_at": "2026-12-13T10:05:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "41ef30d6b61e9f73585f25121bda9fedb6ee2b3de65b20be926871575e5d9cca",
-  "word_count": 784,
+  "word_count": 858,
   "tags": [
     "productivity"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
-  "last_checked_at": "2026-11-13T05:13:04+00:00",
+  "last_checked_at": "2026-12-13T10:05:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,26 @@
   "path": "articles/openai/2026/ea4e4e11d85eb5d77d8c",
   "feed_published_at": "2026-01-28",
   "classification_input_hash": "6c3156f77f01ffe7634f161c9997336fdee571cb1463b4af2aa9034e1bf24c91",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/openai-eu-economic-blueprint-jan-2026.pdf",
+      "label": "Read the report (opens in a new window)"
+    },
+    {
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/106920.pdf",
+      "label": "Eurostat ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/openai-eu-economic-blueprint-jan-2026.pdf",
+      "label": "here ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Toy Models of Superposition",
-  "last_attempt_at": "2026-11-13T05:05:43+00:00",
+  "last_attempt_at": "2026-12-13T10:11:13+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -24,11 +24,18 @@
     "https://arxiv.org/pdf/2210.13382.pdf",
     "https://arxiv.org/pdf/2211.09169.pdf",
     "https://github.com/anthropics/toy-models-of-superposition",
-    "https://github.com/wattenberg/superposition/blob/main/Exploring_Exact_Toy_Models.ipynb"
+    "https://github.com/wattenberg/superposition/blob/main/Exploring_Exact_Toy_Models.ipynb",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+    "https://transformer-circuits.pub/2022/solu/index.html",
+    "https://transformer-circuits.pub/2022/solu/index.html#section-3-2",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#comment-jermyn:~:text=APPROACH%202%3A%20FINDING%20AN%20OVERCOMPLETE%20BASIS",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-mnist"
   ],
   "language": "en",
   "content_hash": "fae9ac1514a8e13ac0073cb2e0aa9741b2d2cc5f07e0cbc0ee912c5c84dacf4d",
-  "word_count": 22447,
+  "word_count": 23638,
   "tags": [
     "llm"
   ],
@@ -37,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2022/toy_model/index.html",
-  "last_checked_at": "2026-11-13T05:05:45+00:00",
+  "last_checked_at": "2026-12-13T10:11:14+00:00",
   "last_error": null,
   "etag": "W/\"183a06737ebae44a454604e7b7e9a97e\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:18 GMT",
@@ -46,5 +53,81 @@
   "path": "articles/anthropic/undated/321aee2abb0d6fb9d480",
   "feed_updated_at": "2022-09-14T00:00:00+00:00",
   "classification_input_hash": "0d16d23736f51c0cc563fcc5e5e6cfd1485d5b67f5cce12bb76f10b9a5f9873f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://github.com/anthropics/toy-models-of-superposition",
+      "label": "Github repo"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "allows us to reason about the model"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html#section-3-2",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/wattenberg/superposition/blob/main/Exploring_Exact_Toy_Models.ipynb",
+      "label": "this notebook"
+    },
+    {
+      "url": "https://github.com/wattenberg/superposition/blob/main/Exploring_Exact_Toy_Models.ipynb",
+      "label": "this notebook"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "whether we can decompose activation space"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.01892",
+      "label": "Arxiv"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/solu/index.html",
+      "label": "previous paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.09169.pdf",
+      "label": "ArXiV"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+      "label": "“Superposition, Memorization, and Double Descent”"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#comment-jermyn:~:text=APPROACH%202%3A%20FINDING%20AN%20OVERCOMPLETE%20BASIS",
+      "label": "Approach 2: Finding an overcomplete basis"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.13382.pdf",
+      "label": "recently found"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html#comment-mnist",
+      "label": "Data Dimensionality of MNIST"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+      "label": "Superposition, Memorization, and Double Descent"
+    },
+    {
+      "url": "https://arxiv.org/abs/1408.5099",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/1411.4357",
+      "label": "https://arxiv.org/abs/1411.4357"
+    },
+    {
+      "url": "https://github.com/wattenberg/superposition/blob/main/Exploring_Exact_Toy_Models.ipynb",
+      "label": "separate notebook"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

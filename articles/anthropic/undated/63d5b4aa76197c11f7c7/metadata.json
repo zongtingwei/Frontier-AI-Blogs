@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:47+00:00",
+  "last_attempt_at": "2026-12-13T10:10:47+00:00",
   "title": "Bolt builds autonomous design system agent on the Claude Agent SDK",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "23390b602044596e328461675aed5b060afc1c1bc8ff323f40d2769a2f9b2d0c",
-  "word_count": 1132,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "With the stop hook, the team can keep an agent running across a long workflow, pass feedback back in, and change the agent’s trajectory mid-run.",
-    "productivity": "design system agent that lets PMs and designers generate production-ready, on-brand prototypes without writing code"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "254d202c59ff10db247a973073ad35e6e23ba29c57e9d908945ffa3afe0055ac",
+  "word_count": 1171,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/bolt",
-  "last_checked_at": "2026-11-13T05:07:50+00:00",
+  "last_checked_at": "2026-12-13T10:10:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:50+00:00",
-  "content_updated_at": "2026-11-13T05:07:50+00:00",
+  "content_updated_at": "2026-12-13T10:10:50+00:00",
   "path": "articles/anthropic/undated/63d5b4aa76197c11f7c7",
-  "classification_input_hash": "78a56f0a83df9ea72c731bcc7e80678af981bdac6e6a7ac1c4729e645ab4d0f4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

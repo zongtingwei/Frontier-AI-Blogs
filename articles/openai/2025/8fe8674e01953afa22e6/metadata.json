@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-05-22T19:11:17.208Z",
   "title": "OpenAI o3‑mini System Card",
   "published_at": "2025-01-31",
-  "last_attempt_at": "2026-11-13T05:09:31+00:00",
+  "last_attempt_at": "2026-12-13T10:07:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/o3-mini-system-card",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "5610b683f3a39e7fa303e59257c07da55afb9c747f4819f79193629d53ca9124",
-  "word_count": 333,
+  "word_count": 347,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/o3-mini-system-card",
-  "last_checked_at": "2026-11-13T05:09:33+00:00",
+  "last_checked_at": "2026-12-13T10:07:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,22 @@
   "path": "articles/openai/2025/8fe8674e01953afa22e6",
   "feed_published_at": "2025-01-31",
   "classification_input_hash": "6307fa9ae4a84f76d35b3eb616230343ee8952653a8f2c03fda72c917bd5f0bd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/o3-mini-system-card-feb10.pdf",
+      "label": "Read the System Card (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-01-31",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

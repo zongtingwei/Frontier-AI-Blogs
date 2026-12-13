@@ -2,6 +2,10 @@
 
 Source: https://openai.com/index/optimizing-chatgpt
 
+# What we’re optimizing ChatGPT for
+
+We design ChatGPT to help you make progress, learn something new, and solve problems.
+
 We build ChatGPT to help you thrive in all the ways you want. To make progress, learn something new, or solve a problem — and then get back to your life. Our goal isn’t to hold your attention, but to help you use it well.
 
 Instead of measuring success by time spent or clicks, we care more about whether you leave the product having done what you came for.

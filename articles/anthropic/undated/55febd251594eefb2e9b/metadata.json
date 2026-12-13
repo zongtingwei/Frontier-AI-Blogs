@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:11+00:00",
+  "last_attempt_at": "2026-12-13T10:10:58+00:00",
   "title": "Caylent turns months of migration work into days with Claude Agent SDK",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "d4856e4250129c9fbb8aa01c32e53ffcdf602303683eb30bf792ec7763b13896",
-  "word_count": 1364,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The team rebuilt Accelerate on the Claude Agent SDK, adopting the same agent loop and tool infrastructure that powers Claude Code.",
-    "productivity": "Claude translates the active objects into the target dialect and tests them, the guardrail agent validates each translation before it commits"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "63f7e3612f5ea5dc907ef7f0f0a7b9e84f960f6e3fb2940b113168aaf970bbd9",
+  "word_count": 1414,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/caylent",
-  "last_checked_at": "2026-11-13T05:07:13+00:00",
+  "last_checked_at": "2026-12-13T10:11:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:13+00:00",
-  "content_updated_at": "2026-11-13T05:07:13+00:00",
+  "content_updated_at": "2026-12-13T10:11:00+00:00",
   "path": "articles/anthropic/undated/55febd251594eefb2e9b",
-  "classification_input_hash": "bf3e0761e4ea5befb6c58c51189763a3f3564919ffbce39a38e0b47741c8887b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

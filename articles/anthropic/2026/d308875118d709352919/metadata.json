@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:03+00:00",
+  "last_attempt_at": "2026-12-13T10:04:31+00:00",
   "title": "Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents",
   "published_at": "2026-06-18",
   "date_source": "structured_metadata",
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "fa0c75cfc6b9cc6bd3e7f730d2639649e12a75c0f615bdd8ee2fab90aec54c04",
-  "word_count": 2678,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "There are seven methods for instructing Claude's behavior: CLAUDE.md files, rules, skills, subagents, hooks, output styles, and appending the system prompt.",
-    "productivity": "Build commands, directory layout, monorepo structure, coding conventions, and team norms all fit naturally here."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7eae8ea93e50c742280f1d7a32aa60e207258c4999bc9ddbb8b0f8cf867f8918",
+  "word_count": 2947,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
-  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_checked_at": "2026-12-13T10:04:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:05+00:00",
-  "content_updated_at": "2026-11-13T05:12:05+00:00",
+  "content_updated_at": "2026-12-13T10:04:33+00:00",
   "path": "articles/anthropic/2026/d308875118d709352919",
-  "classification_input_hash": "383be8ace5f9a00c9e8751161ec95e602932552fe79855ae513c6b085ba3557d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

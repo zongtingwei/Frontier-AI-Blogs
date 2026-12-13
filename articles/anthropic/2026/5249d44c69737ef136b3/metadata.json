@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:03+00:00",
+  "last_attempt_at": "2026-12-13T10:04:20+00:00",
   "title": "How Datadog built a “universal machine tool” for Claude Code",
   "published_at": "2026-07-21",
   "date_source": "structured_metadata",
@@ -25,25 +25,26 @@
     "https://github.com/nerdsane/temper"
   ],
   "language": "en",
-  "content_hash": "a45299241fa8a0a0b8b0f913b5520b5faef949a8563505bf906be4230b992c33",
-  "word_count": 1811,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Deterministic simulation runs the actual production code path with seeded fault injection — drops, delays, reordering, crashes — so failures reproduce exactly under the same seed.",
-    "productivity": "All of Datadog engineers use AI coding tools for production code, and Claude Code drives at least two-thirds of that."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c5e4cfda7e15933638263a3df0451d0a8723230ab6ab1c1ddd0f681f56a7e60d",
+  "word_count": 1880,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code",
-  "last_checked_at": "2026-11-13T05:07:04+00:00",
+  "last_checked_at": "2026-12-13T10:04:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:04+00:00",
-  "content_updated_at": "2026-11-13T05:07:04+00:00",
+  "content_updated_at": "2026-12-13T10:04:22+00:00",
   "path": "articles/anthropic/2026/5249d44c69737ef136b3",
-  "classification_input_hash": "6a143c4667993dd647672c3d1fdf88b3b741b15c622a2b545f45f1aaa8ccb1b2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/nerdsane/temper",
+      "label": "Temper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

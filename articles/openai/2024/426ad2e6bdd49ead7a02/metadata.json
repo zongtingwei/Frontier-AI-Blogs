@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-23T06:42:28.821Z",
   "title": "Lyndon Barrois & Sora",
   "published_at": "2024-12-09",
-  "last_attempt_at": "2026-11-13T05:15:17+00:00",
+  "last_attempt_at": "2026-12-13T10:07:18+00:00",
   "last_error": null,
   "path": "articles/openai/2024/426ad2e6bdd49ead7a02",
   "feed_published_at": "2024-12-09",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2024-12-09",
   "content_hash": "831f19b249aad04fc39e38ea98f5ca39b84392cbe12d4ba7e4cdcdc253c50cfa",
-  "word_count": 58,
+  "word_count": 57,
   "tags": [
     "productivity"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sora-lyndon-barrois",
-  "last_checked_at": "2026-11-13T05:15:20+00:00",
+  "last_checked_at": "2026-12-13T10:07:21+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:20+00:00",
   "content_updated_at": "2026-11-13T05:15:20+00:00",
   "classification_input_hash": "fceef531a964dd9ac81b38902e5931a46266cbc11477953fc1974b1380220f83",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

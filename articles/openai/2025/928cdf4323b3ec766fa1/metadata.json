@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-10T09:52:44.741Z",
   "title": "OpenAI’s EU Economic Blueprint",
   "published_at": "2025-04-07",
-  "last_attempt_at": "2026-11-13T05:09:36+00:00",
+  "last_attempt_at": "2026-12-13T10:06:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
@@ -25,12 +25,12 @@
   ],
   "language": "en-US",
   "content_hash": "fe9b1ef73a50e74c7ab2f3eb6ef54e37b96acc10d9d833dacbe6c7ce2b441abd",
-  "word_count": 786,
+  "word_count": 851,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/openais-eu-economic-blueprint",
-  "last_checked_at": "2026-11-13T05:09:39+00:00",
+  "last_checked_at": "2026-12-13T10:06:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,22 @@
   "path": "articles/openai/2025/928cdf4323b3ec766fa1",
   "feed_published_at": "2025-04-07",
   "classification_input_hash": "055cadf07a0fd9c9d28b85af9cb3644936f7a628fbe93354f29e3a892c4ffe2a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/global-affairs/2dbdb523-1a9f-4552-971d-e0948ae2abca/openai-eu-economic-blueprint-apr-2025.pdf",
+      "label": "Read paper (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/global-affairs/2dbdb523-1a9f-4552-971d-e0948ae2abca/openai-eu-economic-blueprint-apr-2025.pdf",
+      "label": "See the EU Economic Blueprint for our full recommendations and ideas. ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-04-07",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

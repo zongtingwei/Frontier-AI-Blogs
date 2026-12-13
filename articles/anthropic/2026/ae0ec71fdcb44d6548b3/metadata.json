@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-13T18:00:38.000Z",
-  "last_attempt_at": "2026-11-13T05:10:38+00:00",
+  "last_attempt_at": "2026-12-13T10:04:25+00:00",
   "title": "An off switch for dual-use knowledge in AI models",
   "published_at": "2026-07-08",
   "date_source": "structured_metadata",
@@ -21,10 +21,14 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://alignment.anthropic.com/2025/pretraining-data-filtering/",
+    "https://alignment.anthropic.com/2025/selective-gradient-masking/",
+    "https://alignment.anthropic.com/2026/modular-pretraining/"
+  ],
   "language": "en",
   "content_hash": "e2cb69e110edba48ef517f17eeca57744d51acc54295b079025be3d3a6b44743",
-  "word_count": 1020,
+  "word_count": 1098,
   "tags": [
     "llm"
   ],
@@ -33,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/off-switch-dual-use",
-  "last_checked_at": "2026-11-13T05:10:39+00:00",
+  "last_checked_at": "2026-12-13T10:04:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +45,25 @@
   "content_updated_at": "2026-11-13T05:10:39+00:00",
   "path": "articles/anthropic/2026/ae0ec71fdcb44d6548b3",
   "classification_input_hash": "2f414d0013e7d0b861806d82124a276cd147921a46186ea040de655dc86e2efc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://alignment.anthropic.com/2025/pretraining-data-filtering/",
+      "label": "filtered information about chemical, biological, radiological, and nuclear weapons out of pretraining data"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/selective-gradient-masking/",
+      "label": "dual-use knowledge can be confined to a removable slice of a model’s weights"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/modular-pretraining/",
+      "label": "new research"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/modular-pretraining/",
+      "label": "post"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

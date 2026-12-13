@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-05T06:10:25.128Z",
   "title": "OpenAI and Los Alamos National Laboratory announce bioscience research partnership",
   "published_at": "2024-07-10",
-  "last_attempt_at": "2026-11-13T05:06:57+00:00",
+  "last_attempt_at": "2026-12-13T10:07:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "091be6e9f4c91a01fad230f5633dc593a4781c50b6aa5e9c1b6ecb8c896b1f4c",
-  "word_count": 843,
+  "word_count": 945,
   "tags": [
     "llm",
     "life-sciences"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together",
-  "last_checked_at": "2026-11-13T05:07:00+00:00",
+  "last_checked_at": "2026-12-13T10:07:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2024/4fb73cf59fb260602a79",
   "feed_published_at": "2024-07-10",
   "classification_input_hash": "da4f03c6927620c2cdd6475ca23acb6ed07890c48c5edc1c0e72b74a0da9ce34",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-07-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

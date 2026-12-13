@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "How Perplexity Brought Voice Search to Millions Using the Realtime API",
-  "last_attempt_at": "2026-11-13T05:19:44+00:00",
+  "last_attempt_at": "2026-12-13T10:05:08+00:00",
   "published_at": "2026-03-25",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en",
   "content_hash": "12730dcc33c95450e7850f6b941940f2634b38888f21a1b891dcdb924515e215",
-  "word_count": 1275,
+  "word_count": 1339,
   "tags": [
     "llm",
     "productivity"
@@ -33,15 +33,21 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/realtime-perplexity-computer",
-  "last_checked_at": "2026-11-13T05:19:47+00:00",
+  "last_checked_at": "2026-12-13T10:05:08+00:00",
   "last_error": null,
-  "etag": "W/\"d6eb31de6afa572f087da9c8248bab95\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:39:17 GMT",
+  "etag": "W/\"ffed4feba854633eff8e971f417bfa3e\"",
+  "http_last_modified": "Sun, 13 Dec 2026 06:03:15 GMT",
   "first_archived_at": "2026-11-13T05:11:47+00:00",
   "content_updated_at": "2026-11-13T05:11:47+00:00",
   "path": "articles/openai/2026/caee304718523f79c7de",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "ce301de3b1af98779012974188f9348912eff05d98942f4c588a8687084b1c68",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ]
 }

@@ -6,9 +6,9 @@ Source: https://claude.com/resources/articles/the-advisor-strategy
 
 Pair Opus as an advisor with Sonnet or Haiku as an executor, and get near Opus-level intelligence in your agents at a fraction of the cost.
 
-Developers who want to better balance intelligence and cost have converged on what we call the advisor strategy: pair Opus as an advisor with Sonnet or Haiku as an executor. This brings near Opus-level intelligence to your agents while keeping costs near Sonnet levels.
+Developers who want to better [balance intelligence and cost](https://claude.dev/blog/which-claude-model-should-you-build-with/) have converged on what we call the advisor strategy: pair Opus as an advisor with Sonnet or Haiku as an executor. This brings near Opus-level intelligence to your agents while keeping costs near Sonnet levels.
 
-Today we're introducing the advisor tool on the Claude Platform to make the advisor strategy a one-line change in your API call.
+Today we're introducing the advisor tool on the [Claude Platform](https://claude.com/platform/api) to make the advisor strategy a one-line change in your API call.
 
 ## Build cost-effective agents with the advisor strategy
 
@@ -16,7 +16,7 @@ Today we're introducing the advisor tool on the Claude Platform to make the advi
 
 With the advisor strategy, Sonnet or Haiku runs the task end-to-end as the executor, calling tools, reading results, and iterating toward a solution. When the executor hits a decision it can't reasonably solve, it consults Opus for guidance as the advisor. Opus accesses the shared context and returns a plan, a correction, or a stop signal, and the executor resumes. The advisor never calls tools or produces user-facing output, and only provides guidance to the executor.
 
-This inverts a common sub-agent pattern, where a larger orchestrator model decomposes work and delegates to smaller worker models. In the advisor strategy, a smaller, more cost-effective model drives and escalates without decomposition, a worker pool, or orchestration logic. Frontier-level reasoning applies only when the executor needs it, and the rest of the run stays at executor-level cost.
+This inverts a [common sub-agent pattern](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them), where a larger orchestrator model decomposes work and delegates to smaller worker models. In the advisor strategy, a smaller, more cost-effective model drives and escalates without decomposition, a worker pool, or orchestration logic. Frontier-level reasoning applies only when the executor needs it, and the rest of the run stays at executor-level cost.
 
 In our evaluations, Sonnet with Opus as an advisor showed a 2.7 percentage point increase on [SWE-bench Multilingual](https://www.swebench.com/multilingual.html)1 over Sonnet alone, while reducing cost per agentic task by 11.9%.
 
@@ -74,7 +74,7 @@ response = client.messages.create(
 The advisor tool is available now in beta natively on the Claude Platform. To get started:
 
 1. Add the beta feature header: anthropic-beta: advisor-tool-2026-03-01
-2. Add the advisor\_20260301 to your Messages API request
+2. Add the advisor\_20260301 tool to your Messages API request
 3. Modify your [system prompt](https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool#suggested-system-prompt-for-coding-tasks) based on your use case
 
 We recommend running your existing eval suite against Sonnet solo, Sonnet executor with Opus advisor, and Opus solo. Explore the [docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool) to learn more.

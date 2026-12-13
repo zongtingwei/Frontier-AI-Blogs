@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:17+00:00",
+  "last_attempt_at": "2026-12-13T10:04:52+00:00",
   "title": "Deploying agentic AI across the enterprise with Claude Cowork",
   "published_at": "2026-04-29",
   "date_source": "structured_metadata",
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "0b55cfbf6ecabe034063d85068fb4a470547279e8fc896ad1b32c4b8cc252b1f",
-  "word_count": 337,
+  "word_count": 366,
   "tags": [
     "productivity"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork",
-  "last_checked_at": "2026-11-13T05:05:19+00:00",
+  "last_checked_at": "2026-12-13T10:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,13 @@
   "content_updated_at": "2026-11-13T05:05:19+00:00",
   "path": "articles/anthropic/2026/28668c4d58e053f5e919",
   "classification_input_hash": "81c1729f1b5a98be6ef98a049c9f7acb5beebbdf90d58e2bc7fe39e991f7493e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/e784e0ee3705d9dbdbc6f3fa2a8fb8eee319b3cf.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

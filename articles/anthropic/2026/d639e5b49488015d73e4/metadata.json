@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:11+00:00",
+  "last_attempt_at": "2026-12-13T10:04:07+00:00",
   "title": "How monday.com transformed its platform into an agent-first product where humans and agents collaborate",
   "published_at": "2026-08-20",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "111e2bcfa81322aa84a47f314961122d506ebfad40e4427c63cbef19a0caa4ec",
-  "word_count": 1641,
+  "word_count": 1643,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate",
-  "last_checked_at": "2026-11-13T05:12:12+00:00",
+  "last_checked_at": "2026-12-13T10:04:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:12:12+00:00",
   "path": "articles/anthropic/2026/d639e5b49488015d73e4",
   "classification_input_hash": "116a722eeab0e89f802c0be49a4d8d5f98fe74db002591ae40bd2999e3f777a0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

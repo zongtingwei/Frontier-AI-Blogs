@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:24+00:00",
+  "last_attempt_at": "2026-12-13T10:10:54+00:00",
   "title": "Panther launches AI security teams can trust, powered by Claude in Amazon Bedrock",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ef0dd4c9ca4cb3ea847fe47bcceef7cebc480dcb8e6da29d001ae0ab9fba30cf",
-  "word_count": 895,
+  "word_count": 913,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/panther",
-  "last_checked_at": "2026-11-13T05:07:25+00:00",
+  "last_checked_at": "2026-12-13T10:10:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:25+00:00",
   "path": "articles/anthropic/undated/5984de9efc491e37d0de",
   "classification_input_hash": "f489e449b5595a7e8a8be71438def8067793d5c26a8072c5c28425c7687c4eb2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

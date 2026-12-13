@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:01+00:00",
+  "last_attempt_at": "2026-12-13T10:11:21+00:00",
   "title": "Vapi turns natural language into production voice agents with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "8f1d95e3e1d9e511ecdb0b25ddb0fd370fb2c90ab026c38f32c9422da82e7cd7",
-  "word_count": 1256,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude’s function-calling behavior under the kinds of agentic workloads Composer runs is meaningfully more reliable than alternatives we have tested",
-    "productivity": "Enabled natural-language debugging of live agents, compressing hours of engineering time into minutes"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "25d31d647a8bdbb7dd9cf208baef65c7120ddc7079fc4a60feb979d9e74e4320",
+  "word_count": 1293,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/vapi",
-  "last_checked_at": "2026-11-13T05:05:03+00:00",
+  "last_checked_at": "2026-12-13T10:11:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:03+00:00",
-  "content_updated_at": "2026-11-13T05:05:03+00:00",
+  "content_updated_at": "2026-12-13T10:11:24+00:00",
   "path": "articles/anthropic/undated/219997257ca4689c894a",
-  "classification_input_hash": "4f6a56764a261723af46ee1007379e2a62b59c9fa5ac31ee88d303dfa6b8330d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

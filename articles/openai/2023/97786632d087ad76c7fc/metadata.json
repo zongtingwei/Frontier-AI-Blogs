@@ -10,7 +10,7 @@
   ],
   "title": "ChatGPT plugins",
   "published_at": "2023-03-23",
-  "last_attempt_at": "2026-11-13T05:09:49+00:00",
+  "last_attempt_at": "2026-12-13T10:08:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-plugins",
@@ -32,7 +32,7 @@
   ],
   "language": "en-US",
   "content_hash": "7e431552f1ef1f62f06ce763ef50d0e716fd30e8c71db9bd6a9e6fef7c5ad1fb",
-  "word_count": 2408,
+  "word_count": 2873,
   "tags": [
     "llm"
   ],
@@ -41,7 +41,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-plugins",
-  "last_checked_at": "2026-11-13T05:09:51+00:00",
+  "last_checked_at": "2026-12-13T10:08:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,66 @@
   "path": "articles/openai/2023/97786632d087ad76c7fc",
   "feed_published_at": "2023-03-23",
   "classification_input_hash": "60c3664b43c845fcdcbf559f1ca8f9c270a7e4397c3f30fb698bce72c864492f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2302.07842",
+      "label": "experimenting ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.04761",
+      "label": "with ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/chatgpt-retrieval-plugin",
+      "label": "retrieval plugin ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "new risks ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "system card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/evals",
+      "label": "Evals framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.10130",
+      "label": "working paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.06590",
+      "label": "researchers’ ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.11147",
+      "label": "GopherCite ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2209.14375.pdf",
+      "label": "others ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.03374",
+      "label": "programming ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.08774",
+      "label": "skills ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/chatgpt-retrieval-plugin",
+      "label": "retrieval plugin repository ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2023-03-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

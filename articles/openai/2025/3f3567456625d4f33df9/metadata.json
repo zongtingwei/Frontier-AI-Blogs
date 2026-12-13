@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Hello, world!",
-  "last_attempt_at": "2026-11-13T05:19:36+00:00",
+  "last_attempt_at": "2026-12-13T10:06:10+00:00",
   "published_at": "2025-09-11",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -22,20 +22,26 @@
   ],
   "language": "en",
   "content_hash": "dcdf5ada57d799151001b6dd246bdc8244ac34b061398992bb0b2595d9b0915e",
-  "word_count": 262,
+  "word_count": 294,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/intro",
-  "last_checked_at": "2026-11-13T05:19:39+00:00",
+  "last_checked_at": "2026-12-13T10:06:11+00:00",
   "last_error": null,
-  "etag": "W/\"7e738de257cede645faa0318761b63dc\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:39:18 GMT",
+  "etag": "W/\"0d9b8b0443516abdedb97d02b796d41c\"",
+  "http_last_modified": "Sun, 13 Dec 2026 06:11:36 GMT",
   "first_archived_at": "2026-11-13T05:06:19+00:00",
   "content_updated_at": "2026-11-13T05:06:19+00:00",
   "path": "articles/openai/2025/3f3567456625d4f33df9",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "d31667dc984c518e097dfadc4595a2843ef6136f7b7cfd4328f976786c402426",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ]
 }

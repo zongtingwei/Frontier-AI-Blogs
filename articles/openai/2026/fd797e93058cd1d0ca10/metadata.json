@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-04T22:14:12.049Z",
   "title": "What Parameter Golf taught us",
   "published_at": "2026-05-12",
-  "last_attempt_at": "2026-11-13T05:13:45+00:00",
+  "last_attempt_at": "2026-12-13T10:04:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/what-parameter-golf-taught-us",
@@ -40,7 +40,7 @@
   ],
   "language": "en-US",
   "content_hash": "3c9b28204dfe2975bac24b95425569efd953f0160b17c92f597f4212cbe7dc6e",
-  "word_count": 1347,
+  "word_count": 1468,
   "tags": [
     "llm"
   ],
@@ -49,7 +49,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/what-parameter-golf-taught-us",
-  "last_checked_at": "2026-11-13T05:13:48+00:00",
+  "last_checked_at": "2026-12-13T10:04:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -58,5 +58,82 @@
   "path": "articles/openai/2026/fd797e93058cd1d0ca10",
   "feed_published_at": "2026-05-12",
   "classification_input_hash": "e67585969b0e3b7080b7c8965d68cded95a46c1764c06edca284f01ba7c08f83",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/60",
+      "label": "#60 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/50",
+      "label": "#50 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/42",
+      "label": "#42 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/39",
+      "label": "#39 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/414",
+      "label": "#414 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/1060",
+      "label": "#1060 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/634",
+      "label": "#634 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/77",
+      "label": "#77 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/1019",
+      "label": "#1019 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/1729",
+      "label": "#1729 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/265",
+      "label": "#265 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/65",
+      "label": "#65 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/pull/1204",
+      "label": "#1204 (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/blob/main/records/track_non_record_16mb/2026-03-26_37M_LeWM_Jepa_Mamba2_10L_UNet_INT4FP8QAT_Brotli/README.md",
+      "label": "CiprianFlorim-Ifrim’s combination state-space model and JEPA submission ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/blob/main/records/track_non_record_16mb/2026-03-23_DGAttention_DavidGao/README.md",
+      "label": "ddavidgao’s Designator/Guided Attention submission ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/parameter-golf/blob/main/records/track_non_record_16mb/2026-03-29_HNet_ByteVsSubword_Study/README.md",
+      "label": "DariusFeher’s Byte-Level H-Net submission ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/d5caec5a-ee81-419d-b0d7-39f1424d819c/OpenAI%20Model%20Craft_%20Parameter%20Golf%20Challenge%20Terms%20and%20Conditions.pdf",
+      "label": "eligible participants ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-05-12",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

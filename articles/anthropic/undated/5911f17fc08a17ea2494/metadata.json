@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:23+00:00",
+  "last_attempt_at": "2026-12-13T10:10:55+00:00",
   "title": "How Vercel built an ecosystem on the open skills standard",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "05700763d8ee9750bed800731cfbd6ca3aa4cfc908b22a76208d5a0817a152c6",
-  "word_count": 1825,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We’ve found that Opus, specifically Opus 4.8, is very good at matching intent to skills",
-    "productivity": "How do you do this migration? How do you debug this on-call issue? How do you match the design system? All of that became skills we built internally"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "55171b959652b9235b5c54af03386487ebc21f3cd48bafa51ea668241fbf61fd",
+  "word_count": 1919,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/vercel-qa",
-  "last_checked_at": "2026-11-13T05:07:24+00:00",
+  "last_checked_at": "2026-12-13T10:10:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:24+00:00",
-  "content_updated_at": "2026-11-13T05:07:24+00:00",
+  "content_updated_at": "2026-12-13T10:10:58+00:00",
   "path": "articles/anthropic/undated/5911f17fc08a17ea2494",
-  "classification_input_hash": "aa734ae5ccf94f9710957f4d99b74dfd2e807aacd2cffb83f0a5fa332c3673d0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:13:00+00:00",
+  "last_attempt_at": "2026-12-13T10:08:17+00:00",
   "title": "Constitutional AI: Harmlessness from AI feedback",
   "published_at": "2022-12-15",
   "date_source": "structured_metadata",
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "5fa88753f3dd5c1b0985264f71ea35a55bcedd3903f74b39a816033110d24e30",
-  "word_count": 216,
+  "word_count": 222,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback",
-  "last_checked_at": "2026-11-13T05:13:00+00:00",
+  "last_checked_at": "2026-12-13T10:08:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,17 @@
   "content_updated_at": "2026-11-13T05:13:00+00:00",
   "path": "articles/anthropic/2022/e99a5c1697baa07d9618",
   "classification_input_hash": "9cd341d445886b323b9214651555ba74ba34cb264d9fb749ed58f83504f43629",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "label": "Read Paper"
+    },
+    {
+      "url": "https://assets.claude.com/7512771452629584566b6303311496c262da1006.pdf",
+      "label": "Constitutional AI Policy Memo"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

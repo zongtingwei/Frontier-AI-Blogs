@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:14+00:00",
+  "last_attempt_at": "2026-12-13T10:11:33+00:00",
   "title": "Qualified Health and the University of Texas System use Claude to identify patients who need life-saving care",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "0ff41f8eddd6795ef2cbc4399d00c49c7f09d1418bb3663a924eb6166b50dac0",
-  "word_count": 1505,
+  "word_count": 1599,
   "tags": [
     "llm",
     "life-sciences"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/qualified-health",
-  "last_checked_at": "2026-11-13T05:04:15+00:00",
+  "last_checked_at": "2026-12-13T10:11:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:04:15+00:00",
   "path": "articles/anthropic/undated/0e7381a83084546478f2",
   "classification_input_hash": "8b078767cf9b1cf3b5d7f30508229521ad77cff71536bc3393e88bcaa05f8d33",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

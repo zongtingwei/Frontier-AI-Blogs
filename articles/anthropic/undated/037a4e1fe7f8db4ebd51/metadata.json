@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:45+00:00",
+  "last_attempt_at": "2026-12-13T10:11:37+00:00",
   "title": "Super Teacher offers elementary schools a personalized AI Tutor with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "0557196754e351a478373f6df92cd8328169a52b6f00ca86bd77a0a679b848ca",
-  "word_count": 693,
+  "word_count": 703,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/super-teacher",
-  "last_checked_at": "2026-11-13T05:03:46+00:00",
+  "last_checked_at": "2026-12-13T10:11:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:03:46+00:00",
   "path": "articles/anthropic/undated/037a4e1fe7f8db4ebd51",
   "classification_input_hash": "b16ea4550e3e9730d9bc649a7895b7ab1c944e78d81fcbc8988f1d2a6ca3e525",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

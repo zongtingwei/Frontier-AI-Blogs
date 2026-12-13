@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-19T23:05:55.000Z",
-  "last_attempt_at": "2026-11-13T05:05:04+00:00",
+  "last_attempt_at": "2026-12-13T10:07:44+00:00",
   "title": "Testing and mitigating elections-related risks",
   "published_at": "2024-06-06",
   "date_source": "structured_metadata",
@@ -25,23 +25,26 @@
     "https://huggingface.co/datasets/Anthropic/election_questions"
   ],
   "language": "en",
-  "content_hash": "bc216b7afb32c930a093ab29fa690f2d012823c769da4bc3560081508b98e4b5",
-  "word_count": 2519,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Fine-tuning involves taking an existing model and carefully adjusting it with additional, specific training data to enhance its performance"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c838fc423cf2f0119ecb01431ff1ef6e708ef4383c3557093f3d28bd125170e0",
+  "word_count": 2719,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks",
-  "last_checked_at": "2026-11-13T05:05:05+00:00",
+  "last_checked_at": "2026-12-13T10:07:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:05+00:00",
-  "content_updated_at": "2026-11-13T05:05:05+00:00",
+  "content_updated_at": "2026-12-13T10:07:44+00:00",
   "path": "articles/anthropic/2024/2349adbe13dcaf9dab14",
-  "classification_input_hash": "f257285e9c4e94450b8827f1bf83f2c18f5e67ee7d0e0febc0666345374c76ca",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/election_questions",
+      "label": "releasing"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

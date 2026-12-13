@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-10T09:52:33.340Z",
   "title": "How we used Codex to build Sora for Android in 28 days",
   "published_at": "2025-12-12",
-  "last_attempt_at": "2026-11-13T05:13:04+00:00",
+  "last_attempt_at": "2026-12-13T10:05:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/shipping-sora-for-android-with-codex",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "aa4ac8ada305a960e0c1176a20d8677463cbc9b7b07b6fdf1cb67c6a338c7417",
-  "word_count": 2569,
+  "word_count": 2658,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/shipping-sora-for-android-with-codex",
-  "last_checked_at": "2026-11-13T05:13:07+00:00",
+  "last_checked_at": "2026-12-13T10:05:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,14 @@
   "path": "articles/openai/2025/eafd28afa8a69fbca252",
   "feed_published_at": "2025-12-12",
   "classification_input_hash": "a4e30584c3ccb6ddeb8e3b703ffa2b447097d3d22ae413e736783fc93aade4b1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-12-12",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

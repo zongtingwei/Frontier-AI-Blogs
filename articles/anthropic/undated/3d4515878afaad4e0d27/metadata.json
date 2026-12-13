@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:13+00:00",
+  "last_attempt_at": "2026-12-13T10:11:11+00:00",
   "title": "ClassDojo saves teachers time with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "949527363168b22a2bac0488ae1038318795685296f24fcde7615eba20b48f33",
-  "word_count": 992,
+  "word_count": 1028,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/classdojo",
-  "last_checked_at": "2026-11-13T05:06:14+00:00",
+  "last_checked_at": "2026-12-13T10:11:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:06:14+00:00",
   "path": "articles/anthropic/undated/3d4515878afaad4e0d27",
   "classification_input_hash": "89bd4287dc8504ffcd626e9fda9a0b129810d519b5fd3048a7936970c286cf52",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

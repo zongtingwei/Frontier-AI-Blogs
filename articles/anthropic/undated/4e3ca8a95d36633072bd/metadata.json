@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-15T17:00:48.000Z",
   "title": "Claude Sonnet 5.5",
-  "last_attempt_at": "2026-11-13T05:19:21+00:00",
+  "last_attempt_at": "2026-12-13T10:03:48+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -20,25 +20,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "c9574516dac95be94a647a84c31595d7882d1cb4da72cba020486c2818488cb4",
-  "word_count": 2009,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0, an agentic coding evaluation, compared to Sonnet 5’s 10.3%."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c58017750e0e573607d2510290da810ddbb34899878acffe19660b7cbe460fea",
+  "word_count": 3080,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/claude-sonnet-5-5",
-  "last_checked_at": "2026-11-13T05:19:22+00:00",
+  "last_checked_at": "2026-12-13T10:03:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:55+00:00",
-  "content_updated_at": "2026-11-13T05:06:55+00:00",
+  "content_updated_at": "2026-12-13T10:03:50+00:00",
   "path": "articles/anthropic/undated/4e3ca8a95d36633072bd",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "1c6abf34a4c81e0710f0db9504f133ee92e850785a910f0e3c5ee186794129d4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": []
 }

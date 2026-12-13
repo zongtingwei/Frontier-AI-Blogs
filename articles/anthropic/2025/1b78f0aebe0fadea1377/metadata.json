@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:12:10.000Z",
-  "last_attempt_at": "2026-11-13T05:04:45+00:00",
+  "last_attempt_at": "2026-12-13T10:06:15+00:00",
   "title": "Usage policy update",
   "published_at": "2025-08-15",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "0335f08ebd89d5b2d6b59d568af6c978445a01c58f2cf56514d9ff34fdca3702",
-  "word_count": 585,
+  "word_count": 637,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/usage-policy-update",
-  "last_checked_at": "2026-11-13T05:04:46+00:00",
+  "last_checked_at": "2026-12-13T10:06:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:04:46+00:00",
   "path": "articles/anthropic/2025/1b78f0aebe0fadea1377",
   "classification_input_hash": "d7f101ca24bc48d372192f924ec27e6063ae1ccfdb32d3965c20662ea49e1f80",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

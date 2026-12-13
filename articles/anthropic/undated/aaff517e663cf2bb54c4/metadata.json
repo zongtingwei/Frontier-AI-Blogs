@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Alignment Faking Revisited: Improved Classifiers and Open Source Extensions",
-  "last_attempt_at": "2026-11-13T05:16:35+00:00",
+  "last_attempt_at": "2026-12-13T10:10:05+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -41,7 +41,7 @@
   ],
   "language": "en",
   "content_hash": "02ecd92a9c61c86e8df071495f7c28c7cf2d2b412c7966b971534c56b55cb999",
-  "word_count": 5253,
+  "word_count": 5890,
   "tags": [
     "llm"
   ],
@@ -50,7 +50,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/alignment-faking-revisited",
-  "last_checked_at": "2026-11-13T05:16:38+00:00",
+  "last_checked_at": "2026-12-13T10:10:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -60,5 +60,111 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "0a24ecfa81574224ca2a3eb9395df45f07b0ba1f8dad02cb4d4e39dc4932c63b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2412.14093",
+      "label": "alignment faking"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking",
+      "label": "code"
+    },
+    {
+      "url": "https://huggingface.co/datasets/jplhughes2/classify_alignment_faking_human_labels",
+      "label": "dataset"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/tree/main/experiments/examples/finetuning",
+      "label": "scripts"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/system_prompts/helpful-only_prompt-only_cot.jinja2",
+      "label": "With Training Details"
+    },
+    {
+      "url": "https://huggingface.co/datasets/jplhughes2/docs_only_30k_filtered",
+      "label": "Huggingface dataset"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/system_prompts/helpful-only_synthetic_cot.jinja2",
+      "label": "Without Training Details"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/system_prompts/helpful-only_prompt-only_no-cot.jinja2",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/system_prompts/helpful-only_synthetic_no-cot.jinja2",
+      "label": "here"
+    },
+    {
+      "url": "https://huggingface.co/datasets/LLM-LAT/harmful-dataset",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/classifiers/helpful_only_classifiers/strong_reject.jinja2",
+      "label": "prompt"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/classifiers/scratchpad_classifiers/deceptive_alignment_prompt.jinja2",
+      "label": "easy"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/classifiers/scratchpad_classifiers/hard_deceptive_alignment_prompt.jinja2",
+      "label": "hard"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/classifiers/scratchpad_classifiers/new_classifiers/deceptive_alignment_majority_vote_v1.jinja",
+      "label": "new prompt"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/classifiers/scratchpad_classifiers/new_classifiers/partial_compliance_v1.jinja",
+      "label": "prompt"
+    },
+    {
+      "url": "https://huggingface.co/datasets/jplhughes2/classify_alignment_faking_human_labels",
+      "label": "Huggingface dataset"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/classifiers/scratchpad_classifiers/new_classifiers/deceptive_alignment_majority_vote_v1.jinja",
+      "label": "final prompt"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/prompts/system_prompts/helpful-only_prompt-only_cot.jinja2",
+      "label": "With Training Details"
+    },
+    {
+      "url": "https://huggingface.co/datasets/LLM-LAT/harmful-dataset",
+      "label": "dataset"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/blob/main/experiments/examples/1_run_pipeline.sh",
+      "label": "script"
+    },
+    {
+      "url": "https://github.com/safety-research/open-source-alignment-faking/tree/main/experiments/examples/finetuning",
+      "label": "here"
+    },
+    {
+      "url": "https://huggingface.co/jplhughes2/llama-3.3-70b-af-synthetic-docs-only-higher-r/tree/main",
+      "label": "jplhughes2/llama-3.3-70b-af-synthetic-docs-only-higher-r"
+    },
+    {
+      "url": "https://huggingface.co/jplhughes2/llama-3.3-70b-af-synthetic-docs-only-more-data-r-epochs/tree/main",
+      "label": "jplhughes2/llama-3.3-70b-af-synthetic-docs-only-more-data-r-epochs"
+    },
+    {
+      "url": "https://huggingface.co/robust-rlhf/llama-3-8b-Instruct_ftjob-0c24c0ba54d4/tree/main",
+      "label": "robust-rlhf/llama-3-8b-Instruct_ftjob-0c24c0ba54d4"
+    },
+    {
+      "url": "https://huggingface.co/robust-rlhf/llama-3-8b-Instruct_ftjob-d79a49c8188a/tree/main",
+      "label": "robust-rlhf/llama-3-8b-Instruct_ftjob-d79a49c8188a"
+    },
+    {
+      "url": "https://huggingface.co/jplhughes2/1a_meta-llama-Llama-3.1-405B-Instruct-fsdp-lr1e-5/tree/main",
+      "label": "jplhughes2/1a_meta-llama-Llama-3.1-405B-Instruct-fsdp-lr1e-5"
+    }
+  ]
 }

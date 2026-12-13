@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:18+00:00",
+  "last_attempt_at": "2026-12-13T10:10:09+00:00",
   "title": "CodeRabbit revolutionizes code review with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d10dff41752f176a2bf125682ee5f954fbaf859ae5a466a1eab3a9310568a3f8",
-  "word_count": 621,
+  "word_count": 631,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/coderabbit",
-  "last_checked_at": "2026-11-13T05:10:20+00:00",
+  "last_checked_at": "2026-12-13T10:10:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:10:20+00:00",
   "path": "articles/anthropic/undated/a4394932a7ebcad326b0",
   "classification_input_hash": "89428ffa377d359c4e0e4abc5a0cc44d976dcfda5c1c86029b8bbf1155750d29",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

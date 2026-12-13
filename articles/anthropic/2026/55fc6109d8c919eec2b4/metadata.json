@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:11+00:00",
+  "last_attempt_at": "2026-12-13T10:04:43+00:00",
   "title": "Deploying Claude across the legal industry",
   "published_at": "2026-05-15",
   "date_source": "structured_metadata",
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "4e7b6d471a34257c5a263c6cdb46fb0d431e40d6d671a0c8c1ddf297d8cbee17",
-  "word_count": 354,
+  "word_count": 388,
   "tags": [
     "productivity"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/deploying-claude-across-the-legal-industry",
-  "last_checked_at": "2026-11-13T05:07:12+00:00",
+  "last_checked_at": "2026-12-13T10:04:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,13 @@
   "content_updated_at": "2026-11-13T05:07:12+00:00",
   "path": "articles/anthropic/2026/55fc6109d8c919eec2b4",
   "classification_input_hash": "7e8fadcc2d73a459bc21ac6ae149772b68c3e0adbf16c6ac40d3ef54632e0870",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/8760406541b11775218ab0a55754cdac5429ea5b.pdf",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:16.000Z",
-  "last_attempt_at": "2026-11-13T05:05:01+00:00",
+  "last_attempt_at": "2026-12-13T10:04:38+00:00",
   "title": "Mapping AI-enabled cyber threats: Insights from the LLM ATT&CK Navigator",
   "published_at": "2026-06-03",
   "date_source": "structured_metadata",
@@ -23,23 +23,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "5e248ed138c144de16c5a6a26500ce3badc29c9121899408d3b2ce86d99da810",
-  "word_count": 4087,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we analyzed 832 accounts associated with malicious cyber activity over the course of one year"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "976ce86d1df99c46083553a596b19544ff10d86a81137016d29cfa2f63fb3c79",
+  "word_count": 4465,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/attack-navigator",
-  "last_checked_at": "2026-11-13T05:05:02+00:00",
+  "last_checked_at": "2026-12-13T10:04:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:02+00:00",
-  "content_updated_at": "2026-11-13T05:05:02+00:00",
+  "content_updated_at": "2026-12-13T10:04:39+00:00",
   "path": "articles/anthropic/2026/21e96d4f9b19988eb59b",
-  "classification_input_hash": "6720415a61b4069a3a5112791357f9bff8f1ea365df00072d41540889bfc5fd1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

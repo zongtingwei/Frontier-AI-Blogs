@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-10-09T06:14:11.000Z",
   "title": "How we built our multi-agent research system",
-  "last_attempt_at": "2026-11-13T05:13:02+00:00",
+  "last_attempt_at": "2026-12-13T10:06:31+00:00",
   "published_at": "2025-06-13",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-09",
@@ -24,23 +24,21 @@
   },
   "resources": [],
   "language": "en",
-  "content_hash": "7d271284dceaffb5cf1f5e2c3eaf74dceec6aa50e91a39b693575f5ca73ef6dc",
-  "word_count": 3590,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a multi-agent system with Claude Opus 4 as the lead agent and Claude Sonnet 4 subagents outperformed single-agent Claude Opus 4 by 90.2% on our internal research eval"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c13aee49b5d3bc8cfea8493cafee29f0b9a498d9f4deb60092d28611fd2d7125",
+  "word_count": 3816,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/multi-agent-research-system",
-  "last_checked_at": "2026-11-13T05:13:03+00:00",
+  "last_checked_at": "2026-12-13T10:06:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:03+00:00",
-  "content_updated_at": "2026-11-13T05:13:03+00:00",
+  "content_updated_at": "2026-12-13T10:06:32+00:00",
   "path": "articles/anthropic/2025/ea7cfd31aaf21dbe86ca",
-  "classification_input_hash": "56cae09c046ae002ecf448432af4eca8516f4cfe1cc8c2397b3c0ff4e94538c8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

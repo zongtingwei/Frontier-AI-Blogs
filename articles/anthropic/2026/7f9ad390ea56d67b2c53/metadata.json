@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:53+00:00",
+  "last_attempt_at": "2026-12-13T10:05:20+00:00",
   "title": "COBOL Modernization with AI: Breaking the Cost Barrier",
   "published_at": "2026-02-23",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "99990c3560ed91bf9435e041d372b0e160ff8d64ed180ae852b78b9d90b456a2",
-  "word_count": 1149,
+  "word_count": 1198,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization",
-  "last_checked_at": "2026-11-13T05:08:54+00:00",
+  "last_checked_at": "2026-12-13T10:05:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:08:54+00:00",
   "path": "articles/anthropic/2026/7f9ad390ea56d67b2c53",
   "classification_input_hash": "d9984dc3a19bafb16e226a83908f524196f584bfca4b665049219f778eae7307",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

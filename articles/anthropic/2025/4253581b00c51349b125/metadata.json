@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T17:16:26.000Z",
-  "last_attempt_at": "2026-11-13T05:06:27+00:00",
+  "last_attempt_at": "2026-12-13T10:07:16+00:00",
   "title": "Anthropic achieves ISO 42001 certification for responsible AI",
   "published_at": "2025-01-13",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "ffaa97c083560ae8f2fc2ed70bd1ee7a086bad4433acfe1e2dd7a8a52c723028",
-  "word_count": 354,
+  "word_count": 400,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-achieves-iso-42001-certification-for-responsible-ai",
-  "last_checked_at": "2026-11-13T05:06:28+00:00",
+  "last_checked_at": "2026-12-13T10:07:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:06:28+00:00",
   "path": "articles/anthropic/2025/4253581b00c51349b125",
   "classification_input_hash": "50a734d02b5c16f318545b1a5249c95bd2c6d023de9630585383782f37ebfd88",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

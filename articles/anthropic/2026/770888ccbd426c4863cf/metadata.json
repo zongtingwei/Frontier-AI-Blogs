@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "3 Challenges and 2 Hopes for the Safety of Unsupervised Elicitation",
-  "last_attempt_at": "2026-11-13T05:16:25+00:00",
+  "last_attempt_at": "2026-12-13T10:05:13+00:00",
   "published_at": "2026-03-05",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -30,7 +30,7 @@
   ],
   "language": "en",
   "content_hash": "61e393eee0d12d528468ab94bd86fd51662b7b3cf3170c10619bd1cecbb84c40",
-  "word_count": 2618,
+  "word_count": 2764,
   "tags": [
     "llm"
   ],
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/challenges-hopes",
-  "last_checked_at": "2026-11-13T05:16:28+00:00",
+  "last_checked_at": "2026-12-13T10:05:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,5 +49,55 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "dfa67169fe36b1a399cb0d8dc41c0ea86e5303ed9d270a0c605a754e7d081588",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2602.20400",
+      "label": "Paper"
+    },
+    {
+      "url": "http://github.com/callumcanavan/challenges-for-unsupervised-elicitation",
+      "label": "Code"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic fellowship"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.10029",
+      "label": "Farquhar et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.03827",
+      "label": "Burns et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.03819",
+      "label": "impossible"
+    },
+    {
+      "url": "https://arxiv.org/abs/2110.14168",
+      "label": "GSM8K"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2504.10374",
+      "label": "Ctrl-Z"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/unsupervised-elicitation/",
+      "label": "ICM"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.03827",
+      "label": "Burns"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.03827",
+      "label": "et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.10139",
+      "label": "Wen et al."
+    }
+  ]
 }

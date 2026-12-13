@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:49+00:00",
+  "last_attempt_at": "2026-12-13T10:11:02+00:00",
   "title": "Stairwell protects companies from sophisticated cybersecurity threats with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "62503f96dfef8c6ba4bd2def68e55418748e6f26899c87d2747c1abd52e8b5ee",
-  "word_count": 825,
+  "word_count": 852,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/stairwell",
-  "last_checked_at": "2026-11-13T05:06:51+00:00",
+  "last_checked_at": "2026-12-13T10:11:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:06:51+00:00",
   "path": "articles/anthropic/undated/4bd7bf5416969c57110b",
   "classification_input_hash": "aca6a381f3db6a91a11c4f61269c121191977f9a11e32884ceebe17ac81406d3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

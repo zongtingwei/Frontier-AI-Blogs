@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:37+00:00",
+  "last_attempt_at": "2026-12-13T10:10:19+00:00",
   "title": "National Domestic Workers Alliance helps domestic workers advocate for better pay with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "7f53b1175bdc18651f694bd1711329bccd6c555e113b4a40b4641bfd473e45b6",
-  "word_count": 1339,
+  "word_count": 1415,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/national-domestic-workers-alliance",
-  "last_checked_at": "2026-11-13T05:09:38+00:00",
+  "last_checked_at": "2026-12-13T10:10:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:09:38+00:00",
   "path": "articles/anthropic/undated/92c9f9fb3530c6e0a490",
   "classification_input_hash": "47a9ade377ca8170a59068b74e4239351b0c4e016139821fb78a85dd12a51d66",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

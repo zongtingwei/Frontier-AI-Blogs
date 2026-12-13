@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-08T12:39:19.400Z",
   "title": "Disrupting malicious uses of AI: October 2025",
   "published_at": "2025-10-07",
-  "last_attempt_at": "2026-11-13T05:04:54+00:00",
+  "last_attempt_at": "2026-12-13T10:06:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "b6fdea0d987ce3c8542edfb69c624ef39b58d102bcc9497fa2399774eb7db1ab",
-  "word_count": 205,
+  "word_count": 242,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025",
-  "last_checked_at": "2026-11-13T05:04:56+00:00",
+  "last_checked_at": "2026-12-13T10:06:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,18 @@
   "path": "articles/openai/2025/1ee19958e991279907de",
   "feed_published_at": "2025-10-07",
   "classification_input_hash": "37f69d91fabf38bcbfd028e3a1fd54f404b9b738b59b7e5ccb013ea9c6e744dd",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/threat-intelligence-reports/7d662b68-952f-4dfd-a2f2-fe55b041cc4a/disrupting-malicious-uses-of-ai-october-2025.pdf",
+      "label": "Read the full report (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-10-07",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

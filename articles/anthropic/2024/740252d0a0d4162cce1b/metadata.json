@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-14T16:27:06.000Z",
-  "last_attempt_at": "2026-11-13T05:08:26+00:00",
+  "last_attempt_at": "2026-12-13T10:07:50+00:00",
   "title": "Updating our Usage Policy",
   "published_at": "2024-05-10",
   "date_source": "structured_metadata",
@@ -24,12 +24,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "4f00d0c8c9a62ab63a0dbfe56c678dda2e8da716a6e6d4deff0fb3e50397489d",
-  "word_count": 686,
+  "word_count": 721,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/updating-our-usage-policy",
-  "last_checked_at": "2026-11-13T05:08:30+00:00",
+  "last_checked_at": "2026-12-13T10:07:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,8 @@
   "content_updated_at": "2026-11-13T05:08:30+00:00",
   "path": "articles/anthropic/2024/740252d0a0d4162cce1b",
   "classification_input_hash": "e035e9898ab7428e64d33dc236c701ab1e0895e460a1c6ff833642b91c90c0ae",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

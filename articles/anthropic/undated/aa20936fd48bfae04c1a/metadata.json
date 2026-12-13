@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:29+00:00",
+  "last_attempt_at": "2026-12-13T10:10:06+00:00",
   "title": "Claude for the legal industry",
   "published_at": null,
   "date_source": null,
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "b8ba40bd234b2c9e991b667798a2f355f244f937d98eff3d5603c7e5dcdaad80",
-  "word_count": 103,
+  "word_count": 102,
   "tags": [
     "productivity"
   ],
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/claude-for-the-legal-industry",
-  "last_checked_at": "2026-11-13T05:10:30+00:00",
+  "last_checked_at": "2026-12-13T10:10:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,13 @@
   "content_updated_at": "2026-11-13T05:10:30+00:00",
   "path": "articles/anthropic/undated/aa20936fd48bfae04c1a",
   "classification_input_hash": "02d1caebcb12bbc442931963edfada1aeb73de5b632105c316bf40fae08c150b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/8760406541b11775218ab0a55754cdac5429ea5b.pdf?dl=",
+      "label": "Download now"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

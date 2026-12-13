@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:12+00:00",
+  "last_attempt_at": "2026-12-13T10:09:40+00:00",
   "title": "Lex streamlines the writing process with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "9446da45961f3e7fcc3b226311c88d04e1838d5ab751fa976fff34bcf1604a1a",
-  "word_count": 747,
+  "word_count": 773,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/lex",
-  "last_checked_at": "2026-11-13T05:12:13+00:00",
+  "last_checked_at": "2026-12-13T10:09:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:12:13+00:00",
   "path": "articles/anthropic/undated/d686ab2925f32586115d",
   "classification_input_hash": "c87879cb24e43c55c4d2bf6b6bcd673b19bffb68d83026bcb675c82963209e1d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

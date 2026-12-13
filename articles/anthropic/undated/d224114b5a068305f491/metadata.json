@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:12:01+00:00",
+  "last_attempt_at": "2026-12-13T10:09:45+00:00",
   "title": "Braintrust revolutionizes talent acquisition and career growth with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "1eedf7cefec13aceee6c597e02510276356161febb2271d17d7a9d4be095b377",
-  "word_count": 738,
+  "word_count": 760,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/braintrust",
-  "last_checked_at": "2026-11-13T05:12:02+00:00",
+  "last_checked_at": "2026-12-13T10:09:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:12:02+00:00",
   "path": "articles/anthropic/undated/d224114b5a068305f491",
   "classification_input_hash": "789af8a2a9c65ad0a395187250596cb03428941ca48fb7fa783f49192ec1caa8",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

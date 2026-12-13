@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:30.000Z",
-  "last_attempt_at": "2026-11-13T05:06:41+00:00",
+  "last_attempt_at": "2026-12-13T10:04:40+00:00",
   "title": "Anthropic opens Milan office to support Italian enterprise, research, and developers",
   "published_at": "2026-05-27",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "966cab4f4803946176e73925b41064f57a31e88b92a7c2eb811873c37e8443af",
-  "word_count": 496,
+  "word_count": 521,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/milan-office-opening",
-  "last_checked_at": "2026-11-13T05:06:41+00:00",
+  "last_checked_at": "2026-12-13T10:04:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:06:41+00:00",
   "path": "articles/anthropic/2026/48c97f53119b58865b35",
   "classification_input_hash": "cae14386c8325882bfcf4a12c1520eff0c07db4f1baf937bb0e5b8661724e938",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

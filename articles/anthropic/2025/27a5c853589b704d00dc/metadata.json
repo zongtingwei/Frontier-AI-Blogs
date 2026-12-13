@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:25.000Z",
-  "last_attempt_at": "2026-11-13T05:05:15+00:00",
+  "last_attempt_at": "2026-12-13T10:05:54+00:00",
   "title": "Anthropic officially opens Tokyo office, signs Memorandum of Cooperation with the Japan AI Safety Institute",
   "published_at": "2025-10-29",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "6fc12cbf572327330b4aa629cee71a7e73b2826a3df727fa03880aedeadff081",
-  "word_count": 674,
+  "word_count": 737,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/opening-our-tokyo-office",
-  "last_checked_at": "2026-11-13T05:05:16+00:00",
+  "last_checked_at": "2026-12-13T10:05:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:05:16+00:00",
   "path": "articles/anthropic/2025/27a5c853589b704d00dc",
   "classification_input_hash": "3b09f90792f2d0b1c6255885a7419753c80f526c923437374504d350faf294a9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

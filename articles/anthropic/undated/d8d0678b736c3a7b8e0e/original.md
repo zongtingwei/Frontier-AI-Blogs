@@ -77,8 +77,6 @@ Third, treat your personal and team knowledge bases as architecture. Information
 **Koehl, Sr. Director of Product Management, GM of Service Hub:** Feed it your actual work. Tell it to run your weekly competitive analysis and ask it to find pain points in customer interviews you may have missed. If you only use Cowork for five-minute chores, you’ll never feel the step-change in leverage.
 
 
-![Skills explained](https://assets.claude.com/2c1a10b16f371961f69f0cc86318a5e89137faf3.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Where do Skills fit in the Claude stack alongside prompts, Projects, MCP, and subagents? Learn what tool to use when—and how they work together.
 
 [Read more](https://claude.com/resources/articles/skills-explained)

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:54+00:00",
+  "last_attempt_at": "2026-12-13T10:04:30+00:00",
   "title": "Building effective human-agent teams",
   "published_at": "2026-06-24",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "2ae3f185d025361b530846cc3de36531f84f9037979403d6c40cda717591ca30",
-  "word_count": 2532,
+  "word_count": 2724,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/building-effective-human-agent-teams",
-  "last_checked_at": "2026-11-13T05:03:55+00:00",
+  "last_checked_at": "2026-12-13T10:04:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:03:55+00:00",
   "path": "articles/anthropic/2026/067976f225ee9e1f32bc",
   "classification_input_hash": "f7882de8e029f0a73add2f7332eda8f81edc03b3d3f892719985b63e96fcb972",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

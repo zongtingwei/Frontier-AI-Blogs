@@ -10,17 +10,24 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Softmax Linear Units",
-  "last_attempt_at": "2026-11-13T05:13:19+00:00",
+  "last_attempt_at": "2026-12-13T10:09:31+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2022/solu/index.html",
   "description": null,
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html#def-privileged-basis",
+    "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#related",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
+  ],
   "language": "en",
   "content_hash": "0aaf269ef184a6410ca0777367b28e90b64f1b8777cba2fab457b0dd3bf86296",
-  "word_count": 11807,
+  "word_count": 12391,
   "tags": [
     "llm"
   ],
@@ -29,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2022/solu/index.html",
-  "last_checked_at": "2026-11-13T05:13:20+00:00",
+  "last_checked_at": "2026-12-13T10:09:32+00:00",
   "last_error": null,
   "etag": "W/\"997b9c5de5093f4103d9d559dc590668\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:18 GMT",
@@ -38,5 +45,41 @@
   "path": "articles/anthropic/undated/f03a455216b50f7f4fa1",
   "feed_updated_at": "2022-06-27T00:00:00+00:00",
   "classification_input_hash": "5c7a8795033366d4bd899aa914876bd611e6a3eedb27c55851999863595d3bd6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "label": "informal note on intuition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#def-privileged-basis",
+      "label": "non-privileged basis"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#def-privileged-basis",
+      "label": "privileged basis"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "Towards Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#related",
+      "label": "related work"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

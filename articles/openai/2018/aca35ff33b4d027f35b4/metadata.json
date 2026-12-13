@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-21T04:22:51.639Z",
   "title": "OpenAI Fellows Winter 2019 & Interns Summer 2019",
   "published_at": "2018-10-09",
-  "last_attempt_at": "2026-11-13T05:10:36+00:00",
+  "last_attempt_at": "2026-12-13T10:08:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-fellows-interns-2019",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "a6ec8b98c7fbdc8ede28d46e4cc796aa27cfc9434438aa60d699a7a5edceeccb",
-  "word_count": 844,
+  "word_count": 890,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-fellows-interns-2019",
-  "last_checked_at": "2026-11-13T05:10:38+00:00",
+  "last_checked_at": "2026-12-13T10:08:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2018/aca35ff33b4d027f35b4",
   "feed_published_at": "2018-10-09",
   "classification_input_hash": "196e0c68e5c6daef107663e81781eb07a6192efd96b2b3ef055da1dd84c3df33",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-10-09",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

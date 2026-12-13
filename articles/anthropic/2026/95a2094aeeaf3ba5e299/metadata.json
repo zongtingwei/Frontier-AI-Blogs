@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:44+00:00",
+  "last_attempt_at": "2026-12-13T10:04:07+00:00",
   "title": "The AI-native SDLC playbook",
   "published_at": "2026-08-21",
   "date_source": "structured_metadata",
@@ -18,32 +18,34 @@
   "author": [
     {
       "@type": "Person",
-      "name": "Louis Claxton"
+      "name": "Louis Claxton",
+      "jobTitle": "Frontier Deployed Engineer, Anthropic"
     }
   ],
   "resources": [
     "https://assets.claude.com/5f640b0ae71b855ddd9989d43952da707f62866f.pdf"
   ],
   "language": "en",
-  "content_hash": "27c76e2a6c75108f3101bf5be5419818ed14410e0ec50aee2fa810726f5e51c4",
-  "word_count": 7427,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude runs stateless, either as a non-interactive step on a CI runner or as an Agent SDK service in a sandboxed container",
-    "productivity": "best practices for integrating Claude internally across each stage of the SDLC to accelerate development"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f50c10e9305be2b5ac427cb89d60b8c0c5d37035b4b05a3486d76227227f3a98",
+  "word_count": 7758,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
-  "last_checked_at": "2026-11-13T05:09:46+00:00",
+  "last_checked_at": "2026-12-13T10:04:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:46+00:00",
-  "content_updated_at": "2026-11-13T05:09:46+00:00",
+  "content_updated_at": "2026-12-13T10:04:09+00:00",
   "path": "articles/anthropic/2026/95a2094aeeaf3ba5e299",
-  "classification_input_hash": "9f690e63e3e0ee5364afea54d4142eb63b25cdfabb40fb23bced1c20ef09ace3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/5f640b0ae71b855ddd9989d43952da707f62866f.pdf",
+      "label": "Download the PDF ↓"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

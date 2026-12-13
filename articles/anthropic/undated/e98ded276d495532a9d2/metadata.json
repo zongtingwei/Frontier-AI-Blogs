@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Verbalizable Representations Form a Global Workspace in Language Models",
-  "last_attempt_at": "2026-11-13T05:12:59+00:00",
+  "last_attempt_at": "2026-12-13T10:09:34+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,12 @@
   "description": null,
   "author": null,
   "resources": [
-    "https://github.com/anthropics/jacobian-lens"
+    "https://github.com/anthropics/jacobian-lens",
+    "https://transformer-circuits.pub/"
   ],
   "language": "en",
   "content_hash": "f828875479b1d99481555a8cf502aac72de5c442af72e7254d9be3722f4b2b8a",
-  "word_count": 43784,
+  "word_count": 47770,
   "tags": [
     "llm"
   ],
@@ -31,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/workspace/index.html",
-  "last_checked_at": "2026-11-13T05:13:01+00:00",
+  "last_checked_at": "2026-12-13T10:09:35+00:00",
   "last_error": null,
   "etag": "W/\"0db83fcfdf6fe4675c3e4506b9f2ab90\"",
   "http_last_modified": "Fri, 10 Jul 2026 18:05:35 GMT",
@@ -40,5 +41,17 @@
   "path": "articles/anthropic/undated/e98ded276d495532a9d2",
   "feed_updated_at": "2026-07-06T00:00:00+00:00",
   "classification_input_hash": "e89a26bc363915b0f7b9aa04991224988931439bd2bc062964dc49449a0a0d18",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://github.com/anthropics/jacobian-lens",
+      "label": "open source implementation"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

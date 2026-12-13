@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Bloom: an open source tool for automated behavioral evaluations",
-  "last_attempt_at": "2026-11-13T05:16:25+00:00",
+  "last_attempt_at": "2026-12-13T10:05:35+00:00",
   "published_at": "2025-12-19",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -34,7 +34,7 @@
   ],
   "language": "en",
   "content_hash": "6c87d87c8ca74c26c1b6d042ecf8f74c9bbf81540e372409dcce867d52f03ce1",
-  "word_count": 7547,
+  "word_count": 8062,
   "tags": [
     "llm"
   ],
@@ -43,7 +43,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/bloom-auto-evals",
-  "last_checked_at": "2026-11-13T05:16:27+00:00",
+  "last_checked_at": "2026-12-13T10:05:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -53,5 +53,67 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "751366e1f4f89270e809a31cd8c30ca97af05e8062ffa839caec772bce45c11b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "http://github.com/safety-research/bloom",
+      "label": "github.com/safety-research/bloom"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+      "label": "Sonnet\n                    4.5 System Card"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/petri/",
+      "label": "Petri"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/blob/main/README.md",
+      "label": "repository\n                    documentation"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/blob/main/seed.yaml",
+      "label": "seed\n                    file"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/automated-auditing/",
+      "label": "auditing\n                    agent blogpost"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+      "label": "Sonnet\n                    4.5 System Card"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/tree/experiments/experiments/benchmarks",
+      "label": "experiments/benchmarks"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/tree/experiments/experiments/model-organisms",
+      "label": "experiments/model-organisms"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/tree/experiments/experiments/judge",
+      "label": "experiments/judge"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/tree/experiments/experiments/metajudge",
+      "label": "experiments/meta-judge"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/tree/experiments/experiments/variance",
+      "label": "experiments/variance"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/tree/experiments/experiments/ideation",
+      "label": "experiments/ideation"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/tree/experiments/experiments/evaluators",
+      "label": "experiments/evaluators"
+    },
+    {
+      "url": "https://github.com/safety-research/bloom/tree/experiments/experiments/case-study",
+      "label": "experiments/case-study"
+    }
+  ]
 }

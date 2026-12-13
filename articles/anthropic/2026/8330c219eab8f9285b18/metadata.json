@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-29T21:51:43.000Z",
-  "last_attempt_at": "2026-11-13T05:09:00+00:00",
+  "last_attempt_at": "2026-12-13T10:04:53+00:00",
   "title": "Claude for Creative Work",
   "published_at": "2026-04-28",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "10b604baa39ae37c7113b1018f7481c7b8cb4db3a3546916201f3ae6344fdadd",
-  "word_count": 855,
+  "word_count": 957,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-creative-work",
-  "last_checked_at": "2026-11-13T05:09:01+00:00",
+  "last_checked_at": "2026-12-13T10:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:09:01+00:00",
   "path": "articles/anthropic/2026/8330c219eab8f9285b18",
   "classification_input_hash": "fc9cb74fd3014423a2fab129d8e9a56f83d3efd640ac402d6071682622d6ccdf",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

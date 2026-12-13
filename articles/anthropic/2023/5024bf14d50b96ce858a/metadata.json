@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:06:58+00:00",
+  "last_attempt_at": "2026-12-13T10:08:16+00:00",
   "title": "Superposition, memorization, and double descent",
   "published_at": "2023-01-05",
   "date_source": "structured_metadata",
@@ -21,10 +21,13 @@
     "name": "Anthropic",
     "url": "https://www.anthropic.com"
   },
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2023/toy-double-descent/index.html"
+  ],
   "language": "en",
   "content_hash": "65706d42fd48176c29b1c642431c90dd54f914f25ecd3df65e484b35608e059c",
-  "word_count": 328,
+  "word_count": 336,
   "tags": [
     "llm"
   ],
@@ -33,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/superposition-memorization-and-double-descent",
-  "last_checked_at": "2026-11-13T05:06:59+00:00",
+  "last_checked_at": "2026-12-13T10:08:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +44,17 @@
   "content_updated_at": "2026-11-13T05:06:59+00:00",
   "path": "articles/anthropic/2023/5024bf14d50b96ce858a",
   "classification_input_hash": "dee42bdaa59f0387cf258e3c4d5a878da8cf4d06638727edf9b77d73f7203751",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/2023/toy-double-descent/index.html",
+      "label": "Read Paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "recent paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

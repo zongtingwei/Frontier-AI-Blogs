@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-04T19:34:34.995Z",
   "title": "The next phase of the Microsoft OpenAI partnership",
   "published_at": "2026-04-27",
-  "last_attempt_at": "2026-11-13T05:06:23+00:00",
+  "last_attempt_at": "2026-12-13T10:04:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/next-phase-of-microsoft-partnership",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "497a7c1122073b38d058525cc04e6182c368803f3f68d3b2bc914c3443bd644e",
-  "word_count": 268,
+  "word_count": 272,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/next-phase-of-microsoft-partnership",
-  "last_checked_at": "2026-11-13T05:06:25+00:00",
+  "last_checked_at": "2026-12-13T10:04:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2026/414538245782acfe775a",
   "feed_published_at": "2026-04-27",
   "classification_input_hash": "50f46d0bcd1e848f35904aa6adec1fd093018c095361f7554b7e18d07b6f1b4d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-27",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

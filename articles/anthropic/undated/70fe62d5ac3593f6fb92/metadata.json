@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:20+00:00",
+  "last_attempt_at": "2026-12-13T10:10:39+00:00",
   "title": "How PwC trained 400 consultants on Claude Code in a single session",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "71783bfabfa98e58a1aa53ff3a0736a2492c580e90b800c7c96a47676cc6b973",
-  "word_count": 1413,
+  "word_count": 1477,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pwc-qa",
-  "last_checked_at": "2026-11-13T05:08:22+00:00",
+  "last_checked_at": "2026-12-13T10:10:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:08:22+00:00",
   "path": "articles/anthropic/undated/70fe62d5ac3593f6fb92",
   "classification_input_hash": "f85dcc0fbf633f052cf3dd8a58d174c0dc8571df91711b4a91d8d1e55503c9e9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -10,17 +10,26 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Characterizing interference weights in a tiny language model",
-  "last_attempt_at": "2026-11-13T05:08:40+00:00",
+  "last_attempt_at": "2026-12-13T10:10:34+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
   "description": "We identify interference weights in a 1-layer transformer by measuring their effect on model outputs and loss.",
   "author": null,
-  "resources": [],
+  "resources": [
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2022/toy_model/index.html",
+    "https://transformer-circuits.pub/2022/toy_model/index.html#related",
+    "https://transformer-circuits.pub/2023/monosemantic-features#feature-analysis",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#appendix-interference-weights",
+    "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#global-weights",
+    "https://transformer-circuits.pub/2025/interference-weights/index.html",
+    "https://transformer-circuits.pub/2025/interference-weights/index.html#basic-phenomenology-reproduction-decomposition"
+  ],
   "language": "en",
   "content_hash": "d85f9547d4c5cc7ef5800ca4a7dc18c2837fe2a3840ff2807b26f87e4d9c4583",
-  "word_count": 10072,
+  "word_count": 11126,
   "tags": [
     "llm"
   ],
@@ -29,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2026/interference_effectiveness_helpfulness/index.html",
-  "last_checked_at": "2026-11-13T05:08:41+00:00",
+  "last_checked_at": "2026-12-13T10:10:35+00:00",
   "last_error": null,
   "etag": "W/\"ca9b22c801bb29450ce276761b213dee\"",
   "http_last_modified": "Wed, 09 Sep 2026 18:03:56 GMT",
@@ -38,5 +47,45 @@
   "path": "articles/anthropic/undated/7ad561be51ffa64b50b1",
   "feed_updated_at": "2026-08-21T00:00:00+00:00",
   "classification_input_hash": "a4c53569b01aea26a7aad060e4851a1a3d5a9b20b290c92b9c7ce7b30d2df2eb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/interference-weights/index.html#basic-phenomenology-reproduction-decomposition",
+      "label": "\"definition 2\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/interference-weights/index.html#basic-phenomenology-reproduction-decomposition",
+      "label": "\"definition 1\""
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#appendix-interference-weights",
+      "label": "Appendix section"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features#feature-analysis",
+      "label": "Towards Monosemanticity"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html#related",
+      "label": "related work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "label": "Toy Models of Superposition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/interference-weights/index.html",
+      "label": "A Toy Model of Interference Weights"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html#global-weights",
+      "label": "global-weights analysis"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

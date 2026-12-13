@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "In-context Learning and Induction Heads",
-  "last_attempt_at": "2026-11-13T05:05:06+00:00",
+  "last_attempt_at": "2026-12-13T10:11:20+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -18,11 +18,30 @@
   "description": null,
   "author": null,
   "resources": [
-    "https://github.com/anthropics/PySvelte"
+    "https://github.com/anthropics/PySvelte",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2021/framework/index.html",
+    "https://transformer-circuits.pub/2021/framework/index.html#analyzing-a-two-layer-model",
+    "https://transformer-circuits.pub/2021/framework/index.html#architecture-attn-as-movement",
+    "https://transformer-circuits.pub/2021/framework/index.html#attention-head-analysis",
+    "https://transformer-circuits.pub/2021/framework/index.html#checking-the-mechanistic-theory",
+    "https://transformer-circuits.pub/2021/framework/index.html#circuits",
+    "https://transformer-circuits.pub/2021/framework/index.html#copying--primitive-in-context-learning",
+    "https://transformer-circuits.pub/2021/framework/index.html#copying-matrix",
+    "https://transformer-circuits.pub/2021/framework/index.html#how-induction-heads-work",
+    "https://transformer-circuits.pub/2021/framework/index.html#mathematical-framework",
+    "https://transformer-circuits.pub/2021/framework/index.html#ov-and-qk-independence",
+    "https://transformer-circuits.pub/2021/framework/index.html#path-expansion-of-attention-scores-qk-circuit",
+    "https://transformer-circuits.pub/2021/framework/index.html#pointer-arithmetic",
+    "https://transformer-circuits.pub/2021/framework/index.html#related-work",
+    "https://transformer-circuits.pub/2021/framework/index.html#splitting-attention-head-terms-into-circuits",
+    "https://transformer-circuits.pub/2021/framework/index.html#term-importance-analysis",
+    "https://transformer-circuits.pub/2021/framework/index.html#three-kinds-of-composition",
+    "https://transformer-circuits.pub/2022/phase-change/index.html#definition-of-induction-heads"
   ],
   "language": "en",
   "content_hash": "ac19ae01851c5c281a65f204a5a62b1d158f537913e0077a7dd4bbe0a0a42ff7",
-  "word_count": 18545,
+  "word_count": 20130,
   "tags": [
     "llm"
   ],
@@ -31,7 +50,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
-  "last_checked_at": "2026-11-13T05:05:07+00:00",
+  "last_checked_at": "2026-12-13T10:11:20+00:00",
   "last_error": null,
   "etag": "W/\"c44b21dd3fda5f1e7c4201847f747efe\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:16 GMT",
@@ -40,5 +59,129 @@
   "path": "articles/anthropic/undated/23e5123e7f8f98e2686d",
   "feed_updated_at": "2022-03-08T00:00:00+00:00",
   "classification_input_hash": "58a15eef95fd3e806551ca5767790ff49e8c244d7b1d29bca805ac26512f8e2e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "presented"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "previous paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "previous paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "previous paper"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#how-induction-heads-work",
+      "label": "reverse engineer"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#copying--primitive-in-context-learning",
+      "label": "copying heads"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#copying-matrix",
+      "label": "positive eigenvalues"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#architecture-attn-as-movement",
+      "label": "our previous work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#three-kinds-of-composition",
+      "label": "K-composition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#how-induction-heads-work",
+      "label": "causes the induction head"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#checking-the-mechanistic-theory",
+      "label": "all induction heads have"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#pointer-arithmetic",
+      "label": "\"pointer-arithmetic\" mechanism"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "A Mathematical Framework for Transformer Circuits"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#related-work",
+      "label": "Related Work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#circuits",
+      "label": "to circuits"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#attention-head-analysis",
+      "label": "to analysis of attention heads"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#mathematical-framework",
+      "label": "to related mathematical analysis"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#analyzing-a-two-layer-model",
+      "label": "“Analyzing a Two-Layer Model”"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2022/phase-change/index.html#definition-of-induction-heads",
+      "label": "presented"
+    },
+    {
+      "url": "https://github.com/anthropics/PySvelte",
+      "label": "github"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#splitting-attention-head-terms-into-circuits",
+      "label": "separable"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#ov-and-qk-independence",
+      "label": "previous work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#term-importance-analysis",
+      "label": "Transformer Circuits"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "Transformer Circuits"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "label": "A Mathematical Framework for Transformer Circuits"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#three-kinds-of-composition",
+      "label": "K-composition"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#path-expansion-of-attention-scores-qk-circuit",
+      "label": "our previous work"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#path-expansion-of-attention-scores-qk-circuit",
+      "label": "Path Expansion of Attention Scores QK Circuit"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html#three-kinds-of-composition",
+      "label": "K-composition"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

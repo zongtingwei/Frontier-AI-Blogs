@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:21+00:00",
+  "last_attempt_at": "2026-12-13T10:10:08+00:00",
   "title": "Stripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout",
   "published_at": null,
   "date_source": null,
@@ -18,23 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "435486f59ff0e5bce1c81912646516b7ebe183e1892e187c87bee279fb5d153a",
-  "word_count": 992,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Migrated 10,000 lines of Scala to Java in four days, a project estimated at ten engineering weeks without AI assistance"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4aeefcd9ed95aa4774f7f4d8055eec8117aae84ada7ddb775ece1c062f2fc72c",
+  "word_count": 1049,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/stripe",
-  "last_checked_at": "2026-11-13T05:10:22+00:00",
+  "last_checked_at": "2026-12-13T10:10:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:22+00:00",
-  "content_updated_at": "2026-11-13T05:10:22+00:00",
+  "content_updated_at": "2026-12-13T10:10:10+00:00",
   "path": "articles/anthropic/undated/a6a8ae1d6a867177052c",
-  "classification_input_hash": "b933d3e90a16ce6510572dfc42127d1adb286dd885f5f37fb4298d077424901f",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:08:52+00:00",
+  "last_attempt_at": "2026-12-13T10:10:32+00:00",
   "title": "Building Effective AI Agents: Architecture Patterns and Implementation Frameworks",
   "published_at": null,
   "date_source": null,
@@ -21,7 +21,7 @@
   ],
   "language": "en",
   "content_hash": "ca8f616f9d8826c0fae39732d395b72cb164f969bca88a0689f5b72574c268e2",
-  "word_count": 86,
+  "word_count": 92,
   "tags": [
     "llm",
     "productivity"
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/building-effective-ai-agents",
-  "last_checked_at": "2026-11-13T05:08:53+00:00",
+  "last_checked_at": "2026-12-13T10:10:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,13 @@
   "content_updated_at": "2026-11-13T05:08:53+00:00",
   "path": "articles/anthropic/undated/7f4448c84f0146c4240b",
   "classification_input_hash": "b2a680ff60f4774a5f85616290e5811ec5301e23e8de26583c1f044ee98c85e6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/60433f5575ffbd2e55712e1ddb6d2bdb7bada56b.pdf?dl=",
+      "label": "Download now"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "short_page"
 }

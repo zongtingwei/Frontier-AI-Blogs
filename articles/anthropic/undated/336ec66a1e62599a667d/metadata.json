@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:05:47+00:00",
+  "last_attempt_at": "2026-12-13T10:11:13+00:00",
   "title": "LG CNS modernizes 20-year-old enterprise systems with Claude",
   "published_at": null,
   "date_source": null,
@@ -18,25 +18,21 @@
   "author": null,
   "resources": [],
   "language": "en",
-  "content_hash": "279514ead52f22c5ab5f46f66049a8c0fb742efa8c2c5b3a1ce0878cf82ffa7a",
-  "word_count": 1322,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The team evaluated planning capability, to-do sequencing, tool-calling behavior, and what happened when a model hit an error.",
-    "productivity": "Adopted Claude Code as the standard development approach across the 200-engineer Build Center"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e804ee0032fc9cff953d7a55353f070035540d5853ff61e007e1b85fbbd9f459",
+  "word_count": 1392,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/customers/lg-cns",
-  "last_checked_at": "2026-11-13T05:05:48+00:00",
+  "last_checked_at": "2026-12-13T10:11:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:48+00:00",
-  "content_updated_at": "2026-11-13T05:05:48+00:00",
+  "content_updated_at": "2026-12-13T10:11:15+00:00",
   "path": "articles/anthropic/undated/336ec66a1e62599a667d",
-  "classification_input_hash": "0727ff4a7d8fdefc58e54a6356d88a90059780be799b06d5228af57c109bc057",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

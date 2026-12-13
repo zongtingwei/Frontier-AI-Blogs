@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-06T18:01:19.000Z",
-  "last_attempt_at": "2026-11-13T05:13:44+00:00",
+  "last_attempt_at": "2026-12-13T10:07:35+00:00",
   "title": "Expanding our model safety bug bounty program ",
   "published_at": "2024-08-08",
   "date_source": "structured_metadata",
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "f5036b94fef60b88c911c93958b4f6605bed37ffbd02d30a98fc8b923ce4e12b",
-  "word_count": 676,
+  "word_count": 754,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/model-safety-bug-bounty",
-  "last_checked_at": "2026-11-13T05:13:46+00:00",
+  "last_checked_at": "2026-12-13T10:07:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,17 @@
   "content_updated_at": "2026-11-13T05:13:46+00:00",
   "path": "articles/anthropic/2024/fc3b154f7a7aea5fed5c",
   "classification_input_hash": "8de993d42b3f79e5904ab294e24a5c472fff8dfe8de75bf2b4080f90880a38a6",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2023/09/Voluntary-AI-Commitments-September-2023.pdf",
+      "label": "Voluntary AI Commitments"
+    },
+    {
+      "url": "https://www.mofa.go.jp/files/100573473.pdf",
+      "label": "Code of Conduct for Organizations Developing Advanced AI Systems"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

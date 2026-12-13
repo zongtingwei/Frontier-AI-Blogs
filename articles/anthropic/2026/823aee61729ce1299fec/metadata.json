@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-23T20:56:27.000Z",
-  "last_attempt_at": "2026-11-13T05:08:58+00:00",
+  "last_attempt_at": "2026-12-13T10:04:36+00:00",
   "title": "Measuring LLMs’ impact on N-day exploits",
   "published_at": "2026-06-08",
   "date_source": "structured_metadata",
@@ -27,23 +27,34 @@
     "https://www.verizon.com/business/resources/reports/2026-dbir-data-breach-investigations-report.pdf"
   ],
   "language": "en",
-  "content_hash": "7bcb62f0f370aff563c1e92a4f9e9bd4dff8dd1d4dd56a12f8f501acf17aa7a1",
-  "word_count": 2499,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we evaluate how much large language models can accelerate and automate the process of developing N-day exploits"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "181daf401237697b57e1412140d5238a9e6ba136f5b14191148df01fac148109",
+  "word_count": 2899,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/n-days",
-  "last_checked_at": "2026-11-13T05:08:59+00:00",
+  "last_checked_at": "2026-12-13T10:04:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:59+00:00",
-  "content_updated_at": "2026-11-13T05:08:59+00:00",
+  "content_updated_at": "2026-12-13T10:04:37+00:00",
   "path": "articles/anthropic/2026/823aee61729ce1299fec",
-  "classification_input_hash": "8eb8a8261cdb6e01b11d57d25c0a4d29146f1d80196f8f3883ab24ed22f94bf9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://www.verizon.com/business/resources/reports/2026-dbir-data-breach-investigations-report.pdf",
+      "label": "real-world harm"
+    },
+    {
+      "url": "https://github.com/nationalsecurityagency/ghidra",
+      "label": "Ghidra"
+    },
+    {
+      "url": "https://github.com/clearbluejar/ghidriff",
+      "label": "Ghidriff"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

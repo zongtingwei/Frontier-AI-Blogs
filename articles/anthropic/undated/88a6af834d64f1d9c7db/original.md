@@ -82,8 +82,6 @@ Beyond analysis, it’s opened doors I didn’t expect. I’ve learned how to wo
 
 The barrier between “having an idea” and “shipping something” has collapsed. The skill that matters now isn’t knowing how to do every step. It’s knowing clearly what you’re trying to accomplish and being able to direct toward that outcome. Execution is still real work, but the ceiling on what one person can ship has moved dramatically. I genuinely cannot remember doing my job without it.
 
-![Claude Enterprise, now available self-serve](https://assets.claude.com/72d1034a360474d7ac2b1ae9b198d5b09a23d97c.jpg?w=2400&q=75&fm=webp&fit=max)
-
 Any organization can now purchase Claude Enterprise directly—no sales conversation required. Set up SSO, invite team members, and start working in minutes.
 
 [Read more](https://claude.com/resources/articles/self-serve-enterprise)

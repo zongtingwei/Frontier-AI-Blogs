@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:09:35+00:00",
+  "last_attempt_at": "2026-12-13T10:04:55+00:00",
   "title": "Building agents that reach production systems with MCP",
   "published_at": "2026-04-22",
   "date_source": "structured_metadata",
@@ -21,23 +21,30 @@
     "https://github.com/modelcontextprotocol/experimental-ext-skills"
   ],
   "language": "en",
-  "content_hash": "ec5c3c2c2d4b0407d819c71a646e093d47677da3d602d9d1367ab06d92a79bff",
-  "word_count": 1783,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "In our [testing](https://www.anthropic.com/engineering/advanced-tool-use), tool search tends to cut tool-definition tokens by 85%+ while maintaining high selection accuracy."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "0d6d043d17d319d4c795db1e3a75f1f0f09c0826395f6639537c3f70855e002c",
+  "word_count": 2125,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp",
-  "last_checked_at": "2026-11-13T05:09:37+00:00",
+  "last_checked_at": "2026-12-13T10:04:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:37+00:00",
-  "content_updated_at": "2026-11-13T05:09:37+00:00",
+  "content_updated_at": "2026-12-13T10:04:55+00:00",
   "path": "articles/anthropic/2026/92140fd9b4c9af6917f3",
-  "classification_input_hash": "8e33761e8c58cc56c415fbbf10af041c49a15851e40f9232c37b167de4caf603",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/cloudflare/mcp",
+      "label": "Cloudflare's MCP server"
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/experimental-ext-skills",
+      "label": "extension"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

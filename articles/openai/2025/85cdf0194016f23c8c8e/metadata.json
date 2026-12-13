@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-04-06T21:28:00.206Z",
   "title": "Announcing OpenAI Pioneers Program",
   "published_at": "2025-04-09",
-  "last_attempt_at": "2026-11-13T05:09:08+00:00",
+  "last_attempt_at": "2026-12-13T10:06:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-pioneers-program",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "7697eb9f96f6ec9d48816832ce99c8a43ebc65b7b60d0db7583fefcb6b526577",
-  "word_count": 436,
+  "word_count": 467,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-pioneers-program",
-  "last_checked_at": "2026-11-13T05:09:11+00:00",
+  "last_checked_at": "2026-12-13T10:06:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2025/85cdf0194016f23c8c8e",
   "feed_published_at": "2025-04-09",
   "classification_input_hash": "d6f66e82bf5d23da0596c6174cc0e9d5bd383a770390bf5c7db2dd65b0548c77",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-04-09",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

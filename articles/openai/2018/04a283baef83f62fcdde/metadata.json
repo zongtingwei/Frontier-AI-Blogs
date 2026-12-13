@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-10-20T11:51:18.430Z",
   "title": "Retro Contest: Results",
   "published_at": "2018-06-22",
-  "last_attempt_at": "2026-11-13T05:03:49+00:00",
+  "last_attempt_at": "2026-12-13T10:08:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/retro-contest-results",
@@ -30,12 +30,12 @@
   ],
   "language": "en-US",
   "content_hash": "4ea88c94b18ee1334e1c38b703fe3b339e7c3328e1ff2e3f4c53cf9de412d87e",
-  "word_count": 1641,
+  "word_count": 1920,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/retro-contest-results",
-  "last_checked_at": "2026-11-13T05:03:51+00:00",
+  "last_checked_at": "2026-12-13T10:08:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,42 @@
   "path": "articles/openai/2018/04a283baef83f62fcdde",
   "feed_published_at": "2018-06-22",
   "classification_input_hash": "0fefa3d60dc35cc298e916a3e9a7b2989220508d43c730e901b81fcbf7b03719",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1804.03720",
+      "label": "tech report ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.02717",
+      "label": "DeepMimic ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.02640",
+      "label": "YOLO ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/eyounx/RetroCodes",
+      "label": "Get the source code (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/xupe/mistake-in-retro-contest-of-OpenAI",
+      "label": "Get the source code (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.04381",
+      "label": "MobileNetV2 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/aborghi/retro_contest_agent",
+      "label": "Get the source code (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2018-06-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -62,8 +62,6 @@ Box went from concept to customer-facing document creation capability in about a
 
 The principle that emerged: use pre-built skills where the expertise is general and already trained in; build your own where the knowledge is yours. “The trajectory of AI is really what we’re betting on for this,” Darryl said. “Our advice is to look at each capability not only how it is now, but how it will be in six months.”
 
-![How enterprises are building AI agents in 2026](https://assets.claude.com/faaa398e4d7a94cfce273d40c67bf04482996e0d.png?w=2400&q=75&fm=webp&fit=max)
-
 New research from 500+ technical leaders reveals how enterprises are deploying AI agents—and why 80% already report measurable ROI.
 
 [Read more](https://claude.com/resources/articles/how-enterprises-are-building-ai-agents-in-2026)

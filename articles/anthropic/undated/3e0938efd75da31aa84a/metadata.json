@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:06:15+00:00",
+  "last_attempt_at": "2026-12-13T10:11:11+00:00",
   "title": "Zoom AI Companion boosts user engagement and satisfaction with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "679c70373233063b2437adf3db8cf9bace37d87023097c4c1b7a557cb6497b4b",
-  "word_count": 839,
+  "word_count": 875,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/zoom",
-  "last_checked_at": "2026-11-13T05:06:17+00:00",
+  "last_checked_at": "2026-12-13T10:11:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:06:17+00:00",
   "path": "articles/anthropic/undated/3e0938efd75da31aa84a",
   "classification_input_hash": "d7b48a62d70f3eb1c42173a4c173e83b9b4c0741f3e7730ef43eee74071a7f89",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

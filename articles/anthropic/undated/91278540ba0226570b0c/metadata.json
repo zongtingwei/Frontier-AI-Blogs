@@ -10,7 +10,7 @@
     "https://transformer-circuits.pub/feed.xml"
   ],
   "title": "Circuits Updates - October 2025",
-  "last_attempt_at": "2026-11-13T05:09:33+00:00",
+  "last_attempt_at": "2026-12-13T10:10:21+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -21,11 +21,14 @@
     "https://arxiv.org/abs/1502.01852",
     "https://arxiv.org/abs/2502.12892",
     "https://arxiv.org/html/2501.16615v2#:~:text=Abstract,-Report%20issue%20for&text=Sparse%20autoencoders%20(SAEs)%20are%20a,truly%20used%E2%80%9D%20by%20the%20model.",
-    "https://github.com/simonw/pelican-bicycle"
+    "https://github.com/simonw/pelican-bicycle",
+    "https://transformer-circuits.pub/",
+    "https://transformer-circuits.pub/2024/crosscoders/index.html",
+    "https://transformer-circuits.pub/2025/linebreaks/index.html"
   ],
   "language": "en",
   "content_hash": "394eb05045f6f6be1f17199d4ea710ea3ffb896b38cacc72d0f6be1cfa4b9f23",
-  "word_count": 2047,
+  "word_count": 2232,
   "tags": [
     "llm"
   ],
@@ -34,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://transformer-circuits.pub/2025/october-update/index.html",
-  "last_checked_at": "2026-11-13T05:09:35+00:00",
+  "last_checked_at": "2026-12-13T10:10:21+00:00",
   "last_error": null,
   "etag": "W/\"6bc4d230f917c3c58fdf06a00ea4c7cf\"",
   "http_last_modified": "Wed, 01 Jul 2026 05:34:56 GMT",
@@ -43,5 +46,41 @@
   "path": "articles/anthropic/undated/91278540ba0226570b0c",
   "feed_updated_at": "2025-10-24T00:00:00+00:00",
   "classification_input_hash": "72612ecfee9ffd99f7b5706f9f8b6f83867915cf4d05363ba095fd5ef0665af3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://transformer-circuits.pub/",
+      "label": "Transformer Circuits Thread"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2025/linebreaks/index.html",
+      "label": "recent paper"
+    },
+    {
+      "url": "https://github.com/simonw/pelican-bicycle",
+      "label": "first popularized"
+    },
+    {
+      "url": "https://github.com/simonw/pelican-bicycle",
+      "label": "by Simon Willison"
+    },
+    {
+      "url": "https://arxiv.org/html/2501.16615v2#:~:text=Abstract,-Report%20issue%20for&text=Sparse%20autoencoders%20(SAEs)%20are%20a,truly%20used%E2%80%9D%20by%20the%20model.",
+      "label": "Paulo & Belrose 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.12892",
+      "label": "Fel et al., 2025"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.01852",
+      "label": "He et al., 2015"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+      "label": "Lindsey et al., 2024"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

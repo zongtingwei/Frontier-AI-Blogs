@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-10-17T05:44:23.000Z",
-  "last_attempt_at": "2026-11-13T05:06:35+00:00",
+  "last_attempt_at": "2026-12-13T10:06:16+00:00",
   "title": "Offering expanded Claude access across all three branches of the U.S. government",
   "published_at": "2025-08-12",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "481fd788371a474004c4b698785e5dd6f446f480789e33fb276a2269d43ab6d5",
-  "word_count": 542,
+  "word_count": 654,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/offering-expanded-claude-access-across-all-three-branches-of-government",
-  "last_checked_at": "2026-11-13T05:06:35+00:00",
+  "last_checked_at": "2026-12-13T10:06:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:06:35+00:00",
   "path": "articles/anthropic/2025/45d95f59d051d70aad29",
   "classification_input_hash": "bbd961a1167cf9486c07d5eb0a8994eaddb1f6d8accaa5175f6b272950a2c66e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

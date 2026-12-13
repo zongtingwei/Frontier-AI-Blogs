@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:15:21+00:00",
+  "last_attempt_at": "2026-12-13T10:10:56+00:00",
   "last_error": null,
   "path": "articles/anthropic/undated/5773ef2442a8d552b93b",
   "title": "The Financial Services Guide to Building Autonomous AI Agents",
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "2748c33a9281e781ad089e5eb3d214fb975859baf90d4e1c604680f0e31edd22",
-  "word_count": 68,
+  "word_count": 74,
   "tags": [
     "llm",
     "productivity"
@@ -36,11 +36,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents",
-  "last_checked_at": "2026-11-13T05:15:22+00:00",
+  "last_checked_at": "2026-12-13T10:10:59+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:22+00:00",
   "content_updated_at": "2026-11-13T05:15:22+00:00",
   "classification_input_hash": "f757eb52430e65b2bc4f0ed34e122d7914967355c58e23a1f37c3a2d5d447497",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/c74f4d9a496fad49b7a1d50a8bfcd7334d74f73a.pdf?dl=",
+      "label": "Download now"
+    }
+  ]
 }

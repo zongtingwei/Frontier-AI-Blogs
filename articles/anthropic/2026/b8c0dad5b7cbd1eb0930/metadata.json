@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Petri 2.0: New Scenarios, New Model Comparisons, and Improved Eval-Awareness Mitigations",
-  "last_attempt_at": "2026-11-13T05:16:36+00:00",
+  "last_attempt_at": "2026-12-13T10:05:29+00:00",
   "published_at": "2026-01-22",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -25,7 +25,7 @@
   ],
   "language": "en",
   "content_hash": "605ee576bd5212e8249867d00e7daabf0372664bbd1a24aa62ff27f3e4cfd1d4",
-  "word_count": 2054,
+  "word_count": 2247,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/petri-v2",
-  "last_checked_at": "2026-11-13T05:16:39+00:00",
+  "last_checked_at": "2026-12-13T10:05:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,35 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "9682cd452565de8d2b61194b15b42a3c7b1161ba1c4dfdbdb63bb63db8856ede",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/safety-research/petri",
+      "label": "github.com/safety-research/petri"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2025/petri/",
+      "label": "Petri"
+    },
+    {
+      "url": "https://github.com/safety-research/petri",
+      "label": "here"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+      "label": "Sonnet\n                4.5"
+    },
+    {
+      "url": "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+      "label": "Opus 4.5"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6927663ba1576c0a2acb3cba_UK_AISI_Alignment_Testing_Case_Study%20(1)%20(1).pdf",
+      "label": "Souly\n                et al."
+    },
+    {
+      "url": "https://github.com/safety-research/petri",
+      "label": "here"
+    }
+  ]
 }

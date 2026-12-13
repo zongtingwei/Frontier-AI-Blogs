@@ -12,7 +12,7 @@
   ],
   "sitemap_lastmod": "2026-10-23T20:56:24.000Z",
   "title": "How employment is changing at Anthropic",
-  "last_attempt_at": "2026-11-13T05:10:36+00:00",
+  "last_attempt_at": "2026-12-13T10:03:48+00:00",
   "published_at": "2026-10-16",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-23",
@@ -25,26 +25,52 @@
   },
   "resources": [
     "https://assets.claude.com/72628f1863c53432195db83279252dfd2cb53158.pdf",
+    "https://doi.org/10.1257/jep.33.2.3",
+    "https://doi.org/10.3386/w34162",
+    "https://doi.org/10.3386/w35275",
     "https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf"
   ],
   "language": "en",
-  "content_hash": "785fe71713ff3acebf049cab7da9b08577ad86206ed132d69125721ef89fedc1",
-  "word_count": 5163,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "code commits per engineer have risen the fastest, coming in at 5x their velocity as six months ago"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "386e82f81374cec3d143948cd5f40f271faf8c3ca5f743551e3cd5da703fafc0",
+  "word_count": 5665,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/employment-at-anthropic",
-  "last_checked_at": "2026-11-13T05:10:37+00:00",
+  "last_checked_at": "2026-12-13T10:03:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:37+00:00",
-  "content_updated_at": "2026-11-13T05:10:37+00:00",
+  "content_updated_at": "2026-12-13T10:03:48+00:00",
   "path": "articles/anthropic/2026/ac92bb3d5c094aced476",
-  "classification_input_hash": "c4e112a5025e766358a84e3e9d207e1e0956565bf8965ab4ae6f3960fd6cba92",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/72628f1863c53432195db83279252dfd2cb53158.pdf",
+      "label": "Read in PDF"
+    },
+    {
+      "url": "https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf",
+      "label": "AI-native startups"
+    },
+    {
+      "url": "https://doi.org/10.1257/jep.33.2.3",
+      "label": "https://doi.org/10.1257/jep.33.2.3"
+    },
+    {
+      "url": "https://doi.org/10.3386/w35275",
+      "label": "https://doi.org/10.3386/w35275"
+    },
+    {
+      "url": "https://doi.org/10.3386/w34162",
+      "label": "https://doi.org/10.3386/w34162"
+    },
+    {
+      "url": "https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf",
+      "label": "https://www.hbs.edu/ris/Publication%20Files/26-090_96f92aa0-37d9-4789-beaa-5c0cb87a4032.pdf"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

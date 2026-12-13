@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:03:57+00:00",
+  "last_attempt_at": "2026-12-13T10:11:35+00:00",
   "title": "Copy.ai accelerates content creation and reduces costs with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "af10eb45b4fe32a7105d55e4b326591533b5543f04a6227b781ba2667d057916",
-  "word_count": 798,
+  "word_count": 836,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/copy-ai",
-  "last_checked_at": "2026-11-13T05:03:59+00:00",
+  "last_checked_at": "2026-12-13T10:11:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:03:59+00:00",
   "path": "articles/anthropic/undated/07e86769b8d77d53b2af",
   "classification_input_hash": "900486c81b6958bb0e59cd5ebf7e93d2249a3131e66ed98af7169df3ec6aacf5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

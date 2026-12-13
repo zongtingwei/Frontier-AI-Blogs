@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:04:40+00:00",
+  "last_attempt_at": "2026-12-13T10:05:26+00:00",
   "title": "Customize Cowork with plugins",
   "published_at": "2026-01-30",
   "date_source": "structured_metadata",
@@ -20,23 +20,26 @@
     "https://github.com/anthropics/knowledge-work-plugins"
   ],
   "language": "en",
-  "content_hash": "418b5bcf5a430f2e75d38a4342f0192f3251f72bee2b1673f1fa88d872ccec71",
-  "word_count": 479,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "cbeeceb126e9e669dc7f24c3f309c6f732c9cb709d2c3ef13d6d6388e223bb77",
+  "word_count": 517,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://claude.com/resources/articles/cowork-plugins",
-  "last_checked_at": "2026-11-13T05:04:42+00:00",
+  "last_checked_at": "2026-12-13T10:05:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:42+00:00",
-  "content_updated_at": "2026-11-13T05:04:42+00:00",
+  "content_updated_at": "2026-12-13T10:05:27+00:00",
   "path": "articles/anthropic/2026/1947d19b2afdcebe5ebd",
-  "classification_input_hash": "32c02a6ace970bc33a9e125d9cd2dc24743c570b9d565c009e24bd63f68868ad",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "label": "GitHub"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

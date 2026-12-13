@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:12:04+00:00",
+  "last_attempt_at": "2026-12-13T10:08:07+00:00",
   "title": "Studying large language model generalization with influence functions",
   "published_at": "2023-08-08",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "7e86f2a7a05a482ab8d3c3f293d510334e63d4a2136f8a17596f80920a6dfcee",
-  "word_count": 229,
+  "word_count": 239,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions",
-  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_checked_at": "2026-12-13T10:08:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:12:05+00:00",
   "path": "articles/anthropic/2023/d34e0964e080c8c60e4b",
   "classification_input_hash": "3e92883a45ecf5c1cc11ec33b9b44e1bd4434fdda1c06119060a0bc5b729b62b",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2308.03296",
+      "label": "Read Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

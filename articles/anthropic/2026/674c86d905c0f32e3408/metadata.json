@@ -12,7 +12,7 @@
   ],
   "sitemap_lastmod": "2026-10-23T20:56:33.000Z",
   "title": "Working at the frontier shapes expectations for the future",
-  "last_attempt_at": "2026-11-13T05:07:58+00:00",
+  "last_attempt_at": "2026-12-13T10:03:48+00:00",
   "published_at": "2026-10-16",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-23",
@@ -26,7 +26,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a17335a1f77830c4b2399e697d572a578e703fef7c93d5527bc7fb8c5701516f",
-  "word_count": 547,
+  "word_count": 591,
   "tags": [
     "productivity"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/expectations-for-the-future",
-  "last_checked_at": "2026-11-13T05:07:59+00:00",
+  "last_checked_at": "2026-12-13T10:03:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,8 @@
   "content_updated_at": "2026-11-13T05:07:59+00:00",
   "path": "articles/anthropic/2026/674c86d905c0f32e3408",
   "classification_input_hash": "4be6ffa7b7874703d021779bd9daab723619ff23b5a8f4a8f2bbbbf2299377e1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -10,7 +10,7 @@
     "https://developers.openai.com/sitemap-0.xml"
   ],
   "title": "Using Codex for education at Dagster Labs",
-  "last_attempt_at": "2026-11-13T05:19:47+00:00",
+  "last_attempt_at": "2026-12-13T10:05:55+00:00",
   "published_at": "2025-10-27",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -25,7 +25,7 @@
   ],
   "language": "en",
   "content_hash": "af7f9cbb1f062b0e8c5bc90b51a418a5b336d4e1bd2019a20f134350e6fd4871",
-  "word_count": 1340,
+  "word_count": 1455,
   "tags": [
     "llm",
     "productivity"
@@ -36,15 +36,33 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://developers.openai.com/blog/codex-for-documentation-dagster",
-  "last_checked_at": "2026-11-13T05:19:50+00:00",
+  "last_checked_at": "2026-12-13T10:05:56+00:00",
   "last_error": null,
-  "etag": "W/\"5352147195b5465fb716cffa0d5e80eb\"",
-  "http_last_modified": "Fri, 13 Nov 2026 04:39:18 GMT",
+  "etag": "W/\"435db8a1e4c72c0f7c39837ae2080802\"",
+  "http_last_modified": "Sun, 13 Dec 2026 10:05:55 GMT",
   "first_archived_at": "2026-11-13T05:13:50+00:00",
   "content_updated_at": "2026-11-13T05:13:50+00:00",
   "path": "articles/openai/2025/fefe754b3888a34e2c85",
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "4e3890c0e17c78d9394e69fd09f74e71bfc737fc034b9d16b2083f3e9ea35a9d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    },
+    {
+      "url": "https://github.com/dagster-io/dagster/blob/3c2d36054f4014ca8316e533975a538d6eff62c4/docs/CONTRIBUTING.md",
+      "label": "CONTRIBUTING.md"
+    },
+    {
+      "url": "https://github.com/dagster-io/dagster/pull/32558",
+      "label": "dagster-io/dagster # 32558"
+    },
+    {
+      "url": "https://gist.github.com/cmpadden/a371c1300bdc42601a77b3eefb938483",
+      "label": "here"
+    }
+  ]
 }

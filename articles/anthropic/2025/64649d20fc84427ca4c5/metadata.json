@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:29.000Z",
-  "last_attempt_at": "2026-11-13T05:07:50+00:00",
+  "last_attempt_at": "2026-12-13T10:06:11+00:00",
   "title": "Updating restrictions of sales to unsupported regions ",
   "published_at": "2025-09-04",
   "date_source": "structured_metadata",
@@ -26,12 +26,12 @@
   ],
   "language": "en",
   "content_hash": "b4ad1feebea4c8639c3d694bc2f0b8203c1d1b933dff5c19ef443afdd16b3ce4",
-  "word_count": 359,
+  "word_count": 388,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions",
-  "last_checked_at": "2026-11-13T05:07:50+00:00",
+  "last_checked_at": "2026-12-13T10:06:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,13 @@
   "content_updated_at": "2026-11-13T05:07:50+00:00",
   "path": "articles/anthropic/2025/64649d20fc84427ca4c5",
   "classification_input_hash": "d7fb1b3d5bbeb1e2551ca2162d37a78425cf3f2e87f6e49e9adfe5cdff145f16",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.anthropic.com/m/4e20a4ab6512e217/original/Anthropic-Response-to-OSTP-RFI-March-2025-Final-Submission-v3.pdf",
+      "label": "rigorously evaluating"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

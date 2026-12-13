@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:15+00:00",
+  "last_attempt_at": "2026-12-13T10:10:11+00:00",
   "title": "The Patrick J. McGovern Foundation standardizes grant evaluation with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "7cf5f30109016570bca81365505bf7eb016ae31bbf543b21bdd99d474ea58029",
-  "word_count": 1129,
+  "word_count": 1164,
   "tags": [
     "productivity"
   ],
@@ -28,7 +28,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/pjmf",
-  "last_checked_at": "2026-11-13T05:10:17+00:00",
+  "last_checked_at": "2026-12-13T10:10:13+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -36,5 +36,8 @@
   "content_updated_at": "2026-11-13T05:10:17+00:00",
   "path": "articles/anthropic/undated/a2cbee8cfaee020ed875",
   "classification_input_hash": "1944a1e82f22e6f526bdfff7f8695efc41e1c834b04fddce4ede461be3b23669",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

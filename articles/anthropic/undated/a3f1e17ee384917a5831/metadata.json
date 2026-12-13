@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:10:18+00:00",
+  "last_attempt_at": "2026-12-13T10:10:09+00:00",
   "title": "Grafana transforms observability workflows with Claude-powered multi-agent assistant",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "d6bc405466666db3bb966713ea2e6cfbe6efe20e72dddba23410011c81c79bf8",
-  "word_count": 851,
+  "word_count": 869,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/grafana",
-  "last_checked_at": "2026-11-13T05:10:20+00:00",
+  "last_checked_at": "2026-12-13T10:10:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:10:20+00:00",
   "path": "articles/anthropic/undated/a3f1e17ee384917a5831",
   "classification_input_hash": "c738a5b9411f9fd502f7d9323e795773f642d62ac3f6ccff72fd2b2a4e67cbfb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs",
-  "last_attempt_at": "2026-11-13T05:16:23+00:00",
+  "last_attempt_at": "2026-12-13T10:05:42+00:00",
   "published_at": "2025-12-08",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -25,7 +25,7 @@
   ],
   "language": "en",
   "content_hash": "43c2eb293f21aa32db55040ce0c9e951eabb57dd7a1f61bab7501d440655ff38",
-  "word_count": 1386,
+  "word_count": 1448,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2025/selective-gradient-masking",
-  "last_checked_at": "2026-11-13T05:16:26+00:00",
+  "last_checked_at": "2026-12-13T10:05:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -44,5 +44,27 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "classification_input_hash": "45068181821dd104b4a6c496bf7daeda3e5a3f7ac2d2d1bc5341ad32aa0ee2bb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2410.04332",
+      "label": "Gradient Routing"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.05648",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/safety-research/selective-gradient-masking",
+      "label": "Code"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2024/anthropic-fellows-program/",
+      "label": "Anthropic Fellows\n                    Program"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.00106",
+      "label": "in-context attacks"
+    }
+  ]
 }

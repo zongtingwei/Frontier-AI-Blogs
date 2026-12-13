@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-09-28T03:21:43.000Z",
-  "last_attempt_at": "2026-11-13T05:08:06+00:00",
+  "last_attempt_at": "2026-12-13T10:08:02+00:00",
   "title": "Towards understanding sycophancy in language models",
   "published_at": "2023-10-23",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "0aa06193090eb0b773b92ded8aedf186bee7ce0588b083d810e2d3fc9321a4fe",
-  "word_count": 163,
+  "word_count": 172,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models",
-  "last_checked_at": "2026-11-13T05:08:07+00:00",
+  "last_checked_at": "2026-12-13T10:08:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,13 @@
   "content_updated_at": "2026-11-13T05:08:07+00:00",
   "path": "articles/anthropic/2023/6aca063a1249c289c129",
   "classification_input_hash": "cd98b714d0f91cc343c3411b6c3cad1631c2c78270fc75ca9bda9d2b6f54761d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2310.13548",
+      "label": "Read Paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

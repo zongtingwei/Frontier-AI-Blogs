@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-09T21:40:13.154Z",
   "title": "Review completed & Altman, Brockman to continue to lead OpenAI",
   "published_at": "2024-03-08",
-  "last_attempt_at": "2026-11-13T05:13:22+00:00",
+  "last_attempt_at": "2026-12-13T10:07:56+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/review-completed-altman-brockman-to-continue-to-lead-openai",
@@ -23,12 +23,12 @@
   ],
   "language": "en-US",
   "content_hash": "634358b202207aca0cf75ca9a595aafc629d0d268b036a3243daab9f2bbd99f0",
-  "word_count": 905,
+  "word_count": 920,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/review-completed-altman-brockman-to-continue-to-lead-openai",
-  "last_checked_at": "2026-11-13T05:13:24+00:00",
+  "last_checked_at": "2026-12-13T10:07:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -37,5 +37,14 @@
   "path": "articles/openai/2024/f2079a1b11dbdb2aa927",
   "feed_published_at": "2024-03-08",
   "classification_input_hash": "3125ef38334f4bf1b62eb744516520259485f9de8a2e0c68b56070d504161b56",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-03-08",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

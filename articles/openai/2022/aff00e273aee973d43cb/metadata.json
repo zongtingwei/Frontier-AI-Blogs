@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-09T21:40:10.985Z",
   "title": "The power of continuous learning",
   "published_at": "2022-12-23",
-  "last_attempt_at": "2026-11-13T05:15:52+00:00",
+  "last_attempt_at": "2026-12-13T10:08:16+00:00",
   "last_error": null,
   "path": "articles/openai/2022/aff00e273aee973d43cb",
   "feed_published_at": "2022-12-23",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2022-12-23",
   "content_hash": "151bb595a4f8cd50cd4b46ad1cc8a14b1c0379f86b97791d5aa4436013b126d9",
-  "word_count": 1401,
+  "word_count": 1500,
   "tags": [
     "llm"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-power-of-continuous-learning",
-  "last_checked_at": "2026-11-13T05:15:56+00:00",
+  "last_checked_at": "2026-12-13T10:08:17+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:56+00:00",
   "content_updated_at": "2026-11-13T05:15:56+00:00",
   "classification_input_hash": "f4626d43b047055550beef8de87d890854451568e9cef79c114ddf7e1ad12cc0",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

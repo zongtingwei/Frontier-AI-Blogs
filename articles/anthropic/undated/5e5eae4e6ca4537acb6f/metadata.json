@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:34+00:00",
+  "last_attempt_at": "2026-12-13T10:10:51+00:00",
   "title": "Elation Health delivers faster clinical insights with Claude",
   "published_at": null,
   "date_source": null,
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "81a768afd7d0615ce1b4f1fe97d3afee1dbac6ec45cb1da43250d971a3bd8ad3",
-  "word_count": 997,
+  "word_count": 1078,
   "tags": [
     "llm",
     "productivity",
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/customers/elation-health",
-  "last_checked_at": "2026-11-13T05:07:35+00:00",
+  "last_checked_at": "2026-12-13T10:10:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,8 @@
   "content_updated_at": "2026-11-13T05:07:35+00:00",
   "path": "articles/anthropic/undated/5e5eae4e6ca4537acb6f",
   "classification_input_hash": "5353e0b01efef55a2c5651e0d7d38aea173e7a2eb28e81cc7a72719657f2f6dc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

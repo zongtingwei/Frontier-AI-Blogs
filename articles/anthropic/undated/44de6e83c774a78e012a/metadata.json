@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:15:17+00:00",
+  "last_attempt_at": "2026-12-13T10:11:07+00:00",
   "last_error": null,
   "path": "articles/anthropic/undated/44de6e83c774a78e012a",
   "title": "Claude for the financial industry",
@@ -23,7 +23,7 @@
   ],
   "language": "en",
   "content_hash": "cb6dfb9f9cf5c1d011368ceb7888dff6884dff812270821a80c9147ab9b82353",
-  "word_count": 57,
+  "word_count": 56,
   "tags": [
     "productivity"
   ],
@@ -34,11 +34,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/guides/claude-for-the-financial-industry",
-  "last_checked_at": "2026-11-13T05:15:18+00:00",
+  "last_checked_at": "2026-12-13T10:11:09+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:18+00:00",
   "content_updated_at": "2026-11-13T05:15:18+00:00",
   "classification_input_hash": "8c66b3f20482c91c1c8ebe04d3df40e3923f12b6e7232e934f0506791814fffb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/34783bca828d7fa331f515ced26f1c9232151b2c.pdf?dl=",
+      "label": "Download now"
+    }
+  ]
 }

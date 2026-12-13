@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-13T05:07:28+00:00",
+  "last_attempt_at": "2026-12-13T10:06:57+00:00",
   "title": "Claude can now search the web",
   "published_at": "2025-03-20",
   "date_source": "structured_metadata",
@@ -19,7 +19,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "499bcbf3eebdf235071fa4309761e399aa4462fecf977caea61fe899a5eb34c7",
-  "word_count": 300,
+  "word_count": 316,
   "tags": [
     "llm",
     "productivity"
@@ -30,7 +30,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/web-search",
-  "last_checked_at": "2026-11-13T05:07:29+00:00",
+  "last_checked_at": "2026-12-13T10:06:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -38,5 +38,8 @@
   "content_updated_at": "2026-11-13T05:07:29+00:00",
   "path": "articles/anthropic/2025/5bef253f76ece8d3653d",
   "classification_input_hash": "8265ebc151b32ca40ac8d18f32b4a68f760cfc4437073166ee1fff95c9320963",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }
