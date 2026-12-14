@@ -1,134 +1,23 @@
 {
-  "checked_at": "2026-12-13T13:41:01+00:00",
-  "scope": "all",
-  "total": 11045,
-  "reviewed": 11045,
+  "checked_at": "2026-12-14T03:01:01+00:00",
+  "scope": "blogs",
+  "total": 10270,
+  "reviewed": 10270,
   "pending": 0,
-  "changed": 15,
+  "changed": 1,
   "topics": {
-    "llm": 3540,
-    "productivity": 6453,
-    "life-sciences": 537
+    "llm": 2969,
+    "productivity": 6351,
+    "life-sciences": 475
   },
   "changes": [
     {
-      "article_id": "48080cce0db50aec8d61",
-      "title": "Model Card and Evaluations for Claude Models",
+      "article_id": "4b5cc37c6aa224147150",
+      "title": "Also shipped this week: December 7–11",
       "before": [],
       "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "6bf72d44415fa1cbcab3",
-      "title": "Prover-Verifier Games Improve Legibility of LLM Outputs",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "13b9ad20108a9652aa81",
-      "title": "IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "5839d54f100aa18b2945",
-      "title": "Monitoring Monitorability",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "47fe625d54fc700b9a5f",
-      "title": "Trading Inference-Time Compute for Adversarial Robustness",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "27158186836d17a418f4",
-      "title": "Measuring short-form factuality in large language models",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "22337b5b17bd87da3a5c",
-      "title": "Predicting LLM Safety Before Release by Simulating Deployment",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "7079b45c75c54f236e86",
-      "title": "Discovering state-of-the-art quantum circuits with large language models",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "a18225645a6bebf1137d",
-      "title": "Welfare Regard in Multi-Agent Systems",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "31151df084214d888270",
-      "title": "Abstractive Red-Teaming of Language Model Character",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "ada76ea4493e0ff7d7ab",
-      "title": "Three Concrete Challenges and Two Hopes for the Safety of Unsupervised Elicitation",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "86df5226d1299a9c877e",
-      "title": "Anthropic's Summer 2025 Pilot Sabotage Risk Report",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "0ad1bbb2343274a24704",
-      "title": "Inverse Scaling in Test-Time Compute",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "f2bca6f32d31489ba6a1",
-      "title": "Unsupervised Elicitation of Language Models",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "c34e3d069dde0bf6be54",
-      "title": "Engineering Monosemanticity in Toy Models",
-      "before": [],
-      "after": [
-        "llm"
+        "llm",
+        "productivity"
       ]
     }
   ]

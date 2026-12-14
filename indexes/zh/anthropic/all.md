@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/all.md)
 
-共 1,610 篇中文摘要。
+共 1,611 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 845 |
+| [2026](#2026) | 846 |
 | [2025](#2025) | 225 |
 | [2024](#2024) | 69 |
 | [2023](#2023) | 46 |
@@ -19,13 +19,14 @@
 ## 2026
 
 <details>
-<summary>查看 845 篇博客</summary>
+<summary>查看 846 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 68）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 69）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;12 | [Claude 每周更新：开发者恢复对话与工作流、管理员沙盒与连接器管控](../../../articles/anthropic/2026/4b5cc37c6aa224147150/README.md) | [↗](https://claude.com/changelog/also-shipped-december-7-2026) |
 | 2026&#8209;12&#8209;11 | [Anthropic 网络安全指南：AI 过渡期给防御者的六步防护建议](../../../articles/anthropic/2026/94c587d502ac6dc57170/README.md) | [↗](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition) |
 | 2026&#8209;12&#8209;11 | [Claude状态页改用成功请求计算可用时间](../../../articles/anthropic/2026/5f5f91d09c5457b81842/README.md) | [↗](https://claude.com/changelog/status-page-uptime-from-requests) |
 | 2026&#8209;12&#8209;11 | [Claude Cowork正式停用Dispatch及数据迁移说明](../../../articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.md) | [↗](https://claude.com/changelog/dispatch-is-now-retired) |
@@ -50,15 +51,15 @@
 | 2026&#8209;12&#8209;09 | [Claude Explore 页面：查找并复用同事共享的 Artifacts](../../../articles/anthropic/2026/2973dea73102431d0757/README.md) | [↗](https://claude.com/resources/articles/explore-artifacts) |
 | 2026&#8209;12&#8209;09 | [Claude 异步工具（async tools）发布说明](../../../articles/anthropic/2026/1d9e9ff7a36c0f55144c/README.md) | [↗](https://claude.com/resources/articles/async-tools) |
 | 2026&#8209;12&#8209;08 | [Unhobbling agent harnesses：解除 agent harness 反模式限制指南](../../../articles/anthropic/2026/f00e832cfc9d97418dc9/README.md) | [↗](https://claude.dev/blog/unhobbling-agent-harnesses) |
-| 2026&#8209;12&#8209;08 | [Workload Authorization Grant 开放 beta 测试](../../../articles/anthropic/2026/e59cd805fb3990dd1767/README.md) | [↗](https://claude.com/changelog/workload-authorization-grant-beta) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（26–50 / 68）</strong> · 25 篇</summary>
+<summary><strong>2026-12（26–50 / 69）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;08 | [Workload Authorization Grant 开放 beta 测试](../../../articles/anthropic/2026/e59cd805fb3990dd1767/README.md) | [↗](https://claude.com/changelog/workload-authorization-grant-beta) |
 | 2026&#8209;12&#8209;08 | [Claude 更新使用政策与密码分析网络安全防护措施](../../../articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.md) | [↗](https://claude.com/changelog/cyber-safeguards-cryptanalysis) |
 | 2026&#8209;12&#8209;08 | [Slack 中的 Claude Tag 功能正式发布](../../../articles/anthropic/2026/ae7464b52459186138de/README.md) | [↗](https://claude.com/changelog/claude-tag-in-slack-is-generally-available) |
 | 2026&#8209;12&#8209;08 | [QuickBooks 财务平台接入 Claude：插件功能与使用说明](../../../articles/anthropic/2026/ab9cd625da72c11546e9/README.md) | [↗](https://claude.com/resources/articles/intuit-quickbooks-in-claude) |
@@ -83,15 +84,15 @@
 | 2026&#8209;12&#8209;03 | [从终端为账户添加远程 MCP 连接器](../../../articles/anthropic/2026/f0baeeb3765094f8c676/README.md) | [↗](https://claude.com/changelog/add-connectors-from-your-terminal) |
 | 2026&#8209;12&#8209;03 | [回顾2026年美国中期选举期间Claude的使用情况](../../../articles/anthropic/2026/e54294d7c674b628d992/README.md) | [↗](https://www.anthropic.com/research/2026-midterms) |
 | 2026&#8209;12&#8209;03 | [用 honeytokens 约束 AI 智能体](../../../articles/anthropic/2026/642c054c7600c4bdd7bc/README.md) | [↗](https://www.anthropic.com/research/honeytokens) |
-| 2026&#8209;12&#8209;03 | [使用 Terraform 管理 Claude Platform 资源](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.md) | [↗](https://claude.com/changelog/manage-claude-platform-with-terraform) |
 
 </details>
 
 <details>
-<summary><strong>2026-12（51–68 / 68）</strong> · 18 篇</summary>
+<summary><strong>2026-12（51–69 / 69）</strong> · 19 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;03 | [使用 Terraform 管理 Claude Platform 资源](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.md) | [↗](https://claude.com/changelog/manage-claude-platform-with-terraform) |
 | 2026&#8209;12&#8209;03 | [Anthropic 发布 IDC 报告：四家企业使用 Claude Code 的业务价值分析](../../../articles/anthropic/2026/0e8ddebd38ae72276bcc/README.md) | [↗](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code) |
 | 2026&#8209;12&#8209;02 | [多家科技公司联合声明支持向后量子密码迁移](../../../articles/anthropic/2026/f059aa0bec0fcff542c0/README.md) | [↗](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) |
 | 2026&#8209;12&#8209;02 | [通过 AWS AI Factories 在本地数据中心运行 Claude](../../../articles/anthropic/2026/ec5f5e52f3dab25a3a45/README.md) | [↗](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories) |

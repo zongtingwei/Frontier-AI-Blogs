@@ -206346,5 +206346,26 @@
       },
       "reason": "Mechanistic interpretability study of monosemantic vs polysemantic neurons in toy neural networks, motivated by feature superposition in language models, including training interventions (negative bias, weight decay) and mechanistic analysis. Purely technical AI/interpretability content; no productivity or life-sciences subjects."
     }
+  },
+  "4b5cc37c6aa224147150": {
+    "input_hash": "5c5b2beb61575556fdb9c57ed9806ef683d58882de410967f5a183aede2e8d06",
+    "source_content_hash": "043d2caac4f31a3b066c909d4b8d7c48bd4613ba784f420613bf1fa4fe4d638e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-12-14T03:00:49+00:00",
+    "result": {
+      "article_id": "4b5cc37c6aa224147150",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Workflows let Claude Code split a big job across many agents. If one fails or you stop it, you can now press `p` in `/workflows` to pick it back up",
+        "productivity": "If you clear a coding conversation in the Claude desktop app by mistake, you can now undo it, even after restarting the app."
+      },
+      "reason": "Changelog of developer and admin features for Claude Code and Claude Desktop: multi-agent workflow resumption (agent orchestration, llm) plus concrete coding-workflow and enterprise admin/deployment controls (productivity). No biomedical content."
+    }
   }
 }

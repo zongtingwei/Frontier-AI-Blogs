@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/anthropic/README.md)
 
-共 **1,610 篇中文摘要**。
+共 **1,611 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,19 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 998 |
-| [办公与生产力](productivity.md) | 915 |
+| [大模型技术与能力](llm.md) | 999 |
+| [办公与生产力](productivity.md) | 916 |
 | [生物医药与生命科学](life-sciences.md) | 69 |
 
 ## 按年份浏览
 
-[2026（845）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（410）](by-year/undated.md)
+[2026（846）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（410）](by-year/undated.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;12 | [Claude 每周更新：开发者恢复对话与工作流、管理员沙盒与连接器管控](../../../articles/anthropic/2026/4b5cc37c6aa224147150/README.md) | [↗](https://claude.com/changelog/also-shipped-december-7-2026) |
 | 2026&#8209;12&#8209;11 | [Anthropic 网络安全指南：AI 过渡期给防御者的六步防护建议](../../../articles/anthropic/2026/94c587d502ac6dc57170/README.md) | [↗](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition) |
 | 2026&#8209;12&#8209;11 | [Claude状态页改用成功请求计算可用时间](../../../articles/anthropic/2026/5f5f91d09c5457b81842/README.md) | [↗](https://claude.com/changelog/status-page-uptime-from-requests) |
 | 2026&#8209;12&#8209;11 | [Claude Cowork正式停用Dispatch及数据迁移说明](../../../articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.md) | [↗](https://claude.com/changelog/dispatch-is-now-retired) |
@@ -35,4 +36,3 @@
 | 2026&#8209;12&#8209;10 | [用 AI 与研发经济模型分析 AI 能力加速的条件与情景](../../../articles/anthropic/2026/239eb0f2751ab3ac549a/README.md) | [↗](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
 | 2026&#8209;12&#8209;09 | [Compliance API 测试版显示 Microsoft Purview 敏感度标签](../../../articles/anthropic/2026/ff44cc3820ae7773cbd1/README.md) | [↗](https://claude.com/changelog/compliance-api-sensitivity-labels-beta) |
 | 2026&#8209;12&#8209;09 | [Claude Enterprise 的 Security Center 正式可用](../../../articles/anthropic/2026/e16ea5af309638e2db88/README.md) | [↗](https://claude.com/changelog/security-center-is-generally-available) |
-| 2026&#8209;12&#8209;09 | [通过 Admin API 审核连接器请求](../../../articles/anthropic/2026/d95b5462db02188727f5/README.md) | [↗](https://claude.com/changelog/admins-can-now-audit-connectors) |

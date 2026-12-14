@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T13:42:55+00:00",
+  "generated_at": "2026-12-14T03:02:55+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-13T12:28:15+00:00",
-    "finished_at": "2026-12-13T12:32:00+00:00",
+    "started_at": "2026-12-14T02:51:17+00:00",
+    "finished_at": "2026-12-14T02:55:17+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11020,
-    "archived": 11020,
+    "discovered": 11046,
+    "archived": 11046,
     "pending": 0,
-    "new": 0,
+    "new": 1,
     "updated": 0,
     "failures": 0
   },
@@ -127,6 +127,33 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/undated/a989f1582084d0cf153c/README.md",
       "summary_en_path": "articles/anthropic/undated/a989f1582084d0cf153c/README.en.md"
+    },
+    {
+      "id": "4b5cc37c6aa224147150",
+      "source": "claude",
+      "title": "Also shipped this week: December 7–11",
+      "description": "Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).",
+      "published_at": "2026-12-12",
+      "first_seen_at": "2026-12-14T02:52:34+00:00",
+      "content_updated_at": "2026-12-14T02:54:40+00:00",
+      "canonical_url": "https://claude.com/changelog/also-shipped-december-7-2026",
+      "content_hash": "043d2caac4f31a3b066c909d4b8d7c48bd4613ba784f420613bf1fa4fe4d638e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/4b5cc37c6aa224147150",
+      "word_count": 304,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4b5cc37c6aa224147150/README.md",
+      "summary_en_path": "articles/anthropic/2026/4b5cc37c6aa224147150/README.en.md"
     },
     {
       "id": "94c587d502ac6dc57170",
@@ -1006,48 +1033,42 @@
       "summary_en_path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.en.md"
     },
     {
-      "id": "ef0258c6c89b6058cc0a",
+      "id": "5f5f91d09c5457b81842",
       "source": "claude",
-      "title": "How Anthropic's engineers turn ideas into AI agents",
-      "description": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
-      "published_at": "2026-12-07",
-      "first_seen_at": "2026-12-08T00:35:17+00:00",
-      "content_updated_at": "2026-12-09T00:44:59+00:00",
-      "canonical_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-      "content_hash": "28d18098b62d4821376f2bec7c16944442b3dbbd6d4f61736c1c373dd0eacc05",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/ef0258c6c89b6058cc0a",
-      "word_count": 4953,
+      "title": "Claude status page uptime now measured by successful requests",
+      "description": "Uptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-12T02:36:51+00:00",
+      "content_updated_at": "2026-12-12T02:39:06+00:00",
+      "canonical_url": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "content_hash": "01286b726f6a8fdb354a3b93119abcd766df6b2d988ec08ab7bf0c4be46e33a0",
+      "tags": [],
+      "path": "articles/anthropic/2026/5f5f91d09c5457b81842",
+      "word_count": 106,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
-        "https://claude.com/resources/articles",
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ef0258c6c89b6058cc0a/README.md",
-      "summary_en_path": "articles/anthropic/2026/ef0258c6c89b6058cc0a/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.md",
+      "summary_en_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.en.md"
     },
     {
-      "id": "d5930f3162dd25dae2d2",
+      "id": "3240bd57fb297d124806",
       "source": "claude",
-      "title": "The Plugins page is now available on Enterprise plans",
-      "description": "Enterprise plans now get one Plugins page for everything you add to Claude, with your own plugins listed first.",
-      "published_at": "2026-12-07",
-      "first_seen_at": "2026-12-09T00:42:49+00:00",
-      "content_updated_at": "2026-12-09T00:44:56+00:00",
-      "canonical_url": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
-      "content_hash": "61be3c6ef38540579598e8187166072f9c2dcd8c1d5bb8820cdbb026b45d0d15",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/d5930f3162dd25dae2d2",
-      "word_count": 128,
+      "title": "Accept artifact invites with your existing Claude account",
+      "description": "You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T12:06:58+00:00",
+      "content_updated_at": "2026-12-11T12:08:01+00:00",
+      "canonical_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+      "content_hash": "36b2d44ae924f02c1f6c657ea0af23e66580e7441a4bcaf0bd0250f578d62e03",
+      "tags": [],
+      "path": "articles/anthropic/2026/3240bd57fb297d124806",
+      "word_count": 67,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1056,34 +1077,8 @@
         "https://claude.com/sitemap.xml"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d5930f3162dd25dae2d2/README.md",
-      "summary_en_path": "articles/anthropic/2026/d5930f3162dd25dae2d2/README.en.md"
-    },
-    {
-      "id": "a7c97bff0f23860aa17b",
-      "source": "claude",
-      "title": "Claude Tag now supports read-only GitHub access",
-      "description": "Admins on Team and Enterprise plans can now let people in Slack ask Claude about a GitHub repository without letting Claude change it.",
-      "published_at": "2026-12-07",
-      "first_seen_at": "2026-12-08T08:18:00+00:00",
-      "content_updated_at": "2026-12-08T08:19:04+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-tag-read-only-github-access",
-      "content_hash": "76385aabd9e5a42e112c47e838d8042b867caf285c3c0c873dbf7e358fb60b6c",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/a7c97bff0f23860aa17b",
-      "word_count": 95,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/a7c97bff0f23860aa17b/README.md",
-      "summary_en_path": "articles/anthropic/2026/a7c97bff0f23860aa17b/README.en.md"
+      "summary_zh_path": "articles/anthropic/2026/3240bd57fb297d124806/README.md",
+      "summary_en_path": "articles/anthropic/2026/3240bd57fb297d124806/README.en.md"
     }
   ],
   "report_candidates": [
