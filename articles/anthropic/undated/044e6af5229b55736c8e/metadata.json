@@ -12,7 +12,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.675Z",
   "title": "Measurements for understanding the pace of AI development inside frontier labs",
-  "last_attempt_at": "2026-11-14T03:27:29+00:00",
+  "last_attempt_at": "2026-12-14T09:04:20+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -24,24 +24,18 @@
     "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf"
   ],
   "language": "en",
-  "content_hash": "e5986e4672d4ef2cfeb4e90f2d84de0e100c31dd79edea499a4ef77aae5acd9a",
-  "word_count": 4002,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "We’ve built a system that lets us oversee and intervene in actions AI agents take on Anthropic’s systems.",
-    "productivity": "A Claude research agent reviewed each sampled person’s week using Slack and internal documentation, and listed the tasks they worked on."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ae152e9dc09add3914050a68a18c746664ebd7b250028c1d335ca6565f82283a",
+  "word_count": 4263,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
-  "last_checked_at": "2026-11-14T03:27:29+00:00",
+  "last_checked_at": "2026-12-14T09:04:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:48+00:00",
-  "content_updated_at": "2026-11-14T03:27:29+00:00",
+  "content_updated_at": "2026-12-14T09:04:21+00:00",
   "path": "articles/anthropic/undated/044e6af5229b55736c8e",
   "extractor_version": 2,
   "content_quality": "extracted",
@@ -59,6 +53,5 @@
       "label": "evaluating whether a model can be safely deployed"
     }
   ],
-  "classification_input_hash": "60a078e2ca3681e438e5bff4becbbfcd1fe6d3ac70db0ba987be4f09f8aef691",
   "aliases": []
 }

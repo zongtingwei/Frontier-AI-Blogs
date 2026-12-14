@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.586Z",
-  "last_attempt_at": "2026-11-14T03:26:15+00:00",
+  "last_attempt_at": "2026-12-14T09:04:48+00:00",
   "title": "Activating AI Safety Level 3 protections",
   "published_at": "2025-05-22",
   "date_source": "structured_metadata",
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "78a9e6ed65f519bdff7e9e2c36fc05e0b2b68f1b6bf3c1d17647be8355331b78",
-  "word_count": 1174,
+  "word_count": 1302,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/activating-asl3-protections",
-  "last_checked_at": "2026-11-14T03:26:15+00:00",
+  "last_checked_at": "2026-12-14T09:04:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

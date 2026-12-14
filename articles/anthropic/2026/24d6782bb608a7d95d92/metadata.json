@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.422Z",
-  "last_attempt_at": "2026-11-14T03:25:40+00:00",
+  "last_attempt_at": "2026-12-14T09:04:38+00:00",
   "title": "Labor market impacts of AI: A new measure and early evidence",
   "published_at": "2026-03-05",
   "date_source": "structured_metadata",
@@ -31,18 +31,18 @@
     "https://assets.claude.com/e5f77fc0e77c0185110b5e4b909602791ae76eae.pdf"
   ],
   "language": "en",
-  "content_hash": "c133137d912afe7a0dcad1cf967f5675f03256c57b66fd2e08384f648dc872a8",
-  "word_count": 3613,
+  "content_hash": "8283f6325db29421d7daf0b3b422d8061df10da04796f0c4a3b1f565e71e3200",
+  "word_count": 3923,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/labor-market-impacts",
-  "last_checked_at": "2026-11-14T03:25:40+00:00",
+  "last_checked_at": "2026-12-14T09:04:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:10+00:00",
-  "content_updated_at": "2026-11-14T03:25:40+00:00",
+  "content_updated_at": "2026-12-14T09:04:41+00:00",
   "path": "articles/anthropic/2026/24d6782bb608a7d95d92",
   "resource_links": [
     {
@@ -68,6 +68,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "684e04804cd4696e414a6ed1af2a43f0f88f0fb5aa9cce4c8b7014feaa6dc067",
   "aliases": []
 }

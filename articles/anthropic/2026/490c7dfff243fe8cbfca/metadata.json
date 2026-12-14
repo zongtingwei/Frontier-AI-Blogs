@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.602Z",
-  "last_attempt_at": "2026-11-14T03:25:56+00:00",
+  "last_attempt_at": "2026-12-14T09:04:37+00:00",
   "title": "Anthropic Economic Index report: Learning curves",
   "published_at": "2026-03-24",
   "date_source": "structured_metadata",
@@ -31,24 +31,18 @@
     "https://huggingface.co/datasets/Anthropic/EconomicIndex"
   ],
   "language": "en",
-  "content_hash": "0c44c47cd809e9e54c36d4abcdcb1eb2cdc8c1915e46f79f676a40a79e30369b",
-  "word_count": 4093,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The different Claude model classes (Haiku, Sonnet, and Opus) offer tradeoffs in terms of cost, speed, and performance.",
-    "productivity": "High tenure users are more likely to use Claude to iterate on their work, and much less likely to delegate greater responsibility through directive use patterns."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a0ecb3786933d5b7f3282405490912595a31af8b126742b90c08ce49a3f003aa",
+  "word_count": 4612,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/economic-index-march-2026-report",
-  "last_checked_at": "2026-11-14T03:25:57+00:00",
+  "last_checked_at": "2026-12-14T09:04:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:43+00:00",
-  "content_updated_at": "2026-11-14T03:25:57+00:00",
+  "content_updated_at": "2026-12-14T09:04:39+00:00",
   "path": "articles/anthropic/2026/490c7dfff243fe8cbfca",
   "resource_links": [
     {
@@ -118,6 +112,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "83fd26502ac8e358d4d78a99b9c5810ebe7f04afd4b851513486dd56dd7c58cd",
   "aliases": []
 }

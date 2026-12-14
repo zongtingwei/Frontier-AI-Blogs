@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.413Z",
   "title": "AI for scientific discovery: How researchers use Claude",
-  "last_attempt_at": "2026-11-14T03:26:17+00:00",
+  "last_attempt_at": "2026-12-14T09:04:20+00:00",
   "published_at": "2026-11-05",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -33,26 +33,18 @@
     "https://www2.gwu.edu/~forcpgm/2026-005.pdf"
   ],
   "language": "en",
-  "content_hash": "78ac7625fd83e2f44f1e6ea4b59b105ce18f99f33a3f7ccf3e5a1d0be9c78133",
-  "word_count": 9778,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "we study 207,000 Claude and Claude Code research sessions to understand how Claude is used across scientific fields and research tasks",
-    "productivity": "Scientists primarily use Claude to analyze data and to write. Data analysis alone accounts for about one-third of sessions on Claude and nearly half of sessions on Claude Code.",
-    "life-sciences": "Use of Claude Science is concentrated in the life sciences. The top two fields are biomedical sciences and biology, which together comprise over 50% of sessions."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a78e0fc00755d9ab6a5e6e5837430fe4adb6a923015c063d17ad6aad44973a38",
+  "word_count": 10656,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/how-researchers-use-claude",
-  "last_checked_at": "2026-11-14T03:26:17+00:00",
+  "last_checked_at": "2026-12-14T09:04:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:39+00:00",
-  "content_updated_at": "2026-11-14T03:26:17+00:00",
+  "content_updated_at": "2026-12-14T09:04:21+00:00",
   "path": "articles/anthropic/2026/7951c5b8003d194fd80a",
   "resource_links": [
     {
@@ -134,6 +126,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "a4220938f80c1825988a35c5c50163f9c33472f84311f62a4531d048e1e573ea",
   "aliases": []
 }

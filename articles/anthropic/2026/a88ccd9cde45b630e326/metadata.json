@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.648Z",
-  "last_attempt_at": "2026-11-14T03:26:40+00:00",
+  "last_attempt_at": "2026-12-14T09:04:37+00:00",
   "title": "Vibe physics: The AI grad student",
   "published_at": "2026-03-23",
   "date_source": "structured_metadata",
@@ -38,24 +38,18 @@
     "https://info.arxiv.org/help/moderation/index.html#policy-for-authors-use-of-generative-ai-language-tools"
   ],
   "language": "en",
-  "content_hash": "296a4a3fb3dc521b44e841abf494a8beaa56c8b3932f5420418a968745b67c00",
-  "word_count": 5210,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "is there a set of prompts, like instructions to a talented G2, that can guide an AI to produce a high-quality physics paper",
-    "productivity": "running Claude Code with access to files, terminal commands, agents, skills, memory etc. It makes a big difference"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5f67cd506a55cb11ee1050ee74f9226cb2615d5cbc4df42c8bdab6fb0e537609",
+  "word_count": 5737,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/vibe-physics",
-  "last_checked_at": "2026-11-14T03:26:40+00:00",
+  "last_checked_at": "2026-12-14T09:04:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:26+00:00",
-  "content_updated_at": "2026-11-14T03:26:40+00:00",
+  "content_updated_at": "2026-12-14T09:04:40+00:00",
   "path": "articles/anthropic/2026/a88ccd9cde45b630e326",
   "resource_links": [
     {
@@ -125,6 +119,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "767f57e957aef86b29135bfd1a57591ea7d82ce68cb1b68391d0e246a13b5a6a",
   "aliases": []
 }

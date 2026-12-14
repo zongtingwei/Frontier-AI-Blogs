@@ -12,7 +12,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.635Z",
   "title": "Project Swap: What happens when agents trade for us?",
-  "last_attempt_at": "2026-11-14T03:26:55+00:00",
+  "last_attempt_at": "2026-12-14T09:04:23+00:00",
   "published_at": "2026-09-24",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -39,22 +39,18 @@
     "https://www.nber.org/system/files/chapters/c15309/c15309.pdf"
   ],
   "language": "en",
-  "content_hash": "c7f8a8b3dca23c17a047c9803e253ca49d4501c9afb365afb3856ada6b7ebc2e",
-  "word_count": 6676,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We found that the model an agent ran on made more of a difference to its negotiating outcomes than the instructions we gave it."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "78a7a52c8117fd3098e27e8e0160743f60b4d1ecff2b691348010dd3cf09bea2",
+  "word_count": 7313,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/project-swap",
-  "last_checked_at": "2026-11-14T03:26:55+00:00",
+  "last_checked_at": "2026-12-14T09:04:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:35+00:00",
-  "content_updated_at": "2026-11-14T03:26:55+00:00",
+  "content_updated_at": "2026-12-14T09:04:26+00:00",
   "path": "articles/anthropic/2026/c4f6b71acc4936ffd81d",
   "resource_links": [
     {
@@ -124,6 +120,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "6f8101cde21693c20d55775b50d5836be8a32b98a8fa25ba230429b2893fd92e",
   "aliases": []
 }

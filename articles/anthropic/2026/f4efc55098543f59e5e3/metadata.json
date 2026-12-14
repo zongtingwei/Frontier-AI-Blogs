@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.426Z",
   "title": "Enabling independent research on how people use Claude",
-  "last_attempt_at": "2026-11-14T03:27:16+00:00",
+  "last_attempt_at": "2026-12-14T09:04:26+00:00",
   "published_at": "2026-08-26",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "0c06ea32fddebdbfc172b5c3d3d3bd13aef2014668c04e6ec8cc8f2deb0abaab",
-  "word_count": 1910,
+  "word_count": 2028,
   "tags": [
     "llm",
     "productivity"
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/enabling-independent-research",
-  "last_checked_at": "2026-11-14T03:27:17+00:00",
+  "last_checked_at": "2026-12-14T09:04:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

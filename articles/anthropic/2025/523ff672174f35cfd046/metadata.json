@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.632Z",
-  "last_attempt_at": "2026-11-14T03:26:00+00:00",
+  "last_attempt_at": "2026-12-14T09:04:45+00:00",
   "title": "Anthropic is endorsing SB 53",
   "published_at": "2025-09-08",
   "date_source": "structured_metadata",
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "0e6976caebae37b511976220ee4ec4cbecbc128525ed75a7001db9dbf98a9f1c",
-  "word_count": 696,
+  "word_count": 853,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
-  "last_checked_at": "2026-11-14T03:26:00+00:00",
+  "last_checked_at": "2026-12-14T09:04:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

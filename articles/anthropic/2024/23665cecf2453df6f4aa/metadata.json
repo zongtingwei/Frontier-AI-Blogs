@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.417Z",
-  "last_attempt_at": "2026-11-14T03:25:39+00:00",
+  "last_attempt_at": "2026-12-14T09:04:55+00:00",
   "title": "Measuring the persuasiveness of language models",
   "published_at": "2024-04-09",
   "date_source": "structured_metadata",
@@ -27,24 +27,19 @@
     "https://huggingface.co/datasets/Anthropic/persuasion"
   ],
   "language": "en",
-  "content_hash": "3fb525856691cbbf0f36c80f1e8d6ed65dfc31f96428c9316eb0a2be57a64d23",
-  "word_count": 3164,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we developed a basic method to measure persuasiveness, and used it to compare a variety of Anthropic models across three different *generations* (Claude 1, 2, and 3)"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "50b55265722aad73728940bf0214133c0b41e7114ad9d9ddc2393edbf2b7305f",
+  "word_count": 3380,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/measuring-model-persuasiveness",
-  "last_checked_at": "2026-11-14T03:25:39+00:00",
+  "last_checked_at": "2026-12-14T09:04:57+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:06+00:00",
-  "content_updated_at": "2026-11-13T05:05:06+00:00",
+  "content_updated_at": "2026-12-14T09:04:57+00:00",
   "path": "articles/anthropic/2024/23665cecf2453df6f4aa",
-  "classification_input_hash": "ca9f25554765017959de0a1d7f114753ec9643c8bb11673dd21d20573ba3b46a",
   "resource_links": [
     {
       "url": "https://huggingface.co/datasets/Anthropic/persuasion",

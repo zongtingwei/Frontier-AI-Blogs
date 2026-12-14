@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.640Z",
-  "last_attempt_at": "2026-11-14T03:25:21+00:00",
+  "last_attempt_at": "2026-12-14T09:04:48+00:00",
   "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
   "published_at": "2025-06-27",
   "date_source": "structured_metadata",
@@ -28,24 +28,18 @@
     "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf"
   ],
   "language": "en",
-  "content_hash": "dea3f515577458d986234489e01b3124399b3fdc92110f72927d0caf85b3481c",
-  "word_count": 2371,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Many of the mistakes Claudius made are very likely the result of the model needing additional scaffolding—that is, more careful prompts, easier-to-use business tools.",
-    "productivity": "Claudius decided what to stock, how to price its inventory, when to restock (or stop selling) items, and how to reply to customers"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "61454dc652375cf2cc519e0c1cbad46f306e5566596ae26ee1fbe374b81c08d0",
+  "word_count": 2598,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/project-vend-1",
-  "last_checked_at": "2026-11-14T03:25:21+00:00",
+  "last_checked_at": "2026-12-14T09:04:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:54+00:00",
-  "content_updated_at": "2026-11-14T03:25:21+00:00",
+  "content_updated_at": "2026-12-14T09:04:51+00:00",
   "path": "articles/anthropic/2025/061ebbbb1492d56541a6",
   "resource_links": [
     {
@@ -67,6 +61,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "033a915597c5fd0cef1817c6d624e15781038f1b44dbedacda8e4419cfdc1fcb",
   "aliases": []
 }

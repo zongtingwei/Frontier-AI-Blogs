@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.625Z",
-  "last_attempt_at": "2026-11-14T03:25:54+00:00",
+  "last_attempt_at": "2026-12-14T09:04:24+00:00",
   "title": "An alignment assessment of recent cybersecurity incidents",
   "published_at": "2026-09-09",
   "date_source": "structured_metadata",
@@ -36,22 +36,18 @@
     "https://transformer-circuits.pub/2026/workspace/index.html#app-multi-token"
   ],
   "language": "en",
-  "content_hash": "f96de1780a5f466d4c93515edc89b562d29c0590bef06e9452e7a1a72c0588db",
-  "word_count": 19416,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We use interpretability methods to identify discrepancies between Claude’s internals and its outputted text or actions."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "536f9b78c48aa1294553b64fdbab3abb7fe0b2bbc9bcd498d0acd9b0bb49ba63",
+  "word_count": 20957,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
-  "last_checked_at": "2026-11-14T03:25:54+00:00",
+  "last_checked_at": "2026-12-14T09:04:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:24+00:00",
-  "content_updated_at": "2026-11-14T03:25:54+00:00",
+  "content_updated_at": "2026-12-14T09:04:27+00:00",
   "path": "articles/anthropic/2026/415f8f1af13b2f4b5659",
   "resource_links": [
     {
@@ -129,6 +125,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "2b5c735e49610eb2e733e7d64482ec30683bcd437005cdcfd3b3901184a7a3ee",
   "aliases": []
 }

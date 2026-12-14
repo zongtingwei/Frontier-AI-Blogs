@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.645Z",
-  "last_attempt_at": "2026-11-14T03:27:13+00:00",
+  "last_attempt_at": "2026-12-14T09:04:42+00:00",
   "title": "AI agents find $4.6M in blockchain smart contract exploits",
   "published_at": "2025-12-01",
   "date_source": "structured_metadata",
@@ -32,22 +32,18 @@
     "https://github.com/safety-research/SmartContract-bench"
   ],
   "language": "en",
-  "content_hash": "affcb219bc0da53a43505535b5db56e129dcf7c0380a75ad3537bf6372448d39",
-  "word_count": 3200,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We evaluated 10 frontier AI models across all 405 benchmark challenges using Best@8."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "390714969c936b5463f8221343d7d393c3447c5e254e21bb0688de1514153d0b",
+  "word_count": 3752,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/smart-contracts",
-  "last_checked_at": "2026-11-14T03:27:13+00:00",
+  "last_checked_at": "2026-12-14T09:04:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:14+00:00",
-  "content_updated_at": "2026-11-14T03:27:13+00:00",
+  "content_updated_at": "2026-12-14T09:04:45+00:00",
   "path": "articles/anthropic/2025/ee5039d49e7833a4adc5",
   "resource_links": [
     {
@@ -93,6 +89,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "9c274df7a2fe1e9f33b97b1c6e6147900eca80e2fcd6fe322e6377336bd78e3d",
   "aliases": []
 }

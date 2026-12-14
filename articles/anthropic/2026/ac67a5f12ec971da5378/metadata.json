@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.587Z",
   "title": "How Claude designed protein binders against scorpion neurotoxins",
-  "last_attempt_at": "2026-11-14T03:26:41+00:00",
+  "last_attempt_at": "2026-12-14T09:04:21+00:00",
   "published_at": "2026-10-20",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -27,26 +27,18 @@
     "https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design"
   ],
   "language": "en",
-  "content_hash": "4de9192ddddd0493a39dfdfd5dc7b4a4bda88b65b1b81074447f212da7385dc1",
-  "word_count": 2381,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "Claude also set the quality thresholds a design had to clear, decided how much to lean on each available design tool, and developed the strategies for designing binders against multiple toxins.",
-    "productivity": "Under our supervision, Claude analyzed the research data, generated the figures, and drafted the final report.",
-    "life-sciences": "Both labs measured binding by *surface plasmon resonance* (SPR), in which a toxin flows over the design while the SPR instrument tracks in real time how quickly a toxin binds to and detaches from it."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "aba3bf27c1954c0a80648d45b065f1525818f1fb608172b25cff758ad244a09e",
+  "word_count": 2594,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
-  "last_checked_at": "2026-11-14T03:26:42+00:00",
+  "last_checked_at": "2026-12-14T09:04:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:36+00:00",
-  "content_updated_at": "2026-11-14T03:26:42+00:00",
+  "content_updated_at": "2026-12-14T09:04:23+00:00",
   "path": "articles/anthropic/2026/ac67a5f12ec971da5378",
   "resource_links": [
     {
@@ -76,6 +68,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "bc977fd98adf2bd0b12691e98930e0bc4a8a3e63734336909f7a379d72bc5d73",
   "aliases": []
 }

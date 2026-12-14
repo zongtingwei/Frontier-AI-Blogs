@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.597Z",
-  "last_attempt_at": "2026-11-14T03:25:56+00:00",
+  "last_attempt_at": "2026-12-14T09:04:44+00:00",
   "title": "Building AI for cyber defenders",
   "published_at": "2025-09-29",
   "date_source": "structured_metadata",
@@ -28,24 +28,18 @@
     "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
   ],
   "language": "en",
-  "content_hash": "bc3f69ec8190eb4880bfef2c2a6dbccedb9e81c483524f1ee44d89ae806bc441",
-  "word_count": 2023,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "When we give Claude Sonnet 4.5 10 attempts at the Cybench evaluation, it succeeds on 76.5% of the challenges.",
-    "productivity": "In our experiment we tasked Claude Sonnet 4.5 with patching vulnerabilities in the CyberGym evaluation set based on a description of the vulnerability and information about what the program was doing when it crashed."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "453eb4c1b6114051a72c1e1f430d8c7b1cc86f197c0f0d910c353809b3e8367e",
+  "word_count": 2282,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/building-ai-cyber-defenders",
-  "last_checked_at": "2026-11-14T03:25:56+00:00",
+  "last_checked_at": "2026-12-14T09:04:47+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:41+00:00",
-  "content_updated_at": "2026-11-14T03:25:56+00:00",
+  "content_updated_at": "2026-12-14T09:04:47+00:00",
   "path": "articles/anthropic/2025/482b7139a29a7e0dc418",
   "resource_links": [
     {
@@ -67,6 +61,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "5e213afbb495d522eacd03640a225b6d63f6ba1ade5830ec5e8edf3c0bc616c9",
   "aliases": []
 }

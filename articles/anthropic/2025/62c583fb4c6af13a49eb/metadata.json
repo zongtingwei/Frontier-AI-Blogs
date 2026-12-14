@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.639Z",
-  "last_attempt_at": "2026-11-14T03:26:06+00:00",
+  "last_attempt_at": "2026-12-14T09:04:44+00:00",
   "title": "Petri: An open-source auditing tool to accelerate AI safety research",
   "published_at": "2025-10-06",
   "date_source": "structured_metadata",
@@ -29,22 +29,18 @@
     "https://github.com/safety-research/petri"
   ],
   "language": "en",
-  "content_hash": "b32982186a229cad0e24da5954dc82150a21ff4af03c072653153a9d875b6a03",
-  "word_count": 1693,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Petri deploys an automated agent to test a target AI system through diverse multi-turn conversations involving simulated users and tools"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7d064ef1329320052aef9cc1102263b9360d561e09263cda724101ccf28bad34",
+  "word_count": 1895,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/petri-open-source-auditing",
-  "last_checked_at": "2026-11-14T03:26:06+00:00",
+  "last_checked_at": "2026-12-14T09:04:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:47+00:00",
-  "content_updated_at": "2026-11-14T03:26:06+00:00",
+  "content_updated_at": "2026-12-14T09:04:46+00:00",
   "path": "articles/anthropic/2025/62c583fb4c6af13a49eb",
   "resource_links": [
     {
@@ -78,6 +74,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "0e4632b88aaf9c8602b4f1836c492124e6080996efd409057d0ebefe090c1dc2",
   "aliases": []
 }

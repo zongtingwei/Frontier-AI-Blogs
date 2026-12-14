@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.592Z",
-  "last_attempt_at": "2026-11-14T03:25:59+00:00",
+  "last_attempt_at": "2026-12-14T09:04:53+00:00",
   "title": "Mapping the mind of a large language model",
   "published_at": "2024-05-21",
   "date_source": "structured_metadata",
@@ -33,22 +33,18 @@
     "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
   ],
   "language": "en",
-  "content_hash": "b37372e3e4f0f83e9f28641f3669ed077bd849af9817ace25ed9da9d7e3e8891",
-  "word_count": 1767,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We successfully extracted millions of features from the middle layer of Claude 3.0 Sonnet"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "233843dfb5839e6a743e8f982026f086ba91f6bd2db4dd8c55a25ba09759794c",
+  "word_count": 1985,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/mapping-mind-language-model",
-  "last_checked_at": "2026-11-14T03:25:59+00:00",
+  "last_checked_at": "2026-12-14T09:04:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:58+00:00",
-  "content_updated_at": "2026-11-14T03:25:59+00:00",
+  "content_updated_at": "2026-12-14T09:04:56+00:00",
   "path": "articles/anthropic/2024/5019b9256d83a04c46e7",
   "resource_links": [
     {
@@ -94,6 +90,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "1a07680e6fd9f3d09d905f76f4cc8698a65199fbd70ad3de4a849fa1b3ba908e",
   "aliases": []
 }

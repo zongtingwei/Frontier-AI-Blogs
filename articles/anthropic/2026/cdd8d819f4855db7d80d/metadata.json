@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.617Z",
-  "last_attempt_at": "2026-11-14T03:26:58+00:00",
+  "last_attempt_at": "2026-12-14T09:04:28+00:00",
   "title": "Improving Fable 5's biology safeguards",
   "published_at": "2026-08-07",
   "date_source": "structured_metadata",
@@ -27,24 +27,18 @@
     "https://www.dni.gov/files/ODNI/documents/assessments/ATA-2026-Unclassified-Report.pdf"
   ],
   "language": "en",
-  "content_hash": "77194a83019be22ff22c8603a4a8e87dde8b0a17f8588b1229bdeaa102fad621",
-  "word_count": 1166,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "We then developed updated training data for the classifier based on that constitution, and retrained it, and verified the new classifier would still generally trigger for harmful and dual-use research biology content",
-    "life-sciences": "It’s often difficult to tell apart beneficial and harmful uses of AI in biology."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "3115d406b3c4a97ed168eef3e8aeb0b61cde8521bbc1a44fb5da5eff298ac928",
+  "word_count": 1263,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
-  "last_checked_at": "2026-11-14T03:26:59+00:00",
+  "last_checked_at": "2026-12-14T09:04:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:54+00:00",
-  "content_updated_at": "2026-11-14T03:26:59+00:00",
+  "content_updated_at": "2026-12-14T09:04:31+00:00",
   "path": "articles/anthropic/2026/cdd8d819f4855db7d80d",
   "resource_links": [
     {
@@ -62,6 +56,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "3211a82f01a48bc1c227e6cdf955b25237941a8c594fcb66428c29125a3e839a",
   "aliases": []
 }

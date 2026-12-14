@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.644Z",
-  "last_attempt_at": "2026-11-14T03:25:24+00:00",
+  "last_attempt_at": "2026-12-14T09:04:46+00:00",
   "title": "Claude is competitive with humans in (some) cyber competitions",
   "published_at": "2025-08-09",
   "date_source": "structured_metadata",
@@ -26,22 +26,18 @@
     "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf"
   ],
   "language": "en",
-  "content_hash": "0a58d83ecb760956f0a642d7a49d4014602c94205710a9f6ca7d1e2fe11e6ec1",
-  "word_count": 2325,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "To deal with this, we prompted Claude to summarize its status and progress and write the summary to a file when it neared the limit of its context window."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4a20f6d4803119ee31d7263509ab04b1974f05391680d769ba607072dcdc7fb7",
+  "word_count": 2525,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/cyber-competitions",
-  "last_checked_at": "2026-11-14T03:25:25+00:00",
+  "last_checked_at": "2026-12-14T09:04:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:07+00:00",
-  "content_updated_at": "2026-11-14T03:25:25+00:00",
+  "content_updated_at": "2026-12-14T09:04:49+00:00",
   "path": "articles/anthropic/2025/0b1dcee4cb5d7740eb81",
   "resource_links": [
     {
@@ -55,6 +51,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "dccf2fae4a8877c767b355677f563a2112835914a6c04cacfb983a645b018e3f",
   "aliases": []
 }

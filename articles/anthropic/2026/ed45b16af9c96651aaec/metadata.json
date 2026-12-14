@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.436Z",
-  "last_attempt_at": "2026-11-14T03:27:12+00:00",
+  "last_attempt_at": "2026-12-14T09:04:41+00:00",
   "title": "Claude's new constitution",
   "published_at": "2026-01-22",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "dd6da24bc1aa6eff304f78b6e71e404374a2473dfc6fa909bb620eaab369a760",
-  "word_count": 1824,
+  "word_count": 1936,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-new-constitution",
-  "last_checked_at": "2026-11-14T03:27:12+00:00",
+  "last_checked_at": "2026-12-14T09:04:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

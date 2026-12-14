@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.579Z",
-  "last_attempt_at": "2026-11-14T03:27:29+00:00",
+  "last_attempt_at": "2026-12-14T09:04:20+00:00",
   "title": "Policy on the AI Exponential",
   "published_at": null,
   "date_source": null,
@@ -21,18 +21,18 @@
     "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
   ],
   "language": "en",
-  "content_hash": "0c8d7990eddb8d7763a763e74ecb3da67945b64c7852327227ab9d08d4db5157",
-  "word_count": 1095,
+  "content_hash": "22ed8cbc251567297efdf28ecf10a4ef67c17f269bc123e7edcbc1bc55306dc6",
+  "word_count": 1159,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/policy-on-the-ai-exponential",
-  "last_checked_at": "2026-11-14T03:27:30+00:00",
+  "last_checked_at": "2026-12-14T09:04:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:53+00:00",
-  "content_updated_at": "2026-11-14T03:27:30+00:00",
+  "content_updated_at": "2026-12-14T09:04:21+00:00",
   "path": "articles/anthropic/undated/34f8ef8be3ccfee9e80e",
   "extractor_version": 2,
   "content_quality": "extracted",
@@ -50,6 +50,5 @@
       "label": "You can read the full policy framework here"
     }
   ],
-  "classification_input_hash": "74527f4d6611702679fea72bf5c518a7f7cf6d6a58905893f240dbf06646e7df",
   "aliases": []
 }

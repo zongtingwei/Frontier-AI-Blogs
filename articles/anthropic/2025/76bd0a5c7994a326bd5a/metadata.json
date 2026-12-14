@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.631Z",
-  "last_attempt_at": "2026-11-14T03:26:15+00:00",
+  "last_attempt_at": "2026-12-14T09:04:50+00:00",
   "title": "Our approach to understanding and addressing AI harms",
   "published_at": "2025-04-21",
   "date_source": "structured_metadata",
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "be5713ec87173ee0f4bc5ce9f72fa68344b397dab6062822d484bbc70db8903e",
-  "word_count": 906,
+  "word_count": 980,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
-  "last_checked_at": "2026-11-14T03:26:16+00:00",
+  "last_checked_at": "2026-12-14T09:04:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

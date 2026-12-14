@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.605Z",
-  "last_attempt_at": "2026-11-14T03:25:45+00:00",
+  "last_attempt_at": "2026-12-14T09:04:36+00:00",
   "title": "Emotion concepts and their function in a large language model",
   "published_at": "2026-04-02",
   "date_source": "structured_metadata",
@@ -28,22 +28,18 @@
     "https://transformer-circuits.pub/2026/emotions/index.html"
   ],
   "language": "en",
-  "content_hash": "34a00a7381da715b8da118420e0ed5266546fb77ce12eb6cc08491680820491c",
-  "word_count": 2840,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we analyzed the internal mechanisms of Claude Sonnet 4.5 and found emotion-related representations that shape its behavior"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "25f9999641f975896360b92082857df16bee359e2aed4a959bc41f566e8c7eee",
+  "word_count": 3144,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/emotion-concepts-function",
-  "last_checked_at": "2026-11-14T03:25:45+00:00",
+  "last_checked_at": "2026-12-14T09:04:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:36+00:00",
-  "content_updated_at": "2026-11-14T03:25:45+00:00",
+  "content_updated_at": "2026-12-14T09:04:38+00:00",
   "path": "articles/anthropic/2026/2f22c4fbcfb394f6f2e3",
   "resource_links": [
     {
@@ -73,6 +69,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "a22fb513209762d35636a34e2184841454e0a62d9f312844d9a0dcf37c388bc1",
   "aliases": []
 }

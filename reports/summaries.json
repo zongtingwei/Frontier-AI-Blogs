@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T03:10:26+00:00",
-  "catalog_total": 10270,
-  "originals_available": 10270,
-  "current_summaries": 10270,
-  "pending_summaries": 0,
+  "updated_at": "2026-12-14T09:08:35+00:00",
+  "catalog_total": 10273,
+  "originals_available": 10273,
+  "current_summaries": 10213,
+  "pending_summaries": 60,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
@@ -12,8 +12,8 @@
       "summarized": 1582
     },
     "anthropic": {
-      "total": 1611,
-      "summarized": 1611
+      "total": 1614,
+      "summarized": 1554
     },
     "google": {
       "total": 6893,
@@ -34,16 +34,16 @@
   },
   "topics": {
     "life-sciences": {
-      "total": 475,
-      "summarized": 475
+      "total": 467,
+      "summarized": 467
     },
     "llm": {
-      "total": 2969,
-      "summarized": 2969
+      "total": 2916,
+      "summarized": 2916
     },
     "productivity": {
-      "total": 6351,
-      "summarized": 6351
+      "total": 6329,
+      "summarized": 6329
     }
   }
 }

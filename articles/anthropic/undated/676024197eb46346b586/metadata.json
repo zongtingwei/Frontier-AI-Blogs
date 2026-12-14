@@ -8,7 +8,7 @@
   "discovered_via": [
     "https://claude.com/sitemap.xml"
   ],
-  "last_attempt_at": "2026-11-14T03:25:18+00:00",
+  "last_attempt_at": "2026-12-14T09:04:58+00:00",
   "title": "Scaling AI for over 12K employees",
   "published_at": null,
   "date_source": null,
@@ -20,11 +20,11 @@
   "resource_links": [],
   "language": "en",
   "content_hash": "41a69c8bfe04ca2788d872135146b9181acc75137dda039c177ab0618a2f4869",
-  "word_count": 374,
+  "word_count": 384,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.com/customers/paypal",
-  "last_checked_at": "2026-11-14T03:25:19+00:00",
+  "last_checked_at": "2026-12-14T09:04:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

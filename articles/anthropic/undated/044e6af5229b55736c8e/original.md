@@ -32,7 +32,7 @@ As of August 2026,
 - Claude “leads” 26% of Anthropic’s AI R&D work.
 - The share of work at or above “AI collaborates” is above 90%.
 
-![Chart showing Claude now leads 26% of Anthropic's model R&D tasks, up from under 1% in February 2026.](https://assets.claude.com/31704b297a9350f392f143ea078561f36cd14908.png?w=3840&q=75&fm=webp&fit=max)
+![Chart showing Claude now leads 26% of Anthropic's model R&D tasks, up from under 1% in February 2026.](https://assets.claude.com/31704b297a9350f392f143ea078561f36cd14908.png?w=2560&q=70&fm=webp&fit=max)
 
 **What any AI developer could report today.** Any frontier developer could publish these measures regularly, using a public methodology. This would enable the numbers to be compared over time, and potentially across labs.
 

@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.676Z",
   "title": "When AI builds itself",
-  "last_attempt_at": "2026-11-14T03:27:30+00:00",
+  "last_attempt_at": "2026-12-14T09:04:20+00:00",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
@@ -29,24 +29,18 @@
     "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
   ],
   "language": "en",
-  "content_hash": "9187d3ce14d9c66a317b315440e6eb805da1e1a2e431fd87212acc68aa552464",
-  "word_count": 5719,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude-powered agents were given an open problem in AI safety—roughly, *can a weaker model reliably supervise a stronger one?*—and were left to solve it.",
-    "productivity": "Proposed changes to our codebase are now read by an automated Claude reviewer that looks for bugs, security flaws, and other defects before it can merge."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "e244c6f87f86a9a13e955232430c38328998de1d9c2f8680cf17638a23a92c0d",
+  "word_count": 6206,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/institute/recursive-self-improvement",
-  "last_checked_at": "2026-11-14T03:27:31+00:00",
+  "last_checked_at": "2026-12-14T09:04:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:06+00:00",
-  "content_updated_at": "2026-11-14T03:27:31+00:00",
+  "content_updated_at": "2026-12-14T09:04:20+00:00",
   "path": "articles/anthropic/undated/9e5e9682128d06c87f34",
   "extractor_version": 2,
   "content_quality": "extracted",
@@ -84,6 +78,5 @@
       "label": "recent research by METR"
     }
   ],
-  "classification_input_hash": "fc5c93df995317a9198000f983a4bfcc536defe7e5ac6d390047290378bd951c",
   "aliases": []
 }

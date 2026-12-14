@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.589Z",
   "title": "How we built Claude Code auto mode: a safer way to skip permissions",
-  "last_attempt_at": "2026-11-14T03:26:43+00:00",
+  "last_attempt_at": "2026-12-14T09:04:36+00:00",
   "published_at": "2026-03-25",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -26,24 +26,18 @@
     "https://assets.claude.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf"
   ],
   "language": "en",
-  "content_hash": "3ed5c8c4f11b07cd6a5a7a91d3860541b6e2fffcae3506b6e6204378d4dacda3",
-  "word_count": 3481,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "The classifier runs in two stages: a fast single-token filter (deciding ‘yes’ to block or ‘no’ to allow), followed by chain-of-thought reasoning only if the first filter flags the transcript.",
-    "productivity": "File writes and edits inside the project directory are allowed without a classifier call. Routine coding (e.g. editing source files in your repo) doesn't pay classifier latency; in-project edits are reviewable via version control."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "d69ee2a7e23c80fb4e387d5ef9f2de91ee2d9a5914fbc51604a71d9d7bfc94f2",
+  "word_count": 3691,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/claude-code-auto-mode",
-  "last_checked_at": "2026-11-14T03:26:44+00:00",
+  "last_checked_at": "2026-12-14T09:04:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:40+00:00",
-  "content_updated_at": "2026-11-14T03:26:44+00:00",
+  "content_updated_at": "2026-12-14T09:04:39+00:00",
   "path": "articles/anthropic/2026/aeba4a5ac745f0d1771c",
   "resource_links": [
     {
@@ -53,6 +47,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "ade95669d1550fbeb993a09e3cca862c5ec1426357ad2f11eedb799c93d74903",
   "aliases": []
 }

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.599Z",
-  "last_attempt_at": "2026-11-14T03:25:28+00:00",
+  "last_attempt_at": "2026-12-14T09:04:33+00:00",
   "title": "Measuring LLMs’ ability to develop exploits",
   "published_at": "2026-05-22",
   "date_source": "structured_metadata",
@@ -31,22 +31,18 @@
     "https://github.com/leesh3288"
   ],
   "language": "en",
-  "content_hash": "bdaa8317e119ffbedb4bd0bcb4021d055e62aa089f02c78eb18b7fd16efacb7b",
-  "word_count": 2156,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "language models must build exploit primitives out of the vulnerability in order to enable new capabilities"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "cfafce1ad91c701391f1b85b891df01b84b6a67f0173207e8e9d9a04d4ee437b",
+  "word_count": 2532,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/exploit-evals",
-  "last_checked_at": "2026-11-14T03:25:28+00:00",
+  "last_checked_at": "2026-12-14T09:04:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:18+00:00",
-  "content_updated_at": "2026-11-14T03:25:28+00:00",
+  "content_updated_at": "2026-12-14T09:04:36+00:00",
   "path": "articles/anthropic/2026/0fc33b995b409bd33312",
   "resource_links": [
     {
@@ -80,6 +76,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "2ac3c4214680434093f262ee0f0c91cf902314fe114609b0bcf939c70cb41918",
   "aliases": []
 }

@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.432Z",
   "title": "How we contain Claude across products",
-  "last_attempt_at": "2026-11-14T03:27:09+00:00",
+  "last_attempt_at": "2026-12-14T09:04:32+00:00",
   "published_at": "2026-05-25",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -28,22 +28,18 @@
     "https://github.com/anthropic-experimental/sandbox-runtime"
   ],
   "language": "en",
-  "content_hash": "b43443de761e1f51dd246c8bd135d9e6adf3167a00edd5d1833a09262be48e6d",
-  "word_count": 3903,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Rather than supervising what the agent does, we supervise what it's able to do by enforcing access boundaries through, for example, sandboxes, virtual machines, and egress controls"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6fb472e43ddfed906ee45079099be7b8e00263ce4d6d8199efdcc322e14b166d",
+  "word_count": 4361,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/how-we-contain-claude",
-  "last_checked_at": "2026-11-14T03:27:09+00:00",
+  "last_checked_at": "2026-12-14T09:04:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:47+00:00",
-  "content_updated_at": "2026-11-14T03:27:09+00:00",
+  "content_updated_at": "2026-12-14T09:04:35+00:00",
   "path": "articles/anthropic/2026/e4bdeb479512926e1731",
   "resource_links": [
     {
@@ -61,6 +57,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "efc44c440f92ad91ba5d76bc8f88dcacf852a144cb71eb1e210e164e2b2dc4d6",
   "aliases": []
 }

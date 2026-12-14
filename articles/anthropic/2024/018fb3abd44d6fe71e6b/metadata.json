@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.632Z",
-  "last_attempt_at": "2026-11-14T03:25:19+00:00",
+  "last_attempt_at": "2026-12-14T09:04:55+00:00",
   "title": "Many-shot jailbreaking",
   "published_at": "2024-04-02",
   "date_source": "structured_metadata",
@@ -27,22 +27,18 @@
     "https://assets.claude.com/af5633c94ed2beb282f6a53c595eb437e8e7b630.pdf"
   ],
   "language": "en",
-  "content_hash": "43ee16ca39f6accc161ad4c73b74baa31d6266b00601f3ca7afb9491f64e071b",
-  "word_count": 1412,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a method that can be used to evade the safety guardrails put in place by the developers of large language models (LLMs)"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "a7e635344bb2eb006513ce9c41d9f56191f0b7cc92b6913924827b5ca1b09411",
+  "word_count": 1565,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/many-shot-jailbreaking",
-  "last_checked_at": "2026-11-14T03:25:20+00:00",
+  "last_checked_at": "2026-12-14T09:04:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:42+00:00",
-  "content_updated_at": "2026-11-14T03:25:20+00:00",
+  "content_updated_at": "2026-12-14T09:04:58+00:00",
   "path": "articles/anthropic/2024/018fb3abd44d6fe71e6b",
   "resource_links": [
     {
@@ -64,6 +60,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "fa36c7d2f823ac0fdd87b80f19773c32673bb449a1b777265ba4a6596ab88bab",
   "aliases": []
 }

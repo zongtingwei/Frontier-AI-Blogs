@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.636Z",
-  "last_attempt_at": "2026-11-14T03:26:36+00:00",
+  "last_attempt_at": "2026-12-14T09:04:51+00:00",
   "title": "Evaluating feature steering: A case study in mitigating social biases",
   "published_at": "2024-10-25",
   "date_source": "structured_metadata",
@@ -43,22 +43,18 @@
     "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html#safety-relevant-bias"
   ],
   "language": "en",
-  "content_hash": "6aff0b43a02ab855fb72bfaebdbfa4fca5f342bd8f76bfab8bc5e47b2c111469",
-  "word_count": 3224,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we ran a series of quantitative experiments, where we modified certain features and tracked how the model responses changed"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "386db9deb64712f780f567c7016dcbe7cf5d3d744a136c5d1013b9463a023460",
+  "word_count": 3553,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/evaluating-feature-steering",
-  "last_checked_at": "2026-11-14T03:26:37+00:00",
+  "last_checked_at": "2026-12-14T09:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:10+00:00",
-  "content_updated_at": "2026-11-14T03:26:37+00:00",
+  "content_updated_at": "2026-12-14T09:04:53+00:00",
   "path": "articles/anthropic/2024/a0db77b024e6281c55a1",
   "resource_links": [
     {
@@ -144,6 +140,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "aa832c9bf48fa8556ec65c3d483edb13b647528b80352ce78082668ce9a4da89",
   "aliases": []
 }

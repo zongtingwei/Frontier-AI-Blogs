@@ -12,7 +12,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.600Z",
   "title": "The AI expectations gap",
-  "last_attempt_at": "2026-11-14T03:27:16+00:00",
+  "last_attempt_at": "2026-12-14T09:04:21+00:00",
   "published_at": "2026-10-16",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -29,24 +29,18 @@
     "https://assets.claude.com/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf"
   ],
   "language": "en",
-  "content_hash": "b802c53b0878e7ee2eaeb7226408e2aea83632755d0a5d85bdaeb6171967fec6",
-  "word_count": 3709,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "we asked Anthropic staff what share of the work of building an early-2026 frontier model is done by AI today, and what they expect it to be in the future",
-    "productivity": "the lines of code engineers added tripled in the month after adopting coding agents and sales representatives closed more deals with clients after adopting AI agents."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "794b2d0879a0a02d69a198fb85eb04b1838133e1a5fed7413a0d76974d3ff2a2",
+  "word_count": 4012,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/ai-expectations-gap",
-  "last_checked_at": "2026-11-14T03:27:17+00:00",
+  "last_checked_at": "2026-12-14T09:04:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:33+00:00",
-  "content_updated_at": "2026-11-14T03:27:17+00:00",
+  "content_updated_at": "2026-12-14T09:04:24+00:00",
   "path": "articles/anthropic/2026/f67896274fc0d873e39d",
   "resource_links": [
     {
@@ -68,6 +62,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "71e4c4aed7b45956a073be19dc00b0480d9de8153f6fb1ba28812994dec8a89e",
   "aliases": []
 }

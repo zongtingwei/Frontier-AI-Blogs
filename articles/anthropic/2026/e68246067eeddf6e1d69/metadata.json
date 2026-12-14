@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T18:29:31.569Z",
-  "last_attempt_at": "2026-11-14T03:27:10+00:00",
+  "last_attempt_at": "2026-12-14T09:04:27+00:00",
   "title": "How Claude’s text watermark works",
   "published_at": "2026-08-14",
   "date_source": "structured_metadata",
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "b868c175077e927c9baa096a38cd3362855c1ca8df509c84698d1d0356db5447",
-  "word_count": 2203,
+  "word_count": 2334,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-text-watermark",
-  "last_checked_at": "2026-11-14T03:27:10+00:00",
+  "last_checked_at": "2026-12-14T09:04:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

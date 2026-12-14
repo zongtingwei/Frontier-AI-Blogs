@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.593Z",
-  "last_attempt_at": "2026-11-14T03:27:10+00:00",
+  "last_attempt_at": "2026-12-14T09:04:52+00:00",
   "title": "Claude 3.5 Sonnet",
   "published_at": "2024-06-21",
   "date_source": "structured_metadata",
@@ -25,24 +25,18 @@
     "https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf"
   ],
   "language": "en",
-  "content_hash": "38130fd3785821abd42bd6b278d735f7dc0ed7cdf04a84318f52b54e3825af5f",
-  "word_count": 902,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Claude 3.5 Sonnet solved 64% of problems, outperforming Claude 3 Opus which solved 38%",
-    "productivity": "This creates a dynamic workspace where they can see, edit, and build upon Claude’s creations in real-time, seamlessly integrating AI-generated content into their projects and workflows"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "77900f5c14a829f99c9ed307b0db9a68cc835a5818e3d0160509082c292c1bad",
+  "word_count": 1118,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
-  "last_checked_at": "2026-11-14T03:27:11+00:00",
+  "last_checked_at": "2026-12-14T09:04:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:58+00:00",
-  "content_updated_at": "2026-11-14T03:27:11+00:00",
+  "content_updated_at": "2026-12-14T09:04:55+00:00",
   "path": "articles/anthropic/2024/e91e6f80eaaceb584f23",
   "resource_links": [
     {
@@ -56,6 +50,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "e1af3c349e8900c33c8bede6006f6ecb886847eef4a2afde00d4f7aef1982f24",
   "aliases": []
 }

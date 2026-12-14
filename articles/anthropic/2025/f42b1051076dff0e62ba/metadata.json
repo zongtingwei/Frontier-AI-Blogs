@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.437Z",
-  "last_attempt_at": "2026-11-14T03:27:15+00:00",
+  "last_attempt_at": "2026-12-14T09:04:50+00:00",
   "title": "Detecting and countering malicious uses of Claude: March 2025",
   "published_at": "2025-04-23",
   "date_source": "structured_metadata",
@@ -27,7 +27,7 @@
   ],
   "language": "en",
   "content_hash": "2a2d73c3b6efbfc04d0a16576236c04d9f5995be12b981b6b03e03b484e0331f",
-  "word_count": 1630,
+  "word_count": 1664,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
-  "last_checked_at": "2026-11-14T03:27:16+00:00",
+  "last_checked_at": "2026-12-14T09:04:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.418Z",
-  "last_attempt_at": "2026-11-14T03:26:09+00:00",
+  "last_attempt_at": "2026-12-14T09:04:35+00:00",
   "title": "An update on our election safeguards",
   "published_at": "2026-04-24",
   "date_source": "structured_metadata",
@@ -25,22 +25,18 @@
     "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf"
   ],
   "language": "en",
-  "content_hash": "c06410edd460a27c3c94d3a5198ec82bc26f7f125d8487ff2477f757d892501a",
-  "word_count": 1188,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our latest tests use 600 prompts to assess how well Claude follows our election-related Usage Policy, based on how people actually talk to Claude about elections."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "3ddefdb706157bf6d065d9599cd7a954987b0d6355a30ed03961b254d7a76fb1",
+  "word_count": 1356,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/election-safeguards-update",
-  "last_checked_at": "2026-11-14T03:26:09+00:00",
+  "last_checked_at": "2026-12-14T09:04:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:58+00:00",
-  "content_updated_at": "2026-11-14T03:26:09+00:00",
+  "content_updated_at": "2026-12-14T09:04:37+00:00",
   "path": "articles/anthropic/2026/6719220a430a909cbc54",
   "resource_links": [
     {
@@ -58,6 +54,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "e0d72951adc140b7d943e63dfacd260820a50ada1cd383329cba0966c78fa2b3",
   "aliases": []
 }

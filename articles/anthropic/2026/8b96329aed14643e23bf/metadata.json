@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.585Z",
-  "last_attempt_at": "2026-11-14T03:26:27+00:00",
+  "last_attempt_at": "2026-12-14T09:04:29+00:00",
   "title": "Investigating three real-world incidents in our cybersecurity evaluations",
   "published_at": "2026-07-30",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "862ef458110cefcf9c19f288975cc6804fd50b807e2605845f00ce32fc22b44f",
-  "word_count": 3144,
+  "word_count": 3298,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
-  "last_checked_at": "2026-11-14T03:26:27+00:00",
+  "last_checked_at": "2026-12-14T09:04:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

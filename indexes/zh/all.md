@@ -5,7 +5,7 @@
 | 公司 | 中文摘要 |
 |---|---:|
 | [OpenAI](openai/README.md) | 1,582 篇 |
-| [Anthropic](anthropic/README.md) | 1,611 篇 |
+| [Anthropic](anthropic/README.md) | 1,554 篇 |
 | [Google](google/README.md) | 6,893 篇 |
 | [阿里 Qwen](qwen/README.md) | 86 篇 |
 | [腾讯混元](tencent/README.md) | 29 篇 |

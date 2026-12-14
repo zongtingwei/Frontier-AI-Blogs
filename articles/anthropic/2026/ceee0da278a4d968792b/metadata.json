@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.604Z",
-  "last_attempt_at": "2026-11-14T03:26:59+00:00",
+  "last_attempt_at": "2026-12-14T09:04:35+00:00",
   "title": "Trustworthy agents in practice",
   "published_at": "2026-04-09",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "28d0c1f033baf54128fb30bd894736bce35ba9131a6a7fba06444a11bf158bb3",
-  "word_count": 1939,
+  "word_count": 2152,
   "tags": [
     "llm",
     "productivity"
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/trustworthy-agents",
-  "last_checked_at": "2026-11-14T03:27:00+00:00",
+  "last_checked_at": "2026-12-14T09:04:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

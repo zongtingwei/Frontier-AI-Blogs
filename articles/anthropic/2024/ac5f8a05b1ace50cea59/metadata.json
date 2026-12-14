@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.415Z",
-  "last_attempt_at": "2026-11-14T03:26:41+00:00",
+  "last_attempt_at": "2026-12-14T09:04:52+00:00",
   "title": "Sycophancy to subterfuge: Investigating reward tampering in language models ",
   "published_at": "2024-06-17",
   "date_source": "structured_metadata",
@@ -27,22 +27,18 @@
     "https://assets.claude.com/bed8f247538cdfdd0caf8368f557adb73df0cb16.pdf"
   ],
   "language": "en",
-  "content_hash": "f2f657899f62223b9ed26050ed221c8cbced564e40c2f9abb5637ec3effebb54",
-  "word_count": 1546,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "In our study, we wanted to test whether large language models that have learned the lower-level specification gaming could *generalize* to the more serious reward tampering, when given the opportunity to do so."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "fcee269b5abc8f2d35f2b391ba21176401cffe7bd0f4e53875df55e78a9ceb5e",
+  "word_count": 1644,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/reward-tampering",
-  "last_checked_at": "2026-11-14T03:26:42+00:00",
+  "last_checked_at": "2026-12-14T09:04:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:36+00:00",
-  "content_updated_at": "2026-11-14T03:26:42+00:00",
+  "content_updated_at": "2026-12-14T09:04:55+00:00",
   "path": "articles/anthropic/2024/ac5f8a05b1ace50cea59",
   "resource_links": [
     {
@@ -64,6 +60,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "77fbe2eded14109ed1603163eb450ccac3f03ce4b12c4f4247aec9db74abce8b",
   "aliases": []
 }

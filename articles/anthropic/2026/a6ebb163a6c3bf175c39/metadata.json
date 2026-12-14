@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.442Z",
-  "last_attempt_at": "2026-11-14T03:26:39+00:00",
+  "last_attempt_at": "2026-12-14T09:04:32+00:00",
   "title": "Agentic coding and persistent returns to expertise ",
   "published_at": "2026-06-16",
   "date_source": "structured_metadata",
@@ -32,24 +32,18 @@
     "https://suproteem.cc/agents.pdf"
   ],
   "language": "en",
-  "content_hash": "9e5b66134d55f957f298af1d27bca9dccc4ffe3e92b539c2b59df0b604971153",
-  "word_count": 4007,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "To understand the division of decision-making in a session, we build a privacy-preserving decision attribution classifier based on the content of a session.",
-    "productivity": "The clearest change is that the share of sessions spent fixing broken code fell from 33% to 19% (Figure 4)."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4cff514d2c1790d77afe6a24fa005c0b9c4d0b56067b9dfdd061206dab01a7fa",
+  "word_count": 4406,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/claude-code-expertise",
-  "last_checked_at": "2026-11-14T03:26:40+00:00",
+  "last_checked_at": "2026-12-14T09:04:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:24+00:00",
-  "content_updated_at": "2026-11-14T03:26:40+00:00",
+  "content_updated_at": "2026-12-14T09:04:34+00:00",
   "path": "articles/anthropic/2026/a6ebb163a6c3bf175c39",
   "resource_links": [
     {
@@ -115,6 +109,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "be01a66c83ec3fa7607897808571bc4a648c1cba455aec005f4e0a6e73f658e4",
   "aliases": []
 }

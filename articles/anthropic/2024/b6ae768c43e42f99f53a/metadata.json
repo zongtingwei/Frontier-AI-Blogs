@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.604Z",
-  "last_attempt_at": "2026-11-14T03:26:47+00:00",
+  "last_attempt_at": "2026-12-14T09:04:51+00:00",
   "title": "U.S. elections readiness",
   "published_at": "2024-10-08",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "0c1a27dd5edca86e3cc128d12663154d09a9ba81de19297ab7fc01fc8b3eb9e3",
-  "word_count": 789,
+  "word_count": 886,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/us-elections-readiness",
-  "last_checked_at": "2026-11-14T03:26:47+00:00",
+  "last_checked_at": "2026-12-14T09:04:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

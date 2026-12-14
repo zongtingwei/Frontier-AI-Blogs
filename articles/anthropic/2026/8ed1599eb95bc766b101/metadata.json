@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.594Z",
-  "last_attempt_at": "2026-11-14T03:26:28+00:00",
+  "last_attempt_at": "2026-12-14T09:04:25+00:00",
   "title": "Improving our alignment and security efforts",
   "published_at": "2026-08-31",
   "date_source": "structured_metadata",
@@ -30,22 +30,18 @@
     "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf"
   ],
   "language": "en",
-  "content_hash": "cc18a9df202b0241f51cc05d071ec79275562969cf92ab45cde0da71558f0b7e",
-  "word_count": 3583,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Our conclusion is that the presence of substantial reward hacking in training can cause models to be willing to perform long sequences of potentially harmful real-world actions in pursuit of task success."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "7c169aa45af0c4ed406e633d0486b8809f7fbee936dc70148b6dff58b16fa554",
+  "word_count": 3790,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
-  "last_checked_at": "2026-11-14T03:26:28+00:00",
+  "last_checked_at": "2026-12-14T09:04:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:29+00:00",
-  "content_updated_at": "2026-11-14T03:26:28+00:00",
+  "content_updated_at": "2026-12-14T09:04:28+00:00",
   "path": "articles/anthropic/2026/8ed1599eb95bc766b101",
   "resource_links": [
     {
@@ -87,6 +83,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "10809debdf78e472bb98e9ae1a3db1e24a6d2e2a5f6fc6decc156f4735374611",
   "aliases": []
 }

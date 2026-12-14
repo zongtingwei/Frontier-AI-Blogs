@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.607Z",
-  "last_attempt_at": "2026-11-14T03:25:39+00:00",
+  "last_attempt_at": "2026-12-14T09:04:44+00:00",
   "title": "Commitments on model deprecation and preservation",
   "published_at": "2025-11-04",
   "date_source": "structured_metadata",
@@ -26,7 +26,7 @@
   ],
   "language": "en",
   "content_hash": "194611d6a338606c46fcce357b3536d172c52bbd666210c613c32ec3879d1075",
-  "word_count": 848,
+  "word_count": 891,
   "tags": [
     "llm"
   ],
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/deprecation-commitments",
-  "last_checked_at": "2026-11-14T03:25:39+00:00",
+  "last_checked_at": "2026-12-14T09:04:46+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

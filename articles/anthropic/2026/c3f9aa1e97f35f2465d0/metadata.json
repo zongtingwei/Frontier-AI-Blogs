@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.627Z",
   "title": "An update on independent evaluators",
-  "last_attempt_at": "2026-11-14T03:26:54+00:00",
+  "last_attempt_at": "2026-12-14T09:04:21+00:00",
   "published_at": "2026-10-15",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -30,7 +30,7 @@
   ],
   "language": "en",
   "content_hash": "1e16cf9443d5dfb0aec3c10e7373589d58f0294cc1cb8e2b6bca21a77d818985",
-  "word_count": 905,
+  "word_count": 1023,
   "tags": [
     "llm"
   ],
@@ -39,7 +39,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-  "last_checked_at": "2026-11-14T03:26:54+00:00",
+  "last_checked_at": "2026-12-14T09:04:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

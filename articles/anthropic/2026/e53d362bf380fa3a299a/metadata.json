@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.590Z",
   "title": "Investigating unintended model actions in our evaluations and internal use",
-  "last_attempt_at": "2026-11-14T03:27:09+00:00",
+  "last_attempt_at": "2026-12-14T09:04:22+00:00",
   "published_at": "2026-10-09",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -29,7 +29,7 @@
   ],
   "language": "en",
   "content_hash": "5941194f68decfad31a26ad06b58522d9baad44761a7f57f37f7d6a3bc744740",
-  "word_count": 3109,
+  "word_count": 3245,
   "tags": [
     "llm"
   ],
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
-  "last_checked_at": "2026-11-14T03:27:10+00:00",
+  "last_checked_at": "2026-12-14T09:04:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

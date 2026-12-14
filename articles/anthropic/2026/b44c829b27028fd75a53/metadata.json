@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.592Z",
   "title": "How Claude is uplifting biomolecular modeling",
-  "last_attempt_at": "2026-11-14T03:26:45+00:00",
+  "last_attempt_at": "2026-12-14T09:04:24+00:00",
   "published_at": "2026-09-17",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -30,26 +30,18 @@
     "https://www.biorxiv.org/content/10.1101/2025.02.10.637595v2"
   ],
   "language": "en",
-  "content_hash": "0c059122583f1c73bd0fef464c1f23496dd4ba3de104a2245ce61ab7dab55615",
-  "word_count": 1766,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "We ran three Claude models (Mythos 5.1, Mythos 5, and Opus 5) against 16 targets with the accelerated biomolecular models described in this post.",
-    "productivity": "In addition to developing transferable kernels, we pointed Claude at each individual model with the goal of producing more specific optimizations.",
-    "life-sciences": "Molecular machines folded successfully using Big mode include human mitochondrial complex I, the TRiC chaperone complex, a proteasome, and a bacterial ribosome, each closely matching its experimentally determined structure."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "9791b1af92959b97202a4f7fbdc83d202a60897df3f7405b083c9dd9ae2a6bed",
+  "word_count": 2079,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
-  "last_checked_at": "2026-11-14T03:26:46+00:00",
+  "last_checked_at": "2026-12-14T09:04:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:54+00:00",
-  "content_updated_at": "2026-11-14T03:26:46+00:00",
+  "content_updated_at": "2026-12-14T09:04:27+00:00",
   "path": "articles/anthropic/2026/b44c829b27028fd75a53",
   "resource_links": [
     {
@@ -91,6 +83,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "9f8d99b987d678f8e5ca0530db70f4a412a1a049caefd68455ed44cf014f18a1",
   "aliases": []
 }

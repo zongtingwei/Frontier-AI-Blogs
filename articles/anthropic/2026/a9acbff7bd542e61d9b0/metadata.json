@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.619Z",
-  "last_attempt_at": "2026-11-14T03:26:40+00:00",
+  "last_attempt_at": "2026-12-14T09:04:26+00:00",
   "title": "Automated researchers can reliably mitigate alignment failures",
   "published_at": "2026-08-28",
   "date_source": "structured_metadata",
@@ -31,24 +31,18 @@
     "https://assets.claude.com/7b1c44894e980876479947dcdd40716278aeeffd.pdf"
   ],
   "language": "en",
-  "content_hash": "937806fd8329189dc489359449f8bf6aa38516092366d37ab103d0ace346bb02",
-  "word_count": 1196,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "For all 10 alignment failures, Claude found fixes that improved the target benchmarks without degrading capabilities.",
-    "productivity": "Claude tackled one alignment failure at a time through a loop of searching literature, proposing methods and data, training, and then testing."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "c881065d7c02b3d124593379d2da241325521aecb4d362324d964d5c1e4c58f7",
+  "word_count": 1357,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
-  "last_checked_at": "2026-11-14T03:26:41+00:00",
+  "last_checked_at": "2026-12-14T09:04:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:29+00:00",
-  "content_updated_at": "2026-11-14T03:26:41+00:00",
+  "content_updated_at": "2026-12-14T09:04:28+00:00",
   "path": "articles/anthropic/2026/a9acbff7bd542e61d9b0",
   "resource_links": [
     {
@@ -86,6 +80,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "9e6e5e84f5b844bfe6f0169950ac122e38caac88837fc14b8c2008b6a0ec4c01",
   "aliases": []
 }

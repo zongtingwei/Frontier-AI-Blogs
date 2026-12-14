@@ -9,7 +9,7 @@
     "https://www.anthropic.com/sitemap.xml"
   ],
   "sitemap_lastmod": "2026-11-13T22:37:05.626Z",
-  "last_attempt_at": "2026-11-14T03:26:46+00:00",
+  "last_attempt_at": "2026-12-14T09:04:51+00:00",
   "title": "A new initiative for developing third-party model evaluations",
   "published_at": "2024-07-01",
   "date_source": "structured_metadata",
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "185742031689cec11d52308518532bb1fe48e7df361cbb9f035351582d065cb1",
-  "word_count": 1875,
+  "word_count": 1992,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations",
-  "last_checked_at": "2026-11-14T03:26:46+00:00",
+  "last_checked_at": "2026-12-14T09:04:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

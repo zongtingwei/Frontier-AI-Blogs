@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-13T17:02:43.448Z",
   "title": "Preparing for the 2026 US midterms",
-  "last_attempt_at": "2026-11-14T03:26:43+00:00",
+  "last_attempt_at": "2026-12-14T09:04:22+00:00",
   "published_at": "2026-10-14",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -26,22 +26,18 @@
     "https://assets.claude.com/027b10ca405e9bb66b98c88d911b4b21a0b70123.pdf"
   ],
   "language": "en",
-  "content_hash": "2bc39c30809a5848ff3241dcad3fff7f317025c5df08e40069b69cf931cb8e18",
-  "word_count": 1713,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "They found that Claude reliably refused a single harmful request, but could miss a malicious campaign when it was spread across many individual requests that looked harmless on their own."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "654ce356be8c6d04ce2f11904b278cc90132d7f394a2a8b36052f486e66b29df",
+  "word_count": 1929,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://www.anthropic.com/news/2026-us-midterms",
-  "last_checked_at": "2026-11-14T03:26:43+00:00",
+  "last_checked_at": "2026-12-14T09:04:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:39+00:00",
-  "content_updated_at": "2026-11-14T03:26:43+00:00",
+  "content_updated_at": "2026-12-14T09:04:24+00:00",
   "path": "articles/anthropic/2026/ad577cc4d385593cb7c0",
   "resource_links": [
     {
@@ -51,6 +47,5 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "c366d212fe517641563842c8db6402735745f591a4bf322e7176a2e5b9319376",
   "aliases": []
 }
