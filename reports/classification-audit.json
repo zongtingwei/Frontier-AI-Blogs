@@ -1,24 +1,14 @@
 {
-  "checked_at": "2026-12-14T03:01:01+00:00",
-  "scope": "blogs",
-  "total": 10270,
-  "reviewed": 10270,
+  "checked_at": "2026-12-14T03:10:03+00:00",
+  "scope": "all",
+  "total": 11046,
+  "reviewed": 11046,
   "pending": 0,
-  "changed": 1,
+  "changed": 0,
   "topics": {
-    "llm": 2969,
-    "productivity": 6351,
-    "life-sciences": 475
+    "llm": 3541,
+    "productivity": 6454,
+    "life-sciences": 537
   },
-  "changes": [
-    {
-      "article_id": "4b5cc37c6aa224147150",
-      "title": "Also shipped this week: December 7–11",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    }
-  ]
+  "changes": []
 }
