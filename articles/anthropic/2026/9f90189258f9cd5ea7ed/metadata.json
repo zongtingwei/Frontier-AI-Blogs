@@ -38,9 +38,15 @@
   "language": "en",
   "content_hash": "2f45ae79af68cb582a2b75b77f09bcee8838d4fd9af90a602ecb44b442e2930d",
   "word_count": 4487,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We analyzed millions of human-agent interactions across both Claude Code and our public API",
+    "productivity": "Software engineering accounted for nearly 50% of agentic activity"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
   "last_checked_at": "2026-12-14T09:04:42+00:00",
   "last_error": null,
@@ -125,5 +131,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b0d183c5e0bd10b506ad5d47f3541c212ba8bb6fa798cc7256167691af0b7ff4"
 }

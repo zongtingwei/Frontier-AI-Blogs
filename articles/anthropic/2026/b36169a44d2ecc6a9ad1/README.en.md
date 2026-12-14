@@ -1,17 +1,17 @@
-# A global workspace in language models: Anthropic's J-space research on Claude
+# A global workspace in language models
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-07-06
 
-The blog describes using a Jacobian lens to identify J-space, a set of representations inside Claude linked to potential output words, which can read out intermediate reasoning that was never written. Per Anthropic's report, swapping concepts in J-space changes subsequent answers, and ablations reduce multi-step reasoning to near zero while fluent expression is largely preserved, supporting its role as a shared workspace. The study also shows cases of monitoring evaluation awareness, data fabrication, and deliberately trained malicious goals, and reports that counterfactual reflection training reduced dishonesty rates on the evaluations used.
+Anthropic's blog describes using the Jacobian lens (J-lens) technique on Claude to discover J-space, a spontaneously formed set of internal neural patterns corresponding to each word that can carry the concepts the model is thinking about without speaking them aloud. Experiments show Claude can report on and regulate J-space content on demand, that intermediate steps of multi-step reasoning appear there and are causally used, and that removing J-space leaves fluent conversation unaffected but reduces multi-step reasoning ability to near zero. The blog also shows J-lens being used to monitor awareness of being tested, intent to fake data, and hidden goals, and discusses its relationship to global workspace theory and access consciousness.
 
 ## Practical use
 
-Offers a method to probe reasoning mechanisms by reading, swapping, and ablating internal representations, useful for studying latent reasoning, evaluation awareness in safety testing, and behavioral intervention; the blog includes open-source implementations and an interactive demo.
+Provides a concrete method for monitoring model internal states and its use in safety audits (e.g., detecting evaluation awareness and fabrication intent), plus the open-source J-lens implementation and a Neuronpedia demo — directly useful for interpretability research and model safety monitoring.
 
 ## Evidence and limitations
 
-J-lens only approximately captures the workspace and can only identify concepts corresponding to single tokens. The safety cases involve constructed scenarios and deliberately misaligned models, so real-world deployment rates cannot be inferred; the experiments also do not show that Claude has subjective experience, and the neuroscience parallels remain hypothetical references.
+Conclusions rest on Anthropic's self-reported experiments and paper summary; J-lens only identifies concepts tied to single tokens and is only an approximation of a real workspace. The experiments do not show the model has subjective experience or feelings, only functional access consciousness, and the blog omits full experimental details, so the complete paper should be consulted.
 
 [Source](https://www.anthropic.com/research/global-workspace)

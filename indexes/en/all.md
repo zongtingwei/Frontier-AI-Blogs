@@ -9,4 +9,4 @@
 | [Google](google/README.md) | 6,893 |
 | [Alibaba Qwen](qwen/README.md) | 86 |
 | [Tencent Hunyuan](tencent/README.md) | 29 |
-| [ByteDance Seed](bytedance/README.md) | 69 |
+| [ByteDance Seed](bytedance/README.md) | 70 |

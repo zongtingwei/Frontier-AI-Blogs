@@ -40,9 +40,13 @@
   "language": "en",
   "content_hash": "6ee2a2d89c598d468e3ad140d7e2fbcca7f66dcc7b7b0b73e0dc56f979b63939",
   "word_count": 14863,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "computer and mathematical tasks—like modifying software to correct errors—continue to dominate Claude usage overall"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
   "last_checked_at": "2026-12-14T09:04:44+00:00",
   "last_error": null,
@@ -127,5 +131,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "68634b9621359e118beef78019c423c536d058a5708f297579a25146e251b2e2"
 }

@@ -1,30 +1,30 @@
 ---
 article_id: 428f6ba6fc7bede22e8e
-source_content_hash: a4042eda2bdb68f61d23db1335e814636ce1297e75423ad4797cde15023e2f9e
-source_summary_hash: 63c9a10775f870f8f6cae3c45e98c54bdd85fda3ce6ac053161166046790ebd8
-generated_at: '2026-11-16T06:36:01+00:00'
+source_content_hash: 6ee2a2d89c598d468e3ad140d7e2fbcca7f66dcc7b7b0b73e0dc56f979b63939
+source_summary_hash: fa3450f7001fcec56bec2b57c803f63d2c50d11b98516b77ce676e9400f00f0d
+generated_at: '2026-12-14T12:42:08+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We use Claude to estimate the extent to which usage varies along these
-  dimensions
+source_anchor: simple, foundational measures of how Claude is used, which we generate
+  by asking Claude specific questions about anonymized Claude.ai
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:48+00:00'
-  input_hash: 81b376da6c3d2b5a372cf1e34230db0a111c668d9514d702991cf53e4b3b7ee6
+  checked_at: '2026-12-14T12:43:14+00:00'
+  input_hash: cee0e35ae501b06353b9e969a0721c8abbfaaf5a4c6902a4481b022a6fd6151e
 ---
 
 # Anthropic Economic Index report: Economic primitives
 
-The official report analyzes 1 million Claude.ai conversations and 1 million first-party API records from November 2025, with Claude estimating five classes of metrics: task complexity, human-machine skill, purpose of use, autonomy, and task success. Usage remains concentrated in coding and similar tasks; augmentation-style collaborative use accounts for 52% on Claude.ai, and estimated time savings are higher for complex tasks but success rates are lower. Once task success rates are factored in, the model-projected increment to annual US labor productivity growth over the next decade falls from 1.8 percentage points to 1.2 (conversation sample) and 1.0 (API sample) percentage points.
+Based on 1 million Claude.ai conversations and 1 million first-party API records from November 2025, the report introduces five 'economic primitives' metrics: task complexity, human and AI skills, use case (work/school/personal), AI autonomy, and task success rate. Key findings: Claude use remains concentrated in coding tasks, with the top 10 tasks accounting for 24% of Claude.ai conversations; augmented use on Claude.ai rebounded to 52%; US state usage is converging (Gini coefficient fell from 0.37 to 0.32), with equilibrium estimated within 2-5 years; global use remains strongly correlated with GDP per capita. After incorporating task success rates, the estimated contribution to US labor productivity growth over the next decade was revised down from 1.8 percentage points to about 1.0 percentage point annually.
 
 ## Practical use
 
-Provides metrics and public data for comparing AI usage by task, occupation, and region, letting researchers assess occupational exposure by combining task duration, frequency, and success rates, and analyze how reliability and task complementarity affect productivity projections.
+Provides directly usable data and classification methods for studying AI's effects on labor markets and productivity; the 'effective AI coverage' and success-rate-based occupational exposure analyses can be used to assess how much different occupations are affected by AI, with the data published on Hugging Face for external researchers.
 
 ## Evidence and limitations
 
-Time, skill, and success judgments come mainly from Claude, with validation focused on directional accuracy; the sample reflects only tasks Claude users actively chose at the time, and API records lack complete multi-turn processes. Regional associations are not causal, and productivity and job-skill changes are assumption-dependent projections, not realized economic growth or employment outcomes.
+Data come only from a one-week sample (November 13-20, 2025) of Claude users, reflecting model capabilities at the time (before Opus 4.5's release) and Anthropic's user base, not all AI use. The primitives are classified by Claude itself with only directional validation, the US convergence estimate rests on just three months of data with high uncertainty, and productivity and occupational impact figures are inferences from usage patterns, not causal evidence or actual substitution rates.
 
 [Source](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report)

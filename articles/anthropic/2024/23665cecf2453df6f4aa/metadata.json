@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "50b55265722aad73728940bf0214133c0b41e7114ad9d9ddc2393edbf2b7305f",
   "word_count": 3380,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we find a clear scaling trend across model generations: each successive model generation is rated to be more persuasive than the previous"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/measuring-model-persuasiveness",
   "last_checked_at": "2026-12-14T09:04:57+00:00",
   "last_error": null,
@@ -68,5 +72,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "9178c88807f8a2f37be0fc5e85e685a602a316a6dcc603a67d2ae8cfc1980c7f"
 }

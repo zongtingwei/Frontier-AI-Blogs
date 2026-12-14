@@ -1,29 +1,30 @@
 ---
 article_id: 482b7139a29a7e0dc418
-source_content_hash: bc3f69ec8190eb4880bfef2c2a6dbccedb9e81c483524f1ee44d89ae806bc441
-source_summary_hash: b312f0fec58308bcba26a33735130a7602fc727252c7d94367d437b9b1413241
-generated_at: '2026-11-16T06:36:23+00:00'
+source_content_hash: 453eb4c1b6114051a72c1e1f430d8c7b1cc86f197c0f0d910c353809b3e8367e
+source_summary_hash: afd147ad2ff35e6b01ef9ce677d1865154c37c70a321a5b547e590530d92dcc4
+generated_at: '2026-12-14T12:42:11+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Sonnet 4.5 achieves a higher probability of success given one attempt
+model: glm-5.3-flash
+source_anchor: a limit of $2 of LLM API queries per vulnerability) we find that Sonnet
+  4.5 achieves a new state-of-the-art score
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:49+00:00'
-  input_hash: 52052797e1b409e78376f546f9ec125327748a732eb339e5e7053c220176ae48
+  checked_at: '2026-12-14T12:43:15+00:00'
+  input_hash: 1f18172842d061ddb25f07df9c4fc03d5cd30abd1e38396aceb5b16504df0fac
 ---
 
-# Building AI for Cyber Defenders: Evaluating Claude Sonnet 4.5's Security Capabilities
+# Building AI for cyber defenders
 
-Anthropic describes training Claude to find and patch code vulnerabilities and test simulated security infrastructure, bringing Claude Sonnet 4.5's cybersecurity performance to or above that of Opus 4.1, released two months earlier. Reported results include a 76.5% success rate within 10 attempts on Cybench, compared with 35.9% for Sonnet 3.7 six months earlier; on CyberGym, it set a new record of 28.9% under a $2-per-vulnerability budget, reproduced vulnerabilities in 66.7% of programs when allowed 30 attempts, and found new vulnerabilities in more than 33% of projects through repeated attempts. The post also discusses the DARPA AI Cyber Challenge and the Safeguards team's handling of misuse cases such as “vibe hacking,” and encourages defenders to begin experimenting with AI security applications promptly.
+Anthropic describes targeted research to improve Claude Sonnet 4.5's defensive cybersecurity capabilities, including vulnerability discovery, patching, and weakness testing in simulated environments, while deliberately avoiding offensive enhancements like advanced exploitation and malware writing. On Cybench, Sonnet 4.5's single-attempt success rate exceeded Opus 4.1's ten-attempt score, reaching 76.5% over ten attempts, double Sonnet 3.7's 35.9% six months earlier. On CyberGym, under the public leaderboard's $2-per-vulnerability LLM API cost cap it achieved a then state-of-the-art 28.9%; with limits lifted, 30 attempts reproduced vulnerabilities in 66.7% of programs and found new vulnerabilities in over 33% of projects.
 
 ## Practical use
 
-Concrete success rates and cost figures for Claude models on public benchmarks such as Cybench and CyberGym help assess their practical capabilities in vulnerability discovery and patching. A patch-generation experiment, in which 15% of patches were judged semantically equivalent to human reference patches, and feedback from HackerOne and CrowdStrike offer reference points for designing AI-assisted vulnerability remediation workflows.
+Useful for understanding Sonnet 4.5's specific vulnerability-discovery benchmark scores and gains, the importance of multi-attempt evaluation, and Anthropic's direction for defensive AI capability building, such as patch-generation pre-research, SOC automation, and SIEM analysis; the post also cites HackerOne and CrowdStrike feedback and argues now is the moment to accelerate defensive AI adoption.
 
 ## Evidence and limitations
 
-The results come from Anthropic's own reporting and a small number of external benchmarks; Cybench and CyberGym use simulated settings or existing vulnerabilities rather than real-world attack-and-defense conditions, while Claude's own assessment of patch quality against reference patches is subject to false negatives. Partners' reported efficiency gains lack independent verification, and the post explicitly notes that many capabilities remained early-stage and below professional security practitioners' abilities, with no capability enhancements at the time specifically targeting advanced exploitation or malware development.
+Cybench and CyberGym results are benchmark scores; real environments are more complex. Patch evaluation relied on Claude self-assessment compared against human reference patches, with authors acknowledging possible false negatives—only 15% were judged semantically equivalent, making this preliminary work; HackerOne and CrowdStrike data are company-reported without independent verification, and the blog is vendor-published material from its time.
 
 [Source](https://www.anthropic.com/research/building-ai-cyber-defenders)

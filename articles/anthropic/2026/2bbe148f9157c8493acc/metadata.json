@@ -43,9 +43,13 @@
   "language": "en",
   "content_hash": "e028c321b879caa39fc873b86fae69d668459acdebd33e057e27c13aca29b144",
   "word_count": 1861,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our method, Natural Language Autoencoders (NLAs), converts an activation into natural-language text we can read directly."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/natural-language-autoencoders",
   "last_checked_at": "2026-12-14T09:04:37+00:00",
   "last_error": null,
@@ -142,5 +146,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "50213cbea2454d37a6d87ffde6a01122349af6527a1b40edcaecc5978d6fc64d"
 }

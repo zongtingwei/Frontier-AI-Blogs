@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "3ddefdb706157bf6d065d9599cd7a954987b0d6355a30ed03961b254d7a76fb1",
   "word_count": 1356,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we run evaluations to measure how consistently, thoughtfully, and impartially Claude engages with prompts that express views from across the political spectrum."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/election-safeguards-update",
   "last_checked_at": "2026-12-14T09:04:37+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "12538110b495d3f04c1889930cc5f0e9b187ad2f0fbe53de34680dbf4ae98a87"
 }

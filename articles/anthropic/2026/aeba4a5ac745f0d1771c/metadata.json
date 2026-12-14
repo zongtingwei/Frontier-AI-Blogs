@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "d69ee2a7e23c80fb4e387d5ef9f2de91ee2d9a5914fbc51604a71d9d7bfc94f2",
   "word_count": 3691,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Auto mode is a new mode for Claude Code that delegates approvals to model-based classifiers—a middle ground between manual review and no guardrails"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-code-auto-mode",
   "last_checked_at": "2026-12-14T09:04:39+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "fc12de5ef291b3ce77abda754f9aa3a947412d33aee264cee29c714f7e8fc750"
 }

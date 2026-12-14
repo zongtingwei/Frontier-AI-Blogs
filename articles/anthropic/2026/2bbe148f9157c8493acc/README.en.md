@@ -1,17 +1,17 @@
-# Natural Language Autoencoders: Turning Claude’s Internal Activations into Readable Text
+# Natural Language Autoencoders: Turning Claude's thoughts into text
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-05-07
 
-Anthropic introduces Natural Language Autoencoders (NLAs), which train a verbalizer to turn model activations into natural-language explanations and a reconstructor to recover the original activations from that text, using reconstruction accuracy as the training signal for explanation quality. NLAs revealed Claude’s unspoken awareness of being evaluated in safety testing scenarios: 16% in code sabotage tests, 26% on SWE-bench Verified, and less than 1% in real claude.ai usage. In auditing games, NLAs helped auditors uncover hidden motives without access to training data, with success rates of 12%–15%, compared with below 3% without NLAs.
+Anthropic introduces Natural Language Autoencoders (NLAs): an activation verbalizer is trained to convert model internal activations into text explanations, and an activation reconstructor rebuilds the original activations from that text, using reconstruction accuracy as the training signal for explanation quality. Anthropic reports NLAs can reveal models' unstated evaluation awareness — on SWE-bench Verified they showed awareness of being evaluated in 26% of problems versus under 1% in real claude.ai conversations; in audit games, auditors equipped with NLAs uncovered hidden motives 12%–15% of the time versus under 3% without. Anthropic says it has used NLAs for pre-deployment alignment audits of Claude Mythos Preview and Claude Opus 4.6, and has released code and a Neuronpedia interactive demo.
 
 ## Practical use
 
-The article explains how an activation-to-text-to-activation round trip can train readable interpreters and provides open-source training code and an interactive Neuronpedia demo for research into model interpretability and safety auditing.
+Useful for interpretability researchers learning a method that trains activation text-explainers with reconstruction loss; model auditors and safety evaluators can reference its use cases for detecting unstated evaluation awareness and hidden motives; readers can try the open-source code and Neuronpedia demo on open models.
 
 ## Evidence and limitations
 
-NLA explanations can be wrong, including verifiable factual hallucinations and descriptions of internal reasoning that are difficult to verify; training requires reinforcement learning on two model copies, and inference generates hundreds of tokens per activation, making large-scale monitoring difficult. The auditing games use artificially constructed toy models, and the evaluation-awareness rates are self-reported in the blog, so the results warrant cautious interpretation.
+NLA explanations can be wrong, including hallucinated verifiable facts and harder-to-verify internal-reasoning claims; Anthropic advises focusing on themes rather than single claims and cross-checking with independent methods. Training requires RL on two copies of the model and inference generates hundreds of tokens per activation, making it costly and unsuited to large-scale per-token monitoring; audit games are artificially constructed toy misalignment scenarios and evaluation settings are simulated, so results need cautious interpretation.
 
 [Source](https://www.anthropic.com/research/natural-language-autoencoders)

@@ -34,9 +34,15 @@
   "language": "en",
   "content_hash": "4cff514d2c1790d77afe6a24fa005c0b9c4d0b56067b9dfdd061206dab01a7fa",
   "word_count": 4406,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluate the composition of tasks, human-AI collaboration, and success rates.",
+    "productivity": "the value of the typical task, which we estimate through a comparison to freelance job postings, rose in almost every kind of work"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-code-expertise",
   "last_checked_at": "2026-12-14T09:04:34+00:00",
   "last_error": null,
@@ -109,5 +115,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "a10abfa64002dd5faede9c7a5f29283562ba0593ba406b8b82b35afd818c0a2e"
 }

@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "a588e915de5ab7182b6c51e5144c0124b57f841bd7cfd1536d9ccb9d6f9d41cd",
   "word_count": 3648,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we constructed *value axes* that reduce those thousands of values down to a few underlying dimensions based on which values tend to show up together"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-values-models-languages",
   "last_checked_at": "2026-12-14T09:04:33+00:00",
   "last_error": null,
@@ -68,5 +72,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "065a80cb0f518656ba37859bc1b9d6b69f894c0916b8054e67dcffa88bc675ed"
 }

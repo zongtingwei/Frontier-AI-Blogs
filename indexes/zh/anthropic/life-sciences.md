@@ -2,50 +2,53 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/life-sciences.md)
 
-共 61 篇中文摘要。
+共 68 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 28 |
-| [2025](#2025) | 7 |
+| [2026](#2026) | 34 |
+| [2025](#2025) | 8 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 25 |
 
 ## 2026
 
 <details>
-<summary>查看 28 篇博客</summary>
+<summary>查看 34 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 2 篇</summary>
+<summary><strong>2026-11</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;06 | [教AI构建科学模型：从Hodgkin-Huxley模型看建模三步骤](../../../articles/anthropic/2026/8a424d75a52656da5062/README.md) | [↗](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models) |
+| 2026&#8209;11&#8209;05 | [Anthropic报告：科研人员如何使用Claude进行科学发现](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) |
 | 2026&#8209;11&#8209;04 | [Anthropic 生物学实验室用 Claude 解析原核生物 vault 颗粒首个三维结构](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) |
 
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 4 篇</summary>
+<summary><strong>2026-10</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;28 | [AI for Science 扩展至基金会与科研机构](../../../articles/anthropic/2026/e63c44ee253751eb72ae/README.md) | [↗](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions) |
 | 2026&#8209;10&#8209;27 | [Claude 加速药物开发的早期合作进展](../../../articles/anthropic/2026/dcad83d827337ce853e7/README.md) | [↗](https://www.anthropic.com/research/early-progress-drug-development) |
 | 2026&#8209;10&#8209;22 | [公开征集生命科学客座研究者](../../../articles/anthropic/2026/6950f6169e819866442d/README.md) | [↗](https://www.anthropic.com/news/open-call-guest-investigators-life-sciences) |
+| 2026&#8209;10&#8209;20 | [Claude 设计针对蝎神经毒素的蛋白结合剂](../../../articles/anthropic/2026/ac67a5f12ec971da5378/README.md) | [↗](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design) |
 | 2026&#8209;10&#8209;01 | [Claude-shaped science：用 BootLoops 工具链在多学科中寻找并解决适合 AI 的问题](../../../articles/anthropic/2026/0a1a9915f1bf1a416043/README.md) | [↗](https://www.anthropic.com/research/claude-shaped-science) |
 
 </details>
 
 <details>
-<summary><strong>2026-09</strong> · 4 篇</summary>
+<summary><strong>2026-09</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;09&#8209;23 | [Claude 发现具有类 CRISPR 重复序列的新型酶系统](../../../articles/anthropic/2026/73e86071f981e7f05e2d/README.md) | [↗](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system) |
+| 2026&#8209;09&#8209;17 | [Claude 加速生物分子建模：优化30余个深度学习模型](../../../articles/anthropic/2026/b44c829b27028fd75a53/README.md) | [↗](https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling) |
 | 2026&#8209;09&#8209;17 | [推出生命科学验证计划](../../../articles/anthropic/2026/a3c8e138d995ff558ec9/README.md) | [↗](https://www.anthropic.com/news/life-sciences-verification-program) |
 | 2026&#8209;09&#8209;17 | [生命科学验证计划面向团队和机构开放](../../../articles/anthropic/2026/2f585b484aa88d978058/README.md) | [↗](https://claude.com/changelog/life-sciences-verification-program) |
 | 2026&#8209;09&#8209;14 | [医疗机构如何用 Claude Tag 构建 Slack 人机协作团队](../../../articles/anthropic/2026/29741e0c3c539d6a2765/README.md) | [↗](https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag) |
@@ -53,12 +56,14 @@
 </details>
 
 <details>
-<summary><strong>2026-08</strong> · 2 篇</summary>
+<summary><strong>2026-08</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;08&#8209;27 | [Model Hardware Standard 研究预览：让 AI 代理协同操作硬件](../../../articles/anthropic/2026/35305757066a6f711440/README.md) | [↗](https://www.anthropic.com/news/model-hardware-standard-research-preview) |
 | 2026&#8209;08&#8209;27 | [扩大对科学研究人员的支持](../../../articles/anthropic/2026/3368e02f484edc23efd1/README.md) | [↗](https://www.anthropic.com/news/expanding-support-for-scientists) |
+| 2026&#8209;08&#8209;18 | [博客介绍：Claude 加速蛋白质设计与分析化学的两组实验结果](../../../articles/anthropic/2026/a52e9d71e445a46231be/README.md) | [↗](https://www.anthropic.com/research/Claude-accelerates-protein-design) |
+| 2026&#8209;08&#8209;07 | [Fable 5 生物安全防护改进：大幅减少误判降级](../../../articles/anthropic/2026/cdd8d819f4855db7d80d/README.md) | [↗](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards) |
 
 </details>
 
@@ -73,7 +78,7 @@
 </details>
 
 <details>
-<summary><strong>2026-06</strong> · 4 篇</summary>
+<summary><strong>2026-06</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -81,6 +86,7 @@
 | 2026&#8209;06&#8209;15 | [Claude Opus 4.7 Claude Code 黑客松获奖项目盘点](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) |
 | 2026&#8209;06&#8209;09 | [Claude Fable 5 与 Claude Mythos 5 发布：能力、安全分类器与可信访问计划](../../../articles/anthropic/2026/e11fcea9cd94bb207930/README.md) | [↗](https://www.anthropic.com/news/claude-fable-5-mythos-5) |
 | 2026&#8209;06&#8209;08 | [为生物领域 AI 智能体铺路：gget virus 确定性检索层提升病毒序列获取可靠性](../../../articles/anthropic/2026/c9f129f3c5302e32cbc0/README.md) | [↗](https://www.anthropic.com/research/agents-in-biology) |
+| 2026&#8209;06&#8209;05 | [让 Claude 成为化学家：NMR 谱图预测与结构解析评测](../../../articles/anthropic/2026/a6e9531697eed5e301ab/README.md) | [↗](https://www.anthropic.com/research/making-claude-a-chemist) |
 
 </details>
 
@@ -139,7 +145,7 @@
 ## 2025
 
 <details>
-<summary>查看 7 篇博客</summary>
+<summary>查看 8 篇博客</summary>
 
 <details>
 <summary><strong>2025-10</strong> · 3 篇</summary>
@@ -149,6 +155,15 @@
 | 2025&#8209;10&#8209;30 | [面向医疗与生命科学的 AI 智能体构建指南](../../../articles/anthropic/2025/1788dc6f8f5e431e6cf8/README.md) | [↗](https://claude.com/resources/articles/building-ai-agents-in-healthcare-and-life-sciences) |
 | 2025&#8209;10&#8209;20 | [Claude for Life Sciences：面向生命科学的连接器、Agent Skills 与模型改进](../../../articles/anthropic/2025/f1584024fd99c557cc16/README.md) | [↗](https://www.anthropic.com/news/claude-for-life-sciences) |
 | 2025&#8209;10&#8209;01 | [企业如何借助 Claude 推动 AI 转型](../../../articles/anthropic/2025/ea55d9ee56c1efa774b7/README.md) | [↗](https://claude.com/resources/articles/driving-ai-transformation-with-claude) |
+
+</details>
+
+<details>
+<summary><strong>2025-09</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2025&#8209;09&#8209;05 | [Anthropic解释为何将LLM视为潜在生物风险来源](../../../articles/anthropic/2025/bbf7ca6d9478c92a7c22/README.md) | [↗](https://www.anthropic.com/research/biorisk) |
 
 </details>
 

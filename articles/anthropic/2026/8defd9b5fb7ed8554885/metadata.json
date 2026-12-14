@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "6ca747e3fda91bc4721f9e15b6c2a39441231af05ce8c024f7d3bebad524e53a",
   "word_count": 1351,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Post-training can be viewed as refining and fleshing out this Assistant persona—for example establishing that it’s especially knowledgeable and helpful"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/persona-selection-model",
   "last_checked_at": "2026-12-14T09:04:42+00:00",
   "last_error": null,
@@ -73,5 +77,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "0d3553962deab2f3245abaf7389355c28147a46c39dd57db20b61614e4f19d63"
 }

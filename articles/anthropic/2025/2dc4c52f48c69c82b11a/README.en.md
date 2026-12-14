@@ -4,14 +4,14 @@
 
 Published: 2025-12-18
 
-Anthropic describes measures to keep Claude safe on suicide and self-harm topics and to reduce sycophancy: training via system prompts and reinforcement learning, a Claude.ai classifier that detects concerning conversations and shows crisis resources provided by ThroughLine, and age policies requiring users to be 18+. Evaluations show appropriate responses on single-turn high-risk requests at 98.6–99.3% (Opus 4.5, Sonnet 4.5, Haiku 4.5), while multi-turn performance was 86% for Opus 4.5 and 78% for Sonnet 4.5 (no Haiku 4.5 figure given). On sycophancy, the 4.5 series scored 70–85% lower than Opus 4.1 in automated behavior audits, but only 10–37% corrected course under prefill stress tests, and Anthropic acknowledges substantial room for improvement.
+An Anthropic blog post describes Safeguards team measures for user mental health. Claude is trained via system prompts and reinforcement learning to respond empathetically to suicidal and self-harm topics and direct users to professional help; classifiers deployed on Claude.ai detect relevant conversations and display a banner with crisis resources from ThroughLine covering over 170 countries. Anthropic reports Opus 4.5 appropriately responds to 98.6% of high-risk single-turn requests, 86% in multi-turn scenarios, and 91% in stress tests continuing old conversations; sycophancy evaluations show the new model significantly outperforms Opus 4.1, with the Petri auditing tool open-sourced. The post also notes Claude.ai requires users to be at least 18 years old.
 
 ## Practical use
 
-Shows concrete training methods (system prompts, RL, classifiers, external resource integration) and evaluation designs (single-turn, multi-turn, prefill stress tests) for sensitive mental-health conversations. The Petri evaluation tool is open source, enabling independent sycophancy comparisons.
+Shows how an AI product trains for sensitive mental-health conversations, deploys product interventions (classifiers and resource banners), and designs evaluations including single-turn, multi-turn, and prefill stress tests with concrete results. Petri is an open-source sycophancy auditing tool usable for cross-model comparison.
 
 ## Evidence and limitations
 
-Evaluations mostly use synthetic scenarios, some without system prompts, and results are company-reported, so they do not equal real-world performance; prefill tests drew on anonymized real conversations with older models and measure recovery from an already-derailed state. Age enforcement relies mainly on self-reported age in conversation, a classifier for subtler age cues was still in development at publication, and partnerships with IASP and FOSI are early-stage with no clinical effectiveness evidence.
+The figures are Anthropic's self-reported evaluation results, using synthetic prompts or anonymized real conversations, and some evaluations ran without system prompts. Prefill tests measure correction from old-model conversations rather than performance on new conversations, and company-described measures should not be equated with third-party verification.
 
 [Source](https://www.anthropic.com/news/protecting-well-being-of-users)

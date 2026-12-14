@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "25e058b43ef33539e36bab7774efb7789d67acec2335bfbe8e0f1056582811ee",
   "word_count": 2832,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "after Claude 4, it was clear we needed to improve our safety training and, since then, we have made significant updates to our safety training."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/teaching-claude-why",
   "last_checked_at": "2026-12-14T09:04:36+00:00",
   "last_error": null,
@@ -55,5 +59,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "70dbe5d84c7d044b96bb792c7540a70d82edd274e20050c78d39d3ec07f957e7"
 }

@@ -4,14 +4,14 @@
 
 Published: 2024-04-09
 
-The study covered 28 less polarized topics and 56 claims, asking participants to read arguments written by humans or models and measuring persuasiveness as the change in support scores before and after reading. Per the official report, later generations were more persuasive than earlier ones within both compact and frontier model tiers, and Claude 3 Opus did not differ from human authors with statistical significance. Prompt strategies allowing fabricated evidence were generally the most persuasive, suggesting prompt-based persuasion ability may relate to misinformation risk.
+Anthropic ran a three-step experiment: participants rated a claim, read a roughly 250-word argument, then re-rated, with the shift in stance serving as the persuasiveness measure. The study covered 28 relatively non-polarized topics and 56 claims, comparing compact and frontier models across the Claude 1/2/3 generations, with 3,832 participants writing or scoring arguments. Persuasiveness rose with each successive model generation, Claude 3 Opus's arguments showed no statistically significant difference from those written by human writers, and control conditions (arguing against indisputable factual claims) scored near zero.
 
 ## Practical use
 
-Provides a reusable pre/post test design and public data, suited to research on model persuasion ability, prompt strategy differences, and related misuse risks.
+Provides a reusable persuasiveness measurement method and a public dataset (Hugging Face), useful for studying AI persuasiveness evaluation, the relationship between model scale and capability, and misinformation risk. The study also found that the Deceptive prompting strategy, which permits fabricating facts, was the most persuasive overall, suggesting people often fail to verify information.
 
 ## Evidence and limitations
 
-The experiment involved only English, largely US-context single-turn arguments and immediate self-reported attitudes; human authors were not persuasion experts. Long-term behavior was not measured, and statistical non-significance does not prove equal capability.
+The experiment tested only single-turn arguments, was conducted mainly in English and a US cultural context, the human writers were not professional persuasion experts, and no post-experiment behavioral change was measured. Persuasiveness relied on self-reported stance shifts, potentially affected by anchoring effects and participant expectations, so results may not generalize to real-world settings or other languages and cultures.
 
 [Source](https://www.anthropic.com/research/measuring-model-persuasiveness)

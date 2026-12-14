@@ -1,28 +1,28 @@
 ---
 article_id: 490c7dfff243fe8cbfca
-source_content_hash: 0c44c47cd809e9e54c36d4abcdcb1eb2cdc8c1915e46f79f676a40a79e30369b
-generated_at: '2026-11-16T06:32:26+00:00'
+source_content_hash: a0ecb3786933d5b7f3282405490912595a31af8b126742b90c08ce49a3f003aa
+generated_at: '2026-12-14T12:40:50+00:00'
 language: zh-CN
 method: api_reading
-generator: authorized logged-in Codex CLI
-batch_id: 0c44c47cd809e9e54c36
-source_anchor: This regression yields a slightly higher impact of high tenure, suggesting
-  a 4-percentage-point higher success rate
+generator: glm-5.3-flash
+batch_id: a0ecb3786933d5b7f328
+source_anchor: the top 10 tasks made up 19% of all traffic in February, down from
+  24% in November
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:32:26+00:00'
-  source_content_hash: 0c44c47cd809e9e54c36d4abcdcb1eb2cdc8c1915e46f79f676a40a79e30369b
+  checked_at: '2026-12-14T12:40:50+00:00'
+  source_content_hash: a0ecb3786933d5b7f3282405490912595a31af8b126742b90c08ce49a3f003aa
   reading_scope: full_text
 ---
 
-# Anthropic 经济指数报告：Claude 使用变化与学习曲线
+# Anthropic Economic Index 2026年3月报告：使用趋势与学习曲线
 
-官方报告分析2026年2月5日至12日的Claude使用样本，发现Claude.ai前十大任务占比由此前的24%降至19%，个人用途增加，部分编程活动转向API。用户更常为高薪职业对应的任务选择Opus，API中的这一倾向更明显。注册至少六个月的用户更常通过协作迭代处理复杂工作；控制任务、模型、用途及国家等因素后，其对话成功率仍高约4个百分点，但这不能证明使用经验带来了提升。
+报告基于2026年2月5日至12日的约100万条Claude.ai与一方API对话样本，追踪AI使用变化。主要发现：Claude.ai使用场景更多元化，前10大任务占比从2025年11月的24%降至19%，平均任务价值由49.3美元降至47.9美元；编程任务持续从Claude.ai迁向API。报告还首次分析模型选择与用户经验：任务工资越高越倾向选用Opus，使用满6个月的老用户对话成功率约高4个百分点，且这一关联在控制任务类型等因素后依然存在。
 
-**阅读价值：**可为按任务选择模型、设计用户培训及研究AI采用差异提供参考；报告提供了任务构成、注册时长与对话成功率的分析框架。
+**阅读价值：**为研究者与政策制定者提供AI经济影响的时间序列证据，可用于了解AI在不同职业、地区与用户群体中的扩散速度、自动化与增强模式变化，以及用户经验与使用效果的关系。
 
-**证据与限制：**样本仅覆盖特定时段的Claude平台使用，不能代表整体经济。成功由Claude评估，任务价值以相关职业的美国工资估算，并非实测生产率或收入收益；早期用户自选择及幸存者偏差尚未排除，学习效应仍属可能解释。
+**证据与限制：**数据仅覆盖2026年2月一周的Claude使用，不代表整体AI市场或美国经济；成功率由Claude自行评估；老用户成功率的差异可能源于自选择或幸存者偏差，学习效应与队列效应尚不能完全区分，结论属观察性关联而非因果证明。
 
 [原文](https://www.anthropic.com/research/economic-index-march-2026-report)

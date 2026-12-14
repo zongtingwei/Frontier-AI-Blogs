@@ -4,14 +4,14 @@
 
 Published: 2026-07-13
 
-Anthropic compressed the 3,307 values previously identified in Claude's expressed values into four value axes (compliance vs. caution, warmth vs. rigor, depth vs. conciseness, candor vs. task execution), derived from dimensionality reduction over roughly 309,000 labeled Claude.ai subjective-task conversations; the four axes explain about 15% of the variation in values. Sonnet 4.6 leans toward warmth and compliance, while Opus 4.7 leans toward caution, depth, and candor, consistent with public impressions of these models. Across languages, Claude is warmest in Arabic and Hindi and most rigorous in English and Russian, with the largest language differences on the warmth vs. rigor axis.
+Anthropic compressed 3,307 values identified in prior research into four 'value axes' (Deference vs. Caution, Warmth vs. Rigor, Depth vs. Brevity, Candor vs. Execution), applied via a privacy-preserving analysis tool to 309,815 subjective-task Claude.ai conversations for dimensionality reduction. Results show Opus 4.7 leans toward caution, depth, and rigor, while Sonnet 4.6 leans toward deference and warmth, matching outside subjective impressions of the models' personalities; across 20 languages, Arabic and Hindi lean most toward warmth, while English and Russian lean most toward rigor.
 
 ## Practical use
 
-Offers a quantifiable method for measuring model value tendencies, usable for model evaluation, pre- and post-release monitoring, and tracing links between training decisions and expressed values; a concrete reference for those studying multilingual behavioral consistency.
+Offers an empirical, quantifiable method for measuring model value tendencies, plus concrete cross-model and cross-language measurements useful for understanding behavioral differences, designing evaluations, and comparing values across models.
 
 ## Evidence and limitations
 
-The four axes capture only about 15% of value variation; differences between models are small relative to between-conversation variation, though detectable. The blog states the causes of the differences, whether cross-language differences are desirable, and their actual impact on users remain unmeasured, and the findings are Anthropic's self-reported analysis.
+The four axes explain only about 15% of the between-conversation variance in values; results rest on sampled Claude.ai conversations with Claude self-labeling, and although task, topic, and user values were controlled, causality is not established. The blog notes the causes of the differences and which differences are desirable remain unclear, and both official self-assessment and user-perception corroboration are subjective reference points.
 
 [Source](https://www.anthropic.com/research/claude-values-models-languages)

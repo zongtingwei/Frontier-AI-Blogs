@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "d9e78273260468b7b735545e1bcf21db18f3be7a53b1e77a2435c8fc17f67d81",
   "word_count": 2273,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we use a model to generate attacks that are likely to elicit the target behavior (red team) and then fine-tune a model on those red teamed outputs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
   "last_checked_at": "2026-12-14T09:04:56+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "275ebf7fe6a5d0cde8981a6187ba1323e45426fac57c3fc40feb20bb1ef91263"
 }

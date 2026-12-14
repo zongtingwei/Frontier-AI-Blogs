@@ -1,29 +1,29 @@
 ---
 article_id: 41879d61cf677babbbad
-source_content_hash: 4efcc3d4ee5b637963801a4ec1b370668211b80fa21df219d34d292a26772d97
-source_summary_hash: 51721624f6175619207e2c6111e7befb16cc17446d8c6f2e3024c22cfa17ef59
-generated_at: '2026-11-16T06:35:32+00:00'
+source_content_hash: 4bed8c80204c0789b0ce0ada1844e72c193ec5e6f74374fbc09528b6d86d36d2
+source_summary_hash: e6f13b4cebb0f155b04a1f53fd0b95440e43d23e71e9d478693b3ab342be66b5
+generated_at: '2026-12-14T12:41:57+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our final linked sample consists of about 9,700 survey respondents.
+source_anchor: Claude sessions now increasingly consist of long-running agentic tasks
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:53+00:00'
-  input_hash: 430a564595cc81422a8e081fb3f2c3f0863e6bf035b36db4adae7ae021bca9b7
+  checked_at: '2026-12-14T12:43:17+00:00'
+  input_hash: f1f055b7ee3993eca13841592d87595b97cc73fb3acaec87663ed5511bedd245
 ---
 
 # Anthropic Economic Index report: Cadences
 
-Anthropic's official report uses higher-frequency usage sampling, a new output classifier, and a linked survey of about 9,700 users to analyze Claude usage rhythms, delivered outputs, and work expectations. Personal use in Chat and Cowork rises from roughly 35% on weekdays to nearly 50% on weekends; higher-paying occupations tend to involve tasks consuming more tokens, and Claude Code generally shows higher autonomy. Respondents with a higher share of automated usage are more optimistic about future pay and job security, but these correlations do not prove that delegating tasks improves actual career outcomes.
+This Anthropic Economic Index report describes methodology updates: higher sampling frequency enabling hourly usage patterns, a new classifier labeling conversational outputs, and separation of chat, Cowork, and first-party API data. Findings include usage fluctuating with work-week and daily rhythms (personal use rising to nearly 50% on weekends, recipe requests at 2.3x average at 6pm, tax-related conversations growing 8x before the US tax deadline), higher-salary occupations consuming more tokens, Claude Code sessions averaging 0.37 points higher autonomy than chat, and among ~9,700 survey respondents, those with higher automation usage being more optimistic about future pay and employment, with over a third expecting AI to do most of their work next year.
 
 ## Practical use
 
-Useful for analyzing AI demand by time period, estimating compute by output type, and designing labor-impact studies that combine usage logs with user surveys; it also helps distinguish degree of task delegation, user expectations, and actual employment changes.
+Offers a measurement methodology for AI's economic impact based on usage logs and surveys, plus quantified findings on hourly usage rhythms, output-type classification, and the relationship between autonomy and token consumption—useful for studying AI adoption or designing similar economic monitoring analyses.
 
 ## Evidence and limitations
 
-The survey covers only screened Claude users, with computer, mathematical, and managerial occupations clearly overrepresented, so it does not represent the general population. Productivity, learning, and career expectations are self-reported and cannot be treated as objective measures of capability or employment effects; occupation mapping cannot confirm users' real jobs, token counts are not adjusted by model, and the correlations cannot establish causation or rule out skill atrophy.
+The sample is Claude users, with survey respondents skewed toward computer and management occupations (~30% and 23%), so it does not represent the general population; autonomy and reading-level estimates depend on classifiers; the optimism–automation-usage link is correlational and may involve selection effects, so causality cannot be inferred; token consumption was not adjusted by model; and the report is an official self-reported analysis.
 
 [Source](https://www.anthropic.com/research/economic-index-june-2026-report)

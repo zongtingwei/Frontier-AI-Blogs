@@ -4,14 +4,14 @@
 
 Published: 2026-03-05
 
-The blog proposes "observed exposure," which combines US occupational task data, theoretical LLM capabilities, and actual Claude usage—weighting automation uses more heavily—and aggregates task time up to the occupation level. The official report finds that actual coverage is far below theoretical capability, and occupations with higher exposure show slightly lower projected future employment growth. US survey data show no systematic rise in unemployment among highly exposed workers since late 2022; however, employment attainment for 22–25 year-olds entering highly exposed occupations has fallen about 14% since 2022, reaching only marginal statistical significance.
+Anthropic proposes an "observed exposure" measure combining O*NET task data, Claude usage data from the Anthropic Economic Index, and theoretical capability scores from Eloundou et al. (2023) to estimate how much of each occupation's tasks AI actually automates rather than could in theory. Actual AI coverage is far below theoretical exposure (e.g., Computer & Math occupations: 94% theoretical exposure vs. 33% actual coverage), with the highest-exposure occupations including computer programmers (75%), customer service representatives, and data entry keyers. Analysis of the US Current Population Survey finds no systematic rise in unemployment in high-exposure occupations since late 2022, but finds that job-seeking by 22–25 year old workers into high-exposure occupations has fallen about 14% relative to 2022 (only marginally statistically significant).
 
 ## Practical use
 
-It offers a method that separately measures theoretical capability, actual adoption, and employment outcomes, useful for monitoring occupational risk and studying youth hiring trends, and supports ongoing comparison as usage data and employment surveys are updated.
+Shows how to build an AI occupational exposure metric from real usage data rather than purely theoretical assessments, provides specific coverage figures per occupation, and demonstrates interpretation of early employment data; useful as a reference for labor economists building a regularly updatable monitoring framework.
 
 ## Evidence and limitations
 
-The actual usage evidence comes from the Claude platform, and the theoretical capability measures are based on early-2023 assessments, so they do not represent all AI use or current capabilities. The correlation between employment growth projections and exposure is not causal evidence, and youth hiring changes may also reflect retention, job switching, return to school, or survey measurement error; finding no unemployment differences does not rule out all employment effects.
+Unemployment differences are statistically indistinguishable from zero and can only detect changes on the order of 1 percentage point; the decline in young workers' job-seeking is suggestive and only marginally significant, with alternative explanations such as employed workers staying put, switching fields, or returning to school, and job transitions are easily mis-measured in surveys. Usage data comes only from the Claude platform and may not represent all AI use; the weak association with BLS growth projections (predicted growth falls only 0.6 percentage points per 10-point rise in coverage) is a predictive correlation, not causal evidence.
 
 [Source](https://www.anthropic.com/research/labor-market-impacts)

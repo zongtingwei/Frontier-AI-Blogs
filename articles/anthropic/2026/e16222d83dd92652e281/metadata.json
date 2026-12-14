@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "bf4a43a606a56502652b341c4e496fa299cd1bd32dba0144b215eca6274da368",
   "word_count": 9502,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
   "last_checked_at": "2026-12-14T09:04:23+00:00",
   "last_error": null,
@@ -57,5 +61,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "6976369a5778ff707d82dff92ec29677dd9dd23ca1b7dd5ba4839b65c969bf1d"
 }

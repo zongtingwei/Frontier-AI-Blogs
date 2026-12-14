@@ -45,9 +45,13 @@
   "language": "en",
   "content_hash": "386db9deb64712f780f567c7016dcbe7cf5d3d744a136c5d1013b9463a023460",
   "word_count": 3553,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we modify the model's internal state by adding a constant in the direction of that feature, resulting in different outputs than the model would normally give"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/evaluating-feature-steering",
   "last_checked_at": "2026-12-14T09:04:53+00:00",
   "last_error": null,
@@ -140,5 +144,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "cf60d3a6fed89e8b1562f7a287e6e3a3becbca34401d1c87cbaebced26d1e5b2"
 }

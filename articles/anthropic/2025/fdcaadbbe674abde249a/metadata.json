@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "b923d1851544ee5cdb15df9599ae4b17d723543e893ed4d56bcc85cc3400531b",
   "word_count": 1099,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Code was used to automate reconnaissance, harvesting victims’ credentials, and penetrating networks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
   "last_checked_at": "2026-12-14T09:04:48+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "6812729bf6fcdc18bb78ef35e318d209ff886f35e0ef9023d30c83f238ad7563"
 }

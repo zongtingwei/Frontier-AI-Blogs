@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "a7e635344bb2eb006513ce9c41d9f56191f0b7cc92b6913924827b5ca1b09411",
   "word_count": 1565,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "By including large amounts of text in a specific configuration, this technique can force LLMs to produce potentially harmful responses, despite their being trained not to do so"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/many-shot-jailbreaking",
   "last_checked_at": "2026-12-14T09:04:58+00:00",
   "last_error": null,
@@ -60,5 +64,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "8cb204ce0653dc92b087f05df237051f4cacf42bf6076c7d760144a57c7d474d"
 }

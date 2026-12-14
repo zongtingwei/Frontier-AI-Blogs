@@ -1,28 +1,28 @@
 ---
 article_id: 428f6ba6fc7bede22e8e
-source_content_hash: a4042eda2bdb68f61d23db1335e814636ce1297e75423ad4797cde15023e2f9e
-generated_at: '2026-11-16T06:32:46+00:00'
+source_content_hash: 6ee2a2d89c598d468e3ad140d7e2fbcca7f66dcc7b7b0b73e0dc56f979b63939
+generated_at: '2026-12-14T12:40:45+00:00'
 language: zh-CN
 method: api_reading
-generator: authorized logged-in Codex CLI
-batch_id: a4042eda2bdb68f61d23
-source_anchor: We use Claude to estimate the extent to which usage varies along these
-  dimensions
+generator: glm-5.3-flash
+batch_id: 6ee2a2d89c598d468e3a
+source_anchor: simple, foundational measures of how Claude is used, which we generate
+  by asking Claude specific questions about anonymized Claude.ai
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:32:46+00:00'
-  source_content_hash: a4042eda2bdb68f61d23db1335e814636ce1297e75423ad4797cde15023e2f9e
+  checked_at: '2026-12-14T12:40:45+00:00'
+  source_content_hash: 6ee2a2d89c598d468e3ad140d7e2fbcca7f66dcc7b7b0b73e0dc56f979b63939
   reading_scope: full_text
 ---
 
-# Anthropic 经济指数：用五类基础指标分析 AI 使用与生产率
+# Anthropic Economic Index 2026年1月报告：经济基元
 
-官方报告分析2025年11月的100万段 Claude.ai 对话和100万条第一方 API 记录，由 Claude 估计任务复杂度、人机技能、使用目的、自主性与任务成功五类指标。结果显示，使用仍集中于编程等任务，Claude.ai 协作增强型使用占52%，复杂任务的估计节时收益更高，但成功率更低。纳入任务成功率后，未来十年美国劳动生产率年增速增量的模型推算由1.8个百分点降至对话样本的1.2和 API 样本的1.0个百分点。
+报告基于2025年11月的100万条Claude.ai对话与100万条第一方API记录，提出五类“经济基元”指标：任务复杂度、人类与AI技能、用途（工作/课程/个人）、AI自主性与任务成功率。主要发现包括：Claude使用仍集中于编程相关任务，前10任务占Claude.ai对话24%；Claude.ai上增强型使用回升至52%；美国各州使用趋同（基尼系数从0.37降至0.32），估计2-5年内可达均衡；全球使用仍与人均GDP高度相关。引入任务成功率后，对下十年美国劳动生产率年增长的估算从1.8个百分点降至约1.0个百分点。
 
-**阅读价值：**提供按任务、职业和地区比较 AI 使用的指标与公开数据，可供研究者结合任务耗时、频率和成功率评估职业暴露，并分析可靠性及任务互补关系如何影响生产率预测。
+**阅读价值：**为研究AI对劳动力市场与生产率影响提供可直接使用的数据与分类方法；其中的“有效AI覆盖率”和基于成功率的职业暴露分析可用于评估不同职业受AI影响的程度，数据发布在Hugging Face供外部研究者使用。
 
-**证据与限制：**时间、技能和成功率主要由 Claude 判断，验证侧重方向准确性；样本仅反映当时 Claude 用户主动选择的任务，API 记录也不包含完整多轮过程。地区关联不证明因果，生产率与岗位技能变化属于依赖假设的推算，并非已实现的经济增长或就业结果。
+**证据与限制：**数据仅来自2025年11月13日至20日一周的Claude用户样本，反映当时模型能力（早于Opus 4.5发布）与Anthropic用户群体，不代表全部AI使用；基元由Claude自身分类，仅经方向性验证，非精确测量；美国趋同估计基于仅三个月的数据，不确定性高；生产率与职业影响为基于使用模式的推算，非因果或实际替代率证明。
 
 [原文](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report)

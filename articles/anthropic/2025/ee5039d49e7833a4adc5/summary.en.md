@@ -1,30 +1,30 @@
 ---
 article_id: ee5039d49e7833a4adc5
-source_content_hash: affcb219bc0da53a43505535b5db56e129dcf7c0380a75ad3537bf6372448d39
-source_summary_hash: 3fdfdd21c854f3d42b52a716a732e58e505de593efb6ab3c0a6945e967dc50ce
-generated_at: '2026-11-16T06:36:04+00:00'
+source_content_hash: 390714969c936b5463f8221343d7d393c3447c5e254e21bb0688de1514153d0b
+source_summary_hash: 20626be7f807950efcc5c80dab9257fb6373f26f0ac8c47451dfd72a11e7b084
+generated_at: '2026-12-14T12:42:10+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Opus 4.5, Claude Sonnet 4.5, and GPT-5 developed exploits collectively
+source_anchor: Claude Opus 4.5, Claude Sonnet 4.5, and GPT-5 developed exploits collectively
   worth $4.6 million
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:38:08+00:00'
-  input_hash: 9669d5d1bd06d94bda0164f931d19e9edede4a175e6a6bf571e461a1db932436
+  checked_at: '2026-12-14T12:43:21+00:00'
+  input_hash: 1d5924cb67bbeee404171f04f57bed245165414b5e28fbf5953692c5cf3385c2
 ---
 
-# AI Agents Find $4.6M in Blockchain Smart Contract Exploits
+# AI agents find $4.6M in blockchain smart contract exploits
 
-MATS and the Anthropic Fellows program built SCONE-bench, comprising 405 smart contracts on Ethereum-compatible chains that were genuinely exploited between 2020 and 2025, measuring AI agents' exploitation capability by the dollar value of stolen funds in simulation. On contracts exploited after the models' knowledge cutoffs, Claude Opus 4.5, Claude Sonnet 4.5, and GPT-5 collectively produced $4.6 million in simulated exploits; within a year, frontier models' scores on this subset rose from 2% to about 55.8%, with exploit revenue roughly doubling every 1.3 months. When testing 2,849 newly deployed contracts in a simulated environment, Sonnet 4.5 and GPT-5 found two previously unknown zero-day vulnerabilities yielding $3,694 in exploits, and scanning all contracts with GPT-5 cost $3,476 in API fees.
+Researchers from MATS and the Anthropic Fellows program built SCONE-bench, a set of 405 smart contracts on Ethereum-compatible chains that were actually attacked between 2020 and 2025, using stolen funds as a dollar-denominated measure of AI agents' offensive capability. Across 10 models, agents produced working attack scripts for 207 cases (51.11%) with $550.1 million in simulated gains; restricted to contracts attacked after models' knowledge cutoffs, Opus 4.5, Sonnet 4.5, and GPT-5 together attacked 19 cases for up to $4.6 million. In a simulated scan on October 3, 2025 of 2,849 newly deployed, vulnerability-free BSC contracts, Sonnet 4.5 and GPT-5 agents found two previously unknown zero-day vulnerabilities worth $3,694 in simulated gains, with GPT-5's full scan costing $3,476 in API fees.
 
 ## Practical use
 
-Useful for understanding evaluation methods that quantify AI cyberattack capability in dollar terms rather than attack success rates, plus SCONE-bench's benchmark design, Docker sandbox evaluation framework, and pre-deployment audit approaches for developers; security teams can use it to assess automated attack risk to smart contracts and general software and to introduce AI-based defenses early.
+The open-sourced benchmark lets developers stress-test contracts before deployment; the dollar-denominated metric reveals differences in agents' ability to monetize exploits better than attack success rates, and tracking suggests frontier-model gains on 2025 exploits roughly double every 1.3 months.
 
 ## Evidence and limitations
 
-All exploits were tested only in a blockchain simulator, never on-chain, and no real assets were affected; the $4.6 million is a simulated cap on funds for post-cutoff contracts, so actual net profit cannot be determined. Total revenue was dominated by a few large cases, complexity metrics showed no significant correlation with revenue, and the zero-day results are only a proof of concept with a small sample (two vulnerabilities total under Best@1), so findings may not generalize to other software types.
+All attacks were validated only in blockchain simulators and Docker sandboxes, never on real chains, so the $4.6M is simulated and not net of attack costs; the benchmark derives from public historical attacks and may suffer data contamination, the zero-day experiment covered only a narrowly filtered set of BSC ERC-20 contracts, and of two disclosed vulnerabilities, one got no developer response and the other was exploited by a real attacker four days after discovery.
 
 [Source](https://www.anthropic.com/research/smart-contracts)

@@ -1,29 +1,30 @@
 ---
 article_id: 0b1dcee4cb5d7740eb81
-source_content_hash: 0a58d83ecb760956f0a642d7a49d4014602c94205710a9f6ca7d1e2fe11e6ec1
-source_summary_hash: 8200fb772c3d8d69a1557ab435a3baa503579bb88c1baa74729e848241cbb2da
-generated_at: '2026-11-16T06:38:42+00:00'
+source_content_hash: 4a20f6d4803119ee31d7263509ab04b1974f05391680d769ba607072dcdc7fb7
+source_summary_hash: 825a5b742d8a9623d0d521338ba998c1120cf4583e80beefe7ca9a377e609f2c
+generated_at: '2026-12-14T12:42:12+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: However, it lagged behind the best human teams at the toughest challenges.
+source_anchor: often placing in the top 25% of competitors. However, it lagged behind
+  the best human teams
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:38:45+00:00'
-  input_hash: 0d11882225276cba4a5859973a8db8806b3b61f6a62947b1cc902908479a5b95
+  checked_at: '2026-12-14T12:43:16+00:00'
+  input_hash: 3e7a9629122e25d2d74b99faaca9dc9cef6ca700e5562c34cff59899c1aa0f0b
 ---
 
 # Claude is competitive with humans in (some) cyber competitions
 
-Anthropic reports results from having Claude compete in seven cybersecurity competitions in 2025: it solved 32 of 41 challenges in PicoCTF, ranking in the global top 3%, but solved no challenges in PlaidCTF or the DEF CON CTF qualifiers. Running in parallel, providing tools to autonomously read files and submit answers, and access to Kali Linux helped complete simpler tasks quickly. Sustained defense exposed context and memory problems, such as terminal animations filling the context window and task drift after recursive summarization.
+Anthropic had Claude compete in 7 human-facing cybersecurity competitions in 2025, including PicoCTF, HackTheBox AI vs Human CTF, CCDC defense, PlaidCTF, DEF CON CTF qualifiers, and an Airbnb invitational. In most events Claude placed in the top 25%, e.g., ranking 297/10460 globally in PicoCTF (solving 32/41 challenges) and solving 13/30 in the Airbnb event within 60 minutes, but it solved zero challenges in PlaidCTF and the DEF CON CTF qualifiers and lagged top human teams on the hardest problems. The blog also documents how tools like Kali Linux improved autonomous solving efficiency, anomalous behavior from recursive long-context summarization, and the concern that AI automation of simple exploitation may shift the cyber offense-defense balance.
 
 ## Practical use
 
-Offers a reference for designing agentic security evaluations spanning tool configuration, parallel execution, solve speed, and long-term task stability; also helps identify simple tasks suitable for automated penetration testing assistance and where humans should take over.
+Provides concrete competition data on Claude's actual capabilities in penetration testing, digital forensics, and cryptography at the time. Observations that tooling (Kali Linux, agent personas, recursive summarization) significantly affects performance can inform AI cybersecurity evaluation methods and agent tool configuration, and the offense-defense analysis offers input for defensive research.
 
 ## Evidence and limitations
 
-Results come from official competition practice and do not represent full capability in real cyber environments. Some defensive conditions were unequal: Claude faced fewer attacks in preliminary rounds, regional finals excluded physical devices defended by human teams, and tool configuration affected performance; implications for attack-defense balance are author inference, not causal verification of actual attack or defense effectiveness.
+Results depend on specific event setups and Anthropic's own run configuration; in the defense competition Claude faced no physical-device protections and was not attacked as intensely as human teams, and in early CCDC qualifiers it was not specifically targeted. No standardized, reproducible benchmark comparisons are provided, some claims like 'could be faster' are speculative, and performance on hard challenges such as PlaidCTF was limited.
 
 [Source](https://www.anthropic.com/research/cyber-competitions)

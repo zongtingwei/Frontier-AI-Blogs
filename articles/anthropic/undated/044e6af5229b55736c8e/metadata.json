@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "ae152e9dc09add3914050a68a18c746664ebd7b250028c1d335ca6565f82283a",
   "word_count": 4263,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We built a prototype index of how much of Anthropic's AI research and development (R&D) is performed by Claude, called the Anthropic R&D Automation Index."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
   "last_checked_at": "2026-12-14T09:04:21+00:00",
   "last_error": null,
@@ -53,5 +57,6 @@
       "label": "evaluating whether a model can be safely deployed"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "75fe851085c2649caeeeb2ce267ec32b1b5ae42bceb0414319d424c03e61d1c2"
 }

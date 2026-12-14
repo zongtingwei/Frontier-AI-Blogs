@@ -2,28 +2,29 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/productivity.md)
 
-**894 blog posts** · English summaries and archived originals
+**906 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 463 |
-| [2025](#2025) | 95 |
+| [2026](#2026) | 473 |
+| [2025](#2025) | 96 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 8 |
-| [Undated](#undated) | 313 |
+| [Undated](#undated) | 314 |
 
 ## 2026
 
 <details>
-<summary>View 463 blog posts</summary>
+<summary>View 473 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 35)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;13 | [Ask about your VS Code terminal](../../../articles/anthropic/2026/348440fa7e4c42e5775b/README.en.md) | [↗](https://claude.com/changelog/vs-code-reads-terminal-and-tabs) | [Chinese](../../../articles/anthropic/2026/348440fa7e4c42e5775b/README.md) |
 | 2026&#8209;12&#8209;12 | [Also shipped this week: December 7–11](../../../articles/anthropic/2026/4b5cc37c6aa224147150/README.en.md) | [↗](https://claude.com/changelog/also-shipped-december-7-2026) | [Chinese](../../../articles/anthropic/2026/4b5cc37c6aa224147150/README.md) |
 | 2026&#8209;12&#8209;11 | [Claude Cowork Retires Dispatch and Explains Data Migration](../../../articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.en.md) | [↗](https://claude.com/changelog/dispatch-is-now-retired) | [Chinese](../../../articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.md) |
 | 2026&#8209;12&#8209;10 | [Beta Admin API for Project Tags](../../../articles/anthropic/2026/93ec8840978ce058d3d0/README.en.md) | [↗](https://claude.com/changelog/project-tags-admin-api-beta) | [Chinese](../../../articles/anthropic/2026/93ec8840978ce058d3d0/README.md) |
@@ -48,15 +49,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;07 | [Plugins page is now available on Enterprise plans](../../../articles/anthropic/2026/d5930f3162dd25dae2d2/README.en.md) | [↗](https://claude.com/changelog/plugins-page-on-enterprise-plans) | [Chinese](../../../articles/anthropic/2026/d5930f3162dd25dae2d2/README.md) |
 | 2026&#8209;12&#8209;07 | [Claude Tag now supports read-only GitHub access](../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.en.md) | [↗](https://claude.com/changelog/claude-tag-read-only-github-access) | [Chinese](../../../articles/anthropic/2026/a7c97bff0f23860aa17b/README.md) |
 | 2026&#8209;12&#8209;07 | [Can Coding Agents Accelerate Social Science? A Randomized Controlled Trial](../../../articles/anthropic/2026/a394222af432e9a5baec/README.en.md) | [↗](https://www.anthropic.com/research/social-science-rct) | [Chinese](../../../articles/anthropic/2026/a394222af432e9a5baec/README.md) |
-| 2026&#8209;12&#8209;07 | [New Look for Claude Code in VS Code](../../../articles/anthropic/2026/901b212ebb84605a569c/README.en.md) | [↗](https://claude.com/changelog/vs-code-new-look) | [Chinese](../../../articles/anthropic/2026/901b212ebb84605a569c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–35 / 35)</strong> · 10 blog posts</summary>
+<summary><strong>2026-12 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;07 | [New Look for Claude Code in VS Code](../../../articles/anthropic/2026/901b212ebb84605a569c/README.en.md) | [↗](https://claude.com/changelog/vs-code-new-look) | [Chinese](../../../articles/anthropic/2026/901b212ebb84605a569c/README.md) |
 | 2026&#8209;12&#8209;07 | [Claude Moves to the New Intuit QuickBooks Plugin](../../../articles/anthropic/2026/6db1c11f56c138763467/README.en.md) | [↗](https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude) | [Chinese](../../../articles/anthropic/2026/6db1c11f56c138763467/README.md) |
 | 2026&#8209;12&#8209;03 | [Manage Claude Platform Resources with Terraform](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.en.md) | [↗](https://claude.com/changelog/manage-claude-platform-with-terraform) | [Chinese](../../../articles/anthropic/2026/586c4134752a72fb83ee/README.md) |
 | 2026&#8209;12&#8209;03 | [Understanding the business value of Claude Code](../../../articles/anthropic/2026/0e8ddebd38ae72276bcc/README.en.md) | [↗](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code) | [Chinese](../../../articles/anthropic/2026/0e8ddebd38ae72276bcc/README.md) |
@@ -71,7 +72,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-11 (1–25 / 72)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 74)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -97,17 +98,18 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;20 | [Plugins, Skills, and Connectors Move to One Plugins Page](../../../articles/anthropic/2026/f250ac89f874d1df568a/README.en.md) | [↗](https://claude.com/changelog/plugins-page) | [Chinese](../../../articles/anthropic/2026/f250ac89f874d1df568a/README.md) |
 | 2026&#8209;11&#8209;20 | [Enterprise Admin Console Adds Claude Code and Microsoft 365 Add-ins](../../../articles/anthropic/2026/ba341b9c7961ff32d930/README.en.md) | [↗](https://claude.com/changelog/enterprise-admin-console-adds-products) | [Chinese](../../../articles/anthropic/2026/ba341b9c7961ff32d930/README.md) |
 | 2026&#8209;11&#8209;20 | [Computer Use in Beta for Team and Enterprise](../../../articles/anthropic/2026/9af0a2af66470f6ee9df/README.en.md) | [↗](https://claude.com/changelog/computer-use-beta-team-enterprise) | [Chinese](../../../articles/anthropic/2026/9af0a2af66470f6ee9df/README.md) |
+| 2026&#8209;11&#8209;20 | [Claude Code can now draw charts in the terminal](../../../articles/anthropic/2026/8092226c855eb44e790a/README.en.md) | [↗](https://claude.com/changelog/charts-in-claude-code) | [Chinese](../../../articles/anthropic/2026/8092226c855eb44e790a/README.md) |
 | 2026&#8209;11&#8209;20 | [Cyber Verification Program Accepts Constrained Product Applications](../../../articles/anthropic/2026/78b989039e770de4a685/README.en.md) | [↗](https://claude.com/changelog/cyber-verification-program-constrained-product-applications) | [Chinese](../../../articles/anthropic/2026/78b989039e770de4a685/README.md) |
 | 2026&#8209;11&#8209;19 | [Design and Slides Beta in Claude Desktop with Third-party Providers](../../../articles/anthropic/2026/86809d8e5b7aff561668/README.en.md) | [↗](https://claude.com/changelog/design-and-slides-in-claude-desktop-beta) | [Chinese](../../../articles/anthropic/2026/86809d8e5b7aff561668/README.md) |
-| 2026&#8209;11&#8209;18 | [Block files and email from Claude by sensitivity label](../../../articles/anthropic/2026/d12241f3503fda03f8ca/README.en.md) | [↗](https://claude.com/changelog/block-files-and-email-by-sensitivity-label) | [Chinese](../../../articles/anthropic/2026/d12241f3503fda03f8ca/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–50 / 72)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (26–50 / 74)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;18 | [Block files and email from Claude by sensitivity label](../../../articles/anthropic/2026/d12241f3503fda03f8ca/README.en.md) | [↗](https://claude.com/changelog/block-files-and-email-by-sensitivity-label) | [Chinese](../../../articles/anthropic/2026/d12241f3503fda03f8ca/README.md) |
 | 2026&#8209;11&#8209;17 | [Using a &quot;chaos loop&quot; to harden the Claude Docs launch: 60 server errors across billions of requests](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.en.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) | [Chinese](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) |
 | 2026&#8209;11&#8209;17 | [Claude for Outlook Becomes Generally Available on All Paid Plans](../../../articles/anthropic/2026/9a09d128cbd9959694b2/README.en.md) | [↗](https://claude.com/changelog/claude-for-outlook-generally-available) | [Chinese](../../../articles/anthropic/2026/9a09d128cbd9959694b2/README.md) |
 | 2026&#8209;11&#8209;16 | [Unified Claude default-on for Enterprise](../../../articles/anthropic/2026/fcb1d388553f826b090d/README.en.md) | [↗](https://claude.com/changelog/unified-claude-on-by-default-enterprise) | [Chinese](../../../articles/anthropic/2026/fcb1d388553f826b090d/README.md) |
@@ -132,15 +134,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;10 | [More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.en.md) | [↗](https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors) | [Chinese](../../../articles/anthropic/2026/39358eeccb703a6614c0/README.md) |
 | 2026&#8209;11&#8209;10 | [Your apps can now open in Claude, and Claude can work in them](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.en.md) | [↗](https://claude.com/resources/articles/interactive-connectors-full-tool) | [Chinese](../../../articles/anthropic/2026/19f8bc589a9b194da0da/README.md) |
 | 2026&#8209;11&#8209;10 | [Claude Sheets Available in Beta](../../../articles/anthropic/2026/1470e9da46e9ca76cb47/README.en.md) | [↗](https://claude.com/changelog/claude-sheets-beta) | [Chinese](../../../articles/anthropic/2026/1470e9da46e9ca76cb47/README.md) |
-| 2026&#8209;11&#8209;10 | [Interactive Connectors Can Open Full Tools in Claude](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.en.md) | [↗](https://claude.com/changelog/interactive-connectors-full-tool) | [Chinese](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (51–72 / 72)</strong> · 22 blog posts</summary>
+<summary><strong>2026-11 (51–74 / 74)</strong> · 24 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;10 | [Interactive Connectors Can Open Full Tools in Claude](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.en.md) | [↗](https://claude.com/changelog/interactive-connectors-full-tool) | [Chinese](../../../articles/anthropic/2026/0c60bb4a980e18a31207/README.md) |
 | 2026&#8209;11&#8209;10 | [Claude Code Fast Mode Supported on Google Cloud](../../../articles/anthropic/2026/067ff432cd2f49dcaa22/README.en.md) | [↗](https://claude.com/changelog/claude-code-fast-mode-google-cloud) | [Chinese](../../../articles/anthropic/2026/067ff432cd2f49dcaa22/README.md) |
 | 2026&#8209;11&#8209;10 | [Claude Dashboards Renamed Claude Data and Made Generally Available](../../../articles/anthropic/2026/00b846b756eccf3b61d6/README.en.md) | [↗](https://claude.com/changelog/claude-data-generally-available) | [Chinese](../../../articles/anthropic/2026/00b846b756eccf3b61d6/README.md) |
 | 2026&#8209;11&#8209;10 | [Introducing Claude Whiteboards, Claude Sheets, and Claude Data](../../../articles/anthropic/2026/001cd33c965241bc7333/README.en.md) | [↗](https://claude.com/resources/articles/sheets-whiteboards-data) | [Chinese](../../../articles/anthropic/2026/001cd33c965241bc7333/README.md) |
@@ -156,6 +158,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;05 | [Sign a Claude Member Out Through the Admin API](../../../articles/anthropic/2026/c1f3620681f5c24b04b9/README.en.md) | [↗](https://claude.com/changelog/sign-out-everywhere) | [Chinese](../../../articles/anthropic/2026/c1f3620681f5c24b04b9/README.md) |
 | 2026&#8209;11&#8209;05 | [Administrators Can Block Outside Accounts in Claude Desktop](../../../articles/anthropic/2026/86f131b2f39f97edb679/README.en.md) | [↗](https://claude.com/changelog/desktop-admin-controls) | [Chinese](../../../articles/anthropic/2026/86f131b2f39f97edb679/README.md) |
 | 2026&#8209;11&#8209;05 | [Centralized Management Console Launches in Beta](../../../articles/anthropic/2026/7b727a53bf68b258e1a1/README.en.md) | [↗](https://claude.com/changelog/centralized-management) | [Chinese](../../../articles/anthropic/2026/7b727a53bf68b258e1a1/README.md) |
+| 2026&#8209;11&#8209;05 | [Anthropic Report: How Researchers Use Claude for Scientific Discovery](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) | [Chinese](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) |
 | 2026&#8209;11&#8209;05 | [Introducing Personal Finance in Claude](../../../articles/anthropic/2026/259ab2eb05b0186eda5b/README.en.md) | [↗](https://claude.com/resources/articles/introducing-personal-finance-in-claude) | [Chinese](../../../articles/anthropic/2026/259ab2eb05b0186eda5b/README.md) |
 | 2026&#8209;11&#8209;04 | [New agents and products for security, productivity, and creative work on Claude Marketplace](../../../articles/anthropic/2026/eeb92871f1c91dcf31d3/README.en.md) | [↗](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace) | [Chinese](../../../articles/anthropic/2026/eeb92871f1c91dcf31d3/README.md) |
 | 2026&#8209;11&#8209;04 | [Investigating vault particles with Claude](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.en.md) | [↗](https://www.anthropic.com/research/investigating-vault-particles-with-claude) | [Chinese](../../../articles/anthropic/2026/49b5a8702a50f62ba5fd/README.md) |
@@ -167,7 +170,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10 (1–25 / 67)</strong> · 25 blog posts</summary>
+<summary><strong>2026-10 (1–25 / 68)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -200,7 +203,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10 (26–50 / 67)</strong> · 25 blog posts</summary>
+<summary><strong>2026-10 (26–50 / 68)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -212,6 +215,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;21 | [HCLTech joins the Claude Partner Network as a Global Premier partner](../../../articles/anthropic/2026/4e2150af12a97398f6e5/README.en.md) | [↗](https://claude.com/resources/articles/hcltech-joins-claude-partner-network) | [Chinese](../../../articles/anthropic/2026/4e2150af12a97398f6e5/README.md) |
 | 2026&#8209;10&#8209;21 | [Claude Security Continuously Scans Code and Tracks Fixes](../../../articles/anthropic/2026/38a3734ac42b6fd646b7/README.en.md) | [↗](https://claude.com/changelog/claude-security-continuous-scanning) | [Chinese](../../../articles/anthropic/2026/38a3734ac42b6fd646b7/README.md) |
 | 2026&#8209;10&#8209;20 | [Claude Can Be Configured Before Joining a Public Slack Channel](../../../articles/anthropic/2026/bca831078e00c85efef4/README.en.md) | [↗](https://claude.com/changelog/claude-tag-add-public-channels) | [Chinese](../../../articles/anthropic/2026/bca831078e00c85efef4/README.md) |
+| 2026&#8209;10&#8209;16 | [The AI Expectations Gap: Comparing US Public and Anthropic Staff Expectations of AI&#x27;s Economic Impact](../../../articles/anthropic/2026/f67896274fc0d873e39d/README.en.md) | [↗](https://www.anthropic.com/research/ai-expectations-gap) | [Chinese](../../../articles/anthropic/2026/f67896274fc0d873e39d/README.md) |
 | 2026&#8209;10&#8209;16 | [How an Anthropic BDR in Japan runs his day with Claude Managed Agents](../../../articles/anthropic/2026/e91e7ecea9af19108128/README.en.md) | [↗](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day) | [Chinese](../../../articles/anthropic/2026/e91e7ecea9af19108128/README.md) |
 | 2026&#8209;10&#8209;16 | [How employment is changing at Anthropic](../../../articles/anthropic/2026/ac92bb3d5c094aced476/README.en.md) | [↗](https://www.anthropic.com/research/employment-at-anthropic) | [Chinese](../../../articles/anthropic/2026/ac92bb3d5c094aced476/README.md) |
 | 2026&#8209;10&#8209;16 | [Working at the frontier shapes expectations for the future](../../../articles/anthropic/2026/674c86d905c0f32e3408/README.en.md) | [↗](https://www.anthropic.com/research/expectations-for-the-future) | [Chinese](../../../articles/anthropic/2026/674c86d905c0f32e3408/README.md) |
@@ -228,15 +232,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;13 | [Uber&#x27;s CISO on building an insider threat program for AI](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.en.md) | [↗](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) | [Chinese](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.md) |
 | 2026&#8209;10&#8209;08 | [How Block orchestrates Claude Fable across thousands of pull requests](../../../articles/anthropic/2026/eab494be28572104b531/README.en.md) | [↗](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests) | [Chinese](../../../articles/anthropic/2026/eab494be28572104b531/README.md) |
 | 2026&#8209;10&#8209;08 | [OSS Scanner Launches for Open-Source Projects](../../../articles/anthropic/2026/d5060477c1f25d3114b2/README.en.md) | [↗](https://claude.com/changelog/oss-scanner) | [Chinese](../../../articles/anthropic/2026/d5060477c1f25d3114b2/README.md) |
-| 2026&#8209;10&#8209;08 | [Claude Dashboards and Claude Motion Enter Beta](../../../articles/anthropic/2026/b3a8c5ec9d12b721fff0/README.en.md) | [↗](https://claude.com/changelog/claude-dashboards-and-motion-beta) | [Chinese](../../../articles/anthropic/2026/b3a8c5ec9d12b721fff0/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-10 (51–67 / 67)</strong> · 17 blog posts</summary>
+<summary><strong>2026-10 (51–68 / 68)</strong> · 18 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;10&#8209;08 | [Claude Dashboards and Claude Motion Enter Beta](../../../articles/anthropic/2026/b3a8c5ec9d12b721fff0/README.en.md) | [↗](https://claude.com/changelog/claude-dashboards-and-motion-beta) | [Chinese](../../../articles/anthropic/2026/b3a8c5ec9d12b721fff0/README.md) |
 | 2026&#8209;10&#8209;08 | [Unified Claude Beta Combines Chat and Cowork](../../../articles/anthropic/2026/ae03f4ddcf44e58c3838/README.en.md) | [↗](https://claude.com/changelog/unified-claude-enterprise-beta) | [Chinese](../../../articles/anthropic/2026/ae03f4ddcf44e58c3838/README.md) |
 | 2026&#8209;10&#8209;08 | [Claude Docs, Slides, and Design Leave Beta](../../../articles/anthropic/2026/ad815546cee5c99d3c51/README.en.md) | [↗](https://claude.com/changelog/docs-slides-design-out-of-beta) | [Chinese](../../../articles/anthropic/2026/ad815546cee5c99d3c51/README.md) |
 | 2026&#8209;10&#8209;08 | [Building effective agent automations](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.en.md) | [↗](https://claude.dev/blog/building-effective-agent-automations) | [Chinese](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.md) |
@@ -451,7 +455,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-06 (1–25 / 44)</strong> · 25 blog posts</summary>
+<summary><strong>2026-06 (1–25 / 46)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -461,6 +465,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;06&#8209;30 | [Claude Desktop Launches in Beta for Linux](../../../articles/anthropic/2026/4bb23473cbbabc2bf226/README.en.md) | [↗](https://claude.com/changelog/claude-desktop-linux-beta) | [Chinese](../../../articles/anthropic/2026/4bb23473cbbabc2bf226/README.md) |
 | 2026&#8209;06&#8209;29 | [Claude Apps Gateway Provides a Self-Hosted Control Plane for Claude Code Cloud Deployments](../../../articles/anthropic/2026/f741799dee14d763f53a/README.en.md) | [↗](https://claude.com/changelog/claude-apps-gateway) | [Chinese](../../../articles/anthropic/2026/f741799dee14d763f53a/README.md) |
 | 2026&#8209;06&#8209;29 | [Introducing the Claude apps gateway for Amazon Bedrock and Google Cloud](../../../articles/anthropic/2026/9dd1ff43232ba2181f98/README.en.md) | [↗](https://claude.com/resources/articles/introducing-the-claude-apps-gateway) | [Chinese](../../../articles/anthropic/2026/9dd1ff43232ba2181f98/README.md) |
+| 2026&#8209;06&#8209;26 | [Anthropic Economic Index report: Cadences](../../../articles/anthropic/2026/41879d61cf677babbbad/README.en.md) | [↗](https://www.anthropic.com/research/economic-index-june-2026-report) | [Chinese](../../../articles/anthropic/2026/41879d61cf677babbbad/README.md) |
 | 2026&#8209;06&#8209;25 | [Claude Code Remote Control Can Require Trusted Devices](../../../articles/anthropic/2026/025d4964d2434f5c3508/README.en.md) | [↗](https://claude.com/changelog/trusted-devices-remote-control) | [Chinese](../../../articles/anthropic/2026/025d4964d2434f5c3508/README.md) |
 | 2026&#8209;06&#8209;24 | [Agent identity in Claude Tag: a new access model for autonomous, team-wide AI](../../../articles/anthropic/2026/949148a30fd49af53f32/README.en.md) | [↗](https://claude.com/resources/articles/agent-identity-access-model) | [Chinese](../../../articles/anthropic/2026/949148a30fd49af53f32/README.md) |
 | 2026&#8209;06&#8209;24 | [Building effective human-agent teams](../../../articles/anthropic/2026/067976f225ee9e1f32bc/README.en.md) | [↗](https://claude.com/resources/articles/building-effective-human-agent-teams) | [Chinese](../../../articles/anthropic/2026/067976f225ee9e1f32bc/README.md) |
@@ -479,15 +484,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;06&#8209;17 | [Secure access to the Claude Platform with Workload Identity Federation](../../../articles/anthropic/2026/6cb38313411a649d5ba9/README.en.md) | [↗](https://claude.com/resources/articles/workload-identity-federation) | [Chinese](../../../articles/anthropic/2026/6cb38313411a649d5ba9/README.md) |
 | 2026&#8209;06&#8209;17 | [Anthropic opens Seoul office and announces new partnerships across the Korean AI ecosystem](../../../articles/anthropic/2026/47e96fb85bcbcad48e72/README.en.md) | [↗](https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem) | [Chinese](../../../articles/anthropic/2026/47e96fb85bcbcad48e72/README.md) |
 | 2026&#8209;06&#8209;17 | [Meet the winners of our Claude Opus 4.8 Build Day hackathon](../../../articles/anthropic/2026/11d72999a576c5f40960/README.en.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon) | [Chinese](../../../articles/anthropic/2026/11d72999a576c5f40960/README.md) |
-| 2026&#8209;06&#8209;15 | [Meet the winners of the Built with Opus 4.7 Claude Code hackathon](../../../articles/anthropic/2026/2759900a2af00962512c/README.en.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) | [Chinese](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-06 (26–44 / 44)</strong> · 19 blog posts</summary>
+<summary><strong>2026-06 (26–46 / 46)</strong> · 21 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;06&#8209;16 | [Agentic coding and persistent returns to expertise](../../../articles/anthropic/2026/a6ebb163a6c3bf175c39/README.en.md) | [↗](https://www.anthropic.com/research/claude-code-expertise) | [Chinese](../../../articles/anthropic/2026/a6ebb163a6c3bf175c39/README.md) |
+| 2026&#8209;06&#8209;15 | [Meet the winners of the Built with Opus 4.7 Claude Code hackathon](../../../articles/anthropic/2026/2759900a2af00962512c/README.en.md) | [↗](https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon) | [Chinese](../../../articles/anthropic/2026/2759900a2af00962512c/README.md) |
 | 2026&#8209;06&#8209;12 | [Claude Edits a Selected Draft Passage in Place](../../../articles/anthropic/2026/c3483b51151ab1c01e44/README.en.md) | [↗](https://claude.com/changelog/edit-drafts-in-place) | [Chinese](../../../articles/anthropic/2026/c3483b51151ab1c01e44/README.md) |
 | 2026&#8209;06&#8209;12 | [TCS and Anthropic partner to bring Claude to regulated industries](../../../articles/anthropic/2026/7f42ae0d5b44a6eff498/README.en.md) | [↗](https://www.anthropic.com/news/tcs-anthropic-partnership) | [Chinese](../../../articles/anthropic/2026/7f42ae0d5b44a6eff498/README.md) |
 | 2026&#8209;06&#8209;11 | [DXC will integrate Claude into the systems banks, airlines, and other regulated industries rely on](../../../articles/anthropic/2026/bf5c018b2741ad1d6647/README.en.md) | [↗](https://www.anthropic.com/news/dxc-anthropic-alliance) | [Chinese](../../../articles/anthropic/2026/bf5c018b2741ad1d6647/README.md) |
@@ -607,14 +613,16 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-03</strong> · 11 blog posts</summary>
+<summary><strong>2026-03</strong> · 13 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;03&#8209;31 | [How Australia uses Claude: Findings from the Anthropic Economic Index](../../../articles/anthropic/2026/8bdd4935b0b1e150167d/README.en.md) | [↗](https://www.anthropic.com/research/how-australia-uses-claude) | [Chinese](../../../articles/anthropic/2026/8bdd4935b0b1e150167d/README.md) |
 | 2026&#8209;03&#8209;30 | [Audit Claude Platform activity with the Compliance API](../../../articles/anthropic/2026/dde2d19b4466ceb525f3/README.en.md) | [↗](https://claude.com/resources/articles/claude-platform-compliance-api) | [Chinese](../../../articles/anthropic/2026/dde2d19b4466ceb525f3/README.md) |
 | 2026&#8209;03&#8209;24 | [Harness Design for Long-Running Application Development](../../../articles/anthropic/2026/9674175d11a5e1500e26/README.en.md) | [↗](https://www.anthropic.com/research/harness-design-long-running-apps) | [Chinese](../../../articles/anthropic/2026/9674175d11a5e1500e26/README.md) |
+| 2026&#8209;03&#8209;24 | [Anthropic Economic Index report: Learning curves](../../../articles/anthropic/2026/490c7dfff243fe8cbfca/README.en.md) | [↗](https://www.anthropic.com/research/economic-index-march-2026-report) | [Chinese](../../../articles/anthropic/2026/490c7dfff243fe8cbfca/README.md) |
 | 2026&#8209;03&#8209;23 | [Long-running Claude for scientific computing](../../../articles/anthropic/2026/c81a6df7e20281231b7c/README.en.md) | [↗](https://www.anthropic.com/research/long-running-claude) | [Chinese](../../../articles/anthropic/2026/c81a6df7e20281231b7c/README.md) |
+| 2026&#8209;03&#8209;23 | [Vibe physics: The AI grad student](../../../articles/anthropic/2026/a88ccd9cde45b630e326/README.en.md) | [↗](https://www.anthropic.com/research/vibe-physics) | [Chinese](../../../articles/anthropic/2026/a88ccd9cde45b630e326/README.md) |
 | 2026&#8209;03&#8209;23 | [Put Claude to Work on Your Computer: Computer Use in Claude Cowork &amp; Claude Code, Plus Dispatch](../../../articles/anthropic/2026/8c3ca9134d52c3df6634/README.en.md) | [↗](https://claude.com/resources/articles/dispatch-and-computer-use) | [Chinese](../../../articles/anthropic/2026/8c3ca9134d52c3df6634/README.md) |
 | 2026&#8209;03&#8209;23 | [Introducing our Science Blog](../../../articles/anthropic/2026/77bcdf2c55ab0fc29b5b/README.en.md) | [↗](https://www.anthropic.com/research/introducing-anthropic-science) | [Chinese](../../../articles/anthropic/2026/77bcdf2c55ab0fc29b5b/README.md) |
 | 2026&#8209;03&#8209;12 | [Anthropic invests $100 million into the Claude Partner Network](../../../articles/anthropic/2026/9d6a48ccf42b9ba3eebc/README.en.md) | [↗](https://www.anthropic.com/news/claude-partner-network) | [Chinese](../../../articles/anthropic/2026/9d6a48ccf42b9ba3eebc/README.md) |
@@ -626,7 +634,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-02</strong> · 16 blog posts</summary>
+<summary><strong>2026-02</strong> · 17 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -635,6 +643,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;02&#8209;23 | [COBOL Modernization with AI: Breaking the Cost Barrier](../../../articles/anthropic/2026/7f9ad390ea56d67b2c53/README.en.md) | [↗](https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization) | [Chinese](../../../articles/anthropic/2026/7f9ad390ea56d67b2c53/README.md) |
 | 2026&#8209;02&#8209;20 | [Making frontier cybersecurity capabilities available to defenders](../../../articles/anthropic/2026/fe5168dbfadecfd8c9dc/README.en.md) | [↗](https://www.anthropic.com/news/claude-code-security) | [Chinese](../../../articles/anthropic/2026/fe5168dbfadecfd8c9dc/README.md) |
 | 2026&#8209;02&#8209;20 | [Bringing automated preview, review, and merge to Claude Code on desktop](../../../articles/anthropic/2026/41ad18313c0c1281c92f/README.en.md) | [↗](https://claude.com/resources/articles/preview-review-and-merge-with-claude-code) | [Chinese](../../../articles/anthropic/2026/41ad18313c0c1281c92f/README.md) |
+| 2026&#8209;02&#8209;18 | [Measuring AI agent autonomy in practice](../../../articles/anthropic/2026/9f90189258f9cd5ea7ed/README.en.md) | [↗](https://www.anthropic.com/research/measuring-agent-autonomy) | [Chinese](../../../articles/anthropic/2026/9f90189258f9cd5ea7ed/README.md) |
 | 2026&#8209;02&#8209;17 | [Introducing Claude Sonnet 4.6](../../../articles/anthropic/2026/c4a45eed67ee9087aae3/README.en.md) | [↗](https://www.anthropic.com/news/claude-sonnet-4-6) | [Chinese](../../../articles/anthropic/2026/c4a45eed67ee9087aae3/README.md) |
 | 2026&#8209;02&#8209;17 | [Anthropic and Infosys collaborate to build AI agents for telecommunications and other regulated industries](../../../articles/anthropic/2026/89c09d6960f28f3fc2da/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-infosys) | [Chinese](../../../articles/anthropic/2026/89c09d6960f28f3fc2da/README.md) |
 | 2026&#8209;02&#8209;17 | [Anthropic and the Government of Rwanda sign MOU for AI in health and education](../../../articles/anthropic/2026/4132eb3adfd532bf4a25/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-rwanda-mou) | [Chinese](../../../articles/anthropic/2026/4132eb3adfd532bf4a25/README.md) |
@@ -650,7 +659,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-01</strong> · 17 blog posts</summary>
+<summary><strong>2026-01</strong> · 18 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -668,6 +677,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;01&#8209;21 | [Anthropic and Teach For All launch global AI training initiative for educators in 63 countries](../../../articles/anthropic/2026/8905509e5a3e200b61f5/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-teach-for-all) | [Chinese](../../../articles/anthropic/2026/8905509e5a3e200b61f5/README.md) |
 | 2026&#8209;01&#8209;15 | [Anthropic Economic Index: New building blocks for understanding AI use](../../../articles/anthropic/2026/baf1413b738d4bdffe0e/README.en.md) | [↗](https://www.anthropic.com/research/economic-index-primitives) | [Chinese](../../../articles/anthropic/2026/baf1413b738d4bdffe0e/README.md) |
 | 2026&#8209;01&#8209;15 | [How scientists are using Claude to accelerate research and discovery](../../../articles/anthropic/2026/9d5efcaf74ad029361db/README.en.md) | [↗](https://www.anthropic.com/research/accelerating-scientific-research) | [Chinese](../../../articles/anthropic/2026/9d5efcaf74ad029361db/README.md) |
+| 2026&#8209;01&#8209;15 | [Anthropic Economic Index report: Economic primitives](../../../articles/anthropic/2026/428f6ba6fc7bede22e8e/README.en.md) | [↗](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report) | [Chinese](../../../articles/anthropic/2026/428f6ba6fc7bede22e8e/README.md) |
 | 2026&#8209;01&#8209;14 | [Finding bugs across the Python ecosystem with Claude and property-based testing](../../../articles/anthropic/2026/5cda8fddacd5c5caa58c/README.en.md) | [↗](https://www.anthropic.com/research/property-based-testing) | [Chinese](../../../articles/anthropic/2026/5cda8fddacd5c5caa58c/README.md) |
 | 2026&#8209;01&#8209;11 | [Advancing Claude in Healthcare and the Life Sciences](../../../articles/anthropic/2026/87ff46e228edd2eed4dd/README.en.md) | [↗](https://www.anthropic.com/news/healthcare-life-sciences) | [Chinese](../../../articles/anthropic/2026/87ff46e228edd2eed4dd/README.md) |
 | 2026&#8209;01&#8209;09 | [Demystifying Evals for AI Agents](../../../articles/anthropic/2026/12b54ccec592b44396bb/README.en.md) | [↗](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | [Chinese](../../../articles/anthropic/2026/12b54ccec592b44396bb/README.md) |
@@ -680,7 +690,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 95 blog posts</summary>
+<summary>View 96 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 13 blog posts</summary>
@@ -704,12 +714,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-11</strong> · 15 blog posts</summary>
+<summary><strong>2025-11</strong> · 16 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;11&#8209;26 | [Effective harnesses for long-running agents](../../../articles/anthropic/2025/678054878ca13d53fced/README.en.md) | [↗](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | [Chinese](../../../articles/anthropic/2025/678054878ca13d53fced/README.md) |
 | 2025&#8209;11&#8209;25 | [Using CLAUDE.md Files: Customizing Claude Code for Your Codebase](../../../articles/anthropic/2025/45b71470c054570c0487/README.en.md) | [↗](https://claude.com/resources/articles/using-claude-md-files) | [Chinese](../../../articles/anthropic/2025/45b71470c054570c0487/README.md) |
+| 2025&#8209;11&#8209;25 | [Estimating AI productivity gains from Claude conversations](../../../articles/anthropic/2025/1274a8235cdb512e4bb7/README.en.md) | [↗](https://www.anthropic.com/research/estimating-productivity-gains) | [Chinese](../../../articles/anthropic/2025/1274a8235cdb512e4bb7/README.md) |
 | 2025&#8209;11&#8209;24 | [Introducing Advanced Tool Use on the Claude Developer Platform](../../../articles/anthropic/2025/c81bbcb144a3719c91f5/README.en.md) | [↗](https://www.anthropic.com/research/advanced-tool-use) | [Chinese](../../../articles/anthropic/2025/c81bbcb144a3719c91f5/README.md) |
 | 2025&#8209;11&#8209;24 | [Introducing Claude Opus 4.5](../../../articles/anthropic/2025/57f01cae307e1cb179e1/README.en.md) | [↗](https://www.anthropic.com/news/claude-opus-4-5) | [Chinese](../../../articles/anthropic/2025/57f01cae307e1cb179e1/README.md) |
 | 2025&#8209;11&#8209;20 | [What&#x27;s new in Claude: Turning Claude into your thinking partner](../../../articles/anthropic/2025/0605a392d7b00cad2311/README.en.md) | [↗](https://claude.com/resources/articles/your-thinking-partner) | [Chinese](../../../articles/anthropic/2025/0605a392d7b00cad2311/README.md) |
@@ -1006,10 +1017,10 @@ Expand a year, then a month to view blog posts.
 ## Undated
 
 <details>
-<summary>View 313 blog posts</summary>
+<summary>View 314 blog posts</summary>
 
 <details>
-<summary><strong>Undated (1–25 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (1–25 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1042,7 +1053,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (26–50 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (26–50 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1075,7 +1086,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (51–75 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (51–75 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1108,7 +1119,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (76–100 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (76–100 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1141,7 +1152,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (101–125 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (101–125 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1174,7 +1185,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (126–150 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (126–150 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1207,7 +1218,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (151–175 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (151–175 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1240,7 +1251,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (176–200 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (176–200 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1273,7 +1284,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (201–225 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (201–225 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1306,7 +1317,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (226–250 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (226–250 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1339,7 +1350,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (251–275 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (251–275 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1372,12 +1383,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>Undated (276–300 / 313)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (276–300 / 314)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Thomson Reuters CTO on piloting Cowork with Claude Enterprise](../../../articles/anthropic/undated/20a636bffca7f45ea127/README.en.md) | [↗](https://claude.com/customers/thomson-reuters-qa) | [Chinese](../../../articles/anthropic/undated/20a636bffca7f45ea127/README.md) |
 | — | [Adalat AI makes India&#x27;s court system accessible to millions with Claude](../../../articles/anthropic/undated/1f702420e06e4896c150/README.en.md) | [↗](https://claude.com/customers/adalat-ai) | [Chinese](../../../articles/anthropic/undated/1f702420e06e4896c150/README.md) |
+| — | [Transforming e-commerce in Latin America](../../../articles/anthropic/undated/1f1b854fc6e1cda4b190/README.en.md) | [↗](https://claude.com/customers/mercado-libre) | [Chinese](../../../articles/anthropic/undated/1f1b854fc6e1cda4b190/README.md) |
 | — | [How Rocket Money built its personal finance agent with Claude](../../../articles/anthropic/undated/1f0252bf99a87e8b1408/README.en.md) | [↗](https://claude.com/customers/rocket-money) | [Chinese](../../../articles/anthropic/undated/1f0252bf99a87e8b1408/README.md) |
 | — | [How Parcha built a universal customer diligence agent in two weeks with Claude Agent SDK](../../../articles/anthropic/undated/1e7731daa375fb73b48b/README.en.md) | [↗](https://claude.com/customers/parcha) | [Chinese](../../../articles/anthropic/undated/1e7731daa375fb73b48b/README.md) |
 | — | [Apollo accelerates outbound sales at scale with Claude](../../../articles/anthropic/undated/1c819c7a7ffe6745ece3/README.en.md) | [↗](https://claude.com/customers/apollo) | [Chinese](../../../articles/anthropic/undated/1c819c7a7ffe6745ece3/README.md) |
@@ -1400,15 +1412,15 @@ Expand a year, then a month to view blog posts.
 | — | [Carta Healthcare reports cutting clinical data processing time by up to 66% with Claude](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.en.md) | [↗](https://claude.com/customers/carta-healthcare) | [Chinese](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.md) |
 | — | [A conversation with Cursor on building coding agents for professional developers](../../../articles/anthropic/undated/0f15a61fc10edc12d6c6/README.en.md) | [↗](https://claude.com/customers/cursor-qa) | [Chinese](../../../articles/anthropic/undated/0f15a61fc10edc12d6c6/README.md) |
 | — | [How Pratham delivers personalized assessment feedback to thousands of students across India with Claude](../../../articles/anthropic/undated/0e8517a76235bca8e929/README.en.md) | [↗](https://claude.com/customers/pratham-international) | [Chinese](../../../articles/anthropic/undated/0e8517a76235bca8e929/README.md) |
-| — | [Figma turns design ideas into interactive software with Claude](../../../articles/anthropic/undated/0dfc9a344099d8008c77/README.en.md) | [↗](https://claude.com/customers/figma) | [Chinese](../../../articles/anthropic/undated/0dfc9a344099d8008c77/README.md) |
 
 </details>
 
 <details>
-<summary><strong>Undated (301–313 / 313)</strong> · 13 blog posts</summary>
+<summary><strong>Undated (301–314 / 314)</strong> · 14 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| — | [Figma turns design ideas into interactive software with Claude](../../../articles/anthropic/undated/0dfc9a344099d8008c77/README.en.md) | [↗](https://claude.com/customers/figma) | [Chinese](../../../articles/anthropic/undated/0dfc9a344099d8008c77/README.md) |
 | — | [Claude Opus 5.5](../../../articles/anthropic/undated/0dd3bed5c7dd1c272c8d/README.en.md) | [↗](https://www.anthropic.com/claude-opus-5-5) | [Chinese](../../../articles/anthropic/undated/0dd3bed5c7dd1c272c8d/README.md) |
 | — | [Nevis accelerates advisor productivity with Claude](../../../articles/anthropic/undated/0b432b35687d7adf8da0/README.en.md) | [↗](https://claude.com/customers/nevis) | [Chinese](../../../articles/anthropic/undated/0b432b35687d7adf8da0/README.md) |
 | — | [StudyFetch powers AI-driven personalized learning for millions of students with Claude](../../../articles/anthropic/undated/0acc12adeb7def616251/README.en.md) | [↗](https://claude.com/customers/studyfetch) | [Chinese](../../../articles/anthropic/undated/0acc12adeb7def616251/README.md) |

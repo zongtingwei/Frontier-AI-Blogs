@@ -1,17 +1,17 @@
-# 评估 Claude 3 Sonnet 的特征转向：缓解社会偏见的案例研究
+# 评估特征引导：缓解社会偏见的案例研究
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2024.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2024-10-25
 
-Anthropic 在 Claude 3 Sonnet 上对 29 个社会偏见相关特征做了定量特征转向实验，使用 BBQ、model-written evals、MMLU 和 PubMedQA 进行评测。结果显示转向因子在 (-5,5) 的“甜蜜区间”内不显著损害模型能力，但存在“off-target effects”（如“性别偏见意识”特征同时影响年龄偏见），并发现“中立性”和“多元视角”特征可在九个社会维度上降低偏见分数且能力损失较小。
+Anthropic 在 Claude 3 Sonnet 上对 29 个与社会偏见相关的特征进行了定量引导实验，使用 BBQ、model-written evals 评估偏见变化，并用 MMLU 和 PubMedQA 评估能力损失。结果发现存在 steering factor -5 到 5 的“甜蜜区间”，区内引导基本不损害能力；引导可定向影响偏见得分（如正向引导“Multiple perspectives”特征使整体 BBQ 偏见得分降低约 3%），也存在偏移效应（如“Gender bias awareness”特征同时使年龄偏见得分上升 13%）。还发现正向引导“Neutrality and Impartiality”和“Multiple Perspectives”特征可在九个社会维度上降低偏见得分且能力损失较小。
 
 ### 用途
 
-帮助理解特征转向作为模型行为干预手段的定量效果、适用范围与风险，为可解释性研究和模型安全评估方法设计提供实证参考；文中的经验教训与未来方向（如 SAE 规模、电路研究、乘性/条件转向）对后续实验设计有借鉴意义。
+了解特征引导在实践中的有效性边界与风险：可用于评估引导类可解释性干预方法的适用性，为设计偏见缓解干预和评估协议（如同时测能力与偏见的组合）提供具体参照；文中“限制”与“未来工作”部分列出了评估噪声、覆盖范围、引导实现方式等已知问题。
 
 ### 证据与限制
 
-结论基于 34M 参数 SAE、静态选择题评测和每题 10 次采样的噪声估计，特征仅覆盖数百万中的 29 个；特征标签由自动化方法生成，可能不准确；与提示工程对比仅是初步实验，发现属参考价值，不能直接外推到其他模型或部署场景。
+结果基于 34M 参数 SAE 和仅 29 个特征、5 项评估，代表性有限；多项选择评估通过每题 10 次采样估计准确率，噪声较大；特征激活上下文与实际行为影响不总对应，存在偏移效应；引导作用于整个 prompt 而非仅模型回复；与 prompt engineering 的初步对比未充分验证。这些结论属于当时初步研究，不代表可部署的成熟缓解手段。
 
 [原文](https://www.anthropic.com/research/evaluating-feature-steering)

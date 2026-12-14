@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "453eb4c1b6114051a72c1e1f430d8c7b1cc86f197c0f0d910c353809b3e8367e",
   "word_count": 2282,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we had a small research team focus on enhancing Claude’s ability to find vulnerabilities in codebases, patch them, and test for weaknesses in simulated deployed security infrastructure"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/building-ai-cyber-defenders",
   "last_checked_at": "2026-12-14T09:04:47+00:00",
   "last_error": null,
@@ -61,5 +65,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "1931af0e22c3b332b9c5e1b70f58650cc9bb72723f72e07c575cec132f7c92a4"
 }

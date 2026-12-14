@@ -1,30 +1,30 @@
 ---
 article_id: 490c7dfff243fe8cbfca
-source_content_hash: 0c44c47cd809e9e54c36d4abcdcb1eb2cdc8c1915e46f79f676a40a79e30369b
-source_summary_hash: d2d56fc8f31614edfcc49d0147c92958bc764077c1b745dff8ae432a7711f724
-generated_at: '2026-11-16T06:35:47+00:00'
+source_content_hash: a0ecb3786933d5b7f3282405490912595a31af8b126742b90c08ce49a3f003aa
+source_summary_hash: f7d5df90c7712ecd12fa1a8cbd9037d4b40a6cae756b15dfa5692add0d1355a2
+generated_at: '2026-12-14T12:42:03+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: This regression yields a slightly higher impact of high tenure, suggesting
-  a 4-percentage-point higher success rate
+source_anchor: the top 10 tasks made up 19% of all traffic in February, down from
+  24% in November
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:54+00:00'
-  input_hash: 575e493f146a003ed838f240eeafbd3d88a31f7e368c59d009054a68c6c54db1
+  checked_at: '2026-12-14T12:43:17+00:00'
+  input_hash: 45ed22eb00a39609e1f2337b63d5dcda955b3c95e3bf7bed70480155f4890f1c
 ---
 
 # Anthropic Economic Index report: Learning curves
 
-Anthropic's report analyzes a sample of Claude usage from February 5–12, 2026, finding that the top ten tasks on Claude.ai fell from 24% to 19% of usage, personal use increased, and some coding activity shifted to the API. Users more often choose Opus for tasks corresponding to high-paying occupations, a pattern even stronger in the API. Users registered for at least six months more often handle complex work through collaborative iteration; after controlling for task, model, use case, and country, their conversation success rate is about 4 percentage points higher, though this does not prove that experience drives improvement.
+Based on a sample of about 1 million Claude.ai and first-party API conversations from February 5–12, 2026, the report tracks shifts in AI usage. Key findings: Claude.ai usage is becoming more diverse, with the top 10 tasks falling from 24% of traffic in November 2025 to 19%, and average task value dropping from $49.3 to $47.9; coding tasks continue migrating from Claude.ai to the API. The report also analyzes model choice and user experience for the first time: higher-paid tasks are more likely to use Opus, and users with 6+ months of experience have roughly 4 percentage points higher conversation success rates, an association that persists after controlling for task type and other factors.
 
 ## Practical use
 
-Useful as a reference for selecting models by task, designing user training, and studying differences in AI adoption; the report offers an analytical framework covering task composition, registration tenure, and conversation success rates.
+Provides time-series evidence on AI's economic impact for researchers and policymakers, useful for understanding AI diffusion across occupations, regions, and user groups, shifts between automation and augmentation patterns, and the relationship between user experience and outcomes.
 
 ## Evidence and limitations
 
-The sample covers only Claude platform usage in a specific period and does not represent the broader economy. Success is assessed by Claude, and task value is estimated using US wages of related occupations rather than measured productivity or income gains; self-selection and survivorship bias among early users are not ruled out, so a learning effect remains a possible explanation.
+The data cover only one week of Claude usage in February 2026 and do not represent the overall AI market or the US economy. Success rates are self-assessed by Claude, and the success gap for experienced users may reflect self-selection or survivorship bias; learning effects cannot be fully distinguished from cohort effects, so the findings are observational associations rather than causal proof.
 
 [Source](https://www.anthropic.com/research/economic-index-march-2026-report)

@@ -33,9 +33,13 @@
   "language": "en",
   "content_hash": "c881065d7c02b3d124593379d2da241325521aecb4d362324d964d5c1e4c58f7",
   "word_count": 1357,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We had Claude autonomously train models to improve their performance on several public benchmarks that measure each of 10 categories of alignment failure."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
   "last_checked_at": "2026-12-14T09:04:28+00:00",
   "last_error": null,
@@ -80,5 +84,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "a8261eda700275cf80b628312fef1ffc9b0f9b0c41e7f3ef7fbdc813f322d60c"
 }

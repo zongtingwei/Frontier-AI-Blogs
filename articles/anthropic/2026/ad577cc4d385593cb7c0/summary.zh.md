@@ -1,28 +1,28 @@
 ---
 article_id: ad577cc4d385593cb7c0
-source_content_hash: 2bc39c30809a5848ff3241dcad3fff7f317025c5df08e40069b69cf931cb8e18
-generated_at: '2026-11-16T06:30:08+00:00'
+source_content_hash: 654ce356be8c6d04ce2f11904b278cc90132d7f394a2a8b36052f486e66b29df
+generated_at: '2026-12-14T12:40:00+00:00'
 language: zh-CN
 method: api_reading
-generator: authorized logged-in Codex CLI
-batch_id: 2bc39c30809a5848ff32
-source_anchor: They found that Claude reliably refused a single harmful request, but
-  could miss a malicious campaign
+generator: glm-5.3-flash
+batch_id: 654ce356be8c6d04ce2f
+source_anchor: About 0.51% of all conversations are specifically about elections or
+  voting
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:30:08+00:00'
-  source_content_hash: 2bc39c30809a5848ff3241dcad3fff7f317025c5df08e40069b69cf931cb8e18
+  checked_at: '2026-12-14T12:40:00+00:00'
+  source_content_hash: 654ce356be8c6d04ce2f11904b278cc90132d7f394a2a8b36052f486e66b29df
   reading_scope: full_text
 ---
 
-# Anthropic 介绍2026年美国中期选举的信息服务与安全防护
+# Anthropic 介绍为 2026 年美国中期选举强化的选举安全措施
 
-博客介绍 Anthropic 为美国中期选举加强 Claude 防护：分析一周内约25万段美国用户对话，发现政治相关内容占5.75%，选举或投票内容占0.51%。当时计划将 Democracy Works 汇集的官方投票信息及选举结果直接纳入回答，并通过政治偏见评测和外部审查改进回答平衡性。外部测试发现，Claude 能拒绝单次有害请求，却可能漏判拆分成多个任务的恶意活动；官方据此新增分类器，并报告封禁了涉及虚假新闻的账号。
+博客介绍 Anthropic 在 2026 年美国中期选举前加强选举安全保障的工作。基于对约 25 万条美国 Claude.ai 对话(2026 年 9 月 21 至 27 日一周)的分析，涉及政治的对话约占 5.75%,询问该投给谁的仅约 0.01%。措施包括接入 Democracy Works 的官方投票信息与选举夜实时结果、改进政治公允性评估(Opus/Sonnet/Haiku 5.5 在其评估中得 99%)、更新使用政策、新增检测多步骤滥用和外国国家行为的分类器，并封禁了用于制作倾向俄伊朝叙事假新闻的账号。
 
-**阅读价值：**可用于设计选举问答的信息来源机制与安全评测：结合左右立场配对提示、跨请求的多步骤滥用测试，以及分类器告警后的人工复核，检查回答偏向和防护遗漏。
+**阅读价值：**可了解 AI 平台在选举期间的具体防护做法：政治偏见评测方法、独立机构压力测试的发现(如跨多个无害请求的恶意活动可绕过防线)，以及如何区分政治竞选的合法用途与禁止行为。
 
-**证据与限制：**使用比例来自2026年9月21日至27日美国 Claude.ai 消费者对话抽样及模型分类，不能代表所有地区、平台或整个选举周期。官方报告的99%政治平衡性得分仅对应特定评测；外部审查仍发现多余反驳及立场间措辞不均，新增防护也未提供量化效果或实际选举影响证据。
+**证据与限制：**所有使用数据、评测得分与滥用案例均为 Anthropic 自报或来自其委托的独立机构评估，未经外部独立审计；评测基于一周约 25 万条对话样本，不代表完整选举周期；文中宣布的新功能为当时计划，后续可用性未在本文说明。
 
 [原文](https://www.anthropic.com/news/2026-us-midterms)

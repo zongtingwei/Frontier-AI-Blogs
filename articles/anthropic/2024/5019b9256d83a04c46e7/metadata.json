@@ -35,9 +35,13 @@
   "language": "en",
   "content_hash": "233843dfb5839e6a743e8f982026f086ba91f6bd2db4dd8c55a25ba09759794c",
   "word_count": 1985,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We successfully extracted millions of features from the middle layer of Claude 3.0 Sonnet"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/mapping-mind-language-model",
   "last_checked_at": "2026-12-14T09:04:56+00:00",
   "last_error": null,
@@ -90,5 +94,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "520da68ec2af8bc5d02828b9a94820e20ef4b3ff42df898f54bfd0a9befa6aee"
 }

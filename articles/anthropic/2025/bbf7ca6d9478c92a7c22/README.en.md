@@ -1,17 +1,17 @@
-# Anthropic explains why it considers LLMs a potential source of biorisk
+# Why Anthropic treats LLMs as a potential source of biorisk
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-09-05
 
-Anthropic explains why it prioritizes biorisk in AI safety: LLMs acquire biological knowledge during training and have approached or exceeded expert performance on evaluations in areas such as virology, while controlled trials found that participants using Claude 4, especially Claude Opus 4, produced biological weapon acquisition plans that scored significantly higher than those of internet-only controls. A small 2024 wet-lab pilot (n=8) found no performance uplift but suggested that barriers posed by tacit knowledge might be lower than expected; Anthropic also describes sponsoring larger wet-lab studies through the Frontier Model Forum and Sentinel Bio. Mitigations include collaboration with government agencies, deployment safeguards using Constitutional Classifiers, and ASL-3 protections.
+The blog explains why Anthropic prioritizes biorisk in AI safety: when releasing Claude Opus 4, improved evaluation performance triggered precautionary activation of ASL-3 safeguards restricting CBRN-related assistance. It notes that LLMs match or exceed expert human baselines on several biology-related benchmarks, and reports that in controlled text-based trials, participants using Claude 4 (especially Opus 4) scored significantly higher than internet-only controls when drafting biological weapon acquisition plans. Mitigations include classifier-based safeguards, collaboration with government agencies, and funding larger wet-lab studies through the Frontier Model Forum.
 
 ## Practical use
 
-The post outlines how a frontier AI lab assesses and addresses AI biorisk, including its methods, evidence types, and deployment safeguards, providing a reference for safety researchers, policymakers, and biosafety professionals.
+Helps readers understand the specific evidence types behind AI biorisk arguments (knowledge benchmarks, text-based uplift trials, preliminary wet-lab experiments), their limitations, and the concrete content of mitigations like ASL-3 safeguards and public-private collaboration.
 
 ## Evidence and limitations
 
-The capability and uplift evidence comes from Anthropic's own evaluations and controlled trials; text-based uplift tests are imperfect proxies for real-world scenarios, and the wet-lab pilot had a very small sample and basic protocols, so it did not establish an actual threat. All conclusions reflect the state of the models at the time of publication.
+All evidence comes from Anthropic's self-reported evaluations and trials: text trials may not fully represent real-world scenarios; 2024 preliminary wet-lab experiments involved only 8 participants on basic tasks, showing no uplift but not supporting strong conclusions, with larger wet-lab studies still ongoing. Uncertainty remains between benchmark performance, actual lab capability, and real-world threats.
 
 [Source](https://www.anthropic.com/research/biorisk)

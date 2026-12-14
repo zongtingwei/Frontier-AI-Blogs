@@ -1,20 +1,104 @@
 {
-  "generated_at": "2026-12-14T10:52:40+00:00",
+  "generated_at": "2026-12-14T12:49:42+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-14T10:49:46+00:00",
-    "finished_at": "2026-12-14T10:51:21+00:00",
+    "started_at": "2026-12-14T12:34:43+00:00",
+    "finished_at": "2026-12-14T12:38:42+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11049,
-    "archived": 11049,
+    "discovered": 11050,
+    "archived": 11050,
     "pending": 0,
-    "new": 0,
+    "new": 1,
     "updated": 0,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "7951c5b8003d194fd80a",
+      "source": "anthropic",
+      "title": "AI for scientific discovery: How researchers use Claude",
+      "description": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
+      "published_at": "2026-11-05",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-14T09:04:21+00:00",
+      "canonical_url": "https://www.anthropic.com/research/how-researchers-use-claude",
+      "content_hash": "a78e0fc00755d9ab6a5e6e5837430fe4adb6a923015c063d17ad6aad44973a38",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "path": "articles/anthropic/2026/7951c5b8003d194fd80a",
+      "word_count": 10656,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/7951c5b8003d194fd80a/README.md",
+      "summary_en_path": "articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md"
+    },
+    {
+      "id": "044e6af5229b55736c8e",
+      "source": "anthropic",
+      "title": "Measurements for understanding the pace of AI development inside frontier labs",
+      "description": "Today, the world can’t see what’s going on inside AI labs. Anthropic is proposing new metrics that would give the public visibility into frontier AI development.",
+      "published_at": null,
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-14T09:04:21+00:00",
+      "canonical_url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+      "content_hash": "ae152e9dc09add3914050a68a18c746664ebd7b250028c1d335ca6565f82283a",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/undated/044e6af5229b55736c8e",
+      "word_count": 4263,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/undated/044e6af5229b55736c8e/README.md",
+      "summary_en_path": "articles/anthropic/undated/044e6af5229b55736c8e/README.en.md"
+    },
+    {
+      "id": "9e5e9682128d06c87f34",
+      "source": "anthropic",
+      "title": "When AI builds itself",
+      "description": "Our progress toward recursive self-improvement, and its implications.",
+      "published_at": null,
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-12-14T09:04:20+00:00",
+      "canonical_url": "https://www.anthropic.com/institute/recursive-self-improvement",
+      "content_hash": "e244c6f87f86a9a13e955232430c38328998de1d9c2f8680cf17638a23a92c0d",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/undated/9e5e9682128d06c87f34",
+      "word_count": 6206,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/undated/9e5e9682128d06c87f34/README.md",
+      "summary_en_path": "articles/anthropic/undated/9e5e9682128d06c87f34/README.en.md"
+    },
     {
       "id": "49b5a8702a50f62ba5fd",
       "source": "anthropic",
@@ -127,6 +211,32 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/undated/a989f1582084d0cf153c/README.md",
       "summary_en_path": "articles/anthropic/undated/a989f1582084d0cf153c/README.en.md"
+    },
+    {
+      "id": "348440fa7e4c42e5775b",
+      "source": "claude",
+      "title": "Ask about your VS Code terminal",
+      "description": "You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.",
+      "published_at": "2026-12-13",
+      "first_seen_at": "2026-12-14T09:03:22+00:00",
+      "content_updated_at": "2026-12-14T09:04:21+00:00",
+      "canonical_url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+      "content_hash": "de6b4e15c662589ff6f498014fbba6ad3157e6f244faf164f0bb365f27934996",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/348440fa7e4c42e5775b",
+      "word_count": 138,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/348440fa7e4c42e5775b/README.md",
+      "summary_en_path": "articles/anthropic/2026/348440fa7e4c42e5775b/README.en.md"
     },
     {
       "id": "4b5cc37c6aa224147150",
@@ -978,107 +1088,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/3c9cb5abeff969ad31cd/README.md",
       "summary_en_path": "articles/anthropic/2026/3c9cb5abeff969ad31cd/README.en.md"
-    },
-    {
-      "id": "3410963ab5c6a7ce9514",
-      "source": "claude",
-      "title": "Custom data retention now covers most Cowork scheduled task runs",
-      "description": "Most Claude Cowork scheduled task runs now follow your chat retention period, or your retention period for all data if that's shorter.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-12T02:36:51+00:00",
-      "content_updated_at": "2026-12-12T02:39:07+00:00",
-      "canonical_url": "https://claude.com/changelog/retention-covers-scheduled-task-runs",
-      "content_hash": "035f77aa62d78d44417d1a6b1ee10dbe7dd44adc4038c0c7c31b7da7e7041203",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/3410963ab5c6a7ce9514",
-      "word_count": 106,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/3410963ab5c6a7ce9514/README.md",
-      "summary_en_path": "articles/anthropic/2026/3410963ab5c6a7ce9514/README.en.md"
-    },
-    {
-      "id": "0f2d1c782b0ce8d4256e",
-      "source": "anthropic",
-      "title": "A new dwarf planet, hidden in public data",
-      "description": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:47+00:00",
-      "content_updated_at": "2026-12-10T07:36:39+00:00",
-      "canonical_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-      "content_hash": "a0be5904ea405da5a9b515dba0e7b9a3dfba8b6f7f32c69f807ce140fd34c1de",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e",
-      "word_count": 2078,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.md",
-      "summary_en_path": "articles/anthropic/2026/0f2d1c782b0ce8d4256e/README.en.md"
-    },
-    {
-      "id": "5f5f91d09c5457b81842",
-      "source": "claude",
-      "title": "Claude status page uptime now measured by successful requests",
-      "description": "Uptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.",
-      "published_at": "2026-12-11",
-      "first_seen_at": "2026-12-12T02:36:51+00:00",
-      "content_updated_at": "2026-12-12T02:39:06+00:00",
-      "canonical_url": "https://claude.com/changelog/status-page-uptime-from-requests",
-      "content_hash": "01286b726f6a8fdb354a3b93119abcd766df6b2d988ec08ab7bf0c4be46e33a0",
-      "tags": [],
-      "path": "articles/anthropic/2026/5f5f91d09c5457b81842",
-      "word_count": 106,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.md",
-      "summary_en_path": "articles/anthropic/2026/5f5f91d09c5457b81842/README.en.md"
-    },
-    {
-      "id": "3240bd57fb297d124806",
-      "source": "claude",
-      "title": "Accept artifact invites with your existing Claude account",
-      "description": "You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.",
-      "published_at": "2026-12-10",
-      "first_seen_at": "2026-12-11T12:06:58+00:00",
-      "content_updated_at": "2026-12-11T12:08:01+00:00",
-      "canonical_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
-      "content_hash": "36b2d44ae924f02c1f6c657ea0af23e66580e7441a4bcaf0bd0250f578d62e03",
-      "tags": [],
-      "path": "articles/anthropic/2026/3240bd57fb297d124806",
-      "word_count": 67,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/3240bd57fb297d124806/README.md",
-      "summary_en_path": "articles/anthropic/2026/3240bd57fb297d124806/README.en.md"
     }
   ],
   "report_candidates": [

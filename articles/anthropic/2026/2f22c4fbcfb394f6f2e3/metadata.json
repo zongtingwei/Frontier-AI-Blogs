@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "25f9999641f975896360b92082857df16bee359e2aed4a959bc41f566e8c7eee",
   "word_count": 3144,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we analyzed the internal mechanisms of Claude Sonnet 4.5 and found emotion-related representations that shape its behavior"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/emotion-concepts-function",
   "last_checked_at": "2026-12-14T09:04:38+00:00",
   "last_error": null,
@@ -69,5 +73,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "979aec9df114552822571c951b27fd0c5679900dd470fb4fa572a8036506678b"
 }

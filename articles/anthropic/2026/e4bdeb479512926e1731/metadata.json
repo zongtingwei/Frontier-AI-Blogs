@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "6fb472e43ddfed906ee45079099be7b8e00263ce4d6d8199efdcc322e14b166d",
   "word_count": 4361,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Rather than supervising what the agent does, we supervise what it's *able* to do by enforcing access boundaries through, for example, sandboxes, virtual machines, and egress controls."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-we-contain-claude",
   "last_checked_at": "2026-12-14T09:04:35+00:00",
   "last_error": null,
@@ -57,5 +61,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "372f657c680e8be2b506afe794587f8126de065b89c340693cf4a6a1bba5ffd3"
 }

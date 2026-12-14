@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now ask Claude about recent commands you ran in the integrated terminal, along with their output"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-14T09:04:21+00:00",
   "content_updated_at": "2026-12-14T09:04:21+00:00",
-  "path": "articles/anthropic/2026/348440fa7e4c42e5775b"
+  "path": "articles/anthropic/2026/348440fa7e4c42e5775b",
+  "classification_input_hash": "5369285e85441095e5b41eb19b589de0a97fc8e7bd6f82c1df5a8f9b364725be"
 }

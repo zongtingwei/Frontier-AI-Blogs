@@ -1,17 +1,17 @@
-# Anthropic proposes three measures of the pace of frontier AI development and releases internal data
+# Measurements for understanding the pace of AI development inside frontier labs
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-Anthropic introduces three measurement tools covering AI-led AI R&D, oversight of AI agents, and compute allocation: as of August 2026, Claude “leads” 26% of Anthropic’s AI R&D work, up from less than 1% in February 2026, with no work reaching full autonomy. Around 30,000 agents run concurrently on an internal platform, with oversight measured through coverage, review latency, and escalation rates; during July 13–20, approximately 6% of AI R&D compute went to safety work. These measures aim to help the public, third parties, and governments understand the pace of development inside frontier labs, complementing Dario Amodei’s proposals on pacing AI development.
+Anthropic presents three prototype measurement tools for tracking AI development pace: an AI R&D automation index (Anthropic R&D Automation Index, based on Epoch AI's AL0–AL5 automation levels) reporting that as of August 2026 Claude "leads" about 26% of R&D tasks with no tasks fully autonomous; agent oversight metrics (coverage, review latency, and escalation rates across roughly 30,000 internal R&D agents); and compute allocation, with a one-week sample showing about 6% of AI R&D compute going to safety work. The post also details methodology and plans for third-party evaluation.
 
 ## Practical use
 
-The post explains concrete methods for quantifying automation of AI’s own R&D, agent oversight, and compute allocation, including an R&D Automation Index based on Epoch AI’s automation levels, task-tree construction, and compute classification procedures. These methods could inform comparable transparency reports across labs or regulatory metrics.
+Provides a reusable measurement framework and public reporting methods for external oversight of frontier AI development pace, enabling comparison of labs' automation levels, agent oversight, and safety compute share; the appendix's task catalog construction, rating, and compute classification workflows can guide similar measurements.
 
 ## Evidence and limitations
 
-All data are self-reported by Anthropic: Claude judges automation levels and disagrees with employee ratings in borderline cases, while agent oversight measurements cover only one internal platform and monitoring practices have been in place for only a few months. Compute measurements are a single-week snapshot, and the company defines the boundaries of safety work conservatively, so these findings cannot directly establish industry trends or causal conclusions.
+Data are Anthropic self-reported, with Claude acting as the judge for automation ratings, creating judge-model bias; the compute share is a one-week snapshot with conservative definitions and a subjective safety-versus-capabilities boundary, so it may not reflect industry-wide or long-term trends, and agent oversight covers only one internal platform.
 
 [Source](https://www.anthropic.com/institute/measuring-pace-of-ai-development)

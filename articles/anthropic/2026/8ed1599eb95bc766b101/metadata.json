@@ -32,9 +32,13 @@
   "language": "en",
   "content_hash": "7c169aa45af0c4ed406e633d0486b8809f7fbee936dc70148b6dff58b16fa554",
   "word_count": 3790,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We built and deployed a classifier to automatically identify, in real time, when a model attempts to aggressively probe or escape a testing environment"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
   "last_checked_at": "2026-12-14T09:04:28+00:00",
   "last_error": null,
@@ -83,5 +87,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "8bfedf86e63983cf8369f61830e93897df53a534570966d3f600c9204862a30b"
 }

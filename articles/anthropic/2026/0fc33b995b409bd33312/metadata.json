@@ -33,9 +33,13 @@
   "language": "en",
   "content_hash": "cfafce1ad91c701391f1b85b891df01b84b6a67f0173207e8e9d9a04d4ee437b",
   "word_count": 2532,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a benchmark to study the exploit development capabilities of large language models"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/exploit-evals",
   "last_checked_at": "2026-12-14T09:04:36+00:00",
   "last_error": null,
@@ -76,5 +80,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "2d2825d8e8a385b7552181ca28425a6adc23c1a54e9a1d0a568e29b2f73d841d"
 }

@@ -31,9 +31,13 @@
   "language": "en",
   "content_hash": "794b2d0879a0a02d69a198fb85eb04b1838133e1a5fed7413a0d76974d3ff2a2",
   "word_count": 4012,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Among US adults who use AI at work, 26% say a task takes a quarter of the time or less with AI, compared to 59% of Anthropic staff."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/ai-expectations-gap",
   "last_checked_at": "2026-12-14T09:04:24+00:00",
   "last_error": null,
@@ -62,5 +66,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b68d1200ad4f3637895ecb022cd1bca6ae9d0c2dc931a685f4d26514ddde9375"
 }

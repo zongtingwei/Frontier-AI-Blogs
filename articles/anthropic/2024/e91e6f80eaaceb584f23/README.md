@@ -1,17 +1,17 @@
-# Claude 3.5 Sonnet 发布：编程与视觉能力提升，引入 Artifacts 工作区
+# Claude 3.5 Sonnet 发布博客：性能基准与 Artifacts 功能介绍
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2024.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2024-06-21
 
-博客介绍 Claude 3.5 Sonnet，官方报告其运行速度为 Claude 3 Opus 的两倍，在内部代理式编程评测中解决了64%的问题，Opus 为38%，任务包括修复开源代码缺陷和添加功能。官方还报告其图表理解与低质量图像文字转录能力提升，当时支持200K token上下文。同期推出的 Artifacts 预览功能将代码、文档和网页设计放入对话旁的独立窗口，供用户查看、编辑和继续完善。
+博客宣布推出 Claude 3.5 Sonnet，称其在 GPQA、MMLU、HumanEval 等评测中超过竞品及 Claude 3 Opus，速度为 Opus 的两倍，定价为每百万输入 token 3 美元、输出 15 美元，上下文窗口 200K token。官方内部 agentic coding 评测中该模型解决 64% 的问题，Claude 3 Opus 为 38%。博客还介绍其视觉能力提升、Claude.ai 上的 Artifacts 预览功能，以及安全评估（红队测试维持在 ASL-2，并经 UK AISI 部署前测试）。
 
 ### 用途
 
-可用于了解该版本在代码维护、迁移、图表解读及内容协作方面的定位，并参考内部编程评测的任务形式设计自身业务测试。
+了解该模型当时的基准表现、定价、获取渠道（Claude.ai、API、Amazon Bedrock、Google Cloud Vertex AI）及 Artifacts 功能的设计思路，可用于对比历史模型能力与选择使用场景。
 
 ### 证据与限制
 
-性能与速度结论来自官方报告，内部编程评测结果不能直接代表实际项目成功率；自主编写和执行代码依赖指令及相关工具。Artifacts 当时为预览功能，团队共享空间与 Memory 等内容属于规划或探索，不能据此认定已经交付。
+性能数据来自 Anthropic 自报及内部评测，基准结果与真实任务效果不等同；Artifacts 当时为预览功能，后续计划（3.5 Haiku/Opus、Memory 等）为当时官方表述，不代表现时状态。
 
 [原文](https://www.anthropic.com/news/claude-3-5-sonnet)

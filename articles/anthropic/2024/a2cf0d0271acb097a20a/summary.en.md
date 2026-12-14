@@ -1,30 +1,30 @@
 ---
 article_id: a2cf0d0271acb097a20a
-source_content_hash: 04b78e4328b6ddcc91d4aef6072af34792b1c0d4900c22fea7bf74839a8ccdea
-source_summary_hash: 57abee1f7ba69d3a3baa4be29322abf895c649c6f89ed7ab64d8d875e871b18e
-generated_at: '2026-11-13T10:50:16+00:00'
+source_content_hash: 17ab1138371d3103444a7d270fcb13d0f069773664aeefaf1a5961318eebd390
+source_summary_hash: 18e09ae6efcf1f1eddec97d022745e4d3904e45d066db82998c19fd29009da16
+generated_at: '2026-12-14T12:42:16+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The Claude 3 family of models will initially offer a 200K context window
-  upon launch.
+source_anchor: Claude 3 Opus not only achieved near-perfect recall, surpassing 99%
+  accuracy
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: ec336401e489a781d38422fbc51628cd6badf46306b8453a2a814e6125256383
+  checked_at: '2026-12-14T12:43:11+00:00'
+  input_hash: 7cd311ffc865c9faeb10f9e3792f7754ad49bbdc9d4330ccf60183869553520a
 ---
 
-# Introducing the Next Generation of Claude (Claude 3 Family)
+# Introducing the next generation of Claude
 
-The article launches Claude 3 Haiku, Sonnet, and Opus, positioned differently on capability, speed, and cost, with improvements in visual input, complex instruction following, and structured output. Anthropic reported Opus performing better than Claude 2.1 on certain factual Q&A tasks and over 99% accuracy on long-context retrieval evaluations; the family launched with a 200K context window, with Opus and Sonnet available at launch and Haiku, citations, and tool use still to come.
+Anthropic announced the Claude 3 family in three ascending capability tiers: Haiku, Sonnet, and Opus. The company reports Opus outperforming comparable models on common benchmarks such as MMLU and GPQA, Sonnet running twice as fast as Claude 2 on most workloads, and Haiku reading a roughly 10,000-token paper in about three seconds. All three models have vision understanding, support a 200K context window, and Opus achieved over 99% recall accuracy on an enhanced Needle In A Haystack test.
 
 ## Practical use
 
-Useful for understanding the Claude 3 product tiering, input capabilities, and evaluation focus at release time, providing grounds for reviewing model selection and long-context applications.
+Helps understand the positioning differences among Claude 3 models (intelligence, speed, cost trade-offs), the availability channels at launch (claude.ai, API, Amazon Bedrock, Google Cloud Vertex AI), and official evaluation results for long-context and vision capabilities, aiding model selection comparisons.
 
 ## Evidence and limitations
 
-Benchmark scores and safety levels come from the vendor's own evaluations; long-context retrieval accuracy does not represent all long-document comprehension tasks, and descriptions of million-token-plus capability do not equal generally available quotas.
+The content is vendor marketing with self-reported evaluations; benchmark comparisons and speed figures were not independently verified. Long-context accuracy is officially reported and real-world performance may vary by task; Haiku was not yet live at announcement, and features like citations and tool use were only planned.
 
 [Source](https://www.anthropic.com/news/claude-3-family)

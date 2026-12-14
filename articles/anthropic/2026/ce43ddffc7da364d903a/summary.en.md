@@ -1,29 +1,30 @@
 ---
 article_id: ce43ddffc7da364d903a
-source_content_hash: e9b17474328cf54df624e80260755a364721a314397073279262c4bc6e40f603
-source_summary_hash: 7ba4629f8821f2c513a642c569b930253820a7275d1fadd45732c67fff9a6b46
-generated_at: '2026-11-16T06:39:35+00:00'
+source_content_hash: b0b186c3c69d9094653321882c89e07011891a77ce92896d94a39b34daa3b57f
+source_summary_hash: 5a4cec1a974dd489f0690d7291025a5ee310ca66dd98b84e5d34ac94c96d4c73
+generated_at: '2026-12-14T12:41:49+00:00'
 language: en
 method: faithful_translation
-model: k3.1-pro-highspeed
-source_anchor: We develop a measure of job exposure to robots, using Claude to assess
+model: glm-5.3-flash
+source_anchor: robots can already perform 74% of physical tasks in the US, making
+  up 34% of working hours
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:40:35+00:00'
-  input_hash: 3da34dc997e84118f77d31d1a8ecdadb541bde7d4a93de770621f34241e3d28d
+  checked_at: '2026-12-14T12:43:22+00:00'
+  input_hash: 327273b1a3ad6b59fe258a44a3156322e506481da1bd5e4c7f7c433647889fed
 ---
 
-# What Work Can Robots Do?
+# What Work Can Robots Do? An Exposure Analysis of US Occupations Based on Current Capabilities
 
-The report uses Claude, O*NET task descriptions, and retrieved evidence to classify tasks by the environment robots require (E0–E3) and build an occupational exposure index for the United States. It estimates robots can already perform 74% of physical tasks in some settings, representing 34% of total work hours, and together with LLMs could cover about 81% of work, but only 0.3% of tasks are currently cost-competitive. If prices continue falling about 3% annually, reaching 10% cost competitiveness would take roughly 40 years.
+Anthropic used Claude to score physical tasks among roughly 19,000 O*NET tasks, building a 0–3 robotic exposure index graded by the level of environmental structure required. Results show current robots could, under some conditions, perform 74% of physical tasks, which account for 34% of total working hours, but are cost-competitive for only 0.3% of tasks; driving and warehouse occupations have the highest exposure, while care and repair occupations have the lowest. If robot prices continue falling about 3% per year, reaching cost competitiveness for 10% of jobs would take around 40 years; a 50-year backtest shows high-exposure occupations subsequently saw clearer wage and employment declines.
 
 ## Practical use
 
-The index can help compare near-term automation risks in driving, warehousing, nursing, maintenance, and other occupations. It distinguishes technical feasibility from cost, regulatory, and preference barriers, supporting occupational monitoring and scenario analysis.
+Useful for understanding the near-term risk distribution of robotic automation, the cost bottlenecks (manipulation dexterity, price, regulation, and human preferences), and the overlap and differences with LLM-exposed occupations, identifying drivers, packers, and similar jobs as likely affected first.
 
 ## Evidence and limitations
 
-Claude primarily estimated the exposure ratings, work-hour allocations, and deployment costs using task descriptions, demonstrations, commercial materials, and multiple judgments. The 50-year backtest validates historical associations rather than causation, and the cost timeline is a hypothetical scenario that capability breakthroughs, regulation, and adoption friction could change.
+Exposure scores rely on Claude ratings and web-searched evidence of current capabilities, making them estimates rather than actual deployment outcomes; cost comparisons are approximations that exclude regulation, preferences, and wage feedback effects. The backtest is historical correlation and does not guarantee future predictions, and findings apply to US data.
 
 [Source](https://www.anthropic.com/research/what-work-can-robots-do)

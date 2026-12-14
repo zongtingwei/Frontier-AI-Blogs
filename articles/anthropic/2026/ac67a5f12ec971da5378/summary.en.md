@@ -1,30 +1,30 @@
 ---
 article_id: ac67a5f12ec971da5378
-source_content_hash: 4de9192ddddd0493a39dfdfd5dc7b4a4bda88b65b1b81074447f212da7385dc1
-source_summary_hash: 4b4e68813a655fe980caf96012916ab0ec381046359a32e04216d3bdc0428536
-generated_at: '2026-11-16T06:35:02+00:00'
+source_content_hash: aba3bf27c1954c0a80648d45b065f1525818f1fb608172b25cff758ad244a09e
+source_summary_hash: 7fd1f119e8d3580bf82da3a79b46fa289a675a97e91db168a5fc8f85b132d635
+generated_at: '2026-12-14T12:41:50+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: Of these, 17 met our criteria. We’re releasing all 211 designs and
-  their data as a resource
+  their data as a resource for the field.
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:38:05+00:00'
-  input_hash: abfd111cb8a44aac38035d0b515d5ca708cb51a26cabcd94887c90163dfbe1d0
+  checked_at: '2026-12-14T12:43:16+00:00'
+  input_hash: c0695fb4d7af3dcdb7e5730af8a1946cca3820e8e3029dd65aa57bfd638e7965
 ---
 
 # How Claude designed protein binders against scorpion neurotoxins
 
-Anthropic ran an internal research model largely autonomously in Claude Science, with one initial prompt and four follow-ups over about 64 hours, to de novo design protein minibinders against five neurotoxins (Cn2, Ts1, AaH I, AaH II, LqhIII) from scorpion species in four regions. Using 12 design tools, Claude generated 318,484 designs and screened down to 180, with the team adding 31; Adaptyv Bio and Twist Bioscience tested all 211 by SPR, and 17 (all against a single toxin) met binder criteria, with the strongest, Cn2-B1 and Cn2-B2, binding Cn2 at single-digit nanomolar affinity. Competition assays suggest they bind the same or an adjacent epitope as antibody LR, which can neutralize Cn2. All 211 designs and data are public on Hugging Face.
+Anthropic ran an internal research model largely autonomously for 64 hours in Claude Science, using 12 design tools to generate 318,484 protein designs and screening down to 180; after the team added 31, there were 211 total minibinder designs against five neurotoxins (Cn2, Ts1, AaH I, AaH II, LqhIII) from four scorpion species. Partners Adaptyv Bio and Twist Bioscience tested designs by surface plasmon resonance (SPR), and 17 met binder criteria, all against a single toxin. The strongest, Cn2-B1 and Cn2-B2, achieved single-digit nanomolar affinity for Cn2, and competition assays suggest they bind at or near the same site as the known neutralizing antibody LR.
 
 ## Practical use
 
-Demonstrates the feasibility of AI designing binders against multiple hard-to-target toxins in parallel within days; the released 211 designs and binding data can be reused and improved by researchers. It is a useful reference for therapeutic discovery for neglected tropical diseases (scorpion stings) and marks the boundary that multi-toxin binder design has not yet succeeded.
+It shows AI can design experimentally validated binders against multiple hard-to-target toxins in days; all 211 designs and experimental data are publicly released on Hugging Face for reuse in antivenom/antivenin research, and the article outlines a path from binding to drug development (venom-derived toxin verification, patch-clamp functional testing, mouse experiments).
 
 ## Evidence and limitations
 
-Binding was tested only against lab-produced recombinant toxins, with neutralization not tested in cell-based (in vitro) or live-animal (in vivo) settings, so the company explicitly does not claim an antivenom. All 17 binders target only a single toxin, no multi-toxin design passed the criteria, and at publication the binders had not been verified against toxins purified from natural venom.
+Binding experiments used only lab-expressed recombinant toxins, with no neutralization verified in cells or live animals, so this does not constitute an antitoxin drug. Multi-toxin binders all failed to meet criteria, the single-toxin success rate (18%) matches prior protein design benchmarks, and external expert opinions were advisory rather than efficacy conclusions.
 
 [Source](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design)

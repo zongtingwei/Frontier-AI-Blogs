@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "5c8daaf5e8ea1b1b15454c9067ce07dddb7945d407b0dc70e127bcf1255b5388",
   "word_count": 2071,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we use a combination of model training and product interventions"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/protecting-well-being-of-users",
   "last_checked_at": "2026-12-14T09:04:44+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "707c2dab01096a39274599360937cf1859632aa67a190d02d6ff66c59c9505da"
 }

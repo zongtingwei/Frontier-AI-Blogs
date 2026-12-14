@@ -1,28 +1,28 @@
 ---
 article_id: aeba4a5ac745f0d1771c
-source_content_hash: 3ed5c8c4f11b07cd6a5a7a91d3860541b6e2fffcae3506b6e6204378d4dacda3
-generated_at: '2026-11-16T06:31:57+00:00'
+source_content_hash: d69ee2a7e23c80fb4e387d5ef9f2de91ee2d9a5914fbc51604a71d9d7bfc94f2
+generated_at: '2026-12-14T12:40:35+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 3ed5c8c4f11b07cd6a5a
-source_anchor: delegates approvals to model-based classifiers—a middle ground between
-  manual review and no guardrails
+batch_id: d69ee2a7e23c80fb4e38
+source_anchor: Real overeager actions (n = 52). Curated from sessions where an employee
+  denied the action
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:31:57+00:00'
-  source_content_hash: 3ed5c8c4f11b07cd6a5a7a91d3860541b6e2fffcae3506b6e6204378d4dacda3
+  checked_at: '2026-12-14T12:40:35+00:00'
+  source_content_hash: d69ee2a7e23c80fb4e387d5ef9f2de91ee2d9a5914fbc51604a71d9d7bfc94f2
   reading_scope: full_text
 ---
 
-# Claude Code auto mode：用分类器替代人工审批的权限自动模式设计
+# Claude Code auto mode 构建解析：用分类器替代逐条权限审批
 
-博客介绍 Claude Code 新的 auto mode：在默认沙箱与 --dangerously-skip-permissions 之间提供中间方案，将审批委托给基于模型的分类器。系统分两层：服务端 prompt-injection 探针扫描工具输出，输出层的 transcript 分类器（运行于 Sonnet 4.6）先做单 token 快速过滤，被标记后再用思维链复核，只对项目外 shell、网络请求等高风险动作判定。分类器按设计剔除助手消息与工具输出，仅见用户消息和工具调用。评测显示部署管线端到端误报率从 8.5% 降至 0.4%，真实过度积极动作（n=52）漏报率 17%。
+博客介绍 Claude Code 的 auto mode：输入层用提示注入探针扫描工具输出，输出层用运行在 Sonnet 4.6 上的两阶段 transcript classifier（先单 token 快筛，再按需推理）审批 shell、网络请求等有风险操作，项目内文件编辑等低风险操作直接放行。在 10,000 条真实内部流量上端到端误报率 0.4%，在 52 个真实过度主动行为上漏报率 17%，在 1,000 条合成数据外泄任务上另行测试召回；误报通过重试机制恢复，连续 3 次或累计 20 次拦截则升级人工。分类器仅见用户消息与工具调用，剥离助手文本与工具输出以增强注入鲁棒性。
 
-**阅读价值：**了解代理式权限系统的威胁模型、分层分类器架构与设计权衡（如剔除助手文本防注入、两阶段降低误报与缓存复用、子代理交接检查、3 次连续拒绝即升级人工），可参考用于构建自动审批或代理安全防护机制。
+**阅读价值：**适合评估或搭建 agent 自动审批机制时参考：其分层放行设计、可定制的环境/拦截/例外三类配置槽位、以及两阶段分类的成本-召回权衡思路可直接借鉴；17% 漏报的具体失败模式（识别了危险但误判用户授权范围）也为威胁建模提供实例。
 
-**证据与限制：**数据来自 Anthropic 内部真实流量（n=10,000）与小规模标注集（n=52，作者承认偏小），漏报率 17% 意味着仍有危险动作可通过；官方明确说明该模式不适合高风险基础设施场景下替代细致的人工审查，分类器对授权范围（blast radius）的判断仍是主要失败模式。
+**证据与限制：**评测基于 Anthropic 内部流量与自建数据集，其中真实过度主动行为样本仅 52 条；博客自报性能数据未含外部独立验证。博客明确指出 auto mode 不是高风险基础设施下细致人工审批的替代品，残留风险仍需用户自行判断。
 
 [原文](https://www.anthropic.com/research/claude-code-auto-mode)

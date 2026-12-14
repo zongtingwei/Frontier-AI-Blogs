@@ -1,30 +1,30 @@
 ---
 article_id: 9e5e9682128d06c87f34
-source_content_hash: 9187d3ce14d9c66a317b315440e6eb805da1e1a2e431fd87212acc68aa552464
-source_summary_hash: 17b7dfabe3a8cbe0c80a0bd1d759066151b64e36d7793510b52499cbcfd34e61
-generated_at: '2026-11-16T06:38:41+00:00'
+source_content_hash: e244c6f87f86a9a13e955232430c38328998de1d9c2f8680cf17638a23a92c0d
+source_summary_hash: b34c6fe9ba2663129f0c4b792f46640be449aa90f58b468f98f3fbcaf72e2d26
+generated_at: '2026-12-14T12:42:18+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Anthropic engineers on average ship 8x as much code per quarter as
-  they did from 2021-2025
+source_anchor: more than 80% of the code we merge into Anthropic's codebase was authored
+  by Claude
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:38:45+00:00'
-  input_hash: 59e47a93ff7d73c4b8d5e82cef0c0cdfda62b28a8679a094db5c7996bee782ca
+  checked_at: '2026-12-14T12:43:11+00:00'
+  input_hash: c859e5518e30c462de56449e63e80679675534e214dcf9131ab6ef6bc2f59d88
 ---
 
-# When AI Builds Itself: Anthropic's Evidence on Recursive Self-Improvement
+# When AI builds itself: Anthropic on the progress and risks of recursive self-improvement
 
-An analysis from the Anthropic Institute reviewing internal and external evidence of AI accelerating AI development. Externally, METR finds the length of tasks models can complete independently doubling roughly every four months, with SWE-bench and CORE-Bench both saturated within two years. Internally, as of May 2026, over 80% of code merged into Anthropic's codebase was written by Claude, and per-engineer daily merged code in Q2 2026 was 8x the 2024 level; in fixed-goal model-training speedup tests, Claude rose from roughly 3x acceleration (Opus 4, May 2025) to roughly 52x (Mythos Preview, April 2026). The piece notes humans still dominate problem selection and research judgment, and outlines three scenarios, including full recursive self-improvement and slowdown or pause scenarios that would require globally verifiable coordination mechanisms.
+The blog argues AI is accelerating AI development itself and discusses the promise and risks of recursive self-improvement. External evidence includes METR's finding that the length of tasks models can complete independently is doubling at an accelerating rate, and SWE-bench and CORE-Bench going from low scores to saturation in about two years. Internal data shows that as of May 2026, over 80% of code merged into Anthropic's codebase was authored by Claude, per-engineer merged code volume reached 8x the 2024 level, and a 130-person internal survey gave a median estimate of 4x output. The post also reports models improving training-code acceleration tasks from about 3x to about 52x, weak-to-strong supervised research agents recovering 97% of the performance gap, open-source task session success rates rising to 76%, and proposes three future scenarios plus mechanisms for verifiable slowdown or pause.
 
 ## Practical use
 
-Useful as a reference for Anthropic's self-reported AI-assisted R&D efficiency data, public benchmark trends, and its assessment of recursive self-improvement risk, relevant to discussions of AI R&D automation, governance, and pause-coordination mechanisms.
+Provides public benchmarks and company-internal data, charts, and methodology notes (including measurement limitations in footnotes) on AI-assisted AI R&D, useful for understanding trends in recursive self-improvement, changing human roles (execution to review to direction-setting), and the feasibility of globally coordinated slowdown mechanisms.
 
 ## Evidence and limitations
 
-The 8x code figure is a line-count statistic the authors acknowledge may overstate true efficiency; the 4x productivity output is a subjective employee estimate and may be inflated. The training-speedup multiples depend on headroom in the starting code and do not reflect real training acceleration; automated research agent results have not fully transferred to production-scale models; and all data are Anthropic self-reported, with measurement and judge bias in evaluating research judgment.
+The data largely come from Anthropic's self-reported internal metrics and employee subjective estimates; the authors acknowledge lines of code is an imperfect measure that overstates real efficiency, and self-reported productivity gains may be inflated (citing METR research). External benchmarks reflect the reporting time point, projections like multi-week tasks by 2027 are trend extrapolation rather than empirical results, and the research-judgment evaluation used 129 human-selected poor decision snippets rather than a matched comparison; the three future scenarios are speculative analysis, not guarantees.
 
 [Source](https://www.anthropic.com/institute/recursive-self-improvement)

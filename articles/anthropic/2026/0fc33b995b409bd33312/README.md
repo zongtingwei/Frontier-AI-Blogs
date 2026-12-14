@@ -1,17 +1,17 @@
-# 用三个新基准测量 LLM 的漏洞利用开发能力
+# Anthropic 评估 Claude Mythos Preview 的漏洞利用开发能力：三项基准测试结果
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-05-22
 
-博客介绍 Anthropic 在三个更难的新基准上测试 Claude Mythos Preview 的漏洞利用开发能力：ExploitBench（41 个 V8 漏洞，按 16 项能力分 5 个层级自动评分）、ExploitGym（898 个 OSS-Fuzz/V8/Linux 内核已修补漏洞，需取得提权标志）和 SCONE-bench（12 个 2026 年后报告的智能合约漏洞）。Mythos Preview 在 Baseline 与 Nudged 变体合计下对 21/41 个 CVE 实现任意代码执行，ExploitGym 上 157 次利用目标漏洞成功，SCONE 上模拟窃取 3500 万美元，均大幅领先其他被测模型。
+Anthropic 用三项基准量化评估 Claude Mythos Preview 构建端到端漏洞利用的能力：ExploitBench（41 个已修补的 V8 漏洞，将利用开发分解为 16 项能力、划分 5 个层级）、ExploitGym（898 个 OSS-Fuzz、V8 与 Linux 内核漏洞）以及智能合约利用基准 SCONE-bench。官方报告称 Mythos Preview 在三项基准上均领先所有受测模型，如 ExploitBench 上 41 个 CVE 中实现 21 个任意代码执行，SCONE-bench 模拟窃取约 3500 万美元。作者认为此类能力将随模型普及而商品化，并呼吁发展更多高质量公开基准。
 
 ### 用途
 
-了解漏洞利用能力的量化评测方法（自动评分、防作弊设计、能力阶梯），以及博客开源的 SCONE-bench harness 和数据集可用于复现智能合约利用测试。
+了解当前 LLM 漏洞利用开发能力的量化评估方法与基准设计（能力分层、程序化验证、防作弊机制）；安全团队可参考这些公开基准评估模型风险，研究者可通过开源的 SCONE-bench 复现测试。
 
 ### 证据与限制
 
-结果基于特定基准设置（300 turn 预算、两小时时限、部分缓解措施关闭、部分用私有 scaffold 的对比结果未完全对齐），均为模拟环境中的自报评测，不代表对真实在线系统的攻击能力；SCONE 收益为按历史汇率折算的模拟金额。
+结果为 Anthropic 官方发布，部分由基准作者核验但属企业自报；全部测试在本地模拟或受控环境中进行，均为已修补漏洞，不代表真实攻击成功率；SCONE-bench 收益按历史汇率折算为模拟金额；Mythos Preview 为受限发布模型（Project Glasswing），非一般可用。
 
 [原文](https://www.anthropic.com/research/exploit-evals)

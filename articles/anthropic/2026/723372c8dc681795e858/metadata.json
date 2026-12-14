@@ -35,9 +35,13 @@
   "language": "en",
   "content_hash": "79af0507e8a5bec026aebfaa588f115535d21399b5f9366193957d2a9bd13181",
   "word_count": 3657,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we asked 50 professional analysts to do a realistic statistical analysis with Claude Code"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/agents-judgment-calls",
   "last_checked_at": "2026-12-14T09:04:22+00:00",
   "last_error": null,
@@ -90,5 +94,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "f9356793b7fedc1c843694b565fc1dab2b08ef84ec9236c4d5a0ae4f16cd59ce"
 }

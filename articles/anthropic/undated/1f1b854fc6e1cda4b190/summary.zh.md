@@ -1,28 +1,28 @@
 ---
 article_id: 1f1b854fc6e1cda4b190
-source_content_hash: 2016875c573595782b06f9b4dac5abbc9feabae0ef3297b6a43540b1333960ce
-generated_at: '2026-11-16T06:34:07+00:00'
+source_content_hash: bff855203abaa3d3005770430eca49df5f4ce945be26954ca48fbb98a8e48070
+generated_at: '2026-12-14T12:41:24+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 2016875c573595782b06
-source_anchor: agents with human oversight have reviewed more than half a million
-  code submissions
+batch_id: bff855203abaa3d30057
+source_anchor: 'Claude also runs the company’s wide-scale autonomous changes: over
+  the past year, agents with human oversight'
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:34:07+00:00'
-  source_content_hash: 2016875c573595782b06f9b4dac5abbc9feabae0ef3297b6a43540b1333960ce
+  checked_at: '2026-12-14T12:41:24+00:00'
+  source_content_hash: bff855203abaa3d3005770430eca49df5f4ce945be26954ca48fbb98a8e48070
   reading_scope: full_text
 ---
 
-# Mercado Libre 用 Claude Code 与 Cowork 改造电商工程与内部流程
+# Mercado Libre 用 Claude Code 转型拉美电商研发案例
 
-博客介绍 Mercado Libre 在工程组织推广 Claude Code，用于代码库迁移、自动代码评审和测试生成，覆盖 40,000 个微服务，并在有人员监督下一年内评审超 50 万次代码提交、迁移约 9,000 个服务。官方报告称 2026 年 Q2 代码提交同比增 110%，合并代码增超 100%，2025 年约 40% 上线代码由 Claude 生成并经人工审核。Claude Cowork 随后扩展至财务、市场、HR、法务等团队，覆盖超 26,500 人，其中 78% 每周活跃。
+案例介绍 Mercado Libre 在工程组织内推广 Claude Code，承担版本迁移、依赖补丁和测试覆盖等基础设施维护工作，覆盖 40,000 个微服务。博客报告 Q2 2026 代码提交同比增长 110%、合并代码增超 100%、部署增近 75%，回滚同比下降；过去一年智能体在人工监督下审查超 50 万次代码提交，约迁移 9,000 个服务。Claude 还扩展到财务、市场、HR 等非工程团队，达 26,500 人，其中 78% 每周活跃。
 
-**阅读价值：**了解大型电商平台如何在工程与财务等非技术团队分层部署 AI 编码与协作工具，以及官方报告的效率指标和团队角色调整方式。
+**阅读价值：**了解大型企业如何将 AI 编码工具用于代码库迁移、自动代码审查、测试生成，以及财务结账提速（缩短三分之一）和非技术团队的具体应用场景。
 
-**证据与限制：**数据来自 Mercado Libre 与 Anthropic 的客户案例自述，属企业自报效率结果，未附独立审计；产品功能与部署规模反映当时情况，不代表当前状态。
+**证据与限制：**数据来自厂商发布的客户案例，为企业自报结果，未经独立验证；2026 年数据系官方报告口径，不构成对当前产品可用性或效果的承诺。
 
 [原文](https://claude.com/customers/mercado-libre)

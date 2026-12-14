@@ -1,29 +1,29 @@
 ---
 article_id: 044e6af5229b55736c8e
-source_content_hash: e5986e4672d4ef2cfeb4e90f2d84de0e100c31dd79edea499a4ef77aae5acd9a
-source_summary_hash: 846945f2f0e0931a1d7d76c56e49c47eb485fe9429d0dcb4b249961c473d3e0c
-generated_at: '2026-11-16T06:37:05+00:00'
+source_content_hash: ae152e9dc09add3914050a68a18c746664ebd7b250028c1d335ca6565f82283a
+source_summary_hash: baf8960f4586a00d8ec8732be48f04c166ac39dc1d0758d1f8c3b8f51f69035f
+generated_at: '2026-12-14T12:42:19+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Claude “leads” 26% of Anthropic’s AI R&D work.
+model: glm-5.3-flash
+source_anchor: Claude "leads" 26% of Anthropic's AI R&D work.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:26+00:00'
-  input_hash: 461beacec9828bf3a6a10b0c3ba4e3cca1050a6afed0178e7ce8183c801bdd55
+  checked_at: '2026-12-14T12:43:11+00:00'
+  input_hash: 0e87e0be1961aa5d301ce7ebfcd99514b24cdfe1cccd7d8c11d7d8526f77d860
 ---
 
-# Anthropic proposes three measures of the pace of frontier AI development and releases internal data
+# Measurements for understanding the pace of AI development inside frontier labs
 
-Anthropic introduces three measurement tools covering AI-led AI R&D, oversight of AI agents, and compute allocation: as of August 2026, Claude “leads” 26% of Anthropic’s AI R&D work, up from less than 1% in February 2026, with no work reaching full autonomy. Around 30,000 agents run concurrently on an internal platform, with oversight measured through coverage, review latency, and escalation rates; during July 13–20, approximately 6% of AI R&D compute went to safety work. These measures aim to help the public, third parties, and governments understand the pace of development inside frontier labs, complementing Dario Amodei’s proposals on pacing AI development.
+Anthropic presents three prototype measurement tools for tracking AI development pace: an AI R&D automation index (Anthropic R&D Automation Index, based on Epoch AI's AL0–AL5 automation levels) reporting that as of August 2026 Claude "leads" about 26% of R&D tasks with no tasks fully autonomous; agent oversight metrics (coverage, review latency, and escalation rates across roughly 30,000 internal R&D agents); and compute allocation, with a one-week sample showing about 6% of AI R&D compute going to safety work. The post also details methodology and plans for third-party evaluation.
 
 ## Practical use
 
-The post explains concrete methods for quantifying automation of AI’s own R&D, agent oversight, and compute allocation, including an R&D Automation Index based on Epoch AI’s automation levels, task-tree construction, and compute classification procedures. These methods could inform comparable transparency reports across labs or regulatory metrics.
+Provides a reusable measurement framework and public reporting methods for external oversight of frontier AI development pace, enabling comparison of labs' automation levels, agent oversight, and safety compute share; the appendix's task catalog construction, rating, and compute classification workflows can guide similar measurements.
 
 ## Evidence and limitations
 
-All data are self-reported by Anthropic: Claude judges automation levels and disagrees with employee ratings in borderline cases, while agent oversight measurements cover only one internal platform and monitoring practices have been in place for only a few months. Compute measurements are a single-week snapshot, and the company defines the boundaries of safety work conservatively, so these findings cannot directly establish industry trends or causal conclusions.
+Data are Anthropic self-reported, with Claude acting as the judge for automation ratings, creating judge-model bias; the compute share is a one-week snapshot with conservative definitions and a subjective safety-versus-capabilities boundary, so it may not reflect industry-wide or long-term trends, and agent oversight covers only one internal platform.
 
 [Source](https://www.anthropic.com/institute/measuring-pace-of-ai-development)

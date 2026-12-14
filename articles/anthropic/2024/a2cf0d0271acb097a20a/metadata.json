@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "17ab1138371d3103444a7d270fcb13d0f069773664aeefaf1a5961318eebd390",
   "word_count": 1670,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude 3 Opus not only achieved near-perfect recall, surpassing 99% accuracy, but in some cases, it even identified the limitations of the evaluation itself"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-3-family",
   "last_checked_at": "2026-12-14T09:04:58+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b07dcbb941eed9c8189abb4b060561c6bb4e3b91f984ef7305d9ce0ab794aea0"
 }

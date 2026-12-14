@@ -1,30 +1,30 @@
 ---
 article_id: a52e9d71e445a46231be
-source_content_hash: 266c4b6fe8a98fc7e653d2c5d079aa767141ffd0791cb3be39ad4baa2985d7c2
-source_summary_hash: 8b17a4824fe72ae78b29c865a0ceba265ccbeb8193682e643b9c750e2c5485a0
-generated_at: '2026-11-16T06:35:34+00:00'
+source_content_hash: 34583ffe5027c692e4785e3c4ce078a8d4153ef236ed0c875291a6731642006d
+source_summary_hash: faca7d14b2f9cd4c59ad6713502c453fabdd031ba214d6c869f1581423e5740a
+generated_at: '2026-12-14T12:41:57+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: By the end of this effort, we produced 354 binders against 14 of 15
-  targets
+model: glm-5.3-flash
+source_anchor: Claude (Mythos Preview and Opus 4.8) designed protein binders against
+  15 targets, and succeeded against 14 of them.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:49+00:00'
-  input_hash: edc06cef94f1c6b2ba0dac9c3973a8d56a05896d1fb81cd2963fb1869db72a8c
+  checked_at: '2026-12-14T12:43:14+00:00'
+  input_hash: 3622cd0dfaf141f26dcaa4d1575de589408189c8204476fd87b312d68b466c6e
 ---
 
-# Claude orchestrates protein binder design and analyzes analytical chemistry data
+# How Claude is accelerating protein design and analytical chemistry
 
-Anthropic reports that Mythos Preview and Opus 4.8 autonomously called specialized protein design and folding models, submitting 1,320 designs for wet-lab testing at an external laboratory and yielding 354 binders against 14 of 15 targets, with hit rates of 22.6%–35.1% across experimental settings. In a separate experiment on a routine quality-control sample, Opus 5 analyzed raw NMR and LC-MS files in 23 and 19 minutes, respectively; per-peak hydrogen counts differed from the laboratory results by no more than 0.08, and its purity result was 96.4%, compared with the laboratory’s 96.33%.
+The blog reports two Anthropic experiments. In the first, Mythos Preview and Opus 4.8 in Claude Science autonomously designed protein minibinders against 15 targets, succeeding on 14; in multi-target mode their hit rates were 26.7% and 22.6%, and Mythos Preview reached 35.1% in single-target mode, above the typical 10-15%. Wet-lab validation was independently performed by Adaptyv Bio and Twist Bioscience, yielding 354 confirmed binders. In the second, Claude Opus 5 analyzed raw NMR and LC-MS files from a contract lab with only a two-sentence prompt, completing analyses in 23 and 19 minutes; hydrogen counts differed from lab results by no more than 0.08 ¹H, and purity was 96.4% versus the lab's 96.33%.
 
 ## Practical use
 
-The released prompts and computational, in vivo, and in vitro experimental data can inform research on binder design workflows. The chemistry case demonstrates concrete steps for decoding raw instrument files, quantifying spectral peaks, checking results, and reusing analysis code.
+Useful for understanding the actual performance of AI models in de novo protein binder design and routine chemical analysis (NMR/LC-MS data interpretation), including experimental setup, compute scale (up to 2,500 H100 hours per target), and publicly available prompts and datasets; the chemistry section also provides concrete steps readers can try themselves.
 
 ## Evidence and limitations
 
-Protein design required substantial GPU resources and specialized models, produced no confirmed binder for the MBP target, and still requires planned further characterization of hit rates and affinities; comparisons with previous campaigns were not human-versus-AI comparisons under matched conditions, and wet-lab binding does not establish drug efficacy or clinical benefit. The chemistry results cover only one quality-control sample, and differences in report delivery times cannot be directly interpreted as differences in hands-on human analysis time.
+Results are self-reported by Anthropic; wet-lab validation came from third-party labs but broader characterization is still needed to confirm hit rates and affinity. None of 90 designs against MBP were confirmed to bind; protein minibinders are not a standard drug modality and high-affinity binders are only a first step in drug development; the reason Opus 4.8 succeeded on TNFα while Mythos Preview failed is unclear.
 
 [Source](https://www.anthropic.com/research/Claude-accelerates-protein-design)

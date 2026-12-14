@@ -1,17 +1,17 @@
-# Fable 5 updates its biosafety classifier to reduce model downgrades
+# Improving Fable 5's biology safeguards
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-08-07
 
-Anthropic says it rewrote the rules for Fable 5's biosafety classifier, clarified the boundaries of harmless uses, and updated its training data using internal and external expert feedback before retraining it. The company reports that the update reduced model downgrades triggered by biology-related requests by about 85% in its cross-product tests, with fewer downgrades expected for everyday health, education, and some clinical tasks. At the time, requests deemed dual-use in areas such as virology, toxicology, and molecular design were still routed to Opus 5, while specialized biological research and drug development remained restricted.
+Anthropic describes updates to Claude Fable 5's biology safety classifier: rewriting the classifier's rule file (constitution), updating training data, and retraining it to greatly reduce false triggers on benign biology requests. Official testing shows biology-related fallbacks (requests routed to the weaker Opus 5) dropped by roughly 85%. Everyday health and education questions (such as interpreting lab results or understanding symptoms) will get more support, while dual-use specialist biology and drug development requests in virology, toxicology, and molecular design remain blocked.
 
 ## Practical use
 
-The post helps users understand which scenarios are expected to see fewer downgrades and which requests remain restricted. It also offers a design reference for reducing safety-classifier false positives through more precise rules and retraining.
+Helps users understand when Fable 5 biology queries will work and when requests will still be downgraded to Opus 5, useful for expectation-setting in medical and educational contexts and for understanding the false positive/false negative trade-off and constitution-style rule tuning.
 
 ## Evidence and limitations
 
-The roughly 85% reduction comes from company testing, and the supplied text does not detail the test methods, so it does not establish improved medical accuracy or clinical outcomes. The classifier still produces false positives, these scenarios are not guaranteed to avoid downgrades, and access pathways for trusted research remain a future development direction.
+The 85% reduction figure comes from Anthropic's own reported tests and has not been independently verified; dual-use requests remain blocked, and the model was not yet usable for professional biology research or drug development. Capability and threat assessments mentioned in the post are all official self-reported conclusions.
 
 [Source](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards)

@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "654ce356be8c6d04ce2f11904b278cc90132d7f394a2a8b36052f486e66b29df",
   "word_count": 1929,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We deploy automated classifiers that are trained to detect election-related abuse."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/2026-us-midterms",
   "last_checked_at": "2026-12-14T09:04:24+00:00",
   "last_error": null,
@@ -47,5 +51,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "32d1a76422532e803bd07477b180949546398300ccb56a2abe69eb23d82799fb"
 }

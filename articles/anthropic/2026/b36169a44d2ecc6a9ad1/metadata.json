@@ -32,9 +32,13 @@
   "language": "en",
   "content_hash": "698b804b02abca254a31123e8a9ee2ab7263bd825bd3d93339f321199c4086d9",
   "word_count": 5224,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We call the collection of these patterns the *J-space*—named after the technique we used to find them, involving a mathematical concept called the Jacobian."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/global-workspace",
   "last_checked_at": "2026-12-14T09:04:33+00:00",
   "last_error": null,
@@ -91,5 +95,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "6f0216cfa3d260ecac177e277ddd174750522c77639cd282d74f4fb81b88624f"
 }

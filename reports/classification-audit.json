@@ -1,14 +1,485 @@
 {
-  "checked_at": "2026-12-14T03:10:03+00:00",
-  "scope": "all",
-  "total": 11046,
-  "reviewed": 11046,
+  "checked_at": "2026-12-14T12:47:50+00:00",
+  "scope": "blogs",
+  "total": 10274,
+  "reviewed": 10274,
   "pending": 0,
-  "changed": 0,
+  "changed": 57,
   "topics": {
-    "llm": 3541,
-    "productivity": 6454,
-    "life-sciences": 537
+    "llm": 2968,
+    "productivity": 6341,
+    "life-sciences": 474
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "044e6af5229b55736c8e",
+      "title": "Measurements for understanding the pace of AI development inside frontier labs",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9e5e9682128d06c87f34",
+      "title": "When AI builds itself",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ad577cc4d385593cb7c0",
+      "title": "Preparing for the 2026 US midterms",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ed500889a8ff2381f73b",
+      "title": "Challenges in red teaming AI systems",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e91e6f80eaaceb584f23",
+      "title": "Claude 3.5 Sonnet",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a2cf0d0271acb097a20a",
+      "title": "Introducing the next generation of Claude",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fdcaadbbe674abde249a",
+      "title": "Detecting and countering misuse of AI: August 2025",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6719220a430a909cbc54",
+      "title": "An update on our election safeguards",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8ed1599eb95bc766b101",
+      "title": "Improving our alignment and security efforts",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "cdd8d819f4855db7d80d",
+      "title": "Improving Fable 5's biology safeguards",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "2dc4c52f48c69c82b11a",
+      "title": "Protecting the wellbeing of our users",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "723372c8dc681795e858",
+      "title": "How AI agents shape experts’ judgment calls",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f67896274fc0d873e39d",
+      "title": "The AI expectations gap",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "415f8f1af13b2f4b5659",
+      "title": "An alignment assessment of recent cybersecurity incidents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e16222d83dd92652e281",
+      "title": "An alignment assessment of the UK AISI cybertesting incident",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "428f6ba6fc7bede22e8e",
+      "title": "Anthropic Economic Index report: Economic primitives",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a9acbff7bd542e61d9b0",
+      "title": "Automated researchers can reliably mitigate alignment failures",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "bbf7ca6d9478c92a7c22",
+      "title": "Why do we take LLMs seriously as a potential source of biorisk?",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "482b7139a29a7e0dc418",
+      "title": "Building AI for cyber defenders",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a52e9d71e445a46231be",
+      "title": "How Claude is accelerating protein design and analytical chemistry",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "aeba4a5ac745f0d1771c",
+      "title": "How we built Claude Code auto mode: a safer way to skip permissions",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a6ebb163a6c3bf175c39",
+      "title": "Agentic coding and persistent returns to expertise ",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3e464efbb0b4dffd8b6f",
+      "title": "How people ask Claude for personal guidance",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ac67a5f12ec971da5378",
+      "title": "How Claude designed protein binders against scorpion neurotoxins",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "b44c829b27028fd75a53",
+      "title": "How Claude is uplifting biomolecular modeling",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "dbe42569b9cac6f135ab",
+      "title": "Claude’s values across models and languages",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0b1dcee4cb5d7740eb81",
+      "title": "Claude is competitive with humans in (some) cyber competitions",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "41879d61cf677babbbad",
+      "title": "Anthropic Economic Index report: Cadences",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "490c7dfff243fe8cbfca",
+      "title": "Anthropic Economic Index report: Learning curves",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "2f22c4fbcfb394f6f2e3",
+      "title": "Emotion concepts and their function in a large language model",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1274a8235cdb512e4bb7",
+      "title": "Estimating AI productivity gains from Claude conversations",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "191d25f83854ebf77a22",
+      "title": "Eval awareness in Claude Opus 4.6’s BrowseComp performance",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a0db77b024e6281c55a1",
+      "title": "Evaluating feature steering: A case study in mitigating social biases",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0fc33b995b409bd33312",
+      "title": "Measuring LLMs’ ability to develop exploits",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e94fc2f0f03f56919cc9",
+      "title": "Formalizing Fermat's Last Theorem ",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b36169a44d2ecc6a9ad1",
+      "title": "A global workspace in language models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7951c5b8003d194fd80a",
+      "title": "AI for scientific discovery: How researchers use Claude",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "e4bdeb479512926e1731",
+      "title": "How we contain Claude across products",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "24d6782bb608a7d95d92",
+      "title": "Labor market impacts of AI: A new measure and early evidence",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a6e9531697eed5e301ab",
+      "title": "Making Claude a chemist",
+      "before": [],
+      "after": [
+        "llm",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "018fb3abd44d6fe71e6b",
+      "title": "Many-shot jailbreaking",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5019b9256d83a04c46e7",
+      "title": "Mapping the mind of a large language model",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9f90189258f9cd5ea7ed",
+      "title": "Measuring AI agent autonomy in practice",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "23665cecf2453df6f4aa",
+      "title": "Measuring the persuasiveness of language models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "2bbe148f9157c8493acc",
+      "title": "Natural Language Autoencoders: Turning Claude’s thoughts into text",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "8defd9b5fb7ed8554885",
+      "title": "The persona selection model",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "62c583fb4c6af13a49eb",
+      "title": "Petri: An open-source auditing tool to accelerate AI safety research",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "c4f6b71acc4936ffd81d",
+      "title": "Project Swap: What happens when agents trade for us?",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "061ebbbb1492d56541a6",
+      "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ac5f8a05b1ace50cea59",
+      "title": "Sycophancy to subterfuge: Investigating reward tampering in language models ",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ee5039d49e7833a4adc5",
+      "title": "AI agents find $4.6M in blockchain smart contract exploits",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b86216cf8bfbd2b74add",
+      "title": "Teaching Claude why",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "a88ccd9cde45b630e326",
+      "title": "Vibe physics: The AI grad student",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "1f1b854fc6e1cda4b190",
+      "title": "Transforming e-commerce in Latin America",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "8092226c855eb44e790a",
+      "title": "Claude Code can now draw charts in the terminal",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "348440fa7e4c42e5775b",
+      "title": "Ask about your VS Code terminal",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "d4187e1b1389214d5fe4",
+      "title": "细节更清晰，生成更可控｜Seed3D 3.0 正式发布",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    }
+  ]
 }

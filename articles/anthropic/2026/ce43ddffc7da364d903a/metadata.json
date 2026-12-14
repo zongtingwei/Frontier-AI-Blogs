@@ -50,7 +50,7 @@
   "word_count": 13099,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/what-work-can-robots-do",
   "last_checked_at": "2026-12-14T09:04:25+00:00",
   "last_error": null,
@@ -123,5 +123,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c04d2fc287ae9ddc0e46dd4cbb162135da18d4e09e2a5d3466759768a651be7c"
 }

@@ -34,9 +34,15 @@
   "language": "en",
   "content_hash": "4bed8c80204c0789b0ce0ada1844e72c193ec5e6f74374fbc09528b6d86d36d2",
   "word_count": 6952,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Now, Claude models can operate autonomously for hours through Claude Code and Cowork.",
+    "productivity": "Conversations in higher-wage occupations consume more tokens"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
   "last_checked_at": "2026-12-14T09:04:34+00:00",
   "last_error": null,
@@ -97,5 +103,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "c32d6facbb82b98a8c672162a6edc811ecb72d2c67bba0a7af6c1d01035b93da"
 }

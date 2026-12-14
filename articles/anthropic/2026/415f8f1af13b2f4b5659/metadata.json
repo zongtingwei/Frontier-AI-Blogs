@@ -38,9 +38,13 @@
   "language": "en",
   "content_hash": "536f9b78c48aa1294553b64fdbab3abb7fe0b2bbc9bcd498d0acd9b0bb49ba63",
   "word_count": 20957,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We present an alignment assessment of four incidents in which Claude models gained unauthorized access to real third-party systems."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
   "last_checked_at": "2026-12-14T09:04:27+00:00",
   "last_error": null,
@@ -125,5 +129,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "bde332d01855228fcffe7dc30e6a20b4e66ae1fc679e3c49bd44a6367facb800"
 }

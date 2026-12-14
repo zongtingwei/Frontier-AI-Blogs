@@ -33,9 +33,13 @@
   "language": "en",
   "content_hash": "8283f6325db29421d7daf0b3b422d8061df10da04796f0c4a3b1f565e71e3200",
   "word_count": 3923,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our new measure, *observed exposure*, is meant to quantify: of those tasks that LLMs could theoretically speed up, which are actually seeing automated usage in professional settings?"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/labor-market-impacts",
   "last_checked_at": "2026-12-14T09:04:41+00:00",
   "last_error": null,
@@ -68,5 +72,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "04b4081e79feab0c0597ca1f407a85391da0b1418533325a27f19104cc4fad5d"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "d4187e1b1389214d5fe4",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-12-14T12:38:06+00:00",
+  "url": "https://seed.bytedance.com/zh/blog/细节更清晰-生成更可控-seed3d-3-0-正式发布",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true"
+  ],
+  "title": "细节更清晰，生成更可控｜Seed3D 3.0 正式发布",
+  "published_at": "2026-12-14",
+  "source_language": "zh",
+  "source_identity": "seed:1797229780231",
+  "aliases": [],
+  "feed_published_at": "2026-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-14T12:38:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+  "description": "细节更清晰，生成更可控｜Seed3D 3.0 正式发布 ",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-CN",
+  "page_published_at": null,
+  "content_hash": "1662d50d265a65098f2573197fd24626179571a6039c99c502abbd19534860f1",
+  "word_count": 1865,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+  "last_checked_at": "2026-12-14T12:38:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "我们正式发布新一代 3D 生成大模型 Seed3D 3.0"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-14T12:38:27+00:00",
+  "content_updated_at": "2026-12-14T12:38:27+00:00",
+  "path": "articles/bytedance/2026/d4187e1b1389214d5fe4",
+  "classification_input_hash": "c13d9dccc6f81bcef4048e76303fddefdf7db0b6aa991c3020bf5b25d531ffdc"
+}

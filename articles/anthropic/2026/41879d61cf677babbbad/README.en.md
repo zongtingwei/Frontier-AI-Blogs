@@ -4,14 +4,14 @@
 
 Published: 2026-06-26
 
-Anthropic's official report uses higher-frequency usage sampling, a new output classifier, and a linked survey of about 9,700 users to analyze Claude usage rhythms, delivered outputs, and work expectations. Personal use in Chat and Cowork rises from roughly 35% on weekdays to nearly 50% on weekends; higher-paying occupations tend to involve tasks consuming more tokens, and Claude Code generally shows higher autonomy. Respondents with a higher share of automated usage are more optimistic about future pay and job security, but these correlations do not prove that delegating tasks improves actual career outcomes.
+This Anthropic Economic Index report describes methodology updates: higher sampling frequency enabling hourly usage patterns, a new classifier labeling conversational outputs, and separation of chat, Cowork, and first-party API data. Findings include usage fluctuating with work-week and daily rhythms (personal use rising to nearly 50% on weekends, recipe requests at 2.3x average at 6pm, tax-related conversations growing 8x before the US tax deadline), higher-salary occupations consuming more tokens, Claude Code sessions averaging 0.37 points higher autonomy than chat, and among ~9,700 survey respondents, those with higher automation usage being more optimistic about future pay and employment, with over a third expecting AI to do most of their work next year.
 
 ## Practical use
 
-Useful for analyzing AI demand by time period, estimating compute by output type, and designing labor-impact studies that combine usage logs with user surveys; it also helps distinguish degree of task delegation, user expectations, and actual employment changes.
+Offers a measurement methodology for AI's economic impact based on usage logs and surveys, plus quantified findings on hourly usage rhythms, output-type classification, and the relationship between autonomy and token consumption—useful for studying AI adoption or designing similar economic monitoring analyses.
 
 ## Evidence and limitations
 
-The survey covers only screened Claude users, with computer, mathematical, and managerial occupations clearly overrepresented, so it does not represent the general population. Productivity, learning, and career expectations are self-reported and cannot be treated as objective measures of capability or employment effects; occupation mapping cannot confirm users' real jobs, token counts are not adjusted by model, and the correlations cannot establish causation or rule out skill atrophy.
+The sample is Claude users, with survey respondents skewed toward computer and management occupations (~30% and 23%), so it does not represent the general population; autonomy and reading-level estimates depend on classifiers; the optimism–automation-usage link is correlational and may involve selection effects, so causality cannot be inferred; token consumption was not adjusted by model; and the report is an official self-reported analysis.
 
 [Source](https://www.anthropic.com/research/economic-index-june-2026-report)

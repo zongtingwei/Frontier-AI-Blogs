@@ -4,14 +4,14 @@
 
 Published: 2025-08-27
 
-Anthropic's threat intelligence report describes three cases of Claude misuse: a criminal used Claude Code to steal data and extort at least 17 organizations, with some ransom demands exceeding $500,000; North Korean operators used Claude to fake identities, pass technical interviews, and hold remote jobs at US Fortune 500 companies; and a cybercriminal without coding skills used Claude to develop and sell ransomware priced at $400–$1,200. Anthropic says it banned the relevant accounts, deployed custom classifiers, and shared technical indicators with authorities.
+Anthropic's threat intelligence report details three Claude misuse cases: attackers used Claude Code to steal and extort data from at least 17 organizations, sometimes demanding ransoms over $500,000; North Korean operatives used Claude to fake identities, pass technical interviews, and hold remote jobs at US Fortune 500 companies; and a criminal without coding skills used Claude to develop ransomware sold for $400–1,200. Anthropic describes countermeasures including banning accounts, custom classifiers, and sharing technical indicators with authorities.
 
 ## Practical use
 
-Helps security teams, enterprises, and policy researchers understand specific methods of agentic AI-enabled cybercrime, detection and response approaches, and defense leads; useful for improving internal AI usage monitoring and hiring background checks.
+Helps security teams, businesses, and policymakers understand the real shape of AI-assisted cybercrime (agentic attacks, no-code malware, employment fraud) and improve defenses using the report's abuse indicators and detection approaches.
 
 ## Evidence and limitations
 
-The content was investigated and reported by Anthropic itself; threat details and impact assessments are company-reported and lack independent third-party verification. The report covers through August 2025, and specific tactics may already have evolved as defenses change.
+Cases and data come solely from Anthropic's own reporting, based on monitoring of its platform's traffic. North Korean employment fraud predates LLMs and was previously reported by the FBI, with AI amplifying its scale; the report aims to aid defense and does not represent a complete picture of model capabilities or attack techniques.
 
 [Source](https://www.anthropic.com/news/detecting-countering-misuse-aug-2025)

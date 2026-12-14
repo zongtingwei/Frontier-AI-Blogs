@@ -40,9 +40,15 @@
   "language": "en",
   "content_hash": "5f67cd506a55cb11ee1050ee74f9226cb2615d5cbc4df42c8bdab6fb0e537609",
   "word_count": 5737,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "By December 2025, Claude Opus 4.5 was at the G2 level.",
+    "productivity": "this project proves that I could create a set of prompts that can get Claude to do frontier science."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/vibe-physics",
   "last_checked_at": "2026-12-14T09:04:40+00:00",
   "last_error": null,
@@ -119,5 +125,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "530e73f09202e145c30a4b8ce60d80040ffbe5ddfc751e450273391930e25d9f"
 }

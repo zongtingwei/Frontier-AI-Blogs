@@ -1,27 +1,27 @@
 ---
 article_id: 044e6af5229b55736c8e
-source_content_hash: e5986e4672d4ef2cfeb4e90f2d84de0e100c31dd79edea499a4ef77aae5acd9a
-generated_at: '2026-11-16T06:34:21+00:00'
+source_content_hash: ae152e9dc09add3914050a68a18c746664ebd7b250028c1d335ca6565f82283a
+generated_at: '2026-12-14T12:41:12+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: e5986e4672d4ef2cfeb4
-source_anchor: Claude “leads” 26% of Anthropic’s AI R&D work.
+batch_id: ae152e9dc09add391405
+source_anchor: Claude "leads" 26% of Anthropic's AI R&D work.
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:34:21+00:00'
-  source_content_hash: e5986e4672d4ef2cfeb4e90f2d84de0e100c31dd79edea499a4ef77aae5acd9a
+  checked_at: '2026-12-14T12:41:12+00:00'
+  source_content_hash: ae152e9dc09add3914050a68a18c746664ebd7b250028c1d335ca6565f82283a
   reading_scope: full_text
 ---
 
-# Anthropic提出三项度量前沿AI研发速度的指标并公布内部数据
+# Anthropic 提出衡量前沿实验室 AI 发展速度的三类指标
 
-博客介绍Anthropic提出的三类度量工具：AI主导的AI研发程度、AI agent的监督能力、算力分配。截至2026年8月，Claude“主导”26%的Anthropic AI研发工作（2026年2月不足1%），无任何工作达到完全自主；内部平台同时约有3万个agent运行，监督指标包括覆盖率、审查延迟和升级率；在7月13日至20日一周内，约6%的AI研发算力用于安全工作。这些度量旨在让公众、第三方和政府了解前沿实验室内部的研发速度，配合Dario Amodei提出的 pacing 主张。
+博客介绍 Anthropic 的三类测量工具原型：AI 主导的 AI 研发（Anthropic R&D Automation Index，基于 Epoch AI 的 AL0–AL5 自动化等级，报告称截至 2026 年 8 月 Claude“主导”约 26% 的研发任务、无任何任务完全自主）、AI 智能体的监督（覆盖约 3 万个内部研发智能体，用覆盖率、审查延迟、升级率三指标）、以及算力分配（抽样一周，约 6% 的 AI 研发算力用于安全工作）。文章还说明方法细节与第三方评估计划。
 
-**阅读价值：**了解前沿实验室如何量化AI自我研发自动化程度、agent监督和算力分配的具体方法（如基于Epoch AI自动化等级的R&D Automation Index、任务树构建和算力分类流程），可用于设计跨实验室可比较的透明度报告或监管指标。
+**阅读价值：**为外部监督前沿 AI 开发速度提供可复用的测量框架和公开报告方法，可用于比较不同实验室的自动化程度、智能体监督力度和安全算力占比，附录中的任务目录构建、评级与算力分类流程可供类似测量参考。
 
-**证据与限制：**所有数据均为Anthropic自报：自动化评级由Claude担任裁判，与员工评级在临界情形存在分歧；agent监督仅覆盖一个内部平台，监控实践仅开展数月；算力测量仅为单周快照，且安全工作分类边界由公司自行定义、偏保守，不能直接代表行业趋势或因果结论。
+**证据与限制：**数据为 Anthropic 自报，自动化评级由 Claude 模型作为评判，存在裁判模型偏差；算力占比仅基于一周快照且定义保守，安全与能力研究边界划分主观，不能代表行业整体或长期趋势；智能体监督仅覆盖一个内部平台。
 
 [原文](https://www.anthropic.com/institute/measuring-pace-of-ai-development)

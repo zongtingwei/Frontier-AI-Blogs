@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "94b8f6a88780af0169239ef6869b21b94c84a3d74adcc9e5d3cc34ac2f49590c",
   "word_count": 2420,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "on several evaluations designed to test knowledge relevant to potentially dangerous aspects of biology, models are nearing—and sometimes exceeding—expert human performance",
+    "life-sciences": "decreasing cost of nucleic acid synthesis, standardization of reagent kits, and easy access to standard molecular biology equipment (such as PCR machines)"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/biorisk",
   "last_checked_at": "2026-12-14T09:04:48+00:00",
   "last_error": null,
@@ -51,5 +57,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "33a0515a4ceda7c35933d01605097663fb808ffc6517a95baa00338d47796ce8"
 }

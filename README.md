@@ -64,7 +64,7 @@ https://github.com/user-attachments/assets/b8904e51-2ba3-497e-95f1-5dc698ec8d6a
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/bytedance.svg" width="56" height="56" alt="字节豆包" /></p>
 <h3 align="center">字节豆包</h3>
-<p align="center"><strong data-company="bytedance">69 篇博客</strong></p>
+<p align="center"><strong data-company="bytedance">70 篇博客</strong></p>
 <p align="center"><a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#browse?publisher=bytedance">开始阅读&nbsp;→</a>&nbsp;·&nbsp;<a href="https://zongtingwei.github.io/Frontier-AI-Blogs/#trends?publisher=bytedance">按年份</a></p>
 </td>
 </tr>

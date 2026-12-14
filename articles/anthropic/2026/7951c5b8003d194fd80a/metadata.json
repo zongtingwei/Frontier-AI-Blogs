@@ -35,9 +35,17 @@
   "language": "en",
   "content_hash": "a78e0fc00755d9ab6a5e6e5837430fe4adb6a923015c063d17ad6aad44973a38",
   "word_count": 10656,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We create a measure of how well AI can, in theory, perform each research task.",
+    "productivity": "Data analysis alone accounts for about one-third of sessions on Claude and nearly half of sessions on Claude Code.",
+    "life-sciences": "the task “Propose mechanistic models for protein–protein or protein–ligand interactions” is 5.6x more likely to appear on Claude Science than on Claude."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-researchers-use-claude",
   "last_checked_at": "2026-12-14T09:04:21+00:00",
   "last_error": null,
@@ -126,5 +134,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b3cb6b0ad8a0cbfaaa1c407c3a08b1dbb46784c125fa69ebb6aa474d35b512a0"
 }

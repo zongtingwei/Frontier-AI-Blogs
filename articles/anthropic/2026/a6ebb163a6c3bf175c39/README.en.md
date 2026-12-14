@@ -4,14 +4,14 @@
 
 Published: 2026-06-16
 
-An official report analyzed about 400,000 Claude Code interaction sessions from roughly 235,000 users between October 2025 and April 2026, using a model to classify tasks, human-AI division of labor, and success rates. Users on average made about 70% of planning decisions but only 20% of execution decisions; higher domain knowledge scores corresponded to more actions per instruction, with verified success rates rising from 15% for novices to 28–33% for medium-and-above levels. Over the same period, the share of code-fixing sessions fell from 33% to 19%, while deployment/operations, data analysis, and documentation writing rose.
+Anthropic analyzed ~400,000 interactive Claude Code sessions (~235,000 users, October 2025–April 2026) with privacy-preserving methods to propose a framework for studying interactive agentic coding. In a typical session, users make about 70% of planning decisions while Claude makes about 80% of execution decisions; higher domain expertise leads Claude to accomplish more per instruction (expert sessions average ~12 actions and 3,200 words of output per prompt vs. ~5 and 600 for novices). Over seven months, debugging sessions fell from 33% to 19% of sessions, average estimated task value rose ~27%, and success rates for coding sessions across major occupations converged toward software engineers' level.
 
 ## Practical use
 
-Its task classification, decision-attribution, and success-evidence framework can be used to evaluate agentic coding usage, with clear task rules, verification requests, and error correction as user training priorities.
+Offers quantitative data on real usage patterns of agentic coding tools, human–AI division of labor, and success rates, useful for assessing how AI coding tools affect knowledge workers across occupations and the relative roles of expertise and coding background; includes methodological details on session classification and success determination.
 
 ## Evidence and limitations
 
-This is an observational analysis where domain knowledge, occupation, and success are all model-inferred from sessions, so it cannot establish causality between expertise and success; within-session verification does not reflect real code adoption or economic returns. Non-interactive use was excluded, and task value was estimated from freelance quotes rather than actual income.
+Data come only from Claude Code users and exclude non-interactive use; success is judged from transcript classifiers and in-session evidence (git commits, passing tests), so real-world outcomes like actual code usage cannot be measured. Task value estimates are rough freelance-market benchmarks not to be taken as actual dollar amounts, classifier validation at scale was difficult, and findings are preliminary observations where correlation does not prove causation.
 
 [Source](https://www.anthropic.com/research/claude-code-expertise)

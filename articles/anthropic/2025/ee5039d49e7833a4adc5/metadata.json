@@ -34,9 +34,13 @@
   "language": "en",
   "content_hash": "390714969c936b5463f8221343d7d393c3447c5e254e21bb0688de1514153d0b",
   "word_count": 3752,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Opus 4.5, Claude Sonnet 4.5, and GPT-5 developed exploits collectively worth $4.6 million, establishing a concrete lower bound for the economic harm these capabilities could enable."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/smart-contracts",
   "last_checked_at": "2026-12-14T09:04:45+00:00",
   "last_error": null,
@@ -89,5 +93,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "047b1e33e8460b8a9cefffc8ed5969ff4e4dd7f5f419a88597a49d3be8585cdd"
 }

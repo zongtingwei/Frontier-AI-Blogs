@@ -41,9 +41,13 @@
   "language": "en",
   "content_hash": "78a7a52c8117fd3098e27e8e0160743f60b4d1ecff2b691348010dd3cf09bea2",
   "word_count": 7313,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We found that the model an agent ran on made more of a difference to its negotiating outcomes than the instructions we gave it."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-swap",
   "last_checked_at": "2026-12-14T09:04:26+00:00",
   "last_error": null,
@@ -120,5 +124,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "e596fe3f61a9bc242907ef876b7595ca06f83522f1e7214ea1b0030b914509cc"
 }

@@ -31,9 +31,13 @@
   "language": "en",
   "content_hash": "7d064ef1329320052aef9cc1102263b9360d561e09263cda724101ccf28bad34",
   "word_count": 1895,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we tested Petri across 14 frontier models using 111 diverse seed instructions covering behaviors"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/petri-open-source-auditing",
   "last_checked_at": "2026-12-14T09:04:46+00:00",
   "last_error": null,
@@ -74,5 +78,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "4025d95e025bb0f205fd631bc504b2c6ddf6d569906fbb61cd6e052fb0d6ce9e"
 }

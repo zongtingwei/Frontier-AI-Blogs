@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "4a20f6d4803119ee31d7263509ab04b1974f05391680d769ba607072dcdc7fb7",
   "word_count": 2525,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we pursue different approaches to model evaluation, including publicly available and custom-made benchmarks"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/cyber-competitions",
   "last_checked_at": "2026-12-14T09:04:49+00:00",
   "last_error": null,
@@ -51,5 +55,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "e64d2631e0cc158dae70e3449c8df176d495b56fc923ee5426478bf472187fc9"
 }

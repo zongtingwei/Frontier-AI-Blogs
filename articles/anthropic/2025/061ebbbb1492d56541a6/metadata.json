@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "61454dc652375cf2cc519e0c1cbad46f306e5566596ae26ee1fbe374b81c08d0",
   "word_count": 2598,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claudius hallucinated a conversation about restocking plans with someone named Sarah at Andon Labs—despite there being no such person."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-vend-1",
   "last_checked_at": "2026-12-14T09:04:51+00:00",
   "last_error": null,
@@ -61,5 +65,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "19307623f7d91c012091fe69e3559130518cfa2a28072f4480dffe08b59e27f8"
 }

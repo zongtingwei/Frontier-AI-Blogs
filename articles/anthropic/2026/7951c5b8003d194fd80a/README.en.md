@@ -1,17 +1,17 @@
-# How researchers use Claude: Research task patterns and acceleration scenarios
+# Anthropic Report: How Researchers Use Claude for Scientific Discovery
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-05
 
-An official report used privacy-preserving classification to analyze 207,049 scientific research conversations, finding that usage was more concentrated in the formal sciences after adjusting for researcher populations, with lower usage in health and experimental disciplines. Data analysis accounted for 33.7% of Claude sessions and 48.1% of Claude Code sessions, while ideation and data collection were relatively underused; task usage rates correlated with model-estimated theoretical capabilities. Economic modeling estimated that automating all nonphysical steps could raise output to roughly 15 times its baseline in fields such as computer science and roughly 3–4 times its baseline in experimental fields such as biology and chemistry; these are scenario estimates.
+Using privacy-preserving analysis of 207,049 consumer-plan Claude and Claude Code research sessions from August 2 to September 30, 2026 (a SciNet taxonomy with 34 fields and 7,262 tasks), plus a survey of 528 researchers, the report finds formal sciences (computer science, math, statistics) show higher usage relative to researcher counts while health and experimental sciences show less. Data analysis accounts for 33.7% of Claude sessions and 48.1% of Claude Code sessions, while ideation and hypothesis generation (4.2%) and data collection (11.5%) are underused. A 'theoretical AI capability' score shows the top 20% of tasks by capability see 2-4 times more usage than predicted by research time share; scenario analysis based on an idea production function estimates broad adoption of current AI capabilities could raise research output in some fields to about 2x, while hypothetical full automation of non-physical work yields roughly 15x in fields like computer science, and about 3-4x for chemistry and biology where physical bottlenecks limit gains.
 
 ## Practical use
 
-The report can help research teams select tasks for AI assistance and examine workflow bottlenecks across data processing, ideation, and physical experiments. It also provides a framework for comparing usage shares against time spent on tasks.
+Offers quantitative insight into actual AI adoption across scientific fields and tasks, the relationship between usage and theoretical AI capability, and scenario estimates of AI's acceleration of research output, useful for research management, AI research tool design, and economic analysis.
 
 ## Evidence and limitations
 
-The main sample came from consumer plans available at the time, and a survey of 528 respondents primarily covered active AI users in life and health sciences; task classification, time estimates, and theoretical capabilities relied on model estimates, and usage correlations do not establish efficiency gains. The acceleration estimates depend on automation and cost assumptions, omit constraints such as equipment, experimental investment, and field-specific facility capacity, and do not measure idea quality; they are neither measured output gains nor forecasts.
+Data covers only consumer-plan Claude sessions labeled by LLM classifiers with only aggregate category labels retained and unverified task content; task time estimates and capability scores also rely on LLM classification. The acceleration analysis is an illustrative scenario, not a prediction, depending on cost assumptions ($30/hour for AI, $95 for researchers) and diffusion assumptions while ignoring facility constraints, equipment costs, simulation substitution, and idea quality; survey respondents were heavy AI users in life and health sciences, and their expectations are subjective forecasts, not evidence of actual effects.
 
 [Source](https://www.anthropic.com/research/how-researchers-use-claude)

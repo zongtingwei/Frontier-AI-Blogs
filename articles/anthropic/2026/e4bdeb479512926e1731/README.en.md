@@ -4,14 +4,14 @@
 
 Published: 2026-05-25
 
-The blog describes three containment architectures: claude.ai uses ephemeral containers, Claude Code combines human approval with OS sandboxing, and Cowork runs code execution in a local VM with file and network restrictions. Anthropic reports that adding sandboxing to Claude Code reduced permission prompts by 84%, and that in internal phishing drills, malicious prompts relayed by users led to credential exfiltration in 24 of 25 attempts. It also reviews vulnerabilities such as executing configuration before trust confirmation and data uploads via approved domains, stressing that environment isolation must be paired with model defenses and tool output checks.
+Anthropic's blog describes its containment architectures for limiting the "blast radius" of its agent across three products: claude.ai uses temporary server-side sandboxes isolated with gVisor containers; Claude Code combines human-in-the-loop approvals with OS-level sandboxing, reducing permission prompts by 84%; Claude Cowork uses local VM isolation with files mounted in read-only, read-write, or non-deletable modes. The post reviews several security incidents: hooks that executed before the trust dialog, direct prompt injection via employee user identities (24 of 25 retry attempts succeeded in exfiltrating data), exfiltration via the api.anthropic.com allowlist, and how VM isolation prevented EDR tools from observing activity.
 
 ## Practical use
 
-Useful for auditing agent configuration loading timing, credential isolation, file mounting, and network egress policies. The case where an approved domain still enabled uploading files to an attacker's account suggests requests should be further validated for identity and specific capabilities.
+Offers concrete engineering patterns and lessons for building security boundaries in AI agent systems: prefer hard environment-level boundaries over probabilistic model-level defenses; match isolation strength to user technical ability; and note that self-built components (like allowlist proxies) are more prone to flaws than mature infrastructure. It also discusses forward-looking risks such as persistent memory poisoning, multi-agent trust escalation, and agent identity.
 
 ## Evidence and limitations
 
-Architecture, usage data, and attack outcomes are all officially disclosed; the success rate from that specific internal drill should not be treated as a general risk probability across deployments. VMs still allow agents to damage data within the approved workspace, post-hoc log export cannot replace real-time terminal monitoring, and product states reflect only the blog's time.
+It is Anthropic's own account, based on its specific products and some internal red-team and telemetry data (e.g., a 93% approval rate, 24/25 exfiltration success), without independent third-party verification. Some metrics (such as Claude Opus 4.7's injection success rate on the Gray Swan benchmark) are vendor-reported, and the security architecture descriptions reflect only the state at the time of writing, with no guarantee of continued applicability.
 
 [Source](https://www.anthropic.com/research/how-we-contain-claude)

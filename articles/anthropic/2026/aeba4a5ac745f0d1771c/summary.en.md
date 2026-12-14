@@ -1,30 +1,30 @@
 ---
 article_id: aeba4a5ac745f0d1771c
-source_content_hash: 3ed5c8c4f11b07cd6a5a7a91d3860541b6e2fffcae3506b6e6204378d4dacda3
-source_summary_hash: 615519a80f8139393f46b10e8186fa900b5d63521542bfcdb3f0e4a9099dc70b
-generated_at: '2026-11-16T06:35:50+00:00'
+source_content_hash: d69ee2a7e23c80fb4e387d5ef9f2de91ee2d9a5914fbc51604a71d9d7bfc94f2
+source_summary_hash: af5cd8ad67fd58477ff3848ed628b3a851e90e41185fceb0736ce135a47514fb
+generated_at: '2026-12-14T12:42:04+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: delegates approvals to model-based classifiers—a middle ground between
-  manual review and no guardrails
+source_anchor: Real overeager actions (n = 52). Curated from sessions where an employee
+  denied the action
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:48+00:00'
-  input_hash: 77726f99ae524d7f91ec4c8b5f08fdb1817bc1d0453faefa71bf0dd752a1a22e
+  checked_at: '2026-12-14T12:43:14+00:00'
+  input_hash: c506c013ed8940e6fece88270448efa323bad952b29c639dcfa388390c8ac4b8
 ---
 
 # How we built Claude Code auto mode: a safer way to skip permissions
 
-Anthropic's blog describes Claude Code's new auto mode, a middle ground between the default sandbox and --dangerously-skip-permissions that delegates approvals to model-based classifiers. The system has two layers: server-side prompt-injection probes scanning tool outputs, and a transcript classifier (running on Sonnet 4.6) that uses a single-token fast filter, with chain-of-thought re-review only for flagged high-risk actions like out-of-project shell commands and network requests. By design the classifier excludes assistant messages and tool outputs, seeing only user messages and tool calls; evaluation showed the deployed pipeline's end-to-end false positive rate dropped from 8.5% to 0.4%, with a 17% false negative rate on real over-aggressive actions (n=52).
+The post explains Claude Code's auto mode: an input layer scans tool outputs with prompt-injection probes, while an output layer uses a two-stage transcript classifier on Sonnet 4.6 (single-token quick screen, then on-demand reasoning) to approve risky actions like shell commands and network requests, and directly allows low-risk actions like in-project file edits. On 10,000 real internal traffic samples it achieved a 0.4% false positive rate end to end, with a 17% false negative rate on 52 real overeager actions; synthetic exfiltration recall was tested separately on 1,000 samples. False positives recover via retries; 3 consecutive or 20 cumulative blocks escalate to a human. The classifier sees only user messages and tool calls, with assistant text and tool outputs stripped to improve injection robustness.
 
 ## Practical use
 
-It explains the threat model, layered classifier architecture, and design tradeoffs of agentic permission systems—such as excluding assistant text to prevent injection, two-stage review to cut false positives and enable cache reuse, sub-agent handoff checks, and escalation to humans after 3 consecutive refusals—useful for building auto-approval or agent safety mechanisms.
+Useful when evaluating or building agent auto-approval mechanisms: the tiered allow design, customizable environment/block/exception config slots, and the two-stage classifier's cost-recall tradeoff are directly reusable. The 17% false-negative failure modes (danger recognized but user authorization scope misjudged) offer concrete threat-modeling examples.
 
 ## Evidence and limitations
 
-The data comes from Anthropic internal real traffic (n=10,000) and a small labeled set (n=52, acknowledged by the authors as small), and the 17% false negative rate means dangerous actions can still slip through. The authors explicitly state auto mode is not suitable as a replacement for careful human review in high-risk infrastructure scenarios, and classifier judgment of authorization blast radius remains the main failure mode.
+Evaluation uses Anthropic internal traffic and self-built datasets, with only 52 real overeager-action samples; the self-reported performance figures lack external independent validation. The post explicitly states auto mode is not a substitute for careful human review in high-risk infrastructure, and residual risk remains for users to judge.
 
 [Source](https://www.anthropic.com/research/claude-code-auto-mode)

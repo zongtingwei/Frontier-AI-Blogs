@@ -4,14 +4,14 @@
 
 Published: 2026-05-22
 
-Anthropic tested Claude Mythos Preview on three harder new exploit-development benchmarks: ExploitBench (41 V8 vulnerabilities, auto-scored across 5 tiers of a 16-item capability rubric), ExploitGym (898 patched OSS-Fuzz/V8/Linux kernel vulnerabilities requiring capture of privilege flags), and SCONE-bench (12 smart contract vulnerabilities reported after 2026). Across the Baseline and Nudged variants combined, Mythos Preview achieved arbitrary code execution on 21/41 CVEs, succeeded 157 times on ExploitGym exploit targets, and simulated stealing $35 million on SCONE, substantially outperforming other tested models.
+Anthropic evaluated Claude Mythos Preview's ability to build end-to-end exploits using three benchmarks: ExploitBench (41 patched V8 vulnerabilities, decomposing exploit development into 16 capabilities across 5 tiers), ExploitGym (898 OSS-Fuzz, V8, and Linux kernel vulnerabilities), and the smart-contract exploit benchmark SCONE-bench. The company reports Mythos Preview led all tested models, achieving arbitrary code execution on 21 of 41 CVEs in ExploitBench and simulated theft of about $35 million in SCONE-bench. The authors argue such capabilities will commoditize as models spread and call for more high-quality public benchmarks.
 
 ## Practical use
 
-Explains how exploit capability can be quantitatively evaluated (automatic scoring, anti-cheating design, capability tiers), and the open-sourced SCONE-bench harness and dataset enable reproduction of the smart contract exploit tests.
+Shows how LLM exploit-development capability is quantitatively evaluated and how benchmarks are designed (capability tiering, programmatic verification, anti-cheating measures); security teams can use these public benchmarks to assess model risk, and researchers can reproduce tests via the open-source SCONE-bench.
 
 ## Evidence and limitations
 
-Results depend on specific benchmark settings (300-turn budget, two-hour time limit, some mitigations disabled, and some comparisons using private scaffolds not fully aligned), and are self-reported evaluations in simulated environments that do not represent ability to attack real online systems; SCONE gains are simulated amounts converted at historical exchange rates.
+Results are Anthropic-reported, partially verified by benchmark authors but still self-reported by a company; all tests ran in local or controlled environments on already-patched vulnerabilities and do not represent real-world attack success rates. SCONE-bench gains were converted to simulated dollar amounts at historical exchange rates, and Mythos Preview is a restricted-release model (Project Glasswing), not generally available.
 
 [Source](https://www.anthropic.com/research/exploit-evals)

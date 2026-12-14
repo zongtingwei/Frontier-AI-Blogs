@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "77900f5c14a829f99c9ed307b0db9a68cc835a5818e3d0160509082c292c1bad",
   "word_count": 1118,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude 3.5 Sonnet solved 64% of problems, outperforming Claude 3 Opus which solved 38%."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
   "last_checked_at": "2026-12-14T09:04:55+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "ba4381ace534dbb8ff487d1ec7a82e745c5c949dce9628a05f725341e65eb946"
 }

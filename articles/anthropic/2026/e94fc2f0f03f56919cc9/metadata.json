@@ -35,9 +35,13 @@
   "language": "en",
   "content_hash": "8c6c31fa10db3f7cb25df3b5b004f7c32b8c6614fc4b1e47441cae80230152cb",
   "word_count": 2047,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude worked largely autonomously over 11 days to write the proof in the Lean programming language"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
   "last_checked_at": "2026-12-14T09:04:28+00:00",
   "last_error": null,
@@ -94,5 +98,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "530ae479a4cc345396069f154883c792388bf1f778f25475846bc0fb14ba87c5"
 }

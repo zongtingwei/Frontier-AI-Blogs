@@ -4,14 +4,14 @@
 
 Published: 2026-09-24
 
-Anthropic ran Claude agents for 201 employees in a decentralized book-trading market, scoring them against participants' self-ranked lists of 10 books. Rankings built from five-minute chats matched participants about 61% of the time; market efficiency was 0.55 versus an optimal 0.89, with 85% of the gap due to inaccurate preference representation and only 15% to negotiation itself. Reruns showed the model used mattered more than instructions, and a follow-up survey found 7.2/10 satisfaction, with participants willing to delegate about 30% of their annual book-buying budget to agents.
+Anthropic ran Project Swap: 201 employees each brought a book, Claude built a preference ranking from a five-minute conversation, and Claude-powered agents then traded books on a decentralized marketplace. Claude's self-rated rankings had 61% pairwise consistency over 10 books, and the market reached final efficiency of 0.55 versus a 0.89 optimum, with 85% of the gap attributable to inaccurate preference representation rather than negotiation ability. Stronger agent models yielded higher market efficiency as measured by Claude's rankings (Haiku 0.75, Opus 0.88), and in a post-event survey participants averaged 7.2/10 satisfaction and said they would entrust about 30% of their annual book budget to agents.
 
 ## Practical use
 
-It quantifies where agent market participation breaks down (preference representation, not negotiation), measures how model strength and 'altruistic/profit-seeking' instructions affect outcomes, and covers practical market-design issues like agent onboarding, failed trades, and rate limits.
+Provides empirical reference for designing agent marketplaces and agent identity verification, including a sampled-ranking-comparison method to test whether agents understand user preferences, plus findings on agent negotiation behavior, differences between ruthless and prosocial instructions, mixed-model markets, and marketplace rules (rate limits, default handling, observability, and privacy).
 
 ## Evidence and limitations
 
-All participants were Anthropic employees with no incentive to participate, limiting generalization; only polite cooperative production models were tested, with no adversarial agents, fixed market rules, and a 59% response rate on the final survey.
+Participants were all Anthropic employees, so results may not generalize, and the 30% budget-entrustment figure may be inflated; participants had no incentives, only 59% responded to the final survey, all agents were cooperative Claude models (no adversarial agents), market timing, concurrency, and rules were fixed, and conclusions rest on books as a simple good and need not extend to high-stakes scenarios.
 
 [Source](https://www.anthropic.com/research/project-swap)

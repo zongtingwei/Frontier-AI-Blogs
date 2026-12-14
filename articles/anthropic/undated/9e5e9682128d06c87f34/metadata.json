@@ -31,9 +31,13 @@
   "language": "en",
   "content_hash": "e244c6f87f86a9a13e955232430c38328998de1d9c2f8680cf17638a23a92c0d",
   "word_count": 6206,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Taken far enough, and given enough compute, that trend points to an AI system capable of fully autonomously designing and developing its own successor."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/institute/recursive-self-improvement",
   "last_checked_at": "2026-12-14T09:04:20+00:00",
   "last_error": null,
@@ -78,5 +82,6 @@
       "label": "recent research by METR"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "bb57324d83894c5e76bf8c025c3a2572950fdf353499c7c6da93b885a5bb9a57"
 }

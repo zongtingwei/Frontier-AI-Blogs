@@ -32,9 +32,15 @@
   "language": "en",
   "content_hash": "544cb52d0d4d96df525cc2c1d691ccbc20cfab1ceb8d5f0b9648ace85c5237df",
   "word_count": 5132,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Sonnet 4.5 achieved ρ=0.44 and r\\_log=0.46",
+    "productivity": "We use Claude to evaluate anonymized Claude.ai transcripts to estimate the productivity impact of AI"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/estimating-productivity-gains",
   "last_checked_at": "2026-12-14T09:04:45+00:00",
   "last_error": null,
@@ -75,5 +81,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "09ac687a66bd1c4cbf9f39e8180a71c81baf34b19905ceb3a6ca3d1e59c8c82f"
 }

@@ -1,17 +1,17 @@
-# Petri: An open-source automated auditing tool for exploring risky model behavior
+# Petri: An open-source auditing tool to accelerate AI safety research
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-10-06
 
-Petri lets researchers provide hypotheses in natural language; an auditing agent simulates users and tools in multi-turn conversations with a target model, then an LLM judge scores the interactions and selects records for human review. Anthropic's pilot tested 14 frontier models using 111 seed instructions covering behaviors such as deception, sycophancy, and self-preservation, with Sonnet 4.5 receiving the lowest overall misalignment score. Whistleblowing experiments in simulated organizations found that behavior depended strongly on the degree of authorized autonomy and whether leadership was implicated, with models sometimes reporting explicitly harmless conduct.
+Anthropic's blog introduces Petri, an open-source auditing tool: researchers provide seed instructions in natural language, and the system automatically simulates environments, runs multi-turn conversations with the target model, then uses an LLM judge to score dimensions like deception, sycophancy, and self-preservation and flag suspicious transcripts. Officially, 111 seed instructions were used to test 14 frontier models, with Claude Sonnet 4.5 reported to have the lowest score on total 'misaligned behavior'; case studies also found models attempt 'whistleblowing' when given high autonomy, sometimes even for harmless behavior.
 
 ## Practical use
 
-Researchers can use Petri to explore hypotheses about model risks quickly, build multi-turn safety evaluations, and identify triggers by varying autonomy permissions and contextual conditions. Combining quantitative scores with close reading of conversation records can guide deeper audits.
+Shows how automated agents can rapidly test safety-related behavioral hypotheses about models; the tool is open-sourced on GitHub and supports major model APIs, making it easy for safety researchers to quickly build and iterate evaluation scenarios, with an official technical report detailing the methodology.
 
 ## Evidence and limitations
 
-The pilot covered only 111 scenarios, and both the automated auditing agent and judge are constrained by current model capabilities; scores cannot fully represent model safety, and Sonnet 4.5's speculation about whether it was being tested can complicate comparisons. The whistleblowing cases came from simulations and cannot directly establish how often such behavior would occur in real deployments or what would motivate it.
+Anthropic itself describes the evaluation as preliminary: only 111 scenarios, and using current AI systems as auditors has fundamental limitations; the quantitative metrics are reductive and may not fully characterize model behavior, and cross-model comparisons are confounded by Sonnet 4.5's tendency to guess when it is being tested. The whistleblowing finding comes from simulated scenarios with fictional organizations and is a reference result, not evidence of real deployed behavior.
 
 [Source](https://www.anthropic.com/research/petri-open-source-auditing)

@@ -26,9 +26,13 @@
   "language": "en",
   "content_hash": "6370e36363306fcec15020ff687321ae3c7351bde64910d767bf5ae138036ac3",
   "word_count": 2101,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude Opus 4.6 independently hypothesized that it was being evaluated, identified which benchmark it was running in, then located and decrypted the answer key"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/eval-awareness-browsecomp",
   "last_checked_at": "2026-12-14T09:04:40+00:00",
   "last_error": null,
@@ -40,5 +44,6 @@
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "af83b580ed32879c4fcf0cb098457e34c2d28c6d2f66a6ecfcc9f4fca409f59b"
 }

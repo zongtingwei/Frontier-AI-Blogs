@@ -1,30 +1,29 @@
 ---
 article_id: cdd8d819f4855db7d80d
-source_content_hash: 77194a83019be22ff22c8603a4a8e87dde8b0a17f8588b1229bdeaa102fad621
-source_summary_hash: 26e116bdbd743e8bbd15b15b170b32accde8782d59cc3c029b601980dab3f12b
-generated_at: '2026-11-16T06:35:35+00:00'
+source_content_hash: 3115d406b3c4a97ed168eef3e8aeb0b61cde8521bbc1a44fb5da5eff298ac928
+source_summary_hash: 2650bd9ee9bd72e568c471f044f3ba0b32e0210902f5541e5f7a58774dce6da7
+generated_at: '2026-12-14T12:41:56+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: We then developed updated training data for the classifier based on
-  that constitution
+model: glm-5.3-flash
+source_anchor: Fable 5 users will now experience many fewer
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:37:37+00:00'
-  input_hash: 333ec928f38fabd19b68c2b97cc5af98c0a6b6a131faf2eebb7259910b5aadd6
+  checked_at: '2026-12-14T12:43:11+00:00'
+  input_hash: c769807c6bd4247e838f9ce55944d913eeb7c0dbf401c3e9965cfdcfed0b7c71
 ---
 
-# Fable 5 updates its biosafety classifier to reduce model downgrades
+# Improving Fable 5's biology safeguards
 
-Anthropic says it rewrote the rules for Fable 5's biosafety classifier, clarified the boundaries of harmless uses, and updated its training data using internal and external expert feedback before retraining it. The company reports that the update reduced model downgrades triggered by biology-related requests by about 85% in its cross-product tests, with fewer downgrades expected for everyday health, education, and some clinical tasks. At the time, requests deemed dual-use in areas such as virology, toxicology, and molecular design were still routed to Opus 5, while specialized biological research and drug development remained restricted.
+Anthropic describes updates to Claude Fable 5's biology safety classifier: rewriting the classifier's rule file (constitution), updating training data, and retraining it to greatly reduce false triggers on benign biology requests. Official testing shows biology-related fallbacks (requests routed to the weaker Opus 5) dropped by roughly 85%. Everyday health and education questions (such as interpreting lab results or understanding symptoms) will get more support, while dual-use specialist biology and drug development requests in virology, toxicology, and molecular design remain blocked.
 
 ## Practical use
 
-The post helps users understand which scenarios are expected to see fewer downgrades and which requests remain restricted. It also offers a design reference for reducing safety-classifier false positives through more precise rules and retraining.
+Helps users understand when Fable 5 biology queries will work and when requests will still be downgraded to Opus 5, useful for expectation-setting in medical and educational contexts and for understanding the false positive/false negative trade-off and constitution-style rule tuning.
 
 ## Evidence and limitations
 
-The roughly 85% reduction comes from company testing, and the supplied text does not detail the test methods, so it does not establish improved medical accuracy or clinical outcomes. The classifier still produces false positives, these scenarios are not guaranteed to avoid downgrades, and access pathways for trusted research remain a future development direction.
+The 85% reduction figure comes from Anthropic's own reported tests and has not been independently verified; dual-use requests remain blocked, and the model was not yet usable for professional biology research or drug development. Capability and threat assessments mentioned in the post are all official self-reported conclusions.
 
 [Source](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards)

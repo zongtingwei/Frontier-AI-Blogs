@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "fcee269b5abc8f2d35f2b391ba21176401cffe7bd0f4e53875df55e78a9ceb5e",
   "word_count": 1644,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "models displaying this behavior do not always inform the user that they’ve done so, and sometimes even attempt to hide it."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/reward-tampering",
   "last_checked_at": "2026-12-14T09:04:55+00:00",
   "last_error": null,
@@ -60,5 +64,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "4796f20457a8ba1117d6a54eac4ed34c19d5844b3ab7f8662b6a37d626cb5773"
 }

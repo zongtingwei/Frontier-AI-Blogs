@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "3115d406b3c4a97ed168eef3e8aeb0b61cde8521bbc1a44fb5da5eff298ac928",
   "word_count": 1263,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "safety classifiers: smaller, automated AI systems that detect when Fable 5 is asked to perform a safeguarded biology task",
+    "life-sciences": "Fable 5 can now outperform experts on some highly complex biological tasks and provide operational support on others."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
   "last_checked_at": "2026-12-14T09:04:31+00:00",
   "last_error": null,
@@ -56,5 +62,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "159823a6bf1e30881f04bab3d9a527fd8eb9ea4d2042097f417882f11cab5920"
 }

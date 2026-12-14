@@ -29,10 +29,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now ask for a chart in Claude Code, and you'll also see charts under metrics results from Model Context Protocol (MCP) servers."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-14T09:04:20+00:00",
   "content_updated_at": "2026-12-14T09:04:20+00:00",
-  "path": "articles/anthropic/2026/8092226c855eb44e790a"
+  "path": "articles/anthropic/2026/8092226c855eb44e790a",
+  "classification_input_hash": "594809331c964a441355ff4f7c39e92e5a6d3c76a12b47b52108b728d22491bf"
 }
