@@ -1,0 +1,49 @@
+{
+  "id": "b0ddd4a0b8bbb833b466",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T16:53:24+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15",
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T16:54:15+00:00",
+  "title": "3 things we learned from 60 million AI interactions",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+  "description": "Google's new ATLAS report analyzes 60 million interactions to reveal how AI shapes jobs and daily life worldwide. Read the full report.",
+  "author": {
+    "@type": "Person",
+    "name": "Zanna Iscenko"
+  },
+  "resources": [
+    "https://ai.google/static/documents/GoogleATLAS2.0.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/GoogleATLAS2.0.pdf",
+      "label": "Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "2bc5ee459c0dca625f4470a61dafe06d6512c0e262da0c4b1cdf09df4c3362b8",
+  "word_count": 1161,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+  "last_checked_at": "2026-12-15T16:54:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-15T16:54:15+00:00",
+  "content_updated_at": "2026-12-15T16:54:15+00:00",
+  "path": "articles/google/2026/b0ddd4a0b8bbb833b466"
+}

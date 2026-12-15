@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:17.423Z",
+  "sitemap_lastmod": "2026-12-15T14:20:18.752Z",
   "title": "Advancing computer use with Ironclad",
   "published_at": "2026-10-06",
-  "last_attempt_at": "2026-12-12T02:39:36+00:00",
+  "last_attempt_at": "2026-12-15T16:54:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "a0284e5022cd28a43912c5f3f468a14a9a858b5341a0058044b17d177a6a1e57",
-  "word_count": 1054,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Our researchers developed synthetic training tasks around representative workflows and used reinforcement learning to help the models improve through practice and feedback.",
-    "productivity": "tasks like setting up nondisclosure agreements, creating procurement approval processes, and updating a reusable legal clause so that it reflects the jurisdiction a requester selects"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "14de986fe31863548fc5a7e5dd6cc470b15bf4fb5329b813928292a45a0428c7",
+  "word_count": 1108,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-  "last_checked_at": "2026-12-12T02:39:42+00:00",
+  "last_checked_at": "2026-12-15T16:54:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:32+00:00",
-  "content_updated_at": "2026-11-13T05:13:32+00:00",
+  "content_updated_at": "2026-12-15T16:54:42+00:00",
   "path": "articles/openai/2026/f57eff9c23a4454b476b",
   "feed_published_at": "2026-10-06",
-  "classification_input_hash": "8dbd63ce27f27d6820a94f1afa026e6a9d7f2778b06d04d2c47c650af44fe32f",
   "aliases": [],
   "resource_links": [
     {

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:31.241Z",
+  "sitemap_lastmod": "2026-12-15T14:20:28.845Z",
   "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training",
   "published_at": "2026-08-27",
-  "last_attempt_at": "2026-12-12T02:39:43+00:00",
+  "last_attempt_at": "2026-12-15T16:54:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
@@ -23,22 +23,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "207ed32951995970645952d09befb91fed9d6d11ac5de453733614d21cf6295b",
-  "word_count": 965,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Access to ChatGPT improved the quality and coherence of students’ work, while an exercise in causal reasoning—a form of critical thinking—led students to generate more unique ideas."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "ae73b2440d3704d1e286c68c4200133dc060ab95ed82c2f58711540c53c1ab4a",
+  "word_count": 990,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
-  "last_checked_at": "2026-12-12T02:39:48+00:00",
+  "last_checked_at": "2026-12-15T16:54:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:33+00:00",
-  "content_updated_at": "2026-11-21T03:14:32+00:00",
+  "content_updated_at": "2026-12-15T16:54:50+00:00",
   "path": "articles/openai/2026/5c8d75ef9c12c0596113",
   "feed_published_at": "2026-08-27",
   "aliases": [],
@@ -54,6 +50,5 @@
   ],
   "page_published_at": "2026-08-27",
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "2eb531933d8d283f347bcacd9a0a37fdf6eea21b7f420582bf3ad77f2baed1b7"
+  "content_quality": "extracted"
 }

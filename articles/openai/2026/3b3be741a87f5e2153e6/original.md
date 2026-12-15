@@ -16,6 +16,8 @@ The partnership is supported by the U.S. Department of Commerce’s [American SI
 
 “*We are incredibly excited about this collaboration and the extraordinary opportunities it will open for scientific discovery, entrepreneurship, and innovation across Chile. This is about empowering Chileans to push the boundaries of what is possible, create new technologies, and develop solutions that improve people's lives.*”
 
+## Putting AI to work in Chile
+
 The partnership will explore technology adoption in the ministry’s administrative processes, including potential support from OpenAI on adopting new models, alongside advice and training for ministry personnel.
 
 For civil servants, the partnership will explore practical AI literacy, upskilling and reskilling tailored to their roles. Activities could include workshops and a train-the-trainer approach, covering effective use of AI tools, checking outputs, protecting sensitive information and maintaining human oversight.
@@ -25,6 +27,8 @@ To support Chile’s AI startup and innovation ecosystem, the partners will expl
 A joint task force of ministry and OpenAI representatives is expected to agree priorities and an initial workplan, with leads, milestones and measures of success for each activity.
 
 Specific activities, eligibility, resources and access to technology will be agreed separately. The MoU sets no investment or purchasing commitment. Activities will be subject to appropriate safeguards for privacy, information security and responsible use.
+
+## About OpenAI for Countries
 
 OpenAI for Chile is part of OpenAI for Countries, our global initiative to help countries use AI to advance their national priorities, strengthen their economies and expand opportunity. We work with governments and local partners to turn AI’s potential into practical benefits for their people.
 

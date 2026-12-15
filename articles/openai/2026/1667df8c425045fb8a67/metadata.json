@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:30.169Z",
+  "sitemap_lastmod": "2026-12-15T14:20:29.672Z",
   "title": "AI is becoming a first hire for small businesses",
   "published_at": "2026-05-25",
-  "last_attempt_at": "2026-12-12T02:39:50+00:00",
+  "last_attempt_at": "2026-12-15T16:54:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-first-hire-small-business",
@@ -23,22 +23,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "61cc7848352976ebc5d4bffa5bd722117f7e31facf3329251f79870f31283a47",
-  "word_count": 743,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "A contractor might use ChatGPT to revise an estimate, explain a permitting requirement, produce website copy"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "5c91cc63fb6bcc460bcdd69e77d195aaa5dbc832f233782baedd481958f6ec3c",
+  "word_count": 766,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/ai-first-hire-small-business",
-  "last_checked_at": "2026-12-12T02:39:55+00:00",
+  "last_checked_at": "2026-12-15T16:54:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:35+00:00",
-  "content_updated_at": "2026-11-21T03:14:35+00:00",
+  "content_updated_at": "2026-12-15T16:54:56+00:00",
   "path": "articles/openai/2026/1667df8c425045fb8a67",
   "feed_published_at": "2026-05-25",
   "aliases": [],
@@ -58,6 +54,5 @@
   ],
   "page_published_at": "2026-05-25",
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "b0de80d410042a45132e193d7814f6c2cd8ce472f4e47faccd9a9955541ab6a3"
+  "content_quality": "extracted"
 }

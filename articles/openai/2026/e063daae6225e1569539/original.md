@@ -20,17 +20,25 @@ These reports reveal five key insights on how organizations are putting AI to wo
 - **Agents are spreading across knowledge work.** Since February, weekly active enterprise Codex users grew 108× in legal, 41× in sales, 41× in recruiting, and 26× in marketing, compared with 5× in engineering.
 - **Early-career employees use AI more:** Usage is highest among early-career workers and falls among more senior employees, suggesting a potential comparative advantage in using AI.
 
+## Enterprises are shifting from asking to doing
+
 Enterprise AI is moving from answering questions to carrying out work. Assistants help people think through work; agents help them complete it. Products like ChatGPT Work and Codex can use tools, create files, and produce work for review. Instead of asking AI how to prepare a presentation, for example, a worker can ask an agent to gather relevant information across sources and draft the presentation itself.
 
 This shift is visible in enterprise usage. As of June, Codex generated 64% of combined Codex and ChatGPT output tokens among enterprise customers. Agentic workflows typically generate more output because they carry out longer, multi-step tasks, so the figure reflects both how often Codex is used and how much output those tasks produce.
+
+## The frontier gap widens as firms embrace agentic AI
 
 Each month, we rank enterprise customers by output tokens per active user. Frontier firms are those in the top 10% that month, while typical firms fall between the 45th and 55th percentiles. As of June, frontier firms generated 8.3× as many output tokens per active user as typical firms, a threefold increase compared to the 2.6× gap in January. The frontier gap appears across industries and company sizes, showing that intensive AI use is not limited to technology companies. [Enterprise Signals](https://openai.com/signals/enterprise-data/) examines how the gap varies across industries and functions.
 
 Among the U.S. public companies studied in [How Organizations Use AI: Evidence from ChatGPT(opens in a new window)](https://cdn.openai.com/pdf/how-organizations-use-chatgpt.pdf), enterprise adopters had stronger financial measures compared to non-adopters. They held more assets, employed more workers, and had higher levels of R&D investment. Read together, the reports suggest that access alone may not be enough to scale AI. Complementary investments in continuous employee learning, shared workflows, data infrastructure, and governance can support broader and deeper adoption.
 
+## Advanced capabilities like Plugins and skills are more common at frontier firms
+
 AI agents need access to the right context and tools to be effective. [<u>Plugins</u>(opens in a new window)](https://chatgpt.com/features/plugins/) bundle capabilities that help agents complete specific workflows. They can combine *skills* that provide reusable instructions with *apps* that connect to company data, tools, and actions. For example, a sales Plugin can combine a team’s playbook with access to its CRM, allowing an agent to use current customer information and past proposals to prepare a tailored response for review.
 
 Frontier firms have a clear lead in advanced capabilities. Among weekly active users, 21% at frontier firms use Plugins and 19% use skills, compared with just 9% and 3% at typical firms. However, frontier firm adoption represents only a fraction of what is possible. OpenAI’s internal usage highlights the potential for deeper usage of these capabilities, with weekly Plugin usage at 95% of active users. Our research on [how agents are transforming work](https://openai.com/index/how-agents-are-transforming-work/) provides a closer look at how employees at OpenAI use advanced capabilities.
+
+## Agents are spreading across knowledge work
 
 Software engineering was an early center of agentic adoption, but Codex use is now growing quickly across knowledge-work functions. Since February, weekly active enterprise Codex users grew 108× in legal, 41× in sales, 41× in recruiting, and 26× in marketing, compared with 5× in engineering.
 
@@ -38,9 +46,13 @@ At [Virgin Atlantic](https://openai.com/index/virgin-atlantic/), that shift is v
 
 [Enterprise Signals](https://openai.com/signals/enterprise-data/) explores how these capabilities are spreading across industries and functions, drawing on a sample of more than 10 million messages.
 
+## Early-career employees use AI more
+
 Many surveys have reported higher levels of AI use among leaders and executives. However, administrative data from millions of conversations finds the opposite. Six months after adoption, early-career employees sent 13 more messages per week than executives.
 
 For leaders, the result points to a practical opportunity to identify employees with the strongest AI habits and make their workflows visible, helping effective practices spread across all levels.
+
+## What leaders can do to narrow the frontier gap
 
 Companies may have access to the same models, but frontier firms are putting them to work faster and more deeply across their organizations.
 

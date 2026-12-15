@@ -16,6 +16,8 @@ Applied across 921 occupations covering approximately 148 million U.S. jobs, the
 
 These categories are not predictions that a particular percentage of jobs will disappear. They are a map of where different kinds of change may emerge first.
 
+## Four different paths for work
+
 **Jobs at higher automation risk:** This could include occupations such as data-entry clerks, telemarketers, proofreaders, and some bookkeeping or administrative roles. Much of the work involves processing, checking, or communicating standardized information—tasks that AI can increasingly perform without a person directly delivering the final service. Demand for these activities may not grow enough to offset the resulting productivity gains.
 
 These jobs deserve close monitoring, particularly where employment is geographically concentrated or workers have limited pathways into adjacent roles. But even here, technical capability does not translate automatically or immediately into displacement. Employers still need to redesign workflows, integrate AI with existing systems, manage errors and regulatory risks, and determine whether automation is actually cheaper than continuing to employ people.
@@ -30,9 +32,13 @@ AI may allow each lawyer to review more documents, each developer to produce mor
 
 These occupations will not be untouched by AI. Their administrative and managerial tasks may change, and advances in robotics could eventually broaden automation. But for now, their core work has relatively low exposure to language-based AI, making large near-term changes less likely.
 
+## Early evidence does not show a simple displacement pattern
+
 AI’s early effects are likely to appear through changing tasks, workflows, and skill requirements before they appear as the wholesale disappearance of occupations. Indeed, currently, actual AI usage is already higher in occupations identified as facing greater automation risk. ChatGPT use is roughly three times as prevalent in the most at-risk occupations as it is across the workforce more broadly.
 
 Yet recent unemployment changes do not line up neatly with technical exposure. Since the first quarter of 2024, unemployment has risen more in some less-exposed occupations than in the occupations the framework classifies as facing the greatest AI risk. This does not prove that AI is having no labor-market effect, however. Occupational unemployment reflects many influences, and some changes may appear first in hiring, entry-level opportunities, wages, or the composition of work rather than in layoffs.
+
+## A better map for policy
 
 AI does not determine one inevitable future of work. Technical capability matters, but so do institutions, consumer demand, business decisions, regulation, and the enduring value of human participation. The transition framework proposed in this paper suggests that different occupations will require different policy interventions.
 

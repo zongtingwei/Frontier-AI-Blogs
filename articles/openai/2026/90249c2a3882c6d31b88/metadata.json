@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:16.279Z",
+  "sitemap_lastmod": "2026-12-15T14:20:36.666Z",
   "title": "Disrupting a coordinated model-distillation campaign",
   "published_at": "2026-09-30",
-  "last_attempt_at": "2026-12-12T02:39:37+00:00",
+  "last_attempt_at": "2026-12-15T16:54:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
@@ -23,25 +23,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "06f3886ab9a01fd2a46bdb43bfffd490ea404655950fa2fb7ccc129fbdedd441",
-  "word_count": 800,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "adversarial distillation: the systematic and unauthorized use of one model’s outputs or reasoning to help train, reproduce, or improve another model"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "6e2208a4ba4663c143fc2e6102ee0462f014a89444e50633e3dc7360b42141f9",
+  "word_count": 824,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-  "last_checked_at": "2026-12-12T02:39:42+00:00",
+  "last_checked_at": "2026-12-15T16:54:44+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:34+00:00",
-  "content_updated_at": "2026-11-13T05:09:34+00:00",
+  "content_updated_at": "2026-12-15T16:54:44+00:00",
   "path": "articles/openai/2026/90249c2a3882c6d31b88",
   "feed_published_at": "2026-09-30",
-  "classification_input_hash": "ee08af9ef72967dafd3cf2562a62e4095afb065cf0d5748863e771db28cad6ee",
   "resource_links": [
     {
       "url": "https://arxiv.org/abs/2608.09867",

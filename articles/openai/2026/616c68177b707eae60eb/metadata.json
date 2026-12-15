@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:18.841Z",
+  "sitemap_lastmod": "2026-12-15T14:20:21.334Z",
   "title": "Australian universities are creating AI-native graduates",
   "published_at": "2026-11-05",
-  "last_attempt_at": "2026-12-12T02:39:32+00:00",
+  "last_attempt_at": "2026-12-15T16:54:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/australian-universities-ai-native-graduates",
@@ -23,25 +23,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "459554c9003e4fa00e1fc486d0f5ee6e41085e04c04e4577aebb6c40611507cf",
-  "word_count": 1671,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Students, educators and IT teams are putting AI to work in clinical simulations, robot-assisted teacher training and student projects that build pathways into industry."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "73c4595698b56e165c0c41daca9c686b99e29c1ad46f6206a2b32c22d0959309",
+  "word_count": 1698,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/australian-universities-ai-native-graduates",
-  "last_checked_at": "2026-12-12T02:39:38+00:00",
+  "last_checked_at": "2026-12-15T16:54:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:44+00:00",
-  "content_updated_at": "2026-11-13T05:07:44+00:00",
+  "content_updated_at": "2026-12-15T16:54:39+00:00",
   "path": "articles/openai/2026/616c68177b707eae60eb",
   "feed_published_at": "2026-11-05",
-  "classification_input_hash": "8bec675ed6516a259193b72c8d926081222fe45775b8ef0389dcc8c76e9f091f",
   "resource_links": [
     {
       "url": "https://github.com/openai",

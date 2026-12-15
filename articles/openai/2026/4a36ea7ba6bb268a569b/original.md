@@ -8,7 +8,7 @@ OpenAI is launching a major, multi-faceted initiative to support the journalism 
 
 It begins with the next generation of reporters at CUNY’S Newmark J-School and Northwestern University’s Medill School.
 
-For the new 2026–2027 academic year, OpenAI is collaborating closely with the Tow-Knight Center for Journalism Futures at the Newmark J-School and the Medill's Knight Lab, two of the leaders in journalism and technology in the country, and providing more than 400 ChatGPT Edu <sup>subscriptions to interested graduate students and faculty at those schools.</sup>
+For the new 2026–2027 academic year, OpenAI is collaborating closely with the Tow-Knight Center for Journalism Futures at the Newmark J-School and the Medill's Knight Lab, two of the leaders in journalism and technology in the country, and providing more than 400 ChatGPT Edu<sup>[1](https://openai.com#citation-bottom-1)</sup> subscriptions to interested graduate students and faculty at those schools.
 
 Journalism students entering classrooms this year are preparing to enter one of the most dynamic and difficult moments in the history of the news industry. AI is helping reporters, editors, and business teams analyze public records faster, translate stories for broader audiences, uncover patterns in large datasets, search archives, improve reader experiences, assist in marketing, build new products, and spend more time on the work that matters most: reporting, verification, storytelling, strengthening business, and serving communities.
 
@@ -28,11 +28,15 @@ For journalism schools, this creates an important opportunity. Students should g
 
 The Tow-Knight Center at the Newmark J-School and the Knight Labs at Medill are the first partners in this latest phase of OpenAI’s commitment to journalism, and additional efforts are already underway to expand support across the journalism education ecosystem.
 
+## Giving journalism students practical experience with AI
+
 AI can help journalism students work more ambitiously. It can support deeper investigations, faster analysis, stronger brainstorming, new storytelling formats, and more pointed questioning.
 
 But access to the technology alone is not enough. Students need opportunities to experiment, develop responsible workflows, understand its limitations, and learn where human judgment matters most.
 
 Through this program, the Tow-Knight Center and the Knight Lab will help students at the Newmark J-School and Medill explore how AI can support their work while preserving the essential roles of reporters, editors, producers, and newsroom leaders.
+
+## Building on years of investment in journalism
 
 This new initiative builds on OpenAI’s yearslong and ongoing support of the journalism ecosystem, which includes:
 
@@ -43,6 +47,8 @@ This new initiative builds on OpenAI’s yearslong and ongoing support of the jo
 
 The new Tow-Knight Center and Knight Lab program at the Newmark J-School and Medill program builds on these efforts and expands this work further upstream: helping future journalists build the skills, fluency, and confidence they will need before they enter the newsroom.
 
+## Supporting the full journalism ecosystem
+
 Enabling Newmark J-School and Medill students and faculty is the latest step as OpenAI extends its broad, multi-faceted collaborations with news industry leaders. Additional phases are actively being developed to expand tools, training, partnerships, shared learning, and practical enablement across the journalism industry. This work builds on OpenAI’s early support of journalism and education. In 2023, OpenAI provided a grant to help launch the Ethics and Journalism Initiative at NYU’s Arthur L. Carter Journalism Institute that studies, among other things, AI and journalism.
 
 It continues the dialogues and collaborations across the industry. Just this year, for instance, OpenAI has hosted meetings with journalists and given trainings at the National Association of Black Journalists conference, National Association of Hispanic Journalists conference, Asian American Journalists Association conference, and NLGJA: The Association of LGBTQ+ Journalists conference. These convenings brought together reporters, editors, producers, students, educators, newsroom leaders, and media entrepreneurs from communities that have long shaped how journalism serves different audiences.
@@ -50,6 +56,8 @@ It continues the dialogues and collaborations across the industry. Just this yea
 At these conferences, OpenAI has listened to journalists’ needs, shared hands-on examples, and helped reporters explore practical ways to use AI in their daily work. That engagement has also informed the continued expansion of [<u>OpenAI Academy for News Organizations</u>(opens in a new window)](https://academy.openai.com/home/clubs/news-organizations-b9osl/overview?linkMenu=News%2520organizations), a learning hub with practical training, newsroom-relevant use cases, playbooks, and real-world examples for journalists and publishers using AI.
 
 Together, these educational collaborations, professional partnerships, and industry conferences are helping shape the next phases of OpenAI’s journalism work—ensuring the deployment and use of AI is grounded in the real needs and experiences of the people building the future of news.
+
+## Author
 
 ## Keep reading
 

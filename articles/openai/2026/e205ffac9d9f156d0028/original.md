@@ -6,9 +6,11 @@ Source: https://openai.com/index/unlocking-the-codex-harness
 
 By Celia Chen, Member of the Technical Staff
 
-OpenAI’s coding agent Codex exists across many different surfaces: [the web app(opens in a new window)](https://chatgpt.com/codex), [the CLI(opens in a new window)](https://github.com/openai/codex), [the IDE extension(opens in a new window)](https://developers.openai.com/codex/ide/), and [the new Codex macOS app](https://openai.com/index/introducing-the-codex-app/). Under the hood, they’re all powered by the same Codex harness—the agent loop and logic that underlies all Codex experiences. The critical link between them? The [Codex App Server(opens in a new window)](https://developers.openai.com/codex/app-server), a client-friendly, bidirectional JSON-RPC <sup>API.</sup>
+OpenAI’s coding agent Codex exists across many different surfaces: [the web app(opens in a new window)](https://chatgpt.com/codex), [the CLI(opens in a new window)](https://github.com/openai/codex), [the IDE extension(opens in a new window)](https://developers.openai.com/codex/ide/), and [the new Codex macOS app](https://openai.com/index/introducing-the-codex-app/). Under the hood, they’re all powered by the same Codex harness—the agent loop and logic that underlies all Codex experiences. The critical link between them? The [Codex App Server(opens in a new window)](https://developers.openai.com/codex/app-server), a client-friendly, bidirectional JSON-RPC<sup>[1](https://openai.com#citation-bottom-1)</sup> API.
 
 In this post, we’ll introduce the Codex App Server; we’ll share our learnings so far on the best ways to bring Codex’s capabilities into your product to help your users supercharge their workflows. We’ll cover the App Server’s architecture and protocol and how it integrates with different Codex surfaces, as well as tips on leveraging Codex, whether you want to turn Codex into a code reviewer, an SRE agent, or a coding assistant.
+
+## Origin of the App Server
 
 Before diving into architecture, it’s helpful to know the App Server’s backstory. Initially, the App Server was a practical way to reuse the Codex harness across products that gradually evolved into our standard protocol.
 
@@ -17,6 +19,8 @@ Codex CLI started as a TUI (terminal user interface), meaning Codex is accessed 
 As Codex adoption grew over the next few months, internal teams and external partners wanted the ability to embed the same harness in their own products in order to accelerate their users’ software development workflows. For example, JetBrains and Xcode wanted an IDE-grade agent experience, while the Codex desktop app needed to orchestrate many Codex agents in parallel. Those demands pushed us to design a platform surface that both our products and partner integrations could safely depend on over time. It needed to be easy to integrate and backward compatible, meaning we could evolve the protocol without breaking existing clients.
 
 Next, we’ll walk through how we designed the architecture and protocol so different clients can use the same harness.
+
+## Inside the Codex harness
 
 First, let’s zoom in on what’s inside the Codex harness and how the Codex App Server exposes it to clients. In our last Codex [blog](https://openai.com/index/unrolling-the-codex-agent-loop/), we broke down the core agent loop that orchestrates the interaction between the user, the model, and the tools. This is the core logic of the Codex harness, but there’s more to the full agent experience:
 
@@ -35,6 +39,8 @@ The App Server is both the JSON-RPC protocol between the client and the server a
 One client request can result in many event updates, and these detailed events are what allow us to build a rich UI on top of the App Server. Furthermore, the stdio reader and the Codex message processor serve as the translation layer between the client and Codex core threads. They translate client JSON-RPC requests into Codex core operations, listen to Codex core’s internal event stream, and then transform those low-level events into a small set of stable, UI-ready JSON-RPC notifications.
 
 The JSON-RPC protocol between the client and the App Server is fully bidirectional. A typical thread has a client request and many server notifications. In addition, the server can initiate requests when the agent needs input, like an approval, and then pause the turn until the client responds.
+
+## The conversation primitives
 
 Next, we’ll break down the conversation primitives, the building blocks of the App Server protocol. Designing an API for an agent loop is tricky because the user/agent interaction is not a simple request/response. One user request can unfold into a structured sequence of actions that the client needs to represent faithfully: the user’s input, the agent’s incremental progress, artifacts produced along the way (e.g., diffs). To make that interaction stream easy to integrate and resilient across UIs, we landed on three core primitives with clear boundaries and lifecycles:
 
@@ -66,11 +72,15 @@ In the end, the server sends an agent message and then ends the turn with `turn/
 
 The messages in the diagram are simplified for readability. If you want to see the JSON for a full turn, you can run the test client from the Codex CLI repo:
 
+## Integrating with clients
+
 Now, let’s look at how different client surfaces embed Codex via the App Server. We’ll cover three patterns: local apps and IDEs, Codex web runtime, and the TUI.
 
 Across all three, the transport is JSON-RPC over stdio (JSONL). JSON-RPC makes it straightforward to build client bindings in the language of your choice. Codex surfaces and partner integrations have implemented App Server clients in languages including Go, Python, TypeScript, Swift, and Kotlin. For TypeScript, you can generate definitions directly from the Rust protocol by running:
 
 For other languages, you can generate a JSON Schema bundle and feed it into your preferred code generator by running:
+
+#### Local Apps & IDEs
 
 ![Screenshot of VS Code with the Codex extension running. A Rust test file is open, and below it the Codex panel describes running just fmt and cargo test -p codex-app-server, reporting that formatting and tests are in progress while awaiting a final pass/fail result.](https://images.ctfassets.net/kftzwdyauwt9/46bjlIFmumPZzRomG8CXUd/214fc14abb82d59a11a29926524a585f/OAI_Unlocking_the_Codex_harness_Codex_integration_in_VS_Code.png?w=3840&q=90&fm=webp)
 
@@ -78,11 +88,15 @@ Local clients typically bundle or fetch a platform-specific App Server binary, l
 
 Not every integration can ship client updates frequently. Some partners like Xcode decouple release cycles by keeping the client stable and allowing it to point to a newer App Server binary when needed. That way they can adopt server-side improvements (for example, better auto-compaction in Codex core or newly supported config keys) and roll out bug fixes without waiting for a client release. The App Server’s JSON-RPC surface is designed to be backward compatible, so older clients can talk to newer servers safely.
 
+#### Codex Web
+
 ![Screenshot of a Codex web interface showing an update titled “Update login success message.” The left panel summarizes changes, tests, and modified files, while the right panel displays a code diff for login.rs with updated login success message phrasing.](https://images.ctfassets.net/kftzwdyauwt9/2DuXipFbMbPQy01hANRb72/28c8330864f1111b3561339d59221ed9/OAI_Unlocking_the_Codex_harness_Codex_web.png?w=3840&q=90&fm=webp)
 
-Codex Web uses the Codex harness, but runs it in a container environment. A worker provisions a container with the checked-out workspace, launches the App Server binary inside it, and maintains a long-lived JSON-RPC over stdio <sup>channel. The web app (running in the user’s browser tab) talks to the Codex backend over HTTP and SSE, which streams task events produced by the worker. This keeps the browser-side UI lightweight while still giving us a consistent runtime across desktop and web.</sup>
+Codex Web uses the Codex harness, but runs it in a container environment. A worker provisions a container with the checked-out workspace, launches the App Server binary inside it, and maintains a long-lived JSON-RPC over stdio<sup>[2](https://openai.com#citation-bottom-2)</sup> channel. The web app (running in the user’s browser tab) talks to the Codex backend over HTTP and SSE, which streams task events produced by the worker. This keeps the browser-side UI lightweight while still giving us a consistent runtime across desktop and web.
 
 Because web sessions are ephemeral (tabs close, networks drop), the web app cannot be the source of truth for long-running tasks. Keeping state and progress on the server means work continues even if the tab disappears. The streaming protocol and saved thread sessions make it easy for a new session to reconnect, pick up where it left off, and catch up without rebuilding state in the client.
+
+#### TUI/Codex CLI
 
 ![Screenshot of a terminal running the Codex CLI. It shows the OpenAI Codex banner with model gpt-5.2-codex medium, a user command “explain app server to me,” and a “Working” status. Below, a suggestion appears: “write tests for @filename,” with options for shortcuts.](https://images.ctfassets.net/kftzwdyauwt9/3jOA1oFRDJ8qbotZnCvlV6/c899a5997d295f2b820bde4f003afdbd/OAI_Unlocking_the_Codex_harness_Codex_CLI.png?w=3840&q=90&fm=webp)
 
@@ -90,21 +104,46 @@ Historically, the TUI was a “native” client that ran in the same process as 
 
 Now that the App Server exists, we plan to [refactor the TUI(opens in a new window)](https://github.com/openai/codex/pull/10192) to use it so it behaves like any other client: launch an App Server child process, speak JSON-RPC over stdio, and render the same streaming events and approvals. This unlocks workflows where the TUI can connect to a Codex server running on a remote machine, keeping the agent close to compute and continuing work even if the laptop sleeps or disconnects, while still delivering live updates and controls locally.
 
+## Choosing the right protocol
+
 Codex App Server will be the first-class integration method we maintain moving forward, but there are also other methods with more limited functionality. By default, we’d recommend that clients use Codex App Server to integrate with Codex, but it’s worth taking a look at different integration methods and understanding their pros and cons. Below are the most common ways to drive Codex and when each might be a good fit.
+
+### JSON-RPC protocols
+
+#### Codex as an MCP server
 
 Run [`codex mcp-server`(opens in a new window)](https://developers.openai.com/codex/guides/agents-sdk/) and connect from any MCP client that supports stdio servers (e.g., [OpenAI Agents SDK(opens in a new window)](https://openai.github.io/openai-agents-js/)). This is a good fit if you already have an MCP-based workflow and want to invoke Codex as a callable tool. The downside is that you only get what MCP exposes, so Codex-specific interactions that rely on richer session semantics (e.g., diff updates) may not map cleanly through MCP endpoints.
 
+#### Cross-provider agent harness protocols
+
 Some ecosystems offer a portable interface that can target multiple model providers and runtimes. This can be a good fit if you want one abstraction that coordinates multiple agents. The tradeoff is that these protocols often converge on the common subset of capabilities, which can make richer interactions harder to represent, especially when provider-specific tool and session semantics matter. This space is evolving quickly, and we expect that more common standards will emerge as we figure out the best primitives to represent real-world agent workflows ([skills(opens in a new window)](https://agentskills.io/home) is a good example of this).
 
+#### Codex App Server
+
 Choose the App Server when you want the full Codex harness exposed as a stable, UI-friendly event stream. You get both the full functionality of the agent loop and other supporting features like Sign in with ChatGPT, model discovery, and configuration management. The main cost is integration work, since you need to build the client-side JSON-RPC binding in your language. In practice, however, Codex is able to do a lot of the heavy lifting if you feed it the JSON schema and documentation. Many teams we worked with were able to make to a working integration quickly using Codex.
+
+### Other ways to Embed Codex
 
 A lightweight, scriptable CLI mode for one-off tasks and CI runs. It’s a good fit for automation and pipelines where you want a single command to run to completion non-interactively, stream structured output for logs, and exit with a clear success or failure signal.
 
 A TypeScript library for programmatically controlling local Codex agents from within your own application. It’s best when you want a native library interface for server-side tools and workflows without building a separate JSON-RPC client. Since it shipped earlier than the App Server, it currently supports fewer languages and a smaller surface area. If there is developer interest, we may add additional SDKs that wrap the App Server protocol so teams can cover more of the harness surface without writing JSON-RPC bindings.
 
+## Taking this forward
+
 In this post, we shared how we approach designing a new standard for interacting with agents and how to turn the Codex harness into a stable, client-friendly protocol. We covered how the App Server exposes Codex core, lets clients drive the full agent loop, and powers a wide range of surfaces including the TUI, local IDE integrations, and the web runtime.
 
 If this sparked ideas for integrating Codex into your own workflows, it’s worth giving App Server a try. All the source code lives in the Codex CLI open-source [repo(opens in a new window)](https://github.com/openai/codex/blob/main/codex-rs/app-server/README.md). Feel free to share your feedback and feature requests. We’re excited to hear from you and to keep making agents more accessible to everyone.
+
+## Author
+
+## Acknowledgements
+
+Special thanks to Michael Bolin, Owen Lin, Eric Traut, and Rasmus Rygaard, who contributed to this post, and to the entire Codex team that worked on the App Server.
+
+## Footnotes
+
+1. 1
+2. 2
 
 ## Keep reading
 

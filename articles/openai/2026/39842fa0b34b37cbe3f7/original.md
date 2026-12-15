@@ -18,6 +18,8 @@ The lab’s deep-learning models are trained to recognize patterns in biological
 
 Alongside its own AI models, the lab uses ChatGPT and Codex to brainstorm hypotheses, write and refine code, process datasets, analyze results, and connect ideas across scientific disciplines.
 
+## Exploring biology’s unread spaces
+
 Only a fraction of a genome has a clearly understood function, and fewer still encode molecules that can fight infectious microbes. The challenge is to identify patterns that make a molecule functional, or biologically active, then determine which have the potential to combat infectious microbes.
 
 Scientists have long searched for antimicrobials in plants, animals, microbes, insects, water, and soil. They collect samples, isolate or predict candidate molecules, and test them in an iterative process that can take years.
@@ -33,6 +35,8 @@ Scientists must first confirm that a candidate molecule kills the target microbe
 Further tests assess the dose at which the candidate becomes toxic, how readily microbes develop resistance to the molecule, and how the candidate moves through the body. Teams also determine a reliable way to manufacture the molecule. Candidates that clear these hurdles still face regulatory review and clinical trials before they can reach patients as approved antimicrobial drugs.
 
 For de la Fuente, this is why AI and laboratory biology must advance together. “Ground-truth experiments are essential to validate AI predictions,” he said. “This will be critical in the life sciences in the years to come if we are to continue scratching the surface of our understanding of biology, which is the most complex thing out there.”
+
+## A continually evolving collaborator
 
 His lab explores the genomes of living and extinct organisms for candidate molecules. Searching those genomes, understanding how their encoded proteins form and function, and determining what those molecules do requires expertise spanning several fields.
 

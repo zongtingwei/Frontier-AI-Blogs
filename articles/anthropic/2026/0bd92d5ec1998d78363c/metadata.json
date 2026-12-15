@@ -1,0 +1,61 @@
+{
+  "id": "0bd92d5ec1998d78363c",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T16:53:16+00:00",
+  "url": "https://www.anthropic.com/institute/scaling-agents",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15T07:30:36.665Z",
+  "title": "Evidence from scaling agents at Anthropic",
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T16:54:15+00:00",
+  "published_at": "2026-12-15",
+  "date_source": "time_element",
+  "modified_at": null,
+  "canonical_url": "https://www.anthropic.com/institute/scaling-agents",
+  "description": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.",
+  "author": null,
+  "resources": [
+    "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+    "https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "label": "Full report"
+    },
+    {
+      "url": "https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf",
+      "label": "One-page summary"
+    },
+    {
+      "url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "label": "full report"
+    },
+    {
+      "url": "https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf",
+      "label": "one-page summary"
+    }
+  ],
+  "language": "en",
+  "content_hash": "896bc17b626e9bb66a054c7bd77b8f619b5b914c5e58b73c32d23eda5dbd9a09",
+  "word_count": 6032,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/institute/scaling-agents",
+  "last_checked_at": "2026-12-15T16:54:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-15T16:54:16+00:00",
+  "content_updated_at": "2026-12-15T16:54:16+00:00",
+  "path": "articles/anthropic/2026/0bd92d5ec1998d78363c"
+}

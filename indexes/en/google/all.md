@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/all.md)
 
-**6,898 blog posts** · English summaries and archived originals
+**6,901 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 1,022 |
+| [2026](#2026) | 1,025 |
 | [2025](#2025) | 870 |
 | [2024](#2024) | 543 |
 | [2023](#2023) | 470 |
@@ -33,13 +33,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 1,022 blog posts</summary>
+<summary>View 1,025 blog posts</summary>
 
 <details>
-<summary><strong>2026-12 (1–25 / 67)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (1–25 / 70)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;15 | [3 things we learned from 60 million AI interactions](../../../articles/google/2026/b0ddd4a0b8bbb833b466/original.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026) | — |
+| 2026&#8209;12&#8209;15 | [How scientists really use AI, according to new data](../../../articles/google/2026/8ab900543df3dcc01ff4/original.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026) | — |
+| 2026&#8209;12&#8209;15 | [Expanded nested filtering across Google Workspace log events in the Admin console](../../../articles/google/2026/242a079b630ec9687919/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html) | — |
 | 2026&#8209;12&#8209;14 | [Google Meet web homepage adds dark mode and meeting actions](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html) | [Chinese](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.md) |
 | 2026&#8209;12&#8209;14 | [Google Calendar adds temporary display time zones](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) | [Chinese](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) |
 | 2026&#8209;12&#8209;14 | [Workspace Studio adds per-step approvals, Gmail label triggers, and webhook headers](../../../articles/google/2026/ad5d31ec7383508e6735/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) | [Chinese](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) |
@@ -62,17 +65,17 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;10 | [Google Drive Adds Native Interactive HTML Previews](../../../articles/google/2026/745d93d9232a23eb7a87/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) | [Chinese](../../../articles/google/2026/745d93d9232a23eb7a87/README.md) |
 | 2026&#8209;12&#8209;10 | [Ten Ways to Use Google Intelligent Eyewear](../../../articles/google/2026/6eb36c86d1ffa25055c5/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf) | [Chinese](../../../articles/google/2026/6eb36c86d1ffa25055c5/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini Transcribe 1 Models Improve Real-Time and Batch Transcription](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) | [Chinese](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.md) |
-| 2026&#8209;12&#8209;10 | [Sixteen Teams Apply AI to Climate, Agriculture, and Conservation](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) | [Chinese](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.md) |
-| 2026&#8209;12&#8209;10 | [Edit Google Drive HTML Files in Google Sites](../../../articles/google/2026/21926308384847de56db/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html) | [Chinese](../../../articles/google/2026/21926308384847de56db/README.md) |
-| 2026&#8209;12&#8209;10 | [SynthID Detector Adds C2PA Content Credential Checks](../../../articles/google/2026/1da7d8d014844a5c3612/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector) | [Chinese](../../../articles/google/2026/1da7d8d014844a5c3612/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (26–50 / 67)</strong> · 25 blog posts</summary>
+<summary><strong>2026-12 (26–50 / 70)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;10 | [Sixteen Teams Apply AI to Climate, Agriculture, and Conservation](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) | [Chinese](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.md) |
+| 2026&#8209;12&#8209;10 | [Edit Google Drive HTML Files in Google Sites](../../../articles/google/2026/21926308384847de56db/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html) | [Chinese](../../../articles/google/2026/21926308384847de56db/README.md) |
+| 2026&#8209;12&#8209;10 | [SynthID Detector Adds C2PA Content Credential Checks](../../../articles/google/2026/1da7d8d014844a5c3612/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector) | [Chinese](../../../articles/google/2026/1da7d8d014844a5c3612/README.md) |
 | 2026&#8209;12&#8209;10 | [Gemini App Introduces Installable Skill and App Plugins](../../../articles/google/2026/1d90a99ba11b1bfd24c5/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html) | [Chinese](../../../articles/google/2026/1d90a99ba11b1bfd24c5/README.md) |
 | 2026&#8209;12&#8209;09 | [AI partnerships advance cancer mutation detection, screening, and drug-resistance research](../../../articles/google/2026/e8d11c27e3805af3083d/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships) | [Chinese](../../../articles/google/2026/e8d11c27e3805af3083d/README.md) |
 | 2026&#8209;12&#8209;09 | [Google AI Ultra pilot connects to eligible third-party coding agents](../../../articles/google/2026/e472e806ce2378d49626/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) | [Chinese](../../../articles/google/2026/e472e806ce2378d49626/README.md) |
@@ -95,17 +98,17 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;12&#8209;07 | [View Student Information System assignment grades in Google Classroom analytics](../../../articles/google/2026/3fadcd434b2a6df26a42/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html) | [Chinese](../../../articles/google/2026/3fadcd434b2a6df26a42/README.md) |
 | 2026&#8209;12&#8209;07 | [Sheets canvas is now available in 28 additional languages](../../../articles/google/2026/1c3f73673a567d1ddee9/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html) | [Chinese](../../../articles/google/2026/1c3f73673a567d1ddee9/README.md) |
 | 2026&#8209;12&#8209;04 | [Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides](../../../articles/google/2026/281cc853e3533138816d/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html) | [Chinese](../../../articles/google/2026/281cc853e3533138816d/README.md) |
-| 2026&#8209;12&#8209;04 | [Google Workspace Weekly Recap - December 4, 2026](../../../articles/google/2026/23dd1413b3689259fa44/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) | [Chinese](../../../articles/google/2026/23dd1413b3689259fa44/README.md) |
-| 2026&#8209;12&#8209;04 | [Use file upload questions in Google Forms stored in shared drives](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html) | [Chinese](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.md) |
-| 2026&#8209;12&#8209;03 | [Redesigned homepage agenda for Google Meet hardware devices](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html) | [Chinese](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-12 (51–67 / 67)</strong> · 17 blog posts</summary>
+<summary><strong>2026-12 (51–70 / 70)</strong> · 20 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;04 | [Google Workspace Weekly Recap - December 4, 2026](../../../articles/google/2026/23dd1413b3689259fa44/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) | [Chinese](../../../articles/google/2026/23dd1413b3689259fa44/README.md) |
+| 2026&#8209;12&#8209;04 | [Use file upload questions in Google Forms stored in shared drives](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html) | [Chinese](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.md) |
+| 2026&#8209;12&#8209;03 | [Redesigned homepage agenda for Google Meet hardware devices](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html) | [Chinese](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.md) |
 | 2026&#8209;12&#8209;03 | [3 Gemini holiday trends — and prompts to try](../../../articles/google/2026/f72d1d40936600152823/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) | [Chinese](../../../articles/google/2026/f72d1d40936600152823/README.md) |
 | 2026&#8209;12&#8209;03 | [Catch up on missed meetings with video recaps in Google Meet](../../../articles/google/2026/e23eee3d5ba2848d0044/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html) | [Chinese](../../../articles/google/2026/e23eee3d5ba2848d0044/README.md) |
 | 2026&#8209;12&#8209;03 | [The latest AI news we announced in November 2026](../../../articles/google/2026/b609acd62fea23332e1a/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) | [Chinese](../../../articles/google/2026/b609acd62fea23332e1a/README.md) |

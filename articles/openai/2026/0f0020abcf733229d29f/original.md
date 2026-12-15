@@ -16,7 +16,7 @@ On November 10, OpenAI Academy, in collaboration with Caregiver Action Network, 
 - Atlanta, Georgia
 - Detroit, Michigan
 
-An OpenAI analysis estimates that more than 40 million weekly ChatGPT messages about healthcare in the U.S. ask about healthcare for someone else<sup>. At the workshops, participants will explore how ChatGPT can help with resource navigation, peer support, and caregiver support, including how to:</sup> 
+An OpenAI analysis estimates that more than 40 million weekly ChatGPT messages about healthcare in the U.S. ask about healthcare for someone else<sup>[1](https://openai.com#citation-bottom-1)</sup>. At the workshops, participants will explore how ChatGPT can help with resource navigation, peer support, and caregiver support, including how to:
 
 - organize caregiver schedules and checklists
 - turn trusted educational resources into plain-language materials

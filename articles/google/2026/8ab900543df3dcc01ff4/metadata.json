@@ -1,0 +1,54 @@
+{
+  "id": "8ab900543df3dcc01ff4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T16:53:24+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15",
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T16:54:15+00:00",
+  "title": "How scientists really use AI, according to new data",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+  "description": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+  "author": {
+    "@type": "Person",
+    "name": "Mihai Codreanu"
+  },
+  "resources": [
+    "https://ai.google/static/documents/AI-in-Science.pdf",
+    "https://ai.google/static/documents/AIinScience2.0.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/AIinScience2.0.pdf",
+      "label": "AI in Science: Early Insights"
+    },
+    {
+      "url": "https://ai.google/static/documents/AI-in-Science.pdf",
+      "label": "earlier insights"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "edf166cedd4378d7c88ef5db0ddc5dd112e78c7a85fff8762db9e724022821d5",
+  "word_count": 840,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+  "last_checked_at": "2026-12-15T16:54:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-15T16:54:16+00:00",
+  "content_updated_at": "2026-12-15T16:54:16+00:00",
+  "path": "articles/google/2026/8ab900543df3dcc01ff4"
+}

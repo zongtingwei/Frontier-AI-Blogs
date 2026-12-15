@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:31.870Z",
+  "sitemap_lastmod": "2026-12-15T14:20:33.126Z",
   "title": "Measuring how AI agents handle everyday wet-lab science",
   "published_at": "2026-11-06",
-  "last_attempt_at": "2026-12-12T02:39:32+00:00",
+  "last_attempt_at": "2026-12-15T16:54:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -22,27 +22,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "59682842d78392e0701d19e4a7f5f201ebc2cefd59fb630069a6a5471116285d",
-  "word_count": 2680,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "We evaluated seven models on BioBasicsBench: GPT‑5.2, GPT‑5.4, GPT‑5.5, GPT‑5.6 Sol, GPT‑6.1 Sol, GPT‑6 Luna and GPT‑6 Astra.",
-    "life-sciences": "BioBasicsBench has 100 tasks across five areas of routine wet-lab work: protein methods, imaging and cytometry, quantification and assays, nucleic acid methods, and molecular cloning."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "63d6609ee0d1d3f32bf0bbbe1d9a419a0cec47ba8536372b91c2947faf6bb290",
+  "word_count": 2771,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-  "last_checked_at": "2026-12-12T02:39:37+00:00",
+  "last_checked_at": "2026-12-15T16:54:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:40+00:00",
-  "content_updated_at": "2026-11-13T05:07:40+00:00",
+  "content_updated_at": "2026-12-15T16:54:38+00:00",
   "path": "articles/openai/2026/5f721228af3682c2417b",
   "feed_published_at": "2026-11-06",
-  "classification_input_hash": "da6d6c763e4e6c2ef028d275488044a0de2e1fae2e2786d3ee754408598c986a",
   "resource_links": [
     {
       "url": "https://github.com/openai",

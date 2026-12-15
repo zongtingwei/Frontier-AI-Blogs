@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**853 blog posts** · English summaries and archived originals
+**822 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 380 |
+| [2026](#2026) | 349 |
 | [2025](#2025) | 191 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,7 +24,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 380 blog posts</summary>
+<summary>View 349 blog posts</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 20 blog posts</summary>
@@ -55,61 +55,47 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-11 (1–25 / 51)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 37)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;30 | [People must remain in control of the future](../../../articles/openai/2026/ed36a6f663ddfbb00cf6/README.en.md) | [↗](https://openai.com/index/people-must-remain-in-control-of-the-future) | [Chinese](../../../articles/openai/2026/ed36a6f663ddfbb00cf6/README.md) |
 | 2026&#8209;11&#8209;30 | [Netomi unlocks the agentic web for the enterprise](../../../articles/openai/2026/c342853d324ffd162b14/README.en.md) | [↗](https://openai.com/business/customer-stories/netomi-2026) | [Chinese](../../../articles/openai/2026/c342853d324ffd162b14/README.md) |
-| 2026&#8209;11&#8209;24 | [GPT-6 models demonstrate intrinsic protein-design capabilities](../../../articles/openai/2026/ac2f786b30f6d45772c4/README.en.md) | [↗](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) | [Chinese](../../../articles/openai/2026/ac2f786b30f6d45772c4/README.md) |
 | 2026&#8209;11&#8209;24 | [Production monitoring with Codex](../../../articles/openai/2026/a285414248d17b0c6822/README.en.md) | [↗](https://developers.openai.com/blog/production-monitoring-with-codex) | [Chinese](../../../articles/openai/2026/a285414248d17b0c6822/README.md) |
 | 2026&#8209;11&#8209;24 | [How iFood scales coding agents across 15,000 repositories](../../../articles/openai/2026/89a905d5eae9fa3ef5a8/README.en.md) | [↗](https://openai.com/business/customer-stories/ifood) | [Chinese](../../../articles/openai/2026/89a905d5eae9fa3ef5a8/README.md) |
 | 2026&#8209;11&#8209;23 | [Building security review into your SDLC with Codex Security](../../../articles/openai/2026/e8c73626679201e23c0e/README.en.md) | [↗](https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security) | [Chinese](../../../articles/openai/2026/e8c73626679201e23c0e/README.md) |
-| 2026&#8209;11&#8209;23 | [OpenAI and Cisco introduce Shirudo](../../../articles/openai/2026/b0689cf87ab570a441c8/README.en.md) | [↗](https://openai.com/index/introducing-shirudo) | [Chinese](../../../articles/openai/2026/b0689cf87ab570a441c8/README.md) |
 | 2026&#8209;11&#8209;23 | [Richpanel helps companies automate 50% of support in 30 days](../../../articles/openai/2026/1259b534687dd8b31711/README.en.md) | [↗](https://openai.com/business/customer-stories/richpanel-ai-customer-support) | [Chinese](../../../articles/openai/2026/1259b534687dd8b31711/README.md) |
 | 2026&#8209;11&#8209;22 | [Perplexity and Intelligence](../../../articles/openai/2026/1a10f1676d46fc01a909/README.en.md) | [↗](https://openai.com/index/perplexity-and-intelligence) | [Chinese](../../../articles/openai/2026/1a10f1676d46fc01a909/README.md) |
-| 2026&#8209;11&#8209;20 | [Can AI help scientists identify promising drug candidates?](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.en.md) | [↗](https://openai.com/index/introducing-medchembench) | [Chinese](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) |
 | 2026&#8209;11&#8209;20 | [How I stay in the flow with Ultrafast](../../../articles/openai/2026/a7656926765155cf4a82/README.en.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) | [Chinese](../../../articles/openai/2026/a7656926765155cf4a82/README.md) |
 | 2026&#8209;11&#8209;20 | [Hebbia sees improvements in financial research with GPT-6 Astra](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.en.md) | [↗](https://openai.com/business/customer-stories/hebbia) | [Chinese](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) |
 | 2026&#8209;11&#8209;20 | [Combatting Adversarial Distillation](../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.en.md) | [↗](https://openai.com/index/combatting-adversarial-distillation) | [Chinese](../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.md) |
 | 2026&#8209;11&#8209;20 | [Time awareness and async input for personal agents](../../../articles/openai/2026/53667231565195567351/README.en.md) | [↗](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) | [Chinese](../../../articles/openai/2026/53667231565195567351/README.md) |
 | 2026&#8209;11&#8209;19 | [Prompting GPT-Live for languages and regional accents](../../../articles/openai/2026/ae9f706a66d5f1b1e44c/README.en.md) | [↗](https://developers.openai.com/blog/prompting-multilingual-voice-agents) | [Chinese](../../../articles/openai/2026/ae9f706a66d5f1b1e44c/README.md) |
-| 2026&#8209;11&#8209;19 | [How OpenAI&#x27;s Performance Factory keeps ChatGPT fast](../../../articles/openai/2026/9342dbf934e428aa00c1/README.en.md) | [↗](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast) | [Chinese](../../../articles/openai/2026/9342dbf934e428aa00c1/README.md) |
-| 2026&#8209;11&#8209;18 | [Managing Frontier AI Risk: From Training to Deployment](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.en.md) | [↗](https://openai.com/index/managing-frontier-ai-risk) | [Chinese](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.md) |
-| 2026&#8209;11&#8209;18 | [Advancing chip design with OpenAI models](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.en.md) | [↗](https://openai.com/index/advancing-chip-design-with-our-models) | [Chinese](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.md) |
-| 2026&#8209;11&#8209;18 | [Inside the Codex sandbox](../../../articles/openai/2026/67952d9a918d2536a7bf/README.en.md) | [↗](https://openai.com/index/inside-the-codex-sandbox) | [Chinese](../../../articles/openai/2026/67952d9a918d2536a7bf/README.md) |
 | 2026&#8209;11&#8209;18 | [Research acceleration: The jagged frontier](../../../articles/openai/2026/58da586369f33999eb92/README.en.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) | [Chinese](../../../articles/openai/2026/58da586369f33999eb92/README.md) |
 | 2026&#8209;11&#8209;17 | [Astra for Law leads in legal intelligence benchmarks](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.en.md) | [↗](https://openai.com/index/astra-law-6-2) | [Chinese](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) |
 | 2026&#8209;11&#8209;17 | [Introducing GPT-6.2 Astra and Sol: Positioning, Benchmarks, and Pricing](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) | [Chinese](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) |
 | 2026&#8209;11&#8209;17 | [Strengthening NATO and allied cyber defenses with AI](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.en.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) | [Chinese](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) |
 | 2026&#8209;11&#8209;16 | [Strengthening the Fight Against Online Child Sexual Abuse with New Tools and Support](../../../articles/openai/2026/dd659f011024f04f24b0/README.en.md) | [↗](https://openai.com/index/strengthening-online-child-safety) | [Chinese](../../../articles/openai/2026/dd659f011024f04f24b0/README.md) |
-| 2026&#8209;11&#8209;16 | [OpenAI Announces Its First Phase of Embedded Assessments](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) | [Chinese](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-11 (26–50 / 51)</strong> · 25 blog posts</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;16 | [More ways to move care forward with ChatGPT for Healthcare](../../../articles/openai/2026/21e886491b30cfff0403/README.en.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | [Chinese](../../../articles/openai/2026/21e886491b30cfff0403/README.md) |
-| 2026&#8209;11&#8209;16 | [Advancing computer-use agents for healthcare teams](../../../articles/openai/2026/21b4758ab52123ac78ff/README.en.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) | [Chinese](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) |
-| 2026&#8209;11&#8209;15 | [A step toward defining the Standard Model on a lattice](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md) | [↗](https://openai.com/index/step-toward-defining-the-standard-model) | [Chinese](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md) |
 | 2026&#8209;11&#8209;13 | [Shield helps technicians hand off legacy portal work with OpenAI](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.en.md) | [↗](https://openai.com/business/customer-stories/shield) | [Chinese](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) |
-| 2026&#8209;11&#8209;13 | [Introducing ChatGPT Wallet](../../../articles/openai/2026/7d4d71d056da02862d0b/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) | [Chinese](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) |
 | 2026&#8209;11&#8209;12 | [Securing persistent agents like OpenClaw at OpenAI](../../../articles/openai/2026/d7726fc963b246408ee1/README.en.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) | [Chinese](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) |
 | 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../articles/openai/2026/67672a694e389b29af55/README.md) |
-| 2026&#8209;11&#8209;11 | [JioStar&#x27;s chief architect on AI discovery at 500M-user scale](../../../articles/openai/2026/55ff14dc4213127df72a/README.en.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) | [Chinese](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) |
 | 2026&#8209;11&#8209;10 | [Singapore Airlines elevates travel &amp; work with OpenAI technology](../../../articles/openai/2026/9092d5eb66f29547408d/README.en.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) | [Chinese](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) |
 | 2026&#8209;11&#8209;10 | [Cogent and OpenAI models build cyber defense factories for enterprises](../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
 | 2026&#8209;11&#8209;10 | [Pushing voice agents further: inside four GPT-Live builds](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) | [Chinese](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) |
 | 2026&#8209;11&#8209;09 | [Control Room: a centralized stop system for research model workloads](../../../articles/openai/2026/952d2516af2e905436ad/README.en.md) | [↗](https://openai.com/index/control-room) | [Chinese](../../../articles/openai/2026/952d2516af2e905436ad/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-11 (26–37 / 37)</strong> · 12 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;09 | [Building a retro handheld game with Codex and ModRetro Chromatic](../../../articles/openai/2026/69e94d3b69ad0a468545/README.en.md) | [↗](https://developers.openai.com/blog/build-a-game-with-modretro-chromatic) | [Chinese](../../../articles/openai/2026/69e94d3b69ad0a468545/README.md) |
 | 2026&#8209;11&#8209;09 | [CodeRabbit scales agentic software development and ships 20x more](../../../articles/openai/2026/02e9abf47eaf3fa01f98/README.en.md) | [↗](https://openai.com/index/coderabbit-codex-daybreak) | [Chinese](../../../articles/openai/2026/02e9abf47eaf3fa01f98/README.md) |
-| 2026&#8209;11&#8209;06 | [Measuring how AI agents handle everyday wet-lab science](../../../articles/openai/2026/5f721228af3682c2417b/README.en.md) | [↗](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) | [Chinese](../../../articles/openai/2026/5f721228af3682c2417b/README.md) |
 | 2026&#8209;11&#8209;05 | [Cult.fit builds operational muscle with Codex](../../../articles/openai/2026/bbd492caba72ca544b8b/README.en.md) | [↗](https://openai.com/index/cultfit-builds-with-codex) | [Chinese](../../../articles/openai/2026/bbd492caba72ca544b8b/README.md) |
 | 2026&#8209;11&#8209;05 | [GPT-6 Cyber: Advancing the frontier of aligned cybersecurity agents](../../../articles/openai/2026/14e90e72d3401ddf817f/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-cyber) | [Chinese](../../../articles/openai/2026/14e90e72d3401ddf817f/README.md) |
-| 2026&#8209;11&#8209;04 | [A thousand fewer paths to root](../../../articles/openai/2026/fbaa86a829ad59fd10c5/README.en.md) | [↗](https://openai.com/index/a-thousand-fewer-paths-to-root) | [Chinese](../../../articles/openai/2026/fbaa86a829ad59fd10c5/README.md) |
 | 2026&#8209;11&#8209;04 | [Daybreak Red was available to approved customers in AWS GovCloud (US-East) at the time](../../../articles/openai/2026/a3433e936d2c04bfa772/README.en.md) | [↗](https://openai.com/index/daybreak-red-aws-govcloud) | [Chinese](../../../articles/openai/2026/a3433e936d2c04bfa772/README.md) |
 | 2026&#8209;11&#8209;04 | [DevRev delivers autonomous self-service with GPT-6.1 Sol](../../../articles/openai/2026/981785a01550309d0739/README.en.md) | [↗](https://openai.com/index/devrev-enterprise-self-service) | [Chinese](../../../articles/openai/2026/981785a01550309d0739/README.md) |
 | 2026&#8209;11&#8209;04 | [Introducing Images 2.6](../../../articles/openai/2026/295354ff422b0d4db922/README.en.md) | [↗](https://openai.com/index/introducing-images-2-6) | [Chinese](../../../articles/openai/2026/295354ff422b0d4db922/README.md) |
@@ -117,20 +103,12 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;03 | [Accelerating engineering for the physical world](../../../articles/openai/2026/25493a43cba550c7fe81/README.en.md) | [↗](https://openai.com/index/accelerating-engineering-for-the-physical-world) | [Chinese](../../../articles/openai/2026/25493a43cba550c7fe81/README.md) |
 | 2026&#8209;11&#8209;02 | [LifeVal: Measuring AI Progress on Everyday Life Tasks](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.en.md) | [↗](https://openai.com/index/lifeval) | [Chinese](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) |
 | 2026&#8209;11&#8209;02 | [Qodo Builds Organizational Context into AI Code Review with Codex](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.en.md) | [↗](https://openai.com/index/qodo-codex-plugin) | [Chinese](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-11 (51–51 / 51)</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;02 | [Preparing our next security sprint to harden OpenAI](../../../articles/openai/2026/0d297090385ad5a72451/README.en.md) | [↗](https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai) | [Chinese](../../../articles/openai/2026/0d297090385ad5a72451/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-10 (1–25 / 44)</strong> · 25 blog posts</summary>
+<summary><strong>2026-10 (1–25 / 40)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -141,7 +119,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;26 | [Greptile takes bug detection beyond code review with GPT-6 Astra](../../../articles/openai/2026/a9c488820a62ac4adcd9/README.en.md) | [↗](https://openai.com/index/greptile-code-review-codex-astra) | [Chinese](../../../articles/openai/2026/a9c488820a62ac4adcd9/README.md) |
 | 2026&#8209;10&#8209;26 | [Working with academic communities to build scientific understanding](../../../articles/openai/2026/8eb6001a836a6e50b8fb/README.en.md) | [↗](https://openai.com/index/building-scientific-understanding-with-academic-communities) | [Chinese](../../../articles/openai/2026/8eb6001a836a6e50b8fb/README.md) |
 | 2026&#8209;10&#8209;26 | [GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases](../../../articles/openai/2026/7d972df501d01ba1f64a/README.en.md) | [↗](https://openai.com/index/gpt-6-1-sol-coderabbit-code-security) | [Chinese](../../../articles/openai/2026/7d972df501d01ba1f64a/README.md) |
-| 2026&#8209;10&#8209;26 | [How Ultrafast cut incident investigation from hours to minutes at OpenAI](../../../articles/openai/2026/742d30efdc4090c11a97/README.en.md) | [↗](https://openai.com/index/openai-cut-incident-investigation) | [Chinese](../../../articles/openai/2026/742d30efdc4090c11a97/README.md) |
 | 2026&#8209;10&#8209;26 | [GPT-6.1 Terra](../../../articles/openai/2026/35e334c198740f741663/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-1-terra) | [Chinese](../../../articles/openai/2026/35e334c198740f741663/README.md) |
 | 2026&#8209;10&#8209;23 | [Securing our frontier model training environment](../../../articles/openai/2026/f8c156dba7886826388b/README.en.md) | [↗](https://openai.com/index/securing-our-frontier-model-training-environment) | [Chinese](../../../articles/openai/2026/f8c156dba7886826388b/README.md) |
 | 2026&#8209;10&#8209;23 | [Anima uses GPT-6 and GPT-Live to help clinics cut call wait times by at least 75%](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.en.md) | [↗](https://openai.com/index/anima) | [Chinese](../../../articles/openai/2026/3b5a2a6a27ab5490f80a/README.md) |
@@ -159,15 +136,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;19 | [Advancing coding in low-resource programming languages](../../../articles/openai/2026/1dbe22633003a2af4fdd/README.en.md) | [↗](https://openai.com/index/low-resource-programming-languages) | [Chinese](../../../articles/openai/2026/1dbe22633003a2af4fdd/README.md) |
 | 2026&#8209;10&#8209;16 | [How Localiza reorganized work around generative AI](../../../articles/openai/2026/d3b9ba6f7bd01af06315/README.en.md) | [↗](https://openai.com/index/localiza-generative-ai) | [Chinese](../../../articles/openai/2026/d3b9ba6f7bd01af06315/README.md) |
 | 2026&#8209;10&#8209;16 | [Stack Overflow for Agents triples signups with ChatGPT plugin](../../../articles/openai/2026/9e63539289a31c8631b6/README.en.md) | [↗](https://openai.com/index/stack-overflow-chatgpt-plugin) | [Chinese](../../../articles/openai/2026/9e63539289a31c8631b6/README.md) |
+| 2026&#8209;10&#8209;15 | [Sullivan &amp; Cromwell brings legal expertise into agreement review](../../../articles/openai/2026/94eadcab22c41e356a1d/README.en.md) | [↗](https://openai.com/index/sullivan-cromwell) | [Chinese](../../../articles/openai/2026/94eadcab22c41e356a1d/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-10 (26–44 / 44)</strong> · 19 blog posts</summary>
+<summary><strong>2026-10 (26–40 / 40)</strong> · 15 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;10&#8209;15 | [Sullivan &amp; Cromwell brings legal expertise into agreement review](../../../articles/openai/2026/94eadcab22c41e356a1d/README.en.md) | [↗](https://openai.com/index/sullivan-cromwell) | [Chinese](../../../articles/openai/2026/94eadcab22c41e356a1d/README.md) |
 | 2026&#8209;10&#8209;15 | [Bringing GPT-Rosalind to academic research labs](../../../articles/openai/2026/32165ee6af8945a5bd83/README.en.md) | [↗](https://openai.com/index/introducing-the-rosalind-academic-plan) | [Chinese](../../../articles/openai/2026/32165ee6af8945a5bd83/README.md) |
 | 2026&#8209;10&#8209;14 | [Maintaining software with the GPT-6 family](../../../articles/openai/2026/ae464193ad63ce6d119d/README.en.md) | [↗](https://developers.openai.com/blog/maintaining-software-with-the-gpt-6-family) | [Chinese](../../../articles/openai/2026/ae464193ad63ce6d119d/README.md) |
 | 2026&#8209;10&#8209;14 | [How Third Moment Research runs 10,000 agents for 36+ hours](../../../articles/openai/2026/a8b8c31de898145e14c8/README.en.md) | [↗](https://openai.com/index/third-moment-research) | [Chinese](../../../articles/openai/2026/a8b8c31de898145e14c8/README.md) |
@@ -179,22 +156,18 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;08 | [Disrupting AI-enabled &quot;false front&quot; operations](../../../articles/openai/2026/d9e485b409fe8517ac6e/README.en.md) | [↗](https://openai.com/index/disrupting-ai-enabled-false-front-operations) | [Chinese](../../../articles/openai/2026/d9e485b409fe8517ac6e/README.md) |
 | 2026&#8209;10&#8209;08 | [Pollo AI turns creative ideas into campaigns with OpenAI](../../../articles/openai/2026/855092fba1df7e8a668b/README.en.md) | [↗](https://openai.com/index/pollo-ai) | [Chinese](../../../articles/openai/2026/855092fba1df7e8a668b/README.md) |
 | 2026&#8209;10&#8209;08 | [LegalOn halves Codex costs while maintaining development speed](../../../articles/openai/2026/45d6a2b79938283a07ca/README.en.md) | [↗](https://openai.com/index/legalon-halves-codex-costs) | [Chinese](../../../articles/openai/2026/45d6a2b79938283a07ca/README.md) |
-| 2026&#8209;10&#8209;07 | [GPT-6 and Intelligent UI for everyone](../../../articles/openai/2026/a097ef0d441a7216b7cd/README.en.md) | [↗](https://openai.com/index/gpt-6-for-everyone) | [Chinese](../../../articles/openai/2026/a097ef0d441a7216b7cd/README.md) |
-| 2026&#8209;10&#8209;06 | [Advancing computer use with Ironclad](../../../articles/openai/2026/f57eff9c23a4454b476b/README.en.md) | [↗](https://openai.com/index/advancing-computer-use-with-ironclad) | [Chinese](../../../articles/openai/2026/f57eff9c23a4454b476b/README.md) |
 | 2026&#8209;10&#8209;06 | [How Jump Trading is scaling quant research with ChatGPT](../../../articles/openai/2026/ebb413cc5359756bf923/README.en.md) | [↗](https://openai.com/index/jump-trading) | [Chinese](../../../articles/openai/2026/ebb413cc5359756bf923/README.md) |
 | 2026&#8209;10&#8209;06 | [Sharing AI progress in mathematics](../../../articles/openai/2026/00427e47df5ef3064509/README.en.md) | [↗](https://openai.com/index/sharing-ai-progress-in-mathematics) | [Chinese](../../../articles/openai/2026/00427e47df5ef3064509/README.md) |
-| 2026&#8209;10&#8209;05 | [Our approach to EU text provenance rules](../../../articles/openai/2026/d2b5b29b4c8155256199/README.en.md) | [↗](https://openai.com/index/eu-text-provenance) | [Chinese](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) |
 | 2026&#8209;10&#8209;02 | [A Practical Guide to the GPT-6 Model Family](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.en.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) | [Chinese](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) |
 | 2026&#8209;10&#8209;02 | [Chatham scales its capital markets expertise with OpenAI](../../../articles/openai/2026/882596cbc7639eb42bf2/README.en.md) | [↗](https://openai.com/index/chatham-financial) | [Chinese](../../../articles/openai/2026/882596cbc7639eb42bf2/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-09 (1–25 / 49)</strong> · 25 blog posts</summary>
+<summary><strong>2026-09 (1–25 / 44)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;09&#8209;30 | [Disrupting a coordinated model-distillation campaign](../../../articles/openai/2026/90249c2a3882c6d31b88/README.en.md) | [↗](https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign) | [Chinese](../../../articles/openai/2026/90249c2a3882c6d31b88/README.md) |
 | 2026&#8209;09&#8209;29 | [Introducing dots](../../../articles/openai/2026/dec620cb7225d2434a9b/README.en.md) | [↗](https://openai.com/index/introducing-dots) | [Chinese](../../../articles/openai/2026/dec620cb7225d2434a9b/README.md) |
 | 2026&#8209;09&#8209;29 | [GPT-6.1 Sol](../../../articles/openai/2026/d6b9f5e651b1891e950e/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-1-sol) | [Chinese](../../../articles/openai/2026/d6b9f5e651b1891e950e/README.md) |
 | 2026&#8209;09&#8209;29 | [DevDay 2026 Recap](../../../articles/openai/2026/6071f63e21f6425413eb/README.en.md) | [↗](https://openai.com/index/devday-2026-recap) | [Chinese](../../../articles/openai/2026/6071f63e21f6425413eb/README.md) |
@@ -218,18 +191,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;09&#8209;21 | [V7 cuts costs 78% while boosting accuracy with GPT-5.6 Luna](../../../articles/openai/2026/d2871d486c61275aa183/README.en.md) | [↗](https://openai.com/index/v7) | [Chinese](../../../articles/openai/2026/d2871d486c61275aa183/README.md) |
 | 2026&#8209;09&#8209;21 | [Building standards for the next phase of AI](../../../articles/openai/2026/10538c022345675d1abd/README.en.md) | [↗](https://openai.com/index/building-standards-next-phase-ai) | [Chinese](../../../articles/openai/2026/10538c022345675d1abd/README.md) |
 | 2026&#8209;09&#8209;21 | [Advisory Group on Mathematics and Artificial Intelligence](../../../articles/openai/2026/08ffdb24bebd9aa2ffda/README.en.md) | [↗](https://openai.com/index/advisory-group-on-mathematics-and-ai) | [Chinese](../../../articles/openai/2026/08ffdb24bebd9aa2ffda/README.md) |
-| 2026&#8209;09&#8209;17 | [Introducing Astra for Law](../../../articles/openai/2026/192794312f979cbd50ee/README.en.md) | [↗](https://openai.com/index/astra-for-law) | [Chinese](../../../articles/openai/2026/192794312f979cbd50ee/README.md) |
+| 2026&#8209;09&#8209;16 | [Hex turns complex analysis into visual reports with GPT-6 Astra](../../../articles/openai/2026/27cd99b1dbe344203177/README.en.md) | [↗](https://openai.com/index/hex-gpt-6-astra) | [Chinese](../../../articles/openai/2026/27cd99b1dbe344203177/README.md) |
+| 2026&#8209;09&#8209;14 | [Perplexity trusts GPT-6 Astra with end-to-end systems](../../../articles/openai/2026/968c32634dc2a1cb83f0/README.en.md) | [↗](https://openai.com/index/perplexity-improving-accuracy-with-astra) | [Chinese](../../../articles/openai/2026/968c32634dc2a1cb83f0/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-09 (26–49 / 49)</strong> · 24 blog posts</summary>
+<summary><strong>2026-09 (26–44 / 44)</strong> · 19 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;09&#8209;16 | [Our framework for reporting model misalignment](../../../articles/openai/2026/f3899afd4d6a0a2de479/README.en.md) | [↗](https://openai.com/index/model-misalignment-reporting-framework) | [Chinese](../../../articles/openai/2026/f3899afd4d6a0a2de479/README.md) |
-| 2026&#8209;09&#8209;16 | [Hex turns complex analysis into visual reports with GPT-6 Astra](../../../articles/openai/2026/27cd99b1dbe344203177/README.en.md) | [↗](https://openai.com/index/hex-gpt-6-astra) | [Chinese](../../../articles/openai/2026/27cd99b1dbe344203177/README.md) |
-| 2026&#8209;09&#8209;14 | [Perplexity trusts GPT-6 Astra with end-to-end systems](../../../articles/openai/2026/968c32634dc2a1cb83f0/README.en.md) | [↗](https://openai.com/index/perplexity-improving-accuracy-with-astra) | [Chinese](../../../articles/openai/2026/968c32634dc2a1cb83f0/README.md) |
 | 2026&#8209;09&#8209;14 | [How Fyxer built an AI executive assistant people trust](../../../articles/openai/2026/7f82d995c515e5ba429e/README.en.md) | [↗](https://openai.com/index/fyxer) | [Chinese](../../../articles/openai/2026/7f82d995c515e5ba429e/README.md) |
 | 2026&#8209;09&#8209;11 | [Rethinking skills and prompts for GPT-6 Astra](../../../articles/openai/2026/dae8a87d79470879817e/README.en.md) | [↗](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra) | [Chinese](../../../articles/openai/2026/dae8a87d79470879817e/README.md) |
 | 2026&#8209;09&#8209;11 | [Cognition helps Devin test its own work with GPT-6 Astra](../../../articles/openai/2026/4aeb82da9975e2f5f564/README.en.md) | [↗](https://openai.com/index/cognition-devin-testing-with-astra) | [Chinese](../../../articles/openai/2026/4aeb82da9975e2f5f564/README.md) |
@@ -239,9 +210,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;09&#8209;09 | [GPT‑6 Astra: The next generation in intelligence for work](../../../articles/openai/2026/333ccaae81484d3a4e17/README.en.md) | [↗](https://openai.com/index/gpt-6-astra-next-generation-work) | [Chinese](../../../articles/openai/2026/333ccaae81484d3a4e17/README.md) |
 | 2026&#8209;09&#8209;08 | [The Work Now Within Reach](../../../articles/openai/2026/a00fc889a2dd293b4204/README.en.md) | [↗](https://openai.com/index/the-work-now-within-reach) | [Chinese](../../../articles/openai/2026/a00fc889a2dd293b4204/README.md) |
 | 2026&#8209;09&#8209;08 | [How GPT-5.6 Sol helps run quantum computing experiments](../../../articles/openai/2026/503e9c2326e78f3e5469/README.en.md) | [↗](https://openai.com/index/codex-quantum-computing-experiments) | [Chinese](../../../articles/openai/2026/503e9c2326e78f3e5469/README.md) |
-| 2026&#8209;09&#8209;08 | [On the Navier–Stokes Millennium Prize Problem](../../../articles/openai/2026/2c827cba158d2f26e6e9/README.en.md) | [↗](https://openai.com/index/navier-stokes-solution) | [Chinese](../../../articles/openai/2026/2c827cba158d2f26e6e9/README.md) |
 | 2026&#8209;09&#8209;08 | [Introducing ChatGPT Images 2.5](../../../articles/openai/2026/1dcea8b0f8acab144d94/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-images-2-5) | [Chinese](../../../articles/openai/2026/1dcea8b0f8acab144d94/README.md) |
-| 2026&#8209;09&#8209;06 | [An Alien Mind](../../../articles/openai/2026/e0f75446731d598ce3aa/README.en.md) | [↗](https://openai.com/index/an-alien-mind) | [Chinese](../../../articles/openai/2026/e0f75446731d598ce3aa/README.md) |
 | 2026&#8209;09&#8209;06 | [Research acceleration: The view inside OpenAI](../../../articles/openai/2026/3784d7aba9718af9aa19/README.en.md) | [↗](https://openai.com/index/research-acceleration-view-inside-openai) | [Chinese](../../../articles/openai/2026/3784d7aba9718af9aa19/README.md) |
 | 2026&#8209;09&#8209;04 | [Building games with Astra](../../../articles/openai/2026/e05814fb818cf860cebf/README.en.md) | [↗](https://developers.openai.com/blog/how-to-build-games-with-astra) | [Chinese](../../../articles/openai/2026/e05814fb818cf860cebf/README.md) |
 | 2026&#8209;09&#8209;03 | [Daybreak for Frontline Defenders: $1B to protect essential services](../../../articles/openai/2026/fc40ddafdd41e0cc6b8e/README.en.md) | [↗](https://openai.com/index/daybreak-for-frontline-defenders) | [Chinese](../../../articles/openai/2026/fc40ddafdd41e0cc6b8e/README.md) |
@@ -255,7 +224,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-08 (1–25 / 26)</strong> · 25 blog posts</summary>
+<summary><strong>2026-08</strong> · 24 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -267,7 +236,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;08&#8209;25 | [The full stack behind abundant intelligence](../../../articles/openai/2026/51cfe3db04ed0bd3efb5/README.en.md) | [↗](https://openai.com/index/the-full-stack-behind-abundant-intelligence) | [Chinese](../../../articles/openai/2026/51cfe3db04ed0bd3efb5/README.md) |
 | 2026&#8209;08&#8209;24 | [Advancing price-performance for developers with GPT-5.6 in Kiro](../../../articles/openai/2026/abd52c9f1dde403ea312/README.en.md) | [↗](https://openai.com/index/gpt-5-6-in-kiro) | [Chinese](../../../articles/openai/2026/abd52c9f1dde403ea312/README.md) |
 | 2026&#8209;08&#8209;21 | [Scaling cyber defenders with Daybreak](../../../articles/openai/2026/21d9f9e8fe5603f483fe/README.en.md) | [↗](https://developers.openai.com/blog/scaling-cyber-defenders-with-daybreak) | [Chinese](../../../articles/openai/2026/21d9f9e8fe5603f483fe/README.md) |
-| 2026&#8209;08&#8209;19 | [Offering Zero Data Retention for frontier models](../../../articles/openai/2026/df8f12302a5b421ac186/README.en.md) | [↗](https://openai.com/index/offering-zero-data-retention-for-frontier-models) | [Chinese](../../../articles/openai/2026/df8f12302a5b421ac186/README.md) |
 | 2026&#8209;08&#8209;19 | [Codex as a platform: build on the open agent harness](../../../articles/openai/2026/adc2fb98c295eaf3fc52/README.en.md) | [↗](https://developers.openai.com/blog/codex-as-a-platform) | [Chinese](../../../articles/openai/2026/adc2fb98c295eaf3fc52/README.md) |
 | 2026&#8209;08&#8209;19 | [Replit expands access to software creation with GPT-5.6 Luna](../../../articles/openai/2026/2f00013902a29bc1e23d/README.en.md) | [↗](https://openai.com/index/replit) | [Chinese](../../../articles/openai/2026/2f00013902a29bc1e23d/README.md) |
 | 2026&#8209;08&#8209;18 | [Strengthening democratic oversight in national security](../../../articles/openai/2026/f0aa91974e0ad6ca5868/README.en.md) | [↗](https://openai.com/index/strengthening-democratic-oversight-in-national-security) | [Chinese](../../../articles/openai/2026/f0aa91974e0ad6ca5868/README.md) |
@@ -288,16 +256,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-08 (26–26 / 26)</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
-| 2026&#8209;08&#8209;01 | [Ten advances in mathematics and theoretical computer science](../../../articles/openai/2026/e299630b866e2d7ebb7f/README.en.md) | [↗](https://openai.com/index/ten-advances-in-mathematics) | [Chinese](../../../articles/openai/2026/e299630b866e2d7ebb7f/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-07</strong> · 21 blog posts</summary>
+<summary><strong>2026-07</strong> · 17 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -307,26 +266,22 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;07&#8209;30 | [Advancing the price-performance frontier with GPT-5.6](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.en.md) | [↗](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) | [Chinese](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.md) |
 | 2026&#8209;07&#8209;30 | [How avatarin built a 24/7 retail agent with GPT-Realtime](../../../articles/openai/2026/da425c76a8c018d071b2/README.en.md) | [↗](https://openai.com/index/avatarin) | [Chinese](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) |
 | 2026&#8209;07&#8209;29 | [How GPT-5.6 fuses frontier intelligence with frontier efficiency](../../../articles/openai/2026/eb71f165025c2507b7b7/README.en.md) | [↗](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency) | [Chinese](../../../articles/openai/2026/eb71f165025c2507b7b7/README.md) |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 | 2026&#8209;07&#8209;29 | [How enabling two settings tripled our scores on the ARC-AGI-3 benchmark](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.en.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) | [Chinese](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) |
 | 2026&#8209;07&#8209;23 | [Launching Health in ChatGPT](../../../articles/openai/2026/bf70d809f9542eeef4af/README.en.md) | [↗](https://openai.com/index/health-in-chatgpt) | [Chinese](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) |
 | 2026&#8209;07&#8209;22 | [Introducing OpenAI Presence](../../../articles/openai/2026/839f7a51d7b587ae6fb6/README.en.md) | [↗](https://openai.com/index/introducing-openai-presence) | [Chinese](../../../articles/openai/2026/839f7a51d7b587ae6fb6/README.md) |
 | 2026&#8209;07&#8209;21 | [OpenAI and Hugging Face partner to address security incident during model evaluation](../../../articles/openai/2026/d925d8c91f460a44f070/README.en.md) | [↗](https://openai.com/index/hugging-face-model-evaluation-security-incident) | [Chinese](../../../articles/openai/2026/d925d8c91f460a44f070/README.md) |
-| 2026&#8209;07&#8209;20 | [Safety and alignment in an era of long-horizon models](../../../articles/openai/2026/a5ab872c216c2f944ec7/README.en.md) | [↗](https://openai.com/index/safety-alignment-long-horizon-models) | [Chinese](../../../articles/openai/2026/a5ab872c216c2f944ec7/README.md) |
 | 2026&#8209;07&#8209;20 | [Custom Code Review rules for Codex](../../../articles/openai/2026/041186766274edbf7f54/README.en.md) | [↗](https://developers.openai.com/blog/custom-code-review-rules-for-codex) | [Chinese](../../../articles/openai/2026/041186766274edbf7f54/README.md) |
 | 2026&#8209;07&#8209;17 | [A scorecard for the AI age](../../../articles/openai/2026/c5c5248230951857dae9/README.en.md) | [↗](https://openai.com/index/a-scorecard-for-the-ai-age) | [Chinese](../../../articles/openai/2026/c5c5248230951857dae9/README.md) |
 | 2026&#8209;07&#8209;15 | [GPT-Red: Unlocking Self-Improvement for Robustness](../../../articles/openai/2026/f8df3e0d3cc81402169f/README.en.md) | [↗](https://openai.com/index/unlocking-self-improvement-gpt-red) | [Chinese](../../../articles/openai/2026/f8df3e0d3cc81402169f/README.md) |
 | 2026&#8209;07&#8209;14 | [How to manage AI investments in the agentic era](../../../articles/openai/2026/0a5ca4c5b5238e08c45b/README.en.md) | [↗](https://openai.com/index/managing-ai-investments-in-agentic-era) | [Chinese](../../../articles/openai/2026/0a5ca4c5b5238e08c45b/README.md) |
-| 2026&#8209;07&#8209;09 | [GPT-5.6: Frontier intelligence that scales with your ambition](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.en.md) | [↗](https://openai.com/index/gpt-5-6) | [Chinese](../../../articles/openai/2026/e19fbb75eb44457e4dbe/README.md) |
 | 2026&#8209;07&#8209;09 | [ChatGPT is now a partner for your most ambitious work](../../../articles/openai/2026/2015b07b78a1afecfd58/README.en.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) | [Chinese](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) |
 | 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty: Reward Program for Universal Biological-Risk Jailbreaks](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.en.md) | [↗](https://openai.com/index/bio-bug-bounty) | [Chinese](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) |
-| 2026&#8209;07&#8209;08 | [Separating signal from noise in coding evaluations](../../../articles/openai/2026/e9167e656930e3f1b732/README.en.md) | [↗](https://openai.com/index/separating-signal-from-noise-coding-evaluations) | [Chinese](../../../articles/openai/2026/e9167e656930e3f1b732/README.md) |
 | 2026&#8209;07&#8209;08 | [Introducing GPT-Live](../../../articles/openai/2026/3fb14968493dc68260e4/README.en.md) | [↗](https://openai.com/index/introducing-gpt-live) | [Chinese](../../../articles/openai/2026/3fb14968493dc68260e4/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-06 (1–25 / 28)</strong> · 25 blog posts</summary>
+<summary><strong>2026-06 (1–25 / 27)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -335,7 +290,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;06&#8209;28 | [HP Inc. expands strategic Frontier partnership with OpenAI](../../../articles/openai/2026/5f8ae94d3d52ae74dcc0/README.en.md) | [↗](https://openai.com/index/hp-frontier-partnership) | [Chinese](../../../articles/openai/2026/5f8ae94d3d52ae74dcc0/README.md) |
 | 2026&#8209;06&#8209;26 | [Making private MCP servers reachable without making them public](../../../articles/openai/2026/793764f4735530df85bc/README.en.md) | [↗](https://developers.openai.com/blog/connect-private-mcp-servers-to-openai-products) | [Chinese](../../../articles/openai/2026/793764f4735530df85bc/README.md) |
 | 2026&#8209;06&#8209;26 | [Previewing GPT‑5.6 Sol: a next-generation model](../../../articles/openai/2026/30f48121decc708b123e/README.en.md) | [↗](https://openai.com/index/previewing-gpt-5-6-sol) | [Chinese](../../../articles/openai/2026/30f48121decc708b123e/README.md) |
-| 2026&#8209;06&#8209;25 | [How agents are transforming work](../../../articles/openai/2026/3d99cf87d464b7af5461/README.en.md) | [↗](https://openai.com/index/how-agents-are-transforming-work) | [Chinese](../../../articles/openai/2026/3d99cf87d464b7af5461/README.md) |
 | 2026&#8209;06&#8209;24 | [OpenAI and Broadcom unveil LLM-optimized inference chip](../../../articles/openai/2026/855db08b75f6ecdec51e/README.en.md) | [↗](https://openai.com/index/openai-broadcom-jalapeno-inference-chip) | [Chinese](../../../articles/openai/2026/855db08b75f6ecdec51e/README.md) |
 | 2026&#8209;06&#8209;23 | [Helping build shared standards for advanced AI](../../../articles/openai/2026/aec47bf765565a42d156/README.en.md) | [↗](https://openai.com/index/helping-build-shared-standards-for-advanced-ai) | [Chinese](../../../articles/openai/2026/aec47bf765565a42d156/README.md) |
 | 2026&#8209;06&#8209;23 | [How Omio is building the future of conversational travel](../../../articles/openai/2026/480508a9ca16ad815100/README.en.md) | [↗](https://openai.com/index/omio) | [Chinese](../../../articles/openai/2026/480508a9ca16ad815100/README.md) |
@@ -355,15 +309,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;06&#8209;09 | [How engineers at Nextdoor use Codex to build without limits](../../../articles/openai/2026/5b802ccebc3cd95495da/README.en.md) | [↗](https://openai.com/index/nextdoor) | [Chinese](../../../articles/openai/2026/5b802ccebc3cd95495da/README.md) |
 | 2026&#8209;06&#8209;09 | [What Codex unlocks for Notion](../../../articles/openai/2026/58b581b20ce32e7be40e/README.en.md) | [↗](https://openai.com/index/notion) | [Chinese](../../../articles/openai/2026/58b581b20ce32e7be40e/README.md) |
 | 2026&#8209;06&#8209;04 | [Dreaming: Better memory for a more helpful ChatGPT](../../../articles/openai/2026/c3ab33c62226049804cd/README.en.md) | [↗](https://openai.com/index/chatgpt-memory-dreaming) | [Chinese](../../../articles/openai/2026/c3ab33c62226049804cd/README.md) |
+| 2026&#8209;06&#8209;03 | [Introducing new capabilities to GPT-Rosalind](../../../articles/openai/2026/ba562226725de1d8218d/README.en.md) | [↗](https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind) | [Chinese](../../../articles/openai/2026/ba562226725de1d8218d/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-06 (26–28 / 28)</strong> · 3 blog posts</summary>
+<summary><strong>2026-06 (26–27 / 27)</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;06&#8209;03 | [Introducing new capabilities to GPT-Rosalind](../../../articles/openai/2026/ba562226725de1d8218d/README.en.md) | [↗](https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind) | [Chinese](../../../articles/openai/2026/ba562226725de1d8218d/README.md) |
 | 2026&#8209;06&#8209;01 | [&#x27;Data Center Bandwagon&#x27; campaign: US-targeted influence activity](../../../articles/openai/2026/b6a1a5c9851acb810bf1/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon) | [Chinese](../../../articles/openai/2026/b6a1a5c9851acb810bf1/README.md) |
 | 2026&#8209;06&#8209;01 | [&#x27;Tech and Tariffs&#x27; Campaign: Influence activity targeting US tech policy](../../../articles/openai/2026/9be2f103fbe51c1c9f2c/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs) | [Chinese](../../../articles/openai/2026/9be2f103fbe51c1c9f2c/README.md) |
 
@@ -502,7 +456,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-02 (1–25 / 36)</strong> · 25 blog posts</summary>
+<summary><strong>2026-02 (1–25 / 35)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -535,11 +489,10 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-02 (26–36 / 36)</strong> · 11 blog posts</summary>
+<summary><strong>2026-02 (26–35 / 35)</strong> · 10 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;02&#8209;04 | [Unlocking the Codex harness: how we built the App Server](../../../articles/openai/2026/e205ffac9d9f156d0028/README.en.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) | [Chinese](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) |
 | 2026&#8209;02&#8209;04 | [15 Lessons Learned Building ChatGPT Apps](../../../articles/openai/2026/82fac8160534e1469a8a/README.en.md) | [↗](https://developers.openai.com/blog/15-lessons-building-chatgpt-apps) | [Chinese](../../../articles/openai/2026/82fac8160534e1469a8a/README.md) |
 | 2026&#8209;02&#8209;02 | [Introducing the Codex app](../../../articles/openai/2026/15823ae5556ea01d28f4/README.en.md) | [↗](https://openai.com/index/introducing-the-codex-app) | [Chinese](../../../articles/openai/2026/15823ae5556ea01d28f4/README.md) |
 | 2026&#8209;02&#8209;01 | [Operation &quot;Date Bait&quot;: AI-enabled scam targeting loveseekers](../../../articles/openai/2026/e89556d6b86ea98f6841/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait) | [Chinese](../../../articles/openai/2026/e89556d6b86ea98f6841/README.md) |

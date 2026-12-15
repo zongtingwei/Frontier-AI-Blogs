@@ -1,0 +1,258 @@
+{
+  "id": "aa3f083048a4981c1b18",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T16:53:16+00:00",
+  "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15T10:00:13.187Z",
+  "title": "Anthropic Economic Index report: Undercurrents",
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T16:54:15+00:00",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "description": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://alpo.ge/remark.pdf",
+    "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+    "https://doi.org/10.1002/jfi2.70004",
+    "https://doi.org/10.1086/383112",
+    "https://doi.org/10.1146/annurev-economics-090523-113355",
+    "https://doi.org/10.1257/aer.20240404",
+    "https://doi.org/10.1287/mnsc.2025.02523",
+    "https://doi.org/10.1353/eca.2018.0000",
+    "https://doi.org/10.17016/2380-7172.3724",
+    "https://doi.org/10.17016/2380-7172.4032",
+    "https://doi.org/10.1787/734a5e68-en",
+    "https://doi.org/10.1787/7d1b78b8-en",
+    "https://doi.org/10.18128/D010.V16.0",
+    "https://doi.org/10.18128/D030.V13.0",
+    "https://doi.org/10.21033/ep-2025-1",
+    "https://doi.org/10.2139/ssrn.6444363",
+    "https://doi.org/10.21916/mlr.2022.10",
+    "https://doi.org/10.21916/mlr.2022.27",
+    "https://doi.org/10.21916/mlr.2023.26",
+    "https://doi.org/10.24148/wp2012-19",
+    "https://doi.org/10.24149/wp2642",
+    "https://doi.org/10.26509/frbc-ec-202606",
+    "https://doi.org/10.3386/w28731",
+    "https://doi.org/10.3386/w31515",
+    "https://doi.org/10.3386/w33508",
+    "https://doi.org/10.3386/w34836",
+    "https://doi.org/10.3386/w34995",
+    "https://doi.org/10.3386/w35275",
+    "https://doi.org/10.7910/DVN/7XQ3EM",
+    "https://github.com/jdingel/DingelNeiman-workathome",
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+    "https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf",
+    "https://www.piie.com/sites/default/files/documents/wp18-5.pdf",
+    "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf",
+    "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+      "label": "junior employment has fallen"
+    },
+    {
+      "url": "https://doi.org/10.21033/ep-2025-1",
+      "label": "Hobijn et al. (2025)"
+    },
+    {
+      "url": "https://doi.org/10.1257/aer.20240404",
+      "label": "executives"
+    },
+    {
+      "url": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf",
+      "label": "recent"
+    },
+    {
+      "url": "https://alpo.ge/remark.pdf",
+      "label": "proof"
+    },
+    {
+      "url": "https://doi.org/10.17016/2380-7172.4032",
+      "label": "https://doi.org/10.17016/2380-7172.4032"
+    },
+    {
+      "url": "https://doi.org/10.21916/mlr.2022.10",
+      "label": "https://doi.org/10.21916/mlr.2022.10"
+    },
+    {
+      "url": "https://doi.org/10.3386/w31515",
+      "label": "https://doi.org/10.3386/w31515"
+    },
+    {
+      "url": "https://doi.org/10.3386/w28731",
+      "label": "https://doi.org/10.3386/w28731"
+    },
+    {
+      "url": "https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf",
+      "label": "https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf"
+    },
+    {
+      "url": "https://doi.org/10.3386/w34995",
+      "label": "https://doi.org/10.3386/w34995"
+    },
+    {
+      "url": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf",
+      "label": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf"
+    },
+    {
+      "url": "https://doi.org/10.3386/w33508",
+      "label": "https://doi.org/10.3386/w33508"
+    },
+    {
+      "url": "https://doi.org/10.17016/2380-7172.3724",
+      "label": "https://doi.org/10.17016/2380-7172.3724"
+    },
+    {
+      "url": "https://doi.org/10.21916/mlr.2023.26",
+      "label": "https://doi.org/10.21916/mlr.2023.26"
+    },
+    {
+      "url": "https://doi.org/10.3386/w35275",
+      "label": "https://doi.org/10.3386/w35275"
+    },
+    {
+      "url": "https://doi.org/10.24149/wp2642",
+      "label": "https://doi.org/10.24149/wp2642"
+    },
+    {
+      "url": "https://doi.org/10.21916/mlr.2022.27",
+      "label": "https://doi.org/10.21916/mlr.2022.27"
+    },
+    {
+      "url": "https://doi.org/10.24148/wp2012-19",
+      "label": "https://doi.org/10.24148/wp2012-19"
+    },
+    {
+      "url": "https://doi.org/10.21033/ep-2025-1",
+      "label": "https://doi.org/10.21033/ep-2025-1"
+    },
+    {
+      "url": "https://doi.org/10.26509/frbc-ec-202606",
+      "label": "https://doi.org/10.26509/frbc-ec-202606"
+    },
+    {
+      "url": "https://doi.org/10.1787/734a5e68-en",
+      "label": "https://doi.org/10.1787/734a5e68-en"
+    },
+    {
+      "url": "https://doi.org/10.1787/7d1b78b8-en",
+      "label": "https://doi.org/10.1787/7d1b78b8-en"
+    },
+    {
+      "url": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf",
+      "label": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf"
+    },
+    {
+      "url": "https://www.piie.com/sites/default/files/documents/wp18-5.pdf",
+      "label": "https://www.piie.com/sites/default/files/documents/wp18-5.pdf"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.6444363",
+      "label": "https://doi.org/10.2139/ssrn.6444363"
+    },
+    {
+      "url": "https://doi.org/10.3386/w34836",
+      "label": "https://doi.org/10.3386/w34836"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "label": "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+    },
+    {
+      "url": "https://github.com/jdingel/DingelNeiman-workathome",
+      "label": "https://github.com/jdingel/DingelNeiman-workathome"
+    },
+    {
+      "url": "https://doi.org/10.18128/D030.V13.0",
+      "label": "https://doi.org/10.18128/D030.V13.0"
+    },
+    {
+      "url": "https://doi.org/10.7910/DVN/7XQ3EM",
+      "label": "https://doi.org/10.7910/DVN/7XQ3EM"
+    },
+    {
+      "url": "https://doi.org/10.18128/D010.V16.0",
+      "label": "https://doi.org/10.18128/D010.V16.0"
+    },
+    {
+      "url": "https://doi.org/10.1287/mnsc.2025.02523",
+      "label": "Bick et al. (2026a)"
+    },
+    {
+      "url": "https://doi.org/10.1287/mnsc.2025.02523",
+      "label": "Bick et al. (2026a)"
+    },
+    {
+      "url": "https://doi.org/10.1002/jfi2.70004",
+      "label": "Baslandze et al. (2026)"
+    },
+    {
+      "url": "https://doi.org/10.3386/w28731",
+      "label": "Barrero et al., 2021"
+    },
+    {
+      "url": "https://doi.org/10.18128/D030.V13.0",
+      "label": "CPS"
+    },
+    {
+      "url": "https://doi.org/10.3386/w33508",
+      "label": "Buckman et al. (2025)"
+    },
+    {
+      "url": "https://doi.org/10.1086/383112",
+      "label": "Hirsch and Schumacher, 2004"
+    },
+    {
+      "url": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf",
+      "label": "Bonney et al. (2026)"
+    },
+    {
+      "url": "https://doi.org/10.1353/eca.2018.0000",
+      "label": "Autor and Salomons (2018)"
+    },
+    {
+      "url": "https://doi.org/10.1146/annurev-economics-090523-113355",
+      "label": "Restrepo (2024)"
+    },
+    {
+      "url": "https://www.piie.com/sites/default/files/documents/wp18-5.pdf",
+      "label": "Stansbury and Summers (2018)"
+    },
+    {
+      "url": "https://doi.org/10.18128/D010.V16.0",
+      "label": "Ruggles et al., 2025"
+    }
+  ],
+  "language": "en",
+  "content_hash": "d689d81fe6d49180f9deeda1a6e598b00d2d14838a45dc56142a29ef854327ec",
+  "word_count": 11652,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "last_checked_at": "2026-12-15T16:54:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-15T16:54:16+00:00",
+  "content_updated_at": "2026-12-15T16:54:16+00:00",
+  "path": "articles/anthropic/2026/aa3f083048a4981c1b18"
+}

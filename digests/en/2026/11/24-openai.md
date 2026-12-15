@@ -12,7 +12,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;23 | [Building security review into your SDLC with Codex Security](../../../../articles/openai/2026/e8c73626679201e23c0e/README.en.md) | [↗](https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security) | [Chinese](../../../../articles/openai/2026/e8c73626679201e23c0e/README.md) |
-| 2026&#8209;11&#8209;23 | [OpenAI and Cisco introduce Shirudo](../../../../articles/openai/2026/b0689cf87ab570a441c8/README.en.md) | [↗](https://openai.com/index/introducing-shirudo) | [Chinese](../../../../articles/openai/2026/b0689cf87ab570a441c8/README.md) |
+| 2026&#8209;11&#8209;23 | [OpenAI and Cisco introduce Shirudo](../../../../articles/openai/2026/b0689cf87ab570a441c8/original.md) | [↗](https://openai.com/index/introducing-shirudo) | — |
 | 2026&#8209;11&#8209;23 | [Richpanel helps companies automate 50% of support in 30 days](../../../../articles/openai/2026/1259b534687dd8b31711/README.en.md) | [↗](https://openai.com/business/customer-stories/richpanel-ai-customer-support) | [Chinese](../../../../articles/openai/2026/1259b534687dd8b31711/README.md) |
 | 2026&#8209;11&#8209;23 | [Connected intelligence for in-house legal](../../../../articles/openai/2026/10878202550bbbf922d1/README.en.md) | [↗](https://openai.com/business/learn/connected-intelligence-for-in-house-legal) | [Chinese](../../../../articles/openai/2026/10878202550bbbf922d1/README.md) |
 
@@ -36,7 +36,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
+| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/original.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | — |
 
 </details>
 

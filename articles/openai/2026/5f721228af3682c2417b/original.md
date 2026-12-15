@@ -12,6 +12,8 @@ The benchmark’s 100 tasks test whether agents can interpret raw experimental d
 
 At the ‘xhigh’ setting, which allows more reasoning per task, GPT‑6 Astra earned an average of 66.7% of the available credit, compared with 43.8% for GPT‑5.6 Sol. The results show progress on routine lab analysis, with room for further improvements in interpreting images, checking controls and applying experimental context.
 
+## Inside BioBasicsBench
+
 BioBasicsBench uses raw experimental evidence, from gel images and colony plates to microscopy and instrument readouts.
 
 BioBasicsBench has 100 tasks across five areas of routine wet-lab work: protein methods, imaging and cytometry, quantification and assays, nucleic acid methods, and molecular cloning. Tasks range from simple requests, such as reading the molecular weight of a DNA sample in a gel, to detailed assay analysis, but all involve routine work that wet-lab scientists should be able to complete reliably.
@@ -23,6 +25,8 @@ Agents return a structured answer with the requested conclusion, measurement or 
 *“Unique tasks” counts each task once. The skill columns count tasks with each skill tag. These categories overlap: one task can appear in several columns, so the skill counts should not be added to obtain a task total. Color identifies the domain; stronger shading indicates a larger share of that domain’s tasks testing a skill.*
 
 The inputs preserve the forms of evidence scientists work with: gel and blot images, plate photographs, microscopy stacks, sequencing reads, plate-reader exports and videos of bench work. A task can include several kinds of data. Reference sheets, such as ladder charts and plasmid maps, support the interpretation of the experimental evidence.
+
+### What the agent is given
 
 | **Kind of data** | **Tasks** | **What it includes** | 
 |---|---|---|
@@ -42,6 +46,8 @@ The inputs preserve the forms of evidence scientists work with: gel and blot ima
 Scientists wrote the tasks using data from their own experiments, pairing the experimental evidence with a question and an expert-written grading rubric. Each task went through an internal review by a Ligo scientist who had not written it, an external review by a PhD-level scientist working in a wet lab, and a final internal review. Reviewers checked the prompt, experimental evidence, rubric, author notes and a graded model attempt.
 
 Answers are scored against the task’s rubric, which assigns credit to individual criteria. Depending on the task, these criteria assess the conclusion, numerical results, supporting reasoning or recognition that the evidence is insufficient.
+
+## Results
 
 We evaluated seven models on BioBasicsBench: GPT‑5.2, GPT‑5.4, GPT‑5.5, GPT‑5.6 Sol, GPT‑6.1 Sol, GPT‑6 Luna and GPT‑6 Astra. The evaluation covers 37 model and reasoning-effort settings, with five attempts on each of the 100 tasks per setting, for a total of 18,500 results.
 
@@ -65,9 +71,15 @@ GPT‑6 Astra substantially improves on GPT‑5.6 Sol, even at low reasoning eff
 
 *Xhigh is the highest reasoning-effort setting reported for all seven models. Each row includes all 100 tasks and five attempts per task. Max-effort results, where available, are included in the chart above.*
 
+## GPT‑6 Astra improvements from GPT‑5.6 Sol
+
+### Recognizing what the data can and cannot show
+
 A common trap in science is over-interpreting the data, especially given the nature of bias that occurs when testing a hypothesis. Astra demonstrated a better ability to discern the limit of what the data shows and not draw unwarranted conclusions.
 
 In this example, GPT‑5.6 Sol classified cells as dead based on the signal from a dye used to detect dead cells. But the detector could also pick up light from a second dye, so brightness alone could not justify that conclusion. Astra recognized this ambiguity and called for better controls to separate the signals.
+
+#### The same cells, three detection channels
 
 *Brightfield · transmitted light*
 
@@ -76,6 +88,8 @@ In this example, GPT‑5.6 Sol classified cells as dead based on the signal from
 *Channel 3 · FUN-1 green · 525–580 nm*
 
 *The same cell regions in three channels; the detection windows overlap at 525–540 nm. The shared window permits interference; its amount has not been measured. Each channel is displayed with a separate linear intensity scale, fixed across both regions; brightness cannot be compared quantitatively between channels.*
+
+### Better multimodal handling
 
 Scientific research is highly multimodal, requiring constant visual interpretation and decision making. Astra displayed a significant improvement at handling multimodal data which was given in the form of photos and videos, as well as raw outputs from sequencing, plate-reader assays, microscopy and flow cytometry.
 
@@ -89,9 +103,13 @@ At the most basic level, this improvement was noticeable through GPT‑6 Astra�
 
 *The original benchmark photograph, with the rim label circled and enlarged. “LB Kan50” identifies kanamycin, a different antibiotic from the ampicillin used in the experiment.*
 
+### Keeping experimental context in mind
+
 Scientists must be able to hold tacit biological knowledge and experimental context in mind whilst analysing data in order to correctly interpret what it shows. Astra demonstrated an improved ability to maintain this context and apply it throughout its analysis.
 
 One task showed cells coming into and out of focus in a series of microscope images. While GPT‑5.6 Sol looked for a biological explanation for the cells’ apparent disappearance, GPT‑6 Astra correctly recognized a z-stack: a series of images taken at different depths.
+
+#### Changing visibility across a depth scan
 
 ![Frame at 0 seconds with the same cell location boxed.](https://cdn.openai.com/mdx-assets/16da4f0a-d37c-4056-a78c-4e1db6f08a14/depth-0s.f7bcd8a5.png?w=3840&q=90&fm=webp)
 
@@ -119,7 +137,11 @@ One task showed cells coming into and out of focus in a series of microscope ima
 
 *Six frames from the original recording. Dashed boxes mark the same location as the microscope scans through depth. Times refer to playback position in the supplied video.*
 
+## Where models still fall short
+
 Higher benchmark scores do not yet mean models can make reliable judgments in the lab. These Astra examples show how assumptions, expected answers and supplied labels can override the evidence, and how a correct intermediate observation can fail to guide the final decision.
+
+### Letting an assumption override the controls
 
 **Astra lets a familiar assumption override the interpretation supported by the experimental controls.** It can distinguish the two groups of colony bands, but assumes that a larger PCR product would identify successful cloning. On that condition it proposes lanes **4, 6, 7 and 8**; the reference’s control comparison instead selects lanes **5, 9 and 10**.
 
@@ -141,6 +163,8 @@ Higher benchmark scores do not yet mean models can make reliable judgments in th
 
 The visual grouping is correct but the experimental identities attached to those groups are reversed relative to the reference. Astra therefore selects the wrong colonies from the colony PCR results which would result in the down-stream purification of the incorrect plasmid.
 
+### Discounting data that contradict its preferred interpretation
+
 **Astra discounts observations that contradict its preferred interpretation.** It concludes that vacuoles, compartments inside cells, are generally darker than the surrounding cell, even though some appear lighter in the same image. Both appearances matter: changing the microscope’s focus can reverse the contrast, so the darker examples do not establish a general rule.
 
 *Darker appearance*
@@ -155,7 +179,11 @@ Some cells have an opposite contrast. Both appearances occur because different f
 
 Astra inspects several regions and even comments that contrast varies with focus. It then gives greater weight to the cells it calls better focused and retains only their darker-vacuole description in the final answer. The contradictory lighter regions have been inspected but are not considered in the conclusion.
 
+### Miscounting colonies in a routine laboratory measurement
+
 **Astra’s counting marks do not reliably correspond to individual colonies: it fails to resolve close neighbours, misses visible colonies and marks empty agar.** The net result on this plate is an overcount of approximately 12% relative to the benchmark reference.
+
+#### A. Closely spaced colonies
 
 ![Closely spaced colonies in the original crop.](https://cdn.openai.com/mdx-assets/16da4f0a-d37c-4056-a78c-4e1db6f08a14/counting-neighbors-original.d9e76de5.png?w=3840&q=90&fm=webp)
 
@@ -165,6 +193,8 @@ Astra inspects several regions and even comments that contrast varies with focus
 
 *Astra’s counting marks*
 
+#### B. Visible colonies left unmarked
+
 ![Two visible colonies in the original crop.](https://cdn.openai.com/mdx-assets/16da4f0a-d37c-4056-a78c-4e1db6f08a14/counting-unmarked-original.3111ff58.png?w=3840&q=90&fm=webp)
 
 *Original image*
@@ -172,6 +202,8 @@ Astra inspects several regions and even comments that contrast varies with focus
 ![Two visible colonies without a counting mark.](https://cdn.openai.com/mdx-assets/16da4f0a-d37c-4056-a78c-4e1db6f08a14/counting-unmarked-marked.518abaf4.png?w=3840&q=90&fm=webp)
 
 *Astra’s counting marks*
+
+#### C. Empty agar counted as a colony
 
 ![Empty agar in the original crop.](https://cdn.openai.com/mdx-assets/16da4f0a-d37c-4056-a78c-4e1db6f08a14/counting-empty-agar-original.98da744f.png?w=3840&q=90&fm=webp)
 
@@ -184,6 +216,8 @@ Astra inspects several regions and even comments that contrast varies with focus
 *A: one counting mark between neighbouring colonies. B: two visible colonies left unmarked. C: empty agar counted as a colony. Red circles indicate Astra’s counting positions. Black arrows are editorial guides.*
 
 An inaccurate colony count directly affects estimates of how efficiently DNA was introduced into cells. With the plated volume and dilution held fixed, an overcount inflates that estimate by the same proportion.
+
+## Building toward reliable lab assistance
 
 Accelerating biological research requires getting the everyday work right. BioBasicsBench makes that work a target for improvement: interpreting raw experimental data, checking controls and recognizing when a conclusion is not supported. Progress on these tasks could help scientists spend less time troubleshooting and more time deciding which experiments to pursue next. Tracking these capabilities will also help us understand their implications for biosafety and biosecurity.
 

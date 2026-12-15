@@ -1,0 +1,57 @@
+{
+  "id": "d45b7e372b6c2dbeff67",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T16:53:16+00:00",
+  "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+  "discovered_via": [
+    "https://www.anthropic.com/institute",
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-15T10:00:13.188Z",
+  "title": "Anthropic Economic Index data release: December 2026",
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T16:54:15+00:00",
+  "published_at": "2026-12-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-12-15",
+  "canonical_url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+  "description": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf",
+      "label": "the appendix to our previous report"
+    }
+  ],
+  "language": "en",
+  "content_hash": "93d828fbf36609e12811254fe74b2ae53e8ce40e64b0345bfad42af1d1d0c880",
+  "word_count": 1381,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+  "last_checked_at": "2026-12-15T16:54:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-12-15T16:54:15+00:00",
+  "content_updated_at": "2026-12-15T16:54:15+00:00",
+  "path": "articles/anthropic/2026/d45b7e372b6c2dbeff67"
+}

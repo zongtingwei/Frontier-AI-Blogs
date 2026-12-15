@@ -4,14 +4,14 @@
 
 [Anthropic blogs](../README.md) · [Browse by year](README.md) · [Chinese index](../../../zh/anthropic/by-year/undated.md)
 
-**413 blog posts** · English summaries and archived originals
+**414 blog posts** · English summaries and archived originals
 
 | Topic | Blog posts |
 | :--- | ---: |
 | [🧠 LLM research & capabilities](#llm) | 272 |
 | [💼 Work & productivity](#productivity) | 316 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 25 |
-| [📁 Other blog posts](#other) | 9 |
+| [📁 Other blog posts](#other) | 10 |
 
 Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
@@ -857,13 +857,14 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated</strong> · 9 blog posts</summary>
+<summary><strong>Undated</strong> · 10 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Security](../../../../articles/anthropic/undated/f5181232575fa5dec618/README.en.md) | [↗](https://www.anthropic.com/news/security) | [Chinese](../../../../articles/anthropic/undated/f5181232575fa5dec618/README.md) |
 | — | [What will our economic future look like?](../../../../articles/anthropic/undated/eaff98a3f97710858822/README.en.md) | [↗](https://www.anthropic.com/institute/econ-scenarios) | [Chinese](../../../../articles/anthropic/undated/eaff98a3f97710858822/README.md) |
 | — | [Partnerships](../../../../articles/anthropic/undated/ce196ca9fba47cb74cfc/README.en.md) | [↗](https://www.anthropic.com/news/partnerships) | [Chinese](../../../../articles/anthropic/undated/ce196ca9fba47cb74cfc/README.md) |
+| — | [Driving Growth in Private Markets with Claude and Amazon Bedrock](../../../../articles/anthropic/undated/c5517b9cf0c38e4fa09b/original.md) | [↗](https://claude.com/customers/alter-domus) | — |
 | — | [Physical AI](../../../../articles/anthropic/undated/9669cb99f8e518f5f0d8/README.en.md) | [↗](https://www.anthropic.com/news/physical-ai) | [Chinese](../../../../articles/anthropic/undated/9669cb99f8e518f5f0d8/README.md) |
 | — | [Features](../../../../articles/anthropic/undated/71c778fc837a506c9836/README.en.md) | [↗](https://www.anthropic.com/news/features) | [Chinese](../../../../articles/anthropic/undated/71c778fc837a506c9836/README.md) |
 | — | [Announcements](../../../../articles/anthropic/undated/5232879038119e5daf1c/README.en.md) | [↗](https://www.anthropic.com/news/announcements) | [Chinese](../../../../articles/anthropic/undated/5232879038119e5daf1c/README.md) |

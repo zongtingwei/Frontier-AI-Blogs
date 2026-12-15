@@ -12,7 +12,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;20 | [MedChemBench：测试AI在药物化学推理能力的基准](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) | [↗](https://openai.com/index/introducing-medchembench) |
+| 2026&#8209;11&#8209;20 | [Can AI help scientists identify promising drug candidates?](https://openai.com/index/introducing-medchembench) | [↗](https://openai.com/index/introducing-medchembench) |
 | 2026&#8209;11&#8209;20 | [Ultrafast 模式使用经验：在 Codex 中保持迭代心流](../../../articles/openai/2026/a7656926765155cf4a82/README.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) |
 | 2026&#8209;11&#8209;20 | [Hebbia 用 GPT-6 Astra 测试金融研究任务的效果](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) | [↗](https://openai.com/business/customer-stories/hebbia) |
 | 2026&#8209;11&#8209;20 | [OpenAI 介绍对抗对抗性蒸馏的安全防护措施](../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.md) | [↗](https://openai.com/index/combatting-adversarial-distillation) |
@@ -31,8 +31,8 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;18 | [OpenAI研究加速报告：参差不齐的前沿](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
-| 2026&#8209;11&#8209;16 | [OpenAI 报告：1819名科学家如何使用 ChatGPT 开展科研](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) | [↗](https://openai.com/index/science-at-the-frontier) |
-| 2026&#8209;11&#8209;10 | [OpenAI与Upwork研究：AI对自由职业需求的影响](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) |
+| 2026&#8209;11&#8209;16 | [Science at the frontier](https://openai.com/index/science-at-the-frontier) | [↗](https://openai.com/index/science-at-the-frontier) |
+| 2026&#8209;11&#8209;10 | [Work at the Frontier: AI’s effect on freelance work](https://openai.com/index/ai-effect-on-freelance-work) | [↗](https://openai.com/index/ai-effect-on-freelance-work) |
 
 </details>
 
@@ -41,8 +41,8 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;27 | [ChatGPT 与因果推理训练对本科生作业的互补效果研究](../../../articles/openai/2026/5c8d75ef9c12c0596113/README.md) | [↗](https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training) |
-| 2026&#8209;08&#8209;12 | [OpenAI 发布企业 AI 使用研究：从辅助到执行](../../../articles/openai/2026/e063daae6225e1569539/README.md) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) |
+| 2026&#8209;08&#8209;27 | [Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training](https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training) | [↗](https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training) |
+| 2026&#8209;08&#8209;12 | [From assistance to execution: How enterprises put AI to work](https://openai.com/index/how-enterprises-put-ai-to-work) | [↗](https://openai.com/index/how-enterprises-put-ai-to-work) |
 
 </details>
 
@@ -51,7 +51,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;27 | [OpenAI 报告：AI 如何扩大工作中的任务边界（任务跨界现象）](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |
+| 2026&#8209;07&#8209;27 | [How AI is expanding what people do at work](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |
 
 </details>
 
@@ -62,7 +62,7 @@
 | :--- | :--- | :---: |
 | 2026&#8209;06&#8209;30 | [OpenAI Signals 数据揭示 ChatGPT 全球普及的扩展趋势](../../../articles/openai/2026/068c9bc43551fee5154c/README.md) | [↗](https://openai.com/index/how-chatgpt-adoption-has-expanded) |
 | 2026&#8209;06&#8209;29 | [OpenAI 发布欧盟版 AI 就业转型框架报告](../../../articles/openai/2026/247324a6d137edef9b4c/README.md) | [↗](https://openai.com/index/mapping-ai-jobs-transition-eu) |
-| 2026&#8209;06&#8209;25 | [OpenAI 经济研究：Codex 代理式 AI 如何改变工作方式](../../../articles/openai/2026/3d99cf87d464b7af5461/README.md) | [↗](https://openai.com/index/how-agents-are-transforming-work) |
+| 2026&#8209;06&#8209;25 | [How agents are transforming work](https://openai.com/index/how-agents-are-transforming-work) | [↗](https://openai.com/index/how-agents-are-transforming-work) |
 
 </details>
 
@@ -71,7 +71,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;05&#8209;25 | [OpenAI 报告：AI 成为小企业的“第一个员工”](../../../articles/openai/2026/1667df8c425045fb8a67/README.md) | [↗](https://openai.com/index/ai-first-hire-small-business) |
+| 2026&#8209;05&#8209;25 | [AI is becoming a first hire for small businesses](https://openai.com/index/ai-first-hire-small-business) | [↗](https://openai.com/index/ai-first-hire-small-business) |
 | 2026&#8209;05&#8209;11 | [OpenAI Signals：2026年Q1 ChatGPT消费端使用范围扩大数据报告](../../../articles/openai/2026/6262633bf72808700d3f/README.md) | [↗](https://openai.com/signals/research/2026q1-update) |
 
 </details>
@@ -81,7 +81,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;04&#8209;25 | [OpenAI AI Jobs Transition 框架：建模 AI 对就业的影响](../../../articles/openai/2026/f1840e69e1e61deca6b2/README.md) | [↗](https://openai.com/index/modeling-ai-jobs-transition) |
+| 2026&#8209;04&#8209;25 | [Modeling an AI jobs transition](https://openai.com/index/modeling-ai-jobs-transition) | [↗](https://openai.com/index/modeling-ai-jobs-transition) |
 
 </details>
 

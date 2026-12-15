@@ -18,6 +18,8 @@ Now, tools like Astra are helping amateur astronomers design and run searches of
 
 Both searches identified potential exoplanets. Bond and Byrd have now turned to astronomers for an independent assessment of their results. Bond contacted an astronomer at the SETI Institute, who ran an independent search and found two of the same signals in the Kepler data. Byrd sent one of his strongest candidates to researchers working on NASA’s Transiting Exoplanet Survey Satellite (TESS) mission. It’s in line for further analysis, and two more candidates are awaiting submission.
 
+## Looking for dips in starlight
+
 One of the most common ways to find an exoplanet is to watch the star it orbits. When a planet passes in front of its star from our point of view on Earth, it blocks a tiny amount of starlight. Astronomers call that crossing a transit. On a graph of the star’s brightness over time, known as a light curve, a transit shows up as a dip. If the dip keeps coming back at regular intervals, astronomers know when to watch for it again.
 
 Searching for that pattern across thousands of stars is partly a coding problem. Astronomers have published methods for picking out faint, recurring dips in years of measurements. Bond used Codex to compare those methods, combine them in a search program, and test whether changes to the code improved the search. One AI agent scanned the light curves for promising signals. Another ran more detailed checks on the candidates the first one flagged.
@@ -46,6 +48,8 @@ Kepler watched one field for four years. TESS surveyed both hemispheres in its f
 
 The first pass through the data turned up 49 candidates. Byrd sent one of his strongest candidates to researchers working on the TESS mission, where it is awaiting further analysis. His search is still running.
 
+## What does it take to confirm a planet?
+
 When astronomers see a star dim, they have to consider what else might explain it. Two stars passing in front of one another can produce a similar dip. Even a change in temperature aboard a telescope can affect its instruments enough to make a star appear to dim.
 
 Astronomers can use statistics to show that an exoplanet is the most likely explanation for a series of dips. They can also collect more observations, sometimes using a different method. For example, an orbiting planet’s gravity tugs on its star, causing it to move slightly toward and away from us. That motion, called radial velocity, shows up as tiny shifts in the color of the star’s light. Astronomers then publish their findings in a peer-reviewed journal so others can examine the evidence.
@@ -57,6 +61,8 @@ For Bond and Byrd, each candidate is a question that can be tested. If a planet 
 Photographs by Kevin Bond
 
 ![A copper-colored Moon with a pale rim hangs against a nearly black sky dotted with faint stars.](https://images.ctfassets.net/kftzwdyauwt9/3J85rc2RVvJoYQqv3OKoGo/743ec2f901fb39d6a9ddbf2eb2836374/kevin-bond-copper-moon-square.jpg?w=3840&q=90&fm=webp)
+
+## Taking part in the search
 
 You can contribute without owning a telescope. NASA’s [Exoplanet Watch(opens in a new window)](https://science.nasa.gov/citizen-science/exoplanet-watch/how-to-contribute/) lets you request data and learn to plot a light curve yourself. Its broader [exoplanet citizen science programs(opens in a new window)](https://science.nasa.gov/exoplanets/citizen-science/) offer other ways to participate.
 

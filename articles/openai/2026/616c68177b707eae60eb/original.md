@@ -10,7 +10,7 @@ Recognising this shift, Australian universities, including UNSW Sydney, Universi
 
 Students, educators and IT teams are putting AI to work in clinical simulations, robot-assisted teacher training and student projects that build pathways into industry. Alongside this work, universities are developing frameworks for where and how AI can be used in learning and assessment, helping students build practical skills while knowing when to rely on their own judgment. For teachers, employers and industry practitioners, these examples offer practical lessons in designing AI-supported learning, setting clear expectations for AI use and preparing Australians for an AI-enabled workplace.
 
-New research <sup>commissioned by OpenAI reveals what students want from their universities, including the access to AI they increasingly expect. In a survey of more than 1,000 Australian university students, 81% said they already use AI several times a week, including nearly a third (33%) who use it multiple times a day. Over a quarter (28%) had already built an AI agent or assistant to help manage their studies, work or personal life. Four out of five students (79%) want their university to offer more opportunities to use advanced AI tools on real-world projects, with the same proportion interested in applying AI to challenges in health, climate, science or cyber security.</sup>
+New research<sup>[1](https://openai.com#citation-bottom-1)</sup> commissioned by OpenAI reveals what students want from their universities, including the access to AI they increasingly expect. In a survey of more than 1,000 Australian university students, 81% said they already use AI several times a week, including nearly a third (33%) who use it multiple times a day. Over a quarter (28%) had already built an AI agent or assistant to help manage their studies, work or personal life. Four out of five students (79%) want their university to offer more opportunities to use advanced AI tools on real-world projects, with the same proportion interested in applying AI to challenges in health, climate, science or cyber security.
 
 #### AI use and career readiness
 
@@ -22,7 +22,7 @@ New research <sup>commissioned by OpenAI reveals what students want from their u
 - 69% Believe AI literacy will become as fundamental as digital literacy, writing or numeracy
 - 65% Believe AI skills will give Australian graduates an advantage in the global workforce
 
-Findings from a survey of university students in Australia
+Findings from a survey of university students in Australia[1](https://openai.com#citation-bottom-1:2)
 
 Students also see those experiences as preparation for what comes next. More than sixty percent (61%) believe AI skills will be essential to success in their chosen career, and 65% believe those skills will give Australian graduates an advantage in the global workforce. There is entrepreneurial ambition, too. More than three quarters (76%) of students surveyed said they were interested in starting a company or working for themselves, while over two thirds (68%) believed AI would make it easier to start a business.
 
@@ -45,6 +45,8 @@ La Trobe University is connecting broad access with an ambition to embed AI acro
 As part of its AI-first strategy, La Trobe appointed Australia’s first Pro Vice-Chancellor AI and Chief AI Officer, Phil Laufenberg, to lead the university’s approach to AI across education, research and operations.
 
 These efforts respond to a reality the survey makes clear: students are already experimenting with AI, but institution-wide access and support mean all have equitable opportunities to develop their skills, regardless of what they study or what individual tools they can afford.
+
+## Practice before it counts
 
 At La Trobe University, some of the most interesting work begins with a simple question: how can we use AI to enhance practical experience in learning?
 
@@ -72,6 +74,8 @@ Adelaide University is one of the first institutions in the higher education sec
 
 UNSW Senior Lecturers Mariana Rodriguez-Valenzuela (seated) and May Lim assist with the rollout of ChatGPT Edu as Joel Solomons, Education Solutions Engineer at OpenAI ANZ, looks on
 
+## Learning when and how to use AI
+
 Universities are also setting clear expectations for when students can use AI and when they need to demonstrate their own knowledge.
 
 UNSW has introduced a *Can, Can’t, Must* framework for assessment. Depending on the learning goal, an educator can specify that AI use is permitted, prohibited or required. That gives students a way to practice using AI appropriately while still demonstrating the foundational knowledge their field demands.
@@ -81,6 +85,9 @@ The University of Sydney is pairing its rollout with a responsible AI framework 
 La Trobe is also supporting wider access with practical guidance. Its library has developed free Responsible and Safe AI learning modules for all students, and AI skills development is being integrated in 50 priority first-year subjects for Semester 1, 2027. Tailored modules for Education, Law and Health connect AI literacy with professional responsibilities, while workshops and teaching resources support educators in designing learning activities and assessments.
 
 Students already see AI skills as essential to their careers and an opportunity to get ahead. By widening ChatGPT access and bringing AI into everyday teaching, Australian universities are helping turn that ambition into practical experience. The goal is to prepare graduates who can use AI to learn, create and solve problems, with the subject knowledge and judgment to apply those skills confidently as they enter the workforce.
+
+
+## Author
 
 ## Keep reading
 

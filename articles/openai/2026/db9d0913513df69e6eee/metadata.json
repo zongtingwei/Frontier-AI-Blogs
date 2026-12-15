@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:44.474Z",
+  "sitemap_lastmod": "2026-12-15T14:20:33.095Z",
   "title": "How AI is expanding what people do at work",
   "published_at": "2026-07-27",
-  "last_attempt_at": "2026-12-12T02:39:47+00:00",
+  "last_attempt_at": "2026-12-15T16:54:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
@@ -24,22 +24,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "3d1685f621e40512778d56afb385b144d7273de147869571c87a343145113fbb",
-  "word_count": 1054,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "16.8% of work-related messages and 43.5% of occupation-specific messages are about tasks associated with another occupation"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "8d8c96ed1c0d79ae91e30505618a2140171776cb84c69e946fd5ce65834c8258",
+  "word_count": 1113,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
-  "last_checked_at": "2026-12-12T02:39:51+00:00",
+  "last_checked_at": "2026-12-15T16:54:52+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:23+00:00",
-  "content_updated_at": "2026-11-21T03:14:33+00:00",
+  "content_updated_at": "2026-12-15T16:54:52+00:00",
   "path": "articles/openai/2026/db9d0913513df69e6eee",
   "feed_published_at": "2026-07-27",
   "resource_links": [
@@ -59,6 +55,5 @@
   "page_published_at": "2026-07-27",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "738f58bd5f3bbe3287fb9e6f6c2348ed4f6a92285d2ec16026608c33ca2e550c"
+  "aliases": []
 }

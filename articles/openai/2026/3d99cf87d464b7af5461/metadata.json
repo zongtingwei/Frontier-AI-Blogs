@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/learn-guides/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:38.334Z",
+  "sitemap_lastmod": "2026-12-15T14:20:17.605Z",
   "title": "How agents are transforming work",
   "published_at": "2026-06-25",
-  "last_attempt_at": "2026-12-12T02:39:49+00:00",
+  "last_attempt_at": "2026-12-15T16:54:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-agents-are-transforming-work",
@@ -24,24 +24,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "1f43da2b6a4e3bae0412cc23b44486419dc59ed8cfbc6df4fe2b372e2cf75a26",
-  "word_count": 1296,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Agents can operate independently for minutes or hours while orchestrating tool calls, interacting with environments, and iterating towards solutions",
-    "productivity": "Codex enabled OpenAI workers to do tasks outside their job description"
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "f5b8feaa7783af6202470de04a8bd12b10b2b681982e5507af4855847fd38c62",
+  "word_count": 1380,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/how-agents-are-transforming-work",
-  "last_checked_at": "2026-12-12T02:39:55+00:00",
+  "last_checked_at": "2026-12-15T16:54:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:16+00:00",
-  "content_updated_at": "2026-11-21T03:14:35+00:00",
+  "content_updated_at": "2026-12-15T16:54:55+00:00",
   "path": "articles/openai/2026/3d99cf87d464b7af5461",
   "feed_published_at": "2026-06-25",
   "aliases": [],
@@ -57,6 +51,5 @@
   ],
   "page_published_at": "2026-06-25",
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "classification_input_hash": "6586b47e8cfbd5093f91fe10cd4bfc2521ed03aec6deaa0271b82093346897dc"
+  "content_quality": "extracted"
 }

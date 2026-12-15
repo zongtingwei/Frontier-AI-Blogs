@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:32.375Z",
+  "sitemap_lastmod": "2026-12-15T14:20:34.179Z",
   "title": "Work at the Frontier: AI’s effect on freelance work",
   "published_at": "2026-11-10",
-  "last_attempt_at": "2026-12-12T02:39:30+00:00",
+  "last_attempt_at": "2026-12-15T16:54:34+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-effect-on-freelance-work",
@@ -25,22 +25,18 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "71535c76ae02a43e56db32c57ffd8f6255b645974724eb196c4a062e873c0132",
-  "word_count": 923,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "Clients were seeking freelancers to apply AI in tasks including chatbot development, video production, marketing automation, and application integration."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "adafdf3ced120944a19c01475c3c53cc77e4948df8ca95ab0fbdbd2d976fa488",
+  "word_count": 990,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/ai-effect-on-freelance-work",
-  "last_checked_at": "2026-12-12T02:39:35+00:00",
+  "last_checked_at": "2026-12-15T16:54:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:28+00:00",
-  "content_updated_at": "2026-11-21T03:14:31+00:00",
+  "content_updated_at": "2026-12-15T16:54:38+00:00",
   "path": "articles/openai/2026/f3fc54cd1d78c100d666",
   "feed_published_at": "2026-11-10",
   "resource_links": [
@@ -60,6 +56,5 @@
   "page_published_at": "2026-11-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "classification_input_hash": "539fb4895428d1db5146edbe900dd28449f9887f8ffd8ee883f0ee686bae66b1"
+  "aliases": []
 }

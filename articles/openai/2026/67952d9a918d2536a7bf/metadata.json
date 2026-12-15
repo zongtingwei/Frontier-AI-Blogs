@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/engineering/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:40.670Z",
+  "sitemap_lastmod": "2026-12-15T14:20:26.383Z",
   "title": "Inside the Codex sandbox",
   "published_at": "2026-11-18",
   "aliases": [],
   "feed_published_at": "2026-11-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-12T02:39:22+00:00",
+  "last_attempt_at": "2026-12-15T16:54:28+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/inside-the-codex-sandbox",
   "description": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
@@ -119,24 +119,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-18",
-  "content_hash": "aee139ba002dccce7a27d45f9ba36ebf3bf7270892996ce8f77336c2ae6293f1",
-  "word_count": 5003,
+  "content_hash": "fc035ee9a822ce7c18e1e3220e06e4d1bf054ce0b637cb677b4d2e5c51915d3f",
+  "word_count": 5071,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/inside-the-codex-sandbox",
-  "last_checked_at": "2026-12-12T02:39:27+00:00",
+  "last_checked_at": "2026-12-15T16:54:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "the sandbox limits what commands can access, while training and alignment help the model use that access in accordance with the user's intent"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-19T03:42:07+00:00",
-  "content_updated_at": "2026-11-19T03:42:07+00:00",
-  "path": "articles/openai/2026/67952d9a918d2536a7bf",
-  "classification_input_hash": "99705c4cea30c663272d2e0e42501afbc94271a47ab05d53ff927b20273cf665"
+  "content_updated_at": "2026-12-15T16:54:30+00:00",
+  "path": "articles/openai/2026/67952d9a918d2536a7bf"
 }

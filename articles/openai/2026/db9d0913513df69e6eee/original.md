@@ -14,6 +14,8 @@ Our new report, *Work at the Frontier: How AI is Expanding What People Do at Wor
 
 Using our unique window into how the world of work is changing, we will offer regular data-driven insights based on evidence to guide policy and practice.
 
+## Nearly half of occupation-specific AI use crosses job boundaries
+
 Many studies of AI and work begin with a fixed list of tasks associated with a given occupation and ask whether models can perform them. Our evidence suggests that AI is also changing who takes on which tasks.
 
 To measure task crossover, we first separate work that is associated with an occupation from work that appears across many jobs. Some activities, such as writing, summarizing, and scheduling, are shared too broadly across occupations to be evidence of crossover. We classify these as generic. For the remaining messages, we ask whether the task falls inside or outside the user’s own occupation. Among non-generic messages, 43.5% fall outside of the user’s occupation, offering an early window into how AI may be reshaping the task content of jobs before those changes appear in job descriptions or titles.
@@ -28,7 +30,25 @@ This suggests that a substantial part of work-related ChatGPT use is from users 
 
 These occupations are “borrowing” these tasks from other roles. The evidence points to a changing division of work: some activities that once required a handoff can now be done by the person who first encounters the need.
 
+## Some tasks travel farther than others
+
 The heatmap below shows task crossover by asking which occupation’s job each non-generic message most closely resembles. Marketing and engineering tasks travel farthest, frequently showing up in messages from workers outside those fields.
+
+## Marketing and engineering tasks travel across many occupations
+
+| Marketing and engineering tasks travel across many occupations |  |  |  |  |  |  |  |  | 
+|---|---|---|---|---|---|---|---|---|
+| Traditional task source |  |  |  |  |  |  |  |  | 
+|---|---|---|---|---|---|---|---|---|
+| Worker occupation |  |  |  |  |  |  |  |  | 
+| Customer experience |  |  |  |  |  |  |  |  | 
+| Design |  |  |  |  |  |  |  |  | 
+| Engineering |  |  |  |  |  |  |  |  | 
+| Finance |  |  |  |  |  |  |  |  | 
+| Human resources |  |  |  |  |  |  |  |  | 
+| Legal |  |  |  |  |  |  |  |  | 
+| Marketing |  |  |  |  |  |  |  |  | 
+| Sales |  |  |  |  |  |  |  |  | 
 
 Task crossover is not evenly distributed when we zoom in from occupations to specific tasks. Financial calculation and technology troubleshooting each appear among the three most common outside tasks in all seven other occupation groups in the analysis. Marketing work also travels broadly: creating marketing materials appears across five other groups and is especially prominent among design users.
 
@@ -40,6 +60,8 @@ Engineering is closer to the reverse. Only 18.5% of engineering messages involve
 
 Marketing stands out in both directions. Marketers devote 24.3% of their messages to tasks associated with other occupations, while marketing tasks account for 8.9% of messages among workers in other fields—the highest outward share in the sample. Marketing workers combine tasks from multiple domains, and marketing work also spreads widely across the organization.
 
+## More task crossover in small businesses
+
 The size and structure of a business shapes how AI changes work. In a large company, employees may have access to specialized teams, established workflows, and internal services. In a smaller organization, the worker closest to the problem is more likely to take on the problem rather than delegate.
 
 Among average users, the outside-occupation task share falls from 18.9% for users in workspaces with 2–5 seats to 16.3% for users in workspaces with over 100 seats. Among the heaviest users, we do not see the same monotonic pattern.
@@ -47,6 +69,8 @@ Among average users, the outside-occupation task share falls from 18.9% for user
 One possible explanation is that moderate users in smaller organizations turn to AI when they encounter work that would otherwise require another function. Heavy users may instead have developed stable AI-supported workflows that look more similar across organizations, or may use AI more intensively within their core occupation.
 
 AI may be especially useful as a generalist tool where specialist resources are scarce.
+
+## The task list itself is changing
 
 AI usage data like this is an indicator of where work is shifting. It allows us to see how AI lets workers experiment with new combinations of activities before firms rewrite job descriptions or create new job titles. In that sense, usage patterns may provide an early signal of occupational change that conventional labor-market statistics will capture only later.
 

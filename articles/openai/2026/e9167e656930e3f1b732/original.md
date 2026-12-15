@@ -18,12 +18,14 @@ We find evidence of breaking issues in a significant portion of the dataset. Our
 
 The issues primarily fell into four categories:
 
-- *Overly strict tests* <sup>enforce specific implementation details not specified in the prompt, invalidating many functionally correct submissions.</sup>
-- *Underspecified prompts* <sup>omit requirements that hidden tests enforce and that are not reasonably inferable.</sup>
+- *Overly strict tests*<sup>[1](https://openai.com#citation-bottom-1)</sup> enforce specific implementation details not specified in the prompt, invalidating many functionally correct submissions.
+- *Underspecified prompts*<sup>[2](https://openai.com#citation-bottom-2)</sup> omit requirements that hidden tests enforce and that are not reasonably inferable.
 - *Low-coverage tests* under check the requested feature, so incomplete fixes can pass.
 - A *misleading prompt* points models toward the wrong behavior or contradicts what tests require.
 
 Our findings point to the difficulty of curating hard but fair benchmarks and the growing utility of agents for scalable data quality checks. In light of these results, we estimate that \~30% of SWE-bench Pro tasks are broken, and advise that model developers carefully examine results.
+
+## Methodology
 
 Our aim is to ensure that task failures reflect genuine model limitations, and task successes reflect complete and valid solutions to the prompt requirements. To check the quality of the data used in the evaluation, we created a quality assurance pipeline to assess whether each datapoint accurately reflects model capabilities.
 
@@ -31,7 +33,11 @@ An initial data quality pipeline flags problems for review. We validate with a d
 
 An initial automated filter reviews the instructions given to the model, attempts by the model to solve the task, and the tests used to grade these attempts to flag likely broken or problematic examples. This filter flagged 286 potentially broken tasks. We then conducted a deeper review of that subset in two ways: a human-supervised agent review, which conducts extensive checks with investigator agents and a final human judgment; and a human annotation campaign working with experienced software developers.
 
+## Human-supervised agent review
+
 Each flagged problem is audited with Codex-based investigator agents that were given access to the task repository and environment. This helps them distinguish reasonable task ambiguity, which can often be resolved by studying nearby code and repository conventions, from true underspecification. The agent can run tests, inspect files in the repo, and investigate model attempts and their common failure modes on the task. After several independent repeats of these deeper audits, a researcher reviewed the summaries, made a final judgment, and labeled the likely issues.
+
+## Human annotation campaign
 
 In parallel, we ran a human annotation campaign over the flagged subset. We worked with experienced software engineers who were trained on the benchmark goals, issue taxonomy, and edge cases before reviewing tasks. Each task was reviewed by five engineers.
 
@@ -42,6 +48,8 @@ Human reviewers were more likely than the investigator agents to mark tasks as b
 Compared with the agent pipeline, the human reviewers were also more likely to select multiple labels for a task, indicating that they found tasks to be broken in multiple ways or did not fit cleanly into a single category. This suggests the agent-plus-reviewer pipeline resulted in conservative labeling: it captured the same broad failure modes humans identified, while undercounting cases where reviewers saw additional or overlapping issues. The largest difference was in low-coverage tests, which humans selected as the most common issue for 9.4% of the benchmark compared with 4.1% from the agent pipeline.
 
 ### Failure modes
+
+## Discussion
 
 The issues we have identified, coupled with similar cases in [SWE-bench Verified](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/), highlight the importance of rigorously checking benchmarks. Issues and pull requests from open-source repositories were originally created for human collaboration, often through long back-and-forths between maintainers and contributors. As a result, problem descriptions, merged code, and unit tests do not always line up to form clean, isolated tasks for evaluating models reliably. In particular, tests included in pull requests can be overly strict because they are written to validate a specific change, rather than to define an implementation-agnostic standard for solving the task.
 

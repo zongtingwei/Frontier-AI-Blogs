@@ -12,13 +12,13 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/science/"
   ],
-  "sitemap_lastmod": "2026-12-11T19:05:42.177Z",
+  "sitemap_lastmod": "2026-12-15T14:20:38.690Z",
   "title": "Can AI help scientists identify promising drug candidates?",
   "published_at": "2026-11-20",
   "aliases": [],
   "feed_published_at": "2026-11-20",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-12-12T02:39:20+00:00",
+  "last_attempt_at": "2026-12-15T16:54:25+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-medchembench",
   "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
@@ -39,26 +39,19 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-20",
-  "content_hash": "ac72f2a0d3c88f3558c68fc2427d91f05e4e9f9ffe32a4036a2dc9b5c4f73344",
-  "word_count": 1209,
+  "content_hash": "b2a58148fbd2329e419e9c810b46c2e85d0d12c4d7090c66490331995f8b56e3",
+  "word_count": 1227,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/introducing-medchembench",
-  "last_checked_at": "2026-12-12T02:39:24+00:00",
+  "last_checked_at": "2026-12-15T16:54:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "We evaluated eleven GPT models at different reasoning-effort settings",
-    "life-sciences": "a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-21T03:14:15+00:00",
-  "content_updated_at": "2026-12-01T04:34:34+00:00",
-  "path": "articles/openai/2026/c1a2af93db54bfcf7c21",
-  "classification_input_hash": "9afe24cbea567b4aed2b2fc28689d99dfe0cb635d04157a9f16a6a607ef14089"
+  "content_updated_at": "2026-12-15T16:54:28+00:00",
+  "path": "articles/openai/2026/c1a2af93db54bfcf7c21"
 }
