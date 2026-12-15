@@ -238,5 +238,17 @@
     "review_reason": "Both are versions of the same MWC 2025 Android/Gemini announcement (same slug android-gemini-mobile-world-congress-2025). The zh-TW version matches the English original on all central claims: AI on Android demos at MWC in Barcelona, Gemini Live for complex topics in multiple languages, Circle to Search menu translation, partner devices, and new Gemini Live live-video and screen-sharing features rolling out to Gemini Advanced subscribers via Google One AI Premium later this month — with identical image URLs for all three assets. The zh-TW version adds that Traditional Chinese is supported and omits the on-site-only details (Android Avenue location between Halls 2-3, collectible Android pins), which are travel/local logistics rather than distinct product claims; this is standard localization trimming, not a separate launch or materially different content.",
     "model": "glm-5.3-flash",
     "review_model": "glm-5.3-flash"
+  },
+  "78dd5e137ecb23b5df8d": {
+    "target_id": "85466cb5fb9f1a028b48",
+    "source_hashes": [
+      "f31a6635085fbd31862ab269522b6531d8777553f76241c2f27587d8ec2b4ae3",
+      "3c629addf75153d0f38e7c4e613fedf9811dd6846802dd30dd39734d39648165"
+    ],
+    "checked_at": "2026-12-15T06:06:57+00:00",
+    "reason": "The Traditional Chinese article is a localization of the English original. Both announce the same Gemini Live upgrade into a task-completing agent, cite doubled daily usage over six months and over 30% faster voice responses, and cover the same capabilities: parallel work during conversation, camera/screen sharing with Sheets and Docs examples, continued work after hanging up, activity tracking and permission controls. Both end with identical Android/iOS availability, free access, and support for 70+ languages and dialects.",
+    "review_reason": "The Traditional Chinese article is a localized translation of the English original. Both announce Gemini Live’s biggest upgrade with identical claims about doubled daily usage, 30% faster responses, parallel task handling, continued background work after calls, camera/screen actions, activity tracking, user approval, and free Android/iOS availability in 70+ languages. They retain the same restaurant/email/calendar, donation or inventory list, travel/recipe/gift, and weekend-trip examples, with only minor localized phrasing such as 儲藏室 versus garage.",
+    "model": "k3.1-pro-highspeed",
+    "review_model": "k3.1-pro-highspeed"
   }
 }

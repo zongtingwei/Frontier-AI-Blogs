@@ -6,6 +6,8 @@ Source: https://openai.com/index/mazda-openai-automotive-design-astra
 
 We [<u>recently shared</u>](https://openai.com/index/accelerating-engineering-for-the-physical-world/) advances in model capabilities that are accelerating the use of AI in physical engineering. We’re now working with partners to apply these capabilities to real-world problems. Today, we’re sharing what we’ve learned from our collaboration with Mazda.
 
+## Inside Mazda’s design process
+
 Our [<u>Forward Deployed Engineers</u>](https://openai.com/business/forward-deployed-engineering/) worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints.
 
 With Mazda’s crash safety team, we set out to design a crash can, a component that sits behind the bumper and crumples to absorb energy during a collision. We started with a simple rectangular blank and asked Astra to find a shape that would absorb as much energy as possible while keeping the peak force it transmits to the rest of the vehicle below a specified limit.
@@ -23,6 +25,8 @@ Astra autonomously reshaped the panel, ran OpenFOAM simulations of the front of 
 Mazda then used STAR-CCM+ to run higher-fidelity simulations of how air flowed around the entire car over time. The improvement at the nose held up, but, unexpectedly, total drag on the vehicle increased. Mazda’s engineers’ analysis explained why: the airflow off the nose retained more energy and was redirected around the sides of the car and eventually curled around the rear of the vehicle, disrupting the wake behind the car. This led to added drag at the rear, which outweighed the gains at the front. This finding prompted us to explore whole-vehicle optimization using AI agents working as a team.
 
 **Astra reshapes the panel between the grille and the hood to help reduce airflow separation, a major contributor to drag, at the nose. After each simulation, Astra analyzes where the airflow loses energy to decide what to change next.**
+
+## Optimizing designs with teams of agents
 
 The challenges we explored with Mazda share a common underlying structure. The goal is to find a design that performs better in simulation while meeting engineering constraints. For the nose panel, this meant reducing the local pressure deficit while keeping the mounting points fixed and limiting how far the panel could extend.
 
@@ -44,6 +48,8 @@ As agents explored more designs in parallel, simulation time increasingly became
 
 Teams of AI agents work together to explore aerodynamic changes to a Mazda CX-5. One team finds a favorable rear spoiler and corner change, and communicates it to other teams on a shared message board. Another team then combines it with a nose and wheel configuration it was working on.
 
+## Accelerating optimization with surrogates
+
 With AI-powered engineering, generating new designs becomes faster and less costly, and the bottleneck shifts to evaluating those designs through high-fidelity physics simulations. These can take days or weeks per design. To address this, we explored whether AI agents can predict how designs will perform based on past simulation data.
 
 We used the open-source DrivAerML dataset ([<u>Ashton et al., 2024</u>(opens in a new window)](https://arxiv.org/abs/2408.11969)) that consists of high-fidelity CFD simulations of 500 geometrically varied versions of the DrivAer reference car. We evaluated Astra in two settings:
@@ -61,9 +67,13 @@ Using the predictive model it built, Astra explored over 1,200 design trials in 
 
 Faster predictive models allow agents to explore thousands of designs, but optimizing against an approximation introduces a new challenge: agents may find designs that exploit the surrogate’s errors rather than improve real aerodynamic performance. A key research direction is teaching agents when to trust approximate predictions, when to invest in high-fidelity simulations, and how to use both to efficiently discover better physical designs.
 
+## Turning workflows into training tasks
+
 Our work with Mazda raised a broader question: Can models use simulations to improve designs across other engineering domains? To explore this, we created simulation optimization tasks spanning fluid dynamics, structural mechanics, and robotics, and added them as training tasks for an internal model.
 
 We evaluated performance on a set of tasks the model had not seen during training, such as reducing drag on a car, designing a bicycle frame that withstands different loads, and building a robotic hand that can manipulate objects. The model outputs were graded with simulation tools on how well they met the task’s functional objectives. When given more time to reason, the internal model’s average performance rose from 0.26 to 0.52 while Astra’s stayed between 0.21 and 0.25. We see this as unlocking exciting frontier capabilities for our next generation of models.
+
+## Looking ahead
 
 Our work with Mazda offers a glimpse into how AI could transform physical engineering. With Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs, investigating the physics behind them, and introducing new constraints as they discover what works.
 

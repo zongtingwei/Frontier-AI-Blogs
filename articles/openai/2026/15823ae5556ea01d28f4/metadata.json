@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:47.449Z",
+  "sitemap_lastmod": "2026-12-14T21:41:09.767Z",
   "title": "Introducing the Codex app",
   "published_at": "2026-02-02",
-  "last_attempt_at": "2026-11-16T08:41:01+00:00",
+  "last_attempt_at": "2026-12-15T06:05:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-the-codex-app",
@@ -36,27 +36,26 @@
     "https://github.com/openai/skills/blob/main/skills/.curated/vercel-deploy/SKILL.md"
   ],
   "language": "en-US",
-  "content_hash": "39b26c81f58f8629a13714b17b31c24e1672413144af35770220b8d533c779b8",
-  "word_count": 1573,
+  "content_hash": "e89e5c360c434178ceb2cc46a33e2737f1eac8500a433e6e06c815651d2a63c7",
+  "word_count": 1883,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Models are now capable of handling complex, long-running tasks end to end and developers are now orchestrating multiple agents across projects",
-    "productivity": "we’ve been using Automations to handle the repetitive but important tasks, like daily issue triage, finding and summarizing CI failures"
+    "llm": "Since we launched Codex in April 2025, the way developers work with agents has fundamentally changed. Models are now capable of handling complex, long-running tasks end to end",
+    "productivity": "With the Codex app, you can also set up Automations that let Codex work in the background on an automatic schedule."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-codex-app",
-  "last_checked_at": "2026-11-16T08:41:03+00:00",
+  "last_checked_at": "2026-12-15T06:05:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:32+00:00",
-  "content_updated_at": "2026-11-13T05:04:32+00:00",
+  "content_updated_at": "2026-12-15T06:05:26+00:00",
   "path": "articles/openai/2026/15823ae5556ea01d28f4",
   "feed_published_at": "2026-02-02",
-  "classification_input_hash": "0c093880b1cbac9c8274741a97300f59b127cb8437770aa72417aa3f3cd38877",
   "resource_links": [
     {
       "url": "https://github.com/openai/skills/blob/main/skills/.curated/imagegen/SKILL.md",
@@ -126,5 +125,6 @@
   "page_published_at": "2026-02-02",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "a5661ba5373c492da5665e7e4279ca7c59c3cab25d36af7a11fe883bdde56863"
 }

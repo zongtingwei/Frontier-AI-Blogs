@@ -1,0 +1,47 @@
+{
+  "id": "ad5d31ec7383508e6735",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:04:09+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers",
+  "published_at": "2026-12-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7129712767032253015",
+  "aliases": [],
+  "feed_published_at": "2026-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-14",
+  "content_hash": "34a6518007fff2da0a26fa9a002d5709dcbbff3d817730ed4f0ec12831030dc0",
+  "word_count": 1009,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
+  "last_checked_at": "2026-12-15T06:04:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Keep routine steps fully automated while pausing high-stakes actions—like sending external emails, updating key records, or calling external endpoints"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:49+00:00",
+  "content_updated_at": "2026-12-15T06:04:49+00:00",
+  "path": "articles/google/2026/ad5d31ec7383508e6735",
+  "classification_input_hash": "335cf3de70b262f209c764f16de42bad3bf873338ef433b6f06e6aa74d70389c"
+}

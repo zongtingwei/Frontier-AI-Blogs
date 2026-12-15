@@ -1,17 +1,17 @@
-# How our finance team uses ChatGPT Work
+# How our finance team uses ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-The page introduces an on-demand webinar about OpenAI's finance team using ChatGPT Work. Teasers include validating executive and board figures, exploring forecast scenarios, and turning monthly close results into decision-supporting business narratives; viewing requires filling out a form.
+This blog introduces an on-demand webinar about how OpenAI's finance team uses ChatGPT to validate executive and board figures, explore forecast scenarios, and turn the monthly close into a decision-ready business story. The page is a promotional landing page for the webinar; the full content requires filling out a form to watch.
 
 ## Practical use
 
-Helps finance teams judge whether the webinar covers figure validation, scenario analysis, and executive reporting topics of interest.
+Useful as a preview of the webinar's covered finance use cases (data validation, forecast scenario analysis, monthly close narratives) before watching the full webinar.
 
 ## Evidence and limitations
 
-The text is only a viewing-page introduction, with no actual workflows, data integration methods, validation accuracy, or efficiency assessments.
+It is only a webinar registration landing page with no specific case details, data, or results; the full content requires form registration, and this summary does not infer information from the webinar itself.
 
 [Source](https://openai.com/business/learn/how-our-finance-team-uses-chatgpt-work)

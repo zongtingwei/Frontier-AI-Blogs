@@ -4,14 +4,14 @@
 
 Published: 2026-12-08
 
-The post describes Perplexity's knowledge-work agent platform, Computer, which orchestrates models such as GPT-6 Astra and GPT-6 Sol to handle long-running complex tasks like writing software and creating documents; users can pick a model or let Computer match one automatically. Perplexity's engineering team uses Codex and GPT-6 models for coding, testing, code review, and security checks, with engineers triggering Codex to generate pull requests from phones and Slack. It is also testing the Cyber model and the Daybreak cybersecurity platform to find security issues across systems.
+This OpenAI customer story describes Perplexity integrating models such as GPT-6 Astra and GPT-6 Sol into its Computer knowledge-work agent platform to handle long-running tasks like writing software and creating documents that take hours to days, with an Ultrafast mode for performance-sensitive domains like finance and law. Perplexity's engineering team runs Codex and GPT-6 Astra on remote development instances for coding, testing, code review, and pull request security review, and engineers can trigger tasks from their phones or Slack to generate pull requests. For security, the team uses the Cyber model and the Daybreak platform for broad security reviews that correlate findings across multiple systems.
 
 ## Practical use
 
-Shows how an enterprise customer applies Codex to an end-to-end software engineering workflow and Daybreak to cross-system security review, serving as a reference for model selection, remote development instance deployment, and security workflows.
+Shows how an enterprise connects coding agents into the end-to-end software development lifecycle, matches intelligence levels to tasks across multiple models, and uses cross-system correlated security review to surface issues a single system would miss.
 
 ## Evidence and limitations
 
-The content is the company's self-reported experience and results in an OpenAI customer story, with no independent evaluations or specific quantitative figures; actual capabilities of the models and platforms should be judged by official releases.
+The content is an OpenAI-published customer case based mainly on the account of Perplexity's VP of Engineering, with no quantitative effectiveness data. Products and capabilities described (such as the GPT-6 series and Daybreak) reflect the blog at time of publication; actual availability and performance need separate verification.
 
 [Source](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)

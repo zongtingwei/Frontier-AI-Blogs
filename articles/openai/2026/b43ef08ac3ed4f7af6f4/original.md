@@ -18,6 +18,8 @@ Since we [<u>introduced Astra for Law in September</u>](https://openai.com/index
 
 As the world grows more complex, lawyers occupy an increasingly important role. They shape nearly every system we rely on: they negotiate the agreements that move commerce, defend people’s rights in courts, and draft the laws we all live by. That’s why we’ve made law a research priority at OpenAI: to put the best intelligence in the hands of the best lawyers.
 
+## First in the Harvey LAB-AA
+
 Harvey’s Legal Agent Benchmark (LAB) tests whether a model can take a legal assignment from start to finish. [<u>LAB-AA</u>(opens in a new window)](https://artificialanalysis.ai/evaluations/harvey-lab-aa) is Artificial Analysis’s version of that test. It tests the models on 120 assignments developed by Harvey across 24 areas of law – everything from drafting deposition outlines to reviewing commercial leases to strategizing ownership changes in acquisitions. To earn full credit, an answer must meet every requirement of an assignment without hallucinating, i.e., making a material claim that is not supported by the source documents.
 
 Astra for Law ranked first, earning full credit on 20.8% of assignments, ahead of GPT‑6.2 Astra at 15.0% and Muse Wonder Full at 13.1%.
@@ -36,6 +38,8 @@ The dotted line shows the Pareto frontier. Token counts are rounded to the neare
 
 Source: Artificial Analysis.
 
+### 95% fewer hallucinations per assignment than Claude Opus 5.5
+
 Hallucinations are unacceptable in legal work. A single invented citation can cost a lawyer a client’s trust, credibility in court, and a reputation built over years. That’s why reducing hallucinations has been a priority for Astra for Law. In Artificial Analysis’s latest LAB-AA comparison, Astra for Law tied (with GPT‑6) for the **lowest rate of material hallucinations:** 0.03 per assignment, compared with 0.59 for Claude Opus 5.5 (the next lowest non-OpenAI model). Notably, Astra for Law's performance on this eval included **zero material hallucinations for tasks that met the all-pass criteria**.
 
 Astra for Law averaged 0.03 material and 0.06 minor hallucinations per assignment. Claude Opus 5.5 averaged 0.59 material and 0.51 minor hallucinations per assignment, about 20 times as many material hallucinations and 8.5 times as many minor ones.
@@ -47,6 +51,8 @@ Source: Artificial Analysis.
 Across the same 120 assignments, Artificial Analysis counted hallucinated claims that could mislead a reader on a substantive point. Astra for Law averaged 0.03 such errors per assignment, tied for the lowest rate in the comparison and roughly half the rate for regular GPT‑6.2 Astra (0.06).
 
 Every OpenAI configuration tested had fewer hallucinations than Claude Opus 5.5, the best non-OpenAI result on this measure. Opus 5.5 averaged 0.59 material hallucinations per assignment, about 20 times as many as Astra for Law.
+
+## A top performer on the Vals AI Legal Research Bench
 
 We've made law a research priority at OpenAI, dedicating a team of researchers to accelerate innovation for frontier legal intelligence. One early measure of their progress comes from [<u>Vals AI’s Legal Research Bench</u>(opens in a new window)](https://www.vals.ai/benchmarks/legal_research), where practicing lawyers set questions about U.S. federal and state law. An answer has to cover every required point and pass the source checks. In September, Astra for Law earned full credit on about 46% of questions. In Vals AI’s November 16 evaluation, it earned full credit on 112 of 208 questions (53.8%), **a gain of about eight percentage points in under two months**. Across all questions, it earned **90.9% of the available points**, including partial credit.
 
@@ -70,6 +76,8 @@ This chart shows both the rate of development in frontier intelligence, as well 
 
 Source: Harvey.
 
+## How lawyers are using Astra for Law
+
 The most interesting possibilities for Astra for Law are being shaped by the lawyers who are using it for their day-to-day work. Across law firm customers and OpenAI’s own legal team, early users are building references around their practice, inviting tougher challenges to their arguments, and finding new ways to respond to changing legislation.
 
 For example, early users at OpenAI are using Astra for Law to:
@@ -79,6 +87,8 @@ For example, early users at OpenAI are using Astra for Law to:
 - **Start the first call with outside counsel on the hardest question.** When the business is considering entering an unfamiliar industry, a product lawyer uses Astra for Law to map which rules would apply to the proposed activity. Instead of spending the first call asking for high-level advice, the lawyer can bring outside counsel what’s actually at issue.
 - **Turn a stack of policies into a workflow.** A legal program manager used Astra for Law to turn regulatory procedures and company policy into a workflow for colleagues handling incoming cases, enabling them to automate when to ask for more information, when to close the case, and when to escalate it to a lawyer.
 - **Build the guide you wish came with the statute.** A competition lawyer paired Astra for Law with ChatGPT’s site-building tools to annotate legislation the team uses regularly. A colleague reading a provision can hover over a term for its definition, follow a link to the materials that explain it, and see what the team advised the last time that provision came up.
+
+## Bring Astra for Law to your practice
 
 Starting today, every ChatGPT Enterprise customer can request Astra for Law through the Trusted Access Program in the admin console. If your team already has access, select `gpt-6.2-astra-law` in ChatGPT. Customers can also request API access to build Astra for Law into their own tools [<u>using this form</u>](https://openai.com/business/contact-sales-legal/).
 

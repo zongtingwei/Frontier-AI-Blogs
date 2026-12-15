@@ -1,29 +1,30 @@
 ---
 article_id: ac90ade86eae5c0db28c
-source_content_hash: 98a4b66d8ada69783d7d44525cc74f96a03f062fb9f47929e9dfa60c822ff9d6
-source_summary_hash: 40df9d43d272283d00f8292188217ed8e467ba76923e14ebb1b7727738c10f53
-generated_at: '2026-11-13T10:48:16+00:00'
+source_content_hash: a3faf5d239393f0151a1422882a39b42a880adad583008249bcf5220e37b0d7e
+source_summary_hash: b9bff23ba963b764659b878a314176a3f618cee92442bf71f361e532d0bb39e2
+generated_at: '2026-12-15T03:54:29+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: give the Work agent the materials your team already uses
+source_anchor: ChatGPT is most useful when the work already has real context behind
+  it
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:15+00:00'
-  input_hash: b694de35ac3e3f9762d987be99a5862da1a97b6c75204e1a75117dde73636112
+  checked_at: '2026-12-15T03:55:24+00:00'
+  input_hash: 7d5a730d29aab14be02dcf97f6a6d29686226a4ed1b77dd49c18959a74e3a510
 ---
 
-# Everyday work with ChatGPT Work
+# Everyday work with ChatGPT
 
-The article describes giving ChatGPT Work real work materials — calendars, messages, documents, spreadsheets, and discussion records — to produce reviewable drafts of briefings, decks, plans, or process documents. It recommends stating task constraints, review requirements, and target formats, then having the team check evidence, revise judgments, and resolve open questions. The page also links an onboarding guide and a recording, noting the recording shows an earlier Codex experience.
+This OpenAI Academy overview page explains how teams can hand ChatGPT existing materials such as calendars, email, documents, and spreadsheets to draft first versions of daily and weekly reports, decision memos, and launch materials, which the team then reviews and edits. The page includes a demo video link and notes that the video uses an earlier Codex interface, so product names and steps may differ from the current workspace.
 
 ## Practical use
 
-Useful for how to hand off tasks: providing source materials, output formats, and acceptance criteria together makes it easier for teams to review and revise drafts.
+It conveys the basic approach of using ChatGPT for everyday tasks: provide real context materials rather than blank prompts, and produce a usable first draft before human review. The page links to specific use-case guides for further reading.
 
 ## Evidence and limitations
 
-This is a workflow introduction page with no complete worked examples, accuracy figures, or efficiency benchmarks, and the recording differs in version from the product experience described on the page.
+The page is only a high-level overview with no concrete prompt templates or case details. The demo video is based on the older Codex interface, and available tools depend on the user's plan and workspace settings.
 
 [Source](https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks)

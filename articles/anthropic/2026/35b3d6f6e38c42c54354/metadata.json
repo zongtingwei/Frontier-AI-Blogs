@@ -1,0 +1,43 @@
+{
+  "id": "35b3d6f6e38c42c54354",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/request-full-microsoft-365-files",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:53+00:00",
+  "title": "Request full Microsoft 365 files",
+  "published_at": "2026-12-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/request-full-microsoft-365-files",
+  "description": "In Claude apps that can save files, Claude can now ask for the full file from Microsoft 365, not just its text.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e6a4c58b8e50e44ae8af0899bacfc4edf67cefc0c3fe8bd06ae8e79ffb52aa1f",
+  "word_count": 64,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/request-full-microsoft-365-files",
+  "last_checked_at": "2026-12-15T06:04:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude can now ask the Microsoft 365 connector for the full file instead of only its extracted text"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:59+00:00",
+  "content_updated_at": "2026-12-15T06:04:59+00:00",
+  "path": "articles/anthropic/2026/35b3d6f6e38c42c54354",
+  "classification_input_hash": "731d77e12b472285348e7776c91fe1a502a4429d34a7cae8af2b07c206ba2120"
+}

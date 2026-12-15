@@ -1,22 +1,27 @@
 ---
 article_id: 80c168f090a1b911256d
-source_content_hash: 1a0a12b4b64789b85c2068323764da5a10f8bbf2911da1bb05ad23b06f294d73
-generated_at: '2026-11-13T08:36:52+00:00'
+source_content_hash: b428c74125ab93e65c92db1dbcb1ce06a6b0e82aeca22f60daa9524350030a28
+generated_at: '2026-12-15T03:53:40+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: adfa12a3c48015
-source_anchor: Use connected tools, recurring tasks, and settings that help ChatGPT
-  Work fit the way you work.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: b428c74125ab93e65c92
+source_anchor: Learn how to get started with ChatGPT and use it for everyday work.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-15T03:53:40+00:00'
+  source_content_hash: b428c74125ab93e65c92db1dbcb1ce06a6b0e82aeca22f60daa9524350030a28
+  reading_scope: full_text
 ---
 
-# ChatGPT Work 工作应用学习入口
+# OpenAI Academy：ChatGPT 日常工作使用入门页
 
-页面介绍 ChatGPT Work 的学习路径，从基础入门延伸至连接工具、周期性任务及适配工作习惯的设置。页面还介绍通过直播和点播工作坊了解业务流程，并提供 AI 基础、AI 构建和 ChatGPT 入门入口。
+这是 OpenAI Academy 面向 ChatGPT 日常工作的介绍页，包含入门基础、连接工具与重复任务设置、实际用例三个板块。页面还提及直播与点播的线上活动、工作坊，以及 AI 基础、Building with AI、Getting started with ChatGPT 等学习专题，并邀请用户加入 OpenAI Academy 社区。
 
-**阅读价值：**帮助工作场景用户按入门、进阶配置和业务案例组织学习顺序。
+**阅读价值：**可快速了解 OpenAI 官方提供的 ChatGPT 学习资源入口与活动形式，便于按入门、进阶、用例三类查找对应课程。
 
-**证据与限制：**该页只是培训导航，未提供操作细节、功能适用条件或实际效率数据，不能据此确认当前产品可用性。
+**证据与限制：**仅为课程目录式介绍页，未包含具体课程内容、数据或评测结果；课程细节需以官方页面实际内容为准。
 
 [原文](https://openai.com/academy/chatgpt-work)

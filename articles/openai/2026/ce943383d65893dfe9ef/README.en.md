@@ -4,14 +4,14 @@
 
 Published: 2026-05-12
 
-The article describes how finance teams turn closing workbooks, revenue and expense dashboards, forecast updates, prior monthly business reviews, and owner notes into review-ready reports, variance analyses, and planning materials without writing code. The page offers recorded walkthroughs and use-case entry points, emphasizing that teams must still verify numbers, refine narratives, and prepare decisions; the recording demonstrates workflows in the earlier Codex application.
+This introductory page explains that finance teams can use ChatGPT Work to generate review drafts for monthly business reviews, reporting, variance analysis, and planning, without coding. It draws on existing materials such as close workbooks, revenue and expense dashboards, forecast updates, prior monthly business reviews, and owner notes. The page also links to a recorded webinar and a collection of finance use cases.
 
 ## Practical use
 
-Helps finance teams map which readily available materials can feed draft generation, and clarifies the follow-on responsibility of manually checking figures and forming business explanations.
+Helps finance staff get started with ChatGPT Work for monthly reviews, reporting, variance analysis, and planning, with links to the recorded webinar and finance use-case list.
 
 ## Evidence and limitations
 
-It is a course-introduction page showing no calculation logic, financial accuracy verification, or time-savings data, and deliverables cannot be assumed to meet specific financial reporting requirements.
+It is only a promotional introduction page, with no step-by-step instructions, data, or quantified results. The blog notes that when the webinar was recorded these workflows lived in what was then the Codex app, and per the blog they can now be followed in ChatGPT.
 
 [Source](https://openai.com/academy/how-finance-teams-use-codex)

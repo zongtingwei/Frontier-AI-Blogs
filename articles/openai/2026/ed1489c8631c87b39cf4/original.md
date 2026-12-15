@@ -12,6 +12,8 @@ Some of the most time-consuming work in cybersecurity begins when that report ar
 
 We’re continuing to [coordinate](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/) the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready.
 
+## Understanding how far a vulnerability reaches
+
 Recently, Adam Kues of [Searchlight Cyber’s research team(opens in a new window)](https://www.slcyber.io/research/nemesiis) discovered a serious vulnerability in .NET on Windows using Codex and OpenAI’s [Daybreak](https://openai.com/daybreak/) models. When Searchlight Cyber shared its discovery with us, we began working together to understand how far the vulnerability reached and what we could do to protect customers.
 
 The vulnerability, known as NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. Because the two products use that software differently, confirming that one was vulnerable told us relatively little about the risk to the other.
@@ -28,6 +30,8 @@ We jointly reported our findings to Microsoft with Searchlight Cyber and notifie
 
 While Microsoft developed a patch, we also used Codex to design and test temporary protections in our lab. This work is especially important for organizations that may need time to test and deploy a security update across their systems.
 
+## A narrowing window for defenders
+
 We expect discoveries like these to become increasingly common as AI gives researchers the ability to revisit decades of software and uncover flaws that might otherwise remain undiscovered for years.
 
 Attackers will increasingly have access to these capabilities, too. That gives defenders a narrowing window to get ahead.
@@ -35,6 +39,8 @@ Attackers will increasingly have access to these capabilities, too. That gives d
 For vulnerabilities in widely used software, how quickly defenders can act often depends on how quickly many different organizations can work together.
 
 In October, we [shared](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/) how researchers at Calif used one of our models to discover a critical vulnerability in PHP, one of the most widely used programming languages on the web. PHP’s maintainers led the fixes. We helped coordinate the response with Wiz, Cloudflare and others, worked with maintainers to test fixes and released a tool to help organizations identify potentially vulnerable versions of PHP.
+
+## Putting more capable AI in the hands of defenders
 
 We want more of the people responsible for securing the world’s software to have access to the same capabilities that are accelerating vulnerability discovery.
 

@@ -1,30 +1,29 @@
 ---
 article_id: b63aeae1011cbc1f8dad
-source_content_hash: bc36ed3732cf9d740f970730941b98496a04b04779d4efd36335b3ea0fd7df02
-source_summary_hash: ba226e3ab04d8a3102b6a690520363d51e06e890e72deb5d38c5be59244ac40e
-generated_at: '2026-11-13T10:56:23+00:00'
+source_content_hash: 7738f5798bd4c4316770e32ce106245947187d95022b929da0e2bf0703e7f458
+source_summary_hash: a45ebea907dd094bbb82bf3df86517c7cae9d5d7372359c2b767f20c4256497d
+generated_at: '2026-12-15T03:54:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: uses ChatGPT Work to develop stronger ideas—all while keeping human
-  judgment, taste, and creativity
+source_anchor: uses ChatGPT to develop stronger ideas—all while keeping human judgment
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:18+00:00'
-  input_hash: 5b96432974093460c93db5799eb1b21a3530a4e1dfd607ce7f7f5487e4aba0d6
+  checked_at: '2026-12-15T03:55:24+00:00'
+  input_hash: c07d8623b778880f8951e99d8b8b583b94a294ee3eaf8b794ca566a3d92a1453
 ---
 
-# How Our Marketing Team Uses ChatGPT Work
+# How Our Marketing Team Uses ChatGPT
 
-This is an on-demand webinar landing page about how OpenAI's marketing team uses ChatGPT Work to develop stronger ideas while keeping human judgment, taste, and creativity central. The page notes that a form had to be filled out to watch at the time.
+This is the landing page for an OpenAI on-demand webinar describing how its marketing team uses ChatGPT to develop stronger ideas while keeping human judgment, taste, and creativity central. The page itself offers only a brief description; a form must be filled out to watch the webinar video.
 
 ## Practical use
 
-Helps readers decide whether the webinar fits their needs for understanding how marketing teams use AI and the role of human judgment.
+Useful for readers who want to register and watch the webinar to get first-hand, official examples of how OpenAI's internal marketing team actually uses ChatGPT.
 
 ## Evidence and limitations
 
-The provided text contains only the event description and viewing entry point—no specific workflows, prompts, demo content, or performance data—so actual efficiency cannot be assessed from it.
+The page is only a short promotional introduction with no specific methods, cases, or data; the webinar content must be watched separately and cannot be verified from this page.
 
 [Source](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work)

@@ -1,22 +1,27 @@
 ---
 article_id: b63aeae1011cbc1f8dad
-source_content_hash: bc36ed3732cf9d740f970730941b98496a04b04779d4efd36335b3ea0fd7df02
-generated_at: '2026-11-13T08:00:20+00:00'
+source_content_hash: 7738f5798bd4c4316770e32ce106245947187d95022b929da0e2bf0703e7f458
+generated_at: '2026-12-15T03:53:34+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 84ec4a905a8d34
-source_anchor: uses ChatGPT Work to develop stronger ideas—all while keeping human
-  judgment, taste, and creativity
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7738f5798bd4c4316770
+source_anchor: uses ChatGPT to develop stronger ideas—all while keeping human judgment
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-15T03:53:33+00:00'
+  source_content_hash: 7738f5798bd4c4316770e32ce106245947187d95022b929da0e2bf0703e7f458
+  reading_scope: full_text
 ---
 
-# OpenAI 营销团队如何使用 ChatGPT Work
+# OpenAI 市场团队如何使用 ChatGPT（网络研讨会介绍页）
 
-这是一个点播网络研讨会介绍页，主题是 OpenAI 营销团队如何使用 ChatGPT Work 发展更好的创意，同时保持人的判断、品味与创造力的核心地位。页面说明当时需填写表单观看。
+这是 OpenAI 官方一个按需网络研讨会的介绍页，介绍其市场团队如何使用 ChatGPT 开发更强的创意，同时强调保持人类判断力、品味和创造力的核心地位。页面本身仅提供简要说明，需填写表单后才能观看研讨会视频。
 
-**阅读价值：**帮助读者判断该研讨会是否符合其了解营销团队 AI 使用方式与人工判断角色的需求。
+**阅读价值：**适合想了解 OpenAI 内部市场团队实际使用 ChatGPT 方式的读者报名观看研讨会，获取官方第一手使用案例。
 
-**证据与限制：**提供的文本只有活动介绍与观看入口，没有具体工作流、提示词、演示内容或效果数据，无法据此评价实际效率。
+**证据与限制：**页面仅为简短的宣传介绍，未包含具体方法、案例或数据；研讨会内容需另行观看，本页无法验证其实际内容。
 
 [原文](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work)

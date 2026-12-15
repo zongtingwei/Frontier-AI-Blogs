@@ -1,22 +1,28 @@
 ---
 article_id: 3bda12e16fd31e0e48f8
-source_content_hash: b8bf765160b5ce8ff0ad96a7798356d4f7a7d20d311ae38237a7b698cac38ca1
-generated_at: '2026-11-13T06:18:43+00:00'
+source_content_hash: a22fa1236e06b2643822c88f8a336afedbb07249986d22d9499ea52dd60ef7cc
+generated_at: '2026-12-15T03:53:23+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d7e96ac2a7d474
-source_anchor: The entire process from inventorying to reordering took just two to
-  three hours
+method: api_reading
+generator: glm-5.3-flash
+batch_id: a22fa1236e06b2643822
+source_anchor: inventorying and reordering merchandise would take me two to three
+  full days. Now it takes me two to three hours
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-15T03:53:23+00:00'
+  source_content_hash: a22fa1236e06b2643822c88f8a336afedbb07249986d22d9499ea52dd60ef7cc
+  reading_scope: full_text
 ---
 
-# ATV Big Air Tour 如何用 ChatGPT 将三天的工作缩短至三小时
+# ATV Big Air Tour 用 ChatGPT Work 将三天工作压缩为三小时
 
-文章介绍 ATV Big Air Tour 的两人管理团队如何使用 ChatGPT Work 核查活动信息、整理商品库存并检查网站对 AI 搜索的可读性。企业自报每周信息审核由约八小时降至一小时，盘点与补货由两三天缩至两三小时；连续两个三十天期间，OpenAI 搜索及用户机器人访问次数从183增至2421，但补货建议仍经人工调整后执行。
+博客介绍双人团队运营的 ATV Big Air Tour 用 ChatGPT Work 处理三项任务：每日自动核查约30个线上渠道的活动信息并起草更正邮件，将每周核查时间从约8小时降至1小时；通过拍摄周边商品照片生成库存表格、可视化网站和补货建议，把盘点补货从两三天缩短至两三小时；以及每日自动化审计网站结构以优化 AI 搜索可见性（AEO）。博客报告连续30天周期内 OpenAI 搜索与用户 bot 访问从183增至2421，环比增长1223%。
 
-**阅读价值：**为小型活动企业提供可借鉴的流程：定时核对宣传信息、用商品照片生成库存材料，以及检查日期、地点和票务内容是否便于检索。
+**阅读价值：**展示小企业用定时自动化任务做信息核查、图像驱动的库存管理和 AI 搜索优化的具体做法，可作为类似团队搭建工作流的参考。
 
-**证据与限制：**效率来自单一企业自报，缺少独立对照；机器人访问量增长不等于顾客流量、售票或收入增长，也不能据此确定因果关系。
+**证据与限制：**数据来自 OpenAI 发布的客户案例，属企业自报效率与自报分析结果，未经独立核实；AEO 流量数据由其自行筛选统计，搜索可见性提升与业务增长之间未证明因果关系。
 
 [原文](https://openai.com/index/atv-big-air-tour)

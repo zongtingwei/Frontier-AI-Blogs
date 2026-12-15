@@ -1,0 +1,7 @@
+# Request full Microsoft 365 files
+
+Source: https://claude.com/changelog/request-full-microsoft-365-files
+
+In Claude apps that can save files, Claude can now ask the Microsoft 365 connector for the full file instead of only its extracted text. Claude works from a copy of the file saved in the session.
+
+Rolling out on Pro, Max, and Ultra plans, and to eligible organizations on Team and Enterprise plans, through the [Microsoft 365 connector](https://claude.ai/customize/connectors).

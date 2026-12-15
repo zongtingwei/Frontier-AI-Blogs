@@ -50,7 +50,7 @@ Choose which apps can send spoken notifications to your glasses so you only hear
 
 ## 10. Connect with your favorite apps and devices.
 
-Your glasses are built to work alongside your phone’s apps and other devices. Listen to an audiobook on Audible, check your Uber’s status, start a Calm meditation
+Your glasses are built to work alongside your phone’s apps and other devices. Listen to an audiobook on Audible, get Uber ride updates, start a Calm meditation
 [<sup>3</sup>](https://blog.google#footnote-3)
 , and more on your glasses, with additional partner integrations coming soon. Other devices work together with your glasses too. Pair your glasses with a Wear OS compatible smartwatch to be able to use simple hand gestures to control your glasses. Or even manage your smart home devices with your voice, like asking Gemini to turn up the heat on your way home.
 

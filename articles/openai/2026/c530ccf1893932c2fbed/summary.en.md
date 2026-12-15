@@ -1,30 +1,30 @@
 ---
 article_id: c530ccf1893932c2fbed
-source_content_hash: abc5ce9450c2fa40d5cfeb20674710d37e8cf45afc9ea353cf5fd5286887c49e
-source_summary_hash: f4df2993b146b93a7e3f85f5b0599e4227488bd026249ecdf228b4e80343d4fb
-generated_at: '2026-12-12T02:42:41+00:00'
+source_content_hash: 0a11fc93d68733a2899f6bcd83ecfaecc12ea191b61906e905aa9b02ae007f48
+source_summary_hash: 2a6efa40a308d80000de46410fb907a7415ba7f42389f74197ac04f4a7ad8797
+generated_at: '2026-12-15T03:54:22+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth
-  of Fable’s cost
+  of Fable’s cost per task
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-12T02:43:34+00:00'
-  input_hash: c99ed1e32b09be0e2a396ed1999e8d07735ee9912da45a0a4ac78769961c18b8
+  checked_at: '2026-12-15T03:55:28+00:00'
+  input_hash: 500cd5f531dfc004a2cd99a66ef8f10519cae75e4a88abcab161065d5e718ee1
 ---
 
-# GPT-6.3 Astra Launch: Native Audio-Video Understanding and Persistent Mode
+# GPT-6.3 Astra Released: Audio/Video Understanding, Persistent Mode, and Engineering Capabilities
 
-The blog introduces OpenAI's flagship model GPT-6.3 Astra, the first to process audio and video directly as tokens, perceiving tone, background sound, and subtle movements, with a persistent mode that can work independently for hours or even over a day. Official benchmarks report 67.3% on Terminal-Bench 4.1 and 89.6% on Vals Code Migration v1.1, with the company claiming lower cost than some competitors; API pricing matches GPT-6.2 Astra ($8 per million input tokens, $40 per million output tokens). On internal math research problems, persistent mode raised scores from 67.3% to 78.5%, and KernelGen 1P from 60.8% to 76.5%.
+OpenAI officially introduces GPT-6.3 Astra, positioning it as a flagship model for coding, visual design, and professional work. The model for the first time processes sound and video directly as tokens, perceiving tone, background audio, and motion in frames, with compressed video-frame encoding for faster analysis. The new persistent mode lets the model work independently on a single request for hours or over a day; OpenAI reports hard math research problems improving from 67.3% to 78.5% at max effort, and KernelGen 1P from 60.8% to 76.5%. API pricing is unchanged from GPT-6.2 Astra, ChatGPT Plus/Pro/Business users get 3x higher usage, and API standard and fast modes are 25% faster.
 
 ## Practical use
 
-Useful for official benchmark data and pricing on agentic coding, audio-video analysis, legal and financial tasks; developers can reference persistent mode and Responses API audio-video integration, and security researchers can look into the Daybreak Blue alpha application channel.
+Useful for the model's self-reported benchmark scores (e.g., Terminal-Bench 4.1 at 67.3%, Vals Code Migration at 89.6%), cost comparisons, and release details on audio/video understanding, persistent mode, pricing, and availability.
 
 ## Evidence and limitations
 
-Scores and cost comparisons are OpenAI self-reported, with benchmark sets and task configurations chosen by the company; outputs are for reference and actual results need user verification. Some internal evaluations (math research problems, KernelGen, data science) lack externally reproducible details.
+All benchmark scores, cost comparisons, and user preference comparisons are OpenAI self-reported or from early tester feedback, with some comparisons against internal evaluations and no independent replication; claims about physical engineering, finance, and legal capabilities are qualitative statements without verifiable third-party evaluation details.
 
 [Source](https://openai.com/index/introducing-gpt-6-3-astra)

@@ -1,21 +1,28 @@
 ---
 article_id: a1312e54bd28a28cba89
-source_content_hash: 8770edcacf59a4dc350ee7119c436248f448647ef8901f9d4873d1872673cd68
-generated_at: '2026-11-13T06:57:58+00:00'
+source_content_hash: 342736051ad23884b623a63bcb2e1a30f82600917fadd0f961311f5ade6efd33
+generated_at: '2026-12-15T03:53:26+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 981f46b368a80c
-source_anchor: These tests measured how often the model gave the intended safe response
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 342736051ad23884b623
+source_anchor: 'we developed safety summaries: short, factual notes about earlier
+  safety-relevant context'
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-15T03:53:26+00:00'
+  source_content_hash: 342736051ad23884b623a63bcb2e1a30f82600917fadd0f961311f5ade6efd33
+  reading_scope: full_text
 ---
 
-# 帮助 ChatGPT 更好识别敏感对话中的上下文
+# ChatGPT 敏感对话上下文识别安全更新
 
-文章介绍针对自杀、自伤及伤害他人风险的安全更新，通过训练模型识别逐步出现的线索，并用短期保留、用途受限的事实性安全摘要衔接不同对话。官方报告，在模拟高风险情境的内部评测中，长单次对话的安全响应表现分别提升50%和16%，跨对话评测也有改善。摘要不用于一般个性化或长期记忆，目标是在必要时拒绝危险细节、缓和局面或引导支持。
+博客介绍 OpenAI 的安全更新，使 ChatGPT 能在单次或跨多次对话中识别逐渐显现的自伤、伤人等风险信号，并在需要时降级处理、拒绝有害细节或引导用户寻求支持。方法包括训练模型利用上下文判断风险，以及引入由安全推理模型生成的短期安全摘要，仅在高风险场景下有限期使用。内部评测显示，长对话中自杀与自伤场景安全响应提升50%、伤人场景提升16%；GPT-5.5 Instant 上跨对话场景伤人提升52%、自杀自伤提升33%。
 
-**阅读价值：**有助于理解跨轮次与跨会话安全上下文的设计，以及安全摘要在用途、保留时间和事实性上的约束。
+**阅读价值：**了解对话式 AI 如何利用跨对话安全上下文在不误伤普通对话的前提下识别高风险情形，对设计对话安全系统和安全评估方法有参考价值；安全摘要的生成范围、保留时限和专家参与方式等实现细节可供类似系统借鉴。
 
-**证据与限制：**结果衡量内部模拟场景中的预期安全响应，不代表真实世界伤害减少或临床疗效；文中未给出完整基线、误报率及具体保留期限。
+**证据与限制：**所有效果数字来自 OpenAI 自设的内部评测，模拟高风险对话，非真实用户数据或临床结果；普通对话质量影响仅基于内部测试。当前工作仅覆盖自伤与伤人场景，生物与网络安全等方向仅为博客提及的未来可能探索。
 
 [原文](https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations)

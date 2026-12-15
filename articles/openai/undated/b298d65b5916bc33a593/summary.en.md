@@ -1,30 +1,31 @@
 ---
 article_id: b298d65b5916bc33a593
-source_content_hash: 77b89456fe4c62bd54485373ccb8980de1d1f1a141d5dc561c6e85c89f7e8aa1
-source_summary_hash: b196056d1c67d83ff2f53241419b830cabbd139f8a837fd57de76291bf9d073d
-generated_at: '2026-11-13T10:51:10+00:00'
+source_content_hash: 59e26a3db25a43e67fee846665c47e1d5be4ecc2c7872ce40e50db4623d7a06d
+source_summary_hash: bd5206f4e123e7a45e2c5579794ccfab6c535f000c53cc2f5678d103d039eb78
+generated_at: '2026-12-15T03:54:33+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: three connected workflows OpenAI’s Sales team uses to carry customer
-  context from account transitions
+source_anchor: Read the guide to explore three connected workflows OpenAI’s Sales
+  team uses to carry customer context from account transitions into QBRs and account
+  plans.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:14+00:00'
-  input_hash: b39e8e144fe6d2af00d8a5f2c6aabc41d57e11a71e39cc873110704e69840f2c
+  checked_at: '2026-12-15T03:55:22+00:00'
+  input_hash: dd9f6904885a436ead80bfbe965cbb2890979c7bce287940de97c0c5895f3be6
 ---
 
-# Download the ChatGPT Work guide for sales teams
+# Download the ChatGPT guide for sales teams
 
-This is a download page for a sales teams guide, stating that it presents three connected workflows used by OpenAI's sales team to carry customer context from account transitions through quarterly business reviews (QBRs) and account planning. The page notes that a form had to be filled out at the time to download the guide.
+This is a download page for OpenAI's ChatGPT guide for sales teams. The page describes three connected workflows OpenAI's Sales team uses to carry customer context from account transitions into quarterly business reviews (QBRs) and account plans. Users must fill out a form to download the guide.
 
 ## Practical use
 
-Helps sales teams judge whether the guide is suitable for understanding context handoffs between account transitions, quarterly reviews, and account planning.
+Useful for sales teams wanting to see how ChatGPT can manage customer context across account handoffs, QBRs, and account planning; the full guide is available after submitting the form.
 
 ## Evidence and limitations
 
-The page provides no guide content, details of the three workflows, or effectiveness data, so the workflows cannot be reproduced or their impact assessed from it.
+The page is only a download entry point, with no specific workflow details, performance data, or real-world usage results; the full content is only available after downloading the guide.
 
 [Source](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams)

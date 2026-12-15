@@ -2,6 +2,10 @@
 
 Source: https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work
 
+## Introduction
+
+### ChatGPT is changing how work gets done.
+
 Launched just two and a half years ago, ChatGPT is used by workers across every industry, in every job function, and at companies of every size. Today, over a quarter of U.S. workers—and 45% of those with postgraduate degrees—report using ChatGPT for work.
 
 Enterprise tech has always followed a familiar pattern: big upfront costs, long rollouts, and slow adoption before the payoff. ChatGPT broke that mold when people ported it from their personal lives into their jobs. They didn’t need months of training or complicated onboarding; they just started using it to get meaningful work done.
@@ -10,7 +14,13 @@ Already, we see clear signals. Everyone from scientists to marketers to operator
 
 This report shares new data from our own analysis, combined with peer-reviewed sources, about who’s using ChatGPT at work, how people are putting it to use, and the ways it’s taking root inside organizations.
 
+## Methodology
+
 This report combines findings from independent third party industry-wide studies with analysis done by OpenAI on usage of ChatGPT and ChatGPT Enterprise. All analyses done by OpenAI in this report were performed on anonymized or aggregated usage data. OpenAI did not review any user or customer content (including model input or output), and did not analyze any identifiable data. All analysis of usage trends was conducted using automated content classifiers. Where the report references specific ChatGPT prompts, those ChatGPT prompts are fully synthetic examples, and not actual user or customer prompts.
+
+## The rise of AI at work
+
+### Enterprise adoption follows rapid consumer adoption
 
 When ChatGPT was released in November 2022, it mostly targeted a small group of AI researchers and enthusiasts. But within months, it had 100 million weekly active users, and today has over 700 million weekly active users, making it one of the world’s most visited websites.
 
@@ -21,6 +31,10 @@ This is a path we’ve often seen before: software that gains traction with cons
 ![Alt text: Line chart titled “ChatGPT Weekly Active Users (Nov ’23 – July ’25).” The chart shows steady growth in weekly active users over time. Users increase from about 90 million in November 2023 to roughly 110 million in December 2023, around 130 million in January 2024, and about 150 million by mid-2024. Growth accelerates through late 2024, reaching roughly 190 million in September and about 235 million in November 2024. In 2025, growth steepens sharply: around 300 million in January, about 400 million in February, approximately 510 million in March, 600 million in May, and nearly 680 million by July 2025. The overall trend is strongly upward, with the steepest increases occurring in early to mid-2025.](https://images.ctfassets.net/kftzwdyauwt9/4uEvWcmvZOpQIOoptJ4baD/bee120679f105f6d71b00d06375baec6/Group_2147225538.png?w=3840&q=90&fm=webp)
 
 In just a few years, AI in the workplace has gone from niche to mainstream. The numbers tell the story:
+
+## Who uses ChatGPT in the enterprise
+
+### ChatGPT is being adopted across industries
 
 AI adoption isn’t unfolding evenly across the economy. Workers in some industries have moved quickly to embed ChatGPT into their operations, while others are proceeding more slowly. By looking at which sectors are embracing the tool fastest, we can see both the near-term opportunities and the areas where adoption may take longer to gain traction.
 
@@ -36,11 +50,15 @@ Healthcare is a special case. Despite being one of the largest and most data-int
 
 ![Abstract, grainy gradient image with no distinct objects. Soft pastel colors blend horizontally, transitioning from pale lavender and light pink at the top to brighter pinks and purples in the middle, and fading into deeper blue and dark gray tones near the bottom, evoking a hazy sunset or atmospheric horizon.](https://images.ctfassets.net/kftzwdyauwt9/4jw7O0DGxOqj9YcSfayg0V/60e61393888e00784b65ecfd3c020f52/Gradient_Media.png?w=3840&q=90&fm=webp)
 
+### How departments use ChatGPT in their first 90 days
+
 Adoption patterns vary across departments, but a few themes stand out. In the first three months, four categories dominate usage: writing, research, programming, and analysis. Together, they account for the majority of messages sent. This variety highlights the flexibility of ChatGPT; teams turn to it to draft communications, gather and synthesize information, write code, and interpret data.
 
 Technical teams are among the heaviest users, with analytics, engineering, and IT roles making up a large percentage of early usage. Programming is the top task, especially for engineering roles, but users also request a substantial amount of research and documentation help. This suggests ChatGPT is being used nearly as much for planning as for coding.
 
 IT teams lean most heavily on research and troubleshooting, often using ChatGPT as an information resource before moving into automation.
+
+### Top tasks for ChatGPT technical users
 
 Example prompt for coding
 
@@ -49,6 +67,8 @@ Example prompt for coding
 People in go-to-market roles, including marketing, communications, sales, and customer experience, are also major adopters. These functions rely on ChatGPT primarily for writing, research, creative ideation, and media generation.
 
 Across functions, the early usage pattern is consistent: AI is augmenting expertise, not replacing it. Engineers are iterating on prompts to debug code and generate unit tests. Analysts are using chain-of-thought prompting to clean and interpret datasets. Customer support teams are drafting thoughtful, brand-aligned responses. The common thread is that ChatGPT is extending the reach of specialized skills and becoming a partner in core workflows.
+
+### How Departments Used ChatGPT Enterprise in their First 90 Days
 
 ![Heatmap table showing how ChatGPT use cases vary by capability and department. Rows list capabilities such as Writing & text generation, Factual & how-to, Computer programming, Media generation & analysis, Data analysis, Creative ideation, Translation, and others. Columns represent departments including Analytics, Engineering, IT, Research, Product, Sales, Marketing, Design, Operations, Finance, Legal, HR, Project management, and Administrative. Each cell shows a percentage and is shaded light to dark blue, with darker colors indicating higher usage. Writing & text generation is the most common use across nearly all departments, reaching about 40–50% in Marketing, Comms, HR, Project management, and Administrative roles. Programming is most prominent in Engineering and IT, while other capabilities appear at lower, more evenly distributed levels.](https://images.ctfassets.net/kftzwdyauwt9/6IdnOFLOG9JV3uiSOoM2Dl/bff44b57b3aad6f7991c057804da6b92/Chart_Media.png?w=3840&q=90&fm=webp)
 
@@ -62,6 +82,8 @@ Good writing is no longer a specialist function reserved for content teams. With
 
 Design teams stand out for their use of media generation, relying on it 2–4x more than other groups. The heavy use in these functions for core work tasks highlights an emerging role for ChatGPT beyond text.
 
+### Top tasks for ChatGPT go-to-market users
+
 1. Writing
 2. Research
 3. Media generation
@@ -69,6 +91,8 @@ Design teams stand out for their use of media generation, relying on it 2–4x m
 All go-to-market teams use ChatGPT most for writing, research and media generation tasks, but in different ways. Here are some sample prompts indicating the type of queries we’re seeing:
 
 *Note: the above synthetic prompts are examples written specifically for this report solely for illustrative purposes*
+
+## Roles shape usage patterns
 
 Early data shows a consistent trend: most departments rely on the core tools in ChatGPT, including search, data analysis, file uploads, retrieval, and canvas. Adoption of more advanced features—such as reasoning models, deep research, projects, and custom instructions—are higher among power users, including R&D teams. The result for many employees is that ChatGPT is woven into daily workflows mainly through accessible, low-friction tasks rather than specialized use cases.
 
@@ -84,6 +108,10 @@ Two opportunities emerge from this data. First, advanced features remain underus
 
 Second, early champions in analytics, IT, legal, and engineering are already pushing into more complex workflows. As enablement programs expand and product improvements lower the barrier to entry, adoption will likely shift from core daily tasks toward deeper reasoning and collaborative workflows that reshape decision-making across the enterprise.
 
+### Top 3 tools used within ChatGPT by job category
+
+## ChatGPT as an operating system for work
+
 ChatGPT is already making workers more productive in measurable ways. Internal benchmarks show meaningful increases in productivity, driven by employees who use it to write and communicate faster, research more effectively, and reduce the effort required for repetitive tasks. Most companies are still in the early stages of adoption, but we’re beginning to see organizations embed ChatGPT at the departmental level to make entire processes more efficient.
 
 Unlike traditional enterprise software, which spreads through top-down rollouts after long decision cycles and training programs, ChatGPT entered the workplace from the bottom up. Employees and small teams brought it in on their own, experimented with workflows, and demonstrated value before companies formalized procurement. This grassroots pattern has made it the fastest adopted enterprise technology in recent history.
@@ -96,6 +124,8 @@ The number of people using ChatGPT is increasing, but so is the number of inquir
 
 - Certain power-user segments of ChatGPT Pro subscribers send upwards of 200 messages to ChatGPT per day
 - Usage has evolved from simple Q&A to coding, data analysis, and a range of agentic workflows
+
+## What’s next for work
 
 Work has always evolved alongside technology. Not long ago, much of it centered on finding answers, drafting emails, and repeating solved problems. Increasingly, it’s shifting toward synthesis, creativity, and speed: work that’s improved by natural, intuitive interactions with AI.
 

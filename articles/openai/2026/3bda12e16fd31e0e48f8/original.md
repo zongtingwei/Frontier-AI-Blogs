@@ -32,9 +32,11 @@ ATV Big Air Tour packs nearly 26 tour dates across the United States into a shor
 
 As their business was scaling up, they needed help to handle the workload and accelerate growth. ChatGPT Work was the answer, empowering them to offload time-consuming tasks from marketing to merchandising, and operate well beyond their human capacity.
 
-“We’re a team of two, but using ChatGPT Work lets us compete with businesses that have much bigger budgets and teams. It helps us do the work of multiple team members.”
+“We’re a team of two, but using ChatGPT lets us compete with businesses that have much bigger budgets and teams. It helps us do the work of multiple team members.”
 
 ![Derek and Larissa Guetter of ATV Big Air Tour at the Anoka County Fair.](https://images.ctfassets.net/kftzwdyauwt9/2IVA7l1VUy4G65FthJuOQ8/b7ccd654579e9857202b2ede64879bf0/atv-derek-larissa.jpg?w=3840&q=90&fm=webp)
+
+## Helping fans find accurate event information
 
 ATV Big Air Tour is promoted on many channels, by event organizers, volunteers, ticketing teams, local media, chambers of commerce, and more. But they don’t always get the details right. So Larissa was manually fact-checking about 30 online publications daily.
 
@@ -46,6 +48,8 @@ ChatGPT Work also suggests the correct contacts for the publications and drafts 
 
 The ChatGPT workflow reduces total review time from around 8 hours to 1 hour per week and helps ATV Big Air Tour maintain accurate event information, ensuring a painless customer experience and making the tour easier to find.
 
+## Using inventory photos to make a merchandise plan
+
 Merchandise gives fans a lasting connection to the experience, but organizing inventory and planning reorders is a highly manual process. Larissa turned to ChatGPT Work for a solution.
 
 She started by taking photos of ATV Big Air Tour’s merchandise and uploading them to ChatGPT Work. ChatGPT organized the inventory, created a spreadsheet and visual inventory website, and generated reorder recommendations in under 15 minutes. Larissa said, “I’m still in shock at how painless this process is now. I used to dread it before!”
@@ -54,6 +58,8 @@ Larissa then reviewed the recommendations, made adjustments, and sent the final 
 
 “Prior to ChatGPT Work, inventorying and reordering merchandise would take me two to three full days. Now it takes me two to three hours.”
 
+## Becoming her own CMO, and growing with AEO
+
 Larissa knows that growth depends on being discoverable wherever families search, whether they use Google, ChatGPT, or another AI assistant to find family-friendly events and ticket information. But running a two-person company means she cannot hand growth strategy to a marketing team. ChatGPT Work lets her build that capability herself.
 
 “My goal is to be searchable from AI. The way that people are searching for information is changing, and as a small business, it’s very important for us to be on top of this so we can be seen on the same level as our larger competitors,” said Larissa.
@@ -61,6 +67,8 @@ Larissa knows that growth depends on being discoverable wherever families search
 Larissa set up a daily ChatGPT Work automation focused on answer engine optimization, or AEO. Each day, ChatGPT audits ATV Big Air Tour’s website to assess whether essential information, including event dates, locations, and ticket details, is clearly structured and easy for AI-powered search tools and assistants like ChatGPT to understand and surface. One audit found that ChatGPT could not retrieve about 90% of the site’s FAQs. ChatGPT Work not only surfaced the issue, it recommended a solution.
 
 Website analytics showed OpenAI search and user-bot hits rising from 183 to 2,421 across consecutive 30-day periods, a 1,223% month-over-month increase. Larissa filtered the results to exclude training bots and other AI platforms.
+
+## Turning days of work into minutes with ChatGPT Work
 
 For ATV Big Air Tour, ChatGPT Work turns business-critical tasks that once took days into workflows Larissa can complete in minutes. Inventory planning dropped from two or three full days to just hours. Scheduled reviews help identify incorrect event information before it reaches fans. Plus, she has a ChatGPT Work automation helping her ensure that the company’s website stays optimized for AI discovery.
 

@@ -12,17 +12,23 @@ Computer coordinates models, including [GPT‑6 Astra](https://openai.com/index/
 
 “We’ve been very excited about the performance of GPT-6 Sol and GPT-6 Astra, especially on coding and software tasks.”
 
+## Completing long-horizon tasks with GPT‑6
+
 “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task.
 
 Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says.
 
 Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important.
 
+## Handing more of the software development lifecycle to Codex
+
 Perplexity’s engineering team uses [Codex](https://openai.com/codex/) and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate.
 
 He adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.”
 
 Engineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate.
+
+## Strengthening platform security with Cyber and Daybreak
 
 Perplexity has been testing Cyber models and the [Daybreak](https://openai.com/daybreak/) cybersecurity platform in extensive security reviews of its product and infrastructure.
 

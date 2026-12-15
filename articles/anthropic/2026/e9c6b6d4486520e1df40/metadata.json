@@ -1,0 +1,44 @@
+{
+  "id": "e9c6b6d4486520e1df40",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/resources/articles/auto-model-router",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Introducing a model router for Claude Enterprise",
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "published_at": "2026-12-14",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/auto-model-router",
+  "description": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "5fa7625a2daeeec3136ebf888dbeb239c3206606ae4a753701e5c07fb689b000",
+  "word_count": 823,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/auto-model-router",
+  "last_checked_at": "2026-12-15T06:04:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:51+00:00",
+  "content_updated_at": "2026-12-15T06:04:51+00:00",
+  "path": "articles/anthropic/2026/e9c6b6d4486520e1df40",
+  "classification_input_hash": "b6562e974088b6e9e3bdca023aad036d4d7ff4e468192f5d225322ae2a759840"
+}

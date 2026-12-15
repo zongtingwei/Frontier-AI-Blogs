@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/productivity.md)
 
-共 4,703 篇中文摘要。
+共 4,709 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 707 |
+| [2026](#2026) | 713 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,13 +33,18 @@
 ## 2026
 
 <details>
-<summary>查看 707 篇博客</summary>
+<summary>查看 713 篇博客</summary>
 
 <details>
-<summary><strong>2026-12（1–25 / 37）</strong> · 25 篇</summary>
+<summary><strong>2026-12（1–25 / 43）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;14 | [Google Meet 网页版主页新增深色模式与会议操作](../../../articles/google/2026/f6d6f1451096e48f0b5f/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html) |
+| 2026&#8209;12&#8209;14 | [Google Calendar 可临时切换显示时区](../../../articles/google/2026/e6c0eecfe531e68cf0dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) |
+| 2026&#8209;12&#8209;14 | [Workspace Studio 增加逐步审批、Gmail 标签触发和 webhook 标头](../../../articles/google/2026/ad5d31ec7383508e6735/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) |
+| 2026&#8209;12&#8209;14 | [Gemini Live 扩展为可并行执行任务的语音 agent](../../../articles/google/2026/85466cb5fb9f1a028b48/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent) |
+| 2026&#8209;12&#8209;14 | [新版 Gemini Agent 与 Gemini Live 代理能力](../../../articles/google/2026/016b890a6914cff8a663/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) |
 | 2026&#8209;12&#8209;11 | [Google Workspace 2026年12月11日当周更新汇总](../../../articles/google/2026/8e757d93d6fa967ab171/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html) |
 | 2026&#8209;12&#8209;11 | [Google Calendar新增按楼层和设施筛选会议室](../../../articles/google/2026/1e10e10c313e79d0c3dd/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html) |
 | 2026&#8209;12&#8209;10 | [Chrome中的Gemini技能新增三项能力](../../../articles/google/2026/cdb1d2b9de8d9be153c4/README.md) | [↗](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update) |
@@ -47,6 +52,7 @@
 | 2026&#8209;12&#8209;10 | [Gemini 代理面向企业扩展并整合 minis 与治理](../../../articles/google/2026/8e377ce8d6598d3f3084/README.md) | [↗](https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business) |
 | 2026&#8209;12&#8209;10 | [Google与美国农场局合作支持农业](../../../articles/google/2026/8b61f33c514458c8625b/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership) |
 | 2026&#8209;12&#8209;10 | [Google Drive 支持原生预览交互式 HTML 文件](../../../articles/google/2026/745d93d9232a23eb7a87/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) |
+| 2026&#8209;12&#8209;10 | [Google 智能眼镜的十项使用方式](../../../articles/google/2026/6eb36c86d1ffa25055c5/README.md) | [↗](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf) |
 | 2026&#8209;12&#8209;10 | [Gemini Transcribe 1 系列提升实时与批量转写](../../../articles/google/2026/3ac70b86c0c6f1084b9f/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) |
 | 2026&#8209;12&#8209;10 | [16支团队用AI处理气候、农业与自然保护问题](../../../articles/google/2026/33b81cd4895a6a78e3f4/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026) |
 | 2026&#8209;12&#8209;10 | [Google Drive 的 HTML 文件可在 Google Sites 中编辑](../../../articles/google/2026/21926308384847de56db/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html) |
@@ -59,20 +65,20 @@
 | 2026&#8209;12&#8209;09 | [Gemini Notebook 聊天质量与速度升级介绍](../../../articles/google/2026/08814ecb4c0014b7279a/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook) |
 | 2026&#8209;12&#8209;08 | [用 Gemini Notebook 将笔记转为漫画](../../../articles/google/2026/d2d066f73267555cf048/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/comic) |
 | 2026&#8209;12&#8209;08 | [Google Pics 升级至 Nano Banana 3：图层编辑与一键图像工具](../../../articles/google/2026/ace4465975f5bdf0ccca/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html) |
+
+</details>
+
+<details>
+<summary><strong>2026-12（26–43 / 43）</strong> · 18 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;08 | [Google Meet &quot;Take notes for me&quot; 与会议转录扩展至25种语言](../../../articles/google/2026/15df94166faf339a26b1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html) |
 | 2026&#8209;12&#8209;07 | [Google 与 Kaggle 推出 5 天 AI 评测免费课程](../../../articles/google/2026/cc0676b033594f75df68/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | 2026&#8209;12&#8209;07 | [Pomelli 新增三项视频功能：照片和视频片段可生成宣传短片](../../../articles/google/2026/71f18e3e2b4ebe38e33a/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update) |
 | 2026&#8209;12&#8209;07 | [Google Classroom 分析功能支持查看 SIS 作业成绩](../../../articles/google/2026/3fadcd434b2a6df26a42/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html) |
 | 2026&#8209;12&#8209;07 | [Sheets canvas 新增支持28种语言](../../../articles/google/2026/1c3f73673a567d1ddee9/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html) |
 | 2026&#8209;12&#8209;04 | [Google Slides  beta 支持直接编辑客户端加密的 Microsoft PowerPoint 文件](../../../articles/google/2026/281cc853e3533138816d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html) |
-
-</details>
-
-<details>
-<summary><strong>2026-12（26–37 / 37）</strong> · 12 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;12&#8209;04 | [Google Workspace 周报（2026年12月4日）：Meet、Sheets、Slides、Forms 八项更新](../../../articles/google/2026/23dd1413b3689259fa44/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html) |
 | 2026&#8209;12&#8209;04 | [Google Forms 文件上传题支持存储在共享云端硬盘的表单](../../../articles/google/2026/0567bee2bb9ee3d619e4/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html) |
 | 2026&#8209;12&#8209;03 | [Google Meet 硬件设备主页新增重新设计的议程界面](../../../articles/google/2026/ff51c8bb5c69a9f804b4/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html) |

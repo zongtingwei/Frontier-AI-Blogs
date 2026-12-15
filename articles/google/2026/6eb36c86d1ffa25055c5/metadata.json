@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-12-10",
+  "sitemap_lastmod": "2026-12-14",
   "aliases": [],
-  "last_attempt_at": "2026-12-14T02:54:42+00:00",
+  "last_attempt_at": "2026-12-15T06:05:05+00:00",
   "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
   "published_at": "2026-12-10",
   "date_source": "structured_metadata",
-  "modified_at": "2026-12-10",
+  "modified_at": "2026-12-14",
   "canonical_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf",
   "description": "Google’s new intelligent eyewear is available today. Use Gemini for hands-free live translation, smart navigation, and calls. Find out how.",
   "author": {
@@ -24,20 +24,24 @@
   "resources": [],
   "resource_links": [],
   "language": "en-us",
-  "content_hash": "e6596df9c211d1545c859fb9978be4346468518eebbaec75f821965e8ffd446d",
-  "word_count": 1207,
+  "content_hash": "0f6e5353eb8340c196a2df9114d321303987ef7f0384929327d9bf4179d926d5",
+  "word_count": 1206,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf",
-  "last_checked_at": "2026-12-14T02:54:45+00:00",
+  "last_checked_at": "2026-12-15T06:05:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Use it to set a reminder the moment a thought pops into your head so nothing slips through the cracks, or even add items to a grocery list in Google Keep"
+  },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-12-11T02:58:42+00:00",
-  "content_updated_at": "2026-12-11T02:58:42+00:00",
+  "content_updated_at": "2026-12-15T06:05:08+00:00",
   "path": "articles/google/2026/6eb36c86d1ffa25055c5",
-  "classification_input_hash": "598acb83ea2794da1efe5a311b64706d308d188a4e37d30df6735c54996dd6fd"
+  "classification_input_hash": "17c721e866d315f9dfe2e8e65aaf5bc5991398487dbf3b97b54adb7ca151b720"
 }

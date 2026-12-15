@@ -22,7 +22,7 @@ Apply ChatGPT in industry-specific contexts.
 
 ## Learn through events and workshops
 
-Join live and on-demand sessions to see ChatGPT Work in action, explore real business workflows, and learn practical ways to use it in your work.
+Join live and on-demand sessions to see ChatGPT in action, explore real business workflows, and learn practical ways to use it in your work.
 
 #### Explore more
 

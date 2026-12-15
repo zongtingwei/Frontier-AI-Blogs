@@ -1,0 +1,43 @@
+{
+  "id": "bd4deb6626943d4e76a4",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/desktop-sharepoint-onenote",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:51+00:00",
+  "title": "SharePoint lists and OneNote now in Claude Desktop on third-party (3P)",
+  "published_at": "2026-12-10",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/desktop-sharepoint-onenote",
+  "description": "For organizations that route Claude Desktop through their own inference provider, the built-in Microsoft 365 connector now works with SharePoint lists and HTML pages, OneNote, and sharing links, as its permission settings allow.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8809e02640476e59b528fcbd71b14c380ac91075cb54fe38381b7a94984ff6b3",
+  "word_count": 137,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/desktop-sharepoint-onenote",
+  "last_checked_at": "2026-12-15T06:04:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now work with SharePoint lists and HTML pages, OneNote, and sharing links through the built-in Microsoft 365 connector, and find a coworker's contact details in people search."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:52+00:00",
+  "content_updated_at": "2026-12-15T06:04:52+00:00",
+  "path": "articles/anthropic/2026/bd4deb6626943d4e76a4",
+  "classification_input_hash": "a3947d2cb16d5632baffe3db1be317ba08bfbfc2464385fb0235c7022964e987"
+}

@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-The page introduces ChatGPT for Work learning resources for general tasks, different roles, and industries, with live and on-demand events showcasing business workflows. It also lists learning tracks including ChatGPT fundamentals, AI basics, and AI building.
+This is OpenAI Academy's 'ChatGPT for work' page, explaining how to apply ChatGPT by general tasks, roles, and industry scenarios. It describes learning practical business workflows through live and on-demand sessions, lists courses such as Getting started with ChatGPT, AI fundamentals, and Building with AI, and provides an entry point to join the OpenAI Academy community.
 
 ## Practical use
 
-Useful for finding learning tracks by role or industry and for seeing how the related courses and events are organized.
+Useful for quickly understanding the structure and course categories of this learning resource, finding ChatGPT use cases by role or industry, and enrolling in relevant courses.
 
 ## Evidence and limitations
 
-This is a course navigation page with no concrete tutorials, case results, or full course content.
+It is only an introduction page listing course topics and categories, with no actual course content, usage tips, or performance data.
 
 [Source](https://openai.com/academy/chatgpt-for-work)

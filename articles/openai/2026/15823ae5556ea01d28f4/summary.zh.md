@@ -1,22 +1,28 @@
 ---
 article_id: 15823ae5556ea01d28f4
-source_content_hash: 39b26c81f58f8629a13714b17b31c24e1672413144af35770220b8d533c779b8
-generated_at: '2026-11-13T07:06:29+00:00'
+source_content_hash: e89e5c360c434178ceb2cc46a33e2737f1eac8500a433e6e06c815651d2a63c7
+generated_at: '2026-12-15T03:53:31+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: b1ac540a7f0c8d
-source_anchor: The app lets you review the agent’s changes in the thread, comment
-  on the diff
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e89e5c360c434178ceb2
+source_anchor: a powerful new interface designed to effortlessly manage multiple agents
+  at once
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-15T03:53:31+00:00'
+  source_content_hash: e89e5c360c434178ceb2cc46a33e2737f1eac8500a433e6e06c815651d2a63c7
+  reading_scope: full_text
 ---
 
-# Codex 桌面应用发布：管理并行智能体与自动化任务
+# OpenAI 介绍 macOS 版 Codex 桌面应用
 
-文章介绍最初面向 macOS 的 Codex 桌面应用，以项目线程、差异审阅和 worktree 隔离支持多个智能体并行工作，并复用 CLI 与 IDE 的历史和配置。应用通过 skills 扩展任务能力，支持定时 Automations 及结果审阅队列，并采用可配置沙箱与权限规则。文中记录限时套餐优惠及游戏开发演示，另在后续更新中注明 Windows 版于 2026 年 3 月 4 日推出。
+博客介绍 Codex app for macOS，作为多智能体命令中心：支持按项目组织的多线程并行任务、基于 worktree 的隔离代码副本、与 CLI 和 IDE 扩展共享会话历史。应用内置 skills 系统（如 Figma 设计转代码、Linear 项目管理、云部署、文档处理等），并新增 Automations 定时后台任务和两种交互风格选项。发布时对付费用户开放，限时向 Free 和 Go 用户开放并翻倍各付费计划的速率限制。
 
-**阅读价值：**为组织并行开发、复用团队工作流程和安排周期性检查提供产品使用思路，也便于理解任务隔离与集中审阅的作用。
+**阅读价值：**了解该桌面应用的多智能体并行管理、skills 扩展机制、Automations 定时任务及沙盒安全配置方式，便于评估是否将其纳入开发工作流，或参考 skills 开源库组织团队工作流。
 
-**证据与限制：**游戏演示和使用量是官方报告，不能代表普遍任务成功率；套餐优惠具有时限，云端触发自动化在正文中仍属后续计划，不能据此推断发布时已支持持续云端运行。
+**证据与限制：**内容为官方产品介绍，功能描述与限时优惠（免费开放、翻倍限额）均为发布时点信息，实际可用性和定价以官方最新文档为准；游戏构建案例为官方自报演示，不代表一般任务效果。
 
 [原文](https://openai.com/index/introducing-the-codex-app)

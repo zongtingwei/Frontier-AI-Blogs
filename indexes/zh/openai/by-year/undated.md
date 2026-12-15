@@ -52,27 +52,27 @@
 | :--- | :--- | :---: |
 | — | [Zalando 以 GPT‑4o mini 升级购物助手体验](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) | [↗](https://openai.com/index/zalando) |
 | — | [借助 Codex 探索新的黑洞模拟方法](../../../../articles/openai/undated/d42f4c4a66c858344c52/README.md) | [↗](https://openai.com/index/creating-new-simulations-black-holes) |
-| — | [OpenAI 数据分析团队如何使用 ChatGPT Work](../../../../articles/openai/undated/cfd226953df4f787fc5b/README.md) | [↗](https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work) |
-| — | [ChatGPT 工作应用](../../../../articles/openai/undated/cdd8a058842867703cad/README.md) | [↗](https://openai.com/academy/chatgpt-for-work) |
+| — | [OpenAI 数据分析团队使用 ChatGPT 的方法介绍页](../../../../articles/openai/undated/cfd226953df4f787fc5b/README.md) | [↗](https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work) |
 | — | [视障兄弟如何借助 ChatGPT 出行并运营非营利组织](../../../../articles/openai/undated/c9f7d98f1d0537cd55da/README.md) | [↗](https://openai.com/index/two-blind-brothers) |
 | — | [利用 ChatGPT 支持足球慈善机构发展](../../../../articles/openai/undated/c1a39ca5b11d5f765e70/README.md) | [↗](https://openai.com/index/bloomsbury-football-foundation) |
 | — | [利用 ChatGPT 加速抗生素候选分子发现](../../../../articles/openai/undated/b9e66e6d9e023675070c/README.md) | [↗](https://openai.com/index/accelerating-antibiotic-discovery) |
-| — | [OpenAI 营销团队如何使用 ChatGPT Work](../../../../articles/openai/undated/b63aeae1011cbc1f8dad/README.md) | [↗](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work) |
+| — | [OpenAI 市场团队如何使用 ChatGPT（网络研讨会介绍页）](../../../../articles/openai/undated/b63aeae1011cbc1f8dad/README.md) | [↗](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work) |
+| — | [ChatGPT 销售团队使用指南下载页](../../../../articles/openai/undated/b298d65b5916bc33a593/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams) |
 | — | [OpenAI 企业 AI 推广者计划](../../../../articles/openai/undated/a7f14cb9ba4ba593611d/README.md) | [↗](https://openai.com/academy/champion-programs) |
 | — | [ChatGPT 使用学习入口](../../../../articles/openai/undated/97d98abde24ba742b168/README.md) | [↗](https://openai.com/academy/using-chatgpt) |
 | — | [OpenAI Academy AI 基础学习导览](../../../../articles/openai/undated/921456099702a7322cb0/README.md) | [↗](https://openai.com/academy/ai-fundamentals) |
 | — | [ChatGPT 教育应用培训](../../../../articles/openai/undated/88f88d7d69fda281830b/README.md) | [↗](https://openai.com/academy/chatgpt-for-education) |
 | — | [Chip Ganassi Racing × OpenAI 合作介绍页](../../../../articles/openai/undated/83e2fe829b885a768448/README.md) | [↗](https://openai.com/index/chip-ganassi-racing) |
 | — | [借助 ChatGPT 准备南极骑行探险](../../../../articles/openai/undated/831c3913d17e57a41189/README.md) | [↗](https://openai.com/index/cycling-across-antarctica) |
-| — | [ChatGPT Work 工作应用学习入口](../../../../articles/openai/undated/80c168f090a1b911256d/README.md) | [↗](https://openai.com/academy/chatgpt-work) |
-| — | [下载面向数据团队的 ChatGPT Work 指南](../../../../articles/openai/undated/681b4eeb117e135e38de/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams) |
-| — | [下载面向财务团队的 ChatGPT Work 指南](../../../../articles/openai/undated/5f779041761db7b32844/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) |
+| — | [OpenAI Academy：ChatGPT 日常工作使用入门页](../../../../articles/openai/undated/80c168f090a1b911256d/README.md) | [↗](https://openai.com/academy/chatgpt-work) |
+| — | [数据团队 ChatGPT 使用指南下载页](../../../../articles/openai/undated/681b4eeb117e135e38de/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams) |
+| — | [ChatGPT 财务团队使用指南下载页](../../../../articles/openai/undated/5f779041761db7b32844/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) |
 | — | [Codex 编程与工作流学习入口](../../../../articles/openai/undated/4660833db3faf95d225b/README.md) | [↗](https://openai.com/academy/codex) |
 | — | [借助 ChatGPT 推动小型巡演企业成长](../../../../articles/openai/undated/434207c710f1d9d0e583/README.md) | [↗](https://openai.com/index/growing-atv-big-air-tour) |
 | — | [OpenAI 网络安全入门指南介绍页](../../../../articles/openai/undated/32e79859d711ca1a529c/README.md) | [↗](https://openai.com/business/learn/getting-started-with-openai-for-cybersecurity) |
-| — | [OpenAI 财务团队如何使用 ChatGPT Work](../../../../articles/openai/undated/2ce41b2ac8a59e6fb7d3/README.md) | [↗](https://openai.com/business/learn/how-our-finance-team-uses-chatgpt-work) |
+| — | [OpenAI 财务团队使用 ChatGPT 的网络研讨会介绍页](../../../../articles/openai/undated/2ce41b2ac8a59e6fb7d3/README.md) | [↗](https://openai.com/business/learn/how-our-finance-team-uses-chatgpt-work) |
 | — | [OpenAI Academy 的 AI 构建学习导航](../../../../articles/openai/undated/2a7ced57531a3157bfac/README.md) | [↗](https://openai.com/academy/building-with-ai) |
-| — | [营销团队 ChatGPT Work 指南下载](../../../../articles/openai/undated/263bb20ab847d00a475d/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) |
+| — | [ChatGPT 营销团队指南下载页](../../../../articles/openai/undated/263bb20ab847d00a475d/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams) |
 | — | [前沿构建者：基于 OpenAI 模型打造企业应用](../../../../articles/openai/undated/258410d92c940e824782/README.md) | [↗](https://openai.com/index/frontier-builders) |
 | — | [工作中的智能：金融服务专题演讲](../../../../articles/openai/undated/19d5ee572735a4ab26c8/README.md) | [↗](https://openai.com/business/learn/intelligence-at-work-financial-services) |
 
@@ -123,9 +123,9 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [OpenAI Academy &quot;ChatGPT for work&quot; 介绍页](../../../../articles/openai/undated/cdd8a058842867703cad/README.md) | [↗](https://openai.com/academy/chatgpt-for-work) |
 | — | [OpenAI《部署鸿沟》指南介绍页](../../../../articles/openai/undated/c26ce87df1b977c90e09/README.md) | [↗](https://openai.com/business/learn/the-deployment-gap) |
-| — | [下载面向销售团队的 ChatGPT Work 指南](../../../../articles/openai/undated/b298d65b5916bc33a593/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams) |
-| — | [下载 Gartner 企业 AI 助手魔力象限报告](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) |
+| — | [OpenAI 获评 2026 Gartner 企业 AI 助手魔力象限领导者](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) |
 | — | [Codex 获评 Gartner 企业 AI 编码智能体领导者](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) |
 | — | [识别与阻断 AI 恶意使用](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
 | — | [下载董事会网络安全与 AI 指南](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |

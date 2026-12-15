@@ -6,6 +6,7 @@
   "first_seen_at": "2026-11-16T11:30:20+00:00",
   "url": "https://seed.bytedance.com/en/blog/bytedance-and-tsinghua-air-establish-joint-research-center-to-advance-industry-academia-research-collaboration-on-large-models",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=72&order_desc=true",
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=84&order_desc=true"
   ],

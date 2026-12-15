@@ -1,21 +1,28 @@
 ---
 article_id: 1018915a22e8f7b1692c
-source_content_hash: 030ac9d7e4490f491ecef8ca2dab118ae231be1c2a66179d6cae0f95bc3bbadf
-generated_at: '2026-11-13T06:48:08+00:00'
+source_content_hash: 475d50becc664dad80fca5b06acaf5772185b61d58ec094b9882b50223bd308a
+generated_at: '2026-12-15T03:53:21+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 24e52b842b1d24
-source_anchor: Sellers and managers still own the relationship strategy and judgment
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 475d50becc664dad80fc
+source_anchor: Sales work often lives across CRM fields, call notes, email threads,
+  Slack discussions, decks, customer docs, and account signals.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-15T03:53:21+00:00'
+  source_content_hash: 475d50becc664dad80fca5b06acaf5772185b61d58ec094b9882b50223bd308a
+  reading_scope: full_text
 ---
 
-# 使用 ChatGPT Work 开展销售工作
+# 销售团队使用 ChatGPT 的工作流程介绍页
 
-文章介绍 ChatGPT Work 如何汇总 CRM 字段、通话笔记、邮件、Slack 讨论和客户资料，生成客户简报、会前材料、预测风险评审与停滞交易诊断等初稿。页面同时介绍当时的销售插件，可结合 Salesforce、HubSpot 等工具支持跟进、客户记录更新及成交计划，并强调客户关系策略与判断仍由销售人员和管理者负责。
+该页面介绍销售团队如何用 ChatGPT 整合 CRM 字段、通话记录、邮件和 Slack 讨论等分散信息，生成账户简报、会议准备包、预测风险复盘、账户计划和停滞交易诊断等初稿。官方还提到销售插件（Sales plugin），可连接 Salesforce、HubSpot、Slack、Outreach 等工具，用于查找高优先级账户、准备客户会议、跟进和更新客户记录。
 
-**阅读价值：**适合销售团队梳理可交由 AI 起草的交付物，以及这些工作需要汇集哪些客户背景和业务信号。
+**阅读价值：**可了解官方描述的销售场景用法与插件接入方式，并按页面链接获取当前版本的具体操作指南。
 
-**证据与限制：**属于工作流与课程介绍，未提供成交率、预测准确性或节省时间的实测结果；插件和集成描述反映文章当时状态。
+**证据与限制：**这是介绍页，未提供具体结果或案例数据；页面注明录播视频使用较早的 Codex 界面，产品名称和操作可能与当前不同，可用工具取决于订阅计划和工作区设置。
 
 [原文](https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex)

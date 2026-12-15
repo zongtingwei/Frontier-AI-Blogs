@@ -1,0 +1,47 @@
+{
+  "id": "f6d6f1451096e48f0b5f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:04:09+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage",
+  "published_at": "2026-12-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1647265932494868797",
+  "aliases": [],
+  "feed_published_at": "2026-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-12-14",
+  "content_hash": "c7a52f63f449c36d37539b9b67196b48d3f92006329c2bb0b467e6ed8d087599",
+  "word_count": 546,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
+  "last_checked_at": "2026-12-15T06:04:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Email or chat with meeting guests: Running late, sharing an agenda, or sending a quick follow-up?"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:49+00:00",
+  "content_updated_at": "2026-12-15T06:04:49+00:00",
+  "path": "articles/google/2026/f6d6f1451096e48f0b5f",
+  "classification_input_hash": "d64512eb8bc0f5b7ad5e8f2964d7d0e3867fd7fdab40fc364b8daa48e1a8a70d"
+}

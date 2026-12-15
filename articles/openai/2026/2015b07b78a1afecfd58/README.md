@@ -1,17 +1,17 @@
-# ChatGPT Work：协助完成更复杂工作的智能体
+# ChatGPT Work 发布：跨应用执行任务的智能体功能
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-07-09
 
-文章介绍由 GPT‑5.6 驱动、集成 Codex 技术的 ChatGPT Work，可跨应用和文件收集信息，将复杂任务拆解执行，并持续数小时生成文档、表格、演示稿和网页应用。配套能力包括插件、定时任务、Sites、桌面内置浏览器及电脑操作，用户可查看进展、调整方向和审批重要操作。官方同时报告内部销售与财务团队的提效案例，并介绍当时的分批推出安排、企业管理和用量控制。
+博客介绍 ChatGPT Work 智能体，可跨应用和文件执行任务，将目标拆解为步骤并长时间推进，生成表格、幻灯片、文档和 web 应用，内建 Codex 技术，由新模型 GPT-5.6 驱动。配套推出 Scheduled Tasks、Sites（公测）、桌面端内置浏览器与 Computer Use，并宣布 Chat 与 Work 标签合并、Codex 应用并入 ChatGPT 桌面应用、逐步停用独立 Atlas 浏览器。可用性方面，Work 先面向 Pro、Enterprise、Edu，再扩展到 Plus 和 Business；桌面应用含免费计划。
 
 ### 用途
 
-可用于梳理跨应用工作流的自动化需求，具体参考任务拆分、上下文连接、人工审批和企业权限管理的组合方式。
+了解该智能体的具体能力边界、各计划的可用性与用量规则（沿用 Codex 的用量结构），以及企业侧的权限管理、Compliance API 和 Auto-review 等治理机制，便于评估是否在工作流中采用。
 
 ### 证据与限制
 
-功能与套餐范围反映发布时的安排；内部效率案例属于官方自报，缺少独立评估，不能据此保证其他组织获得相同效果。
+文中效率案例（销售概念验证24小时内完成、财务月结从数天缩至数小时）来自 OpenAI 自报的早期测试和内部团队使用情况，属企业自报效率，无独立验证；GPT-5.6 的能力描述为官方宣传表述；Sites 为公测功能，实际效果以产品当前版本为准。
 
 [原文](https://openai.com/index/chatgpt-for-your-most-ambitious-work)

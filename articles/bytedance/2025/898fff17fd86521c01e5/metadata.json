@@ -8,6 +8,7 @@
   "title": "Doubao Realtime Voice Model Is Available Upon Release! High EQ and IQ",
   "published_at": "2025-01-20",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
     "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/audio"
   ],

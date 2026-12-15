@@ -1,17 +1,17 @@
-# A practical guide to building with GPT‑5
+# A practical guide to building with GPT-5
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-01-15
 
-Aimed at startup teams, the article covers migration and optimization with GPT-5, recommending the Responses API with reasoning items retained across turns and tool calls to support complex workflows. The practical path: first establish an eval baseline with existing prompts, then analyze failure cases, use the model to help rewrite prompts, and consolidate stable solutions into templates, while tuning reasoning_effort and verbosity and weighing accuracy, latency, and cost per task.
+OpenAI's startup team published a GPT-5 usage guide describing a four-step process: migrate to the Responses API to retain reasoning chains across turns, optimize prompts (run evals to establish a baseline, review reasoning summaries, and use a metaprompt to simplify instructions), control reasoning depth and output length with the reasoning_effort and verbosity parameters, and troubleshoot common issues like overthinking or verbose output. The blog notes GPT-5 scores 74.9% on SWE-bench Verified.
 
 ## Practical use
 
-Provides an implementation order from API migration and prompt iteration to parameter experimentation, suitable for teams building repeatable model integration and evaluation processes.
+Offers teams building on GPT-5 a migration path and concrete prompt-engineering steps, usable as a checklist for API selection, prompt tuning, and parameter experimentation.
 
 ## Evidence and limitations
 
-Recommendations come from official customer practice and the performance and cost advantages lack complete controlled experiments within the article; benchmark scores do not equal business impact, and API capabilities and parameter descriptions reflect the state at the time of writing.
+Based on OpenAI's official and startup-partnership experience with self-reported benchmark results, so it is promotional in nature; there are no third-party independent evaluations, and performance and cost figures reflect official claims that need to be verified with your own evals.
 
 [Source](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai)

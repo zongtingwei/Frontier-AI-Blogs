@@ -1,20 +1,20 @@
-# ChatGPT Work
+# ChatGPT
 
 Source: https://openai.com/academy/chatgpt-work
 
 OpenAI
 
-# ChatGPT Work
+# ChatGPT
 
-Learn how to get started with ChatGPT Work and use it for everyday work.
+Learn how to get started with ChatGPT and use it for everyday work.
 
 #### Get started
 
 Start with the basics and build confidence.
 
-#### Go further with ChatGPT Work
+#### Go further with ChatGPT
 
-Use connected tools, recurring tasks, and settings that help ChatGPT Work fit the way you work.
+Use connected tools, recurring tasks, and settings that help ChatGPT fit the way you work.
 
 #### Use cases
 
@@ -22,7 +22,7 @@ Do your most ambitious work from start to finish.
 
 ## Learn through events and workshops
 
-Join live and on-demand sessions to see ChatGPT Work in action, explore real business workflows, and learn practical ways to use it in your work.
+Join live and on-demand sessions to see ChatGPT in action, explore real business workflows, and learn practical ways to use it in your work.
 
 #### Explore more
 

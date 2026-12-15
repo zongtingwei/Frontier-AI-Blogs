@@ -1,0 +1,13 @@
+# Plugins API is now generally available
+
+Source: https://claude.com/changelog/plugins-api-is-generally-available
+
+The [Plugins API](https://platform.claude.com/docs/en/manage-claude/plugins-api) is now generally available, so you can manage your organization's plugins from your own tools. You can list the plugins in your organization, publish new plugins and versions, choose which version members get, and set who can use each plugin.
+
+You can also download a version's files to review them, and check a Git marketplace's contents before you connect it.
+
+To get started, have your primary owner create an Enterprise Admin API key in [**Organization settings > API**](https://claude.ai/admin-settings/api-access), with `read:plugins` to view plugins and `write:plugins` to publish, set versions, or change access.
+
+For example, your release pipeline can upload a new version of a plugin and, if something breaks, switch members back to the version they had before.
+
+The Plugins API is available to eligible Claude Enterprise organizations.

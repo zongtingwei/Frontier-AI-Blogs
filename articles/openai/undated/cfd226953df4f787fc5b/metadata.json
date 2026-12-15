@@ -8,44 +8,44 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/learn-webinars/"
   ],
-  "sitemap_lastmod": "2026-10-25T17:20:01.815Z",
-  "last_attempt_at": "2026-12-13T10:03:44+00:00",
-  "title": "How our data analytics team uses ChatGPT Work",
+  "sitemap_lastmod": "2026-12-14T19:17:13.240Z",
+  "last_attempt_at": "2026-12-15T06:04:59+00:00",
+  "title": "How our data analytics team uses ChatGPT",
   "published_at": null,
   "date_source": null,
   "modified_at": null,
   "canonical_url": "https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work",
-  "description": "In this on-demand webinar, see how OpenAI’s data analytics team uses ChatGPT Work to connect data and feedback, build dashboards, and recommend next steps.",
+  "description": "In this on-demand webinar, see how OpenAI’s data analytics team uses ChatGPT to connect data and feedback, build dashboards, and recommend next steps.",
   "author": null,
   "resources": [
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "b8f4ec016dd8add9a6696cfe74ffdcaa84460774302417531ea3b58678108a74",
-  "word_count": 56,
+  "content_hash": "1a2dea5cbed725e353fdb5c01c49964007f02d999dcbd94f2d9b206e7b5ce45e",
+  "word_count": 54,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "short_page",
   "tag_evidence": {
-    "productivity": "uses ChatGPT Work to bring together business data and customer feedback, turn findings into clear recommendations, and build interactive dashboards"
+    "productivity": "bring together business data and customer feedback, turn findings into clear recommendations, and build interactive dashboards to track progress"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/how-our-data-analytics-team-uses-chatgpt-work",
-  "last_checked_at": "2026-12-13T10:03:47+00:00",
+  "last_checked_at": "2026-12-15T06:05:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:04+00:00",
-  "content_updated_at": "2026-11-13T05:16:04+00:00",
+  "content_updated_at": "2026-12-15T06:05:02+00:00",
   "path": "articles/openai/undated/cfd226953df4f787fc5b",
-  "classification_input_hash": "9a64f3bdd7805e4498848d39c56a29032c610c0f133f1afa56f459c9ccde7ce5",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "873a60c3e9a18393d166c657edad4e202718930fb33d7ce2692af077bd782931"
 }

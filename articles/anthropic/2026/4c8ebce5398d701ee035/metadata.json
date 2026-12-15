@@ -1,0 +1,43 @@
+{
+  "id": "4c8ebce5398d701ee035",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/move-chats-into-projects",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:53+00:00",
+  "title": "Move chats into projects",
+  "published_at": "2026-12-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/move-chats-into-projects",
+  "description": "You can now move your own chats into your private projects, in beta on Pro, Max, and Ultra plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "bc3cfe4177c08f36311e4c662d34f26ef491bdabbc374075291cacc9d77dc9af",
+  "word_count": 77,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/move-chats-into-projects",
+  "last_checked_at": "2026-12-15T06:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now move your Claude chats into your private projects. In a chat's options menu, select Move to project"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:56+00:00",
+  "content_updated_at": "2026-12-15T06:04:56+00:00",
+  "path": "articles/anthropic/2026/4c8ebce5398d701ee035",
+  "classification_input_hash": "1e0aa58bc36b213b8cb8e87f983de79da571cf7312bd1d59f1cb52b16043c9be"
+}

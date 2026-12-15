@@ -1,22 +1,28 @@
 ---
 article_id: ce943383d65893dfe9ef
-source_content_hash: b8a12e5066b824eba7ebe86ecc5b0facf56357d4bb02f759ab854d8dffadb584
-generated_at: '2026-11-13T06:57:58+00:00'
+source_content_hash: e2a7af13dcefb4578272e7e9f8909a6871f7fc2ae7096e70d48daefcef06121f
+generated_at: '2026-12-15T03:53:27+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 981f46b368a80c
-source_anchor: finance teams can turn real work inputs into review-ready deliverables
-  faster.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: e2a7af13dcefb4578272
+source_anchor: Start from close workbooks, revenue and expense dashboards, forecast
+  updates, prior monthly business reviews
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-15T03:53:27+00:00'
+  source_content_hash: e2a7af13dcefb4578272e7e9f8909a6871f7fc2ae7096e70d48daefcef06121f
+  reading_scope: full_text
 ---
 
-# 使用 ChatGPT Work 处理财务工作流
+# ChatGPT Work 财务工作流介绍页
 
-文章介绍财务团队如何把结账工作簿、收入与支出看板、预测更新、往期月度业务回顾和负责人备注，整理为可审阅的报告、差异分析及规划材料，无需编写代码。页面提供录播与用例入口，强调团队仍需核验数字、完善叙述并准备决策；录播演示的是此前 Codex 应用中的工作流。
+该博客介绍页说明财务团队可用 ChatGPT Work，基于关账工作簿、收入支出看板、预测更新、过往月度业务评审和负责人笔记等已有材料，生成月度业务评审、报告、差异分析和规划所需的评审稿，无需编码。页面还链接了录播网络研讨会和使用案例集合。
 
-**阅读价值：**帮助财务团队梳理可用于初稿生成的现成资料，并明确人工复核数字与形成业务解释的后续责任。
+**阅读价值：**帮助财务人员了解 ChatGPT Work 在月度评审、报告、差异分析与规划等场景的入门用法，并可通过页面链接观看录播研讨会和访问财务使用案例列表。
 
-**证据与限制：**这是课程介绍页，没有展示计算逻辑、财务准确性验证或节省时间的数据，不能据此确认交付物符合特定财务报告要求。
+**证据与限制：**仅为宣传性介绍页，不含具体操作步骤、数据或效果量化结果；博客注明研讨会录制时这些工作流位于当时的 Codex 应用中，现按博客说明可在 ChatGPT 中跟随操作。
 
 [原文](https://openai.com/academy/how-finance-teams-use-codex)

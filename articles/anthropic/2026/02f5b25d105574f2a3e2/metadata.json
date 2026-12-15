@@ -1,0 +1,44 @@
+{
+  "id": "02f5b25d105574f2a3e2",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/resources/articles/make-widgets",
+  "discovered_via": [
+    "https://claude.com/resources/articles",
+    "https://claude.com/sitemap.xml"
+  ],
+  "title": "Make your own phone widgets with Claude",
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:55+00:00",
+  "published_at": "2026-12-14",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/resources/articles/make-widgets",
+  "description": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "cd8449c747bef43ac0e24cab64f566e2b6de9e0fc236e24d550319f23582aaa7",
+  "word_count": 657,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/resources/articles/make-widgets",
+  "last_checked_at": "2026-12-15T06:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "See what you need to know before your next meeting, with a button to join."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:05:01+00:00",
+  "content_updated_at": "2026-12-15T06:05:01+00:00",
+  "path": "articles/anthropic/2026/02f5b25d105574f2a3e2",
+  "classification_input_hash": "1e7b1f9b2409b537be4227dd4cd535fde8f3deca0b0ea44c404fafd31ad8d903"
+}

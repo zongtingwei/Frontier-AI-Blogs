@@ -12,6 +12,8 @@ Benchmarks are critical to understanding where AI can contribute and where furth
 
 We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility.
 
+## Introducing CryoAnalysisBench
+
 Understanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding.
 
 In this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra approached or matched the performance of experts without relying on specialized software such as RELION or Coot, suggesting that the GPT‑6.2 family of models has intrinsic reasoning capabilities over raw cryo-EM data.
@@ -19,6 +21,8 @@ In this blog, we are demonstrating the capability of AI agents to independently 
 Rather than relying on established cryo-EM software, Astra developed its own computational methods, writing code and using intermediate results to guide its analysis. It processed thousands of raw movies, performed motion correction, picked and classified particles, and refined densities and atomic models. On some datasets, it completed analyses in just a few hours.
 
 To assess these capabilities systematically, we built **CryoAnalysisBench** with Ligo Biosciences: a benchmark of 100 tasks that span map reconstruction, atomic model building, and local resolution improvement. CryoAnalysisBench evaluates the agents’ outputs against expert-produced structures across a diverse set of molecular complexes.
+
+## Agentic cryo-EM analysis with GPT‑6.2 Astra
 
 Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
 
@@ -32,6 +36,8 @@ Astra used intermediate results to direct its analysis, making decisions about p
 
 These results suggest that GPT models can reason directly over raw cryo-EM data. As AI agents continue to improve at cryo-EM processing, they could take on much of the time-consuming analysis for researchers, from implementing processing methods to interpreting intermediate results.
 
+## Inside CryoAnalysisBench
+
 CryoAnalysisBench assesses AI agents on 100 tasks across a diverse set of molecular complexes. These cover map reconstruction, model building, local resolution improvement and the end-to-end workflow from raw movies to an atomic model. Agents have access to scientific computing libraries, with or without specialized cryo-EM software such as RELION, along with varying amounts of scientific context.
 
 For each task, an agent is given an instruction, data, and a set of scientific tools. It is launched in an isolated container with no internet access, where it performs the task autonomously. The agent’s outputs are graded against an expert-produced structure.
@@ -41,6 +47,8 @@ For each task, an agent is given an instruction, data, and a set of scientific t
 *The three charts group the same 100 tasks by workflow, symmetry, and type of complex. Fifty tasks test map reconstruction, 30 test model building from a density map, 10 cover the full workflow from raw movies to an atomic model, and 10 test local resolution improvement.*
 
 The difficulty of cryo-EM workflows can vary enormously and depends on many properties of the complex, including its size, symmetry and conformational heterogeneity. Accordingly, CryoAnalysisBench contains a very diverse set of complexes. The benchmark spans every class of point-group symmetry, and the complexes range in mass from 40 kDa to 3.4 MDa, plus an entire adenovirus particle. CryoAnalysisBench contains membrane proteins, viruses, ribosomes, amyloid fibrils and many other types of complex.
+
+## Results
 
 We used CryoAnalysisBench to evaluate how well GPT‑6.2 Astra could reconstruct density maps and build atomic models across a diverse set of molecular complexes. On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions. It reached 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. Astra also reconstructed more challenging targets, reaching 3.17 Å for the 150 kDa influenza hemagglutinin trimer and 3.09 Å for the 110 kDa nitrite reductase.
 
@@ -59,6 +67,8 @@ In some less successful cases, Astra made early decisions that hurt its performa
 ![Resolution scatter plot comparing GPT-6.2 Astra in blue with GPT-6.2 Sol in gray. The horizontal axis is Experts’ map (Å), and the vertical axis is Agent’s map (Å); both use logarithmic scales. The diagonal y = x line marks equal agent and expert resolution.](https://images.ctfassets.net/kftzwdyauwt9/75kP6Y6ctX0WZWuiOG3ULt/a1d38891b45786b707f6c91d57535d1b/cryo-em-resolution-matched-type-desktop-light.png?w=3840&q=90&fm=webp)
 
 *The half-map resolution of GPT‑6.2 Astra’s and GPT‑6.2 Sol’s maps in Codex without RELION against the experts’ resolution on each map task.*
+
+## Continuing the exponential growth in cryo-EM
 
 Our results suggest that frontier AI agents are approaching practical utility in cryo-EM. Astra can carry out complex analysis workflows, make decisions based on intermediate results and develop its own processing software. Although Astra has mainly shown expert-level performance on easier complexes, these capabilities point toward a future in which scientists can delegate more of the analysis that currently requires sustained expert attention.
 

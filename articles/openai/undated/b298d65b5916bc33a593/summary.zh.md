@@ -1,22 +1,29 @@
 ---
 article_id: b298d65b5916bc33a593
-source_content_hash: 77b89456fe4c62bd54485373ccb8980de1d1f1a141d5dc561c6e85c89f7e8aa1
-generated_at: '2026-11-13T08:00:20+00:00'
+source_content_hash: 59e26a3db25a43e67fee846665c47e1d5be4ecc2c7872ce40e50db4623d7a06d
+generated_at: '2026-12-15T03:53:35+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 84ec4a905a8d34
-source_anchor: three connected workflows OpenAI’s Sales team uses to carry customer
-  context from account transitions
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 59e26a3db25a43e67fee
+source_anchor: Read the guide to explore three connected workflows OpenAI’s Sales
+  team uses to carry customer context from account transitions into QBRs and account
+  plans.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-12-15T03:53:35+00:00'
+  source_content_hash: 59e26a3db25a43e67fee846665c47e1d5be4ecc2c7872ce40e50db4623d7a06d
+  reading_scope: full_text
 ---
 
-# 下载面向销售团队的 ChatGPT Work 指南
+# ChatGPT 销售团队使用指南下载页
 
-这是销售团队指南的下载介绍页，说明指南将展示 OpenAI 销售团队使用的三个相互衔接的工作流，把客户上下文从客户账户交接延续到季度业务回顾（QBR）和客户账户规划。页面说明当时需填写表单下载。
+这是 OpenAI 提供的 ChatGPT 销售团队指南下载页。博客介绍其销售团队使用的三个相互关联的工作流程，用于将客户背景信息从账户交接延续到季度业务回顾（QBR）和账户规划中。用户需填写表单后才能下载该指南。
 
-**阅读价值：**帮助销售团队判断该指南是否适合用于了解客户交接、季度回顾与账户规划之间的上下文衔接。
+**阅读价值：**适合销售团队了解如何用 ChatGPT 管理客户上下文、支持账户交接、QBR 和账户规划等场景；填写表单即可获取完整指南。
 
-**证据与限制：**页面未提供指南正文、三个工作流的具体操作或效果数据，无法据此复现流程或判断应用成效。
+**证据与限制：**页面仅为指南的下载入口，未提供工作流程的具体细节、效果数据或实际使用结果，需下载指南后才能了解完整内容。
 
 [原文](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-sales-teams)

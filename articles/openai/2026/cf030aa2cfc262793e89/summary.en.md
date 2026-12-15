@@ -1,30 +1,30 @@
 ---
 article_id: cf030aa2cfc262793e89
-source_content_hash: 12800d92e76ef8b4a09d1d4c9bcb5ace9693a2fa4a0363de563606b55adf5e20
-source_summary_hash: a69042e1616af315f5cabfccb443e6a6ff1542eaa04465047829b69e7e52a17a
-generated_at: '2026-12-11T03:05:10+00:00'
+source_content_hash: c03ec66eb71616d548233c84c0c1a0e86a13acc9defd66c88c46408e86801e9b
+source_summary_hash: 4aeffff228e249c18c5e212f0837af39b09adf79e09fe8ac8986e58125c2aa29
+generated_at: '2026-12-15T03:57:26+00:00'
 language: en
 method: faithful_translation
 model: k3.1-pro-highspeed
 source_anchor: AI can help them review material from afar, translate across languages,
-  find patterns
+  find patterns and leads
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-11T03:05:54+00:00'
-  input_hash: eb37d85a3c9735137b18743a88072f10eb8a4803fee9f19266d58feebe1767f2
+  checked_at: '2026-12-15T06:08:46+00:00'
+  input_hash: d301fefb72e08175bada47de040ae9df8f790acca23ab3b47a6f361893ec93e0
 ---
 
 # Honoring Human Rights Defenders
 
-On Human Rights Day, OpenAI presented AI applications and resources for human rights defenders, citing Reclamo AI as an example of helping communities understand wage theft in their own languages and find legal assistance. The blog says AI can remotely review materials, translate between languages, identify patterns, and organize evidence, and lists account security, data controls, Temporary Chat, and Daybreak for approved defense teams. OpenAI also planned regional roundtables to gather feedback from practitioners, including AI critics, and to develop a dedicated channel for problem appeals.
+Marking Human Rights Day, OpenAI described AI uses including remote document review, translation, finding patterns and leads, and organizing evidence. It cited Reclamo AI, developed by Justicia Lab and other teams to help immigrant workers understand wage theft and find legal assistance, and listed account security, data controls, Temporary Chat, nonprofit access, and the defensive cybersecurity project Daybreak. OpenAI also acknowledged that AI can be used for surveillance and harassment and said it gathered feedback through roundtables.
 
 ## Practical use
 
-This can help small human rights teams identify suitable tasks such as translation, document review, and evidence organization, and assess account security, data retention, access eligibility, and reporting channels according to their sensitive-information protection needs.
+The post gives resource-limited human rights organizations a guide to the safety, privacy, and appeals channels available at the time. It also offers concrete examples of using AI for wage-rights advocacy and evidence work.
 
 ## Evidence and limitations
 
-This is an official OpenAI introduction, with no independent evaluation of application benefits or protective effectiveness. The blog cautions that users handling sensitive materials must consider the limits of protective measures, and that advanced defensive capabilities could be misused, so access is restricted to approved users and subject to usage limits.
+This is an official OpenAI resource overview with company-reported cases and no independent effectiveness evaluation. Sensitive material still requires assessment of the limits of available protections; the dedicated feedback channel was under development at the time, and Daybreak was available only to approved users.
 
 [Source](https://openai.com/index/honoring-human-rights-defenders)

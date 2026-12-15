@@ -4,14 +4,14 @@
 
 Published: 2026-12-08
 
-The blog describes OpenAI working with security vendors to coordinate responses to critical vulnerabilities in widely used software using Codex and the Daybreak models. Searchlight Cyber researcher Adam Kues used Codex to discover a vulnerability in Windows .NET called NemesIIS, involving a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. OpenAI used Codex to analyze binaries of both products, verifying that Exchange was vulnerable to unauthenticated remote code execution (RCE) while exploitation on SharePoint required an account with site content editing permissions; they then reported it to Microsoft with Searchlight Cyber, notified CISA, and used Codex in a lab to design and test interim mitigations. The blog also cites a prior coordinated disclosure case where Calif's models found a critical PHP vulnerability, and efforts to expand trusted researcher access to Daybreak.
+Searchlight Cyber's Adam Kues used Codex and the Daybreak model to discover the NemesIIS vulnerability in Windows .NET, involving a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. OpenAI used Codex to analyze binaries from both products and verify in its own controlled research environment: unauthenticated remote code execution (RCE) was achievable on the tested Exchange server, while the tested SharePoint server required an account with permissions to add or edit site content. The two parties jointly reported the issue to Microsoft and notified CISA, and OpenAI also used Codex to design and test an interim mitigation before the patch release.
 
 ## Practical use
 
-Shows concrete uses of AI in vulnerability verification: analyzing binaries, comparing how different products use the same shared code, confirming affected versions and configurations, and testing interim mitigations before a patch ships—a useful reference for security teams on AI-assisted vulnerability response.
+Shows how AI can be applied in vulnerability response: tracing impact across products, distinguishing risk levels per product, and testing interim mitigations before a patch is ready — a useful reference for security teams on coordinated disclosure and prioritization.
 
 ## Evidence and limitations
 
-Findings are based on systems tested by OpenAI and Searchlight Cyber in their own controlled environments, and exploitation conditions vary by product configuration; some external links in the blog are unverified, and the effectiveness of the mitigations depends on subsequent official disclosures.
+Test results are based on specific versions and configurations in OpenAI's lab; real-world exposure may differ. The interim mitigation was designed and tested in the lab with no production effectiveness stated; the fix was developed by Microsoft, and the post gives no patch release date or CVE number.
 
 [Source](https://openai.com/index/vulnerability-response-with-ai)

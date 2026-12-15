@@ -1,0 +1,43 @@
+{
+  "id": "4c9bb6d90cbf0fca5e8b",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/claude-design-built-into-claude",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:53+00:00",
+  "title": "Claude Design is now built into Claude",
+  "published_at": "2026-12-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/claude-design-built-into-claude",
+  "description": "You can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "dbc926c907746e6d90273260158edba86b46a736f6482a1e7e6076533b6c494f",
+  "word_count": 127,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/claude-design-built-into-claude",
+  "last_checked_at": "2026-12-15T06:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can start a design in any chat, in Claude Code, or from the Artifacts page"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:56+00:00",
+  "content_updated_at": "2026-12-15T06:04:56+00:00",
+  "path": "articles/anthropic/2026/4c9bb6d90cbf0fca5e8b",
+  "classification_input_hash": "738b90b382bc0fa986330deb3f7db65b1c51c6f7b989c54a4a742be93ffb1f34"
+}

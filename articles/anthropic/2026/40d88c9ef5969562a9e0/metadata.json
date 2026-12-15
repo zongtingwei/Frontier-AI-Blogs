@@ -1,0 +1,43 @@
+{
+  "id": "40d88c9ef5969562a9e0",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:53+00:00",
+  "title": "Mobile restrictions cover browsers, notifications, and calls",
+  "published_at": "2026-12-09",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
+  "description": "The mobile access setting for Team and Enterprise plans now also covers claude.ai in mobile browsers, push notifications, and Claude Duet voice calls.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "6cf1444e04f68cb47091d703c714fa91b00e9ab2849b93929b98c255e3f024d8",
+  "word_count": 94,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
+  "last_checked_at": "2026-12-15T06:04:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The setting that controls access to your organization from the Claude mobile apps now also covers claude.ai in phone and tablet browsers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:59+00:00",
+  "content_updated_at": "2026-12-15T06:04:59+00:00",
+  "path": "articles/anthropic/2026/40d88c9ef5969562a9e0",
+  "classification_input_hash": "ed80877675bf4c8bed1d8c589c4ac4ececf1bfbccfe748663688297d2fcf6f95"
+}

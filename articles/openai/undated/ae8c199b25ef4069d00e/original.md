@@ -16,7 +16,7 @@ We help enterprises put OpenAI’s latest breakthroughs to work—so teams can i
 
 - One agentic platform: Models, search, memory, agents, and connectors work together.
 - Frontier models: Since Gartner’s evaluation, we introduced GPT‑6 Astra, the world’s most intelligent model for complex computer work.
-- Work across the business: ChatGPT Work turns company context into finished work across every function.
+- Work across the business: ChatGPT turns company context into finished work across every function.
 - Enterprise connectivity: More than 2,000 plugins connect to essential enterprise applications.
 - Built-in governance: Centralized policies and controls help IT manage access, usage, and spend.
 

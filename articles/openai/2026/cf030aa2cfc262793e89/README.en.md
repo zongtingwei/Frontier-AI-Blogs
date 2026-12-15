@@ -4,14 +4,14 @@
 
 Published: 2026-12-10
 
-On Human Rights Day, OpenAI presented AI applications and resources for human rights defenders, citing Reclamo AI as an example of helping communities understand wage theft in their own languages and find legal assistance. The blog says AI can remotely review materials, translate between languages, identify patterns, and organize evidence, and lists account security, data controls, Temporary Chat, and Daybreak for approved defense teams. OpenAI also planned regional roundtables to gather feedback from practitioners, including AI critics, and to develop a dedicated channel for problem appeals.
+Marking Human Rights Day, OpenAI described AI uses including remote document review, translation, finding patterns and leads, and organizing evidence. It cited Reclamo AI, developed by Justicia Lab and other teams to help immigrant workers understand wage theft and find legal assistance, and listed account security, data controls, Temporary Chat, nonprofit access, and the defensive cybersecurity project Daybreak. OpenAI also acknowledged that AI can be used for surveillance and harassment and said it gathered feedback through roundtables.
 
 ## Practical use
 
-This can help small human rights teams identify suitable tasks such as translation, document review, and evidence organization, and assess account security, data retention, access eligibility, and reporting channels according to their sensitive-information protection needs.
+The post gives resource-limited human rights organizations a guide to the safety, privacy, and appeals channels available at the time. It also offers concrete examples of using AI for wage-rights advocacy and evidence work.
 
 ## Evidence and limitations
 
-This is an official OpenAI introduction, with no independent evaluation of application benefits or protective effectiveness. The blog cautions that users handling sensitive materials must consider the limits of protective measures, and that advanced defensive capabilities could be misused, so access is restricted to approved users and subject to usage limits.
+This is an official OpenAI resource overview with company-reported cases and no independent effectiveness evaluation. Sensitive material still requires assessment of the limits of available protections; the dedicated feedback channel was under development at the time, and Daybreak was available only to approved users.
 
 [Source](https://openai.com/index/honoring-human-rights-defenders)

@@ -1,30 +1,29 @@
 ---
 article_id: 80c168f090a1b911256d
-source_content_hash: 1a0a12b4b64789b85c2068323764da5a10f8bbf2911da1bb05ad23b06f294d73
-source_summary_hash: 65779d0fd0a4448178e6c64a0b18481d5355ed0fac4050b7186c6fe7a137356b
-generated_at: '2026-11-13T10:53:05+00:00'
+source_content_hash: b428c74125ab93e65c92db1dbcb1ce06a6b0e82aeca22f60daa9524350030a28
+source_summary_hash: bf7ac08985edd231ad79745c5f7ebdf25af59cceafda8f08c886b9b579aed7ce
+generated_at: '2026-12-15T03:54:34+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Use connected tools, recurring tasks, and settings that help ChatGPT
-  Work fit the way you work.
+source_anchor: Learn how to get started with ChatGPT and use it for everyday work.
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:13+00:00'
-  input_hash: 9c40cebccc21aed12f53cddb2914ea8bbd64216260af50c5381ac859a67eb450
+  checked_at: '2026-12-15T03:55:22+00:00'
+  input_hash: 35fadeddd0c4888c192775d052d4d1fc77629344252727060eb78d572941cb6d
 ---
 
-# ChatGPT Work
+# ChatGPT
 
-The page introduces the ChatGPT Work learning path, from basic onboarding to connecting tools, recurring tasks, and settings that adapt ChatGPT Work to individual work habits. It also covers live and on-demand workshops on business processes, with entry points for AI fundamentals, building with AI, and ChatGPT basics.
+This is an OpenAI Academy introduction page for using ChatGPT in everyday work, covering three sections: getting started basics, connecting tools and setting up repetitive tasks, and practical use cases. It also mentions live and on-demand online events, workshops, and learning tracks such as AI Foundations, Building with AI, and Getting Started with ChatGPT, and invites users to join the OpenAI Academy community.
 
 ## Practical use
 
-Helps workplace users organize learning in order from onboarding to advanced configuration and business examples.
+Quickly shows the entry point for OpenAI's official ChatGPT learning resources and event formats, making it easy to find courses by beginner, advanced, or use-case categories.
 
 ## Evidence and limitations
 
-The page is only training navigation, offering no operational details, feature applicability conditions, or actual efficiency data, and current product availability cannot be confirmed from it.
+It is only a course-catalog-style introduction page with no specific course content, data, or evaluation results; course details should be confirmed on the official page.
 
 [Source](https://openai.com/academy/chatgpt-work)

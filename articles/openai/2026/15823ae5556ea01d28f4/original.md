@@ -12,15 +12,21 @@ We’re also excited to show more people what’s now possible with [Codex](http
 
 The Codex app changes how software gets built and who can build it—from pairing with a single coding agent on targeted edits to supervising coordinated teams of agents across the full lifecycle of designing, building, shipping, and maintaining software.
 
+## The Codex app: A command center for agents
+
 Since we launched Codex in April 2025, the way developers work with agents has fundamentally changed. Models are now capable of handling complex, long-running tasks end to end and developers are now orchestrating multiple agents across projects: delegating work, running tasks in parallel, and trusting agents to take on substantial projects that can span hours, days, or weeks. The core challenge has shifted from what agents can do to how people can direct, supervise, and collaborate with them at scale—existing IDEs and terminal-based tools are not built to support this way of working.
 
 This new way of building coupled with new model capabilities demands a different kind of tool, which is why we are introducing the Codex desktop app, a command center for agents.
+
+### Work with multiple agents in parallel
 
 The Codex app provides a focused space for multi-tasking with agents. Agents run in separate threads organized by projects, so you can seamlessly switch between tasks without losing context. The app lets you review the agent’s changes in the thread, comment on the diff, and even open it in your editor to make manual changes.
 
 It also includes built-in support for worktrees, so multiple agents can work on the same repo without conflicts. Each agent works on an isolated copy of your code, allowing you to explore different paths without needing to track how they impact your codebase. As an agent works, you can check out changes locally or let it continue making progress without touching your local git state.
 
 The app picks up your session history and configuration from the Codex CLI and IDE extension, so you can immediately start using it with your existing projects.
+
+### Go beyond code generation with skills
 
 Codex is evolving from an agent that writes code into one that uses code to get work done on your computer. With [skills(opens in a new window)](https://agentskills.io/home), you can easily extend Codex beyond code generation to tasks that require gathering and synthesizing information, problem-solving, writing, and more.
 
@@ -49,21 +55,31 @@ Managing your issue backlog with Linear
 
 When you create a new skill in the app, Codex can use it wherever you work: in the app, CLI or in your IDE extension. You can also check skills into your repository to make them available to your entire team. Read more about sharing skills using team config [here(opens in a new window)](https://developers.openai.com/codex/enterprise/admin-setup#team-config).
 
+### Delegate repetitive work with Automations
+
 With the Codex app, you can also set up Automations that let Codex work in the background on an automatic schedule. Automations combine instructions with optional skills, running on a schedule you define. When an Automation finishes, the results land in a review queue so you can jump back in and continue working if needed.
 
 At OpenAI, we’ve been using Automations to handle the repetitive but important tasks, like daily issue triage, finding and summarizing CI failures, generating daily release briefs, checking for bugs, and more.
 
 Setting up an automation to periodically create new skills
 
+### A personality that fits how you work
+
 Developers have different preferences in how they work with an agent. Some want a blunt, execution-focused partner; others prefer more communicative, engaging interactions. Codex now lets developers choose between two personalities—a terse, pragmatic style and a more conversational, empathetic one, without any change in capabilities, to fit the approach you like the most. Just use the /personality command in the app, CLI, and IDE extension.
 
 Learn more about how to set up and use the Codex app in the [docs(opens in a new window)](http://developers.openai.com/codex/app).
 
+## Secure by default, configurable by design
+
 We’re integrating security by design across the entire Codex agent stack. The Codex app uses native,  [open-source(opens in a new window)](https://github.com/openai/codex) and configurable system-level sandboxing just like in the Codex CLI. By default, Codex agents are limited to editing files in the folder or branch where they’re working and using cached web search, then asking for permission to run commands that require elevated permissions like network access. You can [configure rules(opens in a new window)](https://developers.openai.com/codex/rules) for your project or team that allows certain commands to automatically run with elevated permissions.
+
+## Availability & pricing
 
 The Codex app is available starting today on macOS. Anyone with a ChatGPT Plus, Pro, Business, Enterprise or Edu subscription can use Codex across the CLI, web, IDE-extension and app with their ChatGPT login. Usage is included in ChatGPT subscriptions, with the option to purchase additional credits if needed.
 
 For a limited time, Codex will also be available to ChatGPT Free and Go users to help build more with agents. We’re also doubling rate limits for existing Codex users across all paid plans during this period.
+
+## What’s next
 
 Enterprises and developers increasingly rely on Codex for end-to-end development. Since the launch of GPT‑5.2‑Codex in mid-December, overall Codex usage has doubled, and in the past month, more than a million developers have used Codex. We’ll continue to expand where and how developers can use Codex, including making the app available on Windows, pushing the frontier of model capabilities, and rolling out faster inference.
 

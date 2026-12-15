@@ -1,0 +1,57 @@
+{
+  "id": "db0dc8bb8f4891559202",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:02:32+00:00",
+  "url": "https://openai.com/index/meet-skydive",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-12-15T04:30:46.869Z",
+  "title": "Meet Skydive",
+  "published_at": "2026-12-14",
+  "aliases": [],
+  "feed_published_at": "2026-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/meet-skydive",
+  "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-14",
+  "content_hash": "e3259e7646189a05506036e765e8da9a97c6e40c4d77f7d82da5142c8c6c2f21",
+  "word_count": 1683,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/meet-skydive",
+  "last_checked_at": "2026-12-15T06:04:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously",
+    "productivity": "Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:52+00:00",
+  "content_updated_at": "2026-12-15T06:04:52+00:00",
+  "path": "articles/openai/2026/db0dc8bb8f4891559202",
+  "classification_input_hash": "21695a08017dc17418a26639fd9718c12333a57fa43d7b099b01693e76937685"
+}

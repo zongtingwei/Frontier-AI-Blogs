@@ -1,8 +1,8 @@
 ---
 article_id: d07834eb3d561c9210d3
-source_content_hash: 5d2509521d833e4ef5726a3ad1d103336565e110fc8aefec691036468494713b
-source_summary_hash: d4a495528ea8d58c599c3b266b4705c95ecd048f533e0b629debbf4be460ec4b
-generated_at: '2026-12-10T07:40:59+00:00'
+source_content_hash: 66da18b7e0828ad18364e0f0fa155ddbf718c3059e906727d938e23bcfeb4759
+source_summary_hash: 0e349fc6bb4ac29d431537b022a3242d89fce5a9cc433fa11e2d0e19000b2634
+generated_at: '2026-12-15T03:54:23+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: based on real requests and records from the data centers that han
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-12-10T07:41:43+00:00'
-  input_hash: c1268cb903734d0b2bb682adccaa50a0a99a2c202e3d4b2b51543f5c84495613
+  checked_at: '2026-12-15T03:55:27+00:00'
+  input_hash: d0023a60fc0a6fcc6861c0c3b3a9e2c06619e92c02f7a71745a99fe940188cd5
 ---
 
 # How much water and electricity does AI use?
 
-Based on July 2026 data center records of real ChatGPT and Codex requests, OpenAI estimates per-query resource use: median electricity of 0.33 Wh, median data center water use of 0.002 mL, median US grid water use of 0.91 mL, and median emissions of 0.15 g CO2e. Means are far higher than medians because a small number of long tasks (e.g., drug candidate screening) consume much more power. From March to July, average per-query electricity fell 27% and data center water use fell 49%, mainly due to software improvements.
+OpenAI released estimates based on real July 2026 ChatGPT and Codex request data: a median of 0.33 Wh (average 2.9 Wh) of electricity per query, median data center water use of 0.002 ml (average 0.97 ml), median US power-generation water use of 0.91 ml (average 11 ml), and median emissions of 0.15 g CO2-equivalent. Estimates vary widely across studies because of differing assumptions and whether indirect consumption such as power-generation water is included. From March to July, average per-query electricity use fell 27% and data center water use fell 49%.
 
 ## Practical use
 
-Useful for understanding the magnitude of AI inference resource consumption, why different studies diverge (direct vs. indirect water accounting), and why means differ from medians due to workload distribution; suitable for comparison with earlier estimates like 'a bottle of water' or 'five drops'.
+A useful reference for the actual scale of AI inference resource consumption and the differences in measurement scopes, helping readers interpret AI energy-use reports and distinguish direct from indirect water and electricity accounting.
 
 ## Evidence and limitations
 
-Data covers only about a quarter of inference capacity as a single-month snapshot; grid water and emissions cover US sites only and use local grid factors, excluding clean energy procurement (which would cut Google-site emissions by 89% per the report). Training, API traffic, data center construction and chip manufacturing are excluded, local community impacts are not reflected, and the figures are company-reported.
+The data cover only about a quarter of inference capacity as a single-month snapshot, and grid water and emissions are limited to US sites, with emissions calculated using local grids and excluding clean-energy procurement. The figures exclude training, API traffic, data center construction, and chip manufacturing, and do not reflect impacts of specific data centers on local communities.
 
 [Source](https://openai.com/index/how-much-water-and-electricity-does-ai-use)

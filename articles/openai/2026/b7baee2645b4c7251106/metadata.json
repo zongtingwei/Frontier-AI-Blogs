@@ -1,0 +1,53 @@
+{
+  "id": "b7baee2645b4c7251106",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:02:42+00:00",
+  "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Building a photorealistic browser game with GPT-6.3 Astra",
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:51+00:00",
+  "published_at": "2026-12-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+  "description": "How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ],
+  "language": "en",
+  "content_hash": "768d31acf167611bcb468db6848b6bab156a0d5cfd4c20f6f10bcd84369e032e",
+  "word_count": 4145,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+  "last_checked_at": "2026-12-15T06:04:53+00:00",
+  "last_error": null,
+  "etag": "W/\"e35356a1ee8b230ac854c175d70ce3f1\"",
+  "http_last_modified": "Tue, 15 Dec 2026 06:02:12 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Persistent mode is the recommended way to run long tasks with GPT-6.3 Astra in Codex. It pushes Astra to work harder and longer, and you can ask questions or steer it as it goes.",
+    "productivity": "Astra wrote the lighting system for Afterlight, including a C++ path tracer to calculate those bounces ahead of time. It also wrote the JavaScript code and GLSL shaders"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:53+00:00",
+  "content_updated_at": "2026-12-15T06:04:53+00:00",
+  "path": "articles/openai/2026/b7baee2645b4c7251106",
+  "classification_input_hash": "e4132fe075e9f1b338261c5e48a87f973a9f7b4aafa05d14080ce023e9844cc3"
+}

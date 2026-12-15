@@ -1,15 +1,15 @@
-# 下载面向财务团队的 ChatGPT Work 指南
+# ChatGPT 财务团队使用指南下载页
 
 [OpenAI 博客索引](../../../../indexes/zh/openai/README.md) · [按年份浏览](../../../../indexes/zh/openai/by-year/undated.md) · [原文存档](original.md) · [English summary](README.en.md)
 
-该页面介绍 OpenAI 财务团队使用 ChatGPT Work 追踪董事会材料中的变化，并保持结账复核内容更新的指南。页面说明指南包含可供团队尝试的实用提示词，需填写表单下载。
+该页面是 OpenAI 提供的一个指南下载入口，介绍其财务团队如何使用 ChatGPT 追踪董事会材料中的变更并保持近距离复核的时效性。用户需填写表单后方可下载指南，指南内含可在团队中试用的实用提示词示例。
 
 ### 用途
 
-供财务团队初步判断指南是否适用于材料变更追踪和结账复核工作。
+可下载指南获取财务场景下的具体提示词用法，供财务团队参考如何用 ChatGPT 处理董事会材料变更追踪等任务。
 
 ### 证据与限制
 
-原文未展示提示词或具体流程，也没有提供财务准确性、审计结果或效率改善证据。
+页面仅为下载入口，未展示指南正文内容或具体案例细节；介绍为官方自述用法，无第三方验证。
 
 [原文](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams)

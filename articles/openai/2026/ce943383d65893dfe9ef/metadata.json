@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/openai-academy/"
   ],
-  "sitemap_lastmod": "2026-11-25T22:45:50.078Z",
+  "sitemap_lastmod": "2026-12-14T19:16:16.167Z",
   "title": "Finance workflows with ChatGPT Work",
   "published_at": "2026-05-12",
   "feed_published_at": "2026-05-12",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-26T01:29:15+00:00",
+  "last_attempt_at": "2026-12-15T06:05:20+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/academy/how-finance-teams-use-codex",
   "description": "Learn practical ChatGPT Work workflows for reporting, variance analysis, forecasts, monthly reviews, and decision-ready finance deliverables.",
@@ -24,31 +24,31 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-05-12",
-  "content_hash": "b8a12e5066b824eba7ebe86ecc5b0facf56357d4bb02f759ab854d8dffadb584",
-  "word_count": 303,
+  "content_hash": "e2a7af13dcefb4578272e7e9f8909a6871f7fc2ae7096e70d48daefcef06121f",
+  "word_count": 316,
   "tags": [
     "productivity"
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "tag_evidence": {
-    "productivity": "finance teams can use ChatGPT Work to build review-ready assets for monthly business reviews, reporting, variance analysis, and planning"
+    "productivity": "build review-ready assets for monthly business reviews, reporting, variance analysis, and planning"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/academy/how-finance-teams-use-codex",
-  "last_checked_at": "2026-11-26T01:29:18+00:00",
+  "last_checked_at": "2026-12-15T06:05:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:03+00:00",
-  "content_updated_at": "2026-11-13T05:16:03+00:00",
+  "content_updated_at": "2026-12-15T06:05:25+00:00",
   "path": "articles/openai/2026/ce943383d65893dfe9ef",
-  "classification_input_hash": "25e30f886940b8098f8f85cb43dcecbd228741b73f278ab93b90d1b14ed3691d",
   "aliases": [],
   "resource_links": [
     {
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "classification_input_hash": "c1bf952e46baa3488a99dd5d6448d616994f5606210c30b28a5c7d259e32a132"
 }

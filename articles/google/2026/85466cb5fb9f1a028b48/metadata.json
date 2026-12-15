@@ -1,0 +1,63 @@
+{
+  "id": "85466cb5fb9f1a028b48",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:17+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-12-14",
+  "title": "The biggest upgrade to Gemini Live yet",
+  "published_at": "2026-12-14",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/new-gemini-live-agent"
+  ],
+  "feed_published_at": "2026-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "modified_at": "2026-12-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+  "description": "Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Pulkit Kapur"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-12-14",
+  "content_hash": "f31a6635085fbd31862ab269522b6531d8777553f76241c2f27587d8ec2b4ae3",
+  "word_count": 673,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+  "last_checked_at": "2026-12-15T06:04:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "transforming Gemini Live from a helpful assistant that answers questions to an agent that gets things done for you",
+    "productivity": "Ask Gemini to find a dinner spot near your next appointment, reply to an email, and add a reminder to your calendar"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:51+00:00",
+  "content_updated_at": "2026-12-15T06:04:51+00:00",
+  "path": "articles/google/2026/85466cb5fb9f1a028b48",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/new-gemini-live-agent",
+      "language": "zh-tw",
+      "content_hash": "3c629addf75153d0f38e7c4e613fedf9811dd6846802dd30dd39734d39648165",
+      "file": "original.zh-78dd5e137ecb23b5df8d.md"
+    }
+  ],
+  "classification_input_hash": "84245a6f84e635813ee60b60cd39c88f7835b9ecc8a1f4f0b43e5d590a91bdc2"
+}

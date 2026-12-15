@@ -1,0 +1,43 @@
+{
+  "id": "6f71303a88d8ce7acf60",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/plugins-api-is-generally-available",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:52+00:00",
+  "title": "Plugins API is now generally available",
+  "published_at": "2026-12-14",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/plugins-api-is-generally-available",
+  "description": "Claude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "8a3f035c817e6875543b12b962b71fb62f2187cdd5d922bc0ce9c040dcfb64ff",
+  "word_count": 152,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/changelog/plugins-api-is-generally-available",
+  "last_checked_at": "2026-12-15T06:04:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "manage your organization's plugins from your own tools. You can list the plugins in your organization, publish new plugins and versions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:55+00:00",
+  "content_updated_at": "2026-12-15T06:04:55+00:00",
+  "path": "articles/anthropic/2026/6f71303a88d8ce7acf60",
+  "classification_input_hash": "6e1959a1aab358707a62cb825dfeceff0b77af59ad6faea9e1223e3f060a3300"
+}

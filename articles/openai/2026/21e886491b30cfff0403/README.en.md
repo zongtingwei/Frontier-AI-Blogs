@@ -4,14 +4,14 @@
 
 Published: 2026-11-16
 
-OpenAI announced three updates to ChatGPT for Healthcare: computer-use agents that read screens, click, and type across existing medical software to complete multi-step tasks (with partners including Abridge, Ambience, Cigna Healthcare, and CVS Health); improved trusted clinical search and a healthcare model configuration via the Responses API; and over 20 new medical plugins for tasks like record review, insurance eligibility checks, and referral management.
+The blog describes three updates to ChatGPT for Healthcare: computer-use agents that perform multi-step operations across existing medical software (with access controls and audit logs, and partnerships with Abridge, Cigna Healthcare, and CVS Health); improved trusted clinical retrieval, which scored higher across eight dimensions (including factual correctness and safety) in blind evaluations by over 1,300 physicians; and healthcare model configurations via the Responses API, where GPT-6.2 Astra ranked first on HealthBench Professional (525 physician-written tasks) with an adjusted score of 74.4%, averaging 23 seconds per result at $1.37 per response versus $2.90 for Claude Fable 5.2. Twenty-plus new healthcare plugins were also added, covering clinical care, care coordination, and operations.
 
 ## Practical use
 
-Shows how care teams can use agents across EHR, scheduling, and payer systems for referrals, documentation, and administrative workflows; developers can reference HealthBench Professional benchmark data and the Responses API configuration; teams can review workflow examples for specific plugin combinations (appointment confirmation, discharge follow-up, MRI cost comparison). The post reports GPT-6.2 Astra ranked first on HealthBench Professional at 74.4%, with ~23-second average response time and $1.37 per request versus $2.90 for Claude Fable 5.2.
+Helps healthcare organizations evaluate how AI agents can be deployed in administrative and clinical workflows like referral handling and document routing; developers can use the healthcare model configuration in the Responses API to build citation-backed clinical retrieval applications. The plugin list and five example scenarios (appointment confirmation, post-discharge follow-up, internal policy lookup, MRI price comparison, referral summary) serve as workflow design references.
 
 ## Evidence and limitations
 
-All performance figures and rankings are OpenAI's self-reported benchmark results, not validated clinical outcomes; deployment must meet HIPAA compliance including a signed BAA, security and retention settings, and controls for human-review steps. No independent third-party verification is provided.
+Benchmark scores, response times, and costs are OpenAI-reported comparisons, not independently third-party verified or clinical-outcome studies; the physician blind evaluations are internal assessments. HIPAA compliance requires BAA-covered services with properly configured security settings, and feature availability is subject to official release conditions at the time.
 
 [Source](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare)

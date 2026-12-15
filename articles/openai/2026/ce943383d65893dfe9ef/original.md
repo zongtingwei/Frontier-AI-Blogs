@@ -10,11 +10,15 @@ With ChatGPT Work, finance teams can turn real work inputs into review-ready del
 
 Learn more about using ChatGPT for everyday finance work in our [on-demand webinar(opens in a new window)](https://academy.openai.com/home/clubs/work-users-ynjqu/videos/codex-for-everyday-work-recording-2026-05-06).
 
+## Watch the on-demand webinar
+
 ![Cover image for How finance teams use Codex webinar](https://images.ctfassets.net/kftzwdyauwt9/5Qyz1u8Wsuoc1hRy0Aw2Rc/66b363711cc12c427a5d34c74283b158/How_finance_teams_use_Codex__10_.jpg?w=3840&q=90&fm=webp)
 
 Watch ***How finance teams use Codex*** on-demand [**here**(opens in a new window)](https://academy.openai.com/home/clubs/work-users-ynjqu/videos/how-finance-teams-use-codex-recording-2026-05-20).
 
 **Note:** This webinar was recorded when these workflows lived in the former Codex app. You can now follow along using ChatGPT Work at [chatgpt.com(opens in a new window)](https://chatgpt.com/) or in the ChatGPT desktop app.
+
+## Top ChatGPT Work use cases for finance teams
 
 Ready to try ChatGPT Work on real finance work? Check out our use cases [here.(opens in a new window)](https://learn.chatgpt.com/use-cases/collections/finance)
 

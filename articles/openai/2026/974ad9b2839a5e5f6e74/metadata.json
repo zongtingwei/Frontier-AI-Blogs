@@ -1,0 +1,50 @@
+{
+  "id": "974ad9b2839a5e5f6e74",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:02:32+00:00",
+  "url": "https://openai.com/index/norad-tracks-santa-2026",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-12-15T05:03:41.168Z",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "published_at": "2026-12-14",
+  "aliases": [],
+  "feed_published_at": "2026-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/norad-tracks-santa-2026",
+  "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-14",
+  "content_hash": "653a69644c4507b780e11aaa354a83192bbec6af1121fb991193270381142727",
+  "word_count": 380,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/norad-tracks-santa-2026",
+  "last_checked_at": "2026-12-15T06:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:53+00:00",
+  "content_updated_at": "2026-12-15T06:04:53+00:00",
+  "path": "articles/openai/2026/974ad9b2839a5e5f6e74",
+  "classification_input_hash": "c72566da0730afb978e64641680af1bae0ac1de274e6c0ae8e1f9f8f559855cd"
+}

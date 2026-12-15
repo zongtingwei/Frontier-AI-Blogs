@@ -1,0 +1,45 @@
+{
+  "id": "929b9ea6b3b22b1ed9ec",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/customers/doppel",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:52+00:00",
+  "title": "How Doppel is building phishing defenses that repair themselves with Claude",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/doppel",
+  "description": " Doppel cut legitimate emails flagged as malicious by about 68%. Read the case study to see how they build on the Claude Platform.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "e81c03ba67ba5f73fc1ff45db50024534a84e6da945cdd81aa1cfc4e78c1b325",
+  "word_count": 1942,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/doppel",
+  "last_checked_at": "2026-12-15T06:04:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Raised accuracy on its sealed holdout set from about 90% to 97%, as of December 2026",
+    "productivity": "Doppel’s engineers code with agents daily, many using Claude Fable for planning and Claude Opus for execution, and they use Claude for code review and code security."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:54+00:00",
+  "content_updated_at": "2026-12-15T06:04:54+00:00",
+  "path": "articles/anthropic/undated/929b9ea6b3b22b1ed9ec",
+  "classification_input_hash": "a0103079f6362ed75db78ae31dbed10890eee1446af1830222b76ca2062da386"
+}

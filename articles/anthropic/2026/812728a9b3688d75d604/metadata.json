@@ -1,0 +1,43 @@
+{
+  "id": "812728a9b3688d75d604",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:52+00:00",
+  "title": "Tags on chats and sessions are now in beta",
+  "published_at": "2026-12-11",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+  "description": "Claude Enterprise users can now tag a chat, Claude Code session, or Cowork task with a cost code, in beta.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "94b0ccef8e00e5b80b62c267dc3428bcd1d84f26c14662b4a1e796fec4dab625",
+  "word_count": 124,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+  "last_checked_at": "2026-12-15T06:04:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "tag a chat, a Claude Code session, or a Cowork task with a cost code such as CC-1042, and admins can see the spend for that work by tag"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:54+00:00",
+  "content_updated_at": "2026-12-15T06:04:54+00:00",
+  "path": "articles/anthropic/2026/812728a9b3688d75d604",
+  "classification_input_hash": "6adfc6c66c10c8d05ce37636cd8d67849dfb86e60f9bb8e814175de16181043a"
+}

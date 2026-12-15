@@ -1,0 +1,55 @@
+{
+  "id": "07658956d3a447949aaa",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:02:32+00:00",
+  "url": "https://openai.com/index/is-insurance-the-answer",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/intelligence-age/"
+  ],
+  "sitemap_lastmod": "2026-12-15T05:59:55.114Z",
+  "title": "Is insurance the answer?",
+  "published_at": "2026-12-14",
+  "aliases": [],
+  "feed_published_at": "2026-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/is-insurance-the-answer",
+  "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-12-14",
+  "content_hash": "bdbf2fd4f04524e8fdd90032076b62c071d082996b8e83ce070c0f9f25b4eb16",
+  "word_count": 2342,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/is-insurance-the-answer",
+  "last_checked_at": "2026-12-15T06:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an insurer would need a detailed understanding of that developer’s testing practices, the security of their internal testing infrastructure, the model’s alignment properties"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:53+00:00",
+  "content_updated_at": "2026-12-15T06:04:53+00:00",
+  "path": "articles/openai/2026/07658956d3a447949aaa",
+  "classification_input_hash": "51077c03230f53a383c76e8f0fa46bf63d0572401116631f5284e007c30230ce"
+}

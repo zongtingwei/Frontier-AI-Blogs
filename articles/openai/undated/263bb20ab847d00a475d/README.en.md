@@ -1,17 +1,17 @@
-# Download the ChatGPT Work guide for marketing teams
+# Download the ChatGPT guide for marketing teams
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-The page introduces a guide on how OpenAI's marketing teams use ChatGPT Work. The introduction focuses on turning customer insights into sharper messaging and creative assets, and campaign results into smarter next steps; downloading requires filling out a form.
+This is OpenAI's guide download page, describing how its marketing team uses ChatGPT to turn customer insights into sharper messaging and creative assets, and to turn campaign results into next-step optimization. The page itself offers only a brief description; the full guide requires filling out a form.
 
 ## Practical use
 
-Serves as an entry point for those seeking examples of converting customer insights, producing creative assets, and running marketing reviews.
+Useful for marketing practitioners to see how ChatGPT applies to customer insights, message refinement, creative production, and performance review; the full details are in the downloadable official guide.
 
 ## Evidence and limitations
 
-The provided text contains no guide body, specific workflows, or effect data, so the actual performance of the methods cannot be judged.
+It is only a download landing page with little information and no specific cases, data, or operational details; the content is OpenAI's self-reported experience from its own marketing team and does not constitute a guarantee of general results.
 
 [Source](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-marketing-teams)

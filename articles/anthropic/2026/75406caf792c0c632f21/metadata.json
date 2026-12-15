@@ -1,0 +1,45 @@
+{
+  "id": "75406caf792c0c632f21",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:52+00:00",
+  "title": "Computer use in Claude Code is now in beta on Team and Enterprise",
+  "published_at": "2026-12-04",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise",
+  "description": "In Claude Code, you can now direct Claude to click and type in desktop apps you approve, in a beta rolling out on Team and Enterprise plans.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "ec023fc5a4c0171cf244deda1aa274b3df80d0fdd242e1ebf9e598b9dfd7e485",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise",
+  "last_checked_at": "2026-12-15T06:04:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "you can now direct Claude to click and type in desktop apps you approve with computer use in Claude Code",
+    "productivity": "It works from the Code tab in Claude Desktop on Mac and Windows, or from the terminal on Mac."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:55+00:00",
+  "content_updated_at": "2026-12-15T06:04:55+00:00",
+  "path": "articles/anthropic/2026/75406caf792c0c632f21",
+  "classification_input_hash": "55309df84a7754253b59a5846f312750abee117e0b2b79c38f9703cfb1186381"
+}

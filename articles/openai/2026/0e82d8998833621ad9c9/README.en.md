@@ -4,14 +4,14 @@
 
 Published: 2026-08-10
 
-The article describes Virgin Atlantic's use of ChatGPT Work to consolidate competitive research, customer insights, and strategy materials in support of a five-year digital strategy and product planning. The team reports that competitive journey research that once took weeks could enter human review within hours; the airline also used ChatGPT Sites to build an authenticated unified dashboard and customized roadmap and prioritization tools. Managers also described aggregating calendars, Slack, and email to support daily work.
+Virgin Atlantic's digital product team uses ChatGPT Work with a structured framework to research competitors' customer journeys and compile them into datasets, compressing manual research that traditionally took weeks into hours, with results informing five-year digital strategy recommendations. The team also used ChatGPT Sites to build an authenticated unified dashboard consolidating customer journey data scattered across multiple tools, and built its own roadmap and quarterly planning tools.
 
 ## Practical use
 
-A case study for enterprises on chaining material research, human review, unified data views, and custom planning tools, useful for reducing cross-system searching.
+Shows how an airline applies ChatGPT Work to competitive analysis, data integration, and internal tool building, offering a reference for enterprises planning similar workflows.
 
 ## Evidence and limitations
 
-Efficiency gains are self-reported by the customer, with no independent controls, accuracy figures, or quantified customer experience improvements; material ready for review in hours does not equal completed research.
+The content is company self-reported; efficiency figures (e.g., weeks reduced to hours) come from Virgin Atlantic and are independently unverified. Costs, deployment details, and data scale are not disclosed.
 
 [Source](https://openai.com/index/virgin-atlantic/chatgpt-work)

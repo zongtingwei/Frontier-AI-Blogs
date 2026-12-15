@@ -1,0 +1,43 @@
+{
+  "id": "c77d5c8f4314732c4b21",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-12-15T06:03:01+00:00",
+  "url": "https://claude.com/changelog/suspend-session-deletion-ends-december-17",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-12-15T06:04:49+00:00",
+  "title": "Suspend session deletion ends December 17",
+  "published_at": "2026-11-03",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://claude.com/changelog/suspend-session-deletion-ends-december-17",
+  "description": "Suspend session deletion in Claude Desktop on third-party clouds stops working on December 17. To keep the idle sessions it kept, set all three retention periods to 3,650 days first.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "a87369d20d6d4f9d2c537d0c05daf2bd9e0e75c383eae7fa9a60fcbcd7673d0f",
+  "word_count": 145,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://claude.com/changelog/suspend-session-deletion-ends-december-17",
+  "last_checked_at": "2026-12-15T06:04:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If you're an admin of Claude Desktop on a third-party cloud and use Suspend session deletion (sessionRetentionHold), act before 12 pm PT on December 17, 2026"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-12-15T06:04:52+00:00",
+  "content_updated_at": "2026-12-15T06:04:52+00:00",
+  "path": "articles/anthropic/2026/c77d5c8f4314732c4b21",
+  "classification_input_hash": "15757f5d483f5f185e75c0cb74044ac0ead8a6932d9e332c4ea70e34fecb9e41"
+}

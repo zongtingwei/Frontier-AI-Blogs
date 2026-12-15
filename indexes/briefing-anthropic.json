@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T12:59:01+00:00",
+  "generated_at": "2026-12-15T06:15:03+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-12-14T12:34:43+00:00",
-    "finished_at": "2026-12-14T12:38:42+00:00",
+    "started_at": "2026-12-15T06:01:23+00:00",
+    "finished_at": "2026-12-15T06:05:41+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11050,
-    "archived": 11050,
+    "discovered": 11085,
+    "archived": 11085,
     "pending": 0,
-    "new": 1,
-    "updated": 0,
+    "new": 35,
+    "updated": 37,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
@@ -98,6 +98,193 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/undated/9e5e9682128d06c87f34/README.md",
       "summary_en_path": "articles/anthropic/undated/9e5e9682128d06c87f34/README.en.md"
+    },
+    {
+      "id": "e9c6b6d4486520e1df40",
+      "source": "claude",
+      "title": "Introducing a model router for Claude Enterprise",
+      "description": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:51+00:00",
+      "canonical_url": "https://claude.com/resources/articles/auto-model-router",
+      "content_hash": "5fa7625a2daeeec3136ebf888dbeb239c3206606ae4a753701e5c07fb689b000",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/e9c6b6d4486520e1df40",
+      "word_count": 823,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e9c6b6d4486520e1df40/README.md",
+      "summary_en_path": "articles/anthropic/2026/e9c6b6d4486520e1df40/README.en.md"
+    },
+    {
+      "id": "6f71303a88d8ce7acf60",
+      "source": "claude",
+      "title": "Plugins API is now generally available",
+      "description": "Claude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:55+00:00",
+      "canonical_url": "https://claude.com/changelog/plugins-api-is-generally-available",
+      "content_hash": "8a3f035c817e6875543b12b962b71fb62f2187cdd5d922bc0ce9c040dcfb64ff",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/6f71303a88d8ce7acf60",
+      "word_count": 152,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/6f71303a88d8ce7acf60/README.md",
+      "summary_en_path": "articles/anthropic/2026/6f71303a88d8ce7acf60/README.en.md"
+    },
+    {
+      "id": "4c9bb6d90cbf0fca5e8b",
+      "source": "claude",
+      "title": "Claude Design is now built into Claude",
+      "description": "You can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:56+00:00",
+      "canonical_url": "https://claude.com/changelog/claude-design-built-into-claude",
+      "content_hash": "dbc926c907746e6d90273260158edba86b46a736f6482a1e7e6076533b6c494f",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/4c9bb6d90cbf0fca5e8b",
+      "word_count": 127,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4c9bb6d90cbf0fca5e8b/README.md",
+      "summary_en_path": "articles/anthropic/2026/4c9bb6d90cbf0fca5e8b/README.en.md"
+    },
+    {
+      "id": "4c8ebce5398d701ee035",
+      "source": "claude",
+      "title": "Move chats into projects",
+      "description": "You can now move your own chats into your private projects, in beta on Pro, Max, and Ultra plans.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:56+00:00",
+      "canonical_url": "https://claude.com/changelog/move-chats-into-projects",
+      "content_hash": "bc3cfe4177c08f36311e4c662d34f26ef491bdabbc374075291cacc9d77dc9af",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/4c8ebce5398d701ee035",
+      "word_count": 77,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4c8ebce5398d701ee035/README.md",
+      "summary_en_path": "articles/anthropic/2026/4c8ebce5398d701ee035/README.en.md"
+    },
+    {
+      "id": "27f90290421d1703d58b",
+      "source": "claude",
+      "title": "Model router now available in beta",
+      "description": "Admins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:59+00:00",
+      "canonical_url": "https://claude.com/changelog/auto-model-router-beta",
+      "content_hash": "8792dda6e044b6abdcf9a62751c5f3bc55d24520aac788d2ae775ccc9bc82301",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/27f90290421d1703d58b",
+      "word_count": 154,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/27f90290421d1703d58b/README.md",
+      "summary_en_path": "articles/anthropic/2026/27f90290421d1703d58b/README.en.md"
+    },
+    {
+      "id": "253cb125cc36537cdb94",
+      "source": "claude",
+      "title": "Don't let infrastructure slow down your agent build",
+      "description": "What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:05:01+00:00",
+      "canonical_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "content_hash": "15a2e5789d60d279b64c8817caa6bf04854522d549e12b0e4f63cafed33d3e68",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/253cb125cc36537cdb94",
+      "word_count": 3798,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/253cb125cc36537cdb94/README.md",
+      "summary_en_path": "articles/anthropic/2026/253cb125cc36537cdb94/README.en.md"
+    },
+    {
+      "id": "02f5b25d105574f2a3e2",
+      "source": "claude",
+      "title": "Make your own phone widgets with Claude",
+      "description": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:05:01+00:00",
+      "canonical_url": "https://claude.com/resources/articles/make-widgets",
+      "content_hash": "cd8449c747bef43ac0e24cab64f566e2b6de9e0fc236e24d550319f23582aaa7",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/02f5b25d105574f2a3e2",
+      "word_count": 657,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/02f5b25d105574f2a3e2/README.md",
+      "summary_en_path": "articles/anthropic/2026/02f5b25d105574f2a3e2/README.en.md"
     },
     {
       "id": "49b5a8702a50f62ba5fd",
@@ -293,6 +480,58 @@
       "summary_en_path": "articles/anthropic/2026/94c587d502ac6dc57170/README.en.md"
     },
     {
+      "id": "812728a9b3688d75d604",
+      "source": "claude",
+      "title": "Tags on chats and sessions are now in beta",
+      "description": "Claude Enterprise users can now tag a chat, Claude Code session, or Cowork task with a cost code, in beta.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:54+00:00",
+      "canonical_url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+      "content_hash": "94b0ccef8e00e5b80b62c267dc3428bcd1d84f26c14662b4a1e796fec4dab625",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/812728a9b3688d75d604",
+      "word_count": 124,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/812728a9b3688d75d604/README.md",
+      "summary_en_path": "articles/anthropic/2026/812728a9b3688d75d604/README.en.md"
+    },
+    {
+      "id": "35b3d6f6e38c42c54354",
+      "source": "claude",
+      "title": "Request full Microsoft 365 files",
+      "description": "In Claude apps that can save files, Claude can now ask for the full file from Microsoft 365, not just its text.",
+      "published_at": "2026-12-11",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:59+00:00",
+      "canonical_url": "https://claude.com/changelog/request-full-microsoft-365-files",
+      "content_hash": "e6a4c58b8e50e44ae8af0899bacfc4edf67cefc0c3fe8bd06ae8e79ffb52aa1f",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/35b3d6f6e38c42c54354",
+      "word_count": 64,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/35b3d6f6e38c42c54354/README.md",
+      "summary_en_path": "articles/anthropic/2026/35b3d6f6e38c42c54354/README.en.md"
+    },
+    {
       "id": "19ccfa41d6beaa0aeb59",
       "source": "claude",
       "title": "Dispatch in Claude Cowork is now retired",
@@ -317,6 +556,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.md",
       "summary_en_path": "articles/anthropic/2026/19ccfa41d6beaa0aeb59/README.en.md"
+    },
+    {
+      "id": "bd4deb6626943d4e76a4",
+      "source": "claude",
+      "title": "SharePoint lists and OneNote now in Claude Desktop on third-party (3P)",
+      "description": "For organizations that route Claude Desktop through their own inference provider, the built-in Microsoft 365 connector now works with SharePoint lists and HTML pages, OneNote, and sharing links, as its permission settings allow.",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:52+00:00",
+      "canonical_url": "https://claude.com/changelog/desktop-sharepoint-onenote",
+      "content_hash": "8809e02640476e59b528fcbd71b14c380ac91075cb54fe38381b7a94984ff6b3",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/bd4deb6626943d4e76a4",
+      "word_count": 137,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/bd4deb6626943d4e76a4/README.md",
+      "summary_en_path": "articles/anthropic/2026/bd4deb6626943d4e76a4/README.en.md"
     },
     {
       "id": "93ec8840978ce058d3d0",
@@ -717,6 +982,32 @@
       "summary_en_path": "articles/anthropic/2026/42e3253ec9e531e3ea42/README.en.md"
     },
     {
+      "id": "40d88c9ef5969562a9e0",
+      "source": "claude",
+      "title": "Mobile restrictions cover browsers, notifications, and calls",
+      "description": "The mobile access setting for Team and Enterprise plans now also covers claude.ai in mobile browsers, push notifications, and Claude Duet voice calls.",
+      "published_at": "2026-12-09",
+      "first_seen_at": "2026-12-15T06:03:01+00:00",
+      "content_updated_at": "2026-12-15T06:04:59+00:00",
+      "canonical_url": "https://claude.com/changelog/mobile-restrictions-cover-browsers",
+      "content_hash": "6cf1444e04f68cb47091d703c714fa91b00e9ab2849b93929b98c255e3f024d8",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/40d88c9ef5969562a9e0",
+      "word_count": 94,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/40d88c9ef5969562a9e0/README.md",
+      "summary_en_path": "articles/anthropic/2026/40d88c9ef5969562a9e0/README.en.md"
+    },
+    {
       "id": "2f3090a79df6b8bdad14",
       "source": "claude",
       "title": "Async tools let Claude keep working while tools run",
@@ -795,299 +1086,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/1d9e9ff7a36c0f55144c/README.md",
       "summary_en_path": "articles/anthropic/2026/1d9e9ff7a36c0f55144c/README.en.md"
-    },
-    {
-      "id": "f00e832cfc9d97418dc9",
-      "source": "claude-developers",
-      "title": "Unhobbling agent harnesses",
-      "description": "Common anti-patterns to avoid.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:51+00:00",
-      "content_updated_at": "2026-12-09T00:44:55+00:00",
-      "canonical_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
-      "content_hash": "5e687cd4bc9a38ad7ba1d5876143e964058092eaea1e27fe170d0a6c6f7d7985",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/f00e832cfc9d97418dc9",
-      "word_count": 2304,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/f00e832cfc9d97418dc9/README.md",
-      "summary_en_path": "articles/anthropic/2026/f00e832cfc9d97418dc9/README.en.md"
-    },
-    {
-      "id": "e59cd805fb3990dd1767",
-      "source": "claude",
-      "title": "Workload Authorization Grant is now available in beta",
-      "description": "Give each agent in Claude Tag its own short-lived credential for your systems, in place of a shared API key.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-11T02:57:04+00:00",
-      "content_updated_at": "2026-12-11T02:58:42+00:00",
-      "canonical_url": "https://claude.com/changelog/workload-authorization-grant-beta",
-      "content_hash": "3c5de03fff585345f86608e8e9b88de9a110478c851da9512a02b17d80a56305",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/e59cd805fb3990dd1767",
-      "word_count": 106,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e59cd805fb3990dd1767/README.md",
-      "summary_en_path": "articles/anthropic/2026/e59cd805fb3990dd1767/README.en.md"
-    },
-    {
-      "id": "bca5bf63b0e2abb5a0fd",
-      "source": "claude",
-      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "description": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:49+00:00",
-      "content_updated_at": "2026-12-09T00:44:56+00:00",
-      "canonical_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "content_hash": "007d888a3ac91e87151f306e01bafb053b7ec162442be2b078c9525361d2dbf7",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/bca5bf63b0e2abb5a0fd",
-      "word_count": 286,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.md",
-      "summary_en_path": "articles/anthropic/2026/bca5bf63b0e2abb5a0fd/README.en.md"
-    },
-    {
-      "id": "ae7464b52459186138de",
-      "source": "claude",
-      "title": "Claude Tag in Slack is now generally available",
-      "description": "Claude Tag in Slack is now generally available on Team and Enterprise plans, so people can tag Claude in a channel it's been added to and hand it work.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:49+00:00",
-      "content_updated_at": "2026-12-09T00:44:57+00:00",
-      "canonical_url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
-      "content_hash": "97dda5fda20df484093094b0042b184a21f451a5c5148ff75f925f67a4bef4bc",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/ae7464b52459186138de",
-      "word_count": 70,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ae7464b52459186138de/README.md",
-      "summary_en_path": "articles/anthropic/2026/ae7464b52459186138de/README.en.md"
-    },
-    {
-      "id": "ab9cd625da72c11546e9",
-      "source": "claude",
-      "title": "Bringing QuickBooks Financial Platform into Claude",
-      "description": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:49+00:00",
-      "content_updated_at": "2026-12-09T00:44:57+00:00",
-      "canonical_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-      "content_hash": "b221beefdb5f41ff7e4ee945cdf7d1a06873960f53c334d795d70fe3426d3867",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/ab9cd625da72c11546e9",
-      "word_count": 959,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/ab9cd625da72c11546e9/README.md",
-      "summary_en_path": "articles/anthropic/2026/ab9cd625da72c11546e9/README.en.md"
-    },
-    {
-      "id": "7f189672c2b7112d08c6",
-      "source": "claude",
-      "title": "Admins can now lock effort level in Claude Code",
-      "description": "Admins can now lock the effort level for everyone in their organization in Claude Code through managed settings.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-11T02:57:04+00:00",
-      "content_updated_at": "2026-12-11T02:58:45+00:00",
-      "canonical_url": "https://claude.com/changelog/lock-effort-level",
-      "content_hash": "a675321d9c2137500c5604d37021d6cd47f28262f3846bf4a134afe632a044c6",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/7f189672c2b7112d08c6",
-      "word_count": 57,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/7f189672c2b7112d08c6/README.md",
-      "summary_en_path": "articles/anthropic/2026/7f189672c2b7112d08c6/README.en.md"
-    },
-    {
-      "id": "6a0d7f925498f5a449e6",
-      "source": "claude-developers",
-      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
-      "description": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:51+00:00",
-      "content_updated_at": "2026-12-09T00:44:55+00:00",
-      "canonical_url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
-      "content_hash": "d3986576a736d6c7f598c9cf7e55f2c09435d484270013620f4f0ff04970da99",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/6a0d7f925498f5a449e6",
-      "word_count": 3044,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6a0d7f925498f5a449e6/README.md",
-      "summary_en_path": "articles/anthropic/2026/6a0d7f925498f5a449e6/README.en.md"
-    },
-    {
-      "id": "60bdd1fe4e285681edff",
-      "source": "claude",
-      "title": "Intuit QuickBooks in Claude is now available",
-      "description": "You can now add Intuit QuickBooks in Claude, a plugin for categorizing transactions, reconciling accounts, and managing bills in QuickBooks.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:49+00:00",
-      "content_updated_at": "2026-12-09T00:44:58+00:00",
-      "canonical_url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
-      "content_hash": "828b25c7478e07b613f20a5286f86dcd1a3a6ffbfe31e6a7696ff15779c0b15a",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/60bdd1fe4e285681edff",
-      "word_count": 71,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/60bdd1fe4e285681edff/README.md",
-      "summary_en_path": "articles/anthropic/2026/60bdd1fe4e285681edff/README.en.md"
-    },
-    {
-      "id": "4927c43c49df6a4e2efb",
-      "source": "claude",
-      "title": "Cowork usage tags are now in beta on third-party clouds",
-      "description": "Admins running Claude Desktop on a third-party cloud can now see usage by Cowork project tag, such as client, in beta.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-11T02:57:04+00:00",
-      "content_updated_at": "2026-12-11T02:58:47+00:00",
-      "canonical_url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
-      "content_hash": "f4e9f0a294e193cdb43001ba8f9fa21cba7e6a66ead12c758d55f5e66bf90dca",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/4927c43c49df6a4e2efb",
-      "word_count": 92,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/4927c43c49df6a4e2efb/README.md",
-      "summary_en_path": "articles/anthropic/2026/4927c43c49df6a4e2efb/README.en.md"
-    },
-    {
-      "id": "407ecc61b0307a0a6098",
-      "source": "claude",
-      "title": "Workload Authorization Grant: an open standard for secure agent access",
-      "description": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:49+00:00",
-      "content_updated_at": "2026-12-09T00:44:59+00:00",
-      "canonical_url": "https://claude.com/resources/articles/workload-authorization-grant",
-      "content_hash": "42aca60b8514b4743a5aec29674fa9b5c3a1f1abaeb488a3278beaf00f91b43e",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/407ecc61b0307a0a6098",
-      "word_count": 734,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/407ecc61b0307a0a6098/README.md",
-      "summary_en_path": "articles/anthropic/2026/407ecc61b0307a0a6098/README.en.md"
-    },
-    {
-      "id": "3c9cb5abeff969ad31cd",
-      "source": "claude",
-      "title": "Claude Tag is now generally available in Slack",
-      "description": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
-      "published_at": "2026-12-08",
-      "first_seen_at": "2026-12-09T00:42:49+00:00",
-      "content_updated_at": "2026-12-09T00:44:59+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-      "content_hash": "e766b952b815a687d2b078499349ff9def0b6b6ac87798e06a915d7c8f3ab842",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/3c9cb5abeff969ad31cd",
-      "word_count": 1167,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/3c9cb5abeff969ad31cd/README.md",
-      "summary_en_path": "articles/anthropic/2026/3c9cb5abeff969ad31cd/README.en.md"
     }
   ],
   "report_candidates": [

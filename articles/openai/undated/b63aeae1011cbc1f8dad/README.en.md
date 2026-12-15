@@ -1,17 +1,17 @@
-# How Our Marketing Team Uses ChatGPT Work
+# How Our Marketing Team Uses ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/undated.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: Date not specified
 
-This is an on-demand webinar landing page about how OpenAI's marketing team uses ChatGPT Work to develop stronger ideas while keeping human judgment, taste, and creativity central. The page notes that a form had to be filled out to watch at the time.
+This is the landing page for an OpenAI on-demand webinar describing how its marketing team uses ChatGPT to develop stronger ideas while keeping human judgment, taste, and creativity central. The page itself offers only a brief description; a form must be filled out to watch the webinar video.
 
 ## Practical use
 
-Helps readers decide whether the webinar fits their needs for understanding how marketing teams use AI and the role of human judgment.
+Useful for readers who want to register and watch the webinar to get first-hand, official examples of how OpenAI's internal marketing team actually uses ChatGPT.
 
 ## Evidence and limitations
 
-The provided text contains only the event description and viewing entry point—no specific workflows, prompts, demo content, or performance data—so actual efficiency cannot be assessed from it.
+The page is only a short promotional introduction with no specific methods, cases, or data; the webinar content must be watched separately and cannot be verified from this page.
 
 [Source](https://openai.com/business/learn/how-our-marketing-team-uses-chatgpt-work)

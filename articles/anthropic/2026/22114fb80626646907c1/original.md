@@ -1,0 +1,7 @@
+# Claude Desktop adds new AWS and Google Cloud providers
+
+Source: https://claude.com/changelog/desktop-two-new-inference-providers
+
+You can now choose Claude Platform on AWS or Claude Models on Google Cloud (Anthropic managed) as your inference provider. To start, set `inferenceProvider` to `anthropicAws` or `anthropicGoogleCloud`.
+
+Both providers are available starting in Claude Desktop version 19.9903.0 for organizations that run [Claude Desktop on third-party (3P)](https://claude.com/docs/third-party/claude-desktop/overview), which routes model inference through a provider you configure. [See the docs for more details.](https://claude.com/docs/cowork/changelog)
