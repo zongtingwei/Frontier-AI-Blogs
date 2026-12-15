@@ -866,17 +866,17 @@ between carbon atoms that both carry hydrogens.
 ## Page 14
 
 5    Discussion
-In this work we have presented the first demonstration of fully autonomous agentic cryo-
+In this work we have presented the first d emonstration o f f ully a utonomous a gentic cryo-
 EM analysis. We have seen that AI agents can match or approach expert resolution on
 complexes such as apoferritin, β-galactosidase, the 70S ribosome, the 20S proteasome, and
-can build atomic models that match expert-level backbone placement and fit to density. We
+can build atomic models that match expert-level backbone placement and fit to d ensity. We
 have observed that GPT-6.2 Astra does not require specialized software such as RELION
-to effectively perform map reconstruction: without RELION, it produced twice as many
+to effectively p erform m ap r econstruction: w ithout R ELION, i t p roduced twice a s many
 maps with a reward above 0.8, in half the time. In atomic model building, Coot improves
 the geometry of Astra’s models, but Astra can produce expert-quality models without it:
 for the huntingtin–HAP40 complex, its model matches the experts’ backbone (Cα lDDT
 0.95) and has fewer clashes than the experts’ model.
-    We find that the GPT-6.2 family of models perform SPA quickly: Astra takes a median
+    We find that the GPT-6.2 family of models p erform SPA q uickly: Astra takes a median
 of 5.9 hours to reconstruct a map and 2.7 hours to build an atomic model, and Sol is
 even faster. Reliable processing at this speed could enable agents to analyze data as it is
 collected at the microscope, and help reprocess the raw data of thousands of published
@@ -886,11 +886,11 @@ judgment from the models, especially in map reconstruction of small and low symm
 structures. Improvements are needed before agents can consistently match or better experts
 across the wide range of tasks that cryo-EM experts face. We have also not yet tested
 agents on complexes that exhibit substantial heterogeneity, which is common in cryo-EM
-and requires particles of different compositions or conformations to be separated before a
+and requires particles of different c ompositions o r c onformations t o b e s eparated b efore a
 structure can be determined.
     Our results indicate that some end-to-end cryo-EM workflows are within the capabilities
 of current AI agents. GPT-6.2 Astra has shown intrinsic capabilities to handle the long-
-horizon workflows that underpin cryo-EM analysis, without any specialized cryo-EM
+horizon workflows t hat u nderpin c ryo-EM a nalysis, w ithout a ny s pecialized cryo-EM
 software. Faster and more reliable analysis could enable scientists to turn far more
 experimental data into structural knowledge, while making cryo-EM more accessible
 to researchers without extensive formal training in structural biology or cryo-EM data
@@ -899,7 +899,7 @@ processing.
 
 6    Acknowledgments
 Oliver Cort and Matthew Buckley led the research at Ligo in close partnership with Yu Tin
-Lin and Masatoshi Uehara at OpenAI. We are grateful for Chris Hayduck and Ilan Bigio
+Lin and Masatoshi Uehara at OpenAI. We are grateful for Chris Hayduk and Ilan Bigio
 for helping to initialize the project, and Jyoti Sheldon, Hannah Lee, Maxine Mackintosh,
 and the broader OpenAI Life Sciences team for their continued support.
     We owe particular thanks to Andrew Borst (Institute for Protein Design, University of
@@ -911,7 +911,7 @@ the developers of open-source software, including RELION, CTFFIND, Coot and CCTB
 
 
 
-                                            14
+                                               14
 
 ## Page 15
 

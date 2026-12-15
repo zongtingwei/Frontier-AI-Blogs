@@ -19,12 +19,12 @@
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/openai/2026/96c81d7f4ff6551a2dc6",
-  "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
-  "file_hash": "c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c",
-  "file_path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
-  "pages": 30,
+  "content_hash": "77362dd0d0a263a5708f4bacb16ed77f3ffea2fc4babe10de6022c4bbcaac595",
+  "file_hash": "013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582",
+  "file_path": "files/013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582.pdf",
+  "pages": 40,
   "extraction_quality": {
-    "pages": 30,
+    "pages": 40,
     "low_text_pages": []
   },
   "revisions": [
@@ -33,38 +33,44 @@
       "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
       "path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
       "archived_at": "2026-11-24T06:21:03+00:00"
+    },
+    {
+      "file_hash": "013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582",
+      "content_hash": "77362dd0d0a263a5708f4bacb16ed77f3ffea2fc4babe10de6022c4bbcaac595",
+      "path": "files/013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582.pdf",
+      "archived_at": "2026-12-15T06:19:57+00:00"
     }
   ],
-  "word_count": 8497,
+  "word_count": 10762,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-24T06:14:57+00:00",
   "first_archived_at": "2026-11-24T06:21:03+00:00",
-  "last_checked_at": "2026-12-14T09:06:21+00:00",
+  "last_checked_at": "2026-12-15T06:19:57+00:00",
   "resources": [],
   "discovered_via": [
     "https://deploymentsafety.openai.com/",
     "https://deploymentsafety.openai.com/sitemap.xml"
   ],
-  "content_updated_at": "2026-11-24T06:21:03+00:00",
+  "content_updated_at": "2026-12-15T06:19:57+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-24T06:21:03+00:00",
+  "file_updated_at": "2026-12-15T06:19:57+00:00",
   "tag_evidence": {
-    "llm": "OpenAI reasoning models are trained to reason through reinforcement learning. These models are trained to think before they answer: they can produce a long internal chain of thought before responding to the user."
+    "llm": "GPT-6.2 (November 23) in ChatGPT meets the critical threshold for Cybersecurity capabilities and High threshold for Bio and Chemical capabilities under our Preparedness Framework"
   },
-  "classification_input_hash": "106c037c669161c0a62c4ce012eaade610c68df86d9ac972fb9fc4ebd4a3c8a8",
   "ownership": {
     "version": 1,
-    "file_hash": "c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c",
+    "file_hash": "013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582",
     "publisher": "openai",
     "authors": [
       "openai"
     ],
     "evidence": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-04T12:49:26+00:00"
-  }
+    "checked_at": "2026-12-15T06:19:57+00:00"
+  },
+  "classification_input_hash": "c6d6161c6b38c8379ef9185873927710aac503171d251e811c881b993ae4f878"
 }

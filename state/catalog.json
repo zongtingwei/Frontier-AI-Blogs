@@ -185497,7 +185497,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-13T15:05:15+00:00",
     "first_archived_at": "2026-11-13T15:18:24+00:00",
-    "last_checked_at": "2026-12-08T00:53:36+00:00",
+    "last_checked_at": "2026-12-15T06:19:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://alignment.anthropic.com/2026/ai-organizations"
@@ -548036,7 +548036,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-17T05:12:52+00:00",
     "first_archived_at": "2026-11-17T05:13:25+00:00",
-    "last_checked_at": "2026-12-14T09:06:21+00:00",
+    "last_checked_at": "2026-12-15T06:19:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -548881,7 +548881,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:12+00:00",
     "first_archived_at": "2026-11-18T04:37:54+00:00",
-    "last_checked_at": "2026-12-14T09:06:25+00:00",
+    "last_checked_at": "2026-12-15T06:19:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -549958,7 +549958,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:15+00:00",
-    "last_checked_at": "2026-12-14T09:06:21+00:00",
+    "last_checked_at": "2026-12-15T06:19:45+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -550028,7 +550028,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:16+00:00",
-    "last_checked_at": "2026-12-14T09:06:20+00:00",
+    "last_checked_at": "2026-12-15T06:19:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -556643,12 +556643,12 @@
     "publication_label": null,
     "date_source": "official_report",
     "path": "articles/openai/2026/96c81d7f4ff6551a2dc6",
-    "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
-    "file_hash": "c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c",
-    "file_path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
-    "pages": 30,
+    "content_hash": "77362dd0d0a263a5708f4bacb16ed77f3ffea2fc4babe10de6022c4bbcaac595",
+    "file_hash": "013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582",
+    "file_path": "files/013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582.pdf",
+    "pages": 40,
     "extraction_quality": {
-      "pages": 30,
+      "pages": 40,
       "low_text_pages": []
     },
     "revisions": [
@@ -556657,40 +556657,46 @@
         "content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
         "path": "files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf",
         "archived_at": "2026-11-24T06:21:03+00:00"
+      },
+      {
+        "file_hash": "013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582",
+        "content_hash": "77362dd0d0a263a5708f4bacb16ed77f3ffea2fc4babe10de6022c4bbcaac595",
+        "path": "files/013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582.pdf",
+        "archived_at": "2026-12-15T06:19:57+00:00"
       }
     ],
-    "word_count": 8497,
+    "word_count": 10762,
     "status": "archived",
     "last_error": null,
     "first_seen_at": "2026-11-24T06:14:57+00:00",
     "first_archived_at": "2026-11-24T06:21:03+00:00",
-    "last_checked_at": "2026-12-14T09:06:21+00:00",
+    "last_checked_at": "2026-12-15T06:19:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
       "https://deploymentsafety.openai.com/sitemap.xml"
     ],
-    "content_updated_at": "2026-11-24T06:21:03+00:00",
+    "content_updated_at": "2026-12-15T06:19:57+00:00",
     "tags": [
       "llm"
     ],
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-11-24T06:21:03+00:00",
+    "file_updated_at": "2026-12-15T06:19:57+00:00",
     "tag_evidence": {
-      "llm": "OpenAI reasoning models are trained to reason through reinforcement learning. These models are trained to think before they answer: they can produce a long internal chain of thought before responding to the user."
+      "llm": "GPT-6.2 (November 23) in ChatGPT meets the critical threshold for Cybersecurity capabilities and High threshold for Bio and Chemical capabilities under our Preparedness Framework"
     },
-    "classification_input_hash": "106c037c669161c0a62c4ce012eaade610c68df86d9ac972fb9fc4ebd4a3c8a8",
     "ownership": {
       "version": 1,
-      "file_hash": "c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c",
+      "file_hash": "013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
       "evidence": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt/gpt-6-2-chatgpt.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-04T12:49:26+00:00"
-    }
+      "checked_at": "2026-12-15T06:19:57+00:00"
+    },
+    "classification_input_hash": "c6d6161c6b38c8379ef9185873927710aac503171d251e811c881b993ae4f878"
   },
   "b516559bbc64aaaa6a27": {
     "id": "b516559bbc64aaaa6a27",
@@ -557239,7 +557245,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-24T06:15:03+00:00",
     "first_archived_at": "2026-11-24T06:24:35+00:00",
-    "last_checked_at": "2026-12-14T09:06:19+00:00",
+    "last_checked_at": "2026-12-15T06:19:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
@@ -558175,7 +558181,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-11-25T01:22:37+00:00",
-    "last_checked_at": "2026-12-14T09:06:21+00:00",
+    "last_checked_at": "2026-12-15T06:19:44+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
@@ -559390,7 +559396,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:39+00:00",
-    "last_checked_at": "2026-12-14T09:06:25+00:00",
+    "last_checked_at": "2026-12-15T06:19:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
@@ -559460,7 +559466,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-14T09:06:22+00:00",
+    "last_checked_at": "2026-12-15T06:19:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -559530,7 +559536,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T01:46:16+00:00",
     "first_archived_at": "2026-12-02T01:46:54+00:00",
-    "last_checked_at": "2026-12-14T09:06:22+00:00",
+    "last_checked_at": "2026-12-15T06:19:43+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
@@ -560276,7 +560282,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-14T09:06:22+00:00",
+    "last_checked_at": "2026-12-15T06:19:49+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",
@@ -560346,7 +560352,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-02T18:25:29+00:00",
     "first_archived_at": "2026-12-02T18:25:36+00:00",
-    "last_checked_at": "2026-12-14T09:06:24+00:00",
+    "last_checked_at": "2026-12-15T06:19:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -575335,7 +575341,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-25T01:20:41+00:00",
     "first_archived_at": "2026-12-05T01:14:07+00:00",
-    "last_checked_at": "2026-12-14T09:06:26+00:00",
+    "last_checked_at": "2026-12-15T06:19:57+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
@@ -577095,12 +577101,12 @@
     "publication_label": "Updated 8 December 2026",
     "date_source": "official_report",
     "path": "articles/google/2026/ab95a9724d1ed40d9332",
-    "content_hash": "d8e8204ea481e32f236aeb8a46506e31866706cf5e5acaa92aacaf46649b1380",
-    "file_hash": "9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f",
-    "file_path": "files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf",
-    "pages": 8,
+    "content_hash": "894638b5ca0fad070dbc410b17feb825b923389f900bd3348244be9de1b44494",
+    "file_hash": "c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b",
+    "file_path": "files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf",
+    "pages": 7,
     "extraction_quality": {
-      "pages": 8,
+      "pages": 7,
       "low_text_pages": []
     },
     "revisions": [
@@ -577109,30 +577115,36 @@
         "content_hash": "d8e8204ea481e32f236aeb8a46506e31866706cf5e5acaa92aacaf46649b1380",
         "path": "files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf",
         "archived_at": "2026-12-09T01:05:21+00:00"
+      },
+      {
+        "file_hash": "c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b",
+        "content_hash": "894638b5ca0fad070dbc410b17feb825b923389f900bd3348244be9de1b44494",
+        "path": "files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf",
+        "archived_at": "2026-12-15T06:19:47+00:00"
       }
     ],
-    "word_count": 1601,
+    "word_count": 1597,
     "status": "archived",
     "last_error": null,
     "first_seen_at": "2026-12-09T01:00:56+00:00",
     "first_archived_at": "2026-12-09T01:05:21+00:00",
-    "last_checked_at": "2026-12-14T09:06:24+00:00",
+    "last_checked_at": "2026-12-15T06:19:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
     ],
     "ownership": {
       "version": 1,
-      "file_hash": "9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f",
+      "file_hash": "c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b",
       "publisher": "google",
       "authors": [
         "google"
       ],
       "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-09T01:05:21+00:00"
+      "checked_at": "2026-12-15T06:19:47+00:00"
     },
-    "content_updated_at": "2026-12-09T01:05:21+00:00",
+    "content_updated_at": "2026-12-15T06:19:47+00:00",
     "tags": [
       "llm"
     ],
@@ -577140,8 +577152,8 @@
       "llm": "Nano Banana 3 is a member of the Gemini 3 series of models, a suite of highly-capable, natively multimodal reasoning models."
     },
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-12-09T01:05:21+00:00",
-    "classification_input_hash": "9229d3f7b84a54c3b494d72f6d013583de039a1fb599dfb7837ac5f714536eae"
+    "file_updated_at": "2026-12-15T06:19:47+00:00",
+    "classification_input_hash": "a8552ec8994df2151b4cb6c133b87573f9a88e607a421eedd8e3cbbb4ec52d72"
   },
   "2ef619bdd5bd429418f2": {
     "id": "2ef619bdd5bd429418f2",
@@ -578954,7 +578966,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "first_archived_at": "2026-12-10T07:51:51+00:00",
-    "last_checked_at": "2026-12-14T09:06:23+00:00",
+    "last_checked_at": "2026-12-15T06:19:47+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
@@ -579022,7 +579034,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-10T07:51:29+00:00",
     "first_archived_at": "2026-12-10T07:52:01+00:00",
-    "last_checked_at": "2026-12-14T09:06:23+00:00",
+    "last_checked_at": "2026-12-15T06:19:48+00:00",
     "resources": [],
     "discovered_via": [
       "https://www.anthropic.com/research/multi-agent-governance"
@@ -581097,7 +581109,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:05+00:00",
     "first_archived_at": "2026-12-11T12:09:15+00:00",
-    "last_checked_at": "2026-12-14T09:06:25+00:00",
+    "last_checked_at": "2026-12-15T06:19:49+00:00",
     "resources": [],
     "discovered_via": [
       "https://deepmind.google/models/model-cards/"
@@ -582509,9 +582521,9 @@
     "publication_label": null,
     "date_source": "official_report",
     "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
-    "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
-    "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
-    "file_path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
+    "content_hash": "5dd7ab64839bdd2460819d814887fd50f2cd3c0364bc56c9f520e0f681657cba",
+    "file_hash": "0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c",
+    "file_path": "files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf",
     "pages": 43,
     "extraction_quality": {
       "pages": 43,
@@ -582523,41 +582535,47 @@
         "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
         "path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
         "archived_at": "2026-12-12T02:53:41+00:00"
+      },
+      {
+        "file_hash": "0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c",
+        "content_hash": "5dd7ab64839bdd2460819d814887fd50f2cd3c0364bc56c9f520e0f681657cba",
+        "path": "files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf",
+        "archived_at": "2026-12-15T06:20:51+00:00"
       }
     ],
-    "word_count": 15929,
+    "word_count": 15959,
     "status": "archived",
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:06+00:00",
     "first_archived_at": "2026-12-12T02:53:41+00:00",
-    "last_checked_at": "2026-12-14T09:06:39+00:00",
+    "last_checked_at": "2026-12-15T06:20:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     ],
     "ownership": {
       "version": 1,
-      "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+      "file_hash": "0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c",
       "publisher": "openai",
       "authors": [
         "openai"
       ],
       "evidence": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
       "method": "official_publication_url",
-      "checked_at": "2026-12-11T03:17:33+00:00"
+      "checked_at": "2026-12-15T06:20:51+00:00"
     },
-    "content_updated_at": "2026-12-12T02:53:41+00:00",
+    "content_updated_at": "2026-12-15T06:20:51+00:00",
     "tags": [
       "llm",
       "life-sciences"
     ],
     "tag_evidence": {
-      "llm": "We find that GPT-6.2 Astra repeatedly matches or approaches expert performance when reconstructing density maps from raw movies, using only a simple Python environment, with no cryo-EM software or network access.",
-      "life-sciences": "Agents are tested on samples spanning every class of symmetry, ranging from membrane proteins and amyloid fibrils to viruses and ribosomes, with masses varying between 40 kDa to 8 MDa assemblies."
+      "llm": "CryoAnalysisBench, a benchmark that assesses AI agents’ ability",
+      "life-sciences": "ranging from membrane proteins and amyloid fibrils to viruses and ribosomes,"
     },
     "classification_method": "semantic_topics_v2",
-    "file_updated_at": "2026-12-12T02:53:41+00:00",
-    "classification_input_hash": "8fb1fa6d35a0af7bc6ea5a1253859eac1ebd8ff75016645035f350303c07d123"
+    "file_updated_at": "2026-12-15T06:20:51+00:00",
+    "classification_input_hash": "2af8427354197501950b64d87edbd0c634ac104de3a0c38639c217915378374c"
   },
   "ce104c167692f209a0d3": {
     "id": "ce104c167692f209a0d3",
@@ -583837,7 +583855,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-11T12:09:06+00:00",
     "first_archived_at": "2026-12-12T02:53:42+00:00",
-    "last_checked_at": "2026-12-14T09:06:25+00:00",
+    "last_checked_at": "2026-12-15T06:19:51+00:00",
     "resources": [],
     "discovered_via": [
       "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/README.md"
@@ -584274,7 +584292,7 @@
     "last_error": null,
     "first_seen_at": "2026-12-12T02:53:01+00:00",
     "first_archived_at": "2026-12-12T02:53:57+00:00",
-    "last_checked_at": "2026-12-14T09:06:27+00:00",
+    "last_checked_at": "2026-12-15T06:19:58+00:00",
     "resources": [],
     "discovered_via": [
       "https://deploymentsafety.openai.com/",

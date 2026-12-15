@@ -36,7 +36,7 @@
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-12-10 | [Gemini Transcribe 1 与 Gemini Transcribe Live 1 模型卡：语音转文本能力报告](../../../articles/google/2026/8fa46e4d48e95360b343/README.md) | 大模型 | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
-| 2026-12-08 | [Nano Banana 3 模型卡：Gemini 3 系列图像生成与编辑模型报告](../../../articles/google/2026/ab95a9724d1ed40d9332/README.md) | 大模型 | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf?raw=1) |
+| 2026-12-08 | [Nano Banana 3 模型卡：多模态图像生成与编辑模型报告](../../../articles/google/2026/ab95a9724d1ed40d9332/README.md) | 大模型 | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf?raw=1) |
 | 2026-12-02 | [Gemini 4 Audio（Live 与 Live Translate）模型卡中文摘要](../../../articles/google/2026/b8d0060e95154b54be1a/README.md) | 大模型 | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
 | 2026-11-18 | [Genie 4 模型卡：实时交互式世界生成系统技术报告](../../../articles/google/2026/e07c09c3302d28e71abc/README.md) | 大模型 | [PDF](../../../articles/google/2026/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | 2026-11-18 | [Gemini 4 Neon 模型卡：复杂编码与企业级工作流模型的技术报告](../../../articles/google/2026/93dc5dee213209423c58/README.md) | 大模型 | [PDF](../../../articles/google/2026/93dc5dee213209423c58/files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf?raw=1) |

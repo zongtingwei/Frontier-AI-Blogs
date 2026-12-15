@@ -36,7 +36,7 @@
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2026-12-10 | [Gemini Transcribe 1 & Gemini Transcribe Live 1 Model Card](../../../articles/google/2026/8fa46e4d48e95360b343/README.en.md) | LLMs | [PDF](../../../articles/google/2026/8fa46e4d48e95360b343/files/182ae7885177fe1b28048d16bc39d4ff77f9d1e866d3504fcb8e361460b2a8f3.pdf?raw=1) |
-| 2026-12-08 | [Nano Banana 3 Model Card](../../../articles/google/2026/ab95a9724d1ed40d9332/README.en.md) | LLMs | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf?raw=1) |
+| 2026-12-08 | [Nano Banana 3 Model Card: Multimodal Image Generation and Editing Model Report](../../../articles/google/2026/ab95a9724d1ed40d9332/README.en.md) | LLMs | [PDF](../../../articles/google/2026/ab95a9724d1ed40d9332/files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf?raw=1) |
 | 2026-12-02 | [Gemini 4 Audio (Live, Live Translate) Model Card](../../../articles/google/2026/b8d0060e95154b54be1a/README.en.md) | LLMs | [PDF](../../../articles/google/2026/b8d0060e95154b54be1a/files/62974d609d4499101453ebda3759e4063db753b842b57dea209587ffd86743f5.pdf?raw=1) |
 | 2026-11-18 | [Genie 4 Model Card](../../../articles/google/2026/e07c09c3302d28e71abc/README.en.md) | LLMs | [PDF](../../../articles/google/2026/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | 2026-11-18 | [Gemini 4 Neon Model Card](../../../articles/google/2026/93dc5dee213209423c58/README.en.md) | LLMs | [PDF](../../../articles/google/2026/93dc5dee213209423c58/files/7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5.pdf?raw=1) |

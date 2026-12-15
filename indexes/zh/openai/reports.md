@@ -19,7 +19,7 @@
 | :--- | :--- | :--- | :---: |
 | 2026-12-11 | [GPT-6.3 Astra System Card：OpenAI前沿推理模型安全评估报告](../../../articles/openai/2026/9ce313f63a874a90af20/README.md) | 大模型 | [PDF](../../../articles/openai/2026/9ce313f63a874a90af20/files/42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136.pdf?raw=1) |
 | 2026-12-02 | [Expanding Dots to ChatGPT Plus 系统卡：dots 智能体扩展的安全评估](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/2b3d8cfffe0cafcc422b/files/cf23dcaee79e7707ff921b5072578a48462e587389a3eed08c02ff63195abc7a.pdf?raw=1) |
-| 2026-11-23 | [GPT-6.2 ChatGPT 版系统卡：Preparedness 评估、安全防护与行为评测](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/c220086c02fb803cb318e77c168792b82135646cdf63e15b3511340a6df3c63c.pdf?raw=1) |
+| 2026-11-23 | [GPT-6.2（11月23日版）ChatGPT 系统 Card：安全评估与 Agent 能力报告](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/96c81d7f4ff6551a2dc6/files/013de26845c83ab1b04744a1fec42f0009cb33b289f6ea622274000162dd6582.pdf?raw=1) |
 | 2026-11-17 | [GPT-6.2 Astra 与 Sol 系统卡：Preparedness 评估与安全防护报告](../../../articles/openai/2026/7ebd05a029938b05305c/README.md) | 大模型 | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card：网络安全特化模型的安全评测报告](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
 | 2026-11-04 | [ChatGPT Images 2.6 System Card：Sunburst 与 Flare 图像模型安全评估报告](../../../articles/openai/2026/908cdd2f363a7c16989b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/d9736e529e01f6e06ba06f00b8e835e4d7bfa3ae0b2249667582b7a246ec60db.pdf?raw=1) |
@@ -139,7 +139,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-12-10 | [CryoAnalysisBench 报告：GPT-6.2 Astra 自主完成冷冻电镜数据分析](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf?raw=1) |
+| 2026-12-10 | [CryoAnalysisBench技术报告：GPT-6.2 Astra自主完成冷冻电镜数据分析评测](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/4f1e76d04dfc68cdcb7b/files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf?raw=1) |
 | 2026-12-09 | [OpenAI技术报告：ChatGPT与Codex单次查询的推理能耗、水耗与排放测算](../../../articles/openai/2026/669c97b490d40c186243/README.md) | 大模型 | [PDF](../../../articles/openai/2026/669c97b490d40c186243/files/70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb.pdf?raw=1) |
 | 2026-11-24 | [GPT-6 通用蛋白质生物模型技术报告：超越专用模型](../../../articles/openai/2026/5e213a573c9a59af412f/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/5e213a573c9a59af412f/files/09e40353271c7859f22eeac3e9ffadc1ff36e8ef6cdcecca2929e4ba27c818d3.pdf?raw=1) |
 | 2026-11-09 | [MedChemBench：评估药物化学中多模态推理能力的基准报告](../../../articles/openai/2026/4d349c1fc276c5288cbb/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/4d349c1fc276c5288cbb/files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf?raw=1) |

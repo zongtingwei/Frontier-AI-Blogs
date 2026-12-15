@@ -19,12 +19,12 @@
   "publication_label": "Updated 8 December 2026",
   "date_source": "official_report",
   "path": "articles/google/2026/ab95a9724d1ed40d9332",
-  "content_hash": "d8e8204ea481e32f236aeb8a46506e31866706cf5e5acaa92aacaf46649b1380",
-  "file_hash": "9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f",
-  "file_path": "files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf",
-  "pages": 8,
+  "content_hash": "894638b5ca0fad070dbc410b17feb825b923389f900bd3348244be9de1b44494",
+  "file_hash": "c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b",
+  "file_path": "files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf",
+  "pages": 7,
   "extraction_quality": {
-    "pages": 8,
+    "pages": 7,
     "low_text_pages": []
   },
   "revisions": [
@@ -33,30 +33,36 @@
       "content_hash": "d8e8204ea481e32f236aeb8a46506e31866706cf5e5acaa92aacaf46649b1380",
       "path": "files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf",
       "archived_at": "2026-12-09T01:05:21+00:00"
+    },
+    {
+      "file_hash": "c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b",
+      "content_hash": "894638b5ca0fad070dbc410b17feb825b923389f900bd3348244be9de1b44494",
+      "path": "files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf",
+      "archived_at": "2026-12-15T06:19:47+00:00"
     }
   ],
-  "word_count": 1601,
+  "word_count": 1597,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-12-09T01:00:56+00:00",
   "first_archived_at": "2026-12-09T01:05:21+00:00",
-  "last_checked_at": "2026-12-14T09:06:24+00:00",
+  "last_checked_at": "2026-12-15T06:19:47+00:00",
   "resources": [],
   "discovered_via": [
     "https://deepmind.google/models/model-cards/"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f",
+    "file_hash": "c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b",
     "publisher": "google",
     "authors": [
       "google"
     ],
     "evidence": "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-09T01:05:21+00:00"
+    "checked_at": "2026-12-15T06:19:47+00:00"
   },
-  "content_updated_at": "2026-12-09T01:05:21+00:00",
+  "content_updated_at": "2026-12-15T06:19:47+00:00",
   "tags": [
     "llm"
   ],
@@ -64,6 +70,6 @@
     "llm": "Nano Banana 3 is a member of the Gemini 3 series of models, a suite of highly-capable, natively multimodal reasoning models."
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-09T01:05:21+00:00",
-  "classification_input_hash": "9229d3f7b84a54c3b494d72f6d013583de039a1fb599dfb7837ac5f714536eae"
+  "file_updated_at": "2026-12-15T06:19:47+00:00",
+  "classification_input_hash": "a8552ec8994df2151b4cb6c133b87573f9a88e607a421eedd8e3cbbb4ec52d72"
 }

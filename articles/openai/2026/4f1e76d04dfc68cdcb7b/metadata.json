@@ -18,9 +18,9 @@
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/openai/2026/4f1e76d04dfc68cdcb7b",
-  "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
-  "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
-  "file_path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
+  "content_hash": "5dd7ab64839bdd2460819d814887fd50f2cd3c0364bc56c9f520e0f681657cba",
+  "file_hash": "0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c",
+  "file_path": "files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf",
   "pages": 43,
   "extraction_quality": {
     "pages": 43,
@@ -32,39 +32,45 @@
       "content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
       "path": "files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf",
       "archived_at": "2026-12-12T02:53:41+00:00"
+    },
+    {
+      "file_hash": "0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c",
+      "content_hash": "5dd7ab64839bdd2460819d814887fd50f2cd3c0364bc56c9f520e0f681657cba",
+      "path": "files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf",
+      "archived_at": "2026-12-15T06:20:51+00:00"
     }
   ],
-  "word_count": 15929,
+  "word_count": 15959,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-12-11T12:09:06+00:00",
   "first_archived_at": "2026-12-12T02:53:41+00:00",
-  "last_checked_at": "2026-12-14T09:06:39+00:00",
+  "last_checked_at": "2026-12-15T06:20:51+00:00",
   "resources": [],
   "discovered_via": [
     "https://openai.com/index/reconstructing-molecular-structures-with-ai"
   ],
   "ownership": {
     "version": 1,
-    "file_hash": "2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767",
+    "file_hash": "0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c",
     "publisher": "openai",
     "authors": [
       "openai"
     ],
     "evidence": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
     "method": "official_publication_url",
-    "checked_at": "2026-12-11T03:17:33+00:00"
+    "checked_at": "2026-12-15T06:20:51+00:00"
   },
-  "content_updated_at": "2026-12-12T02:53:41+00:00",
+  "content_updated_at": "2026-12-15T06:20:51+00:00",
   "tags": [
     "llm",
     "life-sciences"
   ],
   "tag_evidence": {
-    "llm": "We find that GPT-6.2 Astra repeatedly matches or approaches expert performance when reconstructing density maps from raw movies, using only a simple Python environment, with no cryo-EM software or network access.",
-    "life-sciences": "Agents are tested on samples spanning every class of symmetry, ranging from membrane proteins and amyloid fibrils to viruses and ribosomes, with masses varying between 40 kDa to 8 MDa assemblies."
+    "llm": "CryoAnalysisBench, a benchmark that assesses AI agents’ ability",
+    "life-sciences": "ranging from membrane proteins and amyloid fibrils to viruses and ribosomes,"
   },
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-12-12T02:53:41+00:00",
-  "classification_input_hash": "8fb1fa6d35a0af7bc6ea5a1253859eac1ebd8ff75016645035f350303c07d123"
+  "file_updated_at": "2026-12-15T06:20:51+00:00",
+  "classification_input_hash": "2af8427354197501950b64d87edbd0c634ac104de3a0c38639c217915378374c"
 }

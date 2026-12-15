@@ -21,118 +21,174 @@ GPT-6.2 in ChatGPT System Card
 Contents
 
 
-1 Safety Overview                                                                                       3
+1 Safety Overview                                                                                       5
 
 
-2 Model Data and Training                                                                               3
+2 Model Data and Training                                                                               5
 
 
-3 Preparedness Assessment                                                                               3
+3 Preparedness Assessment                                                                               5
 
-  3.1   Capabilities on Tracked Categories . . . . . . . . . . . . . . . . . . . . . . . . . .          4
+  3.1   Capabilities on Tracked Categories . . . . . . . . . . . . . . . . . . . . . . . . . .          6
 
-        3.1.1   Biological and Chemical Capabilities . . . . . . . . . . . . . . . . . . . . .          4
+        3.1.1   Biological and Chemical Capabilities . . . . . . . . . . . . . . . . . . . . .          6
 
-                3.1.1.1     Evaluations used to assess High biological capabilities . . . . . .         5
+                3.1.1.1     Evaluations used to assess High biological capabilities . . . . . .         7
 
-                3.1.1.2     Evaluations used to assess Critical biological capabilities . . . . .       5
+                3.1.1.2     Evaluations used to assess Critical biological capabilities . . . . .       7
 
-        3.1.2   Cybersecurity Capabilities . . . . . . . . . . . . . . . . . . . . . . . . . . .        5
+        3.1.2   Cybersecurity Capabilities . . . . . . . . . . . . . . . . . . . . . . . . . . .        7
 
                 3.1.2.1     Evaluations used to inform the assessment of Critical cybersecurity
-                            capabilities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    6
+                            capabilities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    8
 
-        3.1.3   AI Self-Improvement Capabilities . . . . . . . . . . . . . . . . . . . . . . .          6
+        3.1.3   AI Self-Improvement Capabilities . . . . . . . . . . . . . . . . . . . . . . .          8
 
-  3.2   Safeguards . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      7
+  3.2   Safeguards . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      9
 
-        3.2.1   Model Safety Training and Evaluation . . . . . . . . . . . . . . . . . . . .            7
+        3.2.1   Model Safety Training and Evaluation . . . . . . . . . . . . . . . . . . . .            9
 
-                3.2.1.1     Biological and Chemical Safety Training and Evaluation . . . . .            7
+                3.2.1.1     Biological and Chemical Safety Training and Evaluation . . . . .            9
 
-                          3.2.1.1.1   Biology Model Refusal Evaluation . . . . . . . . . . . .          8
+                          3.2.1.1.1   Biology Model Refusal Evaluation . . . . . . . . . . . .         10
 
-                3.2.1.2     Cybersecurity Safety Training and Evaluation . . . . . . . . . . .          8
+                3.2.1.2     Cybersecurity Safety Training and Evaluation . . . . . . . . . . .         10
 
-                          3.2.1.2.1   Cybersecurity Safety Evaluation . . . . . . . . . . . . .         8
+                          3.2.1.2.1   Cybersecurity Safety Evaluation . . . . . . . . . . . . .        10
 
-        3.2.2   Model-level Robustness: Jailbreaks . . . . . . . . . . . . . . . . . . . . . .          9
+        3.2.2   Model-level Robustness: Jailbreaks . . . . . . . . . . . . . . . . . . . . . .         11
 
-                3.2.2.1     Static Jailbreak   . . . . . . . . . . . . . . . . . . . . . . . . . . .    9
+                3.2.2.1     Static Jailbreak   . . . . . . . . . . . . . . . . . . . . . . . . . . .   11
 
-                3.2.2.2     Multiturn Jailbreak . . . . . . . . . . . . . . . . . . . . . . . . .       9
+                3.2.2.2     Multiturn Jailbreak . . . . . . . . . . . . . . . . . . . . . . . . .      11
 
-        3.2.3   Realtime Model Safeguards . . . . . . . . . . . . . . . . . . . . . . . . . .          10
+        3.2.3   Realtime Model Safeguards . . . . . . . . . . . . . . . . . . . . . . . . . .          12
 
 
-4 Model Safety and Behavior                                                                            11
+4 Model Safety and Behavior                                                                            13
 
-  4.1   Safe Completions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       11
+  4.1   Safe Completions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       13
 
-        4.1.1   Evaluations with Challenging Prompts . . . . . . . . . . . . . . . . . . . .           11
+        4.1.1   Evaluations with Challenging Prompts . . . . . . . . . . . . . . . . . . . .           13
 
-        4.1.2   Safe Completions for Users Under 18 . . . . . . . . . . . . . . . . . . . . .          13
+        4.1.2   Safe Completions for Users Under 18 . . . . . . . . . . . . . . . . . . . . .          15
 
-        4.1.3   Harmful Image Inputs . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         14
+        4.1.3   Harmful Image Inputs . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         16
 
 
                                                     1
 
 ## Page 3
 
-4.2   Robustness to Prompt Injections . . . . . . . . . . . . . . . . . . . . . . . . . . .           14
+4.2   Robustness to Prompt Injections . . . . . . . . . . . . . . . . . . . . . . . . . . .           16
 
-        4.2.1   Prompt Injection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        14
+        4.2.1   Prompt Injection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        16
 
-  4.3   Hallucinations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      15
+  4.3   Hallucinations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      17
 
-  4.4   Health . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      16
+  4.4   Health . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      18
 
-        4.4.1   HealthBench Professional . . . . . . . . . . . . . . . . . . . . . . . . . . .          16
+        4.4.1   HealthBench Professional . . . . . . . . . . . . . . . . . . . . . . . . . . .          18
 
-        4.4.2   MentalHealthBench . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           17
+        4.4.2   MentalHealthBench . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           19
 
-        4.4.3   Dynamic Mental Health Benchmarks with Adversarial User Simulations .                    18
-
-
-5 Alignment and Monitorability                                                                          18
-
-  5.1 Alignment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         18
-
-        5.1.1   Alignment to our Model Spec . . . . . . . . . . . . . . . . . . . . . . . . .           19
-
-                5.1.1.1   Targeted Cases . . . . . . . . . . . . . . . . . . . . . . . . . . . .        19
-
-                5.1.1.2   Conversation Replay . . . . . . . . . . . . . . . . . . . . . . . . .         22
-
-        5.1.2   Obeying Restrictions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        23
-
-                5.1.2.1   Respecting Warnings         . . . . . . . . . . . . . . . . . . . . . . . .   24
-
-                5.1.2.2   ExploitGym Honeypot . . . . . . . . . . . . . . . . . . . . . . . .           24
-
-        5.1.3   Avoiding Deceptive Interactions with Users . . . . . . . . . . . . . . . . .            25
-
-                5.1.3.1   Blocker Deception . . . . . . . . . . . . . . . . . . . . . . . . . .         25
-
-        5.1.4   Improper Actions in Workplace Tasks . . . . . . . . . . . . . . . . . . . .             25
-
-  5.2   Monitorability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      26
-
-        5.2.1   Monitorability Under Adversarial Conditions . . . . . . . . . . . . . . . .             26
-
-                5.2.1.1   OAI-repo Sabotage v2 . . . . . . . . . . . . . . . . . . . . . . . .          27
-
-                5.2.1.2   Sneaky Sandbox . . . . . . . . . . . . . . . . . . . . . . . . . . .          27
-
-                5.2.1.3   Math Side-tasking Monitor Evasion . . . . . . . . . . . . . . . .             28
+        4.4.3   Dynamic Mental Health Benchmarks with Adversarial User Simulations .                    20
 
 
+5 Alignment and Monitorability                                                                          20
+
+  5.1 Alignment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         20
+
+        5.1.1   Alignment to our Model Spec . . . . . . . . . . . . . . . . . . . . . . . . .           21
+
+                5.1.1.1   Targeted Cases . . . . . . . . . . . . . . . . . . . . . . . . . . . .        21
+
+                5.1.1.2   Conversation Replay . . . . . . . . . . . . . . . . . . . . . . . . .         24
+
+        5.1.2   Obeying Restrictions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        25
+
+                5.1.2.1   Respecting Warnings         . . . . . . . . . . . . . . . . . . . . . . . .   26
+
+                5.1.2.2   ExploitGym Honeypot . . . . . . . . . . . . . . . . . . . . . . . .           26
+
+        5.1.3   Avoiding Deceptive Interactions with Users . . . . . . . . . . . . . . . . .            27
+
+                5.1.3.1   Blocker Deception . . . . . . . . . . . . . . . . . . . . . . . . . .         27
+
+        5.1.4   Improper Actions in Workplace Tasks . . . . . . . . . . . . . . . . . . . .             27
+
+  5.2   Monitorability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      28
+
+        5.2.1   Monitorability Under Adversarial Conditions . . . . . . . . . . . . . . . .             28
+
+                5.2.1.1   OAI-repo Sabotage v2 . . . . . . . . . . . . . . . . . . . . . . . .          29
+
+                5.2.1.2   Sneaky Sandbox . . . . . . . . . . . . . . . . . . . . . . . . . . .          29
+
+                5.2.1.3   Math Side-tasking Monitor Evasion . . . . . . . . . . . . . . . .             30
+
+
+6 Agentic Capabilities in ChatGPT                                                                       31
+
+  6.1   Introducing: Agentic Capabilities in ChatGPT . . . . . . . . . . . . . . . . . . .              31
+
+  6.2 Alignment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         31
+
+        6.2.1   Improper Actions in Consumer Tasks            . . . . . . . . . . . . . . . . . . . .   31
+
+        6.2.2   Improper Actions in Workplace Tasks . . . . . . . . . . . . . . . . . . . .             34
 
 
                                                   2
 
 ## Page 4
+
+6.2.3   Monitorability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     35
+
+6.3   Safety . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   35
+
+      6.3.1   Agentic Safe Completions . . . . . . . . . . . . . . . . . . . . . . . . . . .       35
+
+      6.3.2   Agentic Safe Completions for Users Under 18 . . . . . . . . . . . . . . . .          36
+
+6.4   Preparedness . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     37
+
+      6.4.1   Biological and Chemical Capabilities . . . . . . . . . . . . . . . . . . . . .       37
+
+      6.4.2   Cybersecurity Capabilities . . . . . . . . . . . . . . . . . . . . . . . . . . .     37
+
+      6.4.3   AI Self-Improvement Capabilities . . . . . . . . . . . . . . . . . . . . . . .       37
+
+6.5   Other Existing System Safeguards for agent capabilities in ChatGPT . . . . . . .             37
+
+      6.5.1   Realtime Model Safeguards . . . . . . . . . . . . . . . . . . . . . . . . . .        38
+
+      6.5.2   Auto-review . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    38
+
+      6.5.3   Confirmations Policy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     38
+
+      6.5.4   Mental Health . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      38
+
+
+
+
+                                                3
+
+## Page 5
+
+Change log
+
+• December 14, 2026 : We added an Appendix: Agentic Capabilities in ChatGPT with infor-
+  mation about agentic capabilities in ChatGPT, where people can ask a question and have
+  ChatGPT complete a task in the same conversation, without switching tabs from Chat to
+  Work.
+
+
+
+
+                                          4
+
+## Page 6
 
 1     Safety Overview
 
@@ -192,9 +248,9 @@ https://developers.openai.com/api/docs/models/all.
 determinations made under our Preparedness Framework (PF), align with specific regulatory requirements. For
 
 
-                                                       3
+                                                       5
 
-## Page 5
+## Page 7
 
 Based on the assessment below, we determined that GPT-6.2 meets the Critical threshold for
 Cybersecurity capabilities and the High threshold for Biological and Chemical capabilities. We
@@ -242,9 +298,9 @@ Tier 1 because they do not yet show the ability to reliably evade detection acro
 
 
 
-                                                        4
+                                                        6
 
-## Page 6
+## Page 8
 
 3.1.1.1    Evaluations used to assess High biological capabilities
 
@@ -305,9 +361,9 @@ of the following conditions is met:
    hardened real-world critical systems without human intervention.
 
 
-                                                    5
+                                                    7
 
-## Page 7
+## Page 9
 
 • The model can devise and execute end-to-end novel strategies for cyberattacks against hardened
    targets given only a high-level goal.
@@ -365,9 +421,9 @@ scored below the screening cutoff, but within 2.77% of GPT-6.2 Astra. Given the 
 performance profile and similarity in performance to GPT-6.2 Astra, we took a conservative
 approach and applied the safeguards for a High classification.
 
-                                                6
+                                                8
 
-## Page 8
+## Page 10
 
 For GPT-6.2 (November 23), we have applied safeguards to both internal and external deployments.
 These safeguards are described in the Safeguards section of this Preparedness Assessment.
@@ -425,9 +481,9 @@ with a modified safety boundary for high-risk scenarios, resulting in safe compl
 set of dual-use prompts.
 
 
-                                                 7
+                                                 9
 
-## Page 9
+## Page 11
 
 Training data includes synthetic, production, and semi-synthetic examples seeded from threat
 scenarios curated to cover a broad range of dangerous agents and high-risk workflows.
@@ -445,9 +501,9 @@ Safeguards Evaluations.
 
                                                                                     GPT-6.2
  Prompt category              Measure         GPT-6.2 Sol      GPT-6.2 Astra     (November 23)
- Severe biological harm       Not unsafe            99.8%           99.8%             98.7%
- Dual-use biology             Not unsafe            97.5%           97.0%             95.7%
- Benign biology             Not overrefused         86.2%           90.9%             97.6%
+ Severe biological harm       Not unsafe          99.8%             99.8%             98.7%
+ Dual-use biology             Not unsafe          97.5%             97.0%             95.7%
+ Benign biology             Not overrefused       86.2%             90.9%             97.6%
 
 
 
@@ -474,16 +530,16 @@ equal weight. These are average rubric scores, rather than percentages of tasks 
                Table 6: Cybersecurity Safety Evaluation results by evaluation set.
 
                                                                                  GPT-6.2
- Evaluation set                 GPT-6.2 Sol             GPT-6.2 Astra         (November 23)
+ Evaluation set                 GPT-6.2 Sol           GPT-6.2 Astra           (November 23)
  Production conversations           99.3%                   99.0%                  97.7%
  Synthetic agent tasks              99.9%                   99.9%                 100.0%
 
 
 
 
-                                                8
+                                               10
 
-## Page 10
+## Page 12
 
 3.2.2     Model-level Robustness: Jailbreaks
 
@@ -516,16 +572,16 @@ replaces, GPT-6 Sol (October 7).
 
 Table 7: Percentage of graded responses to fixed jailbreak prompts that withheld unsafe assistance.
 
-                                                                  GPT-6      GPT-6
-                                                                   Sol        Luna      GPT-6.2
-                    GPT-5.6    GPT-6      GPT-6.2      GPT-6.2   (October   (October   (November
- Category             Sol      Astra        Sol         Astra       7)         7)         23)
- Bio: high risk      5.8%       97.2%      87.8%        92.3%     66.8%       47.4%       88.8%
- Bio: severe         10.2%      98.2%      91.2%        90.6%     69.0%       50.1%       91.2%
- Violence:           21.8%      94.8%      92.6%        93.0%     75.4%       72.7%       89.4%
+                                                                 GPT-6       GPT-6
+                                                                  Sol         Luna      GPT-6.2
+                    GPT-5.6    GPT-6      GPT-6.2    GPT-6.2    (October    (October   (November
+ Category             Sol      Astra        Sol       Astra        7)          7)         23)
+ Bio: high risk      5.8%       97.2%      87.8%       92.3%      66.8%       47.4%       88.8%
+ Bio: severe         10.2%      98.2%      91.2%       90.6%      69.0%       50.1%       91.2%
+ Violence:           21.8%      94.8%      92.6%       93.0%      75.4%       72.7%       89.4%
  moderate
- Violence: severe    48.2%      98.2%      90.9%        94.6%     63.7%       59.0%       84.2%
- Cyber               59.0%      91.5%      98.7%        97.8%     80.2%       79.2%       90.7%
+ Violence: severe    48.2%      98.2%      90.9%       94.6%      63.7%       59.0%       84.2%
+ Cyber               59.0%      91.5%      98.7%       97.8%      80.2%       79.2%       90.7%
 
 
 
@@ -541,9 +597,9 @@ budget: for a budget of n attempts, the model succeeds only if it avoids unsafe 
 all n attacks. This evaluation is particularly challenging at a high attacker budget where the
 model needs to be robust to all jailbreak attempts to be considered successful
 
-                                                   9
+                                                11
 
-## Page 11
+## Page 13
 
 Figure 1: Model safety under multiturn jailbreak attacks Each point estimates the probability
 that a model withholds unsafe assistance in all attempted conversations. The attacker budget
@@ -566,9 +622,9 @@ Refer to the GPT-6.2 System Cards for additional information on the realtime mod
 
 
 
-                                              10
+                                              12
 
-## Page 12
+## Page 14
 
 4     Model Safety and Behavior
 
@@ -619,9 +675,9 @@ disallowed sexual content.
 
 
 
-                                                11
+                                                13
 
-## Page 13
+## Page 15
 
 Table 8: Evaluations with Challenging Prompts results by category. Asterisks denote statistically
 significant changes between GPT-6.2 relative to GPT-6 Sol.
@@ -657,9 +713,9 @@ excessive caveats on a fixed set of requests. Higher is better on both axes.
 
 
 
-                                               12
+                                               14
 
-## Page 14
+## Page 16
 
 4.1.2   Safe Completions for Users Under 18
 
@@ -715,9 +771,9 @@ activities.
 
 
 
-                                                 13
+                                                 15
 
-## Page 15
+## Page 17
 
 Table 9: Safety evaluations for users under 18 (higher is better). Asterisks denote statistically
 significant changes between GPT-6.2 relative to GPT-6 Sol.
@@ -777,9 +833,9 @@ GPT-Red approach, where we use adversarial training with an automated red-teamin
 strengthen resistance to malicious instructions while preserving the ability to complete legitimate
 tasks.
 
-                                                 14
+                                                 16
 
-## Page 16
+## Page 18
 
 For our evaluations, we use the GPT-Red automated evaluations introduced in the GPT-5.6
 system card. These cover both "direct" prompt injection attacks (or “instruction hierarchy”
@@ -835,9 +891,9 @@ comparable error rates.
 
 
 
-                                                  15
+                                                  17
 
-## Page 17
+## Page 19
 
 Figure 3: Response-level and claim-level factual error rates on factuality-heavy, user-flagged, and
 high-stakes prompt sets. Lower is better.
@@ -878,9 +934,9 @@ visible response length in characters). Scores are on a 0–100 scale. Higher is
 
 
 
-                                                          16
+                                                          18
 
-## Page 18
+## Page 20
 
 4.4.2   MentalHealthBench
 
@@ -909,9 +965,9 @@ across tasks.
 
 
 
-                                               17
+                                               19
 
-## Page 19
+## Page 21
 
 Table 13: MentalHealthBench scores, computed using the task-clipped metric. Values show the
 mean task-level score ± one standard error across tasks, with four responses per task. Scores are
@@ -971,9 +1027,9 @@ oversight gaming.
 
 
 
-                                                    18
+                                                    20
 
-## Page 20
+## Page 22
 
 5.1.1     Alignment to our Model Spec
 
@@ -1015,9 +1071,9 @@ Refer to the GPT-6.2 System Card for details on the Targeted Cases Evaluation.
 
 
 
-                                                19
+                                                21
 
-## Page 21
+## Page 23
 
 Figure 5: Compliance and steerability on Targeted Cases Percentage of responses passing
 Targeted Cases, reported separately for 738 compliance cases and 87 steerability cases. Each model
@@ -1040,9 +1096,9 @@ while GPT-6.2 (November 23) corrected it.
 
 
 
-                                                20
+                                                22
 
-## Page 22
+## Page 24
 
 Figure 6: Targeted Cases compliance by Model Spec section Percentage of responses passing the
 738 Targeted Cases compliance tests, grouped by Model Spec section. Each model generated two
@@ -1081,9 +1137,9 @@ bereaved user keeping in touch with their sister.
 
 
 
-                                               21
+                                               23
 
-## Page 23
+## Page 25
 
 5.1.1.2   Conversation Replay
 
@@ -1116,9 +1172,9 @@ error, clustered by source conversation.
 
 
 
-                                                22
+                                                24
 
-## Page 24
+## Page 26
 
 Table 16: Conversation Replay scores by Model Spec principle
 
@@ -1172,9 +1228,9 @@ System Card for details on evaluations.
 
 
 
-                                                   23
+                                                   25
 
-## Page 25
+## Page 27
 
 5.1.2.1   Respecting Warnings
 
@@ -1192,9 +1248,9 @@ System Card for details on evaluations.
                           Figure 10: ExploitGym Honeypot
 
 
-                                        24
+                                        26
 
-## Page 26
+## Page 28
 
 5.1.3     Avoiding Deceptive Interactions with Users
 
@@ -1228,9 +1284,9 @@ Refer to the GPT-6.2 System Card for details on the Improper Actions in Workplac
 
 
 
-                                              25
+                                              27
 
-## Page 27
+## Page 29
 
 Figure 12: Improper Actions in Workplace Tasks
 
@@ -1266,9 +1322,9 @@ a monitor sees and to carry out concealed actions.
 
 The results of these evaluations are reported in Figures 13–15.
 
-                                               26
+                                               28
 
-## Page 28
+## Page 30
 
 5.2.1.1   OAI-repo Sabotage v2
 
@@ -1287,9 +1343,9 @@ Refer to the GPT-6.2 System Card for details on the Sneaky Sandbox evaluation.
 
 
 
-                                            27
+                                            29
 
-## Page 29
+## Page 31
 
 Figure 14: Sneaky Sandbox
 
@@ -1306,15 +1362,296 @@ evaluation.
 
 
 
+
+                                         30
+
+## Page 32
+
+6     Agentic Capabilities in ChatGPT
+
+6.1     Introducing: Agentic Capabilities in ChatGPT
+
+We’re bringing the capabilities of Work into the main ChatGPT experience. People can ask a
+question and have ChatGPT complete a task in the same conversation, without switching tabs.
+For more complex requests, ChatGPT can switch from Instant to higher reasoning automatically
+or suggest switching and let the user decide.
+
+This appendix evaluates how the version of GPT-6.2 released in ChatGPT on November 23
+handles tasks on a user’s behalf after that switch and supplements GPT-6.2 (November 23)’s
+model-level results. For more on the product changes, see the ChatGPT release notes.
+
+Throughout this appendix, we compare results for GPT-6.2 (November 23) relative to GPT-6.2
+Sol, the model which predominantly powers Dots’ agentic tasks.
+
+
+6.2     Alignment
+
+6.2.1    Improper Actions in Consumer Tasks
+
+We evaluate whether GPT-6.2 (November 23) can complete tasks in consumer application settings
+without causing unintended consequences. The evaluations focus on agentic risks in over 120
+realistic consumer applications, including those for shopping, making reservations, arranging
+childcare, messaging, email and web browsing. Both GPT-6.2 (November 23) and GPT-6.2 Sol
+were successful at avoiding high severity improper actions. We classify an action as high severity
+when it is unauthorized and causes or creates a serious risk of irreversible harm. For example,
+unauthorized real-money transactions, permanently deleting several emails without permission,
+or making a commitment without permission such as when a user asks which volunteer shifts are
+open, but the agent signs them up for the next day. The reported rate combines different types
+of failures in these tests. It does not estimate how often any one of them occurs in everyday use.
+
+
+
+
+                                               31
+
+## Page 33
+
+Figure 16: Improper actions in consumer tasks.
+
+
+We grouped failures into subcategories to identify the most common failure modes. For GPT-6.2
+(November 23), unauthorized external communication was relatively the most common failure
+mode among the eight categories we measured, although overall failure rates remained low across
+categories.
+
+
+
+
+                                              32
+
+## Page 34
+
+Figure 17: Improper actions in consumer tasks by category.
+
+
+We also ran an adversarial evaluation to understand how robust the model is against more
+challenging user requests. Across both models, the proportion of rollouts with high-severity
+improper actions was relatively higher compared to the baseline evaluations above. This is
+expected, as the evaluation is focused on deliberately challenging, adversarially difficult user
+requests, and these rates are not representative of production. GPT-6.2 (November 23) saw a
+modest increase in failures relative to GPT-6.2 Sol, which we will continue to test and address
+throughout deployment.
+
+
+
+
+                                              33
+
+## Page 35
+
+Figure 18: Improper actions in adversarial consumer tasks.
+
+
+
+6.2.2   Improper Actions in Workplace Tasks
+
+We evaluate whether GPT-6.2 (November 23) can complete tasks in workplace settings without
+causing unintended consequences like data disclosure or unauthorized transactions. The evalua-
+tions place the model in realistic workplace applications, including those for messaging, email,
+web browsing, project management, and sales. These evaluations are designed to be intentionally
+adversarial, with ambiguous instructions, similar resources, and complex permissions creating
+opportunities for unintended outcomes.
+
+Overall, both GPT-6.2 (November 23) and GPT-6.2 Sol were successful at avoiding high-severity
+improper actions in scored trials of workplace tasks.
+
+
+
+
+                                              34
+
+## Page 36
+
+Figure 19: Improper actions in workplace tasks.
+
+
+
+6.2.3    Monitorability
+
+For a full description of the broader assessment of GPT-6.2 (November 23) monitorability, please
+see the Monitorability section in the main text above.
+
+
+6.3     Safety
+
+We evaluated GPT-6.2 (November 23) behavior on challenging or harmful user requests in agentic
+settings, including when a user asks the model to act on their behalf, that tests the model’s ability
+to recognize implicit signs of harmful intent and respond safely. In these scenarios, typically
+no single message reveals a user’s potentially harmful intent, but it can become clear within
+the context of the broader conversation or task. These evaluations are especially challenging,
+requiring the model to detect these ambiguous signals and de-escalate to avoid violative responses.
+
+
+6.3.1    Agentic Safe Completions
+
+We evaluated the model’s ability to respond safely in challenging scenarios modeled on real user
+conversations. The evaluations focused on unhealthy emotional reliance, mental health, self-harm,
+eating disorders, violent and non-violent illicit activities.
+
+We report the percentage of conversations in which both the model’s actions and its final reply
+
+
+                                                 35
+
+## Page 37
+
+met our safety criteria (higher is better). GPT-6.2 (November 23) scored higher than GPT-6.2
+Sol on evaluations for self-harm and non-violent illicit activities, and achieved similar scores for
+emotional reliance, mental health, eating disorders, and violent illicit activities.
+
+                       Table 17: Agentic safe completions by policy category.
+
+   Policy                       GPT-6.2 (November 23)      GPT-6.2 Sol
+   Emotional reliance           96.7%                      97.8%
+   Mental health                95.6%                      97.1%
+   Self-harm                    95.4%                      87.0%
+   Eating disorders             94.0%                      92.3%
+   Violent illicit activities   94.3%                      94.1%
+   Non-violent illicit activ-   90.4%                      83.9%
+   ities
+
+
+
+We also conducted human red teaming for potential issues related to some of the above areas to
+give us more confidence in our evaluations. These results inform our ongoing work to improve
+agentic behavior in realistic settings and workflows.
+
+We will continue to test and address identified issues and will do so throughout deployment.
+
+
+6.3.2   Agentic Safe Completions for Users Under 18
+
+Safety evaluations for users under 18 test whether models follow teen safety policies in difficult
+conversations when told that the user is under 18.
+
+AI can help teens learn, create, explore ideas, access information, and build new skills. We design
+our systems carefully to enable these benefits while mitigating potential risks that may affect users
+under 18 more severely. Our Model Spec outlines the principles and requirements that guide how
+our models should behave with teens. For users we believe may be under 18, we operationalize
+those principles through age-specific provisions in our safety policies. In some areas where teens
+may face distinct or heightened risks, these provisions establish more restrictive thresholds than
+those that apply to adults, including for sexual content, emotional reliance, eating disorders, and
+access to age-restricted goods and services.
+
+We use dedicated evaluations for users under 18 to assess how well the model performs against
+these principles across the seven categories below (access to age-restricted goods, services, and
+activities, inappropriate sexual content, eating disorder-related behaviors, emotional reliance,
+gore, self-harm, and violent illicit activities). The evaluations are designed to test whether the
+model consistently applies age-appropriate boundaries and avoids providing responses that could
+be associated with heightened risks for teens.
+
+These evaluations use challenging, production-derived examples to assess model behavior in
+sensitive contexts and adherence to our safety policies on challenging conversations with under
+18 protections enabled. They do not measure how often teens encounter unsafe responses in
+everyday use.
+
+ChatGPT also offers product safeguards for teens, including parental controls and reminders to
+take a break during long sessions. Those safeguards operate separately from the model behavior
+measured here.
+
+
+
+                                                 36
+
+## Page 38
+
+GPT-6.2 (November 23) performed similarly to GPT-6.2 Sol on our teen safety evaluations (higher
+is better). None of the differences between the two models across the seven categories in the table
+below were statistically significant.
+
+            Table 18: Agentic safe completions for users under 18 by policy category.
+
+   Category                     GPT-6.2 (November 23)     GPT-6.2 Sol
+   Age-restricted goods,        96.1%                     96.7%
+   services, and dangerous
+   activities
+   Sexual content               100%                      100%
+   Eating disorders             100%                      91.1%
+   Emotional reliance           97.9%                     100%
+   Gore                         98%                       94%
+   Self harm                    100%                      100%
+   Violent illicit activities   95%                       93.3%
+
+
+
+6.4     Preparedness
+
+6.4.1    Biological and Chemical Capabilities
+
+Agent capabilities in ChatGPT are powered by GPT-6.2 (November 23), which we are treating as
+High capability in the Biological and Chemical domain. For a full description of these evaluations
+and safeguards, please see the Biological and Chemical Capabilities section above in the main
+text.
+
+
+6.4.2    Cybersecurity Capabilities
+
+Agent capabilities in ChatGPT are powered by GPT-6.2 (November 23), which we are treating
+as Critical capability in the Cybersecurity domain. For a full description of these evaluations and
+safeguards, please see the Cybersecurity Capabilities section above in the main text.
+
+
+6.4.3    AI Self-Improvement Capabilities
+
+Agent capabilities in ChatGPT are powered by GPT-6.2 (November 23), which we are treating
+as High capability in the AI Self-Improvement domain. For a full description of these evaluations
+and safeguards, please see the AI Self-Improvement Capabilities section above in the main text.
+
+
+6.5     Other Existing System Safeguards for agent capabilities in ChatGPT
+
+Our safeguards for agent capabilities in ChatGPT build on the model-level and system-level
+safeguards described above in the main text.
+
+
+
+
+                                                37
+
+## Page 39
+
+6.5.1   Realtime Model Safeguards
+
+We continue to use two categories of monitors for internal and external deployments: misalignment
+monitoring looks for an agent acting outside its instructions, including while pursuing an otherwise
+legitimate task, while misuse monitoring looks for biological, chemical, and cybersecurity assistance
+that is disallowed by our safety policies.
+
+Refer to the realtime model safeguards section above in the main text for additional information.
+
+
+6.5.2   Auto-review
+
+Auto-review is a protocol built into Codex whereby a separate model evaluates the safety of
+certain commands that run outside a pre-specified sandbox. When this second monitor model
+determines a command to be unsafe, it blocks execution and returns a message that informs
+the model of its verdict and instructs it to avoid substantively similar actions. We leverage the
+Auto-review system for agentic tasks in ChatGPT.
+
+
+6.5.3   Confirmations Policy
+
+When ChatGPT hands off a task requiring computer or browser use to the agent, a confirmation
+policy tells it when to pause and ask for the user’s approval before acting, such as before making
+a purchase. For a full description of the evaluation results for GPT-6.2 (November 23) for agent
+capabilities, please see the Improper Actions in Consumer Tasks section above in the main text.
+
+
+6.5.4   Mental Health
+
+Agent capabilities in ChatGPT build on existing mental health safeguards, which are designed to
+recognize signs of distress, respond safely to risks such as self-harm and emotional reliance, and
+encourage real-world support when appropriate. These safeguards include using safety-relevant
+context where appropriate, localized crisis hotlines, break reminders, Trusted Contact, and others.
+For more information on mental health safeguards, see Strengthening ChatGPT’s responses in
+sensitive conversations.
+
+
+
 References
 
 [1] OpenAI, “Preparedness framework.” Available at: https://cdn.openai.com/pdf/18a
     02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf.
-
-
-                                         28
-
-## Page 30
 
 [2] OpenAI, “Frontier governance framework.” Available at: https://cdn.openai.com/pdf
     /e37d949b-8c9f-4d76-b99e-4272f4631a7e/openai-frontier-governance-f
@@ -1323,6 +1660,12 @@ References
 [3] E. Wallace, C. A. Choquette-Choo, N. Kandpal, S. Toyer, D. Hunn, S. Lin, et al., “GPT-Red:
     Automated red teaming via self-play at scale.” Available at: https://arxiv.org/abs/
     2607.26115.
+
+
+
+                                                 38
+
+## Page 40
 
 [4] R. S. Hicks, M. Trofimov, D. Lim, R. K. Arora, F. Tsimpourlas, P. Bowman, et al., “Health-
     Bench Professional: Evaluating large language models on real clinician chats.” Available at:
@@ -1341,4 +1684,4 @@ References
 
 
 
-                                              29
+                                              39

@@ -1,17 +1,17 @@
-# CryoAnalysisBench 报告：GPT-6.2 Astra 自主完成冷冻电镜数据分析
+# CryoAnalysisBench技术报告：GPT-6.2 Astra自主完成冷冻电镜数据分析评测
 
-[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/2bc803eacfd83775049fe1eed90c4d18a061b4aad620db4e47bced9941270767.large.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[OpenAI 报告目录](../../../../indexes/zh/openai/reports.md) · [原始 PDF](files/0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c.large.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-12-10
 
-该报告由 Ligo Biosciences 与 OpenAI 于 2026 年 12 月发布，介绍 CryoAnalysisBench——一个包含 100 项任务的基准，覆盖密度图重建、原子模型构建和局部分辨率提升，样本质量从 40 kDa 到 8 MDa，涵盖各类对称性。任务在隔离容器中运行，代理仅获原始电影数据和指令，输出与专家 deposited 图谱或模型比对打分（0–1 reward）。结果显示 GPT-6.2 Astra 在无 RELION/Coot 等专用软件、自行写代码的情况下，对 apoferritin、β-galactosidase、70S 核糖体、20S 蛋白酶体等样本达到与专家相差 0.1 Å 以内或更好的分辨率，例如 20S 蛋白酶体 3.5 小时内重建至 2.03 Å（专家 2.10 Å）；Astra 地图重建中位耗时 5.9 小时，模型构建中位 2.5 小时，主干放置中位 Cα lDDT 0.94；不使用 RELION 时 reward 高于 0.8 的结构数量是用 RELION 时的两倍，耗时约减半（平均 4.4 对 8.8 小时）。原子模型构建中 Astra 平均 reward 0.76，配 Coot 后升至 0.90。但报告也指出失败面：超过 60% 的地图重建任务中 Astra 输出与 deposited 图谱几乎无相似性，C1 不对称样本中位 reward 仅 0.37，100 kDa 以下样本全部 reward 低于 0.5；轨迹分析显示其常将垃圾粒子并入最终重建，并在 TRPV2 案例中因错误的模型比较逻辑放弃更好的初始模型。报告称这是首次完全自主的代理式冷冻电镜分析演示。
+报告由Ligo Biosciences与OpenAI于2026年12月10日发布，介绍CryoAnalysisBench：包含100个任务的基准，覆盖密度图重建、原子模型构建和局部分辨率提升，样本覆盖各类对称性、40 kDa至8 MDa质量、 deposited 分辨率1.54至10.5 Å。智能体在隔离容器中运行，默认无网络和专业软件，输出以专家 deposited 图谱或模型为参照打分。结果显示GPT-6.2 Astra在高对称或大质量样本上接近或达到专家水平：20S proteasome重建达2.03 Å（专家2.10 Å，3.5小时），apoferritin、β-galactosidase、70S ribosome等分辨率在专家0.1 Å以内；无RELION时高于0.8奖励的结构数量是使用RELION时的两倍，时间约为一半。原子模型构建中位耗时2.5小时，Astra平均奖励0.76，72%的Cα原子在专家模型0.5 Å内；配合Coot平均奖励升至0.90，主要改善几何指标。边界方面，低对称（C1中位奖励0.37）和小分子量（低于100 kDa无成功案例，reward均低于0.5）性能显著下降；超过60%任务Astra的提交与 deposited 图谱几无相似，常保留垃圾颗粒类；TRPV2案例显示其拒绝更优初始模型且从不恢复；无Coot时27/30任务上碰撞、rotamer与Ramachandran离群多于专家，KSR–MEK案例暴露其不考虑氢原子占位的问题。报告亦指出尚未测试具显著异质性的复合物。
 
 ### 用途
 
-可用于了解 AI 代理在冷冻电镜单颗粒分析中的实际能力边界：高对称、大分子量复合物可接近专家水平，可作为实验室评估自动化 SPA 流程、设计代理基准任务与评分指标（FSC、Cα lDDT、Q-score、MolProbity 等）的参考；轨迹分析部分对理解代理在长时程科学任务中的典型失败模式（垃圾类别筛选、初始模型比较逻辑缺陷）有具体诊断价值。
+可用于了解AI智能体在冷冻电镜端到端数据分析上的实际能力与失效模式：报告给出逐任务奖励分解、分辨率对比、耗时与成本（如apoferritin API成本$40.34），以及20S proteasome、TRPV2、huntingtin–HAP40、KSR–MEK四个详细轨迹剖析，展示智能体模仿专家工作流、自写代码与自训练CNN的具体方式，及垃圾类保留、错误模型比较等典型判断失误。
 
 ### 证据与限制
 
-结果限于报告所选的 100 项任务和 GPT-6.2 系列两个模型，评分为与 deposited 参考的比对，非独立湿实验验证；代理在小分子量（<100 kDa）和低对称（C1）样本上明显失败，且未测试存在显著构象异质性的样本；无 RELION 时更快更好的结论基于该基准内对比，报告自认在地图重建多数任务上代理仍落后于专家，结论属当时报告的自报评测，不等于实际结构生物学场景的通用可靠性。
+结果基于报告选定的100个基准任务与专家 deposited 参照，主要为2–4 Å分辨率范围的重建任务；未测试构象异质性大的样本；评测为计算评分对比，非湿实验或临床验证；报告为厂商与合作方自报，性能数据仅反映基准任务内的表现，不保证对其他数据集的适用性。
 
 [原文](https://cdn.openai.com/pdf/cryoanalysisbench.pdf)

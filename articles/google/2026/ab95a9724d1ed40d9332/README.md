@@ -1,17 +1,17 @@
-# Nano Banana 3 模型卡：Gemini 3 系列图像生成与编辑模型报告
+# Nano Banana 3 模型卡：多模态图像生成与编辑模型报告
 
-[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/9e368bac80092037b4bb07557f7d38cbf7877c2198a331b6a9f883b6fd293c8f.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
+[Google 报告目录](../../../../indexes/zh/google/reports.md) · [原始 PDF](files/c464964b2d4cb6eae7b7d32c5b6de4d78893685f98280d72139852df6588969b.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
 报告日期：2026-12-08
 
-报告介绍 Nano Banana 3，为 Gemini 3 系列的原生多模态模型，由 Gemini 3.6 Flash 适配而来，部分扩展能力依赖其他 Gemini 模型（如 Gemini 4 Hydrogen）。输入支持 64K token 文本与图像（总上下文窗口最高 1M token），输出为图像（4K token）与文本（64K token）。模型经 Gemini app、Google AI Studio、Gemini API、Google Search、Workspace 等渠道分发。评测采用内部能力集（T2I 覆盖文本渲染、事实性、字体与颜色控制等；编辑覆盖风格化、角色一致性、墨迹编辑、产品重上下文化等）加回归集，方法包括 SxS 人工评估取 Elo 和单侧 AutoRater。截至 2026 年 12 月的结果显示：世界知识 0.776、文本渲染 0.716、透明度 0.93、Agentic Thinking 0.601、精确编辑 0.824，Layer Decomposition Elo 1109±24；多数指标优于 Nano Banana 2.1 和 GPT-Image-2.5 Sunburst，但颜色控制（1033 vs 1146）与风格化（1040 vs 1098）低于对比对象或前代。已知局限包括小字号文本渲染差、角色一致性不完美、墨迹编辑的指令遵循与墨迹持久性问题、罕见出现编辑时输入图主体姿态持久保留、偶发的空间定位（左右等）混淆、世界知识与 3D 推理受限，以及可能偶发缓慢或超时。安全方面，人工红队评估显示内容安全表现与 Gemini 3 Flash 相当或更好；前沿安全评估基于 Gemini 3.1 Pro 与 3.7 Flash 判断其不太可能达到 T/CCL 级别。缓解措施包括合成描述、生产过滤器及 SynthID 水印与 C2PA 内容凭证。
+报告介绍 Nano Banana 3，一个隶属 Gemini 3 系列、由 Gemini 3.6 Flash 适配而来的原生多模态模型，支持文本和图像输入，输出图像（4K token）与文本（64K token），图像输入上下文窗口最高 1M token。2026 年 12 月发布的评测显示，与 Nano Banana 2.1 和 GPT-Image-2.5 Sunburst 相比，该模型在多项内部基准上表现领先：世界知识 0.776、文本渲染 0.716、透明度 0.93、Agentic Thinking 0.601、精确编辑 0.824；Elo 类基准上角色一致性 1053、墨迹编辑 1072、分层分解 1109，但风格化（1040）低于 Nano Banana 2.1（1098），颜色控制（1033）低于 GPT-Image-2.5（1146）。评测方法包括 SxS 人工 Elo 评估和单侧 AutoRater。已知限制包括小字号文本渲染模糊、角色一致性不完美、墨迹编辑中指令遵循不完整、罕见主体姿态残留、左右空间定位混淆及世界知识、3D 推理与事实性方面的不足。安全方面，内容安全表现与 Gemini 3 Flash 相似或更优，前沿安全评估基于 Gemini 3.1 Pro 和 3.7 Flash 的结果推断其不会达到任何 T/CCL；输出带 SynthID 水印和 C2PA 内容凭证。知识截止日期为 2026 年 3 月，部分领域可能仅更新至 2025 年 1 月。
 
 ### 用途
 
-用于了解该图像生成模型的输入输出规格、分发渠道、基准测试口径与量化结果，以及官方声明的具体质量短板（小字渲染、角色一致性、空间定位等）和安全评估结论，便于选型对比与风险预期管理。
+可用于了解该图像生成与编辑模型的能力范围、分发渠道（Gemini app、AI Studio、Gemini API、Google Workspace 等）、输入输出规格、各基准的具体得分与已知质量缺陷，便于开发者选型、设定提示策略（如避免长段落小字文本）并核查水印与使用政策限制。
 
 ### 证据与限制
 
-结果为 2026 年 12 月官方自报的内部评测与 Elo 数据，部分基准为内部 eval，无第三方复核；前沿安全结论系基于其他 Gemini 模型评测的推断而非直接测量；知识截止日期为 2026 年 3 月（部分领域可能限于 2025 年 1 月）；模型卡可能随模型更新而修订。
+评测结果为 2026 年 12 月 Google 自报的内部基准，与竞品对比基于其内部方法而非公开第三方复现；文本渲染、事实性等数值为 AutoRater 自动评估；部分能力依赖其他 Gemini 模型（如 Gemini 4 Hydrogen），相关安全评估为间接推断；模型卡可能随版本更新而修改。
 
 [原文](https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf)

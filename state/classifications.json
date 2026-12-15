@@ -195459,22 +195459,22 @@
     }
   },
   "96c81d7f4ff6551a2dc6": {
-    "input_hash": "106c037c669161c0a62c4ce012eaade610c68df86d9ac972fb9fc4ebd4a3c8a8",
-    "source_content_hash": "26733fa711705d357c34f895a324a1b6e3914993aa641bbd4b116dd10f4529a4",
+    "input_hash": "c6d6161c6b38c8379ef9185873927710aac503171d251e811c881b993ae4f878",
+    "source_content_hash": "77362dd0d0a263a5708f4bacb16ed77f3ffea2fc4babe10de6022c4bbcaac595",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-24T06:44:15+00:00",
+    "checked_at": "2026-12-15T06:27:19+00:00",
     "result": {
       "article_id": "96c81d7f4ff6551a2dc6",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "OpenAI reasoning models are trained to reason through reinforcement learning. These models are trained to think before they answer: they can produce a long internal chain of thought before responding to the user."
+        "llm": "GPT-6.2 (November 23) in ChatGPT meets the critical threshold for Cybersecurity capabilities and High threshold for Bio and Chemical capabilities under our Preparedness Framework"
       },
-      "reason": "System card for a chat reasoning model covering preparedness capability evaluations (bio, cyber, self-improvement), safety training, jailbreak and prompt-injection robustness, alignment, and monitorability. Health, mental-health, and biology sections test the general model's capabilities and safety, not dedicated biomedical research or clinical applications, so life-sciences does not apply per the report-specific policy."
+      "reason": "System card reporting capability thresholds, safety training, jailbreak robustness, alignment, monitorability, and agentic behavior for GPT-6.2. Bio/health sections (HealthBench, bio-risk preparedness) assess the general model's capabilities and safety, so life-sciences does not apply."
     }
   },
   "73d7bc20f58de9192301": {
@@ -203544,13 +203544,13 @@
     }
   },
   "ab95a9724d1ed40d9332": {
-    "input_hash": "9229d3f7b84a54c3b494d72f6d013583de039a1fb599dfb7837ac5f714536eae",
-    "source_content_hash": "d8e8204ea481e32f236aeb8a46506e31866706cf5e5acaa92aacaf46649b1380",
+    "input_hash": "a8552ec8994df2151b4cb6c133b87573f9a88e607a421eedd8e3cbbb4ec52d72",
+    "source_content_hash": "894638b5ca0fad070dbc410b17feb825b923389f900bd3348244be9de1b44494",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-09T01:12:15+00:00",
+    "checked_at": "2026-12-15T06:27:19+00:00",
     "result": {
       "article_id": "ab95a9724d1ed40d9332",
       "tags": [
@@ -203559,7 +203559,7 @@
       "evidence": {
         "llm": "Nano Banana 3 is a member of the Gemini 3 series of models, a suite of highly-capable, natively multimodal reasoning models."
       },
-      "reason": "Model card for a multimodal image-generation model covering architecture, benchmarks, limitations, red-teaming, and frontier safety assessment. No productivity workflows or biomedical subject; safety sections are technical model evaluation, not life sciences."
+      "reason": "Image-generation model card covering architecture, text-to-image and editing benchmarks, limitations, and safety/red-teaming of a multimodal generative model. No concrete productivity workflows or biomedical content."
     }
   },
   "2ef619bdd5bd429418f2": {
@@ -205377,13 +205377,13 @@
     }
   },
   "4f1e76d04dfc68cdcb7b": {
-    "input_hash": "8fb1fa6d35a0af7bc6ea5a1253859eac1ebd8ff75016645035f350303c07d123",
-    "source_content_hash": "1c03df1f947fcf6a7823430cfd766201361f03e862d2f33310b0663c8c7cfff5",
-    "model": "k3.1-pro-highspeed",
+    "input_hash": "2af8427354197501950b64d87edbd0c634ac104de3a0c38639c217915378374c",
+    "source_content_hash": "5dd7ab64839bdd2460819d814887fd50f2cd3c0364bc56c9f520e0f681657cba",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-12-11T03:27:10+00:00",
+    "checked_at": "2026-12-15T06:27:46+00:00",
     "result": {
       "article_id": "4f1e76d04dfc68cdcb7b",
       "tags": [
@@ -205391,10 +205391,10 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "We find that GPT-6.2 Astra repeatedly matches or approaches expert performance when reconstructing density maps from raw movies, using only a simple Python environment, with no cryo-EM software or network access.",
-        "life-sciences": "Agents are tested on samples spanning every class of symmetry, ranging from membrane proteins and amyloid fibrils to viruses and ribosomes, with masses varying between 40 kDa to 8 MDa assemblies."
+        "llm": "CryoAnalysisBench, a benchmark that assesses AI agents’ ability",
+        "life-sciences": "ranging from membrane proteins and amyloid fibrils to viruses and ribosomes,"
       },
-      "reason": "The report evaluates autonomous language-model agents on cryo-EM reconstruction and atomic protein-model building, with detailed agent trajectories, grading methods, and biological complexes. Its primary application is structural-biology research, so both llm and life-sciences apply; it is not a general workplace-productivity article."
+      "reason": "Primary purpose is evaluating GPT-6.2 agents on cryo-EM structural biology tasks, with detailed capability/evaluation analysis of the models (reasoning, tool use, code writing, trajectory analysis), supporting llm. The benchmark's subject matter is macromolecular structure determination and atomic model building, a substantial biological research application, supporting life-sciences; it is computational, not clinical. Productivity is excluded since no workplace workflow is the focus."
     }
   },
   "ce104c167692f209a0d3": {
