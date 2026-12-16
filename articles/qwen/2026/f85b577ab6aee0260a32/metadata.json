@@ -13,37 +13,40 @@
   ],
   "feed_published_at": "2026-09-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:32+00:00",
+  "last_attempt_at": "2026-12-16T10:17:21+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3.8-livetranslate",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "API Demo\nSimultaneous interpretation is not only about translating fast — it must also hear clearly and translate accurately. Qwen3.8-LiveTranslate rebuilds real-time simultaneous interpretation with an Interleave architecture, improving faithfulness, fluency, and conciseness across the board, while average lagging (LAAL) drops from 2.8 seconds to 2.3 seconds. We want simultaneous interpretation to convey not only language but also the people and context behind a conversation. Building on support for 60 languages, Qwen3.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Omnilingua-Bench"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Omnilingua-Bench",
+      "label": "Omnilingua-MSpeaker"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-09-18",
   "content_hash": "94bd34fccdbc99d2b870746f9a73de46468a52a7f43e170372850fa3c92874bd",
-  "word_count": 2197,
+  "word_count": 2778,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3.8-livetranslate",
-  "last_checked_at": "2026-11-16T07:13:35+00:00",
+  "last_checked_at": "2026-12-16T10:17:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Qwen3.8-LiveTranslate adopts a Hybrid-MoE-based Thinker–Talker two-module design, connecting streaming understanding, text output, and speech generation through interleaving.",
-    "productivity": "Below is a complete real-time interpretation client example: it captures microphone audio, streams it to the server, and receives and plays back the translation."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/f85b577ab6aee0260a32",
-  "classification_input_hash": "62be2ff140abdca3c1b92bf3b1592ad3ee275ee6ae2237f8026cd1bc54dfe6f9",
   "aliases": [],
   "source_identity": "qwen:qwen3.8-livetranslate",
   "source_language": "en-US"

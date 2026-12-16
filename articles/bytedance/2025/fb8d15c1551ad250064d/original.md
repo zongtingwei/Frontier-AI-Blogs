@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available
 
-# Tech Report of Seedance 1.0 Is Now Publicly Available
-
-Date
-
-2025-06-11
-
-Category
-
-Visual
-
 **The ByteDance Seed team has officially released Seedance 1.0, its foundation model for video generation**
 
 Seedance 1.0 can generate high-quality 1080p videos from text and image inputs, with seamless multi-shot transitions, excellent motion stability, and high visual naturalness.
@@ -44,13 +34,11 @@ Prompt: A model in a black backless dress elegantly walks on a striking red runw
 
 **According to the results from Artificial Analysis, a third-party benchmarking platform, Seedance 1.0 ranks first on both the text-to-video (T2V) and image-to-video (I2V) leaderboards.**
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbsyahe7.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbsyahe7.png) 
 
 Artificial Analysis video arena leaderboard (T2V)
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbsycad5.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbsycad5.png) 
 
 Artificial Analysis video arena leaderboard (I2V)
 
@@ -60,13 +48,11 @@ We developed a comprehensive benchmark for video generation, which comprises 300
 
 As shown in the following figures, Seedance 1.0 demonstrates strong performance across these dimensions, particularly in key capabilities such as generating motions and following instructions, ranking among the top in the industry. Seedance 1.0 also stands out in terms of inference speed and user satisfaction.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbsyemuk.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbsyemuk.jpeg) 
 
 Text-to-video evaluation
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbsyh3o1.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbsyh3o1.jpeg) 
 
 Image-to-video evaluation
 
@@ -81,8 +67,7 @@ During the R&D of Seedance 1.0, we surveyed filmmakers to collect real-world nee
 
 In terms of data curation, we collected video data from diverse sources and generated video captions. Through multi-stage filtering and balancing, we improved the model's ability to understand subjects, actions, scenes, and styles in videos, as well as prompts, helping it generate more detailed and accurate outputs.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mbt0c7rh.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mbt0c7rh.jpeg) 
 
 Data processing in Seedance 1.0
 
@@ -104,8 +89,7 @@ This model adopts a dense caption style integrating dynamic and static features.
 
 Through efficient architecture design, interleaved multimodal positional encoding, and multi-task unified modeling, Seedance 1.0 natively supports multi-shot video generation and can handle both T2V and I2V tasks in a single model.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mbt0a5fw.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mbt0a5fw.jpeg) 
 
 Pre-training framework of Seedance 1.0
 
@@ -159,8 +143,7 @@ Notably, our approach applies RLHF directly to the accelerated refiner model, ef
 
 As shown in the following figures, when the number of iterations increases, video-tailored RLHF optimization strategies, coupled with dimension-specific reward models, enable comprehensive improvements of the model's capabilities across diverse dimensions.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mbt21b1p.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mbt21b1p.png) 
 
 The reward curves show that the values across diverse reward models all exhibit a stable and consistent upward trend during the base model and Refiner RLHF process.
 

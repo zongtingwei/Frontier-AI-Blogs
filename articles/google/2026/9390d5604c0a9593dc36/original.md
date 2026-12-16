@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html
 
-November 4, 2026
-
-# Educators can now add Guided Learning to assignments in Google Classroom to help students get extra support
-
 Building on our [announcement](https://blog.google/products-and-platforms/products/education/iste-2026-educator-updates/) earlier this year, a new Google Classroom integration that lets teachers add [Guided Learning](https://services.google.com/fh/files/misc/classroom_guidedlearning_guide.pdf) to any assignment is now rolling out globally in all Gemini-supported languages. Guided Learning is a mode in the Gemini app designed to help students deepen their understanding with step-by-step guidance, rather than giving the answer. Similar to how teachers can [assign Gemini Notebooks in Classroom](https://workspaceupdates.googleblog.com/2025/09/educators-create-gems-notebooks-google-classroom.html), this feature enables educators to embed structured and curriculum-informed AI-guided sessions directly into their lesson plans while maintaining visibility into student progress.
 
 **Key benefits:**

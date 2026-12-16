@@ -13,35 +13,48 @@
   ],
   "feed_published_at": "2026-04-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:03+00:00",
+  "last_attempt_at": "2026-12-16T10:17:31+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3.6-35b-a3b",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "QWEN STUDIO HUGGING FACE MODELSCOPE DISCORD\nFollowing the launch of Qwen3.6-Plus, we are excited to open-source Qwen3.6-35B-A3B — a sparse yet remarkably capable mixture-of-experts (MoE) model with 35 billion total parameters and only 3 billion active parameters. Despite its efficiency, Qwen3.6-35B-A3B delivers outstanding agentic coding performance, surpassing its predecessor Qwen3.5-35B-A3B by a wide margin and rivaling much larger dense models such as Qwen3.5-27B and Gemma4-31B. Still supporting both multimodal thinking and non-thinking modes, Qwen3.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+      "label": "Hugging Face"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-04-15",
   "content_hash": "b2a025918ba761cebc6bbe5e83c8560a4152d14fcd34c71df947fdcaa2a31dda",
-  "word_count": 2147,
+  "word_count": 2370,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3.6-35b-a3b",
-  "last_checked_at": "2026-11-16T08:39:05+00:00",
+  "last_checked_at": "2026-12-16T10:17:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a sparse yet remarkably capable mixture-of-experts (MoE) model with 35 billion total parameters and only 3 billion active parameters"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:05+00:00",
   "content_updated_at": "2026-11-16T08:39:05+00:00",
   "path": "articles/qwen/2026/763fc5b73a10c4ae65ef",
-  "classification_input_hash": "9242f08722837273920ab22038f9f54d83e68299e0b6ab3d8ebb323318583f4b",
   "aliases": [],
   "source_identity": "qwen:qwen3.6-35b-a3b",
   "source_language": "en-US"

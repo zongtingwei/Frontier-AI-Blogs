@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched
 
-# Built on Seed1.6-Flash, Seed-1.6-Embedding Launched
-
-Date
-
-2025-06-28
-
-Category
-
-Foundation models
-
 We launched Seed-1.6-Embedding, a powerful embedding model built on Seed1.6-Flash. It stands out with the following key features:
 
 - **Multimodal Hybrid Retrieval**: Supports hybrid retrieval among text, image, and video modalities.
@@ -26,8 +16,7 @@ We launched Seed-1.6-Embedding, a powerful embedding model built on Seed1.6-Flas
 
 The model architecture is based on Seed1.6-Flash, which fully preserves and enhances the model's multimodal understanding capabilities for text, images, videos, and mixed modalities. It is based on a dual-tower structure, with the embedding vector extracted corresponding to the last hidden layer vector of the \[EOS\] token.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymct5lyoa.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymct5lyoa.png) 
 
 ## Training Method
 
@@ -57,8 +46,7 @@ In the authoritative leaderboards that best reflect the model's generalization a
 
 C-MTEB (Chinese)
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymct6e22m.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymct6e22m.jpeg) 
 
 \*Results until June 28th
 
@@ -66,8 +54,7 @@ C-MTEB (Chinese)
 
 MMEB-V2
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymct6fijt.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymct6fijt.jpeg) 
 
 \*Results until June 28th
 

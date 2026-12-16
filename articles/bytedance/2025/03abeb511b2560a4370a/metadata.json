@@ -16,7 +16,7 @@
   ],
   "feed_published_at": "2025-06-25",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:15+00:00",
+  "last_attempt_at": "2026-12-16T10:17:49+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6",
   "description": "Introduction to Techniques Used in Seed1.6",
@@ -25,26 +25,21 @@
   "resource_links": [],
   "language": "en",
   "page_published_at": "2025-06-25",
-  "content_hash": "2e867fa5ee0c8e49c32577c7443685ec63f62028c37a5e2d47f13a91fa34c670",
-  "word_count": 1722,
+  "content_hash": "b82d73e001ecf5b2ca23ec0f83b0fbbd3dc2eb0ea5eac798b47516108d87839c",
+  "word_count": 2020,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6",
-  "last_checked_at": "2026-11-16T08:39:18+00:00",
+  "last_checked_at": "2026-12-16T10:17:51+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Seed1.6 was pre-trained using 23B active parameters and 230B total parameters. It incorporated multimodal capabilities"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:18+00:00",
-  "content_updated_at": "2026-11-16T08:39:18+00:00",
+  "content_updated_at": "2026-12-16T10:17:51+00:00",
   "path": "articles/bytedance/2025/03abeb511b2560a4370a",
-  "classification_input_hash": "e87e776586aa0e38eb1138edfdbaae63c7b31e98dfbb75a6c9e9fe15d8d044e0",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/seed1-6-系列模型技术介绍"
   ],

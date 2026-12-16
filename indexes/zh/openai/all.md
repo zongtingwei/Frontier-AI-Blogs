@@ -2,14 +2,14 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,594 篇中文摘要。
+共 1,592 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 711 |
-| [2025](#2025) | 367 |
+| [2025](#2025) | 365 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
 | [2022](#2022) | 37 |
@@ -1015,7 +1015,7 @@
 ## 2025
 
 <details>
-<summary>查看 367 篇博客</summary>
+<summary>查看 365 篇博客</summary>
 
 <details>
 <summary><strong>2025-12（1–25 / 45）</strong> · 25 篇</summary>
@@ -1198,7 +1198,7 @@
 </details>
 
 <details>
-<summary><strong>2025-09（1–25 / 42）</strong> · 25 篇</summary>
+<summary><strong>2025-09（1–25 / 40）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1231,11 +1231,10 @@
 </details>
 
 <details>
-<summary><strong>2025-09（26–42 / 42）</strong> · 17 篇</summary>
+<summary><strong>2025-09（26–40 / 40）</strong> · 15 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;09&#8209;16 | [逐步构建年龄预测机制](../../../articles/openai/2025/d63866e4506b41f8fd70/README.md) | [↗](https://openai.com/index/building-towards-age-prediction) |
 | 2025&#8209;09&#8209;16 | [Stargate UK：面向英国的主权 AI 算力合作计划](../../../articles/openai/2025/72a8c49bfa9b83f2deef/README.md) | [↗](https://openai.com/index/introducing-stargate-uk) |
 | 2025&#8209;09&#8209;15 | [OpenAI 发布 ChatGPT 消费者使用大规模研究](../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) |
 | 2025&#8209;09&#8209;15 | [Codex 升级：引入 GPT-5-Codex 与跨环境开发协作](../../../articles/openai/2025/6deeebce1719b9f21b32/README.md) | [↗](https://openai.com/index/introducing-upgrades-to-codex) |
@@ -1251,7 +1250,6 @@
 | 2025&#8209;09&#8209;05 | [语言模型为什么会产生幻觉](../../../articles/openai/2025/39305e45dcf4de610481/README.md) | [↗](https://openai.com/index/why-language-models-hallucinate) |
 | 2025&#8209;09&#8209;04 | [通过 AI 扩大经济机会](../../../articles/openai/2025/4690a2698fd8d45ecae3/README.md) | [↗](https://openai.com/index/expanding-economic-opportunity-with-ai) |
 | 2025&#8209;09&#8209;02 | [OpenAI 拟收购 Statsig，并任命 Vijaye Raji 为应用业务 CTO](../../../articles/openai/2025/79440eebb342cda2f46f/README.md) | [↗](https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig) |
-| 2025&#8209;09&#8209;02 | [面向所有用户改进 ChatGPT 支持体验的计划](../../../articles/openai/2025/4955eca90327b60ac28f/README.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) |
 
 </details>
 

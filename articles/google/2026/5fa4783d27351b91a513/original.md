@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html
 
-November 10, 2026
-
-# Pause and schedule automated workflows with the new “Wait until” step in Workspace Studio
-
 To give teams greater control over the timing and pacing of their automated workflows, we are introducing a new **“Wait until”** step in Google Workspace Studio flows. With this new flow control step, users can pause a flow at any point in its execution—including inside conditional branches (Check if) and loops (Repeat for each)—and automatically resume it at a specified future date and time or after a set duration (up to 14 days).
 
 Previously, multi-stage workflows that required time delays—such as sending a follow-up email a few days after a customer meeting, spacing out onboarding reminders, or waiting until Monday morning to post a team digest in Google Chat—had to be split across separate scheduled flows. The Wait until step lets you build and manage these end-to-end sequences within a single flow without writing code.

@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html
 
-October 28, 2026
-
-# Apply compact form layout for pivot tables in Google Sheets
-
 Google Sheets now supports compact form layout for pivot tables, which keeps multi-level pivot tables readable while reducing excessive horizontal scrolling. You can choose a layout directly from the pivot table editor:
 
 - **Outline form:** each row field is displayed in its own column

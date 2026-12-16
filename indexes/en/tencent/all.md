@@ -37,7 +37,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;16 | [Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.en.md) | [↗](https://hunyuan.tencent.com/hy4-flash) | [Chinese](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) |
 | 2026&#8209;11&#8209;16 | [Tencent Launches Hy4 flash to Power High-Speed, Cost-Efficient AI Deployment for Everyday Workflows](../../../articles/tencent/2026/19db43d163782f109961/README.en.md) | [↗](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows) | [Chinese](../../../articles/tencent/2026/19db43d163782f109961/README.md) |
 | 2026&#8209;11&#8209;04 | [Tencent Launches Hy4, Joining the Ranks of the World&#x27;s Leading Open-Source AI Models](../../../articles/tencent/2026/b537afdfa7640c368142/README.en.md) | [↗](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models) | [Chinese](../../../articles/tencent/2026/b537afdfa7640c368142/README.md) |
-| 2026&#8209;11&#8209;04 | [Introducing Hy4](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.en.md) | [↗](https://hunyuan.tencent.com/hy4) | [Chinese](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) |
+| 2026&#8209;11&#8209;04 | [Introducing Hy4](../../../articles/tencent/2026/28ee44f671f2b5ae5145/original.md) | [↗](https://hunyuan.tencent.com/hy4) | — |
 | 2026&#8209;11&#8209;02 | [Hyra 2.0: The Next Step for Auto Research](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.en.md) | [↗](https://hunyuan.tencent.com/hyra2) | [Chinese](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) |
 
 </details>

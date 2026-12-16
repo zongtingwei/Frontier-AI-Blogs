@@ -13,35 +13,50 @@
   ],
   "feed_published_at": "2026-09-03",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:32+00:00",
+  "last_attempt_at": "2026-12-16T10:17:24+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen-drive-1.0",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "Paper GitHub Hugging Face Model Scope\nIntroduction We introduce Qwen-Drive-1.0, the first vision-language foundation model for autonomous driving that unifies 3D perception and visual question answering at the pretraining stage and further extends to motion planning, while keeping the pretrained VLM architecture entirely untouched. Built on the natively multimodal Qwen3.5-4B, it attaches two external modules. A BEV perception head serves as an explicit, inspectable 3D probe, jointly performing 3D object detection, semantic occupancy prediction, and BEV map segmentation, and a Planning Expert generates future ego trajectories through flow matching.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2609.00111",
+    "https://github.com/QwenLM/Qwen-Drive-1.0",
+    "https://huggingface.co/Qwen/Qwen-Drive-1.0-4B"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2609.00111",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Drive-1.0",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen-Drive-1.0-4B",
+      "label": "Hugging Face"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-09-03",
   "content_hash": "a04469722953884c8a8971fcfea271fae2b25b756b3b07dfe95205bbffdfbe65",
-  "word_count": 1518,
+  "word_count": 1612,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen-drive-1.0",
-  "last_checked_at": "2026-11-16T07:13:35+00:00",
+  "last_checked_at": "2026-12-16T10:17:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "A shared vision encoder and VLM process single-view and multi-view driving images, temporal image sequences, and general images."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/7b407445d69b4fc897ac",
-  "classification_input_hash": "68e05c24ca2ffb3a305f7871ab891d26d6b497778b9f5105f01cf7b1a97c429e",
   "aliases": [],
   "source_identity": "qwen:qwen-drive-1.0",
   "source_language": "en-US"

@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html
 
-November 5, 2026
-
-# Get actionable insights with Gemini in Google Forms
-
 Making sense of form responses and figuring out what to do next can take time, especially when you're working through many responses across multiple questions. Today, we're introducing actionable insights in Google Forms, which uses Gemini to analyze your form responses, uncover key trends, and recommend next steps so you can act on your results faster.
 
 With this launch, you can generate insights directly from the **Responses** tab of your form. Gemini analyzes your responses by writing and running Python code, so findings like counts, percentages, and comparisons are grounded in your actual response data. Gemini spots patterns and cross-question correlations to reveal how different answers connect. Finally, Gemini summarizes the most important takeaways and suggests recommended next steps.

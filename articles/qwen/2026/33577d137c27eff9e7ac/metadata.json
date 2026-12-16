@@ -13,35 +13,45 @@
   ],
   "feed_published_at": "2026-09-03",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:33+00:00",
+  "last_attempt_at": "2026-12-16T10:17:24+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=e-commerce-bench",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "PAPER GITHUB PROJECT\nAgent benchmarks over the past few years have mostly followed one pattern. A goal is handed to the model, and the model tries to reach it within a bounded number of turns, whether that means finding the treasure in a maze, producing a report, or fixing a piece of code. Performance is then scored on the quality of the deliverable or on how much of the task got done, and evaluations of this kind usually come with a well-defined natural stopping point.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2608.30730",
+    "https://github.com/QwenLM/E-CommerceBench"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2608.30730",
+      "label": "PAPER"
+    },
+    {
+      "url": "https://github.com/QwenLM/E-CommerceBench",
+      "label": "GITHUB"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-09-03",
   "content_hash": "c67493f0de91eb7cea759db09b0bf2e52477d22c8a1a3d4bd10e11098ec24078",
-  "word_count": 2414,
+  "word_count": 2731,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=e-commerce-bench",
-  "last_checked_at": "2026-11-16T07:13:35+00:00",
+  "last_checked_at": "2026-12-16T10:17:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "We ran five complete episodes for each of 18 models. From the same ¥100,000 start, the outcomes come out orders of magnitude apart."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/33577d137c27eff9e7ac",
-  "classification_input_hash": "86be14127d9a8db9454dd6bb61f122f330f48b54379c9c8916d4b070908f404b",
   "aliases": [],
   "source_identity": "qwen:e-commerce-bench",
   "source_language": "en-US"

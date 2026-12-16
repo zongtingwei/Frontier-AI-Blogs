@@ -13,39 +13,63 @@
   ],
   "feed_published_at": "2026-08-26",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:33+00:00",
+  "last_attempt_at": "2026-12-16T10:17:24+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
-  "description": null,
-  "author": null,
+  "description": "HUGGING FACE MODELSCOPE TECH REPORT FLASHQLA DISCORD\nIntroduction In this release we are opening the weights of Qwen3.8-Flash-Next, a multimodal MoE model that also serves as an early preview of the architecture used in Qwen4. It plays the same role that Qwen3-Next played for Qwen3.5: the hybrid Gated DeltaNet + Gated Attention design introduced at that time has since been used across the Qwen3.5, Qwen3.6, Qwen3.7 and Qwen3.8 series. We are again releasing the architectural changes early, so that the community can examine them before the full Qwen4 model family is built on top of them.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
   "resources": [
-    "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf"
+    "https://github.com/QwenLM/FlashQLA",
+    "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
+    "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+    "https://huggingface.co/collections/Qwen/qwen38-flash-next"
   ],
-  "resource_links": [],
-  "language": "en",
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
+      "label": "TECH REPORT"
+    },
+    {
+      "url": "https://github.com/QwenLM/FlashQLA",
+      "label": "FLASHQLA"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
+      "label": "technical report"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen38-flash-next",
+      "label": "HuggingFace"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-08-26",
   "content_hash": "da9f0ce01e899d0996b908fa17e68ef3a76c17a724b69334aee9c747de3a041b",
-  "word_count": 3598,
+  "word_count": 4187,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
-  "last_checked_at": "2026-11-16T07:13:36+00:00",
+  "last_checked_at": "2026-12-16T10:17:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Qwen3.8-Flash-Next upgrades the model systematically along four aspects — **attention, residual, embedding and optimization**",
-    "productivity": "In the following, you can explore how to call the QwenCloud API and integrate Qwen3.8-Flash-Next into agentic systems and coding assistants."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:36+00:00",
   "content_updated_at": "2026-11-16T07:13:36+00:00",
   "path": "articles/qwen/2026/b90ce025dc5cb9815d0d",
-  "classification_input_hash": "741b76533d4f4740203ed3de4bd59486d99ab9c604f7a72308fd29781260e474",
   "aliases": [],
   "source_identity": "qwen:qwen3.8-flash-next",
   "source_language": "en-US"

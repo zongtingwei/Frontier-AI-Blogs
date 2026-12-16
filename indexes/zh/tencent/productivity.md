@@ -2,20 +2,20 @@
 
 [腾讯混元 博客索引](README.md) · [全部博客](all.md) · [English](../../en/tencent/productivity.md)
 
-共 19 篇中文摘要。
+共 18 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 17 |
+| [2026](#2026) | 16 |
 | [2025](#2025) | 1 |
 | [2024](#2024) | 1 |
 
 ## 2026
 
 <details>
-<summary>查看 17 篇博客</summary>
+<summary>查看 16 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 篇</summary>
@@ -27,14 +27,13 @@
 </details>
 
 <details>
-<summary><strong>2026-11</strong> · 5 篇</summary>
+<summary><strong>2026-11</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;16 | [腾讯 Hy4 flash 发布：主打性价比的日常生产力多模态模型](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
 | 2026&#8209;11&#8209;16 | [腾讯发布 Hy4 flash：面向日常办公的高速低成本模型](../../../articles/tencent/2026/19db43d163782f109961/README.md) | [↗](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows) |
 | 2026&#8209;11&#8209;04 | [腾讯发布开源大模型 Tencent Hy4](../../../articles/tencent/2026/b537afdfa7640c368142/README.md) | [↗](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models) |
-| 2026&#8209;11&#8209;04 | [腾讯发布开源模型 Hy4：新增视觉与计算机操作能力](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) | [↗](https://hunyuan.tencent.com/hy4) |
 | 2026&#8209;11&#8209;02 | [Hyra 2.0：从解题到造工具的自动化研究系统](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) | [↗](https://hunyuan.tencent.com/hyra2) |
 
 </details>

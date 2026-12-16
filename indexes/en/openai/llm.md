@@ -2,14 +2,14 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**857 blog posts** · English summaries and archived originals
+**856 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
 | [2026](#2026) | 383 |
-| [2025](#2025) | 191 |
+| [2025](#2025) | 190 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
 | [2022](#2022) | 34 |
@@ -591,7 +591,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 191 blog posts</summary>
+<summary>View 190 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 23 blog posts</summary>
@@ -693,7 +693,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2025-09</strong> · 19 blog posts</summary>
+<summary><strong>2025-09</strong> · 18 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -715,7 +715,6 @@ Expand a year, then a month to view blog posts.
 | 2025&#8209;09&#8209;12 | [Developer notes on the Realtime API](../../../articles/openai/2025/49c849cc25b12fc1e3a1/README.en.md) | [↗](https://developers.openai.com/blog/realtime-api) | [Chinese](../../../articles/openai/2025/49c849cc25b12fc1e3a1/README.md) |
 | 2025&#8209;09&#8209;09 | [SafetyKit scales risk agents with OpenAI&#x27;s most capable models](../../../articles/openai/2025/687d02cff737b9059cad/README.en.md) | [↗](https://openai.com/index/safetykit) | [Chinese](../../../articles/openai/2025/687d02cff737b9059cad/README.md) |
 | 2025&#8209;09&#8209;05 | [Why language models hallucinate](../../../articles/openai/2025/39305e45dcf4de610481/README.en.md) | [↗](https://openai.com/index/why-language-models-hallucinate) | [Chinese](../../../articles/openai/2025/39305e45dcf4de610481/README.md) |
-| 2025&#8209;09&#8209;02 | [Building more helpful ChatGPT experiences for everyone](../../../articles/openai/2025/4955eca90327b60ac28f/README.en.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) | [Chinese](../../../articles/openai/2025/4955eca90327b60ac28f/README.md) |
 
 </details>
 

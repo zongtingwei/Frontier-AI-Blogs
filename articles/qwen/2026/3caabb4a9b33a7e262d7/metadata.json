@@ -13,31 +13,45 @@
   ],
   "feed_published_at": "2026-06-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:59+00:00",
+  "last_attempt_at": "2026-12-16T10:17:29+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen-robotmanip",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "GitHub Paper\nQwen-Omni × Qwen-RobotManip — Qwen-Omni observes the scene, randomly proposes manipulation tasks via speech, and judges execution in real time. Each video shows Qwen-RobotManip completing tasks on the fly with no pre-defined task list, demonstrating open-ended instruction following and generalization.\nQwen-RobotManip is validated across various real-robot platforms and tasks, demonstrating strong generalization to novel scenes, unseen language instructions, and cross-embodiment transfer.\nView Real-World Evaluation Gallery Foundation models in language and multimodality have achieved remarkable generalization because heterogeneous data sources can be aligned under a unified formulation, and abundant low-cost internet data allows diverse training signals to reinforce one another at scale.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen-RobotManip",
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotManip.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen-RobotManip",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotManip.pdf",
+      "label": "Paper"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-06-16",
   "content_hash": "7184f70e471bdd4f5185b8c39ddd0b772f841878fb475af4945aca8b86fbaaec",
-  "word_count": 3030,
+  "word_count": 3375,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen-robotmanip",
-  "last_checked_at": "2026-11-16T08:39:01+00:00",
+  "last_checked_at": "2026-12-16T10:17:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:01+00:00",
   "content_updated_at": "2026-11-16T08:39:01+00:00",
   "path": "articles/qwen/2026/3caabb4a9b33a7e262d7",
-  "classification_input_hash": "3c6748f3c4fcaf3a421d1a56cd11620b6652c7fbf034a7ef6ec1a18a86470de9",
   "aliases": [],
   "source_identity": "qwen:qwen-robotmanip",
   "source_language": "en-US"

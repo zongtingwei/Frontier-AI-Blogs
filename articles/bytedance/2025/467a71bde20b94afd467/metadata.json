@@ -15,7 +15,7 @@
   ],
   "feed_published_at": "2025-05-19",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:17+00:00",
+  "last_attempt_at": "2026-12-16T10:17:52+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated",
   "description": "Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated",
@@ -41,26 +41,21 @@
   ],
   "language": "en",
   "page_published_at": "2025-05-19",
-  "content_hash": "26765ddea94ec9e03beae1b2f8a8b28303ab2ccecffc8af9ada1976e97bf15db",
-  "word_count": 1603,
+  "content_hash": "88d45d2dd5b39bd3bfe66033fac0f0ca1ab7cfda15c3ec61bc0bbf8973d5fbf2",
+  "word_count": 1993,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated",
-  "last_checked_at": "2026-11-16T08:39:19+00:00",
+  "last_checked_at": "2026-12-16T10:17:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Seed-Coder, a family of open-source code models of 8B size trained on the pipeline, excels in code generation and code completion tasks"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:19+00:00",
-  "content_updated_at": "2026-11-16T08:39:19+00:00",
+  "content_updated_at": "2026-12-16T10:17:53+00:00",
   "path": "articles/bytedance/2025/467a71bde20b94afd467",
-  "classification_input_hash": "d21470b58788cdc093e8e676d850733c3d40d08b38e4e53e18162e0efed4824f",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/seed-coder-开源代码模型发布-依托-llm-构建代码数据"
   ],

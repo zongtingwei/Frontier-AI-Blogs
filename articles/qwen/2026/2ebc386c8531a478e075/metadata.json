@@ -13,33 +13,40 @@
   ],
   "feed_published_at": "2026-06-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:59+00:00",
+  "last_attempt_at": "2026-12-16T10:17:29+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen-robotworld",
-  "description": null,
-  "author": null,
+  "description": "Paper Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize across embodiments.\nQwen-RobotWorld bridges this gap by treating natural language as a universal action interface.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
   "resources": [
     "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotWorld.pdf"
   ],
-  "resource_links": [],
-  "language": "en",
+  "resource_links": [
+    {
+      "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotWorld.pdf",
+      "label": "Paper"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-06-16",
   "content_hash": "f619684260d4fc412ff0f268721529f1677a02f2f2eb7481896a244b426cb0d2",
-  "word_count": 2469,
+  "word_count": 2492,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen-robotworld",
-  "last_checked_at": "2026-11-16T08:39:01+00:00",
+  "last_checked_at": "2026-12-16T10:17:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:01+00:00",
   "content_updated_at": "2026-11-16T08:39:01+00:00",
   "path": "articles/qwen/2026/2ebc386c8531a478e075",
-  "classification_input_hash": "11beb58fee46e38cd81ac2b4770be70573f2dc2dd5c95ebf423a858e13c81edd",
   "aliases": [],
   "source_identity": "qwen:qwen-robotworld",
   "source_language": "en-US"

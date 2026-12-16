@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-15T10:05:53.995Z",
   "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
   "published_at": "2026-06-22",
-  "last_attempt_at": "2026-11-16T08:40:30+00:00",
+  "last_attempt_at": "2026-12-16T10:17:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/patch-the-planet",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "1d3d08a5e3581458390ec21f7174ad35f372fcab619d4e6b61a626bec3276118",
-  "word_count": 1640,
+  "word_count": 1868,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/patch-the-planet",
-  "last_checked_at": "2026-11-16T08:40:32+00:00",
+  "last_checked_at": "2026-12-16T10:17:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

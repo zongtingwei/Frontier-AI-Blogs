@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:30.581Z",
   "title": "Airbnb widens access to GPT‑6 Astra and OpenAI frontier models",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-11-16T08:39:59+00:00",
+  "last_attempt_at": "2026-12-16T10:17:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/airbnb-gpt-6-astra",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "3226cdd2e2155dfb645d2779ee4118c83190ed657396e289ed473976b3f5f2f1",
-  "word_count": 383,
+  "word_count": 416,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/airbnb-gpt-6-astra",
-  "last_checked_at": "2026-11-16T08:40:02+00:00",
+  "last_checked_at": "2026-12-16T10:17:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

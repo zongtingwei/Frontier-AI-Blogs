@@ -11,41 +11,37 @@
     "https://seed.bytedance.com/en/blog_list/audio",
     "https://seed.bytedance.com/en/research"
   ],
-  "title": "SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction",
-  "last_attempt_at": "2026-11-16T07:13:38+00:00",
+  "title": "SeedRealtime Audio-Visual Full-Duplex LLM Released\nToward Omni-Modal Natural Interaction",
+  "last_attempt_at": "2026-12-16T10:17:25+00:00",
   "published_at": "2026-08-05",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
-  "description": "SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction",
+  "description": "SeedRealtime Audio-Visual Full-Duplex LLM ReleasedToward Omni-Modal Natural Interaction",
   "author": null,
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "243d35372e679dc14eda67a11d1af780bd87a53985dc957d78bc55527341f5df",
-  "word_count": 1807,
+  "content_hash": "728bcd65690692433e6b6280390317fe26f299924519b93befa40ac37d039caa",
+  "word_count": 1859,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
-  "last_checked_at": "2026-11-16T07:13:39+00:00",
+  "last_checked_at": "2026-12-16T10:17:25+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "SeedRealtime's core breakthrough is unifying sound, vision, timing, and expression within a single end-to-end model."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:39+00:00",
-  "content_updated_at": "2026-11-16T07:13:39+00:00",
+  "content_updated_at": "2026-12-16T10:17:25+00:00",
   "path": "articles/bytedance/2026/224e4317fdc621e9f6a5",
-  "classification_input_hash": "ab487e1c9eff2e489fdee6b9680b316ea98b2e2c8450036a2d9dd4db802b17f8",
   "feed_published_at": "2026-08-05",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/seedrealtime-音视频全双工大模型发布-走向全模态自然交互"
   ],
   "source_identity": "seed:1785893583524",
-  "source_language": "en"
+  "source_language": "en",
+  "page_published_at": "2026-08-05"
 }

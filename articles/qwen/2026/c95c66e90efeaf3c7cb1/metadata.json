@@ -13,35 +13,79 @@
   ],
   "feed_published_at": "2026-06-23",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:58+00:00",
+  "last_attempt_at": "2026-12-16T10:17:28+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen-agentworld",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "PAPER GITHUB HUGGING FACE MODELSCOPE\nToday we release Qwen-AgentWorld, a native language world model that simulates agent environments across seven domains:\nNative world modeling: environment modeling is the training objective from continual pre-training onward (CPT → SFT → RL), not a post hoc adaptation on top of a general-purpose LLM. Seven domains, one model: a single model simulates text-based (MCP, Search, Terminal, SWE) and GUI-based (Web, OS, Android) environments, with knowledge transferring across domains.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "http://arxiv.org/abs/2606.24597",
+    "https://github.com/QwenLM/Qwen-AgentWorld",
+    "https://github.com/QwenLM/Qwen-AgentWorld#evaluate-on-agentworldbench",
+    "https://github.com/QwenLM/Qwen-AgentWorld/tree/main/eval",
+    "https://github.com/openclaw/openclaw",
+    "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B",
+    "https://huggingface.co/collections/Qwen/qwen-agentworld",
+    "https://huggingface.co/datasets/Qwen/AgentWorldBench"
+  ],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/2606.24597",
+      "label": "PAPER"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-AgentWorld",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen-agentworld",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen-agentworld",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://github.com/openclaw/openclaw",
+      "label": "OpenClaw"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Qwen/AgentWorldBench",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-AgentWorld/tree/main/eval",
+      "label": "eval/eval.py"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-AgentWorld#evaluate-on-agentworldbench",
+      "label": "GitHub README"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-06-23",
   "content_hash": "260188fd0bd8cb4674add40d0d256c31cfd1616499bf0647fca2065c5ff609f1",
-  "word_count": 3314,
+  "word_count": 3792,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen-agentworld",
-  "last_checked_at": "2026-11-16T08:38:59+00:00",
+  "last_checked_at": "2026-12-16T10:17:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "trained end-to-end with environment modeling as the explicit objective from continual pre-training onward"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:38:59+00:00",
   "content_updated_at": "2026-11-16T08:38:59+00:00",
   "path": "articles/qwen/2026/c95c66e90efeaf3c7cb1",
-  "classification_input_hash": "f39cf1c830825bb5579f655915e9b69206bcb03738d4ad4949598780e846a9be",
   "aliases": [],
   "source_identity": "qwen:qwen-agentworld",
   "source_language": "en-US"

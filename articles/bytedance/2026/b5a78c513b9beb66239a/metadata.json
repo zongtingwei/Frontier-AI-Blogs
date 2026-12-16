@@ -13,7 +13,7 @@
     "https://seed.bytedance.com/en/research"
   ],
   "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
-  "last_attempt_at": "2026-11-16T07:13:39+00:00",
+  "last_attempt_at": "2026-12-16T10:17:27+00:00",
   "published_at": "2026-07-07",
   "date_source": "official_feed",
   "modified_at": null,
@@ -40,30 +40,26 @@
     }
   ],
   "language": "en",
-  "content_hash": "6ca04256a29affe9231eef68bf47370d6d0b00e6b0c723db340b93948b6c1751",
-  "word_count": 1242,
+  "content_hash": "6235632dcf8103cbff0c6491f940c7bab5267acf2b106d961f55b24b63f7c710",
+  "word_count": 1394,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
-  "last_checked_at": "2026-11-16T07:13:41+00:00",
+  "last_checked_at": "2026-12-16T10:17:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Take a 12-hour run on the gravitational-wave task as an example: GPT-5.5 improved its score from 42.8 to 67.0 over 247 scored attempts."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:41+00:00",
-  "content_updated_at": "2026-11-16T07:13:41+00:00",
+  "content_updated_at": "2026-12-16T10:17:29+00:00",
   "path": "articles/bytedance/2026/b5a78c513b9beb66239a",
-  "classification_input_hash": "1e77eff3634c4ed32637b63418a10cda6601f6090693b526e0aa769482191887",
   "feed_published_at": "2026-07-07",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/edgebench-衡量真实世界环境学习-发现新-scaling-law"
   ],
   "source_identity": "seed:1783331213945",
-  "source_language": "en"
+  "source_language": "en",
+  "page_published_at": "2026-07-07"
 }

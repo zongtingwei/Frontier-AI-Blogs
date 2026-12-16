@@ -1,10 +1,6 @@
-# Scale customized AI across your team with skills in Google Workspace and Workspace Studio
+# Scale customized AI across your team with skills in Google Workspace and Workspace Studio 
 
 Source: https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html
-
-November 10, 2026
-
-# Scale customized AI across your team with skills in Google Workspace and Workspace Studio
 
 Following our [initial announcement](https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html) and [recent rollout update](https://workspaceupdates.googleblog.com/2026/10/an-update-on-launch-of-skills-in-gemini-app-and-workspace.html), [skills in Google Workspace](https://studio.workspace.google.com/skills) — reusable, custom instructions that guide Gemini to apply your team’s rules, templates, and reference files — are now rolling out across Google Workspace Studio and Workspace apps. Here’s how to get started:
 

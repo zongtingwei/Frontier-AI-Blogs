@@ -13,35 +13,55 @@
   ],
   "feed_published_at": "2026-01-22",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:07+00:00",
+  "last_attempt_at": "2026-12-16T10:17:37+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3tts-0115",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "Github HuggingFace Huggingface Demo ModelScope Demo Paper\nQwen3-TTS is a series of powerful speech generation capabilities developed by Qwen, offering comprehensive support for voice clone, voice design, ultra-high-quality human-like speech generation, and natural language-based voice control. It provides developers and users with the most extensive set of speech generation features available. Powered by the innovative Qwen3-TTS-Tokenizer-12Hz multi-codebook speech encoder, Qwen3-TTS achieves efficient compression and robust representation of speech signals. This not only fully preserves paralinguistic information and acoustic environmental features but also enables high-speed, high-fidelity speech reconstruction via a lightweight non-DiT architecture.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen3-TTS",
+    "https://github.com/QwenLM/Qwen3-TTS/blob/main/assets/Qwen3_TTS.pdf",
+    "https://huggingface.co/collections/Qwen/qwen3-tts",
+    "https://huggingface.co/spaces/Qwen/Qwen3-TTS"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "label": "Github"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen3-tts",
+      "label": "HuggingFace"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen3-TTS",
+      "label": "Huggingface Demo"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-TTS/blob/main/assets/Qwen3_TTS.pdf",
+      "label": "Paper"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-01-22",
   "content_hash": "a3cf17afd8144f3fa25fef0e6319dc96fc47035945926e3080beef901e3c3cf3",
-  "word_count": 2814,
+  "word_count": 3933,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3tts-0115",
-  "last_checked_at": "2026-11-16T08:39:10+00:00",
+  "last_checked_at": "2026-12-16T10:17:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Powered by the innovative Qwen3-TTS-Tokenizer-12Hz multi-codebook speech encoder, Qwen3-TTS achieves efficient compression and robust representation of speech signals."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:10+00:00",
   "content_updated_at": "2026-11-16T08:39:10+00:00",
   "path": "articles/qwen/2026/50bd4ddf12f9e1570ecf",
-  "classification_input_hash": "c8cfb6796e5856edc0d410b275c9bf2816e9333cf97854658cc8d715773aeab9",
   "aliases": [],
   "source_identity": "qwen:qwen3tts-0115",
   "source_language": "en-US"

@@ -45,9 +45,7 @@ Here are examples of transparent images generated directly from text:
 
 Beyond individual subjects, the model can generate more complex transparent images composed of multiple elements, opening up further possibilities for design and asset creation.
 
-![Transparent compositions with multiple elements (1)](https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen-Image/image2.1/images/example-07.png) 
-
-![Transparent compositions with multiple elements (2)](https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen-Image/image2.1/images/example-08.png?v=cac12076c2cd)
+![Transparent compositions with multiple elements](https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen-Image/image2.1/images/example-07.png)
 
 By unifying generation and editing, Qwen-Image-2.1 also supports editing transparent images directly. For example, it can change a subject’s expression while retaining the transparent background. The input is on the left and the edited result on the right.
 

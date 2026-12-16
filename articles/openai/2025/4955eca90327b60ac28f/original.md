@@ -2,6 +2,10 @@
 
 Source: https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone
 
+# Building more helpful ChatGPT experiences for everyone
+
+Routing sensitive conversations to reasoning models and rolling out Parental Controls within the next month.
+
 Our work to make ChatGPT as helpful as possible is constant and ongoing. We’ve seen people turn to it in the [most difficult of moments](https://openai.com/index/helping-people-when-they-need-it-most/). That’s why we continue to improve how our models recognize and respond to signs of mental and emotional distress, guided by expert input.
 
 This work has already been underway, but we want to proactively preview our plans for the next 120 days, so you won’t need to wait for launches to see where we’re headed. The work will continue well beyond this period of time, but we’re making a focused effort to launch as many of these improvements as possible this year.

@@ -13,37 +13,78 @@
   ],
   "feed_published_at": "2026-09-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:32+00:00",
+  "last_attempt_at": "2026-12-16T10:17:22+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "Qwen3.8-Omni-Flash connects text, image, audio, and video understanding with planning and tool use, bringing native omnimodal perception into audio-visual creation and real-time interaction.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen-Live-Harness",
+    "https://github.com/QwenLM/Qwen-MM-Plugins",
+    "https://github.com/qwenLM/qwen-code",
+    "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8-Omni-Flash/video2note/bicycle-chain-cleaning.en.pdf",
+    "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8-Omni-Flash/video2note/calorimetry-experiment.en.pdf",
+    "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8-Omni-Flash/video2note/cat-claw-trimming.zh.pdf",
+    "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8-Omni-Flash/video2note/newborn-bathing.zh.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen-Live-Harness",
+      "label": "QWEN-LIVE HARNESS"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-MM-Plugins",
+      "label": "QWEN-MM-PLUGINS"
+    },
+    {
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8-Omni-Flash/video2note/bicycle-chain-cleaning.en.pdf",
+      "label": "Download PDF"
+    },
+    {
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8-Omni-Flash/video2note/calorimetry-experiment.en.pdf",
+      "label": "Download PDF"
+    },
+    {
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8-Omni-Flash/video2note/cat-claw-trimming.zh.pdf",
+      "label": "Download PDF"
+    },
+    {
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8-Omni-Flash/video2note/newborn-bathing.zh.pdf",
+      "label": "Download PDF"
+    },
+    {
+      "url": "https://github.com/qwenLM/qwen-code",
+      "label": "Qwen Code"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-MM-Plugins",
+      "label": "Qwen-MM-Plugins"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Live-Harness",
+      "label": "Qwen-Live Harness"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-09-18",
   "content_hash": "b407af5993cb321d65e569a0cb8a60eec03979db6e5f3a91a30784b2ac5caef4",
-  "word_count": 6567,
+  "word_count": 7199,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
-  "last_checked_at": "2026-11-16T07:13:35+00:00",
+  "last_checked_at": "2026-12-16T10:17:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Agentic Omni Understanding enables the model to start from the question, plan its approach, call tools, and progressively locate and verify evidence.",
-    "productivity": "Automated review and iterative correction further condense hours of video into clear, readable documents that are easy to revisit."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/13ef434401cf612b69bb",
-  "classification_input_hash": "525c5f2f9049e6c6683d0809e9085bd57ca276822779637110bb6106976a6f86",
   "aliases": [],
   "source_identity": "qwen:qwen3.8-omni-flash",
   "source_language": "en-US"

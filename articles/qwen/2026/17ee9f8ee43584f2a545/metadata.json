@@ -13,35 +13,60 @@
   ],
   "feed_published_at": "2026-02-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:04+00:00",
+  "last_attempt_at": "2026-12-16T10:17:34+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3.5",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "QWEN CHAT GitHub Hugging Face ModelScope DISCORD\nWe are delighted to announce the official release of Qwen3.5, introducing the open-weight of the first model in the Qwen3.5 series, namely Qwen3.5-397B-A17B. As a native vision-language model, Qwen3.5-397B-A17B demonstrates outstanding results across a full range of benchmark evaluations, including reasoning, coding, agent capabilities, and multimodal understanding, empowering developers and enterprises to achieve significantly greater productivity. Built on an innovative hybrid architecture that fuses linear attention (via Gated Delta Networks) with a sparse mixture-of-experts, the model attains remarkable inference efficiency: although it comprises 397 billion total parameters, just 17 billion are activated per forward pass, optimizing both speed and cost without sacrificing capability.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen3.5",
+    "https://github.com/QwenLM/qwen-code",
+    "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+    "https://huggingface.co/datasets/skylenage/HLE-Verified",
+    "https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/3.5_coding_videos/ai_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen3.5",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/skylenage/HLE-Verified",
+      "label": "https://huggingface.co/datasets/skylenage/HLE-Verified"
+    },
+    {
+      "url": "https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/3.5_coding_videos/ai_report.pdf",
+      "label": "Download PDF"
+    },
+    {
+      "url": "https://github.com/QwenLM/qwen-code",
+      "label": "Qwen Code"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-02-16",
   "content_hash": "170ee331274bf84a94e46a32e8c85cf5367f3e5d76ceecf2f2e4c62ce02c2d63",
-  "word_count": 17420,
+  "word_count": 19085,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3.5",
-  "last_checked_at": "2026-11-16T08:39:08+00:00",
+  "last_checked_at": "2026-12-16T10:17:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Built on an innovative hybrid architecture that fuses linear attention (via Gated Delta Networks) with a sparse mixture-of-experts"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:08+00:00",
   "content_updated_at": "2026-11-16T08:39:08+00:00",
   "path": "articles/qwen/2026/17ee9f8ee43584f2a545",
-  "classification_input_hash": "996662e02df24ac10f857c829e3d51981e53c25ada8989e8b915752b4694d8ba",
   "aliases": [],
   "source_identity": "qwen:qwen3.5",
   "source_language": "en-US"

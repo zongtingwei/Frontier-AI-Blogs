@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html
 
-November 9, 2026
-
-# Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides
-
 We’re making it faster to confirm automatically applied classification labels in Google Drive, Docs, Sheets, and Slides. Previously, files labeled by [AI classification](https://support.google.com/a/answer/12676216) or [default classification rules](https://support.google.com/a/answer/11280938) only showed a **Review** button in the top banner. Now, when a single label is automatically applied, users with permission to modify it see **Accept** and **Edit** buttons directly in the banner.
 
 Selecting **Accept** confirms the label in a single click, while **Edit** opens the Labels side panel to make changes. Users can also confirm the classification from the side panel using the new **Accept label** button. If multiple labels are automatically applied, the banner continues to show **Review** so users can check them in the side panel.

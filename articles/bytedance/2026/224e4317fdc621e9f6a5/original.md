@@ -1,16 +1,7 @@
-# SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction
+# SeedRealtime Audio-Visual Full-Duplex LLM Released
+Toward Omni-Modal Natural Interaction
 
 Source: https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction
-
-# SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction
-
-Date
-
-2026-08-05
-
-Category
-
-Audio
 
 **Today, we are officially launching SeedRealtime, a native audio-visual full-duplex LLM.**
 

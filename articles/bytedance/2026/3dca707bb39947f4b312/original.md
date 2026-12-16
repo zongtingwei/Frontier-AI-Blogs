@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity
 
-# Seed2.1 Officially Released: Advancing AI Productivity
-
-Date
-
-2026-06-23
-
-Category
-
-Foundation models
-
 The Seed model family has always been committed to uncovering users' real needs and unlocking their creativity. Since the launch of Seed2.0, we have tracked ongoing user feedback and observed growing expectations for more reliable responses and consistent model delivery.
 
 Against this backdrop, **we are pleased to introduce the Seed2.1 model family — a new generation of agent-capable models built for real-world productivity.** Designed to solve complex needs across daily life, professional work, and frontier exploration, Seed2.1 was built with continuous input from internal and external users and developers, with optimizations calibrated against real-world use cases. For evaluation, we prioritize model performance in live workflows over static benchmark scores alone.

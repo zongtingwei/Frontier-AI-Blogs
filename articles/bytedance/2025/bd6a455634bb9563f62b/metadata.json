@@ -16,7 +16,7 @@
   ],
   "feed_published_at": "2025-07-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:14+00:00",
+  "last_attempt_at": "2026-12-16T10:17:49+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning",
   "description": "Seed's Open-Source RL Recipe Makes 4B Model Rival 235B on Math Reasoning",
@@ -41,26 +41,21 @@
   ],
   "language": "en",
   "page_published_at": "2025-07-15",
-  "content_hash": "8a4108464bba1e1c7e990720bdb0673a749cf6fb5e192576001fe72c7f30eef1",
-  "word_count": 1763,
+  "content_hash": "aac12ce29857c3dcb5232caec80079d0126c8eade04d96d3c3754873bc91f9ee",
+  "word_count": 2127,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning",
-  "last_checked_at": "2026-11-16T08:39:17+00:00",
+  "last_checked_at": "2026-12-16T10:17:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a novel Reinforcement Learning (RL) training method. This carefully designed scaling RL method enables small models to achieve mathematical reasoning capabilities comparable to super-large models"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:17+00:00",
-  "content_updated_at": "2026-11-16T08:39:17+00:00",
+  "content_updated_at": "2026-12-16T10:17:50+00:00",
   "path": "articles/bytedance/2025/bd6a455634bb9563f62b",
-  "classification_input_hash": "ec44eeb1a2ebfedca1aec6f057bb4f63b2363550b17fe78a3bc2026d3e524f92",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/seed-research-4b-模型数学推理接近-235b-表现-seed-最新强化学习配方全面开源"
   ],

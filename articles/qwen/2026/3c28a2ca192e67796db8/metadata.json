@@ -13,35 +13,93 @@
   ],
   "feed_published_at": "2026-01-08",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:08+00:00",
+  "last_attempt_at": "2026-12-16T10:17:37+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3-vl-embedding",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "In June 2025, we open-sourced the text-oriented Qwen3-Embedding and Qwen3-ReRanker model series, providing best-in-class performance across a variety of downstream tasks, including multilingual text retrieval, clustering, and classification, which have been widely adopted by developers in the community. Today, we are thrilled to announce the release of the Qwen3-VL-Embedding and Qwen3-VL-Reranker series, the newest models in the Qwen family. Built on the recently open-sourced and powerful Qwen3-VL foundation models, these models are specifically engineered for multimodal information retrieval and cross-modal understanding.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen3-VL-Embedding",
+    "https://huggingface.co/blog/QuentinJG/introducing-vidore-v3",
+    "https://huggingface.co/collections/Qwen/qwen3-embedding",
+    "https://huggingface.co/collections/Qwen/qwen3-reranker",
+    "https://huggingface.co/collections/Qwen/qwen3-vl",
+    "https://huggingface.co/collections/Qwen/qwen3-vl-embedding",
+    "https://huggingface.co/collections/Qwen/qwen3-vl-reranker",
+    "https://huggingface.co/collections/jinaai/jinavdr-visual-document-retrieval",
+    "https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard",
+    "https://huggingface.co/spaces/mteb/leaderboard"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen3-embedding",
+      "label": "Qwen3-Embedding"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen3-reranker",
+      "label": "Qwen3-ReRanker"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen3-vl-embedding",
+      "label": "Qwen3-VL-Embedding"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen3-vl-reranker",
+      "label": "Qwen3-VL-Reranker"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen3-vl",
+      "label": "Qwen3-VL"
+    },
+    {
+      "url": "https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard",
+      "label": "MMEB-v2"
+    },
+    {
+      "url": "https://huggingface.co/spaces/mteb/leaderboard",
+      "label": "MMTEB"
+    },
+    {
+      "url": "https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard",
+      "label": "MMEB-v2"
+    },
+    {
+      "url": "https://huggingface.co/spaces/mteb/leaderboard",
+      "label": "MMTEB"
+    },
+    {
+      "url": "https://huggingface.co/collections/jinaai/jinavdr-visual-document-retrieval",
+      "label": "JinaVDR"
+    },
+    {
+      "url": "https://huggingface.co/blog/QuentinJG/introducing-vidore-v3",
+      "label": "ViDoRe v3"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-VL-Embedding",
+      "label": "GitHub repository"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-01-08",
   "content_hash": "d3734e0c60c059efb7dfbbafca99a5c803a6e47da0f2595189af5106b17387d2",
-  "word_count": 1670,
+  "word_count": 1981,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3-vl-embedding",
-  "last_checked_at": "2026-11-16T08:39:10+00:00",
+  "last_checked_at": "2026-12-16T10:17:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Built on the recently open-sourced and powerful Qwen3-VL foundation models, these models are specifically engineered for multimodal information retrieval and cross-modal understanding."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:10+00:00",
   "content_updated_at": "2026-11-16T08:39:10+00:00",
   "path": "articles/qwen/2026/3c28a2ca192e67796db8",
-  "classification_input_hash": "927e949aeac468d29c4f638dff14c896f255009a4577716c962eba81deecc29c",
   "aliases": [],
   "source_identity": "qwen:qwen3-vl-embedding",
   "source_language": "en-US"

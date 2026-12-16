@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture
 
-# Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture
-
-Date
-
-2025-12-24
-
-Category
-
-Foundation models
-
 **we have rolled out Seed Prover 1.5, a new-generation specialized model for formal mathematical reasoning**. Through large-scale Agentic Reinforcement Learning (RL) training, its reasoning capability and efficiency have advanced significantly. Compared to its predecessor, Seed Prover 1.5 generated complete, compilable, and verifiable Lean proof code for the first five IMO 2025 problems within 16.5 hours. This corresponds to a score of 35/42, reaching the gold-medal cutoff under previous IMO scoring standards.
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymjji272t.jpeg)

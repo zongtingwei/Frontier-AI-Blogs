@@ -2,18 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seed-2-0-official-launch
 
-# Seed 2.0 Official Launch
-
-Seed 2.0 Official Launch
-
-Date
-
-2026-02-14
-
-Category
-
-Foundation models
-
 Products powered by large language models have been deeply integrated into our lives. In the past year or so, the LLM model series developed by Seed has supported C-end products with hundreds of millions of users, such as Doubao. Meanwhile, we've also noticed that with the arrival of the Agent era, LLMs will play an even more significant role in complex real-world tasks. For example, it can participate in scientific research, support complex software development, and even autonomously learn from context to complete various tasks with economic value.
 
 At this pivotal moment, we are honored to introduce **the latest Seed2.0 series**. It has been systematically optimized to meet the requirements of large-scale production deployment, **aiming to help tackle complex real-world tasks.**

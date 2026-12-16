@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html
 
-October 23, 2026
-
-# Google Workspace Weekly Recap - October 23, 2026
-
 ### Follow through on your meeting tasks with meeting recaps in Google Chat
 
 To make it easier for teams to move from planning to action, we’re introducing meeting recaps in Google Chat. Meeting recaps provide a convenient summary directly in Google Chat. | [Learn more](https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html).

@@ -13,35 +13,45 @@
   ],
   "feed_published_at": "2025-12-23",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:08+00:00",
+  "last_attempt_at": "2026-12-16T10:17:37+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen-image-edit-2511",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD\nWe are excited to introduce Qwen-Image-Edit-2511, an enhanced version over Qwen-Image-Edit-2509, featuring multiple improvements—including notably better consistency. To try out the latest model, please visit Qwen Chat and select the Image Editing feature. Note that the online version includes certain optimizations for speed; for the best possible performance, we recommend deploying the model locally via ModelScope.\nKey enhancements in Qwen-Image-Edit-2511 include: mitigate image drift, improved character consistency，integrated LoRA capabilities， enhanced industrial design generation, and strengthened geometric reasoning ability.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen-Image",
+    "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen-Image",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2025-12-23",
   "content_hash": "150d5a933cf45befb93bebeb61372f337c62fa30342ccee2f601b99083ca96e8",
-  "word_count": 425,
+  "word_count": 875,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen-image-edit-2511",
-  "last_checked_at": "2026-11-16T08:39:11+00:00",
+  "last_checked_at": "2026-12-16T10:17:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Key enhancements in Qwen-Image-Edit-2511 include: mitigate image drift, improved character consistency，integrated LoRA capabilities"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:11+00:00",
   "content_updated_at": "2026-11-16T08:39:11+00:00",
   "path": "articles/qwen/2025/dc937b2b6085de309182",
-  "classification_input_hash": "49bd6d077d129d39323e357fc26177700abec1f786be47976b23b13b6988def4",
   "aliases": [],
   "source_identity": "qwen:qwen-image-edit-2511",
   "source_language": "en-US"

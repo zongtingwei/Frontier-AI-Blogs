@@ -2,14 +2,14 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/life-sciences.md)
 
-共 75 篇中文摘要。
+共 74 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 43 |
-| [2025](#2025) | 14 |
+| [2025](#2025) | 13 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
 | [未标注日期](#未标注日期) | 2 |
@@ -163,7 +163,7 @@
 ## 2025
 
 <details>
-<summary>查看 14 篇博客</summary>
+<summary>查看 13 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 3 篇</summary>
@@ -182,15 +182,6 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;10&#8209;27 | [加强 ChatGPT 在敏感对话中的回应表现](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) |
-
-</details>
-
-<details>
-<summary><strong>2025-09</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2025&#8209;09&#8209;02 | [面向所有用户改进 ChatGPT 支持体验的计划](../../../articles/openai/2025/4955eca90327b60ac28f/README.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) |
 
 </details>
 

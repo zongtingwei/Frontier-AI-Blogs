@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views
 
-# Depth Anything 3: A Single-Transformer Architecture for Space Reconstruction from Any Views
-
-Date
-
-2025-11-27
-
-Category
-
-Visual
-
 **Depth Anything 3 (DA3),**
 
 **a visual spatial**
@@ -23,7 +13,6 @@ Visual
 **(2) Unified representation**: The model employs the unified "depth-ray" representation, eliminating the need for additional multi-task training methods. This enables the model to focus on learning fundamental spatial geometric correlations, delivering more stable performance across tasks and improving both precision and efficiency.
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/47w9omih37apm.gif)
-
 
 DA3 can quickly complete 3D reconstruction across diverse scenes
 
@@ -60,7 +49,6 @@ https://huggingface.co/spaces/depth-anything/depth-anything-3
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/47w9omih3cwop.jpeg)
 
-
 DA3 employs a single transformer, introduces an input-adaptive cross-view self-attention mechanism, and leverages a dual-DPT head to predict depth and ray maps from visual tokens.
 
 
@@ -81,7 +69,6 @@ DA3 employs a single transformer, introduces an input-adaptive cross-view self-a
 ## 2. High-Precision Output in a Single Step, Eliminating the Need For Iterative Optimization
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/47w9omih3ei8r.gif)
-
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/mih2fnk8.jpg)
 

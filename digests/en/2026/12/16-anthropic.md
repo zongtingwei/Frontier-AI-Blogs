@@ -4,13 +4,14 @@
 
 English summaries and archived originals. Chinese summaries are linked separately.
 
-## Newly archived · 14
+## Newly archived · 15
 
 <details>
-<summary><strong>2026-12</strong> · 13 blog posts</summary>
+<summary><strong>2026-12</strong> · 14 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;15 | [Design and Slides are now generally available in Claude Desktop on 3P](../../../../articles/anthropic/2026/f4292cfaff6880e0e600/original.md) | [↗](https://claude.com/changelog/design-and-slides-desktop-3p-generally-available) | — |
 | 2026&#8209;12&#8209;15 | [SSH Sessions Become Generally Available in Claude Desktop](../../../../articles/anthropic/2026/e51626a89019671c6737/README.en.md) | [↗](https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available) | [Chinese](../../../../articles/anthropic/2026/e51626a89019671c6737/README.md) |
 | 2026&#8209;12&#8209;15 | [MCP Event Subscriptions Enter Beta in Claude Code](../../../../articles/anthropic/2026/d6e451f57e7caa4321f3/README.en.md) | [↗](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code) | [Chinese](../../../../articles/anthropic/2026/d6e451f57e7caa4321f3/README.md) |
 | 2026&#8209;12&#8209;15 | [Anthropic Economic Index Data Release: December 2026](../../../../articles/anthropic/2026/d45b7e372b6c2dbeff67/README.en.md) | [↗](https://www.anthropic.com/research/economic-index-data-release-december-2026) | [Chinese](../../../../articles/anthropic/2026/d45b7e372b6c2dbeff67/README.md) |

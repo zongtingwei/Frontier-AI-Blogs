@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:36.581Z",
   "title": "Building more helpful ChatGPT experiences for everyone",
   "published_at": "2025-09-02",
-  "last_attempt_at": "2026-11-16T08:41:28+00:00",
+  "last_attempt_at": "2026-12-16T10:17:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
@@ -24,27 +24,20 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "64d4bea8bbe0d9aeb7b980216705249b4dc849c0fe9ac04f751071de45bf2f90",
-  "word_count": 853,
-  "tags": [
-    "llm",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "Our reasoning models—like GPT‑5‑thinking and o3—are built to spend more time thinking for longer and reasoning through context before answering.",
-    "life-sciences": "more than 90 physicians across 30 countries—including psychiatrists, pediatricians, and general practitioners—have already contributed to our research on how our models should behave in mental health contexts."
-  },
-  "classification_method": "semantic_topics_v2",
+  "content_hash": "4125f0e7e6b928be65b2e48118ec95f74b3cec7a53f77ae2f70cf50abb023204",
+  "word_count": 973,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "final_url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
-  "last_checked_at": "2026-11-16T08:41:30+00:00",
+  "last_checked_at": "2026-12-16T10:17:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:45+00:00",
-  "content_updated_at": "2026-11-13T05:06:45+00:00",
+  "content_updated_at": "2026-12-16T10:17:48+00:00",
   "path": "articles/openai/2025/4955eca90327b60ac28f",
   "feed_published_at": "2025-09-02",
-  "classification_input_hash": "4ec403728cbc93168cc35502537a7030d34a1ef4ca37f82e214bbf915f01d229",
   "resource_links": [
     {
       "url": "https://cdn.openai.com/gpt-5-system-card.pdf",

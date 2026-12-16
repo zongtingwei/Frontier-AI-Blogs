@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**962 blog posts** · English summaries and archived originals
+**960 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 357 |
+| [2026](#2026) | 355 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,7 +28,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 357 blog posts</summary>
+<summary>View 355 blog posts</summary>
 
 <details>
 <summary><strong>2026-12 (1–25 / 31)</strong> · 25 blog posts</summary>
@@ -78,7 +78,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-11 (1–25 / 49)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 47)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -111,7 +111,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-11 (26–49 / 49)</strong> · 24 blog posts</summary>
+<summary><strong>2026-11 (26–47 / 47)</strong> · 22 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -133,8 +133,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;10 | [Gemini 4 Carbon Made Available to Developers](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers) | [Chinese](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.md) |
 | 2026&#8209;11&#8209;10 | [Introducing AlphaProof Code: a breakthrough in verifying complex software at depth](../../../articles/google/2026/0e9fb0eb84f13acffdc5/README.en.md) | [↗](https://deepmind.google/blog/introducing-alphaproof-code) | [Chinese](../../../articles/google/2026/0e9fb0eb84f13acffdc5/README.md) |
 | 2026&#8209;11&#8209;09 | [Google&#x27;s Newest TPUs: 8tx and 8i Max, Built for the Agentic Era](../../../articles/google/2026/a7b39cb0698327aa7f25/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx) | [Chinese](../../../articles/google/2026/a7b39cb0698327aa7f25/README.md) |
-| 2026&#8209;11&#8209;09 | [Scale customized AI across your team with skills in Google Workspace and Workspace Studio](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) | [Chinese](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.md) |
-| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality](../../../articles/google/2026/6aa8935159471a507c5c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) | [Chinese](../../../articles/google/2026/6aa8935159471a507c5c/README.md) |
 | 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash: 15-Second Video Generation and Conversational Editing](../../../articles/google/2026/485654c1f98a7cdcb606/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) | [Chinese](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) |
 | 2026&#8209;11&#8209;04 | [Google outlines a framework for evaluating health AI accuracy, safety, and usefulness](../../../articles/google/2026/6ca7ade89b448d15482d/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale) | [Chinese](../../../articles/google/2026/6ca7ade89b448d15482d/README.md) |
 | 2026&#8209;11&#8209;03 | [Agentic cheminformatics with Google Antigravity](../../../articles/google/2026/23c4f130369cb97228de/README.en.md) | [↗](https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity) | [Chinese](../../../articles/google/2026/23c4f130369cb97228de/README.md) |

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:36.808Z",
   "title": "Funding grants for new research into AI and mental health",
   "published_at": "2025-12-01",
-  "last_attempt_at": "2026-11-16T08:41:13+00:00",
+  "last_attempt_at": "2026-12-16T10:17:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-mental-health-research-grants",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "77fedd6eba0d971beeb740dac8fb720a96a95a0d744468671c3bc56d9880a0eb",
-  "word_count": 527,
+  "word_count": 592,
   "tags": [
     "life-sciences"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-mental-health-research-grants",
-  "last_checked_at": "2026-11-16T08:41:15+00:00",
+  "last_checked_at": "2026-12-16T10:17:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

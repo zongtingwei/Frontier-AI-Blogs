@@ -10,8 +10,19 @@ Tencent Cloud
 
 OpenRouter
 
-Hy AI Studio
+WorkBuddy
 
+元宝
+
+GitHub
+
+HuggingFace
+
+ModelScope
+
+AtomGit
+
+System Card
 
 
 Today, we’re releasing Hy4, another major leap forward that places Hy among the strongest open-source models for the first time.
@@ -277,7 +288,7 @@ Please review all 24 expense claims in 03_Expense_Claims/ and decide whether eac
 
 
 ## Scientific research and AI R&D
-With deep reasoning, scientific computing, and long-horizon execution, Hy4 pushes the frontier of end-to-end scientific research. On TenureTrail, our internal benchmark of 123 research tasks across seven disciplines, Hy4 ranks first among open-weight models. It shows strong capabilities in mathematical construction, physical modeling, earth sciences, systems engineering, and socioeconomic decision-making. We are also laying the groundwork for recursive self-improvement by advancing Hy4’s AI R&D capabilities. Paired with our [Hyra 2.0](https://hy.tencent.ai/research/hyra2) harness, Hy4 optimized our internal pre-training infrastructure for smaller models with the same architecture, and autonomously trained a variant that outperforms the official Jev baseline on multiple benchmarks. To make these AI-accelerated results reusable for the broader community, we are open-sourcing two foundation models co-developed by Hy4 and Hyra 2.0: HyCell for single-cell representation and HyPDE for physical field modeling.
+With deep reasoning, scientific computing, and long-horizon execution, Hy4 pushes the frontier of end-to-end scientific research. On TenureTrail, our internal benchmark of 123 research tasks across seven disciplines, Hy4 ranks first among open-weight models. It shows strong capabilities in mathematical construction, physical modeling, earth sciences, systems engineering, and socioeconomic decision-making. We are also laying the groundwork for recursive self-improvement by advancing Hy4’s AI R&D capabilities. Paired with our [Hyra 2.0](https://hy.tencent.ai/research/hyra2) harness, Hy4 optimized our internal pre-training infrastructure for smaller models with the same architecture, and autonomously trained a variant that outperforms the official Jev baseline on multiple benchmarks. To make these AI-accelerated results reusable for the broader community, we are open-sourcing two foundation models co-developed by Hy4 and Hyra 2.0: HyCell for single-cell representation and HyPDE for physical field modeling.
 
 
 
@@ -389,7 +400,7 @@ We recognize the potential safety risks posed by advanced cyber and biological c
 
 During Hy4’s training, we limited cybersecurity data to defensive material related to proof-of-concept (PoC) generation and vulnerability patching. We filtered out offensive content such as exploit development, reverse engineering, and penetration testing to avoid amplifying potential offensive capabilities. We also worked with experts from Tencent Xuanwu Lab and Tencent Keen Security Lab to conduct red-team audits covering cryptanalysis, reverse engineering, and vulnerability exploitation. Their findings indicate that Hy4 does not pose elevated risks in offensive tasks such as reversing cryptographic algorithms, defeating binary obfuscation, or exploiting vulnerabilities.
 
-In biosecurity evaluations, Hy4’s open-ended experimental design capabilities remain well below our high-risk threshold, with a score of 30.4/100 on Hy-BioExperimentBench. Internal experts audited the model’s reasoning traces and found that although Hy4 has a solid grasp of foundational biology, its ability to turn that knowledge into actionable experimental protocols, a critical bottleneck, remains limited. We found no evidence that Hy4 meaningfully lowers the barrier to causing biological harm.
+In biosecurity evaluations, Hy4’s open-ended experimental design capabilities remain well below our high-risk threshold, with a score of 30.4/100 on Hy-BioExperimentBench. Internal experts audited the model’s reasoning traces and found that although Hy4 has a solid grasp of foundational biology, its ability to turn that knowledge into actionable experimental protocols, a critical bottleneck, remains limited. We found no evidence that Hy4 meaningfully lowers the barrier to causing biological harm. For comprehensive safety evaluations and further details, see the [Hy4 System Card.](https://hy.tencent.ai/Hy4_system_card.pdf)
 
 Hy4 is now available on Tencent Cloud and OpenRouter, as well as in products including CodeBuddy, WorkBuddy, Yuanbao, and ima. It delivers major performance gains over Hy4 preview at the same API price.
 
@@ -404,7 +415,7 @@ Hy4 API pricing (per million tokens)
 :::
 
 
-We plan to open-source Hy4’s model weights and have partnered with the vLLM (Inferact Inc.) and SGLang communities to provide ecosystem support. When we release the weights, we will also publish a comprehensive system card detailing our safety evaluations and additional technical details.
+Hy4 is now open-weight on GitHub, Hugging Face, ModelScope, and AtomGit, with day-one open-source ecosystem support in collaboration with the vLLM and SGLang communities and Inferact Inc.
 
 
 # Looking ahead
@@ -416,4 +427,4 @@ We also plan to release Hy4 flash in the near future, with significantly improve
 
 
 # Appendix: benchmark results
-![大Bench图表.jpg](https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026110402023072_85b416b6484a88ef96ef6edda563b560.jpg
+![大bench图表.png](https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026112414220188_38b019ce639833864df654efadcd1df2.png

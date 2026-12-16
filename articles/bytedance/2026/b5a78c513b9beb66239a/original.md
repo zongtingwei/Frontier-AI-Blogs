@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law
 
-# EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law
-
-Date
-
-2026-07-07
-
-Category
-
-Frontier research
-
 Over the past few years, pretraining scaling laws have led to a broad consensus: model capabilities improve in a relatively predictable way as data and compute scale. But once large models enter real-world settings, a more practical question comes into focus: can they continue learning through sustained interaction with their environments and keep improving over time?
 
 We recently released **EdgeBench, an ultra-long-horizon benchmark built to measure learning from real-world environments**. The benchmark comprises 134 realistic and diverse tasks spanning six major capability domains, each allowing agents to operate continuously for at least 12 hours.

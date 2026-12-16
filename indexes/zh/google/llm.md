@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 962 篇中文摘要。
+共 960 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 357 |
+| [2026](#2026) | 355 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,7 +28,7 @@
 ## 2026
 
 <details>
-<summary>查看 357 篇博客</summary>
+<summary>查看 355 篇博客</summary>
 
 <details>
 <summary><strong>2026-12（1–25 / 31）</strong> · 25 篇</summary>
@@ -78,7 +78,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（1–25 / 49）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 47）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -111,7 +111,7 @@
 </details>
 
 <details>
-<summary><strong>2026-11（26–49 / 49）</strong> · 24 篇</summary>
+<summary><strong>2026-11（26–47 / 47）</strong> · 22 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -133,8 +133,6 @@
 | 2026&#8209;11&#8209;10 | [Gemini 4 Carbon面向开发者开放](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers) |
 | 2026&#8209;11&#8209;10 | [AlphaProof Code：对 Signal 密码协议代码的深度形式化验证](../../../articles/google/2026/0e9fb0eb84f13acffdc5/README.md) | [↗](https://deepmind.google/blog/introducing-alphaproof-code) |
 | 2026&#8209;11&#8209;09 | [新一代 TPU：8tx 与 8i Max，面向智能体时代](../../../articles/google/2026/a7b39cb0698327aa7f25/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx) |
-| 2026&#8209;11&#8209;09 | [Google Workspace skills 在 Workspace Studio 与各应用全面推出](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) |
-| 2026&#8209;11&#8209;05 | [Google Vids 接入 Gemini Omni 1.2 Flash：支持15秒生成](../../../articles/google/2026/6aa8935159471a507c5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) |
 | 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash：15秒视频生成与对话式编辑](../../../articles/google/2026/485654c1f98a7cdcb606/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash) |
 | 2026&#8209;11&#8209;04 | [Google介绍健康AI的准确性、安全性与实用性评估框架](../../../articles/google/2026/6ca7ade89b448d15482d/README.md) | [↗](https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale) |
 | 2026&#8209;11&#8209;03 | [Google Antigravity 智能体化学信息学：加速药物设计流程](../../../articles/google/2026/23c4f130369cb97228de/README.md) | [↗](https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity) |

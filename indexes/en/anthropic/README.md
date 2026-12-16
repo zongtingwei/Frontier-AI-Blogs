@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,649 blog posts** · **1,649 English summaries**
+**1,650 blog posts** · **1,649 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -18,12 +18,13 @@
 
 ## Browse by year
 
-[2026 (880)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (414)](by-year/undated.md)
+[2026 (881)](by-year/2026.md) · [2025 (225)](by-year/2025.md) · [2024 (69)](by-year/2024.md) · [2023 (46)](by-year/2023.md) · [2022 (12)](by-year/2022.md) · [2021 (3)](by-year/2021.md) · [Undated (414)](by-year/undated.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;15 | [Design and Slides are now generally available in Claude Desktop on 3P](../../../articles/anthropic/2026/f4292cfaff6880e0e600/original.md) | [↗](https://claude.com/changelog/design-and-slides-desktop-3p-generally-available) | — |
 | 2026&#8209;12&#8209;15 | [SSH Sessions Become Generally Available in Claude Desktop](../../../articles/anthropic/2026/e51626a89019671c6737/README.en.md) | [↗](https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available) | [Chinese](../../../articles/anthropic/2026/e51626a89019671c6737/README.md) |
 | 2026&#8209;12&#8209;15 | [MCP Event Subscriptions Enter Beta in Claude Code](../../../articles/anthropic/2026/d6e451f57e7caa4321f3/README.en.md) | [↗](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code) | [Chinese](../../../articles/anthropic/2026/d6e451f57e7caa4321f3/README.md) |
 | 2026&#8209;12&#8209;15 | [Anthropic Economic Index Data Release: December 2026](../../../articles/anthropic/2026/d45b7e372b6c2dbeff67/README.en.md) | [↗](https://www.anthropic.com/research/economic-index-data-release-december-2026) | [Chinese](../../../articles/anthropic/2026/d45b7e372b6c2dbeff67/README.md) |
@@ -35,4 +36,3 @@
 | 2026&#8209;12&#8209;15 | [Claude Profiles and Usernames Arrive in Beta on Max Plans](../../../articles/anthropic/2026/6a3eaecacc623739442c/README.en.md) | [↗](https://claude.com/changelog/claude-profiles-on-max-plans) | [Chinese](../../../articles/anthropic/2026/6a3eaecacc623739442c/README.md) |
 | 2026&#8209;12&#8209;15 | [Claude Code Adds Voice Conversations on Web and Desktop](../../../articles/anthropic/2026/40246fadd0184db6970b/README.en.md) | [↗](https://claude.com/changelog/voice-conversations-in-claude-code) | [Chinese](../../../articles/anthropic/2026/40246fadd0184db6970b/README.md) |
 | 2026&#8209;12&#8209;15 | [Anthropic Proposes Seven Policy Principles for Embedding Independent Evaluators in Frontier AI Companies](../../../articles/anthropic/2026/18c4d44b746c5f8c7875/README.en.md) | [↗](https://www.anthropic.com/news/policy-principles-embedded-evaluators) | [Chinese](../../../articles/anthropic/2026/18c4d44b746c5f8c7875/README.md) |
-| 2026&#8209;12&#8209;15 | [Evidence from scaling agents at Anthropic](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.en.md) | [↗](https://www.anthropic.com/institute/scaling-agents) | [Chinese](../../../articles/anthropic/2026/0bd92d5ec1998d78363c/README.md) |

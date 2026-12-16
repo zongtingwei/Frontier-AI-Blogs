@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game
 
-# First Release of Seed VLM Tech Report: Comprehensive Solutions for Image, Video, GUI, and Game
-
-Date
-
-2025-05-13
-
-Category
-
-Foundation models
-
 Seed1.5-VL is the latest visual-language multimodal large model released by ByteDance's Seed team. It offers enhanced general multimodal understanding and reasoning capabilities while significantly reducing inference costs, achieving state-of-the-art (SOTA) performance on 38 out of 60 public benchmarks.
 
 
@@ -36,8 +26,7 @@ Seed1.5-VL is the latest addition to the Seed series of large models, pre-traine
 
 As illustrated in the diagram, Seed1.5-VL consists of three main components:
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbhvif6x.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbhvif6x.png) 
 
 (1) SeedViT, with 532M parameters, designed for encoding images and videos, capable of processing inputs with any aspect ratio;
 
@@ -60,29 +49,25 @@ Specifically, even though Seed1.5-VL possesses only 20B active parameters, its p
 
 **In terms of image understanding**, both the standard **"non-thinking"** mode and the enhanced **"thinking"** mode of Seed1.5-VL were assessed through a series of tests encompassing multimodal reasoning, general visual Q&A, document understanding, semantic anchoring, and spatial reasoning capabilities. As illustrated in the table, the highest score in each test is highlighted in bold, and the second-highest score is underlined.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbi1nevc.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbi1nevc.png) 
 
 Performance Evaluation of Seed1.5-VL in Image Understanding
 
 **For video understanding**, the evaluation covers five dimensions: short videos, long videos, streaming videos, video reasoning, and video temporal localization. Out of the 19 relevant benchmarks, Seed1.5-VL achieved SOTA results in 14.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbi1omir.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbi1omir.png) 
 
 Performance Evaluation of Seed1.5-VL in Video Understanding
 
 **In agent-centric tasks** (such as GUI control and games), Seed1.5-VL achieved SOTA results in 3 out of 7 GUI intelligent agent tasks.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbhvwpqf.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbhvwpqf.png) 
 
 Performance Evaluation of Seed1.5-VL in GUI Tasks
 
 Meanwhile, we also conducted multiple evaluations of the model's **visual encoder**, Seed-ViT. In zero-shot visual recognition tasks, it attained an average score of 82.5, comparable to InternVL-C-6B, but using only **1/10** of its total number of parameters.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbhw2mu0.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbhw2mu0.png) 
 
 Performance Evaluation of Seed-ViT
 
@@ -126,8 +111,7 @@ Foundation model: Seed1.5-VL. Automated GUI testing scenario: giving a like to a
 
 The Seed1.5-VL pre-training corpus includes 3T tokens of diverse, high-quality multimodal data, which we categorized based on target capabilities:
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbnite7k.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbnite7k.jpeg) 
 
 In the post-training phase, we employ a hybrid training method that integrates deep-thinking and non-deep-thinking data, isolating them with system prompts. This allows us to **flexibly enable or disable** the model's deep-thinking mode during inference based on specific needs. Additionally, we have designed a variety of visual tasks to enhance the model's visual reasoning capabilities, including STEM-related questions with images, visual instruction following, and visual puzzles. These tasks can be used for model training simply through answer matching or constraint validation methods.
 

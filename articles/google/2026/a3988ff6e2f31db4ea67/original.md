@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html
 
-October 30, 2026
-
-# Edit entire presentations with Gemini in Google Slides
-
 You can now use Gemini in Google Slides to edit multiple slides or an entire presentation at once. With a single prompt in the Slides side panel, you can update content throughout a deck, refresh visual styles in bulk, or match the style of another presentation. Gemini determines which slides need to change and applies edits directly to your native, editable slides, so you stay in full control to make any further adjustments.
 
 Try the following to update your presentations in less time:

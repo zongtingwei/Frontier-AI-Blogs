@@ -16,7 +16,7 @@
   ],
   "feed_published_at": "2025-04-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:18+00:00",
+  "last_attempt_at": "2026-12-16T10:17:52+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/bytedance-seed-agent-model-ui-tars-1-5-open-source-achieving-sota-performance-in-various-benchmarks",
   "description": "ByteDance Seed Agent Model UI-TARS-1.5 Open Source: Achieving SOTA Performance in Various Benchmarks",
@@ -37,26 +37,21 @@
   ],
   "language": "en",
   "page_published_at": "2025-04-17",
-  "content_hash": "a409e1d53371317beaeb0b44fcdcd9202f4f599070dc4aedd54362c3cbdf621f",
-  "word_count": 1332,
+  "content_hash": "95bdd2e3299802498c43fa23a0658346b2168ce0c04db197869958a82466c902",
+  "word_count": 1633,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/bytedance-seed-agent-model-ui-tars-1-5-open-source-achieving-sota-performance-in-various-benchmarks",
-  "last_checked_at": "2026-11-16T08:39:20+00:00",
+  "last_checked_at": "2026-12-16T10:17:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a multimodal intelligent agent built from vision-language models, capable of executing diverse tasks efficiently in a virtual context"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:20+00:00",
-  "content_updated_at": "2026-11-16T08:39:20+00:00",
+  "content_updated_at": "2026-12-16T10:17:54+00:00",
   "path": "articles/bytedance/2025/f5e6b06d3ce755631ba3",
-  "classification_input_hash": "47c4de226fe6a8da39e9e37e87360886c0282fa0030cb96e6b4a83ec75034c8a",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/字节-seed-智能体模型-ui-tars-1-5-开源-多项-benchmark-取得-sota-表现"
   ],

@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html
 
-October 23, 2026
-
-# Take actions on your notebooks from Gemini Notebook directly in the Gemini app
-
 Gemini Notebook is now also available as a [Connected App](https://support.google.com/gemini/answer/13695044?hl=en&co=GENIE.Platform%3DAndroid#zippy=%2Cin-the-gemini-mobile-app) in the Gemini app. This new integration allows you to manage and query notebooks directly within your chats using natural language.
 
 You can type **@Gemini Notebook** in a Gemini chat to quickly create new notebooks, add sources to a notebook, save key notes, or retrieve information from their existing notebooks. Gemini can also automatically detect when to use the Gemini Notebook Connected App for relevant prompts. For example, you can ask Gemini to:

@@ -2,18 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seed-oss-open-source-models-release
 
-# Seed-OSS Open-Source Models Release
-
-Seed-OSS Open-Source Models Release
-
-Date
-
-2025-08-21
-
-Category
-
-Foundation models
-
 Seed-OSS is a series of open-source language models developed by ByteDance's Seed Team, designed for powerful long-context, reasoning, agent and general capabilities, and versatile developer-friendly features.
 
 We have released Seed-OSS-36B to the open-source community under the Apache-2.0 license. Trained with 12T tokens, Seed-OSS-36B has achieved impressive results on mainstream benchmarks while maintaining good practical performance at a low cost.
@@ -36,14 +24,12 @@ We have released Seed-OSS-36B to the open-source community under the Apache-2.0 
 
 Incorporating synthetic instruction data into pretraining leads to improved performance on most benchmarks. We adopt the version augmented with synthetic instruction data (i.e., w/ syn.) as Seed-OSS-36B-Base. We also release Seed-OSS-36B-Base-woSyn trained without such data (i.e., w/o syn.), offering the community a high-performance foundation model unaffected by synthetic instruction data.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmeqpuo2c.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmeqpuo2c.jpeg) 
 
 ## Seed-OSS-36B-Instruct
 
 Seed-OSS-36B-Instruct is a post-trained model version developed by the Seed team based on Seed-OSS-36B-Base. It approaches or even reaches the best level among open-source models of the same size in evaluations of mathematics, code, reasoning, agent capabilities, and long-text processing capabilities.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmeqpv5kx.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4td5bmeqpv5kx.jpeg) 
 
 We hope that Seed-OSS-36B can bring new possibilities to the open-source community, and we welcome developers and researchers to use these models for experiments and applications. The Seed-OSS series will continue to iterate, and we look forward to sparking more innovative ideas together with developers.

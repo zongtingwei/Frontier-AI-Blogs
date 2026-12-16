@@ -13,37 +13,54 @@
   ],
   "feed_published_at": "2026-04-30",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:01+00:00",
+  "last_attempt_at": "2026-12-16T10:17:30+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen-scope",
-  "description": null,
-  "author": null,
+  "description": "HUGGING FACE MODELSCOPE TECHNICAL REPORT\nInterpretability research has emerged as a critical area for understanding LLM behaviors, informing performance optimization, and enabling more controllable model outputs. Today, we are excited to introduce Qwen-Scope, an interpretability toolkit trained on the Qwen3 and Qwen3.5 series models. Specifically, we inserted and trained Sparse Autoencoders (SAEs) within Qwen’s hidden layers. By imposing sparsity constraints, SAEs decompose the model’s dense hidden representations into sparse, disentangled, and interpretable features.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
   "resources": [
+    "https://arxiv.org/abs/2605.11887",
+    "https://huggingface.co/collections/Qwen/qwen-scope",
     "https://qianwen-res.oss-accelerate.aliyuncs.com/qwen-scope/Qwen_Scope.pdf"
   ],
-  "resource_links": [],
-  "language": "en",
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen-scope",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.11887",
+      "label": "TECHNICAL REPORT"
+    },
+    {
+      "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwen-scope/Qwen_Scope.pdf",
+      "label": "technical report"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen-scope",
+      "label": "Huggingface"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-04-30",
   "content_hash": "5b1d8c074f56b663c148b9fdc84581ad95d784465ead405bcf7a151d84be011a",
-  "word_count": 1200,
+  "word_count": 1439,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen-scope",
-  "last_checked_at": "2026-11-16T08:39:04+00:00",
+  "last_checked_at": "2026-12-16T10:17:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "we inserted and trained Sparse Autoencoders (SAEs) within Qwen's hidden layers"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:04+00:00",
   "content_updated_at": "2026-11-16T08:39:04+00:00",
   "path": "articles/qwen/2026/efe28af572709552f13e",
-  "classification_input_hash": "dd04246de608efc4c44aeedf72a74359fd47748ed4d1c590c2b8181b4eec3bf9",
   "aliases": [],
   "source_identity": "qwen:qwen-scope",
   "source_language": "en-US"

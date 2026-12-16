@@ -28,4 +28,43 @@
 
 </details>
 
-正文修订：0 篇。
+<details>
+<summary><strong>正文修订</strong> · 20 篇</summary>
+
+<details>
+<summary><strong>2026-11</strong> · 10 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;11&#8209;09 | [Scale customized AI across your team with skills in Google Workspace and Workspace Studio ](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) |
+| 2026&#8209;11&#8209;09 | [Pause and schedule automated workflows with the new “Wait until” step in Workspace Studio](https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html) |
+| 2026&#8209;11&#8209;09 | [Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html) |
+| 2026&#8209;11&#8209;06 | [Google Workspace Weekly Recap - November 6, 2026](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) |
+| 2026&#8209;11&#8209;05 | [Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) |
+| 2026&#8209;11&#8209;05 | [Get actionable insights with Gemini in Google Forms](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) |
+| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) |
+| 2026&#8209;11&#8209;04 | [Educators can now add Guided Learning to assignments in Google Classroom to help students get extra support](https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html) |
+| 2026&#8209;11&#8209;03 | [Display Custom Policy in the Green Room before Google Meet Calls](https://workspaceupdates.googleblog.com/2026/10/display-custom-policy-in-green-room-before-Google-Meet-Calls.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/display-custom-policy-in-green-room-before-Google-Meet-Calls.html) |
+| 2026&#8209;11&#8209;02 | [Upload an image to create a custom avatar in Google Vids](https://workspaceupdates.googleblog.com/2026/11/create-a-custom-avatar-google-vids.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/create-a-custom-avatar-google-vids.html) |
+
+</details>
+
+<details>
+<summary><strong>2026-10</strong> · 10 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;10&#8209;30 | [Edit entire presentations with Gemini in Google Slides](https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html) |
+| 2026&#8209;10&#8209;30 | [Google Workspace Weekly Recap - October 30, 2026](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-30-2026.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-30-2026.html) |
+| 2026&#8209;10&#8209;29 | [Create, preview, and edit files directly in the Gemini app](https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html) |
+| 2026&#8209;10&#8209;28 | [Immersive explorations now available in the Gemini app](https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html) |
+| 2026&#8209;10&#8209;28 | [Apply compact form layout for pivot tables in Google Sheets](https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html) |
+| 2026&#8209;10&#8209;28 | [Fill with Gemini now provides cell-level citations for web sources and supports larger requests](https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html) |
+| 2026&#8209;10&#8209;23 | [Take actions on your notebooks from Gemini Notebook directly in the Gemini app](https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html) |
+| 2026&#8209;10&#8209;23 | [Google Workspace Weekly Recap - October 23, 2026](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html) |
+| 2026&#8209;10&#8209;23 | [Extract audio tracks in Google Vids](https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html) |
+| 2026&#8209;10&#8209;23 | [Adjust video clip playback speed directly in Google Vids](https://workspaceupdates.googleblog.com/2026/10/adjust-video-clip-playback-speed-directly-in-Google-Vids.html) | [↗](https://workspaceupdates.googleblog.com/2026/10/adjust-video-clip-playback-speed-directly-in-Google-Vids.html) |
+
+</details>
+
+</details>

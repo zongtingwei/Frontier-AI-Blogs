@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite
 
-# Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite
-
-Date
-
-2026-02-13
-
-Category
-
-Visual
-
 In September last year, we launched Seedream 4.0, a unified image creation model that combined some common sense and reasoning capabilities, which received positive feedback from many users.
 
 Today, we introduce the latest **intelligent image creation model, Seedream 5.0 Lite**. Compared to version 4.0, it offers **comprehensive improvements in understanding, reasoning, and generation,** making it a "smarter" and "more professional" visual creative buddy.

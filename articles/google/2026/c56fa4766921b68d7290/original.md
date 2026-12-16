@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html
 
-November 5, 2026
-
-# Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files
-
 Administrators can automatically apply client-side encryption (CSE) to control access to sensitive files across their organization using Policy-Based Enforcement, now available in beta.
 
 Previously, end users were required to manually create encrypted copies of existing files and remember to delete the unencrypted originals. With Policy-Based Enforcement, CSE integrates directly with the Google Workspace Rules Engine, enabling admins to set up customizable rules that seamlessly layer onto existing data governance strategies and applies CSE to the most sensitive, private data.

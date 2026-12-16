@@ -13,39 +13,40 @@
   ],
   "feed_published_at": "2026-06-01",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:59+00:00",
+  "last_attempt_at": "2026-12-16T10:17:29+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3.7-plus",
-  "description": null,
-  "author": null,
+  "description": "DISCORD Today we introduce Qwen3.7-Plus — a multimodal agent model that unifies vision and language into a single, versatile agent foundation. Building on Qwen3.7’s strong text backbone, Qwen3.7-Plus delivers a comprehensive upgrade in vision-language capabilities while retaining full agentic strength in coding, tool use, and productivity workflows.\nWhat sets Qwen3.7-Plus apart is its ability to operate as a multimodal interactive hybrid agent. It perceives real-world scenes, reads screens and operates GUIs, writes code from visual references, navigates mobile apps end-to-end, and answers visual questions grounded in web knowledge — seamlessly blending GUI and CLI interactions within a single agent loop.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
   "resources": [
-    "https://github.com/SKYLENAGE-AI/QwenClawBench](https://github.com/SKYLENAGE-AI/QwenClawBench"
+    "https://github.com/SKYLENAGE-AI/QwenClawBench"
   ],
-  "resource_links": [],
-  "language": "en",
+  "resource_links": [
+    {
+      "url": "https://github.com/SKYLENAGE-AI/QwenClawBench",
+      "label": "https://github.com/SKYLENAGE-AI/QwenClawBench"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-06-01",
   "content_hash": "e770d14abd2553bd97be86a9c44492af8ab0f8945b339ffb0c5add0c3d33e1da",
-  "word_count": 3888,
+  "word_count": 4117,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3.7-plus",
-  "last_checked_at": "2026-11-16T08:39:02+00:00",
+  "last_checked_at": "2026-12-16T10:17:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "a multimodal agent model that unifies vision and language into a single, versatile agent foundation",
-    "productivity": "As a versatile coding agent and productivity assistant, it handles the full spectrum from frontend prototyping to complex software engineering and multi-step workflow automation with full-modality input."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:02+00:00",
   "content_updated_at": "2026-11-16T08:39:02+00:00",
   "path": "articles/qwen/2026/1809664d20064a1ba891",
-  "classification_input_hash": "f6991425eacbaf6756d4c53507453066ccde097887ad2b4d83004ae83759870b",
   "aliases": [],
   "source_identity": "qwen:qwen3.7-plus",
   "source_language": "en-US"

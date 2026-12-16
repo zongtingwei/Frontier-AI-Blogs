@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T04:45:13+00:00",
+  "generated_at": "2026-12-16T10:20:43+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-12-16T03:37:18+00:00",
-    "finished_at": "2026-12-16T03:42:40+00:00",
+    "started_at": "2026-12-16T10:15:40+00:00",
+    "finished_at": "2026-12-16T10:18:18+00:00",
     "mode": "daily",
     "status": "success",
-    "discovered": 11113,
-    "archived": 11113,
+    "discovered": 11152,
+    "archived": 11152,
     "pending": 0,
-    "new": 21,
-    "updated": 44,
+    "new": 2,
+    "updated": 62,
     "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",

@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing
 
-# Seed3D 1.0 Released: Generate High-Fidelity 3D Models from Single Images, Featuring SOTA Texturing
-
-Date
-
-2025-10-23
-
-Category
-
-Visual
-
 World simulators are crucial for the development of embodied AI. Ideally, they can provide complex scene simulations and high-quality synthetic data for robot training, while also supporting real-time interactive training environments.
 
 However, current technologies still face bottlenecks: Video generation-based simulators can produce photorealistic visuals but lack physical interaction capabilities, while traditional graphics-based simulators offer accurate physical interactions but fall short in content diversity.

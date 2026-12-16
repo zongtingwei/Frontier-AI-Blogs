@@ -13,35 +13,55 @@
   ],
   "feed_published_at": "2025-12-09",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:10+00:00",
+  "last_attempt_at": "2026-12-16T10:17:39+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3-omni-flash-20251201",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "QWEN CHAT HUGGING FACE MODELSCOPE DASHSCOPE GITHUB PAPER HUGGING FACE DEMO MODELSCOPE DEMO\nQwen3-Omni is a next-generation native multimodal large model capable of seamlessly processing multiple input modalities—including text, images, audio, and video—and generating both text and natural-sounding speech outputs simultaneously via real-time streaming responses. This version introduces multiple enhancements to improve model performance and efficiency.\nQwen3-Omni-Flash-2025-12-01 is a comprehensively upgraded iteration built upon Qwen3-Omni.\nKey highlights of this upgraded version include:",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen3-Omni",
+    "https://github.com/QwenLM/Qwen3-Omni/tree/main/assets/Qwen3_Omni.pdf",
+    "https://huggingface.co/collections/Qwen/qwen3-omni-68d100a86cd0906843ceccbe",
+    "https://huggingface.co/spaces/Qwen/Qwen3-Omni-Demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen3-omni-68d100a86cd0906843ceccbe",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-Omni",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-Omni/tree/main/assets/Qwen3_Omni.pdf",
+      "label": "PAPER"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen3-Omni-Demo",
+      "label": "HUGGING FACE DEMO"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2025-12-09",
   "content_hash": "540a05909df2818917e1d450f32995989ca9fa754eeeba649a21603ce26df471",
-  "word_count": 528,
+  "word_count": 631,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3-omni-flash-20251201",
-  "last_checked_at": "2026-11-16T08:39:12+00:00",
+  "last_checked_at": "2026-12-16T10:17:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "next-generation native multimodal large model capable of seamlessly processing multiple input modalities—including text, images, audio, and video—and generating both text and natural-sounding speech outputs"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:12+00:00",
   "content_updated_at": "2026-11-16T08:39:12+00:00",
   "path": "articles/qwen/2025/0868c42cc3e918661549",
-  "classification_input_hash": "813dde8a130f147a59ac279981e16f0852c2efda45dd8094777db32480833581",
   "aliases": [],
   "source_identity": "qwen:qwen3-omni-flash-20251201",
   "source_language": "en-US"

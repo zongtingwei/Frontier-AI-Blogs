@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-30-2026.html
 
-October 30, 2026
-
-# Google Workspace Weekly Recap - October 30, 2026
-
 ### Fill with Gemini now provides cell-level citations for web sources and supports larger requests
 
 We are making it easier to verify your AI-generated data and scale your workflows in Google Sheets. When you use the AI function to generate cell values, Gemini will now provide the exact web sources referenced directly within each individual cell. | [Learn more](https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html).

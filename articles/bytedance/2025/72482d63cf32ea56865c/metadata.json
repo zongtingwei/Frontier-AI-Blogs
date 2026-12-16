@@ -15,7 +15,7 @@
   ],
   "feed_published_at": "2025-03-04",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:19+00:00",
+  "last_attempt_at": "2026-12-16T10:17:53+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines",
   "description": "Doubao (Seed) Team Launched SuperGPQA— an Open-source Benchmark Test Set Covering 285 Disciplines",
@@ -41,26 +41,21 @@
   ],
   "language": "en",
   "page_published_at": "2025-03-04",
-  "content_hash": "81eae3b0bc27746e56b03b9c7defae23811d603d13e271afeaa5d9d924105c7b",
-  "word_count": 1714,
+  "content_hash": "a348a6c5674017d5efa1a5cd624fc500f6fb6366c56446de67c998a08ede1ad5",
+  "word_count": 1922,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines",
-  "last_checked_at": "2026-11-16T08:39:21+00:00",
+  "last_checked_at": "2026-12-16T10:17:55+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "To comprehensively measure LLMs' abilities to generalize and the upper limit of their inference capabilities"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:21+00:00",
-  "content_updated_at": "2026-11-16T08:39:21+00:00",
+  "content_updated_at": "2026-12-16T10:17:55+00:00",
   "path": "articles/bytedance/2025/72482d63cf32ea56865c",
-  "classification_input_hash": "5d0206f4c964b7b2f4e093d81b4ed761fa17bc9323f815bcb93a3483280a6ac3",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/285-学科全覆盖-豆包大模型团队开源基准测试集-supergpqa"
   ],

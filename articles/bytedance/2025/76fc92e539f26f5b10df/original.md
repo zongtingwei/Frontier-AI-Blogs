@@ -2,18 +2,7 @@
 
 Source: https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed
 
-# Seed Research￨Seed Diffusion Preview Released: A Diffusion Language Model Delivering Breakthrough 2,146 Tokens/s Inference Speed
-
-Date
-
-2025-07-31
-
-Category
-
-Foundation models
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr4f275.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr4f275.webp) 
 
 Autoregressive (AR) models are fundamentally constrained by the inherent latency of serial decoding. To address this issue, discrete diffusion models offer a potentially powerful parallel decoding solution. However, there is a significant gap between the theoretical benefits of parallel decoding and actual inference acceleration.
 
@@ -27,8 +16,7 @@ The experimental results reveal that Seed Diffusion Preview can **achieve a code
 
 It not only achieves efficient sampling but also demonstrates comparable performance to autoregressive models of similar scale on multiple code generation benchmarks. In addition, in code-editing tasks that require global planning, such as CanItEdit tasks, Seed Diffusion Preview showcases inherent benefits of discrete diffusion models and outperforms autoregressive models. It unlocks new opportunities to address complex structured inference challenges.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdrayino.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdrayino.jpeg) 
 
 Seed Diffusion Preview Performance Evaluated on Open-Source Code Benchmarks
 
@@ -83,13 +71,11 @@ While discrete diffusion models theoretically offer the advantage of high-speed 
 
 To overcome this challenge, ByteDance Seed proposed **an on-policy learning paradigm**. In this paradigm, the model is trained to directly accelerate its own generation process. The objective is to **minimize the number of generation steps (|τ|)** while ensuring high-quality final output through **a verifier model (V)**.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr7erts.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr7erts.png) 
 
 In practice, directly minimizing the number of steps was found to cause training instability. To fix this issue, ByteDance Seed adopted a more stable **surrogate loss function**. This loss function, based on the **edit distance** between different steps in a generation trajectory, encourages the model to converge more efficiently. As shown in the following figure, the training process successfully improves the model's inference speed.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr7ljop.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr7ljop.jpeg) 
 
 Changes in the Speedup Ratio with On-policy Training
 
@@ -101,8 +87,7 @@ To balance computation and latency, ByteDance Seed adopted a **block-wise parall
 
 In addition to algorithmic design, our work also includes **holistic system optimizations** to efficiently support block-wise inference. Specifically, we leveraged an in-house infrastructure framework that is specially optimized for diffusion sampling to accelerate generation. The impact of different block sizes on performance is displayed in the following figure. This analysis provides a basis for selecting the optimal block size.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr8448i.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr8448i.jpeg) 
 
 Inference time for different block sizes after optimization
 
@@ -112,8 +97,7 @@ In generation task tests, Seed Diffusion Preview fully unleashes the parallelism
 
 Crucially, the speed does not come at the cost of quality. On several industry benchmarks, Seed Diffusion Preview's performance is comparable to that of leading autoregressive models and **even surpasses them on tasks such as code editing**.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr887xy.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4iqsxmdr887xy.jpeg) 
 
 This result demonstrates that the discrete diffusion approach represented by Seed Diffusion not only has immense potential to become the foundational framework for next-generation generative models but also unlocks vast opportunities for real-world applications.
 

@@ -10,8 +10,8 @@
     "https://seed.bytedance.com/en/blog_list/visual",
     "https://seed.bytedance.com/en/research"
   ],
-  "title": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
-  "last_attempt_at": "2026-11-16T07:13:37+00:00",
+  "title": "More Realistic Images, More Stable Editing\n Across 100 Rounds | Introducing Seedream 5.5",
+  "last_attempt_at": "2026-12-16T10:17:15+00:00",
   "published_at": "2026-11-09",
   "date_source": "official_feed",
   "modified_at": null,
@@ -21,32 +21,26 @@
   "resources": [],
   "resource_links": [],
   "language": "en",
-  "content_hash": "4119f00d65e49ef46ae34d50416af9ae89cc30b6f6b73ab3dc8d02034a1f196c",
-  "word_count": 1602,
+  "content_hash": "4acb3fb15b891e082d66ce0e9f6cb8269c925f4b0ef0b3c5e02a67909fb045c7",
+  "word_count": 1777,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
-  "last_checked_at": "2026-11-16T07:13:39+00:00",
+  "last_checked_at": "2026-12-16T10:17:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "To address this, Seedream 5.5 uses targeted training to preserve unedited regions at the pixel level, enabling creative teams to keep refining an image through successive edits.",
-    "productivity": "Assets with transparent backgrounds can also be reused across projects to make production more efficient."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:39+00:00",
-  "content_updated_at": "2026-11-16T07:13:39+00:00",
+  "content_updated_at": "2026-12-16T10:17:16+00:00",
   "path": "articles/bytedance/2026/3d7aaab50d1518401308",
-  "classification_input_hash": "281103462f244f17ad0038aa1900c326cf2ee6f62c61f191b83a848b6512c21e",
   "feed_published_at": "2026-11-09",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/生成更真实-百轮编辑更稳定-seedream-5-5-发布"
   ],
   "source_identity": "seed:1794186749126",
-  "source_language": "en"
+  "source_language": "en",
+  "page_published_at": "2026-11-09"
 }

@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html
 
-November 6, 2026
-
-# Google Workspace Weekly Recap - November 6, 2026
-
 ### Display Custom Policy in the Green Room before Google Meet Calls
 
 To help ensure end users at your organization are familiar with your organization’s policies for handling meeting artifacts like recordings, transcriptions and notes by Gemini, we’re introducing the ability to set custom policy text from the admin console that is displayed prior to users joining Google Meet calls. | [Learn more](https://workspaceupdates.googleblog.com/2026/10/display-custom-policy-in-green-room-before-Google-Meet-Calls.html).

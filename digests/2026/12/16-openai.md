@@ -5,13 +5,14 @@
 点击月份查看博客，日期为原文发布日期。
 
 <details>
-<summary><strong>新增收录</strong> · 4 篇</summary>
+<summary><strong>新增收录</strong> · 5 篇</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 4 篇</summary>
+<summary><strong>2026-12</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;16 | [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | [↗](https://openai.com/business/customer-stories/deutsche-telekom-iaw) |
 | 2026&#8209;12&#8209;15 | [动态怪机编程：GPT‑6 Cyber 在运行时自适应利用 NGINX HTTP/2 漏洞](../../../articles/openai/2026/e86aae62215a24bc76a7/README.md) | [↗](https://openai.com/index/dynamic-weird-machine-programming) |
 | 2026&#8209;12&#8209;15 | [Meesho 用 GPT-6.1 Sol 与 Codex SDK 让 AI 自动审核低风险拉取请求](../../../articles/openai/2026/4e8d7ac29fe69b03c9dc/README.md) | [↗](https://openai.com/business/customer-stories/meesho-code-review-codex) |
 | 2026&#8209;12&#8209;15 | [The judgement bubble：论判断力气泡——超级智能无法替我们做的事](../../../articles/openai/2026/4e15380ee7ce05b52ce0/README.md) | [↗](https://openai.com/index/the-judgement-bubble) |
@@ -22,7 +23,7 @@
 </details>
 
 <details>
-<summary><strong>正文修订</strong> · 72 篇</summary>
+<summary><strong>正文修订</strong> · 74 篇</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 17 篇</summary>
@@ -172,6 +173,16 @@
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;02&#8209;04 | [OpenAI 博客介绍 Codex App Server：如何用 JSON-RPC 协议向各客户端暴露 Codex harness](../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) |
+
+</details>
+
+<details>
+<summary><strong>2025-09</strong> · 2 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2025&#8209;09&#8209;16 | [Building towards age prediction](https://openai.com/index/building-towards-age-prediction) | [↗](https://openai.com/index/building-towards-age-prediction) |
+| 2025&#8209;09&#8209;02 | [Building more helpful ChatGPT experiences for everyone](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) |
 
 </details>
 

@@ -21,7 +21,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;09&#8209;20 | [Qwen-Image-2.1 发布：紧凑高效且统一的图像生成与编辑模型](../../../articles/qwen/2026/58292849ad5172bdb3e1/README.md) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) |
+| 2026&#8209;09&#8209;20 | [Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation](https://qwen.ai/blog?id=qwen-image-2.1) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) |
 | 2026&#8209;09&#8209;18 | [Qwen3.8-LiveTranslate：实时同传模型，新增说话人分离与双语同步输出](../../../articles/qwen/2026/f85b577ab6aee0260a32/README.md) | [↗](https://qwen.ai/blog?id=qwen3.8-livetranslate) |
 | 2026&#8209;09&#8209;18 | [Qwen3.8-Omni-Flash：长音视频理解、工具执行与实时交互](../../../articles/qwen/2026/13ef434401cf612b69bb/README.md) | [↗](https://qwen.ai/blog?id=qwen3.8-omni-flash) |
 | 2026&#8209;09&#8209;03 | [Qwen-Drive-1.0：面向自动驾驶的视觉语言基础模型](../../../articles/qwen/2026/7b407445d69b4fc897ac/README.md) | [↗](https://qwen.ai/blog?id=qwen-drive-1.0) |

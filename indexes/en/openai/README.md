@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/openai/README.md)
 
-**1,594 blog posts** · **1,594 English summaries**
+**1,595 blog posts** · **1,592 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,18 +12,19 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 857 |
+| [🧠 LLM research & capabilities](llm.md) | 856 |
 | [💼 Work & productivity](productivity.md) | 693 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 75 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 74 |
 
 ## Browse by year
 
-[2026 (711)](by-year/2026.md) · [2025 (367)](by-year/2025.md) · [2024 (176)](by-year/2024.md) · [2023 (70)](by-year/2023.md) · [2022 (37)](by-year/2022.md) · [2021 (20)](by-year/2021.md) · [2020 (15)](by-year/2020.md) · [2019 (32)](by-year/2019.md) · [2018 (49)](by-year/2018.md) · [2017 (44)](by-year/2017.md) · [2016 (25)](by-year/2016.md) · [2015 (1)](by-year/2015.md) · [Undated (47)](by-year/undated.md)
+[2026 (712)](by-year/2026.md) · [2025 (367)](by-year/2025.md) · [2024 (176)](by-year/2024.md) · [2023 (70)](by-year/2023.md) · [2022 (37)](by-year/2022.md) · [2021 (20)](by-year/2021.md) · [2020 (15)](by-year/2020.md) · [2019 (32)](by-year/2019.md) · [2018 (49)](by-year/2018.md) · [2017 (44)](by-year/2017.md) · [2016 (25)](by-year/2016.md) · [2015 (1)](by-year/2015.md) · [Undated (47)](by-year/undated.md)
 
 ## Latest blog posts
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;16 | [How Deutsche Telekom turns conversation into connection](../../../articles/openai/2026/b9e09e746230010f2793/original.md) | [↗](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | — |
 | 2026&#8209;12&#8209;15 | [Dynamic Weird Machine Programming: GPT-6 Cyber Adaptively Exploits an NGINX HTTP/2 Vulnerability at Runtime](../../../articles/openai/2026/e86aae62215a24bc76a7/README.en.md) | [↗](https://openai.com/index/dynamic-weird-machine-programming) | [Chinese](../../../articles/openai/2026/e86aae62215a24bc76a7/README.md) |
 | 2026&#8209;12&#8209;15 | [How Meesho lets AI clear low-risk pull requests](../../../articles/openai/2026/4e8d7ac29fe69b03c9dc/README.en.md) | [↗](https://openai.com/business/customer-stories/meesho-code-review-codex) | [Chinese](../../../articles/openai/2026/4e8d7ac29fe69b03c9dc/README.md) |
 | 2026&#8209;12&#8209;15 | [The Judgement Bubble](../../../articles/openai/2026/4e15380ee7ce05b52ce0/README.en.md) | [↗](https://openai.com/index/the-judgement-bubble) | [Chinese](../../../articles/openai/2026/4e15380ee7ce05b52ce0/README.md) |
@@ -35,4 +36,3 @@
 | 2026&#8209;12&#8209;14 | [At CodeRabbit, a designer turns ideas into software with Codex](../../../articles/openai/2026/5410625b4f9dcddccce5/README.en.md) | [↗](https://openai.com/business/customer-stories/coderabbit-design-production-codex) | [Chinese](../../../articles/openai/2026/5410625b4f9dcddccce5/README.md) |
 | 2026&#8209;12&#8209;14 | [Is insurance the answer?](../../../articles/openai/2026/07658956d3a447949aaa/README.en.md) | [↗](https://openai.com/index/is-insurance-the-answer) | [Chinese](../../../articles/openai/2026/07658956d3a447949aaa/README.md) |
 | 2026&#8209;12&#8209;14 | [Preserving human understanding in the age of superintelligence](../../../articles/openai/2026/062ab09e0119b326dbd6/README.en.md) | [↗](https://openai.com/index/preserving-human-understanding) | [Chinese](../../../articles/openai/2026/062ab09e0119b326dbd6/README.md) |
-| 2026&#8209;12&#8209;13 | [Building a photorealistic browser game with GPT-6.3 Astra](../../../articles/openai/2026/b7baee2645b4c7251106/README.en.md) | [↗](https://developers.openai.com/blog/building-afterlight-with-astra) | [Chinese](../../../articles/openai/2026/b7baee2645b4c7251106/README.md) |

@@ -1,16 +1,7 @@
-# One-take Creation, Flexible Referencing: Introducing Seedance 2.5
+# One-take Creation, Flexible Referencing
+Introducing Seedance 2.5
 
 Source: https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5
-
-# One-take Creation, Flexible Referencing: Introducing Seedance 2.5
-
-Date
-
-2026-07-31
-
-Category
-
-Visual
 
 **Today, we are officially launching Seedance 2.5, the new-generation video creation model.** Since the release of Seedance 2.0, we have noticed a shift in what users expect from video creation models: from merely generating a clip to completing a creative work. Building on the unified multimodal audio-video joint-generation architecture of Seedance 2.0, Seedance 2.5 centers on foundational generation and reference-based generation, delivering major breakthroughs in long-form storytelling, multimodal reference, and editing. Grounded in real-world use cases, it opens up greater creative imagination and control, and further unlocks productivity.
 

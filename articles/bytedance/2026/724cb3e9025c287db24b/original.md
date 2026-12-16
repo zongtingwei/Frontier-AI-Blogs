@@ -2,18 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seedance-2-0-official-launch
 
-# Seedance 2.0 Official Launch
-
-Seedance 2.0 Official Launch
-
-Date
-
-2026-02-12
-
-Category
-
-Visual
-
 We recently launched Seedance 2.0, our **next-generation video creation model.**
 
 Built with a unified multimodal audio-video joint generation architecture, Seedance 2.0 supports four input modalities: text, image, audio, and video. It integrates the industry's most comprehensive set of multimodal content references and editing capabilities available today.

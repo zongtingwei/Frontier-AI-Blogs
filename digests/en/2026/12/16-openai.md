@@ -4,13 +4,14 @@
 
 English summaries and archived originals. Chinese summaries are linked separately.
 
-## Newly archived · 4
+## Newly archived · 5
 
 <details>
-<summary><strong>2026-12</strong> · 4 blog posts</summary>
+<summary><strong>2026-12</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;12&#8209;16 | [How Deutsche Telekom turns conversation into connection](../../../../articles/openai/2026/b9e09e746230010f2793/original.md) | [↗](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | — |
 | 2026&#8209;12&#8209;15 | [Dynamic Weird Machine Programming: GPT-6 Cyber Adaptively Exploits an NGINX HTTP/2 Vulnerability at Runtime](../../../../articles/openai/2026/e86aae62215a24bc76a7/README.en.md) | [↗](https://openai.com/index/dynamic-weird-machine-programming) | [Chinese](../../../../articles/openai/2026/e86aae62215a24bc76a7/README.md) |
 | 2026&#8209;12&#8209;15 | [How Meesho lets AI clear low-risk pull requests](../../../../articles/openai/2026/4e8d7ac29fe69b03c9dc/README.en.md) | [↗](https://openai.com/business/customer-stories/meesho-code-review-codex) | [Chinese](../../../../articles/openai/2026/4e8d7ac29fe69b03c9dc/README.md) |
 | 2026&#8209;12&#8209;15 | [The Judgement Bubble](../../../../articles/openai/2026/4e15380ee7ce05b52ce0/README.en.md) | [↗](https://openai.com/index/the-judgement-bubble) | [Chinese](../../../../articles/openai/2026/4e15380ee7ce05b52ce0/README.md) |
@@ -18,7 +19,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 72
+## Revised blog posts · 74
 
 <details>
 <summary><strong>2026-12</strong> · 17 blog posts</summary>
@@ -168,6 +169,16 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;02&#8209;04 | [Unlocking the Codex harness: how we built the App Server](../../../../articles/openai/2026/e205ffac9d9f156d0028/README.en.md) | [↗](https://openai.com/index/unlocking-the-codex-harness) | [Chinese](../../../../articles/openai/2026/e205ffac9d9f156d0028/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2025-09</strong> · 2 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2025&#8209;09&#8209;16 | [Building towards age prediction](../../../../articles/openai/2025/d63866e4506b41f8fd70/original.md) | [↗](https://openai.com/index/building-towards-age-prediction) | — |
+| 2025&#8209;09&#8209;02 | [Building more helpful ChatGPT experiences for everyone](../../../../articles/openai/2025/4955eca90327b60ac28f/original.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) | — |
 
 </details>
 

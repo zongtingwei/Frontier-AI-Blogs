@@ -13,35 +13,48 @@
   ],
   "feed_published_at": "2026-04-22",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:02+00:00",
+  "last_attempt_at": "2026-12-16T10:17:30+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3.6-27b",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "QWEN STUDIO HUGGING FACE MODELSCOPE DISCORD\nFollowing the launch of Qwen3.6-Plus and Qwen3.6-35B-A3B, we are excited to open-source Qwen3.6-27B — a dense 27-billion-parameter multimodal model at the scale the community has been asking for most. Still supporting both multimodal thinking and non-thinking modes, Qwen3.6-27B delivers flagship-level agentic coding performance, surpassing the previous-generation open-source flagship Qwen3.5-397B-A17B (397B total / 17B active MoE) across all major coding benchmarks. As a dense architecture, it is straightforward to deploy without MoE routing complexity, making it an ideal choice for developers who need top-tier coding capabilities at a practical, widely-deployable scale.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://huggingface.co/Qwen/Qwen3.6-27B"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
+      "label": "Hugging Face"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-04-22",
   "content_hash": "acc354492b6c160a97573bc1b03073dac8602b0c41a1e7b889056e90fa2c7efb",
-  "word_count": 2141,
+  "word_count": 2364,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3.6-27b",
-  "last_checked_at": "2026-11-16T08:39:04+00:00",
+  "last_checked_at": "2026-12-16T10:17:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a dense 27-billion-parameter multimodal model"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:04+00:00",
   "content_updated_at": "2026-11-16T08:39:04+00:00",
   "path": "articles/qwen/2026/d15d82b7347c62a3623b",
-  "classification_input_hash": "a355cc5d1dadee1a924c8f53ba16aff0e1bbbe45c7e981f52b179f54a0baa48a",
   "aliases": [],
   "source_identity": "qwen:qwen3.6-27b",
   "source_language": "en-US"

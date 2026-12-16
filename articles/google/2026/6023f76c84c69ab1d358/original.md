@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/10/adjust-video-clip-playback-speed-directly-in-Google-Vids.html
 
-October 23, 2026
-
-# Adjust video clip playback speed directly in Google Vids
-
 We are introducing the ability to adjust the playback speed of individual video clips directly within [Google Vids](https://docs.google.com/videos/create?usp=blog). This update gives creators precise control over pacing and scene timing, streamlining video editing so teams can optimize storytelling, improve audience engagement, and deliver polished messages without relying on third-party editing software.
 
 Whether presenting a fast-paced software walkthrough or slowing down technical steps, video speed controls make scene fine-tuning seamless.

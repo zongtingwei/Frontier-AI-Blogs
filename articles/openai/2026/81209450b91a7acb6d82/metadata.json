@@ -9,7 +9,7 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "last_attempt_at": "2026-11-16T08:39:29+00:00",
+  "last_attempt_at": "2026-12-16T10:17:15+00:00",
   "title": "How VistaPrint helps small businesses get the word out",
   "published_at": "2026-11-09",
   "date_source": "official_feed",
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "3796a800c868d4db9579e4f9bca265d4adf9adb5aa607b46f0d2a2cf909c1c61",
-  "word_count": 781,
+  "word_count": 917,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/ads/customers/vistaprint",
-  "last_checked_at": "2026-11-16T08:39:32+00:00",
+  "last_checked_at": "2026-12-16T10:17:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,5 +48,6 @@
     }
   ],
   "aliases": [],
-  "feed_published_at": "2026-11-09"
+  "feed_published_at": "2026-11-09",
+  "page_published_at": "2026-11-09"
 }

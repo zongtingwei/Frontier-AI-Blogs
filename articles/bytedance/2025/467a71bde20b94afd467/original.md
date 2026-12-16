@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated
 
-# Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated
-
-Date
-
-2025-05-19
-
-Category
-
-Foundation models
-
 Recently, the ByteDance Seed team has unveiled the technical implementation of a model-centric data pipeline designed to produce code pretraining data.
 
 
@@ -52,8 +42,7 @@ Using this pipeline, we trained Seed-Coder to validate its effectiveness.
 
 Seed-Coder is a family of open-source LLMs comprising base, instruct, and reasoning models of 8B size. It achieves state-of-the-art results among open-source models of similar size, demonstrating superior performance in code generation, code completion, code editing, code reasoning, and software engineering tasks.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mauqw9cw.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mauqw9cw.png) 
 
 On BigCodeBench, FullStack Bench, and MHPP, Seed-Coder showed a competitive edge among lightweight open-source models.
 
@@ -94,8 +83,7 @@ During preliminary research, we found that compared to human-centric approaches,
 
 Below are two real-world examples illustrating cases where LLM filters outperform traditional rule-based filters.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mauqxzmf.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mauqxzmf.jpeg) 
 
 Left: This Python snippet is incorrectly dropped by rule-based filters due to a high numeric-character ratio. In contrast, LLM filters identify that the code serves a meaningful purpose: showing a Pikachu image on an LED display.
 
@@ -109,8 +97,7 @@ Based on these findings, we designed our model-centric data pipeline, which sign
 
 This work aims to research, share, and advance technologies related to code generation. To this end, we only collected publicly available data that does not contain any personal information. Upon completion of the research, we open-sourced Seed-Coder and shared its recipe for curating pretraining data, covering the processing and filtering of GitHub code, GitHub commits, and code-related web data.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mauqzk30.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3mauqzk30.png) 
 
 Our LLM filters evaluate code quality from four dimensions: readability, modularity, clarity, and reusability.
 
@@ -118,20 +105,17 @@ To extend the coverage of LLM filters over public GitHub data, we fine-tuned a p
 
 The diagram below illustrates the pipeline of our GitHub code quality scorer:
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur0mtx.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur0mtx.png) 
 
 This way, we curated a code pretraining corpus comprising a total of 6 trillion tokens—5 trillion tokens for regular pretraining and 1 trillion tokens for continued pretraining.
 
 Our ablation studies show that code data curated by LLM filters significantly improves the coding performance of the pretrained models.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur16wr.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur16wr.png) 
 
 By filtering and cleansing, the model-centric data pipeline also extracted high-quality code-related data (1.2 trillion tokens) from extensive web data. The diagram below shows the data extraction process:
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur1lsc.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur1lsc.png) 
 
 ## 3. Post-Training Data Recipe for Seed-Coder
 
@@ -145,16 +129,14 @@ During instruction tuning, we focused on the following three aspects:
 - **Quality:** We employed a combination of syntax rule-based and LLM-based techniques to filter out low-quality responses.
 - **Difficulty:** We used an LLM to tag prompts/problems, removing simple ones and retaining challenging ones.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur28v8.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur28v8.png) 
 
 During the RL training process of the reasoning model, we used the open-source veRL framework and adopted the following practical training techniques:
 
 - **Optimized curriculum learning:** We filtered out simple problems that already had high accuracy and progressively increased the problem difficulty during training.
 - **Progressive exploration strategy:** During training, we gradually increased the sequence length and the number of rollouts, enabling the model to learn more effectively over time.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur31rv.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur31rv.png) 
 
 ## 4. Performance Evaluation of Seed-Coder Models
 
@@ -162,29 +144,23 @@ We comprehensively evaluated the three Seed-Coder models across widely adopted c
 
 Seed-Coder-8B-Base demonstrated strong performance across various code generation and code completion tasks.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur3kxw.png)
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur3kxw.png) 
 
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur40j3.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur40j3.png) 
 
 Seed-Coder-8B-Instruct delivered competitive performance in a wide range of coding tasks, outperforming models of similar size in real-world, complex software engineering tasks on SWE-bench.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur4i2f.png)
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur4i2f.png) 
 
-
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur4yxk.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur4yxk.png) 
 
 Seed-Coder-8B-Reasoning achieved impressive performance in competitive programming. It achieved an ELO score of 1,553 on Codeforces contests, closely matching that of o1-mini. This highlights the potential of small models to effectively handle complex reasoning tasks.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur5eg7.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur5eg7.png) 
 
 The model was released with a default FP32 precision. In response to external user feedback, we have recently made a BF16 version available on Hugging Face. Both versions support a 64K context window. Click here to try it out.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur5sml.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4aji3maur5sml.png) 
 
 ## 5. Conclusion
 

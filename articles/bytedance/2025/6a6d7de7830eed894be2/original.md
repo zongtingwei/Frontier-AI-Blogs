@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination
 
-# Seedream 4.0 Officially Released: Beyond Drawing, Into Imagination
-
-Date
-
-2025-09-09
-
-Category
-
-Visual
-
 **Seedream 4.0**, a new-gen image creation model developed by the ByteDance Seed team, is now officially available.
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/mfuq8wkl.jpg) 

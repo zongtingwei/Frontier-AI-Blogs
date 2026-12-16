@@ -5,13 +5,14 @@
 点击月份查看博客，日期为原文发布日期。
 
 <details>
-<summary><strong>新增收录</strong> · 14 篇</summary>
+<summary><strong>新增收录</strong> · 15 篇</summary>
 
 <details>
-<summary><strong>2026-12</strong> · 13 篇</summary>
+<summary><strong>2026-12</strong> · 14 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;12&#8209;15 | [Design and Slides are now generally available in Claude Desktop on 3P](https://claude.com/changelog/design-and-slides-desktop-3p-generally-available) | [↗](https://claude.com/changelog/design-and-slides-desktop-3p-generally-available) |
 | 2026&#8209;12&#8209;15 | [Claude Desktop 的 SSH 会话正式发布](../../../articles/anthropic/2026/e51626a89019671c6737/README.md) | [↗](https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available) |
 | 2026&#8209;12&#8209;15 | [Claude Code 推出 MCP 事件订阅测试版](../../../articles/anthropic/2026/d6e451f57e7caa4321f3/README.md) | [↗](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code) |
 | 2026&#8209;12&#8209;15 | [Anthropic Economic Index 2026年12月数据发布](../../../articles/anthropic/2026/d45b7e372b6c2dbeff67/README.md) | [↗](https://www.anthropic.com/research/economic-index-data-release-december-2026) |

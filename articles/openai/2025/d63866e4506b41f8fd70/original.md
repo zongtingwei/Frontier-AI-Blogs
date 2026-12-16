@@ -2,6 +2,8 @@
 
 Source: https://openai.com/index/building-towards-age-prediction
 
+# Building towards age prediction
+
 Over the past two weeks, we’ve been expanding our conversations with experts, advocacy groups and policymakers who support and guide our efforts to [make ChatGPT as helpful as possible](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone/).
 
 We’re continuing to improve safety for all users, but today we’re sharing more about how we’re strengthening protections for teens. When some of our principles are in conflict, we prioritize teen safety ahead of privacy and freedom—and we explain our thinking more [here](https://openai.com/index/teen-safety-freedom-and-privacy/). It’s crucial to have effective tools to guide how these technologies show up in teens’ lives, in both the easy moments and the hard ones.

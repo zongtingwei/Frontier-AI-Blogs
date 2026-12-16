@@ -1073,7 +1073,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;09&#8209;16 | [Building towards age prediction](../../../../articles/openai/2025/d63866e4506b41f8fd70/README.en.md) | [↗](https://openai.com/index/building-towards-age-prediction) | [Chinese](../../../../articles/openai/2025/d63866e4506b41f8fd70/README.md) |
+| 2025&#8209;09&#8209;16 | [Building towards age prediction](../../../../articles/openai/2025/d63866e4506b41f8fd70/original.md) | [↗](https://openai.com/index/building-towards-age-prediction) | — |
 | 2025&#8209;09&#8209;16 | [Introducing Stargate UK](../../../../articles/openai/2025/72a8c49bfa9b83f2deef/README.en.md) | [↗](https://openai.com/index/introducing-stargate-uk) | [Chinese](../../../../articles/openai/2025/72a8c49bfa9b83f2deef/README.md) |
 | 2025&#8209;09&#8209;15 | [How people are using ChatGPT](../../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.en.md) | [↗](https://openai.com/index/how-people-are-using-chatgpt) | [Chinese](../../../../articles/openai/2025/bc32444a81aa8a8c9a85/README.md) |
 | 2025&#8209;09&#8209;15 | [Introducing upgrades to Codex](../../../../articles/openai/2025/6deeebce1719b9f21b32/README.en.md) | [↗](https://openai.com/index/introducing-upgrades-to-codex) | [Chinese](../../../../articles/openai/2025/6deeebce1719b9f21b32/README.md) |
@@ -1089,7 +1089,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2025&#8209;09&#8209;05 | [Why language models hallucinate](../../../../articles/openai/2025/39305e45dcf4de610481/README.en.md) | [↗](https://openai.com/index/why-language-models-hallucinate) | [Chinese](../../../../articles/openai/2025/39305e45dcf4de610481/README.md) |
 | 2025&#8209;09&#8209;04 | [Expanding economic opportunity with AI](../../../../articles/openai/2025/4690a2698fd8d45ecae3/README.en.md) | [↗](https://openai.com/index/expanding-economic-opportunity-with-ai) | [Chinese](../../../../articles/openai/2025/4690a2698fd8d45ecae3/README.md) |
 | 2025&#8209;09&#8209;02 | [Vijaye Raji to become CTO of Applications with acquisition of Statsig](../../../../articles/openai/2025/79440eebb342cda2f46f/README.en.md) | [↗](https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig) | [Chinese](../../../../articles/openai/2025/79440eebb342cda2f46f/README.md) |
-| 2025&#8209;09&#8209;02 | [Building more helpful ChatGPT experiences for everyone](../../../../articles/openai/2025/4955eca90327b60ac28f/README.en.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) | [Chinese](../../../../articles/openai/2025/4955eca90327b60ac28f/README.md) |
+| 2025&#8209;09&#8209;02 | [Building more helpful ChatGPT experiences for everyone](../../../../articles/openai/2025/4955eca90327b60ac28f/original.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) | — |
 
 </details>
 

@@ -2,20 +2,20 @@
 
 [字节豆包 博客索引](README.md) · [全部博客](all.md) · [English](../../en/bytedance/llm.md)
 
-共 61 篇中文摘要。
+共 27 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 17 |
-| [2025](#2025) | 40 |
+| [2026](#2026) | 5 |
+| [2025](#2025) | 18 |
 | [2024](#2024) | 4 |
 
 ## 2026
 
 <details>
-<summary>查看 17 篇博客</summary>
+<summary>查看 5 篇博客</summary>
 
 <details>
 <summary><strong>2026-12</strong> · 1 篇</summary>
@@ -27,13 +27,12 @@
 </details>
 
 <details>
-<summary><strong>2026-11</strong> · 3 篇</summary>
+<summary><strong>2026-11</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;30 | [字节Seed Audio 1.5发布：面向专业制作的音频生成模型](../../../articles/bytedance/2026/10c49621256034fe046c/README.md) | [↗](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) |
 | 2026&#8209;11&#8209;09 | [Seedream 5.5 图像模型发布：多轮编辑稳定性与原生 RGBA 输出](../../../articles/bytedance/2026/dee9439f64a024c1940b/README.md) | [↗](https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83) |
-| 2026&#8209;11&#8209;09 | [Seedream 5.5 图像模型介绍：多轮编辑、RGBA 透明资源与写实文本渲染](../../../articles/bytedance/2026/3d7aaab50d1518401308/README.md) | [↗](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) |
 
 </details>
 
@@ -47,54 +46,11 @@
 </details>
 
 <details>
-<summary><strong>2026-08</strong> · 1 篇</summary>
+<summary><strong>2026-04</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;08&#8209;05 | [SeedRealtime 音视全双工大模型发布：面向全模态自然交互](../../../articles/bytedance/2026/224e4317fdc621e9f6a5/README.md) | [↗](https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction) |
-
-</details>
-
-<details>
-<summary><strong>2026-07</strong> · 4 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2026&#8209;07&#8209;31 | [Seedance 2.5：30秒音视频生成、多模态参考与时间戳编辑](../../../articles/bytedance/2026/78d1ddb7f4572678bec5/README.md) | [↗](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) |
-| 2026&#8209;07&#8209;20 | [Seed Audio 1.0 音频创作模型发布：以场景为单位的语音、音效与环境声生成](../../../articles/bytedance/2026/f2216746044e84e66614/README.md) | [↗](https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model) |
-| 2026&#8209;07&#8209;08 | [Seedream 5.0 Pro：复杂信息图生成与交互式精细编辑](../../../articles/bytedance/2026/fbaad63d3a07d36c29f5/README.md) | [↗](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) |
-| 2026&#8209;07&#8209;07 | [EdgeBench：测量真实环境学习的超长时程基准与扩展规律](../../../articles/bytedance/2026/b5a78c513b9beb66239a/README.md) | [↗](https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law) |
-
-</details>
-
-<details>
-<summary><strong>2026-06</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2026&#8209;06&#8209;23 | [Seed2.1 发布：增强智能体执行、编程交付与多模态理解](../../../articles/bytedance/2026/3dca707bb39947f4b312/README.md) | [↗](https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity) |
-
-</details>
-
-<details>
-<summary><strong>2026-04</strong> · 3 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2026&#8209;04&#8209;23 | [Seed3D 2.0 发布：几何精度、PBR 材质与部件级生成升级](../../../articles/bytedance/2026/7bd604e7656cd533709f/README.md) | [↗](https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability) |
-| 2026&#8209;04&#8209;09 | [Seeduplex 全双工语音大模型发布：边听边说与干扰抑制](../../../articles/bytedance/2026/11ae318b71577c393946/README.md) | [↗](https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction) |
 | 2026&#8209;04&#8209;01 | [字节跳动Seed启动2027届大模型人才校招与实习](../../../articles/bytedance/2026/6dbe0ad2e9bf075d4220/README.md) | [↗](https://seed.bytedance.com/zh/blog/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8-seed-2027-%E5%B1%8A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BA%BA%E6%89%8D%E6%A0%A1%E6%8B%9B%E5%90%AF%E5%8A%A8-%E5%90%AB%E5%AE%9E%E4%B9%A0) |
-
-</details>
-
-<details>
-<summary><strong>2026-02</strong> · 3 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2026&#8209;02&#8209;14 | [字节跳动 Seed 2.0 系列模型官方发布](../../../articles/bytedance/2026/90620ce33a88f5190c8a/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-2-0-official-launch) |
-| 2026&#8209;02&#8209;13 | [Seedream 5.0 Lite 图像生成模型发布](../../../articles/bytedance/2026/38a46264aa70693fb5e3/README.md) | [↗](https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite) |
-| 2026&#8209;02&#8209;12 | [Seedance 2.0 视频生成模型官方发布：多模态音视频联合生成](../../../articles/bytedance/2026/724cb3e9025c287db24b/README.md) | [↗](https://seed.bytedance.com/en/blog/seedance-2-0-official-launch) |
 
 </details>
 
@@ -103,124 +59,71 @@
 ## 2025
 
 <details>
-<summary>查看 40 篇博客</summary>
+<summary>查看 18 篇博客</summary>
 
 <details>
-<summary><strong>2025-12</strong> · 3 篇</summary>
+<summary><strong>2025-08</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;12&#8209;24 | [Seed Prover 1.5：通过新型智能体架构提升形式化数学推理](../../../articles/bytedance/2025/f066aa8a1b240b40e6bc/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture) |
-| 2025&#8209;12&#8209;18 | [Seed1.8 通用 Agentic 模型官方发布](../../../articles/bytedance/2025/7a407cfc116fabba7dbc/README.md) | [↗](https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model) |
-| 2025&#8209;12&#8209;16 | [字节跳动发布音视频联合生成模型 Seedance 1.5 pro](../../../articles/bytedance/2025/930c7c11ae0831ddfbc2/README.md) | [↗](https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro) |
-
-</details>
-
-<details>
-<summary><strong>2025-11</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2025&#8209;11&#8209;27 | [Depth Anything 3：基于单一 Transformer 的多视角空间重建模型](../../../articles/bytedance/2025/60396e444100aacec18e/README.md) | [↗](https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views) |
-
-</details>
-
-<details>
-<summary><strong>2025-10</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2025&#8209;10&#8209;23 | [字节Seed发布Seed3D 1.0：单图生成高保真3D模型与纹理](../../../articles/bytedance/2025/0f108be293ea591bf0d9/README.md) | [↗](https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing) |
-
-</details>
-
-<details>
-<summary><strong>2025-09</strong> · 1 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2025&#8209;09&#8209;09 | [Seedream 4.0 发布：字节跳动 Seed 团队新一代图像生成与编辑模型](../../../articles/bytedance/2025/6a6d7de7830eed894be2/README.md) | [↗](https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination) |
-
-</details>
-
-<details>
-<summary><strong>2025-08</strong> · 2 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
-| 2025&#8209;08&#8209;21 | [Seed-OSS-36B 开源模型发布](../../../articles/bytedance/2025/3b62da45e2dc94f7a646/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-oss-open-source-models-release) |
 | 2025&#8209;08&#8209;14 | [ByteDance Seed 开源全模态训练框架 VeOmni](../../../articles/bytedance/2025/fccc26c9358c3bee8ed5/README.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training) |
 
 </details>
 
 <details>
-<summary><strong>2025-07</strong> · 5 篇</summary>
+<summary><strong>2025-07</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;07&#8209;31 | [Seed Diffusion Preview：推理速度达2,146 tokens/s的扩散语言模型](../../../articles/bytedance/2025/76fc92e539f26f5b10df/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed) |
-| 2025&#8209;07&#8209;24 | [Seed LiveInterpret 2.0：端到端同声传译模型发布](../../../articles/bytedance/2025/d360ec57435cd2eade9b/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning) |
 | 2025&#8209;07&#8209;23 | [ByteDance Seed Prover在2025国际数学奥林匹克取得银牌水平成绩](../../../articles/bytedance/2025/0bfd1e7b0e2a300e6b76/README.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025) |
-| 2025&#8209;07&#8209;15 | [POLARIS：ByteDance Seed 开源 RL 训练方法让 Qwen3-4B 数学推理接近 235B 大模型](../../../articles/bytedance/2025/bd6a455634bb9563f62b/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning) |
 | 2025&#8209;07&#8209;14 | [ByteDance Seed 在 ICML 2025 录用 25 篇论文](../../../articles/bytedance/2025/9c8e5968f16f6ef9c219/README.md) | [↗](https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted) |
 
 </details>
 
 <details>
-<summary><strong>2025-06</strong> · 5 篇</summary>
+<summary><strong>2025-06</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;06&#8209;28 | [基于 Seed1.6-Flash 构建的 Seed-1.6-Embedding 向量模型发布](../../../articles/bytedance/2025/e1a4961f4943820d0267/README.md) | [↗](https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched) |
-| 2025&#8209;06&#8209;25 | [Seed1.6 技术介绍：多模态预训练、AdaCoT 自适应思考与高考泛化评测](../../../articles/bytedance/2025/03abeb511b2560a4370a/README.md) | [↗](https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6) |
-| 2025&#8209;06&#8209;11 | [字节跳动 Seed 团队公开发布 Seedance 1.0 视频生成技术报告](../../../articles/bytedance/2025/fb8d15c1551ad250064d/README.md) | [↗](https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available) |
 | 2025&#8209;06&#8209;10 | [ByteDance Seed 在 CVPR 2025 录用 12 篇论文](../../../articles/bytedance/2025/103fdba8be0188a7464b/README.md) | [↗](https://seed.bytedance.com/en/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks) |
-| 2025&#8209;06&#8209;06 | [字节跳动发布图像编辑模型 SeedEdit 3.0：提升一致性与可用率](../../../articles/bytedance/2025/5e13d89f61cf93cbcc43/README.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate) |
 
 </details>
 
 <details>
-<summary><strong>2025-05</strong> · 4 篇</summary>
+<summary><strong>2025-05</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;05&#8209;28 | [BAGEL：开源统一多模态理解与生成模型](../../../articles/bytedance/2025/f01d7636e387314c619d/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model) |
-| 2025&#8209;05&#8209;19 | [Seed-Coder 开源：基于 LLM 的代码预训练数据构建流水线](../../../articles/bytedance/2025/467a71bde20b94afd467/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated) |
-| 2025&#8209;05&#8209;13 | [Seed1.5-VL 技术报告发布：图像、视频、GUI 与游戏的多模态解决方案](../../../articles/bytedance/2025/28f10a2ec778051bfb1a/README.md) | [↗](https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game) |
 | 2025&#8209;05&#8209;12 | [ByteDance Seed1.5-Embedding：面向通用与推理检索的嵌入模型](../../../articles/bytedance/2025/69aa57d81ee83bf6c668/README.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-s-seed1-5-embedding-model-achieves-sota-in-retrieval-training-details-unveiled) |
 
 </details>
 
 <details>
-<summary><strong>2025-04</strong> · 5 篇</summary>
+<summary><strong>2025-04</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;04&#8209;23 | [ByteDance Seed 参加 ICLR 2025：23 篇论文与两场现场活动](../../../articles/bytedance/2025/aae69381eed8844853ae/README.md) | [↗](https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025) |
-| 2025&#8209;04&#8209;17 | [字节跳动 Seed 开源 UI-TARS-1.5 多模态 GUI 智能体](../../../articles/bytedance/2025/f5e6b06d3ce755631ba3/README.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-agent-model-ui-tars-1-5-open-source-achieving-sota-performance-in-various-benchmarks) |
 | 2025&#8209;04&#8209;16 | [Seedream 3.0 文生图模型技术报告发布](../../../articles/bytedance/2025/9109356dfa5fac900f03/README.md) | [↗](https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released) |
 | 2025&#8209;04&#8209;14 | [Seed-Thinking-v1.5推理模型技术报告](../../../articles/bytedance/2025/fbe3321003c6dd4770aa/README.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-s-latest-thinking-model-seed-thinking-v1-5-technical-details-disclosed) |
-| 2025&#8209;04&#8209;14 | [Multi-SWE-bench：字节跳动豆包（Seed）团队开源首个多语言代码修复评测基准](../../../articles/bytedance/2025/644947bc39658025497c/README.md) | [↗](https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source) |
 
 </details>
 
 <details>
-<summary><strong>2025-03</strong> · 3 篇</summary>
+<summary><strong>2025-03</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;03&#8209;12 | [豆包文生图技术报告发布：Seedream 2.0 数据、预训练与 RLHF 全流程](../../../articles/bytedance/2025/9446ae2c30ecd77ae19d/README.md) | [↗](https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow) |
 | 2025&#8209;03&#8209;10 | [COMET：MoE通信优化系统开源与大规模部署](../../../articles/bytedance/2025/6063978df90688894b3a/README.md) | [↗](https://seed.bytedance.com/en/blog/comet-has-been-deployed-in-large-scale-clusters-saving-millions-of-gpu-hours-moe-communication-optimization-technology-comet-is-now-open-source) |
-| 2025&#8209;03&#8209;04 | [字节跳动豆包（Seed）团队发布覆盖285个学科的开源基准 SuperGPQA](../../../articles/bytedance/2025/72482d63cf32ea56865c/README.md) | [↗](https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines) |
 
 </details>
 
 <details>
-<summary><strong>2025-02</strong> · 4 篇</summary>
+<summary><strong>2025-02</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2025&#8209;02&#8209;25 | [BFS-Prover：基于最优优先搜索的形式化定理证明开源模型](../../../articles/bytedance/2025/9b3106bb3d0b94876c6d/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-new-sota-in-formal-mathematical-reasoning-bfs-prover-model-now-open-sourced) |
 | 2025&#8209;02&#8209;25 | [BFS-Prover：豆包大模型团队开源形式化数学定理证明系统，MiniF2F 达 72.95%](../../../articles/bytedance/2025/77b84641aca1f367845d/README.md) | [↗](https://seed.bytedance.com/zh/blog/seed-research-%E5%BD%A2%E5%BC%8F%E5%8C%96%E6%95%B0%E5%AD%A6%E6%8E%A8%E7%90%86%E6%96%B0-sota-bfs-prover-%E6%A8%A1%E5%9E%8B%E6%9C%80%E6%96%B0%E5%BC%80%E6%BA%90) |
 | 2025&#8209;02&#8209;12 | [UltraMem超稀疏架构降低MoE推理成本](../../../articles/bytedance/2025/00c7711a511fc899767e/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe) |
 | 2025&#8209;02&#8209;10 | [VideoWorld：仅凭视觉学习推理与规划](../../../articles/bytedance/2025/c28a78f44544d261da4c/README.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source) |
@@ -228,13 +131,12 @@
 </details>
 
 <details>
-<summary><strong>2025-01</strong> · 6 篇</summary>
+<summary><strong>2025-01</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2025&#8209;01&#8209;23 | [ByteDance 啟動 Seed Edge 長期 AI 研究計畫](../../../articles/bytedance/2025/621c3b94a192ec1e697e/README.md) | [↗](https://seed.bytedance.com/en/blog/embarking-on-the-unknown-frontiers-of-ai-bytedance-launches-seed-edge-research-program) |
 | 2025&#8209;01&#8209;23 | [Seed Edge研究计划：探索AI能力边界](../../../articles/bytedance/2025/52bf9137bd3cef3c25f6/README.md) | [↗](https://seed.bytedance.com/zh/blog/%E5%90%91-ai-%E6%9C%AA%E7%9F%A5%E4%B9%8B%E5%A2%83%E5%87%BA%E5%8F%91-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%90%AF%E5%8A%A8-seed-edge-%E7%A0%94%E7%A9%B6%E8%AE%A1%E5%88%92) |
-| 2025&#8209;01&#8209;20 | [豆包实时语音模型发布：端到端语音对话介绍](../../../articles/bytedance/2025/898fff17fd86521c01e5/README.md) | [↗](https://seed.bytedance.com/en/blog/doubao-realtime-voice-model-is-available-upon-release-high-eq-and-iq) |
 | 2025&#8209;01&#8209;20 | [豆包实时语音大模型全量上线：端到端语音对话](../../../articles/bytedance/2025/14f72d5309838826178b/README.md) | [↗](https://seed.bytedance.com/zh/blog/%E8%B1%86%E5%8C%85%E5%AE%9E%E6%97%B6%E8%AF%AD%E9%9F%B3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8A%E7%BA%BF%E5%8D%B3%E5%BC%80%E6%94%BE-%E6%83%85%E5%95%86%E6%99%BA%E5%95%86%E5%8F%8C%E9%AB%98) |
 | 2025&#8209;01&#8209;06 | [ICLR 2025 SCI-FM 開放基礎模型開放科學工作坊徵稿](../../../articles/bytedance/2025/f660a523e8341b2f2052/README.md) | [↗](https://seed.bytedance.com/en/blog/call-for-papers-for-iclr-2025-workshop-promoting-open-source-sharing-and-reproducibility-of-foundation-models) |
 | 2025&#8209;01&#8209;06 | [ICLR 2025 SCI-FM Workshop 征稿：推动基础模型开源与可复现](../../../articles/bytedance/2025/363153ff3d54f13a194d/README.md) | [↗](https://seed.bytedance.com/zh/blog/iclr-2025-workshop-%E5%BE%81%E7%A8%BF-%E6%8E%A8%E5%8A%A8%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BC%80%E6%BA%90-%E5%BC%80%E6%94%BE-%E5%8F%AF%E5%A4%8D%E7%8E%B0) |

@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html
 
-October 28, 2026
-
-# Immersive explorations now available in the Gemini app
-
 We’re introducing a library of [immersive explorations](http://gemini.google.com/immersive-explorations?utm_source=gemini&utm_medium=web-blog&utm_campaign=immersive_exploration_blog) in the Gemini app, giving users an interactive, visual way to explore topics layer-by-layer, from microscopic systems to deep space. Users can access this library in the [Gemini student hub](http://gemini.google.com/students) by clicking on “Try immersive explorations” and will soon be able to access [these immersive explorations](http://gemini.google.com/immersive-explorations?utm_source=gemini&utm_medium=web-blog&utm_campaign=immersive_exploration_blog) directly in a chat conversation with Gemini.
 
 Whether it’s tracing trade routes on the Silk Road, peering inside a jet engine, or studying the physics of lightning, each scene unfolds into interactive nodes with guided explanations. Users can tap a layer to dig deeper, journeying from sweeping planetary scales straight down to molecules and atoms. Immersive explorations will soon include audio narration to walk users through each layer.

@@ -34,7 +34,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;30 | [ByteDance Releases Seed Audio 1.5: Audio Generation for Professional Production](../../../articles/bytedance/2026/10c49621256034fe046c/README.en.md) | [↗](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) | [Chinese](../../../articles/bytedance/2026/10c49621256034fe046c/README.md) |
 | 2026&#8209;11&#8209;16 | [ByteDance blog entry](../../../articles/bytedance/2026/7aff43f6462563ef8693/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/seed-stem-%E8%AE%A1%E5%88%92-%E5%88%86%E5%AD%90%E9%80%86%E5%90%88%E6%88%90%E6%8C%91%E6%88%98%E8%B5%9B%E5%90%AF%E5%8A%A8) | [Chinese](../../../articles/bytedance/2026/7aff43f6462563ef8693/README.md) |
 | 2026&#8209;11&#8209;09 | [Seedream 5.5 Image Model Released: Stable Multi-Turn Editing and Native RGBA Output](../../../articles/bytedance/2026/dee9439f64a024c1940b/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83) | [Chinese](../../../articles/bytedance/2026/dee9439f64a024c1940b/README.md) |
-| 2026&#8209;11&#8209;09 | [More Realistic Images, More Stable Editing Across 100 Rounds &#124; Introducing Seedream 5.5](../../../articles/bytedance/2026/3d7aaab50d1518401308/README.en.md) | [↗](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | [Chinese](../../../articles/bytedance/2026/3d7aaab50d1518401308/README.md) |
+| 2026&#8209;11&#8209;09 | [More Realistic Images, More Stable Editing  Across 100 Rounds &#124; Introducing Seedream 5.5](../../../articles/bytedance/2026/3d7aaab50d1518401308/original.md) | [↗](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | — |
 
 </details>
 
@@ -52,7 +52,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;08&#8209;05 | [SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction](../../../articles/bytedance/2026/224e4317fdc621e9f6a5/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction) | [Chinese](../../../articles/bytedance/2026/224e4317fdc621e9f6a5/README.md) |
+| 2026&#8209;08&#8209;05 | [SeedRealtime Audio-Visual Full-Duplex LLM Released Toward Omni-Modal Natural Interaction](../../../articles/bytedance/2026/224e4317fdc621e9f6a5/original.md) | [↗](https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction) | — |
 
 </details>
 
@@ -61,10 +61,10 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;31 | [One-take Creation, Flexible Referencing: Introducing Seedance 2.5](../../../articles/bytedance/2026/78d1ddb7f4572678bec5/README.en.md) | [↗](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | [Chinese](../../../articles/bytedance/2026/78d1ddb7f4572678bec5/README.md) |
-| 2026&#8209;07&#8209;20 | [Seed Audio 1.0: Scene-Level Audio Creation Model Released by ByteDance Seed](../../../articles/bytedance/2026/f2216746044e84e66614/README.en.md) | [↗](https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model) | [Chinese](../../../articles/bytedance/2026/f2216746044e84e66614/README.md) |
-| 2026&#8209;07&#8209;08 | [Beyond Generation, It Understands Design &#124; Introducing Seedream 5.0 Pro](../../../articles/bytedance/2026/fbaad63d3a07d36c29f5/README.en.md) | [↗](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | [Chinese](../../../articles/bytedance/2026/fbaad63d3a07d36c29f5/README.md) |
-| 2026&#8209;07&#8209;07 | [EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law](../../../articles/bytedance/2026/b5a78c513b9beb66239a/README.en.md) | [↗](https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law) | [Chinese](../../../articles/bytedance/2026/b5a78c513b9beb66239a/README.md) |
+| 2026&#8209;07&#8209;31 | [One-take Creation, Flexible Referencing Introducing Seedance 2.5](../../../articles/bytedance/2026/78d1ddb7f4572678bec5/original.md) | [↗](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | — |
+| 2026&#8209;07&#8209;20 | [From Speech to Audio Creation &#124; Introducing the Seed Audio 1.0 Audio Creation Model](../../../articles/bytedance/2026/f2216746044e84e66614/original.md) | [↗](https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model) | — |
+| 2026&#8209;07&#8209;08 | [Beyond Generation, It Understands Design &#124; Introducing Seedream 5.0 Pro](../../../articles/bytedance/2026/fbaad63d3a07d36c29f5/original.md) | [↗](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | — |
+| 2026&#8209;07&#8209;07 | [EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law](../../../articles/bytedance/2026/b5a78c513b9beb66239a/original.md) | [↗](https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law) | — |
 
 </details>
 
@@ -73,8 +73,8 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;06&#8209;23 | [Seed2.1 Officially Released: Advancing AI Productivity](../../../articles/bytedance/2026/3dca707bb39947f4b312/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity) | [Chinese](../../../articles/bytedance/2026/3dca707bb39947f4b312/README.md) |
-| 2026&#8209;06&#8209;19 | [Seed-2.1-Preview Model Release on Arena](../../../articles/bytedance/2026/5ffe0a09cf13ea1a6bf7/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena) | [Chinese](../../../articles/bytedance/2026/5ffe0a09cf13ea1a6bf7/README.md) |
+| 2026&#8209;06&#8209;23 | [Seed2.1 Officially Released: Advancing AI Productivity](../../../articles/bytedance/2026/3dca707bb39947f4b312/original.md) | [↗](https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity) | — |
+| 2026&#8209;06&#8209;19 | [Seed-2.1-Preview Model Release on Arena](../../../articles/bytedance/2026/5ffe0a09cf13ea1a6bf7/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena) | — |
 
 </details>
 
@@ -83,8 +83,8 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;04&#8209;23 | [Seed3D 2.0 Released: Higher Precision and Greater Usability](../../../articles/bytedance/2026/7bd604e7656cd533709f/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability) | [Chinese](../../../articles/bytedance/2026/7bd604e7656cd533709f/README.md) |
-| 2026&#8209;04&#8209;09 | [Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction](../../../articles/bytedance/2026/11ae318b71577c393946/README.en.md) | [↗](https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction) | [Chinese](../../../articles/bytedance/2026/11ae318b71577c393946/README.md) |
+| 2026&#8209;04&#8209;23 | [Seed3D 2.0 Released: Higher Precision and Greater Usability](../../../articles/bytedance/2026/7bd604e7656cd533709f/original.md) | [↗](https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability) | — |
+| 2026&#8209;04&#8209;09 | [Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction](../../../articles/bytedance/2026/11ae318b71577c393946/original.md) | [↗](https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction) | — |
 | 2026&#8209;04&#8209;01 | [ByteDance Seed Launches 2027 Large-Model Campus Recruitment and Internships](../../../articles/bytedance/2026/6dbe0ad2e9bf075d4220/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8-seed-2027-%E5%B1%8A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BA%BA%E6%89%8D%E6%A0%A1%E6%8B%9B%E5%90%AF%E5%8A%A8-%E5%90%AB%E5%AE%9E%E4%B9%A0) | [Chinese](../../../articles/bytedance/2026/6dbe0ad2e9bf075d4220/README.md) |
 
 </details>
@@ -94,10 +94,10 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;02&#8209;16 | [Dola-Seed-2.0-Preview Model Release on Arena](../../../articles/bytedance/2026/f848729f229f19b9462d/README.en.md) | [↗](https://seed.bytedance.com/en/blog/dola-seed-2-0-preview-model-release-on-arena) | [Chinese](../../../articles/bytedance/2026/f848729f229f19b9462d/README.md) |
-| 2026&#8209;02&#8209;14 | [Seed 2.0 Official Launch](../../../articles/bytedance/2026/90620ce33a88f5190c8a/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-2-0-official-launch) | [Chinese](../../../articles/bytedance/2026/90620ce33a88f5190c8a/README.md) |
-| 2026&#8209;02&#8209;13 | [Deeper Thinking, More Accurate Generation &#124; Introducing Seedream 5.0 Lite](../../../articles/bytedance/2026/38a46264aa70693fb5e3/README.en.md) | [↗](https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite) | [Chinese](../../../articles/bytedance/2026/38a46264aa70693fb5e3/README.md) |
-| 2026&#8209;02&#8209;12 | [Seedance 2.0 Official Launch: Multimodal Joint Audio-Video Generation](../../../articles/bytedance/2026/724cb3e9025c287db24b/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seedance-2-0-official-launch) | [Chinese](../../../articles/bytedance/2026/724cb3e9025c287db24b/README.md) |
+| 2026&#8209;02&#8209;16 | [Dola-Seed-2.0-Preview Model Release on Arena](../../../articles/bytedance/2026/f848729f229f19b9462d/original.md) | [↗](https://seed.bytedance.com/en/blog/dola-seed-2-0-preview-model-release-on-arena) | — |
+| 2026&#8209;02&#8209;14 | [Seed 2.0 Official Launch](../../../articles/bytedance/2026/90620ce33a88f5190c8a/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-2-0-official-launch) | — |
+| 2026&#8209;02&#8209;13 | [Deeper Thinking, More Accurate Generation &#124; Introducing Seedream 5.0 Lite](../../../articles/bytedance/2026/38a46264aa70693fb5e3/original.md) | [↗](https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite) | — |
+| 2026&#8209;02&#8209;12 | [Seedance 2.0 Official Launch](../../../articles/bytedance/2026/724cb3e9025c287db24b/original.md) | [↗](https://seed.bytedance.com/en/blog/seedance-2-0-official-launch) | — |
 
 </details>
 
@@ -114,10 +114,10 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;12&#8209;24 | [Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture](../../../articles/bytedance/2025/f066aa8a1b240b40e6bc/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture) | [Chinese](../../../articles/bytedance/2025/f066aa8a1b240b40e6bc/README.md) |
-| 2025&#8209;12&#8209;18 | [Official Release of Seed1.8: A Generalized Agentic Model](../../../articles/bytedance/2025/7a407cfc116fabba7dbc/README.en.md) | [↗](https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model) | [Chinese](../../../articles/bytedance/2025/7a407cfc116fabba7dbc/README.md) |
-| 2025&#8209;12&#8209;16 | [Sound and Vision, All in One Take &#124; The Official Release of Seedance 1.5 pro](../../../articles/bytedance/2025/930c7c11ae0831ddfbc2/README.en.md) | [↗](https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro) | [Chinese](../../../articles/bytedance/2025/930c7c11ae0831ddfbc2/README.md) |
-| 2025&#8209;12&#8209;02 | [GR-RL: A Breakthrough in Dexterous Manipulation, Achieving the First Real-Robot Shoe Lacing with Reinforcement Learning](../../../articles/bytedance/2025/dc8fffab9519a8ef8861/README.en.md) | [↗](https://seed.bytedance.com/en/blog/gr-rl-a-breakthrough-in-dexterous-manipulation-achieving-the-first-real-robot-shoe-lacing-with-reinforcement-learning) | [Chinese](../../../articles/bytedance/2025/dc8fffab9519a8ef8861/README.md) |
+| 2025&#8209;12&#8209;24 | [Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture](../../../articles/bytedance/2025/f066aa8a1b240b40e6bc/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture) | — |
+| 2025&#8209;12&#8209;18 | [Official Release of Seed1.8: A Generalized Agentic Model](../../../articles/bytedance/2025/7a407cfc116fabba7dbc/original.md) | [↗](https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model) | — |
+| 2025&#8209;12&#8209;16 | [Sound and Vision, All in One Take &#124; The Official Release of Seedance 1.5 pro](../../../articles/bytedance/2025/930c7c11ae0831ddfbc2/original.md) | [↗](https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro) | — |
+| 2025&#8209;12&#8209;02 | [GR-RL: A Breakthrough in Dexterous Manipulation, Achieving the First Real-Robot Shoe Lacing with Reinforcement Learning](../../../articles/bytedance/2025/dc8fffab9519a8ef8861/original.md) | [↗](https://seed.bytedance.com/en/blog/gr-rl-a-breakthrough-in-dexterous-manipulation-achieving-the-first-real-robot-shoe-lacing-with-reinforcement-learning) | — |
 | 2025&#8209;12&#8209;02 | [GR-RL Improves VLA Shoelace Manipulation Through Real-World Reinforcement Learning](../../../articles/bytedance/2025/9f4da4e97ee2754d5306/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/gr-rl-%E5%8F%91%E5%B8%83-%E7%AA%81%E7%A0%B4-vla-%E7%B2%BE%E7%BB%86%E6%93%8D%E4%BD%9C%E7%93%B6%E9%A2%88-%E9%A6%96%E6%AC%A1%E5%AE%9E%E7%8E%B0%E7%9C%9F%E6%9C%BA%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%A9%BF%E9%9E%8B%E5%B8%A6) | [Chinese](../../../articles/bytedance/2025/9f4da4e97ee2754d5306/README.md) |
 
 </details>
@@ -127,7 +127,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;11&#8209;27 | [Depth Anything 3: A Single-Transformer Architecture for Spatial Reconstruction from Any Views](../../../articles/bytedance/2025/60396e444100aacec18e/README.en.md) | [↗](https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views) | [Chinese](../../../articles/bytedance/2025/60396e444100aacec18e/README.md) |
+| 2025&#8209;11&#8209;27 | [Depth Anything 3: A Single-Transformer Architecture for Space Reconstruction from Any Views](../../../articles/bytedance/2025/60396e444100aacec18e/original.md) | [↗](https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views) | — |
 
 </details>
 
@@ -136,7 +136,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;10&#8209;23 | [ByteDance Seed Releases Seed3D 1.0: High-Fidelity 3D Models with Textures from Single Images](../../../articles/bytedance/2025/0f108be293ea591bf0d9/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing) | [Chinese](../../../articles/bytedance/2025/0f108be293ea591bf0d9/README.md) |
+| 2025&#8209;10&#8209;23 | [Seed3D 1.0 Released: Generate High-Fidelity 3D Models from Single Images, Featuring SOTA Texturing](../../../articles/bytedance/2025/0f108be293ea591bf0d9/original.md) | [↗](https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing) | — |
 
 </details>
 
@@ -145,7 +145,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;09&#8209;09 | [Seedream 4.0 Released: Beyond Drawing, Into Imagination](../../../articles/bytedance/2025/6a6d7de7830eed894be2/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination) | [Chinese](../../../articles/bytedance/2025/6a6d7de7830eed894be2/README.md) |
+| 2025&#8209;09&#8209;09 | [Seedream 4.0 Officially Released: Beyond Drawing, Into Imagination](../../../articles/bytedance/2025/6a6d7de7830eed894be2/original.md) | [↗](https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination) | — |
 
 </details>
 
@@ -154,7 +154,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;08&#8209;21 | [Seed-OSS Open-Source Models Release](../../../articles/bytedance/2025/3b62da45e2dc94f7a646/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-oss-open-source-models-release) | [Chinese](../../../articles/bytedance/2025/3b62da45e2dc94f7a646/README.md) |
+| 2025&#8209;08&#8209;21 | [Seed-OSS Open-Source Models Release](../../../articles/bytedance/2025/3b62da45e2dc94f7a646/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-oss-open-source-models-release) | — |
 | 2025&#8209;08&#8209;14 | [ByteDance Seed Open-Sources VeOmni for Omni-Modal Model Training](../../../articles/bytedance/2025/fccc26c9358c3bee8ed5/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training) | [Chinese](../../../articles/bytedance/2025/fccc26c9358c3bee8ed5/README.md) |
 | 2025&#8209;08&#8209;01 | [ByteDance Seed helps Tsinghua win RoboCup Humanoid AdultSize championship](../../../articles/bytedance/2025/b9c802eed4d0e6598329/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-helps-tsinghua-win-robocup-championship) | [Chinese](../../../articles/bytedance/2025/b9c802eed4d0e6598329/README.md) |
 
@@ -165,11 +165,11 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;07&#8209;31 | [Seed Diffusion Preview: A Diffusion Language Model with 2,146 tokens/s Inference Speed](../../../articles/bytedance/2025/76fc92e539f26f5b10df/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed) | [Chinese](../../../articles/bytedance/2025/76fc92e539f26f5b10df/README.md) |
-| 2025&#8209;07&#8209;24 | [Seed LiveInterpret 2.0 Released: An End-to-End Simultaneous Interpretation Model Featuring Ultra-High Accuracy Close to Human Interpreters, Low Latency of 3 Seconds, and Real-Time Voice Cloning](../../../articles/bytedance/2025/d360ec57435cd2eade9b/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning) | [Chinese](../../../articles/bytedance/2025/d360ec57435cd2eade9b/README.md) |
+| 2025&#8209;07&#8209;31 | [Seed Research￨Seed Diffusion Preview Released: A Diffusion Language Model Delivering Breakthrough 2,146 Tokens/s Inference Speed](../../../articles/bytedance/2025/76fc92e539f26f5b10df/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed) | — |
+| 2025&#8209;07&#8209;24 | [Seed LiveInterpret 2.0 Released: An End-to-End Simultaneous Interpretation Model Featuring Ultra-High Accuracy Close to Human Interpreters, Low Latency of 3 Seconds, and Real-Time Voice Cloning](../../../articles/bytedance/2025/d360ec57435cd2eade9b/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning) | — |
 | 2025&#8209;07&#8209;23 | [ByteDance Seed Prover Achieves a Silver-Medal-Level Score at IMO 2025](../../../articles/bytedance/2025/0bfd1e7b0e2a300e6b76/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025) | [Chinese](../../../articles/bytedance/2025/0bfd1e7b0e2a300e6b76/README.md) |
-| 2025&#8209;07&#8209;22 | [Seed Research &#124; GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation](../../../articles/bytedance/2025/33b0466cbc59e0596fab/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation) | [Chinese](../../../articles/bytedance/2025/33b0466cbc59e0596fab/README.md) |
-| 2025&#8209;07&#8209;15 | [POLARIS: ByteDance Seed&#x27;s Open-Source RL Recipe Lets Qwen3-4B Approach a 235B Model on Math Reasoning](../../../articles/bytedance/2025/bd6a455634bb9563f62b/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning) | [Chinese](../../../articles/bytedance/2025/bd6a455634bb9563f62b/README.md) |
+| 2025&#8209;07&#8209;22 | [Seed Research ￨ GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation](../../../articles/bytedance/2025/33b0466cbc59e0596fab/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation) | — |
+| 2025&#8209;07&#8209;15 | [Seed&#x27;s Open-Source RL Recipe Makes 4B Model Rival 235B on Math Reasoning](../../../articles/bytedance/2025/bd6a455634bb9563f62b/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning) | — |
 | 2025&#8209;07&#8209;14 | [ByteDance Seed Has 25 Papers Accepted at ICML 2025](../../../articles/bytedance/2025/9c8e5968f16f6ef9c219/README.en.md) | [↗](https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted) | [Chinese](../../../articles/bytedance/2025/9c8e5968f16f6ef9c219/README.md) |
 
 </details>
@@ -179,12 +179,12 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;06&#8209;28 | [Built on Seed1.6-Flash, Seed-1.6-Embedding Launched](../../../articles/bytedance/2025/e1a4961f4943820d0267/README.en.md) | [↗](https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched) | [Chinese](../../../articles/bytedance/2025/e1a4961f4943820d0267/README.md) |
-| 2025&#8209;06&#8209;25 | [Introduction to Techniques Used in Seed1.6](../../../articles/bytedance/2025/03abeb511b2560a4370a/README.en.md) | [↗](https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6) | [Chinese](../../../articles/bytedance/2025/03abeb511b2560a4370a/README.md) |
+| 2025&#8209;06&#8209;28 | [Built on Seed1.6-Flash, Seed-1.6-Embedding Launched](../../../articles/bytedance/2025/e1a4961f4943820d0267/original.md) | [↗](https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched) | — |
+| 2025&#8209;06&#8209;25 | [Introduction to Techniques Used in Seed1.6](../../../articles/bytedance/2025/03abeb511b2560a4370a/original.md) | [↗](https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6) | — |
 | 2025&#8209;06&#8209;18 | [ByteDance Seed and BYD Lithium Battery Launch an AI Lab for Battery R&amp;D](../../../articles/bytedance/2025/0270150633b50edf3339/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-and-byd-lithium-battery-partner-to-launch-ai-lab-for-battery-r-d) | [Chinese](../../../articles/bytedance/2025/0270150633b50edf3339/README.md) |
-| 2025&#8209;06&#8209;11 | [Tech Report of Seedance 1.0 Is Now Publicly Available](../../../articles/bytedance/2025/fb8d15c1551ad250064d/README.en.md) | [↗](https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available) | [Chinese](../../../articles/bytedance/2025/fb8d15c1551ad250064d/README.md) |
+| 2025&#8209;06&#8209;11 | [Tech Report of Seedance 1.0 Is Now Publicly Available](../../../articles/bytedance/2025/fb8d15c1551ad250064d/original.md) | [↗](https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available) | — |
 | 2025&#8209;06&#8209;10 | [ByteDance Seed Has 12 Papers Accepted at CVPR 2025](../../../articles/bytedance/2025/103fdba8be0188a7464b/README.en.md) | [↗](https://seed.bytedance.com/en/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks) | [Chinese](../../../articles/bytedance/2025/103fdba8be0188a7464b/README.md) |
-| 2025&#8209;06&#8209;06 | [ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate](../../../articles/bytedance/2025/5e13d89f61cf93cbcc43/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate) | [Chinese](../../../articles/bytedance/2025/5e13d89f61cf93cbcc43/README.md) |
+| 2025&#8209;06&#8209;06 | [ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate](../../../articles/bytedance/2025/5e13d89f61cf93cbcc43/original.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate) | — |
 
 </details>
 
@@ -193,9 +193,9 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;05&#8209;28 | [Seed Research &#124; BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!](../../../articles/bytedance/2025/f01d7636e387314c619d/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model) | [Chinese](../../../articles/bytedance/2025/f01d7636e387314c619d/README.md) |
-| 2025&#8209;05&#8209;19 | [Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated](../../../articles/bytedance/2025/467a71bde20b94afd467/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated) | [Chinese](../../../articles/bytedance/2025/467a71bde20b94afd467/README.md) |
-| 2025&#8209;05&#8209;13 | [Seed1.5-VL Tech Report Released: Multimodal Solutions for Image, Video, GUI, and Games](../../../articles/bytedance/2025/28f10a2ec778051bfb1a/README.en.md) | [↗](https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game) | [Chinese](../../../articles/bytedance/2025/28f10a2ec778051bfb1a/README.md) |
+| 2025&#8209;05&#8209;28 | [Seed Research｜BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!](../../../articles/bytedance/2025/f01d7636e387314c619d/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model) | — |
+| 2025&#8209;05&#8209;19 | [Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated](../../../articles/bytedance/2025/467a71bde20b94afd467/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated) | — |
+| 2025&#8209;05&#8209;13 | [First Release of Seed VLM Tech Report: Comprehensive Solutions for Image, Video, GUI, and Game](../../../articles/bytedance/2025/28f10a2ec778051bfb1a/original.md) | [↗](https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game) | — |
 | 2025&#8209;05&#8209;12 | [ByteDance Seed1.5-Embedding: Training for General and Reasoning Retrieval](../../../articles/bytedance/2025/69aa57d81ee83bf6c668/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-s-seed1-5-embedding-model-achieves-sota-in-retrieval-training-details-unveiled) | [Chinese](../../../articles/bytedance/2025/69aa57d81ee83bf6c668/README.md) |
 
 </details>
@@ -207,10 +207,10 @@ Expand a year, then a month to view blog posts.
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;04&#8209;23 | [ByteDance Seed at ICLR 2025: 23 Papers and Two On-Site Sessions](../../../articles/bytedance/2025/aae69381eed8844853ae/README.en.md) | [↗](https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025) | [Chinese](../../../articles/bytedance/2025/aae69381eed8844853ae/README.md) |
 | 2025&#8209;04&#8209;22 | [ByteDance Seed Edge Research Program Opens Recruitment](../../../articles/bytedance/2025/46eeb03210d4cbe09336/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8-seed-edge-%E7%A0%94%E7%A9%B6%E8%AE%A1%E5%88%92%E5%90%AF%E5%8A%A8%E6%8B%9B%E8%81%98) | [Chinese](../../../articles/bytedance/2025/46eeb03210d4cbe09336/README.md) |
-| 2025&#8209;04&#8209;17 | [ByteDance Seed Open-Sources UI-TARS-1.5, a Multimodal GUI Agent Model](../../../articles/bytedance/2025/f5e6b06d3ce755631ba3/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-agent-model-ui-tars-1-5-open-source-achieving-sota-performance-in-various-benchmarks) | [Chinese](../../../articles/bytedance/2025/f5e6b06d3ce755631ba3/README.md) |
+| 2025&#8209;04&#8209;17 | [ByteDance Seed Agent Model UI-TARS-1.5 Open Source: Achieving SOTA Performance in Various Benchmarks](../../../articles/bytedance/2025/f5e6b06d3ce755631ba3/original.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-seed-agent-model-ui-tars-1-5-open-source-achieving-sota-performance-in-various-benchmarks) | — |
 | 2025&#8209;04&#8209;16 | [Seedream 3.0 Text-to-Image Model Technical Report Released](../../../articles/bytedance/2025/9109356dfa5fac900f03/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released) | [Chinese](../../../articles/bytedance/2025/9109356dfa5fac900f03/README.md) |
 | 2025&#8209;04&#8209;14 | [Seed-Thinking-v1.5 Reasoning Model: Technical Report](../../../articles/bytedance/2025/fbe3321003c6dd4770aa/README.en.md) | [↗](https://seed.bytedance.com/en/blog/bytedance-s-latest-thinking-model-seed-thinking-v1-5-technical-details-disclosed) | [Chinese](../../../articles/bytedance/2025/fbe3321003c6dd4770aa/README.md) |
-| 2025&#8209;04&#8209;14 | [Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source](../../../articles/bytedance/2025/644947bc39658025497c/README.en.md) | [↗](https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source) | [Chinese](../../../articles/bytedance/2025/644947bc39658025497c/README.md) |
+| 2025&#8209;04&#8209;14 | [Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source](../../../articles/bytedance/2025/644947bc39658025497c/original.md) | [↗](https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source) | — |
 
 </details>
 
@@ -221,7 +221,7 @@ Expand a year, then a month to view blog posts.
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;03&#8209;12 | [Doubao Text-to-Image Technical Report Released: Seedream 2.0&#x27;s Data, Pre-training, and RLHF Workflow](../../../articles/bytedance/2025/9446ae2c30ecd77ae19d/README.en.md) | [↗](https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow) | [Chinese](../../../articles/bytedance/2025/9446ae2c30ecd77ae19d/README.md) |
 | 2025&#8209;03&#8209;10 | [COMET: Open-Sourced MoE Communication Optimization for Large-Scale Deployment](../../../articles/bytedance/2025/6063978df90688894b3a/README.en.md) | [↗](https://seed.bytedance.com/en/blog/comet-has-been-deployed-in-large-scale-clusters-saving-millions-of-gpu-hours-moe-communication-optimization-technology-comet-is-now-open-source) | [Chinese](../../../articles/bytedance/2025/6063978df90688894b3a/README.md) |
-| 2025&#8209;03&#8209;04 | [ByteDance Doubao (Seed) Team Releases SuperGPQA, an Open-Source Benchmark Covering 285 Disciplines](../../../articles/bytedance/2025/72482d63cf32ea56865c/README.en.md) | [↗](https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines) | [Chinese](../../../articles/bytedance/2025/72482d63cf32ea56865c/README.md) |
+| 2025&#8209;03&#8209;04 | [Doubao (Seed) Team Launched SuperGPQA— an Open-source Benchmark Test Set Covering 285 Disciplines](../../../articles/bytedance/2025/72482d63cf32ea56865c/original.md) | [↗](https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines) | — |
 
 </details>
 
@@ -230,7 +230,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2025&#8209;02&#8209;25 | [Seed Research &#124; New SOTA in Formal Mathematical Reasoning! BFS-Prover Model Now Open Sourced](../../../articles/bytedance/2025/9b3106bb3d0b94876c6d/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-new-sota-in-formal-mathematical-reasoning-bfs-prover-model-now-open-sourced) | [Chinese](../../../articles/bytedance/2025/9b3106bb3d0b94876c6d/README.md) |
+| 2025&#8209;02&#8209;25 | [Seed Research &#124; New SOTA in Formal Mathematical Reasoning! BFS-Prover Model Now Open Sourced](../../../articles/bytedance/2025/9b3106bb3d0b94876c6d/original.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-new-sota-in-formal-mathematical-reasoning-bfs-prover-model-now-open-sourced) | — |
 | 2025&#8209;02&#8209;25 | [BFS-Prover: ByteDance Seed Open-Sources a Formal Theorem Proving System with 72.95% on MiniF2F](../../../articles/bytedance/2025/77b84641aca1f367845d/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/seed-research-%E5%BD%A2%E5%BC%8F%E5%8C%96%E6%95%B0%E5%AD%A6%E6%8E%A8%E7%90%86%E6%96%B0-sota-bfs-prover-%E6%A8%A1%E5%9E%8B%E6%9C%80%E6%96%B0%E5%BC%80%E6%BA%90) | [Chinese](../../../articles/bytedance/2025/77b84641aca1f367845d/README.md) |
 | 2025&#8209;02&#8209;12 | [UltraMem Ultra-Sparse Architecture Reduces MoE Inference Cost](../../../articles/bytedance/2025/00c7711a511fc899767e/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe) | [Chinese](../../../articles/bytedance/2025/00c7711a511fc899767e/README.md) |
 | 2025&#8209;02&#8209;10 | [VideoWorld: Learning Reasoning and Planning from Vision Alone](../../../articles/bytedance/2025/c28a78f44544d261da4c/README.en.md) | [↗](https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source) | [Chinese](../../../articles/bytedance/2025/c28a78f44544d261da4c/README.md) |
@@ -244,7 +244,7 @@ Expand a year, then a month to view blog posts.
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;01&#8209;23 | [ByteDance Launches the Seed Edge Long-Term AI Research Program](../../../articles/bytedance/2025/621c3b94a192ec1e697e/README.en.md) | [↗](https://seed.bytedance.com/en/blog/embarking-on-the-unknown-frontiers-of-ai-bytedance-launches-seed-edge-research-program) | [Chinese](../../../articles/bytedance/2025/621c3b94a192ec1e697e/README.md) |
 | 2025&#8209;01&#8209;23 | [Seed Edge Research Program: Exploring the Boundaries of AI](../../../articles/bytedance/2025/52bf9137bd3cef3c25f6/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/%E5%90%91-ai-%E6%9C%AA%E7%9F%A5%E4%B9%8B%E5%A2%83%E5%87%BA%E5%8F%91-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%90%AF%E5%8A%A8-seed-edge-%E7%A0%94%E7%A9%B6%E8%AE%A1%E5%88%92) | [Chinese](../../../articles/bytedance/2025/52bf9137bd3cef3c25f6/README.md) |
-| 2025&#8209;01&#8209;20 | [Doubao Realtime Voice Model Is Available Upon Release! High EQ and IQ](../../../articles/bytedance/2025/898fff17fd86521c01e5/README.en.md) | [↗](https://seed.bytedance.com/en/blog/doubao-realtime-voice-model-is-available-upon-release-high-eq-and-iq) | [Chinese](../../../articles/bytedance/2025/898fff17fd86521c01e5/README.md) |
+| 2025&#8209;01&#8209;20 | [Doubao Realtime Voice Model Is Available Upon Release! High EQ and IQ](../../../articles/bytedance/2025/898fff17fd86521c01e5/original.md) | [↗](https://seed.bytedance.com/en/blog/doubao-realtime-voice-model-is-available-upon-release-high-eq-and-iq) | — |
 | 2025&#8209;01&#8209;20 | [Doubao Real-time Speech Model Fully Launched: End-to-End Voice Conversation](../../../articles/bytedance/2025/14f72d5309838826178b/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/%E8%B1%86%E5%8C%85%E5%AE%9E%E6%97%B6%E8%AF%AD%E9%9F%B3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8A%E7%BA%BF%E5%8D%B3%E5%BC%80%E6%94%BE-%E6%83%85%E5%95%86%E6%99%BA%E5%95%86%E5%8F%8C%E9%AB%98) | [Chinese](../../../articles/bytedance/2025/14f72d5309838826178b/README.md) |
 | 2025&#8209;01&#8209;06 | [ICLR 2025 SCI-FM Workshop Call for Open Foundation-Model Science](../../../articles/bytedance/2025/f660a523e8341b2f2052/README.en.md) | [↗](https://seed.bytedance.com/en/blog/call-for-papers-for-iclr-2025-workshop-promoting-open-source-sharing-and-reproducibility-of-foundation-models) | [Chinese](../../../articles/bytedance/2025/f660a523e8341b2f2052/README.md) |
 | 2025&#8209;01&#8209;06 | [ICLR 2025 SCI-FM Workshop Call for Papers: Open, Reproducible Foundation Models](../../../articles/bytedance/2025/363153ff3d54f13a194d/README.en.md) | [↗](https://seed.bytedance.com/zh/blog/iclr-2025-workshop-%E5%BE%81%E7%A8%BF-%E6%8E%A8%E5%8A%A8%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BC%80%E6%BA%90-%E5%BC%80%E6%94%BE-%E5%8F%AF%E5%A4%8D%E7%8E%B0) | [Chinese](../../../articles/bytedance/2025/363153ff3d54f13a194d/README.md) |

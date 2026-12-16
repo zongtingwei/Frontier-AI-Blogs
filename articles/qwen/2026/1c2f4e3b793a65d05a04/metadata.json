@@ -13,39 +13,60 @@
   ],
   "feed_published_at": "2026-05-20",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:00+00:00",
+  "last_attempt_at": "2026-12-16T10:17:29+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen3.7",
-  "description": null,
-  "author": null,
+  "description": "DISCORD Today we introduce Qwen3.7-Max, our latest proprietary model designed for the agent era. Qwen3.7-Max is built to be a versatile agent foundation — equally capable of writing and debugging code, automating office workflows, and sustaining autonomous execution across hundreds or thousands of steps.\nWhat sets Qwen3.7-Max apart is the breadth and depth of its agent capabilities. It excels as a coding agent, from frontend prototyping to complex multi-file engineering.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
   "resources": [
-    "https://github.com/SKYLENAGE-AI/QwenClawBench](https://github.com/SKYLENAGE-AI/QwenClawBench"
+    "https://github.com/SKYLENAGE-AI/QwenClawBench",
+    "https://github.com/sgl-project/sglang/blob/main/python/sglang/srt/layers/attention/triton_ops/extend_attention.py",
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.7/demo/office-assistant/spec.pdf",
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.7/demo/office-assistant/thesis_after.pdf",
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.7/demo/office-assistant/thesis_before.pdf"
   ],
-  "resource_links": [],
-  "language": "en",
+  "resource_links": [
+    {
+      "url": "https://github.com/SKYLENAGE-AI/QwenClawBench",
+      "label": "https://github.com/SKYLENAGE-AI/QwenClawBench"
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang/blob/main/python/sglang/srt/layers/attention/triton_ops/extend_attention.py",
+      "label": "Extend Attention"
+    },
+    {
+      "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.7/demo/office-assistant/spec.pdf",
+      "label": "Download PDF"
+    },
+    {
+      "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.7/demo/office-assistant/thesis_before.pdf",
+      "label": "Download PDF"
+    },
+    {
+      "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.7/demo/office-assistant/thesis_after.pdf",
+      "label": "Download PDF"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-05-20",
   "content_hash": "fe916dc4018a7e1537f05ce68938c5630a598b6d2431154b39da0615d197fbd5",
-  "word_count": 3600,
+  "word_count": 4103,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen3.7",
-  "last_checked_at": "2026-11-16T08:39:03+00:00",
+  "last_checked_at": "2026-12-16T10:17:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity"
-  ],
-  "tag_evidence": {
-    "llm": "Today we introduce **Qwen3.7-Max**, our latest proprietary model designed for the agent era.",
-    "productivity": "Qwen3.7-Max serves as your advanced coworker for real-world productivity."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:03+00:00",
   "content_updated_at": "2026-11-16T08:39:03+00:00",
   "path": "articles/qwen/2026/1c2f4e3b793a65d05a04",
-  "classification_input_hash": "52f0c546725b0132a1993edeae14fa7151a780bcf32e935216654d27a248b75f",
   "aliases": [],
   "source_identity": "qwen:qwen3.7",
   "source_language": "en-US"

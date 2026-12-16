@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/create-a-custom-avatar-google-vids.html
 
-November 2, 2026
-
-# Upload an image to create a custom avatar in Google Vids
-
 **Update: November 3, 2026:**Rollout for this feature is paused. We will post an update when it resumes. We have updated the rollout timelines listed below in this post to reflect this change.
 
 [Google Vids](https://docs.google.com/videos/create?usp=blog). This enables greater options for customization and more precise creative control by uploading your own image, in addition to the ability to build a custom avatar from scratch.

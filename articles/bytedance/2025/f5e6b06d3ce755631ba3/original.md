@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/bytedance-seed-agent-model-ui-tars-1-5-open-source-achieving-sota-performance-in-various-benchmarks
 
-# ByteDance Seed Agent Model UI-TARS-1.5 Open Source: Achieving SOTA Performance in Various Benchmarks
-
-Date
-
-2025-04-17
-
-Category
-
-Frontier research
-
 Today, we are pleased to announce the release and open-source availability of UI-TARS-1.5, a multimodal intelligent agent built from vision-language models, capable of executing diverse tasks efficiently in a virtual context.
 
 
@@ -29,8 +19,7 @@ UI-TARS-1.5, which is based on our initial intelligent agent solution UI-TARS, h
 
 We have also seen a substantial improvement in the model's reasoning capability to generalize in unknown environments and tasks, allowing UI-TARS-1.5 to outperform previous leading models in several key benchmarks.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbisd92c.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbisd92c.webp) 
 
 UI-TARS-1.5's performance across multiple benchmarks
 
@@ -52,29 +41,25 @@ Here are a few use cases of UI-TARS-1.5:
 
 In assessments of seven typical GUI usability metrics, UI-TARS-1.5 showed exceptional performance:
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbistusn.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbistusn.webp) 
 
 Evaluation of UI-TARS-1.5 GUI usability
 
 Version 1.5 shows marked progress in GUI Grounding capabilities, which are pivotal for UI-TARS-1.5 to execute a variety of **complex tasks** effectively. Particularly, UI-TARS-1.5 achieved a high accuracy of 61.6% in the challenging ScreenSpotPro assessment, surpassing Claude (27.7%), CUA (23.4%), and prior best models (43.6%).
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbisvxi4.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbisvxi4.webp) 
 
 Evaluation of UI-TARS-1.5 GUI Grounding capability
 
 Moreover, UI-TARS-1.5 demonstrates continual improvement with increased interaction rounds during its inference process (Inference-time Scaling), becoming **increasingly smarter with more usage**. It also shows impressive stability and generalization capabilities, particularly in long-horizon tasks.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbisy8kf.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbisy8kf.webp) 
 
 Inference-time scaling performance（Horizontal axis represents model's maximum steps, vertical axis represents model performance)
 
 Although UI-TARS-1.5 is not specifically designed for deep research tasks like information retrieval, it still demonstrates strong generalization ability in two challenging web browsing scenarios, highlighting its potential as a versatile AI interface agent.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbit1ht9.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbit1ht9.png) 
 
 Performance of UI-TARS-1.5 in web browsing tasks
 
@@ -93,15 +78,13 @@ Case 3: Yarn-untangle
 
 We standardized each game's score to a range of 0-100 and used the highest score as the reference standard, ultimately generating an overall average score.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbitmexf.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbitmexf.webp) 
 
 Performance of UI-TARS-1.5 across multiple games
 
 UI-TARS-1.5 not only excels in gaming tasks but also displays stable inference-time scalability.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbj0pbq4.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbj0pbq4.webp) 
 
 Expansion ability of UI-TARS-1.5 during inference
 
@@ -120,8 +103,7 @@ Using the MineRL (v1.16.5) standard evaluation tasks, we compared UI-TARS-1.5's 
 
 All evaluations were conducted under the same conditions: visual input only (no state information), original mouse and keyboard operations, first-person perspective.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbj0ayix.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbj0ayix.webp) 
 
 Performance of UI-TARS-1.5 in MineRL
 
@@ -129,8 +111,7 @@ UI-TARS-1.5 obtains the highest success rates in both tasks, especially with the
 
 Likewise, UI-TARS-1.5 shows great scalability within Minecraft: increased interaction rounds correlate positively with task performance. The model can continuously optimize its strategies during interactions and leverage prior experience to guide future decisions.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbj0cugi.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbj0cugi.webp) 
 
 Performance of UI-TARS-1.5 scalability within Minecraft
 
@@ -155,8 +136,7 @@ In technological explorations, the UI-TARS team offers the following insights in
 
 The evolution of intelligent agents is shifting its focus from frameworks to integrated models.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbj0grk1.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ymbj0grk1.webp) 
 
 Evolution of intelligent agents
 

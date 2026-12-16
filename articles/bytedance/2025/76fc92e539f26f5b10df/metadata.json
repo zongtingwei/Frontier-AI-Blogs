@@ -15,7 +15,7 @@
   ],
   "feed_published_at": "2025-07-31",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:13+00:00",
+  "last_attempt_at": "2026-12-16T10:17:47+00:00",
   "modified_at": null,
   "canonical_url": "https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed",
   "description": "Seed Research￨Seed Diffusion Preview Released: A Diffusion Language Model Delivering Breakthrough 2,146 Tokens/s Inference Speed",
@@ -31,26 +31,21 @@
   ],
   "language": "en",
   "page_published_at": "2025-07-31",
-  "content_hash": "5bffc5bdccd4faaf456b613a010f9c3a52d164dcced2f9d298dbda8391ae8be2",
-  "word_count": 1448,
+  "content_hash": "ffee78614b542296900cd741b2b8cab4b7a83108d6ffcb9fd761b8401719186f",
+  "word_count": 1609,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed",
-  "last_checked_at": "2026-11-16T08:39:15+00:00",
+  "last_checked_at": "2026-12-16T10:17:49+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "Seed Diffusion Preview, an experimental diffusion language model"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:15+00:00",
-  "content_updated_at": "2026-11-16T08:39:15+00:00",
+  "content_updated_at": "2026-12-16T10:17:49+00:00",
   "path": "articles/bytedance/2025/76fc92e539f26f5b10df",
-  "classification_input_hash": "2fe6881ce07e6495d488fbebfcb84566d5c04b882e048f78f99dd753649b5c4c",
   "aliases": [
     "https://seed.bytedance.com/zh/blog/seed-research-每秒推理速度-2146-tokens-扩散语言模型-seed-diffusion-preview-发布"
   ],

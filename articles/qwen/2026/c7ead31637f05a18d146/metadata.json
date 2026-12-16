@@ -13,31 +13,45 @@
   ],
   "feed_published_at": "2026-06-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:59+00:00",
+  "last_attempt_at": "2026-12-16T10:17:29+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen-robotnav",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "GitHub Paper\nAgentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standardised interface to manage these diverse context requirements at inference time.\nWe present Qwen-RobotNav, a scalable navigation model built on Qwen3-VL that addresses this through a parameterised interface with two complementary dimensions: task modes that select the navigation behaviour, and controllable observation parameters (token budget, temporal decay, per-camera weights) that govern how visual history is encoded.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen-RobotNav",
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotNav.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen-RobotNav",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwenrobot/papers/Qwen_RobotNav.pdf",
+      "label": "Paper"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-06-16",
   "content_hash": "8bf0294008c87867a45b47177726a2d295ba2a70644c2d6307a2c9bd275e0dae",
-  "word_count": 1585,
+  "word_count": 1754,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen-robotnav",
-  "last_checked_at": "2026-11-16T08:39:00+00:00",
+  "last_checked_at": "2026-12-16T10:17:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "semantic_topics_v2",
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:00+00:00",
   "content_updated_at": "2026-11-16T08:39:00+00:00",
   "path": "articles/qwen/2026/c7ead31637f05a18d146",
-  "classification_input_hash": "c2d8266c46846d7ebefbcb234d1f65d8f499caddbc1306269a435ec4801fbc7c",
   "aliases": [],
   "source_identity": "qwen:qwen-robotnav",
   "source_language": "en-US"

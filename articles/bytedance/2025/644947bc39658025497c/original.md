@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source
 
-# Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source
-
-Date
-
-2025-04-14
-
-Category
-
-Frontier research
-
 The ByteDance Doubao (Seed) team has officially open-sourced the first multilingual SWE dataset, Multi-SWE-bench, which can be used to evaluate and improve "self-debugging" capabilities of the large model.
 
 
@@ -29,8 +19,7 @@ But a problem has emerged: Existing major evaluation datasets, such as SWE-bench
 
 **In order to solve the problem of insufficient generalization ability, the ByteDance ****Doubao**** (****Seed**) **team officially open-sourced Multi-SWE-bench.**
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s4yxps.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s4yxps.webp) 
 
 The dataset is the industry's first large model evaluation benchmark for multilingual code issue remediation across programming languages such as Java, TypeScript, C, C++, Go, Rust, and JavaScript.
 
@@ -83,15 +72,13 @@ Multi-SWE-bench aims to make up for the shortcomings in the coverage of existing
 
 - 1,632 instances are all **sourced from real open-source repositories**, and have been reviewed and screened by unified testing standards and professional developers to ensure that each sample includes a clear description of the problem, a correct repair patch, and a reproducible testing environment.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s52uth.jpeg)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s52uth.jpeg) 
 
 Evaluation Scores for Various Model Coding Abilities
 
 Experiments conducted by the team utilizing Multi-SWE-bench revealed that while current LLMs perform well in Python bug-fixing, their average success rate for other languages generally falls below 10%.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s58ryz.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s58ryz.webp) 
 
 Some mainstream models perform better on Python but score poorly on other languages. Additionally, as task difficulty increases, the model's repair rates exhibit a declining trend.
 
@@ -101,8 +88,7 @@ This highlights that multilingual code repair remains a significant challenge fo
 
 In developing the Multi-SWE-bench, the team designed and executed a systematic data construction process in five stages, covering the entire process from project screening and data acquisition to data verification, to ensure the authenticity, comprehensiveness and usability of the data.
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s5d74n.png)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s5d74n.png) 
 
 Multi-SWE-bench construction process
 
@@ -171,8 +157,7 @@ The Doubao (Seed) team is looking forward to working with more developers and re
 Dataset Link:[https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-RL](https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-RL)
 
 
-![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s5imko.webp)
-
+![image](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4og2ym9s5imko.webp) 
 
 ## **5. Final Thoughts**
 

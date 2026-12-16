@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html
 
-October 23, 2026
-
-# Extract audio tracks in Google Vids
-
 We are introducing the ability to decouple and extract the audio track from video clips directly within [Google Vids](https://docs.google.com/videos/create?usp=blog). By separating audio from video, creators gain granular control over multimedia editing, making it simple to custom-tailor voiceovers, remove distracting background noise, and align tracks across scenes.
 
 Previously, video tracks could only be muted or unmuted as a single entity and were strictly scene-bound. With this update, you can extract a video's audio as a standalone clip that can play under other video tracks or span freely across multiple scenes on your timeline.

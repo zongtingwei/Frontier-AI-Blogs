@@ -2,14 +2,14 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/life-sciences.md)
 
-**75 blog posts** · English summaries and archived originals
+**74 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
 | [2026](#2026) | 43 |
-| [2025](#2025) | 14 |
+| [2025](#2025) | 13 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
 | [Undated](#undated) | 2 |
@@ -164,7 +164,7 @@ Expand a year, then a month to view blog posts.
 ## 2025
 
 <details>
-<summary>View 14 blog posts</summary>
+<summary>View 13 blog posts</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 3 blog posts</summary>
@@ -183,15 +183,6 @@ Expand a year, then a month to view blog posts.
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2025&#8209;10&#8209;27 | [Strengthening ChatGPT&#x27;s responses in sensitive conversations](../../../articles/openai/2025/087387dbcb427fbcaeda/README.en.md) | [↗](https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations) | [Chinese](../../../articles/openai/2025/087387dbcb427fbcaeda/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2025-09</strong> · 1 blog post</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
-| 2025&#8209;09&#8209;02 | [Building more helpful ChatGPT experiences for everyone](../../../articles/openai/2025/4955eca90327b60ac28f/README.en.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) | [Chinese](../../../articles/openai/2025/4955eca90327b60ac28f/README.md) |
 
 </details>
 

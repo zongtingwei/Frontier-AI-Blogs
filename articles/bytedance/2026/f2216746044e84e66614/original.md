@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model
 
-# From Speech to Audio Creation | Introducing the Seed Audio 1.0 Audio Creation Model
-
-Date
-
-2026-07-20
-
-Category
-
-Audio
-
 # **Full-scene audio generation for creators**
 
 Creators rarely imagine sound as a set of isolated files.

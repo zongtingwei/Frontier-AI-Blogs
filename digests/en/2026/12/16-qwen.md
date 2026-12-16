@@ -8,6 +8,13 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 No blog posts.
 
-## Revised blog posts · 0
+## Revised blog posts · 1
 
-No blog posts.
+<details>
+<summary><strong>2026-09</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;09&#8209;20 | [Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation](../../../../articles/qwen/2026/58292849ad5172bdb3e1/original.md) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) | — |
+
+</details>

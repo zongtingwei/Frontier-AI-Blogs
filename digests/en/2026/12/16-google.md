@@ -25,6 +25,40 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 0
+## Revised blog posts · 20
 
-No blog posts.
+<details>
+<summary><strong>2026-11</strong> · 10 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;09 | [Scale customized AI across your team with skills in Google Workspace and Workspace Studio ](../../../../articles/google/2026/8633c1064be4e4bf4d2a/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) | — |
+| 2026&#8209;11&#8209;09 | [Pause and schedule automated workflows with the new “Wait until” step in Workspace Studio](../../../../articles/google/2026/5fa4783d27351b91a513/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html) | — |
+| 2026&#8209;11&#8209;09 | [Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides](../../../../articles/google/2026/5ed1623ec80a43c5308d/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html) | — |
+| 2026&#8209;11&#8209;06 | [Google Workspace Weekly Recap - November 6, 2026](../../../../articles/google/2026/0ad0cdda433d9b3ba018/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-06-2026.html) | — |
+| 2026&#8209;11&#8209;05 | [Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files](../../../../articles/google/2026/c56fa4766921b68d7290/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html) | — |
+| 2026&#8209;11&#8209;05 | [Get actionable insights with Gemini in Google Forms](../../../../articles/google/2026/9e323c37109d16218f2c/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html) | — |
+| 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality](../../../../articles/google/2026/6aa8935159471a507c5c/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) | — |
+| 2026&#8209;11&#8209;04 | [Educators can now add Guided Learning to assignments in Google Classroom to help students get extra support](../../../../articles/google/2026/9390d5604c0a9593dc36/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html) | — |
+| 2026&#8209;11&#8209;03 | [Display Custom Policy in the Green Room before Google Meet Calls](../../../../articles/google/2026/14e418fb528dc0154373/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/display-custom-policy-in-green-room-before-Google-Meet-Calls.html) | — |
+| 2026&#8209;11&#8209;02 | [Upload an image to create a custom avatar in Google Vids](../../../../articles/google/2026/ef72bc6ebce38b904069/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/create-a-custom-avatar-google-vids.html) | — |
+
+</details>
+
+<details>
+<summary><strong>2026-10</strong> · 10 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;10&#8209;30 | [Edit entire presentations with Gemini in Google Slides](../../../../articles/google/2026/a3988ff6e2f31db4ea67/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html) | — |
+| 2026&#8209;10&#8209;30 | [Google Workspace Weekly Recap - October 30, 2026](../../../../articles/google/2026/039bb5c6ff614c4f1dbd/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-30-2026.html) | — |
+| 2026&#8209;10&#8209;29 | [Create, preview, and edit files directly in the Gemini app](../../../../articles/google/2026/3571ebde91f82d4f6806/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html) | — |
+| 2026&#8209;10&#8209;28 | [Immersive explorations now available in the Gemini app](../../../../articles/google/2026/9bba06d3fe80d8d017a6/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html) | — |
+| 2026&#8209;10&#8209;28 | [Apply compact form layout for pivot tables in Google Sheets](../../../../articles/google/2026/7383a87bb4983d60bf7f/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html) | — |
+| 2026&#8209;10&#8209;28 | [Fill with Gemini now provides cell-level citations for web sources and supports larger requests](../../../../articles/google/2026/6fae977a081f18e26148/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html) | — |
+| 2026&#8209;10&#8209;23 | [Take actions on your notebooks from Gemini Notebook directly in the Gemini app](../../../../articles/google/2026/ec8d5622decca3bc0a95/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html) | — |
+| 2026&#8209;10&#8209;23 | [Google Workspace Weekly Recap - October 23, 2026](../../../../articles/google/2026/ccc9c6e896b02ca704bb/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html) | — |
+| 2026&#8209;10&#8209;23 | [Extract audio tracks in Google Vids](../../../../articles/google/2026/969a7c2b77873a8f1c85/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html) | — |
+| 2026&#8209;10&#8209;23 | [Adjust video clip playback speed directly in Google Vids](../../../../articles/google/2026/6023f76c84c69ab1d358/original.md) | [↗](https://workspaceupdates.googleblog.com/2026/10/adjust-video-clip-playback-speed-directly-in-Google-Vids.html) | — |
+
+</details>

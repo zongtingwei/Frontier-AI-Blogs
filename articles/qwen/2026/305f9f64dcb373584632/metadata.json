@@ -13,35 +13,86 @@
   ],
   "feed_published_at": "2026-04-28",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:39:01+00:00",
+  "last_attempt_at": "2026-12-16T10:17:30+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=flashqla",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "GitHub Introduction Following the release of Qwen3-Next, Gated Delta Network (GDN) has become the workhorse attention layer across the Qwen family — from Qwen3-Next-80B-A3B all the way to the subsequent Qwen3.5 / Qwen3.6 series. As models scale to 397A17B / 122A10B / 35B / 27B and context windows stretch beyond 256K, the overhead of the GDN block in end-to-end training and inference has become non-negligible.\nToday we officially open-source FlashQLA: a high-performance linear attention kernel library built on TileLang.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/FlashQLA",
+    "https://github.com/fla-org/flash-linear-attention",
+    "https://github.com/fla-org/flash-linear-attention/blob/main/fla/ops/cp/README.md",
+    "https://github.com/fla-org/flash-linear-attention/blob/v0.5.0/fla/ops/gated_delta_rule/chunk.py",
+    "https://github.com/flashinfer-ai/flashinfer",
+    "https://github.com/flashinfer-ai/flashinfer/pull/2276",
+    "https://github.com/tile-ai/tilelang"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/FlashQLA",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://github.com/tile-ai/tilelang",
+      "label": "TileLang"
+    },
+    {
+      "url": "https://github.com/QwenLM/FlashQLA",
+      "label": "github.com/QwenLM/FlashQLA"
+    },
+    {
+      "url": "https://github.com/fla-org/flash-linear-attention/blob/v0.5.0/fla/ops/gated_delta_rule/chunk.py",
+      "label": "in FLA"
+    },
+    {
+      "url": "https://github.com/flashinfer-ai/flashinfer/pull/2276",
+      "label": "fully-fused kernel"
+    },
+    {
+      "url": "https://github.com/fla-org/flash-linear-attention/blob/main/fla/ops/cp/README.md",
+      "label": "merged into the FLA repository"
+    },
+    {
+      "url": "https://github.com/tile-ai/tilelang",
+      "label": "TileLang"
+    },
+    {
+      "url": "https://github.com/QwenLM/FlashQLA",
+      "label": "FlashQLA repo"
+    },
+    {
+      "url": "https://github.com/fla-org/flash-linear-attention",
+      "label": "Flash Linear Attention"
+    },
+    {
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "label": "FlashInfer"
+    },
+    {
+      "url": "https://github.com/tile-ai/tilelang",
+      "label": "TileLang"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-04-28",
   "content_hash": "bef8a2808275b87ff2b5254e67edebeb572a082213a60631dce550ec6efd8954",
-  "word_count": 2599,
+  "word_count": 3090,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=flashqla",
-  "last_checked_at": "2026-11-16T08:39:04+00:00",
+  "last_checked_at": "2026-12-16T10:17:30+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm"
-  ],
-  "tag_evidence": {
-    "llm": "a high-performance linear attention kernel library built on TileLang"
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T08:39:04+00:00",
   "content_updated_at": "2026-11-16T08:39:04+00:00",
   "path": "articles/qwen/2026/305f9f64dcb373584632",
-  "classification_input_hash": "13b102c74c8e5698f7c309bc826fb2c7484aaf9ca36f8ff580a7eb08661b8d66",
   "aliases": [],
   "source_identity": "qwen:flashqla",
   "source_language": "en-US"

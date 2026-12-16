@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/qwen/README.md)
 
-**86 blog posts** · **86 English summaries**
+**86 blog posts** · **85 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,8 +12,8 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 80 |
-| [💼 Work & productivity](productivity.md) | 21 |
+| [🧠 LLM research & capabilities](llm.md) | 46 |
+| [💼 Work & productivity](productivity.md) | 11 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 1 |
 
 ## Browse by year
@@ -26,7 +26,7 @@
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;12&#8209;10 | [Qwen-SVG: Unified Vision, Language, and Audio Generation via Pure Code Representation](../../../articles/qwen/2026/697bdb4187ed92c19596/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-svg) | [Chinese](../../../articles/qwen/2026/697bdb4187ed92c19596/README.md) |
 | 2026&#8209;11&#8209;16 | [Qwen4-Max: New Architecture, Long-Task Execution, and Scientific Research Case Studies](../../../articles/qwen/2026/756563a4144915c6b62a/README.en.md) | [↗](https://qwen.ai/blog?id=qwen4-max) | [Chinese](../../../articles/qwen/2026/756563a4144915c6b62a/README.md) |
-| 2026&#8209;09&#8209;20 | [Qwen-Image-2.1 Released: A Compact, Efficient Model Unifying Image Generation and Editing](../../../articles/qwen/2026/58292849ad5172bdb3e1/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) | [Chinese](../../../articles/qwen/2026/58292849ad5172bdb3e1/README.md) |
+| 2026&#8209;09&#8209;20 | [Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation](../../../articles/qwen/2026/58292849ad5172bdb3e1/original.md) | [↗](https://qwen.ai/blog?id=qwen-image-2.1) | — |
 | 2026&#8209;09&#8209;18 | [Qwen3.8-LiveTranslate: Names the speaker. Carries the meaning.](../../../articles/qwen/2026/f85b577ab6aee0260a32/README.en.md) | [↗](https://qwen.ai/blog?id=qwen3.8-livetranslate) | [Chinese](../../../articles/qwen/2026/f85b577ab6aee0260a32/README.md) |
 | 2026&#8209;09&#8209;18 | [Qwen3.8-Omni-Flash: Omni Senses. Agentic Delivery.](../../../articles/qwen/2026/13ef434401cf612b69bb/README.en.md) | [↗](https://qwen.ai/blog?id=qwen3.8-omni-flash) | [Chinese](../../../articles/qwen/2026/13ef434401cf612b69bb/README.md) |
 | 2026&#8209;09&#8209;03 | [Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving](../../../articles/qwen/2026/7b407445d69b4fc897ac/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-drive-1.0) | [Chinese](../../../articles/qwen/2026/7b407445d69b4fc897ac/README.md) |

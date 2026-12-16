@@ -2,16 +2,6 @@
 
 Source: https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction
 
-# Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction
-
-Date
-
-2026-04-09
-
-Category
-
-Audio
-
 **Today, we officially introduce Seeduplex, a native full-duplex speech LLM.** Compared with the previous-generation Doubao end-to-end speech model based on a half-duplex paradigm, Seeduplex is built on an entirely new "listen while speaking" framework, significantly enhancing the naturalness and fluency of the interaction experience, delivering a notable leap in the naturalness and fluency of interactive experiences.
 
 If an end-to-end architecture, by unifying the "listening" and "speaking" modules, gives AI the potential for more natural expression, then full-duplex technology enables AI to "listen" and "speak" simultaneously, allowing for more natural conversational pacing control and more precise interference suppression — no longer a simple back-and-forth of questions and answers, but rather a smooth and well-paced conversation where the AI can respond to users' voice requests with greater precision without being disrupted by ambient noise or other human voices.
@@ -27,9 +17,8 @@ Multi-dimensional evaluations show that Seeduplex notably outperforms traditiona
 
 **Project Page: https://seed.bytedance.com/seeduplex**
 
-**A Comprehensive Upgrade in Voice Interaction Experience**
 
-**More Precise, More Natural Conversational Flow**
+# **A Comprehensive Upgrade in Voice Interaction Experience, More Precise, More Natural Conversational Flow**
 
 Natural human-to-human conversation is inherently a "full-duplex" exchange of listening and speaking simultaneously, filled with pauses, thinking, hesitation, background noise interference, and overlapping voices. A seamless voice conversation system must be capable of handling this kind of high-freedom, unstructured audio stream — hearing clearly through the noise while knowing when to wait patiently as you gather your thoughts.
 
@@ -77,9 +66,7 @@ In more demanding scenarios, such as poetry word games that test both reaction s
 
 Beyond patient listening and instant responses, Seeduplex also swiftly handles user interruptions. For example, when a user suddenly says, "Wait a moment, let me take notes," the model keenly captures the intent to interrupt. It instantly and smoothly stops speaking, switching into a listening state to wait for the user to continue.
 
-Implementing Full-duplex Voice Technology
-
-**From Demo to Large-scale Deployment**
+# **Implementing Full-duplex Voice Technology, From Demo to Large-scale Deployment**
 
 Enabling full-duplex capabilities places greater demands on model architecture, algorithm design, and the engineering pipelines. Seeduplex adopts a native end-to-end modeling approach, equipping the system with streaming perception capabilities to extract features from input audio signals and process them in real time via the foundation model.
 
@@ -94,9 +81,7 @@ In terms of interaction logic, the model integrates acoustic features with dialo
 
 **Ultimately, Seeduplex has achieved breakthroughs in core technical bottlenecks, including data construction, ultra-low latency, and the collaborative optimization of model performance.** Large-scale A/B testing data demonstrated the value of the full-duplex interaction mode. Compared to the previous half-duplex model on the Doubao App, Seeduplex achieved gains across core metrics like user call duration and retention. Overall call satisfaction increased by an absolute **8.34%**, and user feedback shows a clear decline in mentions of issues such as premature responses, slow responses, and false interruptions.
 
-**Seeduplex Evaluation Results**
-
-**Significantly Outperforming Half-Duplex Models across Multiple Dimensions**
+# **Seeduplex Evaluation Results, Significantly Outperforming Half-Duplex Models across Multiple Dimensions**
 
 We conducted both objective and subjective evaluations on Seeduplex. The results show that Seeduplex significantly outperforms half-duplex models in interruption handling and endpoint detection, leading the industry across multiple key metrics.
 
@@ -108,17 +93,15 @@ Additionally, when benchmarked against the original half-duplex model and the vo
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3gxwwmnqrrv4v.jpg)
 
-
 *Subjective evaluation results on dialogue rhythm compared with major industry counterparts (the compared products are denoted by letters).*
 
 We also conducted real human conversation tests to benchmark the current level of human-machine dialogue against human-human interaction (average human baseline). Seeduplex significantly improves endpointing performance by **8%** compared to the half-duplex solution. When responding to interruptions, real human dialogue experiences occasional lag, whereas Seeduplex delivers more stable performance, slightly better than the average human-to-human baseline. However, a considerable gap remains in overall dialogue fluency compared to real human dialogue, requiring further improvement.
 
 ![](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/3gxwwmnqrxrbr.png)
 
+*The comparison with "human-human conversations" shows that Seeduplex has further narrowed the gap with real human communication.*
 
-*The comparison with "human-human conversantions" shows that Seeduplex has further narrowed the gap with real human communication.*
-
-Summary and Outlook
+# **Summary and Outlook**
 
 The launch of Seeduplex marks a critical step in the evolution of voice interaction, shifting from a "turn-based" format to real-time, natural interaction. Its native full-duplex framework not only enhances the model's interference suppression capabilities and pacing control, but more importantly, it provides a foundation for the comprehensive integration of perception, reasoning, and execution.
 

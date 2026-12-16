@@ -2,14 +2,14 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 857 篇中文摘要。
+共 856 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 383 |
-| [2025](#2025) | 191 |
+| [2025](#2025) | 190 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
 | [2022](#2022) | 34 |
@@ -590,7 +590,7 @@
 ## 2025
 
 <details>
-<summary>查看 191 篇博客</summary>
+<summary>查看 190 篇博客</summary>
 
 <details>
 <summary><strong>2025-12</strong> · 23 篇</summary>
@@ -692,7 +692,7 @@
 </details>
 
 <details>
-<summary><strong>2025-09</strong> · 19 篇</summary>
+<summary><strong>2025-09</strong> · 18 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -714,7 +714,6 @@
 | 2025&#8209;09&#8209;12 | [Realtime API 开发者笔记：正式版迁移与语音会话管理](../../../articles/openai/2025/49c849cc25b12fc1e3a1/README.md) | [↗](https://developers.openai.com/blog/realtime-api) |
 | 2025&#8209;09&#8209;09 | [SafetyKit 利用 OpenAI 模型扩展风险审核智能体](../../../articles/openai/2025/687d02cff737b9059cad/README.md) | [↗](https://openai.com/index/safetykit) |
 | 2025&#8209;09&#8209;05 | [语言模型为什么会产生幻觉](../../../articles/openai/2025/39305e45dcf4de610481/README.md) | [↗](https://openai.com/index/why-language-models-hallucinate) |
-| 2025&#8209;09&#8209;02 | [面向所有用户改进 ChatGPT 支持体验的计划](../../../articles/openai/2025/4955eca90327b60ac28f/README.md) | [↗](https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone) |
 
 </details>
 
